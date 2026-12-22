@@ -1,6 +1,6 @@
 {
- "aggiornato": "2026-12-21",
- "giorno_orari": "2026-12-21",
+ "aggiornato": "2026-12-22",
+ "giorno_orari": "2026-12-22",
  "sale": [
   {
    "id": "c001",
@@ -24,7 +24,7 @@
      "durata": 92,
      "anno": 2026,
      "giorni": {
-      "2026-12-21": [
+      "2026-12-22": [
        "21:00"
       ]
      },
@@ -43,12 +43,12 @@
      "durata": 90,
      "anno": 2001,
      "giorni": {
-      "2026-12-21": [
+      "2026-12-22": [
        "19:00"
       ]
      },
      "scheda": "https://it.wikipedia.org/wiki/Shrek_%28film%29",
-     "paese": "Stati Uniti"
+     "paese": "USA"
     }
    ],
    "auto": true,
@@ -82,7 +82,7 @@
      "durata": 150,
      "anno": 2026,
      "giorni": {
-      "2026-12-21": [
+      "2026-12-22": [
        "18:00",
        "21:00"
       ]
@@ -113,10 +113,6 @@
       "21:00"
      ],
      "giorni": {
-      "2026-12-21": [
-       "17:30",
-       "21:00"
-      ],
       "2026-12-22": [
        "17:30",
        "21:00"
@@ -193,10 +189,6 @@
       "21:00"
      ],
      "giorni": {
-      "2026-12-21": [
-       "18:00",
-       "21:00"
-      ],
       "2026-12-22": [
        "18:00",
        "21:00"
@@ -249,11 +241,11 @@
      "genere": "Commedia",
      "regia": "Luca Miniero",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/SA/5494",
-     "scheda": "https://it.wikipedia.org/wiki/Bentornati_al_Sud",
-     "paese": "Italia",
+     "interpreti": "Claudio Bisio, Valentina Lodovini e Alessandro Siani",
      "durata": 90,
      "anno": 2026,
-     "interpreti": "Claudio Bisio, Valentina Lodovini e Alessandro Siani"
+     "scheda": "https://it.wikipedia.org/wiki/Bentornati_al_Sud",
+     "paese": "Italia"
     },
     {
      "titolo": "I Swear",
@@ -262,10 +254,6 @@
       "21:15"
      ],
      "giorni": {
-      "2026-12-21": [
-       "19:00",
-       "21:15"
-      ],
       "2026-12-22": [
        "19:00",
        "21:15"
@@ -291,9 +279,6 @@
       "17:00"
      ],
      "giorni": {
-      "2026-12-21": [
-       "17:00"
-      ],
       "2026-12-22": [
        "17:00"
       ],
@@ -323,10 +308,6 @@
       "21:20"
      ],
      "giorni": {
-      "2026-12-21": [
-       "19:00",
-       "21:20"
-      ],
       "2026-12-22": [
        "19:00",
        "21:20"
@@ -447,19 +428,8 @@
    "film": [
     {
      "titolo": "Avengers: Doomsday",
-     "orari": [
-      "17:00",
-      "17:30",
-      "20:00",
-      "20:30"
-     ],
+     "orari": [],
      "giorni": {
-      "2026-12-21": [
-       "17:00",
-       "17:30",
-       "20:00",
-       "20:30"
-      ],
       "2026-12-23": [
        "17:00",
        "17:30",
@@ -479,15 +449,8 @@
     },
     {
      "titolo": "Dune - Parte tre",
-     "orari": [
-      "17:15",
-      "20:15"
-     ],
+     "orari": [],
      "giorni": {
-      "2026-12-21": [
-       "17:15",
-       "20:15"
-      ],
       "2026-12-23": [
        "17:15",
        "20:15"
@@ -505,15 +468,8 @@
     },
     {
      "titolo": "Nella gioia e nel dolore",
-     "orari": [
-      "17:30",
-      "20:30"
-     ],
+     "orari": [],
      "giorni": {
-      "2026-12-21": [
-       "17:30",
-       "20:30"
-      ],
       "2026-12-23": [
        "17:30",
        "20:30"
@@ -558,7 +514,7 @@
      "durata": 136,
      "anno": 2026,
      "giorni": {
-      "2026-12-21": [
+      "2026-12-22": [
        "18:00",
        "20:30"
       ]
@@ -594,7 +550,7 @@
      "durata": 150,
      "anno": 2026,
      "giorni": {
-      "2026-12-21": [
+      "2026-12-22": [
        "17:00",
        "20:30"
       ]
@@ -606,10 +562,12 @@
    "auto": true,
    "cinemap": "https://www.cinemap.it/salerno/cinema/san-demetrio-salerno",
    "fonti_altre": [
+    "https://movieplayer.it/cinema/arena-san-demetrio_1916/",
     "https://www.mymovies.it/cinema/salerno/20234/"
    ],
    "altri_nomi": [
-    "Cinema San Demetrio"
+    "Cinema San Demetrio",
+    "Cinema Arena San Demetrio"
    ]
   },
   {
@@ -619,66 +577,35 @@
    "indirizzo": "Via Bandiera - Salerno. Sito ufficiale ❯ Facebook ❯",
    "tipo": "Multisala",
    "sito": "https://www.thespacecinema.it/portal/default/cinema/salerno",
-   "fonte": "https://www.mymovies.it/cinema/salerno/5760/",
+   "fonte": "https://movieplayer.it/cinema/the-space-cinema_1320/",
    "mymovies": "https://www.mymovies.it/cinema/salerno/5760/",
    "film": [
     {
      "titolo": "Avengers: Doomsday",
      "orari": [
-      "10:50",
-      "13:00",
       "14:10",
-      "14:35",
       "14:40",
-      "15:00",
+      "14:55",
+      "15:10",
       "15:20",
-      "15:30",
-      "15:45",
+      "15:50",
       "16:20",
       "16:50",
       "17:20",
       "17:50",
+      "18:00",
       "18:20",
-      "18:55",
+      "18:45",
       "19:00",
-      "19:10",
       "20:00",
       "20:30",
       "21:00",
       "21:30",
       "22:00",
       "22:20",
-      "22:35",
       "22:40"
      ],
      "giorni": {
-      "2026-12-21": [
-       "10:50",
-       "13:00",
-       "14:10",
-       "14:35",
-       "14:40",
-       "15:00",
-       "15:20",
-       "15:30",
-       "15:45",
-       "16:20",
-       "16:50",
-       "17:20",
-       "17:50",
-       "18:20",
-       "18:55",
-       "19:00",
-       "19:10",
-       "20:00",
-       "20:30",
-       "21:00",
-       "21:30",
-       "22:00",
-       "22:20",
-       "22:35",
-       "22:40"
-      ],
       "2026-12-22": [
        "14:10",
        "14:40",
@@ -759,17 +686,44 @@
        "19:00"
       ],
       "2026-12-25": [
-       "11:00"
+       "11:00",
+       "13:50",
+       "15:00",
+       "16:20",
+       "17:20",
+       "20:00",
+       "21:00",
+       "23:25"
+      ],
+      "2026-12-26": [
+       "11:00",
+       "13:50",
+       "15:00",
+       "16:20",
+       "17:20",
+       "20:00",
+       "21:00",
+       "23:30"
+      ],
+      "2026-12-27": [
+       "11:10",
+       "13:50",
+       "15:00",
+       "16:20",
+       "17:20",
+       "20:00",
+       "21:00",
+       "22:40"
       ]
      },
-     "versione": "Versione originale (solo ore 11:00, 18:30, 19:00)",
+     "versione": "Versione originale (solo ore 11:00, 11:10, 18:30, 19:00)",
      "genere": "Azione, Fantascienza",
-     "regia": "Joe Russo e Anthony Russo",
-     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1015/HO00003467/75821",
-     "interpreti": "Chris Hemsworth",
-     "durata": 150,
+     "regia": "Anthony Russo e Joe Russo",
+     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1015/HO00003467/72451",
+     "interpreti": "Robert Downey Jr., Pedro Pascal e Chris Hemsworth",
      "anno": 2026,
      "paese": "USA",
+     "durata": 150,
      "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday"
     },
     {
@@ -791,7 +745,8 @@
        "21:30",
        "21:40",
        "22:40",
-       "22:50"
+       "22:50",
+       "23:30"
       ],
       "2026-12-26": [
        "14:20",
@@ -843,22 +798,13 @@
     {
      "titolo": "Dune - Parte tre",
      "orari": [
-      "11:10",
-      "14:10",
+      "14:25",
       "17:30",
       "18:30",
-      "20:45",
-      "21:50"
+      "21:50",
+      "22:20"
      ],
      "giorni": {
-      "2026-12-21": [
-       "11:10",
-       "14:10",
-       "17:30",
-       "18:30",
-       "20:45",
-       "21:50"
-      ],
       "2026-12-22": [
        "14:25",
        "17:30",
@@ -894,8 +840,8 @@
      "versione": "",
      "genere": "Azione, Drammatico, Fantascienza",
      "regia": "Denis Villeneuve",
-     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1015/HO00003598/76009",
-     "interpreti": "Timothée Chalamet e Zendaya",
+     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1015/HO00003598/75994",
+     "interpreti": "Jason Momoa, Timothée Chalamet e Anya Taylor-Joy",
      "durata": 150,
      "anno": 2026,
      "paese": "USA",
@@ -939,8 +885,8 @@
      "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1015/HO00003845/75786",
      "anno": 2025,
      "paese": "Corea del sud",
-     "durata": 103,
-     "interpreti": "Pierce Brosnan, Oscar Isaac, Kenneth Branagh e Uma Thurman"
+     "durata": 104,
+     "interpreti": "Kenneth Branagh, Oscar Isaac e Uma Thurman"
     },
     {
      "titolo": "Jumanji: Open World",
@@ -972,18 +918,11 @@
     {
      "titolo": "Nella gioia e nel dolore",
      "orari": [
-      "10:40",
       "14:10",
-      "18:10",
+      "19:15",
       "21:20"
      ],
      "giorni": {
-      "2026-12-21": [
-       "10:40",
-       "14:10",
-       "18:10",
-       "21:20"
-      ],
       "2026-12-22": [
        "14:10",
        "19:15",
@@ -995,6 +934,7 @@
        "21:20"
       ],
       "2026-12-24": [
+       "00:05",
        "11:20",
        "14:20",
        "16:00",
@@ -1016,11 +956,11 @@
      "versione": "",
      "genere": "Drammatico",
      "regia": "Ferzan Ozpetek",
-     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1015/HO00003592/76010",
+     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1015/HO00003592/75787",
      "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero",
-     "durata": 90,
      "anno": 2026,
-     "paese": "Italia"
+     "paese": "Italia",
+     "durata": 136
     },
     {
      "titolo": "Oceania",
@@ -1068,12 +1008,9 @@
     {
      "titolo": "Succederà questa notte",
      "orari": [
-      "14:20"
+      "14:55"
      ],
      "giorni": {
-      "2026-12-21": [
-       "14:20"
-      ],
       "2026-12-22": [
        "14:55"
       ],
@@ -1082,7 +1019,7 @@
        "14:00"
       ],
       "2026-12-24": [
-       "00:05",
+       "00:20",
        "11:30",
        "14:40"
       ]
@@ -1090,8 +1027,8 @@
      "versione": "",
      "genere": "Drammatico",
      "regia": "Nanni Moretti",
-     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1015/HO00003495/75805",
-     "interpreti": "Louis Garrel, Jasmine Trinca, Hippolyte Girardot e Angela Finocchiaro",
+     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1015/HO00003495/75791",
+     "interpreti": "Louis Garrel, Jasmine Trinca e Angela Finocchiaro",
      "durata": 103,
      "anno": 2026,
      "paese": "Italia",
@@ -1099,7 +1036,13 @@
     }
    ],
    "auto": true,
-   "cinemap": "https://www.cinemap.it/salerno/cinema/thespace-salerno"
+   "cinemap": "https://www.cinemap.it/salerno/cinema/thespace-salerno",
+   "fonti_altre": [
+    "https://www.mymovies.it/cinema/salerno/5760/"
+   ],
+   "altri_nomi": [
+    "Cinema The Space Cinema"
+   ]
   },
   {
    "id": "c011",
@@ -1133,10 +1076,6 @@
       "21:00"
      ],
      "giorni": {
-      "2026-12-21": [
-       "18:00",
-       "21:00"
-      ],
       "2026-12-22": [
        "18:00",
        "21:00"
@@ -1183,11 +1122,11 @@
      "genere": "Commedia",
      "regia": "Luca Miniero",
      "biglietti": "https://ticket.cinebot.it/defilippo/titolo/453_bentornati-al-sud",
-     "scheda": "https://it.wikipedia.org/wiki/Bentornati_al_Sud",
-     "paese": "Italia",
+     "interpreti": "Claudio Bisio, Valentina Lodovini e Alessandro Siani",
      "durata": 90,
      "anno": 2026,
-     "interpreti": "Claudio Bisio, Valentina Lodovini e Alessandro Siani"
+     "scheda": "https://it.wikipedia.org/wiki/Bentornati_al_Sud",
+     "paese": "Italia"
     }
    ],
    "auto": true
@@ -1204,18 +1143,20 @@
    "film": [
     {
      "titolo": "Avengers: Doomsday",
-     "orari": [
-      "18:00",
-      "21:00"
-     ],
+     "orari": [],
      "giorni": {
-      "2026-12-21": [
-       "18:00",
-       "21:00"
-      ],
       "2026-12-23": [
        "18:00",
        "21:00"
+      ],
+      "2026-12-25": [
+       "16:30"
+      ],
+      "2026-12-26": [
+       "16:30"
+      ],
+      "2026-12-27": [
+       "16:30"
       ]
      },
      "versione": "",
@@ -1255,7 +1196,9 @@
     },
     {
      "titolo": "Se domani non torno",
-     "orari": [],
+     "orari": [
+      "10:00"
+     ],
      "giorni": {
       "2026-12-22": [
        "10:00"
@@ -1289,168 +1232,6 @@
    "fonte": "https://www.cinemap.it/sapri/cinema/ferrari-sapri",
    "cinemap": "https://www.cinemap.it/sapri/cinema/ferrari-sapri",
    "film": [],
-   "auto": true
-  },
-  {
-   "id": "c015",
-   "nome": "Cinema Arena San Demetrio",
-   "citta": "Salerno",
-   "indirizzo": "Via Dalmazia 4, Salerno",
-   "tipo": "Arena",
-   "sito": "",
-   "fonte": "https://movieplayer.it/cinema/arena-san-demetrio_1916/",
-   "film": [],
-   "auto": true
-  },
-  {
-   "id": "c019",
-   "nome": "Cinema The Space Cinema",
-   "citta": "Salerno",
-   "indirizzo": "Via Bandiera, Salerno",
-   "tipo": "Multisala",
-   "sito": "",
-   "fonte": "https://movieplayer.it/cinema/the-space-cinema_1320/",
-   "film": [
-    {
-     "titolo": "Avengers: Doomsday",
-     "orari": [
-      "10:50",
-      "13:00",
-      "14:10",
-      "14:35",
-      "14:40",
-      "15:00",
-      "15:20",
-      "15:30",
-      "15:45",
-      "16:20",
-      "16:50",
-      "17:20",
-      "17:50",
-      "18:20",
-      "18:55",
-      "19:00",
-      "19:10",
-      "20:00",
-      "20:30",
-      "21:00",
-      "21:30",
-      "22:00",
-      "22:20",
-      "22:35",
-      "22:40"
-     ],
-     "versione": "",
-     "genere": "Azione, Fantascienza",
-     "regia": "Anthony Russo e Joe Russo",
-     "interpreti": "Robert Downey Jr., Pedro Pascal e Chris Hemsworth",
-     "durata": 150,
-     "anno": 2026,
-     "giorni": {
-      "2026-12-21": [
-       "10:50",
-       "13:00",
-       "14:10",
-       "14:35",
-       "14:40",
-       "15:00",
-       "15:20",
-       "15:30",
-       "15:45",
-       "16:20",
-       "16:50",
-       "17:20",
-       "17:50",
-       "18:20",
-       "18:55",
-       "19:00",
-       "19:10",
-       "20:00",
-       "20:30",
-       "21:00",
-       "21:30",
-       "22:00",
-       "22:20",
-       "22:35",
-       "22:40"
-      ]
-     },
-     "paese": "USA",
-     "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday"
-    },
-    {
-     "titolo": "Dune: Parte Tre",
-     "orari": [
-      "11:10",
-      "14:10",
-      "17:30",
-      "18:30",
-      "20:45",
-      "21:50"
-     ],
-     "versione": "",
-     "genere": "Azione, Drammatico, Fantascienza",
-     "regia": "Denis Villeneuve",
-     "interpreti": "Jason Momoa, Timothée Chalamet e Anya Taylor-Joy",
-     "durata": 150,
-     "anno": 2026,
-     "giorni": {
-      "2026-12-21": [
-       "11:10",
-       "14:10",
-       "17:30",
-       "18:30",
-       "20:45",
-       "21:50"
-      ]
-     },
-     "paese": "USA",
-     "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre"
-    },
-    {
-     "titolo": "Nella gioia e nel dolore",
-     "orari": [
-      "10:40",
-      "14:10",
-      "18:10",
-      "21:20"
-     ],
-     "versione": "",
-     "genere": "Drammatico",
-     "regia": "Ferzan Ozpetek",
-     "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero",
-     "durata": 136,
-     "anno": 2026,
-     "giorni": {
-      "2026-12-21": [
-       "10:40",
-       "14:10",
-       "18:10",
-       "21:20"
-      ]
-     },
-     "paese": "Italia"
-    },
-    {
-     "titolo": "Succederà questa notte",
-     "orari": [
-      "14:20"
-     ],
-     "versione": "",
-     "genere": "Drammatico",
-     "regia": "Nanni Moretti",
-     "interpreti": "Louis Garrel, Jasmine Trinca e Angela Finocchiaro",
-     "durata": 103,
-     "anno": 2026,
-     "giorni": {
-      "2026-12-21": [
-       "14:20"
-      ]
-     },
-     "paese": "Italia",
-     "scheda": "https://it.wikipedia.org/wiki/Succeder%C3%A0_questa_notte"
-    }
-   ],
    "auto": true
   },
   {
@@ -1509,5 +1290,15 @@
    "auto": true
   }
  ],
- "fonte_aggiornamento": "automatico (GitHub)"
+ "fonte_aggiornamento": "automatico (GitHub)",
+ "cinemap_cercati": {
+  "Camerota": "2026-12-22",
+  "Cava de' Tirreni": "2026-12-22",
+  "Mercato San Severino": "2026-12-22",
+  "Pagani": "2026-12-22",
+  "Sala Consilina": "2026-12-22",
+  "Salerno": "2026-12-22",
+  "Scafati": "2026-12-22",
+  "Vallo della Lucania": "2026-12-22"
+ }
 }

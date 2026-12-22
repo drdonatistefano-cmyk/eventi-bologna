@@ -1,6 +1,6 @@
 {
- "aggiornato": "2026-12-21",
- "giorno_orari": "2026-12-21",
+ "aggiornato": "2026-12-22",
+ "giorno_orari": "2026-12-22",
  "sale": [
   {
    "id": "c001",
@@ -226,13 +226,8 @@
    "film": [
     {
      "titolo": "Avengers: Doomsday",
-     "orari": [
-      "20:30"
-     ],
+     "orari": [],
      "giorni": {
-      "2026-12-21": [
-       "20:30"
-      ],
       "2026-12-23": [
        "20:30"
       ],
@@ -279,24 +274,6 @@
      "interpreti": "Claudio Bisio, Valentina Lodovini e Alessandro Siani"
     },
     {
-     "titolo": "Mustang",
-     "orari": [
-      "16:30"
-     ],
-     "giorni": {
-      "2026-12-21": [
-       "16:30"
-      ]
-     },
-     "versione": "",
-     "genere": "Documentario",
-     "regia": "Kasia Smutniak",
-     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/SV/6236",
-     "paese": "Italia",
-     "anno": 2026,
-     "durata": 105
-    },
-    {
      "titolo": "Salute!",
      "orari": [],
      "giorni": {
@@ -338,16 +315,12 @@
     {
      "titolo": "Avengers: Doomsday",
      "orari": [
-      "19:45",
-      "20:00",
-      "20:20"
+      "17:45",
+      "18:00",
+      "20:30",
+      "21:00"
      ],
      "giorni": {
-      "2026-12-21": [
-       "19:45",
-       "20:00",
-       "20:20"
-      ],
       "2026-12-22": [
        "17:45",
        "18:00",
@@ -380,12 +353,10 @@
     {
      "titolo": "Dune - Parte tre",
      "orari": [
-      "20:00"
+      "17:45",
+      "21:00"
      ],
      "giorni": {
-      "2026-12-21": [
-       "20:00"
-      ],
       "2026-12-22": [
        "17:45",
        "21:00"
@@ -411,7 +382,9 @@
     },
     {
      "titolo": "Hexe - Il regno delle streghe",
-     "orari": [],
+     "orari": [
+      "18:00"
+     ],
      "giorni": {
       "2026-12-22": [
        "18:00"
@@ -424,18 +397,20 @@
       ]
      },
      "versione": "",
-     "genere": "Animazione, Avventura, Commedia, Ragazzi, Fantastico",
+     "genere": "Animazione",
      "regia": "Jason Hand e Josie Trinidad",
      "biglietti": "https://reposi.18tickets.it/film/103859",
      "interpreti": "Hailee Steinfeld e Rashida Jones",
      "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Hexe_-_Il_regno_delle_streghe",
      "paese": "USA",
-     "durata": 103
+     "durata": 103,
+     "scheda": "https://it.wikipedia.org/wiki/Hexe_-_Il_regno_delle_streghe"
     },
     {
      "titolo": "La notte delle fragole",
-     "orari": [],
+     "orari": [
+      "21:30"
+     ],
      "giorni": {
       "2026-12-22": [
        "21:30"
@@ -454,18 +429,16 @@
      "interpreti": "Vittoria Puccini, Anna Foglietta e Salvatore Ficarra",
      "durata": 92,
      "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/La_notte_delle_fragole",
-     "paese": "Italia"
+     "paese": "Italia",
+     "scheda": "https://it.wikipedia.org/wiki/La_notte_delle_fragole"
     },
     {
      "titolo": "Nella gioia e nel dolore",
      "orari": [
-      "20:00"
+      "17:50",
+      "21:00"
      ],
      "giorni": {
-      "2026-12-21": [
-       "20:00"
-      ],
       "2026-12-22": [
        "17:50",
        "21:00"
@@ -491,12 +464,9 @@
     {
      "titolo": "Succederà questa notte",
      "orari": [
-      "21:00"
+      "21:30"
      ],
      "giorni": {
-      "2026-12-21": [
-       "21:00"
-      ],
       "2026-12-22": [
        "21:30"
       ],
@@ -538,44 +508,73 @@
    "mymovies": "https://www.mymovies.it/cinema/savona/4885/",
    "film": [
     {
-     "titolo": "Un Talento per il Crimine",
+     "titolo": "Nessun dolore",
      "orari": [
-      "18:00",
+      "15:30",
       "21:00"
      ],
+     "giorni": {
+      "2026-12-22": [
+       "15:30",
+       "21:00"
+      ],
+      "2026-12-23": [
+       "18:00"
+      ]
+     },
      "versione": "",
      "genere": "Drammatico",
-     "regia": "Anton Corbijn",
-     "interpreti": "Helen Mirren, Olivia Cooke, Alden Ehrenreich e Juliet Stevenson",
-     "durata": 106,
-     "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Un_talento_per_il_crimine",
+     "regia": "Gianni Amelio",
+     "biglietti": "https://www.liveticket.it/evento.aspx?Id=719754",
+     "scheda": "https://it.wikipedia.org/wiki/Nessun_dolore_%28film%29",
+     "interpreti": "Alessandro Borghi, Valeria Golino e Valerio Mastandrea",
+     "paese": "Italia",
+     "durata": 96,
+     "anno": 2026
+    },
+    {
+     "titolo": "Nightmare Before Christmas",
+     "orari": [],
      "giorni": {
-      "2026-12-21": [
-       "18:00",
+      "2026-12-23": [
        "21:00"
       ]
      },
-     "paese": "Australia"
+     "versione": "",
+     "genere": "Musicale, Fantasy, Commedia",
+     "regia": "Henry Selick",
+     "biglietti": "https://www.liveticket.it/evento.aspx?Id=723203&InstantBuy=1&CallingPageUrl=http%3a%2f%2fwww.liveticket.it%2fnuovofilmstudio",
+     "scheda": "https://it.wikipedia.org/wiki/Nightmare_Before_Christmas",
+     "paese": "Stati Uniti",
+     "durata": 73,
+     "anno": 1993,
+     "interpreti": "Chris Sarandon, Danny Elfman e Catherine O'Hara"
     },
     {
-     "titolo": "I Swear - È più forte di me",
+     "titolo": "Un talento per il crimine",
      "orari": [
-      "15:30"
+      "18:00"
      ],
-     "versione": "",
-     "genere": "Drammatico",
-     "regia": "Kirk Jones",
-     "interpreti": "Robert Aramayo, Maxine Peake, Shirley Henderson e Peter Mullan",
-     "durata": 120,
-     "anno": 2025,
-     "scheda": "https://it.wikipedia.org/wiki/I_Swear_-_%C3%88_pi%C3%B9_forte_di_me",
      "giorni": {
-      "2026-12-21": [
+      "2026-12-22": [
+       "18:00"
+      ],
+      "2026-12-23": [
+       "15:30"
+      ],
+      "2026-12-24": [
        "15:30"
       ]
      },
-     "paese": "Gran Bretagna"
+     "versione": "",
+     "genere": "Drammatico",
+     "regia": "Anton Corbijn",
+     "biglietti": "https://www.liveticket.it/evento.aspx?Id=722570",
+     "interpreti": "Helen Mirren, Olivia Cooke, Alden Ehrenreich e Juliet Stevenson",
+     "paese": "Australia",
+     "durata": 106,
+     "anno": 2026,
+     "scheda": "https://it.wikipedia.org/wiki/Un_talento_per_il_crimine"
     }
    ],
    "auto": true,
@@ -584,7 +583,8 @@
    ],
    "altri_nomi": [
     "Cinema NuovoFilmstudio"
-   ]
+   ],
+   "cinemap": "https://www.cinemap.it/savona/cinema/nuovofilmstudio-savona"
   },
   {
    "id": "c006",
@@ -605,12 +605,6 @@
       "21:20"
      ],
      "giorni": {
-      "2026-12-21": [
-       "17:20",
-       "18:30",
-       "20:30",
-       "21:20"
-      ],
       "2026-12-22": [
        "17:20",
        "18:30",
@@ -641,10 +635,6 @@
       "21:15"
      ],
      "giorni": {
-      "2026-12-21": [
-       "17:30",
-       "21:15"
-      ],
       "2026-12-22": [
        "17:30",
        "21:15"
@@ -671,10 +661,6 @@
       "21:15"
      ],
      "giorni": {
-      "2026-12-21": [
-       "17:30",
-       "21:15"
-      ],
       "2026-12-22": [
        "17:30",
        "21:15"
@@ -701,11 +687,6 @@
       "21:40"
      ],
      "giorni": {
-      "2026-12-21": [
-       "17:20",
-       "19:30",
-       "21:40"
-      ],
       "2026-12-22": [
        "17:20",
        "19:30",
@@ -758,18 +739,13 @@
      "interpreti": "Mariasole Pollio, Claudia Pandolfi, Isabella Ferrari e Hailee Steinfeld",
      "durata": 103,
      "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Hexe_-_Il_regno_delle_streghe",
-     "paese": "USA"
+     "paese": "USA",
+     "scheda": "https://it.wikipedia.org/wiki/Hexe_-_Il_regno_delle_streghe"
     },
     {
      "titolo": "Nella gioia e nel dolore",
-     "orari": [
-      "21:00"
-     ],
+     "orari": [],
      "giorni": {
-      "2026-12-21": [
-       "21:00"
-      ],
       "2026-12-24": [
        "21:00"
       ],
@@ -804,9 +780,9 @@
      "genere": "",
      "regia": "Riccardo Milani",
      "biglietti": "https://cinemacairomontenotte.com/",
+     "anno": 2026,
      "scheda": "https://it.wikipedia.org/wiki/Salute%21_%28film%29",
-     "paese": "Italia",
-     "anno": 2026
+     "paese": "Italia"
     }
    ],
    "auto": true
@@ -836,11 +812,11 @@
      "genere": "Avventura, Commedia",
      "regia": "Jake Kasdan",
      "biglietti": "https://www.cinemaluxmillesimo.it/",
-     "scheda": "https://it.wikipedia.org/wiki/Jumanji%3A_Open_World",
      "interpreti": "Jack Black e Kevin Hart",
-     "paese": "Stati Uniti",
      "durata": 121,
-     "anno": 2026
+     "anno": 2026,
+     "scheda": "https://it.wikipedia.org/wiki/Jumanji%3A_Open_World",
+     "paese": "Stati Uniti"
     },
     {
      "titolo": "Nella gioia e nel dolore",
@@ -861,9 +837,9 @@
      "regia": "Ferzan Ozpetek",
      "biglietti": "https://www.cinemaluxmillesimo.it/",
      "interpreti": "Vanessa Scalera, Sabrina Ferilli, Luca Argentero e Miguel Ángel Silvestre",
-     "paese": "Italia",
      "durata": 136,
-     "anno": 2026
+     "anno": 2026,
+     "paese": "Italia"
     }
    ],
    "auto": true,
@@ -917,7 +893,7 @@
      "durata": 150,
      "anno": 2026,
      "giorni": {
-      "2026-12-21": [
+      "2026-12-22": [
        "17:20",
        "18:30",
        "20:30",
@@ -940,7 +916,7 @@
      "durata": 150,
      "anno": 2026,
      "giorni": {
-      "2026-12-21": [
+      "2026-12-22": [
        "17:30",
        "21:15"
       ]
@@ -961,7 +937,7 @@
      "durata": 136,
      "anno": 2026,
      "giorni": {
-      "2026-12-21": [
+      "2026-12-22": [
        "17:30",
        "21:15"
       ]
@@ -982,7 +958,7 @@
      "durata": 103,
      "anno": 2026,
      "giorni": {
-      "2026-12-21": [
+      "2026-12-22": [
        "17:20",
        "19:30",
        "21:40"
@@ -1050,5 +1026,14 @@
    "auto": true
   }
  ],
- "fonte_aggiornamento": "automatico (GitHub)"
+ "fonte_aggiornamento": "automatico (GitHub)",
+ "cinemap_cercati": {
+  "Albenga": "2026-12-22",
+  "Albisola Superiore": "2026-12-22",
+  "Albissola Marina": "2026-12-22",
+  "Borghetto Santo Spirito": "2026-12-22",
+  "Borgio Verezzi": "2026-12-22",
+  "Finale Ligure": "2026-12-22",
+  "Savona": "2026-12-22"
+ }
 }

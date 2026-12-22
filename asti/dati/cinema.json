@@ -1,6 +1,6 @@
 {
- "aggiornato": "2026-12-21",
- "giorno_orari": "2026-12-21",
+ "aggiornato": "2026-12-22",
+ "giorno_orari": "2026-12-22",
  "sale": [
   {
    "id": "c001",
@@ -9,32 +9,20 @@
    "indirizzo": "Corso Alessandria, 250 - Asti",
    "tipo": "D'essai",
    "sito": "",
-   "fonte": "https://www.mymovies.it/cinema/asti/6802/",
+   "fonte": "https://movieplayer.it/cinema/cinelandia_83/",
    "mymovies": "https://www.mymovies.it/cinema/asti/6802/",
    "film": [
     {
      "titolo": "Avengers: Doomsday",
      "orari": [
       "16:30",
-      "17:00",
       "17:30",
       "19:00",
       "20:00",
-      "20:15",
       "20:30",
       "21:00"
      ],
      "giorni": {
-      "2026-12-21": [
-       "16:30",
-       "17:00",
-       "17:30",
-       "19:00",
-       "20:00",
-       "20:15",
-       "20:30",
-       "21:00"
-      ],
       "2026-12-22": [
        "16:30",
        "17:30",
@@ -64,14 +52,14 @@
        "21:00"
       ]
      },
-     "versione": "Versione originale (solo ore 17:00, 20:15)",
+     "versione": "",
      "genere": "Azione, Fantascienza",
-     "regia": "Joe Russo e Anthony Russo",
+     "regia": "Anthony Russo e Joe Russo",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/AT/5300",
-     "interpreti": "Chris Hemsworth",
-     "durata": 150,
+     "interpreti": "Robert Downey Jr., Pedro Pascal e Chris Hemsworth",
      "anno": 2026,
      "paese": "USA",
+     "durata": 150,
      "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday"
     },
     {
@@ -103,11 +91,6 @@
       "22:15"
      ],
      "giorni": {
-      "2026-12-21": [
-       "17:10",
-       "20:20",
-       "22:15"
-      ],
       "2026-12-22": [
        "17:10",
        "20:20",
@@ -131,7 +114,7 @@
      "genere": "Azione, Drammatico, Fantascienza",
      "regia": "Denis Villeneuve",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/AT/5300",
-     "interpreti": "Timothée Chalamet e Zendaya",
+     "interpreti": "Jason Momoa, Timothée Chalamet e Anya Taylor-Joy",
      "durata": 150,
      "anno": 2026,
      "paese": "USA",
@@ -139,7 +122,9 @@
     },
     {
      "titolo": "Hexe - Il regno delle streghe",
-     "orari": [],
+     "orari": [
+      "17:30"
+     ],
      "giorni": {
       "2026-12-22": [
        "17:30"
@@ -155,13 +140,13 @@
      },
      "versione": "",
      "genere": "Animazione",
-     "regia": "Fawn Veerasunthorn e Jason Hand",
+     "regia": "Jason Hand e Josie Trinidad",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/AT/5300",
      "interpreti": "Hailee Steinfeld e Rashida Jones",
-     "durata": 103,
      "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Hexe_-_Il_regno_delle_streghe",
-     "paese": "USA"
+     "paese": "USA",
+     "durata": 103,
+     "scheda": "https://it.wikipedia.org/wiki/Hexe_-_Il_regno_delle_streghe"
     },
     {
      "titolo": "Jumanji: Open World",
@@ -192,7 +177,10 @@
     },
     {
      "titolo": "La notte delle fragole",
-     "orari": [],
+     "orari": [
+      "20:30",
+      "22:40"
+     ],
      "giorni": {
       "2026-12-22": [
        "20:30",
@@ -210,11 +198,11 @@
      "genere": "Commedia",
      "regia": "Alessandro Genovesi",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/AT/5300",
-     "interpreti": "Valentino Picone, Salvo Ficarra, Anna Foglietta e Vittoria Puccini",
+     "interpreti": "Vittoria Puccini, Anna Foglietta e Salvatore Ficarra",
      "durata": 92,
      "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/La_notte_delle_fragole",
-     "paese": "Italia"
+     "paese": "Italia",
+     "scheda": "https://it.wikipedia.org/wiki/La_notte_delle_fragole"
     },
     {
      "titolo": "Nella gioia e nel dolore",
@@ -223,10 +211,6 @@
       "20:30"
      ],
      "giorni": {
-      "2026-12-21": [
-       "17:30",
-       "20:30"
-      ],
       "2026-12-22": [
        "17:30",
        "20:30"
@@ -247,9 +231,9 @@
      "regia": "Ferzan Ozpetek",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/AT/5300",
      "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero",
-     "durata": 90,
      "anno": 2026,
-     "paese": "Italia"
+     "paese": "Italia",
+     "durata": 136
     },
     {
      "titolo": "Salute!",
@@ -271,7 +255,13 @@
     }
    ],
    "auto": true,
-   "cinemap": "https://www.cinemap.it/asti/cinema/cinelandia-asti"
+   "cinemap": "https://www.cinemap.it/asti/cinema/cinelandia-asti",
+   "fonti_altre": [
+    "https://www.mymovies.it/cinema/asti/6802/"
+   ],
+   "altri_nomi": [
+    "Cinema Cinelandia"
+   ]
   },
   {
    "id": "c002",
@@ -295,7 +285,7 @@
      "durata": 103,
      "anno": 2026,
      "giorni": {
-      "2026-12-21": [
+      "2026-12-22": [
        "21:15"
       ]
      },
@@ -335,7 +325,7 @@
      "durata": 150,
      "anno": 2026,
      "giorni": {
-      "2026-12-21": [
+      "2026-12-22": [
        "17:00",
        "21:00"
       ]
@@ -351,142 +341,6 @@
    "altri_nomi": [
     "Cinema Sala Pastrone"
    ]
-  },
-  {
-   "id": "c004",
-   "nome": "Cinema Cinelandia",
-   "citta": "Asti",
-   "indirizzo": "Corso Alessandria 250, Asti",
-   "tipo": "Sala di comunità",
-   "sito": "",
-   "fonte": "https://movieplayer.it/cinema/cinelandia_83/",
-   "film": [
-    {
-     "titolo": "Avengers: Doomsday",
-     "orari": [
-      "14:00",
-      "15:00",
-      "16:30",
-      "17:30",
-      "19:00",
-      "20:00",
-      "20:30",
-      "21:00",
-      "22:15"
-     ],
-     "versione": "",
-     "genere": "Azione, Fantascienza",
-     "regia": "Anthony Russo e Joe Russo",
-     "interpreti": "Robert Downey Jr., Pedro Pascal e Chris Hemsworth",
-     "durata": 150,
-     "anno": 2026,
-     "giorni": {
-      "2026-12-21": [
-       "14:00",
-       "15:00",
-       "16:30",
-       "17:30",
-       "19:00",
-       "20:00",
-       "20:30",
-       "21:00",
-       "22:15"
-      ]
-     },
-     "paese": "USA",
-     "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday"
-    },
-    {
-     "titolo": "Dune: Parte Tre",
-     "orari": [
-      "15:30",
-      "16:00",
-      "19:00",
-      "22:10"
-     ],
-     "versione": "",
-     "genere": "Azione, Drammatico, Fantascienza",
-     "regia": "Denis Villeneuve",
-     "interpreti": "Jason Momoa, Timothée Chalamet e Anya Taylor-Joy",
-     "durata": 150,
-     "anno": 2026,
-     "giorni": {
-      "2026-12-21": [
-       "15:30",
-       "16:00",
-       "19:00",
-       "22:10"
-      ]
-     },
-     "paese": "USA",
-     "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre"
-    },
-    {
-     "titolo": "Hexe: Il regno delle streghe",
-     "orari": [
-      "15:00",
-      "17:30"
-     ],
-     "versione": "",
-     "genere": "Animazione, Avventura, Commedia, Ragazzi, Fantastico",
-     "regia": "Jason Hand e Josie Trinidad",
-     "interpreti": "Hailee Steinfeld e Rashida Jones",
-     "durata": 103,
-     "anno": 2026,
-     "giorni": {
-      "2026-12-21": [
-       "15:00",
-       "17:30"
-      ]
-     },
-     "scheda": "https://it.wikipedia.org/wiki/Hexe_-_Il_regno_delle_streghe",
-     "paese": "USA"
-    },
-    {
-     "titolo": "La notte delle fragole",
-     "orari": [
-      "20:30",
-      "22:40"
-     ],
-     "versione": "",
-     "genere": "Commedia",
-     "regia": "Alessandro Genovesi",
-     "interpreti": "Vittoria Puccini, Anna Foglietta e Salvatore Ficarra",
-     "durata": 92,
-     "anno": 2026,
-     "giorni": {
-      "2026-12-21": [
-       "20:30",
-       "22:40"
-      ]
-     },
-     "scheda": "https://it.wikipedia.org/wiki/La_notte_delle_fragole",
-     "paese": "Italia"
-    },
-    {
-     "titolo": "Nella gioia e nel dolore",
-     "orari": [
-      "16:00",
-      "19:00",
-      "22:00"
-     ],
-     "versione": "",
-     "genere": "Drammatico",
-     "regia": "Ferzan Ozpetek",
-     "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero",
-     "durata": 136,
-     "anno": 2026,
-     "giorni": {
-      "2026-12-21": [
-       "16:00",
-       "19:00",
-       "22:00"
-      ]
-     },
-     "paese": "Italia"
-    }
-   ],
-   "auto": true
   },
   {
    "id": "c007",
@@ -509,7 +363,7 @@
      "durata": 150,
      "anno": 2026,
      "giorni": {
-      "2026-12-21": [
+      "2026-12-22": [
        "21:00"
       ]
      },
@@ -520,5 +374,9 @@
    "auto": true
   }
  ],
- "fonte_aggiornamento": "automatico (GitHub)"
+ "fonte_aggiornamento": "automatico (GitHub)",
+ "cinemap_cercati": {
+  "Asti": "2026-12-22",
+  "Nizza Monferrato": "2026-12-22"
+ }
 }

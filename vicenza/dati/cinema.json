@@ -1,6 +1,6 @@
 {
- "aggiornato": "2026-12-21",
- "giorno_orari": "2026-12-21",
+ "aggiornato": "2026-12-22",
+ "giorno_orari": "2026-12-22",
  "sale": [
   {
    "id": "c001",
@@ -18,13 +18,13 @@
       "20:20"
      ],
      "giorni": {
-      "2026-12-21": [
-       "20:20"
-      ],
       "2026-12-22": [
        "20:20"
       ],
       "2026-12-23": [
+       "20:20"
+      ],
+      "2026-12-24": [
        "20:20"
       ]
      },
@@ -44,10 +44,13 @@
       "20:40"
      ],
      "giorni": {
-      "2026-12-21": [
+      "2026-12-22": [
        "20:40"
       ],
       "2026-12-23": [
+       "20:40"
+      ],
+      "2026-12-24": [
        "20:40"
       ]
      },
@@ -67,13 +70,13 @@
       "21:00"
      ],
      "giorni": {
-      "2026-12-21": [
-       "21:00"
-      ],
       "2026-12-22": [
        "21:00"
       ],
       "2026-12-23": [
+       "21:00"
+      ],
+      "2026-12-24": [
        "21:00"
       ]
      },
@@ -171,15 +174,10 @@
       "17:30",
       "18:30",
       "20:30",
-      "21:45"
+      "21:45",
+      "22:05"
      ],
      "giorni": {
-      "2026-12-21": [
-       "17:30",
-       "18:30",
-       "20:30",
-       "21:45"
-      ],
       "2026-12-22": [
        "17:30",
        "18:30",
@@ -200,6 +198,13 @@
        "18:30",
        "21:00",
        "21:30"
+      ],
+      "2026-12-25": [
+       "16:30",
+       "17:00",
+       "19:30",
+       "20:00",
+       "22:30"
       ]
      },
      "versione": "Versione originale",
@@ -218,7 +223,8 @@
      "giorni": {
       "2026-12-25": [
        "16:15",
-       "18:30"
+       "18:30",
+       "20:45"
       ]
      },
      "versione": "",
@@ -239,11 +245,6 @@
       "21:30"
      ],
      "giorni": {
-      "2026-12-21": [
-       "17:45",
-       "20:45",
-       "21:30"
-      ],
       "2026-12-22": [
        "17:45",
        "20:45",
@@ -258,7 +259,13 @@
       "2026-12-24": [
        "15:10",
        "18:10",
+       "20:30",
        "21:10"
+      ],
+      "2026-12-25": [
+       "16:15",
+       "19:15",
+       "22:15"
       ]
      },
      "versione": "Versione originale",
@@ -277,9 +284,6 @@
       "17:25"
      ],
      "giorni": {
-      "2026-12-21": [
-       "17:25"
-      ],
       "2026-12-22": [
        "17:25"
       ],
@@ -290,7 +294,11 @@
       ],
       "2026-12-24": [
        "15:15",
-       "17:45"
+       "17:45",
+       "20:00"
+      ],
+      "2026-12-25": [
+       "17:00"
       ]
      },
      "versione": "",
@@ -309,9 +317,6 @@
       "19:40"
      ],
      "giorni": {
-      "2026-12-21": [
-       "19:40"
-      ],
       "2026-12-22": [
        "19:40"
       ],
@@ -319,8 +324,7 @@
        "19:25"
       ],
       "2026-12-24": [
-       "15:10",
-       "20:25"
+       "15:10"
       ]
      },
      "versione": "",
@@ -338,7 +342,8 @@
      "orari": [],
      "giorni": {
       "2026-12-24": [
-       "15:30"
+       "15:30",
+       "18:15"
       ]
      },
      "versione": "",
@@ -357,7 +362,8 @@
      "giorni": {
       "2026-12-25": [
        "16:00",
-       "19:25"
+       "19:25",
+       "21:50"
       ]
      },
      "versione": "",
@@ -377,10 +383,6 @@
       "20:15"
      ],
      "giorni": {
-      "2026-12-21": [
-       "17:30",
-       "20:15"
-      ],
       "2026-12-22": [
        "17:30",
        "20:15"
@@ -395,6 +397,11 @@
        "15:00",
        "17:40",
        "20:20"
+      ],
+      "2026-12-25": [
+       "16:45",
+       "19:30",
+       "22:15"
       ]
      },
      "versione": "",
@@ -430,14 +437,9 @@
     {
      "titolo": "Scrooge e gli spiriti del Natale",
      "orari": [
-      "19:45",
-      "22:10"
+      "19:45"
      ],
      "giorni": {
-      "2026-12-21": [
-       "19:45",
-       "22:10"
-      ],
       "2026-12-22": [
        "19:45"
       ],
@@ -467,10 +469,6 @@
       "19:30"
      ],
      "giorni": {
-      "2026-12-21": [
-       "17:20",
-       "19:30"
-      ],
       "2026-12-22": [
        "17:20",
        "19:30"
@@ -495,18 +493,12 @@
       "17:30"
      ],
      "giorni": {
-      "2026-12-21": [
-       "17:30"
-      ],
       "2026-12-22": [
        "17:30"
       ],
       "2026-12-23": [
        "15:00",
        "17:15"
-      ],
-      "2026-12-24": [
-       "18:15"
       ]
      },
      "versione": "",
@@ -543,7 +535,9 @@
    "film": [
     {
      "titolo": "I Swear",
-     "orari": [],
+     "orari": [
+      "21:00"
+     ],
      "giorni": {
       "2026-12-22": [
        "21:00"
@@ -553,14 +547,14 @@
       ]
      },
      "versione": "",
-     "genere": "Biografico, Drammatico",
+     "genere": "Drammatico",
      "regia": "Kirk Jones",
      "biglietti": "https://ticket.cinebot.it/martinovich/titolo/580_i-swear-pi-forte-di",
-     "scheda": "https://it.wikipedia.org/wiki/I_Swear_%28film%29",
-     "interpreti": "Robert Aramayo e Maxine Peake",
-     "paese": "Regno Unito",
+     "interpreti": "Robert Aramayo, Maxine Peake, Shirley Henderson e Peter Mullan",
+     "paese": "Gran Bretagna",
      "durata": 120,
-     "anno": 2025
+     "anno": 2025,
+     "scheda": "https://it.wikipedia.org/wiki/I_Swear_%28film%29"
     }
    ],
    "auto": true,
@@ -603,18 +597,24 @@
    "film": [
     {
      "titolo": "Dune - Parte tre",
-     "orari": [
-      "18:30",
-      "21:00"
-     ],
+     "orari": [],
      "giorni": {
-      "2026-12-21": [
-       "18:30",
-       "21:00"
-      ],
       "2026-12-23": [
        "18:30",
        "21:00"
+      ],
+      "2026-12-24": [
+       "18:30",
+       "21:00"
+      ],
+      "2026-12-25": [
+       "21:15"
+      ],
+      "2026-12-26": [
+       "15:15"
+      ],
+      "2026-12-27": [
+       "15:15"
       ]
      },
      "versione": "",
@@ -626,6 +626,34 @@
      "anno": 2026,
      "paese": "USA",
      "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre"
+    },
+    {
+     "titolo": "Salute!",
+     "orari": [],
+     "giorni": {
+      "2026-12-25": [
+       "16:00",
+       "17:45",
+       "19:30"
+      ],
+      "2026-12-26": [
+       "17:45",
+       "19:30",
+       "21:15"
+      ],
+      "2026-12-27": [
+       "17:45",
+       "19:30",
+       "21:15"
+      ]
+     },
+     "versione": "",
+     "genere": "",
+     "regia": "Riccardo Milani",
+     "biglietti": "https://ticket.cinebot.it/cineciak/titolo/624_salute",
+     "scheda": "https://it.wikipedia.org/wiki/Salute%21_%28film%29",
+     "paese": "Italia",
+     "anno": 2026
     }
    ],
    "auto": true,
@@ -643,18 +671,27 @@
    "film": [
     {
      "titolo": "Avengers: Doomsday",
-     "orari": [
-      "18:00",
-      "21:00"
-     ],
+     "orari": [],
      "giorni": {
-      "2026-12-21": [
-       "18:00",
-       "21:00"
-      ],
       "2026-12-23": [
        "18:00",
        "21:00"
+      ],
+      "2026-12-24": [
+       "18:00",
+       "21:00"
+      ],
+      "2026-12-25": [
+       "18:30",
+       "21:25"
+      ],
+      "2026-12-26": [
+       "16:15",
+       "21:30"
+      ],
+      "2026-12-27": [
+       "16:15",
+       "21:30"
       ]
      },
      "versione": "",
@@ -666,6 +703,32 @@
      "durata": 150,
      "anno": 2026,
      "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday"
+    },
+    {
+     "titolo": "Jumanji: Open World",
+     "orari": [],
+     "giorni": {
+      "2026-12-25": [
+       "16:15"
+      ],
+      "2026-12-26": [
+       "14:00",
+       "19:10"
+      ],
+      "2026-12-27": [
+       "14:00",
+       "19:10"
+      ]
+     },
+     "versione": "",
+     "genere": "Avventura, Commedia",
+     "regia": "Jake Kasdan",
+     "biglietti": "https://ticket.cinebot.it/eliseo/titolo/786_jumanji-open-world",
+     "scheda": "https://it.wikipedia.org/wiki/Jumanji%3A_Open_World",
+     "interpreti": "Jack Black e Kevin Hart",
+     "paese": "Stati Uniti",
+     "durata": 121,
+     "anno": 2026
     }
    ],
    "auto": true,
@@ -750,14 +813,14 @@
       ]
      },
      "versione": "",
-     "genere": "Biografico, Drammatico",
+     "genere": "Drammatico",
      "regia": "Kirk Jones",
      "biglietti": "https://ticket.cinebot.it/campana/titolo/1260_i-swear-pi-forte-di",
-     "scheda": "https://it.wikipedia.org/wiki/I_Swear_%28film%29",
-     "interpreti": "Robert Aramayo e Maxine Peake",
-     "paese": "Regno Unito",
+     "interpreti": "Robert Aramayo, Maxine Peake, Shirley Henderson e Peter Mullan",
+     "paese": "Gran Bretagna",
      "durata": 120,
-     "anno": 2025
+     "anno": 2025,
+     "scheda": "https://it.wikipedia.org/wiki/I_Swear_%28film%29"
     },
     {
      "titolo": "Succederà questa notte",
@@ -813,13 +876,6 @@
       "21:10"
      ],
      "giorni": {
-      "2026-12-21": [
-       "16:45",
-       "17:45",
-       "18:45",
-       "20:15",
-       "21:10"
-      ],
       "2026-12-22": [
        "16:45",
        "17:45",
@@ -852,10 +908,6 @@
       "21:20"
      ],
      "giorni": {
-      "2026-12-21": [
-       "18:20",
-       "21:20"
-      ],
       "2026-12-22": [
        "18:20",
        "21:20"
@@ -881,9 +933,6 @@
       "21:20"
      ],
      "giorni": {
-      "2026-12-21": [
-       "21:20"
-      ],
       "2026-12-22": [
        "21:20"
       ],
@@ -907,9 +956,6 @@
       "16:00"
      ],
      "giorni": {
-      "2026-12-21": [
-       "16:00"
-      ],
       "2026-12-22": [
        "16:00"
       ],
@@ -933,10 +979,6 @@
       "21:10"
      ],
      "giorni": {
-      "2026-12-21": [
-       "18:25",
-       "21:10"
-      ],
       "2026-12-22": [
        "18:25",
        "21:10"
@@ -961,9 +1003,6 @@
       "16:15"
      ],
      "giorni": {
-      "2026-12-21": [
-       "16:15"
-      ],
       "2026-12-22": [
        "16:15"
       ],
@@ -987,9 +1026,6 @@
       "18:45"
      ],
      "giorni": {
-      "2026-12-21": [
-       "18:45"
-      ],
       "2026-12-22": [
        "18:45"
       ],
@@ -1044,11 +1080,11 @@
      "genere": "Commedia",
      "regia": "Alessandro Genovesi",
      "biglietti": "https://ticket.cinebot.it/famiglia/titolo/329_la-notte-delle-frago",
-     "scheda": "https://it.wikipedia.org/wiki/La_notte_delle_fragole",
      "interpreti": "Salvatore Ficarra, Valentino Picone e Anna Foglietta",
-     "paese": "Italia",
      "durata": 91,
-     "anno": 2026
+     "anno": 2026,
+     "scheda": "https://it.wikipedia.org/wiki/La_notte_delle_fragole",
+     "paese": "Italia"
     }
    ],
    "auto": true,
@@ -1133,26 +1169,6 @@
      "durata": 103,
      "anno": 2026,
      "scheda": "https://it.wikipedia.org/wiki/Succeder%C3%A0_questa_notte"
-    },
-    {
-     "titolo": "Wild Horse Nine",
-     "orari": [
-      "21:00"
-     ],
-     "giorni": {
-      "2026-12-21": [
-       "21:00"
-      ]
-     },
-     "versione": "",
-     "genere": "Poliziesco, Drammatico, Thriller",
-     "regia": "Martin McDonagh",
-     "biglietti": "https://ticket.cinebot.it/montegrappa/evento/3126_wild-horse-nine",
-     "interpreti": "Sam Rockwell, Parker Posey e Steve Buscemi",
-     "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Wild_Horse_Nine",
-     "paese": "Regno Unito, Stati Uniti",
-     "durata": 117
     }
    ],
    "auto": true,
@@ -1208,7 +1224,9 @@
    "film": [
     {
      "titolo": "Il canto della foresta",
-     "orari": [],
+     "orari": [
+      "18:00"
+     ],
      "giorni": {
       "2026-12-22": [
        "18:00"
@@ -1224,11 +1242,14 @@
      "paese": "Francia",
      "anno": 2025,
      "durata": 95,
-     "interpreti": "Vincent Munier, Simon Munier e Michel Munier"
+     "interpreti": "Vincent Munier, Michel Munier e Simon Munier"
     },
     {
      "titolo": "Mustang",
-     "orari": [],
+     "orari": [
+      "16:00",
+      "20:30"
+     ],
      "giorni": {
       "2026-12-22": [
        "16:00",
@@ -1259,6 +1280,10 @@
        "16:00",
        "18:30",
        "21:00"
+      ],
+      "2026-12-27": [
+       "16:00",
+       "18:30"
       ]
      },
      "versione": "",
@@ -1269,6 +1294,24 @@
      "paese": "Italia",
      "durata": 136,
      "anno": 2026
+    },
+    {
+     "titolo": "Un talento per il crimine",
+     "orari": [],
+     "giorni": {
+      "2026-12-27": [
+       "21:00"
+      ]
+     },
+     "versione": "",
+     "genere": "Drammatico",
+     "regia": "Anton Corbijn",
+     "biglietti": "https://ticket.cinebot.it/pasubio/titolo/1521_un-talento-per-il-cr",
+     "interpreti": "Helen Mirren, Olivia Cooke, Alden Ehrenreich e Juliet Stevenson",
+     "paese": "Australia",
+     "durata": 106,
+     "anno": 2026,
+     "scheda": "https://it.wikipedia.org/wiki/Un_talento_per_il_crimine"
     }
    ],
    "auto": true,
@@ -1334,9 +1377,9 @@
      "genere": "",
      "regia": "Riccardo Milani",
      "biglietti": "https://ticket.cinebot.it/aurora3/titolo/692_salute",
+     "anno": 2026,
      "scheda": "https://it.wikipedia.org/wiki/Salute%21_%28film%29",
-     "paese": "Italia",
-     "anno": 2026
+     "paese": "Italia"
     }
    ],
    "auto": true,
@@ -1349,7 +1392,7 @@
    "indirizzo": "Via Brescia - Torri di Quartesolo (Vicenza). Sito ufficiale ❯ Facebook ❯",
    "tipo": "Multisala",
    "sito": "",
-   "fonte": "https://www.mymovies.it/cinema/vicenza/torridiquartesolo/5422/",
+   "fonte": "https://movieplayer.it/cinema/the-space-cinema-le-piramidi_1612/",
    "mymovies": "https://www.mymovies.it/cinema/vicenza/torridiquartesolo/5422/",
    "film": [
     {
@@ -1357,40 +1400,22 @@
      "orari": [
       "14:00",
       "14:30",
+      "14:55",
       "15:15",
       "16:20",
-      "16:50",
-      "17:05",
-      "17:20",
-      "18:00",
-      "18:20",
+      "17:00",
+      "17:15",
+      "17:50",
+      "18:10",
       "18:50",
       "20:00",
       "20:40",
       "21:00",
-      "21:30",
-      "22:00",
-      "22:30"
+      "21:20",
+      "21:50",
+      "22:15"
      ],
      "giorni": {
-      "2026-12-21": [
-       "14:00",
-       "14:30",
-       "15:15",
-       "16:20",
-       "16:50",
-       "17:05",
-       "17:20",
-       "18:00",
-       "18:20",
-       "18:50",
-       "20:00",
-       "20:40",
-       "21:00",
-       "21:30",
-       "22:00",
-       "22:30"
-      ],
       "2026-12-22": [
        "14:00",
        "14:30",
@@ -1480,12 +1505,12 @@
      },
      "versione": "Versione originale (solo ore 11:00, 11:10, 18:10, 18:20)",
      "genere": "Azione, Fantascienza",
-     "regia": "Joe Russo e Anthony Russo",
-     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1022/HO00003467/65139",
-     "interpreti": "Chris Hemsworth",
+     "regia": "Anthony Russo e Joe Russo",
+     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1022/HO00003467/65087",
+     "interpreti": "Robert Downey Jr., Pedro Pascal, Chris Hemsworth e Vanessa Kirby",
+     "paese": "USA",
      "durata": 150,
      "anno": 2026,
-     "paese": "USA",
      "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday"
     },
     {
@@ -1523,19 +1548,12 @@
      "titolo": "Dune - Parte tre",
      "orari": [
       "14:00",
-      "17:30",
-      "18:30",
-      "20:50",
-      "21:50"
+      "17:20",
+      "18:20",
+      "20:45",
+      "21:40"
      ],
      "giorni": {
-      "2026-12-21": [
-       "14:00",
-       "17:30",
-       "18:30",
-       "20:50",
-       "21:50"
-      ],
       "2026-12-22": [
        "14:00",
        "17:20",
@@ -1577,22 +1595,19 @@
      "versione": "",
      "genere": "Azione, Drammatico, Fantascienza",
      "regia": "Denis Villeneuve",
-     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1022/HO00003598/63108",
-     "interpreti": "Timothée Chalamet e Zendaya",
+     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1022/HO00003598/63105",
+     "interpreti": "Timothée Chalamet, Zendaya, Jason Momoa e Florence Pugh",
+     "paese": "USA",
      "durata": 150,
      "anno": 2026,
-     "paese": "USA",
      "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre"
     },
     {
      "titolo": "Hexe - Il regno delle streghe",
      "orari": [
-      "14:00"
+      "14:20"
      ],
      "giorni": {
-      "2026-12-21": [
-       "14:00"
-      ],
       "2026-12-22": [
        "14:20"
       ],
@@ -1606,7 +1621,7 @@
      "versione": "",
      "genere": "Animazione",
      "regia": "Jason Hand e Fawn Veerasunthorn",
-     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1022/HO00003604/65175",
+     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1022/HO00003604/65176",
      "interpreti": "Mariasole Pollio, Claudia Pandolfi, Isabella Ferrari e Hailee Steinfeld",
      "paese": "USA",
      "durata": 103,
@@ -1669,16 +1684,11 @@
     {
      "titolo": "Nella gioia e nel dolore",
      "orari": [
-      "14:10",
-      "15:20",
+      "14:30",
+      "17:20",
       "20:30"
      ],
      "giorni": {
-      "2026-12-21": [
-       "14:10",
-       "15:20",
-       "20:30"
-      ],
       "2026-12-22": [
        "14:30",
        "17:20",
@@ -1711,11 +1721,11 @@
      "versione": "",
      "genere": "Drammatico",
      "regia": "Ferzan Ozpetek",
-     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1022/HO00003592/65049",
+     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1022/HO00003592/65053",
      "interpreti": "Vanessa Scalera, Sabrina Ferilli, Luca Argentero e Miguel Ángel Silvestre",
+     "paese": "Italia",
      "durata": 136,
-     "anno": 2026,
-     "paese": "Italia"
+     "anno": 2026
     },
     {
      "titolo": "Oceania",
@@ -1763,12 +1773,9 @@
     {
      "titolo": "Succederà questa notte",
      "orari": [
-      "14:25"
+      "14:15"
      ],
      "giorni": {
-      "2026-12-21": [
-       "14:25"
-      ],
       "2026-12-22": [
        "14:15"
       ],
@@ -1785,16 +1792,22 @@
      "versione": "",
      "genere": "Drammatico",
      "regia": "Nanni Moretti",
-     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1022/HO00003495/65067",
+     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1022/HO00003495/65048",
      "interpreti": "Louis Garrel, Jasmine Trinca, Hippolyte Girardot e Angela Finocchiaro",
+     "paese": "Italia",
      "durata": 103,
      "anno": 2026,
-     "paese": "Italia",
      "scheda": "https://it.wikipedia.org/wiki/Succeder%C3%A0_questa_notte"
     }
    ],
    "auto": true,
-   "cinemap": "https://www.cinemap.it/torri-di-quartesolo/cinema/thespace-vicenza-torri"
+   "cinemap": "https://www.cinemap.it/torri-di-quartesolo/cinema/thespace-vicenza-torri",
+   "fonti_altre": [
+    "https://www.mymovies.it/cinema/vicenza/torridiquartesolo/5422/"
+   ],
+   "altri_nomi": [
+    "Cinema The Space Cinema Le Piramidi"
+   ]
   },
   {
    "id": "c018",
@@ -1809,12 +1822,9 @@
     {
      "titolo": "Behemoth! - Una vita. Da ricomporre.",
      "orari": [
-      "18:15"
+      "18:00"
      ],
      "giorni": {
-      "2026-12-21": [
-       "18:15"
-      ],
       "2026-12-22": [
        "18:00"
       ],
@@ -1833,31 +1843,11 @@
      "scheda": "https://it.wikipedia.org/wiki/Behemoth%21_Una_vita._Da_ricomporre."
     },
     {
-     "titolo": "L’Affaire Marie-Claire",
+     "titolo": "Mustang",
      "orari": [
       "16:15"
      ],
      "giorni": {
-      "2026-12-21": [
-       "16:15"
-      ]
-     },
-     "versione": "Versione originale",
-     "genere": "Drammatico",
-     "regia": "Lauriane Escaffre, Yvo Muller",
-     "biglietti": "https://odeonvicenza.18tickets.it/film/170210",
-     "paese": "Francia",
-     "anno": 2026
-    },
-    {
-     "titolo": "Mustang",
-     "orari": [
-      "20:30"
-     ],
-     "giorni": {
-      "2026-12-21": [
-       "20:30"
-      ],
       "2026-12-22": [
        "16:15"
       ]
@@ -1873,14 +1863,10 @@
     {
      "titolo": "Nella gioia e nel dolore",
      "orari": [
-      "16:00",
-      "18:30"
+      "15:45",
+      "18:15"
      ],
      "giorni": {
-      "2026-12-21": [
-       "16:00",
-       "18:30"
-      ],
       "2026-12-22": [
        "15:45",
        "18:15"
@@ -1902,7 +1888,10 @@
     },
     {
      "titolo": "Scrooge e gli spiriti del Natale",
-     "orari": [],
+     "orari": [
+      "10:30",
+      "20:30"
+     ],
      "giorni": {
       "2026-12-22": [
        "10:30",
@@ -1928,9 +1917,6 @@
       "20:45"
      ],
      "giorni": {
-      "2026-12-21": [
-       "20:45"
-      ],
       "2026-12-22": [
        "20:45"
       ],
@@ -1967,7 +1953,9 @@
    "film": [
     {
      "titolo": "I Swear",
-     "orari": [],
+     "orari": [
+      "18:45"
+     ],
      "giorni": {
       "2026-12-22": [
        "18:45"
@@ -1977,18 +1965,20 @@
       ]
      },
      "versione": "",
-     "genere": "Biografico, Drammatico",
+     "genere": "Drammatico",
      "regia": "Kirk Jones",
      "biglietti": "https://ticket.cinebot.it/araceli/titolo/1361_i-swear-pi-forte-di",
-     "scheda": "https://it.wikipedia.org/wiki/I_Swear_%28film%29",
-     "interpreti": "Robert Aramayo e Maxine Peake",
-     "paese": "Regno Unito",
+     "interpreti": "Robert Aramayo, Maxine Peake, Shirley Henderson e Peter Mullan",
+     "paese": "Gran Bretagna",
      "durata": 120,
-     "anno": 2025
+     "anno": 2025,
+     "scheda": "https://it.wikipedia.org/wiki/I_Swear_%28film%29"
     },
     {
      "titolo": "Un talento per il crimine",
-     "orari": [],
+     "orari": [
+      "21:00"
+     ],
      "giorni": {
       "2026-12-22": [
        "21:00"
@@ -2011,14 +2001,14 @@
       ]
      },
      "versione": "",
-     "genere": "Thriller, Drammatico",
+     "genere": "Drammatico",
      "regia": "Anton Corbijn",
      "biglietti": "https://ticket.cinebot.it/araceli/titolo/1364_un-talento-per-il-cr",
-     "scheda": "https://it.wikipedia.org/wiki/Un_talento_per_il_crimine",
-     "interpreti": "Helen Mirren, Alden Ehrenreich e Olivia Cooke",
-     "paese": "Regno Unito, Italia",
+     "interpreti": "Helen Mirren, Olivia Cooke, Alden Ehrenreich e Juliet Stevenson",
+     "paese": "Australia",
      "durata": 106,
-     "anno": 2026
+     "anno": 2026,
+     "scheda": "https://it.wikipedia.org/wiki/Un_talento_per_il_crimine"
     }
    ],
    "auto": true,
@@ -2067,11 +2057,6 @@
       "21:30"
      ],
      "giorni": {
-      "2026-12-21": [
-       "15:00",
-       "18:15",
-       "21:30"
-      ],
       "2026-12-22": [
        "15:00",
        "18:15",
@@ -2105,11 +2090,6 @@
       "21:30"
      ],
      "giorni": {
-      "2026-12-21": [
-       "15:00",
-       "18:15",
-       "21:30"
-      ],
       "2026-12-22": [
        "15:00",
        "18:15",
@@ -2125,7 +2105,7 @@
        "18:00"
       ]
      },
-     "versione": "Versione originale (solo ore 21:30)",
+     "versione": "",
      "genere": "Azione, Drammatico, Fantascienza",
      "regia": "Denis Villeneuve",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/VI/6262",
@@ -2144,12 +2124,6 @@
       "21:30"
      ],
      "giorni": {
-      "2026-12-21": [
-       "15:00",
-       "17:15",
-       "19:20",
-       "21:30"
-      ],
       "2026-12-22": [
        "15:00",
        "17:15",
@@ -2167,14 +2141,14 @@
        "17:15"
       ]
      },
-     "versione": "Versione originale",
+     "versione": "Versione originale (solo ore 15:00, 17:15, 19:20)",
      "genere": "Fantastico",
      "regia": "Steven Spielberg",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/VI/6262",
      "interpreti": "Henry Thomas, Drew Barrymore, Robert MacNaughton e Peter Coyote",
-     "paese": "USA",
      "durata": 115,
      "anno": 1982,
+     "paese": "USA",
      "scheda": "https://it.wikipedia.org/wiki/E.T._l%27extra-terrestre"
     },
     {
@@ -2185,11 +2159,6 @@
       "21:00"
      ],
      "giorni": {
-      "2026-12-21": [
-       "15:30",
-       "18:30",
-       "21:00"
-      ],
       "2026-12-22": [
        "15:30",
        "18:30",
@@ -2215,31 +2184,23 @@
      "paese": "Italia"
     },
     {
-     "titolo": "Nuovo Cinema Paradiso",
+     "titolo": "Nuovo Cinema Paradiso - Director's Cut",
      "orari": [
-      "14:30",
-      "16:50",
-      "19:10"
+      "14:45",
+      "18:15"
      ],
      "giorni": {
-      "2026-12-21": [
-       "14:30",
-       "16:50",
-       "19:10"
-      ],
       "2026-12-22": [
-       "14:30",
-       "16:50",
-       "19:10"
+       "14:45",
+       "18:15"
       ],
       "2026-12-23": [
-       "14:30",
-       "16:50",
-       "19:10"
+       "14:45",
+       "18:15"
       ],
       "2026-12-24": [
-       "15:00",
-       "17:15"
+       "14:30",
+       "17:45"
       ]
      },
      "versione": "",
@@ -2249,8 +2210,7 @@
      "interpreti": "Philippe Noiret, Salvatore Cascio, Marco Leonardi e Jacques Perrin",
      "paese": "Italia",
      "durata": 157,
-     "anno": 1988,
-     "scheda": "https://it.wikipedia.org/wiki/Nuovo_Cinema_Paradiso"
+     "anno": 1988
     },
     {
      "titolo": "Succederà questa notte",
@@ -2258,9 +2218,6 @@
       "21:30"
      ],
      "giorni": {
-      "2026-12-21": [
-       "21:30"
-      ],
       "2026-12-22": [
        "21:30"
       ],
@@ -2323,16 +2280,6 @@
       "22:40"
      ],
      "giorni": {
-      "2026-12-21": [
-       "13:30",
-       "16:10",
-       "17:20",
-       "18:30",
-       "20:00",
-       "21:20",
-       "22:00",
-       "22:40"
-      ],
       "2026-12-22": [
        "13:30",
        "16:10",
@@ -2427,11 +2374,6 @@
       "21:00"
      ],
      "giorni": {
-      "2026-12-21": [
-       "14:00",
-       "17:40",
-       "21:00"
-      ],
       "2026-12-22": [
        "14:00",
        "17:40",
@@ -2464,9 +2406,6 @@
       "16:30"
      ],
      "giorni": {
-      "2026-12-21": [
-       "16:30"
-      ],
       "2026-12-22": [
        "16:30"
       ],
@@ -2490,9 +2429,6 @@
       "13:50"
      ],
      "giorni": {
-      "2026-12-21": [
-       "13:50"
-      ],
       "2026-12-22": [
        "13:50"
       ],
@@ -2546,10 +2482,6 @@
       "19:20"
      ],
      "giorni": {
-      "2026-12-21": [
-       "15:00",
-       "19:20"
-      ],
       "2026-12-22": [
        "15:00",
        "19:20"
@@ -2596,9 +2528,6 @@
       "23:50"
      ],
      "giorni": {
-      "2026-12-21": [
-       "23:50"
-      ],
       "2026-12-22": [
        "23:50"
       ],
@@ -2684,9 +2613,9 @@
      "regia": "Jason Hand e Fawn Veerasunthorn",
      "biglietti": "https://ticket.cinebot.it/salacomunita/titolo/402_hexe-il-regno-delle",
      "interpreti": "Mariasole Pollio, Claudia Pandolfi, Isabella Ferrari e Hailee Steinfeld",
-     "paese": "USA",
      "durata": 103,
      "anno": 2026,
+     "paese": "USA",
      "scheda": "https://it.wikipedia.org/wiki/Hexe_-_Il_regno_delle_streghe"
     }
    ],
@@ -2702,26 +2631,6 @@
    "fonte": "https://movieplayer.it/cinema/lux_2663/",
    "cinemap": "https://www.cinemap.it/camisano-vicentino/cinema/lux-camisano-vicentino",
    "film": [
-    {
-     "titolo": "Dio ride",
-     "orari": [
-      "21:00"
-     ],
-     "giorni": {
-      "2026-12-21": [
-       "21:00"
-      ]
-     },
-     "versione": "",
-     "genere": "Drammatico",
-     "regia": "Giovanni Veronesi",
-     "biglietti": "https://www.liveticket.it/evento.aspx?Id=718104&InstantBuy=1&CallingPageUrl=http%3a%2f%2fwww.liveticket.it%2fluxcamisano",
-     "scheda": "https://it.wikipedia.org/wiki/Dio_ride",
-     "interpreti": "Pierfrancesco Favino, Silvio Orlando e Francesco Gheghi",
-     "paese": "Italia",
-     "anno": 2026,
-     "durata": 114
-    },
     {
      "titolo": "Hexe - Il regno delle streghe",
      "orari": [],
@@ -2758,28 +2667,7 @@
    "sito": "https://www.2tickets.it/biglietto/esercizio/titoli/2207",
    "fonte": "https://movieplayer.it/cinema/cinema-teatro-busnelli_2513/",
    "cinemap": "https://www.cinemap.it/dueville/cinema/busnelli-dueville",
-   "film": [
-    {
-     "titolo": "Hexe - Il regno delle streghe",
-     "orari": [
-      "20:45"
-     ],
-     "giorni": {
-      "2026-12-21": [
-       "20:45"
-      ]
-     },
-     "versione": "",
-     "genere": "Animazione",
-     "regia": "Jason Hand e Fawn Veerasunthorn",
-     "biglietti": "https://www.2tickets.it/biglietto/Acquisto/Checkout/22983/2207?settore=C",
-     "interpreti": "Mariasole Pollio, Claudia Pandolfi, Isabella Ferrari e Hailee Steinfeld",
-     "paese": "USA",
-     "durata": 103,
-     "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Hexe_-_Il_regno_delle_streghe"
-    }
-   ],
+   "film": [],
    "auto": true,
    "fonti_altre": [
     "https://www.cinemap.it/dueville/cinema/busnelli-dueville"
@@ -2858,11 +2746,11 @@
      "genere": "Commedia",
      "regia": "Luca Miniero",
      "biglietti": "https://ticket.cinebot.it/arena/titolo/12082_bentornati-al-sud",
-     "scheda": "https://it.wikipedia.org/wiki/Bentornati_al_Sud",
-     "paese": "Italia",
+     "interpreti": "Claudio Bisio, Valentina Lodovini e Alessandro Siani",
      "durata": 90,
      "anno": 2026,
-     "interpreti": "Claudio Bisio, Valentina Lodovini e Alessandro Siani"
+     "scheda": "https://it.wikipedia.org/wiki/Bentornati_al_Sud",
+     "paese": "Italia"
     },
     {
      "titolo": "Hexe - Il regno delle streghe",
@@ -2877,9 +2765,9 @@
      "regia": "Jason Hand e Fawn Veerasunthorn",
      "biglietti": "https://ticket.cinebot.it/arena/evento/86098_hexe-il-regno-delle",
      "interpreti": "Mariasole Pollio, Claudia Pandolfi, Isabella Ferrari e Hailee Steinfeld",
-     "paese": "USA",
      "durata": 103,
      "anno": 2026,
+     "paese": "USA",
      "scheda": "https://it.wikipedia.org/wiki/Hexe_-_Il_regno_delle_streghe"
     }
    ],
@@ -3042,9 +2930,9 @@
      "regia": "Seongho Jang",
      "biglietti": "https://ticket.cinebot.it/costa/titolo/403_il-re-dei-re-la-pi-g",
      "interpreti": "Pierce Brosnan, Oscar Isaac, Kenneth Branagh e Uma Thurman",
-     "paese": "Corea del sud",
      "durata": 103,
-     "anno": 2025
+     "anno": 2025,
+     "paese": "Corea del sud"
     },
     {
      "titolo": "Salute!",
@@ -3065,9 +2953,9 @@
      "genere": "",
      "regia": "Riccardo Milani",
      "biglietti": "https://ticket.cinebot.it/costa/titolo/402_salute",
+     "anno": 2026,
      "scheda": "https://it.wikipedia.org/wiki/Salute%21_%28film%29",
-     "paese": "Italia",
-     "anno": 2026
+     "paese": "Italia"
     }
    ],
    "auto": true
@@ -3137,18 +3025,16 @@
    "fonte": "https://movieplayer.it/cinema/cinema-astra_1717/",
    "film": [],
    "auto": true
-  },
-  {
-   "id": "c062",
-   "nome": "Cinema The Space Cinema Le Piramidi",
-   "citta": "Torri di Quartesolo",
-   "indirizzo": "Via Brescia, Torri di Quartesolo",
-   "tipo": "Multisala",
-   "sito": "",
-   "fonte": "https://movieplayer.it/cinema/the-space-cinema-le-piramidi_1612/",
-   "film": [],
-   "auto": true
   }
  ],
- "fonte_aggiornamento": "automatico (GitHub)"
+ "fonte_aggiornamento": "automatico (GitHub)",
+ "cinemap_cercati": {
+  "Bassano del Grappa": "2026-12-22",
+  "Gallio": "2026-12-22",
+  "Malo": "2026-12-22",
+  "Montecchio Maggiore": "2026-12-22",
+  "Sandrigo": "2026-12-22",
+  "Schio": "2026-12-22",
+  "Vicenza": "2026-12-22"
+ }
 }

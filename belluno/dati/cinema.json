@@ -1,6 +1,6 @@
 {
- "aggiornato": "2026-12-21",
- "giorno_orari": "2026-12-21",
+ "aggiornato": "2026-12-22",
+ "giorno_orari": "2026-12-22",
  "sale": [
   {
    "id": "c001",
@@ -20,7 +20,7 @@
       "21:00"
      ],
      "giorni": {
-      "2026-12-21": [
+      "2026-12-22": [
        "16:20",
        "18:40",
        "21:00"
@@ -34,6 +34,24 @@
      "durata": 90,
      "anno": 2026,
      "paese": "Italia"
+    },
+    {
+     "titolo": "Un talento per il crimine",
+     "orari": [],
+     "giorni": {
+      "2026-12-27": [
+       "16:40"
+      ]
+     },
+     "versione": "",
+     "genere": "Thriller, Drammatico",
+     "regia": "Anton Corbijn",
+     "biglietti": "https://italiabelluno.18tickets.it/film/157418",
+     "scheda": "https://it.wikipedia.org/wiki/Un_talento_per_il_crimine",
+     "interpreti": "Helen Mirren, Alden Ehrenreich e Olivia Cooke",
+     "paese": "Regno Unito, Italia",
+     "durata": 106,
+     "anno": 2026
     }
    ],
    "auto": true,
@@ -51,7 +69,11 @@
    "film": [
     {
      "titolo": "Avengers: Doomsday",
-     "orari": [],
+     "orari": [
+      "17:15",
+      "20:40",
+      "21:40"
+     ],
      "giorni": {
       "2026-12-22": [
        "17:15",
@@ -83,7 +105,11 @@
     },
     {
      "titolo": "Dune - Parte tre",
-     "orari": [],
+     "orari": [
+      "17:30",
+      "18:15",
+      "21:30"
+     ],
      "giorni": {
       "2026-12-22": [
        "17:30",
@@ -138,9 +164,6 @@
       "20:30"
      ],
      "giorni": {
-      "2026-12-21": [
-       "20:30"
-      ],
       "2026-12-22": [
        "20:30"
       ],
@@ -197,9 +220,6 @@
       "18:00"
      ],
      "giorni": {
-      "2026-12-21": [
-       "18:00"
-      ],
       "2026-12-22": [
        "18:00"
       ],
@@ -259,5 +279,10 @@
    "auto": true
   }
  ],
- "fonte_aggiornamento": "automatico (GitHub)"
+ "fonte_aggiornamento": "automatico (GitHub)",
+ "cinemap_cercati": {
+  "Cortina d'Ampezzo": "2026-12-22",
+  "Falcade": "2026-12-22",
+  "Santo Stefano di Cadore": "2026-12-22"
+ }
 }

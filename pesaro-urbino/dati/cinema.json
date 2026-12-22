@@ -1,6 +1,6 @@
 {
- "aggiornato": "2026-12-21",
- "giorno_orari": "2026-12-21",
+ "aggiornato": "2026-12-22",
+ "giorno_orari": "2026-12-22",
  "sale": [
   {
    "id": "c001",
@@ -24,15 +24,6 @@
       "22:40"
      ],
      "giorni": {
-      "2026-12-21": [
-       "16:20",
-       "17:30",
-       "18:30",
-       "19:30",
-       "20:30",
-       "21:40",
-       "22:40"
-      ],
       "2026-12-22": [
        "16:20",
        "17:30",
@@ -65,18 +56,12 @@
     {
      "titolo": "Dune - Parte tre",
      "orari": [
-      "16:20",
+      "16:40",
       "18:40",
       "21:30",
-      "22:30"
+      "22:15"
      ],
      "giorni": {
-      "2026-12-21": [
-       "16:20",
-       "18:40",
-       "21:30",
-       "22:30"
-      ],
       "2026-12-22": [
        "16:40",
        "18:40",
@@ -102,7 +87,9 @@
     },
     {
      "titolo": "Exit 8",
-     "orari": [],
+     "orari": [
+      "20:00"
+     ],
      "giorni": {
       "2026-12-22": [
        "20:00"
@@ -127,9 +114,6 @@
       "16:30"
      ],
      "giorni": {
-      "2026-12-21": [
-       "16:30"
-      ],
       "2026-12-22": [
        "16:30"
       ],
@@ -148,34 +132,11 @@
      "paese": "USA"
     },
     {
-     "titolo": "Hunger Games - L'alba sulla mietitura",
-     "orari": [
-      "19:20"
-     ],
-     "giorni": {
-      "2026-12-21": [
-       "19:20"
-      ]
-     },
-     "versione": "",
-     "genere": "Drammatico, Azione, Avventura",
-     "regia": "Francis Lawrence",
-     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/PU/5586",
-     "scheda": "https://it.wikipedia.org/wiki/Hunger_Games_-_L%27alba_sulla_mietitura",
-     "interpreti": "Joseph Zada, Whitney Peak e Mckenna Grace",
-     "paese": "Stati Uniti",
-     "durata": 158,
-     "anno": 2026
-    },
-    {
      "titolo": "La notte delle fragole",
      "orari": [
       "16:30"
      ],
      "giorni": {
-      "2026-12-21": [
-       "16:30"
-      ],
       "2026-12-22": [
        "16:30"
       ],
@@ -187,11 +148,11 @@
      "genere": "Commedia",
      "regia": "Alessandro Genovesi",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/PU/5586",
-     "scheda": "https://it.wikipedia.org/wiki/La_notte_delle_fragole",
      "interpreti": "Salvatore Ficarra, Valentino Picone e Anna Foglietta",
-     "paese": "Italia",
      "durata": 91,
-     "anno": 2026
+     "anno": 2026,
+     "scheda": "https://it.wikipedia.org/wiki/La_notte_delle_fragole",
+     "paese": "Italia"
     },
     {
      "titolo": "Nella gioia e nel dolore",
@@ -200,10 +161,6 @@
       "20:45"
      ],
      "giorni": {
-      "2026-12-21": [
-       "17:00",
-       "20:45"
-      ],
       "2026-12-22": [
        "17:00",
        "20:45"
@@ -237,7 +194,9 @@
    "film": [
     {
      "titolo": "I Swear",
-     "orari": [],
+     "orari": [
+      "21:00"
+     ],
      "giorni": {
       "2026-12-22": [
        "21:00"
@@ -258,13 +217,8 @@
     },
     {
      "titolo": "L’Affaire Marie-Claire",
-     "orari": [
-      "21:00"
-     ],
+     "orari": [],
      "giorni": {
-      "2026-12-21": [
-       "21:00"
-      ],
       "2026-12-23": [
        "18:30"
       ]
@@ -272,7 +226,7 @@
      "versione": "",
      "genere": "Drammatico",
      "regia": "Lauriane Escaffre, Yvo Muller",
-     "biglietti": "https://www.liveticket.it/evento.aspx?Id=722459",
+     "biglietti": "https://www.liveticket.it/evento.aspx?Id=722461&InstantBuy=1&CallingPageUrl=http%3a%2f%2fwww.liveticket.it%2fcinemasolarispesaro",
      "paese": "Francia",
      "anno": 2026
     },
@@ -282,9 +236,6 @@
       "21:00"
      ],
      "giorni": {
-      "2026-12-21": [
-       "21:00"
-      ],
       "2026-12-22": [
        "21:00"
       ],
@@ -299,7 +250,7 @@
      "versione": "",
      "genere": "Drammatico, Commedia",
      "regia": "Ferzan Ozpetek",
-     "biglietti": "https://www.liveticket.it/evento.aspx?Id=721255",
+     "biglietti": "https://www.liveticket.it/evento.aspx?Id=721256",
      "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero",
      "anno": 2026,
      "paese": "Italia",
@@ -308,24 +259,21 @@
     {
      "titolo": "Un talento per il crimine",
      "orari": [
-      "21:00"
+      "21:05"
      ],
      "giorni": {
-      "2026-12-21": [
-       "21:00"
-      ],
       "2026-12-22": [
-       "21:00"
+       "21:05"
       ],
       "2026-12-23": [
        "18:30",
        "21:00"
       ]
      },
-     "versione": "Versione originale (solo ore 21:00)",
+     "versione": "",
      "genere": "Thriller, Drammatico",
      "regia": "Anton Corbijn",
-     "biglietti": "https://www.liveticket.it/evento.aspx?Id=722445",
+     "biglietti": "https://www.liveticket.it/evento.aspx?Id=724416",
      "scheda": "https://it.wikipedia.org/wiki/Un_talento_per_il_crimine",
      "interpreti": "Helen Mirren, Alden Ehrenreich e Olivia Cooke",
      "paese": "Regno Unito, Italia",
@@ -351,12 +299,9 @@
     {
      "titolo": "Avengers: Doomsday",
      "orari": [
-      "21:15"
+      "18:00"
      ],
      "giorni": {
-      "2026-12-21": [
-       "21:15"
-      ],
       "2026-12-22": [
        "18:00"
       ],
@@ -376,7 +321,7 @@
      "versione": "",
      "genere": "Azione, Avventura, Fantascienza",
      "regia": "Anthony Russo e Joe Russo",
-     "biglietti": "https://cinemacqualagna.zcloud.pro/preview.php?locale=2&hide=0&theme=theme1#!/EventDetails/id:145/date:21-12-2026",
+     "biglietti": "https://cinemacqualagna.zcloud.pro/preview.php?locale=2&hide=0&theme=theme1#!/EventDetails/id:145/date:22-12-2026",
      "interpreti": "Robert Downey Jr., Pedro Pascal e Chris Hemsworth",
      "anno": 2026,
      "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday",
@@ -386,12 +331,9 @@
     {
      "titolo": "Dune - Parte tre",
      "orari": [
-      "18:00"
+      "21:15"
      ],
      "giorni": {
-      "2026-12-21": [
-       "18:00"
-      ],
       "2026-12-22": [
        "21:15"
       ],
@@ -405,7 +347,7 @@
      "versione": "",
      "genere": "Azione, Avventura, Drammatico, Fantascienza, Thriller",
      "regia": "Denis Villeneuve",
-     "biglietti": "https://cinemacqualagna.zcloud.pro/preview.php?locale=2&hide=0&theme=theme1#!/EventDetails/id:147/date:21-12-2026",
+     "biglietti": "https://cinemacqualagna.zcloud.pro/preview.php?locale=2&hide=0&theme=theme1#!/EventDetails/id:147/date:22-12-2026",
      "interpreti": "Jason Momoa, Timothée Chalamet e Anya Taylor-Joy",
      "durata": 150,
      "anno": 2026,
@@ -440,12 +382,6 @@
       "21:40"
      ],
      "giorni": {
-      "2026-12-21": [
-       "17:40",
-       "18:30",
-       "20:45",
-       "21:40"
-      ],
       "2026-12-22": [
        "17:40",
        "18:30",
@@ -478,12 +414,6 @@
       "21:30"
      ],
      "giorni": {
-      "2026-12-21": [
-       "17:20",
-       "18:40",
-       "20:30",
-       "21:30"
-      ],
       "2026-12-22": [
        "17:20",
        "18:40",
@@ -510,12 +440,9 @@
     {
      "titolo": "Exit 8",
      "orari": [
-      "19:30"
+      "21:45"
      ],
      "giorni": {
-      "2026-12-21": [
-       "19:30"
-      ],
       "2026-12-22": [
        "21:45"
       ],
@@ -536,12 +463,9 @@
     {
      "titolo": "Hexe - Il regno delle streghe",
      "orari": [
-      "17:20"
+      "17:30"
      ],
      "giorni": {
-      "2026-12-21": [
-       "17:20"
-      ],
       "2026-12-22": [
        "17:30"
       ],
@@ -560,28 +484,10 @@
      "paese": "USA"
     },
     {
-     "titolo": "Hunger Games - L'alba sulla mietitura",
-     "orari": [
-      "21:30"
-     ],
-     "giorni": {
-      "2026-12-21": [
-       "21:30"
-      ]
-     },
-     "versione": "",
-     "genere": "Drammatico, Azione, Avventura",
-     "regia": "Francis Lawrence",
-     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/PU/5602",
-     "scheda": "https://it.wikipedia.org/wiki/Hunger_Games_-_L%27alba_sulla_mietitura",
-     "interpreti": "Joseph Zada, Whitney Peak e Mckenna Grace",
-     "paese": "Stati Uniti",
-     "durata": 158,
-     "anno": 2026
-    },
-    {
      "titolo": "La notte delle fragole",
-     "orari": [],
+     "orari": [
+      "19:40"
+     ],
      "giorni": {
       "2026-12-22": [
        "19:40"
@@ -607,10 +513,6 @@
       "21:00"
      ],
      "giorni": {
-      "2026-12-21": [
-       "18:00",
-       "21:00"
-      ],
       "2026-12-22": [
        "18:00",
        "21:00"
@@ -644,7 +546,9 @@
    "film": [
     {
      "titolo": "Succederà questa notte",
-     "orari": [],
+     "orari": [
+      "21:15"
+     ],
      "giorni": {
       "2026-12-22": [
        "21:15"
@@ -662,21 +566,6 @@
      "paese": "Italia, Francia",
      "durata": 103,
      "anno": 2026
-    },
-    {
-     "titolo": "The Sandbox",
-     "orari": [
-      "21:00"
-     ],
-     "giorni": {
-      "2026-12-21": [
-       "21:00"
-      ]
-     },
-     "versione": "",
-     "genere": "",
-     "regia": "",
-     "biglietti": "https://www.liveticket.it/evento.aspx?Id=722325&InstantBuy=1&CallingPageUrl=http%3a%2f%2fwww.liveticket.it%2fmasetticinema"
     }
    ],
    "auto": true,
@@ -727,11 +616,11 @@
      "genere": "Drammatico, Giallo",
      "regia": "Clint Eastwood",
      "biglietti": "https://www.liveticket.it/evento.aspx?Id=723884&InstantBuy=1&CallingPageUrl=http%3a%2f%2fwww.liveticket.it%2fcinemateatrosantacaterina",
-     "scheda": "https://it.wikipedia.org/wiki/Changeling_%28film_2008%29",
      "interpreti": "John Malkovich e Riki Lindhome",
-     "paese": "Stati Uniti",
      "durata": 141,
-     "anno": 2008
+     "anno": 2008,
+     "scheda": "https://it.wikipedia.org/wiki/Changeling_%28film_2008%29",
+     "paese": "Stati Uniti"
     },
     {
      "titolo": "Il Diario di Bridget Jones (Bridget Jone",
@@ -761,13 +650,8 @@
    "film": [
     {
      "titolo": "Avengers: Doomsday",
-     "orari": [
-      "21:15"
-     ],
+     "orari": [],
      "giorni": {
-      "2026-12-21": [
-       "21:15"
-      ],
       "2026-12-25": [
        "18:00"
       ]
@@ -775,7 +659,7 @@
      "versione": "",
      "genere": "Azione, Avventura, Fantascienza",
      "regia": "Anthony Russo e Joe Russo",
-     "biglietti": "https://www.liveticket.it/evento.aspx?Id=721811",
+     "biglietti": "https://www.liveticket.it/evento.aspx?Id=721812&InstantBuy=1&CallingPageUrl=http%3a%2f%2fwww.liveticket.it%2fcinemaluxurbania",
      "interpreti": "Robert Downey Jr., Pedro Pascal e Chris Hemsworth",
      "anno": 2026,
      "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday",
@@ -882,7 +766,7 @@
      "durata": 150,
      "anno": 2026,
      "giorni": {
-      "2026-12-21": [
+      "2026-12-22": [
        "16:20",
        "17:30",
        "18:30",
@@ -910,7 +794,7 @@
      "durata": 150,
      "anno": 2026,
      "giorni": {
-      "2026-12-21": [
+      "2026-12-22": [
        "16:20",
        "18:40",
        "21:30",
@@ -932,7 +816,7 @@
      "durata": 103,
      "anno": 2026,
      "giorni": {
-      "2026-12-21": [
+      "2026-12-22": [
        "16:30"
       ]
      },
@@ -951,12 +835,12 @@
      "durata": 158,
      "anno": 2026,
      "giorni": {
-      "2026-12-21": [
+      "2026-12-22": [
        "19:20"
       ]
      },
      "scheda": "https://it.wikipedia.org/wiki/Hunger_Games_-_L%27alba_sulla_mietitura",
-     "paese": "Stati Uniti"
+     "paese": "USA"
     },
     {
      "titolo": "La notte delle fragole",
@@ -970,7 +854,7 @@
      "durata": 92,
      "anno": 2026,
      "giorni": {
-      "2026-12-21": [
+      "2026-12-22": [
        "16:30"
       ]
      },
@@ -990,7 +874,7 @@
      "durata": 90,
      "anno": 2026,
      "giorni": {
-      "2026-12-21": [
+      "2026-12-22": [
        "17:00",
        "20:45"
       ]
@@ -1046,7 +930,7 @@
      "durata": 150,
      "anno": 2026,
      "giorni": {
-      "2026-12-21": [
+      "2026-12-22": [
        "17:40",
        "18:30",
        "20:45",
@@ -1071,7 +955,7 @@
      "durata": 150,
      "anno": 2026,
      "giorni": {
-      "2026-12-21": [
+      "2026-12-22": [
        "17:20",
        "18:40",
        "20:30",
@@ -1093,7 +977,7 @@
      "durata": 95,
      "anno": 2025,
      "giorni": {
-      "2026-12-21": [
+      "2026-12-22": [
        "19:30"
       ]
      },
@@ -1112,7 +996,7 @@
      "durata": 103,
      "anno": 2026,
      "giorni": {
-      "2026-12-21": [
+      "2026-12-22": [
        "17:20"
       ]
      },
@@ -1131,12 +1015,12 @@
      "durata": 158,
      "anno": 2026,
      "giorni": {
-      "2026-12-21": [
+      "2026-12-22": [
        "21:30"
       ]
      },
      "scheda": "https://it.wikipedia.org/wiki/Hunger_Games_-_L%27alba_sulla_mietitura",
-     "paese": "Stati Uniti"
+     "paese": "USA"
     },
     {
      "titolo": "Nella gioia e nel dolore",
@@ -1151,7 +1035,7 @@
      "durata": 90,
      "anno": 2026,
      "giorni": {
-      "2026-12-21": [
+      "2026-12-22": [
        "18:00",
        "21:00"
       ]
@@ -1162,5 +1046,9 @@
    "auto": true
   }
  ],
- "fonte_aggiornamento": "automatico (GitHub)"
+ "fonte_aggiornamento": "automatico (GitHub)",
+ "cinemap_cercati": {
+  "Fano": "2026-12-22",
+  "Pesaro": "2026-12-22"
+ }
 }

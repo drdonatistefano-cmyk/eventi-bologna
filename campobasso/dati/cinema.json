@@ -1,6 +1,6 @@
 {
- "aggiornato": "2026-12-21",
- "giorno_orari": "2026-12-21",
+ "aggiornato": "2026-12-22",
+ "giorno_orari": "2026-12-22",
  "sale": [
   {
    "id": "c001",
@@ -14,7 +14,11 @@
    "film": [
     {
      "titolo": "Avengers: Doomsday",
-     "orari": [],
+     "orari": [
+      "17:30",
+      "20:30",
+      "21:00"
+     ],
      "giorni": {
       "2026-12-22": [
        "17:30",
@@ -25,21 +29,72 @@
        "17:30",
        "20:30",
        "21:00"
+      ],
+      "2026-12-25": [
+       "15:50",
+       "17:30",
+       "20:45"
+      ],
+      "2026-12-26": [
+       "15:50",
+       "17:30",
+       "20:45"
+      ],
+      "2026-12-27": [
+       "15:50",
+       "17:30",
+       "20:45"
       ]
      },
      "versione": "",
-     "genere": "Fantascienza, Azione, Avventura",
-     "regia": "Joe Russo e Anthony Russo",
+     "genere": "Azione, Fantascienza",
+     "regia": "Anthony Russo e Joe Russo",
      "biglietti": "https://maestosocb.18tickets.it/film/106763",
-     "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday",
-     "interpreti": "Chris Hemsworth",
-     "paese": "Stati Uniti",
+     "interpreti": "Robert Downey Jr., Pedro Pascal, Chris Hemsworth e Vanessa Kirby",
+     "paese": "USA",
      "durata": 150,
-     "anno": 2026
+     "anno": 2026,
+     "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday"
+    },
+    {
+     "titolo": "Bentornati al Sud",
+     "orari": [],
+     "giorni": {
+      "2026-12-25": [
+       "16:00",
+       "18:00",
+       "20:40",
+       "22:50"
+      ],
+      "2026-12-26": [
+       "16:00",
+       "18:00",
+       "20:40",
+       "22:50"
+      ],
+      "2026-12-27": [
+       "16:00",
+       "18:00",
+       "20:40",
+       "22:50"
+      ]
+     },
+     "versione": "",
+     "genere": "Commedia",
+     "regia": "Luca Miniero",
+     "biglietti": "https://maestosocb.18tickets.it/film/111350",
+     "scheda": "https://it.wikipedia.org/wiki/Bentornati_al_Sud",
+     "paese": "Italia",
+     "durata": 90,
+     "anno": 2026,
+     "interpreti": "Claudio Bisio, Valentina Lodovini e Alessandro Siani"
     },
     {
      "titolo": "Dune - Parte tre",
-     "orari": [],
+     "orari": [
+      "18:00",
+      "21:10"
+     ],
      "giorni": {
       "2026-12-22": [
        "18:00",
@@ -48,42 +103,97 @@
       "2026-12-23": [
        "18:00",
        "21:10"
+      ],
+      "2026-12-25": [
+       "18:00",
+       "21:00"
+      ],
+      "2026-12-26": [
+       "18:00",
+       "21:00"
+      ],
+      "2026-12-27": [
+       "18:00",
+       "21:00"
       ]
      },
      "versione": "",
-     "genere": "Fantascienza",
+     "genere": "Azione, Drammatico, Fantascienza",
      "regia": "Denis Villeneuve",
      "biglietti": "https://maestosocb.18tickets.it/film/109172",
-     "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre",
-     "interpreti": "Timothée Chalamet e Zendaya",
-     "paese": "Stati Uniti, Canada",
+     "interpreti": "Timothée Chalamet, Zendaya, Jason Momoa e Florence Pugh",
+     "paese": "USA",
      "durata": 150,
-     "anno": 2026
+     "anno": 2026,
+     "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre"
     },
     {
      "titolo": "Hexe - Il regno delle streghe",
-     "orari": [],
+     "orari": [
+      "18:10"
+     ],
      "giorni": {
       "2026-12-22": [
        "18:10"
       ],
       "2026-12-23": [
        "18:10"
+      ],
+      "2026-12-25": [
+       "16:00"
+      ],
+      "2026-12-26": [
+       "16:00"
+      ],
+      "2026-12-27": [
+       "16:00"
       ]
      },
      "versione": "",
-     "genere": "Fantasy, Commedia, Azione",
-     "regia": "Fawn Veerasunthorn e Jason Hand",
+     "genere": "Animazione",
+     "regia": "Jason Hand e Fawn Veerasunthorn",
      "biglietti": "https://maestosocb.18tickets.it/film/105048",
-     "scheda": "https://it.wikipedia.org/wiki/Hexe_-_Il_regno_delle_streghe",
-     "paese": "Stati Uniti",
+     "interpreti": "Mariasole Pollio, Claudia Pandolfi, Isabella Ferrari e Hailee Steinfeld",
+     "paese": "USA",
      "durata": 103,
      "anno": 2026,
-     "interpreti": "Hailee Steinfeld e Rashida Jones"
+     "scheda": "https://it.wikipedia.org/wiki/Hexe_-_Il_regno_delle_streghe"
+    },
+    {
+     "titolo": "Jumanji: Open World",
+     "orari": [],
+     "giorni": {
+      "2026-12-25": [
+       "15:50",
+       "18:20",
+       "21:00"
+      ],
+      "2026-12-26": [
+       "15:50",
+       "18:20",
+       "21:00"
+      ],
+      "2026-12-27": [
+       "15:50",
+       "18:20",
+       "21:00"
+      ]
+     },
+     "versione": "",
+     "genere": "Avventura, Commedia",
+     "regia": "Jake Kasdan",
+     "biglietti": "https://maestosocb.18tickets.it/film/111383",
+     "scheda": "https://it.wikipedia.org/wiki/Jumanji%3A_Open_World",
+     "interpreti": "Jack Black e Kevin Hart",
+     "paese": "Stati Uniti",
+     "durata": 121,
+     "anno": 2026
     },
     {
      "titolo": "La notte delle fragole",
-     "orari": [],
+     "orari": [
+      "20:50"
+     ],
      "giorni": {
       "2026-12-22": [
        "20:50"
@@ -96,21 +206,39 @@
      "genere": "Commedia",
      "regia": "Alessandro Genovesi",
      "biglietti": "https://maestosocb.18tickets.it/film/105047",
-     "scheda": "https://it.wikipedia.org/wiki/La_notte_delle_fragole",
-     "interpreti": "Salvatore Ficarra, Valentino Picone e Anna Foglietta",
+     "interpreti": "Valentino Picone, Salvo Ficarra, Anna Foglietta e Vittoria Puccini",
      "paese": "Italia",
-     "durata": 91,
-     "anno": 2026
+     "durata": 92,
+     "anno": 2026,
+     "scheda": "https://it.wikipedia.org/wiki/La_notte_delle_fragole"
     },
     {
      "titolo": "Nella gioia e nel dolore",
-     "orari": [],
+     "orari": [
+      "18:15",
+      "20:50"
+     ],
      "giorni": {
       "2026-12-22": [
        "18:15",
        "20:50"
       ],
       "2026-12-23": [
+       "18:15",
+       "20:50"
+      ],
+      "2026-12-25": [
+       "15:50",
+       "18:15",
+       "20:50"
+      ],
+      "2026-12-26": [
+       "15:50",
+       "18:15",
+       "20:50"
+      ],
+      "2026-12-27": [
+       "15:50",
        "18:15",
        "20:50"
       ]
@@ -119,14 +247,48 @@
      "genere": "Drammatico",
      "regia": "Ferzan Ozpetek",
      "biglietti": "https://maestosocb.18tickets.it/film/110855",
+     "interpreti": "Vanessa Scalera, Sabrina Ferilli, Luca Argentero e Miguel Ángel Silvestre",
      "paese": "Italia",
-     "anno": 2026,
      "durata": 136,
-     "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero"
+     "anno": 2026
+    },
+    {
+     "titolo": "Salute!",
+     "orari": [],
+     "giorni": {
+      "2026-12-25": [
+       "16:15",
+       "18:15",
+       "20:50",
+       "22:50"
+      ],
+      "2026-12-26": [
+       "16:15",
+       "18:15",
+       "20:50",
+       "22:50"
+      ],
+      "2026-12-27": [
+       "16:15",
+       "18:15",
+       "20:50",
+       "22:50"
+      ]
+     },
+     "versione": "",
+     "genere": "",
+     "regia": "Riccardo Milani",
+     "biglietti": "https://maestosocb.18tickets.it/film/110228",
+     "scheda": "https://it.wikipedia.org/wiki/Salute%21_%28film%29",
+     "paese": "Italia",
+     "anno": 2026
     },
     {
      "titolo": "Succederà questa notte",
-     "orari": [],
+     "orari": [
+      "18:20",
+      "20:50"
+     ],
      "giorni": {
       "2026-12-22": [
        "18:20",
@@ -138,14 +300,14 @@
       ]
      },
      "versione": "",
-     "genere": "Drammatico, Romantico",
+     "genere": "Drammatico",
      "regia": "Nanni Moretti",
      "biglietti": "https://maestosocb.18tickets.it/film/106831",
-     "scheda": "https://it.wikipedia.org/wiki/Succeder%C3%A0_questa_notte",
-     "interpreti": "Louis Garrel, Jasmine Trinca e Angela Finocchiaro",
-     "paese": "Italia, Francia",
+     "interpreti": "Louis Garrel, Jasmine Trinca, Hippolyte Girardot e Angela Finocchiaro",
+     "paese": "Italia",
      "durata": 103,
-     "anno": 2026
+     "anno": 2026,
+     "scheda": "https://it.wikipedia.org/wiki/Succeder%C3%A0_questa_notte"
     }
    ],
    "auto": true,
@@ -169,59 +331,108 @@
    "film": [
     {
      "titolo": "Avengers: Doomsday",
-     "orari": [
-      "18:30",
-      "21:15"
-     ],
+     "orari": [],
      "giorni": {
-      "2026-12-21": [
-       "18:30",
-       "21:15"
+      "2026-12-24": [
+       "18:30"
       ],
-      "2026-12-22": [
-       "18:30",
-       "21:15"
+      "2026-12-25": [
+       "21:00"
       ],
-      "2026-12-23": [
-       "18:30",
-       "21:15"
+      "2026-12-26": [
+       "16:00"
       ]
      },
      "versione": "",
-     "genere": "Azione, Avventura, Fantascienza",
+     "genere": "Azione, Fantascienza",
      "regia": "Anthony Russo e Joe Russo",
      "biglietti": "https://www.santimoteotermoli.it/wp/cinema-oddo/",
      "interpreti": "Robert Downey Jr., Pedro Pascal e Chris Hemsworth",
      "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday",
-     "paese": "Stati Uniti",
-     "durata": 150
+     "paese": "USA",
+     "durata": 150,
+     "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday"
     },
     {
-     "titolo": "Dune - Parte tre",
-     "orari": [
-      "16:00"
-     ],
+     "titolo": "Da Sabato 26 Dicembre al 30 Gennaio",
+     "orari": [],
      "giorni": {
-      "2026-12-21": [
-       "16:00"
+      "2026-12-24": [
+       "19:00",
+       "21:00"
       ],
-      "2026-12-22": [
-       "16:00"
+      "2026-12-25": [
+       "19:00",
+       "21:00"
       ],
-      "2026-12-23": [
-       "16:00"
+      "2026-12-26": [
+       "19:00",
+       "21:00"
+      ],
+      "2026-12-27": [
+       "19:00",
+       "21:00"
       ]
      },
      "versione": "",
-     "genere": "Azione, Avventura, Drammatico, Fantascienza, Thriller",
+     "genere": "",
+     "regia": "",
+     "biglietti": "https://www.santimoteotermoli.it/wp/cinema-oddo/"
+    },
+    {
+     "titolo": "Dune - Parte tre",
+     "orari": [],
+     "giorni": {
+      "2026-12-24": [
+       "16:00"
+      ],
+      "2026-12-25": [
+       "16:30"
+      ]
+     },
+     "versione": "",
+     "genere": "Azione, Drammatico, Fantascienza",
      "regia": "Denis Villeneuve",
      "biglietti": "https://www.santimoteotermoli.it/wp/cinema-oddo/",
      "interpreti": "Jason Momoa, Timothée Chalamet e Anya Taylor-Joy",
      "durata": 150,
      "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre",
-     "paese": "USA"
+     "paese": "USA",
+     "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre"
+    },
+    {
+     "titolo": "Jumanji: Open World",
+     "orari": [],
+     "giorni": {
+      "2026-12-27": [
+       "16:00"
+      ]
+     },
+     "versione": "",
+     "genere": "Avventura, Commedia",
+     "regia": "Jake Kasdan",
+     "biglietti": "https://www.santimoteotermoli.it/wp/cinema-oddo/",
+     "scheda": "https://it.wikipedia.org/wiki/Jumanji%3A_Open_World",
+     "interpreti": "Jack Black e Kevin Hart",
+     "paese": "Stati Uniti",
+     "durata": 121,
+     "anno": 2026
+    },
+    {
+     "titolo": "Salute!",
+     "orari": [],
+     "giorni": {
+      "2026-12-25": [
+       "19:00"
+      ]
+     },
+     "versione": "",
+     "genere": "",
+     "regia": "Riccardo Milani",
+     "biglietti": "https://www.santimoteotermoli.it/wp/cinema-oddo/",
+     "scheda": "https://it.wikipedia.org/wiki/Salute%21_%28film%29",
+     "paese": "Italia",
+     "anno": 2026
     }
    ],
    "auto": true,
@@ -231,5 +442,6 @@
    ]
   }
  ],
- "fonte_aggiornamento": "automatico (GitHub)"
+ "fonte_aggiornamento": "automatico (GitHub)",
+ "cinemap_cercati": {}
 }

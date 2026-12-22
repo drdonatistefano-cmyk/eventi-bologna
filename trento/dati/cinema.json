@@ -1,6 +1,6 @@
 {
- "aggiornato": "2026-12-21",
- "giorno_orari": "2026-12-21",
+ "aggiornato": "2026-12-22",
+ "giorno_orari": "2026-12-22",
  "sale": [
   {
    "id": "c001",
@@ -24,11 +24,11 @@
      "genere": "Commedia",
      "regia": "Luca Miniero",
      "biglietti": "https://biglietteria.trentinospettacoli.it/selection/event/date?productId=10228713490280",
-     "scheda": "https://it.wikipedia.org/wiki/Bentornati_al_Sud",
-     "paese": "Italia",
+     "interpreti": "Claudio Bisio, Valentina Lodovini e Alessandro Siani",
      "durata": 90,
      "anno": 2026,
-     "interpreti": "Claudio Bisio, Valentina Lodovini e Alessandro Siani"
+     "scheda": "https://it.wikipedia.org/wiki/Bentornati_al_Sud",
+     "paese": "Italia"
     },
     {
      "titolo": "Dune - Parte tre",
@@ -43,9 +43,9 @@
      "regia": "Denis Villeneuve",
      "biglietti": "https://biglietteria.trentinospettacoli.it/selection/event/date?productId=10228713490279",
      "interpreti": "Timothée Chalamet, Zendaya, Jason Momoa e Florence Pugh",
-     "paese": "USA",
      "durata": 150,
      "anno": 2026,
+     "paese": "USA",
      "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre"
     }
    ],
@@ -95,26 +95,6 @@
    "mymovies": "https://www.mymovies.it/cinema/trento/lavis/20623/",
    "film": [
     {
-     "titolo": "Dio ride",
-     "orari": [
-      "20:30"
-     ],
-     "giorni": {
-      "2026-12-21": [
-       "20:30"
-      ]
-     },
-     "versione": "",
-     "genere": "Drammatico",
-     "regia": "Giovanni Veronesi",
-     "biglietti": "https://www.nuovoastra.incooperazione.it/event-details/dio-ride-lun-21-dic-20-30",
-     "scheda": "https://it.wikipedia.org/wiki/Dio_ride",
-     "interpreti": "Pierfrancesco Favino, Silvio Orlando e Francesco Gheghi",
-     "paese": "Italia",
-     "anno": 2026,
-     "durata": 114
-    },
-    {
      "titolo": "I Swear",
      "orari": [],
      "giorni": {
@@ -126,11 +106,11 @@
      "genere": "Biografico, Drammatico",
      "regia": "Kirk Jones",
      "biglietti": "https://www.nuovoastra.incooperazione.it/event-details/i-swear-e-piu-forte-di-me-mer-23-dic-20-30",
-     "scheda": "https://it.wikipedia.org/wiki/I_Swear_%28film%29",
      "interpreti": "Robert Aramayo e Maxine Peake",
-     "paese": "Regno Unito",
      "durata": 120,
-     "anno": 2025
+     "anno": 2025,
+     "scheda": "https://it.wikipedia.org/wiki/I_Swear_%28film%29",
+     "paese": "Regno Unito"
     }
    ],
    "auto": true,
@@ -149,14 +129,10 @@
     {
      "titolo": "Dune - Parte tre",
      "orari": [
-      "17:30",
-      "20:45"
+      "17:00",
+      "19:50"
      ],
      "giorni": {
-      "2026-12-21": [
-       "17:30",
-       "20:45"
-      ],
       "2026-12-22": [
        "17:00",
        "19:50"
@@ -178,44 +154,36 @@
     },
     {
      "titolo": "Exit 8",
-     "orari": [
-      "22:00"
-     ],
+     "orari": [],
      "giorni": {
-      "2026-12-21": [
-       "22:00"
-      ],
       "2026-12-23": [
        "22:00"
       ]
      },
-     "versione": "Versione originale",
-     "genere": "Thriller",
+     "versione": "",
+     "genere": "Horror, Giallo, Thriller, Azione, Avventura",
      "regia": "Genki Kawamura",
-     "biglietti": "https://modena.cineworld.18tickets.it/film/110723",
+     "biglietti": "https://modena.cineworld.18tickets.it/film/108499",
      "interpreti": "Kazunari Ninomiya, Yamato Kôchi e Naru Asanuma",
      "durata": 95,
      "anno": 2025,
-     "paese": "Giappone",
-     "scheda": "https://it.wikipedia.org/wiki/Exit_8_%28film%29"
+     "scheda": "https://it.wikipedia.org/wiki/Exit_8_%28film%29",
+     "paese": "Giappone"
     },
     {
      "titolo": "Fjord",
      "orari": [
-      "16:20"
+      "19:50"
      ],
      "giorni": {
-      "2026-12-21": [
-       "16:20"
-      ],
       "2026-12-22": [
        "19:50"
       ]
      },
-     "versione": "Versione originale (solo ore 19:50)",
+     "versione": "Versione originale",
      "genere": "Drammatico",
      "regia": "Cristian Mungiu",
-     "biglietti": "https://modena.cineworld.18tickets.it/film/105940",
+     "biglietti": "https://modena.cineworld.18tickets.it/film/108578",
      "interpreti": "Sebastian Stan, Renate Reinsve e Lisa Carlehed",
      "durata": 146,
      "anno": 2026,
@@ -261,14 +229,10 @@
     {
      "titolo": "Nella gioia e nel dolore",
      "orari": [
-      "16:30",
-      "19:10"
+      "17:00",
+      "19:50"
      ],
      "giorni": {
-      "2026-12-21": [
-       "16:30",
-       "19:10"
-      ],
       "2026-12-22": [
        "17:00",
        "19:50"
@@ -290,12 +254,9 @@
     {
      "titolo": "Scrooge e gli spiriti del Natale",
      "orari": [
-      "21:15"
+      "17:20"
      ],
      "giorni": {
-      "2026-12-21": [
-       "21:15"
-      ],
       "2026-12-22": [
        "17:20"
       ],
@@ -313,26 +274,6 @@
      "paese": "USA",
      "durata": 116,
      "scheda": "https://it.wikipedia.org/wiki/Scrooge_e_gli_spiriti_del_Natale"
-    },
-    {
-     "titolo": "Succederà questa notte",
-     "orari": [
-      "19:10"
-     ],
-     "giorni": {
-      "2026-12-21": [
-       "19:10"
-      ]
-     },
-     "versione": "",
-     "genere": "Drammatico",
-     "regia": "Nanni Moretti",
-     "biglietti": "https://modena.cineworld.18tickets.it/film/105542",
-     "interpreti": "Louis Garrel, Jasmine Trinca e Angela Finocchiaro",
-     "durata": 103,
-     "anno": 2026,
-     "paese": "Italia",
-     "scheda": "https://it.wikipedia.org/wiki/Succeder%C3%A0_questa_notte"
     }
    ],
    "auto": true,
@@ -362,11 +303,6 @@
       "21:30"
      ],
      "giorni": {
-      "2026-12-21": [
-       "15:30",
-       "18:30",
-       "21:30"
-      ],
       "2026-12-22": [
        "15:30",
        "18:30",
@@ -502,11 +438,11 @@
      "genere": "Commedia",
      "regia": "Alessandro Genovesi",
      "biglietti": "https://ticket.cinebot.it/arco/evento/782_la-notte-delle-frago",
-     "scheda": "https://it.wikipedia.org/wiki/La_notte_delle_fragole",
      "interpreti": "Salvatore Ficarra, Valentino Picone e Anna Foglietta",
-     "paese": "Italia",
      "durata": 91,
-     "anno": 2026
+     "anno": 2026,
+     "scheda": "https://it.wikipedia.org/wiki/La_notte_delle_fragole",
+     "paese": "Italia"
     },
     {
      "titolo": "Scrooge e gli spiriti del Natale",
@@ -606,11 +542,11 @@
      "genere": "Drammatico, Biografico",
      "regia": "Nicholas Ray",
      "biglietti": "https://biglietteria.trentinospettacoli.it/selection/event/date?productId=10228713490202",
-     "scheda": "https://it.wikipedia.org/wiki/Il_re_dei_re_%28film_1961%29",
      "interpreti": "Jeffrey Hunter, Robert Ryan e Ron Randell",
-     "paese": "Stati Uniti",
      "durata": 164,
-     "anno": 1961
+     "anno": 1961,
+     "scheda": "https://it.wikipedia.org/wiki/Il_re_dei_re_%28film_1961%29",
+     "paese": "Stati Uniti"
     }
    ],
    "auto": true
@@ -640,11 +576,11 @@
      "genere": "Commedia",
      "regia": "Luca Miniero",
      "biglietti": "https://cineteatrocles.18tickets.it/film/119597",
-     "scheda": "https://it.wikipedia.org/wiki/Bentornati_al_Sud",
-     "paese": "Italia",
+     "interpreti": "Claudio Bisio, Valentina Lodovini e Alessandro Siani",
      "durata": 90,
      "anno": 2026,
-     "interpreti": "Claudio Bisio, Valentina Lodovini e Alessandro Siani"
+     "scheda": "https://it.wikipedia.org/wiki/Bentornati_al_Sud",
+     "paese": "Italia"
     },
     {
      "titolo": "Il re dei re - La più grande storia mai raccontata",
@@ -658,10 +594,10 @@
      "genere": "Animazione",
      "regia": "Seong-ho Jang",
      "biglietti": "https://cineteatrocles.18tickets.it/film/119101",
-     "anno": 2025,
-     "paese": "Corea del sud",
+     "interpreti": "Pierce Brosnan, Oscar Isaac, Kenneth Branagh e Uma Thurman",
      "durata": 103,
-     "interpreti": "Pierce Brosnan, Oscar Isaac, Kenneth Branagh e Uma Thurman"
+     "anno": 2025,
+     "paese": "Corea del sud"
     },
     {
      "titolo": "Jumanji: Open World",
@@ -678,11 +614,11 @@
      "genere": "Avventura, Commedia",
      "regia": "Jake Kasdan",
      "biglietti": "https://cineteatrocles.18tickets.it/film/119596",
-     "scheda": "https://it.wikipedia.org/wiki/Jumanji%3A_Open_World",
      "interpreti": "Jack Black e Kevin Hart",
-     "paese": "Stati Uniti",
      "durata": 121,
-     "anno": 2026
+     "anno": 2026,
+     "scheda": "https://it.wikipedia.org/wiki/Jumanji%3A_Open_World",
+     "paese": "Stati Uniti"
     }
    ],
    "auto": true
@@ -736,11 +672,11 @@
      "genere": "Avventura, Commedia",
      "regia": "Jake Kasdan",
      "biglietti": "https://ticket.cinebot.it/dro/titolo/629_jumanji-open-world",
-     "scheda": "https://it.wikipedia.org/wiki/Jumanji%3A_Open_World",
      "interpreti": "Jack Black e Kevin Hart",
-     "paese": "Stati Uniti",
      "durata": 121,
-     "anno": 2026
+     "anno": 2026,
+     "scheda": "https://it.wikipedia.org/wiki/Jumanji%3A_Open_World",
+     "paese": "Stati Uniti"
     }
    ],
    "auto": true
@@ -767,11 +703,11 @@
      "genere": "Commedia",
      "regia": "Luca Miniero",
      "biglietti": "https://biglietteria.trentinospettacoli.it/selection/event/date?productId=10228713490194",
-     "scheda": "https://it.wikipedia.org/wiki/Bentornati_al_Sud",
-     "paese": "Italia",
+     "interpreti": "Claudio Bisio, Valentina Lodovini e Alessandro Siani",
      "durata": 90,
      "anno": 2026,
-     "interpreti": "Claudio Bisio, Valentina Lodovini e Alessandro Siani"
+     "scheda": "https://it.wikipedia.org/wiki/Bentornati_al_Sud",
+     "paese": "Italia"
     },
     {
      "titolo": "Il re dei re",
@@ -785,11 +721,11 @@
      "genere": "Drammatico, Biografico",
      "regia": "Nicholas Ray",
      "biglietti": "https://biglietteria.trentinospettacoli.it/selection/event/date?productId=10228713490193",
-     "scheda": "https://it.wikipedia.org/wiki/Il_re_dei_re_%28film_1961%29",
      "interpreti": "Jeffrey Hunter, Robert Ryan e Ron Randell",
-     "paese": "Stati Uniti",
      "durata": 164,
-     "anno": 1961
+     "anno": 1961,
+     "scheda": "https://it.wikipedia.org/wiki/Il_re_dei_re_%28film_1961%29",
+     "paese": "Stati Uniti"
     }
    ],
    "auto": true
@@ -849,11 +785,29 @@
      "genere": "Commedia",
      "regia": "Luca Miniero",
      "biglietti": "https://biglietteria.trentinospettacoli.it/selection/event/date?productId=10228711992471",
-     "scheda": "https://it.wikipedia.org/wiki/Bentornati_al_Sud",
-     "paese": "Italia",
+     "interpreti": "Claudio Bisio, Valentina Lodovini e Alessandro Siani",
      "durata": 90,
      "anno": 2026,
-     "interpreti": "Claudio Bisio, Valentina Lodovini e Alessandro Siani"
+     "scheda": "https://it.wikipedia.org/wiki/Bentornati_al_Sud",
+     "paese": "Italia"
+    },
+    {
+     "titolo": "Hexe - Il regno delle streghe",
+     "orari": [],
+     "giorni": {
+      "2026-12-26": [
+       "17:00"
+      ]
+     },
+     "versione": "",
+     "genere": "Fantasy, Commedia, Azione",
+     "regia": "Fawn Veerasunthorn e Jason Hand",
+     "biglietti": "https://biglietteria.trentinospettacoli.it/selection/event/date?productId=10228707211744",
+     "scheda": "https://it.wikipedia.org/wiki/Hexe_-_Il_regno_delle_streghe",
+     "paese": "Stati Uniti",
+     "durata": 103,
+     "anno": 2026,
+     "interpreti": "Hailee Steinfeld e Rashida Jones"
     }
    ],
    "auto": true
@@ -898,11 +852,11 @@
      "genere": "Commedia",
      "regia": "Luca Miniero",
      "biglietti": "https://www.visitvaldisole.it/it/eventi/cinema-ossana",
-     "scheda": "https://it.wikipedia.org/wiki/Bentornati_al_Sud",
-     "paese": "Italia",
+     "interpreti": "Claudio Bisio, Valentina Lodovini e Alessandro Siani",
      "durata": 90,
      "anno": 2026,
-     "interpreti": "Claudio Bisio, Valentina Lodovini e Alessandro Siani"
+     "scheda": "https://it.wikipedia.org/wiki/Bentornati_al_Sud",
+     "paese": "Italia"
     },
     {
      "titolo": "Dune - Parte tre",
@@ -917,9 +871,9 @@
      "regia": "Denis Villeneuve",
      "biglietti": "https://www.visitvaldisole.it/it/eventi/cinema-ossana",
      "interpreti": "Timothée Chalamet, Zendaya, Jason Momoa e Florence Pugh",
-     "paese": "USA",
      "durata": 150,
      "anno": 2026,
+     "paese": "USA",
      "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre"
     },
     {
@@ -934,11 +888,11 @@
      "genere": "Avventura, Commedia",
      "regia": "Jake Kasdan",
      "biglietti": "https://www.visitvaldisole.it/it/eventi/cinema-ossana",
-     "scheda": "https://it.wikipedia.org/wiki/Jumanji%3A_Open_World",
      "interpreti": "Jack Black e Kevin Hart",
-     "paese": "Stati Uniti",
      "durata": 121,
-     "anno": 2026
+     "anno": 2026,
+     "scheda": "https://it.wikipedia.org/wiki/Jumanji%3A_Open_World",
+     "paese": "Stati Uniti"
     },
     {
      "titolo": "Nella gioia e nel dolore",
@@ -953,9 +907,9 @@
      "regia": "Ferzan Ozpetek",
      "biglietti": "https://www.visitvaldisole.it/it/eventi/cinema-ossana",
      "interpreti": "Vanessa Scalera, Sabrina Ferilli, Luca Argentero e Miguel Ángel Silvestre",
-     "paese": "Italia",
      "durata": 136,
-     "anno": 2026
+     "anno": 2026,
+     "paese": "Italia"
     },
     {
      "titolo": "Succederà Stanotte",
@@ -1104,11 +1058,11 @@
      "genere": "Commedia",
      "regia": "Luca Miniero",
      "biglietti": "https://biglietteria.trentinospettacoli.it/selection/event/date?productId=10228713490235",
-     "scheda": "https://it.wikipedia.org/wiki/Bentornati_al_Sud",
-     "paese": "Italia",
+     "interpreti": "Claudio Bisio, Valentina Lodovini e Alessandro Siani",
      "durata": 90,
      "anno": 2026,
-     "interpreti": "Claudio Bisio, Valentina Lodovini e Alessandro Siani"
+     "scheda": "https://it.wikipedia.org/wiki/Bentornati_al_Sud",
+     "paese": "Italia"
     },
     {
      "titolo": "Hunger Games",
@@ -1122,11 +1076,11 @@
      "genere": "Fantascienza, Avventura, Thriller",
      "regia": "Gary Ross",
      "biglietti": "https://biglietteria.trentinospettacoli.it/selection/event/date?productId=10228713490234",
-     "scheda": "https://it.wikipedia.org/wiki/Hunger_Games_%28film%29",
      "interpreti": "Josh Hutcherson, Liam Hemsworth e Woody Harrelson",
-     "paese": "Stati Uniti",
      "durata": 142,
-     "anno": 2012
+     "anno": 2012,
+     "scheda": "https://it.wikipedia.org/wiki/Hunger_Games_%28film%29",
+     "paese": "Stati Uniti"
     }
    ],
    "auto": true
@@ -1175,10 +1129,6 @@
       "20:50"
      ],
      "giorni": {
-      "2026-12-21": [
-       "17:30",
-       "20:50"
-      ],
       "2026-12-22": [
        "17:30",
        "20:50"
@@ -1200,9 +1150,6 @@
       "20:30"
      ],
      "giorni": {
-      "2026-12-21": [
-       "20:30"
-      ],
       "2026-12-22": [
        "20:30"
       ]
@@ -1223,9 +1170,6 @@
       "18:00"
      ],
      "giorni": {
-      "2026-12-21": [
-       "18:00"
-      ],
       "2026-12-22": [
        "18:00"
       ]
@@ -1282,11 +1226,11 @@
      "genere": "Drammatico, Biografico",
      "regia": "Nicholas Ray",
      "biglietti": "https://biglietteria.trentinospettacoli.it/selection/event/date?productId=10228713490265",
-     "scheda": "https://it.wikipedia.org/wiki/Il_re_dei_re_%28film_1961%29",
      "interpreti": "Jeffrey Hunter, Robert Ryan e Ron Randell",
-     "paese": "Stati Uniti",
      "durata": 164,
-     "anno": 1961
+     "anno": 1961,
+     "scheda": "https://it.wikipedia.org/wiki/Il_re_dei_re_%28film_1961%29",
+     "paese": "Stati Uniti"
     },
     {
      "titolo": "La notte delle fragole",
@@ -1300,11 +1244,11 @@
      "genere": "Commedia",
      "regia": "Alessandro Genovesi",
      "biglietti": "https://biglietteria.trentinospettacoli.it/selection/event/date?productId=10228713490266",
-     "scheda": "https://it.wikipedia.org/wiki/La_notte_delle_fragole",
      "interpreti": "Salvatore Ficarra, Valentino Picone e Anna Foglietta",
-     "paese": "Italia",
      "durata": 91,
-     "anno": 2026
+     "anno": 2026,
+     "scheda": "https://it.wikipedia.org/wiki/La_notte_delle_fragole",
+     "paese": "Italia"
     }
    ],
    "auto": true,
@@ -1338,11 +1282,11 @@
      "genere": "Commedia",
      "regia": "Luca Miniero",
      "biglietti": "https://biglietteria.trentinospettacoli.it/selection/event/date?productId=10228711992464",
-     "scheda": "https://it.wikipedia.org/wiki/Bentornati_al_Sud",
-     "paese": "Italia",
+     "interpreti": "Claudio Bisio, Valentina Lodovini e Alessandro Siani",
      "durata": 90,
      "anno": 2026,
-     "interpreti": "Claudio Bisio, Valentina Lodovini e Alessandro Siani"
+     "scheda": "https://it.wikipedia.org/wiki/Bentornati_al_Sud",
+     "paese": "Italia"
     },
     {
      "titolo": "Hexe - Il regno delle streghe",
@@ -1356,11 +1300,11 @@
      "genere": "Fantasy, Commedia, Azione",
      "regia": "Fawn Veerasunthorn e Jason Hand",
      "biglietti": "https://biglietteria.trentinospettacoli.it/selection/event/date?productId=10228711992465",
-     "scheda": "https://it.wikipedia.org/wiki/Hexe_-_Il_regno_delle_streghe",
-     "paese": "Stati Uniti",
+     "interpreti": "Hailee Steinfeld e Rashida Jones",
      "durata": 103,
      "anno": 2026,
-     "interpreti": "Hailee Steinfeld e Rashida Jones"
+     "scheda": "https://it.wikipedia.org/wiki/Hexe_-_Il_regno_delle_streghe",
+     "paese": "USA"
     }
    ],
    "auto": true
@@ -1410,5 +1354,10 @@
    "auto": true
   }
  ],
- "fonte_aggiornamento": "automatico (GitHub)"
+ "fonte_aggiornamento": "automatico (GitHub)",
+ "cinemap_cercati": {
+  "Cles": "2026-12-22",
+  "Predazzo": "2026-12-22",
+  "Trento": "2026-12-22"
+ }
 }

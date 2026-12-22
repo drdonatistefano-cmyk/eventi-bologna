@@ -1,6 +1,6 @@
 {
- "aggiornato": "2026-12-21",
- "giorno_orari": "2026-12-21",
+ "aggiornato": "2026-12-22",
+ "giorno_orari": "2026-12-22",
  "sale": [
   {
    "id": "c002",
@@ -25,7 +25,7 @@
      "durata": 150,
      "anno": 2026,
      "giorni": {
-      "2026-12-21": [
+      "2026-12-22": [
        "17:30",
        "20:30"
       ]
@@ -54,7 +54,10 @@
    "film": [
     {
      "titolo": "Avengers: Doomsday",
-     "orari": [],
+     "orari": [
+      "17:00",
+      "20:30"
+     ],
      "giorni": {
       "2026-12-22": [
        "17:00",
@@ -76,28 +79,11 @@
      "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday"
     },
     {
-     "titolo": "Dio ride",
-     "orari": [
-      "11:00"
-     ],
-     "giorni": {
-      "2026-12-21": [
-       "11:00"
-      ]
-     },
-     "versione": "",
-     "genere": "Drammatico",
-     "regia": "Giovanni Veronesi",
-     "biglietti": "https://www.2tickets.it/biglietto/Acquisto/Checkout/22281/416?settore=C",
-     "scheda": "https://it.wikipedia.org/wiki/Dio_ride",
-     "interpreti": "Pierfrancesco Favino, Silvio Orlando e Francesco Gheghi",
-     "paese": "Italia",
-     "anno": 2026,
-     "durata": 114
-    },
-    {
      "titolo": "Nella gioia e nel dolore",
-     "orari": [],
+     "orari": [
+      "18:15",
+      "20:45"
+     ],
      "giorni": {
       "2026-12-22": [
        "18:15",
@@ -144,13 +130,13 @@
       "20:30"
      ],
      "giorni": {
-      "2026-12-21": [
-       "17:30",
-       "20:30"
-      ],
       "2026-12-22": [
        "17:30",
        "20:30"
+      ],
+      "2026-12-23": [
+       "17:30",
+       "21:30"
       ]
      },
      "versione": "",
@@ -171,12 +157,12 @@
       "21:30"
      ],
      "giorni": {
-      "2026-12-21": [
+      "2026-12-22": [
        "16:30",
        "19:00",
        "21:30"
       ],
-      "2026-12-22": [
+      "2026-12-23": [
        "16:30",
        "19:00",
        "21:30"
@@ -200,12 +186,12 @@
       "21:30"
      ],
      "giorni": {
-      "2026-12-21": [
+      "2026-12-22": [
        "16:30",
        "19:00",
        "21:30"
       ],
-      "2026-12-22": [
+      "2026-12-23": [
        "16:30",
        "19:00",
        "21:30"
@@ -229,13 +215,13 @@
       "22:30"
      ],
      "giorni": {
-      "2026-12-21": [
+      "2026-12-22": [
        "16:30",
        "18:30",
        "20:30",
        "22:30"
       ],
-      "2026-12-22": [
+      "2026-12-23": [
        "16:30",
        "18:30",
        "20:30",
@@ -256,10 +242,12 @@
    "auto": true,
    "cinemap": "https://www.cinemap.it/latina/cinema/multisala-corso-latina",
    "fonti_altre": [
+    "https://movieplayer.it/cinema/arena-corso_1956/",
     "https://www.mymovies.it/cinema/latina/5153/"
    ],
    "altri_nomi": [
-    "Cinema Corso"
+    "Cinema Corso",
+    "Cinema Arena Corso"
    ]
   },
   {
@@ -280,11 +268,6 @@
       "21:30"
      ],
      "giorni": {
-      "2026-12-21": [
-       "16:30",
-       "19:00",
-       "21:30"
-      ],
       "2026-12-22": [
        "16:30",
        "19:00",
@@ -293,6 +276,15 @@
       "2026-12-23": [
        "16:30",
        "19:00",
+       "21:30"
+      ],
+      "2026-12-25": [
+       "21:30"
+      ],
+      "2026-12-26": [
+       "21:30"
+      ],
+      "2026-12-27": [
        "21:30"
       ]
      },
@@ -307,6 +299,36 @@
      "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday"
     },
     {
+     "titolo": "Bentornati al Sud",
+     "orari": [],
+     "giorni": {
+      "2026-12-25": [
+       "17:00",
+       "18:40",
+       "21:30"
+      ],
+      "2026-12-26": [
+       "17:00",
+       "18:40",
+       "21:30"
+      ],
+      "2026-12-27": [
+       "17:00",
+       "18:40",
+       "21:30"
+      ]
+     },
+     "versione": "",
+     "genere": "Commedia",
+     "regia": "Luca Miniero",
+     "biglietti": "https://multisalaoxer.18tickets.it/film/159135",
+     "scheda": "https://it.wikipedia.org/wiki/Bentornati_al_Sud",
+     "paese": "Italia",
+     "durata": 90,
+     "anno": 2026,
+     "interpreti": "Claudio Bisio, Valentina Lodovini e Alessandro Siani"
+    },
+    {
      "titolo": "Dune - Parte tre",
      "orari": [
       "16:30",
@@ -314,11 +336,6 @@
       "22:00"
      ],
      "giorni": {
-      "2026-12-21": [
-       "16:30",
-       "19:15",
-       "22:00"
-      ],
       "2026-12-22": [
        "16:30",
        "19:15",
@@ -328,6 +345,18 @@
        "16:30",
        "19:15",
        "22:00"
+      ],
+      "2026-12-25": [
+       "16:30",
+       "19:00"
+      ],
+      "2026-12-26": [
+       "16:30",
+       "19:00"
+      ],
+      "2026-12-27": [
+       "16:30",
+       "19:00"
       ]
      },
      "versione": "",
@@ -347,10 +376,6 @@
       "22:30"
      ],
      "giorni": {
-      "2026-12-21": [
-       "18:30",
-       "22:30"
-      ],
       "2026-12-22": [
        "18:30",
        "22:30"
@@ -358,6 +383,15 @@
       "2026-12-23": [
        "18:30",
        "22:30"
+      ],
+      "2026-12-25": [
+       "18:30"
+      ],
+      "2026-12-26": [
+       "18:30"
+      ],
+      "2026-12-27": [
+       "18:30"
       ]
      },
      "versione": "",
@@ -371,16 +405,45 @@
      "scheda": "https://it.wikipedia.org/wiki/I_Swear_%28film%29"
     },
     {
+     "titolo": "Jumanji: Open World",
+     "orari": [],
+     "giorni": {
+      "2026-12-25": [
+       "16:30",
+       "18:30",
+       "21:00",
+       "22:30"
+      ],
+      "2026-12-26": [
+       "16:30",
+       "18:30",
+       "21:00",
+       "22:30"
+      ],
+      "2026-12-27": [
+       "16:30",
+       "18:30",
+       "21:00",
+       "22:30"
+      ]
+     },
+     "versione": "",
+     "genere": "Avventura, Commedia",
+     "regia": "Jake Kasdan",
+     "biglietti": "https://multisalaoxer.18tickets.it/film/159134",
+     "scheda": "https://it.wikipedia.org/wiki/Jumanji%3A_Open_World",
+     "interpreti": "Jack Black e Kevin Hart",
+     "paese": "Stati Uniti",
+     "durata": 121,
+     "anno": 2026
+    },
+    {
      "titolo": "L’Affaire Marie-Claire",
      "orari": [
       "16:30",
       "20:30"
      ],
      "giorni": {
-      "2026-12-21": [
-       "16:30",
-       "20:30"
-      ],
       "2026-12-22": [
        "16:30",
        "20:30"
@@ -405,17 +468,27 @@
       "21:30"
      ],
      "giorni": {
-      "2026-12-21": [
-       "16:30",
-       "19:00",
-       "21:30"
-      ],
       "2026-12-22": [
        "16:30",
        "19:00",
        "21:30"
       ],
       "2026-12-23": [
+       "16:30",
+       "19:00",
+       "21:30"
+      ],
+      "2026-12-25": [
+       "16:30",
+       "19:00",
+       "21:30"
+      ],
+      "2026-12-26": [
+       "16:30",
+       "19:00",
+       "21:30"
+      ],
+      "2026-12-27": [
        "16:30",
        "19:00",
        "21:30"
@@ -431,6 +504,37 @@
      "durata": 136
     },
     {
+     "titolo": "Salute!",
+     "orari": [],
+     "giorni": {
+      "2026-12-25": [
+       "17:00",
+       "18:40",
+       "21:00",
+       "22:40"
+      ],
+      "2026-12-26": [
+       "17:00",
+       "18:40",
+       "21:00",
+       "22:40"
+      ],
+      "2026-12-27": [
+       "17:00",
+       "18:40",
+       "21:00",
+       "22:40"
+      ]
+     },
+     "versione": "",
+     "genere": "",
+     "regia": "Riccardo Milani",
+     "biglietti": "https://multisalaoxer.18tickets.it/film/159136",
+     "scheda": "https://it.wikipedia.org/wiki/Salute%21_%28film%29",
+     "paese": "Italia",
+     "anno": 2026
+    },
+    {
      "titolo": "Succederà questa notte",
      "orari": [
       "16:30",
@@ -438,11 +542,6 @@
       "21:00"
      ],
      "giorni": {
-      "2026-12-21": [
-       "16:30",
-       "18:30",
-       "21:00"
-      ],
       "2026-12-22": [
        "16:30",
        "18:30",
@@ -452,6 +551,15 @@
        "16:30",
        "18:30",
        "21:00"
+      ],
+      "2026-12-25": [
+       "16:30"
+      ],
+      "2026-12-26": [
+       "16:30"
+      ],
+      "2026-12-27": [
+       "16:30"
       ]
      },
      "versione": "",
@@ -472,11 +580,6 @@
       "21:00"
      ],
      "giorni": {
-      "2026-12-21": [
-       "16:30",
-       "18:40",
-       "21:00"
-      ],
       "2026-12-22": [
        "16:30",
        "18:40",
@@ -486,6 +589,15 @@
        "16:30",
        "18:40",
        "21:00"
+      ],
+      "2026-12-25": [
+       "20:30"
+      ],
+      "2026-12-26": [
+       "20:30"
+      ],
+      "2026-12-27": [
+       "20:30"
       ]
      },
      "versione": "",
@@ -527,12 +639,6 @@
       "21:30"
      ],
      "giorni": {
-      "2026-12-21": [
-       "16:30",
-       "18:30",
-       "19:30",
-       "21:30"
-      ],
       "2026-12-22": [
        "16:30",
        "18:30",
@@ -543,6 +649,18 @@
        "16:30",
        "18:30",
        "19:30",
+       "21:30"
+      ],
+      "2026-12-25": [
+       "18:30",
+       "21:30"
+      ],
+      "2026-12-26": [
+       "18:30",
+       "21:30"
+      ],
+      "2026-12-27": [
+       "18:30",
        "21:30"
       ]
      },
@@ -555,6 +673,63 @@
      "paese": "USA",
      "durata": 150,
      "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday"
+    },
+    {
+     "titolo": "Bentornati al Sud",
+     "orari": [],
+     "giorni": {
+      "2026-12-25": [
+       "16:30",
+       "18:30",
+       "20:30",
+       "22:30"
+      ],
+      "2026-12-26": [
+       "16:30",
+       "18:30",
+       "20:30",
+       "22:30"
+      ],
+      "2026-12-27": [
+       "16:30",
+       "18:30",
+       "20:30",
+       "22:30"
+      ]
+     },
+     "versione": "",
+     "genere": "Commedia",
+     "regia": "Luca Miniero",
+     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/LT/5403",
+     "scheda": "https://it.wikipedia.org/wiki/Bentornati_al_Sud",
+     "paese": "Italia",
+     "durata": 90,
+     "anno": 2026,
+     "interpreti": "Claudio Bisio, Valentina Lodovini e Alessandro Siani"
+    },
+    {
+     "titolo": "Hexe - Il regno delle streghe",
+     "orari": [],
+     "giorni": {
+      "2026-12-25": [
+       "16:30"
+      ],
+      "2026-12-26": [
+       "16:30"
+      ],
+      "2026-12-27": [
+       "16:30"
+      ]
+     },
+     "versione": "",
+     "genere": "Fantasy, Commedia, Azione",
+     "regia": "Fawn Veerasunthorn e Jason Hand",
+     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/LT/5403",
+     "scheda": "https://it.wikipedia.org/wiki/Hexe_-_Il_regno_delle_streghe",
+     "paese": "Stati Uniti",
+     "durata": 103,
+     "anno": 2026,
+     "interpreti": "Hailee Steinfeld e Rashida Jones"
     }
    ],
    "auto": true,
@@ -578,15 +753,8 @@
    "film": [
     {
      "titolo": "Nella gioia e nel dolore",
-     "orari": [
-      "16:30",
-      "21:30"
-     ],
+     "orari": [],
      "giorni": {
-      "2026-12-21": [
-       "16:30",
-       "21:30"
-      ],
       "2026-12-23": [
        "16:30",
        "21:30"
@@ -607,7 +775,7 @@
      "versione": "",
      "genere": "Drammatico",
      "regia": "Ferzan Ozpetek",
-     "biglietti": "https://sanfelicecirceo.cinemasanfelicecirceo.it/film/79091",
+     "biglietti": "https://sanfelicecirceo.18tickets.it/film/79091",
      "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero",
      "anno": 2026,
      "paese": "Italia",
@@ -633,20 +801,15 @@
      "versione": "",
      "genere": "",
      "regia": "Riccardo Milani",
-     "biglietti": "https://sanfelicecirceo.cinemasanfelicecirceo.it/film/100806",
+     "biglietti": "https://sanfelicecirceo.18tickets.it/film/100806",
      "scheda": "https://it.wikipedia.org/wiki/Salute%21_%28film%29",
      "paese": "Italia",
      "anno": 2026
     },
     {
      "titolo": "Succederà questa notte",
-     "orari": [
-      "19:00"
-     ],
+     "orari": [],
      "giorni": {
-      "2026-12-21": [
-       "19:00"
-      ],
       "2026-12-23": [
        "19:00"
       ]
@@ -654,7 +817,7 @@
      "versione": "",
      "genere": "Drammatico",
      "regia": "Nanni Moretti",
-     "biglietti": "https://sanfelicecirceo.cinemasanfelicecirceo.it/film/96812",
+     "biglietti": "https://sanfelicecirceo.18tickets.it/film/96812",
      "interpreti": "Louis Garrel, Jasmine Trinca e Angela Finocchiaro",
      "durata": 103,
      "anno": 2026,
@@ -686,11 +849,6 @@
       "22:30"
      ],
      "giorni": {
-      "2026-12-21": [
-       "16:30",
-       "19:30",
-       "22:30"
-      ],
       "2026-12-22": [
        "16:30",
        "19:30",
@@ -703,6 +861,18 @@
       ],
       "2026-12-24": [
        "16:30"
+      ],
+      "2026-12-25": [
+       "18:00",
+       "22:45"
+      ],
+      "2026-12-26": [
+       "18:00",
+       "22:45"
+      ],
+      "2026-12-27": [
+       "18:00",
+       "22:45"
       ]
      },
      "versione": "",
@@ -714,6 +884,31 @@
      "paese": "USA",
      "durata": 150,
      "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday"
+    },
+    {
+     "titolo": "Salute!",
+     "orari": [],
+     "giorni": {
+      "2026-12-25": [
+       "16:00",
+       "20:45"
+      ],
+      "2026-12-26": [
+       "16:00",
+       "20:45"
+      ],
+      "2026-12-27": [
+       "16:00",
+       "20:45"
+      ]
+     },
+     "versione": "",
+     "genere": "",
+     "regia": "Riccardo Milani",
+     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/LT/5490",
+     "scheda": "https://it.wikipedia.org/wiki/Salute%21_%28film%29",
+     "paese": "Italia",
+     "anno": 2026
     }
    ],
    "auto": true,
@@ -749,20 +944,6 @@
       "22:30"
      ],
      "giorni": {
-      "2026-12-21": [
-       "15:00",
-       "15:30",
-       "16:00",
-       "16:30",
-       "17:30",
-       "18:00",
-       "18:45",
-       "19:15",
-       "20:00",
-       "21:00",
-       "22:00",
-       "22:30"
-      ],
       "2026-12-22": [
        "15:00",
        "15:30",
@@ -870,11 +1051,11 @@
      "genere": "Commedia",
      "regia": "Luca Miniero",
      "biglietti": "https://luxaprilia.18tickets.it/film/158310",
-     "scheda": "https://it.wikipedia.org/wiki/Bentornati_al_Sud",
-     "paese": "Italia",
+     "interpreti": "Claudio Bisio, Valentina Lodovini e Alessandro Siani",
      "durata": 90,
      "anno": 2026,
-     "interpreti": "Claudio Bisio, Valentina Lodovini e Alessandro Siani"
+     "scheda": "https://it.wikipedia.org/wiki/Bentornati_al_Sud",
+     "paese": "Italia"
     },
     {
      "titolo": "Dune - Parte tre",
@@ -884,11 +1065,6 @@
       "22:00"
      ],
      "giorni": {
-      "2026-12-21": [
-       "16:00",
-       "19:00",
-       "22:00"
-      ],
       "2026-12-22": [
        "16:00",
        "19:00",
@@ -938,9 +1114,6 @@
       "23:00"
      ],
      "giorni": {
-      "2026-12-21": [
-       "23:00"
-      ],
       "2026-12-22": [
        "23:00"
       ],
@@ -1018,11 +1191,11 @@
      "genere": "Avventura, Commedia",
      "regia": "Jake Kasdan",
      "biglietti": "https://luxaprilia.18tickets.it/film/158276",
-     "scheda": "https://it.wikipedia.org/wiki/Jumanji%3A_Open_World",
      "interpreti": "Jack Black e Kevin Hart",
-     "paese": "Stati Uniti",
      "durata": 121,
-     "anno": 2026
+     "anno": 2026,
+     "scheda": "https://it.wikipedia.org/wiki/Jumanji%3A_Open_World",
+     "paese": "Stati Uniti"
     },
     {
      "titolo": "La notte delle fragole",
@@ -1030,9 +1203,6 @@
       "20:30"
      ],
      "giorni": {
-      "2026-12-21": [
-       "20:30"
-      ],
       "2026-12-22": [
        "20:30"
       ],
@@ -1058,11 +1228,6 @@
       "21:30"
      ],
      "giorni": {
-      "2026-12-21": [
-       "16:00",
-       "18:45",
-       "21:30"
-      ],
       "2026-12-22": [
        "16:00",
        "18:45",
@@ -1131,9 +1296,9 @@
      "genere": "",
      "regia": "Riccardo Milani",
      "biglietti": "https://luxaprilia.18tickets.it/film/158309",
+     "anno": 2026,
      "scheda": "https://it.wikipedia.org/wiki/Salute%21_%28film%29",
-     "paese": "Italia",
-     "anno": 2026
+     "paese": "Italia"
     },
     {
      "titolo": "Scrooge e gli spiriti del Natale",
@@ -1165,9 +1330,6 @@
       "15:30"
      ],
      "giorni": {
-      "2026-12-21": [
-       "15:30"
-      ],
       "2026-12-22": [
        "15:30"
       ],
@@ -1213,11 +1375,6 @@
       "22:00"
      ],
      "giorni": {
-      "2026-12-21": [
-       "16:00",
-       "19:00",
-       "22:00"
-      ],
       "2026-12-22": [
        "16:00",
        "19:00",
@@ -1289,10 +1446,6 @@
       "21:00"
      ],
      "giorni": {
-      "2026-12-21": [
-       "18:00",
-       "21:00"
-      ],
       "2026-12-22": [
        "18:00",
        "21:00"
@@ -1362,11 +1515,6 @@
       "21:30"
      ],
      "giorni": {
-      "2026-12-21": [
-       "16:00",
-       "18:00",
-       "21:30"
-      ],
       "2026-12-22": [
        "16:00",
        "18:00",
@@ -1396,7 +1544,7 @@
      "versione": "",
      "genere": "Azione, Fantascienza",
      "regia": "Anthony Russo e Joe Russo",
-     "biglietti": "https://terracinario.riocinemamultisala.com/film/26324",
+     "biglietti": "https://terracinario.18tickets.it/film/26324",
      "interpreti": "Robert Downey Jr., Pedro Pascal, Chris Hemsworth e Vanessa Kirby",
      "paese": "USA",
      "durata": 150,
@@ -1426,7 +1574,7 @@
      "versione": "",
      "genere": "Commedia",
      "regia": "Luca Miniero",
-     "biglietti": "https://terracinario.riocinemamultisala.com/film/100838",
+     "biglietti": "https://terracinario.18tickets.it/film/100838",
      "scheda": "https://it.wikipedia.org/wiki/Bentornati_al_Sud",
      "paese": "Italia",
      "durata": 90,
@@ -1440,10 +1588,6 @@
       "21:30"
      ],
      "giorni": {
-      "2026-12-21": [
-       "18:15",
-       "21:30"
-      ],
       "2026-12-22": [
        "18:15",
        "21:30"
@@ -1468,7 +1612,7 @@
      "versione": "",
      "genere": "Azione, Drammatico, Fantascienza",
      "regia": "Denis Villeneuve",
-     "biglietti": "https://terracinario.riocinemamultisala.com/film/100343",
+     "biglietti": "https://terracinario.18tickets.it/film/100343",
      "interpreti": "Timothée Chalamet, Zendaya, Jason Momoa e Florence Pugh",
      "paese": "USA",
      "durata": 150,
@@ -1495,7 +1639,7 @@
      "versione": "",
      "genere": "Avventura, Commedia",
      "regia": "Jake Kasdan",
-     "biglietti": "https://terracinario.riocinemamultisala.com/film/100839",
+     "biglietti": "https://terracinario.18tickets.it/film/100839",
      "scheda": "https://it.wikipedia.org/wiki/Jumanji%3A_Open_World",
      "interpreti": "Jack Black e Kevin Hart",
      "paese": "Stati Uniti",
@@ -1510,11 +1654,6 @@
       "21:30"
      ],
      "giorni": {
-      "2026-12-21": [
-       "16:00",
-       "19:00",
-       "21:30"
-      ],
       "2026-12-22": [
        "16:00",
        "19:00",
@@ -1544,7 +1683,7 @@
      "versione": "",
      "genere": "Drammatico",
      "regia": "Ferzan Ozpetek",
-     "biglietti": "https://terracinario.riocinemamultisala.com/film/79091",
+     "biglietti": "https://terracinario.18tickets.it/film/79091",
      "interpreti": "Vanessa Scalera, Sabrina Ferilli, Luca Argentero e Miguel Ángel Silvestre",
      "paese": "Italia",
      "durata": 136,
@@ -1557,10 +1696,6 @@
       "19:00"
      ],
      "giorni": {
-      "2026-12-21": [
-       "16:00",
-       "19:00"
-      ],
       "2026-12-22": [
        "16:00",
        "19:00"
@@ -1573,7 +1708,7 @@
      "versione": "",
      "genere": "Drammatico",
      "regia": "Nanni Moretti",
-     "biglietti": "https://terracinario.riocinemamultisala.com/film/96812",
+     "biglietti": "https://terracinario.18tickets.it/film/96812",
      "interpreti": "Louis Garrel, Jasmine Trinca, Hippolyte Girardot e Angela Finocchiaro",
      "paese": "Italia",
      "durata": 103,
@@ -1591,17 +1726,6 @@
     "Rio Cinema Multisala",
     "Cinema Rio Multisala"
    ]
-  },
-  {
-   "id": "c013",
-   "nome": "Cinema Arena Corso",
-   "citta": "Latina",
-   "indirizzo": "Corso della Repubblica 148, Latina",
-   "tipo": "Arena",
-   "sito": "",
-   "fonte": "https://movieplayer.it/cinema/arena-corso_1956/",
-   "film": [],
-   "auto": true
   },
   {
    "id": "c017",
@@ -1626,5 +1750,10 @@
    "auto": true
   }
  ],
- "fonte_aggiornamento": "automatico (GitHub)"
+ "fonte_aggiornamento": "automatico (GitHub)",
+ "cinemap_cercati": {
+  "Aprilia": "2026-12-22",
+  "Fondi": "2026-12-22",
+  "Sperlonga": "2026-12-22"
+ }
 }

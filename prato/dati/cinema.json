@@ -1,6 +1,6 @@
 {
- "aggiornato": "2026-12-21",
- "giorno_orari": "2026-12-21",
+ "aggiornato": "2026-12-22",
+ "giorno_orari": "2026-12-22",
  "sale": [
   {
    "id": "c001",
@@ -77,7 +77,7 @@
      "durata": 103,
      "anno": 2026,
      "giorni": {
-      "2026-12-21": [
+      "2026-12-22": [
        "21:30"
       ]
      },
@@ -102,7 +102,74 @@
    "sito": "",
    "fonte": "https://movieplayer.it/cinema/eden_1097/",
    "mymovies": "https://www.mymovies.it/cinema/prato/5056/",
-   "film": [],
+   "film": [
+    {
+     "titolo": "Dune - Parte Tre",
+     "orari": [
+      "16:00",
+      "20:30"
+     ],
+     "versione": "",
+     "genere": "Azione, Drammatico, Fantascienza",
+     "regia": "Denis Villeneuve",
+     "interpreti": "Timothée Chalamet, Zendaya, Jason Momoa e Florence Pugh",
+     "durata": 150,
+     "anno": 2026,
+     "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre",
+     "giorni": {
+      "2026-12-22": [
+       "16:00",
+       "20:30"
+      ]
+     },
+     "paese": "USA"
+    },
+    {
+     "titolo": "Nella gioia e nel dolore",
+     "orari": [
+      "16:00",
+      "18:00",
+      "20:45"
+     ],
+     "versione": "",
+     "genere": "Drammatico",
+     "regia": "Ferzan Ozpetek",
+     "interpreti": "Vanessa Scalera, Sabrina Ferilli, Luca Argentero e Miguel Ángel Silvestre",
+     "durata": 136,
+     "anno": 2026,
+     "giorni": {
+      "2026-12-22": [
+       "16:00",
+       "18:00",
+       "20:45"
+      ]
+     },
+     "paese": "Italia"
+    },
+    {
+     "titolo": "Succederà questa notte",
+     "orari": [
+      "16:00",
+      "18:15",
+      "21:00"
+     ],
+     "versione": "",
+     "genere": "Drammatico",
+     "regia": "Nanni Moretti",
+     "interpreti": "Louis Garrel, Jasmine Trinca, Hippolyte Girardot e Angela Finocchiaro",
+     "durata": 103,
+     "anno": 2026,
+     "scheda": "https://it.wikipedia.org/wiki/Succeder%C3%A0_questa_notte",
+     "giorni": {
+      "2026-12-22": [
+       "16:00",
+       "18:15",
+       "21:00"
+      ]
+     },
+     "paese": "Italia"
+    }
+   ],
    "auto": true,
    "cinemap": "https://www.cinemap.it/prato/cinema/eden-prato",
    "fonti_altre": [
@@ -137,18 +204,6 @@
       "22:40"
      ],
      "giorni": {
-      "2026-12-21": [
-       "16:20",
-       "17:15",
-       "17:40",
-       "18:30",
-       "19:30",
-       "20:15",
-       "20:45",
-       "21:40",
-       "22:00",
-       "22:40"
-      ],
       "2026-12-22": [
        "16:20",
        "17:15",
@@ -194,13 +249,6 @@
       "22:30"
      ],
      "giorni": {
-      "2026-12-21": [
-       "16:30",
-       "18:40",
-       "19:30",
-       "21:30",
-       "22:30"
-      ],
       "2026-12-22": [
        "16:30",
        "18:40",
@@ -233,10 +281,6 @@
       "22:00"
      ],
      "giorni": {
-      "2026-12-21": [
-       "20:00",
-       "22:00"
-      ],
       "2026-12-22": [
        "20:00",
        "22:00"
@@ -263,10 +307,6 @@
       "18:40"
      ],
      "giorni": {
-      "2026-12-21": [
-       "16:30",
-       "18:40"
-      ],
       "2026-12-22": [
        "16:30",
        "18:40"
@@ -292,9 +332,6 @@
       "21:00"
      ],
      "giorni": {
-      "2026-12-21": [
-       "21:00"
-      ],
       "2026-12-22": [
        "21:00"
       ],
@@ -319,10 +356,6 @@
       "19:30"
      ],
      "giorni": {
-      "2026-12-21": [
-       "16:30",
-       "19:30"
-      ],
       "2026-12-22": [
        "16:30",
        "19:30"
@@ -349,10 +382,6 @@
       "21:30"
      ],
      "giorni": {
-      "2026-12-21": [
-       "18:30",
-       "21:30"
-      ],
       "2026-12-22": [
        "18:30",
        "21:30"
@@ -377,9 +406,6 @@
       "17:15"
      ],
      "giorni": {
-      "2026-12-21": [
-       "17:15"
-      ],
       "2026-12-22": [
        "17:15"
       ],
@@ -404,10 +430,6 @@
       "20:00"
      ],
      "giorni": {
-      "2026-12-21": [
-       "16:30",
-       "20:00"
-      ],
       "2026-12-22": [
        "16:30",
        "20:00"
@@ -433,9 +455,6 @@
       "17:30"
      ],
      "giorni": {
-      "2026-12-21": [
-       "17:30"
-      ],
       "2026-12-22": [
        "17:30"
       ],
@@ -461,11 +480,6 @@
       "22:30"
      ],
      "giorni": {
-      "2026-12-21": [
-       "17:50",
-       "20:15",
-       "22:30"
-      ],
       "2026-12-22": [
        "17:50",
        "20:15",
@@ -494,10 +508,6 @@
       "21:30"
      ],
      "giorni": {
-      "2026-12-21": [
-       "17:00",
-       "21:30"
-      ],
       "2026-12-22": [
        "17:00",
        "21:30"
@@ -561,10 +571,10 @@
      "genere": "Fantasy, Musicale, Avventura",
      "regia": "Clyde Geronimi e Wilfred Jackson",
      "biglietti": "https://centropecci.18tickets.it/film/81005",
-     "scheda": "https://it.wikipedia.org/wiki/Alice_nel_Paese_delle_Meraviglie_%28film_1951%29",
-     "paese": "Stati Uniti",
      "durata": 75,
-     "anno": 1951
+     "anno": 1951,
+     "scheda": "https://it.wikipedia.org/wiki/Alice_nel_Paese_delle_Meraviglie_%28film_1951%29",
+     "paese": "Stati Uniti"
     },
     {
      "titolo": "Club Kid",
@@ -583,6 +593,30 @@
      "anno": 2026,
      "scheda": "https://it.wikipedia.org/wiki/Club_Kid",
      "paese": "USA"
+    },
+    {
+     "titolo": "I Swear",
+     "orari": [],
+     "giorni": {
+      "2026-12-25": [
+       "18:40"
+      ],
+      "2026-12-26": [
+       "21:15"
+      ],
+      "2026-12-27": [
+       "16:10"
+      ]
+     },
+     "versione": "Versione originale (solo ore 21:15)",
+     "genere": "Biografico, Drammatico",
+     "regia": "Kirk Jones",
+     "biglietti": "https://centropecci.18tickets.it/",
+     "scheda": "https://it.wikipedia.org/wiki/I_Swear_%28film%29",
+     "interpreti": "Robert Aramayo e Maxine Peake",
+     "paese": "Regno Unito",
+     "durata": 120,
+     "anno": 2025
     }
    ],
    "auto": true
@@ -613,12 +647,9 @@
     {
      "titolo": "L’Affaire Marie-Claire",
      "orari": [
-      "17:00"
+      "19:00"
      ],
      "giorni": {
-      "2026-12-21": [
-       "17:00"
-      ],
       "2026-12-22": [
        "19:00"
       ],
@@ -634,34 +665,12 @@
      "anno": 2026
     },
     {
-     "titolo": "L'essere amato",
-     "orari": [
-      "21:00"
-     ],
-     "giorni": {
-      "2026-12-21": [
-       "21:00"
-      ]
-     },
-     "versione": "Versione originale",
-     "genere": "Drammatico",
-     "regia": "Rodrigo Sorogoyen",
-     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/PO/7517",
-     "interpreti": "Javier Bardem, Melina Matthews e Marina Foïs",
-     "anno": 2026,
-     "paese": "Spagna",
-     "durata": 135,
-     "scheda": "https://it.wikipedia.org/wiki/L%27essere_amato"
-    },
-    {
      "titolo": "Un talento per il crimine",
      "orari": [
-      "19:00"
+      "17:00",
+      "21:15"
      ],
      "giorni": {
-      "2026-12-21": [
-       "19:00"
-      ],
       "2026-12-22": [
        "17:00",
        "21:15"
@@ -671,7 +680,7 @@
        "21:15"
       ]
      },
-     "versione": "Versione originale (solo ore 19:00)",
+     "versione": "",
      "genere": "Drammatico",
      "regia": "Anton Corbijn",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/PO/7517",
@@ -702,5 +711,9 @@
    "auto": true
   }
  ],
- "fonte_aggiornamento": "automatico (GitHub)"
+ "fonte_aggiornamento": "automatico (GitHub)",
+ "cinemap_cercati": {
+  "Poggio a Caiano": "2026-12-22",
+  "Prato": "2026-12-22"
+ }
 }

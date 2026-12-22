@@ -1,6 +1,6 @@
 {
- "aggiornato": "2026-12-21",
- "giorno_orari": "2026-12-21",
+ "aggiornato": "2026-12-22",
+ "giorno_orari": "2026-12-22",
  "sale": [
   {
    "id": "c001",
@@ -14,7 +14,10 @@
    "film": [
     {
      "titolo": "Avengers: Doomsday",
-     "orari": [],
+     "orari": [
+      "17:00",
+      "21:00"
+     ],
      "giorni": {
       "2026-12-22": [
        "17:00",
@@ -36,8 +39,40 @@
      "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday"
     },
     {
-     "titolo": "Dune - Parte tre",
+     "titolo": "Bentornati al Sud",
      "orari": [],
+     "giorni": {
+      "2026-12-25": [
+       "16:00",
+       "18:30",
+       "21:30"
+      ],
+      "2026-12-26": [
+       "17:45",
+       "20:00",
+       "22:15"
+      ],
+      "2026-12-27": [
+       "16:00",
+       "18:30",
+       "21:15"
+      ]
+     },
+     "versione": "",
+     "genere": "Commedia",
+     "regia": "Luca Miniero",
+     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/BI/5475",
+     "scheda": "https://it.wikipedia.org/wiki/Bentornati_al_Sud",
+     "paese": "Italia",
+     "durata": 90,
+     "anno": 2026,
+     "interpreti": "Claudio Bisio, Valentina Lodovini e Alessandro Siani"
+    },
+    {
+     "titolo": "Dune - Parte tre",
+     "orari": [
+      "21:00"
+     ],
      "giorni": {
       "2026-12-22": [
        "21:00"
@@ -48,21 +83,82 @@
       "2026-12-24": [
        "18:00",
        "21:00"
+      ],
+      "2026-12-25": [
+       "21:15"
+      ],
+      "2026-12-26": [
+       "21:15"
+      ],
+      "2026-12-27": [
+       "21:00"
       ]
      },
      "versione": "",
-     "genere": "Fantascienza",
+     "genere": "Azione, Drammatico, Fantascienza",
      "regia": "Denis Villeneuve",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/BI/5475",
-     "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre",
-     "interpreti": "Timothée Chalamet e Zendaya",
-     "paese": "Stati Uniti, Canada",
+     "interpreti": "Timothée Chalamet, Zendaya, Jason Momoa e Florence Pugh",
+     "paese": "USA",
      "durata": 150,
+     "anno": 2026,
+     "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre"
+    },
+    {
+     "titolo": "Hexe - Il regno delle streghe",
+     "orari": [
+      "18:00"
+     ],
+     "giorni": {
+      "2026-12-22": [
+       "18:00"
+      ],
+      "2026-12-23": [
+       "18:00"
+      ]
+     },
+     "versione": "",
+     "genere": "Animazione",
+     "regia": "Jason Hand e Fawn Veerasunthorn",
+     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/BI/5475",
+     "interpreti": "Mariasole Pollio, Claudia Pandolfi, Isabella Ferrari e Hailee Steinfeld",
+     "paese": "USA",
+     "durata": 103,
+     "anno": 2026,
+     "scheda": "https://it.wikipedia.org/wiki/Hexe_-_Il_regno_delle_streghe"
+    },
+    {
+     "titolo": "Jumanji: Open World",
+     "orari": [],
+     "giorni": {
+      "2026-12-25": [
+       "15:30",
+       "22:15"
+      ],
+      "2026-12-26": [
+       "15:00",
+       "22:15"
+      ],
+      "2026-12-27": [
+       "18:00"
+      ]
+     },
+     "versione": "",
+     "genere": "Avventura, Commedia",
+     "regia": "Jake Kasdan",
+     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/BI/5475",
+     "scheda": "https://it.wikipedia.org/wiki/Jumanji%3A_Open_World",
+     "interpreti": "Jack Black e Kevin Hart",
+     "paese": "Stati Uniti",
+     "durata": 121,
      "anno": 2026
     },
     {
      "titolo": "Nella gioia e nel dolore",
-     "orari": [],
+     "orari": [
+      "18:00",
+      "21:00"
+     ],
      "giorni": {
       "2026-12-22": [
        "18:00",
@@ -71,16 +167,77 @@
       "2026-12-23": [
        "18:00",
        "21:00"
+      ],
+      "2026-12-24": [
+       "18:00",
+       "21:00"
+      ],
+      "2026-12-25": [
+       "15:45",
+       "18:15"
+      ],
+      "2026-12-26": [
+       "15:45",
+       "18:15"
+      ],
+      "2026-12-27": [
+       "15:45",
+       "18:15"
       ]
      },
      "versione": "",
      "genere": "Drammatico",
      "regia": "Ferzan Ozpetek",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/BI/5475",
+     "interpreti": "Vanessa Scalera, Sabrina Ferilli, Luca Argentero e Miguel Ángel Silvestre",
      "paese": "Italia",
-     "anno": 2026,
      "durata": 136,
-     "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero"
+     "anno": 2026
+    },
+    {
+     "titolo": "Salute!",
+     "orari": [],
+     "giorni": {
+      "2026-12-25": [
+       "18:00",
+       "20:00"
+      ],
+      "2026-12-26": [
+       "16:00",
+       "18:00",
+       "20:15"
+      ],
+      "2026-12-27": [
+       "15:30",
+       "21:00"
+      ]
+     },
+     "versione": "",
+     "genere": "",
+     "regia": "Riccardo Milani",
+     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/BI/5475",
+     "scheda": "https://it.wikipedia.org/wiki/Salute%21_%28film%29",
+     "paese": "Italia",
+     "anno": 2026
+    },
+    {
+     "titolo": "Scrooge e gli spiriti del Natale",
+     "orari": [],
+     "giorni": {
+      "2026-12-24": [
+       "18:00",
+       "21:00"
+      ]
+     },
+     "versione": "",
+     "genere": "Fantasy",
+     "regia": "Ti West",
+     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/BI/5475",
+     "scheda": "https://it.wikipedia.org/wiki/Scrooge_e_gli_spiriti_del_Natale",
+     "interpreti": "Johnny Depp, Andrea Riseborough e Tramell Tillman",
+     "paese": "Regno Unito, Stati Uniti",
+     "durata": 116,
+     "anno": 2026
     }
    ],
    "auto": true,
@@ -112,7 +269,7 @@
      "durata": 150,
      "anno": 2026,
      "giorni": {
-      "2026-12-21": [
+      "2026-12-22": [
        "17:00",
        "21:00"
       ]
@@ -141,7 +298,9 @@
    "film": [
     {
      "titolo": "Bellissima",
-     "orari": [],
+     "orari": [
+      "21:00"
+     ],
      "giorni": {
       "2026-12-22": [
        "21:00"
@@ -177,7 +336,9 @@
     },
     {
      "titolo": "Nella gioia e nel dolore",
-     "orari": [],
+     "orari": [
+      "21:00"
+     ],
      "giorni": {
       "2026-12-22": [
        "21:00"
@@ -187,7 +348,7 @@
       ]
      },
      "versione": "",
-     "genere": "Drammatico, Commedia",
+     "genere": "Drammatico",
      "regia": "Ferzan Ozpetek",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/BI/5330",
      "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero",
@@ -230,15 +391,18 @@
      "genere": "Commedia",
      "regia": "Paolo Genovese",
      "biglietti": "https://www.liveticket.it/evento.aspx?Id=716997",
-     "scheda": "https://it.wikipedia.org/wiki/Il_rumore_delle_cose_nuove",
      "interpreti": "Emanuela Fanelli e Claudia Pandolfi",
-     "paese": "Italia",
+     "durata": 113,
      "anno": 2026,
-     "durata": 113
+     "scheda": "https://it.wikipedia.org/wiki/Il_rumore_delle_cose_nuove",
+     "paese": "Italia"
     }
    ],
    "auto": true
   }
  ],
- "fonte_aggiornamento": "automatico (GitHub)"
+ "fonte_aggiornamento": "automatico (GitHub)",
+ "cinemap_cercati": {
+  "Biella": "2026-12-22"
+ }
 }

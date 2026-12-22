@@ -1,6 +1,6 @@
 {
- "aggiornato": "2026-12-21",
- "giorno_orari": "2026-12-21",
+ "aggiornato": "2026-12-22",
+ "giorno_orari": "2026-12-22",
  "sale": [
   {
    "id": "c001",
@@ -389,51 +389,55 @@
    "indirizzo": "Via Piria, 5 - Gioia Tauro (Reggio Calabria)",
    "tipo": "D'essai",
    "sito": "",
-   "fonte": "https://www.mymovies.it/cinema/reggiocalabria/gioiatauro/6555/",
+   "fonte": "https://movieplayer.it/cinema/politeama_1131/",
    "mymovies": "https://www.mymovies.it/cinema/reggiocalabria/gioiatauro/6555/",
    "film": [
     {
-     "titolo": "La notte delle fragole",
+     "titolo": "Hunger Games: L'alba sulla mietitura",
      "orari": [
-      "16:00"
+      "19:00"
      ],
      "versione": "",
-     "genere": "Commedia",
-     "regia": "Alessandro Genovesi",
-     "interpreti": "Valentino Picone, Salvo Ficarra, Anna Foglietta e Vittoria Puccini",
-     "durata": 92,
+     "genere": "Azione, Avventura, Fantastico",
+     "regia": "Francis Lawrence",
+     "interpreti": "Joseph Zada, Mckenna Grace e Ralph Fiennes",
+     "durata": 158,
      "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/La_notte_delle_fragole",
      "giorni": {
-      "2026-12-11": [
-       "16:00"
+      "2026-12-22": [
+       "19:00"
       ]
      },
-     "paese": "Italia"
+     "scheda": "https://it.wikipedia.org/wiki/Hunger_Games_-_L%27alba_sulla_mietitura",
+     "paese": "USA"
     },
     {
-     "titolo": "Scrooge e gli Spiriti del Natale",
+     "titolo": "Succederà questa notte",
      "orari": [
-      "17:30",
-      "20:00"
+      "17:00"
      ],
      "versione": "",
-     "genere": "Drammatico, Fantasy",
-     "regia": "Ti West",
-     "interpreti": "Johnny Depp, Ian McKellen, Sam Claflin e Arthur Conti",
-     "durata": 116,
+     "genere": "Drammatico",
+     "regia": "Nanni Moretti",
+     "interpreti": "Louis Garrel, Jasmine Trinca e Angela Finocchiaro",
+     "durata": 103,
      "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Scrooge_e_gli_spiriti_del_Natale",
      "giorni": {
-      "2026-12-11": [
-       "17:30",
-       "20:00"
+      "2026-12-22": [
+       "17:00"
       ]
      },
-     "paese": "USA"
+     "paese": "Italia",
+     "scheda": "https://it.wikipedia.org/wiki/Succeder%C3%A0_questa_notte"
     }
    ],
-   "auto": true
+   "auto": true,
+   "fonti_altre": [
+    "https://www.mymovies.it/cinema/reggiocalabria/gioiatauro/6555/"
+   ],
+   "altri_nomi": [
+    "Cinema Politeama"
+   ]
   },
   {
    "id": "c005",
@@ -448,16 +452,11 @@
     {
      "titolo": "Avengers: Doomsday",
      "orari": [
-      "17:00",
-      "18:00",
-      "21:00"
+      "16:30",
+      "19:00",
+      "22:00"
      ],
      "giorni": {
-      "2026-12-21": [
-       "17:00",
-       "18:00",
-       "21:00"
-      ],
       "2026-12-22": [
        "16:30",
        "19:00",
@@ -470,12 +469,27 @@
       ],
       "2026-12-24": [
        "16:30"
+      ],
+      "2026-12-25": [
+       "16:30",
+       "19:00",
+       "22:00"
+      ],
+      "2026-12-26": [
+       "16:30",
+       "19:00",
+       "22:00"
+      ],
+      "2026-12-27": [
+       "16:30",
+       "19:00",
+       "22:00"
       ]
      },
      "versione": "",
      "genere": "Azione, Fantascienza",
      "regia": "Anthony Russo e Joe Russo",
-     "biglietti": "https://ticket.cinebot.it/vittoria3/evento/12072_avengers-doomsday",
+     "biglietti": "https://ticket.cinebot.it/vittoria3/titolo/1259_avengers-doomsday",
      "interpreti": "Robert Downey Jr., Pedro Pascal, Chris Hemsworth e Vanessa Kirby",
      "paese": "USA",
      "durata": 150,
@@ -483,16 +497,45 @@
      "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday"
     },
     {
+     "titolo": "Bentornati al Sud",
+     "orari": [],
+     "giorni": {
+      "2026-12-25": [
+       "16:00",
+       "18:00",
+       "20:00"
+      ],
+      "2026-12-26": [
+       "16:00",
+       "18:00",
+       "20:00",
+       "22:00"
+      ],
+      "2026-12-27": [
+       "16:00",
+       "18:00",
+       "20:00",
+       "22:00"
+      ]
+     },
+     "versione": "",
+     "genere": "Commedia",
+     "regia": "Luca Miniero",
+     "biglietti": "https://ticket.cinebot.it/vittoria3/titolo/1287_bentornati-al-sud",
+     "scheda": "https://it.wikipedia.org/wiki/Bentornati_al_Sud",
+     "paese": "Italia",
+     "durata": 90,
+     "anno": 2026,
+     "interpreti": "Claudio Bisio, Valentina Lodovini e Alessandro Siani"
+    },
+    {
      "titolo": "Dune - Parte tre",
      "orari": [
+      "17:00",
       "19:30",
       "22:00"
      ],
      "giorni": {
-      "2026-12-21": [
-       "19:30",
-       "22:00"
-      ],
       "2026-12-22": [
        "17:00",
        "19:30",
@@ -505,12 +548,15 @@
       ],
       "2026-12-24": [
        "17:00"
+      ],
+      "2026-12-25": [
+       "22:00"
       ]
      },
      "versione": "",
      "genere": "Azione, Drammatico, Fantascienza",
      "regia": "Denis Villeneuve",
-     "biglietti": "https://ticket.cinebot.it/vittoria3/titolo/1275_dune-parte-tre",
+     "biglietti": "https://ticket.cinebot.it/vittoria3/titolo/1280_dune-parte-tre",
      "interpreti": "Timothée Chalamet, Zendaya, Jason Momoa e Florence Pugh",
      "paese": "USA",
      "durata": 150,
@@ -621,7 +667,7 @@
       "22:00"
      ],
      "giorni": {
-      "2026-12-21": [
+      "2026-12-22": [
        "15:30",
        "15:45",
        "18:40",
@@ -648,7 +694,7 @@
       "22:00"
      ],
      "giorni": {
-      "2026-12-21": [
+      "2026-12-22": [
        "16:00",
        "19:00",
        "22:00"
@@ -670,7 +716,7 @@
       "22:15"
      ],
      "giorni": {
-      "2026-12-21": [
+      "2026-12-22": [
        "22:15"
       ]
      },
@@ -690,7 +736,7 @@
       "17:00"
      ],
      "giorni": {
-      "2026-12-21": [
+      "2026-12-22": [
        "17:00"
       ]
      },
@@ -710,7 +756,7 @@
       "18:55"
      ],
      "giorni": {
-      "2026-12-21": [
+      "2026-12-22": [
        "18:55"
       ]
      },
@@ -729,7 +775,7 @@
       "16:15"
      ],
      "giorni": {
-      "2026-12-21": [
+      "2026-12-22": [
        "16:15"
       ]
      },
@@ -750,7 +796,7 @@
       "21:30"
      ],
      "giorni": {
-      "2026-12-21": [
+      "2026-12-22": [
        "18:05",
        "19:45",
        "21:30"
@@ -772,7 +818,7 @@
       "16:00"
      ],
      "giorni": {
-      "2026-12-21": [
+      "2026-12-22": [
        "16:00"
       ]
      },
@@ -792,7 +838,7 @@
       "21:45"
      ],
      "giorni": {
-      "2026-12-21": [
+      "2026-12-22": [
        "17:15",
        "19:30",
        "21:45"
@@ -813,7 +859,7 @@
       "20:30"
      ],
      "giorni": {
-      "2026-12-21": [
+      "2026-12-22": [
        "20:30"
       ]
      },
@@ -854,7 +900,7 @@
       "22:05"
      ],
      "giorni": {
-      "2026-12-21": [
+      "2026-12-22": [
        "15:45",
        "18:55",
        "22:05"
@@ -903,56 +949,6 @@
    "auto": true
   },
   {
-   "id": "c013",
-   "nome": "Cinema Politeama",
-   "citta": "Gioia Tauro",
-   "indirizzo": "Via Piria 5, Gioia Tauro",
-   "tipo": "Sala di comunità",
-   "sito": "",
-   "fonte": "https://movieplayer.it/cinema/politeama_1131/",
-   "film": [
-    {
-     "titolo": "Hunger Games: L'alba sulla mietitura",
-     "orari": [
-      "19:00"
-     ],
-     "versione": "",
-     "genere": "Azione, Avventura, Fantastico",
-     "regia": "Francis Lawrence",
-     "interpreti": "Joseph Zada, Mckenna Grace e Ralph Fiennes",
-     "durata": 158,
-     "anno": 2026,
-     "giorni": {
-      "2026-12-21": [
-       "19:00"
-      ]
-     },
-     "scheda": "https://it.wikipedia.org/wiki/Hunger_Games_-_L%27alba_sulla_mietitura",
-     "paese": "USA"
-    },
-    {
-     "titolo": "Succederà questa notte",
-     "orari": [
-      "17:00"
-     ],
-     "versione": "",
-     "genere": "Drammatico",
-     "regia": "Nanni Moretti",
-     "interpreti": "Louis Garrel, Jasmine Trinca e Angela Finocchiaro",
-     "durata": 103,
-     "anno": 2026,
-     "giorni": {
-      "2026-12-21": [
-       "17:00"
-      ]
-     },
-     "paese": "Italia",
-     "scheda": "https://it.wikipedia.org/wiki/Succeder%C3%A0_questa_notte"
-    }
-   ],
-   "auto": true
-  },
-  {
    "id": "c016",
    "nome": "Cinema Garibaldi",
    "citta": "Polistena",
@@ -964,5 +960,12 @@
    "auto": true
   }
  ],
- "fonte_aggiornamento": "automatico (GitHub)"
+ "fonte_aggiornamento": "automatico (GitHub)",
+ "cinemap_cercati": {
+  "Gioia Tauro": "2026-12-22",
+  "Polistena": "2026-12-22",
+  "Reggio Calabria": "2026-12-22",
+  "Reggio di Calabria": "2026-12-22",
+  "Siderno": "2026-12-22"
+ }
 }

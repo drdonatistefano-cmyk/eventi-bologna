@@ -1,6 +1,6 @@
 {
- "aggiornato": "2026-12-21",
- "giorno_orari": "2026-12-21",
+ "aggiornato": "2026-12-22",
+ "giorno_orari": "2026-12-22",
  "sale": [
   {
    "id": "c001",
@@ -31,11 +31,11 @@
      "genere": "Commedia",
      "regia": "Luca Miniero",
      "biglietti": "https://www.cinemalegrazie.it/programmazione/bentornati-al-sud-venerd%C3%AC-25-domenica-27-marted%C3%AC-29-ore-18-30-sabato-26-luned%C3%AC-28-domenica-30-ore-16-30-21-00-sabato-2-luned%C3%AC-4-ore-18-30/",
-     "scheda": "https://it.wikipedia.org/wiki/Bentornati_al_Sud",
-     "paese": "Italia",
+     "interpreti": "Claudio Bisio, Valentina Lodovini e Alessandro Siani",
      "durata": 90,
      "anno": 2026,
-     "interpreti": "Claudio Bisio, Valentina Lodovini e Alessandro Siani"
+     "scheda": "https://it.wikipedia.org/wiki/Bentornati_al_Sud",
+     "paese": "Italia"
     },
     {
      "titolo": "Nella gioia e nel dolore",
@@ -49,7 +49,7 @@
      "versione": "",
      "genere": "Drammatico",
      "regia": "Ferzan Ozpetek",
-     "biglietti": "https://www.cinemalegrazie.it/programmazione/nella-gioia-e-nel-dolore-gioved%C3%AC-17-venerd%C3%AC-18-sabato-19-ore-21-00-domenica-20-ore-18-30-21-00-gioved%C3%AC-24-ore-18-30-21-00/",
+     "biglietti": "https://www.cinemalegrazie.it/programmazione/nella-gioia-e-nel-dolore-gioved%C3%AC-24-ore-18-30-21-00/",
      "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero",
      "durata": 90,
      "anno": 2026,
@@ -75,9 +75,9 @@
      "genere": "",
      "regia": "Riccardo Milani",
      "biglietti": "https://www.cinemalegrazie.it/programmazione/salute-venerd%C3%AC-25-domenica-27-marted%C3%AC-29-ore-16-30-21-00-sabato-26-luned%C3%AC-28-domenica-30-ore-18-30-venerd%C3%AC-1-domenica-3-marted%C3%AC-5-ore-18-30/",
+     "anno": 2026,
      "scheda": "https://it.wikipedia.org/wiki/Salute%21_%28film%29",
-     "paese": "Italia",
-     "anno": 2026
+     "paese": "Italia"
     }
    ],
    "auto": true,
@@ -94,23 +94,25 @@
    "mymovies": "https://www.mymovies.it/cinema/piacenza/5079/",
    "film": [
     {
-     "titolo": "Succederà questa notte",
+     "titolo": "Fjord",
      "orari": [
+      "17:00",
       "21:00"
      ],
      "versione": "",
      "genere": "Drammatico",
-     "regia": "Nanni Moretti",
-     "interpreti": "Louis Garrel, Jasmine Trinca e Angela Finocchiaro",
-     "durata": 103,
+     "regia": "Cristian Mungiu",
+     "interpreti": "Sebastian Stan, Renate Reinsve e Lisa Carlehed",
+     "durata": 146,
      "anno": 2026,
      "giorni": {
-      "2026-12-21": [
+      "2026-12-22": [
+       "17:00",
        "21:00"
       ]
      },
-     "paese": "Italia",
-     "scheda": "https://it.wikipedia.org/wiki/Succeder%C3%A0_questa_notte"
+     "paese": "Norvegia",
+     "scheda": "https://it.wikipedia.org/wiki/Fjord_%28film%29"
     }
    ],
    "auto": true,
@@ -143,7 +145,7 @@
      "durata": null,
      "anno": 2026,
      "giorni": {
-      "2026-12-21": [
+      "2026-12-22": [
        "21:00"
       ]
      }
@@ -169,14 +171,25 @@
    "film": [
     {
      "titolo": "Avengers: Doomsday",
-     "orari": [
-      "21:00"
-     ],
+     "orari": [],
      "giorni": {
-      "2026-12-21": [
+      "2026-12-23": [
        "21:00"
       ],
-      "2026-12-23": [
+      "2026-12-24": [
+       "15:30",
+       "18:15"
+      ],
+      "2026-12-25": [
+       "18:15",
+       "21:00"
+      ],
+      "2026-12-26": [
+       "18:15",
+       "21:00"
+      ],
+      "2026-12-27": [
+       "18:15",
        "21:00"
       ]
      },
@@ -191,11 +204,45 @@
      "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday"
     },
     {
+     "titolo": "Bentornati al Sud",
+     "orari": [],
+     "giorni": {
+      "2026-12-25": [
+       "16:30",
+       "18:45",
+       "21:00"
+      ],
+      "2026-12-26": [
+       "16:30",
+       "18:45",
+       "21:00"
+      ],
+      "2026-12-27": [
+       "16:30",
+       "18:45",
+       "21:00"
+      ]
+     },
+     "versione": "",
+     "genere": "Commedia",
+     "regia": "Luca Miniero",
+     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/PC/5039",
+     "scheda": "https://it.wikipedia.org/wiki/Bentornati_al_Sud",
+     "paese": "Italia",
+     "durata": 90,
+     "anno": 2026,
+     "interpreti": "Claudio Bisio, Valentina Lodovini e Alessandro Siani"
+    },
+    {
      "titolo": "Hexe - Il regno delle streghe",
      "orari": [],
      "giorni": {
       "2026-12-23": [
        "21:00"
+      ],
+      "2026-12-24": [
+       "16:30",
+       "18:30"
       ]
      },
      "versione": "",
@@ -209,15 +256,53 @@
      "scheda": "https://it.wikipedia.org/wiki/Hexe_-_Il_regno_delle_streghe"
     },
     {
-     "titolo": "Nella gioia e nel dolore",
-     "orari": [
-      "21:00"
-     ],
+     "titolo": "Jumanji: Open World",
+     "orari": [],
      "giorni": {
-      "2026-12-21": [
+      "2026-12-25": [
+       "16:00"
+      ],
+      "2026-12-26": [
+       "16:00"
+      ],
+      "2026-12-27": [
+       "16:00"
+      ]
+     },
+     "versione": "",
+     "genere": "Avventura, Commedia",
+     "regia": "Jake Kasdan",
+     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/PC/5039",
+     "scheda": "https://it.wikipedia.org/wiki/Jumanji%3A_Open_World",
+     "interpreti": "Jack Black e Kevin Hart",
+     "paese": "Stati Uniti",
+     "durata": 121,
+     "anno": 2026
+    },
+    {
+     "titolo": "Nella gioia e nel dolore",
+     "orari": [],
+     "giorni": {
+      "2026-12-23": [
        "21:00"
       ],
-      "2026-12-23": [
+      "2026-12-24": [
+       "16:00",
+       "18:30"
+      ],
+      "2026-12-25": [
+       "16:00",
+       "18:30",
+       "21:00"
+      ],
+      "2026-12-26": [
+       "16:00",
+       "18:30",
+       "21:00"
+      ],
+      "2026-12-27": [
+       "16:00",
+       "18:30",
        "21:00"
       ]
      },
@@ -229,26 +314,6 @@
      "anno": 2026,
      "paese": "Italia",
      "durata": 136
-    },
-    {
-     "titolo": "Scrooge e gli spiriti del Natale",
-     "orari": [
-      "21:00"
-     ],
-     "giorni": {
-      "2026-12-21": [
-       "21:00"
-      ]
-     },
-     "versione": "",
-     "genere": "Drammatico, Fantasy",
-     "regia": "Ti West",
-     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/PC/5039",
-     "interpreti": "Johnny Depp, Sam Claflin e Daisy Ridley",
-     "anno": 2026,
-     "paese": "USA",
-     "durata": 116,
-     "scheda": "https://it.wikipedia.org/wiki/Scrooge_e_gli_spiriti_del_Natale"
     }
    ],
    "auto": true,
@@ -281,14 +346,6 @@
       "22:30"
      ],
      "giorni": {
-      "2026-12-21": [
-       "15:30",
-       "16:30",
-       "18:30",
-       "19:30",
-       "21:30",
-       "22:30"
-      ],
       "2026-12-22": [
        "15:30",
        "16:30",
@@ -321,26 +378,20 @@
     {
      "titolo": "Dune - Parte tre",
      "orari": [
-      "15:00",
+      "15:30",
       "18:25",
       "19:30",
       "21:30"
      ],
      "giorni": {
-      "2026-12-21": [
-       "15:00",
-       "18:25",
-       "19:30",
-       "21:30"
-      ],
       "2026-12-22": [
-       "15:00",
+       "15:30",
        "18:25",
        "19:30",
        "21:30"
       ],
       "2026-12-23": [
-       "15:00",
+       "15:30",
        "18:25",
        "19:30",
        "21:30"
@@ -363,10 +414,6 @@
       "17:50"
      ],
      "giorni": {
-      "2026-12-21": [
-       "15:30",
-       "17:50"
-      ],
       "2026-12-22": [
        "15:30",
        "17:50"
@@ -392,9 +439,6 @@
       "21:40"
      ],
      "giorni": {
-      "2026-12-21": [
-       "21:40"
-      ],
       "2026-12-22": [
        "21:40"
       ],
@@ -418,9 +462,6 @@
       "17:15"
      ],
      "giorni": {
-      "2026-12-21": [
-       "17:15"
-      ],
       "2026-12-22": [
        "17:15"
       ],
@@ -445,11 +486,6 @@
       "19:40"
      ],
      "giorni": {
-      "2026-12-21": [
-       "15:30",
-       "17:30",
-       "19:40"
-      ],
       "2026-12-22": [
        "15:30",
        "17:30",
@@ -479,11 +515,6 @@
       "21:40"
      ],
      "giorni": {
-      "2026-12-21": [
-       "16:45",
-       "19:30",
-       "21:40"
-      ],
       "2026-12-22": [
        "16:45",
        "19:30",
@@ -511,10 +542,6 @@
       "22:15"
      ],
      "giorni": {
-      "2026-12-21": [
-       "20:10",
-       "22:15"
-      ],
       "2026-12-22": [
        "20:10",
        "22:15"
@@ -541,10 +568,6 @@
       "19:30"
      ],
      "giorni": {
-      "2026-12-21": [
-       "17:15",
-       "19:30"
-      ],
       "2026-12-22": [
        "17:15",
        "19:30"
@@ -634,7 +657,7 @@
      "durata": 150,
      "anno": 2026,
      "giorni": {
-      "2026-12-21": [
+      "2026-12-22": [
        "21:30"
       ]
      },
@@ -645,5 +668,10 @@
    "auto": true
   }
  ],
- "fonte_aggiornamento": "automatico (GitHub)"
+ "fonte_aggiornamento": "automatico (GitHub)",
+ "cinemap_cercati": {
+  "Castel San Giovanni": "2026-12-22",
+  "Fiorenzuola d'Arda": "2026-12-22",
+  "Piacenza": "2026-12-22"
+ }
 }

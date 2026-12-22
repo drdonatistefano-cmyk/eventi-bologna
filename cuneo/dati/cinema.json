@@ -1,6 +1,6 @@
 {
- "aggiornato": "2026-12-21",
- "giorno_orari": "2026-12-21",
+ "aggiornato": "2026-12-22",
+ "giorno_orari": "2026-12-22",
  "sale": [
   {
    "id": "c001",
@@ -14,7 +14,10 @@
    "film": [
     {
      "titolo": "Avengers: Doomsday",
-     "orari": [],
+     "orari": [
+      "18:30",
+      "21:15"
+     ],
      "giorni": {
       "2026-12-22": [
        "18:30",
@@ -37,7 +40,10 @@
     },
     {
      "titolo": "Dune - Parte tre",
-     "orari": [],
+     "orari": [
+      "18:30",
+      "21:15"
+     ],
      "giorni": {
       "2026-12-22": [
        "18:30",
@@ -60,7 +66,9 @@
     },
     {
      "titolo": "Hexe - Il regno delle streghe",
-     "orari": [],
+     "orari": [
+      "18:30"
+     ],
      "giorni": {
       "2026-12-22": [
        "18:30"
@@ -81,7 +89,9 @@
     },
     {
      "titolo": "Nella gioia e nel dolore",
-     "orari": [],
+     "orari": [
+      "21:00"
+     ],
      "giorni": {
       "2026-12-22": [
        "21:00"
@@ -101,7 +111,9 @@
     },
     {
      "titolo": "Succederà questa notte",
-     "orari": [],
+     "orari": [
+      "18:30"
+     ],
      "giorni": {
       "2026-12-22": [
        "18:30"
@@ -122,7 +134,9 @@
     },
     {
      "titolo": "Un talento per il crimine",
-     "orari": [],
+     "orari": [
+      "21:00"
+     ],
      "giorni": {
       "2026-12-22": [
        "21:00"
@@ -158,20 +172,15 @@
    "indirizzo": "Piazzale Madonna di Moretta - Alba (Cuneo)",
    "tipo": "D'essai",
    "sito": "",
-   "fonte": "https://www.mymovies.it/cinema/cuneo/alba/6634/",
+   "fonte": "https://movieplayer.it/cinema/moretta_383/",
    "mymovies": "https://www.mymovies.it/cinema/cuneo/alba/6634/",
    "film": [
     {
      "titolo": "Lei che brilla nella battaglia",
      "orari": [
-      "16:00",
       "21:00"
      ],
      "giorni": {
-      "2026-12-21": [
-       "16:00",
-       "21:00"
-      ],
       "2026-12-22": [
        "21:00"
       ]
@@ -180,14 +189,20 @@
      "genere": "Drammatico",
      "regia": "Joséphine Japy",
      "biglietti": "https://cinemastellamaris.18tickets.it/film/234245",
-     "interpreti": "Mélanie Laurent, Pierre-Yves Cardinal, Angelina Woreth e Sarah Pachoud",
-     "durata": 96,
      "anno": 2025,
-     "paese": "Francia"
+     "paese": "Francia",
+     "durata": 96,
+     "interpreti": "Mélanie Laurent, Pierre-Yves Cardinal, Angelina Woreth e Sarah Pachoud"
     }
    ],
    "auto": true,
-   "cinemap": "https://www.cinemap.it/alba/cinema/stella-maris-alba"
+   "cinemap": "https://www.cinemap.it/alba/cinema/stella-maris-alba",
+   "fonti_altre": [
+    "https://www.mymovies.it/cinema/cuneo/alba/6634/"
+   ],
+   "altri_nomi": [
+    "Cinema Moretta"
+   ]
   },
   {
    "id": "c003",
@@ -230,7 +245,7 @@
    "indirizzo": "Via Cuneo, 86 - Borgo San Dalmazzo (Cuneo)",
    "tipo": "D'essai",
    "sito": "https://www.cinelandia.it/",
-   "fonte": "https://www.mymovies.it/cinema/cuneo/borgosandalmazzo/5222/",
+   "fonte": "https://movieplayer.it/cinema/cinelandia-borgo_385/",
    "mymovies": "https://www.mymovies.it/cinema/cuneo/borgosandalmazzo/5222/",
    "film": [
     {
@@ -246,16 +261,6 @@
       "22:15"
      ],
      "giorni": {
-      "2026-12-21": [
-       "16:30",
-       "17:30",
-       "19:00",
-       "20:00",
-       "20:15",
-       "20:30",
-       "21:00",
-       "22:15"
-      ],
       "2026-12-22": [
        "16:30",
        "17:30",
@@ -292,12 +297,12 @@
      },
      "versione": "Versione originale (solo ore 20:15)",
      "genere": "Azione, Fantascienza",
-     "regia": "Joe Russo e Anthony Russo",
+     "regia": "Anthony Russo e Joe Russo",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/CN/5316",
-     "interpreti": "Chris Hemsworth",
-     "durata": 150,
+     "interpreti": "Robert Downey Jr., Pedro Pascal e Chris Hemsworth",
      "anno": 2026,
      "paese": "USA",
+     "durata": 150,
      "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday"
     },
     {
@@ -330,12 +335,6 @@
       "21:30"
      ],
      "giorni": {
-      "2026-12-21": [
-       "17:10",
-       "18:10",
-       "20:20",
-       "21:30"
-      ],
       "2026-12-22": [
        "17:10",
        "18:10",
@@ -363,7 +362,7 @@
      "genere": "Azione, Drammatico, Fantascienza",
      "regia": "Denis Villeneuve",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/CN/5316",
-     "interpreti": "Timothée Chalamet e Zendaya",
+     "interpreti": "Jason Momoa, Timothée Chalamet e Anya Taylor-Joy",
      "durata": 150,
      "anno": 2026,
      "paese": "USA",
@@ -376,10 +375,6 @@
       "22:35"
      ],
      "giorni": {
-      "2026-12-21": [
-       "20:15",
-       "22:35"
-      ],
       "2026-12-22": [
        "20:15",
        "22:35"
@@ -393,10 +388,10 @@
       ]
      },
      "versione": "",
-     "genere": "Thriller",
+     "genere": "Horror, Giallo, Thriller, Azione, Avventura",
      "regia": "Genki Kawamura",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/CN/5316",
-     "interpreti": "Yamato Kôchi, Kazunari Ninomiya, Naru Asanuma e Kotone Hanase",
+     "interpreti": "Kazunari Ninomiya, Yamato Kôchi e Naru Asanuma",
      "durata": 95,
      "anno": 2025,
      "scheda": "https://it.wikipedia.org/wiki/Exit_8_%28film%29",
@@ -408,9 +403,6 @@
       "16:30"
      ],
      "giorni": {
-      "2026-12-21": [
-       "16:30"
-      ],
       "2026-12-22": [
        "16:30"
       ],
@@ -422,14 +414,14 @@
       ]
      },
      "versione": "",
-     "genere": "Animazione",
-     "regia": "Jason Hand e Fawn Veerasunthorn",
+     "genere": "Animazione, Avventura, Commedia, Ragazzi, Fantastico",
+     "regia": "Jason Hand e Josie Trinidad",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/CN/5316",
-     "interpreti": "Mariasole Pollio, Claudia Pandolfi, Isabella Ferrari e Hailee Steinfeld",
-     "durata": 103,
+     "interpreti": "Hailee Steinfeld e Rashida Jones",
      "anno": 2026,
      "scheda": "https://it.wikipedia.org/wiki/Hexe_-_Il_regno_delle_streghe",
-     "paese": "USA"
+     "paese": "USA",
+     "durata": 103
     },
     {
      "titolo": "Hunger Games - L'alba sulla mietitura",
@@ -437,9 +429,6 @@
       "17:00"
      ],
      "giorni": {
-      "2026-12-21": [
-       "17:00"
-      ],
       "2026-12-22": [
        "17:00"
       ],
@@ -451,10 +440,10 @@
       ]
      },
      "versione": "",
-     "genere": "Azione, Avventura, Fantasy",
+     "genere": "Azione, Avventura, Fantastico",
      "regia": "Francis Lawrence",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/CN/5316",
-     "interpreti": "Mckenna Grace, Jennifer Lawrence, Joseph Zada e Josh Hutcherson",
+     "interpreti": "Joseph Zada, Mckenna Grace e Ralph Fiennes",
      "durata": 158,
      "anno": 2026,
      "scheda": "https://it.wikipedia.org/wiki/Hunger_Games_-_L%27alba_sulla_mietitura",
@@ -494,10 +483,6 @@
       "22:40"
      ],
      "giorni": {
-      "2026-12-21": [
-       "20:30",
-       "22:40"
-      ],
       "2026-12-22": [
        "20:30",
        "22:40"
@@ -514,7 +499,7 @@
      "genere": "Commedia",
      "regia": "Alessandro Genovesi",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/CN/5316",
-     "interpreti": "Valentino Picone, Salvo Ficarra, Anna Foglietta e Vittoria Puccini",
+     "interpreti": "Vittoria Puccini, Anna Foglietta e Salvatore Ficarra",
      "durata": 92,
      "anno": 2026,
      "scheda": "https://it.wikipedia.org/wiki/La_notte_delle_fragole",
@@ -527,10 +512,6 @@
       "20:30"
      ],
      "giorni": {
-      "2026-12-21": [
-       "17:30",
-       "20:30"
-      ],
       "2026-12-22": [
        "17:30",
        "20:30"
@@ -551,9 +532,9 @@
      "regia": "Ferzan Ozpetek",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/CN/5316",
      "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero",
-     "durata": 90,
      "anno": 2026,
-     "paese": "Italia"
+     "paese": "Italia",
+     "durata": 136
     },
     {
      "titolo": "Salute!",
@@ -579,9 +560,6 @@
       "17:20"
      ],
      "giorni": {
-      "2026-12-21": [
-       "17:20"
-      ],
       "2026-12-22": [
        "17:20"
       ],
@@ -595,14 +573,14 @@
       ]
      },
      "versione": "",
-     "genere": "Drammatico, Fantasy",
+     "genere": "Fantastico",
      "regia": "Ti West",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/CN/5316",
-     "interpreti": "Johnny Depp, Ian McKellen, Sam Claflin e Arthur Conti",
-     "durata": 116,
+     "interpreti": "Johnny Depp, Sam Claflin e Daisy Ridley",
      "anno": 2026,
      "scheda": "https://it.wikipedia.org/wiki/Scrooge_e_gli_spiriti_del_Natale",
-     "paese": "USA"
+     "paese": "Regno Unito, Stati Uniti",
+     "durata": 116
     },
     {
      "titolo": "Succederà questa notte",
@@ -610,9 +588,6 @@
       "17:20"
      ],
      "giorni": {
-      "2026-12-21": [
-       "17:20"
-      ],
       "2026-12-22": [
        "17:20"
       ],
@@ -629,7 +604,7 @@
      "genere": "Drammatico",
      "regia": "Nanni Moretti",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/CN/5316",
-     "interpreti": "Louis Garrel, Jasmine Trinca, Hippolyte Girardot e Angela Finocchiaro",
+     "interpreti": "Louis Garrel, Jasmine Trinca e Angela Finocchiaro",
      "durata": 103,
      "anno": 2026,
      "paese": "Italia",
@@ -637,7 +612,13 @@
     }
    ],
    "auto": true,
-   "cinemap": "https://www.cinemap.it/borgo-san-dalmazzo/cinema/cinelandia-borgo-san-dalmazzo"
+   "cinemap": "https://www.cinemap.it/borgo-san-dalmazzo/cinema/cinelandia-borgo-san-dalmazzo",
+   "fonti_altre": [
+    "https://www.mymovies.it/cinema/cuneo/borgosandalmazzo/5222/"
+   ],
+   "altri_nomi": [
+    "Cinema Cinelandia Borgo"
+   ]
   },
   {
    "id": "c005",
@@ -650,18 +631,45 @@
    "mymovies": "https://www.mymovies.it/cinema/cuneo/bra/5224/",
    "film": [
     {
+     "titolo": "Bentornati al Sud",
+     "orari": [],
+     "giorni": {
+      "2026-12-25": [
+       "16:00",
+       "18:15",
+       "20:30",
+       "22:30"
+      ],
+      "2026-12-26": [
+       "16:00",
+       "18:15",
+       "20:30",
+       "22:30"
+      ],
+      "2026-12-27": [
+       "16:00",
+       "18:15",
+       "20:30",
+       "22:30"
+      ]
+     },
+     "versione": "",
+     "genere": "Commedia",
+     "regia": "Luca Miniero",
+     "biglietti": "https://ticket.cinebot.it/vittoria4/titolo/665_bentornati-al-sud",
+     "scheda": "https://it.wikipedia.org/wiki/Bentornati_al_Sud",
+     "paese": "Italia",
+     "durata": 90,
+     "anno": 2026,
+     "interpreti": "Claudio Bisio, Valentina Lodovini e Alessandro Siani"
+    },
+    {
      "titolo": "Dune - Parte tre",
      "orari": [
       "18:00",
-      "20:00",
       "21:00"
      ],
      "giorni": {
-      "2026-12-21": [
-       "18:00",
-       "20:00",
-       "21:00"
-      ],
       "2026-12-22": [
        "18:00",
        "21:00"
@@ -673,9 +681,21 @@
       "2026-12-24": [
        "17:00",
        "20:00"
+      ],
+      "2026-12-25": [
+       "16:00",
+       "21:00"
+      ],
+      "2026-12-26": [
+       "16:00",
+       "21:00"
+      ],
+      "2026-12-27": [
+       "16:00",
+       "21:00"
       ]
      },
-     "versione": "Versione originale (solo ore 20:00)",
+     "versione": "",
      "genere": "Azione, Drammatico, Fantascienza",
      "regia": "Denis Villeneuve",
      "biglietti": "https://ticket.cinebot.it/vittoria4/titolo/662_dune-parte-tre",
@@ -687,7 +707,10 @@
     },
     {
      "titolo": "I Swear",
-     "orari": [],
+     "orari": [
+      "18:30",
+      "21:00"
+     ],
      "giorni": {
       "2026-12-22": [
        "18:30",
@@ -699,6 +722,15 @@
       "2026-12-24": [
        "18:30",
        "21:00"
+      ],
+      "2026-12-25": [
+       "18:00"
+      ],
+      "2026-12-26": [
+       "18:00"
+      ],
+      "2026-12-27": [
+       "18:00"
       ]
      },
      "versione": "",
@@ -712,14 +744,41 @@
      "scheda": "https://it.wikipedia.org/wiki/I_Swear_%28film%29"
     },
     {
-     "titolo": "L’Affaire Marie-Claire",
-     "orari": [
-      "21:00"
-     ],
+     "titolo": "Jumanji: Open World",
+     "orari": [],
      "giorni": {
-      "2026-12-21": [
+      "2026-12-25": [
+       "16:00",
+       "18:30",
        "21:00"
       ],
+      "2026-12-26": [
+       "16:00",
+       "18:30",
+       "21:00"
+      ],
+      "2026-12-27": [
+       "16:00",
+       "18:30",
+       "21:00"
+      ]
+     },
+     "versione": "",
+     "genere": "Avventura, Commedia",
+     "regia": "Jake Kasdan",
+     "biglietti": "https://ticket.cinebot.it/vittoria4/titolo/666_jumanji-open-world",
+     "scheda": "https://it.wikipedia.org/wiki/Jumanji%3A_Open_World",
+     "interpreti": "Jack Black e Kevin Hart",
+     "paese": "Stati Uniti",
+     "durata": 121,
+     "anno": 2026
+    },
+    {
+     "titolo": "L’Affaire Marie-Claire",
+     "orari": [
+      "18:30"
+     ],
+     "giorni": {
       "2026-12-22": [
        "18:30"
       ],
@@ -757,14 +816,35 @@
      "durata": 72
     },
     {
-     "titolo": "Succederà questa notte",
-     "orari": [
-      "18:30"
-     ],
+     "titolo": "Scrooge e gli spiriti del Natale",
+     "orari": [],
      "giorni": {
-      "2026-12-21": [
+      "2026-12-25": [
        "18:30"
       ],
+      "2026-12-26": [
+       "18:30"
+      ],
+      "2026-12-27": [
+       "18:30"
+      ]
+     },
+     "versione": "",
+     "genere": "Fantasy",
+     "regia": "Ti West",
+     "biglietti": "https://ticket.cinebot.it/vittoria4/titolo/638_scrooge-e-gli-spirit",
+     "scheda": "https://it.wikipedia.org/wiki/Scrooge_e_gli_spiriti_del_Natale",
+     "interpreti": "Johnny Depp, Andrea Riseborough e Tramell Tillman",
+     "paese": "Regno Unito, Stati Uniti",
+     "durata": 116,
+     "anno": 2026
+    },
+    {
+     "titolo": "Succederà questa notte",
+     "orari": [
+      "21:00"
+     ],
+     "giorni": {
       "2026-12-22": [
        "21:00"
       ],
@@ -772,6 +852,15 @@
        "21:00"
       ],
       "2026-12-24": [
+       "21:00"
+      ],
+      "2026-12-25": [
+       "21:00"
+      ],
+      "2026-12-26": [
+       "21:00"
+      ],
+      "2026-12-27": [
        "21:00"
       ]
      },
@@ -792,10 +881,6 @@
       "21:00"
      ],
      "giorni": {
-      "2026-12-21": [
-       "18:30",
-       "21:00"
-      ],
       "2026-12-22": [
        "18:30",
        "21:00"
@@ -807,6 +892,15 @@
       "2026-12-24": [
        "18:00",
        "21:00"
+      ],
+      "2026-12-25": [
+       "16:00"
+      ],
+      "2026-12-26": [
+       "16:00"
+      ],
+      "2026-12-27": [
+       "16:00"
       ]
      },
      "versione": "",
@@ -844,11 +938,6 @@
       "21:00"
      ],
      "giorni": {
-      "2026-12-21": [
-       "18:00",
-       "20:00",
-       "21:00"
-      ],
       "2026-12-22": [
        "18:00",
        "20:00",
@@ -911,9 +1000,6 @@
       "18:00"
      ],
      "giorni": {
-      "2026-12-21": [
-       "18:00"
-      ],
       "2026-12-22": [
        "18:00"
       ],
@@ -938,10 +1024,6 @@
       "21:00"
      ],
      "giorni": {
-      "2026-12-21": [
-       "18:15",
-       "21:00"
-      ],
       "2026-12-22": [
        "18:15",
        "21:00"
@@ -1053,7 +1135,34 @@
    "sito": "",
    "fonte": "https://movieplayer.it/cinema/sala-borsi_2224/",
    "mymovies": "https://www.mymovies.it/cinema/cuneo/ceva/6467/",
-   "film": [],
+   "film": [
+    {
+     "titolo": "Bentornati al Sud",
+     "orari": [],
+     "giorni": {
+      "2026-12-25": [
+       "17:00",
+       "21:00"
+      ],
+      "2026-12-26": [
+       "16:00",
+       "21:00"
+      ],
+      "2026-12-27": [
+       "16:00",
+       "21:00"
+      ]
+     },
+     "versione": "",
+     "genere": "Commedia",
+     "regia": "Luca Miniero",
+     "scheda": "https://it.wikipedia.org/wiki/Bentornati_al_Sud",
+     "paese": "Italia",
+     "durata": 90,
+     "anno": 2026,
+     "interpreti": "Claudio Bisio, Valentina Lodovini e Alessandro Siani"
+    }
+   ],
    "auto": true,
    "cinemap": "https://www.cinemap.it/ceva/cinema/salaborsi-ceva",
    "fonti_altre": [
@@ -1097,9 +1206,6 @@
       "19:30"
      ],
      "giorni": {
-      "2026-12-21": [
-       "19:30"
-      ],
       "2026-12-22": [
        "19:30"
       ],
@@ -1110,7 +1216,7 @@
        "19:30"
       ]
      },
-     "versione": "Versione originale",
+     "versione": "",
      "genere": "Azione, Fantascienza",
      "regia": "Anthony Russo e Joe Russo",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/CN/5314",
@@ -1126,9 +1232,6 @@
       "19:00"
      ],
      "giorni": {
-      "2026-12-21": [
-       "19:00"
-      ],
       "2026-12-22": [
        "19:00"
       ],
@@ -1155,9 +1258,6 @@
       "20:00"
      ],
      "giorni": {
-      "2026-12-21": [
-       "20:00"
-      ],
       "2026-12-22": [
        "20:00"
       ],
@@ -1183,9 +1283,6 @@
       "20:10"
      ],
      "giorni": {
-      "2026-12-21": [
-       "20:10"
-      ],
       "2026-12-22": [
        "20:10"
       ],
@@ -1228,13 +1325,8 @@
    "film": [
     {
      "titolo": "Avengers: Doomsday",
-     "orari": [
-      "20:45"
-     ],
+     "orari": [],
      "giorni": {
-      "2026-12-21": [
-       "20:45"
-      ],
       "2026-12-24": [
        "17:10"
       ],
@@ -1260,13 +1352,8 @@
     },
     {
      "titolo": "Dune - Parte tre",
-     "orari": [
-      "21:00"
-     ],
+     "orari": [],
      "giorni": {
-      "2026-12-21": [
-       "21:00"
-      ],
       "2026-12-24": [
        "17:20"
       ]
@@ -1283,13 +1370,8 @@
     },
     {
      "titolo": "Nella gioia e nel dolore",
-     "orari": [
-      "21:15"
-     ],
+     "orari": [],
      "giorni": {
-      "2026-12-21": [
-       "21:15"
-      ],
       "2026-12-24": [
        "17:30"
       ],
@@ -1317,7 +1399,7 @@
      "orari": [],
      "giorni": {
       "2026-12-25": [
-       "18:45"
+       "18:15"
       ],
       "2026-12-26": [
        "16:40"
@@ -1358,10 +1440,6 @@
       "21:00"
      ],
      "giorni": {
-      "2026-12-21": [
-       "18:00",
-       "21:00"
-      ],
       "2026-12-22": [
        "18:00",
        "21:00"
@@ -1392,10 +1470,6 @@
       "21:00"
      ],
      "giorni": {
-      "2026-12-21": [
-       "18:00",
-       "21:00"
-      ],
       "2026-12-22": [
        "18:00",
        "21:00"
@@ -1426,10 +1500,6 @@
       "21:00"
      ],
      "giorni": {
-      "2026-12-21": [
-       "18:15",
-       "21:00"
-      ],
       "2026-12-22": [
        "18:15",
        "21:00"
@@ -1476,10 +1546,6 @@
       "20:30"
      ],
      "giorni": {
-      "2026-12-21": [
-       "17:30",
-       "20:30"
-      ],
       "2026-12-22": [
        "17:30",
        "20:30"
@@ -1539,10 +1605,6 @@
       "20:45"
      ],
      "giorni": {
-      "2026-12-21": [
-       "18:00",
-       "20:45"
-      ],
       "2026-12-22": [
        "18:00",
        "20:45"
@@ -1616,10 +1678,20 @@
     {
      "titolo": "Avengers: Doomsday",
      "orari": [
+      "18:00",
       "21:00"
      ],
      "giorni": {
-      "2026-12-21": [
+      "2026-12-22": [
+       "18:00",
+       "21:00"
+      ],
+      "2026-12-23": [
+       "18:00",
+       "21:00"
+      ],
+      "2026-12-24": [
+       "18:00",
        "21:00"
       ]
      },
@@ -1635,10 +1707,20 @@
     {
      "titolo": "Dune - Parte tre",
      "orari": [
+      "18:00",
       "21:00"
      ],
      "giorni": {
-      "2026-12-21": [
+      "2026-12-22": [
+       "18:00",
+       "21:00"
+      ],
+      "2026-12-23": [
+       "18:00",
+       "21:00"
+      ],
+      "2026-12-24": [
+       "18:00",
        "21:00"
       ]
      },
@@ -1657,7 +1739,13 @@
       "21:00"
      ],
      "giorni": {
-      "2026-12-21": [
+      "2026-12-22": [
+       "21:00"
+      ],
+      "2026-12-23": [
+       "21:00"
+      ],
+      "2026-12-24": [
        "21:00"
       ]
      },
@@ -1673,10 +1761,20 @@
     {
      "titolo": "Nella gioia e nel dolore",
      "orari": [
+      "18:00",
       "21:00"
      ],
      "giorni": {
-      "2026-12-21": [
+      "2026-12-22": [
+       "18:00",
+       "21:00"
+      ],
+      "2026-12-23": [
+       "18:00",
+       "21:00"
+      ],
+      "2026-12-24": [
+       "18:00",
        "21:00"
       ]
      },
@@ -1687,6 +1785,31 @@
      "paese": "Italia",
      "durata": 136,
      "anno": 2026
+    },
+    {
+     "titolo": "Succederà questa notte",
+     "orari": [
+      "18:00"
+     ],
+     "giorni": {
+      "2026-12-22": [
+       "18:00"
+      ],
+      "2026-12-23": [
+       "18:00"
+      ],
+      "2026-12-24": [
+       "18:00"
+      ]
+     },
+     "versione": "",
+     "genere": "Drammatico",
+     "regia": "Nanni Moretti",
+     "interpreti": "Louis Garrel, Jasmine Trinca, Hippolyte Girardot e Angela Finocchiaro",
+     "paese": "Italia",
+     "durata": 103,
+     "anno": 2026,
+     "scheda": "https://it.wikipedia.org/wiki/Succeder%C3%A0_questa_notte"
     }
    ],
    "auto": true,
@@ -1872,11 +1995,11 @@
      "genere": "Commedia",
      "regia": "Luca Miniero",
      "biglietti": "https://www.piasco.net/cinema/film/859-bentornati-al-sud",
-     "scheda": "https://it.wikipedia.org/wiki/Bentornati_al_Sud",
-     "paese": "Italia",
+     "interpreti": "Claudio Bisio, Valentina Lodovini e Alessandro Siani",
      "durata": 90,
      "anno": 2026,
-     "interpreti": "Claudio Bisio, Valentina Lodovini e Alessandro Siani"
+     "scheda": "https://it.wikipedia.org/wiki/Bentornati_al_Sud",
+     "paese": "Italia"
     },
     {
      "titolo": "Hexe - Il regno delle streghe",
@@ -1893,11 +2016,11 @@
      "genere": "Fantasy, Commedia, Azione",
      "regia": "Fawn Veerasunthorn e Jason Hand",
      "biglietti": "https://www.piasco.net/cinema/film/855-hexe-il-regno-delle-streghe",
-     "scheda": "https://it.wikipedia.org/wiki/Hexe_-_Il_regno_delle_streghe",
-     "paese": "Stati Uniti",
+     "interpreti": "Hailee Steinfeld e Rashida Jones",
      "durata": 103,
      "anno": 2026,
-     "interpreti": "Hailee Steinfeld e Rashida Jones"
+     "scheda": "https://it.wikipedia.org/wiki/Hexe_-_Il_regno_delle_streghe",
+     "paese": "USA"
     }
    ],
    "auto": true
@@ -1946,9 +2069,6 @@
       "21:00"
      ],
      "giorni": {
-      "2026-12-21": [
-       "21:00"
-      ],
       "2026-12-22": [
        "21:00"
       ],
@@ -1975,9 +2095,6 @@
       "21:00"
      ],
      "giorni": {
-      "2026-12-21": [
-       "21:00"
-      ],
       "2026-12-22": [
        "21:00"
       ],
@@ -2004,9 +2121,6 @@
       "21:15"
      ],
      "giorni": {
-      "2026-12-21": [
-       "21:15"
-      ],
       "2026-12-22": [
        "21:15"
       ],
@@ -2054,44 +2168,12 @@
      "durata": 120,
      "anno": 2026,
      "giorni": {
-      "2026-12-21": [
+      "2026-12-22": [
        "21:00"
       ]
      },
      "paese": "Gran Bretagna",
      "scheda": "https://it.wikipedia.org/wiki/I_Swear_%28film%29"
-    }
-   ],
-   "auto": true
-  },
-  {
-   "id": "c030",
-   "nome": "Cinema Moretta",
-   "citta": "Alba",
-   "indirizzo": "Piazzale Madonna di Moretta, Alba",
-   "tipo": "Sala di comunità",
-   "sito": "",
-   "fonte": "https://movieplayer.it/cinema/moretta_383/",
-   "film": [
-    {
-     "titolo": "Lei che brilla nella battaglia",
-     "orari": [
-      "16:30",
-      "21:00"
-     ],
-     "versione": "",
-     "genere": "Drammatico",
-     "regia": "Joséphine Japy",
-     "interpreti": "Mélanie Laurent, Pierre-Yves Cardinal, Angelina Woreth e Sarah Pachoud",
-     "durata": 96,
-     "anno": 2025,
-     "giorni": {
-      "2026-12-21": [
-       "16:30",
-       "21:00"
-      ]
-     },
-     "paese": "Francia"
     }
    ],
    "auto": true
@@ -2117,7 +2199,7 @@
      "durata": 103,
      "anno": 2026,
      "giorni": {
-      "2026-12-21": [
+      "2026-12-22": [
        "19:00"
       ]
      },
@@ -2136,226 +2218,8 @@
      "durata": 103,
      "anno": 2026,
      "giorni": {
-      "2026-12-21": [
+      "2026-12-22": [
        "21:00"
-      ]
-     },
-     "paese": "Italia",
-     "scheda": "https://it.wikipedia.org/wiki/Succeder%C3%A0_questa_notte"
-    }
-   ],
-   "auto": true
-  },
-  {
-   "id": "c032",
-   "nome": "Cinema Cinelandia Borgo",
-   "citta": "Borgo San Dalmazzo",
-   "indirizzo": "Via Cuneo 86, Borgo San Dalmazzo",
-   "tipo": "Sala di comunità",
-   "sito": "",
-   "fonte": "https://movieplayer.it/cinema/cinelandia-borgo_385/",
-   "film": [
-    {
-     "titolo": "Avengers: Doomsday",
-     "orari": [
-      "14:00",
-      "15:00",
-      "16:30",
-      "17:30",
-      "19:00",
-      "20:00",
-      "20:15",
-      "20:30",
-      "21:00"
-     ],
-     "versione": "Versione originale (solo ore 20:15)",
-     "genere": "Azione, Fantascienza",
-     "regia": "Anthony Russo e Joe Russo",
-     "interpreti": "Robert Downey Jr., Pedro Pascal e Chris Hemsworth",
-     "durata": 150,
-     "anno": 2026,
-     "giorni": {
-      "2026-12-21": [
-       "14:00",
-       "15:00",
-       "16:30",
-       "17:30",
-       "19:00",
-       "20:00",
-       "20:15",
-       "20:30",
-       "21:00"
-      ]
-     },
-     "paese": "USA",
-     "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday"
-    },
-    {
-     "titolo": "Dune: Parte Tre",
-     "orari": [
-      "16:00",
-      "17:10",
-      "19:00",
-      "20:30",
-      "22:10"
-     ],
-     "versione": "",
-     "genere": "Azione, Drammatico, Fantascienza",
-     "regia": "Denis Villeneuve",
-     "interpreti": "Jason Momoa, Timothée Chalamet e Anya Taylor-Joy",
-     "durata": 150,
-     "anno": 2026,
-     "giorni": {
-      "2026-12-21": [
-       "16:00",
-       "17:10",
-       "19:00",
-       "20:30",
-       "22:10"
-      ]
-     },
-     "paese": "USA",
-     "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre"
-    },
-    {
-     "titolo": "Exit 8",
-     "orari": [
-      "20:15",
-      "22:35"
-     ],
-     "versione": "",
-     "genere": "Horror, Giallo, Thriller, Azione, Avventura",
-     "regia": "Genki Kawamura",
-     "interpreti": "Kazunari Ninomiya, Yamato Kôchi e Naru Asanuma",
-     "durata": 95,
-     "anno": 2025,
-     "giorni": {
-      "2026-12-21": [
-       "20:15",
-       "22:35"
-      ]
-     },
-     "scheda": "https://it.wikipedia.org/wiki/Exit_8_%28film%29",
-     "paese": "Giappone"
-    },
-    {
-     "titolo": "Hexe: Il regno delle streghe",
-     "orari": [
-      "16:30"
-     ],
-     "versione": "",
-     "genere": "Animazione, Avventura, Commedia, Ragazzi, Fantastico",
-     "regia": "Jason Hand e Josie Trinidad",
-     "interpreti": "Hailee Steinfeld e Rashida Jones",
-     "durata": 103,
-     "anno": 2026,
-     "giorni": {
-      "2026-12-21": [
-       "16:30"
-      ]
-     },
-     "scheda": "https://it.wikipedia.org/wiki/Hexe_-_Il_regno_delle_streghe",
-     "paese": "USA"
-    },
-    {
-     "titolo": "Hunger Games: L'alba sulla mietitura",
-     "orari": [
-      "16:00"
-     ],
-     "versione": "",
-     "genere": "Azione, Avventura, Fantastico",
-     "regia": "Francis Lawrence",
-     "interpreti": "Joseph Zada, Mckenna Grace e Ralph Fiennes",
-     "durata": 158,
-     "anno": 2026,
-     "giorni": {
-      "2026-12-21": [
-       "16:00"
-      ]
-     },
-     "scheda": "https://it.wikipedia.org/wiki/Hunger_Games_-_L%27alba_sulla_mietitura",
-     "paese": "USA"
-    },
-    {
-     "titolo": "La notte delle fragole",
-     "orari": [
-      "20:30",
-      "22:40"
-     ],
-     "versione": "",
-     "genere": "Commedia",
-     "regia": "Alessandro Genovesi",
-     "interpreti": "Vittoria Puccini, Anna Foglietta e Salvatore Ficarra",
-     "durata": 92,
-     "anno": 2026,
-     "giorni": {
-      "2026-12-21": [
-       "20:30",
-       "22:40"
-      ]
-     },
-     "scheda": "https://it.wikipedia.org/wiki/La_notte_delle_fragole",
-     "paese": "Italia"
-    },
-    {
-     "titolo": "Nella gioia e nel dolore",
-     "orari": [
-      "16:00",
-      "19:00",
-      "22:00"
-     ],
-     "versione": "",
-     "genere": "Drammatico",
-     "regia": "Ferzan Ozpetek",
-     "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero",
-     "durata": 136,
-     "anno": 2026,
-     "giorni": {
-      "2026-12-21": [
-       "16:00",
-       "19:00",
-       "22:00"
-      ]
-     },
-     "paese": "Italia"
-    },
-    {
-     "titolo": "Scrooge e gli spiriti del Natale",
-     "orari": [
-      "14:45",
-      "17:20"
-     ],
-     "versione": "",
-     "genere": "Fantastico",
-     "regia": "Ti West",
-     "interpreti": "Johnny Depp, Sam Claflin e Daisy Ridley",
-     "durata": 116,
-     "anno": 2026,
-     "giorni": {
-      "2026-12-21": [
-       "14:45",
-       "17:20"
-      ]
-     },
-     "scheda": "https://it.wikipedia.org/wiki/Scrooge_e_gli_spiriti_del_Natale",
-     "paese": "USA"
-    },
-    {
-     "titolo": "Succederà questa notte",
-     "orari": [
-      "14:50",
-      "17:20"
-     ],
-     "versione": "",
-     "genere": "Drammatico",
-     "regia": "Nanni Moretti",
-     "interpreti": "Louis Garrel, Jasmine Trinca e Angela Finocchiaro",
-     "durata": 103,
-     "anno": 2026,
-     "giorni": {
-      "2026-12-21": [
-       "14:50",
-       "17:20"
       ]
      },
      "paese": "Italia",
@@ -2387,5 +2251,13 @@
    "auto": true
   }
  ],
- "fonte_aggiornamento": "automatico (GitHub)"
+ "fonte_aggiornamento": "automatico (GitHub)",
+ "cinemap_cercati": {
+  "Barge": "2026-12-22",
+  "Caraglio": "2026-12-22",
+  "Centallo": "2026-12-22",
+  "Cuneo": "2026-12-22",
+  "Roburent": "2026-12-22",
+  "Savigliano": "2026-12-22"
+ }
 }

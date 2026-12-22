@@ -1,6 +1,6 @@
 {
- "aggiornato": "2026-12-21",
- "giorno_orari": "2026-12-21",
+ "aggiornato": "2026-12-22",
+ "giorno_orari": "2026-12-22",
  "sale": [
   {
    "id": "c001",
@@ -18,14 +18,23 @@
       "20:45"
      ],
      "giorni": {
-      "2026-12-21": [
-       "20:45"
-      ],
       "2026-12-22": [
        "20:45"
       ],
       "2026-12-23": [
        "20:45"
+      ],
+      "2026-12-25": [
+       "18:00",
+       "21:00"
+      ],
+      "2026-12-26": [
+       "18:00",
+       "21:00"
+      ],
+      "2026-12-27": [
+       "18:00",
+       "21:00"
       ]
      },
      "versione": "",
@@ -37,6 +46,30 @@
      "anno": 2026,
      "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday",
      "paese": "USA"
+    },
+    {
+     "titolo": "Jumanji: Open World",
+     "orari": [],
+     "giorni": {
+      "2026-12-25": [
+       "15:30"
+      ],
+      "2026-12-26": [
+       "15:30"
+      ],
+      "2026-12-27": [
+       "15:30"
+      ]
+     },
+     "versione": "",
+     "genere": "Avventura, Commedia",
+     "regia": "Jake Kasdan",
+     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/AL/5355",
+     "scheda": "https://it.wikipedia.org/wiki/Jumanji%3A_Open_World",
+     "interpreti": "Jack Black e Kevin Hart",
+     "paese": "Stati Uniti",
+     "durata": 121,
+     "anno": 2026
     }
    ],
    "auto": true,
@@ -53,19 +86,52 @@
    "mymovies": "https://www.mymovies.it/cinema/alessandria/acquiterme/5147/",
    "film": [
     {
+     "titolo": "Bentornati al Sud",
+     "orari": [],
+     "giorni": {
+      "2026-12-25": [
+       "16:00",
+       "21:15"
+      ],
+      "2026-12-26": [
+       "16:00",
+       "18:15"
+      ],
+      "2026-12-27": [
+       "16:00",
+       "21:15"
+      ]
+     },
+     "versione": "",
+     "genere": "Commedia",
+     "regia": "Luca Miniero",
+     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/AL/5356",
+     "scheda": "https://it.wikipedia.org/wiki/Bentornati_al_Sud",
+     "paese": "Italia",
+     "durata": 90,
+     "anno": 2026,
+     "interpreti": "Claudio Bisio, Valentina Lodovini e Alessandro Siani"
+    },
+    {
      "titolo": "Dune - Parte tre",
      "orari": [
       "21:00"
      ],
      "giorni": {
-      "2026-12-21": [
-       "21:00"
-      ],
       "2026-12-22": [
        "21:00"
       ],
       "2026-12-23": [
        "21:00"
+      ],
+      "2026-12-25": [
+       "20:45"
+      ],
+      "2026-12-26": [
+       "18:00"
+      ],
+      "2026-12-27": [
+       "20:45"
       ]
      },
      "versione": "",
@@ -84,14 +150,20 @@
       "20:45"
      ],
      "giorni": {
-      "2026-12-21": [
-       "20:45"
-      ],
       "2026-12-22": [
        "20:45"
       ],
       "2026-12-23": [
        "20:45"
+      ],
+      "2026-12-25": [
+       "18:15"
+      ],
+      "2026-12-26": [
+       "21:00"
+      ],
+      "2026-12-27": [
+       "18:15"
       ]
      },
      "versione": "",
@@ -102,6 +174,31 @@
      "anno": 2026,
      "paese": "Italia",
      "durata": 136
+    },
+    {
+     "titolo": "Salute!",
+     "orari": [],
+     "giorni": {
+      "2026-12-25": [
+       "15:45",
+       "18:00"
+      ],
+      "2026-12-26": [
+       "15:45",
+       "21:15"
+      ],
+      "2026-12-27": [
+       "15:45",
+       "18:00"
+      ]
+     },
+     "versione": "",
+     "genere": "",
+     "regia": "Riccardo Milani",
+     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/AL/5356",
+     "scheda": "https://it.wikipedia.org/wiki/Salute%21_%28film%29",
+     "paese": "Italia",
+     "anno": 2026
     }
    ],
    "auto": true,
@@ -129,9 +226,6 @@
       "21:00"
      ],
      "giorni": {
-      "2026-12-21": [
-       "21:00"
-      ],
       "2026-12-22": [
        "21:00"
       ]
@@ -149,9 +243,6 @@
       "21:00"
      ],
      "giorni": {
-      "2026-12-21": [
-       "21:00"
-      ],
       "2026-12-22": [
        "21:00"
       ],
@@ -225,24 +316,17 @@
    "indirizzo": "Piazza d'Armi, 1 - Casale Monferrato (Alessandria)",
    "tipo": "D'essai",
    "sito": "https://www.cinelandia.it/le-nostre-sale/cinema-casale.html",
-   "fonte": "https://www.mymovies.it/cinema/alessandria/casalemonferrato/6067/",
+   "fonte": "https://movieplayer.it/cinema/cinelandia-casale-monferrato_2900/",
    "mymovies": "https://www.mymovies.it/cinema/alessandria/casalemonferrato/6067/",
    "film": [
     {
      "titolo": "Avengers: Doomsday",
      "orari": [
       "20:00",
-      "20:15",
       "20:30",
       "21:00"
      ],
      "giorni": {
-      "2026-12-21": [
-       "20:00",
-       "20:15",
-       "20:30",
-       "21:00"
-      ],
       "2026-12-22": [
        "20:00",
        "20:30",
@@ -267,15 +351,15 @@
        "21:00"
       ]
      },
-     "versione": "Versione originale (solo ore 20:15)",
-     "genere": "Fantascienza, Azione, Avventura",
-     "regia": "Joe Russo e Anthony Russo",
+     "versione": "",
+     "genere": "Azione, Avventura, Fantascienza",
+     "regia": "Anthony Russo e Joe Russo",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/AL/5296",
-     "interpreti": "Chris Hemsworth",
-     "durata": 150,
+     "interpreti": "Robert Downey Jr., Pedro Pascal e Chris Hemsworth",
      "anno": 2026,
      "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday",
-     "paese": "USA"
+     "paese": "USA",
+     "durata": 150
     },
     {
      "titolo": "Bentornati al Sud",
@@ -301,12 +385,10 @@
     {
      "titolo": "Dune - Parte tre",
      "orari": [
-      "20:20"
+      "20:20",
+      "21:30"
      ],
      "giorni": {
-      "2026-12-21": [
-       "20:20"
-      ],
       "2026-12-22": [
        "20:20",
        "21:30"
@@ -325,10 +407,10 @@
       ]
      },
      "versione": "",
-     "genere": "Fantascienza",
+     "genere": "Azione, Avventura, Drammatico, Fantascienza, Thriller",
      "regia": "Denis Villeneuve",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/AL/5296",
-     "interpreti": "Timothée Chalamet e Zendaya",
+     "interpreti": "Jason Momoa, Timothée Chalamet e Anya Taylor-Joy",
      "durata": 150,
      "anno": 2026,
      "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre",
@@ -347,14 +429,14 @@
       ]
      },
      "versione": "",
-     "genere": "Fantasy, Commedia, Azione",
-     "regia": "Fawn Veerasunthorn e Jason Hand",
+     "genere": "Animazione, Avventura, Commedia, Ragazzi, Fantastico",
+     "regia": "Jason Hand e Josie Trinidad",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/AL/5296",
-     "interpreti": "Mariasole Pollio, Claudia Pandolfi, Isabella Ferrari e Hailee Steinfeld",
-     "durata": 103,
+     "interpreti": "Hailee Steinfeld e Rashida Jones",
      "anno": 2026,
      "scheda": "https://it.wikipedia.org/wiki/Hexe_-_Il_regno_delle_streghe",
-     "paese": "USA"
+     "paese": "USA",
+     "durata": 103
     },
     {
      "titolo": "Jumanji: Open World",
@@ -390,10 +472,6 @@
       "22:40"
      ],
      "giorni": {
-      "2026-12-21": [
-       "20:30",
-       "22:40"
-      ],
       "2026-12-22": [
        "20:30",
        "22:40"
@@ -414,7 +492,7 @@
      "genere": "Commedia",
      "regia": "Alessandro Genovesi",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/AL/5296",
-     "interpreti": "Valentino Picone, Salvo Ficarra, Anna Foglietta e Vittoria Puccini",
+     "interpreti": "Vittoria Puccini, Anna Foglietta e Salvatore Ficarra",
      "durata": 92,
      "anno": 2026,
      "scheda": "https://it.wikipedia.org/wiki/La_notte_delle_fragole",
@@ -426,9 +504,6 @@
       "20:30"
      ],
      "giorni": {
-      "2026-12-21": [
-       "20:30"
-      ],
       "2026-12-22": [
        "20:30"
       ],
@@ -447,9 +522,9 @@
      "regia": "Ferzan Ozpetek",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/AL/5296",
      "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero",
-     "durata": 90,
      "anno": 2026,
-     "paese": "Italia"
+     "paese": "Italia",
+     "durata": 136
     },
     {
      "titolo": "Salute!",
@@ -483,14 +558,14 @@
       ]
      },
      "versione": "",
-     "genere": "Fantasy",
+     "genere": "Fantastico",
      "regia": "Ti West",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/AL/5296",
-     "interpreti": "Johnny Depp, Andrea Riseborough e Tramell Tillman",
-     "durata": 116,
+     "interpreti": "Johnny Depp, Sam Claflin e Daisy Ridley",
      "anno": 2026,
      "scheda": "https://it.wikipedia.org/wiki/Scrooge_e_gli_spiriti_del_Natale",
-     "paese": "USA"
+     "paese": "USA",
+     "durata": 116
     },
     {
      "titolo": "Succederà questa notte",
@@ -499,10 +574,6 @@
       "22:35"
      ],
      "giorni": {
-      "2026-12-21": [
-       "20:10",
-       "22:35"
-      ],
       "2026-12-22": [
        "20:10",
        "22:35"
@@ -516,10 +587,10 @@
       ]
      },
      "versione": "",
-     "genere": "Drammatico",
+     "genere": "Commedia, Drammatico, Romantico",
      "regia": "Nanni Moretti",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/AL/5296",
-     "interpreti": "Louis Garrel, Jasmine Trinca, Hippolyte Girardot e Angela Finocchiaro",
+     "interpreti": "Louis Garrel, Jasmine Trinca e Angela Finocchiaro",
      "durata": 103,
      "anno": 2026,
      "scheda": "https://it.wikipedia.org/wiki/Succeder%C3%A0_questa_notte",
@@ -527,7 +598,13 @@
     }
    ],
    "auto": true,
-   "cinemap": "https://www.cinemap.it/casale-monferrato/cinema/cinelandia-casale-monferrato"
+   "cinemap": "https://www.cinemap.it/casale-monferrato/cinema/cinelandia-casale-monferrato",
+   "fonti_altre": [
+    "https://www.mymovies.it/cinema/alessandria/casalemonferrato/6067/"
+   ],
+   "altri_nomi": [
+    "Cinema Cinelandia Casale Monferrato"
+   ]
   },
   {
    "id": "c005",
@@ -861,7 +938,9 @@
    "film": [
     {
      "titolo": "Avengers: Doomsday",
-     "orari": [],
+     "orari": [
+      "21:15"
+     ],
      "giorni": {
       "2026-12-22": [
        "21:15"
@@ -887,7 +966,9 @@
     },
     {
      "titolo": "Dune - Parte tre",
-     "orari": [],
+     "orari": [
+      "21:00"
+     ],
      "giorni": {
       "2026-12-22": [
        "21:00"
@@ -938,10 +1019,6 @@
       "21:30"
      ],
      "giorni": {
-      "2026-12-21": [
-       "20:30",
-       "21:30"
-      ],
       "2026-12-22": [
        "20:30",
        "21:30"
@@ -1020,10 +1097,6 @@
       "21:30"
      ],
      "giorni": {
-      "2026-12-21": [
-       "20:30",
-       "21:30"
-      ],
       "2026-12-22": [
        "20:30",
        "21:30"
@@ -1098,9 +1171,6 @@
       "21:00"
      ],
      "giorni": {
-      "2026-12-21": [
-       "21:00"
-      ],
       "2026-12-22": [
        "21:00"
       ],
@@ -1173,10 +1243,6 @@
       "21:30"
      ],
      "giorni": {
-      "2026-12-21": [
-       "19:30",
-       "21:30"
-      ],
       "2026-12-22": [
        "19:30",
        "21:30"
@@ -1246,20 +1312,6 @@
       "22:00"
      ],
      "giorni": {
-      "2026-12-21": [
-       "15:00",
-       "15:30",
-       "16:15",
-       "17:00",
-       "17:40",
-       "18:15",
-       "18:45",
-       "19:45",
-       "20:30",
-       "21:00",
-       "21:30",
-       "22:00"
-      ],
       "2026-12-22": [
        "15:00",
        "15:30",
@@ -1307,11 +1359,6 @@
       "20:40"
      ],
      "giorni": {
-      "2026-12-21": [
-       "15:00",
-       "17:50",
-       "20:40"
-      ],
       "2026-12-22": [
        "15:00",
        "17:50",
@@ -1327,7 +1374,7 @@
      "versione": "Versione originale (solo ore 19:25)",
      "genere": "Fantascienza",
      "regia": "Denis Villeneuve",
-     "biglietti": "https://al.cineplexmoderno.cineplexmoderno.it/film/136254",
+     "biglietti": "https://al.cineplexmoderno.18tickets.it/film/136254",
      "interpreti": "Timothée Chalamet e Zendaya",
      "durata": 150,
      "anno": 2026,
@@ -1340,9 +1387,6 @@
       "22:10"
      ],
      "giorni": {
-      "2026-12-21": [
-       "22:10"
-      ],
       "2026-12-22": [
        "22:10"
       ],
@@ -1353,7 +1397,7 @@
      "versione": "",
      "genere": "Horror, Thriller",
      "regia": "Genki Kawamura",
-     "biglietti": "https://al.cineplexmoderno.cineplexmoderno.it/film/174566",
+     "biglietti": "https://al.cineplexmoderno.18tickets.it/film/174566",
      "interpreti": "Kazunari Ninomiya, Yamato Kouchi e Nana Komatsu",
      "durata": 95,
      "anno": 2025,
@@ -1366,9 +1410,6 @@
       "17:20"
      ],
      "giorni": {
-      "2026-12-21": [
-       "17:20"
-      ],
       "2026-12-22": [
        "17:20"
       ],
@@ -1392,9 +1433,6 @@
       "19:40"
      ],
      "giorni": {
-      "2026-12-21": [
-       "19:40"
-      ],
       "2026-12-22": [
        "19:40"
       ]
@@ -1402,7 +1440,7 @@
      "versione": "",
      "genere": "Fantasy",
      "regia": "Ti West",
-     "biglietti": "https://al.cineplexmoderno.cineplexmoderno.it/film/161663",
+     "biglietti": "https://al.cineplexmoderno.18tickets.it/film/161663",
      "interpreti": "Johnny Depp, Andrea Riseborough e Tramell Tillman",
      "durata": 116,
      "anno": 2026,
@@ -1415,9 +1453,6 @@
       "15:00"
      ],
      "giorni": {
-      "2026-12-21": [
-       "15:00"
-      ],
       "2026-12-22": [
        "15:00"
       ],
@@ -1571,185 +1606,11 @@
    "fonte": "https://movieplayer.it/cinema/uci-cinemas-alessandria_2099/",
    "film": [],
    "auto": true
-  },
-  {
-   "id": "c014",
-   "nome": "Cinema Cinelandia Casale Monferrato",
-   "citta": "Casale Monferrato",
-   "indirizzo": "Piazza d'Armi 1, Casale Monferrato",
-   "tipo": "Sala di comunità",
-   "sito": "",
-   "fonte": "https://movieplayer.it/cinema/cinelandia-casale-monferrato_2900/",
-   "film": [
-    {
-     "titolo": "Avengers: Doomsday",
-     "orari": [
-      "14:00",
-      "15:30",
-      "16:30",
-      "17:30",
-      "20:00",
-      "20:30",
-      "21:00"
-     ],
-     "versione": "",
-     "genere": "Azione, Avventura, Fantascienza",
-     "regia": "Anthony Russo e Joe Russo",
-     "interpreti": "Robert Downey Jr., Pedro Pascal e Chris Hemsworth",
-     "durata": 150,
-     "anno": 2026,
-     "giorni": {
-      "2026-12-21": [
-       "14:00",
-       "15:30",
-       "16:30",
-       "17:30",
-       "20:00",
-       "20:30",
-       "21:00"
-      ]
-     },
-     "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday",
-     "paese": "USA"
-    },
-    {
-     "titolo": "Dune: Parte Tre",
-     "orari": [
-      "16:00",
-      "19:00",
-      "20:30",
-      "22:10"
-     ],
-     "versione": "",
-     "genere": "Azione, Avventura, Drammatico, Fantascienza, Thriller",
-     "regia": "Denis Villeneuve",
-     "interpreti": "Jason Momoa, Timothée Chalamet e Anya Taylor-Joy",
-     "durata": 150,
-     "anno": 2026,
-     "giorni": {
-      "2026-12-21": [
-       "16:00",
-       "19:00",
-       "20:30",
-       "22:10"
-      ]
-     },
-     "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre",
-     "paese": "USA"
-    },
-    {
-     "titolo": "Hexe: Il regno delle streghe",
-     "orari": [
-      "15:00",
-      "17:30"
-     ],
-     "versione": "",
-     "genere": "Animazione, Avventura, Commedia, Ragazzi, Fantastico",
-     "regia": "Jason Hand e Josie Trinidad",
-     "interpreti": "Hailee Steinfeld e Rashida Jones",
-     "durata": 103,
-     "anno": 2026,
-     "giorni": {
-      "2026-12-21": [
-       "15:00",
-       "17:30"
-      ]
-     },
-     "scheda": "https://it.wikipedia.org/wiki/Hexe_-_Il_regno_delle_streghe",
-     "paese": "USA"
-    },
-    {
-     "titolo": "La notte delle fragole",
-     "orari": [
-      "15:30",
-      "17:40",
-      "20:30",
-      "22:40"
-     ],
-     "versione": "",
-     "genere": "Commedia",
-     "regia": "Alessandro Genovesi",
-     "interpreti": "Vittoria Puccini, Anna Foglietta e Salvatore Ficarra",
-     "durata": 92,
-     "anno": 2026,
-     "giorni": {
-      "2026-12-21": [
-       "15:30",
-       "17:40",
-       "20:30",
-       "22:40"
-      ]
-     },
-     "scheda": "https://it.wikipedia.org/wiki/La_notte_delle_fragole",
-     "paese": "Italia"
-    },
-    {
-     "titolo": "Nella gioia e nel dolore",
-     "orari": [
-      "16:00",
-      "19:00",
-      "22:00"
-     ],
-     "versione": "",
-     "genere": "Drammatico",
-     "regia": "Ferzan Ozpetek",
-     "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero",
-     "durata": 136,
-     "anno": 2026,
-     "giorni": {
-      "2026-12-21": [
-       "16:00",
-       "19:00",
-       "22:00"
-      ]
-     },
-     "paese": "Italia"
-    },
-    {
-     "titolo": "Scrooge e gli spiriti del Natale",
-     "orari": [
-      "14:40",
-      "17:20"
-     ],
-     "versione": "",
-     "genere": "Fantastico",
-     "regia": "Ti West",
-     "interpreti": "Johnny Depp, Sam Claflin e Daisy Ridley",
-     "durata": 116,
-     "anno": 2026,
-     "giorni": {
-      "2026-12-21": [
-       "14:40",
-       "17:20"
-      ]
-     },
-     "scheda": "https://it.wikipedia.org/wiki/Scrooge_e_gli_spiriti_del_Natale",
-     "paese": "USA"
-    },
-    {
-     "titolo": "Succederà questa notte",
-     "orari": [
-      "20:10",
-      "22:35"
-     ],
-     "versione": "",
-     "genere": "Commedia, Drammatico, Romantico",
-     "regia": "Nanni Moretti",
-     "interpreti": "Louis Garrel, Jasmine Trinca e Angela Finocchiaro",
-     "durata": 103,
-     "anno": 2026,
-     "giorni": {
-      "2026-12-21": [
-       "20:10",
-       "22:35"
-      ]
-     },
-     "scheda": "https://it.wikipedia.org/wiki/Succeder%C3%A0_questa_notte",
-     "paese": "Italia"
-    }
-   ],
-   "auto": true
   }
  ],
- "fonte_aggiornamento": "automatico (GitHub)"
+ "fonte_aggiornamento": "automatico (GitHub)",
+ "cinemap_cercati": {
+  "Alessandria": "2026-12-22",
+  "Frugarolo": "2026-12-22"
+ }
 }
