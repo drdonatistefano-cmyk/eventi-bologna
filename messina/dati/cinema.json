@@ -69,6 +69,28 @@
    "mymovies": "https://www.mymovies.it/cinema/messina/barcellonapozzodigotto/4999/",
    "film": [
     {
+     "titolo": "Hexe - Il regno delle streghe",
+     "orari": [
+      "18:15",
+      "21:00"
+     ],
+     "giorni": {
+      "2026-12-22": [
+       "18:15",
+       "21:00"
+      ]
+     },
+     "versione": "",
+     "genere": "Animazione",
+     "regia": "Jason Hand e Fawn Veerasunthorn",
+     "biglietti": "https://www.nuovocorallo.com/public/default.asp",
+     "interpreti": "Mariasole Pollio, Claudia Pandolfi, Isabella Ferrari e Hailee Steinfeld",
+     "paese": "USA",
+     "durata": 103,
+     "anno": 2026,
+     "scheda": "https://it.wikipedia.org/wiki/Hexe_-_Il_regno_delle_streghe"
+    },
+    {
      "titolo": "Avengers: Doomsday",
      "orari": [
       "15:45",
@@ -115,25 +137,89 @@
      "titolo": "Avengers: Doomsday",
      "orari": [
       "15:00",
+      "15:30",
       "18:00",
-      "21:00"
+      "18:20",
+      "18:45",
+      "21:00",
+      "21:15",
+      "21:30"
      ],
      "giorni": {
       "2026-12-22": [
        "15:00",
+       "15:30",
+       "18:00",
+       "18:20",
+       "18:45",
+       "21:00",
+       "21:15",
+       "21:30"
+      ],
+      "2026-12-25": [
        "18:00",
        "21:00"
+      ],
+      "2026-12-26": [
+       "15:00",
+       "18:00",
+       "21:00"
+      ],
+      "2026-12-27": [
+       "15:00",
+       "18:00",
+       "21:00"
+      ],
+      "2026-12-23": [
+       "15:30",
+       "18:20",
+       "18:45",
+       "21:15",
+       "21:30"
       ]
      },
      "versione": "",
      "genere": "Azione, Fantascienza",
      "regia": "Joe Russo e Anthony Russo",
-     "biglietti": "https://cineteatrobrolo.it/film/228570",
+     "biglietti": "https://cineteatrobrolo.18tickets.it/film/228570",
      "interpreti": "Chris Hemsworth",
      "durata": 150,
      "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday",
-     "paese": "USA"
+     "paese": "USA",
+     "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday"
+    },
+    {
+     "titolo": "Bentornati al Sud",
+     "orari": [],
+     "giorni": {
+      "2026-12-25": [
+       "16:00",
+       "18:00",
+       "20:00",
+       "22:00"
+      ],
+      "2026-12-26": [
+       "16:00",
+       "18:00",
+       "20:00",
+       "22:00"
+      ],
+      "2026-12-27": [
+       "16:00",
+       "18:00",
+       "20:00",
+       "22:00"
+      ]
+     },
+     "versione": "",
+     "genere": "Commedia",
+     "regia": "Luca Miniero",
+     "biglietti": "https://altercinema.it/",
+     "interpreti": "Claudio Bisio, Valentina Lodovini e Alessandro Siani",
+     "durata": 90,
+     "anno": 2026,
+     "scheda": "https://it.wikipedia.org/wiki/Bentornati_al_Sud",
+     "paese": "Italia"
     }
    ],
    "auto": true,
@@ -172,14 +258,14 @@
       ]
      },
      "versione": "Versione originale (solo ore 22:00)",
-     "genere": "Azione, Avventura, Fantascienza",
+     "genere": "Azione, Fantascienza",
      "regia": "Anthony Russo e Joe Russo",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/ME/5469",
      "interpreti": "Robert Downey Jr., Pedro Pascal e Chris Hemsworth",
      "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday",
      "paese": "USA",
-     "durata": 150
+     "durata": 150,
+     "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday"
     },
     {
      "titolo": "Dune - Parte tre",
@@ -204,14 +290,14 @@
       ]
      },
      "versione": "",
-     "genere": "Azione, Avventura, Drammatico, Fantascienza, Thriller",
+     "genere": "Azione, Drammatico, Fantascienza",
      "regia": "Denis Villeneuve",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/ME/5469",
      "interpreti": "Jason Momoa, Timothée Chalamet e Anya Taylor-Joy",
      "durata": 150,
      "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre",
-     "paese": "USA"
+     "paese": "USA",
+     "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre"
     },
     {
      "titolo": "La notte delle fragole",
@@ -241,8 +327,8 @@
      "interpreti": "Vittoria Puccini, Anna Foglietta e Salvatore Ficarra",
      "durata": 92,
      "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/La_notte_delle_fragole",
-     "paese": "Italia"
+     "paese": "Italia",
+     "scheda": "https://it.wikipedia.org/wiki/La_notte_delle_fragole"
     },
     {
      "titolo": "Nella gioia e nel dolore",
@@ -267,7 +353,7 @@
       ]
      },
      "versione": "",
-     "genere": "Drammatico, Commedia",
+     "genere": "Drammatico",
      "regia": "Ferzan Ozpetek",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/ME/5469",
      "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero",
@@ -289,14 +375,14 @@
       ]
      },
      "versione": "",
-     "genere": "Commedia, Drammatico, Romantico",
+     "genere": "Drammatico",
      "regia": "Nanni Moretti",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/ME/5469",
      "interpreti": "Louis Garrel, Jasmine Trinca e Angela Finocchiaro",
      "durata": 103,
      "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Succeder%C3%A0_questa_notte",
-     "paese": "Italia"
+     "paese": "Italia",
+     "scheda": "https://it.wikipedia.org/wiki/Succeder%C3%A0_questa_notte"
     }
    ],
    "auto": true,
@@ -456,8 +542,8 @@
      "interpreti": "Chris Hemsworth",
      "durata": 150,
      "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday",
-     "paese": "USA"
+     "paese": "USA",
+     "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday"
     },
     {
      "titolo": "Bentornati al Sud",
@@ -525,8 +611,8 @@
      "interpreti": "Timothée Chalamet e Zendaya",
      "durata": 150,
      "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre",
-     "paese": "USA"
+     "paese": "USA",
+     "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre"
     },
     {
      "titolo": "Exit 8",
@@ -548,8 +634,8 @@
      "interpreti": "Yamato Kôchi, Kazunari Ninomiya, Naru Asanuma e Kotone Hanase",
      "durata": 95,
      "anno": 2025,
-     "scheda": "https://it.wikipedia.org/wiki/Exit_8_%28film%29",
-     "paese": "Giappone"
+     "paese": "Giappone",
+     "scheda": "https://it.wikipedia.org/wiki/Exit_8_%28film%29"
     },
     {
      "titolo": "Hexe - Il regno delle streghe",
@@ -582,8 +668,8 @@
      "interpreti": "Mariasole Pollio, Claudia Pandolfi, Isabella Ferrari e Hailee Steinfeld",
      "durata": 103,
      "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Hexe_-_Il_regno_delle_streghe",
-     "paese": "Stati Uniti"
+     "paese": "USA",
+     "scheda": "https://it.wikipedia.org/wiki/Hexe_-_Il_regno_delle_streghe"
     },
     {
      "titolo": "Hunger Games - L'alba sulla mietitura",
@@ -605,8 +691,8 @@
      "interpreti": "Mckenna Grace, Jennifer Lawrence, Joseph Zada e Josh Hutcherson",
      "durata": 158,
      "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Hunger_Games_-_L%27alba_sulla_mietitura",
-     "paese": "USA"
+     "paese": "USA",
+     "scheda": "https://it.wikipedia.org/wiki/Hunger_Games_-_L%27alba_sulla_mietitura"
     },
     {
      "titolo": "I Swear",
@@ -628,8 +714,8 @@
      "interpreti": "Robert Aramayo, Maxine Peake, Shirley Henderson e Peter Mullan",
      "durata": 120,
      "anno": 2025,
-     "scheda": "https://it.wikipedia.org/wiki/I_Swear_%28film%29",
-     "paese": "Regno Unito"
+     "paese": "Gran Bretagna",
+     "scheda": "https://it.wikipedia.org/wiki/I_Swear_%28film%29"
     },
     {
      "titolo": "Il gatto col cappello",
@@ -651,8 +737,8 @@
      "interpreti": "Stefano Fresi, Luigi Luciano, Bill Hader e Matt Berry",
      "durata": 107,
      "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Il_gatto_col_cappello_%28film%29",
-     "paese": "USA"
+     "paese": "USA",
+     "scheda": "https://it.wikipedia.org/wiki/Il_gatto_col_cappello_%28film%29"
     },
     {
      "titolo": "Il mio nemico immaginario",
@@ -777,8 +863,8 @@
      "interpreti": "Valentino Picone, Salvo Ficarra, Anna Foglietta e Vittoria Puccini",
      "durata": 92,
      "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/La_notte_delle_fragole",
-     "paese": "Italia"
+     "paese": "Italia",
+     "scheda": "https://it.wikipedia.org/wiki/La_notte_delle_fragole"
     },
     {
      "titolo": "Nella gioia e nel dolore",
@@ -872,8 +958,8 @@
      "interpreti": "Johnny Depp, Ian McKellen, Sam Claflin e Arthur Conti",
      "durata": 116,
      "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Scrooge_e_gli_spiriti_del_Natale",
-     "paese": "Regno Unito, Stati Uniti"
+     "paese": "USA",
+     "scheda": "https://it.wikipedia.org/wiki/Scrooge_e_gli_spiriti_del_Natale"
     },
     {
      "titolo": "Succederà questa notte",
@@ -895,8 +981,8 @@
      "interpreti": "Louis Garrel, Jasmine Trinca, Hippolyte Girardot e Angela Finocchiaro",
      "durata": 103,
      "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Succeder%C3%A0_questa_notte",
-     "paese": "Italia"
+     "paese": "Italia",
+     "scheda": "https://it.wikipedia.org/wiki/Succeder%C3%A0_questa_notte"
     },
     {
      "titolo": "Ti presento i Fotter",
@@ -918,8 +1004,8 @@
      "interpreti": "Robert De Niro, Ben Stiller, Ariana Grande e Owen Wilson",
      "durata": 105,
      "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Ti_presento_i_Fotter",
-     "paese": "USA"
+     "paese": "USA",
+     "scheda": "https://it.wikipedia.org/wiki/Ti_presento_i_Fotter"
     }
    ],
    "auto": true,
@@ -965,6 +1051,23 @@
       "2026-12-24": [
        "15:30",
        "17:00"
+      ],
+      "2026-12-25": [
+       "15:45",
+       "18:50",
+       "22:00"
+      ],
+      "2026-12-26": [
+       "14:45",
+       "17:15",
+       "19:30",
+       "22:20"
+      ],
+      "2026-12-27": [
+       "14:45",
+       "17:15",
+       "19:30",
+       "22:15"
       ]
      },
      "versione": "Versione originale (solo ore 19:30)",
@@ -974,8 +1077,41 @@
      "interpreti": "Chris Hemsworth",
      "durata": 150,
      "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday",
-     "paese": "USA"
+     "paese": "USA",
+     "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday"
+    },
+    {
+     "titolo": "Bentornati al Sud",
+     "orari": [],
+     "giorni": {
+      "2026-12-25": [
+       "15:45",
+       "18:00",
+       "20:15",
+       "22:30"
+      ],
+      "2026-12-26": [
+       "15:00",
+       "17:45",
+       "20:00",
+       "22:15"
+      ],
+      "2026-12-27": [
+       "15:00",
+       "17:45",
+       "20:00",
+       "22:20"
+      ]
+     },
+     "versione": "",
+     "genere": "Commedia",
+     "regia": "Luca Miniero",
+     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/ME/5463",
+     "scheda": "https://it.wikipedia.org/wiki/Bentornati_al_Sud",
+     "paese": "Italia",
+     "durata": 90,
+     "anno": 2026,
+     "interpreti": "Claudio Bisio, Valentina Lodovini e Alessandro Siani"
     },
     {
      "titolo": "Dune - Parte tre",
@@ -997,6 +1133,18 @@
       ],
       "2026-12-24": [
        "16:30"
+      ],
+      "2026-12-25": [
+       "18:45",
+       "21:45"
+      ],
+      "2026-12-26": [
+       "18:45",
+       "21:45"
+      ],
+      "2026-12-27": [
+       "18:45",
+       "21:45"
       ]
      },
      "versione": "",
@@ -1006,8 +1154,8 @@
      "interpreti": "Timothée Chalamet e Zendaya",
      "durata": 150,
      "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre",
-     "paese": "USA"
+     "paese": "USA",
+     "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre"
     },
     {
      "titolo": "Hexe - Il regno delle streghe",
@@ -1023,6 +1171,15 @@
       ],
       "2026-12-24": [
        "16:30"
+      ],
+      "2026-12-25": [
+       "15:45"
+      ],
+      "2026-12-26": [
+       "15:30"
+      ],
+      "2026-12-27": [
+       "15:30"
       ]
      },
      "versione": "",
@@ -1032,8 +1189,8 @@
      "interpreti": "Mariasole Pollio, Claudia Pandolfi, Isabella Ferrari e Hailee Steinfeld",
      "durata": 103,
      "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Hexe_-_Il_regno_delle_streghe",
-     "paese": "Stati Uniti"
+     "paese": "USA",
+     "scheda": "https://it.wikipedia.org/wiki/Hexe_-_Il_regno_delle_streghe"
     },
     {
      "titolo": "Il mio nemico immaginario",
@@ -1056,6 +1213,36 @@
      "durata": 97,
      "anno": 2026,
      "paese": "Italia"
+    },
+    {
+     "titolo": "Jumanji: Open World",
+     "orari": [],
+     "giorni": {
+      "2026-12-25": [
+       "17:50",
+       "20:05",
+       "22:35"
+      ],
+      "2026-12-26": [
+       "16:50",
+       "19:50",
+       "22:25"
+      ],
+      "2026-12-27": [
+       "16:50",
+       "19:50",
+       "22:25"
+      ]
+     },
+     "versione": "",
+     "genere": "Avventura, Commedia",
+     "regia": "Jake Kasdan",
+     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/ME/5463",
+     "scheda": "https://it.wikipedia.org/wiki/Jumanji%3A_Open_World",
+     "interpreti": "Jack Black e Kevin Hart",
+     "paese": "Stati Uniti",
+     "durata": 121,
+     "anno": 2026
     },
     {
      "titolo": "La notte delle fragole",
@@ -1081,6 +1268,17 @@
       "2026-12-24": [
        "15:30",
        "17:30"
+      ],
+      "2026-12-25": [
+       "16:45"
+      ],
+      "2026-12-26": [
+       "14:45",
+       "16:45"
+      ],
+      "2026-12-27": [
+       "14:45",
+       "16:45"
       ]
      },
      "versione": "",
@@ -1090,8 +1288,8 @@
      "interpreti": "Valentino Picone, Salvo Ficarra, Anna Foglietta e Vittoria Puccini",
      "durata": 92,
      "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/La_notte_delle_fragole",
-     "paese": "Italia"
+     "paese": "Italia",
+     "scheda": "https://it.wikipedia.org/wiki/La_notte_delle_fragole"
     },
     {
      "titolo": "Nella gioia e nel dolore",
@@ -1113,6 +1311,21 @@
       ],
       "2026-12-24": [
        "16:00"
+      ],
+      "2026-12-25": [
+       "15:45",
+       "18:30",
+       "21:30"
+      ],
+      "2026-12-26": [
+       "15:45",
+       "18:30",
+       "21:30"
+      ],
+      "2026-12-27": [
+       "15:45",
+       "18:30",
+       "21:30"
       ]
      },
      "versione": "",
@@ -1123,6 +1336,37 @@
      "durata": 90,
      "anno": 2026,
      "paese": "Italia"
+    },
+    {
+     "titolo": "Salute!",
+     "orari": [],
+     "giorni": {
+      "2026-12-25": [
+       "15:45",
+       "18:00",
+       "20:25",
+       "22:30"
+      ],
+      "2026-12-26": [
+       "14:45",
+       "17:45",
+       "20:15",
+       "22:30"
+      ],
+      "2026-12-27": [
+       "14:45",
+       "17:45",
+       "20:15",
+       "22:30"
+      ]
+     },
+     "versione": "",
+     "genere": "",
+     "regia": "Riccardo Milani",
+     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/ME/5463",
+     "scheda": "https://it.wikipedia.org/wiki/Salute%21_%28film%29",
+     "paese": "Italia",
+     "anno": 2026
     }
    ],
    "auto": true,
@@ -1170,8 +1414,8 @@
      "interpreti": "Chris Hemsworth",
      "durata": 150,
      "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday",
-     "paese": "USA"
+     "paese": "USA",
+     "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday"
     },
     {
      "titolo": "Bentornati al Sud",
