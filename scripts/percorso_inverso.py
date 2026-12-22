@@ -13,7 +13,11 @@ calendario che il programma sa leggere da solo ogni lunedì:
   - «jsonld»: dati schema.org «Event» con date future nella pagina principale o nelle pagine eventi/mostre/stagione/agenda.
 Scrive dati/percorso_inverso.json: per provincia, i luoghi guardati e i calendari trovati (metodo, indirizzo, eventi futuri).
 Una memoria evita di riguardare un sito già guardato negli ultimi 60 giorni. Le province più povere passano per prime.
-Uso: python3 scripts/percorso_inverso.py [--sigle "mt aq kr"] [--massimo 900] [--rivedi: solo i luoghi già trovati, con i titoli]"""
+Uso: python3 scripts/percorso_inverso.py [--sigle "mt aq kr"] [--massimo 900] [--rivedi: solo i luoghi già trovati, con i titoli]
+     … --accendi [--secco]   22/12/2026: i calendari trovati con almeno 3 eventi futuri diventano lettori (dati/locali_sito.json)
+                             con regole prudenti (voce_lettore) e un registro (dati/fonti_accese.json)
+     … --pausa               22/12/2026: guarda le fonti in pausa (siti di luoghi): non risponde / senza calendario leggibile /
+                             riparata da sola col metodo giusto; stato in dati/salute_fonti.json"""
 import concurrent.futures as CF, datetime, json, os, re, sys, time, urllib.parse
 
 QUI = os.path.dirname(os.path.abspath(__file__))
@@ -37,6 +41,10 @@ def base(u):
 def candidati(sigla, censimento, places, coperti):
     """I luoghi da guardare di una provincia: con sito proprio, non già letti da Events, un dominio una volta sola."""
     visti, out = set(coperti), []
+    quanti = {}   # 22/12/2026: un sito scritto per più luoghi (il comune, la diocesi, l'ufficio turistico) non è il sito di uno solo
+    for x in list(censimento) + list(places):
+        d = dominio((x.get("sito") or "").strip())
+        if d: quanti[d] = quanti.get(d, 0) + 1
     for x in censimento:
         s = (x.get("sito") or "").strip()
         if x.get("coperto") or not s.startswith("http") or NON_SITI.search(s): continue
@@ -49,6 +57,7 @@ def candidati(sigla, censimento, places, coperti):
         if not s.startswith("http") or NON_SITI.search(s) or d in visti: continue
         visti.add(d); out.append({"nome": x.get("nome", ""), "comune": x.get("comune_places", ""), "cat": "places", "sito": s, "da": "places"})
     # prima teatri, luoghi di eventi, musei; poi il resto
+    for x in out: x["quanti"] = quanti.get(dominio(x["sito"]), 1)
     ordine = {"teatro": 0, "evento": 1, "museo": 2, "musica": 3, "places": 4, "cinema": 5, "biblioteca": 6}
     return sorted(out, key=lambda x: ordine.get(x["cat"], 9))
 
@@ -104,13 +113,13 @@ def guarda(luogo, get, oggi):
     try:
         j = json.loads(t or "")
         ev = j.get("events", []) if isinstance(j, dict) else []
-        if ev: trovati.append({"metodo": "tribe", "url": b, "futuri": len(ev),
+        if ev: trovati.append({"metodo": "tribe", "url": b, "futuri": len(ev), "sedi": sedi_tribe(ev),
                                "esempi": [[str(e.get("start_date", ""))[:10], re.sub(r"<[^>]+>", "", str(e.get("title", "")))[:90]] for e in ev[:5]]})
     except ValueError: pass
     for u in (b + "?ical=1", b + "events/?ical=1", b + "eventi/?ical=1"):
         _, t = get(u)
         n = ics_futuri(t, oggi)
-        if n: trovati.append({"metodo": "ics", "url": u, "futuri": n, "esempi": esempi_ics(t, oggi)}); break
+        if n: trovati.append({"metodo": "ics", "url": u, "futuri": n, "sedi": sedi_ics(t, oggi), "esempi": esempi_ics(t, oggi)}); break
     _, t = get(b + "wp-json/wp/v2/types")
     try:
         j = json.loads(t or "")
@@ -127,11 +136,184 @@ def guarda(luogo, get, oggi):
             if ult: trovati.append({"metodo": "wp", "url": u, "futuri": 0, "tipo": tipi[0], "ultima": ult,
                                     "esempi": [[str(s.get("modified", ""))[:10], re.sub(r"<[^>]+>", "", str((s.get("title") or {}).get("rendered", "")))[:90]] for s in sch]})
     except (ValueError, AttributeError): pass
-    for p in [luogo["sito"]] + [b + x for x in PAGINE[1:]]:
+    titolo = ""
+    for i, p in enumerate([luogo["sito"]] + [b + x for x in PAGINE[1:]]):
         _, h = get(p)
+        if i == 0:   # 22/12/2026: il titolo della prima pagina dice di chi è il sito (per accendere da soli solo i calendari giusti)
+            titolo = re.sub(r"\s+", " ", re.sub(r"<[^>]+>", "", (re.search(r"(?is)<title[^>]*>(.*?)</title>", h or "") or [None, ""])[1])).strip()[:120]
         n = eventi_ld(h, oggi)
-        if n: trovati.append({"metodo": "jsonld", "url": p, "futuri": n, "esempi": esempi_ld(h, oggi)}); break
+        if n: trovati.append({"metodo": "jsonld", "url": p, "futuri": n, "sedi": sedi_ld(h, oggi), "esempi": esempi_ld(h, oggi)}); break
+    for t in trovati: t["titolo_sito"] = titolo
     return trovati
+
+
+# ---------- 22/12/2026: accendere da soli i calendari trovati e riparare le fonti in pausa ----------
+# Stefano 11:22: «fai in modo che le fonti siano stabilizzate per ogni provincia e comune, che se ne trovino altre… in modo
+# lineare, economico e con grande qualità». Misura del 22/12: 38 calendari con eventi futuri trovati dal percorso inverso e mai
+# accesi (bisognava accenderli a mano), 218 siti di teatri e locali in pausa (208 non hanno mai dato un evento) senza sapere perché.
+MIN_FUTURI = 3
+ACCESE = os.path.join(R, "dati", "fonti_accese.json")    # registro: che cosa si è acceso o riparato da solo, quando e perché
+SALUTE = os.path.join(R, "dati", "salute_fonti.json")    # perché una fonte in pausa non dà eventi
+STANDARD = ("Il Tacco di Bacco", "Xceed", "Mentelocale", "Giornale –", "Sardegna Turismo", "Songkick", "Zero –", "ATCL", "ERT ")
+GENERICHE = set("""museo musei teatro teatri cinema biblioteca galleria comunale civico civica nazionale provinciale diocesano
+palazzo centro sala auditorium associazione fondazione circolo club arte della delle degli dello nazionali casa villa""".split())
+RUMORE = re.compile(r"(?i)\bchius|riapertur|orari[oe]? di apertura|gita scolastica|\bcors[oi]\b|tesserament|\bscuol[ae]\b")
+ESCLUDI_MISTA = r"(?i)\bcors[oi] (?:di|base|online)\b|laborator|per le scuole|sportello|assemblea|riunione|tesserament|open day|webinar"
+
+
+def _norm(s):
+    import unicodedata
+    return re.sub(r"[^a-z0-9]+", " ", unicodedata.normalize("NFKD", s or "").encode("ascii", "ignore").decode().lower()).strip()
+
+
+def sedi_tribe(ev):
+    import html as _h
+    out = set()
+    for e in ev:
+        v = e.get("venue")
+        if isinstance(v, dict) and str(v.get("venue") or "").strip():
+            out.add(", ".join(_h.unescape(str(v.get(k) or "")).strip() for k in ("venue", "city") if str(v.get(k) or "").strip()))
+    return sorted(out)[:8]
+
+
+def sedi_ics(t, oggi):
+    out = set()
+    for v in re.findall(r"(?s)BEGIN:VEVENT(.*?)END:VEVENT", re.sub(r"\r?\n[ \t]", "", t or "")):
+        d = re.search(r"DTSTART[^:\n]*:(\d{8})", v); l = re.search(r"\nLOCATION[^:\n]*:(.*)", v)
+        if d and d.group(1) >= oggi.replace("-", "") and l and l.group(1).strip(): out.add(l.group(1).replace("\\,", ",").strip()[:80])
+    return sorted(out)[:8]
+
+
+def sedi_ld(h, oggi):
+    out = set()
+    for b in re.findall(r'(?s)<script[^>]+application/ld\+json[^>]*>(.*?)</script>', h or ""):
+        try: x = json.loads(b)
+        except ValueError: continue
+        el = x.get("@graph", [x]) if isinstance(x, dict) else x
+        if isinstance(el, dict): el = [el]
+        for e in el if isinstance(el, list) else []:
+            if isinstance(e, dict) and "Event" in str(e.get("@type", "")) and max(str(e.get("endDate") or ""), str(e.get("startDate") or ""))[:10] >= oggi:
+                loc = e.get("location"); loc = loc[0] if isinstance(loc, list) and loc else loc
+                n = loc.get("name") if isinstance(loc, dict) else (loc if isinstance(loc, str) else "")
+                if n and str(n).strip(): out.add(str(n).strip()[:80])
+    return sorted(out)[:8]
+
+
+def parole_forti(nome, comune=""):
+    via = set(_norm(comune).split())
+    return {w for w in _norm(nome).split() if len(w) >= 4 and w not in GENERICHE and w not in via}
+
+
+TIPI = ("teatro", "museo", "auditorium", "biblioteca", "galleria", "palazzo", "sala", "castello", "fondazione", "centro")
+
+
+def suo(luogo, tr):
+    """Vero se il sito è proprio di quel luogo: una parola forte del nome sta nel dominio, nel titolo della prima pagina o
+    nei luoghi scritti negli eventi. Un nome fatto solo di parole comuni («Teatro Comunale» di Carpi) vale se nel dominio
+    o nel titolo ci sono insieme il tipo e il comune. 22/12/2026: il censimento dà anche siti sbagliati (alla biblioteca di
+    Settimo San Pietro il sito del museo di Sinnai): senza questa conferma un calendario finirebbe sul luogo sbagliato."""
+    nome, comune = luogo.get("nome", ""), luogo.get("comune", "")
+    dom = re.sub(r"[^a-z0-9]", "", dominio(tr.get("url", "")).rsplit(".", 1)[0])
+    tit = set(_norm(tr.get("titolo_sito", "")).split())
+    forti = parole_forti(nome, comune)
+    if forti:
+        return bool(forti & tit) or any(w in dom for w in forti) or any(forti & set(_norm(x).split()) for x in tr.get("sedi", []))
+    tipo = [w for w in _norm(nome).split() if w in TIPI]
+    com = [w for w in _norm(comune).split() if len(w) >= 4]
+    if not tipo or not com: return False
+    return (tipo[0] in dom and any(w in dom for w in com)) or (tipo[0] in tit and all(w in tit for w in com))
+
+
+def voce_lettore(sigla, luogo, tr, oggi, comuni=()):
+    """La voce di dati/locali_sito.json per un calendario trovato, oppure (None, perché no). Regole prudenti (22/12/2026):
+    - mai i cinema (i film li legge la sezione Cinema), mai meno di MIN_FUTURI eventi futuri, mai se gli esempi sono solo
+      chiusure, corsi, gite;
+    - sempre come agenda «mista»: a valle entra solo ciò che si riconosce come spettacolo, mostra o visita
+      (regole_auto.genere_evento, tipo_non_spettacolo), il resto si scarta;
+    - calendario di PIÙ luoghi (più luoghi scritti negli eventi, o sito condiviso da più luoghi): ogni evento va nel luogo
+      scritto nell'evento; se tra i luoghi ci sono altri comuni il comune deve essere scritto, altrimenti vale quello del sito;
+    - calendario di UN luogo: solo se il sito è davvero suo (funzione suo)."""
+    import regole_auto as RA
+    if luogo.get("cat") == "cinema": return None, "programma di un cinema: i film li legge la sezione Cinema"
+    if tr.get("metodo") not in ("tribe", "ics", "jsonld"): return None, f"metodo «{tr.get('metodo')}» senza lettore automatico"
+    if int(tr.get("futuri") or 0) < MIN_FUTURI: return None, f"solo {tr.get('futuri', 0)} eventi futuri (ne servono {MIN_FUTURI})"
+    titoli = [t for _, t in tr.get("esempi", []) if t]
+    if titoli and all(RA.NON_SPETTACOLO.search(t) or RUMORE.search(t) for t in titoli): return None, "negli esempi solo chiusure, corsi, gite o visite"
+    url = base(tr["url"]).rstrip("/") if tr["metodo"] == "tribe" else tr["url"]
+    sedi = [x for x in tr.get("sedi", []) if _norm(x)]
+    v = {"nome": luogo.get("nome", ""), "comune": luogo.get("comune", ""), "url": url, "metodo": tr["metodo"], "misto": True, "escludi": ESCLUDI_MISTA,
+         "nota": f"{oggi}: acceso da solo dal percorso inverso ({tr.get('futuri')} eventi futuri)"}
+    diversi = {_norm(x.split(",")[0]) for x in sedi}
+    if len(diversi) >= 2 or (int(luogo.get("quanti") or 1) >= 2 and sedi):
+        mio = _norm(luogo.get("comune", ""))
+        altri = {_norm(c) for c in comuni} - {mio, ""}
+        fuori = any(_norm(parte) in altri for x in sedi for parte in x.split(",")[1:])
+        v.update({"nome": "Agenda – " + dominio(url), "citta": sigla, "luogo_da_evento": True})
+        if fuori or not mio: v.update({"comune": "", "comune_obbligatorio": True})
+        return v, ""
+    if int(luogo.get("quanti") or 1) >= 2: return None, "sito condiviso da più luoghi e gli eventi non dicono dove sono"
+    if luogo.get("da") != "censimento" and not suo(luogo, tr): return None, "luogo di Places: il sito non porta il suo nome"
+    if not suo(luogo, tr): return None, "non si capisce se il sito è di questo luogo (nome assente da dominio, titolo ed eventi)"
+    return v, ""
+
+
+def accendi(memoria, letti, oggi, comuni_di=None):
+    """Aggiunge a `letti` (dati/locali_sito.json) le voci dei calendari trovati e non ancora letti. Un dominio una volta
+    sola in tutta la guida. Restituisce (accese, saltate): [(sigla, voce)], [(sigla, nome, perché)]."""
+    coperti = {dominio(u) for v in letti.values() for e in v for u in (e["url"] if isinstance(e.get("url"), list) else [e.get("url", "")])}
+    accese, saltate = [], []
+    for sigla, luoghi in memoria.get("province", {}).items():
+        for l in luoghi:
+            buoni = sorted((t for t in l.get("trovati", []) if int(t.get("futuri") or 0) > 0), key=lambda t: -int(t.get("futuri") or 0))
+            if not buoni: continue
+            if dominio(buoni[0]["url"]) in coperti or dominio(l.get("sito")) in coperti: continue
+            v, perche = voce_lettore(sigla, l, buoni[0], oggi, comuni_di(sigla) if comuni_di else ())
+            if not v:
+                saltate.append((sigla, l.get("nome", ""), perche)); continue
+            if any(x["nome"] == v["nome"] for x in letti.get(sigla, [])):
+                saltate.append((sigla, v["nome"], "c'è già un lettore con questo nome")); continue
+            letti.setdefault(sigla, []).append(v); coperti.add(dominio(v["url"])); accese.append((sigla, v))
+    return accese, saltate
+
+
+def da_riparare(letti, pausa):
+    """Le fonti in pausa che sono siti di luoghi (non le famiglie uguali per tutte le province): [(sigla, voce)]."""
+    out = []
+    for sigla, nomi in pausa.items():
+        for v in letti.get(sigla, []):
+            if v.get("nome") in nomi and not v.get("standard") and not str(v.get("nome", "")).startswith(STANDARD) and v.get("metodo") in ("elenco", "jsonld", "ics", "tribe"):
+                out.append((sigla, v))
+    return out
+
+
+def ripara(voce, get, oggi):
+    """Perché una fonte in pausa non dà eventi, e la voce corretta se il sito ha un calendario che il programma sa leggere.
+    → (stato, voce nuova o None). Stati: «non risponde», «riparata», «calendario leggibile, lettore da guardare»,
+    «senza calendario leggibile»."""
+    u0 = voce["url"] if isinstance(voce.get("url"), str) else (voce.get("url") or [""])[0]
+    _, h = get(base(u0))
+    if not h:
+        _, h = get(u0)
+        if not h: return "non risponde", None
+    tr = [t for t in guarda({"sito": u0}, get, oggi) if t.get("metodo") in ("tribe", "ics", "jsonld") and int(t.get("futuri") or 0) >= 2]
+    if not tr: return "senza calendario leggibile", None
+    t = max(tr, key=lambda t: int(t["futuri"]))
+    url = base(t["url"]).rstrip("/") if t["metodo"] == "tribe" else t["url"]
+    if t["metodo"] == voce.get("metodo") and dominio(url) == dominio(u0) and url.rstrip("/") == u0.rstrip("/"):
+        return "calendario leggibile, lettore da guardare", None
+    nuova = {k: v for k, v in voce.items() if k not in ("scopri", "link", "pagine", "url_trovato")}
+    nuova.update({"metodo": t["metodo"], "url": url,
+                  "nota_riparata": f"{oggi}: da «{voce.get('metodo')}» {u0} a «{t['metodo']}» ({t['futuri']} eventi futuri), riparata da sola"})
+    return "riparata", nuova
+
+
+def segna_salute(salute, sigla, nome, stato, oggi):
+    """Tiene per ogni fonte in pausa lo stato e da quando: «non risponde» tre volte di fila = sito da togliere (lo decide Stefano)."""
+    v = salute.setdefault(sigla, {}).get(nome) or {}
+    if v.get("stato") == stato: v = dict(v, visto=oggi, volte=int(v.get("volte", 1)) + (0 if v.get("visto") == oggi else 1))
+    else: v = {"stato": stato, "dal": oggi, "visto": oggi, "volte": 1}
+    salute[sigla][nome] = v
+    return v
 
 
 if __name__ == "__main__":
@@ -152,6 +334,57 @@ if __name__ == "__main__":
     try: coperti |= {dominio(m["url"]) for v in json.load(open(os.path.join(R, "dati", "musei_sito.json"), encoding="utf-8")).values() if isinstance(v, list) for m in v}
     except (OSError, ValueError): pass
 
+    def get(u):
+        if not LS.permesso(u): return 0, ""
+        try: return LS.get(u)
+        except Exception: return 0, ""
+
+    def _scrivi(p, d):
+        json.dump(d, open(p, "w", encoding="utf-8"), ensure_ascii=False, indent=1); open(p, "a").write("\n")
+
+    def _registro(righe):
+        try: reg = json.load(open(ACCESE, encoding="utf-8"))
+        except (OSError, ValueError): reg = []
+        _scrivi(ACCESE, reg + righe)
+
+    if "--pausa" in a:   # perché le fonti in pausa non danno eventi; chi ha un calendario leggibile si ripara da sola
+        PL, PR = os.path.join(R, "dati", "fonti_in_pausa.json"), os.path.join(R, "dati", "resa_fonti.json")
+        pausa = json.load(open(PL, encoding="utf-8")); resa = json.load(open(PR, encoding="utf-8"))
+        try: salute = json.load(open(SALUTE, encoding="utf-8"))
+        except (OSError, ValueError): salute = {}
+        lavoro = [(s, v) for s, v in da_riparare(letti, pausa) if not sigle or s in sigle][:massimo]
+        print(f"fonti in pausa da guardare: {len(lavoro)}", flush=True)
+        conti, righe = {}, []
+        with CF.ThreadPoolExecutor(max_workers=12) as ex:
+            for (s, v), (stato, nuova) in zip(lavoro, ex.map(lambda sv: ripara(sv[1], get, oggi), lavoro)):
+                conti[stato] = conti.get(stato, 0) + 1
+                segna_salute(salute, s, v["nome"], stato, oggi)
+                if nuova:
+                    letti[s][letti[s].index(v)] = nuova
+                    resa.get(s, {}).pop(v["nome"], None)   # storia azzerata: al prossimo giro si rilegge col metodo nuovo
+                    if v["nome"] in pausa.get(s, []): pausa[s].remove(v["nome"])
+                    righe.append({"quando": oggi, "sigla": s, "nome": v["nome"], "che": "riparata", "metodo": nuova["metodo"], "url": nuova["url"], "nota": nuova["nota_riparata"]})
+                    print(f"  riparata {s} {v['nome']}: {nuova['nota_riparata']}", flush=True)
+        _scrivi(SALUTE, salute); _scrivi(os.path.join(R, "dati", "locali_sito.json"), letti); _scrivi(PL, pausa); _scrivi(PR, resa)
+        if righe: _registro(righe)
+        print("salute delle fonti in pausa: " + ", ".join(f"{k} {n}" for k, n in sorted(conti.items(), key=lambda x: -x[1])))
+        sys.exit(0)
+
+    if "--accendi" in a:   # i calendari trovati con eventi futuri diventano lettori (dati/locali_sito.json), con il registro
+        accese, saltate = accendi(memoria, letti, oggi, LS.comuni_di)
+        if "--se-permesso" in a:   # su main le fonti nuove si accendono da sole solo se Stefano ha detto sì (dati/orchestra.json)
+            try: permesso = bool(json.load(open(os.path.join(R, "dati", "orchestra.json"), encoding="utf-8")).get("accendi_da_sole"))
+            except (OSError, ValueError): permesso = False
+            if not permesso:
+                a.append("--secco"); print("accensione: solo elenco (manca il sì di Stefano in dati/orchestra.json)")
+        for s, v in accese: print(f"  accesa {s} {v['nome']} [{v['metodo']}] {v['url']}" + (" (agenda di più luoghi)" if v.get("luogo_da_evento") else ""))
+        for s, n, perche in saltate: print(f"  non accesa {s} {n}: {perche}")
+        if accese and "--secco" not in a:
+            _scrivi(os.path.join(R, "dati", "locali_sito.json"), letti)
+            _registro([{"quando": oggi, "sigla": s, "nome": v["nome"], "che": "accesa", "metodo": v["metodo"], "url": v["url"], "nota": v["nota"]} for s, v in accese])
+        print(f"percorso inverso, accensione: {len(accese)} fonti accese, {len(saltate)} lasciate (col perché)")
+        sys.exit(0)
+
     def povertà(s):   # le province più povere prima: mostre + spettacoli già in guida
         cart = CC.TUTTE[s][1].strip("./")   # Bologna sta nella cartella principale (15/12: prima risultava «vuota» e passava prima)
         n = 0
@@ -171,12 +404,15 @@ if __name__ == "__main__":
     lavoro = lavoro[:massimo]
     if rivedi:
         lavoro = [(s, {k: v for k, v in x.items() if k not in ("trovati", "visto")}) for s, el in memoria["province"].items() for x in el]
+        conti = {}   # 22/12/2026: quanti luoghi (censimento e Places, tutta Italia) hanno lo stesso sito
+        for s in attive:
+            try: cen = json.load(open(os.path.join(R, "dati", "censimento_luoghi", s + ".json"), encoding="utf-8")).get("luoghi", [])
+            except (OSError, ValueError): cen = []
+            for y in list(cen) + list(places.get(s, [])):
+                d = dominio((y.get("sito") or "").strip())
+                if d: conti[d] = conti.get(d, 0) + 1
+        for _, x in lavoro: x["quanti"] = max(1, conti.get(dominio(x["sito"]), 1))
     print(f"percorso inverso: {len(lavoro)} siti da guardare ({len(ordine)} province)", flush=True)
-
-    def get(u):
-        if not LS.permesso(u): return 0, ""
-        try: return LS.get(u)
-        except Exception: return 0, ""
 
     def uno(sx):
         s, x = sx

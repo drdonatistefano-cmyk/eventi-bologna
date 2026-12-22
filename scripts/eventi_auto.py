@@ -817,7 +817,8 @@ def mentelocale_schede(conf):
     pagine = MI.di_provincia(MI.carica(), m.group(1)) if m else []
     if not pagine: return []
     c = {k: v for k, v in base.items() if k not in ("link", "max", "url")}
-    c.update({"nome": "Mentelocale – schede degli ultimi mesi", "metodo": "jsonld", "url": pagine, "misto": True})
+    c.update({"nome": "Mentelocale – schede degli ultimi mesi", "metodo": "jsonld", "url": pagine, "misto": True,
+              "schede": True})   # 22/12/2026: ogni indirizzo è la pagina di un evento → memoria delle pagine (locali_sito.pagina_evento)
     return [c]
 
 
@@ -852,6 +853,7 @@ def siti_locali():
         nostri = sum(1 for e in ev if e["luogo"] == luogo and (e.get("fino") or e["data"]) >= OGGI)
         rep[c["nome"] + ("" if c["nome"] not in rep else " (2)")] = {"sul_sito": len(evs), "in_guida": nostri, "aggiunti": n, "esito": esito, "secondi": round(time.time() - t0)}
     R["fonti"]["siti dei locali"] = rep
+    R["memoria_pagine"] = dict(LS.CONTI)   # 22/12/2026: pagine di eventi prese dal sito, dalla memoria, salvate dalla memoria (sito giù)
 
 
 

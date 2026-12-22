@@ -1,180 +1,530 @@
 [
  {
-  "nome": "ER Turismo: pagina open data (link alla documentazione)",
+  "nome": "OpenCity Trentino Cultura: eventi futuri (due modi di chiedere le date)",
   "passi": [
    {
-    "url": "https://emiliaromagnaturismo.it/it/open-data",
-    "trova": "href=\"([^\"]*(?:opendata|open-data|github|swagger|apidoc|/api/|docs)[^\"]*)\""
+    "url": "https://www.cultura.trentino.it/api/opendata/v2/content/search/classes%20%5Bevent%5D%20and%20calendar%5B%5D%20%3D%20%5B2026-12-22%2C2027-03-22%5D%20sort%20%5Bfrom_time%3D%3Easc%5D%20limit%202",
+    "cerca": "\"data\":{\"ita-IT\"",
+    "lungo": 7000,
+    "volte": 1,
+    "trova": "\"totalCount\":(\\d+)"
+   },
+   {
+    "url": "https://www.cultura.trentino.it/api/opendata/v2/content/search/classes%20%5Bevent%5D%20and%20from_time%20range%20%5B2026-12-22%2C2027-03-22%5D%20sort%20%5Bfrom_time%3D%3Easc%5D%20limit%202",
+    "trova": "\"totalCount\":(\\d+)|\"from_time\":\"([^\"]+)\""
+   },
+   {
+    "url": "https://www.cultura.trentino.it/api/opendata/v2/content/search/classes%20%5Bevent%5D%20and%20calendar%5B%5D%20%3D%20%5B2026-12-22%2C2027-03-22%5D%20sort%20%5Bfrom_time%3D%3Easc%5D%20limit%202",
+    "cerca": "\"comune\"",
+    "lungo": 900,
+    "volte": 1
+   },
+   {
+    "url": "https://www.cultura.trentino.it/api/opendata/v2/content/search/classes%20%5Bevent%5D%20and%20calendar%5B%5D%20%3D%20%5B2026-12-22%2C2027-03-22%5D%20sort%20%5Bfrom_time%3D%3Easc%5D%20limit%202",
+    "cerca": "\"geo\"",
+    "lungo": 600,
+    "volte": 1
    }
   ]
  },
  {
-  "nome": "ER Turismo: indirizzi provati",
+  "nome": "Open Data Hub Alto Adige: campi di un evento e argomenti",
   "passi": [
    {
-    "url": "https://emiliaromagnaturismo.it/opendata/v1/events?limit=3",
-    "cerca": "title",
+    "url": "https://tourism.api.opendatahub.com/v1/Event?pagenumber=1&pagesize=1&begindate=2026-12-22&language=it&active=true&odhactive=true",
+    "trova": "\"([A-Za-z_@][A-Za-z_0-9@.]*)\":",
+    "trovati_max": 4000
+   },
+   {
+    "url": "https://tourism.api.opendatahub.com/v1/Event?pagenumber=1&pagesize=1&begindate=2026-12-22&language=it&active=true&odhactive=true&sort=upcoming",
+    "cerca": "\"DateBegin\"",
+    "lungo": 500,
     "volte": 1
    },
    {
-    "url": "https://emiliaromagnaturismo.it/opendata/events?limit=3",
-    "cerca": "title",
+    "url": "https://tourism.api.opendatahub.com/v1/Event?pagenumber=1&pagesize=1&begindate=2026-12-22&language=it&active=true&odhactive=true",
+    "cerca": "\"ContactInfos\"",
+    "lungo": 900,
     "volte": 1
    },
    {
-    "url": "https://emiliaromagnaturismo.it/api/opendata/v1/events",
-    "cerca": "title",
+    "url": "https://tourism.api.opendatahub.com/v1/Event?pagenumber=1&pagesize=1&begindate=2026-12-22&language=it&active=true&odhactive=true",
+    "cerca": "\"TopicRIDs\"",
+    "lungo": 600,
+    "volte": 1
+   },
+   {
+    "url": "https://tourism.api.opendatahub.com/v1/Event?pagenumber=1&pagesize=1&begindate=2026-12-22&language=it&active=true&odhactive=true",
+    "cerca": "\"EventLocation",
+    "lungo": 600,
+    "volte": 1
+   },
+   {
+    "url": "https://tourism.api.opendatahub.com/v1/EventTopics?language=it",
+    "trova": "\"Id\":\\s*\"([^\"]+)\"|\"it\":\\s*\"([^\"]+)\"",
+    "trovati_max": 3000
+   }
+  ]
+ },
+ {
+  "nome": "Plone io-Comune https://www.comune.re.it: evento intero e campi",
+  "passi": [
+   {
+    "url": "https://www.comune.re.it/++api++/@search?portal_type=Event&end.query=2026-12-22&end.range=min&sort_on=start&b_size=1&fullobjects=1",
+    "trova": "\"([A-Za-z_@][A-Za-z_0-9@.]*)\":",
+    "trovati_max": 5000,
+    "cerca": "\"luoghi_correlati\"",
+    "lungo": 1300,
+    "volte": 1
+   },
+   {
+    "url": "https://www.comune.re.it/++api++/@search?portal_type=Event&end.query=2026-12-22&end.range=min&sort_on=start&b_size=1&fullobjects=1",
+    "cerca": "\"nome_sede\"",
+    "lungo": 700,
+    "volte": 1
+   },
+   {
+    "url": "https://www.comune.re.it/++api++/@search?portal_type=Event&end.query=2026-12-22&end.range=min&sort_on=start&b_size=2&metadata_fields=_all",
+    "trova": "\"items_total\":\\s*(\\d+)|\"start\":\\s*\"([^\"]+)\"|\"@id\":\\s*\"([^\"]+)\"",
+    "trovati_max": 1500
+   }
+  ]
+ },
+ {
+  "nome": "Plone io-Comune https://www.comune.imola.bo.it: evento intero e campi",
+  "passi": [
+   {
+    "url": "https://www.comune.imola.bo.it/++api++/@search?portal_type=Event&end.query=2026-12-22&end.range=min&sort_on=start&b_size=1&fullobjects=1",
+    "trova": "\"([A-Za-z_@][A-Za-z_0-9@.]*)\":",
+    "trovati_max": 5000,
+    "cerca": "\"luoghi_correlati\"",
+    "lungo": 1300,
+    "volte": 1
+   },
+   {
+    "url": "https://www.comune.imola.bo.it/++api++/@search?portal_type=Event&end.query=2026-12-22&end.range=min&sort_on=start&b_size=1&fullobjects=1",
+    "cerca": "\"nome_sede\"",
+    "lungo": 700,
+    "volte": 1
+   },
+   {
+    "url": "https://www.comune.imola.bo.it/++api++/@search?portal_type=Event&end.query=2026-12-22&end.range=min&sort_on=start&b_size=2&metadata_fields=_all",
+    "trova": "\"items_total\":\\s*(\\d+)|\"start\":\\s*\"([^\"]+)\"|\"@id\":\\s*\"([^\"]+)\"",
+    "trovati_max": 1500
+   }
+  ]
+ },
+ {
+  "nome": "Plone io-Comune https://www.comune.bologna.it: evento intero e campi",
+  "passi": [
+   {
+    "url": "https://www.comune.bologna.it/++api++/@search?portal_type=Event&end.query=2026-12-22&end.range=min&sort_on=start&b_size=1&fullobjects=1",
+    "trova": "\"([A-Za-z_@][A-Za-z_0-9@.]*)\":",
+    "trovati_max": 5000,
+    "cerca": "\"luoghi_correlati\"",
+    "lungo": 1300,
+    "volte": 1
+   },
+   {
+    "url": "https://www.comune.bologna.it/++api++/@search?portal_type=Event&end.query=2026-12-22&end.range=min&sort_on=start&b_size=1&fullobjects=1",
+    "cerca": "\"nome_sede\"",
+    "lungo": 700,
+    "volte": 1
+   },
+   {
+    "url": "https://www.comune.bologna.it/++api++/@search?portal_type=Event&end.query=2026-12-22&end.range=min&sort_on=start&b_size=2&metadata_fields=_all",
+    "trova": "\"items_total\":\\s*(\\d+)|\"start\":\\s*\"([^\"]+)\"|\"@id\":\\s*\"([^\"]+)\"",
+    "trovati_max": 1500
+   }
+  ]
+ },
+ {
+  "nome": "Comune col modello nazionale (WordPress) https://comune.sondrio.it",
+  "passi": [
+   {
+    "url": "https://comune.sondrio.it/wp-json/wp/v2/types",
+    "trova": "\"rest_base\":\"([^\"]+)\"",
+    "trovati_max": 800
+   },
+   {
+    "url": "https://comune.sondrio.it/wp-json/wp/v2/evento?per_page=1",
+    "trova": "\"([A-Za-z_@][A-Za-z_0-9@.]*)\":",
+    "trovati_max": 2500
+   },
+   {
+    "url": "https://comune.sondrio.it/wp-json/wp/v2/eventi?per_page=1",
+    "trova": "\"([A-Za-z_@][A-Za-z_0-9@.]*)\":",
+    "trovati_max": 2500
+   },
+   {
+    "url": "https://comune.sondrio.it/vivere-il-comune/eventi/",
+    "trova": "href=\"(https?://[^\"]+/(?:evento|eventi)/[^\"/?#]+/?)\"",
+    "trovati_max": 1500,
+    "segui": 2,
+    "cerca_dopo": [
+     "<h1",
+     "id=\"luogo\"",
+     "date-e-orari",
+     "application/ld+json",
+     "point-list"
+    ],
+    "lungo": 1400
+   }
+  ]
+ },
+ {
+  "nome": "Comune col modello nazionale (WordPress) https://comune.benevento.it",
+  "passi": [
+   {
+    "url": "https://comune.benevento.it/wp-json/wp/v2/types",
+    "trova": "\"rest_base\":\"([^\"]+)\"",
+    "trovati_max": 800
+   },
+   {
+    "url": "https://comune.benevento.it/wp-json/wp/v2/evento?per_page=1",
+    "trova": "\"([A-Za-z_@][A-Za-z_0-9@.]*)\":",
+    "trovati_max": 2500
+   },
+   {
+    "url": "https://comune.benevento.it/wp-json/wp/v2/eventi?per_page=1",
+    "trova": "\"([A-Za-z_@][A-Za-z_0-9@.]*)\":",
+    "trovati_max": 2500
+   },
+   {
+    "url": "https://comune.benevento.it/vivere-il-comune/eventi/",
+    "trova": "href=\"(https?://[^\"]+/(?:evento|eventi)/[^\"/?#]+/?)\"",
+    "trovati_max": 1500,
+    "segui": 2,
+    "cerca_dopo": [
+     "<h1",
+     "id=\"luogo\"",
+     "date-e-orari",
+     "application/ld+json",
+     "point-list"
+    ],
+    "lungo": 1400
+   }
+  ]
+ },
+ {
+  "nome": "Comune col modello nazionale (WordPress) https://comune.chieti.it",
+  "passi": [
+   {
+    "url": "https://comune.chieti.it/wp-json/wp/v2/types",
+    "trova": "\"rest_base\":\"([^\"]+)\"",
+    "trovati_max": 800
+   },
+   {
+    "url": "https://comune.chieti.it/wp-json/wp/v2/evento?per_page=1",
+    "trova": "\"([A-Za-z_@][A-Za-z_0-9@.]*)\":",
+    "trovati_max": 2500
+   },
+   {
+    "url": "https://comune.chieti.it/wp-json/wp/v2/eventi?per_page=1",
+    "trova": "\"([A-Za-z_@][A-Za-z_0-9@.]*)\":",
+    "trovati_max": 2500
+   },
+   {
+    "url": "https://comune.chieti.it/vivere-il-comune/eventi/",
+    "trova": "href=\"(https?://[^\"]+/(?:evento|eventi)/[^\"/?#]+/?)\"",
+    "trovati_max": 1500,
+    "segui": 2,
+    "cerca_dopo": [
+     "<h1",
+     "id=\"luogo\"",
+     "date-e-orari",
+     "application/ld+json",
+     "point-list"
+    ],
+    "lungo": 1400
+   }
+  ]
+ },
+ {
+  "nome": "Comune col modello nazionale (WordPress) https://comune.biella.it",
+  "passi": [
+   {
+    "url": "https://comune.biella.it/wp-json/wp/v2/types",
+    "trova": "\"rest_base\":\"([^\"]+)\"",
+    "trovati_max": 800
+   },
+   {
+    "url": "https://comune.biella.it/wp-json/wp/v2/evento?per_page=1",
+    "trova": "\"([A-Za-z_@][A-Za-z_0-9@.]*)\":",
+    "trovati_max": 2500
+   },
+   {
+    "url": "https://comune.biella.it/wp-json/wp/v2/eventi?per_page=1",
+    "trova": "\"([A-Za-z_@][A-Za-z_0-9@.]*)\":",
+    "trovati_max": 2500
+   },
+   {
+    "url": "https://comune.biella.it/vivere-il-comune/eventi/",
+    "trova": "href=\"(https?://[^\"]+/(?:evento|eventi)/[^\"/?#]+/?)\"",
+    "trovati_max": 1500,
+    "segui": 2,
+    "cerca_dopo": [
+     "<h1",
+     "id=\"luogo\"",
+     "date-e-orari",
+     "application/ld+json",
+     "point-list"
+    ],
+    "lungo": 1400
+   }
+  ]
+ },
+ {
+  "nome": "Comune Municipium https://www.comune.monza.it",
+  "passi": [
+   {
+    "url": "https://www.comune.monza.it/it/events",
+    "trova": "href=\"((?:https?://[^\"]+)?/it/eventi/[^\"?#]+)\"",
+    "trovati_max": 1500,
+    "segui": 2,
+    "cerca_dopo": [
+     "<h1",
+     "application/ld+json",
+     "Luogo",
+     "Quando",
+     "Dove",
+     "startDate",
+     "__NEXT_DATA__"
+    ],
+    "lungo": 1300,
+    "cerca": "/it/eventi/",
     "volte": 1
    }
   ]
  },
  {
-  "nome": "Open Data Hub Alto Adige: eventi",
+  "nome": "Comune Municipium https://www.comune.aosta.it",
   "passi": [
    {
-    "url": "https://tourism.api.opendatahub.com/v1/Event?pagenumber=1&pagesize=2&begindate=2026-12-22&language=it&active=true&odhactive=true",
-    "cerca": "TotalResults",
+    "url": "https://www.comune.aosta.it/it/events",
+    "trova": "href=\"((?:https?://[^\"]+)?/it/eventi/[^\"?#]+)\"",
+    "trovati_max": 1500,
+    "segui": 2,
+    "cerca_dopo": [
+     "<h1",
+     "application/ld+json",
+     "Luogo",
+     "Quando",
+     "Dove",
+     "startDate",
+     "__NEXT_DATA__"
+    ],
+    "lungo": 1300,
+    "cerca": "/it/eventi/",
+    "volte": 1
+   }
+  ]
+ },
+ {
+  "nome": "Comune Municipium https://www.comune.teramo.it",
+  "passi": [
+   {
+    "url": "https://www.comune.teramo.it/it/events",
+    "trova": "href=\"((?:https?://[^\"]+)?/it/eventi/[^\"?#]+)\"",
+    "trovati_max": 1500,
+    "segui": 2,
+    "cerca_dopo": [
+     "<h1",
+     "application/ld+json",
+     "Luogo",
+     "Quando",
+     "Dove",
+     "startDate",
+     "__NEXT_DATA__"
+    ],
+    "lungo": 1300,
+    "cerca": "/it/eventi/",
+    "volte": 1
+   }
+  ]
+ },
+ {
+  "nome": "Comune Municipium https://www.comune.savona.it",
+  "passi": [
+   {
+    "url": "https://www.comune.savona.it/it/events",
+    "trova": "href=\"((?:https?://[^\"]+)?/it/eventi/[^\"?#]+)\"",
+    "trovati_max": 1500,
+    "segui": 2,
+    "cerca_dopo": [
+     "<h1",
+     "application/ld+json",
+     "Luogo",
+     "Quando",
+     "Dove",
+     "startDate",
+     "__NEXT_DATA__"
+    ],
+    "lungo": 1300,
+    "cerca": "/it/eventi/",
+    "volte": 1
+   }
+  ]
+ },
+ {
+  "nome": "Date sbagliate: Teatro Comunale di Carpi",
+  "passi": [
+   {
+    "url": "https://teatrocarpi.it/spettacoli/prima-del-temporale/",
+    "cerca": "<h1",
+    "lungo": 3500,
     "volte": 1
    },
    {
-    "url": "https://tourism.api.opendatahub.com/v1/Event?pagenumber=1&pagesize=2&begindate=2026-12-22&language=it&fields=Id,Detail.it.Title,DateBegin,DateEnd,LocationInfo.MunicipalityInfo.Name.it,LicenseInfo,Topics,EventDate,ContactInfos.it.CompanyName,Latitude,Longitude",
-    "cerca": "LicenseInfo",
+    "url": "https://teatrocarpi.it/spettacoli/prima-del-temporale/",
+    "cerca": "dicembre",
+    "lungo": 700,
+    "volte": 2
+   },
+   {
+    "url": "https://teatrocarpi.it/spettacoli/prima-del-temporale/",
+    "cerca": "datetime=",
+    "lungo": 400,
+    "volte": 2
+   },
+   {
+    "url": "https://teatrocarpi.it/spettacoli/prima-del-temporale/",
+    "cerca": "giugno",
+    "lungo": 500,
+    "volte": 2
+   },
+   {
+    "url": "https://teatrocarpi.it/",
+    "trova": "href=\"(https://teatrocarpi\\.it/spettacoli/[^\"]+)\"",
+    "trovati_max": 2500
+   }
+  ]
+ },
+ {
+  "nome": "Link sbagliati: Ravenna Teatro",
+  "passi": [
+   {
+    "url": "https://ravennateatro.com/spettacoli/morte-di-arpagone/",
+    "cerca": "eventbrite",
+    "lungo": 500,
+    "volte": 3
+   },
+   {
+    "url": "https://ravennateatro.com/spettacoli/morte-di-arpagone/",
+    "cerca": "<h1",
+    "lungo": 2500,
+    "volte": 1
+   },
+   {
+    "url": "https://ravennateatro.com/spettacoli/morte-di-arpagone/",
+    "cerca": "vivaticket",
+    "lungo": 400,
     "volte": 2
    }
   ]
  },
  {
-  "nome": "Plone io-Comune: API degli eventi",
+  "nome": "Luogo sbagliato: La Piccionaia",
   "passi": [
    {
-    "url": "https://www.comune.modena.it/++api++/@search?portal_type=Event&b_size=3&sort_on=start&sort_order=reverse&metadata_fields=start&metadata_fields=end&metadata_fields=location",
-    "cerca": "items_total",
+    "url": "https://www.piccionaia.org/evento/yule-la-luce-del-natale-mira-famiglie/",
+    "cerca": "<h1",
+    "lungo": 3500,
     "volte": 1
    },
    {
-    "url": "https://www.comune.re.it/++api++/@search?portal_type=Event&b_size=3&sort_on=start&sort_order=reverse&metadata_fields=start&metadata_fields=end&metadata_fields=location",
-    "cerca": "items_total",
+    "url": "https://www.piccionaia.org/evento/yule-la-luce-del-natale-mira-famiglie/",
+    "cerca": "application/ld+json",
+    "lungo": 1500,
     "volte": 1
    },
    {
-    "url": "https://www.comune.ferrara.it/++api++/@search?portal_type=Event&b_size=3&sort_on=start&sort_order=reverse&metadata_fields=start&metadata_fields=end&metadata_fields=location",
-    "cerca": "items_total",
+    "url": "https://www.piccionaia.org/evento/yule-la-luce-del-natale-mira-famiglie/",
+    "cerca": "Mira",
+    "lungo": 400,
+    "volte": 3
+   }
+  ]
+ },
+ {
+  "nome": "Portali con eventi schema.org: Visit Lazio, Oooh, Postoriservato",
+  "passi": [
+   {
+    "url": "https://www.visitlazio.com/eventi/",
+    "cerca": "\"Event\"",
+    "lungo": 1800,
+    "volte": 2,
+    "trova": "\"addressLocality\":\\s*\"([^\"]+)\"",
+    "trovati_max": 2500
+   },
+   {
+    "url": "https://oooh.events/",
+    "cerca": "\"Event\"",
+    "lungo": 1500,
+    "volte": 1,
+    "trova": "href=\"(https://oooh\\.events/[a-z-]+/(?:[a-z-]+/)?)\"",
+    "trovati_max": 2500
+   },
+   {
+    "url": "https://www.postoriservato.it/elenco-date.html?idProductCategory=10",
+    "cerca": "\"Event\"",
+    "lungo": 1500,
+    "volte": 1,
+    "trova": "idProductCategory=(\\d+)[^>]*>([^<]{2,40})<",
+    "trovati_max": 1500
+   }
+  ]
+ },
+ {
+  "nome": "Circuiti teatrali su WordPress: tipi propri",
+  "passi": [
+   {
+    "url": "https://www.claps.lombardia.it/wp-json/wp/v2/ajde_events?per_page=2",
+    "trova": "\"([A-Za-z_@][A-Za-z_0-9@.]*)\":",
+    "trovati_max": 2500,
+    "cerca": "\"link\"",
+    "lungo": 700,
     "volte": 1
    },
    {
-    "url": "https://www.comune.imola.bo.it/++api++/@search?portal_type=Event&b_size=3&sort_on=start&sort_order=reverse&metadata_fields=start&metadata_fields=end&metadata_fields=location",
-    "cerca": "items_total",
+    "url": "https://www.claps.lombardia.it/calendario/",
+    "cerca": "evcal_event_title",
+    "lungo": 1500,
+    "volte": 1,
+    "trova": "data-time=\"([^\"]+)\"|itemprop=.startDate. content=\"([^\"]+)\"",
+    "trovati_max": 800
+   },
+   {
+    "url": "https://www.arteven.it/wp-json/wp/v2/spettacolo?per_page=2",
+    "trova": "\"([A-Za-z_@][A-Za-z_0-9@.]*)\":",
+    "trovati_max": 2500,
+    "cerca": "\"acf\"",
+    "lungo": 1500,
     "volte": 1
    },
    {
-    "url": "https://www.comune.cesena.fc.it/++api++/@search?portal_type=Event&b_size=3&sort_on=start&sort_order=reverse&metadata_fields=start&metadata_fields=end&metadata_fields=location",
-    "cerca": "items_total",
+    "url": "https://teatrostabile.umbria.it/wp-json/wp/v2/_cty_rappresent?per_page=2",
+    "trova": "\"([A-Za-z_@][A-Za-z_0-9@.]*)\":",
+    "trovati_max": 2500,
+    "cerca": "\"title\"",
+    "lungo": 1200,
     "volte": 1
    },
    {
-    "url": "https://www.comune.carpi.mo.it/++api++/@search?portal_type=Event&b_size=3&sort_on=start&sort_order=reverse&metadata_fields=start&metadata_fields=end&metadata_fields=location",
-    "cerca": "items_total",
-    "volte": 1
-   },
-   {
-    "url": "https://www.comune.bologna.it/++api++/@search?portal_type=Event&b_size=3&sort_on=start&sort_order=reverse&metadata_fields=start&metadata_fields=end&metadata_fields=location",
-    "cerca": "items_total",
-    "volte": 1
-   },
-   {
-    "url": "https://www.comune.piacenza.it/++api++/@search?portal_type=Event&b_size=3&sort_on=start&sort_order=reverse&metadata_fields=start&metadata_fields=end&metadata_fields=location",
-    "cerca": "items_total",
-    "volte": 1
-   },
-   {
-    "url": "https://www.comune.ravenna.it/++api++/@search?portal_type=Event&b_size=3&sort_on=start&sort_order=reverse&metadata_fields=start&metadata_fields=end&metadata_fields=location",
-    "cerca": "items_total",
-    "volte": 1
-   },
-   {
-    "url": "https://www.comune.rimini.it/++api++/@search?portal_type=Event&b_size=3&sort_on=start&sort_order=reverse&metadata_fields=start&metadata_fields=end&metadata_fields=location",
-    "cerca": "items_total",
+    "url": "https://teatrostabile.umbria.it/calendario/",
+    "cerca": "<h1",
+    "lungo": 2500,
     "volte": 1
    }
   ]
  },
  {
-  "nome": "OpenCity (Opencontent): API degli eventi",
+  "nome": "ER Turismo: pagina open data in inglese",
   "passi": [
    {
-    "url": "https://www.comune.trento.it/api/opendata/v2/content/search/classes%20%5Bevent%5D%20sort%20%5Bpublished%3D%3Edesc%5D%20limit%203",
-    "cerca": "searchHits",
-    "volte": 1
-   },
-   {
-    "url": "https://www.cultura.trentino.it/api/opendata/v2/content/search/classes%20%5Bevent%5D%20sort%20%5Bpublished%3D%3Edesc%5D%20limit%203",
-    "cerca": "searchHits",
-    "volte": 1
-   },
-   {
-    "url": "https://www.comune.rovereto.tn.it/api/opendata/v2/content/search/classes%20%5Bevent%5D%20sort%20%5Bpublished%3D%3Edesc%5D%20limit%203",
-    "cerca": "searchHits",
-    "volte": 1
-   },
-   {
-    "url": "https://www.comune.riva.tn.it/api/opendata/v2/content/search/classes%20%5Bevent%5D%20sort%20%5Bpublished%3D%3Edesc%5D%20limit%203",
-    "cerca": "searchHits",
-    "volte": 1
-   }
-  ]
- },
- {
-  "nome": "WordPress dei circuiti teatrali: tipi di contenuto",
-  "passi": [
-   {
-    "url": "https://www.amatmarche.net/wp-json/wp/v2/types",
-    "trova": "\"rest_base\":\"([^\"]+)\""
-   },
-   {
-    "url": "https://www.claps.lombardia.it/wp-json/wp/v2/types",
-    "trova": "\"rest_base\":\"([^\"]+)\""
-   },
-   {
-    "url": "https://www.cedacsardegna.it/wp-json/wp/v2/types",
-    "trova": "\"rest_base\":\"([^\"]+)\""
-   },
-   {
-    "url": "https://www.arteven.it/wp-json/wp/v2/types",
-    "trova": "\"rest_base\":\"([^\"]+)\""
-   },
-   {
-    "url": "https://www.toscanaspettacolo.it/wp-json/wp/v2/types",
-    "trova": "\"rest_base\":\"([^\"]+)\""
-   },
-   {
-    "url": "https://piemontedalvivo.it/wp-json/wp/v2/types",
-    "trova": "\"rest_base\":\"([^\"]+)\""
-   },
-   {
-    "url": "https://www.teatropubblicocampano.com/wp-json/wp/v2/types",
-    "trova": "\"rest_base\":\"([^\"]+)\""
-   },
-   {
-    "url": "https://www.teatrostabile.abruzzo.it/wp-json/wp/v2/types",
-    "trova": "\"rest_base\":\"([^\"]+)\""
-   },
-   {
-    "url": "https://teatrostabile.umbria.it/wp-json/wp/v2/types",
-    "trova": "\"rest_base\":\"([^\"]+)\""
-   },
-   {
-    "url": "https://www.visitlazio.com/wp-json/wp/v2/types",
-    "trova": "\"rest_base\":\"([^\"]+)\""
-   }
-  ]
- },
- {
-  "nome": "Wikidata: siti ufficiali dei comuni (codice ISTAT)",
-  "passi": [
-   {
-    "url": "https://query.wikidata.org/sparql?format=json&query=SELECT%20%3Fistat%20%3Fsito%20WHERE%20%7B%20%3Fc%20wdt%3AP635%20%3Fistat%20%3B%20wdt%3AP856%20%3Fsito%20.%20%7D%20LIMIT%2020000",
-    "cerca": "\"sito\"",
-    "volte": 1
+    "url": "https://emiliaromagnaturismo.it/en/open-data",
+    "trova": "href=\"([^\"]*(?:opendata|open-data|swagger|api|github|docs|redoc)[^\"]*)\"",
+    "trovati_max": 2500
    }
   ]
  }

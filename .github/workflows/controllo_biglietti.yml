@@ -1,6 +1,8 @@
 name: Controllo link biglietti
 # Ogni domenica sera controlla che i link dei biglietti degli Spettacoli portino alla data giusta.
-# Non cambia i dati: scrive solo dati/controllo_biglietti.json, che Claude legge il lunedì (AUTOMATICO.md).
+# Scrive dati/controllo_biglietti.json (gli esiti) e, dal 22/12/2026, dati/verifica_link.json (le decisioni: link rotti o
+# che non portano alla data da togliere, date da correggere con quella di chi vende, fonti in quarantena). Le decisioni le
+# applica scripts/aggiorna.py al giro dopo: una regola sola (scripts/verifica_link.py).
 on:
   schedule:
     - cron: "37 20 * * 0"
@@ -22,4 +24,4 @@ jobs:
       - name: Controlla i link
         run: python3 scripts/controlla_biglietti.py
       - name: Salva il risultato
-        run: bash scripts/salva.sh "Controllo link biglietti $(date +%F)" dati/controllo_biglietti.json
+        run: bash scripts/salva.sh "Controllo link biglietti $(date +%F)" dati/controllo_biglietti.json dati/verifica_link.json

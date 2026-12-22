@@ -58,6 +58,103 @@ def get(u, n=1_500_000):
         return u, ""
 
 
+# ---------- 22/12/2026: memoria delle pagine degli eventi ----------
+# Stefano 11:43: «lavora anche sull'ottimizzazione del meccanismo di rilevazione ed aggiornamento». Misura del 22/12: di
+# 11,4 ore-macchina spese in un giro per i siti, più di 9 servono a riaprire una per una le pagine degli stessi eventi già
+# letti al giro prima (elenchi dei siti, giornali Citynews, Mentelocale, Xceed). La pagina di un evento già letto non cambia
+# quasi mai: la si ricorda da 6 a 11 giorni (scaglionati, così non scadono tutte insieme) e a ogni giro si aprono solo
+# l'elenco, sempre fresco (un evento nuovo o tolto si vede subito), e le pagine nuove o scadute. Un evento dei prossimi 3
+# giorni si rilegge comunque ogni giorno e mezzo (annullamenti, tutto esaurito). Se il sito non risponde vale la pagina
+# ricordata (fino a 30 giorni): un sito giù per un giorno non svuota più la guida. La memoria sta in una cartella fuori
+# dall'archivio (variabile ACH_RICORDO, conservata dalla cache gratuita di GitHub fra un giro e l'altro); senza quella
+# cartella tutto funziona come prima.
+import atexit, gzip, hashlib, zlib  # noqa: E402
+RICORDO = os.environ.get("ACH_RICORDO", "")
+RICORDO_GIORNI, RICORDO_VICINO, RICORDO_MAX = 6, 1.5, 30
+CONTI = {"rete": 0, "memoria": 0, "salvagente": 0}
+_IND = {}
+
+
+def _chiave(u):
+    return hashlib.sha1(u.encode("utf-8")).hexdigest()
+
+
+def _file_ricordo(k):
+    return os.path.join(RICORDO, k[:2], k + ".gz")
+
+
+def _indice():
+    """{chiave: [quando letta (secondi), data dell'evento]}: una volta sola, dal file della cartella."""
+    if "v" not in _IND:
+        try: _IND["v"] = json.load(open(os.path.join(RICORDO, "indice.json"), encoding="utf-8"))
+        except (OSError, ValueError): _IND["v"] = {}   # muto: prima volta o file rovinato = memoria vuota, si rilegge dai siti
+        atexit.register(salva_ricordo)
+    return _IND["v"]
+
+
+def salva_ricordo(adesso=None):
+    """Scrive l'indice e toglie le pagine non più rilette da RICORDO_MAX giorni (eventi passati o tolti dai siti)."""
+    if not RICORDO or "v" not in _IND: return 0
+    adesso = adesso or time.time(); tolte = 0
+    for k, v in list(_IND["v"].items()):
+        if adesso - v[0] > RICORDO_MAX * 86400:
+            del _IND["v"][k]; tolte += 1
+            try: os.remove(_file_ricordo(k))
+            except OSError: pass   # muto: file già assente
+    os.makedirs(RICORDO, exist_ok=True)
+    with open(os.path.join(RICORDO, "indice.json.tmp"), "w", encoding="utf-8") as f: json.dump(_IND["v"], f)
+    os.replace(os.path.join(RICORDO, "indice.json.tmp"), os.path.join(RICORDO, "indice.json"))
+    return tolte
+
+
+def _ricordata(k):
+    try:
+        with gzip.open(_file_ricordo(k), "rt", encoding="utf-8") as f: d = json.load(f)
+        return d["f"], d["h"]
+    except (OSError, ValueError, KeyError, EOFError):
+        return None   # muto: copia assente o rovinata = si rilegge dal sito
+
+
+def pagina_evento(u, adesso=None):
+    """Come get(), ma per la pagina di UN evento: se è stata letta da poco la prende dalla memoria (vedi sopra)."""
+    if not RICORDO:
+        CONTI["rete"] += 1
+        return get(u)
+    adesso = adesso or time.time()
+    ind, k = _indice(), _chiave(u)
+    v = ind.get(k)
+    if v:
+        eta = (adesso - v[0]) / 86400
+        fra3 = (datetime.date.fromtimestamp(adesso) + datetime.timedelta(days=3)).isoformat()
+        vicino = bool(v[1]) and datetime.date.fromtimestamp(adesso).isoformat() <= v[1] <= fra3
+        if eta < (RICORDO_VICINO if vicino else RICORDO_GIORNI + zlib.crc32(u.encode("utf-8")) % RICORDO_GIORNI):
+            r = _ricordata(k)
+            if r:
+                CONTI["memoria"] += 1
+                return r
+    CONTI["rete"] += 1
+    f, h = get(u)
+    if h:
+        os.makedirs(os.path.dirname(_file_ricordo(k)), exist_ok=True)
+        with gzip.open(_file_ricordo(k) + ".tmp", "wt", encoding="utf-8") as x: json.dump({"u": u, "f": f, "h": h}, x)
+        os.replace(_file_ricordo(k) + ".tmp", _file_ricordo(k))
+        ind[k] = [adesso, (v or [0, ""])[1]]
+        return f, h
+    if v and (adesso - v[0]) / 86400 < RICORDO_MAX:   # il sito non risponde: vale la copia ricordata
+        r = _ricordata(k)
+        if r:
+            CONTI["salvagente"] += 1
+            return r
+    return f, h
+
+
+def ricorda_data(u, data):
+    """Segna la data dell'evento letto in quella pagina: serve a rileggere più spesso gli eventi vicini."""
+    if RICORDO and data:
+        v = _indice().get(_chiave(u))
+        if v: v[1] = str(data)[:10]
+
+
 def permesso(u):
     p = urllib.parse.urlparse(u); base = f"{p.scheme}://{p.netloc}"
     if base not in _rp:
@@ -257,6 +354,12 @@ def link_biglietti(h, sito):
 
 
 # ---------- metodi ----------
+def sede_tribe(v):
+    """22/12/2026: «Teatro Sperimentale, Ancona» (prima solo il nome): un calendario con più luoghi dice anche il comune."""
+    if not isinstance(v, dict): return ""
+    return ", ".join(html.unescape(str(v.get(k) or "")).strip() for k in ("venue", "city") if str(v.get(k) or "").strip())
+
+
 def m_tribe(c):
     base = c["url"].rstrip("/"); out = []; pag = 1
     while pag <= 10:
@@ -272,7 +375,7 @@ def m_tribe(c):
                         "biglietti": e.get("website") if re.search(BIGL, e.get("website") or "", re.I) else "",
                         "descrizione": testo(e.get("excerpt") or e.get("description") or "")[:300],
                         "categorie": " ".join(x.get("name", "") for x in e.get("categories", [])),
-                        "sede": html.unescape(((e.get("venue") or {}) if isinstance(e.get("venue"), dict) else {}).get("venue", "") or "")})
+                        "sede": sede_tribe(e.get("venue"))})
         if pag >= int(d.get("total_pages") or 1): break
         pag += 1
     return out
@@ -341,14 +444,19 @@ def pagine_calendario(c):
     urls = c["url"] if isinstance(c["url"], list) else [c["url"]]
     if c.get("scopri"):
         urls = [scopri(urls[0], re.compile(c.get("link") or EVLINK, re.I))]; c["url_trovato"] = urls[0]
-    viste = []
+    viste, mute = [], 0
     for u in urls:
+        if mute >= 3: break   # 22/12/2026: tre schede di fila senza risposta = sito giù, non si insiste
         for p in range(1, 1 + int(c.get("pagine", 1))):
             uu = u if p == 1 else (u.rstrip("/") + f"/page/{p}/" if "{p}" not in u else u.replace("{p}", str(p)))
             if "{p}" in u and p == 1: uu = u.replace("{p}", "1")
             if not permesso(uu): continue
-            f, h = get(uu)
-            if not h: break
+            f, h = pagina_evento(uu) if c.get("schede") else get(uu)   # 22/12/2026: «schede» = ogni indirizzo è la pagina di un evento
+            if not h:
+                mute += 1
+                if c.get("schede"): continue   # una scheda che non risponde non ferma le altre
+                break
+            mute = 0
             viste.append((f, h))
     return viste
 
@@ -379,7 +487,7 @@ def m_elenco(c):
     out = []
     for u in links[:int(c.get("max", 60))]:
         if not permesso(u): continue
-        f, h = get(u)
+        f, h = pagina_evento(u)   # 22/12/2026: dalla memoria se letta da poco
         if not h: continue
         jl = [e for e in jsonld(h) if data_iso(e["inizio"])[0]]
         tit = ""
@@ -399,6 +507,7 @@ def m_elenco(c):
         dopo_titolo = testo(h[i1:] if i1 > 0 else h)[:1500]   # per riconoscere la sala nei siti con più sale (opzione «sedi»)
         if jl:
             e = jl[0]; ini, ora = data_iso(e["inizio"]); fin, _ = data_iso(e["fine"])
+            ricorda_data(u, ini)
             out.append({"titolo": e["titolo"] or tit, "data": ini, "fino": fin or ini, "ora": ora, "fonte": f,
                         "biglietti": e["biglietti"] if re.search(BIGL, e["biglietti"], re.I) else link_biglietti(h, sito), "descrizione": testo(e["descrizione"])[:300], "stato": e["stato"], "testo_sala": dopo_titolo, "sede": e.get("sede", ""), "artisti": e.get("artisti", []),
                         "meta": html.unescape((re.search(r'<meta[^>]+(?:property|name)="(?:og:)?description"[^>]+content="([^"]*)"', h) or [None, ""])[1])})
@@ -414,6 +523,7 @@ def m_elenco(c):
         else:
             ini, fin, ora = date_testo(t[:3000])
         if not ini: continue
+        ricorda_data(u, ini)
         dett = ""
         for p in re.findall(r"<p[^>]*>(.*?)</p>", corpo, re.S):
             p = testo(p)
@@ -507,13 +617,14 @@ def m_citynews(c):
     out = []
     for u in links[:int(c.get("max", 150))]:
         if not permesso(u): continue
-        f, h = get(u)
+        f, h = pagina_evento(u)   # 22/12/2026: dalla memoria se letta da poco
         if not h: continue
         tipo = CITYNEWS_TIPI.get((re.search(r"/eventi/tipo/([a-z-]+)/", h) or [None, ""])[1])
         if not tipo: continue   # incontri, mostre, escursioni, mercatini, cinema… o tipo non scritto: non è uno spettacolo
         jl = [e for e in jsonld(h) if data_iso(e["inizio"])[0]]
         if not jl: continue
         e = jl[0]; ini, ora = data_iso(e["inizio"]); fin, _ = data_iso(e["fine"])
+        ricorda_data(u, ini)
         if not ora:
             i1 = h.find("<h1"); t = testo(h[i1:] if i1 > 0 else h)[:2500]
             mo = re.search(r"\b(?:alle|ore)\s+(?:ore\s+)?([01]?\d|2[0-3])[.:]([0-5]\d)\b", t)
@@ -833,7 +944,13 @@ def config(citta, tutte=False):
     r = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
     p = os.path.join(r, "dati", "locali_sito.json")
     conf = json.load(open(p)).get(citta, []) if os.path.exists(p) else []
-    if tutte or os.environ.get("TUTTE_LE_FONTI") == "1" or datetime.date.today().day <= 7: return conf
+    if tutte or os.environ.get("TUTTE_LE_FONTI") == "1": return conf
+    try:   # 22/12/2026: una fonte smentita dalla biglietteria (date sbagliate) resta ferma finché non è sistemata
+        import verifica_link as _VL
+        _dec = _VL.carica()
+        conf = [c for c in conf if not _VL.in_quarantena(c.get("url"), citta, _dec)]
+    except ImportError: pass   # muto: senza il modulo la quarantena non c'è
+    if datetime.date.today().day <= 7: return conf
     try: pausa = set(json.load(open(os.path.join(r, "dati", "fonti_in_pausa.json"))).get(citta, []))
     except Exception: pausa = set()
     return [c for c in conf if c["nome"] not in pausa]

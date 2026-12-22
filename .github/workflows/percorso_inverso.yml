@@ -33,5 +33,15 @@ jobs:
           if [ -n "${{ github.event.inputs.sigle }}" ]; then A="$A --sigle '${{ github.event.inputs.sigle }}'"; fi
           if [ "${{ github.event.inputs.rivedi }}" = "si" ] || [ "${{ github.event_name }}" = "push" ]; then A="$A --rivedi"; fi
           eval python3 -u scripts/percorso_inverso.py $A
+      # 22/12/2026 (Stefano 11:22: «fai in modo che le fonti siano stabilizzate… che se ne trovino altre»): dopo la ricerca,
+      # le fonti in pausa si guardano una per una (perché non danno eventi; chi ha un calendario leggibile si ripara da sola)
+      # e i calendari trovati con eventi futuri diventano lettori. Su main l'accensione scrive solo se c'è il sì di Stefano
+      # in dati/orchestra.json; sui rami di prova scrive sul ramo. Circa 10 minuti, gratis (archivio pubblico).
+      - name: Fonti in pausa (perché non danno eventi, riparazione)
+        continue-on-error: true
+        run: python3 -u scripts/percorso_inverso.py --pausa
+      - name: Accensione dei calendari trovati
+        continue-on-error: true
+        run: python3 -u scripts/percorso_inverso.py --accendi ${{ github.ref_name == 'main' && '--se-permesso' || '' }}
       - name: Salva
-        run: bash scripts/salva.sh "Percorso inverso $(date +%F)" dati/percorso_inverso.json
+        run: bash scripts/salva.sh "Percorso inverso $(date +%F)" dati/percorso_inverso.json dati/locali_sito.json dati/fonti_in_pausa.json dati/resa_fonti.json dati/salute_fonti.json dati/fonti_accese.json

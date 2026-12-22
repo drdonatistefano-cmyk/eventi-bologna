@@ -3,7 +3,8 @@
 di sicurezza (_token), richieste POST, chiamate ajax di WordPress — e stampa dove compare un testo nella risposta.
 Legge dati/sonda.json: [{"nome":..., "passi":[{"url":..., "metodo":"GET|POST", "dati":{...}, "cerca":"testo"}]}]
 Nei dati, il valore «@token» prende il _token dell'ultima pagina letta (Laravel). I biscotti restano fra i passi.
-Non salva niente: serve solo a capire come leggere una fonte prima di scriverne il lettore."""
+Non salva niente: serve solo a capire come leggere una fonte prima di scriverne il lettore.
+22/12/2026: in un passo, «lungo» (quanto testo mostrare), «segui» N con «cerca_dopo» [testi] (apre le prime N pagine trovate)."""
 import http.cookiejar, json, os, re, sys, urllib.parse, urllib.request
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
@@ -31,15 +32,33 @@ def esegui(prova, stampa=print):
         except Exception as ex:
             stampa(f"   {p.get('metodo','GET')} {u[:120]} → errore {str(ex)[:120]}"); ultimo = ""; continue
         stampa(f"   {p.get('metodo','GET')} {u[:120]} → {stato}, {len(ultimo)} caratteri")
+        lungo = int(p.get("lungo", 1500))   # 22/12/2026: quanto testo mostrare dopo il punto trovato
         if p.get("trova"):   # 17/12/2026: tutte le corrispondenze diverse di un'espressione (es. le province di un sito)
             tutte = sorted(set(re.findall(p["trova"], ultimo)))
-            stampa(f"   TROVATI {len(tutte)}: " + " ".join(tutte)[:20000])
+            stampa(f"   TROVATI {len(tutte)}: " + " ".join(tutte)[:int(p.get("trovati_max", 20000))])
         cerca, i = p.get("cerca"), 0
         for _ in range(p.get("volte", 3)):
             if not cerca: break
             j = ultimo.find(cerca, i)
             if j < 0: break
-            stampa("   CAMPIONE " + re.sub(r"\s+", " ", ultimo[max(0, j - 500): j + 1500])); i = j + 1500
+            stampa("   CAMPIONE " + re.sub(r"\s+", " ", ultimo[max(0, j - 500): j + lungo])); i = j + lungo
+        # 22/12/2026 (modello unico dei siti dei comuni): «segui» apre le prime N pagine trovate da «trova» (nell'ordine della
+        # pagina) e mostra il testo intorno a ogni voce di «cerca_dopo»: serve a vedere com'è fatta la scheda di un evento
+        if p.get("segui") and p.get("trova"):
+            ordine = []
+            for x in re.findall(p["trova"], ultimo):
+                if x not in ordine: ordine.append(x)
+            for x in ordine[:int(p["segui"])]:
+                u2 = urllib.parse.urljoin(u, x.replace("\\/", "/"))
+                try:
+                    with op.open(urllib.request.Request(u2, headers={"User-Agent": LS.UA, "Accept-Language": "it-IT,it;q=0.9"}), timeout=40) as r:
+                        h2 = r.read(3_000_000).decode("utf-8", "replace")
+                except Exception as ex:
+                    stampa(f"   SEGUE {u2[:140]} → errore {str(ex)[:100]}"); continue
+                stampa(f"   SEGUE {u2[:140]} → {len(h2)} caratteri")
+                for c2 in p.get("cerca_dopo", []):
+                    j = h2.find(c2)
+                    stampa(f"   DOPO «{c2}» " + (re.sub(r"\s+", " ", h2[max(0, j - 150): j + lungo]) if j >= 0 else "(non c'è)"))
     return ultimo
 
 

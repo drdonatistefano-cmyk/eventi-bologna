@@ -275,6 +275,12 @@ def main():
     out = {"giorno": oggi, "link": len(voci), "esiti": esiti, "per_sito": per_sito, "casi": casi,
            "sport": {"link": len(sport), "esiti": esiti_s, "casi": casi_s}, "cinema": {"link": len(film), "esiti": esiti_c, "casi": casi_c}}
     json.dump(out, open(os.path.join(RADICE, "dati", "controllo_biglietti.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    try:   # 22/12/2026: gli esiti diventano decisioni (link tolti, date corrette, fonti in quarantena): scripts/verifica_link.py
+        import verifica_link as VL
+        dec = VL.aggiorna_file(json.loads(json.dumps(out)), oggi)
+        print(f"decisioni: {len(dec['rotti'])} link rotti, {len(dec['generici'])} che non portano alla data, {len(dec['date'])} date da correggere, {len(dec['quarantena'])} fonti in quarantena")
+    except Exception as ex:
+        print(f"decisioni non aggiornate: {type(ex).__name__} {str(ex)[:120]}")
     print(json.dumps({"link": len(voci), "esiti": esiti, "sport": esiti_s, "cinema": esiti_c}, ensure_ascii=False))
     for s, c in sorted(per_sito.items(), key=lambda x: -sum(x[1].values()))[:25]: print(f"  {s:40} {dict(c)}")
 
