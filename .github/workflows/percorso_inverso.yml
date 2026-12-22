@@ -27,11 +27,41 @@ jobs:
         with: { fetch-depth: 50 }
       - uses: actions/setup-python@v5
         with: { python-version: "3.12" }
+      # 22/12/2026: su un ramo di prova il file dati/prova_percorso.txt dice quali passi fare (parole: rivedi, pausa,
+      # accendi, comuni) e quanti comuni guardare («comuni 1500»); senza il file si fanno tutti. Su main si fanno sempre tutti.
+      - name: Che cosa fare
+        id: fare
+        run: |
+          P="rivedi pausa accendi comuni 2500"
+          if [ "${{ github.event_name }}" = "push" ] && [ -f dati/prova_percorso.txt ]; then P="$(grep -v '^#' dati/prova_percorso.txt | tr '\n' ' ')"; fi
+          echo "passi=$P" >> "$GITHUB_OUTPUT"
+          echo "comuni=$(echo "$P" | grep -oE 'comuni [0-9]+' | grep -oE '[0-9]+' || echo 2500)" >> "$GITHUB_OUTPUT"
+          echo "Passi: $P"
       - name: Percorso inverso
+        if: ${{ github.event_name != 'push' || contains(steps.fare.outputs.passi, 'rivedi') }}
         run: |
           A="--massimo ${{ github.event.inputs.massimo || '900' }}"
           if [ -n "${{ github.event.inputs.sigle }}" ]; then A="$A --sigle '${{ github.event.inputs.sigle }}'"; fi
           if [ "${{ github.event.inputs.rivedi }}" = "si" ] || [ "${{ github.event_name }}" = "push" ]; then A="$A --rivedi"; fi
           eval python3 -u scripts/percorso_inverso.py $A
+      # 22/12/2026 (Stefano 11:22: «fai in modo che le fonti siano stabilizzate… che se ne trovino altre»): dopo la ricerca,
+      # le fonti in pausa si guardano una per una (perché non danno eventi; chi ha un calendario leggibile si ripara da sola)
+      # e i calendari trovati con eventi futuri diventano lettori. Su main l'accensione scrive solo se c'è il sì di Stefano
+      # in dati/orchestra.json; sui rami di prova scrive sul ramo. Circa 10 minuti, gratis (archivio pubblico).
+      - name: Fonti in pausa (perché non danno eventi, riparazione)
+        if: ${{ contains(steps.fare.outputs.passi, 'pausa') }}
+        continue-on-error: true
+        run: python3 -u scripts/percorso_inverso.py --pausa ${{ github.ref_name == 'main' && '--se-permesso' || '' }}
+      - name: Accensione dei calendari trovati e dei comuni del censimento di prima
+        if: ${{ contains(steps.fare.outputs.passi, 'accendi') }}
+        continue-on-error: true
+        run: python3 -u scripts/percorso_inverso.py --accendi ${{ github.ref_name == 'main' && '--se-permesso' || '' }}
+      # 22/12/2026 (Stefano 11:22: «fonti stabilizzate per ogni provincia e comune»): censimento dei siti dei comuni, le
+      # province più povere prima; un sito già guardato non si riguarda per 60 giorni. I comuni trovati oggi si accendono
+      # al giro dopo (passo sopra), così tra il censimento e l'accensione c'è una settimana per guardarli.
+      - name: Censimento dei siti dei comuni
+        if: ${{ contains(steps.fare.outputs.passi, 'comuni') }}
+        continue-on-error: true
+        run: python3 -u scripts/percorso_inverso.py --comuni --massimo ${{ steps.fare.outputs.comuni }}
       - name: Salva
-        run: bash scripts/salva.sh "Percorso inverso $(date +%F)" dati/percorso_inverso.json
+        run: bash scripts/salva.sh "Percorso inverso $(date +%F)" dati/percorso_inverso.json dati/locali_sito.json dati/fonti_in_pausa.json dati/resa_fonti.json dati/salute_fonti.json dati/fonti_accese.json dati/comuni_siti.json dati/agende_comuni.json

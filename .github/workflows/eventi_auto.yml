@@ -24,6 +24,7 @@ on:
 permissions:
   contents: write
   issues: write
+  actions: write   # 22/12/2026: per togliere le copie vecchie della memoria delle pagine (cache)
 concurrency:
   group: eventi-auto-${{ github.ref }}
   cancel-in-progress: false
@@ -87,10 +88,26 @@ jobs:
         continue-on-error: true
         uses: actions/download-artifact@v4
         with: { name: aperture, path: dati }
+      # 22/12/2026 (Stefano 11:43: «lavora anche sull'ottimizzazione del meccanismo di rilevazione ed aggiornamento»):
+      # memoria delle pagine degli eventi (scripts/locali_sito.py, pagina_evento). La cartella .ricordo passa da un giro
+      # all'altro con la cache di GitHub, gratuita; se manca, il giro legge tutto dai siti come prima.
+      - name: Memoria delle pagine già lette (riprende quella del giro prima)
+        uses: actions/cache/restore@v4
+        with:
+          path: .ricordo
+          key: ricordo-${{ matrix.sigla }}-${{ github.run_id }}
+          restore-keys: ricordo-${{ matrix.sigla }}-
       - name: Leggi ${{ matrix.sigla }}
         id: l
         continue-on-error: true
+        env: { ACH_RICORDO: ".ricordo" }
         run: python3 scripts/eventi_auto.py ${{ matrix.sigla }} ${{ inputs.prova && '--prova' || '' }}
+      - name: Memoria delle pagine (la conserva per il prossimo giro)
+        if: ${{ always() && hashFiles('.ricordo/indice.json') != '' }}
+        uses: actions/cache/save@v4
+        with:
+          path: .ricordo
+          key: ricordo-${{ matrix.sigla }}-${{ github.run_id }}
       - name: Prepara i file della città
         env: { S: "${{ matrix.sigla }}", ESITO: "${{ steps.l.outcome }}" }
         run: |
@@ -132,6 +149,11 @@ jobs:
       - name: Salva il risultato
         env: { RIUNISCI: "python3 scripts/unisci_auto.py /tmp/arrivi && python3 scripts/descrizioni.py --dai-fatti && python3 scripts/resa_fonti.py && python3 scripts/permanenti_places.py && echo ' dati/resa_fonti.json dati/fonti_in_pausa.json dati/permanenti_places.json' >> /tmp/file_da_salvare.txt" }
         run: bash scripts/salva.sh "Eventi e mostre automatici $(date +%F)" $(cat /tmp/file_da_salvare.txt)
+      - name: Memoria delle pagine, pulizia (resta solo la copia più recente di ogni provincia)
+        if: ${{ always() }}
+        continue-on-error: true
+        env: { GH_TOKEN: "${{ github.token }}" }
+        run: python3 scripts/pulizia_memoria.py
       - name: Segnala se qualcosa non è andato
         if: ${{ github.ref_name == 'main' }}
         env: { GH_TOKEN: "${{ github.token }}" }

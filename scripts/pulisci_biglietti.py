@@ -7,7 +7,8 @@ uso: python3 scripts/pulisci_biglietti.py [--git] [--secco]   (--git: elenchi Ti
 Poi: python3 scripts/versioni.py (file divisi e impronte)."""
 import json, os, sys, collections
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-import citta_cfg as CC, regole_auto as RA, ticketone_ponte as TP
+import citta_cfg as CC, regole_auto as RA, ticketone_ponte as TP, verifica_link as VL
+VERIFICA = VL.carica()
 
 RADICE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 FILE = {"eventi.js": ("EVENTI_DATA", "eventi"), "serate.js": ("SERATE_DATA", "serate"), "mostre.js": ("MOSTRE_DATA", "mostre"),
@@ -50,6 +51,14 @@ def main():
             if not isinstance(lista, list): continue
             prima = json.dumps(lista, ensure_ascii=False)
             c = pulisci(lista, chiave)
+            if chiave in ("eventi", "serate"):   # 22/12/2026: decisioni del controllo dei link (scripts/verifica_link.py)
+                tenute = []
+                for e in lista:
+                    fatto = VL.applica(e, sigla, VERIFICA) if isinstance(e, dict) else ""
+                    if fatto == "quarantena": c["schede di fonti in quarantena: tolte"] += 1; continue
+                    if fatto: c["verifica dei link: " + fatto.split(":")[0].split(" (")[0]] += 1
+                    tenute.append(e)
+                lista[:] = tenute
             if chiave == "eventi":
                 G = TP.gruppi(sigla, da_git)
                 cam, tol = TP.controlla_date(lista, G) if G else (0, 0)

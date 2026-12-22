@@ -1,6 +1,622 @@
 [
- {"nome": "Artribune: dati di una scheda", "passi": [
-   {"url": "https://www.artribune.com/mostre-evento-arte/atlanti-babelici-2/", "cerca": "\"Event\"", "volte": 1}]},
- {"nome": "Artribune: scheda Il potere e il sogno", "passi": [
-   {"url": "https://www.artribune.com/mostre-evento-arte/il-potere-e-il-sogno-storie-di-lucania-nelleta-normanno-sveva/", "cerca": "Event", "volte": 2}]}
+ {
+  "nome": "Comune con elenco ma senza eventi in arrivo: Grosio (80 schede) https://comune.grosio.so.it/vivere-il-comune/eventi/",
+  "passi": [
+   {
+    "url": "https://comune.grosio.so.it/vivere-il-comune/eventi/",
+    "trova": "href=\"([^\"]*/(?:eventi|events|evento)/[^\"/?#]{3,}/?)\"",
+    "trovati_max": 500,
+    "segui": 2,
+    "cerca_dopo": [
+     "<h1",
+     "id=\"luogo\"",
+     "date-e-orari\"",
+     "calendar.google",
+     "Inizio evento"
+    ],
+    "lungo": 520
+   }
+  ]
+ },
+ {
+  "nome": "Comune con elenco ma senza eventi in arrivo: San Nicola dell'Alto (1 schede) https://comune.sannicoladellalto.kr.it/vivere-il-comune/eventi/",
+  "passi": [
+   {
+    "url": "https://comune.sannicoladellalto.kr.it/vivere-il-comune/eventi/",
+    "trova": "href=\"([^\"]*/(?:eventi|events|evento)/[^\"/?#]{3,}/?)\"",
+    "trovati_max": 500,
+    "segui": 2,
+    "cerca_dopo": [
+     "<h1",
+     "id=\"luogo\"",
+     "date-e-orari\"",
+     "calendar.google",
+     "Inizio evento"
+    ],
+    "lungo": 520
+   }
+  ]
+ },
+ {
+  "nome": "Comune con elenco ma senza eventi in arrivo: Lillianes (2 schede) https://www.comune.lillianes.ao.it/it-it/vivere-il-comune/eventi",
+  "passi": [
+   {
+    "url": "https://www.comune.lillianes.ao.it/it-it/vivere-il-comune/eventi",
+    "trova": "href=\"([^\"]*/(?:eventi|events|evento)/[^\"/?#]{3,}/?)\"",
+    "trovati_max": 500,
+    "segui": 2,
+    "cerca_dopo": [
+     "<h1",
+     "id=\"luogo\"",
+     "date-e-orari\"",
+     "calendar.google",
+     "Inizio evento"
+    ],
+    "lungo": 520
+   }
+  ]
+ },
+ {
+  "nome": "Comune con elenco ma senza eventi in arrivo: Sorgono (7 schede) https://www.comune.sorgono.nu.it/vivere-il-comune/eventi/",
+  "passi": [
+   {
+    "url": "https://www.comune.sorgono.nu.it/vivere-il-comune/eventi/",
+    "trova": "href=\"([^\"]*/(?:eventi|events|evento)/[^\"/?#]{3,}/?)\"",
+    "trovati_max": 500,
+    "segui": 2,
+    "cerca_dopo": [
+     "<h1",
+     "id=\"luogo\"",
+     "date-e-orari\"",
+     "calendar.google",
+     "Inizio evento"
+    ],
+    "lungo": 520
+   }
+  ]
+ },
+ {
+  "nome": "Comune con elenco ma senza eventi in arrivo: Sant'Angelo a Cupolo (9 schede) https://comune.santangeloacupolo.bn.it/vivere-il-comune/eventi/",
+  "passi": [
+   {
+    "url": "https://comune.santangeloacupolo.bn.it/vivere-il-comune/eventi/",
+    "trova": "href=\"([^\"]*/(?:eventi|events|evento)/[^\"/?#]{3,}/?)\"",
+    "trovati_max": 500,
+    "segui": 2,
+    "cerca_dopo": [
+     "<h1",
+     "id=\"luogo\"",
+     "date-e-orari\"",
+     "calendar.google",
+     "Inizio evento"
+    ],
+    "lungo": 520
+   }
+  ]
+ },
+ {
+  "nome": "Comune con elenco ma senza eventi in arrivo: Villette (3 schede) https://www.comune.villette.vb.it/it-it/vivere-il-comune/eventi/",
+  "passi": [
+   {
+    "url": "https://www.comune.villette.vb.it/it-it/vivere-il-comune/eventi/",
+    "trova": "href=\"([^\"]*/(?:eventi|events|evento)/[^\"/?#]{3,}/?)\"",
+    "trovati_max": 500,
+    "segui": 2,
+    "cerca_dopo": [
+     "<h1",
+     "id=\"luogo\"",
+     "date-e-orari\"",
+     "calendar.google",
+     "Inizio evento"
+    ],
+    "lungo": 520
+   }
+  ]
+ },
+ {
+  "nome": "Comune con elenco ma senza eventi in arrivo: Macugnaga (4 schede) https://www.comune.macugnaga.vb.it/it-it/vivere-il-comune/eventi/",
+  "passi": [
+   {
+    "url": "https://www.comune.macugnaga.vb.it/it-it/vivere-il-comune/eventi/",
+    "trova": "href=\"([^\"]*/(?:eventi|events|evento)/[^\"/?#]{3,}/?)\"",
+    "trovati_max": 500,
+    "segui": 2,
+    "cerca_dopo": [
+     "<h1",
+     "id=\"luogo\"",
+     "date-e-orari\"",
+     "calendar.google",
+     "Inizio evento"
+    ],
+    "lungo": 520
+   }
+  ]
+ },
+ {
+  "nome": "Comune con elenco ma senza eventi in arrivo: Camporosso (6 schede) https://comune.camporosso.im.it/vivere-il-comune/eventi/",
+  "passi": [
+   {
+    "url": "https://comune.camporosso.im.it/vivere-il-comune/eventi/",
+    "trova": "href=\"([^\"]*/(?:eventi|events|evento)/[^\"/?#]{3,}/?)\"",
+    "trovati_max": 500,
+    "segui": 2,
+    "cerca_dopo": [
+     "<h1",
+     "id=\"luogo\"",
+     "date-e-orari\"",
+     "calendar.google",
+     "Inizio evento"
+    ],
+    "lungo": 520
+   }
+  ]
+ },
+ {
+  "nome": "Comune senza elenco: Bucciano (bn) http://www.comune.bucciano.bn.it",
+  "passi": [
+   {
+    "url": "http://www.comune.bucciano.bn.it",
+    "trova": "href=\"([^\"#]*(?:[Ee]vent|[Aa]genda|[Aa]ppuntament|[Mm]anifestazion|[Cc]alendario)[^\"#]*)\"",
+    "trovati_max": 420,
+    "cerca": "name=\"generator\"",
+    "lungo": 160,
+    "volte": 1
+   }
+  ]
+ },
+ {
+  "nome": "Comune senza elenco: Milena (cl) http://www.comune.milena.cl.it/",
+  "passi": [
+   {
+    "url": "http://www.comune.milena.cl.it/",
+    "trova": "href=\"([^\"#]*(?:[Ee]vent|[Aa]genda|[Aa]ppuntament|[Mm]anifestazion|[Cc]alendario)[^\"#]*)\"",
+    "trovati_max": 420,
+    "cerca": "name=\"generator\"",
+    "lungo": 160,
+    "volte": 1
+   }
+  ]
+ },
+ {
+  "nome": "Comune senza elenco: Donnas (ao) https://www.comune.donnas.ao.it/",
+  "passi": [
+   {
+    "url": "https://www.comune.donnas.ao.it/",
+    "trova": "href=\"([^\"#]*(?:[Ee]vent|[Aa]genda|[Aa]ppuntament|[Mm]anifestazion|[Cc]alendario)[^\"#]*)\"",
+    "trovati_max": 420,
+    "cerca": "name=\"generator\"",
+    "lungo": 160,
+    "volte": 1
+   }
+  ]
+ },
+ {
+  "nome": "Comune senza elenco: Partanna (tp) http://www.partanna.gov.it/",
+  "passi": [
+   {
+    "url": "http://www.partanna.gov.it/",
+    "trova": "href=\"([^\"#]*(?:[Ee]vent|[Aa]genda|[Aa]ppuntament|[Mm]anifestazion|[Cc]alendario)[^\"#]*)\"",
+    "trovati_max": 420,
+    "cerca": "name=\"generator\"",
+    "lungo": 160,
+    "volte": 1
+   }
+  ]
+ },
+ {
+  "nome": "Comune senza elenco: Vittoria (rg) https://www.comune.vittoria.rg.it/",
+  "passi": [
+   {
+    "url": "https://www.comune.vittoria.rg.it/",
+    "trova": "href=\"([^\"#]*(?:[Ee]vent|[Aa]genda|[Aa]ppuntament|[Mm]anifestazion|[Cc]alendario)[^\"#]*)\"",
+    "trovati_max": 420,
+    "cerca": "name=\"generator\"",
+    "lungo": 160,
+    "volte": 1
+   }
+  ]
+ },
+ {
+  "nome": "Comune senza elenco: Rotello (cb) http://www.comune.rotello.cb.it",
+  "passi": [
+   {
+    "url": "http://www.comune.rotello.cb.it",
+    "trova": "href=\"([^\"#]*(?:[Ee]vent|[Aa]genda|[Aa]ppuntament|[Mm]anifestazion|[Cc]alendario)[^\"#]*)\"",
+    "trovati_max": 420,
+    "cerca": "name=\"generator\"",
+    "lungo": 160,
+    "volte": 1
+   }
+  ]
+ },
+ {
+  "nome": "Comune senza elenco: Mottalciata (bi) http://www.comune.mottalciata.bi.it/",
+  "passi": [
+   {
+    "url": "http://www.comune.mottalciata.bi.it/",
+    "trova": "href=\"([^\"#]*(?:[Ee]vent|[Aa]genda|[Aa]ppuntament|[Mm]anifestazion|[Cc]alendario)[^\"#]*)\"",
+    "trovati_max": 420,
+    "cerca": "name=\"generator\"",
+    "lungo": 160,
+    "volte": 1
+   }
+  ]
+ },
+ {
+  "nome": "Comune senza elenco: Guardabosone (vc) https://www.comune.guardabosone.vc.it",
+  "passi": [
+   {
+    "url": "https://www.comune.guardabosone.vc.it",
+    "trova": "href=\"([^\"#]*(?:[Ee]vent|[Aa]genda|[Aa]ppuntament|[Mm]anifestazion|[Cc]alendario)[^\"#]*)\"",
+    "trovati_max": 420,
+    "cerca": "name=\"generator\"",
+    "lungo": 160,
+    "volte": 1
+   }
+  ]
+ },
+ {
+  "nome": "Comune senza elenco: Salandra (mt) http://www.comune.salandra.mt.it/",
+  "passi": [
+   {
+    "url": "http://www.comune.salandra.mt.it/",
+    "trova": "href=\"([^\"#]*(?:[Ee]vent|[Aa]genda|[Aa]ppuntament|[Mm]anifestazion|[Cc]alendario)[^\"#]*)\"",
+    "trovati_max": 420,
+    "cerca": "name=\"generator\"",
+    "lungo": 160,
+    "volte": 1
+   }
+  ]
+ },
+ {
+  "nome": "Comune senza elenco: Montecalvo Irpino (av) http://www.comune.montecalvoirpino.av.it",
+  "passi": [
+   {
+    "url": "http://www.comune.montecalvoirpino.av.it",
+    "trova": "href=\"([^\"#]*(?:[Ee]vent|[Aa]genda|[Aa]ppuntament|[Mm]anifestazion|[Cc]alendario)[^\"#]*)\"",
+    "trovati_max": 420,
+    "cerca": "name=\"generator\"",
+    "lungo": 160,
+    "volte": 1
+   }
+  ]
+ },
+ {
+  "nome": "Comune senza elenco: Santa Maria Imbaro (ch) http://www.comunesgt.gov.it/",
+  "passi": [
+   {
+    "url": "http://www.comunesgt.gov.it/",
+    "trova": "href=\"([^\"#]*(?:[Ee]vent|[Aa]genda|[Aa]ppuntament|[Mm]anifestazion|[Cc]alendario)[^\"#]*)\"",
+    "trovati_max": 420,
+    "cerca": "name=\"generator\"",
+    "lungo": 160,
+    "volte": 1
+   }
+  ]
+ },
+ {
+  "nome": "Comune senza elenco: Mendatica (im) http://www.comune.mendatica.im.it",
+  "passi": [
+   {
+    "url": "http://www.comune.mendatica.im.it",
+    "trova": "href=\"([^\"#]*(?:[Ee]vent|[Aa]genda|[Aa]ppuntament|[Mm]anifestazion|[Cc]alendario)[^\"#]*)\"",
+    "trovati_max": 420,
+    "cerca": "name=\"generator\"",
+    "lungo": 160,
+    "volte": 1
+   }
+  ]
+ },
+ {
+  "nome": "Comune senza elenco: Carsoli (aq) http://www.comune.carsoli.aq.it",
+  "passi": [
+   {
+    "url": "http://www.comune.carsoli.aq.it",
+    "trova": "href=\"([^\"#]*(?:[Ee]vent|[Aa]genda|[Aa]ppuntament|[Mm]anifestazion|[Cc]alendario)[^\"#]*)\"",
+    "trovati_max": 420,
+    "cerca": "name=\"generator\"",
+    "lungo": 160,
+    "volte": 1
+   }
+  ]
+ },
+ {
+  "nome": "Comune senza elenco: Montanaso Lombardo (lo) http://www.comune.montanaso.lo.it",
+  "passi": [
+   {
+    "url": "http://www.comune.montanaso.lo.it",
+    "trova": "href=\"([^\"#]*(?:[Ee]vent|[Aa]genda|[Aa]ppuntament|[Mm]anifestazion|[Cc]alendario)[^\"#]*)\"",
+    "trovati_max": 420,
+    "cerca": "name=\"generator\"",
+    "lungo": 160,
+    "volte": 1
+   }
+  ]
+ },
+ {
+  "nome": "Comune senza elenco: Pietracamela (te) http://www.comune.pietracamela.te.it/",
+  "passi": [
+   {
+    "url": "http://www.comune.pietracamela.te.it/",
+    "trova": "href=\"([^\"#]*(?:[Ee]vent|[Aa]genda|[Aa]ppuntament|[Mm]anifestazion|[Cc]alendario)[^\"#]*)\"",
+    "trovati_max": 420,
+    "cerca": "name=\"generator\"",
+    "lungo": 160,
+    "volte": 1
+   }
+  ]
+ },
+ {
+  "nome": "Comune senza elenco: Morrone del Sannio (cb) http://www.morronedelsannio.com",
+  "passi": [
+   {
+    "url": "http://www.morronedelsannio.com",
+    "trova": "href=\"([^\"#]*(?:[Ee]vent|[Aa]genda|[Aa]ppuntament|[Mm]anifestazion|[Cc]alendario)[^\"#]*)\"",
+    "trovati_max": 420,
+    "cerca": "name=\"generator\"",
+    "lungo": 160,
+    "volte": 1
+   }
+  ]
+ },
+ {
+  "nome": "Comune senza elenco: Tuili (su) https://www.comunetuili.it/",
+  "passi": [
+   {
+    "url": "https://www.comunetuili.it/",
+    "trova": "href=\"([^\"#]*(?:[Ee]vent|[Aa]genda|[Aa]ppuntament|[Mm]anifestazion|[Cc]alendario)[^\"#]*)\"",
+    "trovati_max": 420,
+    "cerca": "name=\"generator\"",
+    "lungo": 160,
+    "volte": 1
+   }
+  ]
+ },
+ {
+  "nome": "Comune senza elenco: Sant'Onofrio (vv) http://www.comune.santonofrio.vv.it/",
+  "passi": [
+   {
+    "url": "http://www.comune.santonofrio.vv.it/",
+    "trova": "href=\"([^\"#]*(?:[Ee]vent|[Aa]genda|[Aa]ppuntament|[Mm]anifestazion|[Cc]alendario)[^\"#]*)\"",
+    "trovati_max": 420,
+    "cerca": "name=\"generator\"",
+    "lungo": 160,
+    "volte": 1
+   }
+  ]
+ },
+ {
+  "nome": "Comune senza elenco: Roccanova (pz) http://www.comune.roccanova.pz.it/",
+  "passi": [
+   {
+    "url": "http://www.comune.roccanova.pz.it/",
+    "trova": "href=\"([^\"#]*(?:[Ee]vent|[Aa]genda|[Aa]ppuntament|[Mm]anifestazion|[Cc]alendario)[^\"#]*)\"",
+    "trovati_max": 420,
+    "cerca": "name=\"generator\"",
+    "lungo": 160,
+    "volte": 1
+   }
+  ]
+ },
+ {
+  "nome": "Comune senza elenco: Cappadocia (aq) http://www.comune.cappadocia.aq.it",
+  "passi": [
+   {
+    "url": "http://www.comune.cappadocia.aq.it",
+    "trova": "href=\"([^\"#]*(?:[Ee]vent|[Aa]genda|[Aa]ppuntament|[Mm]anifestazion|[Cc]alendario)[^\"#]*)\"",
+    "trovati_max": 420,
+    "cerca": "name=\"generator\"",
+    "lungo": 160,
+    "volte": 1
+   }
+  ]
+ },
+ {
+  "nome": "Comune senza elenco: Plodio (sv) https://www.comune.plodio.sv.it/",
+  "passi": [
+   {
+    "url": "https://www.comune.plodio.sv.it/",
+    "trova": "href=\"([^\"#]*(?:[Ee]vent|[Aa]genda|[Aa]ppuntament|[Mm]anifestazion|[Cc]alendario)[^\"#]*)\"",
+    "trovati_max": 420,
+    "cerca": "name=\"generator\"",
+    "lungo": 160,
+    "volte": 1
+   }
+  ]
+ },
+ {
+  "nome": "Comune senza elenco: Chamois (ao) https://www.comune.chamois.ao.it/",
+  "passi": [
+   {
+    "url": "https://www.comune.chamois.ao.it/",
+    "trova": "href=\"([^\"#]*(?:[Ee]vent|[Aa]genda|[Aa]ppuntament|[Mm]anifestazion|[Cc]alendario)[^\"#]*)\"",
+    "trovati_max": 420,
+    "cerca": "name=\"generator\"",
+    "lungo": 160,
+    "volte": 1
+   }
+  ]
+ },
+ {
+  "nome": "Comune senza elenco: Castellalto (te) http://www.comunedicastellaro.it",
+  "passi": [
+   {
+    "url": "http://www.comunedicastellaro.it",
+    "trova": "href=\"([^\"#]*(?:[Ee]vent|[Aa]genda|[Aa]ppuntament|[Mm]anifestazion|[Cc]alendario)[^\"#]*)\"",
+    "trovati_max": 420,
+    "cerca": "name=\"generator\"",
+    "lungo": 160,
+    "volte": 1
+   }
+  ]
+ },
+ {
+  "nome": "Comune senza elenco: Chiusanico (im) http://www.comune.chiusanico.im.it",
+  "passi": [
+   {
+    "url": "http://www.comune.chiusanico.im.it",
+    "trova": "href=\"([^\"#]*(?:[Ee]vent|[Aa]genda|[Aa]ppuntament|[Mm]anifestazion|[Cc]alendario)[^\"#]*)\"",
+    "trovati_max": 420,
+    "cerca": "name=\"generator\"",
+    "lungo": 160,
+    "volte": 1
+   }
+  ]
+ },
+ {
+  "nome": "Comune senza elenco: Cornegliano Laudense (lo) http://www.comune.cornegliano-laudense.lo.it/",
+  "passi": [
+   {
+    "url": "http://www.comune.cornegliano-laudense.lo.it/",
+    "trova": "href=\"([^\"#]*(?:[Ee]vent|[Aa]genda|[Aa]ppuntament|[Mm]anifestazion|[Cc]alendario)[^\"#]*)\"",
+    "trovati_max": 420,
+    "cerca": "name=\"generator\"",
+    "lungo": 160,
+    "volte": 1
+   }
+  ]
+ },
+ {
+  "nome": "Comune senza elenco: Marsico Nuovo (pz) https://www.comune.marsiconuovo.pz.it/",
+  "passi": [
+   {
+    "url": "https://www.comune.marsiconuovo.pz.it/",
+    "trova": "href=\"([^\"#]*(?:[Ee]vent|[Aa]genda|[Aa]ppuntament|[Mm]anifestazion|[Cc]alendario)[^\"#]*)\"",
+    "trovati_max": 420,
+    "cerca": "name=\"generator\"",
+    "lungo": 160,
+    "volte": 1
+   }
+  ]
+ },
+ {
+  "nome": "Comune senza elenco: Toro (cb) http://www.toro.molise.it",
+  "passi": [
+   {
+    "url": "http://www.toro.molise.it",
+    "trova": "href=\"([^\"#]*(?:[Ee]vent|[Aa]genda|[Aa]ppuntament|[Mm]anifestazion|[Cc]alendario)[^\"#]*)\"",
+    "trovati_max": 420,
+    "cerca": "name=\"generator\"",
+    "lungo": 160,
+    "volte": 1
+   }
+  ]
+ },
+ {
+  "nome": "Comune senza elenco: Petrella Tifernina (cb) http://www.comune.petrellatifernina.cb.it/hh/index.php",
+  "passi": [
+   {
+    "url": "http://www.comune.petrellatifernina.cb.it/hh/index.php",
+    "trova": "href=\"([^\"#]*(?:[Ee]vent|[Aa]genda|[Aa]ppuntament|[Mm]anifestazion|[Cc]alendario)[^\"#]*)\"",
+    "trovati_max": 420,
+    "cerca": "name=\"generator\"",
+    "lungo": 160,
+    "volte": 1
+   }
+  ]
+ },
+ {
+  "nome": "Comune senza elenco: Candelo (bi) https://www.comune.candelo.bi.it",
+  "passi": [
+   {
+    "url": "https://www.comune.candelo.bi.it",
+    "trova": "href=\"([^\"#]*(?:[Ee]vent|[Aa]genda|[Aa]ppuntament|[Mm]anifestazion|[Cc]alendario)[^\"#]*)\"",
+    "trovati_max": 420,
+    "cerca": "name=\"generator\"",
+    "lungo": 160,
+    "volte": 1
+   }
+  ]
+ },
+ {
+  "nome": "Comune senza elenco: Varazze (sv) https://www.comune.varazze.sv.it/",
+  "passi": [
+   {
+    "url": "https://www.comune.varazze.sv.it/",
+    "trova": "href=\"([^\"#]*(?:[Ee]vent|[Aa]genda|[Aa]ppuntament|[Mm]anifestazion|[Cc]alendario)[^\"#]*)\"",
+    "trovati_max": 420,
+    "cerca": "name=\"generator\"",
+    "lungo": 160,
+    "volte": 1
+   }
+  ]
+ },
+ {
+  "nome": "Comune senza elenco: Lunamatrona (su) http://www.comune.lunamatrona.ca.it",
+  "passi": [
+   {
+    "url": "http://www.comune.lunamatrona.ca.it",
+    "trova": "href=\"([^\"#]*(?:[Ee]vent|[Aa]genda|[Aa]ppuntament|[Mm]anifestazion|[Cc]alendario)[^\"#]*)\"",
+    "trovati_max": 420,
+    "cerca": "name=\"generator\"",
+    "lungo": 160,
+    "volte": 1
+   }
+  ]
+ },
+ {
+  "nome": "Comune senza elenco: Cisano sul Neva (sv) https://comune.cisanosulneva.sv.it/",
+  "passi": [
+   {
+    "url": "https://comune.cisanosulneva.sv.it/",
+    "trova": "href=\"([^\"#]*(?:[Ee]vent|[Aa]genda|[Aa]ppuntament|[Mm]anifestazion|[Cc]alendario)[^\"#]*)\"",
+    "trovati_max": 420,
+    "cerca": "name=\"generator\"",
+    "lungo": 160,
+    "volte": 1
+   }
+  ]
+ },
+ {
+  "nome": "Comune senza elenco: Bisaccia (av) http://bisaccia.asmenet.it/",
+  "passi": [
+   {
+    "url": "http://bisaccia.asmenet.it/",
+    "trova": "href=\"([^\"#]*(?:[Ee]vent|[Aa]genda|[Aa]ppuntament|[Mm]anifestazion|[Cc]alendario)[^\"#]*)\"",
+    "trovati_max": 420,
+    "cerca": "name=\"generator\"",
+    "lungo": 160,
+    "volte": 1
+   }
+  ]
+ },
+ {
+  "nome": "Comune senza elenco: Valera Fratta (lo) https://www.comune.valerafratta.lo.it",
+  "passi": [
+   {
+    "url": "https://www.comune.valerafratta.lo.it",
+    "trova": "href=\"([^\"#]*(?:[Ee]vent|[Aa]genda|[Aa]ppuntament|[Mm]anifestazion|[Cc]alendario)[^\"#]*)\"",
+    "trovati_max": 420,
+    "cerca": "name=\"generator\"",
+    "lungo": 160,
+    "volte": 1
+   }
+  ]
+ },
+ {
+  "nome": "Comune senza elenco: Pantelleria (tp) http://www.comunepantelleria.it",
+  "passi": [
+   {
+    "url": "http://www.comunepantelleria.it",
+    "trova": "href=\"([^\"#]*(?:[Ee]vent|[Aa]genda|[Aa]ppuntament|[Mm]anifestazion|[Cc]alendario)[^\"#]*)\"",
+    "trovati_max": 420,
+    "cerca": "name=\"generator\"",
+    "lungo": 160,
+    "volte": 1
+   }
+  ]
+ },
+ {
+  "nome": "Comune senza elenco: Tresana (ms) http://www.comune.tresana.ms.it",
+  "passi": [
+   {
+    "url": "http://www.comune.tresana.ms.it",
+    "trova": "href=\"([^\"#]*(?:[Ee]vent|[Aa]genda|[Aa]ppuntament|[Mm]anifestazion|[Cc]alendario)[^\"#]*)\"",
+    "trovati_max": 420,
+    "cerca": "name=\"generator\"",
+    "lungo": 160,
+    "volte": 1
+   }
+  ]
+ }
 ]

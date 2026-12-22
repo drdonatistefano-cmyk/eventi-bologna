@@ -396,6 +396,18 @@
    "max": 40,
    "escludi": "(?i)\\bcors[oi]\\b|laborator|presentazione del libro|\\blibro\\b|pranzo|cenone|cena con|soggiorno|pacchetto|visit[ae] guidat|esam[ei]|abilitazion|film club|\\bcinema\\b|incontro con|premiazion|tickets, tour|acquista online|per le scuole|scuol[ae]|sportello|quiz|karaoke|tai chi|boxe|tango|conferenz|seminari|mostra\\b|eventi 20|prossimi eventi",
    "genere": "Teatro"
+  },
+  {
+   "nome": "Comune di Imola – agenda",
+   "comune": "Imola",
+   "citta": "bo",
+   "url": "https://www.comune.imola.bo.it",
+   "metodo": "plone",
+   "luogo_da_evento": true,
+   "misto": true,
+   "tipi": true,
+   "escludi": "(?i)\\bcors[oi] (?:di|base|online)\\b|laborator|per le scuole|sportello|assemblea|riunione|tesserament|open day|webinar",
+   "nota": "22/12/2026: agenda del sito del comune (modello nazionale dei siti comunali; sonda del 22/12), accesa per la prova dei lettori dei comuni"
   }
  ],
  "mi": [
@@ -1711,13 +1723,13 @@
   {
    "nome": "Teatro della Concordia",
    "comune": "Venaria Reale",
-   "url": "https://www.teatrodellaconcordia.it/programma-prossimi-eventi/",
-   "metodo": "elenco",
+   "url": "https://www.teatrodellaconcordia.it/?ical=1",
+   "metodo": "ics",
    "nota": "14/12/2026: dal censimento dei luoghi, esplorato (Stefano 15:47 «se non funziona un modo procedo in un altro»)",
-   "scopri": false,
    "max": 40,
    "escludi": "(?i)\\bcors[oi]\\b|laborator|presentazione del libro|\\blibro\\b|pranzo|cenone|cena con|soggiorno|pacchetto|visit[ae] guidat|esam[ei]|abilitazion|film club|\\bcinema\\b|incontro con|premiazion|tickets, tour|acquista online|per le scuole|scuol[ae]|sportello|quiz|karaoke|tai chi|boxe|tango|conferenz|seminari|mostra\\b|eventi 20|prossimi eventi",
-   "genere": "Teatro"
+   "genere": "Teatro",
+   "nota_riparata": "2026-12-22: da «elenco» https://www.teatrodellaconcordia.it/programma-prossimi-eventi/ a «ics» (51 eventi futuri), riparata da sola"
   }
  ],
  "pr": [
@@ -2357,6 +2369,18 @@
    "max": 40,
    "escludi": "(?i)\\bcors[oi]\\b|laborator|presentazione del libro|\\blibro\\b|pranzo|cenone|cena con|soggiorno|pacchetto|visit[ae] guidat|esam[ei]|abilitazion|film club|\\bcinema\\b|incontro con|premiazion|tickets, tour|acquista online|per le scuole|scuol[ae]|sportello|quiz|karaoke|tai chi|boxe|tango|conferenz|seminari|mostra\\b|eventi 20|prossimi eventi",
    "genere": "Teatro"
+  },
+  {
+   "nome": "Comune di Reggio Emilia – agenda",
+   "comune": "Reggio Emilia",
+   "citta": "re",
+   "url": "https://www.comune.reggioemilia.it",
+   "metodo": "plone",
+   "luogo_da_evento": true,
+   "misto": true,
+   "tipi": true,
+   "escludi": "(?i)\\bcors[oi] (?:di|base|online)\\b|laborator|per le scuole|sportello|assemblea|riunione|tesserament|open day|webinar",
+   "nota": "22/12/2026: agenda del sito del comune (modello nazionale dei siti comunali; sonda del 22/12), accesa per la prova dei lettori dei comuni"
   }
  ],
  "mo": [
@@ -2656,6 +2680,17 @@
    "max": 40,
    "escludi": "(?i)\\bcors[oi]\\b|laborator|presentazione del libro|\\blibro\\b|pranzo|cenone|cena con|soggiorno|pacchetto|visit[ae] guidat|esam[ei]|abilitazion|film club|\\bcinema\\b|incontro con|premiazion|tickets, tour|acquista online|per le scuole|scuol[ae]|sportello|quiz|karaoke|tai chi|boxe|tango|conferenz|seminari|mostra\\b|eventi 20|prossimi eventi",
    "genere": "Teatro"
+  },
+  {
+   "nome": "Agenda – bagnodiromagnaturismo.it",
+   "comune": "Bagno di Romagna",
+   "url": "https://www.bagnodiromagnaturismo.it/eventi/",
+   "metodo": "jsonld",
+   "misto": true,
+   "escludi": "(?i)\\bcors[oi] (?:di|base|online)\\b|laborator|per le scuole|sportello|assemblea|riunione|tesserament|open day|webinar",
+   "nota": "2026-12-22: acceso da solo dal percorso inverso (112 eventi futuri)",
+   "citta": "fc",
+   "luogo_da_evento": true
   }
  ],
  "fi": [
@@ -3403,6 +3438,19 @@
    "max": 40,
    "escludi": "(?i)\\bcors[oi]\\b|laborator|presentazione del libro|\\blibro\\b|pranzo|cenone|cena con|soggiorno|pacchetto|visit[ae] guidat|esam[ei]|abilitazion|film club|\\bcinema\\b|incontro con|premiazion|tickets, tour|acquista online|per le scuole|scuol[ae]|sportello|quiz|karaoke|tai chi|boxe|tango|conferenz|seminari|mostra\\b|eventi 20|prossimi eventi",
    "genere": "Teatro"
+  },
+  {
+   "nome": "Visit Lazio – eventi della regione",
+   "comune": "",
+   "citta": "rm",
+   "url": "https://www.visitlazio.com/eventi/",
+   "metodo": "jsonld",
+   "luogo_da_evento": true,
+   "solo_comune": true,
+   "misto": true,
+   "peso": 6000000,
+   "escludi": "(?i)presep|sagra|mercatin|\\bfiera\\b|degustazion|\\bcors[oi]\\b|laborator|cammin|trekking|escursion",
+   "nota": "22/12/2026: portale turistico della Regione Lazio, 211 eventi schema.org in una pagina (sonda del 22/12). La fonte scrive solo il comune: il comune fa da luogo."
   }
  ],
  "vr": [
@@ -5703,6 +5751,15 @@
    "metodo": "tribe",
    "nota": "14/12/2026: dal censimento dei luoghi, esplorato (Stefano 15:47 «se non funziona un modo procedo in un altro»)",
    "escludi": "(?i)\\bcors[oi]\\b|laborator|presentazione del libro|\\blibro\\b|pranzo|cenone|cena con|soggiorno|pacchetto|visit[ae] guidat|esam[ei]|abilitazion|film club|\\bcinema\\b|incontro con|premiazion|tickets, tour|acquista online|per le scuole|scuol[ae]|sportello|quiz|karaoke|tai chi|boxe|tango|conferenz|seminari|mostra\\b|eventi 20|prossimi eventi"
+  },
+  {
+   "nome": "archeoParc val Senales",
+   "comune": "Senales",
+   "url": "https://www.archeoparc.it/?ical=1",
+   "metodo": "ics",
+   "misto": true,
+   "escludi": "(?i)\\bcors[oi] (?:di|base|online)\\b|laborator|per le scuole|sportello|assemblea|riunione|tesserament|open day|webinar",
+   "nota": "2026-12-22: acceso da solo dal percorso inverso (34 eventi futuri)"
   }
  ],
  "tn": [
@@ -5933,6 +5990,29 @@
    "nota": "14/12/2026: dal censimento dei luoghi, esplorato (Stefano 15:47 «se non funziona un modo procedo in un altro»)",
    "escludi": "(?i)\\bcors[oi]\\b|laborator|presentazione del libro|\\blibro\\b|pranzo|cenone|cena con|soggiorno|pacchetto|visit[ae] guidat|esam[ei]|abilitazion|film club|\\bcinema\\b|incontro con|premiazion|tickets, tour|acquista online|per le scuole|scuol[ae]|sportello|quiz|karaoke|tai chi|boxe|tango|conferenz|seminari|mostra\\b|eventi 20|prossimi eventi",
    "genere": "Teatro"
+  },
+  {
+   "nome": "Agenda – buonconsiglio.it",
+   "comune": "Trento",
+   "url": "https://www.buonconsiglio.it/?ical=1",
+   "metodo": "ics",
+   "misto": true,
+   "escludi": "(?i)\\bcors[oi] (?:di|base|online)\\b|laborator|per le scuole|sportello|assemblea|riunione|tesserament|open day|webinar",
+   "nota": "2026-12-22: acceso da solo dal percorso inverso (5 eventi futuri)",
+   "citta": "tn",
+   "luogo_da_evento": true
+  },
+  {
+   "nome": "Trentino Cultura – agenda della provincia",
+   "comune": "",
+   "citta": "tn",
+   "url": "https://www.cultura.trentino.it",
+   "metodo": "opencity",
+   "luogo_da_evento": true,
+   "comune_obbligatorio": true,
+   "misto": true,
+   "tipi": true,
+   "nota": "22/12/2026: agenda culturale della Provincia di Trento, API pubblica (sonda del 22/12: 454 eventi nei tre mesi). Il tipo lo scrive la fonte."
   }
  ],
  "ts": [
@@ -6663,6 +6743,15 @@
    "max": 40,
    "escludi": "(?i)\\bcors[oi]\\b|laborator|presentazione del libro|\\blibro\\b|pranzo|cenone|cena con|soggiorno|pacchetto|visit[ae] guidat|esam[ei]|abilitazion|film club|\\bcinema\\b|incontro con|premiazion|tickets, tour|acquista online|per le scuole|scuol[ae]|sportello|quiz|karaoke|tai chi|boxe|tango|conferenz|seminari|mostra\\b|eventi 20|prossimi eventi",
    "genere": "Teatro"
+  },
+  {
+   "nome": "Museo della città di Livorno",
+   "comune": "Collesalvetti",
+   "url": "https://www.museodellacittalivorno.it/?ical=1",
+   "metodo": "ics",
+   "misto": true,
+   "escludi": "(?i)\\bcors[oi] (?:di|base|online)\\b|laborator|per le scuole|sportello|assemblea|riunione|tesserament|open day|webinar",
+   "nota": "2026-12-22: acceso da solo dal percorso inverso (4 eventi futuri)"
   }
  ],
  "si": [
@@ -6991,6 +7080,18 @@
    "nota": "14/12/2026: dal censimento dei luoghi, esplorato (Stefano 15:47 «se non funziona un modo procedo in un altro»)",
    "escludi": "(?i)\\bcors[oi]\\b|laborator|presentazione del libro|\\blibro\\b|pranzo|cenone|cena con|soggiorno|pacchetto|visit[ae] guidat|esam[ei]|abilitazion|film club|\\bcinema\\b|incontro con|premiazion|tickets, tour|acquista online|per le scuole|scuol[ae]|sportello|quiz|karaoke|tai chi|boxe|tango|conferenz|seminari|mostra\\b|eventi 20|prossimi eventi",
    "genere": "Teatro"
+  },
+  {
+   "nome": "Agenda – abocamuseum.it",
+   "comune": "",
+   "url": "https://www.abocamuseum.it/?ical=1",
+   "metodo": "ics",
+   "misto": true,
+   "escludi": "(?i)\\bcors[oi] (?:di|base|online)\\b|laborator|per le scuole|sportello|assemblea|riunione|tesserament|open day|webinar",
+   "nota": "2026-12-22: acceso da solo dal percorso inverso (7 eventi futuri)",
+   "citta": "ar",
+   "luogo_da_evento": true,
+   "comune_obbligatorio": true
   }
  ],
  "ss": [
@@ -8199,7 +8300,8 @@
    "comune": "",
    "citta": "bg",
    "metodo": "elenco",
-   "url": "https://www.ecodibergamo.it/eventi/eppen/", "link": "/eventi/eppen/dettaglio/(?:musica|spettacoli)/",
+   "url": "https://www.ecodibergamo.it/eventi/eppen/",
+   "link": "/eventi/eppen/dettaglio/(?:musica|spettacoli)/",
    "luogo_da_evento": true,
    "misto": true,
    "max": 40,
@@ -8891,6 +8993,19 @@
    "max": 40,
    "escludi": "(?i)\\bcors[oi]\\b|laborator|presentazione del libro|\\blibro\\b|pranzo|cenone|cena con|soggiorno|pacchetto|visit[ae] guidat|esam[ei]|abilitazion|film club|\\bcinema\\b|incontro con|premiazion|tickets, tour|acquista online|per le scuole|scuol[ae]|sportello|quiz|karaoke|tai chi|boxe|tango|conferenz|seminari|mostra\\b|eventi 20|prossimi eventi",
    "genere": "Teatro"
+  },
+  {
+   "nome": "Visit Lazio – eventi della regione",
+   "comune": "",
+   "citta": "vt",
+   "url": "https://www.visitlazio.com/eventi/",
+   "metodo": "jsonld",
+   "luogo_da_evento": true,
+   "solo_comune": true,
+   "misto": true,
+   "peso": 6000000,
+   "escludi": "(?i)presep|sagra|mercatin|\\bfiera\\b|degustazion|\\bcors[oi]\\b|laborator|cammin|trekking|escursion",
+   "nota": "22/12/2026: portale turistico della Regione Lazio, 211 eventi schema.org in una pagina (sonda del 22/12). La fonte scrive solo il comune: il comune fa da luogo."
   }
  ],
  "cb": [
@@ -9008,13 +9123,13 @@
   {
    "nome": "Teatro del Loto",
    "comune": "Ferrazzano",
-   "url": "https://www.teatrodelloto.it/events/",
-   "metodo": "elenco",
+   "url": "https://www.teatrodelloto.it/?ical=1",
+   "metodo": "ics",
    "nota": "14/12/2026: dal censimento dei luoghi, esplorato (Stefano 15:47 «se non funziona un modo procedo in un altro»)",
-   "scopri": false,
    "max": 40,
    "escludi": "(?i)\\bcors[oi]\\b|laborator|presentazione del libro|\\blibro\\b|pranzo|cenone|cena con|soggiorno|pacchetto|visit[ae] guidat|esam[ei]|abilitazion|film club|\\bcinema\\b|incontro con|premiazion|tickets, tour|acquista online|per le scuole|scuol[ae]|sportello|quiz|karaoke|tai chi|boxe|tango|conferenz|seminari|mostra\\b|eventi 20|prossimi eventi",
-   "genere": "Teatro"
+   "genere": "Teatro",
+   "nota_riparata": "2026-12-22: da «elenco» https://www.teatrodelloto.it/events/ a «ics» (2 eventi futuri), riparata da sola"
   },
   {
    "nome": "Mentelocale – agenda della provincia",
@@ -9703,6 +9818,18 @@
    "titolo_taglia": "(?i)(?:,|:)\\s+(?:spettacolo|commedia|concerto|opera|lezione-spettacolo|monologo|musical|tragedia|reading|recital|il nuovo spettacolo|lo spettacolo|un concerto|uno spettacolo)\\b.*$",
    "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight|\\blab\\b|garden|luminari|presepe|tombola|fiera|villaggio|village|pattinaggio|menu|esplora|museo|patrimonio|parco a tema|riapert|mercat|outlet|aperitiv|cena|degust|conferenz|incontro|presentazion",
    "nota": "14/12/2026: riaccesa nelle province con meno di 10 spettacoli a 30 giorni (Stefano 19:45 «Sì, riaccendila»)"
+  },
+  {
+   "nome": "Comune di Biella – agenda",
+   "comune": "Biella",
+   "citta": "bi",
+   "url": "https://comune.biella.it/vivere-il-comune/eventi/",
+   "metodo": "comune",
+   "luogo_da_evento": true,
+   "misto": true,
+   "tipi": true,
+   "escludi": "(?i)\\bcors[oi] (?:di|base|online)\\b|laborator|per le scuole|sportello|assemblea|riunione|tesserament|open day|webinar",
+   "nota": "22/12/2026: agenda del sito del comune (modello nazionale dei siti comunali; sonda del 22/12), accesa per la prova dei lettori dei comuni"
   }
  ],
  "vb": [
@@ -9864,6 +9991,15 @@
    "luogo_da_evento": true,
    "nota": "15/12/2026: percorso inverso (Stefano 14:37 «cerca teatri musei palazzi… vedi se ci sono rassegne spettacoli o mostre o concerti»)",
    "escludi": "(?i)\\bcors[oi]\\b|laborator|presentazione del libro|\\blibro\\b|pranzo|cenone|cena con|soggiorno|pacchetto|visit[ae] guidat|esam[ei]|abilitazion|film club|\\bcinema\\b|incontro con|premiazion|tickets, tour|acquista online|per le scuole|scuol[ae]|sportello|quiz|karaoke|tai chi|boxe|tango|conferenz|seminari|mostra\\b|eventi 20|prossimi eventi|presepe|mercatin|messa\\b"
+  },
+  {
+   "nome": "Musei Civici \"Gian Giacomo Galletti\"",
+   "comune": "Domodossola",
+   "url": "https://museicivicidomodossola.it/?ical=1",
+   "metodo": "ics",
+   "misto": true,
+   "escludi": "(?i)\\bcors[oi] (?:di|base|online)\\b|laborator|per le scuole|sportello|assemblea|riunione|tesserament|open day|webinar",
+   "nota": "2026-12-22: acceso da solo dal percorso inverso (4 eventi futuri)"
   }
  ],
  "sp": [
@@ -10162,6 +10298,18 @@
    "titolo_taglia": "(?i)(?:,|:)\\s+(?:spettacolo|commedia|concerto|opera|lezione-spettacolo|monologo|musical|tragedia|reading|recital|il nuovo spettacolo|lo spettacolo|un concerto|uno spettacolo)\\b.*$",
    "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight|\\blab\\b|garden|luminari|presepe|tombola|fiera|villaggio|village|pattinaggio|menu|esplora|museo|patrimonio|parco a tema|riapert|mercat|outlet|aperitiv|cena|degust|conferenz|incontro|presentazion",
    "nota": "14/12/2026: riaccesa nelle province con meno di 10 spettacoli a 30 giorni (Stefano 19:45 «Sì, riaccendila»)"
+  },
+  {
+   "nome": "Comune di Savona – agenda",
+   "comune": "Savona",
+   "citta": "sv",
+   "url": "https://www.comune.savona.it/it/events",
+   "metodo": "comune",
+   "luogo_da_evento": true,
+   "misto": true,
+   "tipi": true,
+   "escludi": "(?i)\\bcors[oi] (?:di|base|online)\\b|laborator|per le scuole|sportello|assemblea|riunione|tesserament|open day|webinar",
+   "nota": "22/12/2026: agenda del sito del comune (modello nazionale dei siti comunali; sonda del 22/12), accesa per la prova dei lettori dei comuni"
   }
  ],
  "cn": [
@@ -10734,6 +10882,19 @@
    "misto": true,
    "nota": "15/12/2026: percorso inverso (Stefano 14:37 «cerca teatri musei palazzi… vedi se ci sono rassegne spettacoli o mostre o concerti»)",
    "escludi": "(?i)\\bcors[oi]\\b|laborator|presentazione del libro|\\blibro\\b|pranzo|cenone|cena con|soggiorno|pacchetto|visit[ae] guidat|esam[ei]|abilitazion|film club|\\bcinema\\b|incontro con|premiazion|tickets, tour|acquista online|per le scuole|scuol[ae]|sportello|quiz|karaoke|tai chi|boxe|tango|conferenz|seminari|mostra\\b|eventi 20|prossimi eventi|presepe|mercatin|messa\\b"
+  },
+  {
+   "nome": "Visit Lazio – eventi della regione",
+   "comune": "",
+   "citta": "fr",
+   "url": "https://www.visitlazio.com/eventi/",
+   "metodo": "jsonld",
+   "luogo_da_evento": true,
+   "solo_comune": true,
+   "misto": true,
+   "peso": 6000000,
+   "escludi": "(?i)presep|sagra|mercatin|\\bfiera\\b|degustazion|\\bcors[oi]\\b|laborator|cammin|trekking|escursion",
+   "nota": "22/12/2026: portale turistico della Regione Lazio, 211 eventi schema.org in una pagina (sonda del 22/12). La fonte scrive solo il comune: il comune fa da luogo."
   }
  ],
  "lt": [
@@ -10882,6 +11043,19 @@
    "max": 40,
    "escludi": "(?i)\\bcors[oi]\\b|laborator|presentazione del libro|\\blibro\\b|pranzo|cenone|cena con|soggiorno|pacchetto|visit[ae] guidat|esam[ei]|abilitazion|film club|\\bcinema\\b|incontro con|premiazion|tickets, tour|acquista online|per le scuole|scuol[ae]|sportello|quiz|karaoke|tai chi|boxe|tango|conferenz|seminari|mostra\\b|eventi 20|prossimi eventi",
    "genere": "Teatro"
+  },
+  {
+   "nome": "Visit Lazio – eventi della regione",
+   "comune": "",
+   "citta": "lt",
+   "url": "https://www.visitlazio.com/eventi/",
+   "metodo": "jsonld",
+   "luogo_da_evento": true,
+   "solo_comune": true,
+   "misto": true,
+   "peso": 6000000,
+   "escludi": "(?i)presep|sagra|mercatin|\\bfiera\\b|degustazion|\\bcors[oi]\\b|laborator|cammin|trekking|escursion",
+   "nota": "22/12/2026: portale turistico della Regione Lazio, 211 eventi schema.org in una pagina (sonda del 22/12). La fonte scrive solo il comune: il comune fa da luogo."
   }
  ],
  "ri": [
@@ -11026,6 +11200,19 @@
    "titolo_taglia": "(?i)(?:,|:)\\s+(?:spettacolo|commedia|concerto|opera|lezione-spettacolo|monologo|musical|tragedia|reading|recital|il nuovo spettacolo|lo spettacolo|un concerto|uno spettacolo)\\b.*$",
    "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight|\\blab\\b|garden|luminari|presepe|tombola|fiera|villaggio|village|pattinaggio|menu|esplora|museo|patrimonio|parco a tema|riapert|mercat|outlet|aperitiv|cena|degust|conferenz|incontro|presentazion",
    "nota": "14/12/2026: riaccesa nelle province con meno di 10 spettacoli a 30 giorni (Stefano 19:45 «Sì, riaccendila»)"
+  },
+  {
+   "nome": "Visit Lazio – eventi della regione",
+   "comune": "",
+   "citta": "ri",
+   "url": "https://www.visitlazio.com/eventi/",
+   "metodo": "jsonld",
+   "luogo_da_evento": true,
+   "solo_comune": true,
+   "misto": true,
+   "peso": 6000000,
+   "escludi": "(?i)presep|sagra|mercatin|\\bfiera\\b|degustazion|\\bcors[oi]\\b|laborator|cammin|trekking|escursion",
+   "nota": "22/12/2026: portale turistico della Regione Lazio, 211 eventi schema.org in una pagina (sonda del 22/12). La fonte scrive solo il comune: il comune fa da luogo."
   }
  ],
  "av": [
@@ -13018,6 +13205,17 @@
    "luogo_da_evento": true,
    "nota": "16/12/2026: percorso inverso, secondo giro riverificato (Stefano 12:48 «riverifica tutto, vedi bene la classificazione»): Teatro Pergolesi e Teatro studio Moriconi, prima nessuno spettacolo in guida",
    "escludi": "(?i)\\bcors[oi]\\b|laborator|presentazione del libro|\\blibro\\b|pranzo|cenone|cena con|soggiorno|pacchetto|visit[ae] guidat|esam[ei]|abilitazion|film club|\\bcinema\\b|incontro con|premiazion|tickets, tour|acquista online|per le scuole|scuol[ae]|sportello|quiz|karaoke|tai chi|boxe|tango|conferenz|seminari|mostra\\b|eventi 20|prossimi eventi|presepe|mercatin|messa\\b"
+  },
+  {
+   "nome": "Agenda – teatrodellemuse.org",
+   "comune": "Ancona",
+   "url": "http://www.teatrodellemuse.org/?ical=1",
+   "metodo": "ics",
+   "escludi": "(?i)\\bcors[oi] (?:di|base|online)\\b|laborator|per le scuole|sportello|assemblea|riunione|tesserament|open day|webinar",
+   "nota": "2026-12-22: acceso da solo dal percorso inverso (34 eventi futuri)",
+   "citta": "an",
+   "luogo_da_evento": true,
+   "genere": "Teatro"
   }
  ],
  "pu": [
@@ -13330,6 +13528,15 @@
    "titolo_taglia": "(?i)(?:,|:)\\s+(?:spettacolo|commedia|concerto|opera|lezione-spettacolo|monologo|musical|tragedia|reading|recital|il nuovo spettacolo|lo spettacolo|un concerto|uno spettacolo)\\b.*$",
    "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight|\\blab\\b|garden|luminari|presepe|tombola|fiera|villaggio|village|pattinaggio|menu|esplora|museo|patrimonio|parco a tema|riapert|mercat|outlet|aperitiv|cena|degust|conferenz|incontro|presentazion",
    "nota": "14/12/2026: riaccesa nelle province con meno di 10 spettacoli a 30 giorni (Stefano 19:45 «Sì, riaccendila»)"
+  },
+  {
+   "nome": "Ecomuseo delle Case di Terra Villa Ficana",
+   "comune": "Macerata",
+   "url": "https://www.ecomuseoficana.it/?ical=1",
+   "metodo": "ics",
+   "misto": true,
+   "escludi": "(?i)\\bcors[oi] (?:di|base|online)\\b|laborator|per le scuole|sportello|assemblea|riunione|tesserament|open day|webinar",
+   "nota": "2026-12-22: acceso da solo dal percorso inverso (4 eventi futuri)"
   }
  ],
  "ap": [
@@ -14202,6 +14409,15 @@
    "titolo_taglia": "(?i)(?:,|:)\\s+(?:spettacolo|commedia|concerto|opera|lezione-spettacolo|monologo|musical|tragedia|reading|recital|il nuovo spettacolo|lo spettacolo|un concerto|uno spettacolo)\\b.*$",
    "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight|\\blab\\b|garden|luminari|presepe|tombola|fiera|villaggio|village|pattinaggio|menu|esplora|museo|patrimonio|parco a tema|riapert|mercat|outlet|aperitiv|cena|degust|conferenz|incontro|presentazion",
    "nota": "14/12/2026: riaccesa nelle province con meno di 10 spettacoli a 30 giorni (Stefano 19:45 «Sì, riaccendila»)"
+  },
+  {
+   "nome": "Museo d'arte della provincia di Nuoro",
+   "comune": "Nùgoro/Nuoro",
+   "url": "http://www.museoman.it/?ical=1",
+   "metodo": "ics",
+   "misto": true,
+   "escludi": "(?i)\\bcors[oi] (?:di|base|online)\\b|laborator|per le scuole|sportello|assemblea|riunione|tesserament|open day|webinar",
+   "nota": "2026-12-22: acceso da solo dal percorso inverso (4 eventi futuri)"
   }
  ],
  "or": [
@@ -18011,6 +18227,18 @@
    "metodo": "jsonld",
    "nota": "15/12/2026: percorso inverso (Stefano 14:37 «cerca teatri musei palazzi… vedi se ci sono rassegne spettacoli o mostre o concerti»)",
    "escludi": "(?i)\\bcors[oi]\\b|laborator|presentazione del libro|\\blibro\\b|pranzo|cenone|cena con|soggiorno|pacchetto|visit[ae] guidat|esam[ei]|abilitazion|film club|\\bcinema\\b|incontro con|premiazion|tickets, tour|acquista online|per le scuole|scuol[ae]|sportello|quiz|karaoke|tai chi|boxe|tango|conferenz|seminari|mostra\\b|eventi 20|prossimi eventi|presepe|mercatin|messa\\b"
+  },
+  {
+   "nome": "Comune di Sondrio – agenda",
+   "comune": "Sondrio",
+   "citta": "so",
+   "url": "https://comune.sondrio.it/vivere-il-comune/eventi/",
+   "metodo": "comune",
+   "luogo_da_evento": true,
+   "misto": true,
+   "tipi": true,
+   "escludi": "(?i)\\bcors[oi] (?:di|base|online)\\b|laborator|per le scuole|sportello|assemblea|riunione|tesserament|open day|webinar",
+   "nota": "22/12/2026: agenda del sito del comune (modello nazionale dei siti comunali; sonda del 22/12), accesa per la prova dei lettori dei comuni"
   }
  ],
  "mb": [
@@ -18202,6 +18430,18 @@
    "titolo_taglia": "(?i)(?:,|:)\\s+(?:spettacolo|commedia|concerto|opera|lezione-spettacolo|monologo|musical|tragedia|reading|recital|il nuovo spettacolo|lo spettacolo|un concerto|uno spettacolo)\\b.*$",
    "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight|\\blab\\b|garden|luminari|presepe|tombola|fiera|villaggio|village|pattinaggio|menu|esplora|museo|patrimonio|parco a tema|riapert|mercat|outlet|aperitiv|cena|degust|conferenz|incontro|presentazion",
    "nota": "14/12/2026: riaccesa nelle province con meno di 10 spettacoli a 30 giorni (Stefano 19:45 «Sì, riaccendila»)"
+  },
+  {
+   "nome": "Comune di Monza – agenda",
+   "comune": "Monza",
+   "citta": "mb",
+   "url": "https://www.comune.monza.it/it/events",
+   "metodo": "comune",
+   "luogo_da_evento": true,
+   "misto": true,
+   "tipi": true,
+   "escludi": "(?i)\\bcors[oi] (?:di|base|online)\\b|laborator|per le scuole|sportello|assemblea|riunione|tesserament|open day|webinar",
+   "nota": "22/12/2026: agenda del sito del comune (modello nazionale dei siti comunali; sonda del 22/12), accesa per la prova dei lettori dei comuni"
   }
  ]
 }

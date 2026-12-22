@@ -1,0 +1,709 @@
+{
+"_aggiornato": "2026-12-22",
+"_nota": "Censimento dei siti dei comuni (scripts/percorso_inverso.py --comuni): per provincia, i comuni con un elenco degli eventi leggibile (metodo «comune» = modello nazionale, «plone» = io-Comune) e quanti eventi in arrivo; «guardati»: siti già visti (60 giorni).",
+"guardati": {
+"cittadisalemi.it": "2026-12-22",
+"comune.borbona.rieti.it": "2026-12-22",
+"comune.bosa.or.it": "2026-12-22",
+"comune.cairomontenotte.sv.it": "2026-12-22",
+"comune.caltanissetta.it": "2026-12-22",
+"comune.campobellodilicata.ag.it": "2026-12-22",
+"comune.canicatti.ag.it": "2026-12-22",
+"comune.carrara.ms.it": "2026-12-22",
+"comune.casalmaiocco.lo.it": "2026-12-22",
+"comune.chatillon.ao.it": "2026-12-22",
+"comune.codogno.lo.it": "2026-12-22",
+"comune.cossato.bi.it": "2026-12-22",
+"comune.crotone.it": "2026-12-22",
+"comune.galgagnano.lo.it": "2026-12-22",
+"comune.gioiadeimarsi.aq.it": "2026-12-22",
+"comune.marsala.tp.it": "2026-12-22",
+"comune.mazaradelvallo.tp.it": "2026-12-22",
+"comune.montoro.av.it": "2026-12-22",
+"comune.nespolo.ri.it": "2026-12-22",
+"comune.ragusa.it": "2026-12-22",
+"comune.ranzo.im.it": "2026-12-22",
+"comune.saint-christophe.ao.it": "2026-12-22",
+"comune.sanluri.su.it": "2026-12-22",
+"comune.sanremo.im.it": "2026-12-22",
+"comune.santa-croce-camerina.rg.it": "2026-12-22",
+"comune.spotorno.sv.it": "2026-12-22",
+"comune.vervio.so.it": "2026-12-22",
+"comune.villaditirano.so.it": "2026-12-22",
+"comunedibuccheri.it": "2026-12-22"
+},
+"province": {
+"ag": [
+{
+"comune": "Campobello di Licata",
+"esempi": [
+[
+"2026-12-07",
+"Natale Campobellese 2026",
+"Piazza XX Settembre"
+],
+[
+"2027-03-10",
+"Festa San Giuseppe",
+"Chiesa di San Giuseppe"
+]
+],
+"futuri": 2,
+"metodo": "comune",
+"schede": 2,
+"sito": "https://www.comune.campobellodilicata.ag.it/",
+"url": "https://www.comune.campobellodilicata.ag.it/it/eventi",
+"visto": "2026-12-22"
+},
+{
+"comune": "Canicattì",
+"esempi": [
+[
+"2026-12-31",
+"Capodante 2027",
+"Centro Culturale San Domenico"
+]
+],
+"futuri": 1,
+"metodo": "comune",
+"schede": 1,
+"sito": "http://www.comune.canicatti.ag.it/",
+"url": "https://www.comune.canicatti.ag.it/it/eventi",
+"visto": "2026-12-22"
+}
+],
+"ao": [
+{
+"comune": "Châtillon",
+"esempi": [
+[
+"2026-12-15",
+"4 eventi “Natale a Châtillon” il 19, 20, 27 e 28 dicembre 2026",
+"Comune di Châtillon"
+]
+],
+"futuri": 1,
+"metodo": "comune",
+"schede": 25,
+"sito": "https://www.comune.chatillon.ao.it/",
+"url": "https://www.comune.chatillon.ao.it/vivere-il-comune/eventi/",
+"visto": "2026-12-22"
+},
+{
+"comune": "Saint-Christophe",
+"esempi": [
+[
+"2027-01-04",
+"Yoga per la terza età 2027",
+"Comune di Saint-Christophe"
+]
+],
+"futuri": 1,
+"metodo": "comune",
+"schede": 116,
+"sito": "https://comune.saint-christophe.ao.it/",
+"url": "https://comune.saint-christophe.ao.it/vivere-il-comune/eventi",
+"visto": "2026-12-22"
+}
+],
+"aq": [
+{
+"comune": "Gioia dei Marsi",
+"esempi": [
+[
+"2027-01-13",
+"Commemorazione delle vittime del terremoto del 13/1/1915",
+"Municipio"
+],
+[
+"2027-08-01",
+"Sagra del piliero",
+"Piazza Risorgimento – Casali d'Aschi"
+],
+[
+"2027-08-01",
+"Sagra della Sagna gioiese",
+"Piazza della Repubblica"
+],
+[
+"2027-08-01",
+"Stramanaforno",
+"Municipio"
+]
+],
+"futuri": 4,
+"metodo": "comune",
+"schede": 4,
+"sito": "http://www.comune.gioiadeimarsi.aq.it/",
+"url": "https://comune.gioiadeimarsi.aq.it/vivere-il-comune/eventi/",
+"visto": "2026-12-22"
+}
+],
+"av": [
+{
+"comune": "Montoro",
+"esempi": [
+[
+"2026-12-12",
+"Stimmung",
+"PIMAC, Pinacoteca d'Arte Contemporanea"
+]
+],
+"futuri": 1,
+"metodo": "comune",
+"schede": 1,
+"sito": "https://comune.montoro.av.it/it",
+"url": "https://comune.montoro.av.it/it/eventi",
+"visto": "2026-12-22"
+}
+],
+"bi": [
+{
+"comune": "Cossato",
+"esempi": [
+[
+"2026-12-22",
+"Christmas Concert",
+"Teatro Comunale"
+],
+[
+"2027-01-15",
+"Terapia D’Urso",
+"Teatro Comunale"
+],
+[
+"2027-01-16",
+"Lo Schiaccianoci",
+"Teatro Comunale"
+],
+[
+"2027-01-27",
+"Il bar sotto il mare",
+"Teatro Comunale"
+]
+],
+"futuri": 6,
+"metodo": "comune",
+"schede": 6,
+"sito": "http://www.comune.cossato.bi.it",
+"url": "https://comune.cossato.bi.it/vivere-il-comune/eventi/",
+"visto": "2026-12-22"
+}
+],
+"bn": [],
+"cb": [],
+"ch": [],
+"cl": [
+{
+"comune": "Caltanissetta",
+"esempi": [
+[
+"2026-12-22",
+"Xmas Music Show | Spettacolo",
+"Teatro Regina Margherita"
+],
+[
+"2026-12-22",
+"Casa di Babbo Natale e Laboratorio degli Elfi",
+"Piazza Garibaldi"
+],
+[
+"2026-12-20",
+"Oltre le luci | Estemporanea di pittura",
+"Palazzo Moncada - Largo Barile"
+],
+[
+"2026-12-08",
+"Pista di Pattinaggio",
+"Piazza Garibaldi"
+]
+],
+"futuri": 5,
+"metodo": "comune",
+"schede": 15,
+"sito": "https://www.comune.caltanissetta.it/",
+"url": "https://www.comune.caltanissetta.it/it/eventi",
+"visto": "2026-12-22"
+}
+],
+"en": [],
+"im": [
+{
+"comune": "Ranzo",
+"esempi": [
+[
+"2026-12-24",
+"Presepe vivente di Ranzo",
+"Chiesa Nostra Signora Assunta"
+]
+],
+"futuri": 1,
+"metodo": "comune",
+"schede": 2,
+"sito": "https://www.comune.ranzo.im.it",
+"url": "https://www.comune.ranzo.im.it/it/eventi",
+"visto": "2026-12-22"
+},
+{
+"comune": "Sanremo",
+"esempi": [
+[
+"2026-12-06",
+"Sanremo Christmas Vibes 2026 – Pista di pattinaggio su ghiaccio",
+"Piazza Colombo"
+],
+[
+"2026-12-06",
+"Sanremo Christmas Vibes 2026 – Scenografie artistiche luminose – Videomapping in",
+"Piazza Borea D'Olmo"
+],
+[
+"2026-12-06",
+"Sanremo Christmas Vibes 2026 – Luna Park",
+"Pian di Nave"
+]
+],
+"futuri": 3,
+"metodo": "comune",
+"schede": 15,
+"sito": "https://www.comune.sanremo.im.it/",
+"url": "https://www.comune.sanremo.im.it/it/eventi",
+"visto": "2026-12-22"
+}
+],
+"is": [],
+"kr": [
+{
+"comune": "Crotone",
+"esempi": [
+[
+"2027-01-01",
+"Comune di Crotone",
+"Teatro Comunale Vincenzo Scaramuzza"
+],
+[
+"2026-12-23",
+"Comune di Crotone",
+"Teatro Comunale Vincenzo Scaramuzza"
+]
+],
+"futuri": 2,
+"metodo": "comune",
+"schede": 12,
+"sito": "https://www.comune.crotone.it/",
+"url": "https://www.comune.crotone.it/vivere-il-comune/eventi/",
+"visto": "2026-12-22"
+}
+],
+"lo": [
+{
+"comune": "Casalmaiocco",
+"esempi": [
+[
+"2026-12-28",
+"Bibliocampus d'inverno in Biblioteca",
+"Biblioteca"
+]
+],
+"futuri": 1,
+"metodo": "comune",
+"schede": 1,
+"sito": "https://www.comune.casalmaiocco.lo.it/",
+"url": "https://www.comune.casalmaiocco.lo.it/it/events",
+"visto": "2026-12-22"
+},
+{
+"comune": "Codogno",
+"esempi": [
+[
+"2027-01-16",
+"Mostra Mercato del Piccolo Antiquariato e del Vintage 2027",
+"Piazza Cairoli"
+],
+[
+"2026-12-27",
+"Voci d’autore 2026",
+"Fiera di Codogno"
+],
+[
+"2026-12-27",
+"Natale itinerante 2026 – Attività della consulta della Cultura",
+"Comune di Codogno"
+],
+[
+"2026-12-24",
+"Chiusura straordinaria degli uffici comunali – Dicembre 2026 e Gennaio 2027",
+"Municipio di Codogno"
+]
+],
+"futuri": 5,
+"metodo": "comune",
+"schede": 450,
+"sito": "http://www.comune.codogno.lo.it/",
+"url": "https://comune.codogno.lo.it/vivere-il-comune/eventi/",
+"visto": "2026-12-22"
+},
+{
+"comune": "Galgagnano",
+"esempi": [
+[
+"2026-12-21",
+"Illuminiamo il Natale: Lla sfida delle luminarie!",
+"Territorio Comunale"
+]
+],
+"futuri": 1,
+"metodo": "comune",
+"schede": 1,
+"sito": "http://www.comune.galgagnano.lo.it",
+"url": "https://www.comune.galgagnano.lo.it/it/eventi",
+"visto": "2026-12-22"
+}
+],
+"ms": [
+{
+"comune": "Carrara",
+"esempi": [
+[
+"2026-09-07",
+"(Yours) in the undoing.",
+"mudaC - Museo delle Arti di Carrara"
+],
+[
+"2026-10-23",
+"Stagione teatrale 2026/27",
+"Teatro degli Animosi"
+]
+],
+"futuri": 2,
+"metodo": "comune",
+"schede": 2,
+"sito": "https://www.comune.carrara.ms.it/",
+"url": "https://www.comune.carrara.ms.it/it/eventi",
+"visto": "2026-12-22"
+}
+],
+"mt": [],
+"nu": [],
+"or": [
+{
+"comune": "Bosa",
+"esempi": [
+[
+"2027-01-05",
+"Gennaio 2027 – 05/10 gennaio 2027",
+"La città"
+],
+[
+"2026-12-31",
+"Capodanno 2027",
+"Via delle Conce"
+],
+[
+"2026-12-30",
+"Bosa Urban Fest",
+"Via delle Conce"
+]
+],
+"futuri": 3,
+"metodo": "comune",
+"schede": 3,
+"sito": "https://www.comune.bosa.or.it/",
+"url": "https://comune.bosa.or.it/vivere-il-comune/eventi/",
+"visto": "2026-12-22"
+}
+],
+"pz": [],
+"rg": [
+{
+"comune": "Ragusa",
+"esempi": [
+[
+"2026-12-21",
+"Il Natale 2026 a Ragusa | 21-31 dicembre 2026",
+"Ragusa"
+],
+[
+"2026-12-18",
+"Mostra Regionale “Cammini e Sentieri di Sicilia”",
+"Centro Commerciale Culturale \"Mimì Arezzo\""
+],
+[
+"2026-12-19",
+"Mostra “Pietro da Cortona e l’eredità del Barocco romano in Sicilia\"",
+"Palazzo Garofalo"
+],
+[
+"2026-06-15",
+"Femminicidio e Narcisismo Patologico - 6^ edizione giugno 2026",
+"Ragusa"
+]
+],
+"futuri": 4,
+"metodo": "comune",
+"schede": 5,
+"sito": "https://www.comune.ragusa.it/",
+"url": "https://www.comune.ragusa.it/it/eventi",
+"visto": "2026-12-22"
+},
+{
+"comune": "Santa Croce Camerina",
+"esempi": [
+[
+"2026-12-22",
+"Natale Strade in festa 2026",
+"Biblioteca"
+],
+[
+"2026-12-29",
+"Incontro con l’autrice | “Berta o della Libertà” di Tina Petrolito",
+"Museo Demologico"
+]
+],
+"futuri": 2,
+"metodo": "comune",
+"schede": 2,
+"sito": "http://www.comune.santa-croce-camerina.rg.it",
+"url": "https://comune.santa-croce-camerina.rg.it/vivere-il-comune/eventi/",
+"visto": "2026-12-22"
+}
+],
+"ri": [
+{
+"comune": "Borbona",
+"esempi": [
+[
+"2026-12-20",
+"Natale a Borbona - Nell'ambito del progetto \"Paese Natale 2026\"",
+"Centro di Comunità"
+],
+[
+"2026-12-27",
+"Natale in Musica",
+"Centro di Comunità"
+]
+],
+"futuri": 2,
+"metodo": "comune",
+"schede": 4,
+"sito": "http://www.comune.borbona.rieti.it/",
+"url": "https://www.comune.borbona.rieti.it/it/eventi",
+"visto": "2026-12-22"
+},
+{
+"comune": "Nespolo",
+"esempi": [
+[
+"2026-11-10",
+"A Nespolo i \"PRESEPI RIONALI \"",
+"Municipio"
+]
+],
+"futuri": 1,
+"metodo": "comune",
+"schede": 1,
+"sito": "https://www.comune.nespolo.ri.it/it",
+"url": "https://www.comune.nespolo.ri.it/it/eventi",
+"visto": "2026-12-22"
+}
+],
+"so": [
+{
+"comune": "Vervio",
+"esempi": [
+[
+"2026-12-19",
+"ASPETTANDO IL NATALE CON I MATTONCINI",
+"Polifunzionale"
+]
+],
+"futuri": 1,
+"metodo": "comune",
+"schede": 24,
+"sito": "http://www.comune.vervio.so.it/",
+"url": "https://comune.vervio.so.it/vivere-il-comune/eventi/",
+"visto": "2026-12-22"
+},
+{
+"comune": "Villa di Tirano",
+"esempi": [
+[
+"2027-01-02",
+"Arrivano i Legnanesi con il nuovo spettacolo “Ricordi”",
+"Polifunzionale - Villa di Tirano"
+]
+],
+"futuri": 1,
+"metodo": "comune",
+"schede": 9,
+"sito": "http://www.comune.villaditirano.so.it",
+"url": "https://comune.villaditirano.so.it/vivere-il-comune/eventi/",
+"visto": "2026-12-22"
+}
+],
+"sr": [
+{
+"comune": "Buccheri",
+"esempi": [
+[
+"2026-12-12",
+"L’atmosfera del Natale a Buccheri",
+"L'atmosfera del Natale a Buccheri"
+]
+],
+"futuri": 1,
+"metodo": "comune",
+"schede": 4,
+"sito": "http://www.comunedibuccheri.it/",
+"url": "https://comune.buccheri.sr.it/vivere-il-comune/eventi/",
+"visto": "2026-12-22"
+}
+],
+"su": [
+{
+"comune": "Sanluri",
+"esempi": [
+[
+"2026-12-24",
+"Un gesto magico a Natale: dona il sangue con AVIS Sanluri",
+"Chiesa di San Pietro"
+],
+[
+"2027-01-06",
+"Natale a Sanluri 2026: 6 gennaio 2027",
+"Chiesa di San Pietro"
+]
+],
+"futuri": 2,
+"metodo": "comune",
+"schede": 6,
+"sito": "https://www.comune.sanluri.su.it/",
+"url": "https://www.comune.sanluri.su.it/eventi/",
+"visto": "2026-12-22"
+}
+],
+"sv": [
+{
+"comune": "Cairo Montenotte",
+"esempi": [
+[
+"2026-12-19",
+"Weekend al Cinema “Chebello”",
+"Cinema Teatro Osvaldo Chebello"
+],
+[
+"2026-12-05",
+"Mostra artistica di San Francesco",
+"Spazio Artistico Culturale Angelo Siri"
+],
+[
+"2026-12-05",
+"Presepi Artistici",
+"Biblioteca Civica “F.C.Rossi”"
+],
+[
+"2026-11-28",
+"Cairo On Ice e Villaggio di Babbo Natale",
+"Piazza della Vittoria"
+]
+],
+"futuri": 6,
+"metodo": "comune",
+"schede": 6,
+"sito": "https://www.comune.cairomontenotte.sv.it/",
+"url": "https://www.comune.cairomontenotte.sv.it/it/eventi",
+"visto": "2026-12-22"
+},
+{
+"comune": "Spotorno",
+"esempi": [
+[
+"2026-12-08",
+"SPOTORNO BRILLA",
+"Piazza della Vittoria"
+],
+[
+"2026-12-23",
+"“Casa dolce casa”",
+"Sala Convegni Palace"
+],
+[
+"2026-12-26",
+"Animazione itinerante con Babbo Natale e il Bubble Caravan",
+"Piazza della Vittoria"
+],
+[
+"2026-12-27",
+"Spettacoli itineranti per bambini",
+"Piazza della Vittoria"
+]
+],
+"futuri": 6,
+"metodo": "comune",
+"schede": 6,
+"sito": "https://www.comune.spotorno.sv.it",
+"url": "https://comune.spotorno.sv.it/vivere-il-comune/eventi/",
+"visto": "2026-12-22"
+}
+],
+"te": [],
+"tp": [
+{
+"comune": "Marsala",
+"esempi": [
+[
+"2026-12-16",
+"Tutti gli eventi di Marsala su eventicomunemarsala.it",
+"Municipio"
+]
+],
+"futuri": 1,
+"metodo": "comune",
+"schede": 1,
+"sito": "https://www.comune.marsala.tp.it/",
+"url": "https://www.comune.marsala.tp.it/it/events",
+"visto": "2026-12-22"
+},
+{
+"comune": "Mazara del Vallo",
+"esempi": [
+[
+"2026-12-22",
+"Christmas Parade ed esibizioni nelle piazze",
+"Piazza della Repubblica"
+],
+[
+"2026-12-18",
+"Villaggio di Babbo Natale",
+"Villa Jolanda"
+]
+],
+"futuri": 2,
+"metodo": "comune",
+"schede": 12,
+"sito": "http://www.comune.mazaradelvallo.tp.it/",
+"url": "https://www.comune.mazaradelvallo.tp.it/it/eventi",
+"visto": "2026-12-22"
+},
+{
+"comune": "Salemi",
+"esempi": [
+[
+"2026-12-05",
+"\"Salemi A Natale\"",
+"Castello di Salemi Normanno-Svevo"
+]
+],
+"futuri": 1,
+"metodo": "comune",
+"schede": 1,
+"sito": "https://www.cittadisalemi.it/it",
+"url": "https://www.comune.salemi.trapani.it/it/eventi",
+"visto": "2026-12-22"
+}
+],
+"vb": [],
+"vc": [],
+"vv": []
+}
+}

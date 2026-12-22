@@ -542,6 +542,87 @@ def fuori_spettacoli(titolo, descr=""):
     return bool(tipo_non_spettacolo(titolo, descr))
 
 
+# 22/12/2026 (Stefano 11:22: «fonti stabilizzate per ogni provincia e comune… quanti più eventi possibili»): le agende
+# pubbliche con il TIPO scritto dalla fonte (Trentino Cultura «Mostra», «Incontri e convegni»; comuni «Spettacolo teatrale»;
+# Alto Adige «Musica/Danza»). Il tipo della fonte vale più delle parole del titolo: una mostra va nelle Mostre anche se nel
+# titolo non c'è scritto «mostra», un incontro negli Incontri, un mercatino da nessuna parte. L'ordine conta.
+_SP_TIPO = r"teatr|concert|music|danza|ballett|spettacol|\bopera\b|liric|cabaret|comic|circo|musical"
+TIPI_FONTE = [
+    (r"mostr[ae]|esposizion|exhibition|\barte\b", "mostra"),
+    (r"visit[ae]|escursion|passeggiat|itinerar|trekking", "visita"),
+    (_SP_TIPO, "spettacolo"),
+    (r"incontr|convegn|conferenz|presentazion|\blibr|letteratur|letterar|dibattit|seminar|lettur|\btalk", "incontro"),
+    (r"cinema|\bfilm|proiezion|laborator|\bcors[oi]\b|mercat|sagr[ae]|fier[ae]|sport|gastronom|degustazion|formazione|workshop|religio|"
+     r"politic|istituzional|social|commercial|tradizion|folclor|folklor|\bfest[ae]\b|benessere|natura", "altro"),
+]
+
+
+def tipo_fonte(categorie):
+    """«spettacolo», «mostra», «visita», «incontro», «altro» dal tipo scritto dalla fonte; "" se non lo dice o non si
+    capisce. «Teatro/Cinema» insieme (Alto Adige) non dice se è uno spettacolo o un film: resta "" e decide il titolo."""
+    t = (categorie or "").lower()
+    if re.search(r"cinema|\bfilm|proiezion", t) and re.search(_SP_TIPO, t): return ""
+    for rx, k in TIPI_FONTE:
+        if re.search(rx, t): return k
+    return ""
+
+
+def tipo_agenda(titolo, descr="", corpo=""):
+    """Per le agende pubbliche che NON scrivono il tipo (siti dei comuni col tema nazionale): il tipo dalle parole. Oltre
+    alle regole prudenti di tipo_non_spettacolo, qui è «mostra» anche se il titolo dice mostra o esposizione, o se la
+    descrizione COMINCIA così («Mostra antologica dedicata al pittore», «Reportage fotografico…»), o se il testo lungo
+    della scheda («corpo») lo dice chiaramente («la mostra…», «in esposizione»); «incontro» se il titolo ha una parola da incontro. Una parola da spettacolo (concerto, commedia…) lo lascia agli Spettacoli."""
+    k = tipo_non_spettacolo(titolo, descr)
+    if k: return k
+    t, d = titolo or "", descr or ""
+    if SI_SP.search(t) or SI_SP.search(d[:220]): return ""
+    if re.search(r"(?i)\bmostra\b|\besposizione\b", t) or re.match(r"(?i)\W*(?:mostra|esposizione|reportage fotografico|rassegna fotografica|personale di|collettiva)\b", d):
+        return "mostra"
+    # il testo lungo della scheda («Cos'è»): solo frasi che dicono chiaramente che è una mostra
+    if re.search(r"(?i)\b(?:la|una|questa) mostra\b|\bmostra (?:antologica|fotografica|personale|collettiva|dedicata|di pittura|d'arte)\b|\binaugurazione della mostra\b|\bin esposizione\b", (corpo or "")[:500]) \
+            and not SI_SP.search((corpo or "")[:220]):
+        return "mostra"
+    if SI_INCONTRO.search(t): return "incontro"
+    return ""
+
+
+def genere_con_tipo(c, e, TIPO_G, genere_mb):
+    """Come genere_evento, ma tiene conto del tipo scritto dalla fonte (campo «tipo_fonte» dell'evento). Mercatini, corsi,
+    film e incontri non sono spettacoli (gli incontri li prende scripts/incontri_auto.py dalla stessa agenda); mostre e
+    visite ricevono un genere di passaggio perché vanno nella loro sezione; per gli spettacoli il genere viene dal titolo
+    e, se dal titolo non si riconosce, dal tipo."""
+    tf = e.get("tipo_fonte") or ""
+    if tf in ("altro", "incontro"): return f"{tf}, tipo scritto dalla fonte"
+    if tf in ("mostra", "visita"): return "Pop e altra musica", ""
+    if tf == "spettacolo":
+        # una «stagione» o una rassegna di mesi (Trentino Cultura: «Teatro comunale di Pergine», da settembre a maggio) non è
+        # uno spettacolo con la sua data: fuori. Uno spettacolo dura una sera o pochi giorni di repliche.
+        try:
+            import datetime as _dt
+            if (_dt.date.fromisoformat(str(e.get("fino") or e["data"])[:10]) - _dt.date.fromisoformat(str(e["data"])[:10])).days > 14:
+                return "rassegna o stagione intera, non uno spettacolo con la sua data"
+        except (KeyError, ValueError): pass   # muto: senza date leggibili decide il resto della catena
+        gt = genere_evento(c, dict(e, categorie=""), TIPO_G, genere_mb)
+        if gt == "genere non riconoscibile": gt = genere_da_tipo(e.get("categorie", ""), e["titolo"], TIPO_G, genere_mb) or gt
+        return gt
+    return genere_evento(c, e, TIPO_G, genere_mb)
+
+
+def genere_da_tipo(categorie, titolo, TIPO_G, genere_mb):
+    """Genere e tipo di uno spettacolo quando lo dice solo il tipo della fonte («Teatro», «Concerti», «Danza»): si usa
+    dopo genere_evento, per ciò che dal titolo non si riconosce. None se il tipo non parla di spettacoli."""
+    t = (categorie or "").lower()
+    if re.search(r"danza|ballett", t): return "Teatro", "Danza"
+    if re.search(r"\bopera\b|liric", t): return "Teatro", "Opera"
+    if re.search(r"musical", t): return "Teatro", "Musical"
+    if re.search(r"cabaret|comic", t): return "Teatro", "Comicità"
+    if re.search(r"teatr|spettacol|circo", t): return "Teatro", "Prosa"
+    if re.search(r"concert|music", t):
+        g = genere_mb(titolo) or "Pop e altra musica"
+        return g, TIPO_G.get(g, "")
+    return None
+
+
 def genere_evento(c, e, TIPO_G, genere_mb):
     """16/12/2026 (Stefano 12:48: «vedi bene la classificazione»): genere e tipo di uno spettacolo letto dal calendario di un
     luogo (dati/locali_sito.json, scripts/locali_sito.py). Restituisce (genere, tipo), oppure una stringa col motivo se non è

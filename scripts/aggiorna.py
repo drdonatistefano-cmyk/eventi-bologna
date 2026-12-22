@@ -16,6 +16,8 @@ import protagonisti as _P
 import testi as _TX   # 8/12/2026: descrizioni chiuse a fine frase e controllo della lingua
 import date_sparse as _DSP   # 4/12/2026: eventi con poche date sparse (campo «date»)
 import regole_auto as _RA
+import verifica_link as _VL   # 22/12/2026: decisioni del controllo dei link (rotti, date, quarantena)
+_VERIFICA = _VL.carica()
 import locali_sito as _LSe   # 12/12/2026: senza_entita per i nomi dei luoghi   # 11/12/2026: solo link di chi vende (tipo_link_biglietti)
 
 GENERI = {"Rock", "Jazz", "Pop e altra musica", "Classica", "Teatro", "Serate e club"}
@@ -259,6 +261,7 @@ def main():
     errori, avvisi = [], []
     puliti, passati, privati = [], 0, 0
     scarti, n_scartate = [], 0
+    quarantena = 0
     for i, e in enumerate(ev):
         if errori:   # 16/12/2026: la scheda di prima aveva errori: si scarta lei sola, non la provincia
             scarti += errori; errori.clear(); n_scartate += 1
@@ -272,6 +275,12 @@ def main():
         if not valida_data(e["fino"]): errori.append(f"{rif}: data fine non valida '{e['fino']}'"); continue
         if e["fino"] < e["data"]: errori.append(f"{rif}: la data fine precede l'inizio")
         errori += [f"{rif}: {x}" for x in _DSP.sistema(e)]   # 4/12/2026: date sparse → «date», data/fino = prima e ultima
+        # 22/12/2026 (Stefano 11:22: «verificare i link, le info»): le decisioni del controllo dei link dei biglietti
+        # (scripts/verifica_link.py): link rotti o che non portano alla data tolti, data corretta con quella di chi vende,
+        # fonti smentite troppe volte fuori dalla guida finché non sono sistemate
+        _fatto = _VL.applica(e, _CK, _VERIFICA)
+        if _fatto == "quarantena": quarantena += 1; continue
+        if _fatto: avvisi.append(f"{rif}: {_fatto}")
         if e["fino"] < oggi: passati += 1; continue
         # 5/12/2026: le «Serata Privata» del Bravo Caffè (e simili) non sono aperte al pubblico: fuori dalla guida
         if re.match(r"^\s*(serata|evento|festa|cena)\s+privat[ao]\s*$", e.get("artista") or "", re.I): privati += 1; continue
@@ -367,7 +376,8 @@ def main():
             mx += 1; e["id"] = f"e{mx:03d}"
         usati.add(e["id"])
     unici.sort(key=lambda e: (e["data"], e["ora"], norm(e["artista"])))
-    print(f"Eventi validi: {len(unici)} · tolti perché finiti: {passati} · privati: {privati} · doppioni uniti: {doppi}")
+    print(f"Eventi validi: {len(unici)} · tolti perché finiti: {passati} · privati: {privati} · doppioni uniti: {doppi}"
+          + (f" · di fonti in quarantena: {quarantena}" if quarantena else ""))
     pz = collections.Counter(COMUNE.get(e["citta"], "?") for e in unici)
     _dc = [e for e in unici if _DSP.da_controllare(e)]   # 4/12/2026: Fever/Candlelight lunghi senza «date» (date sparse?)
     print(f"Eventi Fever/Candlelight lunghi senza elenco di date: {len(_dc)}" + (" — DA CONTROLLARE prima del «pubblica»: se le serate non sono tutti i giorni, scrivi «date» (PROCEDURA)" if _dc else ""))
