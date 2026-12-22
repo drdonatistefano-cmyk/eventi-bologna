@@ -43,7 +43,8 @@ RUOLI = [  # (espressione prima dei nomi, prefisso mostrato)
     (r"stand[- ]?up(?: comedy)? di|monologo di|one[- ](?:wo)?man[- ]show di|recital(?: pianistico)? di|reading di|"
      r"lectio(?: magistralis)? di|lezione(?:[- ]concerto)? di|letture di|guida all'ascolto di|"
      r"presentazione del (?:suo |nuovo |primo )?(?:libro|romanzo|saggio|volume|memoir)(?:\s+[“\"«][^”\"»]{1,60}[”\"»])? di|"
-     r"(?:il )?viaggio live di|la band di|progetto solista di|concerto gospel di", "con"),
+     r"(?:il )?viaggio live di|la band di|progetto solista di|concerto gospel di|"
+     r"(?:l[’']|il suo |il )?ultimo (?:lavoro|libro|romanzo|saggio|album|disco) di", "con"),   # 22/12/2026 (Cobra): «La quarta porta, l’ultimo lavoro di Lorenzo Antonazzo, sarà presentato» (lecce i003): l'autore presenta
     (r"condott[oaie] da|raccontat[oaie] da|narrat[oaie] da|guidat[ie] da", "con"),
     (r"pianista|violinista|violoncellista|chitarrista|cantante|cantautore|cantautrice|comico|comica|attore|attrice|narratore|narratrice", "con"),
     (r"con", "con"),

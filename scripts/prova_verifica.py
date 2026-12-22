@@ -296,6 +296,8 @@ for desc, atteso in [
     ("La commedia di Oscar Wilde con la Compagnia La Ragnatela.", ""), ("Dal film di Fausto Brizzi.", ""),
     ("Sulle canzoni di Umberto Tozzi.", ""), ("Il balletto di Pierre Lacotte.", ""),
     ("Il conflitto tra Antonio Salieri, musicista stimato, e il giovane Mozart.", ""),
+    # 22/12/2026 (Cobra): l'autore che presenta il suo ultimo lavoro è in scena
+    ("La quarta porta, l’ultimo lavoro di Lorenzo Antonazzo, sarà presentato per la prima volta a Lecce.", "Lorenzo Antonazzo"),
 ]:
     prova(f"protagonisti: «{desc[:40]}» → «{atteso}»", PR.chi({"artista": "Titolo qualsiasi", "descrizione": desc}) == atteso)
 # REGOLA 25/11/2026 (Stefano: «fai in modo che non si verifichi più»): sui dati veri di tutte le città nessuna persona
