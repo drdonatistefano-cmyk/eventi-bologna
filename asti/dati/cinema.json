@@ -1,6 +1,6 @@
 {
- "aggiornato": "2026-12-22",
- "giorno_orari": "2026-12-22",
+ "aggiornato": "2026-12-23",
+ "giorno_orari": "2026-12-23",
  "sale": [
   {
    "id": "c001",
@@ -15,6 +15,8 @@
     {
      "titolo": "Avengers: Doomsday",
      "orari": [
+      "14:00",
+      "15:00",
       "16:30",
       "17:30",
       "19:00",
@@ -23,14 +25,6 @@
       "21:00"
      ],
      "giorni": {
-      "2026-12-22": [
-       "16:30",
-       "17:30",
-       "19:00",
-       "20:00",
-       "20:30",
-       "21:00"
-      ],
       "2026-12-23": [
        "14:00",
        "15:00",
@@ -50,17 +44,25 @@
        "20:00",
        "20:30",
        "21:00"
+      ],
+      "2026-12-25": [
+       "15:20",
+       "21:30"
+      ],
+      "2026-12-26": [
+       "15:20",
+       "21:30"
       ]
      },
      "versione": "",
-     "genere": "Azione, Fantascienza",
+     "genere": "Azione, Avventura, Fantascienza",
      "regia": "Anthony Russo e Joe Russo",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/AT/5300",
      "interpreti": "Robert Downey Jr., Pedro Pascal e Chris Hemsworth",
      "anno": 2026,
+     "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday",
      "paese": "USA",
-     "durata": 150,
-     "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday"
+     "durata": 150
     },
     {
      "titolo": "Bentornati al Sud",
@@ -69,8 +71,12 @@
       "2026-12-25": [
        "15:00",
        "17:30",
+       "19:00",
        "20:10",
        "22:40"
+      ],
+      "2026-12-26": [
+       "19:00"
       ]
      },
      "versione": "",
@@ -86,16 +92,13 @@
     {
      "titolo": "Dune - Parte tre",
      "orari": [
+      "14:00",
+      "15:30",
       "17:10",
       "20:20",
       "22:15"
      ],
      "giorni": {
-      "2026-12-22": [
-       "17:10",
-       "20:20",
-       "22:15"
-      ],
       "2026-12-23": [
        "14:00",
        "15:30",
@@ -111,24 +114,22 @@
       ]
      },
      "versione": "",
-     "genere": "Azione, Drammatico, Fantascienza",
+     "genere": "Azione, Avventura, Drammatico, Fantascienza, Thriller",
      "regia": "Denis Villeneuve",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/AT/5300",
      "interpreti": "Jason Momoa, Timothée Chalamet e Anya Taylor-Joy",
      "durata": 150,
      "anno": 2026,
-     "paese": "USA",
-     "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre"
+     "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre",
+     "paese": "USA"
     },
     {
      "titolo": "Hexe - Il regno delle streghe",
      "orari": [
+      "15:00",
       "17:30"
      ],
      "giorni": {
-      "2026-12-22": [
-       "17:30"
-      ],
       "2026-12-23": [
        "15:00",
        "17:30"
@@ -139,30 +140,26 @@
       ]
      },
      "versione": "",
-     "genere": "Animazione",
+     "genere": "Animazione, Avventura, Commedia, Ragazzi, Fantastico",
      "regia": "Jason Hand e Josie Trinidad",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/AT/5300",
      "interpreti": "Hailee Steinfeld e Rashida Jones",
      "anno": 2026,
+     "scheda": "https://it.wikipedia.org/wiki/Hexe_-_Il_regno_delle_streghe",
      "paese": "USA",
-     "durata": 103,
-     "scheda": "https://it.wikipedia.org/wiki/Hexe_-_Il_regno_delle_streghe"
+     "durata": 103
     },
     {
      "titolo": "Jumanji: Open World",
      "orari": [],
      "giorni": {
       "2026-12-25": [
-       "14:10",
-       "17:00",
-       "20:00",
-       "22:45"
+       "20:00"
       ],
       "2026-12-26": [
        "14:10",
        "17:00",
-       "20:00",
-       "22:45"
+       "20:00"
       ]
      },
      "versione": "",
@@ -182,10 +179,6 @@
       "22:40"
      ],
      "giorni": {
-      "2026-12-22": [
-       "20:30",
-       "22:40"
-      ],
       "2026-12-23": [
        "20:30",
        "22:40"
@@ -201,20 +194,17 @@
      "interpreti": "Vittoria Puccini, Anna Foglietta e Salvatore Ficarra",
      "durata": 92,
      "anno": 2026,
-     "paese": "Italia",
-     "scheda": "https://it.wikipedia.org/wiki/La_notte_delle_fragole"
+     "scheda": "https://it.wikipedia.org/wiki/La_notte_delle_fragole",
+     "paese": "Italia"
     },
     {
      "titolo": "Nella gioia e nel dolore",
      "orari": [
-      "17:30",
-      "20:30"
+      "16:00",
+      "19:00",
+      "22:00"
      ],
      "giorni": {
-      "2026-12-22": [
-       "17:30",
-       "20:30"
-      ],
       "2026-12-23": [
        "16:00",
        "19:00",
@@ -227,13 +217,13 @@
       ]
      },
      "versione": "",
-     "genere": "Drammatico",
+     "genere": "Drammatico, Commedia",
      "regia": "Ferzan Ozpetek",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/AT/5300",
      "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero",
      "anno": 2026,
      "paese": "Italia",
-     "durata": 136
+     "durata": 90
     },
     {
      "titolo": "Salute!",
@@ -285,7 +275,7 @@
      "durata": 103,
      "anno": 2026,
      "giorni": {
-      "2026-12-22": [
+      "2026-12-23": [
        "21:15"
       ]
      },
@@ -319,19 +309,19 @@
       "21:00"
      ],
      "versione": "",
-     "genere": "Azione, Drammatico, Fantascienza",
+     "genere": "Azione, Avventura, Drammatico, Fantascienza, Thriller",
      "regia": "Denis Villeneuve",
      "interpreti": "Jason Momoa, Timothée Chalamet e Anya Taylor-Joy",
      "durata": 150,
      "anno": 2026,
      "giorni": {
-      "2026-12-22": [
+      "2026-12-23": [
        "17:00",
        "21:00"
       ]
      },
-     "paese": "USA",
-     "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre"
+     "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre",
+     "paese": "USA"
     }
    ],
    "auto": true,
@@ -350,27 +340,7 @@
    "tipo": "Sala di comunità",
    "sito": "",
    "fonte": "https://movieplayer.it/cinema/sociale_91/",
-   "film": [
-    {
-     "titolo": "Avengers: Doomsday",
-     "orari": [
-      "21:00"
-     ],
-     "versione": "",
-     "genere": "Azione, Fantascienza",
-     "regia": "Anthony Russo e Joe Russo",
-     "interpreti": "Robert Downey Jr., Pedro Pascal e Chris Hemsworth",
-     "durata": 150,
-     "anno": 2026,
-     "giorni": {
-      "2026-12-22": [
-       "21:00"
-      ]
-     },
-     "paese": "USA",
-     "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday"
-    }
-   ],
+   "film": [],
    "auto": true
   }
  ],

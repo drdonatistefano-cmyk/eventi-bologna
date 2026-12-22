@@ -1,6 +1,6 @@
 {
- "aggiornato": "2026-12-22",
- "giorno_orari": "2026-12-22",
+ "aggiornato": "2026-12-23",
+ "giorno_orari": "2026-12-23",
  "sale": [
   {
    "id": "c001",
@@ -14,7 +14,9 @@
    "film": [
     {
      "titolo": "165 Mineurs",
-     "orari": [],
+     "orari": [
+      "10:45"
+     ],
      "giorni": {
       "2026-12-23": [
        "10:45"
@@ -51,11 +53,11 @@
      "genere": "Drammatico",
      "regia": "Jordan Firstman",
      "biglietti": "https://casacinema.18tickets.it/film/114029",
-     "scheda": "https://it.wikipedia.org/wiki/Club_Kid",
      "interpreti": "Jordan Firstman, Cara Delevingne e Diego Calva",
-     "paese": "Stati Uniti",
      "durata": 121,
-     "anno": 2026
+     "anno": 2026,
+     "scheda": "https://it.wikipedia.org/wiki/Club_Kid",
+     "paese": "USA"
     },
     {
      "titolo": "Così parlò Bellavista",
@@ -76,11 +78,11 @@
      "genere": "Commedia",
      "regia": "Luciano De Crescenzo",
      "biglietti": "https://casacinema.18tickets.it/film/119210",
-     "scheda": "https://it.wikipedia.org/wiki/Cos%C3%AC_parl%C3%B2_Bellavista_%28film%29",
      "interpreti": "Renato Scarpa, Tommaso Bianco e Giovanni Attanasio",
-     "paese": "Italia",
      "durata": 105,
-     "anno": 1984
+     "anno": 1984,
+     "scheda": "https://it.wikipedia.org/wiki/Cos%C3%AC_parl%C3%B2_Bellavista_%28film%29",
+     "paese": "Italia"
     },
     {
      "titolo": "Dune - Parte tre",
@@ -89,10 +91,6 @@
       "21:00"
      ],
      "giorni": {
-      "2026-12-22": [
-       "16:30",
-       "21:00"
-      ],
       "2026-12-23": [
        "16:30",
        "21:00"
@@ -120,18 +118,16 @@
      "interpreti": "Timothée Chalamet, Zendaya, Rebecca Ferguson e Josh Brolin",
      "durata": 166,
      "anno": 2024,
-     "paese": "USA",
-     "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre"
+     "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre",
+     "paese": "USA"
     },
     {
      "titolo": "I Swear",
      "orari": [
-      "19:00"
+      "19:00",
+      "21:30"
      ],
      "giorni": {
-      "2026-12-22": [
-       "19:00"
-      ],
       "2026-12-23": [
        "19:00",
        "21:30"
@@ -160,8 +156,8 @@
      "interpreti": "Robert Aramayo, Maxine Peake, Shirley Henderson e Peter Mullan",
      "durata": 120,
      "anno": 2025,
-     "paese": "Gran Bretagna",
-     "scheda": "https://it.wikipedia.org/wiki/I_Swear_%28film%29"
+     "scheda": "https://it.wikipedia.org/wiki/I_Swear_%28film%29",
+     "paese": "Regno Unito"
     },
     {
      "titolo": "Kiki - Consegne a domicilio",
@@ -178,21 +174,16 @@
      "genere": "Fantasy, Ragazzi, Azione",
      "regia": "Hayao Miyazaki",
      "biglietti": "https://casacinema.18tickets.it/film/119177",
-     "scheda": "https://it.wikipedia.org/wiki/Kiki_-_Consegne_a_domicilio",
-     "paese": "Giappone",
+     "interpreti": "Minami Takayama, Kappei Yamaguchi, Rei Sakuma e Akio Ôtsuka",
      "durata": 103,
      "anno": 1989,
-     "interpreti": "Minami Takayama, Kappei Yamaguchi, Rei Sakuma e Akio Ôtsuka"
+     "scheda": "https://it.wikipedia.org/wiki/Kiki_-_Consegne_a_domicilio",
+     "paese": "Giappone"
     },
     {
      "titolo": "L’Affaire Marie-Claire",
-     "orari": [
-      "21:30"
-     ],
+     "orari": [],
      "giorni": {
-      "2026-12-22": [
-       "21:30"
-      ],
       "2026-12-25": [
        "17:00"
       ],
@@ -223,9 +214,9 @@
      "genere": "Animazione",
      "regia": "Marcel Barelli",
      "biglietti": "https://casacinema.18tickets.it/film/117434",
-     "paese": "Svizzera",
+     "durata": 72,
      "anno": 2025,
-     "durata": 72
+     "paese": "Svizzera"
     },
     {
      "titolo": "Nella gioia e nel dolore",
@@ -235,11 +226,6 @@
       "21:30"
      ],
      "giorni": {
-      "2026-12-22": [
-       "16:30",
-       "19:10",
-       "21:30"
-      ],
       "2026-12-23": [
        "16:30",
        "19:10",
@@ -283,9 +269,6 @@
      "giorni": {
       "2026-12-23": [
        "16:45"
-      ],
-      "2026-12-22": [
-       "16:45"
       ]
      },
      "versione": "Versione originale",
@@ -295,8 +278,8 @@
      "interpreti": "Vojtěch Vodochodský, Táňa Pauhofová e Vojtěch Kotek",
      "durata": 131,
      "anno": 2024,
-     "paese": "Repubblica Ceca",
-     "scheda": "https://it.wikipedia.org/wiki/Radio_Praga_-_Le_onde_della_libert%C3%A0"
+     "scheda": "https://it.wikipedia.org/wiki/Radio_Praga_-_Le_onde_della_libert%C3%A0",
+     "paese": "Repubblica Ceca"
     },
     {
      "titolo": "Un talento per il crimine",
@@ -304,9 +287,6 @@
       "19:00"
      ],
      "giorni": {
-      "2026-12-22": [
-       "19:00"
-      ],
       "2026-12-23": [
        "19:00"
       ],
@@ -324,8 +304,8 @@
      "interpreti": "Helen Mirren, Alden Ehrenreich e Olivia Cooke",
      "durata": 106,
      "anno": 2026,
-     "paese": "Australia",
-     "scheda": "https://it.wikipedia.org/wiki/Un_talento_per_il_crimine"
+     "scheda": "https://it.wikipedia.org/wiki/Un_talento_per_il_crimine",
+     "paese": "Regno Unito, Italia"
     }
    ],
    "auto": true,
@@ -349,21 +329,20 @@
       "19:00",
       "20:45"
      ],
+     "versione": "",
+     "genere": "Drammatico, Commedia",
+     "regia": "Ferzan Ozpetek",
+     "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero",
+     "durata": 90,
+     "anno": 2026,
      "giorni": {
-      "2026-12-22": [
+      "2026-12-23": [
        "16:30",
        "19:00",
        "20:45"
       ]
      },
-     "versione": "",
-     "genere": "Drammatico",
-     "regia": "Ferzan Ozpetek",
-     "biglietti": "https://america.cinemadinapoli.18tickets.it/film/117098",
-     "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero",
-     "anno": 2026,
-     "paese": "Italia",
-     "durata": 136
+     "paese": "Italia"
     },
     {
      "titolo": "Succederà questa notte",
@@ -372,22 +351,21 @@
       "18:30",
       "21:30"
      ],
+     "versione": "",
+     "genere": "Commedia, Drammatico, Romantico",
+     "regia": "Nanni Moretti",
+     "interpreti": "Louis Garrel, Jasmine Trinca e Angela Finocchiaro",
+     "durata": 103,
+     "anno": 2026,
      "giorni": {
-      "2026-12-22": [
+      "2026-12-23": [
        "16:30",
        "18:30",
        "21:30"
       ]
      },
-     "versione": "",
-     "genere": "Drammatico",
-     "regia": "Nanni Moretti",
-     "biglietti": "https://america.cinemadinapoli.18tickets.it/film/113369",
-     "interpreti": "Louis Garrel, Jasmine Trinca e Angela Finocchiaro",
-     "durata": 103,
-     "anno": 2026,
-     "paese": "Italia",
-     "scheda": "https://it.wikipedia.org/wiki/Succeder%C3%A0_questa_notte"
+     "scheda": "https://it.wikipedia.org/wiki/Succeder%C3%A0_questa_notte",
+     "paese": "Italia"
     }
    ],
    "auto": true,
@@ -419,15 +397,6 @@
       "21:45"
      ],
      "giorni": {
-      "2026-12-22": [
-       "15:45",
-       "17:00",
-       "18:00",
-       "18:45",
-       "20:30",
-       "21:15",
-       "21:45"
-      ],
       "2026-12-23": [
        "15:45",
        "17:00",
@@ -516,11 +485,6 @@
       "21:45"
      ],
      "giorni": {
-      "2026-12-22": [
-       "15:45",
-       "18:45",
-       "21:45"
-      ],
       "2026-12-23": [
        "15:45",
        "18:45",
@@ -543,14 +507,14 @@
       ]
      },
      "versione": "",
-     "genere": "Azione, Drammatico, Fantascienza",
+     "genere": "Azione, Avventura, Drammatico, Fantascienza, Thriller",
      "regia": "Denis Villeneuve",
      "biglietti": "https://metropolitan.ccroma.18tickets.it/film/76352",
      "interpreti": "Jason Momoa, Timothée Chalamet e Anya Taylor-Joy",
      "durata": 150,
      "anno": 2026,
-     "paese": "USA",
-     "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre"
+     "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre",
+     "paese": "USA"
     },
     {
      "titolo": "I Swear",
@@ -560,11 +524,6 @@
       "21:00"
      ],
      "giorni": {
-      "2026-12-22": [
-       "16:00",
-       "18:30",
-       "21:00"
-      ],
       "2026-12-23": [
        "16:00",
        "18:30",
@@ -581,14 +540,14 @@
       ]
      },
      "versione": "",
-     "genere": "Drammatico",
+     "genere": "Drammatico, Storico",
      "regia": "Kirk Jones",
      "biglietti": "https://metropolitan.ccroma.18tickets.it/film/99157",
      "interpreti": "Robert Aramayo, Peter Mullan e Maxine Peake",
      "durata": 120,
      "anno": 2026,
-     "paese": "Gran Bretagna",
-     "scheda": "https://it.wikipedia.org/wiki/I_Swear_%28film%29"
+     "scheda": "https://it.wikipedia.org/wiki/I_Swear_%28film%29",
+     "paese": "Regno Unito"
     },
     {
      "titolo": "Jumanji: Open World",
@@ -628,9 +587,6 @@
      "giorni": {
       "2026-12-23": [
        "16:00"
-      ],
-      "2026-12-22": [
-       "16:00"
       ]
      },
      "versione": "",
@@ -640,8 +596,8 @@
      "interpreti": "Vittoria Puccini, Anna Foglietta e Salvatore Ficarra",
      "durata": 92,
      "anno": 2026,
-     "paese": "Italia",
-     "scheda": "https://it.wikipedia.org/wiki/La_notte_delle_fragole"
+     "scheda": "https://it.wikipedia.org/wiki/La_notte_delle_fragole",
+     "paese": "Italia"
     },
     {
      "titolo": "Salute!",
@@ -682,11 +638,6 @@
       "21:00"
      ],
      "giorni": {
-      "2026-12-22": [
-       "16:30",
-       "18:45",
-       "21:00"
-      ],
       "2026-12-23": [
        "16:30",
        "18:45",
@@ -694,14 +645,14 @@
       ]
      },
      "versione": "",
-     "genere": "Drammatico",
+     "genere": "Commedia, Drammatico, Romantico",
      "regia": "Nanni Moretti",
      "biglietti": "https://metropolitan.ccroma.18tickets.it/film/96515",
      "interpreti": "Louis Garrel, Jasmine Trinca e Angela Finocchiaro",
      "durata": 103,
      "anno": 2026,
-     "paese": "Italia",
-     "scheda": "https://it.wikipedia.org/wiki/Succeder%C3%A0_questa_notte"
+     "scheda": "https://it.wikipedia.org/wiki/Succeder%C3%A0_questa_notte",
+     "paese": "Italia"
     },
     {
      "titolo": "Un talento per il crimine",
@@ -711,11 +662,6 @@
       "21:00"
      ],
      "giorni": {
-      "2026-12-22": [
-       "16:30",
-       "18:45",
-       "21:00"
-      ],
       "2026-12-23": [
        "16:30",
        "18:45",
@@ -723,14 +669,14 @@
       ]
      },
      "versione": "",
-     "genere": "Drammatico",
+     "genere": "Thriller, Drammatico",
      "regia": "Anton Corbijn",
      "biglietti": "https://metropolitan.ccroma.18tickets.it/film/100145",
-     "interpreti": "Helen Mirren, Olivia Cooke, Alden Ehrenreich e Juliet Stevenson",
-     "paese": "Australia",
+     "scheda": "https://it.wikipedia.org/wiki/Un_talento_per_il_crimine",
+     "interpreti": "Helen Mirren, Alden Ehrenreich e Olivia Cooke",
+     "paese": "Regno Unito, Italia",
      "durata": 106,
-     "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Un_talento_per_il_crimine"
+     "anno": 2026
     }
    ],
    "auto": true,
@@ -756,29 +702,23 @@
     {
      "titolo": "A cena con il dittatore",
      "orari": [
-      "17:00",
       "18:15",
-      "19:15",
-      "21:00",
-      "21:30"
+      "21:00"
      ],
      "versione": "",
-     "genere": "Commedia, Drammatico, Storico",
+     "genere": "Storico, Commedia, Drammatico",
      "regia": "Manuel Gómez Pereira",
      "interpreti": "Mario Casas, Alberto San Juan e Asier Etxeandia",
      "durata": 106,
      "anno": 2025,
      "giorni": {
-      "2026-12-22": [
-       "17:00",
+      "2026-12-23": [
        "18:15",
-       "19:15",
-       "21:00",
-       "21:30"
+       "21:00"
       ]
      },
-     "paese": "Spagna",
-     "scheda": "https://it.wikipedia.org/wiki/A_cena_con_il_dittatore"
+     "scheda": "https://it.wikipedia.org/wiki/A_cena_con_il_dittatore",
+     "paese": "Spagna"
     },
     {
      "titolo": "Nella gioia e nel dolore",
@@ -787,13 +727,13 @@
       "20:40"
      ],
      "versione": "",
-     "genere": "Drammatico",
+     "genere": "Drammatico, Commedia",
      "regia": "Ferzan Ozpetek",
      "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero",
-     "durata": 136,
+     "durata": 90,
      "anno": 2026,
      "giorni": {
-      "2026-12-22": [
+      "2026-12-23": [
        "18:10",
        "20:40"
       ]
@@ -806,18 +746,18 @@
       "16:15"
      ],
      "versione": "",
-     "genere": "Drammatico",
+     "genere": "Commedia, Drammatico, Romantico",
      "regia": "Nanni Moretti",
      "interpreti": "Louis Garrel, Jasmine Trinca e Angela Finocchiaro",
      "durata": 103,
      "anno": 2026,
      "giorni": {
-      "2026-12-22": [
+      "2026-12-23": [
        "16:15"
       ]
      },
-     "paese": "Italia",
-     "scheda": "https://it.wikipedia.org/wiki/Succeder%C3%A0_questa_notte"
+     "scheda": "https://it.wikipedia.org/wiki/Succeder%C3%A0_questa_notte",
+     "paese": "Italia"
     }
    ],
    "auto": true,
@@ -842,20 +782,14 @@
     {
      "titolo": "Avengers: Doomsday",
      "orari": [
+      "14:45",
       "15:00",
-      "15:30",
+      "17:30",
       "18:00",
-      "20:30",
+      "20:45",
       "21:15"
      ],
      "giorni": {
-      "2026-12-22": [
-       "15:00",
-       "15:30",
-       "18:00",
-       "20:30",
-       "21:15"
-      ],
       "2026-12-23": [
        "14:45",
        "15:00",
@@ -885,7 +819,7 @@
      "versione": "Versione originale (solo ore 14:00, 14:45)",
      "genere": "Azione, Fantascienza",
      "regia": "Anthony Russo e Joe Russo",
-     "biglietti": "https://modernissimo.andromeda.18tickets.it/film/81401",
+     "biglietti": "https://modernissimo.andromeda.18tickets.it/film/100310",
      "interpreti": "Robert Downey Jr., Pedro Pascal e Chris Hemsworth",
      "anno": 2026,
      "paese": "USA",
@@ -937,11 +871,6 @@
       "21:15"
      ],
      "giorni": {
-      "2026-12-22": [
-       "15:00",
-       "18:00",
-       "21:15"
-      ],
       "2026-12-23": [
        "15:00",
        "18:00",
@@ -961,26 +890,21 @@
       ]
      },
      "versione": "Versione originale (solo ore 11:30)",
-     "genere": "Azione, Drammatico, Fantascienza",
+     "genere": "Azione, Avventura, Drammatico, Fantascienza, Thriller",
      "regia": "Denis Villeneuve",
      "biglietti": "https://modernissimo.andromeda.18tickets.it/film/99650",
      "interpreti": "Jason Momoa, Timothée Chalamet e Anya Taylor-Joy",
      "durata": 150,
      "anno": 2026,
-     "paese": "USA",
-     "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre"
+     "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre",
+     "paese": "USA"
     },
     {
      "titolo": "I Swear",
      "orari": [
-      "15:00",
-      "19:15"
+      "15:15"
      ],
      "giorni": {
-      "2026-12-22": [
-       "15:00",
-       "19:15"
-      ],
       "2026-12-23": [
        "15:15"
       ],
@@ -995,14 +919,14 @@
       ]
      },
      "versione": "",
-     "genere": "Drammatico",
+     "genere": "Drammatico, Storico",
      "regia": "Kirk Jones",
      "biglietti": "https://modernissimo.andromeda.18tickets.it/film/93876",
      "interpreti": "Robert Aramayo, Peter Mullan e Maxine Peake",
      "durata": 120,
      "anno": 2026,
-     "paese": "Gran Bretagna",
-     "scheda": "https://it.wikipedia.org/wiki/I_Swear_%28film%29"
+     "scheda": "https://it.wikipedia.org/wiki/I_Swear_%28film%29",
+     "paese": "Regno Unito"
     },
     {
      "titolo": "Il re dei re - La più grande storia mai raccontata",
@@ -1054,11 +978,9 @@
      "giorni": {
       "2026-12-24": [
        "11:30",
-       "15:00",
        "15:01"
       ],
       "2026-12-25": [
-       "21:30",
        "21:31"
       ],
       "2026-12-26": [
@@ -1076,10 +998,10 @@
      "genere": "Drammatico",
      "regia": "Ferzan Ozpetek",
      "biglietti": "https://modernissimo.andromeda.18tickets.it/film/98759",
-     "interpreti": "Vanessa Scalera, Sabrina Ferilli, Luca Argentero e Miguel Ángel Silvestre",
      "paese": "Italia",
-     "durata": 136,
-     "anno": 2026
+     "anno": 2026,
+     "durata": 90,
+     "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero"
     },
     {
      "titolo": "Salute!",
@@ -1115,16 +1037,11 @@
     {
      "titolo": "Succederà questa notte",
      "orari": [
-      "17:15",
-      "18:30",
+      "17:30",
+      "19:30",
       "21:30"
      ],
      "giorni": {
-      "2026-12-22": [
-       "17:15",
-       "18:30",
-       "21:30"
-      ],
       "2026-12-23": [
        "17:30",
        "19:30",
@@ -1146,14 +1063,14 @@
       ]
      },
      "versione": "",
-     "genere": "Drammatico",
+     "genere": "Commedia, Drammatico, Romantico",
      "regia": "Nanni Moretti",
      "biglietti": "https://modernissimo.andromeda.18tickets.it/film/95624",
      "interpreti": "Louis Garrel, Jasmine Trinca e Angela Finocchiaro",
      "durata": 103,
      "anno": 2026,
-     "paese": "Italia",
-     "scheda": "https://it.wikipedia.org/wiki/Succeder%C3%A0_questa_notte"
+     "scheda": "https://it.wikipedia.org/wiki/Succeder%C3%A0_questa_notte",
+     "paese": "Italia"
     }
    ],
    "auto": true,
@@ -1177,25 +1094,26 @@
    "mymovies": "https://www.mymovies.it/cinema/napoli/5319/",
    "film": [
     {
-     "titolo": "L’Affaire Marie-Claire",
+     "titolo": "Il caso Marie-Claire",
      "orari": [
       "16:30",
       "18:30",
       "20:40"
      ],
+     "versione": "",
+     "genere": "Drammatico",
+     "regia": "Lauriane Escaffre e Yvo Muller",
+     "interpreti": "Charlotte Gainsbourg, Cécile De France, Grégory Gadebois e Saul Benchetrit",
+     "durata": 102,
+     "anno": 2026,
      "giorni": {
-      "2026-12-22": [
+      "2026-12-23": [
        "16:30",
        "18:30",
        "20:40"
       ]
      },
-     "versione": "",
-     "genere": "Drammatico",
-     "regia": "Lauriane Escaffre, Yvo Muller",
-     "biglietti": "https://filangieri.cinemadinapoli.18tickets.it/film/115977",
-     "paese": "Francia",
-     "anno": 2026
+     "paese": "Francia"
     },
     {
      "titolo": "Nella gioia e nel dolore",
@@ -1204,21 +1122,20 @@
       "18:30",
       "21:00"
      ],
+     "versione": "",
+     "genere": "Drammatico, Commedia",
+     "regia": "Ferzan Ozpetek",
+     "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero",
+     "durata": 90,
+     "anno": 2026,
      "giorni": {
-      "2026-12-22": [
+      "2026-12-23": [
        "16:00",
        "18:30",
        "21:00"
       ]
      },
-     "versione": "",
-     "genere": "Drammatico",
-     "regia": "Ferzan Ozpetek",
-     "biglietti": "https://filangieri.cinemadinapoli.18tickets.it/film/117098",
-     "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero",
-     "anno": 2026,
-     "paese": "Italia",
-     "durata": 136
+     "paese": "Italia"
     },
     {
      "titolo": "Succederà questa notte",
@@ -1228,23 +1145,22 @@
       "19:45",
       "21:30"
      ],
+     "versione": "",
+     "genere": "Commedia, Drammatico, Romantico",
+     "regia": "Nanni Moretti",
+     "interpreti": "Louis Garrel, Jasmine Trinca e Angela Finocchiaro",
+     "durata": 103,
+     "anno": 2026,
      "giorni": {
-      "2026-12-22": [
+      "2026-12-23": [
        "16:00",
        "17:50",
        "19:45",
        "21:30"
       ]
      },
-     "versione": "",
-     "genere": "Drammatico",
-     "regia": "Nanni Moretti",
-     "biglietti": "https://filangieri.cinemadinapoli.18tickets.it/film/113369",
-     "interpreti": "Louis Garrel, Jasmine Trinca e Angela Finocchiaro",
-     "durata": 103,
-     "anno": 2026,
-     "paese": "Italia",
-     "scheda": "https://it.wikipedia.org/wiki/Succeder%C3%A0_questa_notte"
+     "scheda": "https://it.wikipedia.org/wiki/Succeder%C3%A0_questa_notte",
+     "paese": "Italia"
     }
    ],
    "auto": true,
@@ -1302,7 +1218,10 @@
     },
     {
      "titolo": "Dune - Parte tre",
-     "orari": [],
+     "orari": [
+      "17:30",
+      "20:30"
+     ],
      "giorni": {
       "2026-12-23": [
        "17:30",
@@ -1319,14 +1238,14 @@
       ]
      },
      "versione": "",
-     "genere": "Azione, Drammatico, Fantascienza",
+     "genere": "Fantascienza",
      "regia": "Denis Villeneuve",
      "biglietti": "https://plaza.plazanapoli.multisalaplaza.it/film/109337",
-     "interpreti": "Timothée Chalamet, Zendaya, Jason Momoa e Florence Pugh",
-     "paese": "USA",
+     "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre",
+     "interpreti": "Timothée Chalamet e Zendaya",
+     "paese": "Stati Uniti, Canada",
      "durata": 150,
-     "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre"
+     "anno": 2026
     },
     {
      "titolo": "I Swear",
@@ -1336,20 +1255,17 @@
      "giorni": {
       "2026-12-23": [
        "18:30"
-      ],
-      "2026-12-22": [
-       "18:30"
       ]
      },
      "versione": "",
-     "genere": "Drammatico",
+     "genere": "Drammatico, Storico",
      "regia": "Kirk Jones",
      "biglietti": "https://plaza.plazanapoli.multisalaplaza.it/film/109271",
      "interpreti": "Robert Aramayo, Peter Mullan e Maxine Peake",
      "durata": 120,
      "anno": 2026,
-     "paese": "Gran Bretagna",
-     "scheda": "https://it.wikipedia.org/wiki/I_Swear_%28film%29"
+     "scheda": "https://it.wikipedia.org/wiki/I_Swear_%28film%29",
+     "paese": "Regno Unito"
     },
     {
      "titolo": "Il fuoco che ti porti dentro",
@@ -1358,24 +1274,20 @@
       "20:30"
      ],
      "giorni": {
-      "2026-12-22": [
-       "16:30",
-       "20:30"
-      ],
       "2026-12-23": [
        "16:30",
        "20:30"
       ]
      },
      "versione": "",
-     "genere": "Drammatico",
+     "genere": "Commedia, Drammatico",
      "regia": "Edoardo De Angelis",
      "biglietti": "https://plaza.plazanapoli.multisalaplaza.it/film/100526",
      "interpreti": "Vanessa Scalera, Lino Musella e Elena Radonicich",
      "durata": 93,
      "anno": 2026,
-     "paese": "Italia",
-     "scheda": "https://it.wikipedia.org/wiki/Il_fuoco_che_ti_porti_dentro_%28film%29"
+     "scheda": "https://it.wikipedia.org/wiki/Il_fuoco_che_ti_porti_dentro_%28film%29",
+     "paese": "Italia"
     },
     {
      "titolo": "Nella gioia e nel dolore",
@@ -1385,11 +1297,6 @@
       "21:15"
      ],
      "giorni": {
-      "2026-12-22": [
-       "16:15",
-       "18:45",
-       "21:15"
-      ],
       "2026-12-23": [
        "16:15",
        "18:45",
@@ -1397,13 +1304,13 @@
       ]
      },
      "versione": "",
-     "genere": "Drammatico",
+     "genere": "Drammatico, Commedia",
      "regia": "Ferzan Ozpetek",
      "biglietti": "https://plaza.plazanapoli.multisalaplaza.it/film/109865",
      "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero",
      "anno": 2026,
      "paese": "Italia",
-     "durata": 136
+     "durata": 90
     },
     {
      "titolo": "Salute!",
@@ -1457,44 +1364,33 @@
     {
      "titolo": "Avengers: Doomsday",
      "orari": [
+      "11:00",
+      "11:20",
+      "11:40",
+      "12:40",
+      "13:20",
+      "13:40",
+      "14:10",
+      "14:40",
       "15:00",
-      "15:10",
-      "15:30",
+      "15:20",
       "16:20",
-      "17:00",
+      "16:50",
       "17:20",
       "17:50",
       "18:20",
       "18:40",
       "19:00",
       "20:00",
-      "20:30",
       "21:00",
       "21:30",
+      "21:50",
       "22:00",
       "22:20",
-      "22:40"
+      "22:40",
+      "23:20"
      ],
      "giorni": {
-      "2026-12-22": [
-       "15:00",
-       "15:10",
-       "15:30",
-       "16:20",
-       "17:00",
-       "17:20",
-       "17:50",
-       "18:20",
-       "18:40",
-       "19:00",
-       "20:00",
-       "20:30",
-       "21:00",
-       "21:30",
-       "22:00",
-       "22:20",
-       "22:40"
-      ],
       "2026-12-23": [
        "11:00",
        "11:20",
@@ -1542,8 +1438,7 @@
        "15:20",
        "17:20",
        "18:50",
-       "21:00",
-       "22:10"
+       "21:00"
       ],
       "2026-12-26": [
        "11:50",
@@ -1566,7 +1461,7 @@
      "versione": "Versione originale (solo ore 11:50, 15:20, 17:20, 19:00)",
      "genere": "Azione, Fantascienza",
      "regia": "Anthony Russo e Joe Russo",
-     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1019/HO00003467/89940",
+     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1019/HO00003467/89592",
      "interpreti": "Robert Downey Jr., Pedro Pascal e Chris Hemsworth",
      "anno": 2026,
      "paese": "USA",
@@ -1640,6 +1535,8 @@
     {
      "titolo": "Dune - Parte tre",
      "orari": [
+      "11:50",
+      "14:00",
       "15:10",
       "17:30",
       "18:30",
@@ -1647,13 +1544,6 @@
       "21:50"
      ],
      "giorni": {
-      "2026-12-22": [
-       "15:10",
-       "17:30",
-       "18:30",
-       "20:50",
-       "21:50"
-      ],
       "2026-12-23": [
        "11:50",
        "14:00",
@@ -1683,18 +1573,20 @@
       ]
      },
      "versione": "",
-     "genere": "Azione, Drammatico, Fantascienza",
+     "genere": "Azione, Avventura, Drammatico, Fantascienza, Thriller",
      "regia": "Denis Villeneuve",
-     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1019/HO00003598/92907",
+     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1019/HO00003598/90441",
      "interpreti": "Jason Momoa, Timothée Chalamet e Anya Taylor-Joy",
      "durata": 150,
      "anno": 2026,
-     "paese": "USA",
-     "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre"
+     "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre",
+     "paese": "USA"
     },
     {
      "titolo": "Hexe - Il regno delle streghe",
-     "orari": [],
+     "orari": [
+      "11:20"
+     ],
      "giorni": {
       "2026-12-23": [
        "11:20"
@@ -1748,14 +1640,12 @@
     {
      "titolo": "La notte delle fragole",
      "orari": [
-      "16:40",
+      "11:10",
+      "12:10",
+      "16:00",
       "23:30"
      ],
      "giorni": {
-      "2026-12-22": [
-       "16:40",
-       "23:30"
-      ],
       "2026-12-23": [
        "11:10",
        "12:10",
@@ -1771,26 +1661,23 @@
      "versione": "",
      "genere": "Commedia",
      "regia": "Alessandro Genovesi",
-     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1019/HO00003833/93117",
+     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1019/HO00003833/93075",
      "interpreti": "Vittoria Puccini, Anna Foglietta e Salvatore Ficarra",
      "durata": 92,
      "anno": 2026,
-     "paese": "Italia",
-     "scheda": "https://it.wikipedia.org/wiki/La_notte_delle_fragole"
+     "scheda": "https://it.wikipedia.org/wiki/La_notte_delle_fragole",
+     "paese": "Italia"
     },
     {
      "titolo": "Nella gioia e nel dolore",
      "orari": [
-      "15:00",
-      "18:10",
+      "12:40",
+      "15:30",
+      "18:30",
+      "20:20",
       "21:20"
      ],
      "giorni": {
-      "2026-12-22": [
-       "15:00",
-       "18:10",
-       "21:20"
-      ],
       "2026-12-23": [
        "12:40",
        "15:30",
@@ -1817,13 +1704,13 @@
       ]
      },
      "versione": "",
-     "genere": "Drammatico",
+     "genere": "Drammatico, Commedia",
      "regia": "Ferzan Ozpetek",
-     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1019/HO00003592/93082",
+     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1019/HO00003592/93078",
      "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero",
      "anno": 2026,
      "paese": "Italia",
-     "durata": 136
+     "durata": 90
     },
     {
      "titolo": "Oceania",
@@ -1871,14 +1758,10 @@
     {
      "titolo": "Succederà questa notte",
      "orari": [
-      "19:10",
-      "21:40"
+      "11:30",
+      "18:40"
      ],
      "giorni": {
-      "2026-12-22": [
-       "19:10",
-       "21:40"
-      ],
       "2026-12-23": [
        "11:30",
        "18:40"
@@ -1890,14 +1773,14 @@
       ]
      },
      "versione": "",
-     "genere": "Drammatico",
+     "genere": "Commedia, Drammatico, Romantico",
      "regia": "Nanni Moretti",
-     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1019/HO00003495/93104",
+     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1019/HO00003495/93110",
      "interpreti": "Louis Garrel, Jasmine Trinca e Angela Finocchiaro",
      "durata": 103,
      "anno": 2026,
-     "paese": "Italia",
-     "scheda": "https://it.wikipedia.org/wiki/Succeder%C3%A0_questa_notte"
+     "scheda": "https://it.wikipedia.org/wiki/Succeder%C3%A0_questa_notte",
+     "paese": "Italia"
     }
    ],
    "auto": true,
@@ -1927,10 +1810,6 @@
       "21:00"
      ],
      "giorni": {
-      "2026-12-22": [
-       "18:15",
-       "21:00"
-      ],
       "2026-12-23": [
        "18:15",
        "21:00"
@@ -2011,9 +1890,6 @@
       ],
       "2026-12-27": [
        "16:30"
-      ],
-      "2026-12-22": [
-       "16:30"
       ]
      },
      "versione": "",
@@ -2028,16 +1904,22 @@
     },
     {
      "titolo": "Ricardo e la pittura",
-     "orari": [],
+     "orari": [
+      "16:30"
+     ],
      "giorni": {
       "2026-12-23": [
        "16:30"
       ]
      },
      "versione": "",
-     "genere": "",
-     "regia": "",
-     "biglietti": "https://vittoria.18tickets.it/film/111186"
+     "genere": "Biografico, Documentario",
+     "regia": "Barbet Schroeder",
+     "biglietti": "https://vittoria.18tickets.it/film/111186",
+     "interpreti": "Ricardo Cavallo",
+     "paese": "Svizzera",
+     "durata": 106,
+     "anno": 2023
     },
     {
      "titolo": "Scrooge e gli spiriti del Natale",
@@ -2046,10 +1928,6 @@
       "20:30"
      ],
      "giorni": {
-      "2026-12-22": [
-       "18:30",
-       "20:30"
-      ],
       "2026-12-23": [
        "18:30",
        "20:30"
@@ -2073,9 +1951,6 @@
      "giorni": {
       "2026-12-23": [
        "22:30"
-      ],
-      "2026-12-22": [
-       "22:30"
       ]
      },
      "versione": "",
@@ -2086,26 +1961,6 @@
      "paese": "Grecia",
      "durata": 105,
      "anno": 2024
-    },
-    {
-     "titolo": "L'ultimo viaggio",
-     "orari": [
-      "16:30"
-     ],
-     "giorni": {
-      "2026-12-22": [
-       "16:30"
-      ]
-     },
-     "versione": "",
-     "genere": "Drammatico, Guerra, Sentimentale",
-     "regia": "Nick Baker-Monteys",
-     "biglietti": "https://vittoria.18tickets.it/film/111219",
-     "interpreti": "Jürgen Prochnow, Petra Schmidt-Schaller, Suzanne von Borsody e Tambet Tuisk",
-     "paese": "Germania",
-     "durata": 107,
-     "anno": 2017,
-     "scheda": "https://it.wikipedia.org/wiki/L%27ultimo_viaggio"
     }
    ],
    "auto": true,
@@ -2146,19 +2001,6 @@
       "21:45"
      ],
      "giorni": {
-      "2026-12-22": [
-       "17:30",
-       "17:45",
-       "18:15",
-       "18:30",
-       "18:45",
-       "20:35",
-       "20:45",
-       "21:00",
-       "21:15",
-       "21:30",
-       "21:45"
-      ],
       "2026-12-23": [
        "17:30",
        "17:45",
@@ -2272,12 +2114,6 @@
       "21:45"
      ],
      "giorni": {
-      "2026-12-22": [
-       "17:30",
-       "19:00",
-       "20:30",
-       "21:45"
-      ],
       "2026-12-23": [
        "17:30",
        "19:00",
@@ -2301,14 +2137,14 @@
       ]
      },
      "versione": "",
-     "genere": "Azione, Drammatico, Fantascienza",
+     "genere": "Azione, Avventura, Drammatico, Fantascienza, Thriller",
      "regia": "Denis Villeneuve",
-     "biglietti": "https://happy.andromeda.18tickets.it/film/88529",
+     "biglietti": "https://happy.andromeda.18tickets.it/film/99650",
      "interpreti": "Jason Momoa, Timothée Chalamet e Anya Taylor-Joy",
      "durata": 150,
      "anno": 2026,
-     "paese": "USA",
-     "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre"
+     "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre",
+     "paese": "USA"
     },
     {
      "titolo": "Exit 8",
@@ -2316,9 +2152,6 @@
       "22:15"
      ],
      "giorni": {
-      "2026-12-22": [
-       "22:15"
-      ],
       "2026-12-23": [
        "22:15"
       ]
@@ -2345,9 +2178,6 @@
       "2026-12-24": [
        "12:00",
        "14:15"
-      ],
-      "2026-12-22": [
-       "18:00"
       ]
      },
      "versione": "",
@@ -2371,9 +2201,6 @@
       ],
       "2026-12-24": [
        "12:00"
-      ],
-      "2026-12-22": [
-       "17:00"
       ]
      },
      "versione": "",
@@ -2416,13 +2243,6 @@
       "22:15"
      ],
      "giorni": {
-      "2026-12-22": [
-       "17:00",
-       "19:00",
-       "19:40",
-       "21:15",
-       "22:15"
-      ],
       "2026-12-23": [
        "17:00",
        "19:00",
@@ -2435,13 +2255,13 @@
       ]
      },
      "versione": "",
-     "genere": "Drammatico",
+     "genere": "Drammatico, Commedia",
      "regia": "Ferzan Ozpetek",
      "biglietti": "https://happy.andromeda.18tickets.it/film/98759",
      "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero",
      "anno": 2026,
      "paese": "Italia",
-     "durata": 136
+     "durata": 90
     },
     {
      "titolo": "Salute!",
@@ -2472,10 +2292,6 @@
       "19:00"
      ],
      "giorni": {
-      "2026-12-22": [
-       "17:00",
-       "19:00"
-      ],
       "2026-12-23": [
        "17:00",
        "19:00"
@@ -2485,14 +2301,14 @@
       ]
      },
      "versione": "",
-     "genere": "Drammatico",
+     "genere": "Commedia, Drammatico, Romantico",
      "regia": "Nanni Moretti",
      "biglietti": "https://happy.andromeda.18tickets.it/film/95624",
      "interpreti": "Louis Garrel, Jasmine Trinca e Angela Finocchiaro",
      "durata": 103,
      "anno": 2026,
-     "paese": "Italia",
-     "scheda": "https://it.wikipedia.org/wiki/Succeder%C3%A0_questa_notte"
+     "scheda": "https://it.wikipedia.org/wiki/Succeder%C3%A0_questa_notte",
+     "paese": "Italia"
     }
    ],
    "auto": true,
@@ -2519,10 +2335,6 @@
       "21:30"
      ],
      "giorni": {
-      "2026-12-22": [
-       "18:15",
-       "21:30"
-      ],
       "2026-12-23": [
        "18:15",
        "21:30"
@@ -2593,24 +2405,20 @@
       "21:00"
      ],
      "giorni": {
-      "2026-12-22": [
-       "17:45",
-       "21:00"
-      ],
       "2026-12-23": [
        "17:45",
        "21:00"
       ]
      },
      "versione": "",
-     "genere": "Azione, Drammatico, Fantascienza",
+     "genere": "Azione, Avventura, Drammatico, Fantascienza, Thriller",
      "regia": "Denis Villeneuve",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/NA/5369",
      "interpreti": "Jason Momoa, Timothée Chalamet e Anya Taylor-Joy",
      "durata": 150,
      "anno": 2026,
-     "paese": "USA",
-     "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre"
+     "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre",
+     "paese": "USA"
     },
     {
      "titolo": "Jumanji: Open World",
@@ -2647,11 +2455,6 @@
       "22:15"
      ],
      "giorni": {
-      "2026-12-22": [
-       "17:15",
-       "19:45",
-       "22:15"
-      ],
       "2026-12-23": [
        "17:15",
        "19:45",
@@ -2671,13 +2474,13 @@
       ]
      },
      "versione": "",
-     "genere": "Drammatico",
+     "genere": "Drammatico, Commedia",
      "regia": "Ferzan Ozpetek",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/NA/5369",
      "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero",
      "anno": 2026,
      "paese": "Italia",
-     "durata": 136
+     "durata": 90
     },
     {
      "titolo": "Salute!",
@@ -2752,7 +2555,7 @@
      "durata": 150,
      "anno": 2026,
      "giorni": {
-      "2026-12-22": [
+      "2026-12-23": [
        "09:40",
        "11:00",
        "11:40",
@@ -2772,53 +2575,6 @@
        "22:40",
        "23:10",
        "23:50"
-      ],
-      "2026-12-23": [
-       "09:40",
-       "10:30",
-       "11:00",
-       "12:20",
-       "13:30",
-       "16:10",
-       "17:20",
-       "19:40",
-       "20:00",
-       "20:40",
-       "21:20",
-       "22:40",
-       "23:50"
-      ],
-      "2026-12-24": [
-       "09:40",
-       "10:40",
-       "11:40",
-       "12:20",
-       "13:30",
-       "14:30",
-       "15:30",
-       "16:10",
-       "17:20",
-       "18:20",
-       "19:20",
-       "20:00",
-       "21:20"
-      ],
-      "2026-12-25": [
-       "13:30",
-       "17:20",
-       "21:20"
-      ],
-      "2026-12-26": [
-       "09:40",
-       "13:30",
-       "17:20",
-       "21:20"
-      ],
-      "2026-12-27": [
-       "09:40",
-       "13:30",
-       "17:20",
-       "21:20"
       ]
      },
      "paese": "USA",
@@ -2830,46 +2586,32 @@
       "10:20",
       "14:00",
       "15:10",
-      "16:30",
       "17:40",
-      "20:20",
       "21:00",
       "22:50",
       "23:20",
       "23:40"
      ],
      "versione": "",
-     "genere": "Azione, Drammatico, Fantascienza",
+     "genere": "Azione, Avventura, Drammatico, Fantascienza, Thriller",
      "regia": "Denis Villeneuve",
      "interpreti": "Jason Momoa, Timothée Chalamet e Anya Taylor-Joy",
      "durata": 150,
      "anno": 2026,
      "giorni": {
-      "2026-12-22": [
+      "2026-12-23": [
        "10:20",
        "14:00",
        "15:10",
-       "16:30",
        "17:40",
-       "20:20",
        "21:00",
        "22:50",
        "23:20",
        "23:40"
-      ],
-      "2026-12-23": [
-       "10:20",
-       "11:20",
-       "14:00",
-       "16:30",
-       "17:40",
-       "20:20",
-       "21:00",
-       "23:20"
       ]
      },
-     "paese": "USA",
-     "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre"
+     "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre",
+     "paese": "USA"
     },
     {
      "titolo": "Hexe: Il regno delle streghe",
@@ -2886,14 +2628,8 @@
      "durata": 103,
      "anno": 2026,
      "giorni": {
-      "2026-12-22": [
-       "11:10",
-       "13:50",
-       "14:10",
-       "16:50"
-      ],
       "2026-12-23": [
-       "10:40",
+       "11:10",
        "13:50",
        "14:10",
        "16:50"
@@ -2909,13 +2645,13 @@
       "15:00"
      ],
      "versione": "",
-     "genere": "Drammatico",
+     "genere": "Drammatico, Commedia",
      "regia": "Ferzan Ozpetek",
      "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero",
-     "durata": 136,
+     "durata": 90,
      "anno": 2026,
      "giorni": {
-      "2026-12-22": [
+      "2026-12-23": [
        "11:30",
        "15:00"
       ]
@@ -2926,198 +2662,22 @@
      "titolo": "Succederà questa notte",
      "orari": [
       "17:00",
-      "18:00",
       "20:10"
      ],
      "versione": "",
-     "genere": "Drammatico",
+     "genere": "Commedia, Drammatico, Romantico",
      "regia": "Nanni Moretti",
      "interpreti": "Louis Garrel, Jasmine Trinca e Angela Finocchiaro",
      "durata": 103,
      "anno": 2026,
      "giorni": {
-      "2026-12-22": [
+      "2026-12-23": [
        "17:00",
-       "18:00",
-       "20:10"
-      ],
-      "2026-12-23": [
-       "18:00",
        "20:10"
       ]
      },
-     "paese": "Italia",
-     "scheda": "https://it.wikipedia.org/wiki/Succeder%C3%A0_questa_notte"
-    },
-    {
-     "titolo": "Bentornati al Sud",
-     "orari": [],
-     "giorni": {
-      "2026-12-25": [
-       "00:01",
-       "14:30",
-       "16:00",
-       "17:10",
-       "19:00",
-       "20:00",
-       "20:20",
-       "21:00",
-       "21:40",
-       "22:40",
-       "23:10"
-      ],
-      "2026-12-26": [
-       "00:30",
-       "11:30",
-       "14:30",
-       "16:00",
-       "17:10",
-       "19:00",
-       "20:00",
-       "20:20",
-       "21:00",
-       "21:40",
-       "22:40",
-       "23:10"
-      ],
-      "2026-12-27": [
-       "00:30",
-       "11:30",
-       "14:30",
-       "16:00",
-       "17:10",
-       "19:00",
-       "20:00",
-       "20:20",
-       "21:00",
-       "21:40",
-       "22:40",
-       "23:10"
-      ]
-     },
-     "versione": "",
-     "genere": "Commedia",
-     "regia": "Luca Miniero",
-     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/NA/5089",
-     "interpreti": "Claudio Bisio, Valentina Lodovini e Alessandro Siani",
-     "durata": 90,
-     "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Bentornati_al_Sud",
+     "scheda": "https://it.wikipedia.org/wiki/Succeder%C3%A0_questa_notte",
      "paese": "Italia"
-    },
-    {
-     "titolo": "Exit 8",
-     "orari": [
-      "16:45",
-      "23:00"
-     ],
-     "giorni": {
-      "2026-12-22": [
-       "16:45",
-       "23:00"
-      ],
-      "2026-12-23": [
-       "00:20",
-       "17:30",
-       "23:00"
-      ]
-     },
-     "versione": "",
-     "genere": "Horror, Thriller",
-     "regia": "Genki Kawamura",
-     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/NA/5089",
-     "scheda": "https://it.wikipedia.org/wiki/Exit_8_%28film%29",
-     "interpreti": "Kazunari Ninomiya, Yamato Kouchi e Nana Komatsu",
-     "paese": "Giappone",
-     "durata": 95,
-     "anno": 2025
-    },
-    {
-     "titolo": "Il re dei re - La più grande storia mai raccontata",
-     "orari": [],
-     "giorni": {
-      "2026-12-23": [
-       "13:40"
-      ]
-     },
-     "versione": "",
-     "genere": "Animazione",
-     "regia": "Seong-ho Jang",
-     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/NA/5089",
-     "anno": 2025,
-     "paese": "Corea del sud",
-     "durata": 104,
-     "interpreti": "Kenneth Branagh, Oscar Isaac e Uma Thurman"
-    },
-    {
-     "titolo": "Jumanji: Open World",
-     "orari": [],
-     "giorni": {
-      "2026-12-25": [
-       "16:30",
-       "19:30",
-       "22:30"
-      ],
-      "2026-12-26": [
-       "16:30",
-       "19:30",
-       "22:30"
-      ],
-      "2026-12-27": [
-       "16:30",
-       "19:30",
-       "22:30"
-      ]
-     },
-     "versione": "",
-     "genere": "Avventura, Commedia",
-     "regia": "Jake Kasdan",
-     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/NA/5089",
-     "interpreti": "Jack Black e Kevin Hart",
-     "durata": 121,
-     "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Jumanji%3A_Open_World",
-     "paese": "Stati Uniti"
-    },
-    {
-     "titolo": "Salute!",
-     "orari": [],
-     "giorni": {
-      "2026-12-26": [
-       "20:10"
-      ]
-     },
-     "versione": "",
-     "genere": "",
-     "regia": "Riccardo Milani",
-     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/NA/5089",
-     "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Salute%21_%28film%29",
-     "paese": "Italia"
-    },
-    {
-     "titolo": "Scrooge e gli spiriti del Natale",
-     "orari": [
-      "15:10"
-     ],
-     "giorni": {
-      "2026-12-22": [
-       "15:10"
-      ],
-      "2026-12-23": [
-       "00:01",
-       "15:10"
-      ]
-     },
-     "versione": "",
-     "genere": "Drammatico, Fantasy",
-     "regia": "Ti West",
-     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/NA/5089",
-     "interpreti": "Johnny Depp, Ian McKellen, Sam Claflin e Arthur Conti",
-     "paese": "USA",
-     "durata": 116,
-     "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Scrooge_e_gli_spiriti_del_Natale"
     }
    ],
    "auto": true,
@@ -3148,12 +2708,6 @@
       "22:10"
      ],
      "giorni": {
-      "2026-12-22": [
-       "17:30",
-       "19:00",
-       "20:45",
-       "22:10"
-      ],
       "2026-12-23": [
        "17:30",
        "19:00",
@@ -3218,7 +2772,9 @@
     },
     {
      "titolo": "Dune - Parte tre",
-     "orari": [],
+     "orari": [
+      "22:00"
+     ],
      "giorni": {
       "2026-12-23": [
        "22:00"
@@ -3234,22 +2790,16 @@
      "interpreti": "Timothée Chalamet, Zendaya, Rebecca Ferguson e Josh Brolin",
      "durata": 166,
      "anno": 2024,
-     "paese": "USA",
-     "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre"
+     "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre",
+     "paese": "USA"
     },
     {
      "titolo": "Nella gioia e nel dolore",
      "orari": [
       "17:00",
-      "19:30",
-      "22:00"
+      "19:30"
      ],
      "giorni": {
-      "2026-12-22": [
-       "17:00",
-       "19:30",
-       "22:00"
-      ],
       "2026-12-23": [
        "17:00",
        "19:30"
@@ -3303,11 +2853,6 @@
       "21:30"
      ],
      "giorni": {
-      "2026-12-22": [
-       "17:10",
-       "19:20",
-       "21:30"
-      ],
       "2026-12-23": [
        "17:10",
        "19:20",
@@ -3315,14 +2860,14 @@
       ]
      },
      "versione": "",
-     "genere": "Drammatico",
+     "genere": "Drammatico, Storico",
      "regia": "Kirk Jones",
      "biglietti": "https://www.clubbingitalia.it/savoia/",
      "interpreti": "Robert Aramayo, Peter Mullan e Maxine Peake",
      "durata": 120,
      "anno": 2026,
-     "paese": "Gran Bretagna",
-     "scheda": "https://it.wikipedia.org/wiki/I_Swear_%28film%29"
+     "scheda": "https://it.wikipedia.org/wiki/I_Swear_%28film%29",
+     "paese": "Regno Unito"
     },
     {
      "titolo": "Nella gioia e nel dolore",
@@ -3331,23 +2876,19 @@
       "20:30"
      ],
      "giorni": {
-      "2026-12-22": [
-       "17:30",
-       "20:30"
-      ],
       "2026-12-23": [
        "17:30",
        "20:30"
       ]
      },
      "versione": "",
-     "genere": "Drammatico",
+     "genere": "Drammatico, Commedia",
      "regia": "Ferzan Ozpetek",
      "biglietti": "https://www.clubbingitalia.it/savoia/",
      "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero",
      "anno": 2026,
      "paese": "Italia",
-     "durata": 136
+     "durata": 90
     },
     {
      "titolo": "Succederà questa notte",
@@ -3357,11 +2898,6 @@
       "21:30"
      ],
      "giorni": {
-      "2026-12-22": [
-       "17:30",
-       "19:30",
-       "21:30"
-      ],
       "2026-12-23": [
        "17:30",
        "19:30",
@@ -3369,14 +2905,14 @@
       ]
      },
      "versione": "",
-     "genere": "Drammatico",
+     "genere": "Commedia, Drammatico, Romantico",
      "regia": "Nanni Moretti",
      "biglietti": "https://www.clubbingitalia.it/savoia/",
      "interpreti": "Louis Garrel, Jasmine Trinca e Angela Finocchiaro",
      "durata": 103,
      "anno": 2026,
-     "paese": "Italia",
-     "scheda": "https://it.wikipedia.org/wiki/Succeder%C3%A0_questa_notte"
+     "scheda": "https://it.wikipedia.org/wiki/Succeder%C3%A0_questa_notte",
+     "paese": "Italia"
     }
    ],
    "auto": true,
@@ -3402,8 +2938,12 @@
     {
      "titolo": "Avengers: Doomsday",
      "orari": [
+      "11:00",
+      "11:40",
+      "12:40",
+      "13:40",
       "14:05",
-      "14:30",
+      "14:20",
       "14:40",
       "15:20",
       "16:20",
@@ -3415,31 +2955,13 @@
       "19:00",
       "20:00",
       "21:00",
-      "21:10",
+      "21:15",
       "21:30",
       "22:00",
-      "22:25"
+      "22:30",
+      "23:40"
      ],
      "giorni": {
-      "2026-12-22": [
-       "14:05",
-       "14:30",
-       "14:40",
-       "15:20",
-       "16:20",
-       "17:20",
-       "17:40",
-       "18:00",
-       "18:15",
-       "18:20",
-       "19:00",
-       "20:00",
-       "21:00",
-       "21:10",
-       "21:30",
-       "22:00",
-       "22:25"
-      ],
       "2026-12-23": [
        "11:00",
        "11:40",
@@ -3509,7 +3031,7 @@
      "versione": "Versione originale (solo ore 11:00, 18:20)",
      "genere": "Azione, Fantascienza",
      "regia": "Anthony Russo e Joe Russo",
-     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1033/HO00003467/62195",
+     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1033/HO00003467/59388",
      "interpreti": "Robert Downey Jr., Pedro Pascal e Chris Hemsworth",
      "anno": 2026,
      "paese": "USA",
@@ -3581,18 +3103,12 @@
     {
      "titolo": "Dune - Parte tre",
      "orari": [
-      "14:00",
+      "13:50",
       "17:15",
       "20:45",
       "21:45"
      ],
      "giorni": {
-      "2026-12-22": [
-       "14:00",
-       "17:15",
-       "20:45",
-       "21:45"
-      ],
       "2026-12-23": [
        "13:50",
        "17:15",
@@ -3618,18 +3134,20 @@
       ]
      },
      "versione": "",
-     "genere": "Azione, Drammatico, Fantascienza",
+     "genere": "Azione, Avventura, Drammatico, Fantascienza, Thriller",
      "regia": "Denis Villeneuve",
-     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1033/HO00003598/60115",
+     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1033/HO00003598/60109",
      "interpreti": "Jason Momoa, Timothée Chalamet e Anya Taylor-Joy",
      "durata": 150,
      "anno": 2026,
-     "paese": "USA",
-     "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre"
+     "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre",
+     "paese": "USA"
     },
     {
      "titolo": "Hexe - Il regno delle streghe",
-     "orari": [],
+     "orari": [
+      "11:35"
+     ],
      "giorni": {
       "2026-12-23": [
        "11:35"
@@ -3681,18 +3199,12 @@
     {
      "titolo": "La notte delle fragole",
      "orari": [
-      "14:00",
-      "14:55",
-      "23:25",
-      "23:30"
+      "11:05",
+      "11:35",
+      "13:00",
+      "23:40"
      ],
      "giorni": {
-      "2026-12-22": [
-       "14:00",
-       "14:55",
-       "23:25",
-       "23:30"
-      ],
       "2026-12-23": [
        "11:05",
        "11:35",
@@ -3708,26 +3220,22 @@
      "versione": "",
      "genere": "Commedia",
      "regia": "Alessandro Genovesi",
-     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1033/HO00003833/62223",
+     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1033/HO00003833/62188",
      "interpreti": "Vittoria Puccini, Anna Foglietta e Salvatore Ficarra",
      "durata": 92,
      "anno": 2026,
-     "paese": "Italia",
-     "scheda": "https://it.wikipedia.org/wiki/La_notte_delle_fragole"
+     "scheda": "https://it.wikipedia.org/wiki/La_notte_delle_fragole",
+     "paese": "Italia"
     },
     {
      "titolo": "Nella gioia e nel dolore",
      "orari": [
+      "11:00",
       "14:10",
       "17:20",
       "20:30"
      ],
      "giorni": {
-      "2026-12-22": [
-       "14:10",
-       "17:20",
-       "20:30"
-      ],
       "2026-12-23": [
        "11:00",
        "14:10",
@@ -3753,13 +3261,13 @@
       ]
      },
      "versione": "",
-     "genere": "Drammatico",
+     "genere": "Drammatico, Commedia",
      "regia": "Ferzan Ozpetek",
-     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1033/HO00003592/62008",
+     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1033/HO00003592/62204",
      "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero",
      "anno": 2026,
      "paese": "Italia",
-     "durata": 136
+     "durata": 90
     },
     {
      "titolo": "Oceania",
@@ -3807,14 +3315,10 @@
     {
      "titolo": "Succederà questa notte",
      "orari": [
-      "15:40",
-      "23:40"
+      "11:15",
+      "15:30"
      ],
      "giorni": {
-      "2026-12-22": [
-       "15:40",
-       "23:40"
-      ],
       "2026-12-23": [
        "11:15",
        "15:30"
@@ -3826,14 +3330,14 @@
       ]
      },
      "versione": "",
-     "genere": "Drammatico",
+     "genere": "Commedia, Drammatico, Romantico",
      "regia": "Nanni Moretti",
-     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1033/HO00003495/62210",
+     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1033/HO00003495/62214",
      "interpreti": "Louis Garrel, Jasmine Trinca e Angela Finocchiaro",
      "durata": 103,
      "anno": 2026,
-     "paese": "Italia",
-     "scheda": "https://it.wikipedia.org/wiki/Succeder%C3%A0_questa_notte"
+     "scheda": "https://it.wikipedia.org/wiki/Succeder%C3%A0_questa_notte",
+     "paese": "Italia"
     }
    ],
    "auto": true,
@@ -3866,13 +3370,6 @@
       "22:15"
      ],
      "giorni": {
-      "2026-12-22": [
-       "16:30",
-       "18:15",
-       "19:30",
-       "21:10",
-       "22:15"
-      ],
       "2026-12-23": [
        "16:30",
        "18:15",
@@ -3931,24 +3428,20 @@
       "21:10"
      ],
      "giorni": {
-      "2026-12-22": [
-       "18:15",
-       "21:10"
-      ],
       "2026-12-23": [
        "18:15",
        "21:10"
       ]
      },
      "versione": "",
-     "genere": "Azione, Drammatico, Fantascienza",
+     "genere": "Azione, Avventura, Drammatico, Fantascienza, Thriller",
      "regia": "Denis Villeneuve",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/NA/5350",
      "interpreti": "Jason Momoa, Timothée Chalamet e Anya Taylor-Joy",
      "durata": 150,
      "anno": 2026,
-     "paese": "USA",
-     "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre"
+     "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre",
+     "paese": "USA"
     },
     {
      "titolo": "Hexe - Il regno delle streghe",
@@ -3957,9 +3450,6 @@
      ],
      "giorni": {
       "2026-12-23": [
-       "16:35"
-      ],
-      "2026-12-22": [
        "16:35"
       ]
      },
@@ -4029,21 +3519,9 @@
       "19:40",
       "20:30",
       "21:15",
-      "21:30",
-      "22:45"
+      "21:30"
      ],
      "giorni": {
-      "2026-12-22": [
-       "17:15",
-       "17:40",
-       "18:00",
-       "18:15",
-       "19:40",
-       "20:30",
-       "21:15",
-       "21:30",
-       "22:45"
-      ],
       "2026-12-23": [
        "17:15",
        "17:40",
@@ -4070,7 +3548,7 @@
      "versione": "",
      "genere": "Azione, Fantascienza",
      "regia": "Joe Russo e Anthony Russo",
-     "biglietti": "https://cinema.nexuspompeii.it/prenota/?pid=17962&eid=991",
+     "biglietti": "https://cinema.nexuspompeii.it/prenota/?pid=17982&eid=991",
      "interpreti": "Chris Hemsworth",
      "durata": 150,
      "anno": 2026,
@@ -4142,16 +3620,9 @@
      "orari": [
       "17:00",
       "19:00",
-      "21:45",
-      "22:45"
+      "21:45"
      ],
      "giorni": {
-      "2026-12-22": [
-       "17:00",
-       "19:00",
-       "21:45",
-       "22:45"
-      ],
       "2026-12-23": [
        "17:00",
        "19:00",
@@ -4170,12 +3641,12 @@
      "versione": "",
      "genere": "Azione, Drammatico, Fantascienza",
      "regia": "Denis Villeneuve",
-     "biglietti": "https://cinema.nexuspompeii.it/prenota/?pid=17959&eid=1137",
+     "biglietti": "https://cinema.nexuspompeii.it/prenota/?pid=17976&eid=1137",
      "interpreti": "Timothée Chalamet, Zendaya, Rebecca Ferguson e Josh Brolin",
      "durata": 166,
      "anno": 2024,
-     "paese": "USA",
-     "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre"
+     "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre",
+     "paese": "USA"
     },
     {
      "titolo": "Nella gioia e nel dolore",
@@ -4185,11 +3656,6 @@
       "22:00"
      ],
      "giorni": {
-      "2026-12-22": [
-       "17:00",
-       "20:00",
-       "22:00"
-      ],
       "2026-12-23": [
        "17:00",
        "20:00",
@@ -4212,7 +3678,7 @@
      "versione": "",
      "genere": "Drammatico",
      "regia": "Ferzan Ozpetek",
-     "biglietti": "https://cinema.nexuspompeii.it/prenota/?pid=17964&eid=1139",
+     "biglietti": "https://cinema.nexuspompeii.it/prenota/?pid=17974&eid=1139",
      "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero",
      "durata": 90,
      "anno": 2026,
@@ -4261,9 +3727,6 @@
       ],
       "2026-12-27": [
        "15:00"
-      ],
-      "2026-12-22": [
-       "17:00"
       ]
      },
      "versione": "",
@@ -4273,8 +3736,8 @@
      "interpreti": "Louis Garrel, Jasmine Trinca, Hippolyte Girardot e Angela Finocchiaro",
      "durata": 103,
      "anno": 2026,
-     "paese": "Italia",
-     "scheda": "https://it.wikipedia.org/wiki/Succeder%C3%A0_questa_notte"
+     "scheda": "https://it.wikipedia.org/wiki/Succeder%C3%A0_questa_notte",
+     "paese": "Italia"
     }
    ],
    "auto": true,
@@ -4381,8 +3844,8 @@
      "interpreti": "Timothée Chalamet, Zendaya, Jason Momoa e Florence Pugh",
      "durata": 150,
      "anno": 2026,
-     "paese": "USA",
-     "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre"
+     "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre",
+     "paese": "USA"
     }
    ],
    "auto": true
@@ -4401,37 +3864,26 @@
      "titolo": "Avengers: Doomsday",
      "orari": [
       "09:40",
+      "10:30",
       "11:00",
+      "11:40",
       "12:20",
       "13:30",
       "14:50",
+      "15:30",
       "16:10",
       "17:20",
       "18:40",
+      "19:20",
       "19:40",
       "20:00",
       "20:40",
       "21:20",
       "22:40",
+      "23:10",
       "23:50"
      ],
      "giorni": {
-      "2026-12-22": [
-       "09:40",
-       "11:00",
-       "12:20",
-       "13:30",
-       "14:50",
-       "16:10",
-       "17:20",
-       "18:40",
-       "19:40",
-       "20:00",
-       "20:40",
-       "21:20",
-       "22:40",
-       "23:50"
-      ],
       "2026-12-23": [
        "09:40",
        "10:30",
@@ -4455,7 +3907,6 @@
       ],
       "2026-12-24": [
        "09:40",
-       "10:40",
        "11:40",
        "12:20",
        "13:30",
@@ -4463,7 +3914,6 @@
        "15:30",
        "16:10",
        "17:20",
-       "18:20",
        "19:20",
        "20:00",
        "21:20"
@@ -4556,6 +4006,7 @@
      "titolo": "Dune - Parte tre",
      "orari": [
       "10:20",
+      "11:20",
       "14:00",
       "15:10",
       "16:30",
@@ -4567,18 +4018,6 @@
       "23:20"
      ],
      "giorni": {
-      "2026-12-22": [
-       "10:20",
-       "14:00",
-       "15:10",
-       "16:30",
-       "17:40",
-       "19:00",
-       "20:20",
-       "21:00",
-       "22:30",
-       "23:20"
-      ],
       "2026-12-23": [
        "10:20",
        "11:20",
@@ -4600,20 +4039,17 @@
      "interpreti": "Timothée Chalamet, Zendaya, Rebecca Ferguson e Josh Brolin",
      "durata": 166,
      "anno": 2024,
-     "paese": "USA",
-     "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre"
+     "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre",
+     "paese": "USA"
     },
     {
      "titolo": "Exit 8",
      "orari": [
-      "16:45",
+      "00:20",
+      "17:30",
       "23:00"
      ],
      "giorni": {
-      "2026-12-22": [
-       "16:45",
-       "23:00"
-      ],
       "2026-12-23": [
        "00:20",
        "17:30",
@@ -4636,7 +4072,9 @@
     {
      "titolo": "Hexe - Il regno delle streghe",
      "orari": [
+      "10:40",
       "13:50",
+      "14:10",
       "16:50"
      ],
      "giorni": {
@@ -4644,10 +4082,6 @@
        "10:40",
        "13:50",
        "14:10",
-       "16:50"
-      ],
-      "2026-12-22": [
-       "13:50",
        "16:50"
       ]
      },
@@ -4663,7 +4097,9 @@
     },
     {
      "titolo": "Il re dei re - La più grande storia mai raccontata",
-     "orari": [],
+     "orari": [
+      "13:40"
+     ],
      "giorni": {
       "2026-12-23": [
        "13:40"
@@ -4713,14 +4149,10 @@
      "orari": [
       "11:30",
       "15:00",
+      "18:10",
       "21:30"
      ],
      "giorni": {
-      "2026-12-22": [
-       "11:30",
-       "15:00",
-       "21:30"
-      ],
       "2026-12-23": [
        "11:30",
        "15:00",
@@ -4756,14 +4188,12 @@
     {
      "titolo": "Scrooge e gli spiriti del Natale",
      "orari": [
+      "00:01",
       "15:10"
      ],
      "giorni": {
       "2026-12-23": [
        "00:01",
-       "15:10"
-      ],
-      "2026-12-22": [
        "15:10"
       ]
      },
@@ -4780,15 +4210,13 @@
     {
      "titolo": "Succederà questa notte",
      "orari": [
-      "18:00"
+      "18:00",
+      "20:10"
      ],
      "giorni": {
       "2026-12-23": [
        "18:00",
        "20:10"
-      ],
-      "2026-12-22": [
-       "18:00"
       ]
      },
      "versione": "",
@@ -4798,8 +4226,8 @@
      "interpreti": "Louis Garrel, Jasmine Trinca, Hippolyte Girardot e Angela Finocchiaro",
      "durata": 103,
      "anno": 2026,
-     "paese": "Italia",
-     "scheda": "https://it.wikipedia.org/wiki/Succeder%C3%A0_questa_notte"
+     "scheda": "https://it.wikipedia.org/wiki/Succeder%C3%A0_questa_notte",
+     "paese": "Italia"
     }
    ],
    "auto": true
@@ -4817,12 +4245,10 @@
     {
      "titolo": "Avengers: Doomsday",
      "orari": [
-      "21:15"
+      "17:30",
+      "21:00"
      ],
      "giorni": {
-      "2026-12-22": [
-       "21:15"
-      ],
       "2026-12-23": [
        "17:30",
        "21:00"
@@ -4880,12 +4306,10 @@
     {
      "titolo": "Dune - Parte tre",
      "orari": [
-      "21:30"
+      "17:45",
+      "21:00"
      ],
      "giorni": {
-      "2026-12-22": [
-       "21:30"
-      ],
       "2026-12-23": [
        "17:45",
        "21:00"
@@ -4895,14 +4319,14 @@
       ]
      },
      "versione": "",
-     "genere": "Azione, Drammatico, Fantascienza",
+     "genere": "Azione, Avventura, Drammatico, Fantascienza, Thriller",
      "regia": "Denis Villeneuve",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/NA/5789",
      "interpreti": "Jason Momoa, Timothée Chalamet e Anya Taylor-Joy",
      "durata": 150,
      "anno": 2026,
-     "paese": "USA",
-     "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre"
+     "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre",
+     "paese": "USA"
     },
     {
      "titolo": "Nella gioia e nel dolore",
@@ -4912,11 +4336,6 @@
       "21:30"
      ],
      "giorni": {
-      "2026-12-22": [
-       "16:30",
-       "19:00",
-       "21:30"
-      ],
       "2026-12-23": [
        "16:30",
        "19:00",
@@ -4936,13 +4355,13 @@
       ]
      },
      "versione": "",
-     "genere": "Drammatico",
+     "genere": "Drammatico, Commedia",
      "regia": "Ferzan Ozpetek",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/NA/5789",
      "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero",
      "anno": 2026,
      "paese": "Italia",
-     "durata": 136
+     "durata": 90
     },
     {
      "titolo": "Salute!",
@@ -4995,38 +4414,55 @@
      "orari": [
       "19:10"
      ],
-     "giorni": {
-      "2026-12-22": [
-       "19:10"
-      ]
-     },
      "versione": "",
      "genere": "Drammatico",
      "regia": "Giovanni Veronesi",
-     "biglietti": "https://www.cinemateatroroma.it/",
-     "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Dio_ride",
      "interpreti": "Pierfrancesco Favino, Silvio Orlando e Francesco Gheghi",
-     "paese": "Italia",
-     "durata": 114
+     "durata": 114,
+     "anno": 2026,
+     "giorni": {
+      "2026-12-23": [
+       "19:10"
+      ]
+     },
+     "scheda": "https://it.wikipedia.org/wiki/Dio_ride",
+     "paese": "Italia"
     },
     {
-     "titolo": "Il re dei re - La più grande storia mai raccontata",
+     "titolo": "Il fuoco che ti porti dentro",
+     "orari": [
+      "21:00"
+     ],
+     "versione": "",
+     "genere": "Commedia, Drammatico",
+     "regia": "Edoardo De Angelis",
+     "interpreti": "Vanessa Scalera, Lino Musella e Elena Radonicich",
+     "durata": 93,
+     "anno": 2026,
+     "giorni": {
+      "2026-12-23": [
+       "21:00"
+      ]
+     },
+     "scheda": "https://it.wikipedia.org/wiki/Il_fuoco_che_ti_porti_dentro_%28film%29",
+     "paese": "Italia"
+    },
+    {
+     "titolo": "Il Re dei Re. La più grande storia mai raccontata",
      "orari": [
       "17:30"
      ],
-     "giorni": {
-      "2026-12-22": [
-       "17:30"
-      ]
-     },
      "versione": "",
      "genere": "Animazione, Ragazzi",
      "regia": "Seong-ho Jang",
-     "biglietti": "https://www.cinemateatroroma.it/",
      "interpreti": "Kenneth Branagh, Oscar Isaac e Uma Thurman",
      "durata": 104,
      "anno": 2025,
+     "giorni": {
+      "2026-12-23": [
+       "17:30"
+      ]
+     },
      "paese": "Corea del sud"
     }
    ],
@@ -5054,9 +4490,6 @@
       "21:30"
      ],
      "giorni": {
-      "2026-12-22": [
-       "21:30"
-      ],
       "2026-12-23": [
        "21:30"
       ],
@@ -5140,7 +4573,10 @@
    "film": [
     {
      "titolo": "Avengers: Doomsday",
-     "orari": [],
+     "orari": [
+      "18:00",
+      "20:45"
+     ],
      "giorni": {
       "2026-12-23": [
        "18:00",
@@ -5192,7 +4628,10 @@
     },
     {
      "titolo": "Dune - Parte tre",
-     "orari": [],
+     "orari": [
+      "18:00",
+      "20:45"
+     ],
      "giorni": {
       "2026-12-23": [
        "18:00",
@@ -5200,18 +4639,20 @@
       ]
      },
      "versione": "",
-     "genere": "Azione, Drammatico, Fantascienza",
+     "genere": "Fantascienza",
      "regia": "Denis Villeneuve",
      "biglietti": "https://www.multisalacorallo.it/film/dune-parte-tre/",
-     "interpreti": "Timothée Chalamet, Zendaya, Jason Momoa e Florence Pugh",
-     "paese": "USA",
+     "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre",
+     "interpreti": "Timothée Chalamet e Zendaya",
+     "paese": "Stati Uniti, Canada",
      "durata": 150,
-     "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre"
+     "anno": 2026
     },
     {
      "titolo": "Hexe - Il regno delle streghe",
-     "orari": [],
+     "orari": [
+      "17:00"
+     ],
      "giorni": {
       "2026-12-23": [
        "17:00"
@@ -5229,7 +4670,11 @@
     },
     {
      "titolo": "Nella gioia e nel dolore",
-     "orari": [],
+     "orari": [
+      "17:00",
+      "19:15",
+      "21:30"
+     ],
      "giorni": {
       "2026-12-23": [
        "17:00",
@@ -5241,14 +4686,16 @@
      "genere": "Drammatico",
      "regia": "Ferzan Ozpetek",
      "biglietti": "https://www.multisalacorallo.it/film/nella-gioia-e-nel-dolore/",
-     "interpreti": "Vanessa Scalera, Sabrina Ferilli, Luca Argentero e Miguel Ángel Silvestre",
      "paese": "Italia",
-     "durata": 136,
-     "anno": 2026
+     "anno": 2026,
+     "durata": 90,
+     "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero"
     },
     {
      "titolo": "Scrooge e gli spiriti del Natale",
-     "orari": [],
+     "orari": [
+      "19:15"
+     ],
      "giorni": {
       "2026-12-23": [
        "19:15"
@@ -5266,7 +4713,9 @@
     },
     {
      "titolo": "Se domani non torno",
-     "orari": [],
+     "orari": [
+      "21:30"
+     ],
      "giorni": {
       "2026-12-23": [
        "21:30"
@@ -5358,14 +4807,14 @@
      "durata": 92,
      "anno": 2026,
      "giorni": {
-      "2026-12-22": [
+      "2026-12-23": [
        "16:30",
        "18:30",
        "20:30"
       ]
      },
-     "paese": "Italia",
-     "scheda": "https://it.wikipedia.org/wiki/La_notte_delle_fragole"
+     "scheda": "https://it.wikipedia.org/wiki/La_notte_delle_fragole",
+     "paese": "Italia"
     },
     {
      "titolo": "Nella gioia e nel dolore",
@@ -5374,13 +4823,13 @@
       "20:30"
      ],
      "versione": "",
-     "genere": "Drammatico",
+     "genere": "Drammatico, Commedia",
      "regia": "Ferzan Ozpetek",
      "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero",
-     "durata": 136,
+     "durata": 90,
      "anno": 2026,
      "giorni": {
-      "2026-12-22": [
+      "2026-12-23": [
        "17:30",
        "20:30"
       ]
@@ -5415,7 +4864,7 @@
      "durata": 150,
      "anno": 2026,
      "giorni": {
-      "2026-12-22": [
+      "2026-12-23": [
        "16:00",
        "17:45",
        "19:15",
@@ -5433,19 +4882,19 @@
       "22:00"
      ],
      "versione": "",
-     "genere": "Azione, Drammatico, Fantascienza",
+     "genere": "Azione, Avventura, Drammatico, Fantascienza, Thriller",
      "regia": "Denis Villeneuve",
      "interpreti": "Jason Momoa, Timothée Chalamet e Anya Taylor-Joy",
      "durata": 150,
      "anno": 2026,
      "giorni": {
-      "2026-12-22": [
+      "2026-12-23": [
        "18:30",
        "22:00"
       ]
      },
-     "paese": "USA",
-     "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre"
+     "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre",
+     "paese": "USA"
     },
     {
      "titolo": "Nella gioia e nel dolore",
@@ -5455,13 +4904,13 @@
       "22:00"
      ],
      "versione": "",
-     "genere": "Drammatico",
+     "genere": "Drammatico, Commedia",
      "regia": "Ferzan Ozpetek",
      "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero",
-     "durata": 136,
+     "durata": 90,
      "anno": 2026,
      "giorni": {
-      "2026-12-22": [
+      "2026-12-23": [
        "17:00",
        "19:30",
        "22:00"

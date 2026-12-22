@@ -1,6 +1,6 @@
 {
- "aggiornato": "2026-12-22",
- "giorno_orari": "2026-12-22",
+ "aggiornato": "2026-12-23",
+ "giorno_orari": "2026-12-23",
  "sale": [
   {
    "id": "c001",
@@ -14,7 +14,9 @@
    "film": [
     {
      "titolo": "Avengers: Doomsday",
-     "orari": [],
+     "orari": [
+      "21:00"
+     ],
      "giorni": {
       "2026-12-23": [
        "21:00"
@@ -75,7 +77,9 @@
     },
     {
      "titolo": "Nella gioia e nel dolore",
-     "orari": [],
+     "orari": [
+      "21:00"
+     ],
      "giorni": {
       "2026-12-23": [
        "21:00"
@@ -103,7 +107,7 @@
      "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero",
      "anno": 2026,
      "paese": "Italia",
-     "durata": 136
+     "durata": 90
     },
     {
      "titolo": "Salute!",
@@ -164,7 +168,7 @@
      "durata": 150,
      "anno": 2026,
      "giorni": {
-      "2026-12-22": [
+      "2026-12-23": [
        "21:30"
       ]
      },
@@ -174,18 +178,16 @@
     {
      "titolo": "Nella gioia e nel dolore",
      "orari": [
-      "16:15",
       "21:40"
      ],
      "versione": "",
      "genere": "Drammatico, Commedia",
      "regia": "Ferzan Ozpetek",
      "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero",
-     "durata": 136,
+     "durata": 90,
      "anno": 2026,
      "giorni": {
-      "2026-12-22": [
-       "16:15",
+      "2026-12-23": [
        "21:40"
       ]
      },
@@ -217,10 +219,6 @@
       "21:00"
      ],
      "giorni": {
-      "2026-12-22": [
-       "17:30",
-       "21:00"
-      ],
       "2026-12-23": [
        "17:30",
        "21:00"
@@ -255,10 +253,6 @@
       "21:00"
      ],
      "giorni": {
-      "2026-12-22": [
-       "17:30",
-       "21:00"
-      ],
       "2026-12-23": [
        "17:30",
        "21:00"
@@ -330,11 +324,6 @@
       "21:00"
      ],
      "giorni": {
-      "2026-12-22": [
-       "17:00",
-       "18:30",
-       "21:00"
-      ],
       "2026-12-23": [
        "17:00",
        "18:30",
@@ -400,11 +389,6 @@
       "21:15"
      ],
      "giorni": {
-      "2026-12-22": [
-       "16:00",
-       "18:30",
-       "21:15"
-      ],
       "2026-12-23": [
        "16:00",
        "18:30",
@@ -465,11 +449,6 @@
       "21:30"
      ],
      "giorni": {
-      "2026-12-22": [
-       "16:00",
-       "18:00",
-       "21:30"
-      ],
       "2026-12-23": [
        "16:00",
        "18:00",
@@ -495,7 +474,7 @@
      "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero",
      "anno": 2026,
      "paese": "Italia",
-     "durata": 136
+     "durata": 90
     },
     {
      "titolo": "Salute!",
@@ -532,10 +511,6 @@
       "21:30"
      ],
      "giorni": {
-      "2026-12-22": [
-       "16:00",
-       "21:30"
-      ],
       "2026-12-23": [
        "16:00",
        "21:30"
@@ -609,41 +584,39 @@
       "18:30",
       "21:30"
      ],
+     "versione": "",
+     "genere": "Azione, Avventura, Fantascienza",
+     "regia": "Anthony Russo e Joe Russo",
+     "interpreti": "Robert Downey Jr., Pedro Pascal e Chris Hemsworth",
+     "durata": 150,
+     "anno": 2026,
      "giorni": {
-      "2026-12-22": [
+      "2026-12-23": [
        "18:30",
        "21:30"
       ]
      },
-     "versione": "",
-     "genere": "Azione, Avventura, Fantascienza",
-     "regia": "Anthony Russo e Joe Russo",
-     "biglietti": "https://tuscia.ferretti.18tickets.it/film/230516",
-     "interpreti": "Robert Downey Jr., Pedro Pascal e Chris Hemsworth",
-     "anno": 2026,
      "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday",
-     "paese": "USA",
-     "durata": 150
+     "paese": "USA"
     },
     {
-     "titolo": "Dune - Parte tre",
+     "titolo": "Dune: Parte Tre",
      "orari": [
       "18:30",
       "21:30"
      ],
+     "versione": "",
+     "genere": "Azione, Avventura, Drammatico, Fantascienza, Thriller",
+     "regia": "Denis Villeneuve",
+     "interpreti": "Jason Momoa, Timothée Chalamet e Anya Taylor-Joy",
+     "durata": 150,
+     "anno": 2026,
      "giorni": {
-      "2026-12-22": [
+      "2026-12-23": [
        "18:30",
        "21:30"
       ]
      },
-     "versione": "",
-     "genere": "Azione, Avventura, Drammatico, Fantascienza, Thriller",
-     "regia": "Denis Villeneuve",
-     "biglietti": "https://tuscia.ferretti.18tickets.it/film/229692",
-     "interpreti": "Jason Momoa, Timothée Chalamet e Anya Taylor-Joy",
-     "durata": 150,
-     "anno": 2026,
      "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre",
      "paese": "USA"
     },
@@ -653,19 +626,18 @@
       "19:15",
       "21:30"
      ],
+     "versione": "",
+     "genere": "Commedia",
+     "regia": "Alessandro Genovesi",
+     "interpreti": "Vittoria Puccini, Anna Foglietta e Salvatore Ficarra",
+     "durata": 92,
+     "anno": 2026,
      "giorni": {
-      "2026-12-22": [
+      "2026-12-23": [
        "19:15",
        "21:30"
       ]
      },
-     "versione": "",
-     "genere": "Commedia",
-     "regia": "Alessandro Genovesi",
-     "biglietti": "https://tuscia.ferretti.18tickets.it/film/221904",
-     "interpreti": "Vittoria Puccini, Anna Foglietta e Salvatore Ficarra",
-     "durata": 92,
-     "anno": 2026,
      "scheda": "https://it.wikipedia.org/wiki/La_notte_delle_fragole",
      "paese": "Italia"
     },
@@ -675,20 +647,19 @@
       "19:00",
       "21:30"
      ],
+     "versione": "",
+     "genere": "Drammatico, Commedia",
+     "regia": "Ferzan Ozpetek",
+     "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero",
+     "durata": 90,
+     "anno": 2026,
      "giorni": {
-      "2026-12-22": [
+      "2026-12-23": [
        "19:00",
        "21:30"
       ]
      },
-     "versione": "",
-     "genere": "Drammatico, Commedia",
-     "regia": "Ferzan Ozpetek",
-     "biglietti": "https://tuscia.ferretti.18tickets.it/film/234183",
-     "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero",
-     "anno": 2026,
-     "paese": "Italia",
-     "durata": 136
+     "paese": "Italia"
     },
     {
      "titolo": "Scrooge e gli spiriti del Natale",
@@ -696,21 +667,20 @@
       "19:00",
       "21:30"
      ],
+     "versione": "",
+     "genere": "Fantastico",
+     "regia": "Ti West",
+     "interpreti": "Johnny Depp, Sam Claflin e Daisy Ridley",
+     "durata": 116,
+     "anno": 2026,
      "giorni": {
-      "2026-12-22": [
+      "2026-12-23": [
        "19:00",
        "21:30"
       ]
      },
-     "versione": "",
-     "genere": "Fantastico",
-     "regia": "Ti West",
-     "biglietti": "https://tuscia.ferretti.18tickets.it/film/213521",
-     "interpreti": "Johnny Depp, Sam Claflin e Daisy Ridley",
-     "anno": 2026,
      "scheda": "https://it.wikipedia.org/wiki/Scrooge_e_gli_spiriti_del_Natale",
-     "paese": "USA",
-     "durata": 116
+     "paese": "USA"
     },
     {
      "titolo": "Succederà questa notte",
@@ -718,43 +688,39 @@
       "19:15",
       "21:30"
      ],
+     "versione": "",
+     "genere": "Commedia, Drammatico, Romantico",
+     "regia": "Nanni Moretti",
+     "interpreti": "Louis Garrel, Jasmine Trinca e Angela Finocchiaro",
+     "durata": 103,
+     "anno": 2026,
      "giorni": {
-      "2026-12-22": [
+      "2026-12-23": [
        "19:15",
        "21:30"
       ]
      },
-     "versione": "",
-     "genere": "Commedia, Drammatico, Romantico",
-     "regia": "Nanni Moretti",
-     "biglietti": "https://tuscia.ferretti.18tickets.it/film/225731",
-     "interpreti": "Louis Garrel, Jasmine Trinca e Angela Finocchiaro",
-     "durata": 103,
-     "anno": 2026,
      "scheda": "https://it.wikipedia.org/wiki/Succeder%C3%A0_questa_notte",
      "paese": "Italia"
     },
     {
-     "titolo": "Un talento per il crimine",
+     "titolo": "Switzerland",
      "orari": [
       "19:15",
       "21:30"
      ],
+     "versione": "",
+     "genere": "",
+     "regia": "Anton Corbijn",
+     "interpreti": "Helen Mirren, Olivia Cooke e Alden Ehrenreich",
+     "durata": null,
+     "anno": 2026,
      "giorni": {
-      "2026-12-22": [
+      "2026-12-23": [
        "19:15",
        "21:30"
       ]
-     },
-     "versione": "",
-     "genere": "Thriller, Drammatico",
-     "regia": "Anton Corbijn",
-     "biglietti": "https://tuscia.ferretti.18tickets.it/film/234184",
-     "scheda": "https://it.wikipedia.org/wiki/Un_talento_per_il_crimine",
-     "interpreti": "Helen Mirren, Alden Ehrenreich e Olivia Cooke",
-     "paese": "Regno Unito, Italia",
-     "durata": 106,
-     "anno": 2026
+     }
     }
    ],
    "auto": true,

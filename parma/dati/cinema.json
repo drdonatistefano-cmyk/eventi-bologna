@@ -1,6 +1,6 @@
 {
- "aggiornato": "2026-12-22",
- "giorno_orari": "2026-12-22",
+ "aggiornato": "2026-12-23",
+ "giorno_orari": "2026-12-23",
  "sale": [
   {
    "id": "c001",
@@ -134,7 +134,9 @@
    "film": [
     {
      "titolo": "La venere elettrica",
-     "orari": [],
+     "orari": [
+      "21:00"
+     ],
      "giorni": {
       "2026-12-23": [
        "21:00"
@@ -144,30 +146,10 @@
      "genere": "Commedia",
      "regia": "Pierre Salvadori",
      "biglietti": "https://ticket.cinebot.it/astra3/evento/1936_la-venere-elettrica",
+     "interpreti": "Pio Marmaï, Anaïs Demoustier, Gilles Lellouche e Vimala Pons",
      "paese": "Francia",
-     "anno": 2026,
-     "durata": 123,
-     "interpreti": "Pio Marmaï, Anaïs Demoustier e Gilles Lellouche"
-    },
-    {
-     "titolo": "Succederà questa notte",
-     "orari": [
-      "21:00"
-     ],
-     "giorni": {
-      "2026-12-22": [
-       "21:00"
-      ]
-     },
-     "versione": "",
-     "genere": "Drammatico",
-     "regia": "Nanni Moretti",
-     "biglietti": "https://ticket.cinebot.it/astra3/evento/1935_succeder-questa-nott",
-     "interpreti": "Louis Garrel, Jasmine Trinca e Angela Finocchiaro",
-     "durata": 103,
-     "anno": 2026,
-     "paese": "Italia",
-     "scheda": "https://it.wikipedia.org/wiki/Succeder%C3%A0_questa_notte"
+     "durata": 122,
+     "anno": 2026
     }
    ],
    "auto": true,
@@ -190,40 +172,21 @@
    "mymovies": "https://www.mymovies.it/cinema/parma/6291/",
    "film": [
     {
-     "titolo": "Un talento per il crimine",
+     "titolo": "Switzerland",
      "orari": [
       "21:00"
      ],
-     "giorni": {
-      "2026-12-22": [
-       "21:00"
-      ],
-      "2026-12-23": [
-       "21:00"
-      ]
-     },
      "versione": "Versione originale",
-     "genere": "Drammatico",
+     "genere": "",
      "regia": "Anton Corbijn",
-     "biglietti": "https://ticket.cinebot.it/dazeglio/evento/1654_un-talento-per-il-cr",
-     "interpreti": "Helen Mirren, Olivia Cooke, Alden Ehrenreich e Juliet Stevenson",
-     "paese": "Australia",
-     "durata": 106,
+     "interpreti": "Helen Mirren, Olivia Cooke e Alden Ehrenreich",
+     "durata": null,
      "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Un_talento_per_il_crimine"
-    },
-    {
-     "titolo": "Wonderdog",
-     "orari": [],
      "giorni": {
       "2026-12-23": [
-       "15:00"
+       "21:00"
       ]
-     },
-     "versione": "",
-     "genere": "",
-     "regia": "",
-     "biglietti": "https://ticket.cinebot.it/dazeglio/evento/1651_wonderdog"
+     }
     }
    ],
    "auto": true,
@@ -248,58 +211,37 @@
     {
      "titolo": "Avengers: Doomsday",
      "orari": [
+      "11:00",
+      "11:25",
+      "11:40",
+      "12:15",
+      "12:35",
+      "13:10",
+      "13:40",
       "14:10",
-      "14:30",
       "14:40",
-      "15:00",
       "15:20",
-      "16:00",
+      "15:40",
       "16:20",
+      "16:40",
       "16:50",
       "17:00",
       "17:20",
       "17:50",
-      "18:00",
       "18:20",
       "19:00",
-      "19:25",
+      "19:15",
       "20:00",
+      "20:15",
       "20:30",
       "20:40",
       "21:00",
       "21:30",
-      "21:45",
       "22:00",
-      "22:15",
-      "22:35"
+      "22:30",
+      "23:15"
      ],
      "giorni": {
-      "2026-12-22": [
-       "14:10",
-       "14:30",
-       "14:40",
-       "15:00",
-       "15:20",
-       "16:00",
-       "16:20",
-       "16:50",
-       "17:00",
-       "17:20",
-       "17:50",
-       "18:00",
-       "18:20",
-       "19:00",
-       "19:25",
-       "20:00",
-       "20:30",
-       "20:40",
-       "21:00",
-       "21:30",
-       "21:45",
-       "22:00",
-       "22:15",
-       "22:35"
-      ],
       "2026-12-23": [
        "11:00",
        "11:25",
@@ -393,25 +335,31 @@
        "18:30",
        "18:50",
        "19:30",
-       "21:00"
+       "21:00",
+       "21:35",
+       "22:20",
+       "23:00"
       ],
       "2026-12-27": [
+       "10:20",
        "11:00",
-       "15:20",
-       "17:20",
-       "18:50",
-       "21:00"
+       "11:25",
+       "11:50",
+       "12:50",
+       "13:50",
+       "14:50",
+       "15:20"
       ]
      },
      "versione": "Versione originale (solo ore 11:00, 14:10, 16:20)",
-     "genere": "Azione, Fantascienza",
+     "genere": "Azione, Avventura, Fantascienza",
      "regia": "Anthony Russo e Joe Russo",
-     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1013/HO00003467/79036",
+     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1013/HO00003467/79031",
      "interpreti": "Robert Downey Jr., Pedro Pascal e Chris Hemsworth",
      "anno": 2026,
-     "paese": "USA",
-     "durata": 150,
-     "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday"
+     "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday",
+     "paese": "Stati Uniti",
+     "durata": 150
     },
     {
      "titolo": "Bentornati al Sud",
@@ -478,22 +426,15 @@
     {
      "titolo": "Dune - Parte tre",
      "orari": [
+      "11:50",
       "14:00",
-      "15:00",
+      "15:10",
       "17:30",
       "18:30",
       "20:50",
       "21:50"
      ],
      "giorni": {
-      "2026-12-22": [
-       "14:00",
-       "15:00",
-       "17:30",
-       "18:30",
-       "20:50",
-       "21:50"
-      ],
       "2026-12-23": [
        "11:50",
        "14:00",
@@ -536,19 +477,19 @@
       ]
      },
      "versione": "",
-     "genere": "Azione, Drammatico, Fantascienza",
+     "genere": "Azione, Avventura, Drammatico, Fantascienza, Thriller",
      "regia": "Denis Villeneuve",
-     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1013/HO00003598/79998",
+     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1013/HO00003598/79993",
      "interpreti": "Jason Momoa, Timothée Chalamet e Anya Taylor-Joy",
      "durata": 150,
      "anno": 2026,
-     "paese": "USA",
-     "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre"
+     "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre",
+     "paese": "USA"
     },
     {
      "titolo": "Hexe - Il regno delle streghe",
      "orari": [
-      "14:20"
+      "11:20"
      ],
      "giorni": {
       "2026-12-23": [
@@ -565,24 +506,23 @@
       ],
       "2026-12-27": [
        "10:10"
-      ],
-      "2026-12-22": [
-       "14:20"
       ]
      },
      "versione": "",
-     "genere": "Animazione",
-     "regia": "Jason Hand e Fawn Veerasunthorn",
+     "genere": "Fantasy, Commedia, Azione",
+     "regia": "Fawn Veerasunthorn e Jason Hand",
      "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1013/HO00003604/82741",
-     "interpreti": "Mariasole Pollio, Claudia Pandolfi, Isabella Ferrari e Hailee Steinfeld",
-     "paese": "USA",
+     "scheda": "https://it.wikipedia.org/wiki/Hexe_-_Il_regno_delle_streghe",
+     "paese": "Stati Uniti",
      "durata": 103,
      "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Hexe_-_Il_regno_delle_streghe"
+     "interpreti": "Hailee Steinfeld e Rashida Jones"
     },
     {
      "titolo": "Il re dei re - La più grande storia mai raccontata",
-     "orari": [],
+     "orari": [
+      "11:00"
+     ],
      "giorni": {
       "2026-12-23": [
        "11:00"
@@ -665,16 +605,12 @@
     {
      "titolo": "Nella gioia e nel dolore",
      "orari": [
-      "14:10",
-      "18:25",
+      "11:10",
+      "15:00",
+      "18:10",
       "21:20"
      ],
      "giorni": {
-      "2026-12-22": [
-       "14:10",
-       "18:25",
-       "21:20"
-      ],
       "2026-12-23": [
        "11:10",
        "15:00",
@@ -706,13 +642,13 @@
       ]
      },
      "versione": "",
-     "genere": "Drammatico",
+     "genere": "Drammatico, Commedia",
      "regia": "Ferzan Ozpetek",
-     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1013/HO00003592/82693",
+     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1013/HO00003592/82791",
      "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero",
      "anno": 2026,
      "paese": "Italia",
-     "durata": 136
+     "durata": 90
     },
     {
      "titolo": "Oceania",
@@ -769,29 +705,27 @@
     {
      "titolo": "Scrooge e gli spiriti del Natale",
      "orari": [
-      "14:10"
+      "11:00"
      ],
      "giorni": {
       "2026-12-23": [
        "11:00"
-      ],
-      "2026-12-22": [
-       "14:10"
       ]
      },
      "versione": "",
-     "genere": "Drammatico, Fantasy",
+     "genere": "Fantasy",
      "regia": "Ti West",
      "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1013/HO00003866/82932",
-     "interpreti": "Johnny Depp, Ian McKellen, Sam Claflin e Arthur Conti",
-     "paese": "USA",
+     "scheda": "https://it.wikipedia.org/wiki/Scrooge_e_gli_spiriti_del_Natale",
+     "interpreti": "Johnny Depp, Andrea Riseborough e Tramell Tillman",
+     "paese": "Regno Unito, Stati Uniti",
      "durata": 116,
-     "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Scrooge_e_gli_spiriti_del_Natale"
+     "anno": 2026
     },
     {
      "titolo": "Succederà questa notte",
      "orari": [
+      "11:25",
       "14:00"
      ],
      "giorni": {
@@ -803,20 +737,17 @@
        "11:25",
        "14:05",
        "23:30"
-      ],
-      "2026-12-22": [
-       "14:00"
       ]
      },
      "versione": "",
-     "genere": "Drammatico",
+     "genere": "Commedia, Drammatico, Romantico",
      "regia": "Nanni Moretti",
      "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1013/HO00003495/82717",
      "interpreti": "Louis Garrel, Jasmine Trinca e Angela Finocchiaro",
      "durata": 103,
      "anno": 2026,
-     "paese": "Italia",
-     "scheda": "https://it.wikipedia.org/wiki/Succeder%C3%A0_questa_notte"
+     "scheda": "https://it.wikipedia.org/wiki/Succeder%C3%A0_questa_notte",
+     "paese": "Italia"
     }
    ],
    "auto": true,
@@ -841,7 +772,27 @@
    "sito": "",
    "fonte": "https://movieplayer.it/cinema/odeon_1009/",
    "mymovies": "https://www.mymovies.it/cinema/parma/salsomaggioreterme/6026/",
-   "film": [],
+   "film": [
+    {
+     "titolo": "Avengers - Doomsday",
+     "orari": [
+      "21:15"
+     ],
+     "versione": "",
+     "genere": "Azione, Fantascienza",
+     "regia": "Anthony Russo e Joe Russo",
+     "interpreti": "Robert Downey Jr., Pedro Pascal, Chris Hemsworth e Vanessa Kirby",
+     "durata": 150,
+     "anno": 2026,
+     "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday",
+     "giorni": {
+      "2026-12-23": [
+       "21:15"
+      ]
+     },
+     "paese": "Stati Uniti"
+    }
+   ],
    "auto": true,
    "fonti_altre": [
     "https://www.mymovies.it/cinema/parma/salsomaggioreterme/6026/"
@@ -859,9 +810,7 @@
    "film": [
     {
      "titolo": "Avengers: Doomsday",
-     "orari": [
-      "18:00"
-     ],
+     "orari": [],
      "giorni": {
       "2026-12-25": [
        "18:00"
@@ -871,46 +820,38 @@
       ],
       "2026-12-27": [
        "15:00"
-      ],
-      "2026-12-22": [
-       "18:00"
       ]
      },
      "versione": "",
-     "genere": "Azione, Fantascienza",
-     "regia": "Anthony Russo e Joe Russo",
+     "genere": "Fantascienza, Azione, Avventura",
+     "regia": "Joe Russo e Anthony Russo",
      "biglietti": "https://www.cinemagranditalia.it/",
-     "interpreti": "Robert Downey Jr., Pedro Pascal, Chris Hemsworth e Vanessa Kirby",
-     "paese": "USA",
+     "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday",
+     "interpreti": "Chris Hemsworth",
+     "paese": "Stati Uniti",
      "durata": 150,
-     "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday"
+     "anno": 2026
     },
     {
      "titolo": "Dune - Parte tre",
-     "orari": [
-      "21:00"
-     ],
+     "orari": [],
      "giorni": {
       "2026-12-26": [
        "15:30"
       ],
       "2026-12-27": [
        "20:30"
-      ],
-      "2026-12-22": [
-       "21:00"
       ]
      },
      "versione": "",
-     "genere": "Azione, Drammatico, Fantascienza",
+     "genere": "Fantascienza",
      "regia": "Denis Villeneuve",
      "biglietti": "https://www.cinemagranditalia.it/",
-     "interpreti": "Timothée Chalamet, Zendaya, Jason Momoa e Florence Pugh",
-     "paese": "USA",
+     "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre",
+     "interpreti": "Timothée Chalamet e Zendaya",
+     "paese": "Stati Uniti, Canada",
      "durata": 150,
-     "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre"
+     "anno": 2026
     },
     {
      "titolo": "Salute!",
@@ -958,24 +899,22 @@
     {
      "titolo": "Avengers: Doomsday",
      "orari": [
+      "11:00",
+      "11:45",
+      "12:40",
+      "13:40",
+      "14:40",
+      "15:20",
       "16:20",
-      "16:40",
+      "16:50",
       "17:20",
-      "18:30",
+      "18:20",
+      "19:00",
       "20:00",
       "21:00",
-      "21:30"
+      "22:20"
      ],
      "giorni": {
-      "2026-12-22": [
-       "16:20",
-       "16:40",
-       "17:20",
-       "18:30",
-       "20:00",
-       "21:00",
-       "21:30"
-      ],
       "2026-12-23": [
        "11:00",
        "11:45",
@@ -1039,12 +978,12 @@
      "versione": "Versione originale (solo ore 14:30, 14:50, 16:20)",
      "genere": "Azione, Fantascienza",
      "regia": "Joe Russo e Anthony Russo",
-     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1031/HO00003467/42886",
+     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1031/HO00003467/41288",
      "interpreti": "Chris Hemsworth",
      "durata": 150,
      "anno": 2026,
-     "paese": "USA",
-     "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday"
+     "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday",
+     "paese": "Stati Uniti"
     },
     {
      "titolo": "Bentornati al Sud",
@@ -1097,16 +1036,13 @@
     {
      "titolo": "Dune - Parte tre",
      "orari": [
+      "12:15",
+      "14:00",
       "17:30",
       "20:50",
       "21:50"
      ],
      "giorni": {
-      "2026-12-22": [
-       "17:30",
-       "20:50",
-       "21:50"
-      ],
       "2026-12-23": [
        "12:15",
        "14:00",
@@ -1140,16 +1076,18 @@
      "versione": "",
      "genere": "Azione, Drammatico, Fantascienza",
      "regia": "Denis Villeneuve",
-     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1031/HO00003598/41503",
+     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1031/HO00003598/42890",
      "interpreti": "Timothée Chalamet, Zendaya, Rebecca Ferguson e Josh Brolin",
      "durata": 166,
      "anno": 2024,
-     "paese": "USA",
-     "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre"
+     "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre",
+     "paese": "USA"
     },
     {
      "titolo": "Hexe - Il regno delle streghe",
-     "orari": [],
+     "orari": [
+      "11:20"
+     ],
      "giorni": {
       "2026-12-23": [
        "11:20"
@@ -1174,8 +1112,8 @@
      "interpreti": "Mariasole Pollio, Claudia Pandolfi, Isabella Ferrari e Hailee Steinfeld",
      "durata": 103,
      "anno": 2026,
-     "paese": "USA",
-     "scheda": "https://it.wikipedia.org/wiki/Hexe_-_Il_regno_delle_streghe"
+     "scheda": "https://it.wikipedia.org/wiki/Hexe_-_Il_regno_delle_streghe",
+     "paese": "USA"
     },
     {
      "titolo": "Jumanji: Open World",
@@ -1213,20 +1151,13 @@
     {
      "titolo": "Nella gioia e nel dolore",
      "orari": [
-      "16:00",
-      "18:10",
-      "19:00",
-      "20:30",
-      "22:00"
+      "11:05",
+      "15:45",
+      "18:45",
+      "20:15",
+      "21:40"
      ],
      "giorni": {
-      "2026-12-22": [
-       "16:00",
-       "18:10",
-       "19:00",
-       "20:30",
-       "22:00"
-      ],
       "2026-12-23": [
        "11:05",
        "15:45",
@@ -1260,7 +1191,7 @@
      "versione": "",
      "genere": "Drammatico",
      "regia": "Ferzan Ozpetek",
-     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1031/HO00003592/42826",
+     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1031/HO00003592/42807",
      "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero",
      "durata": 90,
      "anno": 2026,
@@ -1314,7 +1245,8 @@
     {
      "titolo": "Succederà questa notte",
      "orari": [
-      "16:00"
+      "14:15",
+      "23:15"
      ],
      "giorni": {
       "2026-12-23": [
@@ -1332,9 +1264,6 @@
       ],
       "2026-12-27": [
        "15:00"
-      ],
-      "2026-12-22": [
-       "16:00"
       ]
      },
      "versione": "",
@@ -1344,8 +1273,8 @@
      "interpreti": "Louis Garrel, Jasmine Trinca, Hippolyte Girardot e Angela Finocchiaro",
      "durata": 103,
      "anno": 2026,
-     "paese": "Italia",
-     "scheda": "https://it.wikipedia.org/wiki/Succeder%C3%A0_questa_notte"
+     "scheda": "https://it.wikipedia.org/wiki/Succeder%C3%A0_questa_notte",
+     "paese": "Italia"
     }
    ],
    "auto": true
