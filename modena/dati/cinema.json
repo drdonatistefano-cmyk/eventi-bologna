@@ -469,9 +469,6 @@
      "titolo": "La venere elettrica",
      "orari": [],
      "giorni": {
-      "2026-12-24": [
-       "21:15"
-      ],
       "2026-12-25": [
        "16:00",
        "18:20"
@@ -483,6 +480,9 @@
       "2026-12-27": [
        "18:30",
        "20:45"
+      ],
+      "2026-12-24": [
+       "21:15"
       ]
      },
      "versione": "",
@@ -498,9 +498,6 @@
      "titolo": "Succederà questa notte",
      "orari": [],
      "giorni": {
-      "2026-12-24": [
-       "21:30"
-      ],
       "2026-12-25": [
        "16:30",
        "18:30",
@@ -515,6 +512,9 @@
        "16:30",
        "18:30",
        "20:30"
+      ],
+      "2026-12-24": [
+       "21:30"
       ]
      },
      "versione": "",
@@ -531,9 +531,6 @@
      "titolo": "Un talento per il crimine",
      "orari": [],
      "giorni": {
-      "2026-12-24": [
-       "21:15"
-      ],
       "2026-12-25": [
        "17:00",
        "19:00",
@@ -548,6 +545,9 @@
        "17:00",
        "19:00",
        "21:00"
+      ],
+      "2026-12-24": [
+       "21:15"
       ]
      },
      "versione": "",
@@ -1147,17 +1147,26 @@
      "giorni": {
       "2026-12-25": [
        "15:15",
+       "16:00",
        "17:40",
+       "18:10",
        "19:30",
        "20:00",
-       "22:20"
+       "20:10",
+       "20:25",
+       "22:20",
+       "22:45"
       ],
       "2026-12-26": [
        "15:15",
+       "16:00",
        "17:40",
+       "18:10",
        "19:30",
        "20:00",
-       "22:20"
+       "20:25",
+       "22:20",
+       "22:45"
       ],
       "2026-12-27": [
        "10:45",
@@ -1241,7 +1250,7 @@
        "22:35"
       ]
      },
-     "versione": "Versione originale (solo ore 10:00, 18:00, 21:00)",
+     "versione": "Versione originale (solo ore 10:00, 21:00)",
      "genere": "Azione, Drammatico, Fantascienza",
      "regia": "Denis Villeneuve",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/MO/5103",
@@ -1281,10 +1290,6 @@
       "17:30"
      ],
      "giorni": {
-      "2026-12-22": [
-       "15:20",
-       "17:30"
-      ],
       "2026-12-23": [
        "15:20",
        "17:30"
@@ -1301,6 +1306,10 @@
       ],
       "2026-12-27": [
        "15:00"
+      ],
+      "2026-12-22": [
+       "15:20",
+       "17:30"
       ]
      },
      "versione": "",
@@ -1345,13 +1354,13 @@
       "15:10"
      ],
      "giorni": {
-      "2026-12-22": [
-       "15:10"
-      ],
       "2026-12-23": [
        "15:10"
       ],
       "2026-12-24": [
+       "15:10"
+      ],
+      "2026-12-22": [
        "15:10"
       ]
      },
@@ -1405,9 +1414,6 @@
       "15:00"
      ],
      "giorni": {
-      "2026-12-22": [
-       "15:00"
-      ],
       "2026-12-23": [
        "15:00",
        "19:40"
@@ -1415,6 +1421,9 @@
       "2026-12-24": [
        "15:00",
        "19:40"
+      ],
+      "2026-12-22": [
+       "15:00"
       ]
      },
      "versione": "",
@@ -2249,30 +2258,6 @@
      "interpreti": "Claudio Bisio, Valentina Lodovini e Alessandro Siani"
     },
     {
-     "titolo": "Dune",
-     "orari": [],
-     "giorni": {
-      "2026-12-25": [
-       "21:15"
-      ],
-      "2026-12-26": [
-       "21:15"
-      ],
-      "2026-12-27": [
-       "21:15"
-      ]
-     },
-     "versione": "",
-     "genere": "Azione, Drammatico, Fantascienza",
-     "regia": "Denis Villeneuve",
-     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/MO/5521",
-     "interpreti": "Timothée Chalamet, Zendaya, Jason Momoa e Florence Pugh",
-     "paese": "USA",
-     "durata": 150,
-     "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Dune_%28film_2021%29"
-    },
-    {
      "titolo": "Dune - Parte tre",
      "orari": [
       "18:15",
@@ -2290,6 +2275,15 @@
       "2026-12-24": [
        "18:15",
        "21:00"
+      ],
+      "2026-12-25": [
+       "21:15"
+      ],
+      "2026-12-26": [
+       "21:15"
+      ],
+      "2026-12-27": [
+       "21:15"
       ]
      },
      "versione": "Versione originale (solo ore 21:00)",
@@ -2400,6 +2394,30 @@
      "scheda": "https://it.wikipedia.org/wiki/Salute%21_%28film%29",
      "paese": "Italia",
      "anno": 2026
+    },
+    {
+     "titolo": "Dune",
+     "orari": [],
+     "giorni": {
+      "2026-12-25": [
+       "21:15"
+      ],
+      "2026-12-26": [
+       "21:15"
+      ],
+      "2026-12-27": [
+       "21:15"
+      ]
+     },
+     "versione": "",
+     "genere": "Azione, Drammatico, Fantascienza",
+     "regia": "Denis Villeneuve",
+     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/MO/5521",
+     "interpreti": "Timothée Chalamet, Zendaya, Jason Momoa e Florence Pugh",
+     "paese": "USA",
+     "durata": 150,
+     "anno": 2026,
+     "scheda": "https://it.wikipedia.org/wiki/Dune_%28film_2021%29"
     }
    ],
    "auto": true,

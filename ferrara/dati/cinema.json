@@ -80,8 +80,10 @@
        "17:00",
        "18:00",
        "19:00",
+       "19:20",
        "20:30",
        "21:20",
+       "21:45",
        "22:15"
       ],
       "2026-12-25": [
@@ -89,23 +91,28 @@
        "17:15",
        "18:00",
        "20:40",
-       "21:20"
+       "21:20",
+       "22:05"
       ],
       "2026-12-26": [
+       "00:05",
        "10:30",
        "14:40",
        "17:15",
        "18:00",
        "20:40",
-       "21:20"
+       "21:20",
+       "22:05"
       ],
       "2026-12-27": [
+       "00:05",
        "10:30",
        "14:40",
        "17:15",
        "18:00",
        "20:40",
-       "21:20"
+       "21:20",
+       "22:05"
       ]
      },
      "versione": "Versione originale (solo ore 19:00)",
@@ -126,19 +133,25 @@
        "14:25",
        "15:00",
        "17:30",
+       "19:35",
        "20:05",
        "22:35"
       ],
       "2026-12-26": [
+       "11:00",
        "14:25",
        "15:00",
        "17:30",
+       "19:35",
        "20:05",
        "22:35"
       ],
       "2026-12-27": [
+       "11:00",
+       "14:25",
        "15:00",
        "17:30",
+       "19:35",
        "20:05",
        "22:35"
       ]
@@ -186,24 +199,33 @@
        "17:30",
        "18:25",
        "19:10",
+       "19:45",
        "20:40",
        "21:30"
       ],
       "2026-12-25": [
        "15:15",
+       "16:45",
        "18:25",
+       "19:50",
        "21:30"
       ],
       "2026-12-26": [
        "00:30",
+       "10:50",
        "15:15",
+       "16:45",
        "18:25",
+       "19:50",
        "21:30"
       ],
       "2026-12-27": [
        "00:30",
+       "10:50",
        "15:15",
+       "16:45",
        "18:25",
+       "19:50",
        "21:30"
       ]
      },
@@ -252,13 +274,16 @@
        "16:40"
       ],
       "2026-12-25": [
-       "14:45"
+       "14:45",
+       "17:00"
       ],
       "2026-12-26": [
-       "14:45"
+       "14:45",
+       "17:00"
       ],
       "2026-12-27": [
-       "14:45"
+       "14:45",
+       "17:00"
       ]
      },
      "versione": "",
@@ -285,12 +310,16 @@
        "22:15"
       ],
       "2026-12-24": [
+       "16:00",
        "22:15"
       ],
       "2026-12-25": [
        "22:10"
       ],
       "2026-12-26": [
+       "22:10"
+      ],
+      "2026-12-27": [
        "22:10"
       ]
      },
@@ -331,22 +360,29 @@
        "17:25",
        "19:30",
        "20:00",
-       "22:40"
+       "22:40",
+       "22:50"
       ],
       "2026-12-26": [
        "00:15",
+       "00:35",
        "10:40",
        "14:45",
        "17:25",
        "19:30",
        "20:00",
-       "22:40"
+       "22:40",
+       "22:50"
       ],
       "2026-12-27": [
+       "00:35",
+       "10:40",
        "14:45",
        "17:25",
+       "19:30",
        "20:00",
-       "22:40"
+       "22:40",
+       "22:50"
       ]
      },
      "versione": "",
@@ -365,11 +401,14 @@
       "18:15"
      ],
      "giorni": {
-      "2026-12-22": [
-       "18:15"
-      ],
       "2026-12-23": [
        "16:55"
+      ],
+      "2026-12-24": [
+       "16:55"
+      ],
+      "2026-12-22": [
+       "18:15"
       ]
      },
      "versione": "",
@@ -398,6 +437,29 @@
        "17:00",
        "19:45",
        "22:30"
+      ],
+      "2026-12-24": [
+       "15:15",
+       "18:10",
+       "21:05"
+      ],
+      "2026-12-25": [
+       "14:00",
+       "16:55",
+       "19:45",
+       "22:35"
+      ],
+      "2026-12-26": [
+       "14:00",
+       "16:55",
+       "19:45",
+       "22:35"
+      ],
+      "2026-12-27": [
+       "14:00",
+       "16:55",
+       "19:45",
+       "22:35"
       ]
      },
      "versione": "",
@@ -410,6 +472,39 @@
      "anno": 2026
     },
     {
+     "titolo": "Salute!",
+     "orari": [],
+     "giorni": {
+      "2026-12-25": [
+       "14:55",
+       "17:15",
+       "19:40",
+       "22:05"
+      ],
+      "2026-12-26": [
+       "11:10",
+       "14:55",
+       "17:15",
+       "19:40",
+       "22:05"
+      ],
+      "2026-12-27": [
+       "11:10",
+       "14:55",
+       "17:15",
+       "19:40",
+       "22:05"
+      ]
+     },
+     "versione": "",
+     "genere": "",
+     "regia": "Riccardo Milani",
+     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/FE/5848",
+     "scheda": "https://it.wikipedia.org/wiki/Salute%21_%28film%29",
+     "paese": "Italia",
+     "anno": 2026
+    },
+    {
      "titolo": "Scrooge e gli spiriti del Natale",
      "orari": [],
      "giorni": {
@@ -417,10 +512,20 @@
        "14:20",
        "17:10"
       ],
+      "2026-12-24": [
+       "14:25",
+       "17:05"
+      ],
       "2026-12-25": [
+       "14:05",
        "16:50"
       ],
       "2026-12-26": [
+       "14:05",
+       "16:50"
+      ],
+      "2026-12-27": [
+       "14:05",
        "16:50"
       ]
      },
@@ -440,6 +545,9 @@
      "giorni": {
       "2026-12-23": [
        "14:15"
+      ],
+      "2026-12-24": [
+       "14:20"
       ]
      },
      "versione": "",
@@ -466,7 +574,17 @@
        "19:20"
       ],
       "2026-12-24": [
-       "14:15"
+       "14:15",
+       "19:20"
+      ],
+      "2026-12-25": [
+       "14:35"
+      ],
+      "2026-12-26": [
+       "14:35"
+      ],
+      "2026-12-27": [
+       "14:35"
       ]
      },
      "versione": "",
@@ -508,9 +626,6 @@
       "18:05"
      ],
      "giorni": {
-      "2026-12-22": [
-       "18:05"
-      ],
       "2026-12-23": [
        "14:10",
        "16:30"
@@ -518,6 +633,15 @@
       "2026-12-24": [
        "14:00",
        "16:30"
+      ],
+      "2026-12-26": [
+       "11:25"
+      ],
+      "2026-12-27": [
+       "11:25"
+      ],
+      "2026-12-22": [
+       "18:05"
       ]
      },
      "versione": "",
@@ -548,7 +672,52 @@
    "sito": "",
    "fonte": "https://movieplayer.it/cinema/s-benedetto_414/",
    "cinemap": "https://www.cinemap.it/ferrara/cinema/san-benedetto-ferrara",
-   "film": [],
+   "film": [
+    {
+     "titolo": "I Swear",
+     "orari": [],
+     "giorni": {
+      "2026-12-26": [
+       "21:15"
+      ],
+      "2026-12-27": [
+       "17:30"
+      ]
+     },
+     "versione": "",
+     "genere": "Biografico, Drammatico",
+     "regia": "Kirk Jones",
+     "scheda": "https://it.wikipedia.org/wiki/I_Swear_%28film%29",
+     "interpreti": "Robert Aramayo e Maxine Peake",
+     "paese": "Regno Unito",
+     "durata": 120,
+     "anno": 2025
+    },
+    {
+     "titolo": "Un talento per il crimine",
+     "orari": [],
+     "giorni": {
+      "2026-12-25": [
+       "17:30",
+       "21:15"
+      ],
+      "2026-12-26": [
+       "17:30"
+      ],
+      "2026-12-27": [
+       "21:15"
+      ]
+     },
+     "versione": "",
+     "genere": "Drammatico",
+     "regia": "Anton Corbijn",
+     "interpreti": "Helen Mirren, Olivia Cooke, Alden Ehrenreich e Juliet Stevenson",
+     "paese": "Australia",
+     "durata": 106,
+     "anno": 2026,
+     "scheda": "https://it.wikipedia.org/wiki/Un_talento_per_il_crimine"
+    }
+   ],
    "fonti_altre": [
     "https://www.cinemap.it/ferrara/cinema/san-benedetto-ferrara"
    ],
@@ -583,6 +752,18 @@
       "2026-12-24": [
        "18:15",
        "21:10"
+      ],
+      "2026-12-25": [
+       "15:45",
+       "21:30"
+      ],
+      "2026-12-26": [
+       "15:45",
+       "21:30"
+      ],
+      "2026-12-27": [
+       "15:45",
+       "21:30"
       ]
      },
      "versione": "",
@@ -594,6 +775,37 @@
      "paese": "USA",
      "durata": 150,
      "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday"
+    },
+    {
+     "titolo": "Bentornati al Sud",
+     "orari": [],
+     "giorni": {
+      "2026-12-25": [
+       "16:00",
+       "18:30",
+       "21:15"
+      ],
+      "2026-12-26": [
+       "16:00",
+       "18:30",
+       "21:15"
+      ],
+      "2026-12-27": [
+       "10:30",
+       "16:00",
+       "18:30",
+       "21:15"
+      ]
+     },
+     "versione": "",
+     "genere": "Commedia",
+     "regia": "Luca Miniero",
+     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/FE/5221",
+     "scheda": "https://it.wikipedia.org/wiki/Bentornati_al_Sud",
+     "paese": "Italia",
+     "durata": 90,
+     "anno": 2026,
+     "interpreti": "Claudio Bisio, Valentina Lodovini e Alessandro Siani"
     },
     {
      "titolo": "Cat Sitter",
@@ -631,6 +843,15 @@
       "2026-12-24": [
        "18:30",
        "21:20"
+      ],
+      "2026-12-25": [
+       "18:45"
+      ],
+      "2026-12-26": [
+       "18:45"
+      ],
+      "2026-12-27": [
+       "18:45"
       ]
      },
      "versione": "",
@@ -642,6 +863,34 @@
      "anno": 2026,
      "paese": "USA",
      "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre"
+    },
+    {
+     "titolo": "Jumanji: Open World",
+     "orari": [],
+     "giorni": {
+      "2026-12-25": [
+       "17:30",
+       "21:45"
+      ],
+      "2026-12-26": [
+       "17:30",
+       "21:45"
+      ],
+      "2026-12-27": [
+       "10:30",
+       "17:30",
+       "21:45"
+      ]
+     },
+     "versione": "",
+     "genere": "Avventura, Commedia",
+     "regia": "Jake Kasdan",
+     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/FE/5221",
+     "scheda": "https://it.wikipedia.org/wiki/Jumanji%3A_Open_World",
+     "interpreti": "Jack Black e Kevin Hart",
+     "paese": "Stati Uniti",
+     "durata": 121,
+     "anno": 2026
     },
     {
      "titolo": "L’Affaire Marie-Claire",
@@ -684,6 +933,22 @@
       "2026-12-24": [
        "18:20",
        "21:00"
+      ],
+      "2026-12-25": [
+       "15:45",
+       "18:20",
+       "21:00"
+      ],
+      "2026-12-26": [
+       "15:45",
+       "18:20",
+       "21:00"
+      ],
+      "2026-12-27": [
+       "10:30",
+       "15:45",
+       "18:20",
+       "21:00"
       ]
      },
      "versione": "",
@@ -694,6 +959,32 @@
      "anno": 2026,
      "paese": "Italia",
      "durata": 136
+    },
+    {
+     "titolo": "Salute!",
+     "orari": [],
+     "giorni": {
+      "2026-12-25": [
+       "15:30",
+       "20:00"
+      ],
+      "2026-12-26": [
+       "15:30",
+       "20:00"
+      ],
+      "2026-12-27": [
+       "10:30",
+       "15:30",
+       "20:00"
+      ]
+     },
+     "versione": "",
+     "genere": "",
+     "regia": "Riccardo Milani",
+     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/FE/5221",
+     "scheda": "https://it.wikipedia.org/wiki/Salute%21_%28film%29",
+     "paese": "Italia",
+     "anno": 2026
     },
     {
      "titolo": "Succederà questa notte",
@@ -856,7 +1147,23 @@
        "21:30"
       ],
       "2026-12-25": [
+       "15:30",
+       "18:30",
+       "21:30",
        "22:30"
+      ],
+      "2026-12-26": [
+       "15:30",
+       "18:30",
+       "21:30",
+       "22:30"
+      ],
+      "2026-12-27": [
+       "10:00",
+       "15:30",
+       "18:00",
+       "18:30",
+       "21:30"
       ]
      },
      "versione": "",
@@ -880,6 +1187,7 @@
        "22:30"
       ],
       "2026-12-26": [
+       "15:30",
        "18:00",
        "20:15",
        "22:30"
@@ -922,11 +1230,18 @@
        "21:00"
       ],
       "2026-12-25": [
+       "15:30",
        "19:45",
        "22:45"
       ],
       "2026-12-26": [
+       "15:30",
+       "19:45",
        "22:45"
+      ],
+      "2026-12-27": [
+       "15:15",
+       "21:00"
       ]
      },
      "versione": "",
@@ -972,7 +1287,11 @@
       "2026-12-25": [
        "17:30"
       ],
+      "2026-12-26": [
+       "17:30"
+      ],
       "2026-12-27": [
+       "10:15",
        "15:15"
       ]
      },
@@ -992,13 +1311,13 @@
       "18:30"
      ],
      "giorni": {
-      "2026-12-22": [
-       "18:30"
-      ],
       "2026-12-23": [
        "18:30"
       ],
       "2026-12-24": [
+       "18:30"
+      ],
+      "2026-12-22": [
        "18:30"
       ]
      },
@@ -1010,6 +1329,39 @@
      "durata": 104,
      "anno": 2025,
      "paese": "Corea del sud"
+    },
+    {
+     "titolo": "Jumanji: Open World",
+     "orari": [],
+     "giorni": {
+      "2026-12-25": [
+       "15:30",
+       "17:45",
+       "20:15",
+       "22:30"
+      ],
+      "2026-12-26": [
+       "15:30",
+       "17:45",
+       "20:15",
+       "22:30"
+      ],
+      "2026-12-27": [
+       "10:15",
+       "16:15",
+       "18:45",
+       "21:15"
+      ]
+     },
+     "versione": "",
+     "genere": "Avventura, Commedia",
+     "regia": "Jake Kasdan",
+     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/FE/5105",
+     "scheda": "https://it.wikipedia.org/wiki/Jumanji%3A_Open_World",
+     "interpreti": "Jack Black e Kevin Hart",
+     "paese": "Stati Uniti",
+     "durata": 121,
+     "anno": 2026
     },
     {
      "titolo": "La notte delle fragole",
@@ -1057,10 +1409,20 @@
        "21:00"
       ],
       "2026-12-25": [
-       "15:30"
+       "15:30",
+       "18:15",
+       "21:00"
       ],
       "2026-12-26": [
-       "15:30"
+       "15:30",
+       "18:15",
+       "21:00"
+      ],
+      "2026-12-27": [
+       "10:00",
+       "15:30",
+       "18:15",
+       "21:00"
       ]
      },
      "versione": "",
@@ -1233,6 +1595,18 @@
        "18:15",
        "20:45",
        "21:15"
+      ],
+      "2026-12-25": [
+       "15:30",
+       "18:30",
+       "21:30",
+       "22:30"
+      ],
+      "2026-12-26": [
+       "15:30",
+       "18:30",
+       "21:30",
+       "22:30"
       ]
      },
      "versione": "",
@@ -1244,6 +1618,33 @@
      "anno": 2026,
      "paese": "USA",
      "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday"
+    },
+    {
+     "titolo": "Bentornati al Sud",
+     "orari": [],
+     "giorni": {
+      "2026-12-25": [
+       "15:30",
+       "18:00",
+       "20:15",
+       "22:30"
+      ],
+      "2026-12-26": [
+       "15:30",
+       "18:00",
+       "20:15",
+       "22:30"
+      ]
+     },
+     "versione": "",
+     "genere": "Commedia",
+     "regia": "Luca Miniero",
+     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/FE/5106",
+     "scheda": "https://it.wikipedia.org/wiki/Bentornati_al_Sud",
+     "paese": "Italia",
+     "durata": 90,
+     "anno": 2026,
+     "interpreti": "Claudio Bisio, Valentina Lodovini e Alessandro Siani"
     },
     {
      "titolo": "Cat Sitter",
@@ -1281,6 +1682,16 @@
       "2026-12-24": [
        "18:15",
        "21:00"
+      ],
+      "2026-12-25": [
+       "15:30",
+       "19:45",
+       "22:45"
+      ],
+      "2026-12-26": [
+       "15:30",
+       "19:45",
+       "22:45"
       ]
      },
      "versione": "",
@@ -1320,18 +1731,39 @@
      "scheda": "https://it.wikipedia.org/wiki/Exit_8_%28film%29"
     },
     {
+     "titolo": "Hexe - Il regno delle streghe",
+     "orari": [],
+     "giorni": {
+      "2026-12-25": [
+       "17:30"
+      ],
+      "2026-12-26": [
+       "17:30"
+      ]
+     },
+     "versione": "",
+     "genere": "Fantasy, Commedia, Azione",
+     "regia": "Fawn Veerasunthorn e Jason Hand",
+     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/FE/5106",
+     "scheda": "https://it.wikipedia.org/wiki/Hexe_-_Il_regno_delle_streghe",
+     "paese": "Stati Uniti",
+     "durata": 103,
+     "anno": 2026,
+     "interpreti": "Hailee Steinfeld e Rashida Jones"
+    },
+    {
      "titolo": "Il re dei re - La più grande storia mai raccontata",
      "orari": [
       "18:30"
      ],
      "giorni": {
-      "2026-12-22": [
-       "18:30"
-      ],
       "2026-12-23": [
        "18:30"
       ],
       "2026-12-24": [
+       "18:30"
+      ],
+      "2026-12-22": [
        "18:30"
       ]
      },
@@ -1343,6 +1775,33 @@
      "durata": 103,
      "anno": 2025,
      "paese": "Corea del sud"
+    },
+    {
+     "titolo": "Jumanji: Open World",
+     "orari": [],
+     "giorni": {
+      "2026-12-25": [
+       "15:30",
+       "17:45",
+       "20:15",
+       "22:30"
+      ],
+      "2026-12-26": [
+       "15:30",
+       "17:45",
+       "20:15",
+       "22:30"
+      ]
+     },
+     "versione": "",
+     "genere": "Avventura, Commedia",
+     "regia": "Jake Kasdan",
+     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/FE/5106",
+     "scheda": "https://it.wikipedia.org/wiki/Jumanji%3A_Open_World",
+     "interpreti": "Jack Black e Kevin Hart",
+     "paese": "Stati Uniti",
+     "durata": 121,
+     "anno": 2026
     },
     {
      "titolo": "La notte delle fragole",
@@ -1388,6 +1847,16 @@
       "2026-12-24": [
        "18:15",
        "21:00"
+      ],
+      "2026-12-25": [
+       "15:30",
+       "18:15",
+       "21:00"
+      ],
+      "2026-12-26": [
+       "15:30",
+       "18:15",
+       "21:00"
       ]
      },
      "versione": "",
@@ -1398,6 +1867,31 @@
      "durata": 90,
      "anno": 2026,
      "paese": "Italia"
+    },
+    {
+     "titolo": "Salute!",
+     "orari": [],
+     "giorni": {
+      "2026-12-25": [
+       "15:30",
+       "17:20",
+       "19:10",
+       "21:00"
+      ],
+      "2026-12-26": [
+       "15:30",
+       "17:20",
+       "19:10",
+       "21:00"
+      ]
+     },
+     "versione": "",
+     "genere": "",
+     "regia": "Riccardo Milani",
+     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/FE/5106",
+     "scheda": "https://it.wikipedia.org/wiki/Salute%21_%28film%29",
+     "paese": "Italia",
+     "anno": 2026
     },
     {
      "titolo": "Scrooge e gli spiriti del Natale",
