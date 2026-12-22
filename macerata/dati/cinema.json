@@ -11,7 +11,27 @@
    "sito": "",
    "fonte": "https://movieplayer.it/cinema/cinema-cecchetti_666/",
    "mymovies": "https://www.mymovies.it/cinema/macerata/civitanovamarche/5808/",
-   "film": [],
+   "film": [
+    {
+     "titolo": "Dune: Parte Tre",
+     "orari": [
+      "21:15"
+     ],
+     "versione": "",
+     "genere": "Azione, Avventura, Drammatico, Fantascienza, Thriller",
+     "regia": "Denis Villeneuve",
+     "interpreti": "Jason Momoa, Timothée Chalamet e Anya Taylor-Joy",
+     "durata": 150,
+     "anno": 2026,
+     "giorni": {
+      "2026-12-22": [
+       "21:15"
+      ]
+     },
+     "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre",
+     "paese": "USA"
+    }
+   ],
    "auto": true,
    "cinemap": "https://www.cinemap.it/civitanova-marche/cinema/cecchetti-civitanova",
    "fonti_altre": [
@@ -113,14 +133,14 @@
       ]
      },
      "versione": "Versione originale (solo ore 20:40)",
-     "genere": "Azione, Fantascienza",
+     "genere": "Azione, Avventura, Fantascienza",
      "regia": "Anthony Russo e Joe Russo",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/MC/5364",
      "interpreti": "Robert Downey Jr., Pedro Pascal e Chris Hemsworth",
      "anno": 2026,
+     "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday",
      "paese": "USA",
-     "durata": 150,
-     "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday"
+     "durata": 150
     },
     {
      "titolo": "Bentornati al Sud",
@@ -195,14 +215,14 @@
       ]
      },
      "versione": "Versione originale (solo ore 21:10)",
-     "genere": "Azione, Drammatico, Fantascienza",
+     "genere": "Azione, Avventura, Drammatico, Fantascienza, Thriller",
      "regia": "Denis Villeneuve",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/MC/5364",
      "interpreti": "Jason Momoa, Timothée Chalamet e Anya Taylor-Joy",
      "durata": 150,
      "anno": 2026,
-     "paese": "USA",
-     "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre"
+     "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre",
+     "paese": "USA"
     },
     {
      "titolo": "Hexe - Il regno delle streghe",
@@ -224,14 +244,14 @@
       ]
      },
      "versione": "",
-     "genere": "Animazione",
+     "genere": "Animazione, Avventura, Commedia, Ragazzi, Fantastico",
      "regia": "Jason Hand e Josie Trinidad",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/MC/5364",
      "interpreti": "Hailee Steinfeld e Rashida Jones",
      "anno": 2026,
+     "scheda": "https://it.wikipedia.org/wiki/Hexe_-_Il_regno_delle_streghe",
      "paese": "USA",
-     "durata": 103,
-     "scheda": "https://it.wikipedia.org/wiki/Hexe_-_Il_regno_delle_streghe"
+     "durata": 103
     },
     {
      "titolo": "La notte delle fragole",
@@ -253,8 +273,8 @@
      "interpreti": "Vittoria Puccini, Anna Foglietta e Salvatore Ficarra",
      "durata": 92,
      "anno": 2026,
-     "paese": "Italia",
-     "scheda": "https://it.wikipedia.org/wiki/La_notte_delle_fragole"
+     "scheda": "https://it.wikipedia.org/wiki/La_notte_delle_fragole",
+     "paese": "Italia"
     },
     {
      "titolo": "Nella gioia e nel dolore",
@@ -294,7 +314,7 @@
       ]
      },
      "versione": "",
-     "genere": "Drammatico",
+     "genere": "Drammatico, Commedia",
      "regia": "Ferzan Ozpetek",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/MC/5364",
      "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero",
@@ -371,14 +391,14 @@
       ]
      },
      "versione": "",
-     "genere": "Drammatico",
+     "genere": "Commedia, Drammatico, Romantico",
      "regia": "Nanni Moretti",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/MC/5364",
      "interpreti": "Louis Garrel, Jasmine Trinca e Angela Finocchiaro",
      "durata": 103,
      "anno": 2026,
-     "paese": "Italia",
-     "scheda": "https://it.wikipedia.org/wiki/Succeder%C3%A0_questa_notte"
+     "scheda": "https://it.wikipedia.org/wiki/Succeder%C3%A0_questa_notte",
+     "paese": "Italia"
     },
     {
      "titolo": "Un talento per il crimine",
@@ -407,14 +427,14 @@
       ]
      },
      "versione": "",
-     "genere": "Drammatico",
+     "genere": "Thriller, Drammatico",
      "regia": "Anton Corbijn",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/MC/5364",
-     "interpreti": "Helen Mirren, Olivia Cooke, Alden Ehrenreich e Juliet Stevenson",
-     "paese": "Australia",
+     "scheda": "https://it.wikipedia.org/wiki/Un_talento_per_il_crimine",
+     "interpreti": "Helen Mirren, Alden Ehrenreich e Olivia Cooke",
+     "paese": "Regno Unito, Italia",
      "durata": 106,
-     "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Un_talento_per_il_crimine"
+     "anno": 2026
     }
    ],
    "auto": true,
@@ -457,8 +477,8 @@
      "interpreti": "Chris Hemsworth",
      "durata": 150,
      "anno": 2026,
-     "paese": "USA",
-     "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday"
+     "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday",
+     "paese": "USA"
     },
     {
      "titolo": "Bentornati al Sud",
@@ -546,8 +566,8 @@
      "interpreti": "Chris Hemsworth",
      "durata": 150,
      "anno": 2026,
-     "paese": "USA",
-     "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday"
+     "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday",
+     "paese": "USA"
     },
     {
      "titolo": "Nella gioia e nel dolore",
@@ -563,9 +583,9 @@
      "regia": "Ferzan Ozpetek",
      "biglietti": "https://www.liveticket.it/evento.aspx?Id=724205",
      "interpreti": "Vanessa Scalera, Sabrina Ferilli, Luca Argentero e Miguel Ángel Silvestre",
-     "paese": "Italia",
      "durata": 136,
-     "anno": 2026
+     "anno": 2026,
+     "paese": "Italia"
     },
     {
      "titolo": "Salute!",
@@ -579,9 +599,9 @@
      "genere": "",
      "regia": "Riccardo Milani",
      "biglietti": "https://www.liveticket.it/evento.aspx?Id=724234",
+     "anno": 2026,
      "scheda": "https://it.wikipedia.org/wiki/Salute%21_%28film%29",
-     "paese": "Italia",
-     "anno": 2026
+     "paese": "Italia"
     }
    ],
    "auto": true,
@@ -693,8 +713,8 @@
      "interpreti": "Chris Hemsworth",
      "durata": 150,
      "anno": 2026,
-     "paese": "USA",
-     "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday"
+     "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday",
+     "paese": "USA"
     },
     {
      "titolo": "Dune - Parte tre",
@@ -719,8 +739,8 @@
      "interpreti": "Timothée Chalamet e Zendaya",
      "durata": 150,
      "anno": 2026,
-     "paese": "USA",
-     "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre"
+     "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre",
+     "paese": "USA"
     },
     {
      "titolo": "Hexe - Il regno delle streghe",
@@ -742,8 +762,8 @@
      "interpreti": "Mariasole Pollio, Claudia Pandolfi, Isabella Ferrari e Hailee Steinfeld",
      "durata": 103,
      "anno": 2026,
-     "paese": "USA",
-     "scheda": "https://it.wikipedia.org/wiki/Hexe_-_Il_regno_delle_streghe"
+     "scheda": "https://it.wikipedia.org/wiki/Hexe_-_Il_regno_delle_streghe",
+     "paese": "USA"
     },
     {
      "titolo": "Nella gioia e nel dolore",
@@ -819,8 +839,8 @@
      "interpreti": "Chris Hemsworth",
      "durata": 150,
      "anno": 2026,
-     "paese": "USA",
-     "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday"
+     "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday",
+     "paese": "USA"
     },
     {
      "titolo": "Dune - Parte tre",
@@ -851,8 +871,8 @@
      "interpreti": "Timothée Chalamet e Zendaya",
      "durata": 150,
      "anno": 2026,
-     "paese": "USA",
-     "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre"
+     "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre",
+     "paese": "USA"
     },
     {
      "titolo": "Hexe - Il regno delle streghe",
@@ -874,8 +894,8 @@
      "interpreti": "Mariasole Pollio, Claudia Pandolfi, Isabella Ferrari e Hailee Steinfeld",
      "durata": 103,
      "anno": 2026,
-     "paese": "USA",
-     "scheda": "https://it.wikipedia.org/wiki/Hexe_-_Il_regno_delle_streghe"
+     "scheda": "https://it.wikipedia.org/wiki/Hexe_-_Il_regno_delle_streghe",
+     "paese": "USA"
     },
     {
      "titolo": "La notte delle fragole",
@@ -897,8 +917,8 @@
      "interpreti": "Valentino Picone, Salvo Ficarra, Anna Foglietta e Vittoria Puccini",
      "durata": 92,
      "anno": 2026,
-     "paese": "Italia",
-     "scheda": "https://it.wikipedia.org/wiki/La_notte_delle_fragole"
+     "scheda": "https://it.wikipedia.org/wiki/La_notte_delle_fragole",
+     "paese": "Italia"
     },
     {
      "titolo": "Nella gioia e nel dolore",
@@ -945,8 +965,8 @@
      "interpreti": "Louis Garrel, Jasmine Trinca, Hippolyte Girardot e Angela Finocchiaro",
      "durata": 103,
      "anno": 2026,
-     "paese": "Italia",
-     "scheda": "https://it.wikipedia.org/wiki/Succeder%C3%A0_questa_notte"
+     "scheda": "https://it.wikipedia.org/wiki/Succeder%C3%A0_questa_notte",
+     "paese": "Italia"
     }
    ],
    "auto": true,
@@ -999,39 +1019,20 @@
    "tipo": "Multisala",
    "sito": "",
    "fonte": "https://movieplayer.it/cinema/multiplex-giometti_2014/",
-   "film": [],
-   "auto": true
-  },
-  {
-   "id": "c019",
-   "nome": "Cinema Multisala Sabbatini",
-   "citta": "Recanati",
-   "indirizzo": "",
-   "tipo": "Multisala",
-   "sito": "",
-   "fonte": "https://movieplayer.it/cinema/multisala-sabbatini_674/",
-   "film": [],
-   "auto": true
-  },
-  {
-   "id": "c020",
-   "nome": "Cinema Multiplex Giometti",
-   "citta": "Tolentino",
-   "indirizzo": "",
-   "tipo": "Multisala",
-   "sito": "",
-   "fonte": "https://movieplayer.it/cinema/multiplex-giometti_2645/",
    "film": [
     {
      "titolo": "Avengers: Doomsday",
      "orari": [
       "17:40",
+      "18:20",
       "18:30",
+      "20:30",
       "20:45",
+      "21:30",
       "21:40"
      ],
      "versione": "",
-     "genere": "Azione, Fantascienza",
+     "genere": "Azione, Avventura, Fantascienza",
      "regia": "Anthony Russo e Joe Russo",
      "interpreti": "Robert Downey Jr., Pedro Pascal e Chris Hemsworth",
      "durata": 150,
@@ -1039,24 +1040,29 @@
      "giorni": {
       "2026-12-22": [
        "17:40",
+       "18:20",
        "18:30",
+       "20:30",
        "20:45",
+       "21:30",
        "21:40"
       ]
      },
-     "paese": "USA",
-     "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday"
+     "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday",
+     "paese": "USA"
     },
     {
      "titolo": "Dune: Parte Tre",
      "orari": [
       "17:20",
+      "18:20",
       "18:40",
       "20:30",
+      "21:15",
       "21:30"
      ],
      "versione": "",
-     "genere": "Azione, Drammatico, Fantascienza",
+     "genere": "Azione, Avventura, Drammatico, Fantascienza, Thriller",
      "regia": "Denis Villeneuve",
      "interpreti": "Jason Momoa, Timothée Chalamet e Anya Taylor-Joy",
      "durata": 150,
@@ -1064,32 +1070,58 @@
      "giorni": {
       "2026-12-22": [
        "17:20",
+       "18:20",
        "18:40",
        "20:30",
+       "21:15",
        "21:30"
       ]
      },
-     "paese": "USA",
-     "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre"
+     "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre",
+     "paese": "USA"
     },
     {
      "titolo": "Hexe: Il regno delle streghe",
      "orari": [
-      "17:20"
+      "17:20",
+      "18:20"
      ],
      "versione": "",
-     "genere": "Animazione",
+     "genere": "Animazione, Avventura, Commedia, Ragazzi, Fantastico",
      "regia": "Jason Hand e Josie Trinidad",
      "interpreti": "Hailee Steinfeld e Rashida Jones",
      "durata": 103,
      "anno": 2026,
      "giorni": {
       "2026-12-22": [
-       "17:20"
+       "17:20",
+       "18:20"
       ]
      },
-     "paese": "USA",
-     "scheda": "https://it.wikipedia.org/wiki/Hexe_-_Il_regno_delle_streghe"
+     "scheda": "https://it.wikipedia.org/wiki/Hexe_-_Il_regno_delle_streghe",
+     "paese": "USA"
+    },
+    {
+     "titolo": "Nella gioia e nel dolore",
+     "orari": [
+      "18:00",
+      "18:20",
+      "21:00"
+     ],
+     "versione": "",
+     "genere": "Drammatico, Commedia",
+     "regia": "Ferzan Ozpetek",
+     "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero",
+     "durata": 136,
+     "anno": 2026,
+     "giorni": {
+      "2026-12-22": [
+       "18:00",
+       "18:20",
+       "21:00"
+      ]
+     },
+     "paese": "Italia"
     },
     {
      "titolo": "Hunger Games: L'alba sulla mietitura",
@@ -1130,13 +1162,146 @@
      "scheda": "https://it.wikipedia.org/wiki/La_notte_delle_fragole"
     },
     {
+     "titolo": "Santiago - Un cammino per ricominciare",
+     "orari": [
+      "21:15"
+     ],
+     "versione": "",
+     "genere": "Drammatico",
+     "regia": "Yann Samuell",
+     "interpreti": "Alexandra Lamy, Julien Le Berre, Maëlle Vidou e Eric Métayer",
+     "durata": 102,
+     "anno": 2026,
+     "giorni": {
+      "2026-12-22": [
+       "21:15"
+      ]
+     },
+     "paese": "Francia"
+    }
+   ],
+   "auto": true
+  },
+  {
+   "id": "c019",
+   "nome": "Cinema Multisala Sabbatini",
+   "citta": "Recanati",
+   "indirizzo": "",
+   "tipo": "Multisala",
+   "sito": "",
+   "fonte": "https://movieplayer.it/cinema/multisala-sabbatini_674/",
+   "film": [],
+   "auto": true
+  },
+  {
+   "id": "c020",
+   "nome": "Cinema Multiplex Giometti",
+   "citta": "Tolentino",
+   "indirizzo": "",
+   "tipo": "Multisala",
+   "sito": "",
+   "fonte": "https://movieplayer.it/cinema/multiplex-giometti_2645/",
+   "film": [
+    {
+     "titolo": "Avengers: Doomsday",
+     "orari": [
+      "17:40",
+      "18:30",
+      "20:45",
+      "21:40"
+     ],
+     "versione": "",
+     "genere": "Azione, Avventura, Fantascienza",
+     "regia": "Anthony Russo e Joe Russo",
+     "interpreti": "Robert Downey Jr., Pedro Pascal e Chris Hemsworth",
+     "durata": 150,
+     "anno": 2026,
+     "giorni": {
+      "2026-12-22": [
+       "17:40",
+       "18:30",
+       "20:45",
+       "21:40"
+      ]
+     },
+     "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday",
+     "paese": "USA"
+    },
+    {
+     "titolo": "Dune: Parte Tre",
+     "orari": [
+      "17:20",
+      "18:40",
+      "20:30",
+      "21:30"
+     ],
+     "versione": "",
+     "genere": "Azione, Avventura, Drammatico, Fantascienza, Thriller",
+     "regia": "Denis Villeneuve",
+     "interpreti": "Jason Momoa, Timothée Chalamet e Anya Taylor-Joy",
+     "durata": 150,
+     "anno": 2026,
+     "giorni": {
+      "2026-12-22": [
+       "17:20",
+       "18:40",
+       "20:30",
+       "21:30"
+      ]
+     },
+     "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre",
+     "paese": "USA"
+    },
+    {
+     "titolo": "Hexe: Il regno delle streghe",
+     "orari": [
+      "17:20",
+      "17:30"
+     ],
+     "versione": "",
+     "genere": "Animazione, Avventura, Commedia, Ragazzi, Fantastico",
+     "regia": "Jason Hand e Josie Trinidad",
+     "interpreti": "Hailee Steinfeld e Rashida Jones",
+     "durata": 103,
+     "anno": 2026,
+     "giorni": {
+      "2026-12-22": [
+       "17:20",
+       "17:30"
+      ]
+     },
+     "scheda": "https://it.wikipedia.org/wiki/Hexe_-_Il_regno_delle_streghe",
+     "paese": "USA"
+    },
+    {
+     "titolo": "La notte delle fragole",
+     "orari": [
+      "19:30",
+      "19:40"
+     ],
+     "versione": "",
+     "genere": "Commedia",
+     "regia": "Alessandro Genovesi",
+     "interpreti": "Vittoria Puccini, Anna Foglietta e Salvatore Ficarra",
+     "durata": 92,
+     "anno": 2026,
+     "giorni": {
+      "2026-12-22": [
+       "19:30",
+       "19:40"
+      ]
+     },
+     "scheda": "https://it.wikipedia.org/wiki/La_notte_delle_fragole",
+     "paese": "Italia"
+    },
+    {
      "titolo": "Nella gioia e nel dolore",
      "orari": [
       "18:00",
       "21:00"
      ],
      "versione": "",
-     "genere": "Drammatico",
+     "genere": "Drammatico, Commedia",
      "regia": "Ferzan Ozpetek",
      "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero",
      "durata": 136,
@@ -1166,6 +1331,44 @@
       ]
      },
      "paese": "Francia"
+    },
+    {
+     "titolo": "Succederà questa notte",
+     "orari": [
+      "21:45"
+     ],
+     "versione": "",
+     "genere": "Commedia, Drammatico, Romantico",
+     "regia": "Nanni Moretti",
+     "interpreti": "Louis Garrel, Jasmine Trinca e Angela Finocchiaro",
+     "durata": 103,
+     "anno": 2026,
+     "giorni": {
+      "2026-12-22": [
+       "21:45"
+      ]
+     },
+     "scheda": "https://it.wikipedia.org/wiki/Succeder%C3%A0_questa_notte",
+     "paese": "Italia"
+    },
+    {
+     "titolo": "Hunger Games: L'alba sulla mietitura",
+     "orari": [
+      "21:30"
+     ],
+     "versione": "",
+     "genere": "Azione, Avventura, Fantastico",
+     "regia": "Francis Lawrence",
+     "interpreti": "Joseph Zada, Mckenna Grace e Ralph Fiennes",
+     "durata": 158,
+     "anno": 2026,
+     "giorni": {
+      "2026-12-22": [
+       "21:30"
+      ]
+     },
+     "scheda": "https://it.wikipedia.org/wiki/Hunger_Games_-_L%27alba_sulla_mietitura",
+     "paese": "USA"
     }
    ],
    "auto": true

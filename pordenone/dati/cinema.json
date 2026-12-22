@@ -540,8 +540,8 @@
      "interpreti": "Richard Carlson, Veronica Hurst e Michael Pate",
      "durata": 80,
      "anno": 1953,
-     "paese": "Italia",
-     "scheda": "https://it.wikipedia.org/wiki/Il_labirinto_%28film%29"
+     "scheda": "https://it.wikipedia.org/wiki/Il_labirinto_%28film%29",
+     "paese": "Italia"
     },
     {
      "titolo": "L’Affaire Marie-Claire",
@@ -580,10 +580,10 @@
      "genere": "Commedia",
      "regia": "Pierre Salvadori",
      "biglietti": "https://multisala.cinemazero.18tickets.it/film/158936",
-     "paese": "Francia",
-     "anno": 2026,
+     "interpreti": "Pio Marmaï, Anaïs Demoustier e Gilles Lellouche",
      "durata": 123,
-     "interpreti": "Pio Marmaï, Anaïs Demoustier e Gilles Lellouche"
+     "anno": 2026,
+     "paese": "Francia"
     },
     {
      "titolo": "Nella gioia e nel dolore",
@@ -655,9 +655,9 @@
      "genere": "",
      "regia": "Riccardo Milani",
      "biglietti": "https://multisala.cinemazero.18tickets.it/film/158937",
+     "anno": 2026,
      "scheda": "https://it.wikipedia.org/wiki/Salute%21_%28film%29",
-     "paese": "Italia",
-     "anno": 2026
+     "paese": "Italia"
     },
     {
      "titolo": "Succederà questa notte",
@@ -908,7 +908,7 @@
      "durata": 146,
      "anno": 2026,
      "scheda": "https://it.wikipedia.org/wiki/Fjord_%28film%29",
-     "paese": "Norvegia-Romania-Svezia-Finlandia-Danimarca-Francia"
+     "paese": "Norvegia"
     },
     {
      "titolo": "Hexe - Il regno delle streghe",
@@ -963,7 +963,9 @@
     {
      "titolo": "Dune: Parte Tre",
      "orari": [
+      "16:00",
       "18:15",
+      "20:45",
       "21:00"
      ],
      "versione": "",
@@ -974,7 +976,9 @@
      "anno": 2026,
      "giorni": {
       "2026-12-22": [
+       "16:00",
        "18:15",
+       "20:45",
        "21:00"
       ]
      },
@@ -982,30 +986,31 @@
      "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre"
     },
     {
-     "titolo": "I Swear",
+     "titolo": "Fjord",
      "orari": [
-      "16:00",
-      "19:00"
+      "19:00",
+      "21:15"
      ],
-     "versione": "",
-     "genere": "Drammatico",
-     "regia": "Kirk Jones",
-     "interpreti": "Robert Aramayo, Peter Mullan e Maxine Peake",
-     "durata": 120,
+     "versione": "Versione originale",
+     "genere": "Drammatico, Thriller",
+     "regia": "Cristian Mungiu",
+     "interpreti": "Sebastian Stan, Renate Reinsve e Lisa Carlehed",
+     "durata": 146,
      "anno": 2026,
      "giorni": {
       "2026-12-22": [
-       "16:00",
-       "19:00"
+       "19:00",
+       "21:15"
       ]
      },
-     "paese": "Gran Bretagna",
-     "scheda": "https://it.wikipedia.org/wiki/I_Swear_%28film%29"
+     "scheda": "https://it.wikipedia.org/wiki/Fjord_%28film%29",
+     "paese": "Norvegia"
     },
     {
      "titolo": "Il caso Marie-Claire",
      "orari": [
-      "17:30"
+      "17:30",
+      "19:15"
      ],
      "versione": "",
      "genere": "Drammatico",
@@ -1015,7 +1020,8 @@
      "anno": 2026,
      "giorni": {
       "2026-12-22": [
-       "17:30"
+       "17:30",
+       "19:15"
       ]
      },
      "paese": "Francia"
@@ -1044,6 +1050,7 @@
      "titolo": "Succederà questa notte",
      "orari": [
       "17:00",
+      "18:45",
       "21:15"
      ],
      "versione": "",
@@ -1055,6 +1062,7 @@
      "giorni": {
       "2026-12-22": [
        "17:00",
+       "18:45",
        "21:15"
       ]
      },
@@ -1064,6 +1072,7 @@
     {
      "titolo": "Switzerland",
      "orari": [
+      "17:15",
       "19:00",
       "21:15"
      ],
@@ -1075,10 +1084,32 @@
      "anno": 2026,
      "giorni": {
       "2026-12-22": [
+       "17:15",
        "19:00",
        "21:15"
       ]
      }
+    },
+    {
+     "titolo": "I Swear",
+     "orari": [
+      "16:00",
+      "19:00"
+     ],
+     "versione": "",
+     "genere": "Drammatico",
+     "regia": "Kirk Jones",
+     "interpreti": "Robert Aramayo, Peter Mullan e Maxine Peake",
+     "durata": 120,
+     "anno": 2026,
+     "giorni": {
+      "2026-12-22": [
+       "16:00",
+       "19:00"
+      ]
+     },
+     "paese": "Gran Bretagna",
+     "scheda": "https://it.wikipedia.org/wiki/I_Swear_%28film%29"
     }
    ],
    "auto": true

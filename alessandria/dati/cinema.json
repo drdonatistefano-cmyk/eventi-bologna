@@ -65,11 +65,11 @@
      "genere": "Avventura, Commedia",
      "regia": "Jake Kasdan",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/AL/5355",
-     "scheda": "https://it.wikipedia.org/wiki/Jumanji%3A_Open_World",
      "interpreti": "Jack Black e Kevin Hart",
-     "paese": "Stati Uniti",
      "durata": 121,
-     "anno": 2026
+     "anno": 2026,
+     "scheda": "https://it.wikipedia.org/wiki/Jumanji%3A_Open_World",
+     "paese": "Stati Uniti"
     }
    ],
    "auto": true,
@@ -429,14 +429,14 @@
       ]
      },
      "versione": "",
-     "genere": "Animazione, Avventura, Commedia, Ragazzi, Fantastico",
-     "regia": "Jason Hand e Josie Trinidad",
+     "genere": "Fantasy, Commedia, Azione",
+     "regia": "Fawn Veerasunthorn e Jason Hand",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/AL/5296",
-     "interpreti": "Hailee Steinfeld e Rashida Jones",
-     "anno": 2026,
      "scheda": "https://it.wikipedia.org/wiki/Hexe_-_Il_regno_delle_streghe",
-     "paese": "USA",
-     "durata": 103
+     "paese": "Stati Uniti",
+     "durata": 103,
+     "anno": 2026,
+     "interpreti": "Mariasole Pollio, Claudia Pandolfi, Isabella Ferrari e Hailee Steinfeld"
     },
     {
      "titolo": "Jumanji: Open World",
@@ -558,14 +558,14 @@
       ]
      },
      "versione": "",
-     "genere": "Fantastico",
+     "genere": "Fantasy",
      "regia": "Ti West",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/AL/5296",
-     "interpreti": "Johnny Depp, Sam Claflin e Daisy Ridley",
-     "anno": 2026,
      "scheda": "https://it.wikipedia.org/wiki/Scrooge_e_gli_spiriti_del_Natale",
-     "paese": "USA",
-     "durata": 116
+     "interpreti": "Johnny Depp, Andrea Riseborough e Tramell Tillman",
+     "paese": "Regno Unito, Stati Uniti",
+     "durata": 116,
+     "anno": 2026
     },
     {
      "titolo": "Succederà questa notte",
@@ -663,7 +663,7 @@
     {
      "titolo": "Exit 8",
      "orari": [
-      "19:00"
+      "22:10"
      ],
      "versione": "",
      "genere": "Thriller",
@@ -679,6 +679,12 @@
       ],
       "2026-12-20": [
        "19:00"
+      ],
+      "2026-12-22": [
+       "22:10"
+      ],
+      "2026-12-23": [
+       "22:15"
       ]
      },
      "paese": "Giappone"
@@ -725,7 +731,7 @@
     {
      "titolo": "Scrooge e gli Spiriti del Natale",
      "orari": [
-      "15:30"
+      "19:40"
      ],
      "versione": "",
      "genere": "Drammatico, Fantasy",
@@ -742,6 +748,9 @@
       ],
       "2026-12-20": [
        "15:30"
+      ],
+      "2026-12-22": [
+       "19:40"
       ]
      },
      "paese": "USA"
@@ -749,7 +758,7 @@
     {
      "titolo": "Ti presento i Fotter",
      "orari": [
-      "18:00"
+      "15:00"
      ],
      "versione": "",
      "genere": "Commedia",
@@ -766,6 +775,12 @@
       ],
       "2026-12-20": [
        "18:00"
+      ],
+      "2026-12-22": [
+       "15:00"
+      ],
+      "2026-12-23": [
+       "14:50"
       ]
      },
      "paese": "USA"
@@ -794,7 +809,7 @@
     {
      "titolo": "Hexe - Il regno delle streghe",
      "orari": [
-      "16:00"
+      "17:20"
      ],
      "versione": "",
      "genere": "Animazione",
@@ -810,6 +825,12 @@
       ],
       "2026-12-20": [
        "16:00"
+      ],
+      "2026-12-22": [
+       "17:20"
+      ],
+      "2026-12-23": [
+       "17:05"
       ]
      },
      "paese": "USA"
@@ -859,18 +880,17 @@
      "titolo": "Avengers: Doomsday",
      "orari": [
       "15:00",
-      "15:15",
-      "15:45",
+      "15:30",
       "16:15",
+      "17:00",
+      "17:40",
       "18:15",
-      "18:30",
-      "19:15",
-      "20:00",
+      "18:45",
+      "19:45",
       "20:30",
-      "21:10",
+      "21:00",
       "21:30",
-      "21:45",
-      "22:30"
+      "22:00"
      ],
      "giorni": {
       "2026-12-20": [
@@ -887,6 +907,34 @@
        "21:30",
        "21:45",
        "22:30"
+      ],
+      "2026-12-22": [
+       "15:00",
+       "15:30",
+       "16:15",
+       "17:00",
+       "17:40",
+       "18:15",
+       "18:45",
+       "19:45",
+       "20:30",
+       "21:00",
+       "21:30",
+       "22:00"
+      ],
+      "2026-12-23": [
+       "15:00",
+       "15:30",
+       "16:15",
+       "17:00",
+       "17:40",
+       "18:15",
+       "18:45",
+       "19:45",
+       "20:30",
+       "21:00",
+       "21:30",
+       "22:00"
       ]
      },
      "versione": "",
@@ -902,15 +950,26 @@
     {
      "titolo": "Dune - Parte tre",
      "orari": [
-      "14:30",
-      "17:20",
-      "20:10"
+      "15:00",
+      "17:50",
+      "20:40"
      ],
      "giorni": {
       "2026-12-20": [
        "14:30",
        "17:20",
        "20:10"
+      ],
+      "2026-12-22": [
+       "15:00",
+       "17:50",
+       "20:40"
+      ],
+      "2026-12-23": [
+       "15:00",
+       "17:50",
+       "19:25",
+       "20:40"
       ]
      },
      "versione": "",
@@ -955,14 +1014,14 @@
       ]
      },
      "versione": "Versione originale (solo ore 21:15)",
-     "genere": "Fantascienza, Azione, Avventura",
-     "regia": "Joe Russo e Anthony Russo",
+     "genere": "Azione, Avventura, Fantascienza",
+     "regia": "Anthony Russo e Joe Russo",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/AL/5636",
+     "interpreti": "Robert Downey Jr., Pedro Pascal e Chris Hemsworth",
+     "anno": 2026,
      "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday",
-     "interpreti": "Chris Hemsworth",
-     "paese": "Stati Uniti",
-     "durata": 150,
-     "anno": 2026
+     "paese": "USA",
+     "durata": 150
     },
     {
      "titolo": "Dune - Parte tre",
@@ -983,14 +1042,14 @@
       ]
      },
      "versione": "",
-     "genere": "Fantascienza",
+     "genere": "Azione, Avventura, Drammatico, Fantascienza, Thriller",
      "regia": "Denis Villeneuve",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/AL/5636",
-     "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre",
-     "interpreti": "Timothée Chalamet e Zendaya",
-     "paese": "Stati Uniti, Canada",
+     "interpreti": "Jason Momoa, Timothée Chalamet e Anya Taylor-Joy",
      "durata": 150,
-     "anno": 2026
+     "anno": 2026,
+     "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre",
+     "paese": "USA"
     }
    ],
    "auto": true,
@@ -1445,7 +1504,7 @@
      "durata": 116,
      "anno": 2026,
      "scheda": "https://it.wikipedia.org/wiki/Scrooge_e_gli_spiriti_del_Natale",
-     "paese": "USA"
+     "paese": "Regno Unito, Stati Uniti"
     },
     {
      "titolo": "Ti presento i Fotter",
