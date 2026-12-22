@@ -87,6 +87,13 @@ rete = lambda u: (200, ics if u == "https://www.teatrodehon.it/?ical=1" else "<h
 stato, nuova = PI.ripara(letti["bo"][0], rete, OGGI)
 assert stato == "riparata" and nuova["metodo"] == "ics" and nuova["url"] == "https://www.teatrodehon.it/?ical=1" and nuova["nome"] == "Teatro Dehon" and "scopri" not in nuova and "riparata da sola" in nuova["nota_riparata"], (stato, nuova)
 assert PI.ripara(nuova, rete, OGGI) == ("calendario leggibile, lettore da guardare", None)
+# il calendario deve essere del locale: non quello di tutti i locali del sito che lo ospita, né quello di un sito con un altro nome
+ld_tanti = "".join('<script type="application/ld+json">{"@type":"Event","name":"Serata %d","startDate":"2027-01-1%d","location":{"name":"%s"}}</script>' % (i, i, n) for i, n in enumerate(("Priscilla Club", "Hall", "Cube Club")))
+pris = {"nome": "Priscilla Club", "comune": "Mantova", "url": "https://rivieradisco.it/tickets/priscilla-club-disco/", "metodo": "jsonld"}
+assert PI.ripara(pris, lambda u: (200, ld_tanti if u == "https://rivieradisco.it/tickets/priscilla-club-disco/" else "<html><title>Riviera Disco</title></html>"), OGGI) == ("il sito ha il calendario di più luoghi", None)
+altro = {"nome": "Teatro Verdi", "comune": "Pisa", "url": "https://www.spettacoli-toscana.it/verdi/", "metodo": "elenco"}
+rete2 = lambda u: (200, ics if u == "https://www.spettacoli-toscana.it/?ical=1" else "<html><title>Spettacoli in Toscana</title></html>")
+assert PI.ripara(altro, rete2, OGGI) == ("il calendario trovato non porta il nome del locale", None)
 # salute: lo stato e da quante volte
 sal = {}
 PI.segna_salute(sal, "bo", "Teatro Dehon", "non risponde", "2026-12-20"); PI.segna_salute(sal, "bo", "Teatro Dehon", "non risponde", "2026-12-27")

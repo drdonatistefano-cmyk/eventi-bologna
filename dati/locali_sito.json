@@ -407,6 +407,18 @@
    "nota": "2026-12-22: acceso da solo dal percorso inverso (22 eventi futuri)",
    "citta": "bo",
    "luogo_da_evento": true
+  },
+  {
+   "nome": "Comune di Imola – agenda",
+   "comune": "Imola",
+   "citta": "bo",
+   "url": "https://www.comune.imola.bo.it",
+   "metodo": "plone",
+   "luogo_da_evento": true,
+   "misto": true,
+   "tipi": true,
+   "escludi": "(?i)\\bcors[oi] (?:di|base|online)\\b|laborator|per le scuole|sportello|assemblea|riunione|tesserament|open day|webinar",
+   "nota": "22/12/2026: agenda del sito del comune (modello nazionale dei siti comunali; sonda del 22/12), accesa per la prova dei lettori dei comuni"
   }
  ],
  "mi": [
@@ -2368,6 +2380,18 @@
    "max": 40,
    "escludi": "(?i)\\bcors[oi]\\b|laborator|presentazione del libro|\\blibro\\b|pranzo|cenone|cena con|soggiorno|pacchetto|visit[ae] guidat|esam[ei]|abilitazion|film club|\\bcinema\\b|incontro con|premiazion|tickets, tour|acquista online|per le scuole|scuol[ae]|sportello|quiz|karaoke|tai chi|boxe|tango|conferenz|seminari|mostra\\b|eventi 20|prossimi eventi",
    "genere": "Teatro"
+  },
+  {
+   "nome": "Comune di Reggio Emilia – agenda",
+   "comune": "Reggio Emilia",
+   "citta": "re",
+   "url": "https://www.comune.reggioemilia.it",
+   "metodo": "plone",
+   "luogo_da_evento": true,
+   "misto": true,
+   "tipi": true,
+   "escludi": "(?i)\\bcors[oi] (?:di|base|online)\\b|laborator|per le scuole|sportello|assemblea|riunione|tesserament|open day|webinar",
+   "nota": "22/12/2026: agenda del sito del comune (modello nazionale dei siti comunali; sonda del 22/12), accesa per la prova dei lettori dei comuni"
   }
  ],
  "mo": [
@@ -3425,6 +3449,19 @@
    "max": 40,
    "escludi": "(?i)\\bcors[oi]\\b|laborator|presentazione del libro|\\blibro\\b|pranzo|cenone|cena con|soggiorno|pacchetto|visit[ae] guidat|esam[ei]|abilitazion|film club|\\bcinema\\b|incontro con|premiazion|tickets, tour|acquista online|per le scuole|scuol[ae]|sportello|quiz|karaoke|tai chi|boxe|tango|conferenz|seminari|mostra\\b|eventi 20|prossimi eventi",
    "genere": "Teatro"
+  },
+  {
+   "nome": "Visit Lazio – eventi della regione",
+   "comune": "",
+   "citta": "rm",
+   "url": "https://www.visitlazio.com/eventi/",
+   "metodo": "jsonld",
+   "luogo_da_evento": true,
+   "solo_comune": true,
+   "misto": true,
+   "peso": 6000000,
+   "escludi": "(?i)presep|sagra|mercatin|\\bfiera\\b|degustazion|\\bcors[oi]\\b|laborator|cammin|trekking|escursion",
+   "nota": "22/12/2026: portale turistico della Regione Lazio, 211 eventi schema.org in una pagina (sonda del 22/12). La fonte scrive solo il comune: il comune fa da luogo."
   }
  ],
  "vr": [
@@ -5170,15 +5207,14 @@
   },
   {
    "nome": "Priscilla Club",
-   "url": "https://rivieradisco.it/eventi/",
+   "url": "https://rivieradisco.it/tickets/priscilla-club-disco/",
    "metodo": "jsonld",
    "comune": "Poggio Rusco",
    "citta": "mn",
    "escludi": "(?i)aperitiv|apericena|cena|pranzo|degustazion|mercatin|laborator|corso di",
    "note": "10/12/2026 (Stefano: «cerca club, bar, concertini»): programma del club",
    "genere": "Serate e club",
-   "tipo": "Serata",
-   "nota_riparata": "2026-12-22: da «jsonld» https://rivieradisco.it/tickets/priscilla-club-disco/ a «jsonld» (384 eventi futuri), riparata da sola"
+   "tipo": "Serata"
   },
   {
    "nome": "Teatro Sociale",
@@ -5976,6 +6012,18 @@
    "nota": "2026-12-22: acceso da solo dal percorso inverso (5 eventi futuri)",
    "citta": "tn",
    "luogo_da_evento": true
+  },
+  {
+   "nome": "Trentino Cultura – agenda della provincia",
+   "comune": "",
+   "citta": "tn",
+   "url": "https://www.cultura.trentino.it",
+   "metodo": "opencity",
+   "luogo_da_evento": true,
+   "comune_obbligatorio": true,
+   "misto": true,
+   "tipi": true,
+   "nota": "22/12/2026: agenda culturale della Provincia di Trento, API pubblica (sonda del 22/12: 454 eventi nei tre mesi). Il tipo lo scrive la fonte."
   }
  ],
  "ts": [
@@ -8978,6 +9026,19 @@
    "max": 40,
    "escludi": "(?i)\\bcors[oi]\\b|laborator|presentazione del libro|\\blibro\\b|pranzo|cenone|cena con|soggiorno|pacchetto|visit[ae] guidat|esam[ei]|abilitazion|film club|\\bcinema\\b|incontro con|premiazion|tickets, tour|acquista online|per le scuole|scuol[ae]|sportello|quiz|karaoke|tai chi|boxe|tango|conferenz|seminari|mostra\\b|eventi 20|prossimi eventi",
    "genere": "Teatro"
+  },
+  {
+   "nome": "Visit Lazio – eventi della regione",
+   "comune": "",
+   "citta": "vt",
+   "url": "https://www.visitlazio.com/eventi/",
+   "metodo": "jsonld",
+   "luogo_da_evento": true,
+   "solo_comune": true,
+   "misto": true,
+   "peso": 6000000,
+   "escludi": "(?i)presep|sagra|mercatin|\\bfiera\\b|degustazion|\\bcors[oi]\\b|laborator|cammin|trekking|escursion",
+   "nota": "22/12/2026: portale turistico della Regione Lazio, 211 eventi schema.org in una pagina (sonda del 22/12). La fonte scrive solo il comune: il comune fa da luogo."
   }
  ],
  "cb": [
@@ -9790,6 +9851,18 @@
    "titolo_taglia": "(?i)(?:,|:)\\s+(?:spettacolo|commedia|concerto|opera|lezione-spettacolo|monologo|musical|tragedia|reading|recital|il nuovo spettacolo|lo spettacolo|un concerto|uno spettacolo)\\b.*$",
    "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight|\\blab\\b|garden|luminari|presepe|tombola|fiera|villaggio|village|pattinaggio|menu|esplora|museo|patrimonio|parco a tema|riapert|mercat|outlet|aperitiv|cena|degust|conferenz|incontro|presentazion",
    "nota": "14/12/2026: riaccesa nelle province con meno di 10 spettacoli a 30 giorni (Stefano 19:45 «Sì, riaccendila»)"
+  },
+  {
+   "nome": "Comune di Biella – agenda",
+   "comune": "Biella",
+   "citta": "bi",
+   "url": "https://comune.biella.it/vivere-il-comune/eventi/",
+   "metodo": "comune",
+   "luogo_da_evento": true,
+   "misto": true,
+   "tipi": true,
+   "escludi": "(?i)\\bcors[oi] (?:di|base|online)\\b|laborator|per le scuole|sportello|assemblea|riunione|tesserament|open day|webinar",
+   "nota": "22/12/2026: agenda del sito del comune (modello nazionale dei siti comunali; sonda del 22/12), accesa per la prova dei lettori dei comuni"
   }
  ],
  "vb": [
@@ -10258,6 +10331,18 @@
    "titolo_taglia": "(?i)(?:,|:)\\s+(?:spettacolo|commedia|concerto|opera|lezione-spettacolo|monologo|musical|tragedia|reading|recital|il nuovo spettacolo|lo spettacolo|un concerto|uno spettacolo)\\b.*$",
    "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight|\\blab\\b|garden|luminari|presepe|tombola|fiera|villaggio|village|pattinaggio|menu|esplora|museo|patrimonio|parco a tema|riapert|mercat|outlet|aperitiv|cena|degust|conferenz|incontro|presentazion",
    "nota": "14/12/2026: riaccesa nelle province con meno di 10 spettacoli a 30 giorni (Stefano 19:45 «Sì, riaccendila»)"
+  },
+  {
+   "nome": "Comune di Savona – agenda",
+   "comune": "Savona",
+   "citta": "sv",
+   "url": "https://www.comune.savona.it/it/events",
+   "metodo": "comune",
+   "luogo_da_evento": true,
+   "misto": true,
+   "tipi": true,
+   "escludi": "(?i)\\bcors[oi] (?:di|base|online)\\b|laborator|per le scuole|sportello|assemblea|riunione|tesserament|open day|webinar",
+   "nota": "22/12/2026: agenda del sito del comune (modello nazionale dei siti comunali; sonda del 22/12), accesa per la prova dei lettori dei comuni"
   }
  ],
  "cn": [
@@ -10830,6 +10915,19 @@
    "misto": true,
    "nota": "15/12/2026: percorso inverso (Stefano 14:37 «cerca teatri musei palazzi… vedi se ci sono rassegne spettacoli o mostre o concerti»)",
    "escludi": "(?i)\\bcors[oi]\\b|laborator|presentazione del libro|\\blibro\\b|pranzo|cenone|cena con|soggiorno|pacchetto|visit[ae] guidat|esam[ei]|abilitazion|film club|\\bcinema\\b|incontro con|premiazion|tickets, tour|acquista online|per le scuole|scuol[ae]|sportello|quiz|karaoke|tai chi|boxe|tango|conferenz|seminari|mostra\\b|eventi 20|prossimi eventi|presepe|mercatin|messa\\b"
+  },
+  {
+   "nome": "Visit Lazio – eventi della regione",
+   "comune": "",
+   "citta": "fr",
+   "url": "https://www.visitlazio.com/eventi/",
+   "metodo": "jsonld",
+   "luogo_da_evento": true,
+   "solo_comune": true,
+   "misto": true,
+   "peso": 6000000,
+   "escludi": "(?i)presep|sagra|mercatin|\\bfiera\\b|degustazion|\\bcors[oi]\\b|laborator|cammin|trekking|escursion",
+   "nota": "22/12/2026: portale turistico della Regione Lazio, 211 eventi schema.org in una pagina (sonda del 22/12). La fonte scrive solo il comune: il comune fa da luogo."
   }
  ],
  "lt": [
@@ -10978,6 +11076,19 @@
    "max": 40,
    "escludi": "(?i)\\bcors[oi]\\b|laborator|presentazione del libro|\\blibro\\b|pranzo|cenone|cena con|soggiorno|pacchetto|visit[ae] guidat|esam[ei]|abilitazion|film club|\\bcinema\\b|incontro con|premiazion|tickets, tour|acquista online|per le scuole|scuol[ae]|sportello|quiz|karaoke|tai chi|boxe|tango|conferenz|seminari|mostra\\b|eventi 20|prossimi eventi",
    "genere": "Teatro"
+  },
+  {
+   "nome": "Visit Lazio – eventi della regione",
+   "comune": "",
+   "citta": "lt",
+   "url": "https://www.visitlazio.com/eventi/",
+   "metodo": "jsonld",
+   "luogo_da_evento": true,
+   "solo_comune": true,
+   "misto": true,
+   "peso": 6000000,
+   "escludi": "(?i)presep|sagra|mercatin|\\bfiera\\b|degustazion|\\bcors[oi]\\b|laborator|cammin|trekking|escursion",
+   "nota": "22/12/2026: portale turistico della Regione Lazio, 211 eventi schema.org in una pagina (sonda del 22/12). La fonte scrive solo il comune: il comune fa da luogo."
   }
  ],
  "ri": [
@@ -11122,6 +11233,19 @@
    "titolo_taglia": "(?i)(?:,|:)\\s+(?:spettacolo|commedia|concerto|opera|lezione-spettacolo|monologo|musical|tragedia|reading|recital|il nuovo spettacolo|lo spettacolo|un concerto|uno spettacolo)\\b.*$",
    "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight|\\blab\\b|garden|luminari|presepe|tombola|fiera|villaggio|village|pattinaggio|menu|esplora|museo|patrimonio|parco a tema|riapert|mercat|outlet|aperitiv|cena|degust|conferenz|incontro|presentazion",
    "nota": "14/12/2026: riaccesa nelle province con meno di 10 spettacoli a 30 giorni (Stefano 19:45 «Sì, riaccendila»)"
+  },
+  {
+   "nome": "Visit Lazio – eventi della regione",
+   "comune": "",
+   "citta": "ri",
+   "url": "https://www.visitlazio.com/eventi/",
+   "metodo": "jsonld",
+   "luogo_da_evento": true,
+   "solo_comune": true,
+   "misto": true,
+   "peso": 6000000,
+   "escludi": "(?i)presep|sagra|mercatin|\\bfiera\\b|degustazion|\\bcors[oi]\\b|laborator|cammin|trekking|escursion",
+   "nota": "22/12/2026: portale turistico della Regione Lazio, 211 eventi schema.org in una pagina (sonda del 22/12). La fonte scrive solo il comune: il comune fa da luogo."
   }
  ],
  "av": [
@@ -18136,6 +18260,18 @@
    "metodo": "jsonld",
    "nota": "15/12/2026: percorso inverso (Stefano 14:37 «cerca teatri musei palazzi… vedi se ci sono rassegne spettacoli o mostre o concerti»)",
    "escludi": "(?i)\\bcors[oi]\\b|laborator|presentazione del libro|\\blibro\\b|pranzo|cenone|cena con|soggiorno|pacchetto|visit[ae] guidat|esam[ei]|abilitazion|film club|\\bcinema\\b|incontro con|premiazion|tickets, tour|acquista online|per le scuole|scuol[ae]|sportello|quiz|karaoke|tai chi|boxe|tango|conferenz|seminari|mostra\\b|eventi 20|prossimi eventi|presepe|mercatin|messa\\b"
+  },
+  {
+   "nome": "Comune di Sondrio – agenda",
+   "comune": "Sondrio",
+   "citta": "so",
+   "url": "https://comune.sondrio.it/vivere-il-comune/eventi/",
+   "metodo": "comune",
+   "luogo_da_evento": true,
+   "misto": true,
+   "tipi": true,
+   "escludi": "(?i)\\bcors[oi] (?:di|base|online)\\b|laborator|per le scuole|sportello|assemblea|riunione|tesserament|open day|webinar",
+   "nota": "22/12/2026: agenda del sito del comune (modello nazionale dei siti comunali; sonda del 22/12), accesa per la prova dei lettori dei comuni"
   }
  ],
  "mb": [
@@ -18327,6 +18463,18 @@
    "titolo_taglia": "(?i)(?:,|:)\\s+(?:spettacolo|commedia|concerto|opera|lezione-spettacolo|monologo|musical|tragedia|reading|recital|il nuovo spettacolo|lo spettacolo|un concerto|uno spettacolo)\\b.*$",
    "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight|\\blab\\b|garden|luminari|presepe|tombola|fiera|villaggio|village|pattinaggio|menu|esplora|museo|patrimonio|parco a tema|riapert|mercat|outlet|aperitiv|cena|degust|conferenz|incontro|presentazion",
    "nota": "14/12/2026: riaccesa nelle province con meno di 10 spettacoli a 30 giorni (Stefano 19:45 «Sì, riaccendila»)"
+  },
+  {
+   "nome": "Comune di Monza – agenda",
+   "comune": "Monza",
+   "citta": "mb",
+   "url": "https://www.comune.monza.it/it/events",
+   "metodo": "comune",
+   "luogo_da_evento": true,
+   "misto": true,
+   "tipi": true,
+   "escludi": "(?i)\\bcors[oi] (?:di|base|online)\\b|laborator|per le scuole|sportello|assemblea|riunione|tesserament|open day|webinar",
+   "nota": "22/12/2026: agenda del sito del comune (modello nazionale dei siti comunali; sonda del 22/12), accesa per la prova dei lettori dei comuni"
   }
  ]
 }

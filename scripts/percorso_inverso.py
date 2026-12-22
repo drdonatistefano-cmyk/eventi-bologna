@@ -301,6 +301,11 @@ def ripara(voce, get, oggi):
     if not tr: return "senza calendario leggibile", None
     t = max(tr, key=lambda t: int(t["futuri"]))
     url = base(t["url"]).rstrip("/") if t["metodo"] == "tribe" else t["url"]
+    if not voce.get("luogo_da_evento"):
+        # 22/12/2026 (primo giro: il Priscilla Club, letto da una pagina di rivieradisco.it, «riparato» col calendario di
+        # TUTTI i locali di quel sito, 384 eventi): il calendario trovato deve essere del locale, non del sito che lo ospita
+        if len({_norm(x.split(",")[0]) for x in t.get("sedi", []) if _norm(x)}) >= 2: return "il sito ha il calendario di più luoghi", None
+        if not suo({"nome": voce.get("nome", ""), "comune": voce.get("comune", "")}, t): return "il calendario trovato non porta il nome del locale", None
     if t["metodo"] == voce.get("metodo") and dominio(url) == dominio(u0) and url.rstrip("/") == u0.rstrip("/"):
         return "calendario leggibile, lettore da guardare", None
     nuova = {k: v for k, v in voce.items() if k not in ("scopri", "link", "pagine", "url_trovato")}

@@ -1177,4 +1177,11 @@ if __name__ == "__main__":
             t0 = time.time() - dt
             nostri = [e for e in G if e["luogo"] == c["nome"] and (e.get("fino") or e["data"]) >= OGGI]
             print(f"\n== {c['nome']} [{c['metodo']}] sito {len(ev)} · guida {len(nostri)} · {esito} · {time.time()-t0:.0f}s · {c.get('url_trovato') or c['url']}")
-            for e in ev[:6]: print("   ", e["data"], e["ora"] or "--:--", e["titolo"][:55], "|", (e["biglietti"] or "-")[:50])
+            # 22/12/2026: per le agende (luogo scritto nell'evento, tipo scritto dalla fonte) si vedono anche luogo, comune e tipo, e più righe
+            agenda = c.get("luogo_da_evento") or c.get("tipi")
+            if agenda:
+                import collections
+                print("    tipi:", dict(collections.Counter(e.get("tipo_fonte") or "(non scritto)" for e in ev)))
+            for e in ev[:14 if agenda else 6]:
+                print("   ", e["data"], e["ora"] or "--:--", e["titolo"][:55], "|", (e["biglietti"] or "-")[:50],
+                      *(["|", (e.get("luogo") or "?")[:32], "·", e.get("comune") or "?", "·", e.get("tipo_fonte") or "-"] if agenda else []))
