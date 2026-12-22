@@ -98,4 +98,41 @@ assert sal["bo"]["Teatro Dehon"] == {"stato": "riparata", "dal": "2027-01-03", "
 # la sede degli eventi «tribe» porta anche la città (serve alle agende di più luoghi)
 import locali_sito as LS2  # noqa: E402
 assert LS2.sede_tribe({"venue": "Teatro Sperimentale", "city": "Ancona"}) == "Teatro Sperimentale, Ancona" and LS2.sede_tribe([]) == "" and LS2.sede_tribe({"venue": "Sala &amp; Co"}) == "Sala & Co"
+
+# ---------- 22/12/2026: censimento dei siti dei comuni ----------
+import re  # noqa: E402
+wd = {"results": {"bindings": [{"istat": {"value": "014061"}, "nome": {"value": "Sondrio"}, "sito": {"value": "http://www.provincia.so.it/sondrio"}},
+                               {"istat": {"value": "014061"}, "nome": {"value": "Sondrio"}, "sito": {"value": "https://www.comune.sondrio.it/"}},
+                               {"istat": {"value": "14"}, "nome": {"value": "Sondrio"}, "sito": {"value": "https://www.provincia.so.it/"}},        # la provincia, non il comune
+                               {"istat": {"value": "999999"}, "nome": {"value": "Paese Inventato"}, "sito": {"value": "https://x.it/"}},
+                               {"istat": {"value": "108033"}, "nome": {"value": "Monza"}, "sito": {"value": "https://www.comune.monza.it"}}]}}
+assert PI.siti_dei_comuni(wd, {"Sondrio": "SO", "Monza": "MB"}) == {"so": {"Sondrio": "https://www.comune.sondrio.it/"}, "mb": {"Monza": "https://www.comune.monza.it"}}
+# guarda_comune: sito giù, sito senza elenco, modello nazionale (conta solo eventi in arrivo con data e luogo), io-Comune
+scheda = lambda t, d, l: {"titolo": t, "data": d, "fino": d, "ora": "", "luogo": l, "indirizzo": "", "descrizione": "", "ingresso": ""}
+el = lambda f, h: {u: {"cat": "", "date": ("", "")} for u in re.findall(r'href="([^"]+/eventi/[a-z-]+/)"', h)} if "eventi/" in f else {}
+SITO = {"https://comune.x.it/": '<a href="/vivere-il-comune/eventi/">Eventi</a>',
+        "https://comune.x.it/vivere-il-comune/eventi/": '<a href="https://comune.x.it/eventi/uno/">1</a><a href="https://comune.x.it/eventi/due/">2</a><a href="https://comune.x.it/eventi/tre/">3</a>',
+        "https://comune.x.it/eventi/uno/": "UNO", "https://comune.x.it/eventi/due/": "DUE", "https://comune.x.it/eventi/tre/": "TRE"}
+SCHEDE = {"UNO": scheda("Concerto di Natale", "2026-12-26", "Teatro Sociale"), "DUE": scheda("Vecchio", "2026-07-30", "Piazza"), "TRE": scheda("Senza luogo", "2027-01-05", ""), "": scheda("", "", "")}
+rete = lambda u: (u, SITO.get(u, ""))
+r = PI.guarda_comune("https://comune.x.it/", rete, OGGI, el, lambda h: SCHEDE.get(h, SCHEDE[""]))
+assert r == {"metodo": "comune", "url": "https://comune.x.it/vivere-il-comune/eventi/", "schede": 3, "futuri": 1, "esempi": [["2026-12-26", "Concerto di Natale", "Teatro Sociale"]]}, r
+assert PI.guarda_comune("https://giu.it/", lambda u: (u, ""), OGGI, el, None) is None
+assert PI.guarda_comune("https://comune.x.it/", lambda u: (u, "<html>benvenuti</html>" if u == "https://comune.x.it/" else ""), OGGI, el, None) is None
+plone = lambda u: (u.replace("comune.re.it", "comune.reggioemilia.it") if u == "https://www.comune.re.it/" else u,
+                   '<div id="app" class="plone">io-comune</div>' if "++api++" not in u else json.dumps({"items_total": 108, "items": [{"title": "Macbeth"}]}))
+r = PI.guarda_comune("https://www.comune.re.it/", plone, OGGI, el, None)
+assert r["metodo"] == "plone" and r["url"] == "https://www.comune.reggioemilia.it" and r["futuri"] == 108, r
+# accendi_comuni: solo con eventi in arrivo, un sito una volta sola, niente doppioni al secondo lancio
+ag = {"province": {"so": [{"comune": "Sondrio", "sito": "https://www.comune.sondrio.it/", "metodo": "comune", "url": "https://comune.sondrio.it/vivere-il-comune/eventi/", "futuri": 3, "schede": 6},
+                          {"comune": "Tirano", "sito": "https://www.comune.tirano.so.it/", "metodo": "comune", "url": "https://www.comune.tirano.so.it/eventi/", "futuri": 0, "schede": 4}],
+                   "re": [{"comune": "Reggio nell'Emilia", "sito": "https://www.comune.re.it/", "metodo": "plone", "url": "https://www.comune.reggioemilia.it", "futuri": 108, "schede": 108}],
+                   "po": [{"comune": "Prato", "sito": "https://www.comune.prato.it/", "metodo": "comune", "url": "https://www.comune.prato.it/it/eventi/", "futuri": 5, "schede": 9}]}}
+letti = {"po": [{"nome": "Magnolfi Nuovo", "url": "https://www.comune.prato.it/it/vivere-il-comune/eventi/pagina4213.html", "metodo": "elenco"}]}
+acc, salt = PI.accendi_comuni(ag, letti, OGGI)
+assert [(s, v["nome"], v["metodo"]) for s, v in acc] == [("so", "Comune di Sondrio – agenda", "comune"), ("re", "Comune di Reggio nell'Emilia – agenda", "plone")], acc
+assert salt == [("so", "Tirano", "nessun evento in arrivo letto bene")] and len(letti["po"]) == 1, (salt, letti["po"])
+v = letti["so"][0]
+assert v["comune"] == "Sondrio" and v["citta"] == "so" and v["luogo_da_evento"] and v["misto"] and v["tipi"] and "accesa da sola" in v["nota"], v
+assert PI.accendi_comuni(ag, letti, OGGI)[0] == [], "rilanciato non fa doppioni"
 print("prova_percorso_inverso: riuscita")

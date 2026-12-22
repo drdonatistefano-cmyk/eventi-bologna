@@ -17,7 +17,9 @@ Uso: python3 scripts/percorso_inverso.py [--sigle "mt aq kr"] [--massimo 900] [-
      … --accendi [--secco]   22/12/2026: i calendari trovati con almeno 3 eventi futuri diventano lettori (dati/locali_sito.json)
                              con regole prudenti (voce_lettore) e un registro (dati/fonti_accese.json)
      … --pausa               22/12/2026: guarda le fonti in pausa (siti di luoghi): non risponde / senza calendario leggibile /
-                             riparata da sola col metodo giusto; stato in dati/salute_fonti.json"""
+                             riparata da sola col metodo giusto; stato in dati/salute_fonti.json
+     … --comuni [--sigle …] [--massimo N]   22/12/2026: censimento dei siti dei comuni (elenco degli eventi del modello
+                             nazionale o API di io-Comune): dati/comuni_siti.json, dati/agende_comuni.json; li accende --accendi"""
 import concurrent.futures as CF, datetime, json, os, re, sys, time, urllib.parse
 
 QUI = os.path.dirname(os.path.abspath(__file__))
@@ -316,6 +318,88 @@ def segna_salute(salute, sigla, nome, stato, oggi):
     return v
 
 
+# ---------- 22/12/2026: i siti dei comuni (Stefano 11:22: «fonti stabilizzate per ogni provincia e comune») ----------
+# Ogni comune ha un sito ufficiale (elenco da Wikidata: codice ISTAT e sito) e quasi tutti lo hanno rifatto col modello
+# nazionale, che ha un elenco degli eventi fatto allo stesso modo ovunque (scripts/locali_sito.py: lettori «comune» e
+# «plone»). Qui si guarda ogni sito una volta ogni 60 giorni: se l'elenco c'è e ha almeno un evento in arrivo con luogo e
+# data leggibili, il comune diventa una fonte. Costo: zero (archivio pubblico); circa 10 richieste per comune.
+COMUNI_SITI = os.path.join(R, "dati", "comuni_siti.json")
+AGENDE_COMUNI = os.path.join(R, "dati", "agende_comuni.json")
+WIKIDATA = ("https://query.wikidata.org/sparql?format=json&query=" +
+            "SELECT%20%3Fistat%20%3Fnome%20%3Fsito%20WHERE%20%7B%20%3Fc%20wdt%3AP635%20%3Fistat%20%3B%20wdt%3AP856%20%3Fsito%20%3B%20rdfs%3Alabel%20%3Fnome%20.%20FILTER(LANG(%3Fnome)%20%3D%20%22it%22)%20%7D")
+ELENCHI_COMUNE = ("vivere-il-comune/eventi/", "it/events", "eventi/", "novita/eventi/", "it/vivere-il-comune/eventi/")
+
+
+def siti_dei_comuni(risposta, comuni_italia):
+    """Dalla risposta di Wikidata → {sigla: {comune: sito}}. Solo i comuni dell'elenco ISTAT (codice di 6 cifre, nome
+    uguale); con più siti vale quello col dominio «comune.»."""
+    nomi = {k.lower(): (k, v.lower()) for k, v in comuni_italia.items()}
+    out = {}
+    for b in (risposta.get("results") or {}).get("bindings", []):
+        istat, nome, sito = (b.get(k, {}).get("value", "") for k in ("istat", "nome", "sito"))
+        k = nomi.get(nome.lower())
+        if not k or not re.fullmatch(r"\d{6}", istat) or not sito.startswith("http"): continue
+        prima = out.setdefault(k[1], {}).get(k[0])
+        if not prima or ("comune." in dominio(sito) and "comune." not in dominio(prima)): out[k[1]][k[0]] = sito
+    return out
+
+
+def guarda_comune(sito, get, oggi, leggi_elenco, leggi_scheda, schede=6):
+    """Che cosa offre il sito di un comune: {"metodo": "plone"|"comune", "url", "schede", "futuri", "esempi"} oppure None
+    (sito che non risponde, senza elenco degli eventi, o fatto in un altro modo). «futuri» = eventi in arrivo con titolo,
+    data e luogo letti dal programma (per «plone»: quanti ne dichiara l'API)."""
+    b = base(sito)
+    if not b: return None
+    f0, h0 = get(b)
+    if not h0: return None
+    b = base(f0) or b   # il sito può essersi spostato (comune.re.it → comune.reggioemilia.it)
+    if re.search(r"plone|volto|\+\+api\+\+|io-comune", h0, re.I):
+        _, t = get(b + f"++api++/@search?portal_type=Event&end.query={oggi}&end.range=min&b_size=1")
+        try:
+            j = json.loads(t or "")
+            if isinstance(j, dict) and int(j.get("items_total") or 0) > 0:
+                return {"metodo": "plone", "url": b.rstrip("/"), "schede": int(j["items_total"]), "futuri": int(j["items_total"]),
+                        "esempi": [["", str(x.get("title", ""))[:80], ""] for x in (j.get("items") or [])[:3] if isinstance(x, dict)]}
+        except ValueError: pass   # muto: non è l'API di Plone, si prova l'elenco delle pagine
+    # l'elenco: prima il collegamento scritto in prima pagina, poi gli indirizzi del modello
+    scritti = [m for m in re.findall(r'href="([^"#]+)"', h0) if re.search(r"/(?:vivere-[a-z-]+/eventi|it/events|eventi)/?$", m)]
+    visti = []
+    for p in [urllib.parse.urljoin(f0 or b, x) for x in scritti[:2]] + [b + x for x in ELENCHI_COMUNE]:
+        if p.rstrip("/") in visti or dominio(p) != dominio(b): continue
+        visti.append(p.rstrip("/"))
+        if len(visti) > 4: break
+        f, h = get(p)
+        voci = leggi_elenco(f or p, h or "")
+        if not voci: continue
+        fut, es = 0, []
+        for u, v in list(voci.items())[:schede]:
+            _, h2 = get(u)
+            sc = leggi_scheda(h2 or "")
+            ini, fin = (sc["data"], sc["fino"]) if sc["data"] else v["date"]
+            if sc["titolo"] and ini and sc["luogo"] and (fin or ini) >= oggi:
+                fut += 1; es.append([ini, sc["titolo"][:80], sc["luogo"][:50]])
+        return {"metodo": "comune", "url": f or p, "schede": len(voci), "futuri": fut, "esempi": es[:4]}
+    return None
+
+
+def accendi_comuni(agende, letti, oggi, minimo=1):
+    """I comuni con almeno un evento in arrivo letto bene diventano lettori (dati/locali_sito.json). Un sito una volta
+    sola; rilanciato non fa doppioni. → (accesi, saltati)."""
+    coperti = {dominio(u) for v in letti.values() for e in v for u in (e["url"] if isinstance(e.get("url"), list) else [e.get("url", "")])}
+    accesi, saltati = [], []
+    for sigla, el in agende.get("province", {}).items():
+        for x in el:
+            if dominio(x.get("url")) in coperti or dominio(x.get("sito")) in coperti: continue
+            if int(x.get("futuri") or 0) < minimo:
+                saltati.append((sigla, x["comune"], "nessun evento in arrivo letto bene")); continue
+            nome = f"Comune di {x['comune']} – agenda"
+            if any(v.get("nome") == nome for v in letti.get(sigla, [])): continue
+            v = {"nome": nome, "comune": x["comune"], "citta": sigla, "url": x["url"], "metodo": x["metodo"], "luogo_da_evento": True, "misto": True, "tipi": True,
+                 "escludi": ESCLUDI_MISTA, "nota": f"{oggi}: agenda del sito del comune, accesa da sola ({x['futuri']} eventi in arrivo)"}
+            letti.setdefault(sigla, []).append(v); coperti.add(dominio(x["url"])); accesi.append((sigla, v))
+    return accesi, saltati
+
+
 if __name__ == "__main__":
     import citta_cfg as CC, locali_sito as LS
     a = sys.argv[1:]
@@ -372,6 +456,11 @@ if __name__ == "__main__":
 
     if "--accendi" in a:   # i calendari trovati con eventi futuri diventano lettori (dati/locali_sito.json), con il registro
         accese, saltate = accendi(memoria, letti, oggi, LS.comuni_di)
+        try: agende = json.load(open(AGENDE_COMUNI, encoding="utf-8"))
+        except (OSError, ValueError): agende = {}   # muto: il censimento dei comuni non è ancora passato
+        acc_c, salt_c = accendi_comuni(agende, letti, oggi)   # 22/12/2026: anche i siti dei comuni con eventi in arrivo
+        accese += acc_c
+        print(f"comuni: {len(acc_c)} agende da accendere, {len(salt_c)} senza eventi in arrivo letti bene")
         if "--se-permesso" in a:   # su main le fonti nuove si accendono da sole solo se Stefano ha detto sì (dati/orchestra.json)
             try: permesso = bool(json.load(open(os.path.join(R, "dati", "orchestra.json"), encoding="utf-8")).get("accendi_da_sole"))
             except (OSError, ValueError): permesso = False
@@ -393,6 +482,58 @@ if __name__ == "__main__":
                 t = open(os.path.join(R, cart, f), encoding="utf-8").read(); n += len(json.JSONDecoder().raw_decode(t[t.index("["):])[0])
             except (OSError, ValueError): pass
         return n
+    if "--comuni" in a:   # 22/12/2026: censimento dei siti dei comuni (vedi guarda_comune)
+        try: siti = json.load(open(COMUNI_SITI, encoding="utf-8"))
+        except (OSError, ValueError): siti = {}
+        if not siti.get("comuni") or siti.get("aggiornato", "") < (datetime.date.today() - datetime.timedelta(days=30)).isoformat():
+            try:
+                _, t = LS.get(WIKIDATA, 20_000_000)
+                nuovi = siti_dei_comuni(json.loads(t or "{}"), json.load(open(os.path.join(R, "dati", "comuni_italia.json"), encoding="utf-8"))["comuni"])
+            except (OSError, ValueError, KeyError) as ex:
+                nuovi = {}; print(f"elenco dei siti dei comuni non aggiornato: {type(ex).__name__}")
+            if sum(len(v) for v in nuovi.values()) >= 5000:   # un elenco monco non sostituisce quello buono
+                siti = {"_nota": "Siti ufficiali dei comuni (Wikidata: codice ISTAT P635 e sito ufficiale P856), per sigla di provincia. Rifatto ogni 30 giorni da scripts/percorso_inverso.py --comuni.",
+                        "aggiornato": oggi, "comuni": nuovi}
+                json.dump(siti, open(COMUNI_SITI, "w", encoding="utf-8"), ensure_ascii=False, indent=0, sort_keys=True); open(COMUNI_SITI, "a").write("\n")
+            print(f"siti dei comuni: {sum(len(v) for v in siti.get('comuni', {}).values())} (aggiornato {siti.get('aggiornato', 'mai')})", flush=True)
+        try: agende = json.load(open(AGENDE_COMUNI, encoding="utf-8"))
+        except (OSError, ValueError): agende = {}
+        agende.setdefault("guardati", {}); agende.setdefault("province", {})
+        lavoro = []
+        for sg in (sigle or sorted(attive, key=povertà)):
+            for com, sito in sorted(siti.get("comuni", {}).get(sg, {}).items()):
+                if agende["guardati"].get(dominio(sito), "") >= limite or dominio(sito) in coperti: continue
+                lavoro.append((sg, com, sito))
+        lavoro = lavoro[:massimo]
+        print(f"comuni da guardare: {len(lavoro)}", flush=True)
+
+        def un_comune(x):
+            try: return x, guarda_comune(x[2], get, oggi, LS.elenco_comune, LS.scheda_comune)
+            except Exception as ex: return x, {"errore": f"{type(ex).__name__}: {str(ex)[:80]}"}
+
+        def salva_agende():
+            agende["_nota"] = ("Censimento dei siti dei comuni (scripts/percorso_inverso.py --comuni): per provincia, i comuni con un elenco degli eventi leggibile "
+                               "(metodo «comune» = modello nazionale, «plone» = io-Comune) e quanti eventi in arrivo; «guardati»: siti già visti (60 giorni).")
+            agende["_aggiornato"] = oggi
+            json.dump(agende, open(AGENDE_COMUNI, "w", encoding="utf-8"), ensure_ascii=False, indent=0, sort_keys=True); open(AGENDE_COMUNI, "a").write("\n")
+        fatti, conti = 0, {}
+        with CF.ThreadPoolExecutor(max_workers=24) as ex:   # siti tutti diversi: nessuno riceve più di una richiesta alla volta
+            for (sg, com, sito), r in ex.map(un_comune, lavoro):
+                fatti += 1
+                agende["guardati"][dominio(sito)] = oggi
+                el = agende["province"].setdefault(sg, []); el[:] = [y for y in el if y.get("comune") != com]
+                if r and r.get("errore"): conti["errore"] = conti.get("errore", 0) + 1; print(f"  {sg} {com}: {r['errore']}", flush=True)
+                elif r:
+                    el.append(dict(r, comune=com, sito=sito, visto=oggi))
+                    k = f"{r['metodo']}, {'con' if r['futuri'] else 'senza'} eventi in arrivo"; conti[k] = conti.get(k, 0) + 1
+                    if r["futuri"]: print(f"  {sg} {com}: {r['metodo']} {r['futuri']} in arrivo su {r['schede']} · " + " | ".join(f"{e[0]} {e[1]} @ {e[2]}" for e in r["esempi"][:2]), flush=True)
+                else: conti["senza elenco leggibile"] = conti.get("senza elenco leggibile", 0) + 1
+                if fatti % 300 == 0:
+                    print(f"  … {fatti}/{len(lavoro)} {conti}", flush=True); salva_agende()
+        salva_agende()
+        print(f"censimento dei comuni: {fatti} guardati · " + ", ".join(f"{k} {v}" for k, v in sorted(conti.items(), key=lambda x: -x[1])))
+        sys.exit(0)
+
     ordine = sigle or sorted(attive, key=povertà)
     lavoro = []
     for s in ordine:

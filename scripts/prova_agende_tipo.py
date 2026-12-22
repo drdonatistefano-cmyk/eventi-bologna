@@ -29,6 +29,14 @@ assert RA.genere_con_tipo(c, ev("Laboratorio di ceramica", "spettacolo", "Teatro
 assert RA.genere_con_tipo(c, ev("Serata danzante", ""), TG, mb) == RA.genere_evento(c, ev("Serata danzante", ""), TG, mb), "senza tipo: come prima"
 assert RA.genere_con_tipo(c, dict(ev("Titolo qualsiasi", ""), genere="Teatro", tipo_genere=""), TG, mb)[0] == "Teatro", "il genere scritto dalla fonte (Citynews) vale come prima"
 
+# 2 bis. agende pubbliche senza tipo scritto: dalle parole
+for (t, d), atteso in ((("Luigi Bracchi. L'eleganza discreta del Novecento", "Mostra antologica dedicata al pittore."), "mostra"),
+                       (("El Costo Humano De Los Agrotoxicos", "Reportage fotografico di Pablo Piovano"), "mostra"),
+                       (("Mostra dei presepi", ""), "mostra"), (("Incontro con l'autore: Paolo Cognetti", "Presentazione"), "incontro"),
+                       (("Concerto di Natale", "Mostra di talenti locali"), ""), (("Consiglio comunale", "Seduta ordinaria."), ""),
+                       (("Visita guidata al castello", ""), "visita"), (("Mercatino di Natale", ""), "altro")):
+    assert RA.tipo_agenda(t, d) == atteso, (t, RA.tipo_agenda(t, d))
+
 # 3. lettore OpenCity (forma vera della risposta di cultura.trentino.it del 22/12/2026)
 fra = (datetime.date.today() + datetime.timedelta(days=20)).isoformat()
 ieri = (datetime.date.today() - datetime.timedelta(days=200)).isoformat()

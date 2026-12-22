@@ -451,7 +451,9 @@ def pagine_calendario(c):
             uu = u if p == 1 else (u.rstrip("/") + f"/page/{p}/" if "{p}" not in u else u.replace("{p}", str(p)))
             if "{p}" in u and p == 1: uu = u.replace("{p}", "1")
             if not permesso(uu): continue
-            f, h = pagina_evento(uu) if c.get("schede") else get(uu)   # 22/12/2026: «schede» = ogni indirizzo è la pagina di un evento
+            if c.get("schede"): f, h = pagina_evento(uu)   # 22/12/2026: «schede» = ogni indirizzo è la pagina di un evento
+            elif c.get("peso"): f, h = get(uu, int(c["peso"]))   # pagina molto grande (Visit Lazio: 3 milioni di caratteri)
+            else: f, h = get(uu)
             if not h:
                 mute += 1
                 if c.get("schede"): continue   # una scheda che non risponde non ferma le altre
@@ -750,6 +752,150 @@ def m_opencity(c):
     return out
 
 
+# ---------- 22/12/2026: i siti dei comuni (Stefano 11:22: «fonti stabilizzate per ogni provincia e comune») ----------
+# I comuni italiani hanno rifatto i siti con lo stesso modello nazionale (PNRR, «Vivere il comune → Eventi»): la scheda di un
+# evento ha ovunque le stesse sezioni (Luogo, Date e orari, Costi), qualunque sia il fornitore. Un lettore solo, «comune»,
+# legge l'elenco e le schede (sonde del 22/12 su Sondrio, Biella, Chieti, Benevento: tema WordPress nazionale; Monza,
+# Savona: Municipium). I comuni sulla piattaforma io-Comune (Plone: Reggio Emilia, Imola…) hanno un'API pubblica: lettore
+# «plone». Chi li trova e li accende: scripts/percorso_inverso.py --comuni.
+EV_COMUNE = r"/(?:eventi|events|evento)/[^/?#]{3,}/?$"
+_SEZIONI = r'id="(?:luogo|date-e-orari|costi|contatti|punti-di-contatto|ulteriori-informazioni|contenuti-correlati|a-chi-rivolto|destinatari|cos-e|descrizione)"'
+
+
+def _sezione(h, ident):
+    """Il pezzo di pagina da id="<ident>" alla sezione dopo."""
+    i = h.find(f'id="{ident}"')
+    if i < 0: return ""
+    j = re.search(_SEZIONI, h[i + 12:])
+    return h[i: i + 12 + j.start()] if j else h[i: i + 6000]
+
+
+def scheda_comune(h):
+    """Titolo, date, ora, luogo, indirizzo, descrizione e ingresso dalla scheda di un evento del modello nazionale dei
+    comuni. Le date dal collegamento «aggiungi al calendario» (certe) o dalla riga sotto il titolo («dal 8 Dicembre 2026
+    al 6 Gennaio 2027»); il luogo dalla sezione «Luogo» (nome e via). Campi vuoti se la pagina non li ha."""
+    out = {"titolo": "", "data": "", "fino": "", "ora": "", "luogo": "", "indirizzo": "", "descrizione": "", "ingresso": ""}
+    m = re.search(r'(?is)<h1[^>]*data-element="event-title"[^>]*>(.*?)</h1>', h)
+    if not m:
+        for mm in re.finditer(r"(?is)<h1([^>]*)>(.*?)</h1>", h):
+            if re.search(r"card-title|header-separator", mm.group(1)): continue
+            if len(re.sub(r"\W", "", testo(mm.group(2)))) >= 3:
+                m = mm; break
+    if not m: return out
+    out["titolo"] = re.sub(r"\s+", " ", testo(m.group(m.lastindex))).strip()
+    g = re.search(r"calendar\.google\.com/calendar/r/eventedit\?[^\"'<>]*?dates=(\d{8})(?:T(\d{2})(\d{2})\d{2}(Z?))?(?:/|%2F)(\d{8})", h)
+    if g:
+        ini = datetime.datetime.strptime(g.group(1) + (g.group(2) or "00") + (g.group(3) or "00"), "%Y%m%d%H%M")
+        if g.group(4):   # ora in UTC: si passa all'ora italiana
+            import zoneinfo
+            ini = ini.replace(tzinfo=datetime.timezone.utc).astimezone(zoneinfo.ZoneInfo("Europe/Rome"))
+        out["data"] = ini.strftime("%Y-%m-%d"); out["fino"] = f"{g.group(5)[:4]}-{g.group(5)[4:6]}-{g.group(5)[6:]}"
+        if g.group(2) and ini.strftime("%H:%M") != "00:00": out["ora"] = ini.strftime("%H:%M")
+    else:
+        r = re.search(r"(?is)<h2[^>]*>(.*?)</h2>", h[m.end(): m.end() + 700])
+        if r: out["data"], out["fino"], _ = date_testo(testo(r.group(1)))
+    if out["fino"] and out["fino"] < out["data"]: out["fino"] = out["data"]
+    if not out["ora"]:
+        mo = re.search(r"\b([01]?\d|2[0-3])[:.]([0-5]\d)\s*-\s*Inizio evento", h)
+        if mo and (mo.group(1), mo.group(2)) not in (("0", "00"), ("00", "00")): out["ora"] = f"{int(mo.group(1)):02d}:{mo.group(2)}"
+    sez = _sezione(h, "luogo")
+    ml = re.search(r'(?is)class="[^"]*card-title[^"]*"[^>]*>(.*?)</h\d>', sez)
+    if ml: out["luogo"] = senza_entita(re.sub(r"\s+", " ", testo(ml.group(1))).strip())
+    ma = re.search(r'(?is)class="[^"]*card-text[^"]*"[^>]*>\s*<p[^>]*>(.*?)</p>', sez)
+    if ma: out["indirizzo"] = re.sub(r"\s+", " ", testo(ma.group(1))).strip()
+    md = re.search(r'(?is)<p[^>]*data-element="event-description"[^>]*>(.*?)</p>', h) or re.search(r"(?is)<p[^>]*>(.*?)</p>", h[m.end(): m.end() + 1500])
+    if md: out["descrizione"] = re.sub(r"\s+", " ", testo(md.group(1))).strip().replace("[…]", "…")
+    costi = testo(_sezione(h, "costi"))[:500].lower()
+    if re.search(r"\bgratuit|\bgratis\b|ingresso libero", costi): out["ingresso"] = "gratuito"
+    return out
+
+
+def elenco_comune(f, h):
+    """Le schede degli eventi nell'elenco di un comune: {indirizzo: {"cat": tipo scritto nella carta, "date": (inizio, fine)}}.
+    Sui siti Municipium la carta dell'elenco ha già il tipo («Mostra») e le date con l'anno («Da 12 dicembre 2026 a 23…»)."""
+    host, out = urllib.parse.urlparse(f).netloc, {}
+    for m in re.finditer(r'href="([^"#]+)"', h or ""):
+        a = urllib.parse.urljoin(f, html.unescape(m.group(1))); pa = urllib.parse.urlparse(a)
+        if pa.netloc != host or not re.search(EV_COMUNE, pa.path) or a.rstrip("/") == f.rstrip("/") or a in out: continue
+        if re.search(r"/(?:page|pagina|category|categoria|tag|argoment[oi]|topics?|tipologi[ae])/|old-events|\.(?:jpe?g|png|pdf|ics)$", a, re.I): continue
+        prima = h[max(0, m.start() - 600): m.start()]
+        cat = (re.findall(r'(?is)class="category[^"]*"[^>]*>\s*([^<]{2,60}?)\s*</', prima) or [""])[-1]
+        dd = re.findall(r"(?is)\bDa\s+(\d{1,2}\s+[a-zà]+\s+\d{4})\s*(?:<br\s*/?>)?\s*a\s+(\d{1,2}\s+[a-zà]+\s+\d{4})", prima)
+        ini, fin = ("", "")
+        if dd: ini, fin = date_testo(f"dal {dd[-1][0]} al {dd[-1][1]}")[:2]
+        out[a] = {"cat": re.sub(r"\s+", " ", testo(cat)).strip(), "date": (ini, fin)}
+    return out
+
+
+def m_comune(c):
+    """Agenda di un comune col modello nazionale: elenco (sempre fresco) e schede (dalla memoria se lette da poco).
+    Opzioni: «max» schede (30). Il luogo è quello scritto nella scheda, il comune è quello del sito."""
+    import regole_auto as RA
+    com, voci, out = c.get("comune", ""), {}, []
+    for f, h in pagine_calendario(c):
+        for u, v in elenco_comune(f, h).items(): voci.setdefault(u, v)
+    for u, v in list(voci.items())[:int(c.get("max", 30))]:
+        if not permesso(u): continue
+        f, h = pagina_evento(u)
+        if not h: continue
+        s = scheda_comune(h)
+        ini, fin = (s["data"], s["fino"]) if s["data"] else v["date"]
+        if not s["titolo"] or not ini: continue
+        ricorda_data(u, ini)
+        tf = RA.tipo_fonte(v["cat"]) or RA.tipo_agenda(s["titolo"], s["descrizione"])   # tipo scritto nell'elenco, o dalle parole
+        e = {"titolo": s["titolo"], "data": ini, "fino": fin or ini, "ora": s["ora"], "fonte": f, "biglietti": "", "descrizione": s["descrizione"][:300],
+             "categorie": v["cat"], "tipo_fonte": tf, "sede": ", ".join(x for x in (s["luogo"], com) if x), "ingresso": s["ingresso"]}
+        if s["luogo"] and com and s["luogo"].strip().lower() == com.strip().lower():   # «Luogo: Sondrio»: il comune fa da luogo
+            e["sede"], e["solo_comune"] = com, True
+        out.append(e)
+    return out
+
+
+def _ora_it(iso):
+    """«2026-12-18T20:00:00+00:00» → (giorno, ora) nell'ora italiana; ("", "") se non è una data."""
+    try: d = datetime.datetime.fromisoformat(str(iso).replace("Z", "+00:00"))
+    except (TypeError, ValueError): return "", ""
+    if d.tzinfo:
+        import zoneinfo
+        d = d.astimezone(zoneinfo.ZoneInfo("Europe/Rome"))
+    return d.strftime("%Y-%m-%d"), d.strftime("%H:%M")
+
+
+def m_plone(c):
+    """Agenda di un comune sulla piattaforma io-Comune (Plone), dall'API pubblica «++api++/@search?portal_type=Event»
+    (sonde del 22/12: Reggio Emilia 108 eventi, Imola). Ogni evento ha inizio e fine (in UTC), il tipo del vocabolario
+    nazionale («Evento culturale » Manifestazione artistica » Spettacolo teatrale»), il luogo collegato (nome, via, città).
+    Gli appuntamenti che si ripetono (corsi, sportelli) si saltano: la data scritta è solo la prima."""
+    import regole_auto as RA
+    base = (c["url"] if isinstance(c["url"], str) else c["url"][0]).rstrip("/")
+    com, out, inizio = c.get("comune", ""), [], 0
+    for _ in range(int(c.get("pagine_max", 6))):
+        u = f"{base}/++api++/@search?portal_type=Event&end.query={OGGI}&end.range=min&sort_on=start&sort_order=descending&b_size=25&b_start={inizio}&fullobjects=1"
+        if not permesso(u): break
+        _, j = get(u, 12_000_000)
+        try: d = json.loads(j)
+        except ValueError: break
+        voci = d.get("items") or [] if isinstance(d, dict) else []
+        for x in voci:
+            if not isinstance(x, dict) or x.get("recurrence") or not x.get("title"): continue
+            (ini, ora), (fin, _) = _ora_it(x.get("start")), _ora_it(x.get("end"))
+            if not ini: continue
+            tp = x.get("tipologia_evento") or []
+            tipi = ", ".join(str(t.get("title") or "") for t in (tp if isinstance(tp, list) else [tp]) if isinstance(t, dict))
+            lc = x.get("luoghi_correlati") or []
+            lc = lc[0] if isinstance(lc, list) and lc and isinstance(lc[0], dict) else {}
+            luogo = str(lc.get("title") or x.get("nome_sede") or "").strip()
+            citta = str(lc.get("city") or x.get("city") or com).strip()
+            prezzo = " ".join(str(b.get("plaintext") or "") for b in ((x.get("prezzo") or {}).get("blocks") or {}).values() if isinstance(b, dict)).lower()
+            out.append({"titolo": str(x["title"]).strip(), "data": ini, "fino": max(fin or ini, ini), "ora": "" if x.get("whole_day") or ora == "00:00" else ora,
+                        "fonte": str(x.get("@id") or base).replace("/++api++", ""), "biglietti": "", "descrizione": str(x.get("description") or "")[:300],
+                        "categorie": tipi, "tipo_fonte": RA.tipo_fonte(tipi.split("»")[-1]) or RA.tipo_fonte(tipi),
+                        "sede": ", ".join(p for p in (luogo, citta) if p), "ingresso": "gratuito" if re.search(r"gratuit|gratis|ingresso libero", prezzo) else ""})
+        inizio += 25
+        if not voci or inizio >= int((d.get("items_total") if isinstance(d, dict) else 0) or 0): break
+    return out
+
+
 def righe_di(h):
     """Il testo di una pagina riga per riga (una riga per blocco HTML), senza righe vuote."""
     h = re.sub(r"(?s)<script.*?</script>|<style.*?</style>|<noscript.*?</noscript>", " ", h or "")
@@ -783,7 +929,7 @@ def m_righe(c, pagine=None):
     return out
 
 
-METODI = {"opencity": m_opencity, "tribe": m_tribe, "ics": m_ics, "jsonld": m_jsonld, "elenco": m_elenco, "ics_pagine": m_ics_pagine, "sardegna_turismo": m_sardegna_turismo, "citynews": m_citynews, "atcl": m_atcl, "ertfvg": m_ertfvg, "righe": m_righe}
+METODI = {"comune": m_comune, "plone": m_plone, "opencity": m_opencity, "tribe": m_tribe, "ics": m_ics, "jsonld": m_jsonld, "elenco": m_elenco, "ics_pagine": m_ics_pagine, "sardegna_turismo": m_sardegna_turismo, "citynews": m_citynews, "atcl": m_atcl, "ertfvg": m_ertfvg, "righe": m_righe}
 
 
 def leggi(c):
@@ -826,6 +972,8 @@ def leggi(c):
         if c.get("luogo_da_evento") and not e.get("sede"): continue
         if c.get("luogo_da_evento") and e.get("sede"):   # 7/12/2026: agende con eventi in luoghi diversi (vivipiacenza.it)
             e["sede"] = senza_entita(e["sede"])   # 12/12/2026: Balarm e Mentelocale scrivono «Teatro&amp;#x20;Pirandello»
+            if c.get("solo_comune"):   # 22/12/2026 (Visit Lazio: il luogo scritto è «Corchiano (VT)»): vale il comune
+                e = dict(e, solo_comune=True, sede=e["sede"].split(",")[0].strip())
             if e.get("solo_comune"):   # 13/12/2026 (Sardegna Turismo): la fonte scrive solo il comune; deve essere della provincia
                 com = comune_perimetro(e["sede"], c["citta"]) if c.get("citta") else e["sede"]
                 if not com: continue

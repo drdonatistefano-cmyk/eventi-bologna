@@ -567,6 +567,21 @@ def tipo_fonte(categorie):
     return ""
 
 
+def tipo_agenda(titolo, descr=""):
+    """Per le agende pubbliche che NON scrivono il tipo (siti dei comuni col tema nazionale): il tipo dalle parole. Oltre
+    alle regole prudenti di tipo_non_spettacolo, qui è «mostra» anche se il titolo dice mostra o esposizione, o se la
+    descrizione COMINCIA così («Mostra antologica dedicata al pittore», «Reportage fotografico…»); «incontro» se il titolo
+    ha una parola da incontro. Una parola da spettacolo (concerto, commedia…) lo lascia agli Spettacoli."""
+    k = tipo_non_spettacolo(titolo, descr)
+    if k: return k
+    t, d = titolo or "", descr or ""
+    if SI_SP.search(t) or SI_SP.search(d[:220]): return ""
+    if re.search(r"(?i)\bmostra\b|\besposizione\b", t) or re.match(r"(?i)\W*(?:mostra|esposizione|reportage fotografico|rassegna fotografica|personale di|collettiva)\b", d):
+        return "mostra"
+    if SI_INCONTRO.search(t): return "incontro"
+    return ""
+
+
 def genere_con_tipo(c, e, TIPO_G, genere_mb):
     """Come genere_evento, ma tiene conto del tipo scritto dalla fonte (campo «tipo_fonte» dell'evento). Mercatini, corsi,
     film e incontri non sono spettacoli (gli incontri li prende scripts/incontri_auto.py dalla stessa agenda); mostre e
