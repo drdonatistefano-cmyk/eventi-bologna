@@ -225,7 +225,11 @@ def pulisci_titolo(t, sito=""):
     sig = {"DJ", "MC", "CCCP", "AC/DC", "USA", "UK", "EP", "LP", "BJF", "TCBO", "ERT", "OCM"}
     parole = t.split()
     if sum(1 for w in parole if w.isupper() and len(w) > 2) >= max(1, len(parole) // 2):
-        corte = {"IL", "LA", "LO", "LE", "DI", "DA", "IN", "CON", "PER", "AL", "DEL", "DELLA", "E", "A", "O", "UN", "UNA", "GLI", "I", "DE", "AI", "NEL", "SU", "TRA", "FRA"}
+        corte = {"IL", "LA", "LO", "LE", "DI", "DA", "IN", "CON", "PER", "AL", "DEL", "DELLA", "E", "A", "O", "UN", "UNA", "GLI", "I", "DE", "AI", "NEL", "SU", "TRA", "FRA",
+                 # 22/12/2026 (Teatro delle Muse: «FISICAMENTE MI PIACCIONO TUTTI!» diventava «Fisicamente MI Piacciono Tutti!»): le
+                 # paroline di due o tre lettere dell'italiano non sono sigle
+                 "MI", "TI", "SI", "CI", "VI", "NE", "SE", "ME", "TE", "MA", "ED", "AD", "HA", "HO", "NO", "IO", "TU", "CHE", "NON", "PIÙ", "DAL", "SUL", "COL",
+                 "DEI", "DEGLI", "DELLE", "DELLO", "NELLA", "NELLE", "ALLA", "ALLE", "ALLO", "SULLA", "DALLA"}
         t = " ".join((w.lower() if (w in corte and i > 0) else w.capitalize()) if w.isupper() and w not in sig and not re.fullmatch(r"[IVXL]{2,5}\W*", w) and (len(re.sub(r"\W", "", w)) > 2 or w in corte) else w
                      for i, w in enumerate(parole))
     return t.strip(" -–|"), esaurito
@@ -714,6 +718,16 @@ def _it(v):
     return re.sub(r"\s+", " ", str(v or "")).strip()
 
 
+def get_due_volte(u, n=1_500_000, pausa=4):
+    """Per le API pubbliche (una richiesta sola porta cento eventi): se non risponde si riprova una volta dopo qualche
+    secondo. 22/12/2026: nella seconda prova Trentino Cultura non ha risposto e l'agenda risultava vuota (411 eventi nella prima)."""
+    f, t = get(u, n)
+    if not t:
+        time.sleep(pausa)
+        f, t = get(u, n)
+    return f, t
+
+
 def m_opencity(c):
     """22/12/2026 (sonda del 22/12): agende sulla piattaforma OpenCity/OpenContent, con l'API pubblica
     «…/api/opendata/v2/content/search/<domanda>». La prima è Trentino Cultura (cultura.trentino.it, l'agenda culturale di
@@ -727,7 +741,7 @@ def m_opencity(c):
     out = []
     for _ in range(int(c.get("pagine_max", 8))):
         if not u or not permesso(u): break
-        _, j = get(u, 8_000_000)
+        _, j = get_due_volte(u, 8_000_000, int(c.get("pausa", 4)))
         try: d = json.loads(j)
         except ValueError: break
         for hit in d.get("searchHits", []) if isinstance(d, dict) else []:
@@ -882,7 +896,7 @@ def m_plone(c):
     for _ in range(int(c.get("pagine_max", 6))):
         u = f"{base}/++api++/@search?portal_type=Event&end.query={OGGI}&end.range=min&sort_on=start&sort_order=descending&b_size=25&b_start={inizio}&fullobjects=1"
         if not permesso(u): break
-        _, j = get(u, 12_000_000)
+        _, j = get_due_volte(u, 12_000_000, int(c.get("pausa", 4)))
         try: d = json.loads(j)
         except ValueError: break
         voci = d.get("items") or [] if isinstance(d, dict) else []

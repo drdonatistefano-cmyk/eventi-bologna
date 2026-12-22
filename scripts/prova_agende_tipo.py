@@ -82,4 +82,11 @@ per = {e["titolo"]: e for e in ev}
 assert per["Orchestra Haydn"]["luogo"] == "Auditorium Santa Chiara" and per["Orchestra Haydn"]["comune"] == "Trento" and per["Orchestra Haydn"]["tipo_fonte"] == "spettacolo"
 assert per["Spazi cólti"]["comune"] == "Levico Terme" and per["Spazi cólti"]["ingresso"] == "gratuito" and per["Spazi cólti"]["tipo_fonte"] == "mostra"
 assert "Concerto a Verona" not in per and "Senza luogo" not in per
+# 4. l'API che non risponde alla prima richiesta si riprova una volta (22/12: Trentino Cultura vuota nella seconda prova)
+giri = []
+def rete_lenta(u, n=0):
+    giri.append(u)
+    return u, ("" if len(giri) == 1 else json.dumps(P2 if u.endswith("pagina2") else P1))
+LS.get = rete_lenta
+assert len(LS.m_opencity(dict(conf, pausa=0))) == 5 and len(giri) == 3, giri
 print("prova_agende_tipo: riuscita")
