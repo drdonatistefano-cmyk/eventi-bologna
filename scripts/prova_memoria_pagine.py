@@ -90,3 +90,9 @@ ev += [{"titolo": t, "biglietti": "https://teatro.example/biglietti/"} for t in 
 assert LS.link_del_modello(ev) == 1
 assert [e["biglietti"] for e in ev[:3]] == ["", "", ""] and ev[3]["biglietti"] and ev[5]["biglietti"] == "https://teatro.example/biglietti/"
 print("prova_memoria_pagine: link del modello riuscita")
+
+# 10. titoli tutti in maiuscolo: le paroline dell'italiano non restano maiuscole come le sigle (Teatro delle Muse, 22/12)
+assert LS.pulisci_titolo("FISICAMENTE MI PIACCIONO TUTTI! con Michela Giraud", "x.it")[0] == "Fisicamente mi Piacciono Tutti! con Michela Giraud"
+assert LS.pulisci_titolo("NON MI SOMIGLIA PER NIENTE", "x.it")[0] == "Non mi Somiglia per Niente"
+assert LS.pulisci_titolo("DJ SET CON MC HAMMER", "x.it")[0] == "DJ Set con MC Hammer", "le sigle restano sigle"
+print("prova_memoria_pagine: titoli in maiuscolo riuscita")
