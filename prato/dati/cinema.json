@@ -408,10 +408,6 @@
       "18:40"
      ],
      "giorni": {
-      "2026-12-23": [
-       "16:30",
-       "18:40"
-      ],
       "2026-12-24": [
        "15:00"
       ],
@@ -426,6 +422,10 @@
       "2026-12-27": [
        "14:20",
        "17:20"
+      ],
+      "2026-12-23": [
+       "16:30",
+       "18:40"
       ]
      },
      "versione": "",
@@ -631,9 +631,6 @@
       "17:15"
      ],
      "giorni": {
-      "2026-12-23": [
-       "17:15"
-      ],
       "2026-12-25": [
        "14:15"
       ],
@@ -642,6 +639,9 @@
       ],
       "2026-12-27": [
        "14:15"
+      ],
+      "2026-12-23": [
+       "17:15"
       ]
      },
      "versione": "",
@@ -670,6 +670,15 @@
        "17:15",
        "20:00",
        "22:30"
+      ],
+      "2026-12-25": [
+       "16:40"
+      ],
+      "2026-12-26": [
+       "16:40"
+      ],
+      "2026-12-27": [
+       "16:40"
       ]
      },
      "versione": "",
@@ -688,11 +697,11 @@
       "17:30"
      ],
      "giorni": {
-      "2026-12-23": [
-       "17:30"
-      ],
       "2026-12-24": [
        "17:50"
+      ],
+      "2026-12-23": [
+       "17:30"
       ]
      },
      "versione": "",
@@ -808,26 +817,6 @@
      "paese": "Stati Uniti"
     },
     {
-     "titolo": "Club Kid",
-     "orari": [
-      "18:30"
-     ],
-     "giorni": {
-      "2026-12-23": [
-       "18:30"
-      ]
-     },
-     "versione": "Versione originale",
-     "genere": "Drammatico",
-     "regia": "Jordan Firstman",
-     "biglietti": "https://centropecci.18tickets.it/film/100739",
-     "interpreti": "Jordan Firstman, Cara Delevingne e Diego Calva",
-     "durata": 121,
-     "anno": 2026,
-     "paese": "USA",
-     "scheda": "https://it.wikipedia.org/wiki/Club_Kid"
-    },
-    {
      "titolo": "I Swear",
      "orari": [],
      "giorni": {
@@ -869,11 +858,11 @@
      "genere": "Fantasy, Ragazzi, Drammatico",
      "regia": "Wolfgang Petersen",
      "biglietti": "https://centropecci.18tickets.it/film/102158",
-     "scheda": "https://it.wikipedia.org/wiki/La_storia_infinita_%28film%29",
      "interpreti": "Noah Hathaway, Barret Oliver e Tami Stronach",
-     "paese": "Germania",
      "durata": 94,
-     "anno": 1984
+     "anno": 1984,
+     "scheda": "https://it.wikipedia.org/wiki/La_storia_infinita_%28film%29",
+     "paese": "Germania"
     },
     {
      "titolo": "Succederà questa notte",
@@ -894,10 +883,30 @@
      "regia": "Nanni Moretti",
      "biglietti": "https://centropecci.18tickets.it/film/102191",
      "interpreti": "Louis Garrel, Jasmine Trinca, Hippolyte Girardot e Angela Finocchiaro",
-     "paese": "Italia",
      "durata": 103,
      "anno": 2026,
+     "paese": "Italia",
      "scheda": "https://it.wikipedia.org/wiki/Succeder%C3%A0_questa_notte"
+    },
+    {
+     "titolo": "Club Kid",
+     "orari": [
+      "18:30"
+     ],
+     "giorni": {
+      "2026-12-23": [
+       "18:30"
+      ]
+     },
+     "versione": "Versione originale",
+     "genere": "Drammatico",
+     "regia": "Jordan Firstman",
+     "biglietti": "https://centropecci.18tickets.it/film/100739",
+     "interpreti": "Jordan Firstman, Cara Delevingne e Diego Calva",
+     "durata": 121,
+     "anno": 2026,
+     "paese": "USA",
+     "scheda": "https://it.wikipedia.org/wiki/Club_Kid"
     }
    ],
    "auto": true
@@ -924,23 +933,6 @@
      "genere": "Evento",
      "regia": "",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/PO/7517"
-    },
-    {
-     "titolo": "L’Affaire Marie-Claire",
-     "orari": [
-      "17:00"
-     ],
-     "giorni": {
-      "2026-12-23": [
-       "17:00"
-      ]
-     },
-     "versione": "",
-     "genere": "Drammatico",
-     "regia": "Lauriane Escaffre, Yvo Muller",
-     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/PO/7517",
-     "paese": "Francia",
-     "anno": 2026
     },
     {
      "titolo": "La venere elettrica",
@@ -998,6 +990,23 @@
      "durata": 106,
      "anno": 2026,
      "scheda": "https://it.wikipedia.org/wiki/Un_talento_per_il_crimine"
+    },
+    {
+     "titolo": "L’Affaire Marie-Claire",
+     "orari": [
+      "17:00"
+     ],
+     "giorni": {
+      "2026-12-23": [
+       "17:00"
+      ]
+     },
+     "versione": "",
+     "genere": "Drammatico",
+     "regia": "Lauriane Escaffre, Yvo Muller",
+     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/PO/7517",
+     "paese": "Francia",
+     "anno": 2026
     }
    ],
    "auto": true,

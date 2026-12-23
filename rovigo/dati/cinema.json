@@ -171,26 +171,6 @@
    "mymovies": "https://www.mymovies.it/cinema/rovigo/5426/",
    "film": [
     {
-     "titolo": "Fjord",
-     "orari": [
-      "18:30"
-     ],
-     "giorni": {
-      "2026-12-23": [
-       "18:30"
-      ]
-     },
-     "versione": "",
-     "genere": "Drammatico",
-     "regia": "Cristian Mungiu",
-     "biglietti": "https://ticket.cinebot.it/duomo/evento/2931_fjord",
-     "interpreti": "Sebastian Stan, Renate Reinsve, Lisa Carlehed e Lisa Loven Kongsli",
-     "paese": "Norvegia",
-     "durata": 146,
-     "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Fjord_%28film%29"
-    },
-    {
      "titolo": "I Swear",
      "orari": [
       "16:30",
@@ -263,6 +243,26 @@
      "paese": "Italia",
      "durata": 136,
      "anno": 2026
+    },
+    {
+     "titolo": "Fjord",
+     "orari": [
+      "18:30"
+     ],
+     "giorni": {
+      "2026-12-23": [
+       "18:30"
+      ]
+     },
+     "versione": "",
+     "genere": "Drammatico",
+     "regia": "Cristian Mungiu",
+     "biglietti": "https://ticket.cinebot.it/duomo/evento/2931_fjord",
+     "interpreti": "Sebastian Stan, Renate Reinsve, Lisa Carlehed e Lisa Loven Kongsli",
+     "paese": "Norvegia",
+     "durata": 146,
+     "anno": 2026,
+     "scheda": "https://it.wikipedia.org/wiki/Fjord_%28film%29"
     }
    ],
    "auto": true,
@@ -442,7 +442,7 @@
        "22:15"
       ]
      },
-     "versione": "Versione originale (solo ore 18:15)",
+     "versione": "",
      "genere": "Azione, Drammatico, Fantascienza",
      "regia": "Denis Villeneuve",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/RO/5484",
@@ -557,28 +557,6 @@
      "anno": 2026
     },
     {
-     "titolo": "La notte delle fragole",
-     "orari": [
-      "14:30",
-      "17:15"
-     ],
-     "giorni": {
-      "2026-12-23": [
-       "14:30",
-       "17:15"
-      ]
-     },
-     "versione": "",
-     "genere": "Commedia",
-     "regia": "Alessandro Genovesi",
-     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/RO/5484",
-     "interpreti": "Vittoria Puccini, Anna Foglietta e Salvatore Ficarra",
-     "durata": 92,
-     "anno": 2026,
-     "paese": "Italia",
-     "scheda": "https://it.wikipedia.org/wiki/La_notte_delle_fragole"
-    },
-    {
      "titolo": "Nella gioia e nel dolore",
      "orari": [
       "16:35",
@@ -660,9 +638,6 @@
       "15:40"
      ],
      "giorni": {
-      "2026-12-23": [
-       "15:40"
-      ],
       "2026-12-24": [
        "15:35"
       ],
@@ -674,6 +649,9 @@
       ],
       "2026-12-27": [
        "16:30"
+      ],
+      "2026-12-23": [
+       "15:40"
       ]
      },
      "versione": "",
@@ -692,9 +670,6 @@
       "16:40"
      ],
      "giorni": {
-      "2026-12-23": [
-       "16:40"
-      ],
       "2026-12-25": [
        "14:20"
       ],
@@ -703,6 +678,9 @@
       ],
       "2026-12-27": [
        "14:20"
+      ],
+      "2026-12-23": [
+       "16:40"
       ]
      },
      "versione": "",
@@ -734,6 +712,28 @@
      "anno": 2026,
      "paese": "USA",
      "scheda": "https://it.wikipedia.org/wiki/Ti_presento_i_Fotter"
+    },
+    {
+     "titolo": "La notte delle fragole",
+     "orari": [
+      "14:30",
+      "17:15"
+     ],
+     "giorni": {
+      "2026-12-23": [
+       "14:30",
+       "17:15"
+      ]
+     },
+     "versione": "",
+     "genere": "Commedia",
+     "regia": "Alessandro Genovesi",
+     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/RO/5484",
+     "interpreti": "Vittoria Puccini, Anna Foglietta e Salvatore Ficarra",
+     "durata": 92,
+     "anno": 2026,
+     "paese": "Italia",
+     "scheda": "https://it.wikipedia.org/wiki/La_notte_delle_fragole"
     }
    ],
    "auto": true,

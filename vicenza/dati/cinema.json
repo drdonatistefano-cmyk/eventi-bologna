@@ -192,11 +192,11 @@
       "17:00"
      ],
      "giorni": {
-      "2026-12-23": [
-       "17:00"
-      ],
       "2026-12-24": [
        "19:00"
+      ],
+      "2026-12-23": [
+       "17:00"
       ]
      },
      "versione": "",
@@ -351,7 +351,7 @@
        "22:15"
       ]
      },
-     "versione": "Versione originale",
+     "versione": "",
      "genere": "Azione, Drammatico, Fantascienza",
      "regia": "Denis Villeneuve",
      "biglietti": "https://metropolis.18tickets.it/film/90557",
@@ -536,9 +536,6 @@
       "18:01"
      ],
      "giorni": {
-      "2026-12-23": [
-       "18:01"
-      ],
       "2026-12-25": [
        "18:25",
        "20:25",
@@ -553,6 +550,9 @@
        "14:15",
        "20:15",
        "22:20"
+      ],
+      "2026-12-23": [
+       "18:01"
       ]
      },
      "versione": "",
@@ -828,10 +828,10 @@
      "regia": "Riccardo Milani",
      "biglietti": "https://ticket.cinebot.it/cineciak/titolo/624_salute",
      "interpreti": "Antonio Albanese, Marina Confalone e Leo Gullotta",
+     "durata": 97,
      "anno": 2026,
      "scheda": "https://it.wikipedia.org/wiki/Salute%21_%28film%29",
-     "paese": "Italia",
-     "durata": 97
+     "paese": "Italia"
     }
    ],
    "auto": true,
@@ -1228,25 +1228,6 @@
      "scheda": "https://it.wikipedia.org/wiki/Hexe_-_Il_regno_delle_streghe"
     },
     {
-     "titolo": "Il mio nemico immaginario",
-     "orari": [
-      "16:00"
-     ],
-     "giorni": {
-      "2026-12-23": [
-       "16:00"
-      ]
-     },
-     "versione": "",
-     "genere": "Commedia",
-     "regia": "Antonia Liskova",
-     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/VI/5371",
-     "paese": "Italia",
-     "anno": 2026,
-     "durata": 97,
-     "interpreti": "Giulia Bevilacqua, Loretta Goggi e Fabio Volo"
-    },
-    {
      "titolo": "Jumanji: Open World",
      "orari": [],
      "giorni": {
@@ -1320,6 +1301,7 @@
      "orari": [],
      "giorni": {
       "2026-12-25": [
+       "15:55",
        "20:35",
        "22:35"
       ],
@@ -1351,9 +1333,6 @@
       "16:15"
      ],
      "giorni": {
-      "2026-12-23": [
-       "16:15"
-      ],
       "2026-12-24": [
        "15:30"
       ],
@@ -1362,6 +1341,9 @@
       ],
       "2026-12-27": [
        "15:15"
+      ],
+      "2026-12-23": [
+       "16:15"
       ]
      },
      "versione": "",
@@ -1391,6 +1373,25 @@
      "durata": 107,
      "anno": 2026,
      "interpreti": "Tommaso Allione, Tecla Bossi, Sabrina Martina e Filippo Timi"
+    },
+    {
+     "titolo": "Il mio nemico immaginario",
+     "orari": [
+      "16:00"
+     ],
+     "giorni": {
+      "2026-12-23": [
+       "16:00"
+      ]
+     },
+     "versione": "",
+     "genere": "Commedia",
+     "regia": "Antonia Liskova",
+     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/VI/5371",
+     "paese": "Italia",
+     "anno": 2026,
+     "durata": 97,
+     "interpreti": "Giulia Bevilacqua, Loretta Goggi e Fabio Volo"
     },
     {
      "titolo": "Succederà questa notte",
@@ -1614,24 +1615,6 @@
      "paese": "Francia"
     },
     {
-     "titolo": "Mustang",
-     "orari": [
-      "18:00"
-     ],
-     "giorni": {
-      "2026-12-23": [
-       "18:00"
-      ]
-     },
-     "versione": "",
-     "genere": "Documentario",
-     "regia": "Kasia Smutniak",
-     "biglietti": "https://ticket.cinebot.it/pasubio/evento/4953_mustang",
-     "anno": 2026,
-     "paese": "Italia",
-     "durata": 105
-    },
-    {
      "titolo": "Nella gioia e nel dolore",
      "orari": [],
      "giorni": {
@@ -1676,6 +1659,24 @@
      "durata": 106,
      "anno": 2026,
      "scheda": "https://it.wikipedia.org/wiki/Un_talento_per_il_crimine"
+    },
+    {
+     "titolo": "Mustang",
+     "orari": [
+      "18:00"
+     ],
+     "giorni": {
+      "2026-12-23": [
+       "18:00"
+      ]
+     },
+     "versione": "",
+     "genere": "Documentario",
+     "regia": "Kasia Smutniak",
+     "biglietti": "https://ticket.cinebot.it/pasubio/evento/4953_mustang",
+     "anno": 2026,
+     "paese": "Italia",
+     "durata": 105
     }
    ],
    "auto": true,
@@ -1742,10 +1743,10 @@
      "regia": "Riccardo Milani",
      "biglietti": "https://ticket.cinebot.it/aurora3/titolo/692_salute",
      "interpreti": "Antonio Albanese, Marina Confalone e Leo Gullotta",
+     "durata": 97,
      "anno": 2026,
      "scheda": "https://it.wikipedia.org/wiki/Salute%21_%28film%29",
-     "paese": "Italia",
-     "durata": 97
+     "paese": "Italia"
     }
    ],
    "auto": true,
@@ -1883,7 +1884,7 @@
      "versione": "Versione originale (solo ore 11:00, 11:10, 18:20)",
      "genere": "Azione, Fantascienza",
      "regia": "Anthony Russo e Joe Russo",
-     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1022/HO00003467/65179",
+     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1022/HO00003467/62427",
      "interpreti": "Robert Downey Jr., Pedro Pascal, Chris Hemsworth e Vanessa Kirby",
      "paese": "USA",
      "durata": 150,
@@ -1988,7 +1989,7 @@
      "versione": "",
      "genere": "Azione, Drammatico, Fantascienza",
      "regia": "Denis Villeneuve",
-     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1022/HO00003598/63102",
+     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1022/HO00003598/63130",
      "interpreti": "Timothée Chalamet, Zendaya, Jason Momoa e Florence Pugh",
      "paese": "USA",
      "durata": 150,
@@ -2137,7 +2138,7 @@
      "versione": "",
      "genere": "Drammatico",
      "regia": "Ferzan Ozpetek",
-     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1022/HO00003592/65052",
+     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1022/HO00003592/64961",
      "interpreti": "Vanessa Scalera, Sabrina Ferilli, Luca Argentero e Miguel Ángel Silvestre",
      "paese": "Italia",
      "durata": 136,
@@ -2203,20 +2204,21 @@
       "15:20"
      ],
      "giorni": {
-      "2026-12-23": [
-       "11:20",
-       "15:20"
-      ],
       "2026-12-24": [
        "11:20",
        "15:20",
+       "23:40",
        "23:50"
+      ],
+      "2026-12-23": [
+       "11:20",
+       "15:20"
       ]
      },
      "versione": "",
      "genere": "Drammatico",
      "regia": "Nanni Moretti",
-     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1022/HO00003495/65061",
+     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1022/HO00003495/65182",
      "interpreti": "Louis Garrel, Jasmine Trinca, Hippolyte Girardot e Angela Finocchiaro",
      "paese": "Italia",
      "durata": 103,
@@ -2337,11 +2339,11 @@
       "18:15"
      ],
      "giorni": {
-      "2026-12-23": [
-       "18:15"
-      ],
       "2026-12-24": [
        "17:45"
+      ],
+      "2026-12-23": [
+       "18:15"
       ]
      },
      "versione": "Versione originale",
@@ -2360,9 +2362,6 @@
       "16:15"
      ],
      "giorni": {
-      "2026-12-23": [
-       "16:15"
-      ],
       "2026-12-24": [
        "18:15"
       ],
@@ -2377,6 +2376,9 @@
       "2026-12-27": [
        "16:15",
        "18:15"
+      ],
+      "2026-12-23": [
+       "16:15"
       ]
      },
      "versione": "",
@@ -2641,7 +2643,7 @@
        "17:15"
       ]
      },
-     "versione": "Versione originale (solo ore 15:00, 17:15)",
+     "versione": "Versione originale (solo ore 15:00)",
      "genere": "Fantastico",
      "regia": "Steven Spielberg",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/VI/6262",
@@ -2726,13 +2728,13 @@
       "18:15"
      ],
      "giorni": {
-      "2026-12-23": [
-       "14:45",
-       "18:15"
-      ],
       "2026-12-24": [
        "14:30",
        "17:45"
+      ],
+      "2026-12-23": [
+       "14:45",
+       "18:15"
       ]
      },
      "versione": "",
@@ -2771,10 +2773,10 @@
      "regia": "Riccardo Milani",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/VI/6262",
      "interpreti": "Antonio Albanese, Marina Confalone e Leo Gullotta",
+     "durata": 97,
      "anno": 2026,
      "scheda": "https://it.wikipedia.org/wiki/Salute%21_%28film%29",
-     "paese": "Italia",
-     "durata": 97
+     "paese": "Italia"
     },
     {
      "titolo": "Succederà questa notte",
@@ -3018,9 +3020,6 @@
       "16:30"
      ],
      "giorni": {
-      "2026-12-23": [
-       "16:30"
-      ],
       "2026-12-24": [
        "16:40"
       ],
@@ -3035,6 +3034,9 @@
       "2026-12-27": [
        "13:40",
        "14:20"
+      ],
+      "2026-12-23": [
+       "16:30"
       ]
      },
      "versione": "",
@@ -3306,22 +3308,23 @@
    "cinemap": "https://www.cinemap.it/dueville/cinema/busnelli-dueville",
    "film": [
     {
-     "titolo": "Hexe: Il regno delle streghe",
+     "titolo": "Hexe - Il regno delle streghe",
      "orari": [
       "20:45"
      ],
-     "versione": "",
-     "genere": "Animazione",
-     "regia": "Jason Hand e Josie Trinidad",
-     "interpreti": "Hailee Steinfeld e Rashida Jones",
-     "durata": 103,
-     "anno": 2026,
      "giorni": {
       "2026-12-23": [
        "20:45"
       ]
      },
+     "versione": "",
+     "genere": "Animazione",
+     "regia": "Jason Hand e Josie Trinidad",
+     "biglietti": "https://www.2tickets.it/biglietto/Acquisto/Checkout/22983/2207?settore=C",
+     "interpreti": "Hailee Steinfeld e Rashida Jones",
+     "anno": 2026,
      "paese": "USA",
+     "durata": 103,
      "scheda": "https://it.wikipedia.org/wiki/Hexe_-_Il_regno_delle_streghe"
     }
    ],
@@ -3614,10 +3617,10 @@
      "regia": "Riccardo Milani",
      "biglietti": "https://ticket.cinebot.it/costa/titolo/402_salute",
      "interpreti": "Antonio Albanese, Marina Confalone e Leo Gullotta",
+     "durata": 97,
      "anno": 2026,
      "scheda": "https://it.wikipedia.org/wiki/Salute%21_%28film%29",
-     "paese": "Italia",
-     "durata": 97
+     "paese": "Italia"
     }
    ],
    "auto": true

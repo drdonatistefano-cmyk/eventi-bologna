@@ -197,10 +197,6 @@
       "17:30"
      ],
      "giorni": {
-      "2026-12-23": [
-       "14:40",
-       "17:30"
-      ],
       "2026-12-24": [
        "14:40",
        "17:30"
@@ -212,6 +208,10 @@
       "2026-12-27": [
        "10:50",
        "13:50"
+      ],
+      "2026-12-23": [
+       "14:40",
+       "17:30"
       ]
      },
      "versione": "",
@@ -376,10 +376,10 @@
      "regia": "Riccardo Milani",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/CH/5664",
      "interpreti": "Antonio Albanese, Marina Confalone e Leo Gullotta",
+     "durata": 97,
      "anno": 2026,
      "scheda": "https://it.wikipedia.org/wiki/Salute%21_%28film%29",
-     "paese": "Italia",
-     "durata": 97
+     "paese": "Italia"
     },
     {
      "titolo": "Scrooge e gli spiriti del Natale",
@@ -447,11 +447,11 @@
       "17:30"
      ],
      "giorni": {
-      "2026-12-23": [
-       "17:30"
-      ],
       "2026-12-25": [
        "18:30"
+      ],
+      "2026-12-23": [
+       "17:30"
       ]
      },
      "versione": "",
@@ -550,10 +550,10 @@
      "regia": "Riccardo Milani",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/CH/5432",
      "interpreti": "Antonio Albanese, Marina Confalone e Leo Gullotta",
+     "durata": 97,
      "anno": 2026,
      "scheda": "https://it.wikipedia.org/wiki/Salute%21_%28film%29",
-     "paese": "Italia",
-     "durata": 97
+     "paese": "Italia"
     }
    ],
    "auto": true,
@@ -760,14 +760,14 @@
       "18:00"
      ],
      "giorni": {
-      "2026-12-23": [
-       "18:00"
-      ],
       "2026-12-24": [
        "15:30"
       ],
       "2026-12-27": [
        "16:00"
+      ],
+      "2026-12-23": [
+       "18:00"
       ]
      },
      "versione": "",
@@ -1067,14 +1067,14 @@
       "16:15"
      ],
      "giorni": {
-      "2026-12-23": [
-       "16:15"
-      ],
       "2026-12-26": [
        "16:10"
       ],
       "2026-12-27": [
        "16:10"
+      ],
+      "2026-12-23": [
+       "16:15"
       ]
      },
      "versione": "",
@@ -1192,30 +1192,10 @@
      "regia": "Riccardo Milani",
      "biglietti": "https://multisaladelcorso.18tickets.it/film/159662",
      "interpreti": "Antonio Albanese, Marina Confalone e Leo Gullotta",
+     "durata": 97,
      "anno": 2026,
      "scheda": "https://it.wikipedia.org/wiki/Salute%21_%28film%29",
-     "paese": "Italia",
-     "durata": 97
-    },
-    {
-     "titolo": "Scrooge e gli spiriti del Natale",
-     "orari": [
-      "16:15"
-     ],
-     "giorni": {
-      "2026-12-23": [
-       "16:15"
-      ]
-     },
-     "versione": "",
-     "genere": "Drammatico, Fantasy",
-     "regia": "Ti West",
-     "biglietti": "https://multisaladelcorso.18tickets.it/film/145078",
-     "interpreti": "Johnny Depp, Andrea Riseborough e Tramell Tillman",
-     "durata": 116,
-     "anno": 2026,
-     "paese": "USA",
-     "scheda": "https://it.wikipedia.org/wiki/Scrooge_e_gli_spiriti_del_Natale"
+     "paese": "Italia"
     },
     {
      "titolo": "Succederà questa notte",
@@ -1236,6 +1216,26 @@
      "anno": 2026,
      "paese": "Italia",
      "scheda": "https://it.wikipedia.org/wiki/Succeder%C3%A0_questa_notte"
+    },
+    {
+     "titolo": "Scrooge e gli spiriti del Natale",
+     "orari": [
+      "16:15"
+     ],
+     "giorni": {
+      "2026-12-23": [
+       "16:15"
+      ]
+     },
+     "versione": "",
+     "genere": "Drammatico, Fantasy",
+     "regia": "Ti West",
+     "biglietti": "https://multisaladelcorso.18tickets.it/film/145078",
+     "interpreti": "Johnny Depp, Andrea Riseborough e Tramell Tillman",
+     "durata": 116,
+     "anno": 2026,
+     "paese": "USA",
+     "scheda": "https://it.wikipedia.org/wiki/Scrooge_e_gli_spiriti_del_Natale"
     }
    ],
    "auto": true,
