@@ -1,6 +1,6 @@
 {
- "aggiornato": "2026-12-22",
- "giorno_orari": "2026-12-22",
+ "aggiornato": "2026-12-23",
+ "giorno_orari": "2026-12-23",
  "sale": [
   {
    "id": "c001",
@@ -25,7 +25,7 @@
      "durata": 136,
      "anno": 2026,
      "giorni": {
-      "2026-12-22": [
+      "2026-12-23": [
        "18:00",
        "20:30"
       ]
@@ -55,16 +55,14 @@
     {
      "titolo": "Avengers: Doomsday",
      "orari": [
+      "14:00",
+      "16:30",
+      "17:30",
       "20:00",
       "21:00",
       "21:30"
      ],
      "giorni": {
-      "2026-12-22": [
-       "20:00",
-       "21:00",
-       "21:30"
-      ],
       "2026-12-23": [
        "14:00",
        "16:30",
@@ -134,21 +132,21 @@
      "genere": "Commedia",
      "regia": "Luca Miniero",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/AO/5309",
-     "scheda": "https://it.wikipedia.org/wiki/Bentornati_al_Sud",
-     "paese": "Italia",
+     "interpreti": "Claudio Bisio, Valentina Lodovini e Alessandro Siani",
      "durata": 90,
      "anno": 2026,
-     "interpreti": "Claudio Bisio, Valentina Lodovini e Alessandro Siani"
+     "scheda": "https://it.wikipedia.org/wiki/Bentornati_al_Sud",
+     "paese": "Italia"
     },
     {
      "titolo": "Dune - Parte tre",
      "orari": [
+      "14:00",
+      "17:10",
+      "18:00",
       "20:20"
      ],
      "giorni": {
-      "2026-12-22": [
-       "20:20"
-      ],
       "2026-12-23": [
        "14:00",
        "17:10",
@@ -189,7 +187,9 @@
     },
     {
      "titolo": "Hexe - Il regno delle streghe",
-     "orari": [],
+     "orari": [
+      "15:00"
+     ],
      "giorni": {
       "2026-12-23": [
        "15:00"
@@ -235,21 +235,20 @@
      "genere": "Avventura, Commedia",
      "regia": "Jake Kasdan",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/AO/5309",
-     "scheda": "https://it.wikipedia.org/wiki/Jumanji%3A_Open_World",
      "interpreti": "Jack Black e Kevin Hart",
-     "paese": "Stati Uniti",
      "durata": 121,
-     "anno": 2026
+     "anno": 2026,
+     "scheda": "https://it.wikipedia.org/wiki/Jumanji%3A_Open_World",
+     "paese": "Stati Uniti"
     },
     {
      "titolo": "Nella gioia e nel dolore",
      "orari": [
-      "20:30"
+      "16:00",
+      "19:00",
+      "22:00"
      ],
      "giorni": {
-      "2026-12-22": [
-       "20:30"
-      ],
       "2026-12-23": [
        "16:00",
        "19:00",
@@ -303,9 +302,9 @@
      "genere": "",
      "regia": "Riccardo Milani",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/AO/5309",
+     "anno": 2026,
      "scheda": "https://it.wikipedia.org/wiki/Salute%21_%28film%29",
-     "paese": "Italia",
-     "anno": 2026
+     "paese": "Italia"
     }
    ],
    "auto": true,
@@ -323,7 +322,9 @@
    "film": [
     {
      "titolo": "Avengers: Doomsday",
-     "orari": [],
+     "orari": [
+      "21:00"
+     ],
      "giorni": {
       "2026-12-23": [
        "21:00"
@@ -338,26 +339,6 @@
      "anno": 2026,
      "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday",
      "paese": "Stati Uniti"
-    },
-    {
-     "titolo": "Dune - Parte tre",
-     "orari": [
-      "21:00"
-     ],
-     "giorni": {
-      "2026-12-22": [
-       "21:00"
-      ]
-     },
-     "versione": "",
-     "genere": "Fantascienza",
-     "regia": "Denis Villeneuve",
-     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/AO/5394",
-     "interpreti": "Timothée Chalamet e Zendaya",
-     "durata": 150,
-     "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre",
-     "paese": "USA"
     }
    ],
    "auto": true,
@@ -375,15 +356,8 @@
    "film": [
     {
      "titolo": "Avengers: Doomsday",
-     "orari": [
-      "18:15",
-      "21:15"
-     ],
+     "orari": [],
      "giorni": {
-      "2026-12-22": [
-       "18:15",
-       "21:15"
-      ],
       "2026-12-24": [
        "18:30",
        "21:15"
@@ -435,12 +409,10 @@
     {
      "titolo": "Dune - Parte tre",
      "orari": [
+      "18:00",
       "21:00"
      ],
      "giorni": {
-      "2026-12-22": [
-       "21:00"
-      ],
       "2026-12-23": [
        "18:00",
        "21:00"
@@ -472,7 +444,7 @@
     {
      "titolo": "Il mio nemico immaginario",
      "orari": [
-      "16:00"
+      "15:45"
      ],
      "giorni": {
       "2026-12-23": [
@@ -480,9 +452,6 @@
       ],
       "2026-12-24": [
        "15:45"
-      ],
-      "2026-12-22": [
-       "16:00"
       ]
      },
      "versione": "",
@@ -520,9 +489,7 @@
     },
     {
      "titolo": "Nella gioia e nel dolore",
-     "orari": [
-      "16:00"
-     ],
+     "orari": [],
      "giorni": {
       "2026-12-24": [
        "16:00"
@@ -535,9 +502,6 @@
       ],
       "2026-12-27": [
        "15:45"
-      ],
-      "2026-12-22": [
-       "16:00"
       ]
      },
      "versione": "",
@@ -570,26 +534,6 @@
      "scheda": "https://it.wikipedia.org/wiki/Salute%21_%28film%29",
      "paese": "Italia",
      "anno": 2026
-    },
-    {
-     "titolo": "Exit 8",
-     "orari": [
-      "18:30"
-     ],
-     "giorni": {
-      "2026-12-22": [
-       "18:30"
-      ]
-     },
-     "versione": "",
-     "genere": "Horror, Thriller",
-     "regia": "Genki Kawamura",
-     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/AO/5849",
-     "scheda": "https://it.wikipedia.org/wiki/Exit_8_%28film%29",
-     "interpreti": "Kazunari Ninomiya, Yamato Kouchi e Nana Komatsu",
-     "paese": "Giappone",
-     "durata": 95,
-     "anno": 2025
     }
    ],
    "auto": true,
@@ -626,9 +570,6 @@
     {
      "titolo": "Avengers: Doomsday",
      "orari": [
-      "14:00",
-      "16:30",
-      "17:30",
       "20:00",
       "21:00",
       "21:30"
@@ -640,10 +581,7 @@
      "durata": 150,
      "anno": 2026,
      "giorni": {
-      "2026-12-22": [
-       "14:00",
-       "16:30",
-       "17:30",
+      "2026-12-23": [
        "20:00",
        "21:00",
        "21:30"
@@ -655,11 +593,7 @@
     {
      "titolo": "Dune: Parte Tre",
      "orari": [
-      "16:00",
-      "18:00",
-      "19:00",
-      "20:20",
-      "22:10"
+      "20:20"
      ],
      "versione": "",
      "genere": "Azione, Avventura, Drammatico, Fantascienza, Thriller",
@@ -668,12 +602,8 @@
      "durata": 150,
      "anno": 2026,
      "giorni": {
-      "2026-12-22": [
-       "16:00",
-       "18:00",
-       "19:00",
-       "20:20",
-       "22:10"
+      "2026-12-23": [
+       "20:20"
       ]
      },
      "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre",
@@ -682,10 +612,7 @@
     {
      "titolo": "Nella gioia e nel dolore",
      "orari": [
-      "16:00",
-      "19:00",
-      "20:30",
-      "22:00"
+      "20:30"
      ],
      "versione": "",
      "genere": "Drammatico",
@@ -694,33 +621,11 @@
      "durata": 136,
      "anno": 2026,
      "giorni": {
-      "2026-12-22": [
-       "16:00",
-       "19:00",
-       "20:30",
-       "22:00"
+      "2026-12-23": [
+       "20:30"
       ]
      },
      "paese": "Italia"
-    },
-    {
-     "titolo": "Hexe: Il regno delle streghe",
-     "orari": [
-      "15:00"
-     ],
-     "versione": "",
-     "genere": "Animazione, Avventura, Commedia, Ragazzi, Fantastico",
-     "regia": "Jason Hand e Josie Trinidad",
-     "interpreti": "Hailee Steinfeld e Rashida Jones",
-     "durata": 103,
-     "anno": 2026,
-     "giorni": {
-      "2026-12-22": [
-       "15:00"
-      ]
-     },
-     "scheda": "https://it.wikipedia.org/wiki/Hexe_-_Il_regno_delle_streghe",
-     "paese": "USA"
     }
    ],
    "auto": true

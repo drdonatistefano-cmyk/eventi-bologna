@@ -1,6 +1,6 @@
 {
- "aggiornato": "2026-12-22",
- "giorno_orari": "2026-12-22",
+ "aggiornato": "2026-12-23",
+ "giorno_orari": "2026-12-23",
  "sale": [
   {
    "id": "c001",
@@ -161,10 +161,6 @@
       "21:15"
      ],
      "giorni": {
-      "2026-12-22": [
-       "18:00",
-       "21:15"
-      ],
       "2026-12-23": [
        "18:00",
        "21:15"
@@ -247,12 +243,6 @@
       "21:40"
      ],
      "giorni": {
-      "2026-12-22": [
-       "16:30",
-       "18:15",
-       "21:00",
-       "21:40"
-      ],
       "2026-12-23": [
        "16:30",
        "18:15",
@@ -325,11 +315,6 @@
       "21:30"
      ],
      "giorni": {
-      "2026-12-22": [
-       "15:20",
-       "18:25",
-       "21:30"
-      ],
       "2026-12-23": [
        "15:20",
        "18:25",
@@ -401,11 +386,6 @@
       "21:50"
      ],
      "giorni": {
-      "2026-12-22": [
-       "16:05",
-       "19:00",
-       "21:50"
-      ],
       "2026-12-23": [
        "16:05",
        "19:00",
@@ -476,9 +456,6 @@
      "giorni": {
       "2026-12-23": [
        "15:45"
-      ],
-      "2026-12-22": [
-       "15:45"
       ]
      },
      "versione": "",
@@ -513,7 +490,10 @@
    "film": [
     {
      "titolo": "Tuner - L’accordatore",
-     "orari": [],
+     "orari": [
+      "12:26",
+      "21:15"
+     ],
      "giorni": {
       "2026-12-23": [
        "12:26",
@@ -521,14 +501,14 @@
       ]
      },
      "versione": "",
-     "genere": "Thriller, Drammatico",
+     "genere": "Drammatico",
      "regia": "Daniel Roher",
      "biglietti": "https://www.cinemastella.com/tuner-laccordatore-mercoledi-23-12-26-h-21-15/",
-     "scheda": "https://it.wikipedia.org/wiki/Tuner_-_L%27accordatore",
-     "interpreti": "Leo Woodall, Dustin Hoffman e Havana Rose Liu",
-     "paese": "Stati Uniti, Canada",
-     "durata": 107,
-     "anno": 2025
+     "interpreti": "Leo Woodall, Dustin Hoffman, Havana Rose Liu e Lior Raz",
+     "paese": "Canada",
+     "durata": 109,
+     "anno": 2025,
+     "scheda": "https://it.wikipedia.org/wiki/Tuner_-_L%27accordatore"
     }
    ],
    "auto": true,
@@ -553,46 +533,24 @@
     {
      "titolo": "Avengers: Doomsday",
      "orari": [
-      "10:00",
       "11:00",
-      "11:30",
       "12:00",
+      "13:00",
       "13:10",
-      "14:00",
-      "15:00",
-      "16:00",
-      "16:30",
-      "16:50",
+      "13:50",
+      "14:40",
+      "16:20",
+      "16:40",
       "17:20",
       "18:20",
-      "19:20",
-      "20:00",
+      "19:10",
+      "19:50",
       "21:00",
       "22:00",
       "22:30",
       "23:00"
      ],
      "giorni": {
-      "2026-12-22": [
-       "10:00",
-       "11:00",
-       "11:30",
-       "12:00",
-       "13:10",
-       "14:00",
-       "15:00",
-       "16:00",
-       "16:30",
-       "16:50",
-       "17:20",
-       "18:20",
-       "19:20",
-       "20:00",
-       "21:00",
-       "22:00",
-       "22:30",
-       "23:00"
-      ],
       "2026-12-23": [
        "11:00",
        "12:00",
@@ -625,39 +583,45 @@
        "19:00",
        "19:50",
        "21:00",
-       "22:00",
-       "22:30",
+       "21:40",
+       "22:20",
        "23:00"
       ],
       "2026-12-25": [
        "11:00",
-       "11:10",
        "14:00",
        "16:40",
        "17:20",
        "21:00",
        "21:50",
-       "22:20",
-       "22:30"
+       "22:20"
       ],
       "2026-12-26": [
-       "11:10",
+       "11:00",
+       "13:00",
+       "14:00",
+       "15:00",
+       "16:40",
        "17:20",
-       "21:00",
-       "22:00"
+       "20:50",
+       "21:50",
+       "22:30"
       ],
       "2026-12-27": [
-       "11:10",
-       "11:20",
+       "11:00",
+       "11:30",
+       "14:00",
+       "15:10",
        "17:20",
+       "20:00",
        "21:00",
        "22:00"
       ]
      },
-     "versione": "Versione originale (solo ore 11:10, 11:20, 13:00, 16:20, 16:50)",
+     "versione": "Versione originale (solo ore 11:00, 11:30, 13:00, 16:20, 16:50)",
      "genere": "Azione, Fantascienza",
      "regia": "Anthony Russo e Joe Russo",
-     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1004/HO00003467/49136",
+     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1004/HO00003467/47751",
      "interpreti": "Robert Downey Jr., Pedro Pascal e Chris Hemsworth",
      "anno": 2026,
      "paese": "USA",
@@ -680,14 +644,24 @@
        "23:00"
       ],
       "2026-12-26": [
+       "11:00",
+       "13:50",
+       "14:20",
        "16:20",
+       "16:50",
        "19:00",
        "21:40"
       ],
       "2026-12-27": [
+       "00:10",
+       "11:00",
+       "14:00",
+       "15:00",
        "16:20",
+       "17:30",
        "19:00",
-       "21:40"
+       "21:40",
+       "22:50"
       ]
      },
      "versione": "",
@@ -703,16 +677,12 @@
     {
      "titolo": "Dune - Parte tre",
      "orari": [
+      "14:00",
       "17:30",
       "20:50",
       "21:40"
      ],
      "giorni": {
-      "2026-12-22": [
-       "17:30",
-       "20:50",
-       "21:40"
-      ],
       "2026-12-23": [
        "14:00",
        "17:30",
@@ -723,20 +693,23 @@
        "14:00",
        "17:30",
        "20:50",
-       "21:40"
+       "21:30"
       ],
       "2026-12-25": [
        "11:00",
-       "14:10",
+       "14:20",
        "18:20",
-       "21:50",
        "22:00"
       ],
       "2026-12-26": [
+       "11:30",
+       "14:20",
        "18:20",
-       "21:50"
+       "22:20"
       ],
       "2026-12-27": [
+       "11:30",
+       "13:50",
        "18:20",
        "21:50"
       ]
@@ -744,7 +717,7 @@
      "versione": "",
      "genere": "Azione, Drammatico, Fantascienza",
      "regia": "Denis Villeneuve",
-     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1004/HO00003598/47728",
+     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1004/HO00003598/47724",
      "interpreti": "Jason Momoa, Timothée Chalamet e Anya Taylor-Joy",
      "durata": 150,
      "anno": 2026,
@@ -754,8 +727,7 @@
     {
      "titolo": "Hexe - Il regno delle streghe",
      "orari": [
-      "13:40",
-      "14:20"
+      "11:30"
      ],
      "giorni": {
       "2026-12-23": [
@@ -763,10 +735,6 @@
       ],
       "2026-12-24": [
        "11:30"
-      ],
-      "2026-12-22": [
-       "13:40",
-       "14:20"
       ]
      },
      "versione": "",
@@ -790,11 +758,13 @@
        "21:30"
       ],
       "2026-12-26": [
+       "12:00",
        "15:30",
        "18:30",
        "21:30"
       ],
       "2026-12-27": [
+       "12:00",
        "15:30",
        "18:30",
        "21:30"
@@ -813,16 +783,12 @@
     {
      "titolo": "Nella gioia e nel dolore",
      "orari": [
-      "14:30",
+      "13:40",
+      "15:30",
       "18:40",
-      "20:10"
+      "20:00"
      ],
      "giorni": {
-      "2026-12-22": [
-       "14:30",
-       "18:40",
-       "20:10"
-      ],
       "2026-12-23": [
        "13:40",
        "15:30",
@@ -838,20 +804,23 @@
       "2026-12-25": [
        "11:00",
        "15:20",
-       "20:00",
-       "20:30"
+       "20:00"
       ],
       "2026-12-26": [
-       "20:30"
+       "11:00",
+       "19:20",
+       "20:10",
+       "23:10"
       ],
       "2026-12-27": [
-       "20:30"
+       "16:50",
+       "19:50"
       ]
      },
      "versione": "",
      "genere": "Drammatico",
      "regia": "Ferzan Ozpetek",
-     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1004/HO00003592/49125",
+     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1004/HO00003592/49122",
      "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero",
      "anno": 2026,
      "paese": "Italia",
@@ -883,16 +852,17 @@
        "11:00",
        "14:20",
        "17:30",
-       "19:50",
-       "20:00"
+       "19:50"
       ],
       "2026-12-26": [
+       "11:30",
        "17:30",
        "20:00"
       ],
       "2026-12-27": [
-       "17:30",
-       "20:00"
+       "11:30",
+       "17:10",
+       "19:40"
       ]
      },
      "versione": "",
@@ -906,7 +876,8 @@
     {
      "titolo": "Succederà questa notte",
      "orari": [
-      "16:20"
+      "16:30",
+      "23:00"
      ],
      "giorni": {
       "2026-12-23": [
@@ -915,9 +886,6 @@
       ],
       "2026-12-24": [
        "16:30"
-      ],
-      "2026-12-22": [
-       "16:20"
       ]
      },
      "versione": "",
@@ -1008,10 +976,6 @@
       "20:30"
      ],
      "giorni": {
-      "2026-12-22": [
-       "17:00",
-       "20:30"
-      ],
       "2026-12-23": [
        "17:00",
        "20:30"
@@ -1038,7 +1002,7 @@
      "versione": "",
      "genere": "Azione, Fantascienza",
      "regia": "Anthony Russo e Joe Russo",
-     "biglietti": "https://www.orbetellocinema.com/acquista-biglietto/?mult=5433&per=40546&pro=1751",
+     "biglietti": "https://www.orbetellocinema.com/acquista-biglietto/?mult=5433&per=40547&pro=1751",
      "interpreti": "Robert Downey Jr., Pedro Pascal e Chris Hemsworth",
      "anno": 2026,
      "paese": "USA",
@@ -1082,10 +1046,6 @@
       "20:30"
      ],
      "giorni": {
-      "2026-12-22": [
-       "17:00",
-       "20:30"
-      ],
       "2026-12-23": [
        "17:00",
        "20:30"
@@ -1094,28 +1054,19 @@
        "17:00"
       ],
       "2026-12-25": [
-       "16:00",
-       "18:45",
-       "21:15",
-       "21:30"
+       "21:15"
       ],
       "2026-12-26": [
-       "16:00",
-       "18:45",
-       "21:15",
-       "21:30"
+       "21:15"
       ],
       "2026-12-27": [
-       "16:00",
-       "18:45",
-       "21:15",
-       "21:30"
+       "21:15"
       ]
      },
      "versione": "",
      "genere": "Azione, Drammatico, Fantascienza",
      "regia": "Denis Villeneuve",
-     "biglietti": "https://www.orbetellocinema.com/acquista-biglietto/?mult=5433&per=40733&pro=1750",
+     "biglietti": "https://www.orbetellocinema.com/acquista-biglietto/?mult=5433&per=40734&pro=1750",
      "interpreti": "Jason Momoa, Timothée Chalamet e Anya Taylor-Joy",
      "durata": 150,
      "anno": 2026,
@@ -1132,13 +1083,6 @@
       "21:40"
      ],
      "giorni": {
-      "2026-12-22": [
-       "17:00",
-       "18:45",
-       "19:20",
-       "21:15",
-       "21:40"
-      ],
       "2026-12-23": [
        "17:00",
        "18:45",
@@ -1169,7 +1113,7 @@
      "versione": "",
      "genere": "Drammatico",
      "regia": "Ferzan Ozpetek",
-     "biglietti": "https://www.orbetellocinema.com/acquista-biglietto/?mult=5433&per=40698&pro=1756",
+     "biglietti": "https://www.orbetellocinema.com/acquista-biglietto/?mult=5433&per=40729&pro=1756",
      "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero",
      "anno": 2026,
      "paese": "Italia",
@@ -1214,12 +1158,6 @@
      "giorni": {
       "2026-12-23": [
        "17:00"
-      ],
-      "2026-12-22": [
-       "17:00"
-      ],
-      "2026-12-24": [
-       "17:30"
       ]
      },
      "versione": "",

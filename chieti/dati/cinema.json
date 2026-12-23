@@ -1,6 +1,6 @@
 {
- "aggiornato": "2026-12-22",
- "giorno_orari": "2026-12-22",
+ "aggiornato": "2026-12-23",
+ "giorno_orari": "2026-12-23",
  "sale": [
   {
    "id": "c001",
@@ -31,22 +31,6 @@
       "23:10"
      ],
      "giorni": {
-      "2026-12-22": [
-       "13:30",
-       "14:30",
-       "15:30",
-       "16:10",
-       "17:00",
-       "17:20",
-       "18:20",
-       "19:20",
-       "20:00",
-       "20:30",
-       "20:40",
-       "21:20",
-       "22:20",
-       "23:10"
-      ],
       "2026-12-23": [
        "13:30",
        "14:30",
@@ -69,6 +53,7 @@
        "15:30",
        "16:10",
        "17:20",
+       "18:00",
        "18:20",
        "19:20",
        "20:00",
@@ -78,22 +63,35 @@
        "23:10"
       ],
       "2026-12-25": [
-       "13:30",
+       "14:40",
        "17:20",
-       "21:20"
+       "18:20",
+       "21:20",
+       "22:00"
       ],
       "2026-12-26": [
+       "10:00",
+       "11:30",
        "13:30",
+       "14:50",
        "17:20",
-       "21:20"
+       "18:30",
+       "21:20",
+       "22:00"
       ],
       "2026-12-27": [
+       "00:20",
+       "10:00",
+       "11:30",
        "13:30",
+       "14:50",
        "17:20",
-       "21:20"
+       "18:30",
+       "21:20",
+       "22:00"
       ]
      },
-     "versione": "Versione originale (solo ore 20:40)",
+     "versione": "Versione originale (solo ore 11:30, 20:40)",
      "genere": "Azione, Fantascienza",
      "regia": "Joe Russo e Anthony Russo",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/CH/5664",
@@ -109,19 +107,21 @@
      "giorni": {
       "2026-12-25": [
        "00:01",
+       "15:00",
        "16:30",
        "20:00",
        "22:40"
       ],
       "2026-12-26": [
        "10:30",
+       "15:00",
        "16:30",
        "20:00",
        "22:40"
       ],
       "2026-12-27": [
-       "10:30",
-       "10:50",
+       "00:45",
+       "15:00",
        "16:30",
        "20:00",
        "22:40"
@@ -147,13 +147,6 @@
       "21:00"
      ],
      "giorni": {
-      "2026-12-22": [
-       "14:00",
-       "16:30",
-       "17:40",
-       "20:20",
-       "21:00"
-      ],
       "2026-12-23": [
        "14:00",
        "16:30",
@@ -167,6 +160,24 @@
        "17:40",
        "20:20",
        "21:00"
+      ],
+      "2026-12-25": [
+       "14:30",
+       "18:10",
+       "21:50"
+      ],
+      "2026-12-26": [
+       "11:00",
+       "14:30",
+       "18:00",
+       "21:50"
+      ],
+      "2026-12-27": [
+       "10:20",
+       "11:00",
+       "14:30",
+       "18:00",
+       "21:50"
       ]
      },
      "versione": "",
@@ -190,9 +201,17 @@
        "14:40",
        "17:30"
       ],
-      "2026-12-22": [
+      "2026-12-24": [
        "14:40",
        "17:30"
+      ],
+      "2026-12-26": [
+       "10:50",
+       "13:50"
+      ],
+      "2026-12-27": [
+       "10:50",
+       "13:50"
       ]
      },
      "versione": "",
@@ -204,6 +223,28 @@
      "anno": 2026,
      "paese": "USA",
      "scheda": "https://it.wikipedia.org/wiki/Hexe_-_Il_regno_delle_streghe"
+    },
+    {
+     "titolo": "Il re dei re - La più grande storia mai raccontata",
+     "orari": [],
+     "giorni": {
+      "2026-12-26": [
+       "10:40",
+       "13:20"
+      ],
+      "2026-12-27": [
+       "10:40",
+       "13:20"
+      ]
+     },
+     "versione": "",
+     "genere": "Animazione",
+     "regia": "Seong-ho Jang",
+     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/CH/5664",
+     "anno": 2025,
+     "paese": "Corea del sud",
+     "durata": 104,
+     "interpreti": "Kenneth Branagh, Oscar Isaac e Uma Thurman"
     },
     {
      "titolo": "Jumanji: Open World",
@@ -245,14 +286,10 @@
      ],
      "giorni": {
       "2026-12-23": [
-       "00:10",
        "14:00"
       ],
       "2026-12-24": [
        "00:10"
-      ],
-      "2026-12-22": [
-       "14:00"
       ]
      },
      "versione": "",
@@ -274,17 +311,30 @@
       "23:30"
      ],
      "giorni": {
-      "2026-12-22": [
-       "14:50",
-       "18:10",
-       "21:30",
-       "23:30"
-      ],
       "2026-12-23": [
        "14:50",
        "18:10",
        "21:30",
        "23:30"
+      ],
+      "2026-12-24": [
+       "14:50",
+       "18:10",
+       "21:30"
+      ],
+      "2026-12-25": [
+       "14:50",
+       "21:30"
+      ],
+      "2026-12-26": [
+       "10:30",
+       "14:40",
+       "21:30"
+      ],
+      "2026-12-27": [
+       "10:30",
+       "14:40",
+       "21:30"
       ]
      },
      "versione": "",
@@ -301,25 +351,34 @@
      "orari": [],
      "giorni": {
       "2026-12-25": [
+       "14:20",
+       "16:50",
        "19:20",
        "22:00"
       ],
       "2026-12-26": [
+       "11:40",
+       "14:20",
+       "16:50",
        "19:20",
        "22:00"
       ],
       "2026-12-27": [
+       "11:40",
+       "14:20",
+       "16:50",
        "19:20",
-       "22:00"
+       "22:20"
       ]
      },
      "versione": "",
-     "genere": "",
+     "genere": "Commedia",
      "regia": "Riccardo Milani",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/CH/5664",
      "anno": 2026,
      "scheda": "https://it.wikipedia.org/wiki/Salute%21_%28film%29",
-     "paese": "Italia"
+     "paese": "Italia",
+     "interpreti": "Antonio Albanese, Marina Confalone e Leo Gullotta"
     },
     {
      "titolo": "Scrooge e gli spiriti del Natale",
@@ -327,11 +386,11 @@
       "23:50"
      ],
      "giorni": {
-      "2026-12-22": [
-       "23:50"
-      ],
       "2026-12-23": [
        "23:50"
+      ],
+      "2026-12-24": [
+       "23:30"
       ]
      },
      "versione": "",
@@ -353,8 +412,8 @@
       "2026-12-23": [
        "14:20"
       ],
-      "2026-12-22": [
-       "14:20"
+      "2026-12-24": [
+       "15:10"
       ]
      },
      "versione": "",
@@ -384,12 +443,9 @@
     {
      "titolo": "Avengers: Doomsday",
      "orari": [
-      "20:30"
+      "17:30"
      ],
      "giorni": {
-      "2026-12-22": [
-       "20:30"
-      ],
       "2026-12-23": [
        "17:30"
       ],
@@ -431,7 +487,7 @@
     {
      "titolo": "Dune - Parte tre",
      "orari": [
-      "17:30"
+      "20:30"
      ],
      "giorni": {
       "2026-12-23": [
@@ -439,9 +495,6 @@
       ],
       "2026-12-25": [
        "15:30"
-      ],
-      "2026-12-22": [
-       "17:30"
       ]
      },
      "versione": "",
@@ -492,12 +545,13 @@
       ]
      },
      "versione": "",
-     "genere": "",
+     "genere": "Commedia",
      "regia": "Riccardo Milani",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/CH/5432",
      "anno": 2026,
      "scheda": "https://it.wikipedia.org/wiki/Salute%21_%28film%29",
-     "paese": "Italia"
+     "paese": "Italia",
+     "interpreti": "Antonio Albanese, Marina Confalone e Leo Gullotta"
     }
    ],
    "auto": true,
@@ -543,15 +597,8 @@
     },
     {
      "titolo": "Dune - Parte tre",
-     "orari": [
-      "18:00",
-      "20:45"
-     ],
+     "orari": [],
      "giorni": {
-      "2026-12-22": [
-       "18:00",
-       "20:45"
-      ],
       "2026-12-27": [
        "15:30"
       ]
@@ -559,7 +606,7 @@
      "versione": "",
      "genere": "Azione, Drammatico, Fantascienza",
      "regia": "Denis Villeneuve",
-     "biglietti": "https://www.liveticket.it/evento.aspx?Id=722826",
+     "biglietti": "https://www.liveticket.it/evento.aspx?Id=724622&InstantBuy=1&CallingPageUrl=http%3a%2f%2fwww.liveticket.it%2fcinemaauditoriumzambra",
      "interpreti": "Timothée Chalamet, Zendaya, Jason Momoa e Florence Pugh",
      "paese": "USA",
      "durata": 150,
@@ -595,12 +642,6 @@
       "21:00"
      ],
      "giorni": {
-      "2026-12-22": [
-       "17:50",
-       "18:00",
-       "20:45",
-       "21:00"
-      ],
       "2026-12-23": [
        "17:50",
        "18:00",
@@ -678,10 +719,6 @@
       "21:00"
      ],
      "giorni": {
-      "2026-12-22": [
-       "18:10",
-       "21:00"
-      ],
       "2026-12-23": [
        "18:10",
        "21:00"
@@ -728,15 +765,6 @@
        "15:30"
       ],
       "2026-12-27": [
-       "16:00"
-      ],
-      "2026-12-22": [
-       "18:00"
-      ],
-      "2026-12-25": [
-       "16:00"
-      ],
-      "2026-12-26": [
        "16:00"
       ]
      },
@@ -790,10 +818,6 @@
       "20:45"
      ],
      "giorni": {
-      "2026-12-22": [
-       "18:00",
-       "20:45"
-      ],
       "2026-12-23": [
        "18:00",
        "20:45"
@@ -851,12 +875,13 @@
       ]
      },
      "versione": "",
-     "genere": "",
+     "genere": "Commedia",
      "regia": "Riccardo Milani",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/CH/5341",
      "scheda": "https://it.wikipedia.org/wiki/Salute%21_%28film%29",
      "paese": "Italia",
-     "anno": 2026
+     "anno": 2026,
+     "interpreti": "Antonio Albanese, Marina Confalone e Leo Gullotta"
     },
     {
      "titolo": "Succederà questa notte",
@@ -865,10 +890,6 @@
       "20:45"
      ],
      "giorni": {
-      "2026-12-22": [
-       "18:15",
-       "20:45"
-      ],
       "2026-12-23": [
        "18:15",
        "20:45"
@@ -893,9 +914,6 @@
       "20:45"
      ],
      "giorni": {
-      "2026-12-22": [
-       "20:45"
-      ],
       "2026-12-23": [
        "20:45"
       ],
@@ -943,13 +961,6 @@
       "21:15"
      ],
      "giorni": {
-      "2026-12-22": [
-       "16:20",
-       "18:20",
-       "19:15",
-       "20:50",
-       "21:15"
-      ],
       "2026-12-23": [
        "16:20",
        "18:20",
@@ -1008,11 +1019,11 @@
      "genere": "Commedia",
      "regia": "Luca Miniero",
      "biglietti": "https://multisaladelcorso.18tickets.it/film/159563",
-     "scheda": "https://it.wikipedia.org/wiki/Bentornati_al_Sud",
-     "paese": "Italia",
+     "interpreti": "Claudio Bisio, Valentina Lodovini e Alessandro Siani",
      "durata": 90,
      "anno": 2026,
-     "interpreti": "Claudio Bisio, Valentina Lodovini e Alessandro Siani"
+     "scheda": "https://it.wikipedia.org/wiki/Bentornati_al_Sud",
+     "paese": "Italia"
     },
     {
      "titolo": "Dune - Parte tre",
@@ -1022,11 +1033,6 @@
       "21:25"
      ],
      "giorni": {
-      "2026-12-22": [
-       "16:00",
-       "18:35",
-       "21:25"
-      ],
       "2026-12-23": [
        "16:00",
        "18:35",
@@ -1066,9 +1072,6 @@
       ],
       "2026-12-27": [
        "16:10"
-      ],
-      "2026-12-22": [
-       "16:15"
       ]
      },
      "versione": "",
@@ -1101,11 +1104,11 @@
      "genere": "Avventura, Commedia",
      "regia": "Jake Kasdan",
      "biglietti": "https://multisaladelcorso.18tickets.it/film/159663",
-     "scheda": "https://it.wikipedia.org/wiki/Jumanji%3A_Open_World",
      "interpreti": "Jack Black e Kevin Hart",
-     "paese": "Stati Uniti",
      "durata": 121,
-     "anno": 2026
+     "anno": 2026,
+     "scheda": "https://it.wikipedia.org/wiki/Jumanji%3A_Open_World",
+     "paese": "Stati Uniti"
     },
     {
      "titolo": "La notte delle fragole",
@@ -1113,9 +1116,6 @@
       "22:10"
      ],
      "giorni": {
-      "2026-12-22": [
-       "22:10"
-      ],
       "2026-12-23": [
        "22:10"
       ]
@@ -1138,11 +1138,6 @@
       "21:40"
      ],
      "giorni": {
-      "2026-12-22": [
-       "16:30",
-       "19:05",
-       "21:40"
-      ],
       "2026-12-23": [
        "16:30",
        "19:05",
@@ -1190,12 +1185,13 @@
       ]
      },
      "versione": "",
-     "genere": "",
+     "genere": "Commedia",
      "regia": "Riccardo Milani",
      "biglietti": "https://multisaladelcorso.18tickets.it/film/159662",
+     "anno": 2026,
      "scheda": "https://it.wikipedia.org/wiki/Salute%21_%28film%29",
      "paese": "Italia",
-     "anno": 2026
+     "interpreti": "Antonio Albanese, Marina Confalone e Leo Gullotta"
     },
     {
      "titolo": "Scrooge e gli spiriti del Natale",
@@ -1204,9 +1200,6 @@
      ],
      "giorni": {
       "2026-12-23": [
-       "16:15"
-      ],
-      "2026-12-22": [
        "16:15"
       ]
      },
@@ -1226,9 +1219,6 @@
       "18:45"
      ],
      "giorni": {
-      "2026-12-22": [
-       "18:45"
-      ],
       "2026-12-23": [
        "18:45"
       ]

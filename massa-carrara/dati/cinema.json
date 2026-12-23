@@ -1,6 +1,6 @@
 {
- "aggiornato": "2026-12-22",
- "giorno_orari": "2026-12-22",
+ "aggiornato": "2026-12-23",
+ "giorno_orari": "2026-12-23",
  "sale": [
   {
    "id": "c001",
@@ -13,31 +13,11 @@
    "mymovies": "https://www.mymovies.it/cinema/massacarrara/carrara/22926/",
    "film": [
     {
-     "titolo": "Il canto della foresta",
+     "titolo": "Nella gioia e nel dolore",
      "orari": [
       "17:00",
-      "19:00",
       "21:00"
      ],
-     "giorni": {
-      "2026-12-22": [
-       "17:00",
-       "19:00",
-       "21:00"
-      ]
-     },
-     "versione": "",
-     "genere": "Documentario",
-     "regia": "Vincent Munier",
-     "biglietti": "https://garibaldi.nuovospezia.18tickets.it/film/233093",
-     "interpreti": "Vincent Munier, Michel Munier e Simon Munier",
-     "durata": 95,
-     "anno": 2025,
-     "paese": "Francia"
-    },
-    {
-     "titolo": "Nella gioia e nel dolore",
-     "orari": [],
      "giorni": {
       "2026-12-23": [
        "17:00",
@@ -70,6 +50,9 @@
     {
      "titolo": "Avengers: Doomsday",
      "orari": [
+      "15:00",
+      "15:30",
+      "16:30",
       "17:45",
       "18:15",
       "19:00",
@@ -79,15 +62,6 @@
       "22:15"
      ],
      "giorni": {
-      "2026-12-22": [
-       "17:45",
-       "18:15",
-       "19:00",
-       "20:00",
-       "21:00",
-       "21:30",
-       "22:15"
-      ],
       "2026-12-23": [
        "15:00",
        "15:30",
@@ -97,6 +71,37 @@
        "19:00",
        "20:00",
        "21:00",
+       "21:30",
+       "22:15"
+      ],
+      "2026-12-24": [
+       "15:00",
+       "16:00",
+       "17:00",
+       "18:00",
+       "19:00"
+      ],
+      "2026-12-25": [
+       "15:30",
+       "17:45",
+       "18:30",
+       "20:45",
+       "21:30",
+       "22:15"
+      ],
+      "2026-12-26": [
+       "15:30",
+       "17:45",
+       "18:30",
+       "20:45",
+       "21:30",
+       "22:15"
+      ],
+      "2026-12-27": [
+       "15:30",
+       "17:45",
+       "18:30",
+       "20:45",
        "21:30",
        "22:15"
       ]
@@ -112,24 +117,74 @@
      "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday"
     },
     {
+     "titolo": "Bentornati al Sud",
+     "orari": [],
+     "giorni": {
+      "2026-12-25": [
+       "16:00",
+       "18:10",
+       "20:00",
+       "22:30"
+      ],
+      "2026-12-26": [
+       "16:00",
+       "18:10",
+       "20:00",
+       "22:30"
+      ],
+      "2026-12-27": [
+       "16:00",
+       "18:10",
+       "20:00",
+       "22:30"
+      ]
+     },
+     "versione": "",
+     "genere": "Commedia",
+     "regia": "Luca Miniero",
+     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/MS/5129",
+     "scheda": "https://it.wikipedia.org/wiki/Bentornati_al_Sud",
+     "paese": "Italia",
+     "durata": 90,
+     "anno": 2026,
+     "interpreti": "Claudio Bisio, Valentina Lodovini e Alessandro Siani"
+    },
+    {
      "titolo": "Dune - Parte tre",
      "orari": [
+      "15:00",
+      "16:00",
       "18:45",
       "21:35",
       "22:00"
      ],
      "giorni": {
-      "2026-12-22": [
-       "18:45",
-       "21:35",
-       "22:00"
-      ],
       "2026-12-23": [
        "15:00",
        "16:00",
        "18:45",
        "21:35",
        "22:00"
+      ],
+      "2026-12-24": [
+       "15:30",
+       "16:30",
+       "18:15"
+      ],
+      "2026-12-25": [
+       "15:45",
+       "18:30",
+       "21:15"
+      ],
+      "2026-12-26": [
+       "15:45",
+       "18:30",
+       "21:15"
+      ],
+      "2026-12-27": [
+       "15:45",
+       "18:30",
+       "21:15"
       ]
      },
      "versione": "",
@@ -144,10 +199,24 @@
     },
     {
      "titolo": "Hexe - Il regno delle streghe",
-     "orari": [],
+     "orari": [
+      "15:20"
+     ],
      "giorni": {
       "2026-12-23": [
        "15:20"
+      ],
+      "2026-12-24": [
+       "15:20"
+      ],
+      "2026-12-25": [
+       "15:15"
+      ],
+      "2026-12-26": [
+       "15:15"
+      ],
+      "2026-12-27": [
+       "15:15"
       ]
      },
      "versione": "",
@@ -157,24 +226,73 @@
      "interpreti": "Mariasole Pollio, Claudia Pandolfi, Isabella Ferrari e Hailee Steinfeld",
      "durata": 103,
      "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Hexe_-_Il_regno_delle_streghe",
-     "paese": "USA"
+     "paese": "USA",
+     "scheda": "https://it.wikipedia.org/wiki/Hexe_-_Il_regno_delle_streghe"
+    },
+    {
+     "titolo": "Jumanji: Open World",
+     "orari": [],
+     "giorni": {
+      "2026-12-25": [
+       "15:00",
+       "17:25",
+       "19:00",
+       "22:10"
+      ],
+      "2026-12-26": [
+       "15:00",
+       "17:25",
+       "19:00",
+       "22:10"
+      ],
+      "2026-12-27": [
+       "15:00",
+       "17:25",
+       "19:00",
+       "22:10"
+      ]
+     },
+     "versione": "",
+     "genere": "Avventura, Commedia",
+     "regia": "Jake Kasdan",
+     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/MS/5129",
+     "scheda": "https://it.wikipedia.org/wiki/Jumanji%3A_Open_World",
+     "interpreti": "Jack Black e Kevin Hart",
+     "paese": "Stati Uniti",
+     "durata": 121,
+     "anno": 2026
     },
     {
      "titolo": "Nella gioia e nel dolore",
      "orari": [
+      "15:45",
       "18:30",
       "21:20"
      ],
      "giorni": {
-      "2026-12-22": [
-       "18:30",
-       "21:20"
-      ],
       "2026-12-23": [
        "15:45",
        "18:30",
        "21:20"
+      ],
+      "2026-12-24": [
+       "15:45",
+       "18:30"
+      ],
+      "2026-12-25": [
+       "15:20",
+       "18:15",
+       "21:00"
+      ],
+      "2026-12-26": [
+       "15:20",
+       "18:15",
+       "21:00"
+      ],
+      "2026-12-27": [
+       "15:20",
+       "18:15",
+       "21:00"
       ]
      },
      "versione": "",
@@ -187,10 +305,43 @@
      "paese": "Italia"
     },
     {
-     "titolo": "Scrooge e gli spiriti del Natale",
+     "titolo": "Salute!",
      "orari": [],
      "giorni": {
+      "2026-12-25": [
+       "15:10",
+       "17:00",
+       "20:30"
+      ],
+      "2026-12-26": [
+       "15:10",
+       "17:00",
+       "20:30"
+      ],
+      "2026-12-27": [
+       "15:10",
+       "17:00",
+       "20:30"
+      ]
+     },
+     "versione": "",
+     "genere": "",
+     "regia": "Riccardo Milani",
+     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/MS/5129",
+     "scheda": "https://it.wikipedia.org/wiki/Salute%21_%28film%29",
+     "paese": "Italia",
+     "anno": 2026
+    },
+    {
+     "titolo": "Scrooge e gli spiriti del Natale",
+     "orari": [
+      "17:30"
+     ],
+     "giorni": {
       "2026-12-23": [
+       "17:30"
+      ],
+      "2026-12-24": [
        "17:30"
       ]
      },
@@ -201,8 +352,8 @@
      "interpreti": "Johnny Depp, Ian McKellen, Sam Claflin e Arthur Conti",
      "durata": 116,
      "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Scrooge_e_gli_spiriti_del_Natale",
-     "paese": "USA"
+     "paese": "USA",
+     "scheda": "https://it.wikipedia.org/wiki/Scrooge_e_gli_spiriti_del_Natale"
     },
     {
      "titolo": "Succederà questa notte",
@@ -210,11 +361,11 @@
       "19:45"
      ],
      "giorni": {
-      "2026-12-22": [
-       "19:45"
-      ],
       "2026-12-23": [
        "19:45"
+      ],
+      "2026-12-24": [
+       "19:15"
       ]
      },
      "versione": "",
@@ -275,10 +426,6 @@
       "21:15"
      ],
      "giorni": {
-      "2026-12-22": [
-       "18:00",
-       "21:15"
-      ],
       "2026-12-23": [
        "18:00",
        "21:15"
@@ -350,14 +497,14 @@
       ]
      },
      "versione": "",
-     "genere": "Fantasy",
+     "genere": "Drammatico, Fantasy",
      "regia": "Ti West",
      "biglietti": "https://www.cinemanzoni.it/movies/scrooge-e-gli-spiriti-del-natale/",
      "interpreti": "Johnny Depp, Andrea Riseborough e Tramell Tillman",
      "durata": 116,
      "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Scrooge_e_gli_spiriti_del_Natale",
-     "paese": "USA"
+     "paese": "USA",
+     "scheda": "https://it.wikipedia.org/wiki/Scrooge_e_gli_spiriti_del_Natale"
     }
    ],
    "auto": true,
