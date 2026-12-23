@@ -517,6 +517,13 @@ prova("riquadro: il nome della via del locale non diventa chi va in scena (Genov
 prova("regola dei nomi: il nome dentro il nome del luogo, o un santo di calendario, non è un sospetto",
       PR.sospetti({"artista": "X", "luogo": "Teatro Diego Fabbri", "descrizione": "Venerdì il teatro Diego Fabbri di Forlì ospita il concerto."}) == []
       and PR.sospetti({"artista": "X", "luogo": "Castello", "descrizione": "Nel giorno di Santo Stefano Carovigno riscopre le sue radici."}) == [])
+# 23/12/2026 (Cobra): le commedie del festival di Trento iniziano con «di Autore», e «sonata di Ravel», «versione di Praz»,
+# «spettacolo di X» nominano l'autore del testo o della musica: non sono chi va in scena (44 sospetti nel giro del 22/12)
+prova("regola dei nomi: «di Autore» a inizio descrizione, «sonata di», «versione di» e «spettacolo di» sono autori",
+      PR.sospetti({"artista": "X", "descrizione": "di Ernesto Paternoster Il tema è dei più attuali."}) == []
+      and PR.sospetti({"artista": "X", "descrizione": "di Ben Jonson – versione di Mario Praz Molla dell’azione è l’ORO."}) == []
+      and PR.sospetti({"artista": "X", "descrizione": "Apre la serata la Sonata per violino e violoncello di Maurice Ravel , pagina scarna."}) == []
+      and PR.sospetti({"artista": "X", "descrizione": "Il 9 gennaio lo spettacolo di Barbara Bricca intreccia le storie."}) == [])
 prova("regola dei nomi: fuori da un indirizzo un nome resta un nome",
       PR.chi({"artista": "X", "descrizione": "Stand-up di Daniele Tinti."}) == "Daniele Tinti")
 
