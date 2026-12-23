@@ -1,6 +1,6 @@
 {
- "aggiornato": "2026-12-22",
- "giorno_orari": "2026-12-22",
+ "aggiornato": "2026-12-23",
+ "giorno_orari": "2026-12-23",
  "sale": [
   {
    "id": "c002",
@@ -46,6 +46,8 @@
     {
      "titolo": "Avengers: Doomsday",
      "orari": [
+      "14:40",
+      "17:00",
       "18:00",
       "19:00",
       "19:30",
@@ -55,15 +57,6 @@
       "22:10"
      ],
      "giorni": {
-      "2026-12-22": [
-       "18:00",
-       "19:00",
-       "19:30",
-       "20:30",
-       "21:30",
-       "21:45",
-       "22:10"
-      ],
       "2026-12-23": [
        "14:40",
        "17:00",
@@ -169,6 +162,9 @@
     {
      "titolo": "Dune - Parte tre",
      "orari": [
+      "14:30",
+      "15:15",
+      "17:30",
       "18:15",
       "19:15",
       "19:45",
@@ -176,13 +172,6 @@
       "21:15"
      ],
      "giorni": {
-      "2026-12-22": [
-       "18:15",
-       "19:15",
-       "19:45",
-       "20:40",
-       "21:15"
-      ],
       "2026-12-23": [
        "14:30",
        "15:15",
@@ -245,9 +234,6 @@
       "22:40"
      ],
      "giorni": {
-      "2026-12-22": [
-       "22:40"
-      ],
       "2026-12-23": [
        "22:40"
       ]
@@ -264,7 +250,9 @@
     },
     {
      "titolo": "Hexe - Il regno delle streghe",
-     "orari": [],
+     "orari": [
+      "14:35"
+     ],
      "giorni": {
       "2026-12-23": [
        "14:35"
@@ -287,24 +275,22 @@
       ]
      },
      "versione": "",
-     "genere": "Fantasy, Commedia, Azione",
-     "regia": "Fawn Veerasunthorn e Jason Hand",
+     "genere": "Animazione",
+     "regia": "Jason Hand e Fawn Veerasunthorn",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/FE/5848",
-     "scheda": "https://it.wikipedia.org/wiki/Hexe_-_Il_regno_delle_streghe",
-     "paese": "Stati Uniti",
+     "interpreti": "Mariasole Pollio, Claudia Pandolfi, Isabella Ferrari e Hailee Steinfeld",
+     "paese": "USA",
      "durata": 103,
      "anno": 2026,
-     "interpreti": "Hailee Steinfeld e Rashida Jones"
+     "scheda": "https://it.wikipedia.org/wiki/Hexe_-_Il_regno_delle_streghe"
     },
     {
      "titolo": "Hunger Games - L'alba sulla mietitura",
      "orari": [
+      "16:10",
       "22:15"
      ],
      "giorni": {
-      "2026-12-22": [
-       "22:15"
-      ],
       "2026-12-23": [
        "16:10",
        "22:15"
@@ -335,21 +321,23 @@
     },
     {
      "titolo": "I Swear",
-     "orari": [],
+     "orari": [
+      "14:35"
+     ],
      "giorni": {
       "2026-12-23": [
        "14:35"
       ]
      },
      "versione": "",
-     "genere": "Biografico, Drammatico",
+     "genere": "Drammatico",
      "regia": "Kirk Jones",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/FE/5848",
-     "scheda": "https://it.wikipedia.org/wiki/I_Swear_%28film%29",
-     "interpreti": "Robert Aramayo e Maxine Peake",
-     "paese": "Regno Unito",
+     "interpreti": "Robert Aramayo, Maxine Peake, Shirley Henderson e Peter Mullan",
+     "paese": "Gran Bretagna",
      "durata": 120,
-     "anno": 2025
+     "anno": 2025,
+     "scheda": "https://it.wikipedia.org/wiki/I_Swear_%28film%29"
     },
     {
      "titolo": "Jumanji: Open World",
@@ -364,7 +352,6 @@
        "22:50"
       ],
       "2026-12-26": [
-       "00:15",
        "00:35",
        "10:40",
        "14:45",
@@ -398,7 +385,7 @@
     {
      "titolo": "La notte delle fragole",
      "orari": [
-      "18:15"
+      "16:55"
      ],
      "giorni": {
       "2026-12-23": [
@@ -406,9 +393,6 @@
       ],
       "2026-12-24": [
        "16:55"
-      ],
-      "2026-12-22": [
-       "18:15"
       ]
      },
      "versione": "",
@@ -424,16 +408,14 @@
     {
      "titolo": "Nella gioia e nel dolore",
      "orari": [
-      "18:00",
-      "20:45"
+      "14:00",
+      "17:00",
+      "19:45",
+      "22:30"
      ],
      "giorni": {
-      "2026-12-22": [
-       "18:00",
-       "20:45"
-      ],
       "2026-12-23": [
-       "14:15",
+       "14:00",
        "17:00",
        "19:45",
        "22:30"
@@ -506,7 +488,10 @@
     },
     {
      "titolo": "Scrooge e gli spiriti del Natale",
-     "orari": [],
+     "orari": [
+      "14:20",
+      "17:10"
+     ],
      "giorni": {
       "2026-12-23": [
        "14:20",
@@ -530,18 +515,20 @@
       ]
      },
      "versione": "",
-     "genere": "Fantasy",
+     "genere": "Drammatico, Fantasy",
      "regia": "Ti West",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/FE/5848",
-     "scheda": "https://it.wikipedia.org/wiki/Scrooge_e_gli_spiriti_del_Natale",
-     "interpreti": "Johnny Depp, Andrea Riseborough e Tramell Tillman",
-     "paese": "Regno Unito, Stati Uniti",
+     "interpreti": "Johnny Depp, Ian McKellen, Sam Claflin e Arthur Conti",
+     "paese": "USA",
      "durata": 116,
-     "anno": 2026
+     "anno": 2026,
+     "scheda": "https://it.wikipedia.org/wiki/Scrooge_e_gli_spiriti_del_Natale"
     },
     {
      "titolo": "Se domani non torno",
-     "orari": [],
+     "orari": [
+      "14:15"
+     ],
      "giorni": {
       "2026-12-23": [
        "14:15"
@@ -554,21 +541,19 @@
      "genere": "Drammatico",
      "regia": "Paola Randi",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/FE/5848",
-     "scheda": "https://it.wikipedia.org/wiki/Se_domani_non_torno",
+     "interpreti": "Tommaso Allione, Tecla Bossi, Sabrina Martina e Filippo Timi",
      "paese": "Italia",
      "durata": 107,
      "anno": 2026,
-     "interpreti": "Tommaso Allione, Tecla Bossi, Sabrina Martina e Filippo Timi"
+     "scheda": "https://it.wikipedia.org/wiki/Se_domani_non_torno"
     },
     {
      "titolo": "Succederà questa notte",
      "orari": [
+      "16:40",
       "19:20"
      ],
      "giorni": {
-      "2026-12-22": [
-       "19:20"
-      ],
       "2026-12-23": [
        "16:40",
        "19:20"
@@ -603,9 +588,6 @@
       "22:45"
      ],
      "giorni": {
-      "2026-12-22": [
-       "22:45"
-      ],
       "2026-12-23": [
        "22:45"
       ]
@@ -623,7 +605,8 @@
     {
      "titolo": "Un talento per il crimine",
      "orari": [
-      "18:05"
+      "14:10",
+      "16:30"
      ],
      "giorni": {
       "2026-12-23": [
@@ -639,9 +622,6 @@
       ],
       "2026-12-27": [
        "11:25"
-      ],
-      "2026-12-22": [
-       "18:05"
       ]
      },
      "versione": "",
@@ -685,13 +665,13 @@
       ]
      },
      "versione": "",
-     "genere": "Biografico, Drammatico",
+     "genere": "Drammatico",
      "regia": "Kirk Jones",
-     "scheda": "https://it.wikipedia.org/wiki/I_Swear_%28film%29",
-     "interpreti": "Robert Aramayo e Maxine Peake",
-     "paese": "Regno Unito",
+     "interpreti": "Robert Aramayo, Maxine Peake, Shirley Henderson e Peter Mullan",
+     "paese": "Gran Bretagna",
      "durata": 120,
-     "anno": 2025
+     "anno": 2025,
+     "scheda": "https://it.wikipedia.org/wiki/I_Swear_%28film%29"
     },
     {
      "titolo": "Un talento per il crimine",
@@ -741,10 +721,6 @@
       "21:10"
      ],
      "giorni": {
-      "2026-12-22": [
-       "18:15",
-       "21:10"
-      ],
       "2026-12-23": [
        "18:15",
        "21:10"
@@ -813,9 +789,6 @@
       "18:45"
      ],
      "giorni": {
-      "2026-12-22": [
-       "18:45"
-      ],
       "2026-12-23": [
        "18:45"
       ]
@@ -832,10 +805,6 @@
       "21:20"
      ],
      "giorni": {
-      "2026-12-22": [
-       "18:30",
-       "21:20"
-      ],
       "2026-12-23": [
        "18:30",
        "21:20"
@@ -898,9 +867,6 @@
       "19:30"
      ],
      "giorni": {
-      "2026-12-22": [
-       "19:30"
-      ],
       "2026-12-23": [
        "19:30"
       ],
@@ -922,10 +888,6 @@
       "21:00"
      ],
      "giorni": {
-      "2026-12-22": [
-       "18:20",
-       "21:00"
-      ],
       "2026-12-23": [
        "18:20",
        "21:00"
@@ -992,9 +954,6 @@
       "21:30"
      ],
      "giorni": {
-      "2026-12-22": [
-       "21:30"
-      ],
       "2026-12-23": [
        "21:30"
       ],
@@ -1024,27 +983,7 @@
    "tipo": "Sala di comunità",
    "sito": "",
    "fonte": "https://movieplayer.it/cinema/s-spirito_415/",
-   "film": [
-    {
-     "titolo": "Radio Praga - Le onde della libertà",
-     "orari": [
-      "21:00"
-     ],
-     "versione": "",
-     "genere": "Drammatico",
-     "regia": "Jirí Mádl",
-     "interpreti": "Tatiana Pauhofová, Stanislav Majer, Vojtech Kotek e Marika Soposká",
-     "durata": 131,
-     "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Radio_Praga_-_Le_onde_della_libert%C3%A0",
-     "giorni": {
-      "2026-12-22": [
-       "21:00"
-      ]
-     },
-     "paese": "Repubblica Ceca"
-    }
-   ],
+   "film": [],
    "mymovies": "https://www.mymovies.it/cinema/ferrara/6322/"
   },
   {
@@ -1128,12 +1067,6 @@
       "21:30"
      ],
      "giorni": {
-      "2026-12-22": [
-       "18:15",
-       "20:45",
-       "21:15",
-       "21:30"
-      ],
       "2026-12-23": [
        "18:15",
        "20:45",
@@ -1217,10 +1150,6 @@
       "21:00"
      ],
      "giorni": {
-      "2026-12-22": [
-       "18:15",
-       "21:00"
-      ],
       "2026-12-23": [
        "18:15",
        "21:00"
@@ -1260,9 +1189,6 @@
       "21:30"
      ],
      "giorni": {
-      "2026-12-22": [
-       "21:30"
-      ],
       "2026-12-23": [
        "21:30"
       ],
@@ -1296,14 +1222,14 @@
       ]
      },
      "versione": "",
-     "genere": "Fantasy, Commedia, Azione",
-     "regia": "Fawn Veerasunthorn e Jason Hand",
+     "genere": "Animazione",
+     "regia": "Jason Hand e Fawn Veerasunthorn",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/FE/5105",
-     "scheda": "https://it.wikipedia.org/wiki/Hexe_-_Il_regno_delle_streghe",
-     "paese": "Stati Uniti",
+     "interpreti": "Mariasole Pollio, Claudia Pandolfi, Isabella Ferrari e Hailee Steinfeld",
+     "paese": "USA",
      "durata": 103,
      "anno": 2026,
-     "interpreti": "Hailee Steinfeld e Rashida Jones"
+     "scheda": "https://it.wikipedia.org/wiki/Hexe_-_Il_regno_delle_streghe"
     },
     {
      "titolo": "Il re dei re - La più grande storia mai raccontata",
@@ -1315,9 +1241,6 @@
        "18:30"
       ],
       "2026-12-24": [
-       "18:30"
-      ],
-      "2026-12-22": [
        "18:30"
       ]
      },
@@ -1369,9 +1292,6 @@
       "19:30"
      ],
      "giorni": {
-      "2026-12-22": [
-       "19:30"
-      ],
       "2026-12-23": [
        "19:30"
       ],
@@ -1396,10 +1316,6 @@
       "21:00"
      ],
      "giorni": {
-      "2026-12-22": [
-       "18:15",
-       "21:00"
-      ],
       "2026-12-23": [
        "18:15",
        "21:00"
@@ -1471,9 +1387,6 @@
       "19:30"
      ],
      "giorni": {
-      "2026-12-22": [
-       "19:30"
-      ],
       "2026-12-23": [
        "19:30"
       ],
@@ -1503,27 +1416,7 @@
    "tipo": "Arena",
    "sito": "",
    "fonte": "https://movieplayer.it/cinema/cinema-teatro-arena_408/",
-   "film": [
-    {
-     "titolo": "Succederà questa notte",
-     "orari": [
-      "21:00"
-     ],
-     "versione": "",
-     "genere": "Drammatico",
-     "regia": "Nanni Moretti",
-     "interpreti": "Louis Garrel, Jasmine Trinca e Angela Finocchiaro",
-     "durata": 103,
-     "anno": 2026,
-     "giorni": {
-      "2026-12-22": [
-       "21:00"
-      ]
-     },
-     "paese": "Italia",
-     "scheda": "https://it.wikipedia.org/wiki/Succeder%C3%A0_questa_notte"
-    }
-   ]
+   "film": []
   },
   {
    "id": "c013",
@@ -1581,11 +1474,6 @@
       "21:15"
      ],
      "giorni": {
-      "2026-12-22": [
-       "18:15",
-       "20:45",
-       "21:15"
-      ],
       "2026-12-23": [
        "18:15",
        "20:45",
@@ -1640,11 +1528,11 @@
      "genere": "Commedia",
      "regia": "Luca Miniero",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/FE/5106",
-     "scheda": "https://it.wikipedia.org/wiki/Bentornati_al_Sud",
-     "paese": "Italia",
+     "interpreti": "Claudio Bisio, Valentina Lodovini e Alessandro Siani",
      "durata": 90,
      "anno": 2026,
-     "interpreti": "Claudio Bisio, Valentina Lodovini e Alessandro Siani"
+     "scheda": "https://it.wikipedia.org/wiki/Bentornati_al_Sud",
+     "paese": "Italia"
     },
     {
      "titolo": "Cat Sitter",
@@ -1652,9 +1540,6 @@
       "18:45"
      ],
      "giorni": {
-      "2026-12-22": [
-       "18:45"
-      ],
       "2026-12-23": [
        "18:45"
       ]
@@ -1671,10 +1556,6 @@
       "21:00"
      ],
      "giorni": {
-      "2026-12-22": [
-       "18:15",
-       "21:00"
-      ],
       "2026-12-23": [
        "18:15",
        "21:00"
@@ -1710,9 +1591,6 @@
       "21:30"
      ],
      "giorni": {
-      "2026-12-22": [
-       "21:30"
-      ],
       "2026-12-23": [
        "21:30"
       ],
@@ -1742,14 +1620,14 @@
       ]
      },
      "versione": "",
-     "genere": "Fantasy, Commedia, Azione",
+     "genere": "Animazione",
      "regia": "Fawn Veerasunthorn e Jason Hand",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/FE/5106",
-     "scheda": "https://it.wikipedia.org/wiki/Hexe_-_Il_regno_delle_streghe",
-     "paese": "Stati Uniti",
+     "interpreti": "Hailee Steinfeld e Rashida Jones",
      "durata": 103,
      "anno": 2026,
-     "interpreti": "Hailee Steinfeld e Rashida Jones"
+     "paese": "USA",
+     "scheda": "https://it.wikipedia.org/wiki/Hexe_-_Il_regno_delle_streghe"
     },
     {
      "titolo": "Il re dei re - La più grande storia mai raccontata",
@@ -1761,9 +1639,6 @@
        "18:30"
       ],
       "2026-12-24": [
-       "18:30"
-      ],
-      "2026-12-22": [
        "18:30"
       ]
      },
@@ -1797,11 +1672,11 @@
      "genere": "Avventura, Commedia",
      "regia": "Jake Kasdan",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/FE/5106",
-     "scheda": "https://it.wikipedia.org/wiki/Jumanji%3A_Open_World",
      "interpreti": "Jack Black e Kevin Hart",
-     "paese": "Stati Uniti",
      "durata": 121,
-     "anno": 2026
+     "anno": 2026,
+     "scheda": "https://it.wikipedia.org/wiki/Jumanji%3A_Open_World",
+     "paese": "Stati Uniti"
     },
     {
      "titolo": "La notte delle fragole",
@@ -1809,9 +1684,6 @@
       "19:30"
      ],
      "giorni": {
-      "2026-12-22": [
-       "19:30"
-      ],
       "2026-12-23": [
        "19:30"
       ],
@@ -1836,10 +1708,6 @@
       "21:00"
      ],
      "giorni": {
-      "2026-12-22": [
-       "18:15",
-       "21:00"
-      ],
       "2026-12-23": [
        "18:15",
        "21:00"
@@ -1889,9 +1757,9 @@
      "genere": "",
      "regia": "Riccardo Milani",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/FE/5106",
+     "anno": 2026,
      "scheda": "https://it.wikipedia.org/wiki/Salute%21_%28film%29",
-     "paese": "Italia",
-     "anno": 2026
+     "paese": "Italia"
     },
     {
      "titolo": "Scrooge e gli spiriti del Natale",
@@ -1899,9 +1767,6 @@
       "21:30"
      ],
      "giorni": {
-      "2026-12-22": [
-       "21:30"
-      ],
       "2026-12-23": [
        "21:30"
       ],
@@ -1910,14 +1775,14 @@
       ]
      },
      "versione": "",
-     "genere": "Fantasy",
+     "genere": "Drammatico, Fantasy",
      "regia": "Ti West",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/FE/5106",
      "interpreti": "Johnny Depp, Andrea Riseborough e Tramell Tillman",
      "durata": 116,
      "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Scrooge_e_gli_spiriti_del_Natale",
-     "paese": "Regno Unito, Stati Uniti"
+     "paese": "USA",
+     "scheda": "https://it.wikipedia.org/wiki/Scrooge_e_gli_spiriti_del_Natale"
     },
     {
      "titolo": "Succederà questa notte",
@@ -1925,9 +1790,6 @@
       "19:30"
      ],
      "giorni": {
-      "2026-12-22": [
-       "19:30"
-      ],
       "2026-12-23": [
        "19:30"
       ],
