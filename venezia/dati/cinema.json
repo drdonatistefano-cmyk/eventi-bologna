@@ -1534,7 +1534,7 @@
        "23:30"
       ]
      },
-     "versione": "Versione originale (solo ore 11:30, 11:40, 13:00, 16:40, 16:50, 20:40)",
+     "versione": "Versione originale (solo ore 11:30, 13:00, 16:40, 16:50, 20:40)",
      "genere": "Azione, Fantascienza",
      "regia": "Joe Russo e Anthony Russo",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/VE/5100",
@@ -1662,7 +1662,7 @@
        "21:40"
       ]
      },
-     "versione": "Versione originale (solo ore 10:30, 11:20, 12:40, 22:45)",
+     "versione": "Versione originale (solo ore 10:30, 12:40, 22:45)",
      "genere": "Azione, Drammatico, Fantascienza",
      "regia": "Denis Villeneuve",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/VE/5100",
@@ -1697,10 +1697,6 @@
       "13:50"
      ],
      "giorni": {
-      "2026-12-23": [
-       "11:30",
-       "13:50"
-      ],
       "2026-12-24": [
        "15:20"
       ],
@@ -1714,6 +1710,10 @@
       "2026-12-27": [
        "11:10",
        "14:10"
+      ],
+      "2026-12-23": [
+       "11:30",
+       "13:50"
       ]
      },
      "versione": "",
@@ -1725,25 +1725,6 @@
      "anno": 2026,
      "scheda": "https://it.wikipedia.org/wiki/Hexe_-_Il_regno_delle_streghe",
      "paese": "USA"
-    },
-    {
-     "titolo": "Il re dei re - La più grande storia mai raccontata",
-     "orari": [
-      "10:50"
-     ],
-     "giorni": {
-      "2026-12-23": [
-       "10:50"
-      ]
-     },
-     "versione": "",
-     "genere": "Animazione",
-     "regia": "Seong-ho Jang",
-     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/VE/5100",
-     "interpreti": "Pierce Brosnan, Oscar Isaac, Kenneth Branagh e Uma Thurman",
-     "durata": 103,
-     "anno": 2025,
-     "paese": "Corea del sud"
     },
     {
      "titolo": "Jumanji: Open World",
@@ -1891,10 +1872,10 @@
      "regia": "Riccardo Milani",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/VE/5100",
      "interpreti": "Antonio Albanese, Marina Confalone e Leo Gullotta",
+     "durata": 97,
      "anno": 2026,
      "scheda": "https://it.wikipedia.org/wiki/Salute%21_%28film%29",
-     "paese": "Italia",
-     "durata": 97
+     "paese": "Italia"
     },
     {
      "titolo": "Scrooge e gli spiriti del Natale",
@@ -1902,9 +1883,6 @@
       "11:10"
      ],
      "giorni": {
-      "2026-12-23": [
-       "11:10"
-      ],
       "2026-12-24": [
        "11:40",
        "21:10"
@@ -1914,6 +1892,9 @@
       ],
       "2026-12-27": [
        "10:00"
+      ],
+      "2026-12-23": [
+       "11:10"
       ]
      },
      "versione": "",
@@ -1983,6 +1964,25 @@
      "anno": 2026,
      "paese": "Australia",
      "scheda": "https://it.wikipedia.org/wiki/Un_talento_per_il_crimine"
+    },
+    {
+     "titolo": "Il re dei re - La più grande storia mai raccontata",
+     "orari": [
+      "10:50"
+     ],
+     "giorni": {
+      "2026-12-23": [
+       "10:50"
+      ]
+     },
+     "versione": "",
+     "genere": "Animazione",
+     "regia": "Seong-ho Jang",
+     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/VE/5100",
+     "interpreti": "Pierce Brosnan, Oscar Isaac, Kenneth Branagh e Uma Thurman",
+     "durata": 103,
+     "anno": 2025,
+     "paese": "Corea del sud"
     }
    ],
    "auto": true,
@@ -2158,10 +2158,10 @@
      "regia": "Riccardo Milani",
      "biglietti": "https://ticket.cinebot.it/robegano/titolo/12067_salute",
      "interpreti": "Antonio Albanese, Marina Confalone e Leo Gullotta",
+     "durata": 97,
      "anno": 2026,
      "scheda": "https://it.wikipedia.org/wiki/Salute%21_%28film%29",
-     "paese": "Italia",
-     "durata": 97
+     "paese": "Italia"
     }
    ],
    "auto": true

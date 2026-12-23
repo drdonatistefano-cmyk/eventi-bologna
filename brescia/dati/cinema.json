@@ -187,9 +187,6 @@
       "14:30"
      ],
      "giorni": {
-      "2026-12-23": [
-       "14:30"
-      ],
       "2026-12-24": [
        "14:30"
       ],
@@ -201,6 +198,9 @@
       ],
       "2026-12-27": [
        "13:00"
+      ],
+      "2026-12-23": [
+       "14:30"
       ]
      },
      "versione": "",
@@ -212,23 +212,6 @@
      "paese": "Italia",
      "durata": 113,
      "scheda": "https://it.wikipedia.org/wiki/Il_rumore_delle_cose_nuove"
-    },
-    {
-     "titolo": "L’Affaire Marie-Claire",
-     "orari": [
-      "13:00"
-     ],
-     "giorni": {
-      "2026-12-23": [
-       "13:00"
-      ]
-     },
-     "versione": "",
-     "genere": "Drammatico",
-     "regia": "Lauriane Escaffre, Yvo Muller",
-     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/BS/5431",
-     "paese": "Francia",
-     "anno": 2026
     },
     {
      "titolo": "La venere elettrica",
@@ -432,6 +415,23 @@
      "paese": "Regno Unito",
      "durata": 118,
      "scheda": "https://it.wikipedia.org/wiki/Wild_Horse_Nine"
+    },
+    {
+     "titolo": "L’Affaire Marie-Claire",
+     "orari": [
+      "13:00"
+     ],
+     "giorni": {
+      "2026-12-23": [
+       "13:00"
+      ]
+     },
+     "versione": "",
+     "genere": "Drammatico",
+     "regia": "Lauriane Escaffre, Yvo Muller",
+     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/BS/5431",
+     "paese": "Francia",
+     "anno": 2026
     }
    ],
    "auto": true,
@@ -1681,11 +1681,11 @@
       "14:20"
      ],
      "giorni": {
-      "2026-12-23": [
-       "14:20"
-      ],
       "2026-12-24": [
        "16:45"
+      ],
+      "2026-12-23": [
+       "14:20"
       ]
      },
      "versione": "",
@@ -1882,9 +1882,9 @@
      "regia": "Riccardo Milani",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/BS/5059",
      "interpreti": "Antonio Albanese, Marina Confalone e Leo Gullotta",
+     "durata": 97,
      "anno": 2026,
      "paese": "Italia",
-     "durata": 97,
      "scheda": "https://it.wikipedia.org/wiki/Salute%21_%28film%29"
     },
     {
@@ -1935,11 +1935,11 @@
       "14:20"
      ],
      "giorni": {
-      "2026-12-23": [
-       "14:20"
-      ],
       "2026-12-24": [
        "14:45"
+      ],
+      "2026-12-23": [
+       "14:20"
       ]
      },
      "versione": "",
@@ -2407,9 +2407,9 @@
      "regia": "Riccardo Milani",
      "biglietti": "https://www.cipiesse-bs.it/luogo/cellatica-auditorium-palazzo-della-cultura/",
      "interpreti": "Antonio Albanese, Marina Confalone e Leo Gullotta",
+     "durata": 97,
      "anno": 2026,
      "paese": "Italia",
-     "durata": 97,
      "scheda": "https://it.wikipedia.org/wiki/Salute%21_%28film%29"
     }
    ],
@@ -3105,9 +3105,9 @@
      "regia": "Riccardo Milani",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/BS/5517",
      "interpreti": "Antonio Albanese, Marina Confalone e Leo Gullotta",
+     "durata": 97,
      "anno": 2026,
      "paese": "Italia",
-     "durata": 97,
      "scheda": "https://it.wikipedia.org/wiki/Salute%21_%28film%29"
     },
     {
@@ -3309,9 +3309,9 @@
      "regia": "Riccardo Milani",
      "biglietti": "https://www.cipiesse-bs.it/luogo/teatro-ctm/",
      "interpreti": "Antonio Albanese, Marina Confalone e Leo Gullotta",
+     "durata": 97,
      "anno": 2026,
      "paese": "Italia",
-     "durata": 97,
      "scheda": "https://it.wikipedia.org/wiki/Salute%21_%28film%29"
     }
    ],
@@ -3367,6 +3367,51 @@
    "fonte": "https://movieplayer.it/cinema/cinema-teatro-cristal_257/",
    "cinemap": "https://www.cinemap.it/salo/cinema/cristal-salo",
    "film": [
+    {
+     "titolo": "Dune - Parte tre",
+     "orari": [],
+     "giorni": {
+      "2026-12-25": [
+       "21:15"
+      ]
+     },
+     "versione": "",
+     "genere": "Azione, Drammatico, Fantascienza",
+     "regia": "Denis Villeneuve",
+     "biglietti": "https://www.cinemacristal.it/",
+     "interpreti": "Timothée Chalamet, Zendaya, Jason Momoa e Florence Pugh",
+     "paese": "USA",
+     "durata": 150,
+     "anno": 2026,
+     "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre"
+    },
+    {
+     "titolo": "Salute!",
+     "orari": [],
+     "giorni": {
+      "2026-12-25": [
+       "15:30",
+       "21:15"
+      ],
+      "2026-12-26": [
+       "15:30",
+       "21:15"
+      ],
+      "2026-12-27": [
+       "15:30",
+       "21:15"
+      ]
+     },
+     "versione": "",
+     "genere": "Commedia",
+     "regia": "Riccardo Milani",
+     "biglietti": "https://www.cinemacristal.it/",
+     "interpreti": "Antonio Albanese, Virginia Raffaele, Francesco Paolantoni e Biagio Izzo",
+     "paese": "Italia",
+     "durata": 97,
+     "anno": 2026,
+     "scheda": "https://it.wikipedia.org/wiki/Salute%21_%28film%29"
+    },
     {
      "titolo": "Wild Horse Nine",
      "orari": [
@@ -3483,7 +3528,7 @@
      "durata": 107,
      "anno": 2026,
      "scheda": "https://it.wikipedia.org/wiki/Il_gatto_col_cappello_%28film%29",
-     "paese": "USA"
+     "paese": "Stati Uniti"
     },
     {
      "titolo": "Jumanji: Open World",
@@ -3550,9 +3595,9 @@
      "regia": "Riccardo Milani",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/BS/5212",
      "interpreti": "Antonio Albanese, Marina Confalone e Leo Gullotta",
+     "durata": 97,
      "anno": 2026,
      "paese": "Italia",
-     "durata": 97,
      "scheda": "https://it.wikipedia.org/wiki/Salute%21_%28film%29"
     },
     {

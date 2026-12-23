@@ -606,7 +606,8 @@
      "orari": [],
      "giorni": {
       "2026-12-25": [
-       "18:00"
+       "18:00",
+       "21:00"
       ],
       "2026-12-26": [
        "15:30",
@@ -1365,26 +1366,64 @@
    "cinemap": "https://www.cinemap.it/verona/cinema/david-verona",
    "film": [
     {
-     "titolo": "Se domani non torno",
-     "orari": [
-      "15:30",
-      "18:00"
-     ],
+     "titolo": "Il re dei re - La più grande storia mai raccontata",
+     "orari": [],
      "giorni": {
-      "2026-12-20": [
+      "2026-12-25": [
+       "18:00"
+      ],
+      "2026-12-26": [
        "15:30",
+       "18:00"
+      ],
+      "2026-12-27": [
+       "15:30"
+      ]
+     },
+     "versione": "",
+     "genere": "Animazione",
+     "regia": "Seong-ho Jang",
+     "biglietti": "https://www.liveticket.it/evento.aspx?Id=725154",
+     "anno": 2025,
+     "paese": "Corea del sud",
+     "durata": 103,
+     "interpreti": "Pierce Brosnan, Oscar Isaac, Kenneth Branagh e Uma Thurman"
+    },
+    {
+     "titolo": "La notte delle fragole",
+     "orari": [],
+     "giorni": {
+      "2026-12-26": [
+       "21:00"
+      ]
+     },
+     "versione": "",
+     "genere": "Commedia",
+     "regia": "Alessandro Genovesi",
+     "biglietti": "https://www.liveticket.it/evento.aspx?Id=725158",
+     "scheda": "https://it.wikipedia.org/wiki/La_notte_delle_fragole",
+     "interpreti": "Salvatore Ficarra, Valentino Picone e Anna Foglietta",
+     "paese": "Italia",
+     "durata": 91,
+     "anno": 2026
+    },
+    {
+     "titolo": "Ti presento i Fotter",
+     "orari": [],
+     "giorni": {
+      "2026-12-27": [
        "18:00"
       ]
      },
      "versione": "",
-     "genere": "Drammatico",
-     "regia": "Paola Randi",
-     "biglietti": "https://www.liveticket.it/evento.aspx?Id=722134",
-     "interpreti": "Tommaso Allione, Tecla Bossi, Sabrina Martina e Filippo Timi",
-     "durata": 107,
-     "anno": 2026,
-     "paese": "Italia",
-     "scheda": "https://it.wikipedia.org/wiki/Se_domani_non_torno"
+     "genere": "Commedia",
+     "regia": "John Hamburg",
+     "biglietti": "https://www.liveticket.it/evento.aspx?Id=725161",
+     "scheda": "https://it.wikipedia.org/wiki/Ti_presento_i_Fotter",
+     "interpreti": "Robert De Niro, Ben Stiller e Teri Polo",
+     "paese": "Stati Uniti",
+     "durata": 105,
+     "anno": 2026
     }
    ],
    "auto": true
@@ -1547,10 +1586,10 @@
      "regia": "Riccardo Milani",
      "biglietti": "https://www.cinemateatrocaprino.it/product/salute/",
      "interpreti": "Antonio Albanese, Marina Confalone e Leo Gullotta",
+     "durata": 97,
      "anno": 2026,
      "scheda": "https://it.wikipedia.org/wiki/Salute%21_%28film%29",
-     "paese": "Italia",
-     "durata": 97
+     "paese": "Italia"
     }
    ],
    "auto": true,
@@ -1809,7 +1848,7 @@
        "22:50"
       ]
      },
-     "versione": "Versione originale (solo ore 11:40, 20:40)",
+     "versione": "Versione originale (solo ore 20:40)",
      "genere": "Azione, Fantascienza",
      "regia": "Anthony Russo e Joe Russo",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/VR/5116",
@@ -1854,6 +1893,7 @@
        "17:10",
        "18:50",
        "20:00",
+       "21:40",
        "22:40",
        "23:59"
       ]
@@ -1935,7 +1975,7 @@
        "21:40"
       ]
      },
-     "versione": "Versione originale (solo ore 11:20)",
+     "versione": "",
      "genere": "Azione, Drammatico, Fantascienza",
      "regia": "Denis Villeneuve",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/VR/5116",
@@ -2000,26 +2040,6 @@
      "scheda": "https://it.wikipedia.org/wiki/Hexe_-_Il_regno_delle_streghe",
      "paese": "USA",
      "durata": 103
-    },
-    {
-     "titolo": "Hunger Games - L'alba sulla mietitura",
-     "orari": [
-      "12:00"
-     ],
-     "giorni": {
-      "2026-12-23": [
-       "12:00"
-      ]
-     },
-     "versione": "",
-     "genere": "Azione, Avventura, Fantastico",
-     "regia": "Francis Lawrence",
-     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/VR/5116",
-     "interpreti": "Joseph Zada, Mckenna Grace e Ralph Fiennes",
-     "durata": 158,
-     "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Hunger_Games_-_L%27alba_sulla_mietitura",
-     "paese": "USA"
     },
     {
      "titolo": "Jumanji: Open World",
@@ -2190,6 +2210,26 @@
      "anno": 2026,
      "paese": "Italia",
      "scheda": "https://it.wikipedia.org/wiki/Succeder%C3%A0_questa_notte"
+    },
+    {
+     "titolo": "Hunger Games - L'alba sulla mietitura",
+     "orari": [
+      "12:00"
+     ],
+     "giorni": {
+      "2026-12-23": [
+       "12:00"
+      ]
+     },
+     "versione": "",
+     "genere": "Azione, Avventura, Fantastico",
+     "regia": "Francis Lawrence",
+     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/VR/5116",
+     "interpreti": "Joseph Zada, Mckenna Grace e Ralph Fiennes",
+     "durata": 158,
+     "anno": 2026,
+     "scheda": "https://it.wikipedia.org/wiki/Hunger_Games_-_L%27alba_sulla_mietitura",
+     "paese": "USA"
     }
    ],
    "auto": true,
@@ -2275,10 +2315,10 @@
      "regia": "Riccardo Milani",
      "biglietti": "https://www.virtuscinema.it/film/2026/00/61r/",
      "interpreti": "Antonio Albanese, Marina Confalone e Leo Gullotta",
+     "durata": 97,
      "anno": 2026,
      "scheda": "https://it.wikipedia.org/wiki/Salute%21_%28film%29",
-     "paese": "Italia",
-     "durata": 97
+     "paese": "Italia"
     }
    ],
    "auto": true
@@ -2398,7 +2438,7 @@
      "versione": "Versione originale (solo ore 11:15, 14:40)",
      "genere": "Azione, Fantascienza",
      "regia": "Anthony Russo e Joe Russo",
-     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1023/HO00003467/52840",
+     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1023/HO00003467/53206",
      "interpreti": "Robert Downey Jr., Pedro Pascal, Chris Hemsworth e Vanessa Kirby",
      "paese": "USA",
      "durata": 150,
@@ -2486,7 +2526,7 @@
      "versione": "",
      "genere": "Azione, Drammatico, Fantascienza",
      "regia": "Denis Villeneuve",
-     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1023/HO00003598/53205",
+     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1023/HO00003598/52859",
      "interpreti": "Timothée Chalamet, Zendaya, Jason Momoa e Florence Pugh",
      "paese": "USA",
      "durata": 150,
@@ -2499,9 +2539,6 @@
       "12:10"
      ],
      "giorni": {
-      "2026-12-23": [
-       "12:10"
-      ],
       "2026-12-24": [
        "11:30",
        "14:20"
@@ -2516,12 +2553,15 @@
       "2026-12-27": [
        "10:20",
        "14:45"
+      ],
+      "2026-12-23": [
+       "12:10"
       ]
      },
      "versione": "",
      "genere": "Fantasy, Commedia, Azione",
      "regia": "Fawn Veerasunthorn e Jason Hand",
-     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1023/HO00003604/53180",
+     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1023/HO00003604/53409",
      "scheda": "https://it.wikipedia.org/wiki/Hexe_-_Il_regno_delle_streghe",
      "paese": "Stati Uniti",
      "durata": 103,
@@ -2620,7 +2660,7 @@
      "versione": "",
      "genere": "Drammatico",
      "regia": "Ferzan Ozpetek",
-     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1023/HO00003592/53267",
+     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1023/HO00003592/53181",
      "interpreti": "Vanessa Scalera, Sabrina Ferilli, Luca Argentero e Miguel Ángel Silvestre",
      "paese": "Italia",
      "durata": 136,
@@ -2681,17 +2721,17 @@
       "12:30"
      ],
      "giorni": {
-      "2026-12-23": [
-       "12:30"
-      ],
       "2026-12-24": [
        "12:15"
+      ],
+      "2026-12-23": [
+       "12:30"
       ]
      },
      "versione": "",
      "genere": "Drammatico",
      "regia": "Nanni Moretti",
-     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1023/HO00003495/53357",
+     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1023/HO00003495/53410",
      "interpreti": "Louis Garrel, Jasmine Trinca, Hippolyte Girardot e Angela Finocchiaro",
      "paese": "Italia",
      "durata": 103,

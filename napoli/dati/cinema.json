@@ -13,24 +13,6 @@
    "mymovies": "https://www.mymovies.it/cinema/napoli/24531/",
    "film": [
     {
-     "titolo": "165 Mineurs",
-     "orari": [
-      "10:45"
-     ],
-     "giorni": {
-      "2026-12-23": [
-       "10:45"
-      ]
-     },
-     "versione": "",
-     "genere": "Drammatico",
-     "regia": "Fulvio Wetzl",
-     "biglietti": "https://casacinema.18tickets.it/film/118352",
-     "interpreti": "Franco Nero, Valeria Vaiano, Antonino Iuorio e Cosimo Fusco",
-     "durata": 165,
-     "anno": 2026
-    },
-    {
      "titolo": "Club Kid",
      "orari": [],
      "giorni": {
@@ -306,6 +288,24 @@
      "anno": 2026,
      "paese": "Australia",
      "scheda": "https://it.wikipedia.org/wiki/Un_talento_per_il_crimine"
+    },
+    {
+     "titolo": "165 Mineurs",
+     "orari": [
+      "10:45"
+     ],
+     "giorni": {
+      "2026-12-23": [
+       "10:45"
+      ]
+     },
+     "versione": "",
+     "genere": "Drammatico",
+     "regia": "Fulvio Wetzl",
+     "biglietti": "https://casacinema.18tickets.it/film/118352",
+     "interpreti": "Franco Nero, Valeria Vaiano, Antonino Iuorio e Cosimo Fusco",
+     "durata": 165,
+     "anno": 2026
     }
    ],
    "auto": true,
@@ -447,8 +447,10 @@
        "18:00",
        "18:45",
        "19:00",
+       "20:15",
        "21:00",
-       "21:15"
+       "21:15",
+       "22:30"
       ],
       "2026-12-26": [
        "15:45",
@@ -456,17 +458,22 @@
        "17:45",
        "18:45",
        "19:30",
+       "20:15",
        "21:00",
-       "21:45"
+       "21:45",
+       "22:30"
       ],
       "2026-12-27": [
        "15:45",
        "16:30",
        "17:45",
+       "18:00",
        "18:45",
        "19:30",
+       "20:15",
        "21:00",
-       "21:45"
+       "21:45",
+       "22:30"
       ]
      },
      "versione": "",
@@ -866,7 +873,7 @@
      "versione": "",
      "genere": "Commedia",
      "regia": "Luca Miniero",
-     "biglietti": "https://modernissimo.andromeda.andromedacinema.it/film/99023",
+     "biglietti": "https://modernissimo.andromeda.18tickets.it/film/99023",
      "scheda": "https://it.wikipedia.org/wiki/Bentornati_al_Sud",
      "paese": "Italia",
      "durata": 90,
@@ -902,7 +909,7 @@
      "versione": "Versione originale (solo ore 11:30)",
      "genere": "Azione, Drammatico, Fantascienza",
      "regia": "Denis Villeneuve",
-     "biglietti": "https://modernissimo.andromeda.andromedacinema.it/film/99650",
+     "biglietti": "https://modernissimo.andromeda.18tickets.it/film/99650",
      "interpreti": "Jason Momoa, Timothée Chalamet e Anya Taylor-Joy",
      "durata": 150,
      "anno": 2026,
@@ -980,7 +987,7 @@
      "versione": "",
      "genere": "",
      "regia": "",
-     "biglietti": "https://modernissimo.andromeda.andromedacinema.it/film/100772"
+     "biglietti": "https://modernissimo.andromeda.18tickets.it/film/100772"
     },
     {
      "titolo": "Nella gioia e nel dolore",
@@ -1007,7 +1014,7 @@
      "versione": "",
      "genere": "Drammatico",
      "regia": "Ferzan Ozpetek",
-     "biglietti": "https://modernissimo.andromeda.andromedacinema.it/film/98759",
+     "biglietti": "https://modernissimo.andromeda.18tickets.it/film/98759",
      "interpreti": "Vanessa Scalera, Sabrina Ferilli, Luca Argentero e Miguel Ángel Silvestre",
      "paese": "Italia",
      "durata": 136,
@@ -1253,7 +1260,7 @@
      "versione": "",
      "genere": "Commedia",
      "regia": "Luca Miniero",
-     "biglietti": "https://plaza.plazanapoli.18tickets.it/film/109898",
+     "biglietti": "https://plaza.plazanapoli.multisalaplaza.it/film/109898",
      "scheda": "https://it.wikipedia.org/wiki/Bentornati_al_Sud",
      "paese": "Italia",
      "durata": 90,
@@ -1284,7 +1291,7 @@
      "versione": "",
      "genere": "Azione, Drammatico, Fantascienza",
      "regia": "Denis Villeneuve",
-     "biglietti": "https://plaza.plazanapoli.18tickets.it/film/109337",
+     "biglietti": "https://plaza.plazanapoli.multisalaplaza.it/film/109337",
      "interpreti": "Jason Momoa, Timothée Chalamet e Anya Taylor-Joy",
      "durata": 150,
      "anno": 2026,
@@ -1304,7 +1311,7 @@
      "versione": "",
      "genere": "Drammatico",
      "regia": "Kirk Jones",
-     "biglietti": "https://plaza.plazanapoli.18tickets.it/film/109271",
+     "biglietti": "https://plaza.plazanapoli.multisalaplaza.it/film/109271",
      "interpreti": "Robert Aramayo, Peter Mullan e Maxine Peake",
      "durata": 120,
      "anno": 2026,
@@ -1326,7 +1333,7 @@
      "versione": "",
      "genere": "Drammatico",
      "regia": "Edoardo De Angelis",
-     "biglietti": "https://plaza.plazanapoli.18tickets.it/film/100526",
+     "biglietti": "https://plaza.plazanapoli.multisalaplaza.it/film/100526",
      "interpreti": "Vanessa Scalera, Lino Musella e Elena Radonicich",
      "durata": 93,
      "anno": 2026,
@@ -1350,7 +1357,7 @@
      "versione": "",
      "genere": "Drammatico",
      "regia": "Ferzan Ozpetek",
-     "biglietti": "https://plaza.plazanapoli.18tickets.it/film/109865",
+     "biglietti": "https://plaza.plazanapoli.multisalaplaza.it/film/109865",
      "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero",
      "anno": 2026,
      "paese": "Italia",
@@ -1379,7 +1386,7 @@
      "versione": "",
      "genere": "Commedia",
      "regia": "Riccardo Milani",
-     "biglietti": "https://plaza.plazanapoli.18tickets.it/film/111086",
+     "biglietti": "https://plaza.plazanapoli.multisalaplaza.it/film/111086",
      "scheda": "https://it.wikipedia.org/wiki/Salute%21_%28film%29",
      "paese": "Italia",
      "anno": 2026,
@@ -1489,6 +1496,8 @@
        "18:50",
        "20:15",
        "21:00",
+       "21:10",
+       "23:30",
        "23:40"
       ],
       "2026-12-26": [
@@ -1506,6 +1515,7 @@
       ],
       "2026-12-27": [
        "10:20",
+       "11:10",
        "11:50",
        "12:00",
        "13:50",
@@ -1519,10 +1529,10 @@
        "22:20"
       ]
      },
-     "versione": "Versione originale (solo ore 11:50, 14:10, 15:20, 17:20, 19:00)",
+     "versione": "Versione originale (solo ore 11:50, 15:20, 17:20, 19:00)",
      "genere": "Azione, Fantascienza",
      "regia": "Anthony Russo e Joe Russo",
-     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1019/HO00003467/89592",
+     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1019/HO00003467/93087",
      "interpreti": "Robert Downey Jr., Pedro Pascal e Chris Hemsworth",
      "anno": 2026,
      "paese": "USA",
@@ -1664,7 +1674,7 @@
      "versione": "",
      "genere": "Azione, Drammatico, Fantascienza",
      "regia": "Denis Villeneuve",
-     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1019/HO00003598/90441",
+     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1019/HO00003598/90452",
      "interpreti": "Jason Momoa, Timothée Chalamet e Anya Taylor-Joy",
      "durata": 150,
      "anno": 2026,
@@ -1677,28 +1687,30 @@
       "11:20"
      ],
      "giorni": {
-      "2026-12-23": [
-       "11:20"
-      ],
       "2026-12-24": [
        "11:10",
        "15:10",
        "17:50"
       ],
       "2026-12-25": [
+       "11:50",
        "12:05"
       ],
       "2026-12-26": [
        "11:50"
       ],
       "2026-12-27": [
-       "10:00"
+       "10:00",
+       "11:00"
+      ],
+      "2026-12-23": [
+       "11:20"
       ]
      },
      "versione": "",
      "genere": "Animazione",
      "regia": "Jason Hand e Josie Trinidad",
-     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1019/HO00003604/93114",
+     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1019/HO00003604/93193",
      "interpreti": "Hailee Steinfeld e Rashida Jones",
      "anno": 2026,
      "paese": "USA",
@@ -1740,6 +1752,7 @@
       ],
       "2026-12-26": [
        "10:10",
+       "10:20",
        "11:10",
        "15:30",
        "15:35",
@@ -1787,7 +1800,7 @@
      "versione": "",
      "genere": "Commedia",
      "regia": "Alessandro Genovesi",
-     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1019/HO00003833/93075",
+     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1019/HO00003833/93080",
      "interpreti": "Vittoria Puccini, Anna Foglietta e Salvatore Ficarra",
      "durata": 92,
      "anno": 2026,
@@ -1818,11 +1831,13 @@
       ],
       "2026-12-25": [
        "13:40",
+       "15:10",
        "17:40",
        "20:40"
       ],
       "2026-12-26": [
        "13:30",
+       "13:40",
        "17:40",
        "20:50"
       ],
@@ -1835,7 +1850,7 @@
      "versione": "",
      "genere": "Drammatico",
      "regia": "Ferzan Ozpetek",
-     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1019/HO00003592/93078",
+     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1019/HO00003592/93079",
      "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero",
      "anno": 2026,
      "paese": "Italia",
@@ -1846,7 +1861,8 @@
      "orari": [],
      "giorni": {
       "2026-12-27": [
-       "10:30"
+       "10:30",
+       "11:20"
       ]
      },
      "versione": "",
@@ -1865,6 +1881,7 @@
      "giorni": {
       "2026-12-25": [
        "11:00",
+       "12:30",
        "14:30",
        "16:20",
        "17:30",
@@ -1881,6 +1898,7 @@
       "2026-12-27": [
        "00:20",
        "13:50",
+       "15:10",
        "17:30",
        "20:00"
       ]
@@ -1912,6 +1930,7 @@
        "18:20"
       ],
       "2026-12-25": [
+       "14:50",
        "15:00"
       ],
       "2026-12-26": [
@@ -1924,7 +1943,7 @@
      "versione": "",
      "genere": "Drammatico",
      "regia": "Nanni Moretti",
-     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1019/HO00003495/93110",
+     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1019/HO00003495/93100",
      "interpreti": "Louis Garrel, Jasmine Trinca e Angela Finocchiaro",
      "durata": 103,
      "anno": 2026,
@@ -2526,7 +2545,7 @@
      "versione": "",
      "genere": "Drammatico",
      "regia": "Nanni Moretti",
-     "biglietti": "https://happy.andromeda.18tickets.it/film/95624",
+     "biglietti": "https://happy.andromeda.andromedacinema.it/film/95624",
      "interpreti": "Louis Garrel, Jasmine Trinca e Angela Finocchiaro",
      "durata": 103,
      "anno": 2026,
@@ -3107,10 +3126,11 @@
      "genere": "Commedia",
      "regia": "Riccardo Milani",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/NA/5089",
+     "interpreti": "Antonio Albanese, Marina Confalone e Leo Gullotta",
      "anno": 2026,
      "scheda": "https://it.wikipedia.org/wiki/Salute%21_%28film%29",
      "paese": "Italia",
-     "interpreti": "Antonio Albanese, Marina Confalone e Leo Gullotta"
+     "durata": 97
     }
    ],
    "auto": true,
@@ -3473,7 +3493,7 @@
      "versione": "Versione originale (solo ore 11:00, 18:20)",
      "genere": "Azione, Fantascienza",
      "regia": "Anthony Russo e Joe Russo",
-     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1033/HO00003467/59388",
+     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1033/HO00003467/59369",
      "interpreti": "Robert Downey Jr., Pedro Pascal e Chris Hemsworth",
      "anno": 2026,
      "paese": "USA",
@@ -3607,9 +3627,6 @@
       "11:35"
      ],
      "giorni": {
-      "2026-12-23": [
-       "11:35"
-      ],
       "2026-12-24": [
        "11:35"
       ],
@@ -3621,12 +3638,15 @@
       ],
       "2026-12-27": [
        "10:00"
+      ],
+      "2026-12-23": [
+       "11:35"
       ]
      },
      "versione": "",
      "genere": "Animazione",
      "regia": "Jason Hand e Josie Trinidad",
-     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1033/HO00003604/62191",
+     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1033/HO00003604/62313",
      "interpreti": "Hailee Steinfeld e Rashida Jones",
      "anno": 2026,
      "paese": "USA",
@@ -3699,22 +3719,22 @@
       "23:40"
      ],
      "giorni": {
+      "2026-12-24": [
+       "11:35",
+       "12:50",
+       "19:25"
+      ],
       "2026-12-23": [
        "11:05",
        "11:35",
        "13:00",
        "23:40"
-      ],
-      "2026-12-24": [
-       "11:35",
-       "12:50",
-       "19:25"
       ]
      },
      "versione": "",
      "genere": "Commedia",
      "regia": "Alessandro Genovesi",
-     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1033/HO00003833/62188",
+     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1033/HO00003833/62322",
      "interpreti": "Vittoria Puccini, Anna Foglietta e Salvatore Ficarra",
      "durata": 92,
      "anno": 2026,
@@ -3760,7 +3780,7 @@
      "versione": "",
      "genere": "Drammatico",
      "regia": "Ferzan Ozpetek",
-     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1033/HO00003592/62204",
+     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1033/HO00003592/62205",
      "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero",
      "anno": 2026,
      "paese": "Italia",
@@ -3839,7 +3859,7 @@
      "versione": "",
      "genere": "Drammatico",
      "regia": "Nanni Moretti",
-     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1033/HO00003495/62214",
+     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1033/HO00003495/62218",
      "interpreti": "Louis Garrel, Jasmine Trinca e Angela Finocchiaro",
      "durata": 103,
      "anno": 2026,
@@ -3883,6 +3903,18 @@
        "19:30",
        "21:10",
        "22:15"
+      ],
+      "2026-12-25": [
+       "18:30",
+       "21:15"
+      ],
+      "2026-12-26": [
+       "18:30",
+       "21:15"
+      ],
+      "2026-12-27": [
+       "18:30",
+       "21:15"
       ]
      },
      "versione": "",
@@ -3977,17 +4009,20 @@
       "2026-12-25": [
        "16:30",
        "18:30",
-       "20:30"
+       "20:30",
+       "22:30"
       ],
       "2026-12-26": [
        "16:30",
        "18:30",
-       "20:30"
+       "20:30",
+       "22:30"
       ],
       "2026-12-27": [
        "16:30",
        "18:30",
-       "20:30"
+       "20:30",
+       "22:30"
       ]
      },
      "versione": "",
@@ -4222,10 +4257,10 @@
      "regia": "Riccardo Milani",
      "biglietti": "https://cinema.nexuspompeii.it/prenota/?pid=18004&eid=1143",
      "interpreti": "Antonio Albanese, Marina Confalone e Leo Gullotta",
+     "durata": 97,
      "anno": 2026,
      "scheda": "https://it.wikipedia.org/wiki/Salute%21_%28film%29",
-     "paese": "Italia",
-     "durata": 97
+     "paese": "Italia"
     },
     {
      "titolo": "Succederà questa notte",
@@ -4418,36 +4453,53 @@
       ],
       "2026-12-24": [
        "09:40",
+       "10:40",
        "11:40",
        "12:20",
        "13:30",
        "14:30",
+       "15:20",
        "15:30",
        "16:10",
+       "16:50",
        "17:20",
+       "18:20",
        "19:20",
        "20:00",
-       "21:20"
+       "20:20",
+       "20:40",
+       "21:20",
+       "22:00",
+       "23:00"
       ],
       "2026-12-25": [
        "13:30",
+       "15:30",
        "17:20",
+       "19:10",
        "21:20"
       ],
       "2026-12-26": [
        "09:40",
+       "10:40",
+       "12:30",
        "13:30",
        "17:20",
-       "21:20"
+       "21:20",
+       "23:00"
       ],
       "2026-12-27": [
        "09:40",
+       "10:40",
+       "11:40",
        "13:30",
+       "15:30",
        "17:20",
+       "19:10",
        "21:20"
       ]
      },
-     "versione": "Versione originale (solo ore 11:40)",
+     "versione": "Versione originale (solo ore 11:40, 15:20)",
      "genere": "Azione, Fantascienza",
      "regia": "Joe Russo e Anthony Russo",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/NA/5089",
@@ -4464,43 +4516,67 @@
       "2026-12-25": [
        "00:01",
        "14:30",
+       "15:20",
        "16:00",
        "17:10",
+       "17:40",
+       "18:10",
        "19:00",
+       "19:40",
        "20:00",
        "20:20",
        "21:00",
        "21:40",
+       "22:20",
        "22:40",
-       "23:10"
+       "23:10",
+       "23:40"
       ],
       "2026-12-26": [
        "00:30",
+       "00:50",
+       "10:20",
        "11:30",
+       "13:10",
        "14:30",
+       "15:20",
        "16:00",
        "17:10",
+       "17:40",
+       "18:10",
        "19:00",
+       "19:40",
        "20:00",
        "20:20",
        "21:00",
        "21:40",
+       "22:20",
        "22:40",
-       "23:10"
+       "23:10",
+       "23:40"
       ],
       "2026-12-27": [
        "00:30",
+       "00:50",
+       "01:10",
+       "10:20",
        "11:30",
+       "13:10",
        "14:30",
+       "15:20",
        "16:00",
        "17:10",
+       "18:10",
        "19:00",
+       "19:40",
        "20:00",
        "20:20",
        "21:00",
        "21:40",
+       "22:20",
        "22:40",
-       "23:10"
+       "23:10",
+       "23:40"
       ]
      },
      "versione": "",
@@ -4541,9 +4617,34 @@
        "21:00",
        "22:30",
        "23:20"
+      ],
+      "2026-12-24": [
+       "10:20",
+       "13:00",
+       "14:00",
+       "16:30",
+       "17:30",
+       "19:00",
+       "20:10",
+       "21:00",
+       "22:30"
+      ],
+      "2026-12-25": [
+       "14:50",
+       "18:20"
+      ],
+      "2026-12-26": [
+       "11:10",
+       "14:50",
+       "18:20"
+      ],
+      "2026-12-27": [
+       "11:10",
+       "14:50",
+       "18:20"
       ]
      },
-     "versione": "Versione originale (solo ore 11:20)",
+     "versione": "",
      "genere": "Azione, Drammatico, Fantascienza",
      "regia": "Denis Villeneuve",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/NA/5089",
@@ -4567,7 +4668,9 @@
        "23:00"
       ],
       "2026-12-24": [
-       "00:20"
+       "00:20",
+       "19:50",
+       "23:40"
       ]
      },
      "versione": "",
@@ -4594,6 +4697,25 @@
        "13:50",
        "14:10",
        "16:50"
+      ],
+      "2026-12-24": [
+       "11:10",
+       "14:20",
+       "17:10"
+      ],
+      "2026-12-25": [
+       "14:10",
+       "16:50"
+      ],
+      "2026-12-26": [
+       "11:20",
+       "14:10",
+       "17:00"
+      ],
+      "2026-12-27": [
+       "11:20",
+       "14:10",
+       "17:30"
       ]
      },
      "versione": "",
@@ -4612,6 +4734,23 @@
       "13:40"
      ],
      "giorni": {
+      "2026-12-24": [
+       "11:00",
+       "13:50",
+       "14:10"
+      ],
+      "2026-12-25": [
+       "14:05"
+      ],
+      "2026-12-26": [
+       "10:50",
+       "15:50"
+      ],
+      "2026-12-27": [
+       "10:50",
+       "13:50",
+       "16:50"
+      ],
       "2026-12-23": [
        "13:40"
       ]
@@ -4635,11 +4774,16 @@
        "22:30"
       ],
       "2026-12-26": [
+       "10:30",
+       "13:20",
+       "14:20",
        "16:30",
        "19:30",
        "22:30"
       ],
       "2026-12-27": [
+       "10:30",
+       "13:20",
        "16:30",
        "19:30",
        "22:30"
@@ -4669,6 +4813,26 @@
        "15:00",
        "18:10",
        "21:30"
+      ],
+      "2026-12-24": [
+       "11:30",
+       "15:00",
+       "18:10",
+       "21:30"
+      ],
+      "2026-12-25": [
+       "14:40",
+       "21:30"
+      ],
+      "2026-12-26": [
+       "10:10",
+       "14:40",
+       "19:20"
+      ],
+      "2026-12-27": [
+       "10:10",
+       "14:40",
+       "21:30"
       ]
      },
      "versione": "",
@@ -4684,8 +4848,21 @@
      "titolo": "Salute!",
      "orari": [],
      "giorni": {
+      "2026-12-25": [
+       "14:00",
+       "19:20"
+      ],
       "2026-12-26": [
+       "00:40",
+       "11:00",
+       "14:00",
        "20:10"
+      ],
+      "2026-12-27": [
+       "01:00",
+       "11:00",
+       "14:00",
+       "19:20"
       ]
      },
      "versione": "",
@@ -4693,10 +4870,10 @@
      "regia": "Riccardo Milani",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/NA/5089",
      "interpreti": "Antonio Albanese, Marina Confalone e Leo Gullotta",
+     "durata": 97,
      "anno": 2026,
      "scheda": "https://it.wikipedia.org/wiki/Salute%21_%28film%29",
-     "paese": "Italia",
-     "durata": 97
+     "paese": "Italia"
     },
     {
      "titolo": "Scrooge e gli spiriti del Natale",
@@ -4708,6 +4885,12 @@
       "2026-12-23": [
        "00:01",
        "15:10"
+      ],
+      "2026-12-24": [
+       "00:01",
+       "12:00",
+       "16:40",
+       "22:40"
       ]
      },
      "versione": "",
