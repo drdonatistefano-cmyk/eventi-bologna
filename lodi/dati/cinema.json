@@ -58,13 +58,13 @@
       ]
      },
      "versione": "",
-     "genere": "Azione, Drammatico, Fantascienza",
+     "genere": "Fantascienza",
      "regia": "Denis Villeneuve",
-     "interpreti": "Jason Momoa, Timothée Chalamet e Anya Taylor-Joy",
+     "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre",
+     "interpreti": "Timothée Chalamet e Zendaya",
+     "paese": "Stati Uniti, Canada",
      "durata": 150,
-     "anno": 2026,
-     "paese": "USA",
-     "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre"
+     "anno": 2026
     },
     {
      "titolo": "Nella gioia e nel dolore",
@@ -79,10 +79,10 @@
      "versione": "",
      "genere": "Drammatico",
      "regia": "Ferzan Ozpetek",
-     "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero",
-     "anno": 2026,
      "paese": "Italia",
-     "durata": 136
+     "anno": 2026,
+     "durata": 136,
+     "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero"
     },
     {
      "titolo": "Salute!",
@@ -94,11 +94,12 @@
       ]
      },
      "versione": "",
-     "genere": "",
+     "genere": "Commedia",
      "regia": "Riccardo Milani",
      "scheda": "https://it.wikipedia.org/wiki/Salute%21_%28film%29",
      "paese": "Italia",
-     "anno": 2026
+     "anno": 2026,
+     "interpreti": "Antonio Albanese, Marina Confalone e Leo Gullotta"
     }
    ],
    "auto": true,
@@ -312,8 +313,8 @@
      "interpreti": "Timothée Chalamet e Zendaya",
      "durata": 150,
      "anno": 2026,
-     "paese": "USA",
-     "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre"
+     "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre",
+     "paese": "USA"
     },
     {
      "titolo": "Hexe - Il regno delle streghe",
@@ -455,12 +456,13 @@
       ]
      },
      "versione": "",
-     "genere": "",
+     "genere": "Commedia",
      "regia": "Riccardo Milani",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/LO/5302",
      "anno": 2026,
      "scheda": "https://it.wikipedia.org/wiki/Salute%21_%28film%29",
-     "paese": "Italia"
+     "paese": "Italia",
+     "interpreti": "Antonio Albanese, Marina Confalone e Leo Gullotta"
     },
     {
      "titolo": "Scrooge e gli spiriti del Natale",
@@ -511,6 +513,7 @@
      "orari": [
       "17:00",
       "17:30",
+      "18:00",
       "20:30",
       "21:00",
       "21:30"
@@ -525,6 +528,7 @@
       "2026-12-23": [
        "17:00",
        "17:30",
+       "18:00",
        "20:30",
        "21:00",
        "21:30"
@@ -540,7 +544,7 @@
       "20:20"
      ],
      "versione": "",
-     "genere": "Azione, Drammatico, Fantascienza",
+     "genere": "Azione, Avventura, Drammatico, Fantascienza, Thriller",
      "regia": "Denis Villeneuve",
      "interpreti": "Jason Momoa, Timothée Chalamet e Anya Taylor-Joy",
      "durata": 150,
@@ -551,26 +555,7 @@
        "20:20"
       ]
      },
-     "paese": "USA",
-     "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre"
-    },
-    {
-     "titolo": "Hexe: Il regno delle streghe",
-     "orari": [
-      "17:20"
-     ],
-     "versione": "",
-     "genere": "Animazione, Avventura, Commedia, Ragazzi, Fantastico",
-     "regia": "Jason Hand e Josie Trinidad",
-     "interpreti": "Hailee Steinfeld e Rashida Jones",
-     "durata": 103,
-     "anno": 2026,
-     "giorni": {
-      "2026-12-23": [
-       "17:20"
-      ]
-     },
-     "scheda": "https://it.wikipedia.org/wiki/Hexe_-_Il_regno_delle_streghe",
+     "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre",
      "paese": "USA"
     },
     {
@@ -602,7 +587,7 @@
       "22:00"
      ],
      "versione": "",
-     "genere": "Drammatico",
+     "genere": "Drammatico, Commedia",
      "regia": "Ferzan Ozpetek",
      "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero",
      "durata": 136,
@@ -633,6 +618,25 @@
       ]
      },
      "scheda": "https://it.wikipedia.org/wiki/Scrooge_e_gli_spiriti_del_Natale",
+     "paese": "USA"
+    },
+    {
+     "titolo": "Hexe: Il regno delle streghe",
+     "orari": [
+      "17:20"
+     ],
+     "versione": "",
+     "genere": "Animazione, Avventura, Commedia, Ragazzi, Fantastico",
+     "regia": "Jason Hand e Josie Trinidad",
+     "interpreti": "Hailee Steinfeld e Rashida Jones",
+     "durata": 103,
+     "anno": 2026,
+     "giorni": {
+      "2026-12-23": [
+       "17:20"
+      ]
+     },
+     "scheda": "https://it.wikipedia.org/wiki/Hexe_-_Il_regno_delle_streghe",
      "paese": "USA"
     }
    ],
