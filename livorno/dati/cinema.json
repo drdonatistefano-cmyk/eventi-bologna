@@ -1,6 +1,6 @@
 {
- "aggiornato": "2026-12-24",
- "giorno_orari": "2026-12-24",
+ "aggiornato": "2026-12-25",
+ "giorno_orari": "2026-12-25",
  "sale": [
   {
    "id": "c001",
@@ -15,14 +15,9 @@
     {
      "titolo": "Avengers: Doomsday",
      "orari": [
-      "18:30",
       "21:30"
      ],
      "giorni": {
-      "2026-12-24": [
-       "18:30",
-       "21:30"
-      ],
       "2026-12-25": [
        "21:30"
       ],
@@ -34,18 +29,21 @@
       ]
      },
      "versione": "",
-     "genere": "Azione, Fantascienza",
+     "genere": "Azione, Avventura, Fantascienza",
      "regia": "Anthony Russo e Joe Russo",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/LI/5259",
      "interpreti": "Robert Downey Jr., Pedro Pascal e Chris Hemsworth",
      "anno": 2026,
+     "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday",
      "paese": "USA",
-     "durata": 150,
-     "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday"
+     "durata": 150
     },
     {
      "titolo": "Jumanji: Open World",
-     "orari": [],
+     "orari": [
+      "16:30",
+      "21:30"
+     ],
      "giorni": {
       "2026-12-25": [
        "16:30",
@@ -72,14 +70,9 @@
     {
      "titolo": "Nella gioia e nel dolore",
      "orari": [
-      "18:30",
-      "21:30"
+      "18:45"
      ],
      "giorni": {
-      "2026-12-24": [
-       "18:30",
-       "21:30"
-      ],
       "2026-12-25": [
        "18:45"
       ],
@@ -92,7 +85,7 @@
       ]
      },
      "versione": "",
-     "genere": "Drammatico",
+     "genere": "Drammatico, Commedia",
      "regia": "Ferzan Ozpetek",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/LI/5259",
      "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero",
@@ -102,7 +95,10 @@
     },
     {
      "titolo": "Salute!",
-     "orari": [],
+     "orari": [
+      "16:30",
+      "18:30"
+     ],
      "giorni": {
       "2026-12-25": [
        "16:30",
@@ -154,25 +150,24 @@
       "21:30"
      ],
      "versione": "Versione originale",
-     "genere": "Azione, Drammatico, Fantascienza",
+     "genere": "Azione, Avventura, Drammatico, Fantascienza, Thriller",
      "regia": "Denis Villeneuve",
      "interpreti": "Jason Momoa, Timothée Chalamet e Anya Taylor-Joy",
      "durata": 150,
      "anno": 2026,
      "giorni": {
-      "2026-12-24": [
+      "2026-12-25": [
        "18:30",
        "21:30"
       ]
      },
-     "paese": "USA",
-     "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre"
+     "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre",
+     "paese": "USA"
     },
     {
      "titolo": "Scalfire la roccia - Cutting Through Rocks",
      "orari": [
-      "16:00",
-      "18:00"
+      "16:00"
      ],
      "versione": "",
      "genere": "Documentario, Ragazzi",
@@ -181,9 +176,8 @@
      "durata": 95,
      "anno": 2025,
      "giorni": {
-      "2026-12-24": [
-       "16:00",
-       "18:00"
+      "2026-12-25": [
+       "16:00"
       ]
      }
     }
@@ -208,7 +202,10 @@
    "film": [
     {
      "titolo": "Bentornati al Sud",
-     "orari": [],
+     "orari": [
+      "17:20",
+      "19:15"
+     ],
      "giorni": {
       "2026-12-25": [
        "17:20",
@@ -235,7 +232,11 @@
     },
     {
      "titolo": "Salute!",
-     "orari": [],
+     "orari": [
+      "14:45",
+      "17:00",
+      "21:45"
+     ],
      "giorni": {
       "2026-12-25": [
        "14:45",
@@ -267,7 +268,11 @@
     },
     {
      "titolo": "Un talento per il crimine",
-     "orari": [],
+     "orari": [
+      "15:05",
+      "20:00",
+      "22:15"
+     ],
      "giorni": {
       "2026-12-25": [
        "15:05",
@@ -313,16 +318,11 @@
     {
      "titolo": "Nella gioia e nel dolore",
      "orari": [
-      "16:00",
-      "18:30",
-      "21:00"
+      "17:00",
+      "19:45",
+      "22:30"
      ],
      "giorni": {
-      "2026-12-24": [
-       "16:00",
-       "18:30",
-       "21:00"
-      ],
       "2026-12-25": [
        "17:00",
        "19:45",
@@ -341,7 +341,7 @@
       ]
      },
      "versione": "",
-     "genere": "Drammatico",
+     "genere": "Drammatico, Commedia",
      "regia": "Ferzan Ozpetek",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/LI/5660",
      "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero",
@@ -373,39 +373,16 @@
      "titolo": "Avengers: Doomsday",
      "orari": [
       "11:00",
-      "12:00",
-      "14:20",
-      "15:00",
-      "15:40",
-      "16:45",
+      "12:50",
+      "13:50",
+      "15:20",
+      "16:35",
       "17:20",
-      "17:50",
-      "18:40",
-      "19:20",
-      "20:30",
+      "18:50",
       "21:00",
-      "21:30",
-      "22:10",
-      "23:00"
+      "22:20"
      ],
      "giorni": {
-      "2026-12-24": [
-       "11:00",
-       "12:00",
-       "14:20",
-       "15:00",
-       "15:40",
-       "16:45",
-       "17:20",
-       "17:50",
-       "18:40",
-       "19:20",
-       "20:30",
-       "21:00",
-       "21:30",
-       "22:10",
-       "23:00"
-      ],
       "2026-12-25": [
        "11:00",
        "12:50",
@@ -441,18 +418,33 @@
       ]
      },
      "versione": "Versione originale (solo ore 11:00, 11:10, 16:35)",
-     "genere": "Azione, Fantascienza",
+     "genere": "Azione, Avventura, Fantascienza",
      "regia": "Anthony Russo e Joe Russo",
-     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1017/HO00003467/56308",
+     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1017/HO00003467/56274",
      "interpreti": "Robert Downey Jr., Pedro Pascal e Chris Hemsworth",
      "anno": 2026,
+     "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday",
      "paese": "USA",
-     "durata": 150,
-     "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday"
+     "durata": 150
     },
     {
      "titolo": "Bentornati al Sud",
-     "orari": [],
+     "orari": [
+      "00:05",
+      "11:05",
+      "12:00",
+      "12:45",
+      "13:50",
+      "14:30",
+      "16:20",
+      "18:00",
+      "19:00",
+      "20:10",
+      "20:50",
+      "21:40",
+      "22:50",
+      "23:40"
+     ],
      "giorni": {
       "2026-12-25": [
        "00:05",
@@ -515,20 +507,11 @@
     {
      "titolo": "Dune - Parte tre",
      "orari": [
-      "13:20",
-      "17:00",
-      "18:30",
-      "20:25",
+      "15:15",
+      "18:40",
       "22:00"
      ],
      "giorni": {
-      "2026-12-24": [
-       "13:20",
-       "17:00",
-       "18:30",
-       "20:25",
-       "22:00"
-      ],
       "2026-12-25": [
        "15:15",
        "18:40",
@@ -546,14 +529,14 @@
       ]
      },
      "versione": "",
-     "genere": "Azione, Drammatico, Fantascienza",
+     "genere": "Azione, Avventura, Drammatico, Fantascienza, Thriller",
      "regia": "Denis Villeneuve",
-     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1017/HO00003598/56310",
+     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1017/HO00003598/56439",
      "interpreti": "Jason Momoa, Timothée Chalamet e Anya Taylor-Joy",
      "durata": 150,
      "anno": 2026,
-     "paese": "USA",
-     "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre"
+     "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre",
+     "paese": "USA"
     },
     {
      "titolo": "Hexe - Il regno delle streghe",
@@ -569,24 +552,29 @@
       ],
       "2026-12-27": [
        "11:00"
-      ],
-      "2026-12-24": [
-       "11:00"
       ]
      },
      "versione": "",
-     "genere": "Animazione",
+     "genere": "Animazione, Avventura, Commedia, Ragazzi, Fantastico",
      "regia": "Jason Hand e Josie Trinidad",
      "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1017/HO00003604/56446",
      "interpreti": "Hailee Steinfeld e Rashida Jones",
      "anno": 2026,
+     "scheda": "https://it.wikipedia.org/wiki/Hexe_-_Il_regno_delle_streghe",
      "paese": "USA",
-     "durata": 103,
-     "scheda": "https://it.wikipedia.org/wiki/Hexe_-_Il_regno_delle_streghe"
+     "durata": 103
     },
     {
      "titolo": "Jumanji: Open World",
-     "orari": [],
+     "orari": [
+      "11:20",
+      "15:00",
+      "17:10",
+      "18:30",
+      "20:40",
+      "21:30",
+      "22:30"
+     ],
      "giorni": {
       "2026-12-25": [
        "11:20",
@@ -629,56 +617,14 @@
      "anno": 2026
     },
     {
-     "titolo": "La notte delle fragole",
-     "orari": [
-      "00:10",
-      "00:50",
-      "12:35",
-      "13:30",
-      "23:55"
-     ],
-     "giorni": {
-      "2026-12-24": [
-       "00:10",
-       "00:50",
-       "12:35",
-       "13:30",
-       "23:55"
-      ]
-     },
-     "versione": "",
-     "genere": "Commedia",
-     "regia": "Alessandro Genovesi",
-     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1017/HO00003833/56324",
-     "interpreti": "Vittoria Puccini, Anna Foglietta e Salvatore Ficarra",
-     "durata": 92,
-     "anno": 2026,
-     "paese": "Italia",
-     "scheda": "https://it.wikipedia.org/wiki/La_notte_delle_fragole"
-    },
-    {
      "titolo": "Nella gioia e nel dolore",
      "orari": [
-      "11:45",
-      "13:35",
-      "14:10",
-      "15:20",
-      "17:25",
-      "18:25",
-      "20:10",
-      "21:30"
+      "12:00",
+      "14:30",
+      "17:40",
+      "23:30"
      ],
      "giorni": {
-      "2026-12-24": [
-       "11:45",
-       "13:35",
-       "14:10",
-       "15:20",
-       "17:25",
-       "18:25",
-       "20:10",
-       "21:30"
-      ],
       "2026-12-25": [
        "12:00",
        "14:30",
@@ -699,9 +645,9 @@
       ]
      },
      "versione": "",
-     "genere": "Drammatico",
+     "genere": "Drammatico, Commedia",
      "regia": "Ferzan Ozpetek",
-     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1017/HO00003592/56309",
+     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1017/HO00003592/56438",
      "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero",
      "anno": 2026,
      "paese": "Italia",
@@ -727,7 +673,12 @@
     },
     {
      "titolo": "Salute!",
-     "orari": [],
+     "orari": [
+      "11:00",
+      "13:30",
+      "16:00",
+      "20:00"
+     ],
      "giorni": {
       "2026-12-25": [
        "11:00",
@@ -759,93 +710,6 @@
      "anno": 2026,
      "durata": 97,
      "interpreti": "Antonio Albanese, Marina Confalone e Leo Gullotta"
-    },
-    {
-     "titolo": "Succederà questa notte",
-     "orari": [
-      "00:30",
-      "12:50",
-      "14:55",
-      "15:50"
-     ],
-     "giorni": {
-      "2026-12-24": [
-       "00:30",
-       "12:50",
-       "14:55",
-       "15:50"
-      ]
-     },
-     "versione": "",
-     "genere": "Drammatico",
-     "regia": "Nanni Moretti",
-     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1017/HO00003495/56300",
-     "interpreti": "Louis Garrel, Jasmine Trinca e Angela Finocchiaro",
-     "durata": 103,
-     "anno": 2026,
-     "paese": "Italia",
-     "scheda": "https://it.wikipedia.org/wiki/Succeder%C3%A0_questa_notte"
-    },
-    {
-     "titolo": "Il corsetto",
-     "orari": [
-      "11:00"
-     ],
-     "giorni": {
-      "2026-12-24": [
-       "11:00"
-      ]
-     },
-     "versione": "",
-     "genere": "Animazione",
-     "regia": "Louis Clichy",
-     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1017/HO00004031/56291",
-     "durata": 90,
-     "anno": 2026,
-     "interpreti": "Alexandre Astier, Rod Paradot, Brune Moulin e Dimitris Golas",
-     "paese": "Francia",
-     "scheda": "https://it.wikipedia.org/wiki/Il_corsetto"
-    },
-    {
-     "titolo": "Il re dei re - La più grande storia mai raccontata",
-     "orari": [
-      "11:00"
-     ],
-     "giorni": {
-      "2026-12-24": [
-       "11:00"
-      ]
-     },
-     "versione": "",
-     "genere": "Animazione",
-     "regia": "Seong-ho Jang",
-     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1017/HO00003845/56290",
-     "interpreti": "Kenneth Branagh, Oscar Isaac e Uma Thurman",
-     "durata": 104,
-     "anno": 2025,
-     "paese": "Corea del sud"
-    },
-    {
-     "titolo": "Un weekend artificiale",
-     "orari": [
-      "00:20",
-      "11:00"
-     ],
-     "giorni": {
-      "2026-12-24": [
-       "00:20",
-       "11:00"
-      ]
-     },
-     "versione": "",
-     "genere": "Commedia",
-     "regia": "Leonardo Pieraccioni",
-     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1017/HO00003902/56321",
-     "interpreti": "Leonardo Pieraccioni, Giulia Vecchio e Herbert Ballerina",
-     "anno": 2026,
-     "paese": "Italia",
-     "durata": 91,
-     "scheda": "https://it.wikipedia.org/wiki/Un_weekend_artificiale"
     }
    ],
    "auto": true,
@@ -902,14 +766,9 @@
     {
      "titolo": "Avengers: Doomsday",
      "orari": [
-      "18:00",
-      "21:00"
+      "21:30"
      ],
      "giorni": {
-      "2026-12-24": [
-       "18:00",
-       "21:00"
-      ],
       "2026-12-25": [
        "21:30"
       ],
@@ -927,12 +786,15 @@
      "interpreti": "Chris Hemsworth",
      "durata": 150,
      "anno": 2026,
-     "paese": "USA",
-     "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday"
+     "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday",
+     "paese": "USA"
     },
     {
      "titolo": "Nella gioia e nel dolore",
-     "orari": [],
+     "orari": [
+      "16:00",
+      "18:45"
+     ],
      "giorni": {
       "2026-12-25": [
        "16:00",
@@ -971,7 +833,9 @@
    "film": [
     {
      "titolo": "Dune - Parte tre",
-     "orari": [],
+     "orari": [
+      "21:30"
+     ],
      "giorni": {
       "2026-12-25": [
        "21:30"
@@ -990,12 +854,15 @@
      "interpreti": "Timothée Chalamet e Zendaya",
      "durata": 150,
      "anno": 2026,
-     "paese": "USA",
-     "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre"
+     "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre",
+     "paese": "USA"
     },
     {
      "titolo": "Nella gioia e nel dolore",
-     "orari": [],
+     "orari": [
+      "15:30",
+      "18:00"
+     ],
      "giorni": {
       "2026-12-25": [
        "15:30",
@@ -1053,12 +920,9 @@
     {
      "titolo": "Avengers: Doomsday",
      "orari": [
-      "19:00"
+      "17:20"
      ],
      "giorni": {
-      "2026-12-24": [
-       "19:00"
-      ],
       "2026-12-25": [
        "17:20"
       ],
@@ -1070,18 +934,20 @@
       ]
      },
      "versione": "",
-     "genere": "Azione, Fantascienza",
+     "genere": "Azione, Avventura, Fantascienza",
      "regia": "Anthony Russo e Joe Russo",
-     "biglietti": "https://www.liveticket.it/evento.aspx?Id=722354",
+     "biglietti": "https://www.liveticket.it/evento.aspx?Id=722355",
      "interpreti": "Robert Downey Jr., Pedro Pascal e Chris Hemsworth",
      "anno": 2026,
+     "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday",
      "paese": "USA",
-     "durata": 150,
-     "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday"
+     "durata": 150
     },
     {
      "titolo": "Jumanji: Open World",
-     "orari": [],
+     "orari": [
+      "19:50"
+     ],
      "giorni": {
       "2026-12-25": [
        "19:50"
@@ -1106,12 +972,10 @@
     {
      "titolo": "Nella gioia e nel dolore",
      "orari": [
-      "21:30"
+      "15:00",
+      "22:00"
      ],
      "giorni": {
-      "2026-12-24": [
-       "21:30"
-      ],
       "2026-12-25": [
        "15:00",
        "22:00"
@@ -1126,33 +990,13 @@
       ]
      },
      "versione": "",
-     "genere": "Drammatico",
+     "genere": "Drammatico, Commedia",
      "regia": "Ferzan Ozpetek",
-     "biglietti": "https://www.liveticket.it/evento.aspx?Id=722356",
+     "biglietti": "https://www.liveticket.it/evento.aspx?Id=722357",
      "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero",
      "anno": 2026,
      "paese": "Italia",
      "durata": 136
-    },
-    {
-     "titolo": "Scrooge e gli spiriti del Natale",
-     "orari": [
-      "17:00"
-     ],
-     "giorni": {
-      "2026-12-24": [
-       "17:00"
-      ]
-     },
-     "versione": "",
-     "genere": "Fantastico",
-     "regia": "Ti West",
-     "biglietti": "https://www.liveticket.it/evento.aspx?Id=722353&InstantBuy=1&CallingPageUrl=http%3a%2f%2fwww.liveticket.it%2fcinemasolvay",
-     "interpreti": "Johnny Depp, Sam Claflin e Daisy Ridley",
-     "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Scrooge_e_gli_spiriti_del_Natale",
-     "paese": "USA",
-     "durata": 116
     }
    ],
    "auto": true,
@@ -1175,7 +1019,10 @@
    "film": [
     {
      "titolo": "Bentornati al Sud",
-     "orari": [],
+     "orari": [
+      "17:00",
+      "21:30"
+     ],
      "giorni": {
       "2026-12-25": [
        "17:00",
@@ -1202,7 +1049,9 @@
     },
     {
      "titolo": "Nella gioia e nel dolore",
-     "orari": [],
+     "orari": [
+      "19:00"
+     ],
      "giorni": {
       "2026-12-25": [
        "19:00"

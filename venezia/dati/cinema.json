@@ -1,6 +1,6 @@
 {
- "aggiornato": "2026-12-24",
- "giorno_orari": "2026-12-24",
+ "aggiornato": "2026-12-25",
+ "giorno_orari": "2026-12-25",
  "sale": [
   {
    "id": "c001",
@@ -14,7 +14,9 @@
    "film": [
     {
      "titolo": "Il corsetto",
-     "orari": [],
+     "orari": [
+      "15:00"
+     ],
      "giorni": {
       "2026-12-25": [
        "15:00"
@@ -38,7 +40,11 @@
     },
     {
      "titolo": "Salute!",
-     "orari": [],
+     "orari": [
+      "16:50",
+      "18:40",
+      "20:30"
+     ],
      "giorni": {
       "2026-12-25": [
        "16:50",
@@ -104,7 +110,11 @@
     },
     {
      "titolo": "La venere elettrica",
-     "orari": [],
+     "orari": [
+      "16:20",
+      "18:40",
+      "21:00"
+     ],
      "giorni": {
       "2026-12-25": [
        "16:20",
@@ -152,7 +162,11 @@
    "film": [
     {
      "titolo": "Nella gioia e nel dolore",
-     "orari": [],
+     "orari": [
+      "16:00",
+      "17:45",
+      "20:30"
+     ],
      "giorni": {
       "2026-12-25": [
        "16:00",
@@ -174,14 +188,16 @@
      "genere": "Drammatico",
      "regia": "Ferzan Ozpetek",
      "biglietti": "https://www.circuitocinemavenezia.it/ese/giorgione/titolo/11968_nella-gioia-e-nel-do",
-     "interpreti": "Vanessa Scalera, Sabrina Ferilli, Luca Argentero e Miguel Ángel Silvestre",
      "paese": "Italia",
+     "anno": 2026,
      "durata": 136,
-     "anno": 2026
+     "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero"
     },
     {
      "titolo": "Succederà questa notte",
-     "orari": [],
+     "orari": [
+      "18:45"
+     ],
      "giorni": {
       "2026-12-25": [
        "18:45"
@@ -194,18 +210,21 @@
       ]
      },
      "versione": "",
-     "genere": "Drammatico",
+     "genere": "Drammatico, Romantico",
      "regia": "Nanni Moretti",
      "biglietti": "https://www.circuitocinemavenezia.it/ese/giorgione/titolo/11467_succedera-questa-not",
-     "interpreti": "Louis Garrel, Jasmine Trinca, Hippolyte Girardot e Angela Finocchiaro",
-     "paese": "Italia",
+     "scheda": "https://it.wikipedia.org/wiki/Succeder%C3%A0_questa_notte",
+     "interpreti": "Louis Garrel, Jasmine Trinca e Angela Finocchiaro",
+     "paese": "Italia, Francia",
      "durata": 103,
-     "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Succeder%C3%A0_questa_notte"
+     "anno": 2026
     },
     {
      "titolo": "Un talento per il crimine",
-     "orari": [],
+     "orari": [
+      "15:30",
+      "21:00"
+     ],
      "giorni": {
       "2026-12-25": [
        "15:30",
@@ -221,14 +240,14 @@
       ]
      },
      "versione": "Versione originale (solo ore 21:00)",
-     "genere": "Drammatico",
+     "genere": "Thriller, Drammatico",
      "regia": "Anton Corbijn",
      "biglietti": "https://www.circuitocinemavenezia.it/ese/giorgione/titolo/12013_un-talento-per-il-cr",
-     "interpreti": "Helen Mirren, Olivia Cooke, Alden Ehrenreich e Juliet Stevenson",
-     "paese": "Australia",
+     "scheda": "https://it.wikipedia.org/wiki/Un_talento_per_il_crimine",
+     "interpreti": "Helen Mirren, Alden Ehrenreich e Olivia Cooke",
+     "paese": "Regno Unito, Italia",
      "durata": 106,
-     "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Un_talento_per_il_crimine"
+     "anno": 2026
     }
    ],
    "auto": true,
@@ -253,20 +272,13 @@
     {
      "titolo": "Avengers: Doomsday",
      "orari": [
-      "14:45",
-      "16:50",
-      "17:35",
-      "20:00",
-      "21:25"
+      "14:35",
+      "17:25",
+      "19:00",
+      "20:15",
+      "21:35"
      ],
      "giorni": {
-      "2026-12-24": [
-       "14:45",
-       "16:50",
-       "17:35",
-       "20:00",
-       "21:25"
-      ],
       "2026-12-25": [
        "14:35",
        "17:25",
@@ -291,7 +303,7 @@
        "21:35"
       ]
      },
-     "versione": "Versione originale (solo ore 19:00, 21:25)",
+     "versione": "Versione originale (solo ore 19:00)",
      "genere": "Azione, Avventura, Fantascienza",
      "regia": "Anthony Russo e Joe Russo",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/VE/5385",
@@ -303,7 +315,11 @@
     },
     {
      "titolo": "Bentornati al Sud",
-     "orari": [],
+     "orari": [
+      "14:45",
+      "17:15",
+      "19:35"
+     ],
      "giorni": {
       "2026-12-25": [
        "14:45",
@@ -336,18 +352,12 @@
     {
      "titolo": "Dune - Parte tre",
      "orari": [
-      "14:50",
-      "17:00",
-      "20:00",
-      "21:25"
+      "14:30",
+      "16:55",
+      "19:10",
+      "21:35"
      ],
      "giorni": {
-      "2026-12-24": [
-       "14:50",
-       "17:00",
-       "20:00",
-       "21:25"
-      ],
       "2026-12-25": [
        "14:30",
        "16:55",
@@ -369,7 +379,7 @@
        "21:35"
       ]
      },
-     "versione": "Versione originale (solo ore 21:25, 21:35)",
+     "versione": "Versione originale (solo ore 21:35)",
      "genere": "Azione, Avventura, Drammatico, Fantascienza, Thriller",
      "regia": "Denis Villeneuve",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/VE/5385",
@@ -381,7 +391,11 @@
     },
     {
      "titolo": "Jumanji: Open World",
-     "orari": [],
+     "orari": [
+      "14:50",
+      "17:15",
+      "21:50"
+     ],
      "giorni": {
       "2026-12-25": [
        "14:50",
@@ -412,44 +426,14 @@
      "anno": 2026
     },
     {
-     "titolo": "La notte delle fragole",
-     "orari": [
-      "14:55",
-      "17:20",
-      "19:40"
-     ],
-     "giorni": {
-      "2026-12-24": [
-       "14:55",
-       "17:20",
-       "19:40"
-      ]
-     },
-     "versione": "",
-     "genere": "Commedia",
-     "regia": "Alessandro Genovesi",
-     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/VE/5385",
-     "interpreti": "Vittoria Puccini, Anna Foglietta e Salvatore Ficarra",
-     "durata": 92,
-     "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/La_notte_delle_fragole",
-     "paese": "Italia"
-    },
-    {
      "titolo": "Nella gioia e nel dolore",
      "orari": [
-      "14:50",
+      "14:45",
       "16:45",
       "19:15",
       "21:40"
      ],
      "giorni": {
-      "2026-12-24": [
-       "14:50",
-       "16:45",
-       "19:15",
-       "21:40"
-      ],
       "2026-12-25": [
        "14:45",
        "16:45",
@@ -472,7 +456,7 @@
       ]
      },
      "versione": "",
-     "genere": "Drammatico",
+     "genere": "Drammatico, Commedia",
      "regia": "Ferzan Ozpetek",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/VE/5385",
      "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero",
@@ -482,7 +466,11 @@
     },
     {
      "titolo": "Salute!",
-     "orari": [],
+     "orari": [
+      "14:50",
+      "17:15",
+      "19:40"
+     ],
      "giorni": {
       "2026-12-25": [
        "14:50",
@@ -515,16 +503,9 @@
     {
      "titolo": "Scrooge e gli spiriti del Natale",
      "orari": [
-      "14:50",
-      "17:45",
-      "19:15"
+      "21:40"
      ],
      "giorni": {
-      "2026-12-24": [
-       "14:50",
-       "17:45",
-       "19:15"
-      ],
       "2026-12-25": [
        "21:40"
       ],
@@ -544,26 +525,6 @@
      "scheda": "https://it.wikipedia.org/wiki/Scrooge_e_gli_spiriti_del_Natale",
      "paese": "USA",
      "durata": 116
-    },
-    {
-     "titolo": "Hexe - Il regno delle streghe",
-     "orari": [
-      "14:45"
-     ],
-     "giorni": {
-      "2026-12-24": [
-       "14:45"
-      ]
-     },
-     "versione": "",
-     "genere": "Animazione, Avventura, Commedia, Ragazzi, Fantastico",
-     "regia": "Jason Hand e Josie Trinidad",
-     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/VE/5385",
-     "interpreti": "Hailee Steinfeld e Rashida Jones",
-     "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Hexe_-_Il_regno_delle_streghe",
-     "paese": "USA",
-     "durata": 103
     }
    ],
    "auto": true,
@@ -587,7 +548,9 @@
    "film": [
     {
      "titolo": "Hexe - Il regno delle streghe",
-     "orari": [],
+     "orari": [
+      "15:15"
+     ],
      "giorni": {
       "2026-12-25": [
        "15:15"
@@ -612,14 +575,10 @@
     {
      "titolo": "Nella gioia e nel dolore",
      "orari": [
-      "17:20",
+      "17:25",
       "20:00"
      ],
      "giorni": {
-      "2026-12-24": [
-       "17:20",
-       "20:00"
-      ],
       "2026-12-25": [
        "17:25",
        "20:00"
@@ -634,7 +593,7 @@
       ]
      },
      "versione": "",
-     "genere": "Drammatico",
+     "genere": "Drammatico, Commedia",
      "regia": "Ferzan Ozpetek",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/VE/5401",
      "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero",
@@ -645,73 +604,58 @@
     {
      "titolo": "Succederà questa notte",
      "orari": [
-      "15:00",
+      "17:15",
       "19:30"
      ],
      "giorni": {
-      "2026-12-24": [
-       "15:00",
-       "19:30"
-      ],
       "2026-12-25": [
        "17:15",
-       "19:30",
-       "21:00"
+       "19:30"
       ],
       "2026-12-26": [
        "17:15",
-       "19:30",
-       "21:00"
+       "19:30"
       ],
       "2026-12-27": [
        "17:15",
-       "19:30",
-       "21:00"
+       "19:30"
       ]
      },
      "versione": "",
-     "genere": "Drammatico",
+     "genere": "Commedia, Drammatico, Romantico",
      "regia": "Nanni Moretti",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/VE/5401",
      "interpreti": "Louis Garrel, Jasmine Trinca e Angela Finocchiaro",
      "durata": 103,
      "anno": 2026,
-     "paese": "Italia",
-     "scheda": "https://it.wikipedia.org/wiki/Succeder%C3%A0_questa_notte"
+     "scheda": "https://it.wikipedia.org/wiki/Succeder%C3%A0_questa_notte",
+     "paese": "Italia"
     },
     {
      "titolo": "Un talento per il crimine",
      "orari": [
-      "17:10",
       "21:30"
      ],
      "giorni": {
-      "2026-12-24": [
-       "17:10",
-       "21:30"
-      ],
       "2026-12-25": [
-       "17:15",
        "21:30"
       ],
       "2026-12-26": [
-       "17:15",
        "21:30"
       ],
       "2026-12-27": [
-       "17:15",
        "21:30"
       ]
      },
      "versione": "",
-     "genere": "Drammatico",
+     "genere": "Thriller, Drammatico",
      "regia": "Anton Corbijn",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/VE/5401",
-     "interpreti": "Helen Mirren, Olivia Cooke, Alden Ehrenreich e Juliet Stevenson",
-     "paese": "Australia",
+     "scheda": "https://it.wikipedia.org/wiki/Un_talento_per_il_crimine",
+     "interpreti": "Helen Mirren, Alden Ehrenreich e Olivia Cooke",
+     "paese": "Regno Unito, Italia",
      "durata": 106,
-     "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Un_talento_per_il_crimine"
+     "anno": 2026
     },
     {
      "titolo": "Wild Horse Nine",
@@ -727,20 +671,17 @@
       ],
       "2026-12-27": [
        "14:55"
-      ],
-      "2026-12-24": [
-       "14:55"
       ]
      },
      "versione": "",
-     "genere": "Commedia, Drammatico",
+     "genere": "Poliziesco, Drammatico, Thriller",
      "regia": "Martin McDonagh",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/VE/5401",
      "interpreti": "Sam Rockwell, Parker Posey e Steve Buscemi",
      "anno": 2026,
+     "scheda": "https://it.wikipedia.org/wiki/Wild_Horse_Nine",
      "paese": "Regno Unito",
-     "durata": 118,
-     "scheda": "https://it.wikipedia.org/wiki/Wild_Horse_Nine"
+     "durata": 117
     }
    ],
    "auto": true,
@@ -763,7 +704,11 @@
    "film": [
     {
      "titolo": "Avengers: Doomsday",
-     "orari": [],
+     "orari": [
+      "14:45",
+      "17:45",
+      "20:45"
+     ],
      "giorni": {
       "2026-12-25": [
        "14:45",
@@ -794,7 +739,10 @@
     },
     {
      "titolo": "Bentornati al Sud",
-     "orari": [],
+     "orari": [
+      "14:15",
+      "21:00"
+     ],
      "giorni": {
       "2026-12-25": [
        "14:15",
@@ -821,7 +769,11 @@
     },
     {
      "titolo": "Dune - Parte tre",
-     "orari": [],
+     "orari": [
+      "15:15",
+      "18:15",
+      "21:15"
+     ],
      "giorni": {
       "2026-12-25": [
        "15:15",
@@ -852,7 +804,10 @@
     },
     {
      "titolo": "Jumanji: Open World",
-     "orari": [],
+     "orari": [
+      "16:20",
+      "18:40"
+     ],
      "giorni": {
       "2026-12-25": [
        "16:20",
@@ -889,10 +844,10 @@
      "genere": "Drammatico",
      "regia": "Ferzan Ozpetek",
      "biglietti": "https://www.circuitocinemavenezia.it/evento/87226_nella-gioia-e-nel-do",
-     "interpreti": "Vanessa Scalera, Sabrina Ferilli, Luca Argentero e Miguel Ángel Silvestre",
      "paese": "Italia",
+     "anno": 2026,
      "durata": 136,
-     "anno": 2026
+     "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero"
     }
    ],
    "auto": true,
@@ -916,7 +871,9 @@
    "film": [
     {
      "titolo": "Dune - Parte tre",
-     "orari": [],
+     "orari": [
+      "21:00"
+     ],
      "giorni": {
       "2026-12-25": [
        "21:00"
@@ -940,7 +897,9 @@
     },
     {
      "titolo": "Il re dei re - La più grande storia mai raccontata",
-     "orari": [],
+     "orari": [
+      "17:00"
+     ],
      "giorni": {
       "2026-12-25": [
        "17:00"
@@ -1082,14 +1041,16 @@
      "genere": "Drammatico",
      "regia": "Ferzan Ozpetek",
      "biglietti": "https://ticket.cinebot.it/italia/titolo/551_nella-gioia-e-nel-do",
-     "interpreti": "Vanessa Scalera, Sabrina Ferilli, Luca Argentero e Miguel Ángel Silvestre",
      "paese": "Italia",
+     "anno": 2026,
      "durata": 136,
-     "anno": 2026
+     "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero"
     },
     {
      "titolo": "Salute!",
-     "orari": [],
+     "orari": [
+      "21:00"
+     ],
      "giorni": {
       "2026-12-25": [
        "21:00"
@@ -1114,45 +1075,22 @@
     {
      "titolo": "Succederà questa notte",
      "orari": [
-      "17:15"
+      "18:30"
      ],
      "giorni": {
       "2026-12-25": [
        "18:30"
-      ],
-      "2026-12-24": [
-       "17:15"
       ]
      },
      "versione": "",
-     "genere": "Drammatico",
+     "genere": "Drammatico, Romantico",
      "regia": "Nanni Moretti",
      "biglietti": "https://ticket.cinebot.it/italia/titolo/547_succedera-questa-not",
-     "interpreti": "Louis Garrel, Jasmine Trinca, Hippolyte Girardot e Angela Finocchiaro",
-     "paese": "Italia",
+     "scheda": "https://it.wikipedia.org/wiki/Succeder%C3%A0_questa_notte",
+     "interpreti": "Louis Garrel, Jasmine Trinca e Angela Finocchiaro",
+     "paese": "Italia, Francia",
      "durata": 103,
-     "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Succeder%C3%A0_questa_notte"
-    },
-    {
-     "titolo": "Hexe - Il regno delle streghe",
-     "orari": [
-      "14:30"
-     ],
-     "giorni": {
-      "2026-12-24": [
-       "14:30"
-      ]
-     },
-     "versione": "",
-     "genere": "Fantasy, Commedia, Azione",
-     "regia": "Fawn Veerasunthorn e Jason Hand",
-     "biglietti": "https://ticket.cinebot.it/italia/evento/2321_hexe-il-regno-delle",
-     "scheda": "https://it.wikipedia.org/wiki/Hexe_-_Il_regno_delle_streghe",
-     "paese": "Stati Uniti",
-     "durata": 103,
-     "anno": 2026,
-     "interpreti": "Mariasole Pollio, Claudia Pandolfi, Isabella Ferrari e Hailee Steinfeld"
+     "anno": 2026
     }
    ],
    "auto": true,
@@ -1174,55 +1112,21 @@
     {
      "titolo": "Avengers: Doomsday",
      "orari": [
-      "09:40",
-      "11:00",
-      "12:20",
-      "13:00",
+      "12:15",
       "13:30",
-      "14:30",
-      "14:50",
-      "15:30",
       "16:10",
-      "16:40",
+      "17:00",
       "17:20",
-      "18:20",
-      "18:40",
-      "19:20",
-      "20:00",
-      "20:40",
+      "18:30",
+      "19:40",
+      "20:30",
       "21:20",
-      "22:20",
-      "22:40",
-      "23:30",
-      "23:50"
+      "22:10",
+      "23:10"
      ],
      "giorni": {
-      "2026-12-24": [
-       "09:40",
-       "11:00",
-       "12:20",
-       "13:00",
-       "13:30",
-       "14:30",
-       "14:50",
-       "15:30",
-       "16:10",
-       "16:40",
-       "17:20",
-       "18:20",
-       "18:40",
-       "19:20",
-       "20:00",
-       "20:40",
-       "21:20",
-       "22:20",
-       "22:40",
-       "23:30",
-       "23:50"
-      ],
       "2026-12-25": [
        "12:15",
-       "12:30",
        "13:30",
        "16:10",
        "17:00",
@@ -1265,7 +1169,7 @@
        "23:30"
       ]
      },
-     "versione": "Versione originale (solo ore 11:30, 16:50, 17:00, 20:40)",
+     "versione": "Versione originale (solo ore 11:30, 16:50, 17:00)",
      "genere": "Azione, Fantascienza",
      "regia": "Joe Russo e Anthony Russo",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/VE/5100",
@@ -1277,7 +1181,18 @@
     },
     {
      "titolo": "Bentornati al Sud",
-     "orari": [],
+     "orari": [
+      "00:01",
+      "11:50",
+      "14:10",
+      "16:00",
+      "17:10",
+      "18:50",
+      "20:00",
+      "21:30",
+      "21:50",
+      "22:40"
+     ],
      "giorni": {
       "2026-12-25": [
        "00:01",
@@ -1326,32 +1241,14 @@
     {
      "titolo": "Dune - Parte tre",
      "orari": [
-      "10:20",
-      "12:40",
-      "14:00",
-      "15:10",
-      "16:30",
-      "17:40",
-      "19:00",
-      "20:20",
-      "21:00",
-      "22:30"
+      "14:30",
+      "17:00",
+      "18:10",
+      "20:30",
+      "21:40"
      ],
      "giorni": {
-      "2026-12-24": [
-       "10:20",
-       "12:40",
-       "14:00",
-       "15:10",
-       "16:30",
-       "17:40",
-       "19:00",
-       "20:20",
-       "21:00",
-       "22:30"
-      ],
       "2026-12-25": [
-       "11:30",
        "14:30",
        "17:00",
        "18:10",
@@ -1390,34 +1287,14 @@
      "paese": "USA"
     },
     {
-     "titolo": "Exit 8",
-     "orari": [
-      "22:50"
-     ],
-     "giorni": {
-      "2026-12-24": [
-       "22:50"
-      ]
-     },
-     "versione": "",
-     "genere": "Horror, Thriller",
-     "regia": "Genki Kawamura",
-     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/VE/5100",
-     "interpreti": "Kazunari Ninomiya, Yamato Kouchi e Nana Komatsu",
-     "durata": 95,
-     "anno": 2025,
-     "scheda": "https://it.wikipedia.org/wiki/Exit_8_%28film%29",
-     "paese": "Giappone"
-    },
-    {
      "titolo": "Hexe - Il regno delle streghe",
      "orari": [
-      "15:20"
+      "11:20",
+      "14:30"
      ],
      "giorni": {
       "2026-12-25": [
        "11:20",
-       "11:30",
        "14:30"
       ],
       "2026-12-26": [
@@ -1427,9 +1304,6 @@
       "2026-12-27": [
        "11:10",
        "14:10"
-      ],
-      "2026-12-24": [
-       "15:20"
       ]
      },
      "versione": "",
@@ -1444,7 +1318,16 @@
     },
     {
      "titolo": "Jumanji: Open World",
-     "orari": [],
+     "orari": [
+      "13:10",
+      "15:30",
+      "16:30",
+      "17:50",
+      "19:30",
+      "20:50",
+      "22:30",
+      "23:50"
+     ],
      "giorni": {
       "2026-12-25": [
        "13:10",
@@ -1492,14 +1375,10 @@
     {
      "titolo": "King",
      "orari": [
-      "15:00",
-      "19:30"
+      "11:30",
+      "13:40"
      ],
      "giorni": {
-      "2026-12-24": [
-       "15:00",
-       "19:30"
-      ],
       "2026-12-25": [
        "11:30",
        "13:40"
@@ -1526,29 +1405,20 @@
      "titolo": "Nella gioia e nel dolore",
      "orari": [
       "14:40",
-      "18:00",
-      "21:30"
+      "18:00"
      ],
      "giorni": {
-      "2026-12-24": [
-       "14:40",
-       "18:00",
-       "21:30"
-      ],
       "2026-12-25": [
        "14:40",
-       "18:00",
-       "21:30"
+       "18:00"
       ],
       "2026-12-26": [
        "15:00",
-       "18:20",
-       "21:30"
+       "18:20"
       ],
       "2026-12-27": [
        "15:00",
-       "18:20",
-       "21:30"
+       "18:20"
       ]
      },
      "versione": "",
@@ -1562,7 +1432,13 @@
     },
     {
      "titolo": "Salute!",
-     "orari": [],
+     "orari": [
+      "11:40",
+      "14:00",
+      "16:40",
+      "19:20",
+      "22:00"
+     ],
      "giorni": {
       "2026-12-25": [
        "11:40",
@@ -1597,14 +1473,9 @@
     {
      "titolo": "Scrooge e gli spiriti del Natale",
      "orari": [
-      "11:40",
-      "21:10"
+      "13:45"
      ],
      "giorni": {
-      "2026-12-24": [
-       "11:40",
-       "21:10"
-      ],
       "2026-12-25": [
        "13:45"
       ],
@@ -1628,12 +1499,9 @@
     {
      "titolo": "Un talento per il crimine",
      "orari": [
-      "18:30"
+      "13:50"
      ],
      "giorni": {
-      "2026-12-24": [
-       "18:30"
-      ],
       "2026-12-25": [
        "13:50"
       ],
@@ -1651,8 +1519,8 @@
      "interpreti": "Helen Mirren, Alden Ehrenreich e Olivia Cooke",
      "durata": 106,
      "anno": 2026,
-     "paese": "Australia",
-     "scheda": "https://it.wikipedia.org/wiki/Un_talento_per_il_crimine"
+     "scheda": "https://it.wikipedia.org/wiki/Un_talento_per_il_crimine",
+     "paese": "Regno Unito, Italia"
     }
    ],
    "auto": true,
@@ -1671,9 +1539,7 @@
     {
      "titolo": "Avengers: Doomsday",
      "orari": [
-      "17:00",
-      "17:15",
-      "20:00"
+      "20:45"
      ],
      "giorni": {
       "2026-12-25": [
@@ -1684,11 +1550,6 @@
       ],
       "2026-12-27": [
        "20:15"
-      ],
-      "2026-12-24": [
-       "17:00",
-       "17:15",
-       "20:00"
       ]
      },
      "versione": "",
@@ -1719,10 +1580,6 @@
       "2026-12-27": [
        "18:00",
        "20:30"
-      ],
-      "2026-12-24": [
-       "19:00",
-       "21:00"
       ]
      },
      "versione": "",
@@ -1738,8 +1595,7 @@
     {
      "titolo": "Dune - Parte tre",
      "orari": [
-      "17:00",
-      "19:45"
+      "16:15"
      ],
      "giorni": {
       "2026-12-25": [
@@ -1750,10 +1606,6 @@
       ],
       "2026-12-27": [
        "15:00"
-      ],
-      "2026-12-24": [
-       "17:00",
-       "19:45"
       ]
      },
      "versione": "",
@@ -1780,9 +1632,6 @@
       ],
       "2026-12-27": [
        "15:15"
-      ],
-      "2026-12-24": [
-       "16:00"
       ]
      },
      "versione": "",
@@ -1798,9 +1647,8 @@
     {
      "titolo": "Nella gioia e nel dolore",
      "orari": [
-      "17:15",
-      "17:30",
-      "20:15"
+      "16:30",
+      "18:15"
      ],
      "giorni": {
       "2026-12-25": [
@@ -1816,11 +1664,6 @@
        "14:15",
        "17:45",
        "21:00"
-      ],
-      "2026-12-24": [
-       "17:15",
-       "17:30",
-       "20:15"
       ]
      },
      "versione": "",
@@ -1850,10 +1693,6 @@
       "2026-12-27": [
        "17:00",
        "19:00"
-      ],
-      "2026-12-24": [
-       "19:15",
-       "21:15"
       ]
      },
      "versione": "",
@@ -1864,25 +1703,6 @@
      "durata": 97,
      "anno": 2026,
      "scheda": "https://it.wikipedia.org/wiki/Salute%21_%28film%29",
-     "paese": "Italia"
-    },
-    {
-     "titolo": "Succederà questa notte",
-     "orari": [
-      "17:30"
-     ],
-     "versione": "",
-     "genere": "Commedia, Drammatico, Romantico",
-     "regia": "Nanni Moretti",
-     "interpreti": "Louis Garrel, Jasmine Trinca e Angela Finocchiaro",
-     "durata": 103,
-     "anno": 2026,
-     "giorni": {
-      "2026-12-24": [
-       "17:30"
-      ]
-     },
-     "scheda": "https://it.wikipedia.org/wiki/Succeder%C3%A0_questa_notte",
      "paese": "Italia"
     }
    ],
@@ -1983,16 +1803,9 @@
     {
      "titolo": "Avengers: Doomsday",
      "orari": [
-      "15:15",
-      "18:10",
       "21:00"
      ],
      "giorni": {
-      "2026-12-24": [
-       "15:15",
-       "18:10",
-       "21:00"
-      ],
       "2026-12-25": [
        "21:00"
       ],
@@ -2015,7 +1828,10 @@
     },
     {
      "titolo": "Bentornati al Sud",
-     "orari": [],
+     "orari": [
+      "14:45",
+      "19:00"
+     ],
      "giorni": {
       "2026-12-25": [
        "14:45",
@@ -2042,7 +1858,9 @@
     },
     {
      "titolo": "Jumanji: Open World",
-     "orari": [],
+     "orari": [
+      "16:40"
+     ],
      "giorni": {
       "2026-12-25": [
        "16:40"
@@ -2091,27 +1909,7 @@
    "tipo": "Multisala",
    "sito": "",
    "fonte": "https://movieplayer.it/cinema/multisala-verdi_1546/",
-   "film": [
-    {
-     "titolo": "Avengers - Doomsday",
-     "orari": [
-      "21:00"
-     ],
-     "versione": "",
-     "genere": "Azione, Fantascienza",
-     "regia": "Anthony Russo e Joe Russo",
-     "interpreti": "Robert Downey Jr., Pedro Pascal, Chris Hemsworth e Vanessa Kirby",
-     "durata": 150,
-     "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday",
-     "giorni": {
-      "2026-12-24": [
-       "21:00"
-      ]
-     },
-     "paese": "USA"
-    }
-   ],
+   "film": [],
    "auto": true,
    "mymovies": "https://www.mymovies.it/cinema/venezia/cavarzere/5405/"
   },
@@ -2139,10 +1937,7 @@
      "titolo": "Avengers: Doomsday",
      "orari": [
       "09:40",
-      "10:20",
-      "10:40",
       "11:00",
-      "11:40",
       "12:20",
       "13:30",
       "14:30",
@@ -2151,14 +1946,12 @@
       "16:10",
       "16:40",
       "17:20",
-      "17:50",
       "18:20",
       "18:40",
       "19:20",
       "20:00",
       "20:40",
       "21:20",
-      "21:40",
       "22:20",
       "22:40",
       "23:50"
@@ -2170,12 +1963,9 @@
      "durata": 150,
      "anno": 2026,
      "giorni": {
-      "2026-12-24": [
+      "2026-12-25": [
        "09:40",
-       "10:20",
-       "10:40",
        "11:00",
-       "11:40",
        "12:20",
        "13:30",
        "14:30",
@@ -2184,14 +1974,12 @@
        "16:10",
        "16:40",
        "17:20",
-       "17:50",
        "18:20",
        "18:40",
        "19:20",
        "20:00",
        "20:40",
        "21:20",
-       "21:40",
        "22:20",
        "22:40",
        "23:50"
@@ -2212,7 +2000,7 @@
      "durata": 90,
      "anno": 2026,
      "giorni": {
-      "2026-12-24": [
+      "2026-12-25": [
        "00:01"
       ]
      },
@@ -2222,11 +2010,8 @@
     {
      "titolo": "Dune: Parte Tre",
      "orari": [
-      "09:20",
       "10:20",
-      "11:20",
       "12:40",
-      "13:10",
       "14:00",
       "15:10",
       "16:30",
@@ -2243,12 +2028,9 @@
      "durata": 150,
      "anno": 2026,
      "giorni": {
-      "2026-12-24": [
-       "09:20",
+      "2026-12-25": [
        "10:20",
-       "11:20",
        "12:40",
-       "13:10",
        "14:00",
        "15:10",
        "16:30",
@@ -2265,8 +2047,6 @@
     {
      "titolo": "Hexe: Il regno delle streghe",
      "orari": [
-      "11:50",
-      "13:50",
       "15:20"
      ],
      "versione": "",
@@ -2276,9 +2056,7 @@
      "durata": 103,
      "anno": 2026,
      "giorni": {
-      "2026-12-24": [
-       "11:50",
-       "13:50",
+      "2026-12-25": [
        "15:20"
       ]
      },
@@ -2288,7 +2066,6 @@
     {
      "titolo": "Il Re dei Re. La più grande storia mai raccontata",
      "orari": [
-      "10:50",
       "15:00",
       "19:30"
      ],
@@ -2299,8 +2076,7 @@
      "durata": 104,
      "anno": 2025,
      "giorni": {
-      "2026-12-24": [
-       "10:50",
+      "2026-12-25": [
        "15:00",
        "19:30"
       ]
@@ -2312,20 +2088,18 @@
      "orari": [
       "14:40",
       "18:00",
-      "18:10",
       "21:30"
      ],
      "versione": "",
-     "genere": "Drammatico",
+     "genere": "Drammatico, Commedia",
      "regia": "Ferzan Ozpetek",
      "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero",
      "durata": 136,
      "anno": 2026,
      "giorni": {
-      "2026-12-24": [
+      "2026-12-25": [
        "14:40",
        "18:00",
-       "18:10",
        "21:30"
       ]
      },
@@ -2335,7 +2109,6 @@
      "titolo": "Scrooge e gli spiriti del Natale",
      "orari": [
       "00:20",
-      "11:10",
       "11:40",
       "21:10"
      ],
@@ -2346,9 +2119,8 @@
      "durata": 116,
      "anno": 2026,
      "giorni": {
-      "2026-12-24": [
+      "2026-12-25": [
        "00:20",
-       "11:10",
        "11:40",
        "21:10"
       ]
@@ -2359,9 +2131,7 @@
     {
      "titolo": "Switzerland",
      "orari": [
-      "14:10",
-      "18:30",
-      "22:10"
+      "18:30"
      ],
      "versione": "",
      "genere": "",
@@ -2370,35 +2140,10 @@
      "durata": null,
      "anno": 2026,
      "giorni": {
-      "2026-12-24": [
-       "14:10",
-       "18:30",
-       "22:10"
+      "2026-12-25": [
+       "18:30"
       ]
      }
-    },
-    {
-     "titolo": "Succederà questa notte",
-     "orari": [
-      "15:00",
-      "16:50",
-      "19:30"
-     ],
-     "versione": "",
-     "genere": "Commedia, Drammatico, Romantico",
-     "regia": "Nanni Moretti",
-     "interpreti": "Louis Garrel, Jasmine Trinca e Angela Finocchiaro",
-     "durata": 103,
-     "anno": 2026,
-     "giorni": {
-      "2026-12-24": [
-       "15:00",
-       "16:50",
-       "19:30"
-      ]
-     },
-     "scheda": "https://it.wikipedia.org/wiki/Succeder%C3%A0_questa_notte",
-     "paese": "Italia"
     }
    ],
    "auto": true
@@ -2415,9 +2160,7 @@
     {
      "titolo": "Avengers: Doomsday",
      "orari": [
-      "17:00",
-      "17:15",
-      "20:00"
+      "17:15"
      ],
      "versione": "",
      "genere": "Azione, Avventura, Fantascienza",
@@ -2426,10 +2169,8 @@
      "durata": 150,
      "anno": 2026,
      "giorni": {
-      "2026-12-24": [
-       "17:00",
-       "17:15",
-       "20:00"
+      "2026-12-25": [
+       "17:15"
       ]
      },
      "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday",
@@ -2448,7 +2189,7 @@
      "durata": 90,
      "anno": 2026,
      "giorni": {
-      "2026-12-24": [
+      "2026-12-25": [
        "19:00",
        "21:00"
       ]
@@ -2459,8 +2200,7 @@
     {
      "titolo": "Dune: Parte Tre",
      "orari": [
-      "17:00",
-      "19:45"
+      "17:00"
      ],
      "versione": "",
      "genere": "Azione, Avventura, Drammatico, Fantascienza, Thriller",
@@ -2469,9 +2209,8 @@
      "durata": 150,
      "anno": 2026,
      "giorni": {
-      "2026-12-24": [
-       "17:00",
-       "19:45"
+      "2026-12-25": [
+       "17:00"
       ]
      },
      "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre",
@@ -2489,7 +2228,7 @@
      "durata": 126,
      "anno": 2026,
      "giorni": {
-      "2026-12-24": [
+      "2026-12-25": [
        "16:00"
       ]
      },
@@ -2499,21 +2238,17 @@
     {
      "titolo": "Nella gioia e nel dolore",
      "orari": [
-      "17:15",
-      "17:30",
-      "20:15"
+      "17:30"
      ],
      "versione": "",
-     "genere": "Drammatico",
+     "genere": "Drammatico, Commedia",
      "regia": "Ferzan Ozpetek",
      "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero",
      "durata": 136,
      "anno": 2026,
      "giorni": {
-      "2026-12-24": [
-       "17:15",
-       "17:30",
-       "20:15"
+      "2026-12-25": [
+       "17:30"
       ]
      },
      "paese": "Italia"
@@ -2531,31 +2266,12 @@
      "durata": 97,
      "anno": 2026,
      "giorni": {
-      "2026-12-24": [
+      "2026-12-25": [
        "19:15",
        "21:15"
       ]
      },
      "scheda": "https://it.wikipedia.org/wiki/Salute%21_%28film%29",
-     "paese": "Italia"
-    },
-    {
-     "titolo": "Succederà questa notte",
-     "orari": [
-      "17:30"
-     ],
-     "versione": "",
-     "genere": "Commedia, Drammatico, Romantico",
-     "regia": "Nanni Moretti",
-     "interpreti": "Louis Garrel, Jasmine Trinca e Angela Finocchiaro",
-     "durata": 103,
-     "anno": 2026,
-     "giorni": {
-      "2026-12-24": [
-       "17:30"
-      ]
-     },
-     "scheda": "https://it.wikipedia.org/wiki/Succeder%C3%A0_questa_notte",
      "paese": "Italia"
     }
    ],

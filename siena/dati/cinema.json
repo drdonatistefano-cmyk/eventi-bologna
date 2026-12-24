@@ -1,6 +1,6 @@
 {
- "aggiornato": "2026-12-24",
- "giorno_orari": "2026-12-24",
+ "aggiornato": "2026-12-25",
+ "giorno_orari": "2026-12-25",
  "sale": [
   {
    "id": "c001",
@@ -14,7 +14,11 @@
    "film": [
     {
      "titolo": "Avengers: Doomsday",
-     "orari": [],
+     "orari": [
+      "17:30",
+      "20:45",
+      "22:30"
+     ],
      "giorni": {
       "2026-12-25": [
        "17:30",
@@ -32,18 +36,23 @@
       ]
      },
      "versione": "",
-     "genere": "Azione, Fantascienza",
-     "regia": "Anthony Russo e Joe Russo",
+     "genere": "Fantascienza, Azione, Avventura",
+     "regia": "Joe Russo e Anthony Russo",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/SI/5163",
-     "interpreti": "Robert Downey Jr., Pedro Pascal, Chris Hemsworth e Vanessa Kirby",
-     "paese": "USA",
+     "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday",
+     "interpreti": "Chris Hemsworth",
+     "paese": "Stati Uniti",
      "durata": 150,
-     "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday"
+     "anno": 2026
     },
     {
      "titolo": "Bentornati al Sud",
-     "orari": [],
+     "orari": [
+      "15:20",
+      "17:30",
+      "20:15",
+      "22:30"
+     ],
      "giorni": {
       "2026-12-25": [
        "15:20",
@@ -76,7 +85,10 @@
     },
     {
      "titolo": "Dune - Parte tre",
-     "orari": [],
+     "orari": [
+      "15:10",
+      "22:10"
+     ],
      "giorni": {
       "2026-12-25": [
        "15:10",
@@ -103,7 +115,11 @@
     },
     {
      "titolo": "Jumanji: Open World",
-     "orari": [],
+     "orari": [
+      "15:15",
+      "17:45",
+      "20:15"
+     ],
      "giorni": {
       "2026-12-25": [
        "15:15",
@@ -133,7 +149,11 @@
     },
     {
      "titolo": "Nella gioia e nel dolore",
-     "orari": [],
+     "orari": [
+      "17:00",
+      "19:30",
+      "22:00"
+     ],
      "giorni": {
       "2026-12-25": [
        "17:00",
@@ -155,14 +175,18 @@
      "genere": "Drammatico",
      "regia": "Ferzan Ozpetek",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/SI/5163",
-     "interpreti": "Vanessa Scalera, Sabrina Ferilli, Luca Argentero e Miguel Ángel Silvestre",
      "paese": "Italia",
+     "anno": 2026,
      "durata": 136,
-     "anno": 2026
+     "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero"
     },
     {
      "titolo": "Salute!",
-     "orari": [],
+     "orari": [
+      "15:30",
+      "18:00",
+      "20:10"
+     ],
      "giorni": {
       "2026-12-25": [
        "15:30",
@@ -213,16 +237,10 @@
     {
      "titolo": "Nella gioia e nel dolore",
      "orari": [
-      "16:30",
-      "19:00",
+      "17:30",
       "21:30"
      ],
      "giorni": {
-      "2026-12-24": [
-       "16:30",
-       "19:00",
-       "21:30"
-      ],
       "2026-12-25": [
        "17:30",
        "21:30"
@@ -247,7 +265,10 @@
     },
     {
      "titolo": "Salute!",
-     "orari": [],
+     "orari": [
+      "15:45",
+      "19:45"
+     ],
      "giorni": {
       "2026-12-25": [
        "15:45",
@@ -290,16 +311,9 @@
     {
      "titolo": "Avengers: Doomsday",
      "orari": [
-      "15:31",
-      "18:30",
-      "21:30"
+      "18:15"
      ],
      "giorni": {
-      "2026-12-24": [
-       "15:31",
-       "18:30",
-       "21:30"
-      ],
       "2026-12-25": [
        "18:15"
       ],
@@ -310,19 +324,22 @@
        "18:15"
       ]
      },
-     "versione": "Versione originale (solo ore 21:30)",
-     "genere": "Azione, Fantascienza",
+     "versione": "",
+     "genere": "Azione, Avventura, Fantascienza",
      "regia": "Anthony Russo e Joe Russo",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/SI/5256",
      "interpreti": "Robert Downey Jr., Pedro Pascal e Chris Hemsworth",
      "anno": 2026,
-     "paese": "USA",
-     "durata": 150,
-     "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday"
+     "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday",
+     "paese": "Stati Uniti",
+     "durata": 150
     },
     {
      "titolo": "Bentornati al Sud",
-     "orari": [],
+     "orari": [
+      "16:00",
+      "21:16"
+     ],
      "giorni": {
       "2026-12-25": [
        "16:00",
@@ -365,41 +382,41 @@
    "mymovies": "https://www.mymovies.it/cinema/siena/5109/",
    "film": [
     {
-     "titolo": "Il caso Marie-Claire",
+     "titolo": "La venere elettrica",
      "orari": [
-      "16:30"
+      "20:30"
      ],
-     "versione": "Versione originale",
-     "genere": "Drammatico",
-     "regia": "Lauriane Escaffre e Yvo Muller",
-     "interpreti": "Charlotte Gainsbourg, Cécile De France, Grégory Gadebois e Saul Benchetrit",
-     "durata": 102,
+     "versione": "",
+     "genere": "Commedia",
+     "regia": "Pierre Salvadori",
+     "interpreti": "Pio Marmaï, Anaïs Demoustier, Gilles Lellouche e Vimala Pons",
+     "durata": 122,
      "anno": 2026,
      "giorni": {
-      "2026-12-24": [
-       "16:30"
+      "2026-12-25": [
+       "20:30"
       ]
      },
      "paese": "Francia"
     },
     {
-     "titolo": "Switzerland",
+     "titolo": "Un Talento per il Crimine",
      "orari": [
-      "18:30",
-      "20:30"
+      "18:30"
      ],
-     "versione": "Versione originale",
-     "genere": "",
+     "versione": "",
+     "genere": "Drammatico",
      "regia": "Anton Corbijn",
-     "interpreti": "Helen Mirren, Olivia Cooke e Alden Ehrenreich",
-     "durata": null,
+     "interpreti": "Helen Mirren, Olivia Cooke, Alden Ehrenreich e Juliet Stevenson",
+     "durata": 106,
      "anno": 2026,
+     "scheda": "https://it.wikipedia.org/wiki/Un_talento_per_il_crimine",
      "giorni": {
-      "2026-12-24": [
-       "18:30",
-       "20:30"
+      "2026-12-25": [
+       "18:30"
       ]
-     }
+     },
+     "paese": "Australia"
     }
    ],
    "auto": true,
@@ -422,9 +439,10 @@
      "titolo": "Avengers: Doomsday",
      "orari": [
       "14:30",
-      "15:00",
-      "16:30",
-      "17:40"
+      "17:50",
+      "19:00",
+      "21:10",
+      "22:20"
      ],
      "giorni": {
       "2026-12-25": [
@@ -451,12 +469,6 @@
        "19:00",
        "21:10",
        "22:20"
-      ],
-      "2026-12-24": [
-       "14:30",
-       "15:00",
-       "16:30",
-       "17:40"
       ]
      },
      "versione": "",
@@ -466,12 +478,18 @@
      "interpreti": "Chris Hemsworth",
      "durata": 150,
      "anno": 2026,
-     "paese": "USA",
-     "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday"
+     "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday",
+     "paese": "Stati Uniti"
     },
     {
      "titolo": "Bentornati al Sud",
-     "orari": [],
+     "orari": [
+      "15:10",
+      "17:30",
+      "19:05",
+      "19:50",
+      "22:10"
+     ],
      "giorni": {
       "2026-12-25": [
        "15:10",
@@ -512,44 +530,33 @@
     {
      "titolo": "Dune - Parte tre",
      "orari": [
-      "14:30",
-      "17:30",
+      "14:50",
       "18:00",
-      "18:10"
+      "19:10",
+      "21:30"
      ],
      "giorni": {
       "2026-12-25": [
        "14:50",
        "18:00",
        "19:10",
-       "19:20",
        "21:30"
       ],
       "2026-12-26": [
        "00:15",
-       "00:20",
        "10:40",
        "14:50",
        "18:00",
        "19:10",
-       "19:20",
        "21:30"
       ],
       "2026-12-27": [
        "00:15",
-       "00:20",
        "10:40",
        "14:50",
        "18:00",
        "19:10",
-       "19:20",
        "21:30"
-      ],
-      "2026-12-24": [
-       "14:30",
-       "17:30",
-       "18:00",
-       "18:10"
       ]
      },
      "versione": "",
@@ -565,8 +572,7 @@
     {
      "titolo": "Hexe - Il regno delle streghe",
      "orari": [
-      "14:30",
-      "17:05"
+      "16:40"
      ],
      "giorni": {
       "2026-12-25": [
@@ -577,10 +583,6 @@
       ],
       "2026-12-27": [
        "16:40"
-      ],
-      "2026-12-24": [
-       "14:30",
-       "17:05"
       ]
      },
      "versione": "",
@@ -595,7 +597,9 @@
     },
     {
      "titolo": "Hunger Games - L'alba sulla mietitura",
-     "orari": [],
+     "orari": [
+      "22:10"
+     ],
      "giorni": {
       "2026-12-25": [
        "22:10"
@@ -619,7 +623,13 @@
     },
     {
      "titolo": "Jumanji: Open World",
-     "orari": [],
+     "orari": [
+      "14:35",
+      "17:15",
+      "19:55",
+      "21:35",
+      "22:35"
+     ],
      "giorni": {
       "2026-12-25": [
        "14:35",
@@ -660,12 +670,13 @@
     {
      "titolo": "Nella gioia e nel dolore",
      "orari": [
-      "15:30",
-      "18:30"
+      "14:10",
+      "16:55",
+      "19:50",
+      "22:40"
      ],
      "giorni": {
       "2026-12-25": [
-       "14:00",
        "14:10",
        "16:55",
        "19:50",
@@ -682,10 +693,6 @@
        "16:55",
        "19:50",
        "22:40"
-      ],
-      "2026-12-24": [
-       "15:30",
-       "18:30"
       ]
      },
      "versione": "",
@@ -699,25 +706,27 @@
     },
     {
      "titolo": "Salute!",
-     "orari": [],
+     "orari": [
+      "15:30",
+      "17:00",
+      "17:45",
+      "20:00",
+      "22:15"
+     ],
      "giorni": {
       "2026-12-25": [
        "15:30",
        "17:00",
        "17:45",
        "20:00",
-       "20:05",
-       "22:15",
-       "22:25"
+       "22:15"
       ],
       "2026-12-26": [
        "15:30",
        "17:00",
        "17:45",
        "20:00",
-       "20:05",
-       "22:15",
-       "22:25"
+       "22:15"
       ],
       "2026-12-27": [
        "15:30",
@@ -740,7 +749,7 @@
     {
      "titolo": "Scrooge e gli spiriti del Natale",
      "orari": [
-      "17:05"
+      "16:20"
      ],
      "giorni": {
       "2026-12-25": [
@@ -751,9 +760,6 @@
       ],
       "2026-12-27": [
        "16:20"
-      ],
-      "2026-12-24": [
-       "17:05"
       ]
      },
      "versione": "",
@@ -768,7 +774,9 @@
     },
     {
      "titolo": "Se domani non torno",
-     "orari": [],
+     "orari": [
+      "14:25"
+     ],
      "giorni": {
       "2026-12-25": [
        "14:25"
@@ -793,14 +801,9 @@
     {
      "titolo": "Succederà questa notte",
      "orari": [
-      "16:00",
-      "18:35"
+      "14:15"
      ],
      "giorni": {
-      "2026-12-24": [
-       "16:00",
-       "18:35"
-      ],
       "2026-12-25": [
        "14:15"
       ],
@@ -820,26 +823,6 @@
      "anno": 2026,
      "scheda": "https://it.wikipedia.org/wiki/Succeder%C3%A0_questa_notte",
      "paese": "Italia"
-    },
-    {
-     "titolo": "La notte delle fragole",
-     "orari": [
-      "15:00"
-     ],
-     "giorni": {
-      "2026-12-24": [
-       "15:00"
-      ]
-     },
-     "versione": "",
-     "genere": "Commedia",
-     "regia": "Alessandro Genovesi",
-     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/SI/5854",
-     "interpreti": "Valentino Picone, Salvo Ficarra, Anna Foglietta e Vittoria Puccini",
-     "durata": 92,
-     "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/La_notte_delle_fragole",
-     "paese": "Italia"
     }
    ],
    "auto": true,
@@ -858,14 +841,10 @@
     {
      "titolo": "Nella gioia e nel dolore",
      "orari": [
-      "18:00",
-      "21:00"
+      "15:30",
+      "22:00"
      ],
      "giorni": {
-      "2026-12-24": [
-       "18:00",
-       "21:00"
-      ],
       "2026-12-25": [
        "15:30",
        "22:00"
@@ -880,7 +859,7 @@
       ]
      },
      "versione": "",
-     "genere": "Drammatico",
+     "genere": "Drammatico, Commedia",
      "regia": "Ferzan Ozpetek",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/SI/5257",
      "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero",
@@ -890,7 +869,10 @@
     },
     {
      "titolo": "Salute!",
-     "orari": [],
+     "orari": [
+      "18:00",
+      "20:00"
+     ],
      "giorni": {
       "2026-12-25": [
        "18:00",
@@ -936,7 +918,9 @@
    "film": [
     {
      "titolo": "Hexe - Il regno delle streghe",
-     "orari": [],
+     "orari": [
+      "15:00"
+     ],
      "giorni": {
       "2026-12-25": [
        "15:00"
@@ -960,7 +944,10 @@
     },
     {
      "titolo": "Nella gioia e nel dolore",
-     "orari": [],
+     "orari": [
+      "17:30",
+      "21:30"
+     ],
      "giorni": {
       "2026-12-25": [
        "17:30",
@@ -979,10 +966,10 @@
      "genere": "Drammatico",
      "regia": "Ferzan Ozpetek",
      "biglietti": "https://www.cinemateatroamiata.it/",
-     "interpreti": "Vanessa Scalera, Sabrina Ferilli, Luca Argentero e Miguel Ángel Silvestre",
      "paese": "Italia",
+     "anno": 2026,
      "durata": 136,
-     "anno": 2026
+     "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero"
     }
    ],
    "auto": true,
@@ -1002,7 +989,10 @@
    "film": [
     {
      "titolo": "Bentornati al Sud",
-     "orari": [],
+     "orari": [
+      "17:30",
+      "21:30"
+     ],
      "giorni": {
       "2026-12-25": [
        "17:30",
@@ -1041,14 +1031,10 @@
     {
      "titolo": "Avengers: Doomsday",
      "orari": [
-      "18:30",
-      "21:30"
+      "15:30",
+      "22:00"
      ],
      "giorni": {
-      "2026-12-24": [
-       "18:30",
-       "21:30"
-      ],
       "2026-12-25": [
        "15:30",
        "22:00"
@@ -1063,18 +1049,22 @@
       ]
      },
      "versione": "",
-     "genere": "Azione, Fantascienza",
+     "genere": "Azione, Avventura, Fantascienza",
      "regia": "Anthony Russo e Joe Russo",
      "biglietti": "https://www.anyticket.it/anyticketprod/Default.aspx?partner=POGG",
      "interpreti": "Robert Downey Jr., Pedro Pascal e Chris Hemsworth",
      "anno": 2026,
-     "paese": "USA",
-     "durata": 150,
-     "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday"
+     "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday",
+     "paese": "Stati Uniti",
+     "durata": 150
     },
     {
      "titolo": "Bentornati al Sud",
-     "orari": [],
+     "orari": [
+      "15:30",
+      "18:15",
+      "20:00"
+     ],
      "giorni": {
       "2026-12-25": [
        "15:30",
@@ -1105,14 +1095,9 @@
     {
      "titolo": "Dune - Parte tre",
      "orari": [
-      "18:15",
-      "21:15"
+      "22:00"
      ],
      "giorni": {
-      "2026-12-24": [
-       "18:15",
-       "21:15"
-      ],
       "2026-12-25": [
        "22:00"
       ],
@@ -1135,7 +1120,10 @@
     },
     {
      "titolo": "Jumanji: Open World",
-     "orari": [],
+     "orari": [
+      "17:30",
+      "19:45"
+     ],
      "giorni": {
       "2026-12-25": [
        "17:30",
