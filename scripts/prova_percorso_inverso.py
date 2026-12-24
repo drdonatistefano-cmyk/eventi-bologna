@@ -82,6 +82,14 @@ letti = {"bo": [{"nome": "Teatro Dehon", "url": "https://www.teatrodehon.it/stag
 pausa = {"bo": ["Teatro Dehon", "Il Tacco di Bacco – concerti", "Xceed – serate e club"]}
 dr = PI.da_riparare(letti, pausa)
 assert [v["nome"] for _, v in dr] == ["Teatro Dehon"], dr
+# 24/12/2026: le fonti ACCESE cadute a zero di colpo si guardano subito (non dopo tre giri a zero); non le standard, non
+# quelle già in pausa, non chi dava poco anche prima, non chi ha solo un errore di lettura
+r = lambda *n: [{"data": f"2026-12-{10 + i:02d}", "sul_sito": x, "esito": "ok"} for i, x in enumerate(n)]
+resa = {"bo": {"Attivo": r(47, 49, 47, 0), "Teatro Dehon": r(20, 20, 20, 0), "Il Tacco di Bacco – concerti": r(50, 50, 50, 0), "Xceed – serate e club": r(30, 30, 30, 0)}}
+assert [v["nome"] for _, v in PI.cadute(letti, resa, pausa)] == ["Attivo"], PI.cadute(letti, resa, pausa)
+for storia in (r(47, 49, 47, 45), r(3, 2, 4, 0), r(47, 0), r(0, 9, 9, 0, 0, 0, 0)):
+    assert PI.cadute(letti, {"bo": {"Attivo": storia}}, pausa) == [], storia
+assert PI.cadute(letti, {"bo": {"Attivo": r(47, 49, 47) + [{"data": "2026-12-24", "sul_sito": 0, "esito": "errore: x"}]}}, pausa) == []
 # ripara: non risponde / senza calendario / riparata col metodo giusto (un rilancio non cambia più niente)
 assert PI.ripara(letti["bo"][0], lambda u: (0, ""), OGGI) == ("non risponde", None)
 assert PI.ripara(letti["bo"][0], lambda u: (200, "<html><title>Teatro Dehon</title></html>"), OGGI) == ("senza calendario leggibile", None)

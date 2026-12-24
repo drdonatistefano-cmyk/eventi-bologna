@@ -54,10 +54,18 @@ jobs:
     timeout-minutes: 15
     steps:
       - uses: actions/checkout@v4
-        with: { sparse-checkout: scripts }
+        with:
+          sparse-checkout-cone-mode: false   # 24/12/2026: serve anche un file solo di dati (l'elenco delle fonti nazionali)
+          sparse-checkout: |
+            scripts
+            dati/fonti_standard.json
       - uses: actions/setup-python@v5
         with: { python-version: "3.12" }
       - run: mkdir -p dati && python3 scripts/arte_aperture.py
+      # 24/12/2026 (Stefano: «vedi se trovi altro»): biglietterie e agende nazionali, una lettura sola per giro; ogni
+      # provincia prende i suoi comuni dal file (lettore «nazionale»). Se cade, le province leggono la fonte da sole.
+      - run: python3 -u scripts/agende_nazionali.py
+        continue-on-error: true
       # 17/12/2026 (Stefano 09:50: spettacoli e incontri): indice delle schede di Mentelocale degli ultimi mesi
       - run: python3 scripts/mentelocale_indice.py
         continue-on-error: true
@@ -67,6 +75,7 @@ jobs:
           path: |
             dati/arte_aperture.json
             dati/mentelocale_indice.json
+            dati/agende_nazionali.json
           retention-days: 2
   leggi:
     needs: [elenco, aperture]

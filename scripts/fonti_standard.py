@@ -59,6 +59,14 @@ def voci(sigla, cfg):
                             f"https://www.balarm.it/tutti-gli-eventi-{a}-{b}-e-provincia-di-domani"],
                     "link": "/eventi/[a-z0-9-]+-\\d+", "max": 80, "luogo_da_evento": True, "standard": True,
                     "escludi": ESC + "|itinerar|candlelight|\\blab\\b|garden|luminari|presepe|tombola|fiera|villaggio|village|pattinaggio|menu|esplora|museo|patrimonio|parco a tema|riapert|mercat|outlet|aperitiv|cena|degust"})
+    # 24/12/2026: biglietterie e agende nazionali (dati/fonti_standard.json, «nazionali» con «accesa»: true): una pagina per
+    # tutta Italia, letta una volta per giro da scripts/agende_nazionali.py; qui ogni provincia ha la sua voce, che tiene
+    # solo gli eventi coi comuni della provincia
+    for n in cfg.get("nazionali") or []:
+        if not n.get("accesa") or n.get("id") in senza: continue
+        e = {"nome": n["nome"], "comune": "", "citta": sigla, "metodo": "nazionale", "leggi_come": n.get("leggi_come") or n["metodo"], "url": n["url"],
+             "luogo_da_evento": True, "comune_obbligatorio": True, "misto": True, "standard": True, "escludi": n.get("escludi") or ESC}
+        e.update({k: n[k] for k in ("peso", "pagine", "link", "max", "dai_fatti") if k in n}); out.append(e)
     return out
 
 
