@@ -1550,9 +1550,10 @@
    "nome": "Lavanderia a Vapore",
    "comune": "Collegno",
    "metodo": "jsonld",
-   "url": "https://www.lavanderiaavapore.eu/",
+   "url": "https://www.lavanderiaavapore.eu/agenda/",
    "genere": "Teatro",
-   "tipo": "Danza"
+   "tipo": "Danza",
+   "nota_riparata": "2026-12-24: da «jsonld» https://www.lavanderiaavapore.eu/ a «jsonld» (12 eventi futuri), riparata da sola"
   },
   {
    "nome": "Teatro Astra",
@@ -6770,11 +6771,12 @@
   {
    "nome": "Teatro di Varese",
    "comune": "Varese",
-   "url": "https://www.teatrodivarese.com",
-   "metodo": "tribe",
+   "url": "https://www.teatrodivarese.com/?ical=1",
+   "metodo": "ics",
    "nota": "14/12/2026: dal censimento dei luoghi, esplorato (Stefano 15:47 «se non funziona un modo procedo in un altro»)",
    "escludi": "(?i)\\bcors[oi]\\b|laborator|presentazione del libro|\\blibro\\b|pranzo|cenone|cena con|soggiorno|pacchetto|visit[ae] guidat|esam[ei]|abilitazion|film club|\\bcinema\\b|incontro con|premiazion|tickets, tour|acquista online|per le scuole|scuol[ae]|sportello|quiz|karaoke|tai chi|boxe|tango|conferenz|seminari|mostra\\b|eventi 20|prossimi eventi",
-   "genere": "Teatro"
+   "genere": "Teatro",
+   "nota_riparata": "2026-12-24: da «tribe» https://www.teatrodivarese.com a «ics» (34 eventi futuri), riparata da sola"
   },
   {
    "nome": "Oooh.events – biglietteria",
@@ -11176,11 +11178,12 @@
   {
    "nome": "Filatoio di Caraglio",
    "comune": "Caraglio",
-   "url": "https://www.filatoiocaraglio.it/eventi/",
+   "url": "https://www.filatoiocaraglio.it/calendario/",
    "metodo": "jsonld",
    "misto": true,
    "nota": "16/12/2026: percorso inverso, secondo giro riverificato (Stefano 12:48 «riverifica tutto, vedi bene la classificazione»): museo del setificio, concerti rari: entrano solo gli spettacoli riconoscibili",
-   "escludi": "(?i)\\bcors[oi]\\b|laborator|presentazione del libro|\\blibro\\b|pranzo|cenone|cena con|soggiorno|pacchetto|visit[ae] guidat|esam[ei]|abilitazion|film club|\\bcinema\\b|incontro con|premiazion|tickets, tour|acquista online|per le scuole|scuol[ae]|sportello|quiz|karaoke|tai chi|boxe|tango|conferenz|seminari|mostra\\b|eventi 20|prossimi eventi|presepe|mercatin|messa\\b"
+   "escludi": "(?i)\\bcors[oi]\\b|laborator|presentazione del libro|\\blibro\\b|pranzo|cenone|cena con|soggiorno|pacchetto|visit[ae] guidat|esam[ei]|abilitazion|film club|\\bcinema\\b|incontro con|premiazion|tickets, tour|acquista online|per le scuole|scuol[ae]|sportello|quiz|karaoke|tai chi|boxe|tango|conferenz|seminari|mostra\\b|eventi 20|prossimi eventi|presepe|mercatin|messa\\b",
+   "nota_riparata": "2026-12-24: da «jsonld» https://www.filatoiocaraglio.it/eventi/ a «jsonld» (19 eventi futuri), riparata da sola"
   },
   {
    "nome": "Oooh.events – biglietteria",
@@ -17943,13 +17946,14 @@
   },
   {
    "nome": "AMA Calabria – stagione di Lamezia Terme",
-   "metodo": "jsonld",
-   "url": "https://www.amaeventi.org/eventi/categoria/teatro/stlt2627e/",
+   "metodo": "ics",
+   "url": "https://www.amaeventi.org/?ical=1",
    "citta": "cz",
    "comune": "",
    "luogo_da_evento": true,
    "max": 80,
-   "note": "14/12/2026: circuito regionale AMA Calabria"
+   "note": "14/12/2026: circuito regionale AMA Calabria",
+   "nota_riparata": "2026-12-24: da «jsonld» https://www.amaeventi.org/eventi/categoria/teatro/stlt2627e/ a «ics» (30 eventi futuri), riparata da sola"
   },
   {
    "nome": "Cinema Teatro Comunale",
