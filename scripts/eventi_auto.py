@@ -555,7 +555,7 @@ def cosedicasa_mostre():
         if not h and reg:
             h = get(f"https://www.cosedicasa.com/mostre/regione/{reg}/mese/{MESI_NOMI[m - 1]}-{y}", tent=1, manca_va_bene=True) or \
                 get(f"https://www.cosedicasa.com/mostre/regione/{reg}", tent=1) or ""
-        for l in re.findall(r'href="?(https://www\.cosedicasa\.com/mostre/(?!provincia/)[a-z0-9][a-z0-9-]+)/?"?', h):
+        for l in RA.cosedicasa_link(h):
             if l not in links: links.append(l)
         time.sleep(1.5)
     n = letti = 0

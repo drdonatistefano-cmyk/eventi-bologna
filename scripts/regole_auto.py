@@ -674,3 +674,13 @@ def arte_da_controllare(letti, aggiunti, scarti, nazionali):
     if not letti or aggiunti or scarti.get("già in guida"): return False
     return (letti - nazionali) > 3 or any(k != "fuori perimetro" for k in scarti)
 
+
+def cosedicasa_link(h):
+    """Gli indirizzi delle schede delle mostre in una pagina di cosedicasa.com (provincia o regione), nell'ordine della pagina.
+    24/12/2026: nelle pagine per regione i link «/mostre/regione/lombardia» venivano tagliati a «/mostre/regione» e presi per
+    una scheda (un 404 a ogni giro): una scheda è un nome solo dopo /mostre/, non «provincia», «regione» o «mese»."""
+    out = []
+    for l in re.findall(r'href="?(https://www\.cosedicasa\.com/mostre/(?!(?:provincia|regione|mese)\b)[a-z0-9][a-z0-9-]+)/?(?=["\s>?#])', h or ""):
+        if l not in out: out.append(l)
+    return out
+

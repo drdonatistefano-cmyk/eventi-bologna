@@ -26,4 +26,9 @@ src = open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "eventi_auto
 assert 'get(u, tent=1, manca_va_bene=True)' in src and 'manca_va_bene and getattr(ex, "code", 0) == 404' in src
 assert len(re.findall(r"manca_va_bene=True", src)) == 2, "il silenzio sul 404 vale solo per le due pagine del mese di cosedicasa (provincia e regione)"
 assert 'get(f"https://www.cosedicasa.com/mostre/regione/{reg}", tent=1)' in src, "l'ultima strada (la regione senza mese) resta fra gli errori se manca"
+pagina = ('<a href="https://www.cosedicasa.com/mostre/regione/lombardia">Lombardia</a> <a href="https://www.cosedicasa.com/mostre/provincia/varese/mese/gennaio-2027">gen</a>'
+          '<a href="https://www.cosedicasa.com/mostre/geografie-della-presenza/">x</a> <a href=https://www.cosedicasa.com/mostre/monet-a-varese>y</a>'
+          '<a href="https://www.cosedicasa.com/mostre/geografie-della-presenza">x</a> <a href="https://www.cosedicasa.com/mostre/mese/gennaio-2027">m</a>')
+assert RA.cosedicasa_link(pagina) == ["https://www.cosedicasa.com/mostre/geografie-della-presenza", "https://www.cosedicasa.com/mostre/monet-a-varese"], RA.cosedicasa_link(pagina)
+assert "RA.cosedicasa_link(h)" in src
 print("prova_cosedicasa: riuscita")
