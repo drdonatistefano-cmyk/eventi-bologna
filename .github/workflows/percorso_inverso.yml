@@ -10,6 +10,7 @@ on:
       sigle: { description: "Sigle separate da spazi (vuoto = tutte, le più povere prima)", required: false, default: "" }
       massimo: { description: "Quanti siti guardare al massimo", required: false, default: "900" }
       rivedi: { description: "si = riguarda solo i luoghi già trovati, con i titoli degli eventi", required: false, default: "" }
+      passi: { description: "Solo questi passi (parole: rivedi pausa accendi comuni N). Vuoto = tutti", required: false, default: "" }
   push:   # prova sui rami delle fonti quando cambia il programma
     branches: ["claude/events-fonti-*"]
     paths: ["scripts/percorso_inverso.py", ".github/workflows/percorso_inverso.yml"]
@@ -34,11 +35,13 @@ jobs:
         run: |
           P="rivedi pausa accendi comuni 2500"
           if [ "${{ github.event_name }}" = "push" ] && [ -f dati/prova_percorso.txt ]; then P="$(grep -v '^#' dati/prova_percorso.txt | tr '\n' ' ')"; fi
+          # 24/12/2026: lanciato a mano si può chiedere un passo solo (es. «comuni 2500» per portare avanti il censimento)
+          if [ -n "${{ github.event.inputs.passi }}" ]; then P="${{ github.event.inputs.passi }}"; fi
           echo "passi=$P" >> "$GITHUB_OUTPUT"
           echo "comuni=$(echo "$P" | grep -oE 'comuni [0-9]+' | grep -oE '[0-9]+' || echo 2500)" >> "$GITHUB_OUTPUT"
           echo "Passi: $P"
       - name: Percorso inverso
-        if: ${{ github.event_name != 'push' || contains(steps.fare.outputs.passi, 'rivedi') }}
+        if: ${{ (github.event_name != 'push' && !github.event.inputs.passi) || contains(steps.fare.outputs.passi, 'rivedi') }}
         run: |
           A="--massimo ${{ github.event.inputs.massimo || '900' }}"
           if [ -n "${{ github.event.inputs.sigle }}" ]; then A="$A --sigle '${{ github.event.inputs.sigle }}'"; fi
