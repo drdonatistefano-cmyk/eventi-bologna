@@ -7,8 +7,10 @@
   "2027-01-23 Lostatobrado + Pianura – Teatro G. Rossini (Mentelocale – agenda della provincia)",
   "2027-01-24 Ettore Pagano Violoncello, Maximilian Kromer Pianoforte – Teatro G. Rossini (Mentelocale – agenda della provincia)",
   "2027-02-10 Satantango + Yuma Birch – Teatro G. Rossini (Mentelocale – agenda della provincia)",
+  "2027-02-20 Concerto Marco Mancuso Tenore, Pietro Zuffa Pianista – Chiesa dell'Annunziata (Mentelocale – agenda della provincia)",
+  "2027-03-07 Sinfonia al Futuro: Da Prokof'ev a Berio – Teatro G. Rossini (Mentelocale – agenda della provincia)",
   "2027-03-13 Luzai in Concerto – Chiesa dell'Annunziata (Mentelocale – agenda della provincia)",
-  "2027-03-25 Sophia Liu Pianoforte – Teatro G. Rossini (Mentelocale – agenda della provincia)",
+  "2027-03-25 Sophia Liu Pianoforte – Teatro G. Rossini (Mentelocale – schede degli ultimi mesi)",
   "2027-04-02 Cesare Cremonini – Vitrifrigo Arena (Mentelocale – schede degli ultimi mesi)",
   "2027-04-16 Serata Finale Giovani in Crescendo – Teatro G. Rossini (Mentelocale – schede degli ultimi mesi)",
   "2027-04-18 Beatrice & Eleonora Dallagnese Duo Pianoforte – Teatro G. Rossini (Mentelocale – schede degli ultimi mesi)",
@@ -67,43 +69,45 @@
   },
   "siti dei locali": {
    "Teatro della Fortuna": {
-    "sul_sito": 0,
+    "sul_sito": 13,
     "in_guida": 13,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 41
+    "secondi": 3
    },
    "Museo Nazionale Rossini": {
     "sul_sito": 2,
     "in_guida": 2,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 4
+    "secondi": 3
    },
    "Mentelocale – agenda della provincia": {
     "sul_sito": 77,
     "in_guida": 0,
-    "aggiunti": 9,
+    "aggiunti": 10,
     "esito": "ok",
-    "secondi": 7
+    "secondi": 13
    },
    "Teatro Sanzio": {
     "sul_sito": 11,
     "in_guida": 13,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 6
+    "secondi": 4
    },
    "Mentelocale – schede degli ultimi mesi": {
     "sul_sito": 77,
     "in_guida": 0,
-    "aggiunti": 5,
+    "aggiunti": 6,
     "esito": "ok",
-    "secondi": 2
+    "secondi": 14
    }
   }
  },
- "errori": [],
+ "errori": [
+  "convalida:  in Crescendo»: comune sconosciuto 'Pesaro e Urbino' (deve essere uno dei 55 della Città metropolitana)\n  errore: #58 «Beatrice & Eleonora Dallagnese Duo Pianoforte»: comune sconosciuto 'Pesaro e Urbino' (deve essere uno dei 55 della Città metropolitana)\n  errore: #59 «Quando il Rock Mette il Frac»: comune sconosciuto 'Pesaro e Urbino' (deve essere uno dei 55 della Città metropolitana)\n  errore: #60 «Italian Saxophone Orchestra, Alessio Falciani Pianoforte, Federico Mondelci Direttore e Sassofono Solista»: comune sconosciuto 'Pesaro e Urbino' (deve essere uno dei 55 della Città metropolitana)\n"
+ ],
  "non_spettacoli": [
   "Mentelocale – agenda della provincia: Oh No! È Natale! (genere non riconoscibile)",
   "Mentelocale – agenda della provincia: Il lago dei cigni al Teatro G. Rossini di Pesaro (genere non riconoscibile)",
@@ -112,6 +116,7 @@
   "Mentelocale – agenda della provincia: Woodstock 1969 (genere non riconoscibile)",
   "Mentelocale – agenda della provincia: Vorrei una Voce (genere non riconoscibile)",
   "Mentelocale – agenda della provincia: Viale del tramonto (genere non riconoscibile)",
+  "Mentelocale – agenda della provincia: La Forma Perfetta: Haydn, Mozart e Beethoven (genere non riconoscibile)",
   "Mentelocale – agenda della provincia: Quando Scende la Notte (genere non riconoscibile)",
   "Mentelocale – agenda della provincia: Spettinati (genere non riconoscibile)",
   "Mentelocale – agenda della provincia: Totemtango (genere non riconoscibile)",
@@ -128,6 +133,7 @@
   "Mentelocale – agenda della provincia: Doors (genere non riconoscibile)",
   "Mentelocale – agenda della provincia: Form, Manlio Benzi Direttore, Luisa Prandina Arpa (genere non riconoscibile)",
   "Mentelocale – agenda della provincia: Notte di Follia (genere non riconoscibile)",
+  "Mentelocale – agenda della provincia: Il Secolo dei Giganti: Da Schubert a Mahler (genere non riconoscibile)",
   "Mentelocale – agenda della provincia: IO, Charles (genere non riconoscibile)",
   "Mentelocale – agenda della provincia: Buon (Non) Compleanno Gioachino Rossini (genere non riconoscibile)",
   "Mentelocale – agenda della provincia: Butterfly (genere non riconoscibile)",
@@ -158,26 +164,22 @@
   "Mentelocale – agenda della provincia: Season (genere non riconoscibile)",
   "Mentelocale – agenda della provincia: Teresa la Notte (genere non riconoscibile)",
   "Mentelocale – agenda della provincia: Lucia di Lammermoor (genere non riconoscibile)",
-  "Mentelocale – agenda della provincia: Biancaneve (genere non riconoscibile)",
   "Mentelocale – agenda della provincia: Sulla Vita Sfortunata dei Vermi (genere non riconoscibile)",
-  "Mentelocale – agenda della provincia: S-Enz (genere non riconoscibile)",
-  "Mentelocale – agenda della provincia: Marco Travaglio (genere non riconoscibile)",
   "Mentelocale – schede degli ultimi mesi: Romeo e Giulietta. L'Amore e' Saltimbanco (genere non riconoscibile)",
   "Mentelocale – schede degli ultimi mesi: Woodstock 1969 (genere non riconoscibile)",
   "Mentelocale – schede degli ultimi mesi: Vorrei una Voce (genere non riconoscibile)",
+  "Mentelocale – schede degli ultimi mesi: La Forma Perfetta: Haydn, Mozart e Beethoven (genere non riconoscibile)",
   "Mentelocale – schede degli ultimi mesi: Quando Scende la Notte (genere non riconoscibile)",
   "Mentelocale – schede degli ultimi mesi: Spettinati (genere non riconoscibile)",
-  "Mentelocale – schede degli ultimi mesi: Totemtango (genere non riconoscibile)",
   "Mentelocale – schede degli ultimi mesi: L'Amico Ritrovato (genere non riconoscibile)",
   "Mentelocale – schede degli ultimi mesi: Sting & the Police (genere non riconoscibile)",
-  "Mentelocale – schede degli ultimi mesi: Una Ragazza di Nome Foglia (genere non riconoscibile)",
   "Mentelocale – schede degli ultimi mesi: Kalinka (genere non riconoscibile)",
   "Mentelocale – schede degli ultimi mesi: Gin Game (genere non riconoscibile)",
   "Mentelocale – schede degli ultimi mesi: Cappelletti in Broadway (genere non riconoscibile)",
   "Mentelocale – schede degli ultimi mesi: Una Città per Cantare (genere non riconoscibile)",
-  "Mentelocale – schede degli ultimi mesi: Doors (genere non riconoscibile)",
   "Mentelocale – schede degli ultimi mesi: Form, Manlio Benzi Direttore, Luisa Prandina Arpa (genere non riconoscibile)",
   "Mentelocale – schede degli ultimi mesi: Notte di Follia (genere non riconoscibile)",
+  "Mentelocale – schede degli ultimi mesi: Il Secolo dei Giganti: Da Schubert a Mahler (genere non riconoscibile)",
   "Mentelocale – schede degli ultimi mesi: Buon (Non) Compleanno Gioachino Rossini (genere non riconoscibile)",
   "Mentelocale – schede degli ultimi mesi: Casa di bambola (genere non riconoscibile)",
   "Mentelocale – schede degli ultimi mesi: Abracadabra (genere non riconoscibile)",
@@ -199,7 +201,6 @@
   "Mentelocale – schede degli ultimi mesi: La Difficilissima Storia della Vita di Ciccio Speranza (genere non riconoscibile)",
   "Mentelocale – schede degli ultimi mesi: Le Fuggitive (genere non riconoscibile)",
   "Mentelocale – schede degli ultimi mesi: Teresa la Notte (genere non riconoscibile)",
-  "Mentelocale – schede degli ultimi mesi: Biancaneve (genere non riconoscibile)",
   "Mentelocale – schede degli ultimi mesi: S-Enz (genere non riconoscibile)",
   "Mentelocale – schede degli ultimi mesi: Tosca e le Altre Due (genere non riconoscibile)",
   "Mentelocale – schede degli ultimi mesi: Cappuccetto, una Fiaba a Colori (genere non riconoscibile)",
@@ -221,29 +222,14 @@
  ],
  "descrizioni_migliorate": 1,
  "memoria_pagine": {
-  "rete": 2,
-  "memoria": 182,
+  "rete": 6,
+  "memoria": 216,
   "salvagente": 0
  },
  "link_ticketone": 1,
  "dai_cartelloni": 0,
- "scartate": [
-  "#47 «Concerto Gospel 'Arthur Gremillion & Friends Community Choir'»: comune sconosciuto 'Pesaro e Urbino' (deve essere uno dei 55 della Città metropolitana)",
-  "#48 «Motta Piano Solo»: comune sconosciuto 'Pesaro e Urbino' (deve essere uno dei 55 della Città metropolitana)",
-  "#49 «Ilya Gringolts Violino, Peter Laul Piano»: comune sconosciuto 'Pesaro e Urbino' (deve essere uno dei 55 della Città metropolitana)",
-  "#50 «Il Carnevale degli Animali Concerto Musical»: comune sconosciuto 'Pesaro e Urbino' (deve essere uno dei 55 della Città metropolitana)",
-  "#51 «Lostatobrado + Pianura»: comune sconosciuto 'Pesaro e Urbino' (deve essere uno dei 55 della Città metropolitana)",
-  "#52 «Ettore Pagano Violoncello, Maximilian Kromer Pianoforte»: comune sconosciuto 'Pesaro e Urbino' (deve essere uno dei 55 della Città metropolitana)",
-  "#53 «Satantango + Yuma Birch»: comune sconosciuto 'Pesaro e Urbino' (deve essere uno dei 55 della Città metropolitana)",
-  "#54 «Luzai in Concerto»: comune sconosciuto 'Pesaro e Urbino' (deve essere uno dei 55 della Città metropolitana)",
-  "#55 «Sophia Liu Pianoforte»: comune sconosciuto 'Pesaro e Urbino' (deve essere uno dei 55 della Città metropolitana)",
-  "#56 «Cesare Cremonini»: comune sconosciuto 'Pesaro e Urbino' (deve essere uno dei 55 della Città metropolitana)",
-  "#57 «Serata Finale Giovani in Crescendo»: comune sconosciuto 'Pesaro e Urbino' (deve essere uno dei 55 della Città metropolitana)",
-  "#58 «Beatrice & Eleonora Dallagnese Duo Pianoforte»: comune sconosciuto 'Pesaro e Urbino' (deve essere uno dei 55 della Città metropolitana)",
-  "#59 «Quando il Rock Mette il Frac»: comune sconosciuto 'Pesaro e Urbino' (deve essere uno dei 55 della Città metropolitana)",
-  "#60 «Italian Saxophone Orchestra, Alessio Falciani Pianoforte, Federico Mondelci Direttore e Sassofono Solista»: comune sconosciuto 'Pesaro e Urbino' (deve essere uno dei 55 della Città metropolitana)"
- ],
- "data": "2026-12-24T07:01",
+ "scartate": [],
+ "data": "2026-12-24T12:18",
  "eventi_totali": 61,
  "mostre_totali": 6
 }
