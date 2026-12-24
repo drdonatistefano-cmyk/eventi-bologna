@@ -1,6 +1,6 @@
 {
- "aggiornato": "2026-12-23",
- "giorno_orari": "2026-12-23",
+ "aggiornato": "2026-12-24",
+ "giorno_orari": "2026-12-24",
  "sale": [
   {
    "id": "c001",
@@ -25,7 +25,7 @@
      "durata": 136,
      "anno": 2026,
      "giorni": {
-      "2026-12-23": [
+      "2026-12-24": [
        "18:00",
        "20:30"
       ]
@@ -60,17 +60,9 @@
       "17:30",
       "20:00",
       "21:00",
-      "21:30"
+      "21:15"
      ],
      "giorni": {
-      "2026-12-23": [
-       "14:00",
-       "16:30",
-       "17:30",
-       "20:00",
-       "21:00",
-       "21:30"
-      ],
       "2026-12-24": [
        "14:00",
        "16:30",
@@ -147,12 +139,6 @@
       "20:20"
      ],
      "giorni": {
-      "2026-12-23": [
-       "14:00",
-       "17:10",
-       "18:00",
-       "20:20"
-      ],
       "2026-12-24": [
        "14:00",
        "17:10",
@@ -192,9 +178,6 @@
      ],
      "giorni": {
       "2026-12-24": [
-       "15:00"
-      ],
-      "2026-12-23": [
        "15:00"
       ]
      },
@@ -244,16 +227,11 @@
     {
      "titolo": "Nella gioia e nel dolore",
      "orari": [
-      "16:00",
-      "19:00",
-      "22:00"
+      "15:00",
+      "18:00",
+      "21:00"
      ],
      "giorni": {
-      "2026-12-23": [
-       "16:00",
-       "19:00",
-       "22:00"
-      ],
       "2026-12-24": [
        "15:00",
        "18:00",
@@ -324,13 +302,8 @@
    "film": [
     {
      "titolo": "Avengers: Doomsday",
-     "orari": [
-      "21:00"
-     ],
+     "orari": [],
      "giorni": {
-      "2026-12-23": [
-       "21:00"
-      ],
       "2026-12-27": [
        "21:40"
       ]
@@ -469,12 +442,10 @@
     {
      "titolo": "Avengers: Doomsday",
      "orari": [
+      "18:30",
       "21:15"
      ],
      "giorni": {
-      "2026-12-23": [
-       "21:15"
-      ],
       "2026-12-24": [
        "18:30",
        "21:15"
@@ -530,10 +501,6 @@
       "21:00"
      ],
      "giorni": {
-      "2026-12-23": [
-       "18:00",
-       "21:00"
-      ],
       "2026-12-24": [
        "18:00",
        "21:00"
@@ -565,9 +532,6 @@
      ],
      "giorni": {
       "2026-12-24": [
-       "15:45"
-      ],
-      "2026-12-23": [
        "15:45"
       ]
      },
@@ -606,7 +570,9 @@
     },
     {
      "titolo": "Nella gioia e nel dolore",
-     "orari": [],
+     "orari": [
+      "16:00"
+     ],
      "giorni": {
       "2026-12-24": [
        "16:00"
@@ -690,11 +656,8 @@
      "titolo": "Avengers: Doomsday",
      "orari": [
       "14:00",
-      "16:30",
-      "17:30",
-      "20:00",
-      "21:00",
-      "21:30"
+      "17:20",
+      "20:40"
      ],
      "versione": "",
      "genere": "Azione, Avventura, Fantascienza",
@@ -703,25 +666,46 @@
      "durata": 150,
      "anno": 2026,
      "giorni": {
-      "2026-12-23": [
+      "2026-12-24": [
        "14:00",
-       "16:30",
-       "17:30",
-       "20:00",
-       "21:00",
-       "21:30"
+       "17:20",
+       "20:40"
       ]
      },
      "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday",
      "paese": "Stati Uniti"
     },
     {
+     "titolo": "Bentornati al Sud",
+     "orari": [
+      "15:00",
+      "17:30",
+      "20:10",
+      "22:40"
+     ],
+     "versione": "",
+     "genere": "Commedia",
+     "regia": "Luca Miniero",
+     "interpreti": "Claudio Bisio, Valentina Lodovini e Alessandro Siani",
+     "durata": 90,
+     "anno": 2026,
+     "giorni": {
+      "2026-12-24": [
+       "15:00",
+       "17:30",
+       "20:10",
+       "22:40"
+      ]
+     },
+     "scheda": "https://it.wikipedia.org/wiki/Bentornati_al_Sud",
+     "paese": "Italia"
+    },
+    {
      "titolo": "Dune: Parte Tre",
      "orari": [
-      "14:00",
-      "17:10",
-      "18:00",
-      "20:20"
+      "14:20",
+      "17:40",
+      "21:00"
      ],
      "versione": "",
      "genere": "Azione, Avventura, Drammatico, Fantascienza, Thriller",
@@ -730,41 +714,44 @@
      "durata": 150,
      "anno": 2026,
      "giorni": {
-      "2026-12-23": [
-       "14:00",
-       "17:10",
-       "18:00",
-       "20:20"
+      "2026-12-24": [
+       "14:20",
+       "17:40",
+       "21:00"
       ]
      },
      "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre",
      "paese": "USA"
     },
     {
-     "titolo": "Hexe: Il regno delle streghe",
+     "titolo": "Jumanji: Open world",
      "orari": [
-      "15:00"
+      "14:20",
+      "17:10",
+      "20:00",
+      "22:40"
      ],
      "versione": "",
-     "genere": "Animazione, Avventura, Commedia, Ragazzi, Fantastico",
-     "regia": "Jason Hand e Josie Trinidad",
-     "interpreti": "Hailee Steinfeld e Rashida Jones",
-     "durata": 103,
+     "genere": "Azione, Avventura, Commedia, Fantastico",
+     "regia": "Jake Kasdan",
+     "interpreti": "Dwayne Johnson, Karen Gillan e Jack Black",
+     "durata": 126,
      "anno": 2026,
      "giorni": {
-      "2026-12-23": [
-       "15:00"
+      "2026-12-24": [
+       "14:20",
+       "17:10",
+       "20:00",
+       "22:40"
       ]
      },
-     "scheda": "https://it.wikipedia.org/wiki/Hexe_-_Il_regno_delle_streghe",
-     "paese": "USA"
+     "scheda": "https://it.wikipedia.org/wiki/Jumanji%3A_Open_World",
+     "paese": "Stati Uniti"
     },
     {
      "titolo": "Nella gioia e nel dolore",
      "orari": [
-      "16:00",
-      "19:00",
-      "20:30",
+      "16:40",
       "22:00"
      ],
      "versione": "",
@@ -774,13 +761,32 @@
      "durata": 136,
      "anno": 2026,
      "giorni": {
-      "2026-12-23": [
-       "16:00",
-       "19:00",
-       "20:30",
+      "2026-12-24": [
+       "16:40",
        "22:00"
       ]
      },
+     "paese": "Italia"
+    },
+    {
+     "titolo": "Salute!",
+     "orari": [
+      "14:20",
+      "19:40"
+     ],
+     "versione": "",
+     "genere": "Commedia",
+     "regia": "Riccardo Milani",
+     "interpreti": "Antonio Albanese, Marina Confalone e Leo Gullotta",
+     "durata": 97,
+     "anno": 2026,
+     "giorni": {
+      "2026-12-24": [
+       "14:20",
+       "19:40"
+      ]
+     },
+     "scheda": "https://it.wikipedia.org/wiki/Salute%21_%28film%29",
      "paese": "Italia"
     }
    ],

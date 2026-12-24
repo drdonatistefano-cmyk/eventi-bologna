@@ -1,6 +1,6 @@
 {
- "aggiornato": "2026-12-23",
- "giorno_orari": "2026-12-23",
+ "aggiornato": "2026-12-24",
+ "giorno_orari": "2026-12-24",
  "sale": [
   {
    "id": "c001",
@@ -317,17 +317,18 @@
    "film": [
     {
      "titolo": "Avengers: Doomsday",
-     "orari": [
-      "17:00",
-      "18:00",
-      "20:00",
-      "21:00"
-     ],
+     "orari": [],
      "giorni": {
-      "2026-12-23": [
-       "17:00",
-       "18:00",
-       "20:00",
+      "2026-12-25": [
+       "18:10",
+       "21:00"
+      ],
+      "2026-12-26": [
+       "18:10",
+       "21:00"
+      ],
+      "2026-12-27": [
+       "18:10",
        "21:00"
       ]
      },
@@ -364,13 +365,9 @@
     },
     {
      "titolo": "Dune - Parte tre",
-     "orari": [
-      "17:15",
-      "20:15"
-     ],
+     "orari": [],
      "giorni": {
-      "2026-12-23": [
-       "17:15",
+      "2026-12-25": [
        "20:15"
       ]
      },
@@ -383,6 +380,30 @@
      "paese": "Stati Uniti, Canada",
      "durata": 150,
      "anno": 2026
+    },
+    {
+     "titolo": "Hexe - Il regno delle streghe",
+     "orari": [],
+     "giorni": {
+      "2026-12-25": [
+       "16:00"
+      ],
+      "2026-12-26": [
+       "16:00"
+      ],
+      "2026-12-27": [
+       "16:00"
+      ]
+     },
+     "versione": "",
+     "genere": "Fantasy, Commedia, Azione",
+     "regia": "Fawn Veerasunthorn e Jason Hand",
+     "biglietti": "https://www.cinemacarmen.it/hexe-il-regno-delle-streghe/",
+     "scheda": "https://it.wikipedia.org/wiki/Hexe_-_Il_regno_delle_streghe",
+     "paese": "Stati Uniti",
+     "durata": 103,
+     "anno": 2026,
+     "interpreti": "Mariasole Pollio, Claudia Pandolfi, Isabella Ferrari e Hailee Steinfeld"
     },
     {
      "titolo": "Jumanji: Open World",
@@ -405,34 +426,20 @@
      "anno": 2026
     },
     {
-     "titolo": "Minnie e Moskowitz",
-     "orari": [
-      "20:00"
-     ],
-     "giorni": {
-      "2026-12-23": [
-       "20:00"
-      ]
-     },
-     "versione": "",
-     "genere": "Commedia",
-     "regia": "John Cassavetes",
-     "biglietti": "https://www.cinemacarmen.it/minnie-e-moskowitz/",
-     "paese": "USA",
-     "anno": 1971,
-     "durata": 114,
-     "interpreti": "Seymour Cassel, Gena Rowlands, Val Avery e Timothy Carey"
-    },
-    {
      "titolo": "Nella gioia e nel dolore",
-     "orari": [
-      "17:30",
-      "20:10"
-     ],
+     "orari": [],
      "giorni": {
-      "2026-12-23": [
+      "2026-12-25": [
        "17:30",
-       "20:10"
+       "20:15"
+      ],
+      "2026-12-26": [
+       "17:30",
+       "20:15"
+      ],
+      "2026-12-27": [
+       "17:30",
+       "20:15"
       ]
      },
      "versione": "",
@@ -463,48 +470,6 @@
      "anno": 2026,
      "durata": 97,
      "interpreti": "Antonio Albanese, Marina Confalone e Leo Gullotta"
-    },
-    {
-     "titolo": "Succederà questa notte",
-     "orari": [
-      "19:00",
-      "21:00"
-     ],
-     "giorni": {
-      "2026-12-23": [
-       "19:00",
-       "21:00"
-      ]
-     },
-     "versione": "",
-     "genere": "Drammatico, Romantico",
-     "regia": "Nanni Moretti",
-     "biglietti": "https://www.cinemacarmen.it/succedera-questa-notte/",
-     "scheda": "https://it.wikipedia.org/wiki/Succeder%C3%A0_questa_notte",
-     "interpreti": "Louis Garrel, Jasmine Trinca e Angela Finocchiaro",
-     "paese": "Italia, Francia",
-     "durata": 103,
-     "anno": 2026
-    },
-    {
-     "titolo": "Hexe - Il regno delle streghe",
-     "orari": [
-      "17:00"
-     ],
-     "giorni": {
-      "2026-12-23": [
-       "17:00"
-      ]
-     },
-     "versione": "",
-     "genere": "Fantasy, Commedia, Azione",
-     "regia": "Fawn Veerasunthorn e Jason Hand",
-     "biglietti": "https://www.cinemacarmen.it/hexe-il-regno-delle-streghe/",
-     "scheda": "https://it.wikipedia.org/wiki/Hexe_-_Il_regno_delle_streghe",
-     "paese": "Stati Uniti",
-     "durata": 103,
-     "anno": 2026,
-     "interpreti": "Mariasole Pollio, Claudia Pandolfi, Isabella Ferrari e Hailee Steinfeld"
     }
    ],
    "auto": true,
@@ -528,15 +493,8 @@
    "film": [
     {
      "titolo": "Avengers: Doomsday",
-     "orari": [
-      "18:00",
-      "21:00"
-     ],
+     "orari": [],
      "giorni": {
-      "2026-12-23": [
-       "18:00",
-       "21:00"
-      ],
       "2026-12-25": [
        "18:30"
       ],
@@ -591,38 +549,9 @@
      "paese": "Italia"
     },
     {
-     "titolo": "Dune",
-     "orari": [
-      "17:30",
-      "20:30"
-     ],
-     "giorni": {
-      "2026-12-23": [
-       "17:30",
-       "20:30"
-      ]
-     },
-     "versione": "",
-     "genere": "Fantascienza, Azione, Avventura",
-     "regia": "Denis Villeneuve",
-     "biglietti": "https://cinemanuovo.it/film/57",
-     "interpreti": "Timothée Chalamet, Rebecca Ferguson e Josh Brolin",
-     "durata": 155,
-     "anno": 2021,
-     "scheda": "https://it.wikipedia.org/wiki/Dune_%28film_2021%29",
-     "paese": "USA"
-    },
-    {
      "titolo": "Ozpetek",
-     "orari": [
-      "18:30",
-      "21:15"
-     ],
+     "orari": [],
      "giorni": {
-      "2026-12-23": [
-       "18:30",
-       "21:15"
-      ],
       "2026-12-25": [
        "16:00",
        "21:30"
@@ -697,24 +626,9 @@
     {
      "titolo": "Avengers: Doomsday",
      "orari": [
-      "11:00",
-      "17:15",
-      "17:45",
-      "18:30",
-      "20:45",
-      "21:15",
-      "21:45"
+      "16:00"
      ],
      "giorni": {
-      "2026-12-23": [
-       "11:00",
-       "17:15",
-       "17:45",
-       "18:30",
-       "20:45",
-       "21:15",
-       "21:45"
-      ],
       "2026-12-24": [
        "16:00"
       ],
@@ -737,7 +651,7 @@
      "versione": "",
      "genere": "Fantascienza, Azione, Avventura",
      "regia": "Joe Russo e Anthony Russo",
-     "biglietti": "https://movieplexmercogliano.multiplexmercogliano.it/film/168626",
+     "biglietti": "https://movieplexmercogliano.multiplexmercogliano.it/film/147935",
      "interpreti": "Chris Hemsworth",
      "durata": 150,
      "anno": 2026,
@@ -798,16 +712,9 @@
     {
      "titolo": "Dune - Parte tre",
      "orari": [
-      "11:00",
-      "18:00",
-      "21:30"
+      "16:00"
      ],
      "giorni": {
-      "2026-12-23": [
-       "11:00",
-       "18:00",
-       "21:30"
-      ],
       "2026-12-24": [
        "16:00"
       ],
@@ -829,7 +736,7 @@
      "versione": "",
      "genere": "Fantascienza",
      "regia": "Denis Villeneuve",
-     "biglietti": "https://movieplexmercogliano.multiplexmercogliano.it/film/168659",
+     "biglietti": "https://movieplexmercogliano.multiplexmercogliano.it/film/180870",
      "interpreti": "Timothée Chalamet e Zendaya",
      "durata": 150,
      "anno": 2026,
@@ -839,7 +746,7 @@
     {
      "titolo": "Frozen - Il regno di ghiaccio",
      "orari": [
-      "11:00"
+      "16:00"
      ],
      "giorni": {
       "2026-12-24": [
@@ -849,9 +756,6 @@
        "11:00"
       ],
       "2026-12-27": [
-       "11:00"
-      ],
-      "2026-12-23": [
        "11:00"
       ]
      },
@@ -866,33 +770,9 @@
      "paese": "USA"
     },
     {
-     "titolo": "Hunger Games - L'alba sulla mietitura",
-     "orari": [
-      "11:00",
-      "17:30",
-      "21:00"
-     ],
-     "giorni": {
-      "2026-12-23": [
-       "11:00",
-       "17:30",
-       "21:00"
-      ]
-     },
-     "versione": "",
-     "genere": "Drammatico, Azione, Avventura",
-     "regia": "Francis Lawrence",
-     "biglietti": "https://movieplexmercogliano.multiplexmercogliano.it/film/179093",
-     "interpreti": "Joseph Zada, Whitney Peak e Mckenna Grace",
-     "durata": 158,
-     "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Hunger_Games_-_L%27alba_sulla_mietitura",
-     "paese": "Stati Uniti"
-    },
-    {
      "titolo": "Inside Out",
      "orari": [
-      "11:00"
+      "16:00"
      ],
      "giorni": {
       "2026-12-24": [
@@ -902,9 +782,6 @@
        "11:00"
       ],
       "2026-12-27": [
-       "11:00"
-      ],
-      "2026-12-23": [
        "11:00"
       ]
      },
@@ -941,7 +818,7 @@
      "versione": "",
      "genere": "Avventura, Commedia",
      "regia": "Jake Kasdan",
-     "biglietti": "https://movieplexmercogliano.18tickets.it/film/180904",
+     "biglietti": "https://movieplexmercogliano.multiplexmercogliano.it/film/180904",
      "interpreti": "Jack Black e Kevin Hart",
      "durata": 121,
      "anno": 2026,
@@ -949,46 +826,11 @@
      "paese": "Stati Uniti"
     },
     {
-     "titolo": "La notte delle fragole",
-     "orari": [
-      "11:00",
-      "16:45",
-      "19:05",
-      "21:25"
-     ],
-     "giorni": {
-      "2026-12-23": [
-       "11:00",
-       "16:45",
-       "19:05",
-       "21:25"
-      ]
-     },
-     "versione": "",
-     "genere": "Commedia",
-     "regia": "Alessandro Genovesi",
-     "biglietti": "https://movieplexmercogliano.multiplexmercogliano.it/film/179095",
-     "interpreti": "Salvatore Ficarra, Valentino Picone e Anna Foglietta",
-     "durata": 91,
-     "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/La_notte_delle_fragole",
-     "paese": "Italia"
-    },
-    {
      "titolo": "Nella gioia e nel dolore",
      "orari": [
-      "11:00",
-      "16:15",
-      "19:00",
-      "21:45"
+      "16:00"
      ],
      "giorni": {
-      "2026-12-23": [
-       "11:00",
-       "16:15",
-       "19:00",
-       "21:45"
-      ],
       "2026-12-24": [
        "16:00"
       ],
@@ -1011,7 +853,7 @@
      "versione": "",
      "genere": "Drammatico, Commedia",
      "regia": "Ferzan Ozpetek",
-     "biglietti": "https://movieplexmercogliano.multiplexmercogliano.it/film/179089",
+     "biglietti": "https://movieplexmercogliano.multiplexmercogliano.it/film/180837",
      "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero",
      "durata": 90,
      "anno": 2026,
@@ -1060,16 +902,9 @@
     {
      "titolo": "Scrooge e gli spiriti del Natale",
      "orari": [
-      "11:00",
-      "18:20",
-      "21:10"
+      "16:00"
      ],
      "giorni": {
-      "2026-12-23": [
-       "11:00",
-       "18:20",
-       "21:10"
-      ],
       "2026-12-24": [
        "16:00"
       ],
@@ -1100,19 +935,8 @@
     },
     {
      "titolo": "Succederà questa notte",
-     "orari": [
-      "11:00",
-      "16:30",
-      "19:10",
-      "21:50"
-     ],
+     "orari": [],
      "giorni": {
-      "2026-12-23": [
-       "11:00",
-       "16:30",
-       "19:10",
-       "21:50"
-      ],
       "2026-12-25": [
        "19:30"
       ],
@@ -1132,50 +956,6 @@
      "anno": 2026,
      "scheda": "https://it.wikipedia.org/wiki/Succeder%C3%A0_questa_notte",
      "paese": "Italia"
-    },
-    {
-     "titolo": "Ti presento i Fotter",
-     "orari": [
-      "21:40"
-     ],
-     "giorni": {
-      "2026-12-23": [
-       "21:40"
-      ]
-     },
-     "versione": "",
-     "genere": "Commedia",
-     "regia": "John Hamburg",
-     "biglietti": "https://movieplexmercogliano.multiplexmercogliano.it/film/179092",
-     "interpreti": "Robert De Niro, Ben Stiller e Teri Polo",
-     "durata": 105,
-     "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Ti_presento_i_Fotter",
-     "paese": "Stati Uniti"
-    },
-    {
-     "titolo": "Hexe - Il regno delle streghe",
-     "orari": [
-      "11:00",
-      "16:20",
-      "19:00"
-     ],
-     "giorni": {
-      "2026-12-23": [
-       "11:00",
-       "16:20",
-       "19:00"
-      ]
-     },
-     "versione": "",
-     "genere": "Fantasy, Commedia, Azione",
-     "regia": "Fawn Veerasunthorn e Jason Hand",
-     "biglietti": "https://movieplexmercogliano.multiplexmercogliano.it/film/179091",
-     "interpreti": "Mariasole Pollio, Claudia Pandolfi, Isabella Ferrari e Hailee Steinfeld",
-     "durata": 103,
-     "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Hexe_-_Il_regno_delle_streghe",
-     "paese": "USA"
     }
    ],
    "auto": true
@@ -1192,13 +972,7 @@
     {
      "titolo": "Avengers: Doomsday",
      "orari": [
-      "11:00",
-      "17:15",
-      "17:45",
-      "18:30",
-      "20:45",
-      "21:15",
-      "21:45"
+      "16:00"
      ],
      "versione": "",
      "genere": "Azione, Avventura, Fantascienza",
@@ -1207,14 +981,8 @@
      "durata": 150,
      "anno": 2026,
      "giorni": {
-      "2026-12-23": [
-       "11:00",
-       "17:15",
-       "17:45",
-       "18:30",
-       "20:45",
-       "21:15",
-       "21:45"
+      "2026-12-24": [
+       "16:00"
       ]
      },
      "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday",
@@ -1223,9 +991,7 @@
     {
      "titolo": "Dune: Parte Tre",
      "orari": [
-      "11:00",
-      "18:00",
-      "21:30"
+      "16:00"
      ],
      "versione": "",
      "genere": "Azione, Avventura, Drammatico, Fantascienza, Thriller",
@@ -1234,10 +1000,8 @@
      "durata": 150,
      "anno": 2026,
      "giorni": {
-      "2026-12-23": [
-       "11:00",
-       "18:00",
-       "21:30"
+      "2026-12-24": [
+       "16:00"
       ]
      },
      "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre",
@@ -1246,7 +1010,7 @@
     {
      "titolo": "Frozen - Il regno di ghiaccio",
      "orari": [
-      "11:00"
+      "16:00"
      ],
      "versione": "",
      "genere": "Animazione, Musicale, Ragazzi",
@@ -1255,63 +1019,17 @@
      "durata": 108,
      "anno": 2013,
      "giorni": {
-      "2026-12-23": [
-       "11:00"
+      "2026-12-24": [
+       "16:00"
       ]
      },
      "scheda": "https://it.wikipedia.org/wiki/Frozen_-_Il_regno_di_ghiaccio",
      "paese": "USA"
     },
     {
-     "titolo": "Hexe: Il regno delle streghe",
-     "orari": [
-      "11:00",
-      "16:20",
-      "19:00"
-     ],
-     "versione": "",
-     "genere": "Animazione, Avventura, Commedia, Ragazzi, Fantastico",
-     "regia": "Jason Hand e Josie Trinidad",
-     "interpreti": "Hailee Steinfeld e Rashida Jones",
-     "durata": 103,
-     "anno": 2026,
-     "giorni": {
-      "2026-12-23": [
-       "11:00",
-       "16:20",
-       "19:00"
-      ]
-     },
-     "scheda": "https://it.wikipedia.org/wiki/Hexe_-_Il_regno_delle_streghe",
-     "paese": "USA"
-    },
-    {
-     "titolo": "Hunger Games: L'alba sulla mietitura",
-     "orari": [
-      "11:00",
-      "17:30",
-      "21:00"
-     ],
-     "versione": "",
-     "genere": "Azione, Avventura, Fantastico",
-     "regia": "Francis Lawrence",
-     "interpreti": "Joseph Zada, Mckenna Grace e Ralph Fiennes",
-     "durata": 158,
-     "anno": 2026,
-     "giorni": {
-      "2026-12-23": [
-       "11:00",
-       "17:30",
-       "21:00"
-      ]
-     },
-     "scheda": "https://it.wikipedia.org/wiki/Hunger_Games_-_L%27alba_sulla_mietitura",
-     "paese": "Stati Uniti"
-    },
-    {
      "titolo": "Inside Out",
      "orari": [
-      "11:00"
+      "16:00"
      ],
      "versione": "",
      "genere": "Animazione, Commedia",
@@ -1320,47 +1038,17 @@
      "durata": 94,
      "anno": 2015,
      "giorni": {
-      "2026-12-23": [
-       "11:00"
+      "2026-12-24": [
+       "16:00"
       ]
      },
      "scheda": "https://it.wikipedia.org/wiki/Inside_Out_%28film_2015%29",
      "paese": "Stati Uniti"
     },
     {
-     "titolo": "La notte delle fragole",
-     "orari": [
-      "11:00",
-      "16:45",
-      "19:05",
-      "21:25"
-     ],
-     "versione": "",
-     "genere": "Commedia",
-     "regia": "Alessandro Genovesi",
-     "interpreti": "Vittoria Puccini, Anna Foglietta e Salvatore Ficarra",
-     "durata": 92,
-     "anno": 2026,
-     "giorni": {
-      "2026-12-23": [
-       "11:00",
-       "16:45",
-       "19:05",
-       "21:25"
-      ]
-     },
-     "scheda": "https://it.wikipedia.org/wiki/La_notte_delle_fragole",
-     "paese": "Italia"
-    },
-    {
      "titolo": "Nella gioia e nel dolore",
      "orari": [
-      "11:00",
-      "16:15",
-      "16:30",
-      "19:00",
-      "21:30",
-      "21:45"
+      "16:00"
      ],
      "versione": "",
      "genere": "Drammatico, Commedia",
@@ -1369,13 +1057,8 @@
      "durata": 136,
      "anno": 2026,
      "giorni": {
-      "2026-12-23": [
-       "11:00",
-       "16:15",
-       "16:30",
-       "19:00",
-       "21:30",
-       "21:45"
+      "2026-12-24": [
+       "16:00"
       ]
      },
      "paese": "Italia"
@@ -1383,9 +1066,7 @@
     {
      "titolo": "Scrooge e gli spiriti del Natale",
      "orari": [
-      "11:00",
-      "18:20",
-      "21:10"
+      "16:00"
      ],
      "versione": "",
      "genere": "Fantastico",
@@ -1394,76 +1075,12 @@
      "durata": 116,
      "anno": 2026,
      "giorni": {
-      "2026-12-23": [
-       "11:00",
-       "18:20",
-       "21:10"
+      "2026-12-24": [
+       "16:00"
       ]
      },
      "scheda": "https://it.wikipedia.org/wiki/Scrooge_e_gli_spiriti_del_Natale",
      "paese": "Regno Unito, Stati Uniti"
-    },
-    {
-     "titolo": "Succederà questa notte",
-     "orari": [
-      "11:00",
-      "16:30",
-      "19:10",
-      "21:50"
-     ],
-     "versione": "",
-     "genere": "Commedia, Drammatico, Romantico",
-     "regia": "Nanni Moretti",
-     "interpreti": "Louis Garrel, Jasmine Trinca e Angela Finocchiaro",
-     "durata": 103,
-     "anno": 2026,
-     "giorni": {
-      "2026-12-23": [
-       "11:00",
-       "16:30",
-       "19:10",
-       "21:50"
-      ]
-     },
-     "scheda": "https://it.wikipedia.org/wiki/Succeder%C3%A0_questa_notte",
-     "paese": "Italia"
-    },
-    {
-     "titolo": "Ti presento i Fotter",
-     "orari": [
-      "21:40"
-     ],
-     "versione": "",
-     "genere": "Commedia",
-     "regia": "John Hamburg",
-     "interpreti": "Robert De Niro, Owen Wilson e Ben Stiller",
-     "durata": 105,
-     "anno": 2026,
-     "giorni": {
-      "2026-12-23": [
-       "21:40"
-      ]
-     },
-     "scheda": "https://it.wikipedia.org/wiki/Ti_presento_i_Fotter",
-     "paese": "Stati Uniti"
-    },
-    {
-     "titolo": "Inside Out 2",
-     "orari": [
-      "11:00"
-     ],
-     "versione": "",
-     "genere": "Animazione, Avventura, Commedia",
-     "regia": "Kelsey Mann",
-     "interpreti": "Amy Poehler, Maya Hawke e Kensington Tallman",
-     "durata": 96,
-     "anno": 2024,
-     "giorni": {
-      "2026-12-23": [
-       "11:00"
-      ]
-     },
-     "scheda": "https://it.wikipedia.org/wiki/Inside_Out_2"
     }
    ],
    "auto": true

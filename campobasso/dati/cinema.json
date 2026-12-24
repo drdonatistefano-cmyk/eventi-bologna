@@ -1,6 +1,6 @@
 {
- "aggiornato": "2026-12-23",
- "giorno_orari": "2026-12-23",
+ "aggiornato": "2026-12-24",
+ "giorno_orari": "2026-12-24",
  "sale": [
   {
    "id": "c001",
@@ -14,17 +14,8 @@
    "film": [
     {
      "titolo": "Avengers: Doomsday",
-     "orari": [
-      "17:30",
-      "20:30",
-      "21:00"
-     ],
+     "orari": [],
      "giorni": {
-      "2026-12-23": [
-       "17:30",
-       "20:30",
-       "21:00"
-      ],
       "2026-12-25": [
        "15:50",
        "17:30",
@@ -78,23 +69,16 @@
      "genere": "Commedia",
      "regia": "Luca Miniero",
      "biglietti": "https://maestosocb.18tickets.it/film/111350",
+     "interpreti": "Claudio Bisio, Valentina Lodovini e Alessandro Siani",
+     "anno": 2026,
      "scheda": "https://it.wikipedia.org/wiki/Bentornati_al_Sud",
      "paese": "Italia",
-     "durata": 90,
-     "anno": 2026,
-     "interpreti": "Claudio Bisio, Valentina Lodovini e Alessandro Siani"
+     "durata": 90
     },
     {
      "titolo": "Dune - Parte tre",
-     "orari": [
-      "18:00",
-      "21:10"
-     ],
+     "orari": [],
      "giorni": {
-      "2026-12-23": [
-       "18:00",
-       "21:10"
-      ],
       "2026-12-25": [
        "18:00",
        "21:00"
@@ -112,17 +96,15 @@
      "genere": "Azione, Drammatico, Fantascienza",
      "regia": "Denis Villeneuve",
      "biglietti": "https://maestosocb.18tickets.it/film/109172",
-     "interpreti": "Jason Momoa, Timothée Chalamet e Anya Taylor-Joy",
+     "interpreti": "Timothée Chalamet, Zendaya, Jason Momoa e Florence Pugh",
+     "paese": "USA",
      "durata": 150,
      "anno": 2026,
-     "paese": "USA",
      "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre"
     },
     {
      "titolo": "Hexe - Il regno delle streghe",
-     "orari": [
-      "18:10"
-     ],
+     "orari": [],
      "giorni": {
       "2026-12-25": [
        "16:00"
@@ -132,9 +114,6 @@
       ],
       "2026-12-27": [
        "16:00"
-      ],
-      "2026-12-23": [
-       "18:10"
       ]
      },
      "versione": "",
@@ -168,46 +147,19 @@
       ]
      },
      "versione": "",
-     "genere": "Avventura, Commedia",
+     "genere": "Azione, Avventura, Commedia, Fantastico",
      "regia": "Jake Kasdan",
      "biglietti": "https://maestosocb.18tickets.it/film/111383",
-     "scheda": "https://it.wikipedia.org/wiki/Jumanji%3A_Open_World",
-     "interpreti": "Jack Black e Kevin Hart",
-     "paese": "Stati Uniti",
-     "durata": 121,
-     "anno": 2026
-    },
-    {
-     "titolo": "La notte delle fragole",
-     "orari": [
-      "20:50"
-     ],
-     "giorni": {
-      "2026-12-23": [
-       "20:50"
-      ]
-     },
-     "versione": "",
-     "genere": "Commedia",
-     "regia": "Alessandro Genovesi",
-     "biglietti": "https://maestosocb.18tickets.it/film/105047",
-     "interpreti": "Vittoria Puccini, Anna Foglietta e Salvatore Ficarra",
-     "durata": 92,
+     "interpreti": "Dwayne Johnson, Karen Gillan e Jack Black",
+     "durata": 126,
      "anno": 2026,
-     "paese": "Italia",
-     "scheda": "https://it.wikipedia.org/wiki/La_notte_delle_fragole"
+     "scheda": "https://it.wikipedia.org/wiki/Jumanji%3A_Open_World",
+     "paese": "Stati Uniti"
     },
     {
      "titolo": "Nella gioia e nel dolore",
-     "orari": [
-      "18:15",
-      "20:50"
-     ],
+     "orari": [],
      "giorni": {
-      "2026-12-23": [
-       "18:15",
-       "20:50"
-      ],
       "2026-12-25": [
        "15:50",
        "18:15",
@@ -260,33 +212,11 @@
      "genere": "Commedia",
      "regia": "Riccardo Milani",
      "biglietti": "https://maestosocb.18tickets.it/film/110228",
+     "interpreti": "Antonio Albanese, Marina Confalone e Leo Gullotta",
+     "anno": 2026,
      "scheda": "https://it.wikipedia.org/wiki/Salute%21_%28film%29",
      "paese": "Italia",
-     "anno": 2026,
-     "durata": 97,
-     "interpreti": "Antonio Albanese, Marina Confalone e Leo Gullotta"
-    },
-    {
-     "titolo": "Succederà questa notte",
-     "orari": [
-      "18:20",
-      "20:50"
-     ],
-     "giorni": {
-      "2026-12-23": [
-       "18:20",
-       "20:50"
-      ]
-     },
-     "versione": "",
-     "genere": "Drammatico",
-     "regia": "Nanni Moretti",
-     "biglietti": "https://maestosocb.18tickets.it/film/106831",
-     "interpreti": "Louis Garrel, Jasmine Trinca e Angela Finocchiaro",
-     "durata": 103,
-     "anno": 2026,
-     "paese": "Italia",
-     "scheda": "https://it.wikipedia.org/wiki/Succeder%C3%A0_questa_notte"
+     "durata": 97
     }
    ],
    "auto": true,
@@ -310,7 +240,9 @@
    "film": [
     {
      "titolo": "Avengers: Doomsday",
-     "orari": [],
+     "orari": [
+      "18:30"
+     ],
      "giorni": {
       "2026-12-24": [
        "18:30"
@@ -334,7 +266,10 @@
     },
     {
      "titolo": "Da Sabato 26 Dicembre al 30 Gennaio",
-     "orari": [],
+     "orari": [
+      "19:00",
+      "21:00"
+     ],
      "giorni": {
       "2026-12-24": [
        "19:00",
@@ -360,7 +295,9 @@
     },
     {
      "titolo": "Dune - Parte tre",
-     "orari": [],
+     "orari": [
+      "16:00"
+     ],
      "giorni": {
       "2026-12-24": [
        "16:00"

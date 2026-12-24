@@ -1,6 +1,6 @@
 {
- "aggiornato": "2026-12-23",
- "giorno_orari": "2026-12-23",
+ "aggiornato": "2026-12-24",
+ "giorno_orari": "2026-12-24",
  "sale": [
   {
    "id": "c001",
@@ -14,20 +14,11 @@
    "film": [
     {
      "titolo": "Avengers: Doomsday",
-     "orari": [
-      "17:30",
-      "18:30",
-      "20:30",
-      "21:00",
-      "21:30"
-     ],
+     "orari": [],
      "giorni": {
-      "2026-12-23": [
+      "2026-12-25": [
        "17:30",
-       "18:30",
-       "20:30",
-       "21:00",
-       "21:30"
+       "20:45"
       ]
      },
      "versione": "",
@@ -61,24 +52,17 @@
     },
     {
      "titolo": "Dune - Parte tre",
-     "orari": [
-      "18:20",
-      "21:10"
-     ],
+     "orari": [],
      "giorni": {
-      "2026-12-23": [
-       "18:20",
-       "21:10"
-      ],
       "2026-12-25": [
        "18:20",
        "21:20"
       ]
      },
-     "versione": "Versione originale (solo ore 21:10)",
+     "versione": "",
      "genere": "Azione, Drammatico, Fantascienza",
      "regia": "Denis Villeneuve",
-     "biglietti": "https://prato.multicinema.18tickets.it/film/233190",
+     "biglietti": "https://prato.multicinema.18tickets.it/film/228767",
      "interpreti": "Jason Momoa, Timothée Chalamet e Anya Taylor-Joy",
      "durata": 150,
      "anno": 2026,
@@ -106,12 +90,9 @@
     },
     {
      "titolo": "Nella gioia e nel dolore",
-     "orari": [
-      "18:15",
-      "20:50"
-     ],
+     "orari": [],
      "giorni": {
-      "2026-12-23": [
+      "2026-12-25": [
        "18:15",
        "20:50"
       ]
@@ -143,46 +124,6 @@
      "anno": 2026,
      "durata": 97,
      "interpreti": "Antonio Albanese, Marina Confalone e Leo Gullotta"
-    },
-    {
-     "titolo": "Hexe - Il regno delle streghe",
-     "orari": [
-      "18:00"
-     ],
-     "giorni": {
-      "2026-12-23": [
-       "18:00"
-      ]
-     },
-     "versione": "",
-     "genere": "Animazione",
-     "regia": "Jason Hand e Josie Trinidad",
-     "biglietti": "https://prato.multicinema.18tickets.it/film/220979",
-     "interpreti": "Hailee Steinfeld e Rashida Jones",
-     "anno": 2026,
-     "paese": "USA",
-     "durata": 103,
-     "scheda": "https://it.wikipedia.org/wiki/Hexe_-_Il_regno_delle_streghe"
-    },
-    {
-     "titolo": "Succederà questa notte",
-     "orari": [
-      "18:00"
-     ],
-     "giorni": {
-      "2026-12-23": [
-       "18:00"
-      ]
-     },
-     "versione": "",
-     "genere": "Drammatico",
-     "regia": "Nanni Moretti",
-     "biglietti": "https://prato.multicinema.18tickets.it/film/224979",
-     "interpreti": "Louis Garrel, Jasmine Trinca e Angela Finocchiaro",
-     "durata": 103,
-     "anno": 2026,
-     "paese": "Italia",
-     "scheda": "https://it.wikipedia.org/wiki/Succeder%C3%A0_questa_notte"
     }
    ],
    "auto": true,
@@ -206,14 +147,16 @@
    "film": [
     {
      "titolo": "Avengers: Doomsday",
-     "orari": [
-      "17:30",
-      "20:45"
-     ],
+     "orari": [],
      "giorni": {
-      "2026-12-23": [
-       "17:30",
-       "20:45"
+      "2026-12-25": [
+       "16:25"
+      ],
+      "2026-12-26": [
+       "16:25"
+      ],
+      "2026-12-27": [
+       "16:25"
       ]
      },
      "versione": "",
@@ -227,24 +170,82 @@
      "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday"
     },
     {
-     "titolo": "Wild Horse Nine",
-     "orari": [
-      "20:45"
-     ],
+     "titolo": "Bentornati al Sud",
+     "orari": [],
      "giorni": {
-      "2026-12-23": [
+      "2026-12-25": [
+       "19:15",
+       "21:00"
+      ],
+      "2026-12-26": [
+       "19:15",
+       "21:00"
+      ],
+      "2026-12-27": [
+       "19:15",
+       "21:00"
+      ]
+     },
+     "versione": "",
+     "genere": "Commedia",
+     "regia": "Luca Miniero",
+     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/NU/5268",
+     "scheda": "https://it.wikipedia.org/wiki/Bentornati_al_Sud",
+     "paese": "Italia",
+     "durata": 90,
+     "anno": 2026,
+     "interpreti": "Claudio Bisio, Valentina Lodovini e Alessandro Siani"
+    },
+    {
+     "titolo": "Hexe - Il regno delle streghe",
+     "orari": [],
+     "giorni": {
+      "2026-12-25": [
+       "16:30"
+      ],
+      "2026-12-26": [
+       "16:30"
+      ],
+      "2026-12-27": [
+       "16:30"
+      ]
+     },
+     "versione": "",
+     "genere": "Animazione",
+     "regia": "Jason Hand e Fawn Veerasunthorn",
+     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/NU/5268",
+     "interpreti": "Mariasole Pollio, Claudia Pandolfi, Isabella Ferrari e Hailee Steinfeld",
+     "paese": "USA",
+     "durata": 103,
+     "anno": 2026,
+     "scheda": "https://it.wikipedia.org/wiki/Hexe_-_Il_regno_delle_streghe"
+    },
+    {
+     "titolo": "Salute!",
+     "orari": [],
+     "giorni": {
+      "2026-12-25": [
+       "18:30",
+       "20:45"
+      ],
+      "2026-12-26": [
+       "18:30",
+       "20:45"
+      ],
+      "2026-12-27": [
+       "18:30",
        "20:45"
       ]
      },
      "versione": "",
-     "genere": "Commedia, Drammatico",
-     "regia": "Martin McDonagh",
+     "genere": "Commedia",
+     "regia": "Riccardo Milani",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/NU/5268",
-     "scheda": "https://it.wikipedia.org/wiki/Wild_Horse_Nine",
-     "interpreti": "Sam Rockwell, John Malkovich e Steve Buscemi",
-     "paese": "Regno Unito, Stati Uniti",
-     "durata": 117,
-     "anno": 2026
+     "scheda": "https://it.wikipedia.org/wiki/Salute%21_%28film%29",
+     "paese": "Italia",
+     "anno": 2026,
+     "durata": 97,
+     "interpreti": "Antonio Albanese, Marina Confalone e Leo Gullotta"
     }
    ],
    "auto": true
