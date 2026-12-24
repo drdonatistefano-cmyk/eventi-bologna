@@ -664,3 +664,13 @@ def stessa_mostra(t1, t2, dove1, dove2):
         return True
     norm = lambda d: tuple((x or "").strip().lower() for x in d)
     return q >= 0.4 and norm(dove1) == norm(dove2) and all(dove1)
+
+
+def arte_da_controllare(letti, aggiunti, scarti, nazionali):
+    """24/12/2026: l'allarme «arte.it: N mostre lette e nessuna aggiunta né riconosciuta» scattava a ogni giro in 43 province
+    piccole, dove è normale: le mostre lette sono quasi tutte quelle delle pagine nazionali (tutta Italia) e nessuna è della
+    provincia. È da controllare solo se la pagina della provincia ha dato mostre sue (più di 3 oltre le nazionali) oppure se
+    gli scarti hanno un motivo diverso da «fuori perimetro»."""
+    if not letti or aggiunti or scarti.get("già in guida"): return False
+    return (letti - nazionali) > 3 or any(k != "fuori perimetro" for k in scarti)
+

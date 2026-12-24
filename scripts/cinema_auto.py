@@ -69,6 +69,28 @@ def scarica(url):
         return r.read().decode("utf-8", errors="replace")
 
 
+def scarica_con_riprove(url, volte=3, scarica=None):
+    """24/12/2026 (Stefano: «ricontrolla che tutto sia in ordine per un'ottima gestione degli aggiornamenti»): la pagina della
+    Cineteca dal 21 al 23/12 non ha risposto in tempo 4 volte, e un solo tentativo bastava a far fallire tutto il giro.
+    Ora si riprova (dopo 20 e 40 secondi) prima di arrendersi."""
+    scarica = scarica or globals()["scarica"]
+    for k in range(volte):
+        try: return scarica(url)
+        except Exception:
+            if k == volte - 1: raise
+            time.sleep(20 * (k + 1))
+
+
+def tieni_futuri(film, oggi):
+    """24/12/2026: se una fonte che dà tutta la settimana (la Cineteca) oggi non risponde, le sue sale non si svuotano:
+    resta il programma già letto, da oggi in poi (i giorni passati no). Restituisce i film tenuti."""
+    o = oggi.isoformat(); tenuti = []
+    for f in film or []:
+        g = {k: x for k, x in (f.get("giorni") or {}).items() if k >= o and x}
+        if g: tenuti.append(dict(f, giorni=g, orari=g.get(o, [])))
+    return tenuti
+
+
 def testo(s):
     return re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", s))).strip()
 
@@ -646,7 +668,7 @@ def main():
     try:
         if CITTA != "bo":
             raise LookupError("salta")   # la Cineteca è solo a Bologna
-        hct = scarica(CINETECA)
+        hct = scarica_con_riprove(CINETECA)
         ct = {}
         for k in range(8):   # oggi e i 7 giorni seguenti
             g = (oggi + datetime.timedelta(days=k)).isoformat()
@@ -682,11 +704,13 @@ def main():
     except LookupError:
         pass
     except Exception as e:
-        ct_ok = False
+        tenuti = 0
         for s in d["sale"]:
             if s["nome"] in CT_SALE.values():
-                s["film"] = []
-        fallite.append(f"Cineteca: {e}")
+                s["film"] = tieni_futuri(s.get("film"), oggi); tenuti += len(s["film"])
+        ct_ok = tenuti > 0   # col programma già letto in guida il giro non è fallito: resta l'avviso nelle note
+        if ct_ok: log.append(f"Cineteca non letta dopo 3 tentativi ({e}): tenuto il programma già letto, {tenuti} film da oggi in poi")
+        else: fallite.append(f"Cineteca: {e}")
     for s in d["sale"]:   # 5/12/2026: titoli letti con la codifica sbagliata («26Â° River to River») rimessi a posto
         for f in s["film"]:
             f["titolo"] = ripara(f["titolo"])
@@ -770,7 +794,7 @@ def main():
             log.append(f"biglietteria {b} non letta: {e}")
     if vecchie:
         log.append(f"proiezioni di oggi già lette e tenute: {unisci_oggi(vecchie, d['sale'], oggi)}")
-    nmp = len(lette) - (1 if ct_ok and CITTA == "bo" else 0)
+    nmp = len(lette) - (1 if "Cineteca" in lette else 0)
     tot_mp = nmp + sum(1 for f in fallite if not f.startswith("Cineteca"))
     film = {f["titolo"].lower() for s in d["sale"] for f in s["film"]}
     ok = ct_ok and tot_mp > 0 and nmp / tot_mp >= 0.6 and len(film) >= 8

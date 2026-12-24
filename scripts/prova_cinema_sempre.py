@@ -27,6 +27,25 @@ with tempfile.TemporaryDirectory() as t:
     json.dump(d, open(a, "w")); subprocess.run([sys.executable, os.path.join(R, "scripts", "cinema.py"), a, b], capture_output=True)
     o = open(b).read()
     if ieri in o: err.append("cinema.py ha lasciato un giorno passato")
+# 2 bis (24/12/2026). una fonte della settimana che non risponde non svuota le sue sale, e si riprova prima di arrendersi
+ten = C.tieni_futuri([{"titolo": "Vecchio", "orari": ["18:00"], "giorni": {"2026-12-19": ["18:00"]}},
+                      {"titolo": "Domani", "orari": [], "giorni": {"2026-12-19": ["18:00"], "2026-12-21": ["20:30"]}},
+                      {"titolo": "Oggi", "orari": ["9:00"], "giorni": {"2026-12-20": ["21:00"]}}], oggi)
+if [f["titolo"] for f in ten] != ["Domani", "Oggi"]: err.append(f"tieni_futuri: tenuti {[f['titolo'] for f in ten]}")
+elif ten[0]["giorni"] != {"2026-12-21": ["20:30"]} or ten[0]["orari"] != [] or ten[1]["orari"] != ["21:00"]: err.append(f"tieni_futuri: giorni o orari sbagliati {ten}")
+conta = {"n": 0}
+def _cade_due_volte(u):
+    conta["n"] += 1
+    if conta["n"] < 3: raise TimeoutError("timed out")
+    return "pagina"
+_dormi, C.time.sleep = C.time.sleep, lambda s: None
+try:
+    if C.scarica_con_riprove("https://x.it", scarica=_cade_due_volte) != "pagina" or conta["n"] != 3: err.append("scarica_con_riprove non riprova tre volte")
+    try: C.scarica_con_riprove("https://x.it", scarica=lambda u: (_ for _ in ()).throw(TimeoutError("giù"))); err.append("scarica_con_riprove nasconde l'errore dopo tre tentativi")
+    except TimeoutError: pass
+finally: C.time.sleep = _dormi
+sorgente = open(os.path.join(R, "scripts", "cinema_auto.py"), encoding="utf-8").read()
+if "scarica_con_riprove(CINETECA)" not in sorgente or 's["film"] = tieni_futuri(' not in sorgente: err.append("cinema_auto.py: la Cineteca non usa le riprove o svuota ancora le sale")
 # 3. riserva
 r = open(os.path.join(R, ".github", "workflows", "riserva.yml")).read()
 for k in ("ora.hour >= 6", '/*/dati/cinema_stato.json', "c in grandi"):
