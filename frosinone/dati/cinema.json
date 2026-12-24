@@ -88,14 +88,14 @@
       ]
      },
      "versione": "",
-     "genere": "Azione, Fantascienza",
-     "regia": "Anthony Russo e Joe Russo",
+     "genere": "Fantascienza, Azione, Avventura",
+     "regia": "Joe Russo e Anthony Russo",
      "biglietti": "https://dreamcinema.dreamcinema.net/film/98213",
-     "interpreti": "Robert Downey Jr., Pedro Pascal e Chris Hemsworth",
-     "anno": 2026,
-     "paese": "USA",
+     "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday",
+     "interpreti": "Chris Hemsworth",
+     "paese": "Stati Uniti",
      "durata": 150,
-     "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday"
+     "anno": 2026
     },
     {
      "titolo": "Bentornati al Sud",
@@ -163,14 +163,14 @@
       ]
      },
      "versione": "",
-     "genere": "Azione, Drammatico, Fantascienza",
+     "genere": "Fantascienza",
      "regia": "Denis Villeneuve",
      "biglietti": "https://dreamcinema.dreamcinema.net/film/90589",
-     "interpreti": "Jason Momoa, Timothée Chalamet e Anya Taylor-Joy",
+     "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre",
+     "interpreti": "Timothée Chalamet e Zendaya",
+     "paese": "Stati Uniti, Canada",
      "durata": 150,
-     "anno": 2026,
-     "paese": "USA",
-     "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre"
+     "anno": 2026
     },
     {
      "titolo": "Hexe - Il regno delle streghe",
@@ -187,14 +187,14 @@
       ]
      },
      "versione": "",
-     "genere": "Animazione",
-     "regia": "Jason Hand e Josie Trinidad",
+     "genere": "Fantasy, Commedia, Azione",
+     "regia": "Fawn Veerasunthorn e Jason Hand",
      "biglietti": "https://dreamcinema.dreamcinema.net/film/110719",
-     "interpreti": "Hailee Steinfeld e Rashida Jones",
-     "anno": 2026,
-     "paese": "USA",
+     "scheda": "https://it.wikipedia.org/wiki/Hexe_-_Il_regno_delle_streghe",
+     "paese": "Stati Uniti",
      "durata": 103,
-     "scheda": "https://it.wikipedia.org/wiki/Hexe_-_Il_regno_delle_streghe"
+     "anno": 2026,
+     "interpreti": "Hailee Steinfeld e Rashida Jones"
     },
     {
      "titolo": "Jumanji",
@@ -252,10 +252,10 @@
      "genere": "Drammatico",
      "regia": "Ferzan Ozpetek",
      "biglietti": "https://dreamcinema.dreamcinema.net/film/120190",
-     "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero",
-     "anno": 2026,
      "paese": "Italia",
-     "durata": 136
+     "anno": 2026,
+     "durata": 90,
+     "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero"
     },
     {
      "titolo": "Salute!",
@@ -313,14 +313,14 @@
       ]
      },
      "versione": "",
-     "genere": "Drammatico, Fantasy",
+     "genere": "Fantasy",
      "regia": "Ti West",
      "biglietti": "https://dreamcinema.dreamcinema.net/film/109861",
-     "interpreti": "Johnny Depp, Sam Claflin e Daisy Ridley",
-     "anno": 2026,
-     "paese": "USA",
+     "scheda": "https://it.wikipedia.org/wiki/Scrooge_e_gli_spiriti_del_Natale",
+     "interpreti": "Johnny Depp, Andrea Riseborough e Tramell Tillman",
+     "paese": "Regno Unito, Stati Uniti",
      "durata": 116,
-     "scheda": "https://it.wikipedia.org/wiki/Scrooge_e_gli_spiriti_del_Natale"
+     "anno": 2026
     }
    ],
    "auto": true,
@@ -362,14 +362,14 @@
       ]
      },
      "versione": "",
-     "genere": "Azione, Fantascienza",
-     "regia": "Anthony Russo e Joe Russo",
+     "genere": "Fantascienza, Azione, Avventura",
+     "regia": "Joe Russo e Anthony Russo",
      "biglietti": "https://manzoni.18tickets.it/film/86120",
-     "interpreti": "Robert Downey Jr., Pedro Pascal, Chris Hemsworth e Vanessa Kirby",
-     "paese": "USA",
+     "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday",
+     "interpreti": "Chris Hemsworth",
+     "paese": "Stati Uniti",
      "durata": 150,
-     "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday"
+     "anno": 2026
     },
     {
      "titolo": "Il re dei re - La più grande storia mai raccontata",
@@ -385,8 +385,8 @@
      "biglietti": "https://manzoni.18tickets.it/film/102423",
      "anno": 2025,
      "paese": "Corea del sud",
-     "durata": 104,
-     "interpreti": "Kenneth Branagh, Oscar Isaac e Uma Thurman"
+     "durata": 103,
+     "interpreti": "Pierce Brosnan, Oscar Isaac, Kenneth Branagh e Uma Thurman"
     },
     {
      "titolo": "Salute!",
@@ -432,7 +432,121 @@
    "sito": "https://www.cinemaisola.com/",
    "fonte": "https://movieplayer.it/cinema/multisala-mangoni_1667/",
    "cinemap": "https://www.cinemap.it/isola-del-liri/cinema/mangoni-isola-del-liri",
-   "film": [],
+   "film": [
+    {
+     "titolo": "Avengers: Doomsday",
+     "orari": [],
+     "giorni": {
+      "2026-12-25": [
+       "16:00",
+       "19:00",
+       "22:00"
+      ],
+      "2026-12-26": [
+       "16:00",
+       "19:00",
+       "22:00"
+      ],
+      "2026-12-27": [
+       "16:00",
+       "19:00",
+       "22:00"
+      ]
+     },
+     "versione": "",
+     "genere": "Fantascienza, Azione, Avventura",
+     "regia": "Joe Russo e Anthony Russo",
+     "biglietti": "https://www.cinemaisola.com/spettacolo/avengers-doomsday/",
+     "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday",
+     "interpreti": "Chris Hemsworth",
+     "paese": "Stati Uniti",
+     "durata": 150,
+     "anno": 2026
+    },
+    {
+     "titolo": "Bentornati al Sud",
+     "orari": [],
+     "giorni": {
+      "2026-12-25": [
+       "16:00",
+       "18:00",
+       "20:00",
+       "22:00"
+      ],
+      "2026-12-26": [
+       "16:00",
+       "18:00",
+       "20:00",
+       "22:00"
+      ],
+      "2026-12-27": [
+       "16:00",
+       "18:00",
+       "20:00",
+       "22:00"
+      ]
+     },
+     "versione": "",
+     "genere": "Commedia",
+     "regia": "Luca Miniero",
+     "biglietti": "https://www.cinemaisola.com/spettacolo/bentornati-al-sud/",
+     "scheda": "https://it.wikipedia.org/wiki/Bentornati_al_Sud",
+     "paese": "Italia",
+     "durata": 90,
+     "anno": 2026,
+     "interpreti": "Claudio Bisio, Valentina Lodovini e Alessandro Siani"
+    },
+    {
+     "titolo": "Jumanji: Open World",
+     "orari": [],
+     "giorni": {
+      "2026-12-25": [
+       "16:00",
+       "18:30"
+      ],
+      "2026-12-26": [
+       "16:00",
+       "18:30"
+      ],
+      "2026-12-27": [
+       "16:00",
+       "18:30"
+      ]
+     },
+     "versione": "",
+     "genere": "Avventura, Commedia",
+     "regia": "Jake Kasdan",
+     "biglietti": "https://www.cinemaisola.com/spettacolo/jumanji-open-world/",
+     "scheda": "https://it.wikipedia.org/wiki/Jumanji%3A_Open_World",
+     "interpreti": "Jack Black e Kevin Hart",
+     "paese": "Stati Uniti",
+     "durata": 121,
+     "anno": 2026
+    },
+    {
+     "titolo": "Nella gioia e nel dolore",
+     "orari": [],
+     "giorni": {
+      "2026-12-25": [
+       "21:00"
+      ],
+      "2026-12-26": [
+       "21:00"
+      ],
+      "2026-12-27": [
+       "21:00"
+      ]
+     },
+     "versione": "",
+     "genere": "Drammatico",
+     "regia": "Ferzan Ozpetek",
+     "biglietti": "https://www.cinemaisola.com/spettacolo/nella-gioia-e-nel-dolore/",
+     "paese": "Italia",
+     "anno": 2026,
+     "durata": 90,
+     "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero"
+    }
+   ],
    "auto": true,
    "mymovies": "https://www.mymovies.it/cinema/frosinone/isoladelliriesuperiore/5957/",
    "fonti_altre": [

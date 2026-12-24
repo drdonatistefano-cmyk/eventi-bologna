@@ -420,6 +420,33 @@
    "mymovies": "https://www.mymovies.it/cinema/fermo/portosantelpidio/6833/",
    "film": [
     {
+     "titolo": "Dune - Parte Tre",
+     "orari": [
+      "17:20",
+      "18:15",
+      "20:30",
+      "21:15",
+      "23:30"
+     ],
+     "versione": "",
+     "genere": "Azione, Drammatico, Fantascienza",
+     "regia": "Denis Villeneuve",
+     "interpreti": "Timothée Chalamet, Zendaya, Jason Momoa e Florence Pugh",
+     "durata": 150,
+     "anno": 2026,
+     "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre",
+     "giorni": {
+      "2026-12-24": [
+       "17:20",
+       "18:15",
+       "20:30",
+       "21:15",
+       "23:30"
+      ]
+     },
+     "paese": "USA"
+    },
+    {
      "titolo": "Avengers - Doomsday",
      "orari": [
       "17:40",
@@ -444,33 +471,6 @@
        "21:20",
        "22:00",
        "23:45"
-      ]
-     },
-     "paese": "USA"
-    },
-    {
-     "titolo": "Dune - Parte Tre",
-     "orari": [
-      "17:20",
-      "18:15",
-      "20:30",
-      "21:15",
-      "23:30"
-     ],
-     "versione": "",
-     "genere": "Azione, Drammatico, Fantascienza",
-     "regia": "Denis Villeneuve",
-     "interpreti": "Timothée Chalamet, Zendaya, Jason Momoa e Florence Pugh",
-     "durata": 150,
-     "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre",
-     "giorni": {
-      "2026-12-24": [
-       "17:20",
-       "18:15",
-       "20:30",
-       "21:15",
-       "23:30"
       ]
      },
      "paese": "USA"
@@ -573,8 +573,8 @@
      "interpreti": "Robert Aramayo, Maxine Peake, Shirley Henderson e Peter Mullan",
      "durata": 120,
      "anno": 2025,
-     "paese": "Gran Bretagna",
-     "scheda": "https://it.wikipedia.org/wiki/I_Swear_%28film%29"
+     "scheda": "https://it.wikipedia.org/wiki/I_Swear_%28film%29",
+     "paese": "Regno Unito"
     },
     {
      "titolo": "Il corsetto",
@@ -618,8 +618,8 @@
      "interpreti": "Javier Bardem, Victoria Luengo e Raúl Arévalo",
      "durata": 135,
      "anno": 2026,
-     "paese": "Spagna",
-     "scheda": "https://it.wikipedia.org/wiki/L%27essere_amato"
+     "scheda": "https://it.wikipedia.org/wiki/L%27essere_amato",
+     "paese": "Spagna"
     }
    ],
    "auto": true,
