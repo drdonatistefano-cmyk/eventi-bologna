@@ -553,7 +553,7 @@ def cosedicasa_mostre():
         if not LS.permesso(u): R["fonti"]["cosedicasa"] = {"nota": "robots.txt vieta"}; return
         h = get(u, tent=1, manca_va_bene=True) or ""   # 24/12/2026: il 404 della provincia è atteso (215 «errori» a giro), c'è la regione
         if not h and reg:
-            h = get(f"https://www.cosedicasa.com/mostre/regione/{reg}/mese/{MESI_NOMI[m - 1]}-{y}", tent=1) or \
+            h = get(f"https://www.cosedicasa.com/mostre/regione/{reg}/mese/{MESI_NOMI[m - 1]}-{y}", tent=1, manca_va_bene=True) or \
                 get(f"https://www.cosedicasa.com/mostre/regione/{reg}", tent=1) or ""
         for l in re.findall(r'href="?(https://www\.cosedicasa\.com/mostre/(?!provincia/)[a-z0-9][a-z0-9-]+)/?"?', h):
             if l not in links: links.append(l)

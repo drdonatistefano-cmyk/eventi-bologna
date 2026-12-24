@@ -138,7 +138,10 @@ def una_casa_sola(radice=R):
     if nuova != (memoria.get("luoghi") or {}):
         json.dump({"_nota": "Luoghi che un'agenda regionale scrive senza comune e la provincia in cui stanno davvero (scripts/unisci_auto.py, una_casa_sola): chi legge (scripts/locali_sito.py) non li mette più nelle altre province. Per correggere una voce sbagliata: cambiarla qui.",
                    "luoghi": dict(sorted(nuova.items()))}, open(pm, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
-        open(pm, "a").write("\n"); cambiati.append(CASA)
+        open(pm, "a").write("\n")
+    # sempre nell'elenco dei file da salvare se c'è: il salvataggio rifà l'unione una seconda volta, e al secondo passaggio la
+    # memoria appena scritta risulta «uguale» (giro di prova del 24/12: la memoria non veniva salvata)
+    if os.path.exists(pm): cambiati.append(CASA)
     if pari: print("  una casa sola: in parità, lasciati come sono: " + ", ".join(sorted(pari)[:12]))
     return cambiati
 

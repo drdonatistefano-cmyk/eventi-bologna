@@ -24,5 +24,6 @@ assert RA.arte_da_controllare(455, 0, {"fuori perimetro": 440, "già in guida": 
 import os, re
 src = open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "eventi_auto.py"), encoding="utf-8").read()
 assert 'get(u, tent=1, manca_va_bene=True)' in src and 'manca_va_bene and getattr(ex, "code", 0) == 404' in src
-assert len(re.findall(r"manca_va_bene=True", src)) == 1, "il silenzio sul 404 vale solo per la pagina per provincia di cosedicasa"
+assert len(re.findall(r"manca_va_bene=True", src)) == 2, "il silenzio sul 404 vale solo per le due pagine del mese di cosedicasa (provincia e regione)"
+assert 'get(f"https://www.cosedicasa.com/mostre/regione/{reg}", tent=1)' in src, "l'ultima strada (la regione senza mese) resta fra gli errori se manca"
 print("prova_cosedicasa: riuscita")
