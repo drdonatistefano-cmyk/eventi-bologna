@@ -1,6 +1,6 @@
 {
- "aggiornato": "2026-12-23",
- "giorno_orari": "2026-12-23",
+ "aggiornato": "2026-12-24",
+ "giorno_orari": "2026-12-24",
  "sale": [
   {
    "id": "c001",
@@ -14,19 +14,8 @@
    "film": [
     {
      "titolo": "Avengers: Doomsday",
-     "orari": [
-      "17:30",
-      "18:00",
-      "21:00",
-      "21:30"
-     ],
+     "orari": [],
      "giorni": {
-      "2026-12-23": [
-       "17:30",
-       "18:00",
-       "21:00",
-       "21:30"
-      ],
       "2026-12-25": [
        "17:00",
        "17:30",
@@ -35,6 +24,13 @@
        "21:30"
       ],
       "2026-12-26": [
+       "17:00",
+       "17:30",
+       "18:00",
+       "21:00",
+       "21:30"
+      ],
+      "2026-12-27": [
        "17:00",
        "17:30",
        "18:00",
@@ -69,6 +65,13 @@
        "19:45",
        "21:50",
        "22:10"
+      ],
+      "2026-12-27": [
+       "17:00",
+       "19:25",
+       "19:45",
+       "21:50",
+       "22:10"
       ]
      },
      "versione": "",
@@ -83,22 +86,17 @@
     },
     {
      "titolo": "Dune - Parte tre",
-     "orari": [
-      "18:00",
-      "20:30",
-      "21:30"
-     ],
+     "orari": [],
      "giorni": {
-      "2026-12-23": [
-       "18:00",
-       "20:30",
-       "21:30"
-      ],
       "2026-12-25": [
        "19:15",
        "22:15"
       ],
       "2026-12-26": [
+       "19:15",
+       "22:15"
+      ],
+      "2026-12-27": [
        "19:15",
        "22:15"
       ]
@@ -114,30 +112,8 @@
      "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre"
     },
     {
-     "titolo": "Exit 8",
-     "orari": [
-      "22:30"
-     ],
-     "giorni": {
-      "2026-12-23": [
-       "22:30"
-      ]
-     },
-     "versione": "",
-     "genere": "Thriller",
-     "regia": "Genki Kawamura",
-     "biglietti": "https://cinemars.cinemars.it/film/176052",
-     "interpreti": "Yamato Kôchi, Kazunari Ninomiya, Naru Asanuma e Kotone Hanase",
-     "durata": 95,
-     "anno": 2025,
-     "paese": "Giappone",
-     "scheda": "https://it.wikipedia.org/wiki/Exit_8_%28film%29"
-    },
-    {
      "titolo": "Hexe - Il regno delle streghe",
-     "orari": [
-      "17:30"
-     ],
+     "orari": [],
      "giorni": {
       "2026-12-25": [
        "17:00"
@@ -145,8 +121,8 @@
       "2026-12-26": [
        "17:00"
       ],
-      "2026-12-23": [
-       "17:30"
+      "2026-12-27": [
+       "17:00"
       ]
      },
      "versione": "",
@@ -156,8 +132,8 @@
      "interpreti": "Mariasole Pollio, Claudia Pandolfi, Isabella Ferrari e Hailee Steinfeld",
      "durata": 103,
      "anno": 2026,
-     "paese": "USA",
-     "scheda": "https://it.wikipedia.org/wiki/Hexe_-_Il_regno_delle_streghe"
+     "scheda": "https://it.wikipedia.org/wiki/Hexe_-_Il_regno_delle_streghe",
+     "paese": "USA"
     },
     {
      "titolo": "Jumanji: Open World",
@@ -169,6 +145,11 @@
        "22:15"
       ],
       "2026-12-26": [
+       "17:00",
+       "19:30",
+       "22:15"
+      ],
+      "2026-12-27": [
        "17:00",
        "19:30",
        "22:15"
@@ -185,38 +166,9 @@
      "paese": "Stati Uniti"
     },
     {
-     "titolo": "La notte delle fragole",
-     "orari": [
-      "20:00"
-     ],
-     "giorni": {
-      "2026-12-23": [
-       "20:00"
-      ]
-     },
-     "versione": "",
-     "genere": "Commedia",
-     "regia": "Alessandro Genovesi",
-     "biglietti": "https://cinemars.cinemars.it/film/169818",
-     "interpreti": "Valentino Picone, Salvo Ficarra, Anna Foglietta e Vittoria Puccini",
-     "durata": 92,
-     "anno": 2026,
-     "paese": "Italia",
-     "scheda": "https://it.wikipedia.org/wiki/La_notte_delle_fragole"
-    },
-    {
      "titolo": "Nella gioia e nel dolore",
-     "orari": [
-      "17:30",
-      "20:30",
-      "22:10"
-     ],
+     "orari": [],
      "giorni": {
-      "2026-12-23": [
-       "17:30",
-       "20:30",
-       "22:10"
-      ],
       "2026-12-25": [
        "17:00",
        "19:10",
@@ -224,6 +176,12 @@
        "22:10"
       ],
       "2026-12-26": [
+       "17:00",
+       "19:10",
+       "20:15",
+       "22:10"
+      ],
+      "2026-12-27": [
        "17:00",
        "19:10",
        "20:15",
@@ -252,12 +210,17 @@
        "17:00",
        "20:00",
        "22:20"
+      ],
+      "2026-12-27": [
+       "17:00",
+       "20:00",
+       "22:20"
       ]
      },
      "versione": "",
      "genere": "Commedia",
      "regia": "Riccardo Milani",
-     "biglietti": "https://cinemars.18tickets.it/film/180804",
+     "biglietti": "https://cinemars.cinemars.it/film/180804",
      "interpreti": "Antonio Albanese, Marina Confalone e Leo Gullotta",
      "durata": 97,
      "anno": 2026,
@@ -266,21 +229,15 @@
     },
     {
      "titolo": "Succederà questa notte",
-     "orari": [
-      "17:30",
-      "19:55",
-      "22:20"
-     ],
+     "orari": [],
      "giorni": {
-      "2026-12-23": [
-       "17:30",
-       "19:55",
-       "22:20"
-      ],
       "2026-12-25": [
        "17:00"
       ],
       "2026-12-26": [
+       "17:00"
+      ],
+      "2026-12-27": [
        "17:00"
       ]
      },
@@ -293,48 +250,6 @@
      "anno": 2026,
      "paese": "Italia",
      "scheda": "https://it.wikipedia.org/wiki/Succeder%C3%A0_questa_notte"
-    },
-    {
-     "titolo": "Un talento per il crimine",
-     "orari": [
-      "17:30",
-      "19:55"
-     ],
-     "giorni": {
-      "2026-12-23": [
-       "17:30",
-       "19:55"
-      ]
-     },
-     "versione": "",
-     "genere": "Drammatico",
-     "regia": "Anton Corbijn",
-     "biglietti": "https://cinemars.cinemars.it/film/178857",
-     "interpreti": "Helen Mirren, Alden Ehrenreich e Olivia Cooke",
-     "durata": 106,
-     "anno": 2026,
-     "paese": "Australia",
-     "scheda": "https://it.wikipedia.org/wiki/Un_talento_per_il_crimine"
-    },
-    {
-     "titolo": "Scrooge e gli spiriti del Natale",
-     "orari": [
-      "17:30"
-     ],
-     "giorni": {
-      "2026-12-23": [
-       "17:30"
-      ]
-     },
-     "versione": "",
-     "genere": "Drammatico, Fantasy",
-     "regia": "Ti West",
-     "biglietti": "https://cinemars.cinemars.it/film/163321",
-     "interpreti": "Johnny Depp, Ian McKellen, Sam Claflin e Arthur Conti",
-     "durata": 116,
-     "anno": 2026,
-     "paese": "USA",
-     "scheda": "https://it.wikipedia.org/wiki/Scrooge_e_gli_spiriti_del_Natale"
     }
    ],
    "auto": true,
@@ -352,15 +267,8 @@
    "film": [
     {
      "titolo": "Avengers: Doomsday",
-     "orari": [
-      "18:00",
-      "21:00"
-     ],
+     "orari": [],
      "giorni": {
-      "2026-12-23": [
-       "18:00",
-       "21:00"
-      ],
       "2026-12-25": [
        "18:00",
        "21:00"
@@ -416,17 +324,8 @@
     },
     {
      "titolo": "Nella gioia e nel dolore",
-     "orari": [
-      "17:10",
-      "19:00",
-      "21:30"
-     ],
+     "orari": [],
      "giorni": {
-      "2026-12-23": [
-       "17:10",
-       "19:00",
-       "21:30"
-      ],
       "2026-12-25": [
        "17:00",
        "19:30",
@@ -451,47 +350,6 @@
      "durata": 90,
      "anno": 2026,
      "paese": "Italia"
-    },
-    {
-     "titolo": "Succederà questa notte",
-     "orari": [
-      "19:40",
-      "21:40"
-     ],
-     "giorni": {
-      "2026-12-23": [
-       "19:40",
-       "21:40"
-      ]
-     },
-     "versione": "",
-     "genere": "Drammatico",
-     "regia": "Nanni Moretti",
-     "biglietti": "https://settimaarte.multisalaromaandria.it/film/208112",
-     "interpreti": "Louis Garrel, Jasmine Trinca, Hippolyte Girardot e Angela Finocchiaro",
-     "durata": 103,
-     "anno": 2026,
-     "paese": "Italia",
-     "scheda": "https://it.wikipedia.org/wiki/Succeder%C3%A0_questa_notte"
-    },
-    {
-     "titolo": "Il re dei re - La più grande storia mai raccontata",
-     "orari": [
-      "17:00"
-     ],
-     "giorni": {
-      "2026-12-23": [
-       "17:00"
-      ]
-     },
-     "versione": "",
-     "genere": "Animazione",
-     "regia": "Seongho Jang",
-     "biglietti": "https://settimaarte.multisalaromaandria.it/film/224642",
-     "interpreti": "Pierce Brosnan, Oscar Isaac, Kenneth Branagh e Uma Thurman",
-     "durata": 103,
-     "anno": 2025,
-     "paese": "Corea del sud"
     }
    ],
    "auto": true,
@@ -509,15 +367,8 @@
    "film": [
     {
      "titolo": "I Swear",
-     "orari": [
-      "18:00",
-      "21:00"
-     ],
+     "orari": [],
      "giorni": {
-      "2026-12-23": [
-       "18:00",
-       "21:00"
-      ],
       "2026-12-25": [
        "21:30"
       ],
@@ -570,17 +421,8 @@
     },
     {
      "titolo": "Succederà questa notte",
-     "orari": [
-      "17:30",
-      "19:30",
-      "21:30"
-     ],
+     "orari": [],
      "giorni": {
-      "2026-12-23": [
-       "17:30",
-       "19:30",
-       "21:30"
-      ],
       "2026-12-25": [
        "19:40",
        "21:30"
@@ -606,15 +448,8 @@
     },
     {
      "titolo": "Un talento per il crimine",
-     "orari": [
-      "18:00",
-      "21:00"
-     ],
+     "orari": [],
      "giorni": {
-      "2026-12-23": [
-       "18:00",
-       "21:00"
-      ],
       "2026-12-25": [
        "17:30",
        "19:30"
@@ -656,15 +491,9 @@
      "titolo": "Avengers: Doomsday",
      "orari": [
       "11:00",
-      "17:30",
-      "21:00"
+      "17:30"
      ],
      "giorni": {
-      "2026-12-23": [
-       "11:00",
-       "17:30",
-       "21:00"
-      ],
       "2026-12-24": [
        "11:00",
        "17:30"
@@ -685,7 +514,7 @@
      "versione": "",
      "genere": "Azione, Fantascienza",
      "regia": "Anthony Russo e Joe Russo",
-     "biglietti": "https://multisala.paolillo.cinemapaolillo.it/film/152951",
+     "biglietti": "https://multisala.paolillo.18tickets.it/film/152951",
      "interpreti": "Robert Downey Jr., Pedro Pascal, Chris Hemsworth e Vanessa Kirby",
      "durata": 150,
      "anno": 2026,
@@ -723,14 +552,9 @@
     {
      "titolo": "Dune - Parte tre",
      "orari": [
-      "18:00",
-      "21:00"
+      "17:30"
      ],
      "giorni": {
-      "2026-12-23": [
-       "18:00",
-       "21:00"
-      ],
       "2026-12-24": [
        "17:30"
       ],
@@ -747,7 +571,7 @@
      "versione": "",
      "genere": "Azione, Drammatico, Fantascienza",
      "regia": "Denis Villeneuve",
-     "biglietti": "https://multisala.paolillo.cinemapaolillo.it/film/154043",
+     "biglietti": "https://multisala.paolillo.18tickets.it/film/154043",
      "interpreti": "Timothée Chalamet, Zendaya, Jason Momoa e Florence Pugh",
      "durata": 150,
      "anno": 2026,
@@ -765,9 +589,6 @@
       ],
       "2026-12-27": [
        "11:00"
-      ],
-      "2026-12-23": [
-       "11:00"
       ]
      },
      "versione": "",
@@ -784,15 +605,9 @@
      "titolo": "Nella gioia e nel dolore",
      "orari": [
       "11:00",
-      "18:00",
-      "21:00"
+      "17:30"
      ],
      "giorni": {
-      "2026-12-23": [
-       "11:00",
-       "18:00",
-       "21:00"
-      ],
       "2026-12-24": [
        "11:00",
        "17:30"
@@ -816,7 +631,7 @@
      "versione": "",
      "genere": "Drammatico",
      "regia": "Ferzan Ozpetek",
-     "biglietti": "https://multisala.paolillo.cinemapaolillo.it/film/175226",
+     "biglietti": "https://multisala.paolillo.18tickets.it/film/175226",
      "interpreti": "Vanessa Scalera, Sabrina Ferilli, Luca Argentero e Miguel Ángel Silvestre",
      "durata": 136,
      "anno": 2026,
@@ -863,15 +678,8 @@
    "film": [
     {
      "titolo": "Avengers: Doomsday",
-     "orari": [
-      "18:00",
-      "21:00"
-     ],
+     "orari": [],
      "giorni": {
-      "2026-12-23": [
-       "18:00",
-       "21:00"
-      ],
       "2026-12-25": [
        "17:45",
        "20:45"
@@ -927,15 +735,8 @@
     },
     {
      "titolo": "Dune - Parte tre",
-     "orari": [
-      "18:10",
-      "21:10"
-     ],
+     "orari": [],
      "giorni": {
-      "2026-12-23": [
-       "18:10",
-       "21:10"
-      ],
       "2026-12-25": [
        "21:20"
       ],
@@ -985,17 +786,8 @@
     },
     {
      "titolo": "Nella gioia e nel dolore",
-     "orari": [
-      "16:45",
-      "19:30",
-      "21:00"
-     ],
+     "orari": [],
      "giorni": {
-      "2026-12-23": [
-       "16:45",
-       "19:30",
-       "21:00"
-      ],
       "2026-12-25": [
        "16:45",
        "19:15",
@@ -1050,47 +842,6 @@
      "anno": 2026,
      "durata": 97,
      "interpreti": "Antonio Albanese, Marina Confalone e Leo Gullotta"
-    },
-    {
-     "titolo": "Succederà questa notte",
-     "orari": [
-      "18:30",
-      "20:30"
-     ],
-     "giorni": {
-      "2026-12-23": [
-       "18:30",
-       "20:30"
-      ]
-     },
-     "versione": "",
-     "genere": "Drammatico",
-     "regia": "Nanni Moretti",
-     "biglietti": "https://www.anyticket.it/anyticketprod/Default.aspx?partner=POBI",
-     "interpreti": "Louis Garrel, Jasmine Trinca, Hippolyte Girardot e Angela Finocchiaro",
-     "paese": "Italia",
-     "durata": 103,
-     "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Succeder%C3%A0_questa_notte"
-    },
-    {
-     "titolo": "Un Talento per il Crimine (A Talent for",
-     "orari": [
-      "17:00",
-      "19:00",
-      "22:00"
-     ],
-     "giorni": {
-      "2026-12-23": [
-       "17:00",
-       "19:00",
-       "22:00"
-      ]
-     },
-     "versione": "",
-     "genere": "",
-     "regia": "",
-     "biglietti": "https://www.anyticket.it/anyticketprod/Default.aspx?partner=POBI"
     }
    ],
    "auto": true,
@@ -1127,7 +878,7 @@
      "durata": 150,
      "anno": 2026,
      "giorni": {
-      "2026-12-23": [
+      "2026-12-24": [
        "17:30",
        "18:15",
        "20:40",
@@ -1152,7 +903,7 @@
      "durata": 150,
      "anno": 2026,
      "giorni": {
-      "2026-12-23": [
+      "2026-12-24": [
        "18:00",
        "20:30",
        "21:30"
@@ -1167,18 +918,18 @@
       "22:30"
      ],
      "versione": "",
-     "genere": "Thriller",
+     "genere": "Horror, Giallo, Thriller, Azione, Avventura",
      "regia": "Genki Kawamura",
      "interpreti": "Kazunari Ninomiya, Yamato Kôchi e Naru Asanuma",
      "durata": 95,
      "anno": 2025,
      "giorni": {
-      "2026-12-23": [
+      "2026-12-24": [
        "22:30"
       ]
      },
-     "paese": "Giappone",
-     "scheda": "https://it.wikipedia.org/wiki/Exit_8_%28film%29"
+     "scheda": "https://it.wikipedia.org/wiki/Exit_8_%28film%29",
+     "paese": "Giappone"
     },
     {
      "titolo": "Hexe: Il regno delle streghe",
@@ -1186,18 +937,18 @@
       "17:30"
      ],
      "versione": "",
-     "genere": "Animazione",
+     "genere": "Animazione, Avventura, Commedia, Ragazzi, Fantastico",
      "regia": "Jason Hand e Josie Trinidad",
      "interpreti": "Hailee Steinfeld e Rashida Jones",
      "durata": 103,
      "anno": 2026,
      "giorni": {
-      "2026-12-23": [
+      "2026-12-24": [
        "17:30"
       ]
      },
-     "paese": "USA",
-     "scheda": "https://it.wikipedia.org/wiki/Hexe_-_Il_regno_delle_streghe"
+     "scheda": "https://it.wikipedia.org/wiki/Hexe_-_Il_regno_delle_streghe",
+     "paese": "USA"
     },
     {
      "titolo": "La notte delle fragole",
@@ -1211,12 +962,12 @@
      "durata": 92,
      "anno": 2026,
      "giorni": {
-      "2026-12-23": [
+      "2026-12-24": [
        "20:00"
       ]
      },
-     "paese": "Italia",
-     "scheda": "https://it.wikipedia.org/wiki/La_notte_delle_fragole"
+     "scheda": "https://it.wikipedia.org/wiki/La_notte_delle_fragole",
+     "paese": "Italia"
     },
     {
      "titolo": "Nella gioia e nel dolore",
@@ -1231,7 +982,7 @@
      "durata": 136,
      "anno": 2026,
      "giorni": {
-      "2026-12-23": [
+      "2026-12-24": [
        "17:30",
        "20:30"
       ]
@@ -1244,18 +995,18 @@
       "17:30"
      ],
      "versione": "",
-     "genere": "Drammatico, Fantasy",
+     "genere": "Fantastico",
      "regia": "Ti West",
      "interpreti": "Johnny Depp, Sam Claflin e Daisy Ridley",
      "durata": 116,
      "anno": 2026,
      "giorni": {
-      "2026-12-23": [
+      "2026-12-24": [
        "17:30"
       ]
      },
-     "paese": "USA",
-     "scheda": "https://it.wikipedia.org/wiki/Scrooge_e_gli_spiriti_del_Natale"
+     "scheda": "https://it.wikipedia.org/wiki/Scrooge_e_gli_spiriti_del_Natale",
+     "paese": "USA"
     },
     {
      "titolo": "Succederà questa notte",
@@ -1271,7 +1022,7 @@
      "durata": 103,
      "anno": 2026,
      "giorni": {
-      "2026-12-23": [
+      "2026-12-24": [
        "17:30",
        "19:55",
        "22:20"
@@ -1293,7 +1044,7 @@
      "durata": null,
      "anno": 2026,
      "giorni": {
-      "2026-12-23": [
+      "2026-12-24": [
        "17:30",
        "19:55"
       ]
@@ -1325,7 +1076,7 @@
      "durata": 150,
      "anno": 2026,
      "giorni": {
-      "2026-12-23": [
+      "2026-12-24": [
        "16:20",
        "19:00",
        "21:50"
@@ -1346,7 +1097,7 @@
      "durata": 104,
      "anno": 2025,
      "giorni": {
-      "2026-12-23": [
+      "2026-12-24": [
        "17:00"
       ]
      },
@@ -1366,7 +1117,7 @@
      "durata": 136,
      "anno": 2026,
      "giorni": {
-      "2026-12-23": [
+      "2026-12-24": [
        "16:30",
        "19:10",
        "21:40"
@@ -1387,7 +1138,7 @@
      "durata": 103,
      "anno": 2026,
      "giorni": {
-      "2026-12-23": [
+      "2026-12-24": [
        "19:20",
        "21:30"
       ]

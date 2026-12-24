@@ -1,6 +1,6 @@
 {
- "aggiornato": "2026-12-23",
- "giorno_orari": "2026-12-23",
+ "aggiornato": "2026-12-24",
+ "giorno_orari": "2026-12-24",
  "sale": [
   {
    "id": "c001",
@@ -14,22 +14,17 @@
    "film": [
     {
      "titolo": "Avengers: Doomsday",
-     "orari": [
-      "17:30",
-      "21:00",
-      "21:20"
-     ],
+     "orari": [],
      "giorni": {
-      "2026-12-23": [
-       "17:30",
-       "21:00",
-       "21:20"
-      ],
       "2026-12-25": [
        "19:00",
        "21:30"
       ],
       "2026-12-26": [
+       "19:00",
+       "21:30"
+      ],
+      "2026-12-27": [
        "19:00",
        "21:30"
       ]
@@ -38,10 +33,10 @@
      "genere": "Azione, Fantascienza",
      "regia": "Anthony Russo e Joe Russo",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/TP/5479",
-     "interpreti": "Robert Downey Jr., Pedro Pascal e Chris Hemsworth",
-     "anno": 2026,
+     "interpreti": "Robert Downey Jr., Pedro Pascal, Chris Hemsworth e Vanessa Kirby",
      "paese": "USA",
      "durata": 150,
+     "anno": 2026,
      "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday"
     },
     {
@@ -54,6 +49,11 @@
        "22:15"
       ],
       "2026-12-26": [
+       "17:10",
+       "19:45",
+       "22:15"
+      ],
+      "2026-12-27": [
        "17:10",
        "19:45",
        "22:15"
@@ -71,19 +71,15 @@
     },
     {
      "titolo": "Dune - Parte tre",
-     "orari": [
-      "18:40",
-      "21:30"
-     ],
+     "orari": [],
      "giorni": {
-      "2026-12-23": [
-       "18:40",
-       "21:30"
-      ],
       "2026-12-25": [
        "21:45"
       ],
       "2026-12-26": [
+       "21:45"
+      ],
+      "2026-12-27": [
        "21:45"
       ]
      },
@@ -91,10 +87,10 @@
      "genere": "Azione, Drammatico, Fantascienza",
      "regia": "Denis Villeneuve",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/TP/5479",
-     "interpreti": "Jason Momoa, Timothée Chalamet e Anya Taylor-Joy",
+     "interpreti": "Timothée Chalamet, Zendaya, Jason Momoa e Florence Pugh",
+     "paese": "USA",
      "durata": 150,
      "anno": 2026,
-     "paese": "USA",
      "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre"
     },
     {
@@ -106,6 +102,10 @@
        "18:50"
       ],
       "2026-12-26": [
+       "16:30",
+       "18:50"
+      ],
+      "2026-12-27": [
        "16:30",
        "18:50"
       ]
@@ -122,20 +122,17 @@
     },
     {
      "titolo": "Nella gioia e nel dolore",
-     "orari": [
-      "18:00",
-      "20:45"
-     ],
+     "orari": [],
      "giorni": {
-      "2026-12-23": [
-       "18:00",
-       "20:45"
-      ],
       "2026-12-25": [
        "17:00",
        "19:30"
       ],
       "2026-12-26": [
+       "17:00",
+       "19:30"
+      ],
+      "2026-12-27": [
        "17:00",
        "19:30"
       ]
@@ -144,10 +141,10 @@
      "genere": "Drammatico",
      "regia": "Ferzan Ozpetek",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/TP/5479",
-     "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero",
-     "anno": 2026,
+     "interpreti": "Vanessa Scalera, Sabrina Ferilli, Luca Argentero e Miguel Ángel Silvestre",
      "paese": "Italia",
-     "durata": 136
+     "durata": 136,
+     "anno": 2026
     },
     {
      "titolo": "Salute!",
@@ -158,6 +155,10 @@
        "22:00"
       ],
       "2026-12-26": [
+       "16:40",
+       "22:00"
+      ],
+      "2026-12-27": [
        "16:40",
        "22:00"
       ]
@@ -171,26 +172,6 @@
      "anno": 2026,
      "durata": 97,
      "interpreti": "Antonio Albanese, Marina Confalone e Leo Gullotta"
-    },
-    {
-     "titolo": "La notte delle fragole",
-     "orari": [
-      "17:00"
-     ],
-     "giorni": {
-      "2026-12-23": [
-       "17:00"
-      ]
-     },
-     "versione": "",
-     "genere": "Commedia",
-     "regia": "Alessandro Genovesi",
-     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/TP/5479",
-     "interpreti": "Vittoria Puccini, Anna Foglietta e Salvatore Ficarra",
-     "durata": 92,
-     "anno": 2026,
-     "paese": "Italia",
-     "scheda": "https://it.wikipedia.org/wiki/La_notte_delle_fragole"
     }
    ],
    "auto": true,
@@ -211,32 +192,7 @@
    "sito": "",
    "fonte": "https://movieplayer.it/cinema/marconi_2298/",
    "mymovies": "https://www.mymovies.it/cinema/trapani/castelvetrano/6012/",
-   "film": [
-    {
-     "titolo": "Avengers: Doomsday",
-     "orari": [
-      "16:30",
-      "19:15",
-      "22:00"
-     ],
-     "giorni": {
-      "2026-12-23": [
-       "16:30",
-       "19:15",
-       "22:00"
-      ]
-     },
-     "versione": "",
-     "genere": "Azione, Fantascienza",
-     "regia": "Anthony Russo e Joe Russo",
-     "biglietti": "https://www.cinemarconi.it/programmazione/",
-     "interpreti": "Robert Downey Jr., Pedro Pascal, Chris Hemsworth e Vanessa Kirby",
-     "paese": "USA",
-     "durata": 150,
-     "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday"
-    }
-   ],
+   "film": [],
    "auto": true,
    "cinemap": "https://www.cinemap.it/castelvetrano/cinema/marconi-castelvetrano",
    "fonti_altre": [
@@ -266,7 +222,7 @@
      "durata": 136,
      "anno": 2026,
      "giorni": {
-      "2026-12-23": [
+      "2026-12-24": [
        "18:30",
        "21:30"
       ]
@@ -295,15 +251,11 @@
     {
      "titolo": "Avengers: Doomsday",
      "orari": [
-      "15:45",
-      "18:30",
-      "21:20"
+      "17:30"
      ],
      "giorni": {
-      "2026-12-23": [
-       "15:45",
-       "18:30",
-       "21:20"
+      "2026-12-24": [
+       "17:30"
       ]
      },
      "versione": "",
@@ -350,7 +302,7 @@
      "durata": 136,
      "anno": 2026,
      "giorni": {
-      "2026-12-23": [
+      "2026-12-24": [
        "18:00",
        "20:15",
        "22:30"
@@ -379,14 +331,17 @@
    "film": [
     {
      "titolo": "Avengers: Doomsday",
-     "orari": [
-      "16:30",
-      "19:30",
-      "22:30"
-     ],
+     "orari": [],
      "giorni": {
-      "2026-12-23": [
-       "16:30",
+      "2026-12-25": [
+       "19:30",
+       "22:30"
+      ],
+      "2026-12-26": [
+       "19:30",
+       "22:30"
+      ],
+      "2026-12-27": [
        "19:30",
        "22:30"
       ]
@@ -402,16 +357,46 @@
      "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday"
     },
     {
-     "titolo": "Dune - Parte tre",
-     "orari": [
-      "17:30",
-      "20:00",
-      "22:30"
-     ],
+     "titolo": "Bentornati al Sud",
+     "orari": [],
      "giorni": {
-      "2026-12-23": [
-       "17:30",
-       "20:00",
+      "2026-12-25": [
+       "16:30",
+       "18:30",
+       "20:30"
+      ],
+      "2026-12-26": [
+       "16:30",
+       "18:30",
+       "20:30"
+      ],
+      "2026-12-27": [
+       "16:30",
+       "18:30",
+       "20:30"
+      ]
+     },
+     "versione": "",
+     "genere": "Commedia",
+     "regia": "Luca Miniero",
+     "biglietti": "https://www.2tickets.it/biglietto/Acquisto/Checkout/23075/113?settore=C",
+     "scheda": "https://it.wikipedia.org/wiki/Bentornati_al_Sud",
+     "paese": "Italia",
+     "durata": 90,
+     "anno": 2026,
+     "interpreti": "Claudio Bisio, Valentina Lodovini e Alessandro Siani"
+    },
+    {
+     "titolo": "Dune - Parte tre",
+     "orari": [],
+     "giorni": {
+      "2026-12-25": [
+       "22:30"
+      ],
+      "2026-12-26": [
+       "22:30"
+      ],
+      "2026-12-27": [
        "22:30"
       ]
      },
@@ -424,6 +409,30 @@
      "anno": 2026,
      "paese": "USA",
      "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre"
+    },
+    {
+     "titolo": "Jumanji: Open World",
+     "orari": [],
+     "giorni": {
+      "2026-12-25": [
+       "17:00"
+      ],
+      "2026-12-26": [
+       "17:00"
+      ],
+      "2026-12-27": [
+       "17:00"
+      ]
+     },
+     "versione": "",
+     "genere": "Avventura, Commedia",
+     "regia": "Jake Kasdan",
+     "biglietti": "https://www.2tickets.it/biglietto/Acquisto/Checkout/23140/113?settore=C",
+     "scheda": "https://it.wikipedia.org/wiki/Jumanji%3A_Open_World",
+     "interpreti": "Jack Black e Kevin Hart",
+     "paese": "Stati Uniti",
+     "durata": 121,
+     "anno": 2026
     }
    ],
    "auto": true,
@@ -1050,15 +1059,8 @@
    "film": [
     {
      "titolo": "Avengers: Doomsday",
-     "orari": [
-      "18:00",
-      "21:30"
-     ],
+     "orari": [],
      "giorni": {
-      "2026-12-23": [
-       "18:00",
-       "21:30"
-      ],
       "2026-12-25": [
        "18:00",
        "21:30"
@@ -1075,7 +1077,7 @@
      "versione": "",
      "genere": "Azione, Fantascienza",
      "regia": "Anthony Russo e Joe Russo",
-     "biglietti": "https://www.liveticket.it/evento.aspx?Id=715974",
+     "biglietti": "https://www.liveticket.it/evento.aspx?Id=715975",
      "interpreti": "Robert Downey Jr., Pedro Pascal, Chris Hemsworth e Vanessa Kirby",
      "paese": "USA",
      "durata": 150,
@@ -1157,40 +1159,9 @@
      "anno": 2026
     },
     {
-     "titolo": "La notte delle fragole",
-     "orari": [
-      "18:00",
-      "20:00",
-      "22:00"
-     ],
-     "giorni": {
-      "2026-12-23": [
-       "18:00",
-       "20:00",
-       "22:00"
-      ]
-     },
-     "versione": "",
-     "genere": "Commedia",
-     "regia": "Alessandro Genovesi",
-     "biglietti": "https://www.liveticket.it/evento.aspx?Id=722090",
-     "interpreti": "Vittoria Puccini, Anna Foglietta e Salvatore Ficarra",
-     "durata": 92,
-     "anno": 2026,
-     "paese": "Italia",
-     "scheda": "https://it.wikipedia.org/wiki/La_notte_delle_fragole"
-    },
-    {
      "titolo": "Nella gioia e nel dolore",
-     "orari": [
-      "18:00",
-      "21:00"
-     ],
+     "orari": [],
      "giorni": {
-      "2026-12-23": [
-       "18:00",
-       "21:00"
-      ],
       "2026-12-25": [
        "19:00",
        "21:30"
@@ -1207,7 +1178,7 @@
      "versione": "",
      "genere": "Drammatico",
      "regia": "Ferzan Ozpetek",
-     "biglietti": "https://www.liveticket.it/evento.aspx?Id=721392",
+     "biglietti": "https://www.liveticket.it/evento.aspx?Id=723856",
      "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero",
      "anno": 2026,
      "paese": "Italia",
@@ -1232,15 +1203,8 @@
    "film": [
     {
      "titolo": "Dune - Parte tre",
-     "orari": [
-      "18:30",
-      "21:30"
-     ],
+     "orari": [],
      "giorni": {
-      "2026-12-23": [
-       "18:30",
-       "21:30"
-      ],
       "2026-12-25": [
        "21:30"
       ],
@@ -1254,7 +1218,7 @@
      "versione": "",
      "genere": "Azione, Drammatico, Fantascienza",
      "regia": "Denis Villeneuve",
-     "biglietti": "https://www.liveticket.it/evento.aspx?Id=720238",
+     "biglietti": "https://www.liveticket.it/evento.aspx?Id=723829",
      "interpreti": "Jason Momoa, Timothée Chalamet e Anya Taylor-Joy",
      "durata": 150,
      "anno": 2026,
@@ -1310,23 +1274,8 @@
    "film": [
     {
      "titolo": "Avengers: Doomsday",
-     "orari": [
-      "16:45",
-      "18:00",
-      "20:00",
-      "21:30",
-      "22:10",
-      "22:40"
-     ],
+     "orari": [],
      "giorni": {
-      "2026-12-23": [
-       "16:45",
-       "18:00",
-       "20:00",
-       "21:30",
-       "22:10",
-       "22:40"
-      ],
       "2026-12-25": [
        "18:30",
        "21:30",
@@ -1389,15 +1338,8 @@
     },
     {
      "titolo": "Dune - Parte tre",
-     "orari": [
-      "18:10",
-      "21:00"
-     ],
+     "orari": [],
      "giorni": {
-      "2026-12-23": [
-       "18:10",
-       "21:00"
-      ],
       "2026-12-25": [
        "16:00",
        "22:00"
@@ -1420,26 +1362,6 @@
      "anno": 2026,
      "paese": "USA",
      "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre"
-    },
-    {
-     "titolo": "I Swear",
-     "orari": [
-      "19:00"
-     ],
-     "giorni": {
-      "2026-12-23": [
-       "19:00"
-      ]
-     },
-     "versione": "",
-     "genere": "Biografico, Drammatico",
-     "regia": "Kirk Jones",
-     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/TP/5778",
-     "interpreti": "Robert Aramayo e Maxine Peake",
-     "durata": 120,
-     "anno": 2025,
-     "scheda": "https://it.wikipedia.org/wiki/I_Swear_%28film%29",
-     "paese": "Regno Unito"
     },
     {
      "titolo": "Jumanji: Open World",
@@ -1476,19 +1398,8 @@
     },
     {
      "titolo": "La notte delle fragole",
-     "orari": [
-      "16:00",
-      "18:30",
-      "20:30",
-      "22:59"
-     ],
+     "orari": [],
      "giorni": {
-      "2026-12-23": [
-       "16:00",
-       "18:30",
-       "20:30",
-       "22:59"
-      ],
       "2026-12-25": [
        "18:30",
        "20:20"
@@ -1514,19 +1425,8 @@
     },
     {
      "titolo": "Nella gioia e nel dolore",
-     "orari": [
-      "16:30",
-      "17:30",
-      "20:20",
-      "21:30"
-     ],
+     "orari": [],
      "giorni": {
-      "2026-12-23": [
-       "16:30",
-       "17:30",
-       "20:20",
-       "21:30"
-      ],
       "2026-12-25": [
        "16:30",
        "19:00",
@@ -1602,45 +1502,6 @@
      "anno": 2026,
      "scheda": "https://it.wikipedia.org/wiki/Scrooge_e_gli_spiriti_del_Natale",
      "paese": "Regno Unito, Stati Uniti"
-    },
-    {
-     "titolo": "Hexe - Il regno delle streghe",
-     "orari": [
-      "16:20"
-     ],
-     "giorni": {
-      "2026-12-23": [
-       "16:20"
-      ]
-     },
-     "versione": "",
-     "genere": "Fantasy, Commedia, Azione",
-     "regia": "Fawn Veerasunthorn e Jason Hand",
-     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/TP/5778",
-     "interpreti": "Mariasole Pollio, Claudia Pandolfi, Isabella Ferrari e Hailee Steinfeld",
-     "durata": 103,
-     "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Hexe_-_Il_regno_delle_streghe",
-     "paese": "USA"
-    },
-    {
-     "titolo": "Il re dei re - La più grande storia mai raccontata",
-     "orari": [
-      "16:20"
-     ],
-     "giorni": {
-      "2026-12-23": [
-       "16:20"
-      ]
-     },
-     "versione": "",
-     "genere": "Animazione",
-     "regia": "Seongho Jang",
-     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/TP/5778",
-     "interpreti": "Pierce Brosnan, Oscar Isaac, Kenneth Branagh e Uma Thurman",
-     "durata": 103,
-     "anno": 2025,
-     "paese": "Corea del sud"
     }
    ],
    "auto": true
@@ -1728,7 +1589,7 @@
      "durata": 146,
      "anno": 2026,
      "giorni": {
-      "2026-12-23": [
+      "2026-12-24": [
        "18:30",
        "21:00"
       ]
