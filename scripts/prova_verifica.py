@@ -524,6 +524,10 @@ prova("regola dei nomi: «di Autore» a inizio descrizione, «sonata di», «ver
       and PR.sospetti({"artista": "X", "descrizione": "di Ben Jonson – versione di Mario Praz Molla dell’azione è l’ORO."}) == []
       and PR.sospetti({"artista": "X", "descrizione": "Apre la serata la Sonata per violino e violoncello di Maurice Ravel , pagina scarna."}) == []
       and PR.sospetti({"artista": "X", "descrizione": "Il 9 gennaio lo spettacolo di Barbara Bricca intreccia le storie."}) == [])
+# 24/12/2026 (Cobra): il regista dopo un titolo fra virgolette e l'omaggio («il rock di Vasco Rossi») non sono chi va in scena
+prova("regola dei nomi: «“Titolo” di Regista» e «il rock / i successi / le canzoni di X» nominano l'autore, non chi va in scena",
+      PR.sospetti({"artista": "X", "descrizione": "due film: \"Pulp Fiction” di Quentin Tarantino (ore 21:15) e “High Fidelity” di Stephen Frears (ore 23)."}) == []
+      and PR.sospetti({"artista": "X", "descrizione": "Il rock di Vasco Rossi, le sonorità blues di Zucchero e i successi di Luciano Ligabue accompagneranno la serata."}) == [])
 prova("regola dei nomi: fuori da un indirizzo un nome resta un nome",
       PR.chi({"artista": "X", "descrizione": "Stand-up di Daniele Tinti."}) == "Daniele Tinti")
 

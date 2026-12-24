@@ -257,6 +257,9 @@ def sospetti(e):
         # 23/12/2026 (Cobra): «di Autore» a inizio descrizione (commedie di Trento), «versione di», «sonata/sinfonia di» e
         # «spettacolo di» nominano l'autore del testo o della musica, non chi va in scena
         if re.search(r"(?i)(?:^\s*|[–—-]\s*|\bversione\s+|\b(?:sonat\w*|sinfoni\w*|spettacol\w*)\b[^.;!?]*\s)di\s+$", d[:m.start()]): continue
+        # 24/12/2026 (Cobra): «“High Fidelity” di Stephen Frears» (titolo fra virgolette + «di» = regista o autore) e «il rock di
+        # Vasco Rossi», «i successi di», «le canzoni di», «il repertorio di» (omaggio: chi è nominato non va in scena)
+        if re.search(r"(?i)(?:[”\"»]\s+|\b(?:rock|pop|blues|jazz|musica|musiche|canzoni|successi|brani|hit|repertorio|sonorit\w+(?:\s+\w+)?)\s+)di\s+$", d[:m.start()]): continue
         if re.search(rf"[{U}][{L}'’]*\s+$", d[max(0, m.start() - 40):m.start()]): continue   # dentro un nome di luogo
         # 14/12/2026 (Cobra): un nome dentro un indirizzo è una strada, non una persona («corso Vittorio Emanuele II 52»,
         # «via Edoardo De Magistris 12»: 8 dei 19 sospetti del 14/12, perché via e corso sono scritti in minuscolo)
