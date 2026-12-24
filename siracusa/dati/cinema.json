@@ -13,27 +13,65 @@
    "mymovies": "https://www.mymovies.it/cinema/siracusa/avola/6404/",
    "film": [
     {
-     "titolo": "Avengers - Doomsday",
+     "titolo": "Avengers: Doomsday",
      "orari": [
       "16:00",
       "18:00",
       "21:00"
      ],
-     "versione": "",
-     "genere": "Azione, Fantascienza",
-     "regia": "Anthony Russo e Joe Russo",
-     "interpreti": "Robert Downey Jr., Pedro Pascal, Chris Hemsworth e Vanessa Kirby",
-     "durata": 150,
-     "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday",
      "giorni": {
+      "2026-12-25": [
+       "16:30",
+       "18:30",
+       "21:15"
+      ],
+      "2026-12-26": [
+       "16:30",
+       "18:30",
+       "21:15"
+      ],
+      "2026-12-27": [
+       "16:30",
+       "18:30",
+       "21:15"
+      ],
       "2026-12-24": [
        "16:00",
        "18:00",
        "21:00"
       ]
      },
-     "paese": "USA"
+     "versione": "",
+     "genere": "Azione, Fantascienza",
+     "regia": "Anthony Russo e Joe Russo",
+     "interpreti": "Robert Downey Jr., Pedro Pascal, Chris Hemsworth e Vanessa Kirby",
+     "paese": "USA",
+     "durata": 150,
+     "anno": 2026,
+     "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday"
+    },
+    {
+     "titolo": "Jumanji: Open World",
+     "orari": [],
+     "giorni": {
+      "2026-12-25": [
+       "16:30"
+      ],
+      "2026-12-26": [
+       "16:30"
+      ],
+      "2026-12-27": [
+       "16:30"
+      ]
+     },
+     "versione": "",
+     "genere": "Avventura, Commedia",
+     "regia": "Jake Kasdan",
+     "scheda": "https://it.wikipedia.org/wiki/Jumanji%3A_Open_World",
+     "interpreti": "Jack Black e Kevin Hart",
+     "paese": "Stati Uniti",
+     "durata": 121,
+     "anno": 2026
     },
     {
      "titolo": "Nella gioia e nel dolore",
@@ -41,19 +79,31 @@
       "19:00",
       "21:30"
      ],
-     "versione": "",
-     "genere": "Drammatico",
-     "regia": "Ferzan Ozpetek",
-     "interpreti": "Vanessa Scalera, Sabrina Ferilli, Luca Argentero e Miguel Ángel Silvestre",
-     "durata": 136,
-     "anno": 2026,
      "giorni": {
+      "2026-12-25": [
+       "19:15",
+       "21:30"
+      ],
+      "2026-12-26": [
+       "19:15",
+       "21:30"
+      ],
+      "2026-12-27": [
+       "19:15",
+       "21:30"
+      ],
       "2026-12-24": [
        "19:00",
        "21:30"
       ]
      },
-     "paese": "Italia"
+     "versione": "",
+     "genere": "Drammatico",
+     "regia": "Ferzan Ozpetek",
+     "interpreti": "Vanessa Scalera, Sabrina Ferilli, Luca Argentero e Miguel Ángel Silvestre",
+     "paese": "Italia",
+     "durata": 136,
+     "anno": 2026
     }
    ],
    "auto": true,
@@ -402,10 +452,10 @@
      "genere": "Drammatico",
      "regia": "Ferzan Ozpetek",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/SR/5714",
-     "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero",
-     "anno": 2026,
+     "interpreti": "Vanessa Scalera, Sabrina Ferilli, Luca Argentero e Miguel Ángel Silvestre",
      "paese": "Italia",
-     "durata": 136
+     "durata": 136,
+     "anno": 2026
     }
    ],
    "auto": true,
