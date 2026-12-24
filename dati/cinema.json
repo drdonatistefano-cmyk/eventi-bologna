@@ -22,6 +22,25 @@
    "fonte": "https://movieplayer.it/cinema/arcobaleno_186/",
    "film": [
     {
+     "titolo": "The Blues Brothers",
+     "orari": [
+      "21:45"
+     ],
+     "versione": "",
+     "genere": "Musicale",
+     "regia": "John Landis",
+     "interpreti": "Dan Aykroyd, John Belushi, Kathleen Freeman e James Brown",
+     "durata": 133,
+     "anno": 1980,
+     "scheda": "https://it.wikipedia.org/wiki/The_Blues_Brothers",
+     "giorni": {
+      "2026-12-24": [
+       "21:45"
+      ]
+     },
+     "paese": "USA"
+    },
+    {
      "titolo": "L'estranea",
      "orari": [
       "19:30"
@@ -340,10 +359,10 @@
      "genere": "Commedia, Romantico",
      "regia": "Pierre Salvadori",
      "biglietti": "https://ticket.cinebot.it/bellinzona/titolo/286_la-venere-elettrica",
-     "interpreti": "Pio Marmaï, Anaïs Demoustier e Gilles Lellouche",
-     "durata": 123,
+     "paese": "Francia",
      "anno": 2026,
-     "paese": "Francia"
+     "durata": 123,
+     "interpreti": "Pio Marmaï, Anaïs Demoustier e Gilles Lellouche"
     }
    ],
    "cinemap": "https://www.cinemap.it/bologna/cinema/bellinzona-bologna",
@@ -838,6 +857,23 @@
      "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday"
     },
     {
+     "titolo": "Linda e il pollo!",
+     "orari": [],
+     "giorni": {
+      "2026-12-26": [
+       "10:00"
+      ]
+     },
+     "versione": "",
+     "genere": "Commedia",
+     "regia": "Chiara Malta e Sébastien Laudenbach",
+     "biglietti": "https://medica.popupcinema.18tickets.it/film/24918",
+     "scheda": "https://it.wikipedia.org/wiki/Linda_e_il_pollo",
+     "paese": "Francia, Italia",
+     "durata": 76,
+     "anno": 2023
+    },
+    {
      "titolo": "Il mio amico Robot",
      "orari": [
       "11:55"
@@ -856,23 +892,6 @@
      "anno": 2023,
      "scheda": "https://it.wikipedia.org/wiki/Il_mio_amico_robot",
      "interpreti": "Ivan Labanda"
-    },
-    {
-     "titolo": "Linda e il pollo!",
-     "orari": [],
-     "giorni": {
-      "2026-12-26": [
-       "10:00"
-      ]
-     },
-     "versione": "",
-     "genere": "Commedia",
-     "regia": "Chiara Malta e Sébastien Laudenbach",
-     "biglietti": "https://medica.popupcinema.18tickets.it/film/24918",
-     "scheda": "https://it.wikipedia.org/wiki/Linda_e_il_pollo",
-     "paese": "Francia, Italia",
-     "durata": 76,
-     "anno": 2023
     },
     {
      "titolo": "Quasi nemici - L'importante è avere ragione",
@@ -1355,7 +1374,7 @@
      "versione": "",
      "genere": "Drammatico",
      "regia": "Nanni Moretti",
-     "biglietti": "https://rialto.ccb.18tickets.it/film/135975",
+     "biglietti": "https://rialto.ccb.circuitocinemabologna.it/film/135975",
      "interpreti": "Louis Garrel, Jasmine Trinca, Hippolyte Girardot e Angela Finocchiaro",
      "paese": "Italia",
      "durata": 103,
@@ -1379,7 +1398,7 @@
      "versione": "Versione originale (solo ore 21:00)",
      "genere": "Commedia, Drammatico",
      "regia": "Martin McDonagh",
-     "biglietti": "https://rialto.ccb.18tickets.it/film/118653",
+     "biglietti": "https://rialto.ccb.circuitocinemabologna.it/film/118653",
      "interpreti": "Sam Rockwell, Parker Posey e Steve Buscemi",
      "anno": 2026,
      "paese": "Regno Unito",
@@ -1565,7 +1584,7 @@
      "versione": "Versione originale (solo ore 16:20)",
      "genere": "Azione, Fantascienza",
      "regia": "Anthony Russo e Joe Russo",
-     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1003/HO00003467/61699",
+     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1003/HO00003467/61708",
      "interpreti": "Robert Downey Jr., Pedro Pascal e Chris Hemsworth",
      "anno": 2026,
      "paese": "USA",
@@ -1612,11 +1631,11 @@
      "genere": "Commedia",
      "regia": "Luca Miniero",
      "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1003/HO00003799/61698",
+     "interpreti": "Claudio Bisio, Valentina Lodovini e Alessandro Siani",
+     "anno": 2026,
      "scheda": "https://it.wikipedia.org/wiki/Bentornati_al_Sud",
      "paese": "Italia",
-     "durata": 90,
-     "anno": 2026,
-     "interpreti": "Claudio Bisio, Valentina Lodovini e Alessandro Siani"
+     "durata": 90
     },
     {
      "titolo": "Dune - Parte tre",
@@ -1659,7 +1678,7 @@
      "versione": "",
      "genere": "Azione, Drammatico, Fantascienza",
      "regia": "Denis Villeneuve",
-     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1003/HO00003598/61705",
+     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1003/HO00003598/61709",
      "interpreti": "Jason Momoa, Timothée Chalamet e Anya Taylor-Joy",
      "durata": 150,
      "anno": 2026,
@@ -1696,34 +1715,11 @@
      "scheda": "https://it.wikipedia.org/wiki/Hexe_-_Il_regno_delle_streghe"
     },
     {
-     "titolo": "Il corsetto",
-     "orari": [
-      "11:15"
-     ],
-     "giorni": {
-      "2026-12-24": [
-       "11:15"
-      ]
-     },
-     "versione": "",
-     "genere": "Animazione",
-     "regia": "Louis Clichy",
-     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1003/HO00004031/61702",
-     "durata": 90,
-     "anno": 2026,
-     "interpreti": "Alexandre Astier, Rod Paradot, Brune Moulin e Dimitris Golas",
-     "paese": "Francia",
-     "scheda": "https://it.wikipedia.org/wiki/Il_corsetto"
-    },
-    {
      "titolo": "Il re dei re - La più grande storia mai raccontata",
      "orari": [
       "11:25"
      ],
      "giorni": {
-      "2026-12-24": [
-       "11:25"
-      ],
       "2026-12-25": [
        "11:30"
       ],
@@ -1732,16 +1728,19 @@
       ],
       "2026-12-27": [
        "10:20"
+      ],
+      "2026-12-24": [
+       "11:25"
       ]
      },
      "versione": "",
      "genere": "Animazione",
-     "regia": "Seongho Jang",
-     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1003/HO00003845/61704",
-     "interpreti": "Pierce Brosnan, Oscar Isaac, Kenneth Branagh e Uma Thurman",
-     "paese": "Corea del sud",
-     "durata": 103,
-     "anno": 2025
+     "regia": "Seong-ho Jang",
+     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1003/HO00003845/61820",
+     "interpreti": "Kenneth Branagh, Oscar Isaac e Uma Thurman",
+     "durata": 104,
+     "anno": 2025,
+     "paese": "Corea del sud"
     },
     {
      "titolo": "Jumanji: Open World",
@@ -1835,7 +1834,7 @@
      "versione": "",
      "genere": "Drammatico",
      "regia": "Ferzan Ozpetek",
-     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1003/HO00003592/61701",
+     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1003/HO00003592/61714",
      "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero",
      "anno": 2026,
      "paese": "Italia",
@@ -1911,12 +1910,32 @@
      "versione": "",
      "genere": "Drammatico",
      "regia": "Nanni Moretti",
-     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1003/HO00003495/61703",
+     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1003/HO00003495/61717",
      "interpreti": "Louis Garrel, Jasmine Trinca e Angela Finocchiaro",
      "durata": 103,
      "anno": 2026,
      "paese": "Italia",
      "scheda": "https://it.wikipedia.org/wiki/Succeder%C3%A0_questa_notte"
+    },
+    {
+     "titolo": "Il corsetto",
+     "orari": [
+      "11:15"
+     ],
+     "giorni": {
+      "2026-12-24": [
+       "11:15"
+      ]
+     },
+     "versione": "",
+     "genere": "Animazione",
+     "regia": "Louis Clichy",
+     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1003/HO00004031/61702",
+     "durata": 90,
+     "anno": 2026,
+     "interpreti": "Alexandre Astier, Rod Paradot, Brune Moulin e Dimitris Golas",
+     "paese": "Francia",
+     "scheda": "https://it.wikipedia.org/wiki/Il_corsetto"
     }
    ],
    "biglietti": "https://www.thespacecinema.it/cinema/bologna/al-cinema",
@@ -2863,11 +2882,11 @@
      "genere": "Commedia",
      "regia": "Luca Miniero",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/BO/5134",
+     "interpreti": "Claudio Bisio, Valentina Lodovini e Alessandro Siani",
+     "anno": 2026,
      "scheda": "https://it.wikipedia.org/wiki/Bentornati_al_Sud",
      "paese": "Italia",
-     "durata": 90,
-     "anno": 2026,
-     "interpreti": "Claudio Bisio, Valentina Lodovini e Alessandro Siani"
+     "durata": 90
     },
     {
      "titolo": "Dune - Parte tre",
@@ -3000,12 +3019,12 @@
      },
      "versione": "",
      "genere": "Animazione",
-     "regia": "Seongho Jang",
+     "regia": "Seong-ho Jang",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/BO/5134",
-     "interpreti": "Pierce Brosnan, Oscar Isaac, Kenneth Branagh e Uma Thurman",
-     "paese": "Corea del sud",
-     "durata": 103,
-     "anno": 2025
+     "interpreti": "Kenneth Branagh, Oscar Isaac e Uma Thurman",
+     "durata": 104,
+     "anno": 2025,
+     "paese": "Corea del sud"
     },
     {
      "titolo": "Jumanji: Open World",
@@ -3060,9 +3079,13 @@
       ]
      },
      "versione": "Versione originale",
-     "genere": "",
-     "regia": "",
-     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/BO/5134"
+     "genere": "Azione",
+     "regia": "Siddharth Anand",
+     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/BO/5134",
+     "paese": "India",
+     "anno": 2026,
+     "durata": 197,
+     "interpreti": "Shah Rukh Khan, Deepika Padukone e Abhishek Bachchan"
     },
     {
      "titolo": "Nella gioia e nel dolore",
@@ -3308,10 +3331,10 @@
      "genere": "Drammatico, Fantasy",
      "regia": "Ti West",
      "biglietti": "https://cineteatrojolly.com/calendario",
-     "interpreti": "Johnny Depp, Ian McKellen, Sam Claflin e Arthur Conti",
+     "interpreti": "Johnny Depp, Sam Claflin e Daisy Ridley",
+     "anno": 2026,
      "paese": "USA",
      "durata": 116,
-     "anno": 2026,
      "scheda": "https://it.wikipedia.org/wiki/Scrooge_e_gli_spiriti_del_Natale"
     }
    ],
@@ -3430,7 +3453,28 @@
    "tipo": "Sala di comunità",
    "sito": "",
    "fonte": "https://movieplayer.it/cinema/centrale_2716/",
-   "film": [],
+   "film": [
+    {
+     "titolo": "La venere elettrica",
+     "orari": [
+      "18:00",
+      "21:00"
+     ],
+     "versione": "",
+     "genere": "Commedia",
+     "regia": "Pierre Salvadori",
+     "interpreti": "Pio Marmaï, Anaïs Demoustier, Gilles Lellouche e Vimala Pons",
+     "durata": 122,
+     "anno": 2026,
+     "giorni": {
+      "2026-12-24": [
+       "18:00",
+       "21:00"
+      ]
+     },
+     "paese": "Francia"
+    }
+   ],
    "auto": true,
    "mymovies": "https://www.mymovies.it/cinema/bologna/imola/5457/",
    "cinemap": "https://www.cinemap.it/imola/cinema/centrale-imola"
@@ -3495,10 +3539,10 @@
      "genere": "Azione, Drammatico, Fantascienza",
      "regia": "Denis Villeneuve",
      "biglietti": "https://www.donfiorentini.com/2026/12/20/dune-parte-tre-da-venerdi-18-dicembre/",
-     "interpreti": "Jason Momoa, Timothée Chalamet e Anya Taylor-Joy",
+     "interpreti": "Timothée Chalamet, Zendaya, Jason Momoa e Florence Pugh",
+     "paese": "USA",
      "durata": 150,
      "anno": 2026,
-     "paese": "USA",
      "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre"
     },
     {
@@ -3657,7 +3701,7 @@
       ]
      },
      "versione": "",
-     "genere": "Commedia",
+     "genere": "Commedia, Romantico",
      "regia": "Pierre Salvadori",
      "biglietti": "https://www.cinemagiada.it/",
      "paese": "Francia",
@@ -3705,9 +3749,12 @@
     {
      "titolo": "Avengers: Doomsday",
      "orari": [
+      "16:45",
+      "17:45",
       "18:00",
       "18:45",
       "20:00",
+      "20:30",
       "20:45",
       "21:30"
      ],
@@ -3719,9 +3766,12 @@
      "anno": 2026,
      "giorni": {
       "2026-12-24": [
+       "16:45",
+       "17:45",
        "18:00",
        "18:45",
        "20:00",
+       "20:30",
        "20:45",
        "21:30"
       ]
@@ -3732,8 +3782,12 @@
     {
      "titolo": "Dune: Parte Tre",
      "orari": [
+      "16:15",
+      "17:15",
       "18:30",
+      "19:00",
       "20:15",
+      "20:30",
       "21:15"
      ],
      "versione": "",
@@ -3744,8 +3798,12 @@
      "anno": 2026,
      "giorni": {
       "2026-12-24": [
+       "16:15",
+       "17:15",
        "18:30",
+       "19:00",
        "20:15",
+       "20:30",
        "21:15"
       ]
      },
@@ -3755,7 +3813,9 @@
     {
      "titolo": "Hexe: Il regno delle streghe",
      "orari": [
-      "18:10"
+      "16:45",
+      "18:10",
+      "18:40"
      ],
      "versione": "",
      "genere": "Animazione",
@@ -3765,7 +3825,9 @@
      "anno": 2026,
      "giorni": {
       "2026-12-24": [
-       "18:10"
+       "16:45",
+       "18:10",
+       "18:40"
       ]
      },
      "paese": "USA",
@@ -3774,7 +3836,8 @@
     {
      "titolo": "La notte delle fragole",
      "orari": [
-      "18:40"
+      "18:40",
+      "20:30"
      ],
      "versione": "",
      "genere": "Commedia",
@@ -3784,7 +3847,8 @@
      "anno": 2026,
      "giorni": {
       "2026-12-24": [
-       "18:40"
+       "18:40",
+       "20:30"
       ]
      },
      "paese": "Italia",
@@ -3793,7 +3857,9 @@
     {
      "titolo": "Nella gioia e nel dolore",
      "orari": [
+      "18:00",
       "18:40",
+      "20:30",
       "21:30"
      ],
      "versione": "",
@@ -3804,7 +3870,9 @@
      "anno": 2026,
      "giorni": {
       "2026-12-24": [
+       "18:00",
        "18:40",
+       "20:30",
        "21:30"
       ]
      },
