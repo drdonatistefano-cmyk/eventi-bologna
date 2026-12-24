@@ -40,7 +40,7 @@
   },
   "mic": {
    "regione": "regione-toscana",
-   "risultati": 0,
+   "risultati": 10,
    "schede della provincia": 0,
    "aggiunti": 0
   },
@@ -95,7 +95,14 @@
     "in_guida": 0,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 6
+    "secondi": 5
+   },
+   "Oooh.events – biglietteria": {
+    "sul_sito": 1,
+    "in_guida": 0,
+    "aggiunti": 0,
+    "esito": "ok",
+    "secondi": 0
    },
    "Mentelocale – schede degli ultimi mesi": {
     "sul_sito": 19,
@@ -107,8 +114,6 @@
   }
  },
  "errori": [
-  "arte.it: 455 mostre lette e nessuna aggiunta né riconosciuta: controllare la lettura ({'fuori perimetro': 455})",
-  "https://www.cosedicasa.com/mostre/provincia/grosseto/mese/dicembre-2026: HTTP Error 404: Not Found",
   "https://www.cosedicasa.com/mostre/regione: HTTP Error 404: Not Found"
  ],
  "non_spettacoli": [
@@ -117,6 +122,7 @@
   "Il Tacco di Bacco – concerti: Canto Libero Omaggio a Battisti e Mogol (genere non riconoscibile)",
   "Mentelocale – agenda della provincia: Mi Separo (genere non riconoscibile)",
   "Mentelocale – agenda della provincia: Duettango in Tre (genere non riconoscibile)",
+  "Oooh.events – biglietteria: Capodanno Follonica (genere non riconoscibile)",
   "Mentelocale – schede degli ultimi mesi: Mi Separo (genere non riconoscibile)",
   "Mentelocale – schede degli ultimi mesi: Duettango in Tre (genere non riconoscibile)"
  ],
@@ -128,7 +134,7 @@
  "link_ticketone": 0,
  "dai_cartelloni": 0,
  "scartate": [],
- "data": "2026-12-24T12:18",
+ "data": "2026-12-24T17:33",
  "eventi_totali": 50,
  "mostre_totali": 1
 }

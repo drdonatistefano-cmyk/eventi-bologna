@@ -22,7 +22,7 @@ Rispetta robots.txt, una pagina ogni 1,5 secondi per sito.
 
 Prova senza toccare i dati:  python3 scripts/locali_sito.py --prova bo|mi [nome]
 """
-import datetime, html, json, os, re, sys, time, urllib.parse, urllib.request, urllib.robotparser
+import datetime, html, json, os, re, sys, time, unicodedata, urllib.parse, urllib.request, urllib.robotparser
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import citta_cfg as _CC  # noqa: E402  (28/11/2026: elenco unico delle città)
 
@@ -983,7 +983,23 @@ def m_righe(c, pagine=None):
     return out
 
 
-METODI = {"comune": m_comune, "plone": m_plone, "opencity": m_opencity, "tribe": m_tribe, "ics": m_ics, "jsonld": m_jsonld, "elenco": m_elenco, "ics_pagine": m_ics_pagine, "sardegna_turismo": m_sardegna_turismo, "citynews": m_citynews, "atcl": m_atcl, "ertfvg": m_ertfvg, "righe": m_righe}
+def m_nazionale(c, file=None):
+    """24/12/2026: una biglietteria o agenda NAZIONALE (oooh.events…) letta una volta sola per giro da
+    scripts/agende_nazionali.py (dati/agende_nazionali.json): ogni provincia prende gli eventi dal file, e chi legge tiene
+    solo quelli coi comuni della provincia (comune_obbligatorio). Se il file di oggi o di ieri non c'è (un altro flusso, la
+    prova dei lettori) la fonte si legge direttamente, col metodo scritto in «leggi_come»: così non resta mai muta."""
+    file = file or os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "dati", "agende_nazionali.json")
+    try:
+        d = json.load(open(file, encoding="utf-8"))
+        fresco = str(d.get("_letto") or "") >= (datetime.date.today() - datetime.timedelta(days=1)).isoformat()
+        ev = (d.get("fonti") or {}).get(c["nome"]) if fresco else None
+    except (OSError, ValueError):
+        ev = None   # muto: senza il file del giro si legge la fonte qui sotto
+    if ev is None: ev = METODI[c.get("leggi_come") or "jsonld"](c)
+    return [dict(e) for e in ev]
+
+
+METODI = {"comune": m_comune, "plone": m_plone, "opencity": m_opencity, "tribe": m_tribe, "ics": m_ics, "jsonld": m_jsonld, "elenco": m_elenco, "ics_pagine": m_ics_pagine, "sardegna_turismo": m_sardegna_turismo, "citynews": m_citynews, "atcl": m_atcl, "ertfvg": m_ertfvg, "righe": m_righe, "nazionale": m_nazionale}
 
 
 def leggi(c):
@@ -1042,6 +1058,9 @@ def leggi(c):
                     com = comune_perimetro(citta_barra, c["citta"])
                     if not com: continue
                 else: com = comune_perimetro(e["sede"].split(",")[-1], c["citta"]) or None
+                # 24/12/2026: la fonte non scrive il comune e il luogo sta in un'altra provincia (dati/luoghi_di_casa.json,
+                # scritto da scripts/unisci_auto.py: il Teatro Corso di Mestre non è a Treviso)
+                if not com and casa_del_luogo(luogo) not in ("", c["citta"]): continue
             # 10/12/2026 (AllEvents: serate di Pittsburgh e di Firenze finite a Venezia e a Siena): per le agende di tutta
             # Italia o del mondo il comune deve essere scritto e della provincia, mai preso per buono il capoluogo
             if c.get("comune_obbligatorio") and not com: continue
@@ -1135,6 +1154,24 @@ def comune_perimetro(nome, sigla):
     if k in cs: return cs[k]
     al = (getattr(_CC, "CITTA", {}).get(sigla) or {}).get("alias") or {}
     return al.get(k, "")
+
+
+_CASA = {}
+
+
+def casa_del_luogo(luogo, file=None):
+    """La sigla della provincia in cui sta un luogo che le agende regionali scrivono senza comune, o "" se non si sa."""
+    if file or not _CASA:
+        try: d = json.load(open(file or os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "dati", "luoghi_di_casa.json"), encoding="utf-8")).get("luoghi") or {}
+        except (OSError, ValueError): d = {}   # muto: senza memoria nessun luogo è escluso
+        if file: return d.get(_chiave_luogo(luogo), "")
+        _CASA.update(d); _CASA.setdefault("", "")
+    return _CASA.get(_chiave_luogo(luogo), "")
+
+
+def _chiave_luogo(s):
+    s = unicodedata.normalize("NFD", str(s or "").lower())
+    return re.sub(r"[^a-z0-9]+", " ", "".join(ch for ch in s if not unicodedata.combining(ch))).strip()
 
 
 def testo_di_altro_posto(d, sigla):

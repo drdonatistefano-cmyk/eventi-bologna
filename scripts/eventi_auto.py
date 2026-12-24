@@ -43,7 +43,7 @@ def testo_campo(v):
     if isinstance(v, dict): v = v.get("title") or v.get("token") or ""
     return str(v or "")
 
-def get(u, tipo="text", tent=3):
+def get(u, tipo="text", tent=3, manca_va_bene=False):
     for i in range(tent):
         try:
             r = urllib.request.Request(u, headers={"User-Agent": UA, "Accept-Language": "it-IT,it;q=0.9"})
@@ -51,7 +51,9 @@ def get(u, tipo="text", tent=3):
             return json.loads(b) if tipo == "json" else b
         except Exception as ex:
             if i == tent - 1:
-                R["errori"].append(f"{u[:90]}: {ex}")
+                # muto: con manca_va_bene un 404 è una risposta attesa (pagina che il sito non ha per quella provincia) e chi
+                # chiama ha già la strada di riserva; ogni altro errore si scrive sempre
+                if not (manca_va_bene and getattr(ex, "code", 0) == 404): R["errori"].append(f"{u[:90]}: {ex}")
                 return None
             time.sleep(3 * (i + 1))
 
@@ -468,7 +470,7 @@ def arte():
                        "descrizione": f"Mostra {al}{sede}.", "ingresso": "da verificare", "orari": "",
                        "fonte": "https://www.arte.it" + urllib.parse.quote(b["href"], safe="/-"), "sito": ""})
             R["aggiunti"].append(f"mostra {ini}→{fin} {tit} – {sede} (arte.it)"); n += 1
-    if letti and not n and not scarti.get("già in guida"):
+    if RA.arte_da_controllare(letti, n, scarti, naz):
         R["errori"].append(f"arte.it: {letti} mostre lette e nessuna aggiunta né riconosciuta: controllare la lettura ({scarti})")
     R["fonti"]["arte.it"] = {"letti": letti, "aggiunti": n, "scartate": scarti, "pagine nazionali (tutta Italia)": naz}
 
@@ -549,11 +551,11 @@ def cosedicasa_mostre():
     for y, m in mesi:
         u = f"https://www.cosedicasa.com/mostre/provincia/{slug}/mese/{MESI_NOMI[m - 1]}-{y}"
         if not LS.permesso(u): R["fonti"]["cosedicasa"] = {"nota": "robots.txt vieta"}; return
-        h = get(u, tent=1) or ""
+        h = get(u, tent=1, manca_va_bene=True) or ""   # 24/12/2026: il 404 della provincia è atteso (215 «errori» a giro), c'è la regione
         if not h and reg:
-            h = get(f"https://www.cosedicasa.com/mostre/regione/{reg}/mese/{MESI_NOMI[m - 1]}-{y}", tent=1) or \
+            h = get(f"https://www.cosedicasa.com/mostre/regione/{reg}/mese/{MESI_NOMI[m - 1]}-{y}", tent=1, manca_va_bene=True) or \
                 get(f"https://www.cosedicasa.com/mostre/regione/{reg}", tent=1) or ""
-        for l in re.findall(r'href="?(https://www\.cosedicasa\.com/mostre/(?!provincia/)[a-z0-9][a-z0-9-]+)/?"?', h):
+        for l in RA.cosedicasa_link(h):
             if l not in links: links.append(l)
         time.sleep(1.5)
     n = letti = 0

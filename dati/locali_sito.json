@@ -408,6 +408,20 @@
    "tipi": true,
    "escludi": "(?i)\\bcors[oi] (?:di|base|online)\\b|laborator|per le scuole|sportello|assemblea|riunione|tesserament|open day|webinar",
    "nota": "22/12/2026: agenda del sito del comune (modello nazionale dei siti comunali; sonda del 22/12), accesa per la prova dei lettori dei comuni"
+  },
+  {
+   "nome": "Oooh.events – biglietteria",
+   "comune": "",
+   "citta": "bo",
+   "metodo": "nazionale",
+   "leggi_come": "jsonld",
+   "url": "https://oooh.events/",
+   "luogo_da_evento": true,
+   "comune_obbligatorio": true,
+   "misto": true,
+   "standard": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|cenone|\\bcena\\b|pranzo|abbonament|\\bcarnet\\b|gift card|buono regalo|parcheggio|navetta",
+   "peso": 3000000
   }
  ],
  "mi": [
@@ -1116,6 +1130,20 @@
    "max": 40,
    "escludi": "(?i)\\bcors[oi]\\b|laborator|presentazione del libro|\\blibro\\b|pranzo|cenone|cena con|soggiorno|pacchetto|visit[ae] guidat|esam[ei]|abilitazion|film club|\\bcinema\\b|incontro con|premiazion|tickets, tour|acquista online|per le scuole|scuol[ae]|sportello|quiz|karaoke|tai chi|boxe|tango|conferenz|seminari|mostra\\b|eventi 20|prossimi eventi",
    "genere": "Teatro"
+  },
+  {
+   "nome": "Oooh.events – biglietteria",
+   "comune": "",
+   "citta": "mi",
+   "metodo": "nazionale",
+   "leggi_come": "jsonld",
+   "url": "https://oooh.events/",
+   "luogo_da_evento": true,
+   "comune_obbligatorio": true,
+   "misto": true,
+   "standard": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|cenone|\\bcena\\b|pranzo|abbonament|\\bcarnet\\b|gift card|buono regalo|parcheggio|navetta",
+   "peso": 3000000
   }
  ],
  "ra": [
@@ -1281,6 +1309,20 @@
    "max": 40,
    "escludi": "(?i)\\bcors[oi]\\b|laborator|presentazione del libro|\\blibro\\b|pranzo|cenone|cena con|soggiorno|pacchetto|visit[ae] guidat|esam[ei]|abilitazion|film club|\\bcinema\\b|incontro con|premiazion|tickets, tour|acquista online|per le scuole|scuol[ae]|sportello|quiz|karaoke|tai chi|boxe|tango|conferenz|seminari|mostra\\b|eventi 20|prossimi eventi",
    "genere": "Teatro"
+  },
+  {
+   "nome": "Oooh.events – biglietteria",
+   "comune": "",
+   "citta": "ra",
+   "metodo": "nazionale",
+   "leggi_come": "jsonld",
+   "url": "https://oooh.events/",
+   "luogo_da_evento": true,
+   "comune_obbligatorio": true,
+   "misto": true,
+   "standard": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|cenone|\\bcena\\b|pranzo|abbonament|\\bcarnet\\b|gift card|buono regalo|parcheggio|navetta",
+   "peso": 3000000
   }
  ],
  "fe": [
@@ -1462,6 +1504,20 @@
    "nota": "14/12/2026: dal censimento dei luoghi, esplorato (Stefano 15:47 «se non funziona un modo procedo in un altro»)",
    "escludi": "(?i)\\bcors[oi]\\b|laborator|presentazione del libro|\\blibro\\b|pranzo|cenone|cena con|soggiorno|pacchetto|visit[ae] guidat|esam[ei]|abilitazion|film club|\\bcinema\\b|incontro con|premiazion|tickets, tour|acquista online|per le scuole|scuol[ae]|sportello|quiz|karaoke|tai chi|boxe|tango|conferenz|seminari|mostra\\b|eventi 20|prossimi eventi",
    "genere": "Teatro"
+  },
+  {
+   "nome": "Oooh.events – biglietteria",
+   "comune": "",
+   "citta": "fe",
+   "metodo": "nazionale",
+   "leggi_come": "jsonld",
+   "url": "https://oooh.events/",
+   "luogo_da_evento": true,
+   "comune_obbligatorio": true,
+   "misto": true,
+   "standard": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|cenone|\\bcena\\b|pranzo|abbonament|\\bcarnet\\b|gift card|buono regalo|parcheggio|navetta",
+   "peso": 3000000
   }
  ],
  "to": [
@@ -1494,9 +1550,10 @@
    "nome": "Lavanderia a Vapore",
    "comune": "Collegno",
    "metodo": "jsonld",
-   "url": "https://www.lavanderiaavapore.eu/",
+   "url": "https://www.lavanderiaavapore.eu/agenda/",
    "genere": "Teatro",
-   "tipo": "Danza"
+   "tipo": "Danza",
+   "nota_riparata": "2026-12-24: da «jsonld» https://www.lavanderiaavapore.eu/ a «jsonld» (12 eventi futuri), riparata da sola"
   },
   {
    "nome": "Teatro Astra",
@@ -1730,6 +1787,20 @@
    "escludi": "(?i)\\bcors[oi]\\b|laborator|presentazione del libro|\\blibro\\b|pranzo|cenone|cena con|soggiorno|pacchetto|visit[ae] guidat|esam[ei]|abilitazion|film club|\\bcinema\\b|incontro con|premiazion|tickets, tour|acquista online|per le scuole|scuol[ae]|sportello|quiz|karaoke|tai chi|boxe|tango|conferenz|seminari|mostra\\b|eventi 20|prossimi eventi",
    "genere": "Teatro",
    "nota_riparata": "2026-12-22: da «elenco» https://www.teatrodellaconcordia.it/programma-prossimi-eventi/ a «ics» (51 eventi futuri), riparata da sola"
+  },
+  {
+   "nome": "Oooh.events – biglietteria",
+   "comune": "",
+   "citta": "to",
+   "metodo": "nazionale",
+   "leggi_come": "jsonld",
+   "url": "https://oooh.events/",
+   "luogo_da_evento": true,
+   "comune_obbligatorio": true,
+   "misto": true,
+   "standard": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|cenone|\\bcena\\b|pranzo|abbonament|\\bcarnet\\b|gift card|buono regalo|parcheggio|navetta",
+   "peso": 3000000
   }
  ],
  "pr": [
@@ -1880,6 +1951,20 @@
    "max": 40,
    "escludi": "(?i)\\bcors[oi]\\b|laborator|presentazione del libro|\\blibro\\b|pranzo|cenone|cena con|soggiorno|pacchetto|visit[ae] guidat|esam[ei]|abilitazion|film club|\\bcinema\\b|incontro con|premiazion|tickets, tour|acquista online|per le scuole|scuol[ae]|sportello|quiz|karaoke|tai chi|boxe|tango|conferenz|seminari|mostra\\b|eventi 20|prossimi eventi",
    "genere": "Teatro"
+  },
+  {
+   "nome": "Oooh.events – biglietteria",
+   "comune": "",
+   "citta": "pr",
+   "metodo": "nazionale",
+   "leggi_come": "jsonld",
+   "url": "https://oooh.events/",
+   "luogo_da_evento": true,
+   "comune_obbligatorio": true,
+   "misto": true,
+   "standard": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|cenone|\\bcena\\b|pranzo|abbonament|\\bcarnet\\b|gift card|buono regalo|parcheggio|navetta",
+   "peso": 3000000
   }
  ],
  "pc": [
@@ -2036,6 +2121,20 @@
    "max": 40,
    "escludi": "(?i)\\bcors[oi]\\b|laborator|presentazione del libro|\\blibro\\b|pranzo|cenone|cena con|soggiorno|pacchetto|visit[ae] guidat|esam[ei]|abilitazion|film club|\\bcinema\\b|incontro con|premiazion|tickets, tour|acquista online|per le scuole|scuol[ae]|sportello|quiz|karaoke|tai chi|boxe|tango|conferenz|seminari|mostra\\b|eventi 20|prossimi eventi",
    "genere": "Teatro"
+  },
+  {
+   "nome": "Oooh.events – biglietteria",
+   "comune": "",
+   "citta": "pc",
+   "metodo": "nazionale",
+   "leggi_come": "jsonld",
+   "url": "https://oooh.events/",
+   "luogo_da_evento": true,
+   "comune_obbligatorio": true,
+   "misto": true,
+   "standard": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|cenone|\\bcena\\b|pranzo|abbonament|\\bcarnet\\b|gift card|buono regalo|parcheggio|navetta",
+   "peso": 3000000
   }
  ],
  "rn": [
@@ -2197,6 +2296,20 @@
    "max": 40,
    "escludi": "(?i)\\bcors[oi]\\b|laborator|presentazione del libro|\\blibro\\b|pranzo|cenone|cena con|soggiorno|pacchetto|visit[ae] guidat|esam[ei]|abilitazion|film club|\\bcinema\\b|incontro con|premiazion|tickets, tour|acquista online|per le scuole|scuol[ae]|sportello|quiz|karaoke|tai chi|boxe|tango|conferenz|seminari|mostra\\b|eventi 20|prossimi eventi",
    "genere": "Teatro"
+  },
+  {
+   "nome": "Oooh.events – biglietteria",
+   "comune": "",
+   "citta": "rn",
+   "metodo": "nazionale",
+   "leggi_come": "jsonld",
+   "url": "https://oooh.events/",
+   "luogo_da_evento": true,
+   "comune_obbligatorio": true,
+   "misto": true,
+   "standard": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|cenone|\\bcena\\b|pranzo|abbonament|\\bcarnet\\b|gift card|buono regalo|parcheggio|navetta",
+   "peso": 3000000
   }
  ],
  "re": [
@@ -2381,6 +2494,20 @@
    "tipi": true,
    "escludi": "(?i)\\bcors[oi] (?:di|base|online)\\b|laborator|per le scuole|sportello|assemblea|riunione|tesserament|open day|webinar",
    "nota": "22/12/2026: agenda del sito del comune (modello nazionale dei siti comunali; sonda del 22/12), accesa per la prova dei lettori dei comuni"
+  },
+  {
+   "nome": "Oooh.events – biglietteria",
+   "comune": "",
+   "citta": "re",
+   "metodo": "nazionale",
+   "leggi_come": "jsonld",
+   "url": "https://oooh.events/",
+   "luogo_da_evento": true,
+   "comune_obbligatorio": true,
+   "misto": true,
+   "standard": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|cenone|\\bcena\\b|pranzo|abbonament|\\bcarnet\\b|gift card|buono regalo|parcheggio|navetta",
+   "peso": 3000000
   }
  ],
  "mo": [
@@ -2541,6 +2668,20 @@
    "max": 40,
    "escludi": "(?i)\\bcors[oi]\\b|laborator|presentazione del libro|\\blibro\\b|pranzo|cenone|cena con|soggiorno|pacchetto|visit[ae] guidat|esam[ei]|abilitazion|film club|\\bcinema\\b|incontro con|premiazion|tickets, tour|acquista online|per le scuole|scuol[ae]|sportello|quiz|karaoke|tai chi|boxe|tango|conferenz|seminari|mostra\\b|eventi 20|prossimi eventi",
    "genere": "Teatro"
+  },
+  {
+   "nome": "Oooh.events – biglietteria",
+   "comune": "",
+   "citta": "mo",
+   "metodo": "nazionale",
+   "leggi_come": "jsonld",
+   "url": "https://oooh.events/",
+   "luogo_da_evento": true,
+   "comune_obbligatorio": true,
+   "misto": true,
+   "standard": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|cenone|\\bcena\\b|pranzo|abbonament|\\bcarnet\\b|gift card|buono regalo|parcheggio|navetta",
+   "peso": 3000000
   }
  ],
  "fc": [
@@ -2691,6 +2832,20 @@
    "nota": "2026-12-22: acceso da solo dal percorso inverso (112 eventi futuri)",
    "citta": "fc",
    "luogo_da_evento": true
+  },
+  {
+   "nome": "Oooh.events – biglietteria",
+   "comune": "",
+   "citta": "fc",
+   "metodo": "nazionale",
+   "leggi_come": "jsonld",
+   "url": "https://oooh.events/",
+   "luogo_da_evento": true,
+   "comune_obbligatorio": true,
+   "misto": true,
+   "standard": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|cenone|\\bcena\\b|pranzo|abbonament|\\bcarnet\\b|gift card|buono regalo|parcheggio|navetta",
+   "peso": 3000000
   }
  ],
  "fi": [
@@ -2945,6 +3100,20 @@
    "max": 40,
    "escludi": "(?i)\\bcors[oi]\\b|laborator|presentazione del libro|\\blibro\\b|pranzo|cenone|cena con|soggiorno|pacchetto|visit[ae] guidat|esam[ei]|abilitazion|film club|\\bcinema\\b|incontro con|premiazion|tickets, tour|acquista online|per le scuole|scuol[ae]|sportello|quiz|karaoke|tai chi|boxe|tango|conferenz|seminari|mostra\\b|eventi 20|prossimi eventi",
    "genere": "Teatro"
+  },
+  {
+   "nome": "Oooh.events – biglietteria",
+   "comune": "",
+   "citta": "fi",
+   "metodo": "nazionale",
+   "leggi_come": "jsonld",
+   "url": "https://oooh.events/",
+   "luogo_da_evento": true,
+   "comune_obbligatorio": true,
+   "misto": true,
+   "standard": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|cenone|\\bcena\\b|pranzo|abbonament|\\bcarnet\\b|gift card|buono regalo|parcheggio|navetta",
+   "peso": 3000000
   }
  ],
  "rm": [
@@ -3451,6 +3620,20 @@
    "peso": 6000000,
    "escludi": "(?i)presep|sagra|mercatin|\\bfiera\\b|degustazion|\\bcors[oi]\\b|laborator|cammin|trekking|escursion",
    "nota": "22/12/2026: portale turistico della Regione Lazio, 211 eventi schema.org in una pagina (sonda del 22/12). La fonte scrive solo il comune: il comune fa da luogo."
+  },
+  {
+   "nome": "Oooh.events – biglietteria",
+   "comune": "",
+   "citta": "rm",
+   "metodo": "nazionale",
+   "leggi_come": "jsonld",
+   "url": "https://oooh.events/",
+   "luogo_da_evento": true,
+   "comune_obbligatorio": true,
+   "misto": true,
+   "standard": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|cenone|\\bcena\\b|pranzo|abbonament|\\bcarnet\\b|gift card|buono regalo|parcheggio|navetta",
+   "peso": 3000000
   }
  ],
  "vr": [
@@ -3734,6 +3917,20 @@
    "max": 40,
    "escludi": "(?i)\\bcors[oi]\\b|laborator|presentazione del libro|\\blibro\\b|pranzo|cenone|cena con|soggiorno|pacchetto|visit[ae] guidat|esam[ei]|abilitazion|film club|\\bcinema\\b|incontro con|premiazion|tickets, tour|acquista online|per le scuole|scuol[ae]|sportello|quiz|karaoke|tai chi|boxe|tango|conferenz|seminari|mostra\\b|eventi 20|prossimi eventi",
    "genere": "Teatro"
+  },
+  {
+   "nome": "Oooh.events – biglietteria",
+   "comune": "",
+   "citta": "vr",
+   "metodo": "nazionale",
+   "leggi_come": "jsonld",
+   "url": "https://oooh.events/",
+   "luogo_da_evento": true,
+   "comune_obbligatorio": true,
+   "misto": true,
+   "standard": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|cenone|\\bcena\\b|pranzo|abbonament|\\bcarnet\\b|gift card|buono regalo|parcheggio|navetta",
+   "peso": 3000000
   }
  ],
  "na": [
@@ -3987,6 +4184,20 @@
    "max": 40,
    "escludi": "(?i)\\bcors[oi]\\b|laborator|presentazione del libro|\\blibro\\b|pranzo|cenone|cena con|soggiorno|pacchetto|visit[ae] guidat|esam[ei]|abilitazion|film club|\\bcinema\\b|incontro con|premiazion|tickets, tour|acquista online|per le scuole|scuol[ae]|sportello|quiz|karaoke|tai chi|boxe|tango|conferenz|seminari|mostra\\b|eventi 20|prossimi eventi",
    "genere": "Teatro"
+  },
+  {
+   "nome": "Oooh.events – biglietteria",
+   "comune": "",
+   "citta": "na",
+   "metodo": "nazionale",
+   "leggi_come": "jsonld",
+   "url": "https://oooh.events/",
+   "luogo_da_evento": true,
+   "comune_obbligatorio": true,
+   "misto": true,
+   "standard": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|cenone|\\bcena\\b|pranzo|abbonament|\\bcarnet\\b|gift card|buono regalo|parcheggio|navetta",
+   "peso": 3000000
   }
  ],
  "ve": [
@@ -4247,6 +4458,20 @@
    "max": 40,
    "escludi": "(?i)\\bcors[oi]\\b|laborator|presentazione del libro|\\blibro\\b|pranzo|cenone|cena con|soggiorno|pacchetto|visit[ae] guidat|esam[ei]|abilitazion|film club|\\bcinema\\b|incontro con|premiazion|tickets, tour|acquista online|per le scuole|scuol[ae]|sportello|quiz|karaoke|tai chi|boxe|tango|conferenz|seminari|mostra\\b|eventi 20|prossimi eventi",
    "genere": "Teatro"
+  },
+  {
+   "nome": "Oooh.events – biglietteria",
+   "comune": "",
+   "citta": "ve",
+   "metodo": "nazionale",
+   "leggi_come": "jsonld",
+   "url": "https://oooh.events/",
+   "luogo_da_evento": true,
+   "comune_obbligatorio": true,
+   "misto": true,
+   "standard": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|cenone|\\bcena\\b|pranzo|abbonament|\\bcarnet\\b|gift card|buono regalo|parcheggio|navetta",
+   "peso": 3000000
   }
  ],
  "ge": [
@@ -4458,6 +4683,20 @@
    "max": 40,
    "escludi": "(?i)\\bcors[oi]\\b|laborator|presentazione del libro|\\blibro\\b|pranzo|cenone|cena con|soggiorno|pacchetto|visit[ae] guidat|esam[ei]|abilitazion|film club|\\bcinema\\b|incontro con|premiazion|tickets, tour|acquista online|per le scuole|scuol[ae]|sportello|quiz|karaoke|tai chi|boxe|tango|conferenz|seminari|mostra\\b|eventi 20|prossimi eventi",
    "genere": "Teatro"
+  },
+  {
+   "nome": "Oooh.events – biglietteria",
+   "comune": "",
+   "citta": "ge",
+   "metodo": "nazionale",
+   "leggi_come": "jsonld",
+   "url": "https://oooh.events/",
+   "luogo_da_evento": true,
+   "comune_obbligatorio": true,
+   "misto": true,
+   "standard": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|cenone|\\bcena\\b|pranzo|abbonament|\\bcarnet\\b|gift card|buono regalo|parcheggio|navetta",
+   "peso": 3000000
   }
  ],
  "ba": [
@@ -4686,6 +4925,20 @@
    "max": 40,
    "escludi": "(?i)\\bcors[oi]\\b|laborator|presentazione del libro|\\blibro\\b|pranzo|cenone|cena con|soggiorno|pacchetto|visit[ae] guidat|esam[ei]|abilitazion|film club|\\bcinema\\b|incontro con|premiazion|tickets, tour|acquista online|per le scuole|scuol[ae]|sportello|quiz|karaoke|tai chi|boxe|tango|conferenz|seminari|mostra\\b|eventi 20|prossimi eventi",
    "genere": "Teatro"
+  },
+  {
+   "nome": "Oooh.events – biglietteria",
+   "comune": "",
+   "citta": "ba",
+   "metodo": "nazionale",
+   "leggi_come": "jsonld",
+   "url": "https://oooh.events/",
+   "luogo_da_evento": true,
+   "comune_obbligatorio": true,
+   "misto": true,
+   "standard": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|cenone|\\bcena\\b|pranzo|abbonament|\\bcarnet\\b|gift card|buono regalo|parcheggio|navetta",
+   "peso": 3000000
   }
  ],
  "le": [
@@ -4863,6 +5116,20 @@
    "max": 40,
    "escludi": "(?i)\\bcors[oi]\\b|laborator|presentazione del libro|\\blibro\\b|pranzo|cenone|cena con|soggiorno|pacchetto|visit[ae] guidat|esam[ei]|abilitazion|film club|\\bcinema\\b|incontro con|premiazion|tickets, tour|acquista online|per le scuole|scuol[ae]|sportello|quiz|karaoke|tai chi|boxe|tango|conferenz|seminari|mostra\\b|eventi 20|prossimi eventi",
    "genere": "Teatro"
+  },
+  {
+   "nome": "Oooh.events – biglietteria",
+   "comune": "",
+   "citta": "le",
+   "metodo": "nazionale",
+   "leggi_come": "jsonld",
+   "url": "https://oooh.events/",
+   "luogo_da_evento": true,
+   "comune_obbligatorio": true,
+   "misto": true,
+   "standard": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|cenone|\\bcena\\b|pranzo|abbonament|\\bcarnet\\b|gift card|buono regalo|parcheggio|navetta",
+   "peso": 3000000
   }
  ],
  "pa": [
@@ -5057,6 +5324,20 @@
    "max": 40,
    "escludi": "(?i)\\bcors[oi]\\b|laborator|presentazione del libro|\\blibro\\b|pranzo|cenone|cena con|soggiorno|pacchetto|visit[ae] guidat|esam[ei]|abilitazion|film club|\\bcinema\\b|incontro con|premiazion|tickets, tour|acquista online|per le scuole|scuol[ae]|sportello|quiz|karaoke|tai chi|boxe|tango|conferenz|seminari|mostra\\b|eventi 20|prossimi eventi",
    "genere": "Teatro"
+  },
+  {
+   "nome": "Oooh.events – biglietteria",
+   "comune": "",
+   "citta": "pa",
+   "metodo": "nazionale",
+   "leggi_come": "jsonld",
+   "url": "https://oooh.events/",
+   "luogo_da_evento": true,
+   "comune_obbligatorio": true,
+   "misto": true,
+   "standard": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|cenone|\\bcena\\b|pranzo|abbonament|\\bcarnet\\b|gift card|buono regalo|parcheggio|navetta",
+   "peso": 3000000
   }
  ],
  "mn": [
@@ -5215,6 +5496,20 @@
    "max": 40,
    "escludi": "(?i)\\bcors[oi]\\b|laborator|presentazione del libro|\\blibro\\b|pranzo|cenone|cena con|soggiorno|pacchetto|visit[ae] guidat|esam[ei]|abilitazion|film club|\\bcinema\\b|incontro con|premiazion|tickets, tour|acquista online|per le scuole|scuol[ae]|sportello|quiz|karaoke|tai chi|boxe|tango|conferenz|seminari|mostra\\b|eventi 20|prossimi eventi",
    "genere": "Teatro"
+  },
+  {
+   "nome": "Oooh.events – biglietteria",
+   "comune": "",
+   "citta": "mn",
+   "metodo": "nazionale",
+   "leggi_come": "jsonld",
+   "url": "https://oooh.events/",
+   "luogo_da_evento": true,
+   "comune_obbligatorio": true,
+   "misto": true,
+   "standard": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|cenone|\\bcena\\b|pranzo|abbonament|\\bcarnet\\b|gift card|buono regalo|parcheggio|navetta",
+   "peso": 3000000
   }
  ],
  "pd": [
@@ -5424,6 +5719,20 @@
    "metodo": "ics",
    "nota": "14/12/2026: dal censimento dei luoghi, esplorato (Stefano 15:47 «se non funziona un modo procedo in un altro»)",
    "escludi": "(?i)\\bcors[oi]\\b|laborator|presentazione del libro|\\blibro\\b|pranzo|cenone|cena con|soggiorno|pacchetto|visit[ae] guidat|esam[ei]|abilitazion|film club|\\bcinema\\b|incontro con|premiazion|tickets, tour|acquista online|per le scuole|scuol[ae]|sportello|quiz|karaoke|tai chi|boxe|tango|conferenz|seminari|mostra\\b|eventi 20|prossimi eventi"
+  },
+  {
+   "nome": "Oooh.events – biglietteria",
+   "comune": "",
+   "citta": "pd",
+   "metodo": "nazionale",
+   "leggi_come": "jsonld",
+   "url": "https://oooh.events/",
+   "luogo_da_evento": true,
+   "comune_obbligatorio": true,
+   "misto": true,
+   "standard": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|cenone|\\bcena\\b|pranzo|abbonament|\\bcarnet\\b|gift card|buono regalo|parcheggio|navetta",
+   "peso": 3000000
   }
  ],
  "ca": [
@@ -5608,6 +5917,20 @@
    "titolo_taglia": "(?i)(?:,|:)\\s+(?:spettacolo|commedia|concerto|opera|lezione-spettacolo|monologo|musical|tragedia|reading|recital|il nuovo spettacolo|lo spettacolo|un concerto|uno spettacolo)\\b.*$",
    "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight|\\blab\\b|garden|luminari|presepe|tombola|fiera|villaggio|village|pattinaggio|menu|esplora|museo|patrimonio|parco a tema|riapert|mercat|outlet|aperitiv|cena|degust|conferenz|incontro|presentazion",
    "nota": "14/12/2026: riaccesa nelle province con meno di 10 spettacoli a 30 giorni (Stefano 19:45 «Sì, riaccendila»)"
+  },
+  {
+   "nome": "Oooh.events – biglietteria",
+   "comune": "",
+   "citta": "ca",
+   "metodo": "nazionale",
+   "leggi_come": "jsonld",
+   "url": "https://oooh.events/",
+   "luogo_da_evento": true,
+   "comune_obbligatorio": true,
+   "misto": true,
+   "standard": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|cenone|\\bcena\\b|pranzo|abbonament|\\bcarnet\\b|gift card|buono regalo|parcheggio|navetta",
+   "peso": 3000000
   }
  ],
  "bz": [
@@ -5760,6 +6083,20 @@
    "misto": true,
    "escludi": "(?i)\\bcors[oi] (?:di|base|online)\\b|laborator|per le scuole|sportello|assemblea|riunione|tesserament|open day|webinar",
    "nota": "2026-12-22: acceso da solo dal percorso inverso (34 eventi futuri)"
+  },
+  {
+   "nome": "Oooh.events – biglietteria",
+   "comune": "",
+   "citta": "bz",
+   "metodo": "nazionale",
+   "leggi_come": "jsonld",
+   "url": "https://oooh.events/",
+   "luogo_da_evento": true,
+   "comune_obbligatorio": true,
+   "misto": true,
+   "standard": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|cenone|\\bcena\\b|pranzo|abbonament|\\bcarnet\\b|gift card|buono regalo|parcheggio|navetta",
+   "peso": 3000000
   }
  ],
  "tn": [
@@ -6013,6 +6350,20 @@
    "misto": true,
    "tipi": true,
    "nota": "22/12/2026: agenda culturale della Provincia di Trento, API pubblica (sonda del 22/12: 454 eventi nei tre mesi). Il tipo lo scrive la fonte."
+  },
+  {
+   "nome": "Oooh.events – biglietteria",
+   "comune": "",
+   "citta": "tn",
+   "metodo": "nazionale",
+   "leggi_come": "jsonld",
+   "url": "https://oooh.events/",
+   "luogo_da_evento": true,
+   "comune_obbligatorio": true,
+   "misto": true,
+   "standard": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|cenone|\\bcena\\b|pranzo|abbonament|\\bcarnet\\b|gift card|buono regalo|parcheggio|navetta",
+   "peso": 3000000
   }
  ],
  "ts": [
@@ -6217,6 +6568,20 @@
    "max": 40,
    "escludi": "(?i)\\bcors[oi]\\b|laborator|presentazione del libro|\\blibro\\b|pranzo|cenone|cena con|soggiorno|pacchetto|visit[ae] guidat|esam[ei]|abilitazion|film club|\\bcinema\\b|incontro con|premiazion|tickets, tour|acquista online|per le scuole|scuol[ae]|sportello|quiz|karaoke|tai chi|boxe|tango|conferenz|seminari|mostra\\b|eventi 20|prossimi eventi",
    "genere": "Teatro"
+  },
+  {
+   "nome": "Oooh.events – biglietteria",
+   "comune": "",
+   "citta": "ts",
+   "metodo": "nazionale",
+   "leggi_come": "jsonld",
+   "url": "https://oooh.events/",
+   "luogo_da_evento": true,
+   "comune_obbligatorio": true,
+   "misto": true,
+   "standard": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|cenone|\\bcena\\b|pranzo|abbonament|\\bcarnet\\b|gift card|buono regalo|parcheggio|navetta",
+   "peso": 3000000
   }
  ],
  "va": [
@@ -6406,11 +6771,26 @@
   {
    "nome": "Teatro di Varese",
    "comune": "Varese",
-   "url": "https://www.teatrodivarese.com",
-   "metodo": "tribe",
+   "url": "https://www.teatrodivarese.com/?ical=1",
+   "metodo": "ics",
    "nota": "14/12/2026: dal censimento dei luoghi, esplorato (Stefano 15:47 «se non funziona un modo procedo in un altro»)",
    "escludi": "(?i)\\bcors[oi]\\b|laborator|presentazione del libro|\\blibro\\b|pranzo|cenone|cena con|soggiorno|pacchetto|visit[ae] guidat|esam[ei]|abilitazion|film club|\\bcinema\\b|incontro con|premiazion|tickets, tour|acquista online|per le scuole|scuol[ae]|sportello|quiz|karaoke|tai chi|boxe|tango|conferenz|seminari|mostra\\b|eventi 20|prossimi eventi",
-   "genere": "Teatro"
+   "genere": "Teatro",
+   "nota_riparata": "2026-12-24: da «tribe» https://www.teatrodivarese.com a «ics» (34 eventi futuri), riparata da sola"
+  },
+  {
+   "nome": "Oooh.events – biglietteria",
+   "comune": "",
+   "citta": "va",
+   "metodo": "nazionale",
+   "leggi_come": "jsonld",
+   "url": "https://oooh.events/",
+   "luogo_da_evento": true,
+   "comune_obbligatorio": true,
+   "misto": true,
+   "standard": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|cenone|\\bcena\\b|pranzo|abbonament|\\bcarnet\\b|gift card|buono regalo|parcheggio|navetta",
+   "peso": 3000000
   }
  ],
  "pi": [
@@ -6588,6 +6968,20 @@
    "max": 40,
    "escludi": "(?i)\\bcors[oi]\\b|laborator|presentazione del libro|\\blibro\\b|pranzo|cenone|cena con|soggiorno|pacchetto|visit[ae] guidat|esam[ei]|abilitazion|film club|\\bcinema\\b|incontro con|premiazion|tickets, tour|acquista online|per le scuole|scuol[ae]|sportello|quiz|karaoke|tai chi|boxe|tango|conferenz|seminari|mostra\\b|eventi 20|prossimi eventi",
    "genere": "Teatro"
+  },
+  {
+   "nome": "Oooh.events – biglietteria",
+   "comune": "",
+   "citta": "pi",
+   "metodo": "nazionale",
+   "leggi_come": "jsonld",
+   "url": "https://oooh.events/",
+   "luogo_da_evento": true,
+   "comune_obbligatorio": true,
+   "misto": true,
+   "standard": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|cenone|\\bcena\\b|pranzo|abbonament|\\bcarnet\\b|gift card|buono regalo|parcheggio|navetta",
+   "peso": 3000000
   }
  ],
  "li": [
@@ -6752,6 +7146,20 @@
    "misto": true,
    "escludi": "(?i)\\bcors[oi] (?:di|base|online)\\b|laborator|per le scuole|sportello|assemblea|riunione|tesserament|open day|webinar",
    "nota": "2026-12-22: acceso da solo dal percorso inverso (4 eventi futuri)"
+  },
+  {
+   "nome": "Oooh.events – biglietteria",
+   "comune": "",
+   "citta": "li",
+   "metodo": "nazionale",
+   "leggi_come": "jsonld",
+   "url": "https://oooh.events/",
+   "luogo_da_evento": true,
+   "comune_obbligatorio": true,
+   "misto": true,
+   "standard": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|cenone|\\bcena\\b|pranzo|abbonament|\\bcarnet\\b|gift card|buono regalo|parcheggio|navetta",
+   "peso": 3000000
   }
  ],
  "si": [
@@ -6936,6 +7344,20 @@
    "titolo_taglia": "(?i)(?:,|:)\\s+(?:spettacolo|commedia|concerto|opera|lezione-spettacolo|monologo|musical|tragedia|reading|recital|il nuovo spettacolo|lo spettacolo|un concerto|uno spettacolo)\\b.*$",
    "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight|\\blab\\b|garden|luminari|presepe|tombola|fiera|villaggio|village|pattinaggio|menu|esplora|museo|patrimonio|parco a tema|riapert|mercat|outlet|aperitiv|cena|degust|conferenz|incontro|presentazion",
    "nota": "14/12/2026: riaccesa nelle province con meno di 10 spettacoli a 30 giorni (Stefano 19:45 «Sì, riaccendila»)"
+  },
+  {
+   "nome": "Oooh.events – biglietteria",
+   "comune": "",
+   "citta": "si",
+   "metodo": "nazionale",
+   "leggi_come": "jsonld",
+   "url": "https://oooh.events/",
+   "luogo_da_evento": true,
+   "comune_obbligatorio": true,
+   "misto": true,
+   "standard": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|cenone|\\bcena\\b|pranzo|abbonament|\\bcarnet\\b|gift card|buono regalo|parcheggio|navetta",
+   "peso": 3000000
   }
  ],
  "ar": [
@@ -7092,6 +7514,20 @@
    "citta": "ar",
    "luogo_da_evento": true,
    "comune_obbligatorio": true
+  },
+  {
+   "nome": "Oooh.events – biglietteria",
+   "comune": "",
+   "citta": "ar",
+   "metodo": "nazionale",
+   "leggi_come": "jsonld",
+   "url": "https://oooh.events/",
+   "luogo_da_evento": true,
+   "comune_obbligatorio": true,
+   "misto": true,
+   "standard": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|cenone|\\bcena\\b|pranzo|abbonament|\\bcarnet\\b|gift card|buono regalo|parcheggio|navetta",
+   "peso": 3000000
   }
  ],
  "ss": [
@@ -7228,6 +7664,20 @@
    "luogo_da_evento": true,
    "escludi": "(?i)mercatin|sagra|presep|escursion|laborator|corso di|corsi |degustazion|fiera|mercato|cinema|\\bfilm\\b|visita guidata|visite guidate|mostra|tombola|befana|pattinaggio|babbo natale|open day|webinar|convegno|presentazione|camminata|trekking|passeggiata|raccolta|donazion|tour guidat|seminar|sopralluog|inaugura|conferenz|lezione|krampus",
    "nota": "14/12/2026 Stefano: giornali cittadini (rete Citynews)"
+  },
+  {
+   "nome": "Oooh.events – biglietteria",
+   "comune": "",
+   "citta": "ss",
+   "metodo": "nazionale",
+   "leggi_come": "jsonld",
+   "url": "https://oooh.events/",
+   "luogo_da_evento": true,
+   "comune_obbligatorio": true,
+   "misto": true,
+   "standard": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|cenone|\\bcena\\b|pranzo|abbonament|\\bcarnet\\b|gift card|buono regalo|parcheggio|navetta",
+   "peso": 3000000
   }
  ],
  "br": [
@@ -7362,6 +7812,20 @@
    "max": 40,
    "escludi": "(?i)\\bcors[oi]\\b|laborator|presentazione del libro|\\blibro\\b|pranzo|cenone|cena con|soggiorno|pacchetto|visit[ae] guidat|esam[ei]|abilitazion|film club|\\bcinema\\b|incontro con|premiazion|tickets, tour|acquista online|per le scuole|scuol[ae]|sportello|quiz|karaoke|tai chi|boxe|tango|conferenz|seminari|mostra\\b|eventi 20|prossimi eventi",
    "genere": "Teatro"
+  },
+  {
+   "nome": "Oooh.events – biglietteria",
+   "comune": "",
+   "citta": "br",
+   "metodo": "nazionale",
+   "leggi_come": "jsonld",
+   "url": "https://oooh.events/",
+   "luogo_da_evento": true,
+   "comune_obbligatorio": true,
+   "misto": true,
+   "standard": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|cenone|\\bcena\\b|pranzo|abbonament|\\bcarnet\\b|gift card|buono regalo|parcheggio|navetta",
+   "peso": 3000000
   }
  ],
  "pg": [
@@ -7518,6 +7982,20 @@
    "max": 40,
    "escludi": "(?i)\\bcors[oi]\\b|laborator|presentazione del libro|\\blibro\\b|pranzo|cenone|cena con|soggiorno|pacchetto|visit[ae] guidat|esam[ei]|abilitazion|film club|\\bcinema\\b|incontro con|premiazion|tickets, tour|acquista online|per le scuole|scuol[ae]|sportello|quiz|karaoke|tai chi|boxe|tango|conferenz|seminari|mostra\\b|eventi 20|prossimi eventi",
    "genere": "Teatro"
+  },
+  {
+   "nome": "Oooh.events – biglietteria",
+   "comune": "",
+   "citta": "pg",
+   "metodo": "nazionale",
+   "leggi_come": "jsonld",
+   "url": "https://oooh.events/",
+   "luogo_da_evento": true,
+   "comune_obbligatorio": true,
+   "misto": true,
+   "standard": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|cenone|\\bcena\\b|pranzo|abbonament|\\bcarnet\\b|gift card|buono regalo|parcheggio|navetta",
+   "peso": 3000000
   }
  ],
  "co": [
@@ -7700,6 +8178,20 @@
    "genere": "Teatro",
    "nota": "16/12/2026: percorso inverso, secondo giro riverificato (Stefano 12:48 «riverifica tutto, vedi bene la classificazione»): cartellone ufficiale (già in guida da TicketOne, Tacco e Mentelocale: i doppioni si uniscono)",
    "escludi": "(?i)\\bcors[oi]\\b|laborator|presentazione del libro|\\blibro\\b|pranzo|cenone|cena con|soggiorno|pacchetto|visit[ae] guidat|esam[ei]|abilitazion|film club|\\bcinema\\b|incontro con|premiazion|tickets, tour|acquista online|per le scuole|scuol[ae]|sportello|quiz|karaoke|tai chi|boxe|tango|conferenz|seminari|mostra\\b|eventi 20|prossimi eventi|presepe|mercatin|messa\\b"
+  },
+  {
+   "nome": "Oooh.events – biglietteria",
+   "comune": "",
+   "citta": "co",
+   "metodo": "nazionale",
+   "leggi_come": "jsonld",
+   "url": "https://oooh.events/",
+   "luogo_da_evento": true,
+   "comune_obbligatorio": true,
+   "misto": true,
+   "standard": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|cenone|\\bcena\\b|pranzo|abbonament|\\bcarnet\\b|gift card|buono regalo|parcheggio|navetta",
+   "peso": 3000000
   }
  ],
  "im": [
@@ -7850,6 +8342,20 @@
    "titolo_taglia": "(?i)(?:,|:)\\s+(?:spettacolo|commedia|concerto|opera|lezione-spettacolo|monologo|musical|tragedia|reading|recital|il nuovo spettacolo|lo spettacolo|un concerto|uno spettacolo)\\b.*$",
    "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight|\\blab\\b|garden|luminari|presepe|tombola|fiera|villaggio|village|pattinaggio|menu|esplora|museo|patrimonio|parco a tema|riapert|mercat|outlet|aperitiv|cena|degust|conferenz|incontro|presentazion",
    "nota": "14/12/2026: riaccesa nelle province con meno di 10 spettacoli a 30 giorni (Stefano 19:45 «Sì, riaccendila»)"
+  },
+  {
+   "nome": "Oooh.events – biglietteria",
+   "comune": "",
+   "citta": "im",
+   "metodo": "nazionale",
+   "leggi_come": "jsonld",
+   "url": "https://oooh.events/",
+   "luogo_da_evento": true,
+   "comune_obbligatorio": true,
+   "misto": true,
+   "standard": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|cenone|\\bcena\\b|pranzo|abbonament|\\bcarnet\\b|gift card|buono regalo|parcheggio|navetta",
+   "peso": 3000000
   }
  ],
  "mt": [
@@ -7973,6 +8479,20 @@
    "scopri": false,
    "max": 40,
    "escludi": "(?i)\\bcors[oi]\\b|laborator|presentazione del libro|\\blibro\\b|pranzo|cenone|cena con|soggiorno|pacchetto|visit[ae] guidat|esam[ei]|abilitazion|film club|\\bcinema\\b|incontro con|premiazion|tickets, tour|acquista online|per le scuole|scuol[ae]|sportello|quiz|karaoke|tai chi|boxe|tango|conferenz|seminari|mostra\\b|eventi 20|prossimi eventi"
+  },
+  {
+   "nome": "Oooh.events – biglietteria",
+   "comune": "",
+   "citta": "mt",
+   "metodo": "nazionale",
+   "leggi_come": "jsonld",
+   "url": "https://oooh.events/",
+   "luogo_da_evento": true,
+   "comune_obbligatorio": true,
+   "misto": true,
+   "standard": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|cenone|\\bcena\\b|pranzo|abbonament|\\bcarnet\\b|gift card|buono regalo|parcheggio|navetta",
+   "peso": 3000000
   }
  ],
  "bs": [
@@ -8181,6 +8701,20 @@
    "max": 40,
    "escludi": "(?i)\\bcors[oi]\\b|laborator|presentazione del libro|\\blibro\\b|pranzo|cenone|cena con|soggiorno|pacchetto|visit[ae] guidat|esam[ei]|abilitazion|film club|\\bcinema\\b|incontro con|premiazion|tickets, tour|acquista online|per le scuole|scuol[ae]|sportello|quiz|karaoke|tai chi|boxe|tango|conferenz|seminari|mostra\\b|eventi 20|prossimi eventi",
    "genere": "Teatro"
+  },
+  {
+   "nome": "Oooh.events – biglietteria",
+   "comune": "",
+   "citta": "bs",
+   "metodo": "nazionale",
+   "leggi_come": "jsonld",
+   "url": "https://oooh.events/",
+   "luogo_da_evento": true,
+   "comune_obbligatorio": true,
+   "misto": true,
+   "standard": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|cenone|\\bcena\\b|pranzo|abbonament|\\bcarnet\\b|gift card|buono regalo|parcheggio|navetta",
+   "peso": 3000000
   }
  ],
  "bg": [
@@ -8339,6 +8873,20 @@
    "max": 40,
    "escludi": "(?i)\\bcors[oi]\\b|laborator|presentazione del libro|\\blibro\\b|pranzo|cenone|cena con|soggiorno|pacchetto|visit[ae] guidat|esam[ei]|abilitazion|film club|\\bcinema\\b|incontro con|premiazion|tickets, tour|acquista online|per le scuole|scuol[ae]|sportello|quiz|karaoke|tai chi|boxe|tango|conferenz|seminari|mostra\\b|eventi 20|prossimi eventi",
    "genere": "Teatro"
+  },
+  {
+   "nome": "Oooh.events – biglietteria",
+   "comune": "",
+   "citta": "bg",
+   "metodo": "nazionale",
+   "leggi_come": "jsonld",
+   "url": "https://oooh.events/",
+   "luogo_da_evento": true,
+   "comune_obbligatorio": true,
+   "misto": true,
+   "standard": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|cenone|\\bcena\\b|pranzo|abbonament|\\bcarnet\\b|gift card|buono regalo|parcheggio|navetta",
+   "peso": 3000000
   }
  ],
  "tv": [
@@ -8505,6 +9053,20 @@
    "max": 40,
    "escludi": "(?i)\\bcors[oi]\\b|laborator|presentazione del libro|\\blibro\\b|pranzo|cenone|cena con|soggiorno|pacchetto|visit[ae] guidat|esam[ei]|abilitazion|film club|\\bcinema\\b|incontro con|premiazion|tickets, tour|acquista online|per le scuole|scuol[ae]|sportello|quiz|karaoke|tai chi|boxe|tango|conferenz|seminari|mostra\\b|eventi 20|prossimi eventi",
    "genere": "Teatro"
+  },
+  {
+   "nome": "Oooh.events – biglietteria",
+   "comune": "",
+   "citta": "tv",
+   "metodo": "nazionale",
+   "leggi_come": "jsonld",
+   "url": "https://oooh.events/",
+   "luogo_da_evento": true,
+   "comune_obbligatorio": true,
+   "misto": true,
+   "standard": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|cenone|\\bcena\\b|pranzo|abbonament|\\bcarnet\\b|gift card|buono regalo|parcheggio|navetta",
+   "peso": 3000000
   }
  ],
  "pn": [
@@ -8680,6 +9242,20 @@
    "max": 40,
    "escludi": "(?i)\\bcors[oi]\\b|laborator|presentazione del libro|\\blibro\\b|pranzo|cenone|cena con|soggiorno|pacchetto|visit[ae] guidat|esam[ei]|abilitazion|film club|\\bcinema\\b|incontro con|premiazion|tickets, tour|acquista online|per le scuole|scuol[ae]|sportello|quiz|karaoke|tai chi|boxe|tango|conferenz|seminari|mostra\\b|eventi 20|prossimi eventi",
    "genere": "Teatro"
+  },
+  {
+   "nome": "Oooh.events – biglietteria",
+   "comune": "",
+   "citta": "pn",
+   "metodo": "nazionale",
+   "leggi_come": "jsonld",
+   "url": "https://oooh.events/",
+   "luogo_da_evento": true,
+   "comune_obbligatorio": true,
+   "misto": true,
+   "standard": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|cenone|\\bcena\\b|pranzo|abbonament|\\bcarnet\\b|gift card|buono regalo|parcheggio|navetta",
+   "peso": 3000000
   }
  ],
  "ud": [
@@ -8834,6 +9410,20 @@
    "max": 40,
    "escludi": "(?i)\\bcors[oi]\\b|laborator|presentazione del libro|\\blibro\\b|pranzo|cenone|cena con|soggiorno|pacchetto|visit[ae] guidat|esam[ei]|abilitazion|film club|\\bcinema\\b|incontro con|premiazion|tickets, tour|acquista online|per le scuole|scuol[ae]|sportello|quiz|karaoke|tai chi|boxe|tango|conferenz|seminari|mostra\\b|eventi 20|prossimi eventi",
    "genere": "Teatro"
+  },
+  {
+   "nome": "Oooh.events – biglietteria",
+   "comune": "",
+   "citta": "ud",
+   "metodo": "nazionale",
+   "leggi_come": "jsonld",
+   "url": "https://oooh.events/",
+   "luogo_da_evento": true,
+   "comune_obbligatorio": true,
+   "misto": true,
+   "standard": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|cenone|\\bcena\\b|pranzo|abbonament|\\bcarnet\\b|gift card|buono regalo|parcheggio|navetta",
+   "peso": 3000000
   }
  ],
  "vt": [
@@ -9006,6 +9596,20 @@
    "peso": 6000000,
    "escludi": "(?i)presep|sagra|mercatin|\\bfiera\\b|degustazion|\\bcors[oi]\\b|laborator|cammin|trekking|escursion",
    "nota": "22/12/2026: portale turistico della Regione Lazio, 211 eventi schema.org in una pagina (sonda del 22/12). La fonte scrive solo il comune: il comune fa da luogo."
+  },
+  {
+   "nome": "Oooh.events – biglietteria",
+   "comune": "",
+   "citta": "vt",
+   "metodo": "nazionale",
+   "leggi_come": "jsonld",
+   "url": "https://oooh.events/",
+   "luogo_da_evento": true,
+   "comune_obbligatorio": true,
+   "misto": true,
+   "standard": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|cenone|\\bcena\\b|pranzo|abbonament|\\bcarnet\\b|gift card|buono regalo|parcheggio|navetta",
+   "peso": 3000000
   }
  ],
  "cb": [
@@ -9147,6 +9751,20 @@
    "titolo_taglia": "(?i)(?:,|:)\\s+(?:spettacolo|commedia|concerto|opera|lezione-spettacolo|monologo|musical|tragedia|reading|recital|il nuovo spettacolo|lo spettacolo|un concerto|uno spettacolo)\\b.*$",
    "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight|\\blab\\b|garden|luminari|presepe|tombola|fiera|villaggio|village|pattinaggio|menu|esplora|museo|patrimonio|parco a tema|riapert|mercat|outlet|aperitiv|cena|degust|conferenz|incontro|presentazion",
    "nota": "14/12/2026: riaccesa nelle province con meno di 10 spettacoli a 30 giorni (Stefano 19:45 «Sì, riaccendila»)"
+  },
+  {
+   "nome": "Oooh.events – biglietteria",
+   "comune": "",
+   "citta": "cb",
+   "metodo": "nazionale",
+   "leggi_come": "jsonld",
+   "url": "https://oooh.events/",
+   "luogo_da_evento": true,
+   "comune_obbligatorio": true,
+   "misto": true,
+   "standard": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|cenone|\\bcena\\b|pranzo|abbonament|\\bcarnet\\b|gift card|buono regalo|parcheggio|navetta",
+   "peso": 3000000
   }
  ],
  "bn": [
@@ -9277,6 +9895,20 @@
    "titolo_taglia": "(?i)(?:,|:)\\s+(?:spettacolo|commedia|concerto|opera|lezione-spettacolo|monologo|musical|tragedia|reading|recital|il nuovo spettacolo|lo spettacolo|un concerto|uno spettacolo)\\b.*$",
    "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight|\\blab\\b|garden|luminari|presepe|tombola|fiera|villaggio|village|pattinaggio|menu|esplora|museo|patrimonio|parco a tema|riapert|mercat|outlet|aperitiv|cena|degust|conferenz|incontro|presentazion",
    "nota": "14/12/2026: riaccesa nelle province con meno di 10 spettacoli a 30 giorni (Stefano 19:45 «Sì, riaccendila»)"
+  },
+  {
+   "nome": "Oooh.events – biglietteria",
+   "comune": "",
+   "citta": "bn",
+   "metodo": "nazionale",
+   "leggi_come": "jsonld",
+   "url": "https://oooh.events/",
+   "luogo_da_evento": true,
+   "comune_obbligatorio": true,
+   "misto": true,
+   "standard": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|cenone|\\bcena\\b|pranzo|abbonament|\\bcarnet\\b|gift card|buono regalo|parcheggio|navetta",
+   "peso": 3000000
   }
  ],
  "rc": [
@@ -9428,6 +10060,20 @@
    "titolo_taglia": "(?i)(?:,|:)\\s+(?:spettacolo|commedia|concerto|opera|lezione-spettacolo|monologo|musical|tragedia|reading|recital|il nuovo spettacolo|lo spettacolo|un concerto|uno spettacolo)\\b.*$",
    "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight|\\blab\\b|garden|luminari|presepe|tombola|fiera|villaggio|village|pattinaggio|menu|esplora|museo|patrimonio|parco a tema|riapert|mercat|outlet|aperitiv|cena|degust|conferenz|incontro|presentazion",
    "nota": "14/12/2026: riaccesa nelle province con meno di 10 spettacoli a 30 giorni (Stefano 19:45 «Sì, riaccendila»)"
+  },
+  {
+   "nome": "Oooh.events – biglietteria",
+   "comune": "",
+   "citta": "rc",
+   "metodo": "nazionale",
+   "leggi_come": "jsonld",
+   "url": "https://oooh.events/",
+   "luogo_da_evento": true,
+   "comune_obbligatorio": true,
+   "misto": true,
+   "standard": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|cenone|\\bcena\\b|pranzo|abbonament|\\bcarnet\\b|gift card|buono regalo|parcheggio|navetta",
+   "peso": 3000000
   }
  ],
  "al": [
@@ -9541,6 +10187,20 @@
    "luogo_da_evento": true,
    "standard": true,
    "escludi": "(?i)brunch|aperitiv|cena|degustazion|podcast|laborator|corso di"
+  },
+  {
+   "nome": "Oooh.events – biglietteria",
+   "comune": "",
+   "citta": "al",
+   "metodo": "nazionale",
+   "leggi_come": "jsonld",
+   "url": "https://oooh.events/",
+   "luogo_da_evento": true,
+   "comune_obbligatorio": true,
+   "misto": true,
+   "standard": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|cenone|\\bcena\\b|pranzo|abbonament|\\bcarnet\\b|gift card|buono regalo|parcheggio|navetta",
+   "peso": 3000000
   }
  ],
  "at": [
@@ -9680,6 +10340,20 @@
    "titolo_taglia": "(?i)(?:,|:)\\s+(?:spettacolo|commedia|concerto|opera|lezione-spettacolo|monologo|musical|tragedia|reading|recital|il nuovo spettacolo|lo spettacolo|un concerto|uno spettacolo)\\b.*$",
    "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight|\\blab\\b|garden|luminari|presepe|tombola|fiera|villaggio|village|pattinaggio|menu|esplora|museo|patrimonio|parco a tema|riapert|mercat|outlet|aperitiv|cena|degust|conferenz|incontro|presentazion",
    "nota": "14/12/2026: riaccesa nelle province con meno di 10 spettacoli a 30 giorni (Stefano 19:45 «Sì, riaccendila»)"
+  },
+  {
+   "nome": "Oooh.events – biglietteria",
+   "comune": "",
+   "citta": "at",
+   "metodo": "nazionale",
+   "leggi_come": "jsonld",
+   "url": "https://oooh.events/",
+   "luogo_da_evento": true,
+   "comune_obbligatorio": true,
+   "misto": true,
+   "standard": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|cenone|\\bcena\\b|pranzo|abbonament|\\bcarnet\\b|gift card|buono regalo|parcheggio|navetta",
+   "peso": 3000000
   }
  ],
  "bi": [
@@ -9830,6 +10504,20 @@
    "tipi": true,
    "escludi": "(?i)\\bcors[oi] (?:di|base|online)\\b|laborator|per le scuole|sportello|assemblea|riunione|tesserament|open day|webinar",
    "nota": "22/12/2026: agenda del sito del comune (modello nazionale dei siti comunali; sonda del 22/12), accesa per la prova dei lettori dei comuni"
+  },
+  {
+   "nome": "Oooh.events – biglietteria",
+   "comune": "",
+   "citta": "bi",
+   "metodo": "nazionale",
+   "leggi_come": "jsonld",
+   "url": "https://oooh.events/",
+   "luogo_da_evento": true,
+   "comune_obbligatorio": true,
+   "misto": true,
+   "standard": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|cenone|\\bcena\\b|pranzo|abbonament|\\bcarnet\\b|gift card|buono regalo|parcheggio|navetta",
+   "peso": 3000000
   }
  ],
  "vb": [
@@ -10000,6 +10688,20 @@
    "misto": true,
    "escludi": "(?i)\\bcors[oi] (?:di|base|online)\\b|laborator|per le scuole|sportello|assemblea|riunione|tesserament|open day|webinar",
    "nota": "2026-12-22: acceso da solo dal percorso inverso (4 eventi futuri)"
+  },
+  {
+   "nome": "Oooh.events – biglietteria",
+   "comune": "",
+   "citta": "vb",
+   "metodo": "nazionale",
+   "leggi_come": "jsonld",
+   "url": "https://oooh.events/",
+   "luogo_da_evento": true,
+   "comune_obbligatorio": true,
+   "misto": true,
+   "standard": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|cenone|\\bcena\\b|pranzo|abbonament|\\bcarnet\\b|gift card|buono regalo|parcheggio|navetta",
+   "peso": 3000000
   }
  ],
  "sp": [
@@ -10150,6 +10852,20 @@
    "titolo_taglia": "(?i)(?:,|:)\\s+(?:spettacolo|commedia|concerto|opera|lezione-spettacolo|monologo|musical|tragedia|reading|recital|il nuovo spettacolo|lo spettacolo|un concerto|uno spettacolo)\\b.*$",
    "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight|\\blab\\b|garden|luminari|presepe|tombola|fiera|villaggio|village|pattinaggio|menu|esplora|museo|patrimonio|parco a tema|riapert|mercat|outlet|aperitiv|cena|degust|conferenz|incontro|presentazion",
    "nota": "14/12/2026: riaccesa nelle province con meno di 10 spettacoli a 30 giorni (Stefano 19:45 «Sì, riaccendila»)"
+  },
+  {
+   "nome": "Oooh.events – biglietteria",
+   "comune": "",
+   "citta": "sp",
+   "metodo": "nazionale",
+   "leggi_come": "jsonld",
+   "url": "https://oooh.events/",
+   "luogo_da_evento": true,
+   "comune_obbligatorio": true,
+   "misto": true,
+   "standard": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|cenone|\\bcena\\b|pranzo|abbonament|\\bcarnet\\b|gift card|buono regalo|parcheggio|navetta",
+   "peso": 3000000
   }
  ],
  "sv": [
@@ -10310,6 +11026,20 @@
    "tipi": true,
    "escludi": "(?i)\\bcors[oi] (?:di|base|online)\\b|laborator|per le scuole|sportello|assemblea|riunione|tesserament|open day|webinar",
    "nota": "22/12/2026: agenda del sito del comune (modello nazionale dei siti comunali; sonda del 22/12), accesa per la prova dei lettori dei comuni"
+  },
+  {
+   "nome": "Oooh.events – biglietteria",
+   "comune": "",
+   "citta": "sv",
+   "metodo": "nazionale",
+   "leggi_come": "jsonld",
+   "url": "https://oooh.events/",
+   "luogo_da_evento": true,
+   "comune_obbligatorio": true,
+   "misto": true,
+   "standard": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|cenone|\\bcena\\b|pranzo|abbonament|\\bcarnet\\b|gift card|buono regalo|parcheggio|navetta",
+   "peso": 3000000
   }
  ],
  "cn": [
@@ -10448,11 +11178,26 @@
   {
    "nome": "Filatoio di Caraglio",
    "comune": "Caraglio",
-   "url": "https://www.filatoiocaraglio.it/eventi/",
+   "url": "https://www.filatoiocaraglio.it/calendario/",
    "metodo": "jsonld",
    "misto": true,
    "nota": "16/12/2026: percorso inverso, secondo giro riverificato (Stefano 12:48 «riverifica tutto, vedi bene la classificazione»): museo del setificio, concerti rari: entrano solo gli spettacoli riconoscibili",
-   "escludi": "(?i)\\bcors[oi]\\b|laborator|presentazione del libro|\\blibro\\b|pranzo|cenone|cena con|soggiorno|pacchetto|visit[ae] guidat|esam[ei]|abilitazion|film club|\\bcinema\\b|incontro con|premiazion|tickets, tour|acquista online|per le scuole|scuol[ae]|sportello|quiz|karaoke|tai chi|boxe|tango|conferenz|seminari|mostra\\b|eventi 20|prossimi eventi|presepe|mercatin|messa\\b"
+   "escludi": "(?i)\\bcors[oi]\\b|laborator|presentazione del libro|\\blibro\\b|pranzo|cenone|cena con|soggiorno|pacchetto|visit[ae] guidat|esam[ei]|abilitazion|film club|\\bcinema\\b|incontro con|premiazion|tickets, tour|acquista online|per le scuole|scuol[ae]|sportello|quiz|karaoke|tai chi|boxe|tango|conferenz|seminari|mostra\\b|eventi 20|prossimi eventi|presepe|mercatin|messa\\b",
+   "nota_riparata": "2026-12-24: da «jsonld» https://www.filatoiocaraglio.it/eventi/ a «jsonld» (19 eventi futuri), riparata da sola"
+  },
+  {
+   "nome": "Oooh.events – biglietteria",
+   "comune": "",
+   "citta": "cn",
+   "metodo": "nazionale",
+   "leggi_come": "jsonld",
+   "url": "https://oooh.events/",
+   "luogo_da_evento": true,
+   "comune_obbligatorio": true,
+   "misto": true,
+   "standard": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|cenone|\\bcena\\b|pranzo|abbonament|\\bcarnet\\b|gift card|buono regalo|parcheggio|navetta",
+   "peso": 3000000
   }
  ],
  "no": [
@@ -10576,6 +11321,20 @@
    "luogo_da_evento": true,
    "escludi": "(?i)mercatin|sagra|presep|escursion|laborator|corso di|corsi |degustazion|fiera|mercato|cinema|\\bfilm\\b|visita guidata|visite guidate|mostra|tombola|befana|pattinaggio|babbo natale|open day|webinar|convegno|presentazione|camminata|trekking|passeggiata|raccolta|donazion|tour guidat|seminar|sopralluog|inaugura|conferenz|lezione|krampus",
    "nota": "14/12/2026 Stefano: giornali cittadini (rete Citynews)"
+  },
+  {
+   "nome": "Oooh.events – biglietteria",
+   "comune": "",
+   "citta": "no",
+   "metodo": "nazionale",
+   "leggi_come": "jsonld",
+   "url": "https://oooh.events/",
+   "luogo_da_evento": true,
+   "comune_obbligatorio": true,
+   "misto": true,
+   "standard": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|cenone|\\bcena\\b|pranzo|abbonament|\\bcarnet\\b|gift card|buono regalo|parcheggio|navetta",
+   "peso": 3000000
   }
  ],
  "vc": [
@@ -10717,6 +11476,20 @@
    "titolo_taglia": "(?i)(?:,|:)\\s+(?:spettacolo|commedia|concerto|opera|lezione-spettacolo|monologo|musical|tragedia|reading|recital|il nuovo spettacolo|lo spettacolo|un concerto|uno spettacolo)\\b.*$",
    "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight|\\blab\\b|garden|luminari|presepe|tombola|fiera|villaggio|village|pattinaggio|menu|esplora|museo|patrimonio|parco a tema|riapert|mercat|outlet|aperitiv|cena|degust|conferenz|incontro|presentazion",
    "nota": "14/12/2026: riaccesa nelle province con meno di 10 spettacoli a 30 giorni (Stefano 19:45 «Sì, riaccendila»)"
+  },
+  {
+   "nome": "Oooh.events – biglietteria",
+   "comune": "",
+   "citta": "vc",
+   "metodo": "nazionale",
+   "leggi_come": "jsonld",
+   "url": "https://oooh.events/",
+   "luogo_da_evento": true,
+   "comune_obbligatorio": true,
+   "misto": true,
+   "standard": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|cenone|\\bcena\\b|pranzo|abbonament|\\bcarnet\\b|gift card|buono regalo|parcheggio|navetta",
+   "peso": 3000000
   }
  ],
  "fr": [
@@ -10895,6 +11668,20 @@
    "peso": 6000000,
    "escludi": "(?i)presep|sagra|mercatin|\\bfiera\\b|degustazion|\\bcors[oi]\\b|laborator|cammin|trekking|escursion",
    "nota": "22/12/2026: portale turistico della Regione Lazio, 211 eventi schema.org in una pagina (sonda del 22/12). La fonte scrive solo il comune: il comune fa da luogo."
+  },
+  {
+   "nome": "Oooh.events – biglietteria",
+   "comune": "",
+   "citta": "fr",
+   "metodo": "nazionale",
+   "leggi_come": "jsonld",
+   "url": "https://oooh.events/",
+   "luogo_da_evento": true,
+   "comune_obbligatorio": true,
+   "misto": true,
+   "standard": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|cenone|\\bcena\\b|pranzo|abbonament|\\bcarnet\\b|gift card|buono regalo|parcheggio|navetta",
+   "peso": 3000000
   }
  ],
  "lt": [
@@ -11056,6 +11843,20 @@
    "peso": 6000000,
    "escludi": "(?i)presep|sagra|mercatin|\\bfiera\\b|degustazion|\\bcors[oi]\\b|laborator|cammin|trekking|escursion",
    "nota": "22/12/2026: portale turistico della Regione Lazio, 211 eventi schema.org in una pagina (sonda del 22/12). La fonte scrive solo il comune: il comune fa da luogo."
+  },
+  {
+   "nome": "Oooh.events – biglietteria",
+   "comune": "",
+   "citta": "lt",
+   "metodo": "nazionale",
+   "leggi_come": "jsonld",
+   "url": "https://oooh.events/",
+   "luogo_da_evento": true,
+   "comune_obbligatorio": true,
+   "misto": true,
+   "standard": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|cenone|\\bcena\\b|pranzo|abbonament|\\bcarnet\\b|gift card|buono regalo|parcheggio|navetta",
+   "peso": 3000000
   }
  ],
  "ri": [
@@ -11213,6 +12014,20 @@
    "peso": 6000000,
    "escludi": "(?i)presep|sagra|mercatin|\\bfiera\\b|degustazion|\\bcors[oi]\\b|laborator|cammin|trekking|escursion",
    "nota": "22/12/2026: portale turistico della Regione Lazio, 211 eventi schema.org in una pagina (sonda del 22/12). La fonte scrive solo il comune: il comune fa da luogo."
+  },
+  {
+   "nome": "Oooh.events – biglietteria",
+   "comune": "",
+   "citta": "ri",
+   "metodo": "nazionale",
+   "leggi_come": "jsonld",
+   "url": "https://oooh.events/",
+   "luogo_da_evento": true,
+   "comune_obbligatorio": true,
+   "misto": true,
+   "standard": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|cenone|\\bcena\\b|pranzo|abbonament|\\bcarnet\\b|gift card|buono regalo|parcheggio|navetta",
+   "peso": 3000000
   }
  ],
  "av": [
@@ -11353,6 +12168,20 @@
    "titolo_taglia": "(?i)(?:,|:)\\s+(?:spettacolo|commedia|concerto|opera|lezione-spettacolo|monologo|musical|tragedia|reading|recital|il nuovo spettacolo|lo spettacolo|un concerto|uno spettacolo)\\b.*$",
    "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight|\\blab\\b|garden|luminari|presepe|tombola|fiera|villaggio|village|pattinaggio|menu|esplora|museo|patrimonio|parco a tema|riapert|mercat|outlet|aperitiv|cena|degust|conferenz|incontro|presentazion",
    "nota": "14/12/2026: riaccesa nelle province con meno di 10 spettacoli a 30 giorni (Stefano 19:45 «Sì, riaccendila»)"
+  },
+  {
+   "nome": "Oooh.events – biglietteria",
+   "comune": "",
+   "citta": "av",
+   "metodo": "nazionale",
+   "leggi_come": "jsonld",
+   "url": "https://oooh.events/",
+   "luogo_da_evento": true,
+   "comune_obbligatorio": true,
+   "misto": true,
+   "standard": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|cenone|\\bcena\\b|pranzo|abbonament|\\bcarnet\\b|gift card|buono regalo|parcheggio|navetta",
+   "peso": 3000000
   }
  ],
  "ce": [
@@ -11497,6 +12326,20 @@
    "scopri": false,
    "max": 40,
    "escludi": "(?i)\\bcors[oi]\\b|laborator|presentazione del libro|\\blibro\\b|pranzo|cenone|cena con|soggiorno|pacchetto|visit[ae] guidat|esam[ei]|abilitazion|film club|\\bcinema\\b|incontro con|premiazion|tickets, tour|acquista online|per le scuole|scuol[ae]|sportello|quiz|karaoke|tai chi|boxe|tango|conferenz|seminari|mostra\\b|eventi 20|prossimi eventi"
+  },
+  {
+   "nome": "Oooh.events – biglietteria",
+   "comune": "",
+   "citta": "ce",
+   "metodo": "nazionale",
+   "leggi_come": "jsonld",
+   "url": "https://oooh.events/",
+   "luogo_da_evento": true,
+   "comune_obbligatorio": true,
+   "misto": true,
+   "standard": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|cenone|\\bcena\\b|pranzo|abbonament|\\bcarnet\\b|gift card|buono regalo|parcheggio|navetta",
+   "peso": 3000000
   }
  ],
  "sa": [
@@ -11631,6 +12474,20 @@
    "max": 40,
    "escludi": "(?i)\\bcors[oi]\\b|laborator|presentazione del libro|\\blibro\\b|pranzo|cenone|cena con|soggiorno|pacchetto|visit[ae] guidat|esam[ei]|abilitazion|film club|\\bcinema\\b|incontro con|premiazion|tickets, tour|acquista online|per le scuole|scuol[ae]|sportello|quiz|karaoke|tai chi|boxe|tango|conferenz|seminari|mostra\\b|eventi 20|prossimi eventi",
    "genere": "Teatro"
+  },
+  {
+   "nome": "Oooh.events – biglietteria",
+   "comune": "",
+   "citta": "sa",
+   "metodo": "nazionale",
+   "leggi_come": "jsonld",
+   "url": "https://oooh.events/",
+   "luogo_da_evento": true,
+   "comune_obbligatorio": true,
+   "misto": true,
+   "standard": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|cenone|\\bcena\\b|pranzo|abbonament|\\bcarnet\\b|gift card|buono regalo|parcheggio|navetta",
+   "peso": 3000000
   }
  ],
  "ch": [
@@ -11800,6 +12657,20 @@
    "titolo_taglia": "(?i)(?:,|:)\\s+(?:spettacolo|commedia|concerto|opera|lezione-spettacolo|monologo|musical|tragedia|reading|recital|il nuovo spettacolo|lo spettacolo|un concerto|uno spettacolo)\\b.*$",
    "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight|\\blab\\b|garden|luminari|presepe|tombola|fiera|villaggio|village|pattinaggio|menu|esplora|museo|patrimonio|parco a tema|riapert|mercat|outlet|aperitiv|cena|degust|conferenz|incontro|presentazion",
    "nota": "14/12/2026: riaccesa nelle province con meno di 10 spettacoli a 30 giorni (Stefano 19:45 «Sì, riaccendila»)"
+  },
+  {
+   "nome": "Oooh.events – biglietteria",
+   "comune": "",
+   "citta": "ch",
+   "metodo": "nazionale",
+   "leggi_come": "jsonld",
+   "url": "https://oooh.events/",
+   "luogo_da_evento": true,
+   "comune_obbligatorio": true,
+   "misto": true,
+   "standard": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|cenone|\\bcena\\b|pranzo|abbonament|\\bcarnet\\b|gift card|buono regalo|parcheggio|navetta",
+   "peso": 3000000
   }
  ],
  "aq": [
@@ -11957,6 +12828,20 @@
    "metodo": "ics",
    "nota": "15/12/2026: percorso inverso (Stefano 14:37 «cerca teatri musei palazzi… vedi se ci sono rassegne spettacoli o mostre o concerti»)",
    "escludi": "(?i)\\bcors[oi]\\b|laborator|presentazione del libro|\\blibro\\b|pranzo|cenone|cena con|soggiorno|pacchetto|visit[ae] guidat|esam[ei]|abilitazion|film club|\\bcinema\\b|incontro con|premiazion|tickets, tour|acquista online|per le scuole|scuol[ae]|sportello|quiz|karaoke|tai chi|boxe|tango|conferenz|seminari|mostra\\b|eventi 20|prossimi eventi|presepe|mercatin|messa\\b"
+  },
+  {
+   "nome": "Oooh.events – biglietteria",
+   "comune": "",
+   "citta": "aq",
+   "metodo": "nazionale",
+   "leggi_come": "jsonld",
+   "url": "https://oooh.events/",
+   "luogo_da_evento": true,
+   "comune_obbligatorio": true,
+   "misto": true,
+   "standard": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|cenone|\\bcena\\b|pranzo|abbonament|\\bcarnet\\b|gift card|buono regalo|parcheggio|navetta",
+   "peso": 3000000
   }
  ],
  "pe": [
@@ -12101,6 +12986,20 @@
    "max": 40,
    "escludi": "(?i)\\bcors[oi]\\b|laborator|presentazione del libro|\\blibro\\b|pranzo|cenone|cena con|soggiorno|pacchetto|visit[ae] guidat|esam[ei]|abilitazion|film club|\\bcinema\\b|incontro con|premiazion|tickets, tour|acquista online|per le scuole|scuol[ae]|sportello|quiz|karaoke|tai chi|boxe|tango|conferenz|seminari|mostra\\b|eventi 20|prossimi eventi",
    "genere": "Teatro"
+  },
+  {
+   "nome": "Oooh.events – biglietteria",
+   "comune": "",
+   "citta": "pe",
+   "metodo": "nazionale",
+   "leggi_come": "jsonld",
+   "url": "https://oooh.events/",
+   "luogo_da_evento": true,
+   "comune_obbligatorio": true,
+   "misto": true,
+   "standard": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|cenone|\\bcena\\b|pranzo|abbonament|\\bcarnet\\b|gift card|buono regalo|parcheggio|navetta",
+   "peso": 3000000
   }
  ],
  "te": [
@@ -12242,6 +13141,20 @@
    "titolo_taglia": "(?i)(?:,|:)\\s+(?:spettacolo|commedia|concerto|opera|lezione-spettacolo|monologo|musical|tragedia|reading|recital|il nuovo spettacolo|lo spettacolo|un concerto|uno spettacolo)\\b.*$",
    "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight|\\blab\\b|garden|luminari|presepe|tombola|fiera|villaggio|village|pattinaggio|menu|esplora|museo|patrimonio|parco a tema|riapert|mercat|outlet|aperitiv|cena|degust|conferenz|incontro|presentazion",
    "nota": "14/12/2026: riaccesa nelle province con meno di 10 spettacoli a 30 giorni (Stefano 19:45 «Sì, riaccendila»)"
+  },
+  {
+   "nome": "Oooh.events – biglietteria",
+   "comune": "",
+   "citta": "te",
+   "metodo": "nazionale",
+   "leggi_come": "jsonld",
+   "url": "https://oooh.events/",
+   "luogo_da_evento": true,
+   "comune_obbligatorio": true,
+   "misto": true,
+   "standard": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|cenone|\\bcena\\b|pranzo|abbonament|\\bcarnet\\b|gift card|buono regalo|parcheggio|navetta",
+   "peso": 3000000
   }
  ],
  "vi": [
@@ -12408,6 +13321,20 @@
    "scopri": false,
    "max": 40,
    "escludi": "(?i)\\bcors[oi]\\b|laborator|presentazione del libro|\\blibro\\b|pranzo|cenone|cena con|soggiorno|pacchetto|visit[ae] guidat|esam[ei]|abilitazion|film club|\\bcinema\\b|incontro con|premiazion|tickets, tour|acquista online|per le scuole|scuol[ae]|sportello|quiz|karaoke|tai chi|boxe|tango|conferenz|seminari|mostra\\b|eventi 20|prossimi eventi"
+  },
+  {
+   "nome": "Oooh.events – biglietteria",
+   "comune": "",
+   "citta": "vi",
+   "metodo": "nazionale",
+   "leggi_come": "jsonld",
+   "url": "https://oooh.events/",
+   "luogo_da_evento": true,
+   "comune_obbligatorio": true,
+   "misto": true,
+   "standard": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|cenone|\\bcena\\b|pranzo|abbonament|\\bcarnet\\b|gift card|buono regalo|parcheggio|navetta",
+   "peso": 3000000
   }
  ],
  "ro": [
@@ -12538,6 +13465,20 @@
    "titolo_taglia": "(?i)(?:,|:)\\s+(?:spettacolo|commedia|concerto|opera|lezione-spettacolo|monologo|musical|tragedia|reading|recital|il nuovo spettacolo|lo spettacolo|un concerto|uno spettacolo)\\b.*$",
    "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight|\\blab\\b|garden|luminari|presepe|tombola|fiera|villaggio|village|pattinaggio|menu|esplora|museo|patrimonio|parco a tema|riapert|mercat|outlet|aperitiv|cena|degust|conferenz|incontro|presentazion",
    "nota": "14/12/2026: riaccesa nelle province con meno di 10 spettacoli a 30 giorni (Stefano 19:45 «Sì, riaccendila»)"
+  },
+  {
+   "nome": "Oooh.events – biglietteria",
+   "comune": "",
+   "citta": "ro",
+   "metodo": "nazionale",
+   "leggi_come": "jsonld",
+   "url": "https://oooh.events/",
+   "luogo_da_evento": true,
+   "comune_obbligatorio": true,
+   "misto": true,
+   "standard": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|cenone|\\bcena\\b|pranzo|abbonament|\\bcarnet\\b|gift card|buono regalo|parcheggio|navetta",
+   "peso": 3000000
   }
  ],
  "bl": [
@@ -12687,6 +13628,20 @@
    "titolo_taglia": "(?i)(?:,|:)\\s+(?:spettacolo|commedia|concerto|opera|lezione-spettacolo|monologo|musical|tragedia|reading|recital|il nuovo spettacolo|lo spettacolo|un concerto|uno spettacolo)\\b.*$",
    "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight|\\blab\\b|garden|luminari|presepe|tombola|fiera|villaggio|village|pattinaggio|menu|esplora|museo|patrimonio|parco a tema|riapert|mercat|outlet|aperitiv|cena|degust|conferenz|incontro|presentazion",
    "nota": "14/12/2026: riaccesa nelle province con meno di 10 spettacoli a 30 giorni (Stefano 19:45 «Sì, riaccendila»)"
+  },
+  {
+   "nome": "Oooh.events – biglietteria",
+   "comune": "",
+   "citta": "bl",
+   "metodo": "nazionale",
+   "leggi_come": "jsonld",
+   "url": "https://oooh.events/",
+   "luogo_da_evento": true,
+   "comune_obbligatorio": true,
+   "misto": true,
+   "standard": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|cenone|\\bcena\\b|pranzo|abbonament|\\bcarnet\\b|gift card|buono regalo|parcheggio|navetta",
+   "peso": 3000000
   }
  ],
  "pt": [
@@ -12834,6 +13789,20 @@
    "max": 40,
    "escludi": "(?i)\\bcors[oi]\\b|laborator|presentazione del libro|\\blibro\\b|pranzo|cenone|cena con|soggiorno|pacchetto|visit[ae] guidat|esam[ei]|abilitazion|film club|\\bcinema\\b|incontro con|premiazion|tickets, tour|acquista online|per le scuole|scuol[ae]|sportello|quiz|karaoke|tai chi|boxe|tango|conferenz|seminari|mostra\\b|eventi 20|prossimi eventi",
    "genere": "Teatro"
+  },
+  {
+   "nome": "Oooh.events – biglietteria",
+   "comune": "",
+   "citta": "pt",
+   "metodo": "nazionale",
+   "leggi_come": "jsonld",
+   "url": "https://oooh.events/",
+   "luogo_da_evento": true,
+   "comune_obbligatorio": true,
+   "misto": true,
+   "standard": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|cenone|\\bcena\\b|pranzo|abbonament|\\bcarnet\\b|gift card|buono regalo|parcheggio|navetta",
+   "peso": 3000000
   }
  ],
  "po": [
@@ -13007,6 +13976,20 @@
    "titolo_taglia": "(?i)(?:,|:)\\s+(?:spettacolo|commedia|concerto|opera|lezione-spettacolo|monologo|musical|tragedia|reading|recital|il nuovo spettacolo|lo spettacolo|un concerto|uno spettacolo)\\b.*$",
    "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight|\\blab\\b|garden|luminari|presepe|tombola|fiera|villaggio|village|pattinaggio|menu|esplora|museo|patrimonio|parco a tema|riapert|mercat|outlet|aperitiv|cena|degust|conferenz|incontro|presentazion",
    "nota": "14/12/2026: riaccesa nelle province con meno di 10 spettacoli a 30 giorni (Stefano 19:45 «Sì, riaccendila»)"
+  },
+  {
+   "nome": "Oooh.events – biglietteria",
+   "comune": "",
+   "citta": "po",
+   "metodo": "nazionale",
+   "leggi_come": "jsonld",
+   "url": "https://oooh.events/",
+   "luogo_da_evento": true,
+   "comune_obbligatorio": true,
+   "misto": true,
+   "standard": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|cenone|\\bcena\\b|pranzo|abbonament|\\bcarnet\\b|gift card|buono regalo|parcheggio|navetta",
+   "peso": 3000000
   }
  ],
  "an": [
@@ -13216,6 +14199,20 @@
    "citta": "an",
    "luogo_da_evento": true,
    "genere": "Teatro"
+  },
+  {
+   "nome": "Oooh.events – biglietteria",
+   "comune": "",
+   "citta": "an",
+   "metodo": "nazionale",
+   "leggi_come": "jsonld",
+   "url": "https://oooh.events/",
+   "luogo_da_evento": true,
+   "comune_obbligatorio": true,
+   "misto": true,
+   "standard": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|cenone|\\bcena\\b|pranzo|abbonament|\\bcarnet\\b|gift card|buono regalo|parcheggio|navetta",
+   "peso": 3000000
   }
  ],
  "pu": [
@@ -13387,6 +14384,20 @@
    "genere": "Teatro",
    "nota": "15/12/2026: percorso inverso (Stefano 14:37 «cerca teatri musei palazzi… vedi se ci sono rassegne spettacoli o mostre o concerti»)",
    "escludi": "(?i)\\bcors[oi]\\b|laborator|presentazione del libro|\\blibro\\b|pranzo|cenone|cena con|soggiorno|pacchetto|visit[ae] guidat|esam[ei]|abilitazion|film club|\\bcinema\\b|incontro con|premiazion|tickets, tour|acquista online|per le scuole|scuol[ae]|sportello|quiz|karaoke|tai chi|boxe|tango|conferenz|seminari|mostra\\b|eventi 20|prossimi eventi|presepe|mercatin|messa\\b"
+  },
+  {
+   "nome": "Oooh.events – biglietteria",
+   "comune": "",
+   "citta": "pu",
+   "metodo": "nazionale",
+   "leggi_come": "jsonld",
+   "url": "https://oooh.events/",
+   "luogo_da_evento": true,
+   "comune_obbligatorio": true,
+   "misto": true,
+   "standard": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|cenone|\\bcena\\b|pranzo|abbonament|\\bcarnet\\b|gift card|buono regalo|parcheggio|navetta",
+   "peso": 3000000
   }
  ],
  "mc": [
@@ -13537,6 +14548,20 @@
    "misto": true,
    "escludi": "(?i)\\bcors[oi] (?:di|base|online)\\b|laborator|per le scuole|sportello|assemblea|riunione|tesserament|open day|webinar",
    "nota": "2026-12-22: acceso da solo dal percorso inverso (4 eventi futuri)"
+  },
+  {
+   "nome": "Oooh.events – biglietteria",
+   "comune": "",
+   "citta": "mc",
+   "metodo": "nazionale",
+   "leggi_come": "jsonld",
+   "url": "https://oooh.events/",
+   "luogo_da_evento": true,
+   "comune_obbligatorio": true,
+   "misto": true,
+   "standard": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|cenone|\\bcena\\b|pranzo|abbonament|\\bcarnet\\b|gift card|buono regalo|parcheggio|navetta",
+   "peso": 3000000
   }
  ],
  "ap": [
@@ -13667,6 +14692,20 @@
    "titolo_taglia": "(?i)(?:,|:)\\s+(?:spettacolo|commedia|concerto|opera|lezione-spettacolo|monologo|musical|tragedia|reading|recital|il nuovo spettacolo|lo spettacolo|un concerto|uno spettacolo)\\b.*$",
    "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight|\\blab\\b|garden|luminari|presepe|tombola|fiera|villaggio|village|pattinaggio|menu|esplora|museo|patrimonio|parco a tema|riapert|mercat|outlet|aperitiv|cena|degust|conferenz|incontro|presentazion",
    "nota": "14/12/2026: riaccesa nelle province con meno di 10 spettacoli a 30 giorni (Stefano 19:45 «Sì, riaccendila»)"
+  },
+  {
+   "nome": "Oooh.events – biglietteria",
+   "comune": "",
+   "citta": "ap",
+   "metodo": "nazionale",
+   "leggi_come": "jsonld",
+   "url": "https://oooh.events/",
+   "luogo_da_evento": true,
+   "comune_obbligatorio": true,
+   "misto": true,
+   "standard": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|cenone|\\bcena\\b|pranzo|abbonament|\\bcarnet\\b|gift card|buono regalo|parcheggio|navetta",
+   "peso": 3000000
   }
  ],
  "fm": [
@@ -13824,6 +14863,20 @@
    "titolo_taglia": "(?i)(?:,|:)\\s+(?:spettacolo|commedia|concerto|opera|lezione-spettacolo|monologo|musical|tragedia|reading|recital|il nuovo spettacolo|lo spettacolo|un concerto|uno spettacolo)\\b.*$",
    "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight|\\blab\\b|garden|luminari|presepe|tombola|fiera|villaggio|village|pattinaggio|menu|esplora|museo|patrimonio|parco a tema|riapert|mercat|outlet|aperitiv|cena|degust|conferenz|incontro|presentazion",
    "nota": "14/12/2026: riaccesa nelle province con meno di 10 spettacoli a 30 giorni (Stefano 19:45 «Sì, riaccendila»)"
+  },
+  {
+   "nome": "Oooh.events – biglietteria",
+   "comune": "",
+   "citta": "fm",
+   "metodo": "nazionale",
+   "leggi_come": "jsonld",
+   "url": "https://oooh.events/",
+   "luogo_da_evento": true,
+   "comune_obbligatorio": true,
+   "misto": true,
+   "standard": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|cenone|\\bcena\\b|pranzo|abbonament|\\bcarnet\\b|gift card|buono regalo|parcheggio|navetta",
+   "peso": 3000000
   }
  ],
  "lu": [
@@ -13973,6 +15026,20 @@
    "misto": true,
    "nota": "16/12/2026: percorso inverso, secondo giro riverificato (Stefano 12:48 «riverifica tutto, vedi bene la classificazione»): agenda mista (concerti, incontri): entrano solo gli spettacoli riconoscibili (regole_auto.genere_evento)",
    "escludi": "(?i)\\bcors[oi]\\b|laborator|presentazione del libro|\\blibro\\b|pranzo|cenone|cena con|soggiorno|pacchetto|visit[ae] guidat|esam[ei]|abilitazion|film club|\\bcinema\\b|incontro con|premiazion|tickets, tour|acquista online|per le scuole|scuol[ae]|sportello|quiz|karaoke|tai chi|boxe|tango|conferenz|seminari|mostra\\b|eventi 20|prossimi eventi|presepe|mercatin|messa\\b"
+  },
+  {
+   "nome": "Oooh.events – biglietteria",
+   "comune": "",
+   "citta": "lu",
+   "metodo": "nazionale",
+   "leggi_come": "jsonld",
+   "url": "https://oooh.events/",
+   "luogo_da_evento": true,
+   "comune_obbligatorio": true,
+   "misto": true,
+   "standard": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|cenone|\\bcena\\b|pranzo|abbonament|\\bcarnet\\b|gift card|buono regalo|parcheggio|navetta",
+   "peso": 3000000
   }
  ],
  "gr": [
@@ -14114,6 +15181,20 @@
    "titolo_taglia": "(?i)(?:,|:)\\s+(?:spettacolo|commedia|concerto|opera|lezione-spettacolo|monologo|musical|tragedia|reading|recital|il nuovo spettacolo|lo spettacolo|un concerto|uno spettacolo)\\b.*$",
    "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight|\\blab\\b|garden|luminari|presepe|tombola|fiera|villaggio|village|pattinaggio|menu|esplora|museo|patrimonio|parco a tema|riapert|mercat|outlet|aperitiv|cena|degust|conferenz|incontro|presentazion",
    "nota": "14/12/2026: riaccesa nelle province con meno di 10 spettacoli a 30 giorni (Stefano 19:45 «Sì, riaccendila»)"
+  },
+  {
+   "nome": "Oooh.events – biglietteria",
+   "comune": "",
+   "citta": "gr",
+   "metodo": "nazionale",
+   "leggi_come": "jsonld",
+   "url": "https://oooh.events/",
+   "luogo_da_evento": true,
+   "comune_obbligatorio": true,
+   "misto": true,
+   "standard": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|cenone|\\bcena\\b|pranzo|abbonament|\\bcarnet\\b|gift card|buono regalo|parcheggio|navetta",
+   "peso": 3000000
   }
  ],
  "ms": [
@@ -14255,6 +15336,20 @@
    "titolo_taglia": "(?i)(?:,|:)\\s+(?:spettacolo|commedia|concerto|opera|lezione-spettacolo|monologo|musical|tragedia|reading|recital|il nuovo spettacolo|lo spettacolo|un concerto|uno spettacolo)\\b.*$",
    "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight|\\blab\\b|garden|luminari|presepe|tombola|fiera|villaggio|village|pattinaggio|menu|esplora|museo|patrimonio|parco a tema|riapert|mercat|outlet|aperitiv|cena|degust|conferenz|incontro|presentazion",
    "nota": "14/12/2026: riaccesa nelle province con meno di 10 spettacoli a 30 giorni (Stefano 19:45 «Sì, riaccendila»)"
+  },
+  {
+   "nome": "Oooh.events – biglietteria",
+   "comune": "",
+   "citta": "ms",
+   "metodo": "nazionale",
+   "leggi_come": "jsonld",
+   "url": "https://oooh.events/",
+   "luogo_da_evento": true,
+   "comune_obbligatorio": true,
+   "misto": true,
+   "standard": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|cenone|\\bcena\\b|pranzo|abbonament|\\bcarnet\\b|gift card|buono regalo|parcheggio|navetta",
+   "peso": 3000000
   }
  ],
  "nu": [
@@ -14418,6 +15513,20 @@
    "misto": true,
    "escludi": "(?i)\\bcors[oi] (?:di|base|online)\\b|laborator|per le scuole|sportello|assemblea|riunione|tesserament|open day|webinar",
    "nota": "2026-12-22: acceso da solo dal percorso inverso (4 eventi futuri)"
+  },
+  {
+   "nome": "Oooh.events – biglietteria",
+   "comune": "",
+   "citta": "nu",
+   "metodo": "nazionale",
+   "leggi_come": "jsonld",
+   "url": "https://oooh.events/",
+   "luogo_da_evento": true,
+   "comune_obbligatorio": true,
+   "misto": true,
+   "standard": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|cenone|\\bcena\\b|pranzo|abbonament|\\bcarnet\\b|gift card|buono regalo|parcheggio|navetta",
+   "peso": 3000000
   }
  ],
  "or": [
@@ -14561,6 +15670,20 @@
    "titolo_taglia": "(?i)(?:,|:)\\s+(?:spettacolo|commedia|concerto|opera|lezione-spettacolo|monologo|musical|tragedia|reading|recital|il nuovo spettacolo|lo spettacolo|un concerto|uno spettacolo)\\b.*$",
    "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight|\\blab\\b|garden|luminari|presepe|tombola|fiera|villaggio|village|pattinaggio|menu|esplora|museo|patrimonio|parco a tema|riapert|mercat|outlet|aperitiv|cena|degust|conferenz|incontro|presentazion",
    "nota": "14/12/2026: riaccesa nelle province con meno di 10 spettacoli a 30 giorni (Stefano 19:45 «Sì, riaccendila»)"
+  },
+  {
+   "nome": "Oooh.events – biglietteria",
+   "comune": "",
+   "citta": "or",
+   "metodo": "nazionale",
+   "leggi_come": "jsonld",
+   "url": "https://oooh.events/",
+   "luogo_da_evento": true,
+   "comune_obbligatorio": true,
+   "misto": true,
+   "standard": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|cenone|\\bcena\\b|pranzo|abbonament|\\bcarnet\\b|gift card|buono regalo|parcheggio|navetta",
+   "peso": 3000000
   }
  ],
  "su": [
@@ -14712,6 +15835,20 @@
    "metodo": "ics",
    "nota": "15/12/2026: percorso inverso (Stefano 14:37 «cerca teatri musei palazzi… vedi se ci sono rassegne spettacoli o mostre o concerti»)",
    "escludi": "(?i)\\bcors[oi]\\b|laborator|presentazione del libro|\\blibro\\b|pranzo|cenone|cena con|soggiorno|pacchetto|visit[ae] guidat|esam[ei]|abilitazion|film club|\\bcinema\\b|incontro con|premiazion|tickets, tour|acquista online|per le scuole|scuol[ae]|sportello|quiz|karaoke|tai chi|boxe|tango|conferenz|seminari|mostra\\b|eventi 20|prossimi eventi|presepe|mercatin|messa\\b"
+  },
+  {
+   "nome": "Oooh.events – biglietteria",
+   "comune": "",
+   "citta": "su",
+   "metodo": "nazionale",
+   "leggi_come": "jsonld",
+   "url": "https://oooh.events/",
+   "luogo_da_evento": true,
+   "comune_obbligatorio": true,
+   "misto": true,
+   "standard": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|cenone|\\bcena\\b|pranzo|abbonament|\\bcarnet\\b|gift card|buono regalo|parcheggio|navetta",
+   "peso": 3000000
   }
  ],
  "go": [
@@ -14853,6 +15990,20 @@
    "titolo_taglia": "(?i)(?:,|:)\\s+(?:spettacolo|commedia|concerto|opera|lezione-spettacolo|monologo|musical|tragedia|reading|recital|il nuovo spettacolo|lo spettacolo|un concerto|uno spettacolo)\\b.*$",
    "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight|\\blab\\b|garden|luminari|presepe|tombola|fiera|villaggio|village|pattinaggio|menu|esplora|museo|patrimonio|parco a tema|riapert|mercat|outlet|aperitiv|cena|degust|conferenz|incontro|presentazion",
    "nota": "14/12/2026: riaccesa nelle province con meno di 10 spettacoli a 30 giorni (Stefano 19:45 «Sì, riaccendila»)"
+  },
+  {
+   "nome": "Oooh.events – biglietteria",
+   "comune": "",
+   "citta": "go",
+   "metodo": "nazionale",
+   "leggi_come": "jsonld",
+   "url": "https://oooh.events/",
+   "luogo_da_evento": true,
+   "comune_obbligatorio": true,
+   "misto": true,
+   "standard": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|cenone|\\bcena\\b|pranzo|abbonament|\\bcarnet\\b|gift card|buono regalo|parcheggio|navetta",
+   "peso": 3000000
   }
  ],
  "ao": [
@@ -14983,6 +16134,20 @@
    "titolo_taglia": "(?i)(?:,|:)\\s+(?:spettacolo|commedia|concerto|opera|lezione-spettacolo|monologo|musical|tragedia|reading|recital|il nuovo spettacolo|lo spettacolo|un concerto|uno spettacolo)\\b.*$",
    "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight|\\blab\\b|garden|luminari|presepe|tombola|fiera|villaggio|village|pattinaggio|menu|esplora|museo|patrimonio|parco a tema|riapert|mercat|outlet|aperitiv|cena|degust|conferenz|incontro|presentazion",
    "nota": "14/12/2026: riaccesa nelle province con meno di 10 spettacoli a 30 giorni (Stefano 19:45 «Sì, riaccendila»)"
+  },
+  {
+   "nome": "Oooh.events – biglietteria",
+   "comune": "",
+   "citta": "ao",
+   "metodo": "nazionale",
+   "leggi_come": "jsonld",
+   "url": "https://oooh.events/",
+   "luogo_da_evento": true,
+   "comune_obbligatorio": true,
+   "misto": true,
+   "standard": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|cenone|\\bcena\\b|pranzo|abbonament|\\bcarnet\\b|gift card|buono regalo|parcheggio|navetta",
+   "peso": 3000000
   }
  ],
  "tr": [
@@ -15134,6 +16299,20 @@
    "titolo_taglia": "(?i)(?:,|:)\\s+(?:spettacolo|commedia|concerto|opera|lezione-spettacolo|monologo|musical|tragedia|reading|recital|il nuovo spettacolo|lo spettacolo|un concerto|uno spettacolo)\\b.*$",
    "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight|\\blab\\b|garden|luminari|presepe|tombola|fiera|villaggio|village|pattinaggio|menu|esplora|museo|patrimonio|parco a tema|riapert|mercat|outlet|aperitiv|cena|degust|conferenz|incontro|presentazion",
    "nota": "14/12/2026: riaccesa nelle province con meno di 10 spettacoli a 30 giorni (Stefano 19:45 «Sì, riaccendila»)"
+  },
+  {
+   "nome": "Oooh.events – biglietteria",
+   "comune": "",
+   "citta": "tr",
+   "metodo": "nazionale",
+   "leggi_come": "jsonld",
+   "url": "https://oooh.events/",
+   "luogo_da_evento": true,
+   "comune_obbligatorio": true,
+   "misto": true,
+   "standard": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|cenone|\\bcena\\b|pranzo|abbonament|\\bcarnet\\b|gift card|buono regalo|parcheggio|navetta",
+   "peso": 3000000
   }
  ],
  "ag": [
@@ -15274,6 +16453,20 @@
    "titolo_taglia": "(?i)(?:,|:)\\s+(?:spettacolo|commedia|concerto|opera|lezione-spettacolo|monologo|musical|tragedia|reading|recital|il nuovo spettacolo|lo spettacolo|un concerto|uno spettacolo)\\b.*$",
    "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight|\\blab\\b|garden|luminari|presepe|tombola|fiera|villaggio|village|pattinaggio|menu|esplora|museo|patrimonio|parco a tema|riapert|mercat|outlet|aperitiv|cena|degust|conferenz|incontro|presentazion",
    "nota": "14/12/2026: riaccesa nelle province con meno di 10 spettacoli a 30 giorni (Stefano 19:45 «Sì, riaccendila»)"
+  },
+  {
+   "nome": "Oooh.events – biglietteria",
+   "comune": "",
+   "citta": "ag",
+   "metodo": "nazionale",
+   "leggi_come": "jsonld",
+   "url": "https://oooh.events/",
+   "luogo_da_evento": true,
+   "comune_obbligatorio": true,
+   "misto": true,
+   "standard": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|cenone|\\bcena\\b|pranzo|abbonament|\\bcarnet\\b|gift card|buono regalo|parcheggio|navetta",
+   "peso": 3000000
   }
  ],
  "cl": [
@@ -15404,6 +16597,20 @@
    "titolo_taglia": "(?i)(?:,|:)\\s+(?:spettacolo|commedia|concerto|opera|lezione-spettacolo|monologo|musical|tragedia|reading|recital|il nuovo spettacolo|lo spettacolo|un concerto|uno spettacolo)\\b.*$",
    "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight|\\blab\\b|garden|luminari|presepe|tombola|fiera|villaggio|village|pattinaggio|menu|esplora|museo|patrimonio|parco a tema|riapert|mercat|outlet|aperitiv|cena|degust|conferenz|incontro|presentazion",
    "nota": "14/12/2026: riaccesa nelle province con meno di 10 spettacoli a 30 giorni (Stefano 19:45 «Sì, riaccendila»)"
+  },
+  {
+   "nome": "Oooh.events – biglietteria",
+   "comune": "",
+   "citta": "cl",
+   "metodo": "nazionale",
+   "leggi_come": "jsonld",
+   "url": "https://oooh.events/",
+   "luogo_da_evento": true,
+   "comune_obbligatorio": true,
+   "misto": true,
+   "standard": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|cenone|\\bcena\\b|pranzo|abbonament|\\bcarnet\\b|gift card|buono regalo|parcheggio|navetta",
+   "peso": 3000000
   }
  ],
  "en": [
@@ -15534,6 +16741,20 @@
    "titolo_taglia": "(?i)(?:,|:)\\s+(?:spettacolo|commedia|concerto|opera|lezione-spettacolo|monologo|musical|tragedia|reading|recital|il nuovo spettacolo|lo spettacolo|un concerto|uno spettacolo)\\b.*$",
    "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight|\\blab\\b|garden|luminari|presepe|tombola|fiera|villaggio|village|pattinaggio|menu|esplora|museo|patrimonio|parco a tema|riapert|mercat|outlet|aperitiv|cena|degust|conferenz|incontro|presentazion",
    "nota": "14/12/2026: riaccesa nelle province con meno di 10 spettacoli a 30 giorni (Stefano 19:45 «Sì, riaccendila»)"
+  },
+  {
+   "nome": "Oooh.events – biglietteria",
+   "comune": "",
+   "citta": "en",
+   "metodo": "nazionale",
+   "leggi_come": "jsonld",
+   "url": "https://oooh.events/",
+   "luogo_da_evento": true,
+   "comune_obbligatorio": true,
+   "misto": true,
+   "standard": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|cenone|\\bcena\\b|pranzo|abbonament|\\bcarnet\\b|gift card|buono regalo|parcheggio|navetta",
+   "peso": 3000000
   }
  ],
  "ct": [
@@ -15696,6 +16917,20 @@
    "nota": "14/12/2026: dal censimento dei luoghi, esplorato (Stefano 15:47 «se non funziona un modo procedo in un altro»); 14/12/2026: è a Catania, Piazzale Asia 6 (non Sant'Agata li Battiati come diceva il censimento)",
    "escludi": "(?i)\\bcors[oi]\\b|laborator|presentazione del libro|\\blibro\\b|pranzo|cenone|cena con|soggiorno|pacchetto|visit[ae] guidat|esam[ei]|abilitazion|film club|\\bcinema\\b|incontro con|premiazion|tickets, tour|acquista online|per le scuole|scuol[ae]|sportello|quiz|karaoke|tai chi|boxe|tango|conferenz|seminari|mostra\\b|eventi 20|prossimi eventi",
    "genere": "Teatro"
+  },
+  {
+   "nome": "Oooh.events – biglietteria",
+   "comune": "",
+   "citta": "ct",
+   "metodo": "nazionale",
+   "leggi_come": "jsonld",
+   "url": "https://oooh.events/",
+   "luogo_da_evento": true,
+   "comune_obbligatorio": true,
+   "misto": true,
+   "standard": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|cenone|\\bcena\\b|pranzo|abbonament|\\bcarnet\\b|gift card|buono regalo|parcheggio|navetta",
+   "peso": 3000000
   }
  ],
  "rg": [
@@ -15826,6 +17061,20 @@
    "titolo_taglia": "(?i)(?:,|:)\\s+(?:spettacolo|commedia|concerto|opera|lezione-spettacolo|monologo|musical|tragedia|reading|recital|il nuovo spettacolo|lo spettacolo|un concerto|uno spettacolo)\\b.*$",
    "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight|\\blab\\b|garden|luminari|presepe|tombola|fiera|villaggio|village|pattinaggio|menu|esplora|museo|patrimonio|parco a tema|riapert|mercat|outlet|aperitiv|cena|degust|conferenz|incontro|presentazion",
    "nota": "14/12/2026: riaccesa nelle province con meno di 10 spettacoli a 30 giorni (Stefano 19:45 «Sì, riaccendila»)"
+  },
+  {
+   "nome": "Oooh.events – biglietteria",
+   "comune": "",
+   "citta": "rg",
+   "metodo": "nazionale",
+   "leggi_come": "jsonld",
+   "url": "https://oooh.events/",
+   "luogo_da_evento": true,
+   "comune_obbligatorio": true,
+   "misto": true,
+   "standard": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|cenone|\\bcena\\b|pranzo|abbonament|\\bcarnet\\b|gift card|buono regalo|parcheggio|navetta",
+   "peso": 3000000
   }
  ],
  "sr": [
@@ -15966,6 +17215,20 @@
    "titolo_taglia": "(?i)(?:,|:)\\s+(?:spettacolo|commedia|concerto|opera|lezione-spettacolo|monologo|musical|tragedia|reading|recital|il nuovo spettacolo|lo spettacolo|un concerto|uno spettacolo)\\b.*$",
    "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight|\\blab\\b|garden|luminari|presepe|tombola|fiera|villaggio|village|pattinaggio|menu|esplora|museo|patrimonio|parco a tema|riapert|mercat|outlet|aperitiv|cena|degust|conferenz|incontro|presentazion",
    "nota": "14/12/2026: riaccesa nelle province con meno di 10 spettacoli a 30 giorni (Stefano 19:45 «Sì, riaccendila»)"
+  },
+  {
+   "nome": "Oooh.events – biglietteria",
+   "comune": "",
+   "citta": "sr",
+   "metodo": "nazionale",
+   "leggi_come": "jsonld",
+   "url": "https://oooh.events/",
+   "luogo_da_evento": true,
+   "comune_obbligatorio": true,
+   "misto": true,
+   "standard": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|cenone|\\bcena\\b|pranzo|abbonament|\\bcarnet\\b|gift card|buono regalo|parcheggio|navetta",
+   "peso": 3000000
   }
  ],
  "tp": [
@@ -16106,6 +17369,20 @@
    "titolo_taglia": "(?i)(?:,|:)\\s+(?:spettacolo|commedia|concerto|opera|lezione-spettacolo|monologo|musical|tragedia|reading|recital|il nuovo spettacolo|lo spettacolo|un concerto|uno spettacolo)\\b.*$",
    "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight|\\blab\\b|garden|luminari|presepe|tombola|fiera|villaggio|village|pattinaggio|menu|esplora|museo|patrimonio|parco a tema|riapert|mercat|outlet|aperitiv|cena|degust|conferenz|incontro|presentazion",
    "nota": "14/12/2026: riaccesa nelle province con meno di 10 spettacoli a 30 giorni (Stefano 19:45 «Sì, riaccendila»)"
+  },
+  {
+   "nome": "Oooh.events – biglietteria",
+   "comune": "",
+   "citta": "tp",
+   "metodo": "nazionale",
+   "leggi_come": "jsonld",
+   "url": "https://oooh.events/",
+   "luogo_da_evento": true,
+   "comune_obbligatorio": true,
+   "misto": true,
+   "standard": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|cenone|\\bcena\\b|pranzo|abbonament|\\bcarnet\\b|gift card|buono regalo|parcheggio|navetta",
+   "peso": 3000000
   }
  ],
  "me": [
@@ -16257,6 +17534,20 @@
    "titolo_taglia": "(?i)(?:,|:)\\s+(?:spettacolo|commedia|concerto|opera|lezione-spettacolo|monologo|musical|tragedia|reading|recital|il nuovo spettacolo|lo spettacolo|un concerto|uno spettacolo)\\b.*$",
    "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight|\\blab\\b|garden|luminari|presepe|tombola|fiera|villaggio|village|pattinaggio|menu|esplora|museo|patrimonio|parco a tema|riapert|mercat|outlet|aperitiv|cena|degust|conferenz|incontro|presentazion",
    "nota": "14/12/2026: riaccesa nelle province con meno di 10 spettacoli a 30 giorni (Stefano 19:45 «Sì, riaccendila»)"
+  },
+  {
+   "nome": "Oooh.events – biglietteria",
+   "comune": "",
+   "citta": "me",
+   "metodo": "nazionale",
+   "leggi_come": "jsonld",
+   "url": "https://oooh.events/",
+   "luogo_da_evento": true,
+   "comune_obbligatorio": true,
+   "misto": true,
+   "standard": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|cenone|\\bcena\\b|pranzo|abbonament|\\bcarnet\\b|gift card|buono regalo|parcheggio|navetta",
+   "peso": 3000000
   }
  ],
  "cs": [
@@ -16398,6 +17689,20 @@
    "titolo_taglia": "(?i)(?:,|:)\\s+(?:spettacolo|commedia|concerto|opera|lezione-spettacolo|monologo|musical|tragedia|reading|recital|il nuovo spettacolo|lo spettacolo|un concerto|uno spettacolo)\\b.*$",
    "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight|\\blab\\b|garden|luminari|presepe|tombola|fiera|villaggio|village|pattinaggio|menu|esplora|museo|patrimonio|parco a tema|riapert|mercat|outlet|aperitiv|cena|degust|conferenz|incontro|presentazion",
    "nota": "14/12/2026: riaccesa nelle province con meno di 10 spettacoli a 30 giorni (Stefano 19:45 «Sì, riaccendila»)"
+  },
+  {
+   "nome": "Oooh.events – biglietteria",
+   "comune": "",
+   "citta": "cs",
+   "metodo": "nazionale",
+   "leggi_come": "jsonld",
+   "url": "https://oooh.events/",
+   "luogo_da_evento": true,
+   "comune_obbligatorio": true,
+   "misto": true,
+   "standard": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|cenone|\\bcena\\b|pranzo|abbonament|\\bcarnet\\b|gift card|buono regalo|parcheggio|navetta",
+   "peso": 3000000
   }
  ],
  "kr": [
@@ -16511,6 +17816,20 @@
    "luogo_da_evento": true,
    "standard": true,
    "escludi": "(?i)brunch|aperitiv|cena|pranzo|menu|tartufo|degustazion|food|wine|podcast|laborator|corso di"
+  },
+  {
+   "nome": "Oooh.events – biglietteria",
+   "comune": "",
+   "citta": "kr",
+   "metodo": "nazionale",
+   "leggi_come": "jsonld",
+   "url": "https://oooh.events/",
+   "luogo_da_evento": true,
+   "comune_obbligatorio": true,
+   "misto": true,
+   "standard": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|cenone|\\bcena\\b|pranzo|abbonament|\\bcarnet\\b|gift card|buono regalo|parcheggio|navetta",
+   "peso": 3000000
   }
  ],
  "cz": [
@@ -16627,13 +17946,14 @@
   },
   {
    "nome": "AMA Calabria – stagione di Lamezia Terme",
-   "metodo": "jsonld",
-   "url": "https://www.amaeventi.org/eventi/categoria/teatro/stlt2627e/",
+   "metodo": "ics",
+   "url": "https://www.amaeventi.org/?ical=1",
    "citta": "cz",
    "comune": "",
    "luogo_da_evento": true,
    "max": 80,
-   "note": "14/12/2026: circuito regionale AMA Calabria"
+   "note": "14/12/2026: circuito regionale AMA Calabria",
+   "nota_riparata": "2026-12-24: da «jsonld» https://www.amaeventi.org/eventi/categoria/teatro/stlt2627e/ a «ics» (30 eventi futuri), riparata da sola"
   },
   {
    "nome": "Cinema Teatro Comunale",
@@ -16660,6 +17980,20 @@
    "titolo_taglia": "(?i)(?:,|:)\\s+(?:spettacolo|commedia|concerto|opera|lezione-spettacolo|monologo|musical|tragedia|reading|recital|il nuovo spettacolo|lo spettacolo|un concerto|uno spettacolo)\\b.*$",
    "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight|\\blab\\b|garden|luminari|presepe|tombola|fiera|villaggio|village|pattinaggio|menu|esplora|museo|patrimonio|parco a tema|riapert|mercat|outlet|aperitiv|cena|degust|conferenz|incontro|presentazion",
    "nota": "14/12/2026: riaccesa nelle province con meno di 10 spettacoli a 30 giorni (Stefano 19:45 «Sì, riaccendila»)"
+  },
+  {
+   "nome": "Oooh.events – biglietteria",
+   "comune": "",
+   "citta": "cz",
+   "metodo": "nazionale",
+   "leggi_come": "jsonld",
+   "url": "https://oooh.events/",
+   "luogo_da_evento": true,
+   "comune_obbligatorio": true,
+   "misto": true,
+   "standard": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|cenone|\\bcena\\b|pranzo|abbonament|\\bcarnet\\b|gift card|buono regalo|parcheggio|navetta",
+   "peso": 3000000
   }
  ],
  "vv": [
@@ -16800,6 +18134,20 @@
    "titolo_taglia": "(?i)(?:,|:)\\s+(?:spettacolo|commedia|concerto|opera|lezione-spettacolo|monologo|musical|tragedia|reading|recital|il nuovo spettacolo|lo spettacolo|un concerto|uno spettacolo)\\b.*$",
    "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight|\\blab\\b|garden|luminari|presepe|tombola|fiera|villaggio|village|pattinaggio|menu|esplora|museo|patrimonio|parco a tema|riapert|mercat|outlet|aperitiv|cena|degust|conferenz|incontro|presentazion",
    "nota": "14/12/2026: riaccesa nelle province con meno di 10 spettacoli a 30 giorni (Stefano 19:45 «Sì, riaccendila»)"
+  },
+  {
+   "nome": "Oooh.events – biglietteria",
+   "comune": "",
+   "citta": "vv",
+   "metodo": "nazionale",
+   "leggi_come": "jsonld",
+   "url": "https://oooh.events/",
+   "luogo_da_evento": true,
+   "comune_obbligatorio": true,
+   "misto": true,
+   "standard": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|cenone|\\bcena\\b|pranzo|abbonament|\\bcarnet\\b|gift card|buono regalo|parcheggio|navetta",
+   "peso": 3000000
   }
  ],
  "fg": [
@@ -16945,6 +18293,20 @@
    "max": 40,
    "escludi": "(?i)\\bcors[oi]\\b|laborator|presentazione del libro|\\blibro\\b|pranzo|cenone|cena con|soggiorno|pacchetto|visit[ae] guidat|esam[ei]|abilitazion|film club|\\bcinema\\b|incontro con|premiazion|tickets, tour|acquista online|per le scuole|scuol[ae]|sportello|quiz|karaoke|tai chi|boxe|tango|conferenz|seminari|mostra\\b|eventi 20|prossimi eventi",
    "genere": "Teatro"
+  },
+  {
+   "nome": "Oooh.events – biglietteria",
+   "comune": "",
+   "citta": "fg",
+   "metodo": "nazionale",
+   "leggi_come": "jsonld",
+   "url": "https://oooh.events/",
+   "luogo_da_evento": true,
+   "comune_obbligatorio": true,
+   "misto": true,
+   "standard": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|cenone|\\bcena\\b|pranzo|abbonament|\\bcarnet\\b|gift card|buono regalo|parcheggio|navetta",
+   "peso": 3000000
   }
  ],
  "bt": [
@@ -17068,6 +18430,20 @@
    "scopri": false,
    "max": 40,
    "escludi": "(?i)\\bcors[oi]\\b|laborator|presentazione del libro|\\blibro\\b|pranzo|cenone|cena con|soggiorno|pacchetto|visit[ae] guidat|esam[ei]|abilitazion|film club|\\bcinema\\b|incontro con|premiazion|tickets, tour|acquista online|per le scuole|scuol[ae]|sportello|quiz|karaoke|tai chi|boxe|tango|conferenz|seminari|mostra\\b|eventi 20|prossimi eventi"
+  },
+  {
+   "nome": "Oooh.events – biglietteria",
+   "comune": "",
+   "citta": "bt",
+   "metodo": "nazionale",
+   "leggi_come": "jsonld",
+   "url": "https://oooh.events/",
+   "luogo_da_evento": true,
+   "comune_obbligatorio": true,
+   "misto": true,
+   "standard": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|cenone|\\bcena\\b|pranzo|abbonament|\\bcarnet\\b|gift card|buono regalo|parcheggio|navetta",
+   "peso": 3000000
   }
  ],
  "ta": [
@@ -17212,6 +18588,20 @@
    "scopri": false,
    "max": 40,
    "escludi": "(?i)\\bcors[oi]\\b|laborator|presentazione del libro|\\blibro\\b|pranzo|cenone|cena con|soggiorno|pacchetto|visit[ae] guidat|esam[ei]|abilitazion|film club|\\bcinema\\b|incontro con|premiazion|tickets, tour|acquista online|per le scuole|scuol[ae]|sportello|quiz|karaoke|tai chi|boxe|tango|conferenz|seminari|mostra\\b|eventi 20|prossimi eventi"
+  },
+  {
+   "nome": "Oooh.events – biglietteria",
+   "comune": "",
+   "citta": "ta",
+   "metodo": "nazionale",
+   "leggi_come": "jsonld",
+   "url": "https://oooh.events/",
+   "luogo_da_evento": true,
+   "comune_obbligatorio": true,
+   "misto": true,
+   "standard": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|cenone|\\bcena\\b|pranzo|abbonament|\\bcarnet\\b|gift card|buono regalo|parcheggio|navetta",
+   "peso": 3000000
   }
  ],
  "pz": [
@@ -17351,6 +18741,20 @@
    "genere": "Teatro",
    "nota": "15/12/2026: percorso inverso (Stefano 14:37 «cerca teatri musei palazzi… vedi se ci sono rassegne spettacoli o mostre o concerti»)",
    "escludi": "(?i)\\bcors[oi]\\b|laborator|presentazione del libro|\\blibro\\b|pranzo|cenone|cena con|soggiorno|pacchetto|visit[ae] guidat|esam[ei]|abilitazion|film club|\\bcinema\\b|incontro con|premiazion|tickets, tour|acquista online|per le scuole|scuol[ae]|sportello|quiz|karaoke|tai chi|boxe|tango|conferenz|seminari|mostra\\b|eventi 20|prossimi eventi|presepe|mercatin|messa\\b"
+  },
+  {
+   "nome": "Oooh.events – biglietteria",
+   "comune": "",
+   "citta": "pz",
+   "metodo": "nazionale",
+   "leggi_come": "jsonld",
+   "url": "https://oooh.events/",
+   "luogo_da_evento": true,
+   "comune_obbligatorio": true,
+   "misto": true,
+   "standard": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|cenone|\\bcena\\b|pranzo|abbonament|\\bcarnet\\b|gift card|buono regalo|parcheggio|navetta",
+   "peso": 3000000
   }
  ],
  "is": [
@@ -17481,6 +18885,20 @@
    "titolo_taglia": "(?i)(?:,|:)\\s+(?:spettacolo|commedia|concerto|opera|lezione-spettacolo|monologo|musical|tragedia|reading|recital|il nuovo spettacolo|lo spettacolo|un concerto|uno spettacolo)\\b.*$",
    "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight|\\blab\\b|garden|luminari|presepe|tombola|fiera|villaggio|village|pattinaggio|menu|esplora|museo|patrimonio|parco a tema|riapert|mercat|outlet|aperitiv|cena|degust|conferenz|incontro|presentazion",
    "nota": "14/12/2026: riaccesa nelle province con meno di 10 spettacoli a 30 giorni (Stefano 19:45 «Sì, riaccendila»)"
+  },
+  {
+   "nome": "Oooh.events – biglietteria",
+   "comune": "",
+   "citta": "is",
+   "metodo": "nazionale",
+   "leggi_come": "jsonld",
+   "url": "https://oooh.events/",
+   "luogo_da_evento": true,
+   "comune_obbligatorio": true,
+   "misto": true,
+   "standard": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|cenone|\\bcena\\b|pranzo|abbonament|\\bcarnet\\b|gift card|buono regalo|parcheggio|navetta",
+   "peso": 3000000
   }
  ],
  "cr": [
@@ -17641,6 +19059,20 @@
    "titolo_taglia": "(?i)(?:,|:)\\s+(?:spettacolo|commedia|concerto|opera|lezione-spettacolo|monologo|musical|tragedia|reading|recital|il nuovo spettacolo|lo spettacolo|un concerto|uno spettacolo)\\b.*$",
    "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight|\\blab\\b|garden|luminari|presepe|tombola|fiera|villaggio|village|pattinaggio|menu|esplora|museo|patrimonio|parco a tema|riapert|mercat|outlet|aperitiv|cena|degust|conferenz|incontro|presentazion",
    "nota": "14/12/2026: riaccesa nelle province con meno di 10 spettacoli a 30 giorni (Stefano 19:45 «Sì, riaccendila»)"
+  },
+  {
+   "nome": "Oooh.events – biglietteria",
+   "comune": "",
+   "citta": "cr",
+   "metodo": "nazionale",
+   "leggi_come": "jsonld",
+   "url": "https://oooh.events/",
+   "luogo_da_evento": true,
+   "comune_obbligatorio": true,
+   "misto": true,
+   "standard": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|cenone|\\bcena\\b|pranzo|abbonament|\\bcarnet\\b|gift card|buono regalo|parcheggio|navetta",
+   "peso": 3000000
   }
  ],
  "lo": [
@@ -17771,6 +19203,20 @@
    "titolo_taglia": "(?i)(?:,|:)\\s+(?:spettacolo|commedia|concerto|opera|lezione-spettacolo|monologo|musical|tragedia|reading|recital|il nuovo spettacolo|lo spettacolo|un concerto|uno spettacolo)\\b.*$",
    "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight|\\blab\\b|garden|luminari|presepe|tombola|fiera|villaggio|village|pattinaggio|menu|esplora|museo|patrimonio|parco a tema|riapert|mercat|outlet|aperitiv|cena|degust|conferenz|incontro|presentazion",
    "nota": "14/12/2026: riaccesa nelle province con meno di 10 spettacoli a 30 giorni (Stefano 19:45 «Sì, riaccendila»)"
+  },
+  {
+   "nome": "Oooh.events – biglietteria",
+   "comune": "",
+   "citta": "lo",
+   "metodo": "nazionale",
+   "leggi_come": "jsonld",
+   "url": "https://oooh.events/",
+   "luogo_da_evento": true,
+   "comune_obbligatorio": true,
+   "misto": true,
+   "standard": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|cenone|\\bcena\\b|pranzo|abbonament|\\bcarnet\\b|gift card|buono regalo|parcheggio|navetta",
+   "peso": 3000000
   }
  ],
  "pv": [
@@ -17928,6 +19374,20 @@
    "titolo_taglia": "(?i)(?:,|:)\\s+(?:spettacolo|commedia|concerto|opera|lezione-spettacolo|monologo|musical|tragedia|reading|recital|il nuovo spettacolo|lo spettacolo|un concerto|uno spettacolo)\\b.*$",
    "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight|\\blab\\b|garden|luminari|presepe|tombola|fiera|villaggio|village|pattinaggio|menu|esplora|museo|patrimonio|parco a tema|riapert|mercat|outlet|aperitiv|cena|degust|conferenz|incontro|presentazion",
    "nota": "14/12/2026: riaccesa nelle province con meno di 10 spettacoli a 30 giorni (Stefano 19:45 «Sì, riaccendila»)"
+  },
+  {
+   "nome": "Oooh.events – biglietteria",
+   "comune": "",
+   "citta": "pv",
+   "metodo": "nazionale",
+   "leggi_come": "jsonld",
+   "url": "https://oooh.events/",
+   "luogo_da_evento": true,
+   "comune_obbligatorio": true,
+   "misto": true,
+   "standard": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|cenone|\\bcena\\b|pranzo|abbonament|\\bcarnet\\b|gift card|buono regalo|parcheggio|navetta",
+   "peso": 3000000
   }
  ],
  "lc": [
@@ -18079,6 +19539,20 @@
    "titolo_taglia": "(?i)(?:,|:)\\s+(?:spettacolo|commedia|concerto|opera|lezione-spettacolo|monologo|musical|tragedia|reading|recital|il nuovo spettacolo|lo spettacolo|un concerto|uno spettacolo)\\b.*$",
    "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|itinerar|candlelight|\\blab\\b|garden|luminari|presepe|tombola|fiera|villaggio|village|pattinaggio|menu|esplora|museo|patrimonio|parco a tema|riapert|mercat|outlet|aperitiv|cena|degust|conferenz|incontro|presentazion",
    "nota": "14/12/2026: riaccesa nelle province con meno di 10 spettacoli a 30 giorni (Stefano 19:45 «Sì, riaccendila»)"
+  },
+  {
+   "nome": "Oooh.events – biglietteria",
+   "comune": "",
+   "citta": "lc",
+   "metodo": "nazionale",
+   "leggi_come": "jsonld",
+   "url": "https://oooh.events/",
+   "luogo_da_evento": true,
+   "comune_obbligatorio": true,
+   "misto": true,
+   "standard": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|cenone|\\bcena\\b|pranzo|abbonament|\\bcarnet\\b|gift card|buono regalo|parcheggio|navetta",
+   "peso": 3000000
   }
  ],
  "so": [
@@ -18239,6 +19713,20 @@
    "tipi": true,
    "escludi": "(?i)\\bcors[oi] (?:di|base|online)\\b|laborator|per le scuole|sportello|assemblea|riunione|tesserament|open day|webinar",
    "nota": "22/12/2026: agenda del sito del comune (modello nazionale dei siti comunali; sonda del 22/12), accesa per la prova dei lettori dei comuni"
+  },
+  {
+   "nome": "Oooh.events – biglietteria",
+   "comune": "",
+   "citta": "so",
+   "metodo": "nazionale",
+   "leggi_come": "jsonld",
+   "url": "https://oooh.events/",
+   "luogo_da_evento": true,
+   "comune_obbligatorio": true,
+   "misto": true,
+   "standard": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|cenone|\\bcena\\b|pranzo|abbonament|\\bcarnet\\b|gift card|buono regalo|parcheggio|navetta",
+   "peso": 3000000
   }
  ],
  "mb": [
@@ -18442,6 +19930,20 @@
    "tipi": true,
    "escludi": "(?i)\\bcors[oi] (?:di|base|online)\\b|laborator|per le scuole|sportello|assemblea|riunione|tesserament|open day|webinar",
    "nota": "22/12/2026: agenda del sito del comune (modello nazionale dei siti comunali; sonda del 22/12), accesa per la prova dei lettori dei comuni"
+  },
+  {
+   "nome": "Oooh.events – biglietteria",
+   "comune": "",
+   "citta": "mb",
+   "metodo": "nazionale",
+   "leggi_come": "jsonld",
+   "url": "https://oooh.events/",
+   "luogo_da_evento": true,
+   "comune_obbligatorio": true,
+   "misto": true,
+   "standard": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|cenone|\\bcena\\b|pranzo|abbonament|\\bcarnet\\b|gift card|buono regalo|parcheggio|navetta",
+   "peso": 3000000
   }
  ]
 }

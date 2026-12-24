@@ -20,10 +20,28 @@ jobs:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with: { python-version: "3.12" }
+      # 24/12/2026: dal 17/12 il giro falliva sempre (3 su 3): le versioni nuove di PyTorch e transformers non aprono più il
+      # file del modello, che è nel formato vecchio. Ora (1) il modello già convertito resta nella memoria gratuita di GitHub
+      # e si riconverte solo se manca; (2) quando va convertito, il file ufficiale di Helsinki-NLP si scarica, si riscrive
+      # nel formato nuovo e poi si converte: così non dipende più dalla versione installata quel giorno.
+      - name: Modello già convertito (memoria di GitHub)
+        uses: actions/cache@v4
+        with: { path: modello, key: opus-mt-en-it-ct2-int8-v1 }
       - name: Modello di traduzione
         run: |
-          pip install -q ctranslate2 sentencepiece sacremoses "transformers[torch]" --extra-index-url https://download.pytorch.org/whl/cpu
-          ct2-transformers-converter --model Helsinki-NLP/opus-mt-en-it --output_dir modello --quantization int8
+          pip install -q ctranslate2 sentencepiece sacremoses transformers
+          if [ -s modello/model.bin ]; then echo "modello già convertito: preso dalla memoria"; exit 0; fi
+          pip install -q torch --index-url https://download.pytorch.org/whl/cpu
+          python3 - <<'PY'
+          import torch
+          from huggingface_hub import snapshot_download
+          d = snapshot_download("Helsinki-NLP/opus-mt-en-it", local_dir="sorgente", allow_patterns=["*.json", "*.spm", "*.txt", "pytorch_model.bin"])
+          pesi = torch.load("sorgente/pytorch_model.bin", map_location="cpu", weights_only=False)   # file ufficiale, formato vecchio
+          torch.save(pesi, "sorgente/pytorch_model.bin")                                            # riscritto nel formato nuovo
+          print("modello scaricato e riscritto nel formato nuovo:", len(pesi), "tensori")
+          PY
+          ct2-transformers-converter --model sorgente --output_dir modello --quantization int8 --force
+          test -s modello/model.bin
       - name: Traduci i titoli nuovi
         run: python3 -u scripts/traduci_visite.py modello
       - name: Rifà le visite delle città accese

@@ -292,6 +292,22 @@ def da_riparare(letti, pausa):
     return out
 
 
+def cadute(letti, resa, pausa, minimo=8):
+    """24/12/2026 (Stefano: «ricontrolla che tutto sia in ordine per un'ottima gestione degli aggiornamenti»): le fonti
+    ACCESE cadute di colpo a zero — l'ultima lettura dà 0 eventi e prima ne dava di solito almeno `minimo` (mediana di almeno
+    3 letture). Nel giro del 24/12 erano 8 (Teatro di Varese da 47 a 0, Teatro Giordano di Foggia da 22 a 0…): prima
+    passavano tre giri a zero (dieci giorni) prima che qualcuno le guardasse. Ora la domenica si guardano subito, come le
+    fonti in pausa: perché non rispondono e, se il sito ha cambiato calendario, la riparazione. → [(sigla, voce)]."""
+    out = []
+    for sigla, voci in letti.items():
+        for v in voci:
+            if v.get("standard") or str(v.get("nome", "")).startswith(STANDARD) or v.get("metodo") not in ("elenco", "jsonld", "ics", "tribe"): continue
+            if v.get("nome") in pausa.get(sigla, []): continue
+            n = [int(x.get("sul_sito") or 0) for x in (resa.get(sigla, {}).get(v.get("nome")) or []) if x.get("esito") == "ok"]
+            if len(n) >= 4 and n[-1] == 0 and sorted(n[:-1])[len(n[:-1]) // 2] >= minimo: out.append((sigla, v))
+    return out
+
+
 def ripara(voce, get, oggi):
     """Perché una fonte in pausa non dà eventi, e la voce corretta se il sito ha un calendario che il programma sa leggere.
     → (stato, voce nuova o None). Stati: «non risponde», «riparata», «calendario leggibile, lettore da guardare»,
@@ -454,8 +470,9 @@ if __name__ == "__main__":
         pausa = json.load(open(PL, encoding="utf-8")); resa = json.load(open(PR, encoding="utf-8"))
         try: salute = json.load(open(SALUTE, encoding="utf-8"))
         except (OSError, ValueError): salute = {}
-        lavoro = [(s, v) for s, v in da_riparare(letti, pausa) if not sigle or s in sigle][:massimo]
-        print(f"fonti in pausa da guardare: {len(lavoro)}", flush=True)
+        giu = cadute(letti, resa, pausa)
+        lavoro = [(s, v) for s, v in giu + da_riparare(letti, pausa) if not sigle or s in sigle][:massimo]
+        print(f"fonti da guardare: {len(lavoro)} ({len(giu)} accese e cadute a zero di colpo: " + ", ".join(f"{s} {v['nome']}" for s, v in giu[:20]) + ")", flush=True)
         ripara_davvero = "--se-permesso" not in a or _permesso()   # su main le riparazioni si scrivono solo col sì di Stefano
         if not ripara_davvero: print("riparazioni: solo elenco (manca il sì di Stefano in dati/orchestra.json); lo stato resta in dati/salute_fonti.json")
         conti, righe = {}, []
