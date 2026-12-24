@@ -44,5 +44,19 @@ if "dati/luoghi_di_casa.json" not in uno or "treviso/eventi.js" not in uno: D.ap
 if due != ["dati/luoghi_di_casa.json"]: D.append(f"secondo passaggio (niente più da togliere, memoria comunque da salvare): {due}")
 if json.load(open(rad + "/dati/luoghi_di_casa.json"))["luoghi"] != {"teatro corso": "ve"}: D.append("memoria scritta male")
 if [x["artista"] for x in U.leggi_js(rad + "/treviso/eventi.js")[1]] != ["Altro"]: D.append("Treviso doveva tenere solo lo spettacolo del suo teatro")
+# chi legge: un'agenda che non scrive il comune non mette più il luogo nella provincia sbagliata, e in quella giusta sì
+import datetime
+fra = (datetime.date.today() + datetime.timedelta(days=20)).isoformat()
+voce = {"nome": "Il Tacco di Bacco – spettacoli", "url": "https://iltaccodibacco.it/treviso/spettacoli/", "metodo": "jsonld", "luogo_da_evento": True, "titolo_dopo_barra": True, "genere": "Teatro"}
+grezzi = [{"titolo": "Paolo Rossi", "data": fra, "fino": fra, "ora": "21:15", "fonte": TB, "biglietti": "", "descrizione": "", "stato": "", "sede": "Teatro Corso"},
+          {"titolo": "Altro spettacolo", "data": fra, "fino": fra, "ora": "21:00", "fonte": TB.replace("1", "5"), "biglietti": "", "descrizione": "", "stato": "", "sede": "Teatro Comunale Mario Del Monaco"}]
+vero, memoria = LS.METODI["jsonld"], dict(LS._CASA)
+LS.METODI["jsonld"] = lambda c: [dict(x) for x in grezzi]; LS._CASA.clear(); LS._CASA.update({"": "", "teatro corso": "ve"})
+try:
+    a_tv = [x["titolo"] for x in LS.leggi(dict(voce, citta="tv"))[0]]; a_ve = [x["titolo"] for x in LS.leggi(dict(voce, citta="ve"))[0]]
+finally:
+    LS.METODI["jsonld"] = vero; LS._CASA.clear(); LS._CASA.update(memoria)
+if a_tv != ["Altro spettacolo"]: D.append(f"a Treviso il Teatro Corso (di Mestre) non deve entrare: {a_tv}")
+if "Paolo Rossi" not in a_ve: D.append(f"a Venezia il Teatro Corso deve restare: {a_ve}")
 for x in D: print("FALLITA", x)
 print("prova_unisci_auto:", "riuscita" if not D else f"{len(D)} problemi"); sys.exit(1 if D else 0)
