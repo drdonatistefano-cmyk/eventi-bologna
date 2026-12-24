@@ -10,12 +10,12 @@
   },
   "Ticketmaster": "manca la chiave TICKETMASTER_KEY",
   "arte.it": {
-   "letti": 453,
+   "letti": 456,
    "aggiunti": 0,
    "scartate": {
-    "fuori perimetro": 453
+    "fuori perimetro": 456
    },
-   "pagine nazionali (tutta Italia)": 453
+   "pagine nazionali (tutta Italia)": 455
   },
   "Il Tacco di Bacco – mostre": {
    "letti": 1,
@@ -40,7 +40,7 @@
   },
   "mic": {
    "regione": "regione-lombardia",
-   "risultati": 6,
+   "risultati": 0,
    "schede della provincia": 0,
    "aggiunti": 0
   },
@@ -52,15 +52,15 @@
   "visitromagna": {
    "letti": 0,
    "aggiunti": 0,
-   "schede nuove lette": 4
+   "schede nuove lette": 3
   },
   "siti dei locali": {
    "Il Tacco di Bacco – concerti": {
-    "sul_sito": 3,
+    "sul_sito": 2,
     "in_guida": 0,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 2
+    "secondi": 1
    },
    "Il Tacco di Bacco – spettacoli": {
     "sul_sito": 5,
@@ -81,21 +81,21 @@
     "in_guida": 0,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 6
+    "secondi": 5
    },
    "Teatro Fraschini": {
     "sul_sito": 42,
-    "in_guida": 61,
+    "in_guida": 60,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 13
+    "secondi": 15
    },
    "Teatro Sociale di Stradella": {
     "sul_sito": 18,
     "in_guida": 18,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 5
+    "secondi": 4
    },
    "Ridotto del Teatro Valentino Garavani": {
     "sul_sito": 9,
@@ -109,25 +109,24 @@
     "in_guida": 0,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 174
+    "secondi": 4
    },
    "Mentelocale – schede degli ultimi mesi": {
     "sul_sito": 62,
     "in_guida": 0,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 180
+    "secondi": 0
    }
   }
  },
  "errori": [
-  "arte.it: 453 mostre lette e nessuna aggiunta né riconosciuta: controllare la lettura ({'fuori perimetro': 453})",
+  "arte.it: 456 mostre lette e nessuna aggiunta né riconosciuta: controllare la lettura ({'fuori perimetro': 456})",
   "https://www.cosedicasa.com/mostre/provincia/pavia/mese/dicembre-2026: HTTP Error 404: Not Found",
   "https://www.cosedicasa.com/mostre/provincia/pavia/mese/gennaio-2027: HTTP Error 404: Not Found",
   "https://www.cosedicasa.com/mostre/regione: HTTP Error 404: Not Found"
  ],
  "non_spettacoli": [
-  "Il Tacco di Bacco – concerti: Alla scoperta di Morricone (genere non riconoscibile)",
   "Il Tacco di Bacco – concerti: Fabio Concato (genere non riconoscibile)",
   "Il Tacco di Bacco – concerti: La Sera dei Miracoli (genere non riconoscibile)",
   "Mentelocale – agenda della provincia: Racconti D'opera (genere non riconoscibile)",
@@ -199,14 +198,14 @@
   "Mentelocale – schede degli ultimi mesi: Gala della Lirica (genere non riconoscibile)"
  ],
  "memoria_pagine": {
-  "rete": 118,
-  "memoria": 62,
+  "rete": 0,
+  "memoria": 180,
   "salvagente": 0
  },
  "link_ticketone": 0,
  "dai_cartelloni": 0,
  "scartate": [],
- "data": "2026-12-22T12:58",
+ "data": "2026-12-24T07:17",
  "eventi_totali": 128,
  "mostre_totali": 1
 }

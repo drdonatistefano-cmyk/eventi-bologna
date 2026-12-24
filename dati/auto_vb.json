@@ -10,13 +10,13 @@
   },
   "Ticketmaster": "manca la chiave TICKETMASTER_KEY",
   "arte.it": {
-   "letti": 453,
+   "letti": 455,
    "aggiunti": 0,
    "scartate": {
     "già in guida": 1,
-    "fuori perimetro": 452
+    "fuori perimetro": 454
    },
-   "pagine nazionali (tutta Italia)": 453
+   "pagine nazionali (tutta Italia)": 455
   },
   "Citynews – mostre": {
    "letti": 0,
@@ -24,8 +24,8 @@
    "esito": "nessun giornale Citynews"
   },
   "cosedicasa": {
-   "schede": 20,
-   "lette": 19,
+   "schede": 21,
+   "lette": 20,
    "aggiunti": 0
   },
   "artribune": {
@@ -42,50 +42,49 @@
   },
   "siti dei musei": {
    "musei": 1,
-   "letti": 0,
+   "letti": 1,
    "aggiunti": 0
   },
   "visitromagna": {
    "letti": 0,
    "aggiunti": 0,
-   "schede nuove lette": 4
+   "schede nuove lette": 3
   },
   "siti dei locali": {
    "Xceed – serate e club": {
-    "sul_sito": 1,
+    "sul_sito": 0,
     "in_guida": 0,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 4
+    "secondi": 2
    },
    "Mentelocale – agenda della provincia": {
     "sul_sito": 9,
     "in_guida": 0,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 40
+    "secondi": 6
    },
    "Musei Civici \"Gian Giacomo Galletti\"": {
-    "sul_sito": 0,
+    "sul_sito": 1,
     "in_guida": 0,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 20
+    "secondi": 2
    },
    "Mentelocale – schede degli ultimi mesi": {
     "sul_sito": 7,
     "in_guida": 0,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 76
+    "secondi": 2
    }
   }
  },
  "errori": [
   "https://www.cosedicasa.com/mostre/provincia/verbano-cusio-ossola/mese/dicembre-2026: HTTP Error 404: Not Found",
   "https://www.cosedicasa.com/mostre/provincia/verbano-cusio-ossola/mese/gennaio-2027: HTTP Error 404: Not Found",
-  "https://www.cosedicasa.com/mostre/regione: HTTP Error 404: Not Found",
-  "https://museicivicidomodossola.it/?ical=1: <urlopen error timed out>"
+  "https://www.cosedicasa.com/mostre/regione: HTTP Error 404: Not Found"
  ],
  "non_spettacoli": [
   "Mentelocale – agenda della provincia: Lunga Vita Agli Alberi (genere non riconoscibile)",
@@ -93,18 +92,19 @@
   "Mentelocale – agenda della provincia: La Cosa Giusta (genere non riconoscibile)",
   "Mentelocale – agenda della provincia: I due gemelli veneziani (genere non riconoscibile)",
   "Mentelocale – agenda della provincia: Body OF Memory (genere non riconoscibile)",
+  "Musei Civici \"Gian Giacomo Galletti\": Proroga della mostra \"Ornamenta. Tesori d'eleganza e d'identità in Ossola\" (genere non riconoscibile)",
   "Mentelocale – schede degli ultimi mesi: Villadossola suona Lucio Battisti (genere non riconoscibile)",
   "Mentelocale – schede degli ultimi mesi: I due gemelli veneziani (genere non riconoscibile)"
  ],
  "memoria_pagine": {
-  "rete": 48,
-  "memoria": 14,
+  "rete": 0,
+  "memoria": 61,
   "salvagente": 0
  },
  "link_ticketone": 0,
  "dai_cartelloni": 0,
  "scartate": [],
- "data": "2026-12-22T12:51",
+ "data": "2026-12-24T07:15",
  "eventi_totali": 23,
  "mostre_totali": 4
 }
