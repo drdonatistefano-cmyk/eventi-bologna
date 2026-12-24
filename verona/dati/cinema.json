@@ -13,28 +13,6 @@
    "mymovies": "https://www.mymovies.it/cinema/verona/5416/",
    "film": [
     {
-     "titolo": "Dune - Parte tre",
-     "orari": [
-      "15:30",
-      "18:30"
-     ],
-     "giorni": {
-      "2026-12-24": [
-       "15:30",
-       "18:30"
-      ]
-     },
-     "versione": "",
-     "genere": "Azione, Drammatico, Fantascienza",
-     "regia": "Denis Villeneuve",
-     "biglietti": "https://cinemafiume.it/cinema/cinema-fiume/",
-     "interpreti": "Timothée Chalamet, Zendaya, Jason Momoa e Florence Pugh",
-     "paese": "USA",
-     "durata": 150,
-     "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre"
-    },
-    {
      "titolo": "Salute!",
      "orari": [],
      "giorni": {
@@ -65,6 +43,28 @@
      "anno": 2026,
      "durata": 97,
      "interpreti": "Antonio Albanese, Marina Confalone e Leo Gullotta"
+    },
+    {
+     "titolo": "Dune - Parte tre",
+     "orari": [
+      "15:30",
+      "18:30"
+     ],
+     "giorni": {
+      "2026-12-24": [
+       "15:30",
+       "18:30"
+      ]
+     },
+     "versione": "",
+     "genere": "Azione, Drammatico, Fantascienza",
+     "regia": "Denis Villeneuve",
+     "biglietti": "https://cinemafiume.it/cinema/cinema-fiume/",
+     "interpreti": "Timothée Chalamet, Zendaya, Jason Momoa e Florence Pugh",
+     "paese": "USA",
+     "durata": 150,
+     "anno": 2026,
+     "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre"
     }
    ],
    "auto": true,
@@ -271,9 +271,6 @@
       "17:00"
      ],
      "giorni": {
-      "2026-12-24": [
-       "17:00"
-      ],
       "2026-12-25": [
        "16:00",
        "18:50",
@@ -288,6 +285,9 @@
        "15:00",
        "18:00",
        "20:50"
+      ],
+      "2026-12-24": [
+       "17:00"
       ]
      },
      "versione": "",
@@ -321,10 +321,6 @@
       "18:30"
      ],
      "giorni": {
-      "2026-12-24": [
-       "15:30",
-       "18:30"
-      ],
       "2026-12-25": [
        "15:30",
        "16:40",
@@ -343,6 +339,10 @@
        "16:40",
        "18:00",
        "21:00"
+      ],
+      "2026-12-24": [
+       "15:30",
+       "18:30"
       ]
      },
      "versione": "",
@@ -393,10 +393,6 @@
       "18:30"
      ],
      "giorni": {
-      "2026-12-24": [
-       "15:30",
-       "18:30"
-      ],
       "2026-12-25": [
        "21:30"
       ],
@@ -406,6 +402,10 @@
       "2026-12-27": [
        "10:45",
        "21:30"
+      ],
+      "2026-12-24": [
+       "15:30",
+       "18:30"
       ]
      },
      "versione": "",
@@ -417,26 +417,6 @@
      "anno": 2026,
      "paese": "USA",
      "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre"
-    },
-    {
-     "titolo": "I Swear",
-     "orari": [
-      "15:30"
-     ],
-     "giorni": {
-      "2026-12-24": [
-       "15:30"
-      ]
-     },
-     "versione": "",
-     "genere": "Drammatico",
-     "regia": "Kirk Jones",
-     "biglietti": "https://multisalarivoliverona.multisalarivoli.it/film/178955",
-     "interpreti": "Robert Aramayo, Maxine Peake, Shirley Henderson e Peter Mullan",
-     "paese": "Gran Bretagna",
-     "durata": 120,
-     "anno": 2025,
-     "scheda": "https://it.wikipedia.org/wiki/I_Swear_%28film%29"
     },
     {
      "titolo": "Jumanji: Open World",
@@ -467,6 +447,26 @@
      "paese": "Stati Uniti",
      "durata": 121,
      "anno": 2026
+    },
+    {
+     "titolo": "I Swear",
+     "orari": [
+      "15:30"
+     ],
+     "giorni": {
+      "2026-12-24": [
+       "15:30"
+      ]
+     },
+     "versione": "",
+     "genere": "Drammatico",
+     "regia": "Kirk Jones",
+     "biglietti": "https://multisalarivoliverona.multisalarivoli.it/film/178955",
+     "interpreti": "Robert Aramayo, Maxine Peake, Shirley Henderson e Peter Mullan",
+     "paese": "Gran Bretagna",
+     "durata": 120,
+     "anno": 2025,
+     "scheda": "https://it.wikipedia.org/wiki/I_Swear_%28film%29"
     },
     {
      "titolo": "L’Affaire Marie-Claire",
@@ -1966,6 +1966,7 @@
        "16:30",
        "17:30",
        "19:30",
+       "21:10",
        "22:30"
       ],
       "2026-12-27": [
@@ -1974,6 +1975,7 @@
        "16:30",
        "17:30",
        "19:30",
+       "21:10",
        "22:30",
        "23:45"
       ]
@@ -2275,10 +2277,10 @@
        "22:20"
       ]
      },
-     "versione": "Versione originale (solo ore 11:15, 14:40)",
+     "versione": "Versione originale (solo ore 11:15)",
      "genere": "Azione, Fantascienza",
      "regia": "Anthony Russo e Joe Russo",
-     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1023/HO00003467/53415",
+     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1023/HO00003467/53424",
      "interpreti": "Robert Downey Jr., Pedro Pascal, Chris Hemsworth e Vanessa Kirby",
      "paese": "USA",
      "durata": 150,
@@ -2357,7 +2359,7 @@
      "versione": "",
      "genere": "Azione, Drammatico, Fantascienza",
      "regia": "Denis Villeneuve",
-     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1023/HO00003598/53421",
+     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1023/HO00003598/53428",
      "interpreti": "Timothée Chalamet, Zendaya, Jason Momoa e Florence Pugh",
      "paese": "USA",
      "durata": 150,
@@ -2371,10 +2373,6 @@
       "14:20"
      ],
      "giorni": {
-      "2026-12-24": [
-       "11:30",
-       "14:20"
-      ],
       "2026-12-25": [
        "14:20"
       ],
@@ -2385,12 +2383,16 @@
       "2026-12-27": [
        "10:20",
        "14:45"
+      ],
+      "2026-12-24": [
+       "11:30",
+       "14:20"
       ]
      },
      "versione": "",
      "genere": "Fantasy, Commedia, Azione",
      "regia": "Fawn Veerasunthorn e Jason Hand",
-     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1023/HO00003604/53464",
+     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1023/HO00003604/53494",
      "scheda": "https://it.wikipedia.org/wiki/Hexe_-_Il_regno_delle_streghe",
      "paese": "Stati Uniti",
      "durata": 103,
@@ -2451,7 +2453,8 @@
       "18:05",
       "21:15",
       "22:15",
-      "23:45"
+      "23:45",
+      "23:50"
      ],
      "giorni": {
       "2026-12-24": [
@@ -2461,7 +2464,8 @@
        "18:05",
        "21:15",
        "22:15",
-       "23:45"
+       "23:45",
+       "23:50"
       ],
       "2026-12-25": [
        "11:20",
@@ -2484,7 +2488,7 @@
      "versione": "",
      "genere": "Drammatico",
      "regia": "Ferzan Ozpetek",
-     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1023/HO00003592/53417",
+     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1023/HO00003592/53429",
      "interpreti": "Vanessa Scalera, Sabrina Ferilli, Luca Argentero e Miguel Ángel Silvestre",
      "paese": "Italia",
      "durata": 136,

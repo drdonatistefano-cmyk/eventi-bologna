@@ -28,6 +28,10 @@
       "2026-12-26": [
        "15:00",
        "20:00"
+      ],
+      "2026-12-27": [
+       "15:00",
+       "20:00"
       ]
      },
      "versione": "",
@@ -50,6 +54,11 @@
        "21:30"
       ],
       "2026-12-26": [
+       "14:20",
+       "17:10",
+       "21:30"
+      ],
+      "2026-12-27": [
        "14:20",
        "17:10",
        "21:30"
@@ -79,6 +88,9 @@
       ],
       "2026-12-26": [
        "18:20"
+      ],
+      "2026-12-27": [
+       "18:20"
       ]
      },
      "versione": "",
@@ -99,6 +111,9 @@
        "17:45"
       ],
       "2026-12-26": [
+       "17:45"
+      ],
+      "2026-12-27": [
        "17:45"
       ]
      },
@@ -128,6 +143,10 @@
       "2026-12-26": [
        "14:40",
        "19:10"
+      ],
+      "2026-12-27": [
+       "14:40",
+       "19:10"
       ]
      },
      "versione": "",
@@ -148,6 +167,10 @@
        "21:00"
       ],
       "2026-12-26": [
+       "16:20",
+       "21:00"
+      ],
+      "2026-12-27": [
        "16:20",
        "21:00"
       ]
@@ -183,26 +206,6 @@
    "mymovies": "https://www.mymovies.it/cinema/vicenza/asiago/6349/",
    "film": [
     {
-     "titolo": "La Gabbianella e il Gatto",
-     "orari": [
-      "15:00"
-     ],
-     "giorni": {
-      "2026-12-24": [
-       "15:00"
-      ]
-     },
-     "versione": "",
-     "genere": "Animazione, Ragazzi",
-     "regia": "Enzo D'Alò",
-     "biglietti": "https://ticket.cinebot.it/lux/titolo/1450_la-gabbianella-e-il",
-     "interpreti": "Carlo Verdone, Antonio Albanese e Melba Ruffo",
-     "durata": 85,
-     "anno": 1998,
-     "scheda": "https://it.wikipedia.org/wiki/La_gabbianella_e_il_gatto",
-     "paese": "Italia"
-    },
-    {
      "titolo": "Succederà questa notte",
      "orari": [
       "19:00"
@@ -221,6 +224,26 @@
      "anno": 2026,
      "paese": "Italia",
      "scheda": "https://it.wikipedia.org/wiki/Succeder%C3%A0_questa_notte"
+    },
+    {
+     "titolo": "La Gabbianella e il Gatto",
+     "orari": [
+      "15:00"
+     ],
+     "giorni": {
+      "2026-12-24": [
+       "15:00"
+      ]
+     },
+     "versione": "",
+     "genere": "Animazione, Ragazzi",
+     "regia": "Enzo D'Alò",
+     "biglietti": "https://ticket.cinebot.it/lux/titolo/1450_la-gabbianella-e-il",
+     "interpreti": "Carlo Verdone, Antonio Albanese e Melba Ruffo",
+     "durata": 85,
+     "anno": 1998,
+     "scheda": "https://it.wikipedia.org/wiki/La_gabbianella_e_il_gatto",
+     "paese": "Italia"
     }
    ],
    "auto": true,
@@ -400,41 +423,21 @@
      "scheda": "https://it.wikipedia.org/wiki/Hexe_-_Il_regno_delle_streghe"
     },
     {
-     "titolo": "Hunger Games - L'alba sulla mietitura",
-     "orari": [
-      "15:10"
-     ],
-     "giorni": {
-      "2026-12-24": [
-       "15:10"
-      ]
-     },
-     "versione": "",
-     "genere": "Azione, Avventura, Fantastico",
-     "regia": "Francis Lawrence",
-     "biglietti": "https://metropolis.18tickets.it/film/100424",
-     "interpreti": "Joseph Zada, Mckenna Grace e Ralph Fiennes",
-     "durata": 158,
-     "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Hunger_Games_-_L%27alba_sulla_mietitura",
-     "paese": "USA"
-    },
-    {
      "titolo": "Il gatto col cappello",
      "orari": [
       "15:30",
       "18:15"
      ],
      "giorni": {
-      "2026-12-24": [
-       "15:30",
-       "18:15"
-      ],
       "2026-12-26": [
        "14:30"
       ],
       "2026-12-27": [
        "14:30"
+      ],
+      "2026-12-24": [
+       "15:30",
+       "18:15"
       ]
      },
      "versione": "",
@@ -578,6 +581,26 @@
      "paese": "USA",
      "durata": 116,
      "scheda": "https://it.wikipedia.org/wiki/Scrooge_e_gli_spiriti_del_Natale"
+    },
+    {
+     "titolo": "Hunger Games - L'alba sulla mietitura",
+     "orari": [
+      "15:10"
+     ],
+     "giorni": {
+      "2026-12-24": [
+       "15:10"
+      ]
+     },
+     "versione": "",
+     "genere": "Azione, Avventura, Fantastico",
+     "regia": "Francis Lawrence",
+     "biglietti": "https://metropolis.18tickets.it/film/100424",
+     "interpreti": "Joseph Zada, Mckenna Grace e Ralph Fiennes",
+     "durata": 158,
+     "anno": 2026,
+     "scheda": "https://it.wikipedia.org/wiki/Hunger_Games_-_L%27alba_sulla_mietitura",
+     "paese": "USA"
     }
    ],
    "auto": true,
@@ -1031,8 +1054,11 @@
      "orari": [],
      "giorni": {
       "2026-12-25": [
+       "16:00",
        "16:40",
+       "18:00",
        "18:40",
+       "20:00",
        "22:40"
       ],
       "2026-12-26": [
@@ -1099,9 +1125,6 @@
       "15:15"
      ],
      "giorni": {
-      "2026-12-24": [
-       "15:15"
-      ],
       "2026-12-25": [
        "16:15"
       ],
@@ -1110,6 +1133,9 @@
       ],
       "2026-12-27": [
        "14:35"
+      ],
+      "2026-12-24": [
+       "15:15"
       ]
      },
      "versione": "",
@@ -1224,14 +1250,14 @@
       "15:30"
      ],
      "giorni": {
-      "2026-12-24": [
-       "15:30"
-      ],
       "2026-12-26": [
        "15:15"
       ],
       "2026-12-27": [
        "15:15"
+      ],
+      "2026-12-24": [
+       "15:30"
       ]
      },
      "versione": "",
@@ -1243,26 +1269,6 @@
      "paese": "USA",
      "durata": 116,
      "scheda": "https://it.wikipedia.org/wiki/Scrooge_e_gli_spiriti_del_Natale"
-    },
-    {
-     "titolo": "Se domani non torno",
-     "orari": [
-      "18:00"
-     ],
-     "giorni": {
-      "2026-12-24": [
-       "18:00"
-      ]
-     },
-     "versione": "",
-     "genere": "Drammatico",
-     "regia": "Paola Randi",
-     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/VI/5371",
-     "interpreti": "Filippo Timi, Tecla Bossi e Tommaso Allione",
-     "anno": 2027,
-     "scheda": "https://it.wikipedia.org/wiki/Se_domani_non_torno",
-     "paese": "Italia",
-     "durata": 107
     },
     {
      "titolo": "Succederà questa notte",
@@ -1283,6 +1289,26 @@
      "anno": 2026,
      "paese": "Italia",
      "scheda": "https://it.wikipedia.org/wiki/Succeder%C3%A0_questa_notte"
+    },
+    {
+     "titolo": "Se domani non torno",
+     "orari": [
+      "18:00"
+     ],
+     "giorni": {
+      "2026-12-24": [
+       "18:00"
+      ]
+     },
+     "versione": "",
+     "genere": "Drammatico",
+     "regia": "Paola Randi",
+     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/VI/5371",
+     "interpreti": "Filippo Timi, Tecla Bossi e Tommaso Allione",
+     "anno": 2027,
+     "scheda": "https://it.wikipedia.org/wiki/Se_domani_non_torno",
+     "paese": "Italia",
+     "durata": 107
     }
    ],
    "auto": true,
@@ -1690,7 +1716,7 @@
      "versione": "Versione originale (solo ore 11:00, 11:10, 18:20)",
      "genere": "Azione, Fantascienza",
      "regia": "Anthony Russo e Joe Russo",
-     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1022/HO00003467/65187",
+     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1022/HO00003467/65203",
      "interpreti": "Robert Downey Jr., Pedro Pascal, Chris Hemsworth e Vanessa Kirby",
      "paese": "USA",
      "durata": 150,
@@ -1786,7 +1812,7 @@
      "versione": "",
      "genere": "Azione, Drammatico, Fantascienza",
      "regia": "Denis Villeneuve",
-     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1022/HO00003598/65207",
+     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1022/HO00003598/65190",
      "interpreti": "Timothée Chalamet, Zendaya, Jason Momoa e Florence Pugh",
      "paese": "USA",
      "durata": 150,
@@ -1925,7 +1951,7 @@
      "versione": "",
      "genere": "Drammatico",
      "regia": "Ferzan Ozpetek",
-     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1022/HO00003592/65192",
+     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1022/HO00003592/65191",
      "interpreti": "Vanessa Scalera, Sabrina Ferilli, Luca Argentero e Miguel Ángel Silvestre",
      "paese": "Italia",
      "durata": 136,
@@ -2001,7 +2027,7 @@
      "versione": "",
      "genere": "Drammatico",
      "regia": "Nanni Moretti",
-     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1022/HO00003495/65195",
+     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1022/HO00003495/65234",
      "interpreti": "Louis Garrel, Jasmine Trinca, Hippolyte Girardot e Angela Finocchiaro",
      "paese": "Italia",
      "durata": 103,
@@ -2028,26 +2054,6 @@
    "fonte": "https://movieplayer.it/cinema/odeon_1616/",
    "mymovies": "https://www.mymovies.it/cinema/vicenza/6217/",
    "film": [
-    {
-     "titolo": "Behemoth! - Una vita. Da ricomporre.",
-     "orari": [
-      "15:30"
-     ],
-     "giorni": {
-      "2026-12-24": [
-       "15:30"
-      ]
-     },
-     "versione": "Versione originale",
-     "genere": "Drammatico",
-     "regia": "Tony Gilroy",
-     "biglietti": "https://odeonvicenza.18tickets.it/film/178889",
-     "interpreti": "Olivia Wilde, Pedro Pascal e Matthew Lillard",
-     "durata": 124,
-     "anno": 2026,
-     "paese": "USA",
-     "scheda": "https://it.wikipedia.org/wiki/Behemoth%21_Una_vita._Da_ricomporre."
-    },
     {
      "titolo": "Dune - Parte tre",
      "orari": [],
@@ -2078,9 +2084,6 @@
       "15:45"
      ],
      "giorni": {
-      "2026-12-24": [
-       "15:45"
-      ],
       "2026-12-25": [
        "16:30",
        "18:15",
@@ -2095,6 +2098,9 @@
        "16:00",
        "18:30",
        "20:30"
+      ],
+      "2026-12-24": [
+       "15:45"
       ]
      },
      "versione": "",
@@ -2105,6 +2111,58 @@
      "anno": 2026,
      "paese": "Italia",
      "durata": 136
+    },
+    {
+     "titolo": "Succederà questa notte",
+     "orari": [
+      "18:15"
+     ],
+     "giorni": {
+      "2026-12-25": [
+       "16:15",
+       "19:00"
+      ],
+      "2026-12-26": [
+       "16:15",
+       "18:15"
+      ],
+      "2026-12-27": [
+       "16:15",
+       "18:15"
+      ],
+      "2026-12-24": [
+       "18:15"
+      ]
+     },
+     "versione": "",
+     "genere": "Drammatico",
+     "regia": "Nanni Moretti",
+     "biglietti": "https://odeonvicenza.18tickets.it/film/167867",
+     "interpreti": "Louis Garrel, Jasmine Trinca e Angela Finocchiaro",
+     "durata": 103,
+     "anno": 2026,
+     "paese": "Italia",
+     "scheda": "https://it.wikipedia.org/wiki/Succeder%C3%A0_questa_notte"
+    },
+    {
+     "titolo": "Behemoth! - Una vita. Da ricomporre.",
+     "orari": [
+      "15:30"
+     ],
+     "giorni": {
+      "2026-12-24": [
+       "15:30"
+      ]
+     },
+     "versione": "Versione originale",
+     "genere": "Drammatico",
+     "regia": "Tony Gilroy",
+     "biglietti": "https://odeonvicenza.18tickets.it/film/178889",
+     "interpreti": "Olivia Wilde, Pedro Pascal e Matthew Lillard",
+     "durata": 124,
+     "anno": 2026,
+     "paese": "USA",
+     "scheda": "https://it.wikipedia.org/wiki/Behemoth%21_Una_vita._Da_ricomporre."
     },
     {
      "titolo": "Scrooge e gli spiriti del Natale",
@@ -2125,38 +2183,6 @@
      "paese": "USA",
      "durata": 116,
      "scheda": "https://it.wikipedia.org/wiki/Scrooge_e_gli_spiriti_del_Natale"
-    },
-    {
-     "titolo": "Succederà questa notte",
-     "orari": [
-      "18:15"
-     ],
-     "giorni": {
-      "2026-12-24": [
-       "18:15"
-      ],
-      "2026-12-25": [
-       "16:15",
-       "19:00"
-      ],
-      "2026-12-26": [
-       "16:15",
-       "18:15"
-      ],
-      "2026-12-27": [
-       "16:15",
-       "18:15"
-      ]
-     },
-     "versione": "",
-     "genere": "Drammatico",
-     "regia": "Nanni Moretti",
-     "biglietti": "https://odeonvicenza.18tickets.it/film/167867",
-     "interpreti": "Louis Garrel, Jasmine Trinca e Angela Finocchiaro",
-     "durata": 103,
-     "anno": 2026,
-     "paese": "Italia",
-     "scheda": "https://it.wikipedia.org/wiki/Succeder%C3%A0_questa_notte"
     }
    ],
    "auto": true,
@@ -2268,10 +2294,6 @@
       "18:15"
      ],
      "giorni": {
-      "2026-12-24": [
-       "15:00",
-       "18:15"
-      ],
       "2026-12-25": [
        "14:00",
        "17:10",
@@ -2287,6 +2309,10 @@
        "15:00",
        "18:15",
        "21:30"
+      ],
+      "2026-12-24": [
+       "15:00",
+       "18:15"
       ]
      },
      "versione": "Versione originale (solo ore 21:30)",
@@ -2338,10 +2364,6 @@
       "18:00"
      ],
      "giorni": {
-      "2026-12-24": [
-       "15:00",
-       "18:00"
-      ],
       "2026-12-25": [
        "14:00",
        "16:45",
@@ -2357,6 +2379,10 @@
        "15:00",
        "18:15",
        "21:30"
+      ],
+      "2026-12-24": [
+       "15:00",
+       "18:00"
       ]
      },
      "versione": "",
@@ -2368,28 +2394,6 @@
      "anno": 2026,
      "paese": "USA",
      "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre"
-    },
-    {
-     "titolo": "E.T. l'extra-terrestre",
-     "orari": [
-      "15:00",
-      "17:15"
-     ],
-     "giorni": {
-      "2026-12-24": [
-       "15:00",
-       "17:15"
-      ]
-     },
-     "versione": "Versione originale (solo ore 15:00)",
-     "genere": "Fantastico",
-     "regia": "Steven Spielberg",
-     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/VI/6262",
-     "interpreti": "Henry Thomas, Drew Barrymore, Robert MacNaughton e Peter Coyote",
-     "durata": 115,
-     "anno": 1982,
-     "paese": "USA",
-     "scheda": "https://it.wikipedia.org/wiki/E.T._l%27extra-terrestre"
     },
     {
      "titolo": "Jumanji: Open World",
@@ -2425,10 +2429,6 @@
       "18:00"
      ],
      "giorni": {
-      "2026-12-24": [
-       "15:30",
-       "18:00"
-      ],
       "2026-12-25": [
        "14:30",
        "18:00",
@@ -2442,6 +2442,10 @@
        "15:00",
        "19:00",
        "21:30"
+      ],
+      "2026-12-24": [
+       "15:30",
+       "18:00"
       ]
      },
      "versione": "",
@@ -2451,29 +2455,6 @@
      "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero",
      "durata": 90,
      "anno": 2026,
-     "paese": "Italia"
-    },
-    {
-     "titolo": "Nuovo Cinema Paradiso - Director's Cut",
-     "orari": [
-      "14:30",
-      "14:35",
-      "17:45"
-     ],
-     "giorni": {
-      "2026-12-24": [
-       "14:30",
-       "14:35",
-       "17:45"
-      ]
-     },
-     "versione": "",
-     "genere": "Commedia",
-     "regia": "Giuseppe Tornatore",
-     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/VI/6262",
-     "interpreti": "Philippe Noiret, Salvatore Cascio, Marco Leonardi e Jacques Perrin",
-     "durata": 157,
-     "anno": 1988,
      "paese": "Italia"
     },
     {
@@ -2506,6 +2487,51 @@
      "durata": 97,
      "anno": 2026,
      "scheda": "https://it.wikipedia.org/wiki/Salute%21_%28film%29",
+     "paese": "Italia"
+    },
+    {
+     "titolo": "E.T. l'extra-terrestre",
+     "orari": [
+      "15:00",
+      "17:15"
+     ],
+     "giorni": {
+      "2026-12-24": [
+       "15:00",
+       "17:15"
+      ]
+     },
+     "versione": "Versione originale (solo ore 15:00)",
+     "genere": "Fantastico",
+     "regia": "Steven Spielberg",
+     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/VI/6262",
+     "interpreti": "Henry Thomas, Drew Barrymore, Robert MacNaughton e Peter Coyote",
+     "durata": 115,
+     "anno": 1982,
+     "paese": "USA",
+     "scheda": "https://it.wikipedia.org/wiki/E.T._l%27extra-terrestre"
+    },
+    {
+     "titolo": "Nuovo Cinema Paradiso - Director's Cut",
+     "orari": [
+      "14:30",
+      "14:35",
+      "17:45"
+     ],
+     "giorni": {
+      "2026-12-24": [
+       "14:30",
+       "14:35",
+       "17:45"
+      ]
+     },
+     "versione": "",
+     "genere": "Commedia",
+     "regia": "Giuseppe Tornatore",
+     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/VI/6262",
+     "interpreti": "Philippe Noiret, Salvatore Cascio, Marco Leonardi e Jacques Perrin",
+     "durata": 157,
+     "anno": 1988,
      "paese": "Italia"
     }
    ],
@@ -2623,7 +2649,7 @@
        "21:20"
       ]
      },
-     "versione": "Versione originale (solo ore 10:50, 18:30)",
+     "versione": "Versione originale (solo ore 10:50)",
      "genere": "Azione, Fantascienza",
      "regia": "Anthony Russo e Joe Russo",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/VI/5533",
@@ -2715,9 +2741,6 @@
       "16:40"
      ],
      "giorni": {
-      "2026-12-24": [
-       "16:40"
-      ],
       "2026-12-25": [
        "13:40",
        "14:20"
@@ -2729,6 +2752,9 @@
       "2026-12-27": [
        "13:40",
        "14:20"
+      ],
+      "2026-12-24": [
+       "16:40"
       ]
      },
      "versione": "",
@@ -2870,20 +2896,56 @@
      "orari": [
       "15:30"
      ],
+     "versione": "",
+     "genere": "Animazione, Ragazzi, Commedia, Avventura, Fantastico",
+     "regia": "Alessandro Carloni e Erica Rivinoja",
+     "interpreti": "Quinta Brunson, Matt Berry e Bill Hader",
+     "durata": 107,
+     "anno": 2026,
      "giorni": {
       "2026-12-24": [
        "15:30"
       ]
      },
-     "versione": "",
-     "genere": "Animazione, Ragazzi, Commedia, Avventura, Fantastico",
-     "regia": "Alessandro Carloni e Erica Rivinoja",
-     "biglietti": "https://ticket.cinebot.it/lux/titolo/1425_il-gatto-col-cappell",
-     "interpreti": "Quinta Brunson, Matt Berry e Bill Hader",
-     "anno": 2026,
      "scheda": "https://it.wikipedia.org/wiki/Il_gatto_col_cappello_%28film%29",
-     "paese": "Stati Uniti",
-     "durata": 107
+     "paese": "Stati Uniti"
+    },
+    {
+     "titolo": "Nella gioia e nel dolore",
+     "orari": [
+      "17:30"
+     ],
+     "versione": "",
+     "genere": "Drammatico",
+     "regia": "Ferzan Ozpetek",
+     "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero",
+     "durata": 136,
+     "anno": 2026,
+     "giorni": {
+      "2026-12-24": [
+       "17:30"
+      ]
+     },
+     "paese": "Italia"
+    },
+    {
+     "titolo": "Scrooge e gli spiriti del Natale",
+     "orari": [
+      "21:15"
+     ],
+     "versione": "",
+     "genere": "Drammatico, Fantasy",
+     "regia": "Ti West",
+     "interpreti": "Johnny Depp, Sam Claflin e Daisy Ridley",
+     "durata": 116,
+     "anno": 2026,
+     "giorni": {
+      "2026-12-24": [
+       "21:15"
+      ]
+     },
+     "paese": "USA",
+     "scheda": "https://it.wikipedia.org/wiki/Scrooge_e_gli_spiriti_del_Natale"
     }
    ],
    "auto": true,
@@ -2975,22 +3037,26 @@
    "cinemap": "https://www.cinemap.it/dueville/cinema/busnelli-dueville",
    "film": [
     {
-     "titolo": "Hexe: Il regno delle streghe",
+     "titolo": "Hexe - Il regno delle streghe",
      "orari": [
       "17:00"
      ],
-     "versione": "",
-     "genere": "Animazione",
-     "regia": "Jason Hand e Josie Trinidad",
-     "interpreti": "Hailee Steinfeld e Rashida Jones",
-     "durata": 103,
-     "anno": 2026,
      "giorni": {
+      "2026-12-26": [
+       "15:00"
+      ],
       "2026-12-24": [
        "17:00"
       ]
      },
+     "versione": "",
+     "genere": "Animazione",
+     "regia": "Jason Hand e Josie Trinidad",
+     "biglietti": "https://www.2tickets.it/biglietto/Acquisto/Checkout/22983/2207?settore=C",
+     "interpreti": "Hailee Steinfeld e Rashida Jones",
+     "anno": 2026,
      "paese": "USA",
+     "durata": 103,
      "scheda": "https://it.wikipedia.org/wiki/Hexe_-_Il_regno_delle_streghe"
     }
    ],

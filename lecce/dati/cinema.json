@@ -19,10 +19,6 @@
       "18:15"
      ],
      "giorni": {
-      "2026-12-24": [
-       "17:00",
-       "18:15"
-      ],
       "2026-12-25": [
        "18:15",
        "21:00"
@@ -34,6 +30,10 @@
       "2026-12-27": [
        "18:15",
        "21:00"
+      ],
+      "2026-12-24": [
+       "17:00",
+       "18:15"
       ]
      },
      "versione": "",
@@ -468,6 +468,29 @@
    "mymovies": "https://www.mymovies.it/cinema/lecce/tricase/5772/",
    "film": [
     {
+     "titolo": "Nella gioia e nel dolore",
+     "orari": [
+      "16:30",
+      "19:00",
+      "21:30"
+     ],
+     "giorni": {
+      "2026-12-24": [
+       "16:30",
+       "19:00",
+       "21:30"
+      ]
+     },
+     "versione": "",
+     "genere": "Drammatico",
+     "regia": "Ferzan Ozpetek",
+     "biglietti": "https://www.cinematricase.it/spettacoli/in-programmazione",
+     "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero",
+     "anno": 2026,
+     "paese": "Italia",
+     "durata": 136
+    },
+    {
      "titolo": "Avengers: Doomsday",
      "orari": [
       "17:00",
@@ -510,29 +533,6 @@
      "durata": 150,
      "anno": 2026,
      "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre"
-    },
-    {
-     "titolo": "Nella gioia e nel dolore",
-     "orari": [
-      "16:30",
-      "19:00",
-      "21:30"
-     ],
-     "giorni": {
-      "2026-12-24": [
-       "16:30",
-       "19:00",
-       "21:30"
-      ]
-     },
-     "versione": "",
-     "genere": "Drammatico",
-     "regia": "Ferzan Ozpetek",
-     "biglietti": "https://www.cinematricase.it/spettacoli/in-programmazione",
-     "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero",
-     "anno": 2026,
-     "paese": "Italia",
-     "durata": 136
     },
     {
      "titolo": "Succederà questa notte",
@@ -590,6 +590,10 @@
       "18:30"
      ],
      "giorni": {
+      "2026-12-25": [
+       "18:30",
+       "21:15"
+      ],
       "2026-12-24": [
        "18:30"
       ]
@@ -632,6 +636,9 @@
       "16:30"
      ],
      "giorni": {
+      "2026-12-25": [
+       "16:00"
+      ],
       "2026-12-24": [
        "16:30"
       ]
@@ -734,6 +741,9 @@
       "18:30"
      ],
      "giorni": {
+      "2026-12-25": [
+       "19:00"
+      ],
       "2026-12-24": [
        "16:30",
        "18:30"
@@ -1089,9 +1099,6 @@
       "17:15"
      ],
      "giorni": {
-      "2026-12-24": [
-       "17:15"
-      ],
       "2026-12-25": [
        "16:00",
        "18:00",
@@ -1106,6 +1113,9 @@
        "16:00",
        "18:00",
        "21:00"
+      ],
+      "2026-12-24": [
+       "17:15"
       ]
      },
      "versione": "",
@@ -1154,9 +1164,6 @@
       "17:10"
      ],
      "giorni": {
-      "2026-12-24": [
-       "17:10"
-      ],
       "2026-12-25": [
        "21:15"
       ],
@@ -1165,6 +1172,9 @@
       ],
       "2026-12-27": [
        "21:15"
+      ],
+      "2026-12-24": [
+       "17:10"
       ]
      },
      "versione": "",
@@ -1205,34 +1215,11 @@
      "paese": "Stati Uniti"
     },
     {
-     "titolo": "La notte delle fragole",
-     "orari": [
-      "17:00"
-     ],
-     "giorni": {
-      "2026-12-24": [
-       "17:00"
-      ]
-     },
-     "versione": "",
-     "genere": "Commedia",
-     "regia": "Alessandro Genovesi",
-     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/LE/5624",
-     "interpreti": "Valentino Picone, Salvo Ficarra, Anna Foglietta e Vittoria Puccini",
-     "paese": "Italia",
-     "durata": 92,
-     "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/La_notte_delle_fragole"
-    },
-    {
      "titolo": "Nella gioia e nel dolore",
      "orari": [
       "16:00"
      ],
      "giorni": {
-      "2026-12-24": [
-       "16:00"
-      ],
       "2026-12-25": [
        "16:00",
        "18:45",
@@ -1247,6 +1234,9 @@
        "16:00",
        "18:45",
        "21:30"
+      ],
+      "2026-12-24": [
+       "16:00"
       ]
      },
      "versione": "",
@@ -1287,6 +1277,26 @@
      "scheda": "https://it.wikipedia.org/wiki/Salute%21_%28film%29",
      "paese": "Italia",
      "durata": 97
+    },
+    {
+     "titolo": "La notte delle fragole",
+     "orari": [
+      "17:00"
+     ],
+     "giorni": {
+      "2026-12-24": [
+       "17:00"
+      ]
+     },
+     "versione": "",
+     "genere": "Commedia",
+     "regia": "Alessandro Genovesi",
+     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/LE/5624",
+     "interpreti": "Valentino Picone, Salvo Ficarra, Anna Foglietta e Vittoria Puccini",
+     "paese": "Italia",
+     "durata": 92,
+     "anno": 2026,
+     "scheda": "https://it.wikipedia.org/wiki/La_notte_delle_fragole"
     },
     {
      "titolo": "Succederà questa notte",
@@ -1391,7 +1401,7 @@
      "versione": "Versione originale (solo ore 10:45, 11:00, 17:50)",
      "genere": "Azione, Fantascienza",
      "regia": "Joe Russo e Anthony Russo",
-     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1001/HO00003467/58525",
+     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1001/HO00003467/58524",
      "interpreti": "Chris Hemsworth",
      "durata": 150,
      "anno": 2026,
@@ -1494,7 +1504,7 @@
      "versione": "",
      "genere": "Azione, Drammatico, Fantascienza",
      "regia": "Denis Villeneuve",
-     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1001/HO00003598/58513",
+     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1001/HO00003598/58512",
      "interpreti": "Timothée Chalamet e Zendaya",
      "durata": 150,
      "anno": 2026,
@@ -1610,7 +1620,7 @@
      "versione": "",
      "genere": "Commedia",
      "regia": "Alessandro Genovesi",
-     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1001/HO00003833/58502",
+     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1001/HO00003833/58514",
      "interpreti": "Valentino Picone, Salvo Ficarra, Anna Foglietta e Vittoria Puccini",
      "durata": 92,
      "anno": 2026,
@@ -1626,12 +1636,6 @@
       "17:20"
      ],
      "giorni": {
-      "2026-12-24": [
-       "11:00",
-       "14:10",
-       "15:20",
-       "17:20"
-      ],
       "2026-12-25": [
        "12:15",
        "15:25",
@@ -1649,12 +1653,18 @@
        "15:30",
        "17:40",
        "20:50"
+      ],
+      "2026-12-24": [
+       "11:00",
+       "14:10",
+       "15:20",
+       "17:20"
       ]
      },
      "versione": "",
      "genere": "Drammatico",
      "regia": "Ferzan Ozpetek",
-     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1001/HO00003592/58718",
+     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1001/HO00003592/58567",
      "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero",
      "durata": 90,
      "anno": 2026,
@@ -1731,7 +1741,7 @@
      "versione": "",
      "genere": "Drammatico",
      "regia": "Nanni Moretti",
-     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1001/HO00003495/58506",
+     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1001/HO00003495/58555",
      "interpreti": "Louis Garrel, Jasmine Trinca, Hippolyte Girardot e Angela Finocchiaro",
      "durata": 103,
      "anno": 2026,
