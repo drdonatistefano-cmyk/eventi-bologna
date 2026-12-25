@@ -146,11 +146,14 @@ _TESTA = re.compile(rf"^\s*(?:{_DATA}|{_ORA}|\d{{4}}|[–\-:,+&]|ore\b|(?:sala|m
 _MAIU = re.compile(r"^\s*(?:[A-ZÀ-Ü0-9][A-ZÀ-Ü0-9'’&.®!\-]*\s+)+[A-ZÀ-Ü0-9][A-ZÀ-Ü0-9'’&.®!\-]+(?=\s|$)\s*")    # «MACY GRAY», non «I»
 
 
+CASSA = re.compile(r"(?i)(la )?(biglietteria|segreteria|cassa)\b.{0,60}\b(orari|apert|funzione|chius)")
+
+
 def pulisci_descrizione(t, titolo="", luogo=""):
     """Solo per le descrizioni sporche: toglie menu, contatti, intestazioni (titolo in maiuscolo, date, ore, sala) e taglia
     alla fine di una frase. Una descrizione pulita torna com'è; se non resta una frase vera torna ""."""
     t = _pulito(t)
-    if re.match(r"(?i)(la )?(biglietteria|segreteria|cassa)\b.{0,60}\b(orari|apert|funzione|chius)", t): return ""   # 25/12/2026: 21 schede dell'Abeliano di Bari con gli orari della cassa
+    if CASSA.match(t): return ""   # 25/12/2026: 21 schede dell'Abeliano di Bari con gli orari della cassa
     if not sporca(t):
         return t
     if len(_MENU.findall(t)) >= 2:
@@ -712,4 +715,16 @@ def cosedicasa_link(h):
     for l in re.findall(r'href="?(https://www\.cosedicasa\.com/mostre/(?!(?:provincia|regione|mese)\b)[a-z0-9][a-z0-9-]+)/?(?=["\s>?#])', h or ""):
         if l not in out: out.append(l)
     return out
+
+
+def comune_di_un_luogo_noto(luogo, eventi, comuni):
+    """Il comune di un luogo dalle altre schede della provincia («Teatro G. Rossini» come «Teatro Rossini», Pesaro) o "" se
+    non si sa o se le schede dicono due comuni diversi."""
+    import unicodedata
+    def parole(s):
+        s = "".join(c for c in unicodedata.normalize("NFD", (s or "").lower()) if not unicodedata.combining(c))
+        return {w for w in re.sub(r"[^a-z0-9]+", " ", s).split() if len(w) > 3} - {"teatro", "comunale", "auditorium", "cinema", "sala", "piazza", "chiesa", "palazzo", "museo", "centro", "della", "delle", "degli"}
+    p = parole(luogo)
+    trovati = {e["citta"] for e in eventi if e.get("citta") in comuni and p and parole(e.get("luogo")) and (p <= parole(e["luogo"]) or parole(e["luogo"]) <= p)}
+    return trovati.pop() if len(trovati) == 1 else ""
 

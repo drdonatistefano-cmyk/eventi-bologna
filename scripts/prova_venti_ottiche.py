@@ -54,6 +54,9 @@ assert RA.ora_dal_testo("In scena sabato alle ore 21, ingresso libero") == "21:0
 assert RA.ora_dal_testo("Apertura porte ore 20, inizio ore 21") == "" and RA.ora_dal_testo("ore 17 e ore 21") == "" and RA.ora_dal_testo("dalle ore 10") == ""
 assert RA.pulisci_descrizione("La biglietteria del Teatro Abeliano è in funzione nei seguenti orari: dal martedì") == ""
 
+import descrizioni_gemelle as DG  # noqa: E402
+assert not DG.buona({"artista": "Penelope", "descrizione": "La biglietteria del Teatro Abeliano è in funzione nei seguenti orari: dal martedì al venerdì dalle 18."}), "non si ricopia da un'altra pagina"
+
 # 3. voci che non sono eventi (e quelle simili che lo sono)
 for t in ("Parcheggio Ufficiale", "Parcheggio AC/DC Imola", "Carnet free", "Abbonamento 6 spettacoli", "Biglietti Stagione 26/27", "Documenti allegati", "Capodanno Chiuso", "Visite Guidate",
           "Orchestra i Pomeriggi Musicali - Abbonamenti 2026/2027", "Alguer Summer Festival - Parcheggio Anfiteatro Ivan Graziani"): assert RA.tipo_non_spettacolo(t) == "altro", t
@@ -81,6 +84,12 @@ assert "giastato" not in per
 assert "annullato" not in per and "nonsua" not in per and "altrafonte" in per and "elenco" in per and "sparito" in per
 assert per["periodo"]["fino"] == D(30), "un periodo già noto non si accorcia se la pagina dà un giorno solo"
 assert [x["data"] for x in ev if x["artista"] == "replica"] == [D(17), D(18)], "più repliche della stessa pagina non si toccano"
+
+# 4 bis. il comune di un luogo dalle altre schede (Pesaro e Urbino: tre schede senza comune fermavano tutta la provincia)
+_ev = [{"luogo": "Teatro Rossini", "citta": "Pesaro"}, {"luogo": "Teatro Comunale", "citta": "Cagli"}, {"luogo": "Teatro della Fortuna", "citta": "Fano"}, {"luogo": "Sala della Fortuna", "citta": "Pesaro"}]
+_co = {"Pesaro", "Cagli", "Fano", "Urbino"}
+assert RA.comune_di_un_luogo_noto("Teatro G. Rossini", _ev, _co) == "Pesaro" and RA.comune_di_un_luogo_noto("Teatro Comunale", _ev, _co) == ""
+assert RA.comune_di_un_luogo_noto("Teatro Fortuna", _ev, _co) == "" and RA.comune_di_un_luogo_noto("Teatro Ignoto", _ev, _co) == ""
 
 # 5. il sito di un teatro non è la fonte di un museo, di uno studio o di un anfiteatro (Casa-Museo Rossini ← teatrorossini.it)
 L = json.load(open(os.path.join(R, "dati", "locali_sito.json"), encoding="utf-8")); storti = []

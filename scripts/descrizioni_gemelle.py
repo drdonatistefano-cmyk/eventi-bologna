@@ -38,7 +38,8 @@ def _carica(p):
 
 def buona(e):
     d = (e.get("descrizione") or "").strip()
-    return bool(d) and not SV.vuota("Spettacoli", e) and not NOMINA_SALA.search(d) and not DEBOLE.match(d) and not CICLO.search(d)
+    import regole_auto as RA   # 25/12/2026: gli orari della cassa tornavano copiati dall'elenco di tutta Italia
+    return bool(d) and not RA.CASSA.match(d) and not SV.vuota("Spettacoli", e) and not NOMINA_SALA.search(d) and not DEBOLE.match(d) and not CICLO.search(d)
 
 
 def libreria(altri=None):

@@ -1107,6 +1107,21 @@ try:
     if any(_spostate.values()): R["non_spettacoli"] = _spostate
 except Exception as ex: R["errori"].append(f"tipo_non_spettacolo: {type(ex).__name__}: {ex}")
 
+# 25/12/2026: la provincia col nome che non è un comune (Pesaro e Urbino, Monza e Brianza, Massa-Carrara…): se la fonte non
+# scrive il comune, tre schede del Teatro Rossini di Pesaro fermavano TUTTA la provincia. Il comune si prende dalle altre
+# schede dello stesso luogo; se non si sa, la scheda nuova si lascia fuori e si scrive.
+try:
+    import locali_sito as _LSc
+    _com = set(_LSc.comuni_di(CITTA))
+    if CFG["nome"] not in _com:
+        _tieni = []
+        for e in ev:
+            if e.get("citta") in _com or e.get("citta") != CFG["nome"]: _tieni.append(e); continue
+            c = RA.comune_di_un_luogo_noto(e["luogo"], ev, _com)
+            if c: e["citta"] = c; _tieni.append(e); R.setdefault("comune_trovato", []).append(f"{e['luogo']} → {c}")
+            else: R.setdefault("senza_comune", []).append(f"{e['data']} {e['artista'][:60]} – {e['luogo']}")
+        ev[:] = _tieni
+except Exception as ex: R["errori"].append(f"comune dal luogo: {type(ex).__name__}: {ex}")
 _nm = [m for m in mo if RA.non_mostra(m.get("titolo"))]
 if _nm:
     mo[:] = [m for m in mo if m not in _nm]; R["non_mostre"] = [f"{m['inizio']} {m['titolo'][:80]}" for m in _nm]
