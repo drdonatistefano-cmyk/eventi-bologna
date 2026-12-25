@@ -29,7 +29,7 @@
    "esito": "1 schede, 1 con dati"
   },
   "cosedicasa": {
-   "schede": 4,
+   "schede": 3,
    "lette": 3,
    "aggiunti": 0
   },
@@ -41,7 +41,7 @@
   },
   "mic": {
    "regione": "regione-friuli-venezia-giulia",
-   "risultati": 0,
+   "risultati": 2,
    "schede della provincia": 0,
    "aggiunti": 0
   },
@@ -57,7 +57,7 @@
   },
   "siti dei locali": {
    "Il Tacco di Bacco – concerti": {
-    "sul_sito": 5,
+    "sul_sito": 6,
     "in_guida": 0,
     "aggiunti": 0,
     "esito": "ok",
@@ -89,23 +89,27 @@
     "in_guida": 13,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 8
+    "secondi": 7
    },
    "ERT FVG – calendario": {
     "sul_sito": 32,
     "in_guida": 0,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 16
+    "secondi": 7
+   },
+   "Oooh.events – biglietteria": {
+    "sul_sito": 0,
+    "in_guida": 0,
+    "aggiunti": 0,
+    "esito": "ok",
+    "secondi": 0
    }
   }
  },
- "errori": [
-  "https://www.cosedicasa.com/mostre/provincia/pordenone/mese/dicembre-2026: HTTP Error 404: Not Found",
-  "https://www.cosedicasa.com/mostre/provincia/pordenone/mese/gennaio-2027: HTTP Error 404: Not Found",
-  "https://www.cosedicasa.com/mostre/regione: HTTP Error 404: Not Found"
- ],
+ "errori": [],
  "non_spettacoli": [
+  "Il Tacco di Bacco – concerti: Un ponte tra Anima e Mondo con Enrico Bronzi e Filippo Maria Bressan (genere non riconoscibile)",
   "Il Tacco di Bacco – concerti: C'era una volta...Disney (genere non riconoscibile)",
   "Il Tacco di Bacco – concerti: Omaggio a Morricone (genere non riconoscibile)",
   "Il Tacco di Bacco – concerti: Danilo Sacco canta Guccini (genere non riconoscibile)",
@@ -119,7 +123,7 @@
  "link_ticketone": 0,
  "dai_cartelloni": 0,
  "scartate": [],
- "data": "2026-12-24T12:11",
+ "data": "2026-12-25T16:24",
  "eventi_totali": 101,
  "mostre_totali": 5
 }

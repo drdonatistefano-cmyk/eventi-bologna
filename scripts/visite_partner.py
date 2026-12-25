@@ -73,6 +73,9 @@ def tenere(slug):
     return bool(VISITA.search(slug) or MUSEO.search(slug)) and not NO.search(slug) and not ESTERO.search(slug)
 
 
+AMBIGUI = {"opera", "sole", "ponte", "fondo", "terme", "villa", "castello", "magenta", "lago", "vino", "concerto", "gallo", "bosco", "arte"}
+
+
 def dove(citta, slug, m, quante, sicura=False):
     """(comune, sigla) della voce, o None se non è in Italia o non si sa dove sia."""
     if citta not in m: return None
@@ -80,8 +83,11 @@ def dove(citta, slug, m, quante, sicura=False):
     # 12/12/2026: con Tiqets la città della pagina è sicura; una sola parola in testa non basta a spostare la voce
     # («altare-della-patria» di Roma era finito ad Altare, in provincia di Savona)
     primo = next((m["-".join(p[:n])] for n in ((3, 2) if sicura else (3, 2, 1)) if "-".join(p[:n]) in m and len("-".join(p[:n])) > 3), None)
+    # 25/12/2026: «Opera Concert in Verona Palace» era finito a Opera (Milano): una parola comune in testa non è un comune
+    if primo and primo[0].lower() in AMBIGUI: primo = None
     if primo and primo != m[citta] and primo[0].lower() not in REGIONI:
         return primo
+    # (25/12/2026: vedi AMBIGUI)
     comune = m[citta]
     if not sicura and quante.get(citta, 0) < 30 and norm(comune[0]) not in slug and citta not in slug:
         return None

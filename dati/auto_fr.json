@@ -28,7 +28,7 @@
    "esito": "0 schede, 0 con dati"
   },
   "cosedicasa": {
-   "schede": 24,
+   "schede": 23,
    "lette": 23,
    "aggiunti": 0
   },
@@ -40,7 +40,7 @@
   },
   "mic": {
    "regione": "regione-lazio",
-   "risultati": 0,
+   "risultati": 15,
    "schede della provincia": 0,
    "aggiunti": 0
   },
@@ -67,7 +67,7 @@
     "in_guida": 0,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 2
+    "secondi": 3
    },
    "Xceed – serate e club": {
     "sul_sito": 1,
@@ -81,35 +81,42 @@
     "in_guida": 0,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 21
+    "secondi": 11
    },
    "ATCL – stagione del Lazio": {
     "sul_sito": 19,
     "in_guida": 0,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 53
+    "secondi": 42
    },
    "Mentelocale – agenda della provincia": {
     "sul_sito": 2,
     "in_guida": 0,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 4
+    "secondi": 7
    },
    "Ciociaria Turismo – eventi": {
     "sul_sito": 1,
     "in_guida": 0,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 9
+    "secondi": 8
    },
    "Visit Lazio – eventi della regione": {
     "sul_sito": 2,
     "in_guida": 0,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 12
+    "secondi": 13
+   },
+   "Oooh.events – biglietteria": {
+    "sul_sito": 0,
+    "in_guida": 0,
+    "aggiunti": 0,
+    "esito": "ok",
+    "secondi": 0
    },
    "Mentelocale – schede degli ultimi mesi": {
     "sul_sito": 2,
@@ -120,12 +127,7 @@
    }
   }
  },
- "errori": [
-  "arte.it: 456 mostre lette e nessuna aggiunta né riconosciuta: controllare la lettura ({'fuori perimetro': 456})",
-  "https://www.cosedicasa.com/mostre/provincia/frosinone/mese/dicembre-2026: HTTP Error 404: Not Found",
-  "https://www.cosedicasa.com/mostre/provincia/frosinone/mese/gennaio-2027: HTTP Error 404: Not Found",
-  "https://www.cosedicasa.com/mostre/regione: HTTP Error 404: Not Found"
- ],
+ "errori": [],
  "non_spettacoli": [
   "Mentelocale – agenda della provincia: Rocca Janula (genere non riconoscibile)",
   "Ciociaria Turismo – eventi: Montecassino si illumina: torna “Natale di luce” (non è uno spettacolo)",
@@ -141,7 +143,7 @@
  "link_ticketone": 0,
  "dai_cartelloni": 0,
  "scartate": [],
- "data": "2026-12-24T12:33",
+ "data": "2026-12-25T16:22",
  "eventi_totali": 32,
  "mostre_totali": 0
 }

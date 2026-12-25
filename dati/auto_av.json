@@ -28,7 +28,7 @@
    "esito": "0 schede, 0 con dati"
   },
   "cosedicasa": {
-   "schede": 4,
+   "schede": 3,
    "lette": 3,
    "aggiunti": 0
   },
@@ -67,7 +67,7 @@
     "in_guida": 0,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 2
+    "secondi": 3
    },
    "Il Tacco di Bacco – classica-lirica-sinfonica": {
     "sul_sito": 4,
@@ -81,7 +81,7 @@
     "in_guida": 0,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 5
+    "secondi": 6
    },
    "Mentelocale – agenda della provincia": {
     "sul_sito": 1,
@@ -89,6 +89,13 @@
     "aggiunti": 0,
     "esito": "ok",
     "secondi": 6
+   },
+   "Oooh.events – biglietteria": {
+    "sul_sito": 0,
+    "in_guida": 0,
+    "aggiunti": 0,
+    "esito": "ok",
+    "secondi": 0
    },
    "Mentelocale – schede degli ultimi mesi": {
     "sul_sito": 1,
@@ -99,12 +106,7 @@
    }
   }
  },
- "errori": [
-  "arte.it: 456 mostre lette e nessuna aggiunta né riconosciuta: controllare la lettura ({'fuori perimetro': 456})",
-  "https://www.cosedicasa.com/mostre/provincia/avellino/mese/dicembre-2026: HTTP Error 404: Not Found",
-  "https://www.cosedicasa.com/mostre/provincia/avellino/mese/gennaio-2027: HTTP Error 404: Not Found",
-  "https://www.cosedicasa.com/mostre/regione: HTTP Error 404: Not Found"
- ],
+ "errori": [],
  "non_spettacoli": [
   "Il Tacco di Bacco – concerti: Franco Ricciardi (genere non riconoscibile)",
   "Il Tacco di Bacco – concerti: Subsonica a teatro (genere non riconoscibile)",
@@ -120,7 +122,7 @@
  "link_ticketone": 0,
  "dai_cartelloni": 0,
  "scartate": [],
- "data": "2026-12-24T12:22",
+ "data": "2026-12-25T16:18",
  "eventi_totali": 18,
  "mostre_totali": 0
 }

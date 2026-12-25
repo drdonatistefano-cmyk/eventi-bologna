@@ -146,10 +146,14 @@ _TESTA = re.compile(rf"^\s*(?:{_DATA}|{_ORA}|\d{{4}}|[–\-:,+&]|ore\b|(?:sala|m
 _MAIU = re.compile(r"^\s*(?:[A-ZÀ-Ü0-9][A-ZÀ-Ü0-9'’&.®!\-]*\s+)+[A-ZÀ-Ü0-9][A-ZÀ-Ü0-9'’&.®!\-]+(?=\s|$)\s*")    # «MACY GRAY», non «I»
 
 
+CASSA = re.compile(r"(?i)(la )?(biglietteria|segreteria|cassa)\b.{0,60}\b(orari|apert|funzione|chius)")
+
+
 def pulisci_descrizione(t, titolo="", luogo=""):
     """Solo per le descrizioni sporche: toglie menu, contatti, intestazioni (titolo in maiuscolo, date, ore, sala) e taglia
     alla fine di una frase. Una descrizione pulita torna com'è; se non resta una frase vera torna ""."""
     t = _pulito(t)
+    if CASSA.match(t): return ""   # 25/12/2026: 21 schede dell'Abeliano di Bari con gli orari della cassa
     if not sporca(t):
         return t
     if len(_MENU.findall(t)) >= 2:
@@ -395,14 +399,33 @@ SI_SP = re.compile(r"(?i)\bconcert|\bspettacol|\bcommedi|\bmonolog|\bregia\b|\bd
     r"\bsaggio\b|\bpianist|\bumorismo|quadri di un|\bsinfoni|\bquartett|\btrio\b")
 
 
+# 25/12/2026 (Stefano: «cerca ogni errore possibile»): voci di un sito che non sono un evento: posti auto, abbonamenti, pagine di
+# servizio, giorni di chiusura (trovati in guida: «Parcheggio AC/DC Imola», «Abbonamento 6 spettacoli», «Biglietti Stagione
+# 26/27», «Documenti allegati», «Capodanno Chiuso», «Ticket Mattina»). «Fuori abbonamento» è uno spettacolo e resta.
+NON_EVENTO = re.compile(r"(?i)^\W*(?:parcheggio|official parking|navetta|shuttle|carnet|abbonament[oi]|gift card|buono regalo|biglietti stagione|"
+    r"documenti allegati|campagna abbonamenti|visite guidate)\b|\bparcheggio\b(?=.*\b(?:anfiteatro|arena|stadio|ufficiale)\b)|"
+    r"[-–:]\s*abbonament[oi](?:\s+20\d\d.*)?$|\b(?:morning ticket|ticket mattina)\b|^\W*(?:\w+\s+)?chiuso\W*$")
+
+
 def tipo_non_spettacolo(titolo, descr=""):
     """«mostra», «visita», «altro» (mercatini, laboratori) o "" se è uno spettacolo. Guarda il titolo e l'inizio della descrizione;
     una parola da spettacolo (concerto, commedia, show, regia…) lo lascia sempre negli Spettacoli."""
     t = titolo or ""; d = (descr or "")[:220]
+    if NON_EVENTO.search(t): return "altro"
     if SI_SP.search(t) or SI_SP.search(d): return ""
     for rx, k in ((NON_SP_ALTRO, "altro"), (NON_SP_VISITA, "visita"), (NON_SP_MOSTRA, "mostra")):
         if rx.search(t) or rx.search(d): return k
     return ""
+
+
+# 25/12/2026: un concerto, un workshop o un corso non è una mostra («Concerto di Natale dei giovani della parrocchia»,
+# «Workshop di Litografia», «Lezioni introduttive al corso di fotografia»). «Nel corso dei secoli» è una mostra.
+NON_MOSTRA = re.compile(r"(?i)^\W*(?:concerto|workshop|laboratorio|corso|lezion[ei]|conferenza|mercatino|visita guidata|presentazione del (?:libro|volume))\b|[-–]\s*workshop\b")
+
+
+def non_mostra(titolo):
+    t = titolo or ""
+    return bool(NON_MOSTRA.search(t)) and not re.search(r"(?i)\bmostra\b|\besposizione\b", t)
 
 
 # categorie delle mostre dalle parole del titolo e della descrizione (prima in eventi_auto.py)
@@ -666,6 +689,15 @@ def stessa_mostra(t1, t2, dove1, dove2):
     return q >= 0.4 and norm(dove1) == norm(dove2) and all(dove1)
 
 
+def ora_dal_testo(t):
+    """L'ora dello spettacolo scritta nella descrizione («… ore 21», una sola), o "": non l'apertura porte, la cassa, un periodo."""
+    t = t or ""
+    if re.search(r"(?i)\bporte\b|biglietter|\bcassa\b|prevendit|\bdalle\b|\bfino\b|aperitiv|\bcena\b|\bprove\b|\brepliche?\b", t): return ""
+    o = {(int(h), m or "00") for h, m in re.findall(r"(?i)\bore\s+(\d{1,2})(?:[:.](\d\d))?(?![\d])", t)}
+    h, m = next(iter(o)) if len(o) == 1 else (0, "")
+    return f"{h:02d}:{m}" if 10 <= h < 24 and m < "60" else ""
+
+
 def arte_da_controllare(letti, aggiunti, scarti, nazionali):
     """24/12/2026: l'allarme «arte.it: N mostre lette e nessuna aggiunta né riconosciuta» scattava a ogni giro in 43 province
     piccole, dove è normale: le mostre lette sono quasi tutte quelle delle pagine nazionali (tutta Italia) e nessuna è della
@@ -683,4 +715,16 @@ def cosedicasa_link(h):
     for l in re.findall(r'href="?(https://www\.cosedicasa\.com/mostre/(?!(?:provincia|regione|mese)\b)[a-z0-9][a-z0-9-]+)/?(?=["\s>?#])', h or ""):
         if l not in out: out.append(l)
     return out
+
+
+def comune_di_un_luogo_noto(luogo, eventi, comuni):
+    """Il comune di un luogo dalle altre schede della provincia («Teatro G. Rossini» come «Teatro Rossini», Pesaro) o "" se
+    non si sa o se le schede dicono due comuni diversi."""
+    import unicodedata
+    def parole(s):
+        s = "".join(c for c in unicodedata.normalize("NFD", (s or "").lower()) if not unicodedata.combining(c))
+        return {w for w in re.sub(r"[^a-z0-9]+", " ", s).split() if len(w) > 3} - {"teatro", "comunale", "auditorium", "cinema", "sala", "piazza", "chiesa", "palazzo", "museo", "centro", "della", "delle", "degli"}
+    p = parole(luogo)
+    trovati = {e["citta"] for e in eventi if e.get("citta") in comuni and p and parole(e.get("luogo")) and (p <= parole(e["luogo"]) or parole(e["luogo"]) <= p)}
+    return trovati.pop() if len(trovati) == 1 else ""
 

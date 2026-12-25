@@ -28,8 +28,8 @@
    "esito": "nessun giornale Citynews"
   },
   "cosedicasa": {
-   "schede": 58,
-   "lette": 57,
+   "schede": 55,
+   "lette": 55,
    "aggiunti": 0
   },
   "artribune": {
@@ -40,7 +40,7 @@
   },
   "mic": {
    "regione": "regione-lombardia",
-   "risultati": 5,
+   "risultati": 0,
    "schede della provincia": 0,
    "aggiunti": 0
   },
@@ -60,7 +60,7 @@
     "in_guida": 0,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 2
+    "secondi": 1
    },
    "Il Tacco di Bacco – spettacoli": {
     "sul_sito": 5,
@@ -81,21 +81,28 @@
     "in_guida": 18,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 8
+    "secondi": 5
    },
    "Ridotto del Teatro Valentino Garavani": {
     "sul_sito": 9,
     "in_guida": 9,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 3
+    "secondi": 6
    },
    "Mentelocale – agenda della provincia": {
     "sul_sito": 76,
     "in_guida": 0,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 6
+    "secondi": 7
+   },
+   "Oooh.events – biglietteria": {
+    "sul_sito": 0,
+    "in_guida": 0,
+    "aggiunti": 0,
+    "esito": "ok",
+    "secondi": 0
    },
    "Mentelocale – schede degli ultimi mesi": {
     "sul_sito": 62,
@@ -106,12 +113,7 @@
    }
   }
  },
- "errori": [
-  "arte.it: 456 mostre lette e nessuna aggiunta né riconosciuta: controllare la lettura ({'fuori perimetro': 456})",
-  "https://www.cosedicasa.com/mostre/provincia/pavia/mese/dicembre-2026: HTTP Error 404: Not Found",
-  "https://www.cosedicasa.com/mostre/provincia/pavia/mese/gennaio-2027: HTTP Error 404: Not Found",
-  "https://www.cosedicasa.com/mostre/regione: HTTP Error 404: Not Found"
- ],
+ "errori": [],
  "non_spettacoli": [
   "Il Tacco di Bacco – concerti: Fabio Concato (genere non riconoscibile)",
   "Il Tacco di Bacco – concerti: La Sera dei Miracoli (genere non riconoscibile)",
@@ -190,8 +192,9 @@
  },
  "link_ticketone": 0,
  "dai_cartelloni": 0,
+ "ore_dal_testo": 2,
  "scartate": [],
- "data": "2026-12-24T12:23",
+ "data": "2026-12-25T16:37",
  "eventi_totali": 127,
  "mostre_totali": 1
 }

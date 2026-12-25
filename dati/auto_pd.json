@@ -1,5 +1,7 @@
 {
- "aggiunti": [],
+ "aggiunti": [
+  "2027-03-08 Aura BE Experience – Gran Teatro GEOX di Padova (Gran Teatro GEOX di Padova)"
+ ],
  "link_biglietti": 5,
  "fonti": {
   "DICE locali": {
@@ -24,12 +26,12 @@
    "esito": "ok"
   },
   "Citynews – mostre": {
-   "letti": 20,
+   "letti": 19,
    "aggiunti": 0,
-   "esito": "20 schede, 20 con dati"
+   "esito": "20 schede, 19 con dati"
   },
   "cosedicasa": {
-   "schede": 13,
+   "schede": 12,
    "lette": 12,
    "aggiunti": 0
   },
@@ -68,7 +70,7 @@
     "in_guida": 0,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 3
+    "secondi": 2
    },
    "Il Tacco di Bacco – cabaret": {
     "sul_sito": 6,
@@ -82,7 +84,7 @@
     "in_guida": 0,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 6
+    "secondi": 5
    },
    "Songkick – concerti": {
     "sul_sito": 46,
@@ -99,7 +101,7 @@
     "secondi": 2
    },
    "Big Club": {
-    "sul_sito": 6,
+    "sul_sito": 0,
     "in_guida": 9,
     "aggiunti": 0,
     "esito": "ok",
@@ -110,21 +112,26 @@
     "in_guida": 0,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 22
+    "secondi": 18
    },
    "Gran Teatro GEOX di Padova": {
-    "sul_sito": 30,
-    "in_guida": 13,
+    "sul_sito": 31,
+    "in_guida": 14,
+    "aggiunti": 1,
+    "esito": "ok",
+    "secondi": 5
+   },
+   "Oooh.events – biglietteria": {
+    "sul_sito": 0,
+    "in_guida": 0,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 3
+    "secondi": 0
    }
   }
  },
  "errori": [
-  "https://www.cosedicasa.com/mostre/provincia/padova/mese/dicembre-2026: HTTP Error 404: Not Found",
-  "https://www.cosedicasa.com/mostre/provincia/padova/mese/gennaio-2027: HTTP Error 404: Not Found",
-  "https://www.cosedicasa.com/mostre/regione: HTTP Error 404: Not Found"
+  "https://www.padovaoggi.it/eventi/mostra-palazzo-santo-stefano-carlo-merello-abitare-simbol: IncompleteRead(130424 bytes read, 786947 more expected)"
  ],
  "non_spettacoli": [
   "Il Tacco di Bacco – concerti: Omaggio a Morricone (genere non riconoscibile)",
@@ -140,15 +147,19 @@
   "Il Tacco di Bacco – concerti: Diodato (genere non riconoscibile)",
   "Hall: MACELLO w/ BackTo2016 e Messa Urbana (non è uno spettacolo)"
  ],
+ "date_corrette": [
+  "2027-02-26 STEFANIA ANDREOLI “la mente in scena” – Gran Teatro GEOX di Padova (Gran Teatro GEOX di Padova) fine → 2027-02-27",
+  "2027-03-04 Enrico Brignano “Bello di Mamma” Indoor – Gran Teatro GEOX di Padova (Gran Teatro GEOX di Padova) fine → 2027-03-05"
+ ],
  "memoria_pagine": {
-  "rete": 0,
-  "memoria": 206,
+  "rete": 1,
+  "memoria": 189,
   "salvagente": 0
  },
  "link_ticketone": 0,
  "dai_cartelloni": 0,
  "scartate": [],
- "data": "2026-12-24T12:04",
- "eventi_totali": 164,
+ "data": "2026-12-25T16:29",
+ "eventi_totali": 165,
  "mostre_totali": 27
 }

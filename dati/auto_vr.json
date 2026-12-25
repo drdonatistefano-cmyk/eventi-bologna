@@ -29,7 +29,7 @@
    "esito": "8 schede, 8 con dati"
   },
   "cosedicasa": {
-   "schede": 13,
+   "schede": 12,
    "lette": 12,
    "aggiunti": 0
   },
@@ -96,7 +96,7 @@
     "in_guida": 12,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 4
+    "secondi": 5
    },
    "Teatro Filarmonico": {
     "sul_sito": 4,
@@ -106,11 +106,11 @@
     "secondi": 3
    },
    "Teatro Camploy": {
-    "sul_sito": 13,
-    "in_guida": 14,
+    "sul_sito": 4,
+    "in_guida": 6,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 11
+    "secondi": 12
    },
    "Songkick – concerti": {
     "sul_sito": 31,
@@ -120,39 +120,39 @@
     "secondi": 2
    },
    "veronaevents – concerti": {
-    "sul_sito": 44,
+    "sul_sito": 45,
     "in_guida": 0,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 8
+    "secondi": 6
    },
    "veronaevents – teatro": {
-    "sul_sito": 28,
+    "sul_sito": 29,
     "in_guida": 0,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 7
+    "secondi": 6
    },
    "veronaevents – opera": {
     "sul_sito": 59,
     "in_guida": 0,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 9
+    "secondi": 8
    },
    "Giornale – veronasera.it": {
     "sul_sito": 37,
     "in_guida": 0,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 47
+    "secondi": 17
    },
    "Dorian Gray": {
     "sul_sito": 5,
     "in_guida": 5,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 19
+    "secondi": 3
    },
    "Modus": {
     "sul_sito": 11,
@@ -167,14 +167,17 @@
     "aggiunti": 0,
     "esito": "ok",
     "secondi": 2
+   },
+   "Oooh.events – biglietteria": {
+    "sul_sito": 0,
+    "in_guida": 0,
+    "aggiunti": 0,
+    "esito": "ok",
+    "secondi": 0
    }
   }
  },
- "errori": [
-  "https://www.cosedicasa.com/mostre/provincia/verona/mese/dicembre-2026: HTTP Error 404: Not Found",
-  "https://www.cosedicasa.com/mostre/provincia/verona/mese/gennaio-2027: HTTP Error 404: Not Found",
-  "https://www.cosedicasa.com/mostre/regione: HTTP Error 404: Not Found"
- ],
+ "errori": [],
  "non_spettacoli": [
   "Il Tacco di Bacco – concerti: ABBAdream (genere non riconoscibile)",
   "Il Tacco di Bacco – concerti: De Andrè la Storia (genere non riconoscibile)",
@@ -184,11 +187,11 @@
   "Il Tacco di Bacco – concerti: Giordana Angi (genere non riconoscibile)",
   "Il Tacco di Bacco – concerti: Inno alla fratellanza (genere non riconoscibile)",
   "Il Tacco di Bacco – concerti: Claudio Baglioni (genere non riconoscibile)",
+  "veronaevents – concerti: “Christmas Carols & Songs” alla Dogana Veneta di Lazise (genere non riconoscibile)",
   "veronaevents – concerti: Candlelight: Disney Journeys (genere non riconoscibile)",
   "veronaevents – concerti: සිරිල්ට බඩූ වැඩි වෙලා (genere non riconoscibile)",
   "veronaevents – concerti: Amedeo Minghi in Verona (genere non riconoscibile)",
   "veronaevents – concerti: De Andre' (genere non riconoscibile)",
-  "veronaevents – concerti: In treno è tutta un’altra gita in tour: nuova tappa a Verona! (non è uno spettacolo)",
   "veronaevents – concerti: Carpathian Forest + Guests Tba (genere non riconoscibile)",
   "veronaevents – concerti: Omaggio a Morricone (genere non riconoscibile)",
   "veronaevents – concerti: Mitiko (genere non riconoscibile)",
@@ -198,6 +201,7 @@
   "veronaevents – concerti: Andrea Cicalese, Massimo Spada (genere non riconoscibile)",
   "veronaevents – concerti: Pier Filippo Barbano, Francesca Rodomonti, Valerio Lisci (genere non riconoscibile)",
   "veronaevents – concerti: Ellende (unica Data IT) + Sunken + Duir (genere non riconoscibile)",
+  "veronaevents – concerti: Olaf John Laneri (genere non riconoscibile)",
   "veronaevents – teatro: Raffaella (genere non riconoscibile)",
   "veronaevents – teatro: CAPODANNO 2027 PIPER Restaurant & Club • Verona (genere non riconoscibile)",
   "veronaevents – teatro: A Christmas Carol (genere non riconoscibile)",
@@ -266,15 +270,19 @@
   "veronaevents – opera: Nabucco (genere non riconoscibile)",
   "veronaevents – opera: Carmen (genere non riconoscibile)"
  ],
+ "tolte_gia_passate": [
+  "2027-06-26 È Bello Vivere Liberi! – Teatro Camploy (Teatro Camploy)"
+ ],
  "memoria_pagine": {
-  "rete": 3,
-  "memoria": 438,
+  "rete": 1,
+  "memoria": 440,
   "salvagente": 0
  },
  "link_ticketone": 0,
  "dai_cartelloni": 0,
+ "ore_dal_testo": 3,
  "scartate": [],
- "data": "2026-12-24T12:04",
- "eventi_totali": 269,
+ "data": "2026-12-25T16:15",
+ "eventi_totali": 260,
  "mostre_totali": 14
 }

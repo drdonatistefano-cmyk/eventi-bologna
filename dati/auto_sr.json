@@ -28,8 +28,8 @@
    "esito": "nessun giornale Citynews"
   },
   "cosedicasa": {
-   "schede": 10,
-   "lette": 9,
+   "schede": 8,
+   "lette": 8,
    "aggiunti": 0
   },
   "artribune": {
@@ -67,7 +67,7 @@
     "in_guida": 0,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 2
+    "secondi": 3
    },
    "Mentelocale – agenda della provincia": {
     "sul_sito": 14,
@@ -75,6 +75,13 @@
     "aggiunti": 0,
     "esito": "ok",
     "secondi": 6
+   },
+   "Oooh.events – biglietteria": {
+    "sul_sito": 0,
+    "in_guida": 0,
+    "aggiunti": 0,
+    "esito": "ok",
+    "secondi": 0
    },
    "Mentelocale – schede degli ultimi mesi": {
     "sul_sito": 14,
@@ -85,12 +92,7 @@
    }
   }
  },
- "errori": [
-  "arte.it: 455 mostre lette e nessuna aggiunta né riconosciuta: controllare la lettura ({'fuori perimetro': 455})",
-  "https://www.cosedicasa.com/mostre/provincia/siracusa/mese/dicembre-2026: HTTP Error 404: Not Found",
-  "https://www.cosedicasa.com/mostre/provincia/siracusa/mese/gennaio-2027: HTTP Error 404: Not Found",
-  "https://www.cosedicasa.com/mostre/regione: HTTP Error 404: Not Found"
- ],
+ "errori": [],
  "non_spettacoli": [
   "Il Tacco di Bacco – concerti: Freddie (genere non riconoscibile)",
   "Il Tacco di Bacco – concerti: Claudio Baglioni (genere non riconoscibile)",
@@ -131,7 +133,7 @@
  "link_ticketone": 0,
  "dai_cartelloni": 0,
  "scartate": [],
- "data": "2026-12-24T12:24",
+ "data": "2026-12-25T16:32",
  "eventi_totali": 29,
  "mostre_totali": 1
 }
