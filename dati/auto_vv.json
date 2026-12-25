@@ -35,7 +35,7 @@
   },
   "mic": {
    "regione": "regione-calabria",
-   "risultati": 0,
+   "risultati": 5,
    "schede della provincia": 0,
    "aggiunti": 0
   },
@@ -51,11 +51,11 @@
   },
   "siti dei locali": {
    "AMA Calabria – stagione di Vibo Valentia": {
-    "sul_sito": 0,
+    "sul_sito": 1,
     "in_guida": 0,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 2
+    "secondi": 3
    },
    "Mentelocale – agenda della provincia": {
     "sul_sito": 11,
@@ -63,6 +63,13 @@
     "aggiunti": 0,
     "esito": "ok",
     "secondi": 6
+   },
+   "Oooh.events – biglietteria": {
+    "sul_sito": 0,
+    "in_guida": 0,
+    "aggiunti": 0,
+    "esito": "ok",
+    "secondi": 0
    },
    "Mentelocale – schede degli ultimi mesi": {
     "sul_sito": 11,
@@ -74,12 +81,7 @@
   }
  },
  "errori": [
-  "arte.it: 455 mostre lette e nessuna aggiunta né riconosciuta: controllare la lettura ({'fuori perimetro': 455})",
-  "https://www.cosedicasa.com/mostre/provincia/vibo-valentia/mese/dicembre-2026: HTTP Error 404: Not Found",
-  "https://www.cosedicasa.com/mostre/regione/calabria/mese/dicembre-2026: HTTP Error 404: Not Found",
   "https://www.cosedicasa.com/mostre/regione/calabria: HTTP Error 404: Not Found",
-  "https://www.cosedicasa.com/mostre/provincia/vibo-valentia/mese/gennaio-2027: HTTP Error 404: Not Found",
-  "https://www.cosedicasa.com/mostre/regione/calabria/mese/gennaio-2027: HTTP Error 404: Not Found",
   "https://www.cosedicasa.com/mostre/regione/calabria: HTTP Error 404: Not Found"
  ],
  "non_spettacoli": [
@@ -106,7 +108,7 @@
  "link_ticketone": 0,
  "dai_cartelloni": 0,
  "scartate": [],
- "data": "2026-12-24T12:29",
+ "data": "2026-12-25T16:35",
  "eventi_totali": 12,
  "mostre_totali": 0
 }

@@ -59,8 +59,8 @@
   },
   "siti dei locali": {
    "Teatro Municipale Valli": {
-    "sul_sito": 8,
-    "in_guida": 7,
+    "sul_sito": 0,
+    "in_guida": 1,
     "aggiunti": 0,
     "esito": "ok",
     "secondi": 5
@@ -70,7 +70,7 @@
     "in_guida": 19,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 5
+    "secondi": 6
    },
    "Teatro Novellara": {
     "sul_sito": 13,
@@ -85,13 +85,6 @@
     "aggiunti": 1,
     "esito": "ok",
     "secondi": 2
-   },
-   "Teatro Sociale": {
-    "sul_sito": 0,
-    "in_guida": 3,
-    "aggiunti": 0,
-    "esito": "ok",
-    "secondi": 12
    },
    "Il Tacco di Bacco – spettacoli": {
     "sul_sito": 3,
@@ -112,7 +105,7 @@
     "in_guida": 0,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 40
+    "secondi": 22
    },
    "Oooh.events – biglietteria": {
     "sul_sito": 0,
@@ -124,11 +117,13 @@
   }
  },
  "errori": [],
- "tolte_data_non_sua": [
-  "2027-01-15 Presi per la Gola – Teatro Bismantova (Teatro Bismantova)",
-  "2027-01-15 Metropolis – Teatro Bismantova (Teatro Bismantova)",
-  "2027-01-15 Officina del Battagliero – Teatro Bismantova (Teatro Bismantova)",
-  "2027-01-15 S Messing With Stravinskij – Teatro Bismantova (Teatro Bismantova)"
+ "tolte_gia_passate": [
+  "2027-06-08 Quartetto Moser – Teatro Municipale Valli (Teatro Municipale Valli)",
+  "2027-06-09 Quartetto Naka – Teatro Municipale Valli (Teatro Municipale Valli)",
+  "2027-06-10 Quartetto Diotima – Teatro Municipale Valli (Teatro Municipale Valli)",
+  "2027-06-13 Concerto finale Casa del Quartetto 2026 – Teatro Municipale Valli (Teatro Municipale Valli)",
+  "2027-06-25 Short Trio Stories – Teatro Municipale Valli (Teatro Municipale Valli)",
+  "2027-07-08 Bandakadabra – Teatro Municipale Valli (Teatro Municipale Valli)"
  ],
  "non_spettacoli": {
   "mostra": [],
@@ -145,7 +140,7 @@
  "link_ticketone": 0,
  "dai_cartelloni": 0,
  "scartate": [],
- "data": "2026-12-25T15:56",
- "eventi_totali": 73,
+ "data": "2026-12-25T16:31",
+ "eventi_totali": 67,
  "mostre_totali": 8
 }

@@ -24,7 +24,7 @@
    "esito": "nessun giornale Citynews"
   },
   "cosedicasa": {
-   "schede": 21,
+   "schede": 20,
    "lette": 20,
    "aggiunti": 0
   },
@@ -36,13 +36,13 @@
   },
   "mic": {
    "regione": "regione-piemonte",
-   "risultati": 0,
+   "risultati": 4,
    "schede della provincia": 0,
    "aggiunti": 0
   },
   "siti dei musei": {
    "musei": 1,
-   "letti": 1,
+   "letti": 0,
    "aggiunti": 0
   },
   "visitromagna": {
@@ -63,14 +63,21 @@
     "in_guida": 0,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 7
+    "secondi": 5
    },
    "Musei Civici \"Gian Giacomo Galletti\"": {
-    "sul_sito": 1,
+    "sul_sito": 0,
     "in_guida": 0,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 2
+    "secondi": 20
+   },
+   "Oooh.events – biglietteria": {
+    "sul_sito": 0,
+    "in_guida": 0,
+    "aggiunti": 0,
+    "esito": "ok",
+    "secondi": 0
    },
    "Mentelocale – schede degli ultimi mesi": {
     "sul_sito": 7,
@@ -82,9 +89,7 @@
   }
  },
  "errori": [
-  "https://www.cosedicasa.com/mostre/provincia/verbano-cusio-ossola/mese/dicembre-2026: HTTP Error 404: Not Found",
-  "https://www.cosedicasa.com/mostre/provincia/verbano-cusio-ossola/mese/gennaio-2027: HTTP Error 404: Not Found",
-  "https://www.cosedicasa.com/mostre/regione: HTTP Error 404: Not Found"
+  "https://museicivicidomodossola.it/?ical=1: <urlopen error timed out>"
  ],
  "non_spettacoli": [
   "Mentelocale – agenda della provincia: Lunga Vita Agli Alberi (genere non riconoscibile)",
@@ -92,7 +97,6 @@
   "Mentelocale – agenda della provincia: La Cosa Giusta (genere non riconoscibile)",
   "Mentelocale – agenda della provincia: I due gemelli veneziani (genere non riconoscibile)",
   "Mentelocale – agenda della provincia: Body OF Memory (genere non riconoscibile)",
-  "Musei Civici \"Gian Giacomo Galletti\": Proroga della mostra \"Ornamenta. Tesori d'eleganza e d'identità in Ossola\" (genere non riconoscibile)",
   "Mentelocale – schede degli ultimi mesi: Villadossola suona Lucio Battisti (genere non riconoscibile)",
   "Mentelocale – schede degli ultimi mesi: I due gemelli veneziani (genere non riconoscibile)"
  ],
@@ -103,8 +107,9 @@
  },
  "link_ticketone": 0,
  "dai_cartelloni": 0,
+ "ore_dal_testo": 1,
  "scartate": [],
- "data": "2026-12-24T12:33",
+ "data": "2026-12-25T16:23",
  "eventi_totali": 22,
  "mostre_totali": 4
 }

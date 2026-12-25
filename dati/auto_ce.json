@@ -29,7 +29,7 @@
    "esito": "1 schede, 1 con dati"
   },
   "cosedicasa": {
-   "schede": 4,
+   "schede": 3,
    "lette": 3,
    "aggiunti": 0
   },
@@ -41,8 +41,8 @@
   },
   "mic": {
    "regione": "regione-campania",
-   "risultati": 0,
-   "schede della provincia": 0,
+   "risultati": 5,
+   "schede della provincia": 1,
    "aggiunti": 0
   },
   "siti dei musei": {
@@ -103,7 +103,7 @@
     "in_guida": 0,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 26
+    "secondi": 12
    },
    "Teatro Civico 14": {
     "sul_sito": 12,
@@ -111,26 +111,29 @@
     "aggiunti": 0,
     "esito": "ok",
     "secondi": 3
+   },
+   "Oooh.events – biglietteria": {
+    "sul_sito": 0,
+    "in_guida": 0,
+    "aggiunti": 0,
+    "esito": "ok",
+    "secondi": 0
    }
   }
  },
- "errori": [
-  "https://www.cosedicasa.com/mostre/provincia/caserta/mese/dicembre-2026: HTTP Error 404: Not Found",
-  "https://www.cosedicasa.com/mostre/provincia/caserta/mese/gennaio-2027: HTTP Error 404: Not Found",
-  "https://www.cosedicasa.com/mostre/regione: HTTP Error 404: Not Found"
- ],
+ "errori": [],
  "non_spettacoli": [
   "Il Tacco di Bacco – concerti: Notte Bianca Caserta il 8, 9 e 10 gennaio 2027: gran finale delle feste e inizio (genere non riconoscibile)"
  ],
  "memoria_pagine": {
   "rete": 0,
-  "memoria": 91,
+  "memoria": 89,
   "salvagente": 0
  },
  "link_ticketone": 0,
  "dai_cartelloni": 0,
  "scartate": [],
- "data": "2026-12-24T12:27",
+ "data": "2026-12-25T16:18",
  "eventi_totali": 46,
  "mostre_totali": 5
 }

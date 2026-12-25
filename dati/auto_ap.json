@@ -28,7 +28,7 @@
    "esito": "nessun giornale Citynews"
   },
   "cosedicasa": {
-   "schede": 6,
+   "schede": 5,
    "lette": 5,
    "aggiunti": 0
   },
@@ -67,7 +67,7 @@
     "in_guida": 0,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 2
+    "secondi": 3
    },
    "Mentelocale – agenda della provincia": {
     "sul_sito": 55,
@@ -75,6 +75,13 @@
     "aggiunti": 0,
     "esito": "ok",
     "secondi": 6
+   },
+   "Oooh.events – biglietteria": {
+    "sul_sito": 0,
+    "in_guida": 0,
+    "aggiunti": 0,
+    "esito": "ok",
+    "secondi": 0
    },
    "Mentelocale – schede degli ultimi mesi": {
     "sul_sito": 48,
@@ -85,12 +92,7 @@
    }
   }
  },
- "errori": [
-  "arte.it: 455 mostre lette e nessuna aggiunta né riconosciuta: controllare la lettura ({'fuori perimetro': 455})",
-  "https://www.cosedicasa.com/mostre/provincia/ascoli-piceno/mese/dicembre-2026: HTTP Error 404: Not Found",
-  "https://www.cosedicasa.com/mostre/provincia/ascoli-piceno/mese/gennaio-2027: HTTP Error 404: Not Found",
-  "https://www.cosedicasa.com/mostre/regione: HTTP Error 404: Not Found"
- ],
+ "errori": [],
  "non_spettacoli": [
   "Mentelocale – agenda della provincia: Peppe Iodice 'Ho Visto Maradona' (genere non riconoscibile)",
   "Mentelocale – agenda della provincia: Falstaff. L'arte di Farla Franca (genere non riconoscibile)",
@@ -163,8 +165,9 @@
  },
  "link_ticketone": 0,
  "dai_cartelloni": 0,
+ "ore_dal_testo": 2,
  "scartate": [],
- "data": "2026-12-24T12:17",
+ "data": "2026-12-25T16:38",
  "eventi_totali": 54,
  "mostre_totali": 2
 }

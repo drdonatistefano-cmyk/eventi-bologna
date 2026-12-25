@@ -28,7 +28,7 @@
    "esito": "nessun giornale Citynews"
   },
   "cosedicasa": {
-   "schede": 24,
+   "schede": 23,
    "lette": 23,
    "aggiunti": 0
   },
@@ -40,7 +40,7 @@
   },
   "mic": {
    "regione": "regione-lazio",
-   "risultati": 0,
+   "risultati": 15,
    "schede della provincia": 0,
    "aggiunti": 0
   },
@@ -67,7 +67,7 @@
     "in_guida": 0,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 3
+    "secondi": 2
    },
    "Il Tacco di Bacco – cabaret": {
     "sul_sito": 3,
@@ -81,7 +81,7 @@
     "in_guida": 0,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 40
+    "secondi": 68
    },
    "Mentelocale – agenda della provincia": {
     "sul_sito": 1,
@@ -91,11 +91,18 @@
     "secondi": 6
    },
    "Visit Lazio – eventi della regione": {
-    "sul_sito": 20,
+    "sul_sito": 19,
     "in_guida": 0,
     "aggiunti": 0,
     "esito": "ok",
     "secondi": 11
+   },
+   "Oooh.events – biglietteria": {
+    "sul_sito": 0,
+    "in_guida": 0,
+    "aggiunti": 0,
+    "esito": "ok",
+    "secondi": 0
    },
    "Mentelocale – schede degli ultimi mesi": {
     "sul_sito": 1,
@@ -106,20 +113,15 @@
    }
   }
  },
- "errori": [
-  "arte.it: 455 mostre lette e nessuna aggiunta né riconosciuta: controllare la lettura ({'fuori perimetro': 455})",
-  "https://www.cosedicasa.com/mostre/provincia/rieti/mese/dicembre-2026: HTTP Error 404: Not Found",
-  "https://www.cosedicasa.com/mostre/provincia/rieti/mese/gennaio-2027: HTTP Error 404: Not Found",
-  "https://www.cosedicasa.com/mostre/regione: HTTP Error 404: Not Found"
- ],
+ "errori": [],
  "non_spettacoli": [
   "Il Tacco di Bacco – concerti: Suoni di Comunità (genere non riconoscibile)",
   "Il Tacco di Bacco – concerti: Filippo Graziani (genere non riconoscibile)",
   "Il Tacco di Bacco – concerti: Claudio Baglioni (genere non riconoscibile)",
   "Visit Lazio – eventi della regione: Un Natale con i tuoi a Montenero Sabino (genere non riconoscibile)",
   "Visit Lazio – eventi della regione: Natale a Magliano Sabina (genere non riconoscibile)",
-  "Visit Lazio – eventi della regione: Natale tra la Gente a Casaprota (genere non riconoscibile)",
   "Visit Lazio – eventi della regione: Magia delle feste a Montopoli di Sabina (genere non riconoscibile)",
+  "Visit Lazio – eventi della regione: Natale tra la Gente a Casaprota (genere non riconoscibile)",
   "Visit Lazio – eventi della regione: Un Natale di gusto e tradizioni tra Rieti e Viterbo (genere non riconoscibile)",
   "Visit Lazio – eventi della regione: La Magia del Natale a Monte San Giovanni in Sabina (genere non riconoscibile)",
   "Visit Lazio – eventi della regione: Poggio Moiano: magia, tradizioni e sapori del Natale (genere non riconoscibile)",
@@ -137,7 +139,7 @@
  "link_ticketone": 0,
  "dai_cartelloni": 0,
  "scartate": [],
- "data": "2026-12-24T12:28",
+ "data": "2026-12-25T16:21",
  "eventi_totali": 27,
  "mostre_totali": 0
 }

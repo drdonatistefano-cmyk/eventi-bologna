@@ -23,7 +23,7 @@
    "esito": "nessun giornale Citynews"
   },
   "cosedicasa": {
-   "schede": 26,
+   "schede": 25,
    "lette": 25,
    "aggiunti": 0
   },
@@ -35,7 +35,7 @@
   },
   "mic": {
    "regione": "regione-toscana",
-   "risultati": 0,
+   "risultati": 10,
    "schede della provincia": 0,
    "aggiunti": 0
   },
@@ -55,7 +55,14 @@
     "in_guida": 0,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 7
+    "secondi": 6
+   },
+   "Oooh.events – biglietteria": {
+    "sul_sito": 0,
+    "in_guida": 0,
+    "aggiunti": 0,
+    "esito": "ok",
+    "secondi": 0
    },
    "Mentelocale – schede degli ultimi mesi": {
     "sul_sito": 28,
@@ -66,12 +73,11 @@
    }
   }
  },
- "errori": [
-  "arte.it: 455 mostre lette e nessuna aggiunta né riconosciuta: controllare la lettura ({'fuori perimetro': 455})",
-  "https://www.cosedicasa.com/mostre/provincia/massa-carrara/mese/dicembre-2026: HTTP Error 404: Not Found",
-  "https://www.cosedicasa.com/mostre/provincia/massa-carrara/mese/gennaio-2027: HTTP Error 404: Not Found",
-  "https://www.cosedicasa.com/mostre/regione: HTTP Error 404: Not Found"
+ "errori": [],
+ "date_corrette": [
+  "2027-01-21 La reginetta di Leenane – Teatro Comunale Guglielmi (Mentelocale – agenda della provincia) fine → 2027-01-25"
  ],
+ "ore_trovate": 1,
  "non_spettacoli": [
   "Mentelocale – agenda della provincia: Charm City Singers International (genere non riconoscibile)",
   "Mentelocale – agenda della provincia: Nord-Ost (genere non riconoscibile)",
@@ -112,7 +118,7 @@
  "link_ticketone": 0,
  "dai_cartelloni": 0,
  "scartate": [],
- "data": "2026-12-24T12:25",
+ "data": "2026-12-25T16:31",
  "eventi_totali": 21,
  "mostre_totali": 2
 }
