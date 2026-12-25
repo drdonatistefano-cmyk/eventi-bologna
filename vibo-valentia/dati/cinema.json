@@ -13,6 +13,29 @@
    "mymovies": "https://www.mymovies.it/cinema/vibovalentia/6015/",
    "film": [
     {
+     "titolo": "Avengers: Doomsday",
+     "orari": [
+      "16:00",
+      "18:45",
+      "21:30"
+     ],
+     "versione": "",
+     "genere": "Azione, Fantascienza",
+     "regia": "Anthony Russo e Joe Russo",
+     "interpreti": "Robert Downey Jr., Pedro Pascal e Chris Hemsworth",
+     "durata": 150,
+     "anno": 2026,
+     "giorni": {
+      "2026-12-25": [
+       "16:00",
+       "18:45",
+       "21:30"
+      ]
+     },
+     "paese": "USA",
+     "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday"
+    },
+    {
      "titolo": "Bentornati al Sud",
      "orari": [
       "16:30",
@@ -23,10 +46,9 @@
      "versione": "",
      "genere": "Commedia",
      "regia": "Luca Miniero",
-     "interpreti": "Claudio Bisio, Alessandro Siani, Angela Finocchiaro e Nunzia Schiano",
+     "interpreti": "Claudio Bisio, Valentina Lodovini e Alessandro Siani",
      "durata": 103,
      "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Bentornati_al_Sud",
      "giorni": {
       "2026-12-25": [
        "16:30",
@@ -35,30 +57,8 @@
        "22:00"
       ]
      },
-     "paese": "Italia"
-    },
-    {
-     "titolo": "Avengers - Doomsday",
-     "orari": [
-      "16:00",
-      "18:45",
-      "21:30"
-     ],
-     "versione": "",
-     "genere": "Azione, Fantascienza",
-     "regia": "Anthony Russo e Joe Russo",
-     "interpreti": "Robert Downey Jr., Pedro Pascal, Chris Hemsworth e Vanessa Kirby",
-     "durata": 150,
-     "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday",
-     "giorni": {
-      "2026-12-25": [
-       "16:00",
-       "18:45",
-       "21:30"
-      ]
-     },
-     "paese": "USA"
+     "paese": "Italia",
+     "scheda": "https://it.wikipedia.org/wiki/Bentornati_al_Sud"
     }
    ],
    "auto": true,
