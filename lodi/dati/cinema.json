@@ -1,6 +1,6 @@
 {
- "aggiornato": "2026-12-24",
- "giorno_orari": "2026-12-24",
+ "aggiornato": "2026-12-25",
+ "giorno_orari": "2026-12-25",
  "sale": [
   {
    "id": "c001",
@@ -58,13 +58,13 @@
       ]
      },
      "versione": "",
-     "genere": "Fantascienza",
+     "genere": "Azione, Drammatico, Fantascienza",
      "regia": "Denis Villeneuve",
-     "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre",
-     "interpreti": "Timothée Chalamet e Zendaya",
-     "paese": "Stati Uniti, Canada",
+     "interpreti": "Timothée Chalamet, Zendaya, Jason Momoa e Florence Pugh",
+     "paese": "USA",
      "durata": 150,
-     "anno": 2026
+     "anno": 2026,
+     "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre"
     },
     {
      "titolo": "Nella gioia e nel dolore",
@@ -79,10 +79,10 @@
      "versione": "",
      "genere": "Drammatico",
      "regia": "Ferzan Ozpetek",
+     "interpreti": "Vanessa Scalera, Sabrina Ferilli, Luca Argentero e Miguel Ángel Silvestre",
      "paese": "Italia",
-     "anno": 2026,
      "durata": 136,
-     "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero"
+     "anno": 2026
     },
     {
      "titolo": "Salute!",
@@ -96,11 +96,11 @@
      "versione": "",
      "genere": "Commedia",
      "regia": "Riccardo Milani",
-     "scheda": "https://it.wikipedia.org/wiki/Salute%21_%28film%29",
+     "interpreti": "Antonio Albanese, Virginia Raffaele, Francesco Paolantoni e Biagio Izzo",
      "paese": "Italia",
-     "anno": 2026,
      "durata": 97,
-     "interpreti": "Antonio Albanese, Marina Confalone e Leo Gullotta"
+     "anno": 2026,
+     "scheda": "https://it.wikipedia.org/wiki/Salute%21_%28film%29"
     }
    ],
    "auto": true,
@@ -124,7 +124,11 @@
    "film": [
     {
      "titolo": "Bentornati al Sud",
-     "orari": [],
+     "orari": [
+      "16:00",
+      "18:15",
+      "21:15"
+     ],
      "giorni": {
       "2026-12-25": [
        "16:00",
@@ -147,11 +151,11 @@
      "versione": "",
      "genere": "Commedia",
      "regia": "Luca Miniero",
-     "scheda": "https://it.wikipedia.org/wiki/Bentornati_al_Sud",
+     "interpreti": "Claudio Bisio, Alessandro Siani, Angela Finocchiaro e Nunzia Schiano",
      "paese": "Italia",
-     "durata": 90,
+     "durata": 103,
      "anno": 2026,
-     "interpreti": "Claudio Bisio, Valentina Lodovini e Alessandro Siani"
+     "scheda": "https://it.wikipedia.org/wiki/Bentornati_al_Sud"
     }
    ],
    "auto": true,
@@ -176,20 +180,12 @@
     {
      "titolo": "Avengers: Doomsday",
      "orari": [
-      "17:00",
-      "17:30",
-      "20:00",
-      "20:30",
-      "21:00"
+      "15:40",
+      "19:00",
+      "21:10",
+      "22:15"
      ],
      "giorni": {
-      "2026-12-24": [
-       "17:00",
-       "17:30",
-       "20:00",
-       "20:30",
-       "21:00"
-      ],
       "2026-12-25": [
        "15:40",
        "19:00",
@@ -221,7 +217,12 @@
     },
     {
      "titolo": "Bentornati al Sud",
-     "orari": [],
+     "orari": [
+      "15:00",
+      "17:40",
+      "20:10",
+      "22:40"
+     ],
      "giorni": {
       "2026-12-25": [
        "15:00",
@@ -249,20 +250,16 @@
      "interpreti": "Claudio Bisio, Valentina Lodovini e Alessandro Siani",
      "durata": 90,
      "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Bentornati_al_Sud",
-     "paese": "Italia"
+     "paese": "Italia",
+     "scheda": "https://it.wikipedia.org/wiki/Bentornati_al_Sud"
     },
     {
      "titolo": "Dune - Parte tre",
      "orari": [
-      "17:10",
-      "20:20"
+      "17:45",
+      "21:30"
      ],
      "giorni": {
-      "2026-12-24": [
-       "17:10",
-       "20:20"
-      ],
       "2026-12-25": [
        "17:45",
        "21:30"
@@ -283,12 +280,17 @@
      "interpreti": "Timothée Chalamet e Zendaya",
      "durata": 150,
      "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre",
-     "paese": "USA"
+     "paese": "USA",
+     "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre"
     },
     {
      "titolo": "Jumanji: Open World",
-     "orari": [],
+     "orari": [
+      "14:20",
+      "17:10",
+      "20:00",
+      "22:40"
+     ],
      "giorni": {
       "2026-12-25": [
        "14:20",
@@ -320,38 +322,13 @@
      "paese": "Stati Uniti"
     },
     {
-     "titolo": "La notte delle fragole",
-     "orari": [
-      "20:30"
-     ],
-     "giorni": {
-      "2026-12-24": [
-       "20:30"
-      ]
-     },
-     "versione": "",
-     "genere": "Commedia",
-     "regia": "Alessandro Genovesi",
-     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/LO/5302",
-     "interpreti": "Salvatore Ficarra, Valentino Picone e Anna Foglietta",
-     "durata": 91,
-     "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/La_notte_delle_fragole",
-     "paese": "Italia"
-    },
-    {
      "titolo": "Nella gioia e nel dolore",
      "orari": [
-      "15:00",
-      "18:00",
-      "21:00"
+      "16:00",
+      "19:00",
+      "22:00"
      ],
      "giorni": {
-      "2026-12-24": [
-       "15:00",
-       "18:00",
-       "21:00"
-      ],
       "2026-12-25": [
        "16:00",
        "19:00",
@@ -379,7 +356,11 @@
     },
     {
      "titolo": "Salute!",
-     "orari": [],
+     "orari": [
+      "14:30",
+      "16:50",
+      "19:10"
+     ],
      "giorni": {
       "2026-12-25": [
        "14:30",
@@ -404,13 +385,13 @@
      "interpreti": "Antonio Albanese, Marina Confalone e Leo Gullotta",
      "durata": 97,
      "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Salute%21_%28film%29",
-     "paese": "Italia"
+     "paese": "Italia",
+     "scheda": "https://it.wikipedia.org/wiki/Salute%21_%28film%29"
     },
     {
      "titolo": "Scrooge e gli spiriti del Natale",
      "orari": [
-      "17:20"
+      "15:00"
      ],
      "giorni": {
       "2026-12-25": [
@@ -421,9 +402,6 @@
       ],
       "2026-12-27": [
        "15:00"
-      ],
-      "2026-12-24": [
-       "17:20"
       ]
      },
      "versione": "",
@@ -434,26 +412,6 @@
      "durata": 116,
      "anno": 2026,
      "scheda": "https://it.wikipedia.org/wiki/Scrooge_e_gli_spiriti_del_Natale",
-     "paese": "USA"
-    },
-    {
-     "titolo": "Hexe - Il regno delle streghe",
-     "orari": [
-      "17:20"
-     ],
-     "giorni": {
-      "2026-12-24": [
-       "17:20"
-      ]
-     },
-     "versione": "",
-     "genere": "Fantasy, Commedia, Azione",
-     "regia": "Fawn Veerasunthorn e Jason Hand",
-     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/LO/5302",
-     "interpreti": "Mariasole Pollio, Claudia Pandolfi, Isabella Ferrari e Hailee Steinfeld",
-     "durata": 103,
-     "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Hexe_-_Il_regno_delle_streghe",
      "paese": "USA"
     }
    ],
@@ -473,11 +431,9 @@
      "orari": [
       "17:00",
       "17:30",
-      "18:00",
       "20:00",
       "20:30",
-      "21:00",
-      "21:30"
+      "21:00"
      ],
      "versione": "",
      "genere": "Azione, Avventura, Fantascienza",
@@ -486,14 +442,12 @@
      "durata": 150,
      "anno": 2026,
      "giorni": {
-      "2026-12-24": [
+      "2026-12-25": [
        "17:00",
        "17:30",
-       "18:00",
        "20:00",
        "20:30",
-       "21:00",
-       "21:30"
+       "21:00"
       ]
      },
      "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday",
@@ -506,19 +460,19 @@
       "20:20"
      ],
      "versione": "",
-     "genere": "Azione, Avventura, Drammatico, Fantascienza, Thriller",
+     "genere": "Azione, Drammatico, Fantascienza",
      "regia": "Denis Villeneuve",
      "interpreti": "Jason Momoa, Timothée Chalamet e Anya Taylor-Joy",
      "durata": 150,
      "anno": 2026,
      "giorni": {
-      "2026-12-24": [
+      "2026-12-25": [
        "17:10",
        "20:20"
       ]
      },
-     "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre",
-     "paese": "USA"
+     "paese": "USA",
+     "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre"
     },
     {
      "titolo": "Hexe: Il regno delle streghe",
@@ -532,7 +486,7 @@
      "durata": 103,
      "anno": 2026,
      "giorni": {
-      "2026-12-24": [
+      "2026-12-25": [
        "17:20"
       ]
      },
@@ -542,9 +496,7 @@
     {
      "titolo": "La notte delle fragole",
      "orari": [
-      "20:00",
-      "20:30",
-      "22:15"
+      "20:30"
      ],
      "versione": "",
      "genere": "Commedia",
@@ -553,10 +505,8 @@
      "durata": 92,
      "anno": 2026,
      "giorni": {
-      "2026-12-24": [
-       "20:00",
-       "20:30",
-       "22:15"
+      "2026-12-25": [
+       "20:30"
       ]
      },
      "scheda": "https://it.wikipedia.org/wiki/La_notte_delle_fragole",
@@ -566,26 +516,20 @@
      "titolo": "Nella gioia e nel dolore",
      "orari": [
       "15:00",
-      "16:00",
       "18:00",
-      "19:00",
-      "21:00",
-      "22:00"
+      "21:00"
      ],
      "versione": "",
-     "genere": "Drammatico, Commedia",
+     "genere": "Drammatico",
      "regia": "Ferzan Ozpetek",
      "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero",
      "durata": 136,
      "anno": 2026,
      "giorni": {
-      "2026-12-24": [
+      "2026-12-25": [
        "15:00",
-       "16:00",
        "18:00",
-       "19:00",
-       "21:00",
-       "22:00"
+       "21:00"
       ]
      },
      "paese": "Italia"
@@ -602,7 +546,7 @@
      "durata": 116,
      "anno": 2026,
      "giorni": {
-      "2026-12-24": [
+      "2026-12-25": [
        "17:20"
       ]
      },
