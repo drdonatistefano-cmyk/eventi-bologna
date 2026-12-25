@@ -502,10 +502,14 @@ def date_del_modello(scelte, minimo=3, quota=0.2):
     non dell'evento: all'Auditorium Conciliazione sei spettacoli avevano tutti «16 dicembre – 10 gennaio», al Ponchielli di
     Cremona quattro «14 gennaio 10:30», al Camploy di Verona nove «26 giugno 2027». Non basta che una data COMPAIA in tante
     pagine: il giorno vero di uno spettacolo sta anche nel riquadro delle altre (Casa del Jazz, giro di prova del 25/12)."""
-    n = {}
+    # vale anche sotto il 20% se quattro pagine hanno lo stesso giorno E la stessa ora (Ponchielli); San Silvestro e Capodanno
+    # no: quella sera un teatro con più sale ha davvero tre spettacoli (Franco Parenti, giro di prova)
+    n, ore = {}, {}
     for x in scelte:
-        if x and x[0]: n[x] = n.get(x, 0) + 1
-    return {x for x, k in n.items() if k >= minimo and k >= quota * len(scelte)}
+        if x and x[0] and x[0][5:] not in ("12-31", "01-01"):
+            k = tuple(x[:2]); n[k] = n.get(k, 0) + 1
+            if len(x) > 2 and x[2]: ore[(k, x[2])] = ore.get((k, x[2]), 0) + 1
+    return {x for x, k in n.items() if k >= minimo and k >= quota * len(scelte)} | {k for (k, _), v in ore.items() if v >= 4}
 
 
 def giorni_scritti(t):
@@ -565,7 +569,7 @@ def m_elenco(c):
         return "", "", "", False
     senza_ld = [(u, h, dal_titolo(h)) for u, f, h in pagine if not any(data_iso(e["inizio"])[0] for e in jsonld(h))]
     prime = {u: scelta(h, t) for u, h, t in senza_ld}
-    modello = date_del_modello([x[:2] for x in prime.values()])
+    modello = date_del_modello([x[:3] for x in prime.values()])
     if modello:   # seconda lettura per chi aveva la data del modello; anche questa vale solo se è di una pagina sola
         seconde = {u: scelta(h, t, modello) if prime[u][:2] in modello else prime[u] for u, h, t in senza_ld}
         for u in prime:
@@ -1091,6 +1095,7 @@ def leggi(c):
         return [], f"errore: {ex}"[:120]
     visti, out = set(), []
     for e in grezzi:
+        if e.get("data") and e.get("fonte") and (e.get("fino") or e["data"]) < OGGI: c.setdefault("_passati", []).append((e["fonte"], e.get("fino") or e["data"]))
         if not e.get("data") or e["data"] > LIMITE or (e.get("fino") or e["data"]) < OGGI: continue
         if c.get("escludi") and re.search(c["escludi"], e["titolo"] + " " + e.get("categorie", ""), re.I): continue
         if c.get("solo") and not re.search(c["solo"], e["titolo"] + " " + e.get("categorie", ""), re.I): continue

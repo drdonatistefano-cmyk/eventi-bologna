@@ -26,6 +26,8 @@ try:
     assert [e["data"] for e in LS.m_elenco(c) if e["fonte"] == u] == [d.isoformat()]
 finally: LS.get, LS.permesso, LS.RICORDO = veri
 assert LS.date_del_modello([("2027-05-03", "2027-05-03")] * 2 + [("2027-05-04", "2027-05-04")]) == set(), "due pagine non bastano"
+assert LS.date_del_modello([("2027-01-14", "2027-01-14", "10:30")] * 4 + [(f"2027-02-{i:02d}",) * 2 + ("21:00",) for i in range(1, 29)]) == {("2027-01-14", "2027-01-14")}
+assert LS.date_del_modello([("2026-12-31", "2026-12-31", "22:00")] * 5) == set(), "a San Silvestro più sale hanno davvero più spettacoli"
 assert LS.giorni_scritti("Age Pride • 31 Dic 2026, dal 2 al 5 gennaio e 6/1") >= {(12, 31), (1, 5), (1, 6)}
 # Casa del Jazz: il giorno vero di ognuno sta anche nel riquadro delle altre pagine, ma ognuna ha il suo per primo → restano
 P2 = {base: "".join(f'<a href="/spettacolo/j{i}/">s</a>' for i in range(5))}
@@ -55,15 +57,16 @@ src = open(os.path.join(R, "scripts", "eventi_auto.py"), encoding="utf-8").read(
 fn = next(n for n in ast.parse(src).body if isinstance(n, ast.FunctionDef) and n.name == "riconcilia")
 D = lambda n: g(n).isoformat(); F = base + "spettacolo/"
 s = lambda k, d, **x: {"data": D(d), "fino": D(x.get("f", d)), "ora": x.get("ora", "n.d."), "artista": k, "luogo": "Teatro", "fonte": F + k}
-ev = [s("spostato", 10), s("senzaora", 11), s("annullato", 12), s("nonsua", 13), s("altrafonte", 14), s("periodo", 15, f=30), {**s("elenco", 16), "fonte": base}, s("replica", 17), s("replica", 18), s("sparito", 19), s("ancora", 21)]
+ev = [s("spostato", 10), s("senzaora", 11), s("annullato", 12), s("nonsua", 13), s("altrafonte", 14), s("periodo", 15, f=30), {**s("elenco", 16), "fonte": base}, s("replica", 17), s("replica", 18), s("sparito", 19), s("ancora", 21), s("giastato", 22)]
 ns = {"re": re, "ev": ev, "R": {}, "OGGI": oggi.isoformat()}; exec(compile(ast.Module([fn], []), "r", "exec"), ns)
-c = {"nome": "Teatro", "url": base, "metodo": "elenco", "_annullati": [(F + "annullato", D(12))], "_senza_data": [(F + "nonsua", D(13)), (F + "sparito", D(1))]}
+c = {"nome": "Teatro", "url": base, "metodo": "elenco", "_passati": [(F + "giastato", D(-3))], "_annullati": [(F + "annullato", D(12))], "_senza_data": [(F + "nonsua", D(13)), (F + "sparito", D(1))]}
 e = lambda k, d, ora="", f=None: {"titolo": k, "data": D(d), "fino": D(f or d), "ora": ora, "fonte": F + k + "/"}
 letti = [e("spostato", 40, "20:30"), e("senzaora", 11, "21:00"), e("periodo", 15), e("replica", 25), {**e("ancora", 26), "certa": False, "giorni": [[g(21).month, g(21).day]]}]
-ns["riconcilia"](c, letti, "errore: x"); assert len(ev) == 11 and ev[0]["data"] == D(10), "se la fonte non risponde non si tocca niente"
+ns["riconcilia"](c, letti, "errore: x"); assert len(ev) == 12 and ev[0]["data"] == D(10), "se la fonte non risponde non si tocca niente"
 ns["riconcilia"](c, letti, "ok"); per = {x["artista"]: x for x in ev}
 assert (per["spostato"]["data"], per["spostato"]["fino"], per["spostato"]["ora"]) == (D(40), D(40), "20:30") and per["senzaora"]["ora"] == "21:00"
 assert per["ancora"]["data"] == D(21), "se la pagina scrive ancora il giorno in guida non si cambia"
+assert "giastato" not in per
 assert "annullato" not in per and "nonsua" not in per and "altrafonte" in per and "elenco" in per and "sparito" in per
 assert per["periodo"]["fino"] == D(30), "un periodo già noto non si accorcia se la pagina dà un giorno solo"
 assert [x["data"] for x in ev if x["artista"] == "replica"] == [D(17), D(18)], "più repliche della stessa pagina non si toccano"
