@@ -11,7 +11,47 @@
    "sito": "",
    "fonte": "https://movieplayer.it/cinema/cinema-de-la-ville_49/",
    "mymovies": "https://www.mymovies.it/cinema/aosta/6364/",
-   "film": [],
+   "film": [
+    {
+     "titolo": "Nella gioia e nel dolore",
+     "orari": [
+      "18:00"
+     ],
+     "versione": "",
+     "genere": "Drammatico",
+     "regia": "Ferzan Ozpetek",
+     "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero",
+     "durata": 136,
+     "anno": 2026,
+     "giorni": {
+      "2026-12-25": [
+       "18:00"
+      ]
+     },
+     "paese": "Italia"
+    },
+    {
+     "titolo": "Salute!",
+     "orari": [
+      "16:00",
+      "20:30"
+     ],
+     "versione": "",
+     "genere": "Commedia",
+     "regia": "Riccardo Milani",
+     "interpreti": "Antonio Albanese, Marina Confalone e Leo Gullotta",
+     "durata": 97,
+     "anno": 2026,
+     "giorni": {
+      "2026-12-25": [
+       "16:00",
+       "20:30"
+      ]
+     },
+     "paese": "Italia",
+     "scheda": "https://it.wikipedia.org/wiki/Salute%21_%28film%29"
+    }
+   ],
    "auto": true,
    "cinemap": "https://www.cinemap.it/aosta/cinema/delaville-aosta",
    "fonti_altre": [
@@ -63,7 +103,7 @@
      "durata": 150,
      "anno": 2026,
      "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday",
-     "paese": "Stati Uniti"
+     "paese": "USA"
     },
     {
      "titolo": "Bentornati al Sud",
@@ -173,7 +213,7 @@
      "durata": 121,
      "anno": 2026,
      "scheda": "https://it.wikipedia.org/wiki/Jumanji%3A_Open_World",
-     "paese": "Stati Uniti"
+     "paese": "USA"
     },
     {
      "titolo": "Nella gioia e nel dolore",
@@ -231,8 +271,8 @@
      "interpreti": "Antonio Albanese, Marina Confalone e Leo Gullotta",
      "durata": 97,
      "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Salute%21_%28film%29",
-     "paese": "Italia"
+     "paese": "Italia",
+     "scheda": "https://it.wikipedia.org/wiki/Salute%21_%28film%29"
     }
    ],
    "auto": true,
@@ -264,7 +304,7 @@
      "durata": 150,
      "anno": 2026,
      "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday",
-     "paese": "Stati Uniti"
+     "paese": "USA"
     },
     {
      "titolo": "Bentornati al Sud",
@@ -331,7 +371,7 @@
      "durata": 121,
      "anno": 2026,
      "scheda": "https://it.wikipedia.org/wiki/Jumanji%3A_Open_World",
-     "paese": "Stati Uniti"
+     "paese": "USA"
     },
     {
      "titolo": "Nella gioia e nel dolore",
@@ -378,8 +418,8 @@
      "interpreti": "Antonio Albanese, Marina Confalone e Leo Gullotta",
      "durata": 97,
      "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Salute%21_%28film%29",
-     "paese": "Italia"
+     "paese": "Italia",
+     "scheda": "https://it.wikipedia.org/wiki/Salute%21_%28film%29"
     }
    ],
    "auto": true,
@@ -412,14 +452,14 @@
       ]
      },
      "versione": "",
-     "genere": "Fantascienza, Azione, Avventura",
-     "regia": "Joe Russo e Anthony Russo",
+     "genere": "Azione, Avventura, Fantascienza",
+     "regia": "Anthony Russo e Joe Russo",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/AO/5849",
+     "interpreti": "Robert Downey Jr., Pedro Pascal e Chris Hemsworth",
+     "anno": 2026,
      "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday",
-     "interpreti": "Chris Hemsworth",
-     "paese": "Stati Uniti",
-     "durata": 150,
-     "anno": 2026
+     "paese": "USA",
+     "durata": 150
     },
     {
      "titolo": "Bentornati al Sud",
@@ -441,11 +481,11 @@
      "genere": "Commedia",
      "regia": "Luca Miniero",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/AO/5849",
+     "interpreti": "Claudio Bisio, Valentina Lodovini e Alessandro Siani",
+     "anno": 2026,
      "scheda": "https://it.wikipedia.org/wiki/Bentornati_al_Sud",
      "paese": "Italia",
-     "durata": 90,
-     "anno": 2026,
-     "interpreti": "Claudio Bisio, Valentina Lodovini e Alessandro Siani"
+     "durata": 103
     },
     {
      "titolo": "Dune - Parte tre",
@@ -464,14 +504,14 @@
       ]
      },
      "versione": "",
-     "genere": "Fantascienza",
+     "genere": "Azione, Avventura, Drammatico, Fantascienza, Thriller",
      "regia": "Denis Villeneuve",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/AO/5849",
-     "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre",
-     "interpreti": "Timothée Chalamet e Zendaya",
-     "paese": "Stati Uniti, Canada",
+     "interpreti": "Jason Momoa, Timothée Chalamet e Anya Taylor-Joy",
      "durata": 150,
-     "anno": 2026
+     "anno": 2026,
+     "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre",
+     "paese": "USA"
     },
     {
      "titolo": "Jumanji: Open World",
@@ -490,14 +530,14 @@
       ]
      },
      "versione": "",
-     "genere": "Avventura, Commedia",
+     "genere": "Azione, Avventura, Commedia, Fantastico",
      "regia": "Jake Kasdan",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/AO/5849",
+     "interpreti": "Dwayne Johnson, Karen Gillan e Jack Black",
+     "durata": 126,
+     "anno": 2026,
      "scheda": "https://it.wikipedia.org/wiki/Jumanji%3A_Open_World",
-     "interpreti": "Jack Black e Kevin Hart",
-     "paese": "Stati Uniti",
-     "durata": 121,
-     "anno": 2026
+     "paese": "USA"
     },
     {
      "titolo": "Nella gioia e nel dolore",
@@ -519,10 +559,10 @@
      "genere": "Drammatico",
      "regia": "Ferzan Ozpetek",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/AO/5849",
-     "paese": "Italia",
+     "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero",
      "anno": 2026,
-     "durata": 90,
-     "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero"
+     "paese": "Italia",
+     "durata": 136
     },
     {
      "titolo": "Salute!",
@@ -544,11 +584,11 @@
      "genere": "Commedia",
      "regia": "Riccardo Milani",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/AO/5849",
-     "scheda": "https://it.wikipedia.org/wiki/Salute%21_%28film%29",
-     "paese": "Italia",
+     "interpreti": "Antonio Albanese, Marina Confalone e Leo Gullotta",
      "anno": 2026,
+     "paese": "Italia",
      "durata": 97,
-     "interpreti": "Antonio Albanese, Marina Confalone e Leo Gullotta"
+     "scheda": "https://it.wikipedia.org/wiki/Salute%21_%28film%29"
     }
    ],
    "auto": true,
@@ -586,8 +626,11 @@
      "titolo": "Avengers: Doomsday",
      "orari": [
       "14:00",
+      "15:20",
       "17:20",
-      "20:40"
+      "19:00",
+      "20:40",
+      "22:15"
      ],
      "versione": "",
      "genere": "Azione, Avventura, Fantascienza",
@@ -598,12 +641,15 @@
      "giorni": {
       "2026-12-25": [
        "14:00",
+       "15:20",
        "17:20",
-       "20:40"
+       "19:00",
+       "20:40",
+       "22:15"
       ]
      },
      "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday",
-     "paese": "Stati Uniti"
+     "paese": "USA"
     },
     {
      "titolo": "Bentornati al Sud",
@@ -617,7 +663,7 @@
      "genere": "Commedia",
      "regia": "Luca Miniero",
      "interpreti": "Claudio Bisio, Valentina Lodovini e Alessandro Siani",
-     "durata": 90,
+     "durata": 103,
      "anno": 2026,
      "giorni": {
       "2026-12-25": [
@@ -634,8 +680,11 @@
      "titolo": "Dune: Parte Tre",
      "orari": [
       "14:20",
+      "15:40",
       "17:40",
-      "21:00"
+      "19:00",
+      "21:00",
+      "22:15"
      ],
      "versione": "",
      "genere": "Azione, Avventura, Drammatico, Fantascienza, Thriller",
@@ -646,8 +695,11 @@
      "giorni": {
       "2026-12-25": [
        "14:20",
+       "15:40",
        "17:40",
-       "21:00"
+       "19:00",
+       "21:00",
+       "22:15"
       ]
      },
      "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre",
@@ -676,7 +728,7 @@
       ]
      },
      "scheda": "https://it.wikipedia.org/wiki/Jumanji%3A_Open_World",
-     "paese": "Stati Uniti"
+     "paese": "USA"
     },
     {
      "titolo": "Nella gioia e nel dolore",
@@ -685,10 +737,10 @@
       "22:00"
      ],
      "versione": "",
-     "genere": "Drammatico, Commedia",
+     "genere": "Drammatico",
      "regia": "Ferzan Ozpetek",
      "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero",
-     "durata": 90,
+     "durata": 136,
      "anno": 2026,
      "giorni": {
       "2026-12-25": [
@@ -716,8 +768,8 @@
        "19:40"
       ]
      },
-     "scheda": "https://it.wikipedia.org/wiki/Salute%21_%28film%29",
-     "paese": "Italia"
+     "paese": "Italia",
+     "scheda": "https://it.wikipedia.org/wiki/Salute%21_%28film%29"
     }
    ],
    "auto": true
