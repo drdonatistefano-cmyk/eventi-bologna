@@ -1,6 +1,7 @@
 {
  "aggiunti": [
-  "2027-01-27 Documenti allegati – Teatro Bismantova (Teatro Bismantova)"
+  "2027-01-24 La Pimpa. Il musical a pois. Stagione Famiglie 2026-27 – Teatro Ariosto (Comune di Reggio Emilia – agenda)",
+  "2027-01-24 Nicolas Altstaedt, violoncello. Stagione Concerti 2026-27 – Teatro Municipale Romolo Valli (Comune di Reggio Emilia – agenda)"
  ],
  "link_biglietti": 0,
  "fonti": {
@@ -31,7 +32,7 @@
    "esito": "nessun giornale Citynews"
   },
   "cosedicasa": {
-   "schede": 29,
+   "schede": 30,
    "lette": 29,
    "aggiunti": 0
   },
@@ -43,7 +44,7 @@
   },
   "mic": {
    "regione": "regione-emilia-romagna",
-   "risultati": 2,
+   "risultati": 0,
    "schede della provincia": 0,
    "aggiunti": 0
   },
@@ -70,19 +71,19 @@
     "in_guida": 19,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 5
+    "secondi": 6
    },
    "Teatro Novellara": {
     "sul_sito": 13,
     "in_guida": 13,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 4
+    "secondi": 3
    },
    "Teatro Bismantova": {
-    "sul_sito": 1,
-    "in_guida": 1,
-    "aggiunti": 1,
+    "sul_sito": 5,
+    "in_guida": 5,
+    "aggiunti": 0,
     "esito": "ok",
     "secondi": 3
    },
@@ -91,7 +92,7 @@
     "in_guida": 3,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 6
+    "secondi": 3
    },
    "Il Tacco di Bacco – spettacoli": {
     "sul_sito": 3,
@@ -107,45 +108,80 @@
     "esito": "ok",
     "secondi": 3
    },
+   "Arena Bosco dell'Impero": {
+    "sul_sito": 3,
+    "in_guida": 6,
+    "aggiunti": 0,
+    "esito": "ok",
+    "secondi": 3
+   },
    "Comune di Reggio Emilia – agenda": {
     "sul_sito": 66,
     "in_guida": 0,
-    "aggiunti": 0,
+    "aggiunti": 2,
     "esito": "ok",
-    "secondi": 24
-   },
-   "Oooh.events – biglietteria": {
-    "sul_sito": 0,
-    "in_guida": 0,
-    "aggiunti": 0,
-    "esito": "ok",
-    "secondi": 0
+    "secondi": 27
    }
   }
  },
- "errori": [],
- "tolte_data_non_sua": [
-  "2027-01-15 Presi per la Gola – Teatro Bismantova (Teatro Bismantova)",
-  "2027-01-15 Metropolis – Teatro Bismantova (Teatro Bismantova)",
-  "2027-01-15 Officina del Battagliero – Teatro Bismantova (Teatro Bismantova)",
-  "2027-01-15 S Messing With Stravinskij – Teatro Bismantova (Teatro Bismantova)"
+ "errori": [
+  "https://www.cosedicasa.com/mostre/provincia/reggio-emilia/mese/dicembre-2026: HTTP Error 404: Not Found",
+  "https://www.cosedicasa.com/mostre/provincia/reggio-emilia/mese/gennaio-2027: HTTP Error 404: Not Found",
+  "https://www.cosedicasa.com/mostre/regione: HTTP Error 404: Not Found"
  ],
- "non_spettacoli": {
-  "mostra": [],
-  "visita": [],
-  "altro": [
-   "2027-01-27 Documenti allegati – Teatro Bismantova"
-  ]
- },
+ "non_spettacoli": [
+  "Comune di Reggio Emilia – agenda: Reggia Aperta. Novembre e Dicembre 2026 (genere non riconoscibile)",
+  "Comune di Reggio Emilia – agenda: Il gusto della tradizione (altro, tipo scritto dalla fonte)",
+  "Comune di Reggio Emilia – agenda: Presepe della Ghiara XXVII edizione\" (non è uno spettacolo)",
+  "Comune di Reggio Emilia – agenda: Emilia svelata (incontro, tipo scritto dalla fonte)",
+  "Comune di Reggio Emilia – agenda: Le torte reggiane e le bollicine dolci del territorio (altro, tipo scritto dalla fonte)",
+  "Comune di Reggio Emilia – agenda: Pancette del territorio e Spergola (altro, tipo scritto dalla fonte)",
+  "Comune di Reggio Emilia – agenda: Mustang (altro, tipo scritto dalla fonte)",
+  "Comune di Reggio Emilia – agenda: Il Prosciutto reggiano: tra stagionature, tre abbinamenti (altro, tipo scritto dalla fonte)",
+  "Comune di Reggio Emilia – agenda: Anteprima (altro, tipo scritto dalla fonte)",
+  "Comune di Reggio Emilia – agenda: The Debut (altro, tipo scritto dalla fonte)",
+  "Comune di Reggio Emilia – agenda: Vini passiti reggiani e cioccolato (altro, tipo scritto dalla fonte)",
+  "Comune di Reggio Emilia – agenda: Viaggio tra le tavole Reggiane di altri tempi (altro, tipo scritto dalla fonte)",
+  "Comune di Reggio Emilia – agenda: Il canto segreto (altro, tipo scritto dalla fonte)",
+  "Comune di Reggio Emilia – agenda: Arriva la Befana (genere non riconoscibile)",
+  "Comune di Reggio Emilia – agenda: L'essere amato (altro, tipo scritto dalla fonte)",
+  "Comune di Reggio Emilia – agenda: Il sacco delle Meraviglie. Storie aspettando la Befana! (genere non riconoscibile)",
+  "Comune di Reggio Emilia – agenda: A scuola dalla Befana (genere non riconoscibile)",
+  "Comune di Reggio Emilia – agenda: Coward (altro, tipo scritto dalla fonte)",
+  "Comune di Reggio Emilia – agenda: Mani in pasta con la Befana (altro, tipo scritto dalla fonte)",
+  "Comune di Reggio Emilia – agenda: Look Back (altro, tipo scritto dalla fonte)",
+  "Comune di Reggio Emilia – agenda: Letture piccine (genere non riconoscibile)",
+  "Comune di Reggio Emilia – agenda: Ascoltando i suoni della Natura (genere non riconoscibile)",
+  "Comune di Reggio Emilia – agenda: Game on! Biblioteca Rosta Nuova (genere non riconoscibile)",
+  "Comune di Reggio Emilia – agenda: Magia della neve (genere non riconoscibile)",
+  "Comune di Reggio Emilia – agenda: La sala delle storie (genere non riconoscibile)",
+  "Comune di Reggio Emilia – agenda: La magia delle prime storie (genere non riconoscibile)",
+  "Comune di Reggio Emilia – agenda: Un codino arricciolato (genere non riconoscibile)",
+  "Comune di Reggio Emilia – agenda: Letture piccine (genere non riconoscibile)",
+  "Comune di Reggio Emilia – agenda: Di che colore hai gli occhi tu? La bellezza della diversità (genere non riconoscibile)",
+  "Comune di Reggio Emilia – agenda: Game on! Panizzi (genere non riconoscibile)",
+  "Comune di Reggio Emilia – agenda: Emilia svelata. Incontro del 23 gennaio (incontro, tipo scritto dalla fonte)",
+  "Comune di Reggio Emilia – agenda: Coccole di voce (genere non riconoscibile)",
+  "Comune di Reggio Emilia – agenda: Game on! Biblioteca San Pellegrino (genere non riconoscibile)",
+  "Comune di Reggio Emilia – agenda: Letture piccine (genere non riconoscibile)",
+  "Comune di Reggio Emilia – agenda: Uli Uli Oh, Ninna Oh. Sonno dove sei? (genere non riconoscibile)",
+  "Comune di Reggio Emilia – agenda: Un nuovo giallo per Gatto Gnao (genere non riconoscibile)",
+  "Comune di Reggio Emilia – agenda: Emilia svelata. Incontro del 30 gennaio (incontro, tipo scritto dalla fonte)",
+  "Comune di Reggio Emilia – agenda: Game on! Panizzi (genere non riconoscibile)",
+  "Comune di Reggio Emilia – agenda: Game on! Biblioteca delle Arti (genere non riconoscibile)",
+  "Comune di Reggio Emilia – agenda: Game on! Panizzi (genere non riconoscibile)",
+  "Comune di Reggio Emilia – agenda: Game on! Biblioteca Ospizio (genere non riconoscibile)",
+  "Comune di Reggio Emilia – agenda: Game on! Panizzi (genere non riconoscibile)"
+ ],
  "memoria_pagine": {
   "rete": 0,
-  "memoria": 94,
+  "memoria": 97,
   "salvagente": 0
  },
  "link_ticketone": 0,
  "dai_cartelloni": 0,
  "scartate": [],
- "data": "2026-12-25T15:40",
- "eventi_totali": 73,
+ "data": "2026-12-24T12:03",
+ "eventi_totali": 84,
  "mostre_totali": 8
 }
