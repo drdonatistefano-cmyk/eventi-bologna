@@ -18043,11 +18043,11 @@
 "P|Die Gelbe Wand, Pordenone": "2026-12-11",
 "Museo Civico d'Arte di Palazzo Ricchier, Pordenone": "2026-12-11",
 "P|Museo Civico d'Arte di Palazzo Ricchier, Pordenone": "2026-12-11",
-"Notorious Cinemas, Fiume Veneto": "2026-12-11",
-"Via Maestri del lavoro, snc - Fiume Veneto (Pordenone). Sito ufficiale ❯": "2026-12-11",
-"P|Via Maestri del lavoro, snc - Fiume Veneto (Pordenone). Sito ufficiale ❯": "2026-12-11",
+"Notorious Cinemas, Fiume Veneto": "2026-12-25",
+"Via Maestri del lavoro, snc - Fiume Veneto (Pordenone). Sito ufficiale ❯": "2026-12-25",
+"P|Via Maestri del lavoro, snc - Fiume Veneto (Pordenone). Sito ufficiale ❯": "2026-12-25",
 "P|Fiume Veneto, città metropolitana di Pordenone": "2026-12-11",
-"Cinema San Vito, San Vito al Tagliamento": "2026-12-11",
+"Cinema San Vito, San Vito al Tagliamento": "2026-12-25",
 "Teatro Comunale Vittorio Emanuele, Benevento": "2026-12-11",
 "Torrecuso Village, Torrecuso": "2026-12-11",
 "Zona industriale - Loc. Torrepalazzo - Torrecuso (Benevento)": "2026-12-11",
@@ -21287,7 +21287,8 @@
 "P|Foyer del Teatro Grandinetti Comunale, Lamezia Terme": "2026-12-25",
 "Teatro Grandinetti Comunale, Lamezia Terme": "2026-12-25",
 "Varie location tra Caulonia Marina e Locri, Locri": "2026-12-25",
-"P|Varie location tra Caulonia Marina e Locri, Locri": "2026-12-25"
+"P|Varie location tra Caulonia Marina e Locri, Locri": "2026-12-25",
+"Residenza Villa Anna Matera, Matera": "2026-12-25"
 },
 "Vicolo Alemagna, Bologna": [
 {
@@ -161670,5 +161671,48 @@
 "W|Teatro Grandinetti Comunale|Lamezia Terme": [],
 "Varie location tra Caulonia Marina e Locri, Locri": [],
 "P|Varie location tra Caulonia Marina e Locri, Locri": [],
-"W|Varie location tra Caulonia Marina e Locri|Locri": []
+"W|Varie location tra Caulonia Marina e Locri|Locri": [],
+"basilica di Giussano, Giussano": [
+{
+"lat": 45.702068,
+"lon": 9.2084972,
+"tipo": "place_of_worship",
+"nome": "Basilica dei Santi Filippo e Giacomo",
+"classe": "amenity",
+"comune": "Giussano"
+}
+],
+"W|basilica di Giussano|Giussano": [],
+"Giussano, provincia di Monza e Brianza": [
+{
+"lat": 45.6993814,
+"lon": 9.2097294,
+"tipo": "administrative",
+"nome": "Giussano",
+"classe": "boundary",
+"comune": "Giussano"
+}
+],
+"Residenza Villa Anna Matera, Matera": [],
+"P|Residenza Villa Anna Matera, Matera": [
+{
+"lat": 40.6473829,
+"lon": 16.6135558,
+"tipo": "social_facility",
+"nome": "Residenza Sant'Anna",
+"classe": "amenity",
+"comune": "Matera",
+"fonte": "photon"
+},
+{
+"lat": 43.4067273,
+"lon": 13.5417527,
+"tipo": "playground",
+"nome": "Parco giochi Villa Colloredo",
+"classe": "leisure",
+"comune": "Recanati",
+"fonte": "photon"
+}
+],
+"W|Residenza Villa Anna Matera|Matera": []
 }
