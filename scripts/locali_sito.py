@@ -347,6 +347,16 @@ def date_testo(t):
         if m.group(2).isdigit(): g, mm, y = int(m.group(1)), int(m.group(2)), int(m.group(3))
         else:
             g, mm = int(m.group(1)), mese(m.group(2)); y = int(m.group(3)) if m.group(3) else anno_oggi
+            # 25/12/2026 (Capannina di Jesolo: «venerdì 9 maggio» è del 2025, era in guida nel 2027): senza l'anno decide il
+            # giorno della settimana scritto davanti; un anno già passato resta passato e la scheda non entra
+            gs = re.search(r"(?i)\b(lun|mar|mer|gio|ven|sab|dom)[a-zì]*\.?\s*,?\s*$", t[max(0, m.start() - 14):m.start()])
+            if gs and not m.group(3):
+                q = ["lun", "mar", "mer", "gio", "ven", "sab", "dom"].index(gs.group(1).lower())
+                for a in (anno_oggi, anno_oggi + 1, anno_oggi - 1, anno_oggi - 2):
+                    try: d = datetime.date(a, mm, g)
+                    except ValueError: continue
+                    if d.weekday() == q and not (a == anno_oggi and d.isoformat() < OGGI and datetime.date(a + 1, mm, g).weekday() == q):
+                        return (d.isoformat(),) * 2 + (_ora_dopo(t[m.end():m.end() + 160]),)
             if not m.group(3) and f"{y:04d}-{mm:02d}-{g:02d}" < OGGI:
                 try: passati = (datetime.date.fromisoformat(OGGI) - datetime.date(y, mm, g)).days
                 except ValueError: return "", "", ""
@@ -354,10 +364,13 @@ def date_testo(t):
         if not (1 <= mm <= 12 and 1 <= g <= 31): return "", "", ""
         ini = fin = f"{y:04d}-{mm:02d}-{g:02d}"
         resto = t[m.end():m.end() + 160]
+    return ini, fin, _ora_dopo(resto)
+
+
+def _ora_dopo(resto):
     o = re.search(r"(?i)(?:\bore|\bh\.?|\balle|inizio(?: ore)?|apertura porte[^0-9]{0,15}?inizio)\s*(\d{1,2})[:.,](\d{2})", resto) or \
         re.search(r"\b(\d{1,2})[:.](\d{2})\b", resto[:60]) or re.search(r"(?i)\bore\s*(\d{1,2})()(?![\d:.,])", resto)
-    ora = f"{int(o.group(1)):02d}:{o.group(2) or '00'}" if o and int(o.group(1)) < 24 else ""
-    return ini, fin, ora
+    return f"{int(o.group(1)):02d}:{o.group(2) or '00'}" if o and int(o.group(1)) < 24 else ""
 
 
 def link_biglietti(h, sito):

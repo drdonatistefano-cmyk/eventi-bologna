@@ -43,6 +43,17 @@ assert LS.decodifica("già sabato è così".encode("utf-8")) == "già sabato è 
 assert LS.pulisci_titolo("Un Gioco da Ragaz\u00adzi")[0] == "Un Gioco da Ragazzi" and LS.pulisci_titolo("Amle&shy;ti&shy;no")[0] == "Amletino"
 assert LS.link_biglietti('<a href="https://d.it/wp-json/tribe/tickets/v1/">x</a><a href="https://www.vivaticket.com/it/ticket/a/1">y</a>', "www.d.it") == "https://www.vivaticket.com/it/ticket/a/1"
 
+# 2 bis. l'anno si capisce dal giorno della settimana; l'ora scritta nel testo; gli orari della cassa non sono una descrizione
+LS.OGGI, _o = "2026-12-25", LS.OGGI
+try:
+    assert LS.date_testo("Venerdì 09 Maggio ore 21:00")[0] == "2025-05-09", LS.date_testo("Venerdì 09 Maggio")
+    assert LS.date_testo("sabato 16 gennaio ore 21:00") == ("2027-01-16", "2027-01-16", "21:00")
+    assert LS.date_testo("Giovedì 31 dicembre, ore 22")[0] == "2026-12-31" and LS.date_testo("10 gennaio ore 20.30") == ("2027-01-10", "2027-01-10", "20:30")
+finally: LS.OGGI = _o
+assert RA.ora_dal_testo("In scena sabato alle ore 21, ingresso libero") == "21:00" and RA.ora_dal_testo("Concerto, ore 20.30.") == "20:30"
+assert RA.ora_dal_testo("Apertura porte ore 20, inizio ore 21") == "" and RA.ora_dal_testo("ore 17 e ore 21") == "" and RA.ora_dal_testo("dalle ore 10") == ""
+assert RA.pulisci_descrizione("La biglietteria del Teatro Abeliano è in funzione nei seguenti orari: dal martedì") == ""
+
 # 3. voci che non sono eventi (e quelle simili che lo sono)
 for t in ("Parcheggio Ufficiale", "Parcheggio AC/DC Imola", "Carnet free", "Abbonamento 6 spettacoli", "Biglietti Stagione 26/27", "Documenti allegati", "Capodanno Chiuso", "Visite Guidate",
           "Orchestra i Pomeriggi Musicali - Abbonamenti 2026/2027", "Alguer Summer Festival - Parcheggio Anfiteatro Ivan Graziani"): assert RA.tipo_non_spettacolo(t) == "altro", t

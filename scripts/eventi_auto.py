@@ -1114,6 +1114,10 @@ for e in ev:   # 25/12/2026: segni invisibili e indirizzi tecnici anche nelle sc
     for k in ("artista", "luogo", "descrizione"):
         if e.get(k): e[k] = re.sub("[\u00ad\u200b\u2060\ufeff]", "", e[k])
     if "\ufffd" in (e.get("descrizione") or ""): e["descrizione"] = ""
+    if e.get("descrizione") and not RA.pulisci_descrizione(e["descrizione"]) and re.match(r"(?i)(la )?biglietteria", e["descrizione"]):
+        e["descrizione"] = nuovo(e["artista"], "", "", "", e["luogo"], "", e.get("genere"), e.get("tipo"), "", "da verificare", "")["descrizione"]
+    if (e.get("ora") or "n.d.") == "n.d." and e["data"] == (e.get("fino") or e["data"]) and RA.ora_dal_testo(e.get("descrizione")):
+        e["ora"] = RA.ora_dal_testo(e["descrizione"]); R["ore_dal_testo"] = R.get("ore_dal_testo", 0) + 1
     if re.search(r"/wp-json/|/api/", e.get("biglietti") or ""): e["biglietti"] = e["biglietti_tipo"] = ""
 
 # ---------- convalida e scrittura ----------

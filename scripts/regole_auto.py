@@ -150,6 +150,7 @@ def pulisci_descrizione(t, titolo="", luogo=""):
     """Solo per le descrizioni sporche: toglie menu, contatti, intestazioni (titolo in maiuscolo, date, ore, sala) e taglia
     alla fine di una frase. Una descrizione pulita torna com'è; se non resta una frase vera torna ""."""
     t = _pulito(t)
+    if re.match(r"(?i)(la )?(biglietteria|segreteria|cassa)\b.{0,60}\b(orari|apert|funzione|chius)", t): return ""   # 25/12/2026: 21 schede dell'Abeliano di Bari con gli orari della cassa
     if not sporca(t):
         return t
     if len(_MENU.findall(t)) >= 2:
@@ -683,6 +684,15 @@ def stessa_mostra(t1, t2, dove1, dove2):
         return True
     norm = lambda d: tuple((x or "").strip().lower() for x in d)
     return q >= 0.4 and norm(dove1) == norm(dove2) and all(dove1)
+
+
+def ora_dal_testo(t):
+    """L'ora dello spettacolo scritta nella descrizione («… ore 21», una sola), o "": non l'apertura porte, la cassa, un periodo."""
+    t = t or ""
+    if re.search(r"(?i)\bporte\b|biglietter|\bcassa\b|prevendit|\bdalle\b|\bfino\b|aperitiv|\bcena\b|\bprove\b|\brepliche?\b", t): return ""
+    o = {(int(h), m or "00") for h, m in re.findall(r"(?i)\bore\s+(\d{1,2})(?:[:.](\d\d))?(?![\d])", t)}
+    h, m = next(iter(o)) if len(o) == 1 else (0, "")
+    return f"{h:02d}:{m}" if 10 <= h < 24 and m < "60" else ""
 
 
 def arte_da_controllare(letti, aggiunti, scarti, nazionali):
