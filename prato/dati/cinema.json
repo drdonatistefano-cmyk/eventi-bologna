@@ -64,7 +64,29 @@
    "sito": "",
    "fonte": "https://movieplayer.it/cinema/ambra_1095/",
    "mymovies": "https://www.mymovies.it/cinema/prato/poggioacaiano/6262/",
-   "film": [],
+   "film": [
+    {
+     "titolo": "Bentornati al Sud",
+     "orari": [
+      "17:30",
+      "21:30"
+     ],
+     "versione": "",
+     "genere": "Commedia",
+     "regia": "Luca Miniero",
+     "interpreti": "Claudio Bisio, Valentina Lodovini e Alessandro Siani",
+     "durata": 103,
+     "anno": 2026,
+     "giorni": {
+      "2026-12-25": [
+       "17:30",
+       "21:30"
+      ]
+     },
+     "paese": "Italia",
+     "scheda": "https://it.wikipedia.org/wiki/Bentornati_al_Sud"
+    }
+   ],
    "auto": true,
    "fonti_altre": [
     "https://www.mymovies.it/cinema/prato/poggioacaiano/6262/"
@@ -84,10 +106,34 @@
    "mymovies": "https://www.mymovies.it/cinema/prato/5056/",
    "film": [
     {
+     "titolo": "Bentornati al Sud",
+     "orari": [
+      "16:00",
+      "18:15",
+      "21:00"
+     ],
+     "versione": "",
+     "genere": "Commedia",
+     "regia": "Luca Miniero",
+     "interpreti": "Claudio Bisio, Valentina Lodovini e Alessandro Siani",
+     "durata": 103,
+     "anno": 2026,
+     "giorni": {
+      "2026-12-25": [
+       "16:00",
+       "18:15",
+       "21:00"
+      ]
+     },
+     "paese": "Italia",
+     "scheda": "https://it.wikipedia.org/wiki/Bentornati_al_Sud"
+    },
+    {
      "titolo": "Dune: Parte Tre",
      "orari": [
       "16:00",
-      "20:30"
+      "20:30",
+      "22:40"
      ],
      "versione": "",
      "genere": "Azione, Drammatico, Fantascienza",
@@ -98,7 +144,8 @@
      "giorni": {
       "2026-12-25": [
        "16:00",
-       "20:30"
+       "20:30",
+       "22:40"
       ]
      },
      "paese": "USA",
@@ -125,6 +172,29 @@
       ]
      },
      "paese": "Italia"
+    },
+    {
+     "titolo": "Salute!",
+     "orari": [
+      "16:00",
+      "18:30",
+      "21:00"
+     ],
+     "versione": "",
+     "genere": "Commedia",
+     "regia": "Riccardo Milani",
+     "interpreti": "Antonio Albanese, Marina Confalone e Leo Gullotta",
+     "durata": 97,
+     "anno": 2026,
+     "giorni": {
+      "2026-12-25": [
+       "16:00",
+       "18:30",
+       "21:00"
+      ]
+     },
+     "paese": "Italia",
+     "scheda": "https://it.wikipedia.org/wiki/Salute%21_%28film%29"
     },
     {
      "titolo": "Succederà questa notte",
@@ -556,10 +626,10 @@
      "genere": "Drammatico, Fantasy",
      "regia": "Ti West",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/PO/5078",
-     "interpreti": "Johnny Depp, Ian McKellen, Sam Claflin e Arthur Conti",
+     "interpreti": "Johnny Depp, Sam Claflin e Daisy Ridley",
+     "anno": 2026,
      "paese": "USA",
      "durata": 116,
-     "anno": 2026,
      "scheda": "https://it.wikipedia.org/wiki/Scrooge_e_gli_spiriti_del_Natale"
     },
     {
@@ -584,10 +654,10 @@
      "genere": "Drammatico",
      "regia": "Nanni Moretti",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/PO/5078",
-     "interpreti": "Louis Garrel, Jasmine Trinca e Angela Finocchiaro",
+     "interpreti": "Louis Garrel, Jasmine Trinca, Hippolyte Girardot e Angela Finocchiaro",
+     "paese": "Italia",
      "durata": 103,
      "anno": 2026,
-     "paese": "Italia",
      "scheda": "https://it.wikipedia.org/wiki/Succeder%C3%A0_questa_notte"
     },
     {
@@ -606,10 +676,10 @@
      "genere": "Commedia",
      "regia": "Leonardo Pieraccioni",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/PO/5078",
-     "interpreti": "Leonardo Pieraccioni, Giulia Vecchio e Herbert Ballerina",
-     "anno": 2026,
+     "interpreti": "Leonardo Pieraccioni, Giulia Vecchio, Luigi Luciano e Massimo Ceccherini",
      "paese": "Italia",
      "durata": 91,
+     "anno": 2026,
      "scheda": "https://it.wikipedia.org/wiki/Un_weekend_artificiale"
     }
    ],
@@ -786,10 +856,10 @@
      "genere": "Commedia",
      "regia": "Pierre Salvadori",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/PO/7517",
-     "interpreti": "Pio Marmaï, Anaïs Demoustier, Gilles Lellouche e Vimala Pons",
-     "paese": "Francia",
-     "durata": 122,
-     "anno": 2026
+     "interpreti": "Pio Marmaï, Anaïs Demoustier e Gilles Lellouche",
+     "durata": 123,
+     "anno": 2026,
+     "paese": "Francia"
     },
     {
      "titolo": "Un talento per il crimine",

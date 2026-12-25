@@ -59,12 +59,14 @@
      "orari": [
       "17:10",
       "19:45",
+      "19:46",
       "22:15"
      ],
      "giorni": {
       "2026-12-25": [
        "17:10",
        "19:45",
+       "19:46",
        "22:15"
       ],
       "2026-12-26": [
@@ -84,11 +86,11 @@
      "genere": "Commedia",
      "regia": "Luca Miniero",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/NO/5168",
+     "interpreti": "Claudio Bisio, Valentina Lodovini e Alessandro Siani",
+     "anno": 2026,
      "scheda": "https://it.wikipedia.org/wiki/Bentornati_al_Sud",
      "paese": "Italia",
-     "durata": 90,
-     "anno": 2026,
-     "interpreti": "Claudio Bisio, Valentina Lodovini e Alessandro Siani"
+     "durata": 103
     },
     {
      "titolo": "Dune - Parte tre",
@@ -175,14 +177,14 @@
       ]
      },
      "versione": "",
-     "genere": "Avventura, Commedia",
+     "genere": "Azione, Avventura, Commedia, Fantastico",
      "regia": "Jake Kasdan",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/NO/5168",
+     "interpreti": "Dwayne Johnson, Karen Gillan e Jack Black",
+     "durata": 126,
+     "anno": 2026,
      "scheda": "https://it.wikipedia.org/wiki/Jumanji%3A_Open_World",
-     "interpreti": "Jack Black e Kevin Hart",
-     "paese": "Stati Uniti",
-     "durata": 121,
-     "anno": 2026
+     "paese": "Stati Uniti"
     },
     {
      "titolo": "Nella gioia e nel dolore",
@@ -247,10 +249,10 @@
      "genere": "Commedia",
      "regia": "Riccardo Milani",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/NO/5168",
-     "interpreti": "Antonio Albanese, Virginia Raffaele, Francesco Paolantoni e Biagio Izzo",
+     "interpreti": "Antonio Albanese, Marina Confalone e Leo Gullotta",
+     "anno": 2026,
      "paese": "Italia",
      "durata": 97,
-     "anno": 2026,
      "scheda": "https://it.wikipedia.org/wiki/Salute%21_%28film%29"
     }
    ],
@@ -693,12 +695,14 @@
      "orari": [
       "17:10",
       "19:45",
+      "19:46",
       "22:20"
      ],
      "giorni": {
       "2026-12-25": [
        "17:10",
        "19:45",
+       "19:46",
        "22:20"
       ],
       "2026-12-26": [
@@ -975,8 +979,10 @@
     {
      "titolo": "Avengers: Doomsday",
      "orari": [
+      "17:30",
       "18:45",
-      "21:30"
+      "21:30",
+      "22:15"
      ],
      "versione": "",
      "genere": "Azione, Fantascienza",
@@ -986,17 +992,39 @@
      "anno": 2026,
      "giorni": {
       "2026-12-25": [
+       "17:30",
        "18:45",
-       "21:30"
+       "21:30",
+       "22:15"
       ]
      },
      "paese": "USA",
      "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday"
     },
     {
+     "titolo": "Bentornati al Sud",
+     "orari": [
+      "20:15"
+     ],
+     "versione": "",
+     "genere": "Commedia",
+     "regia": "Luca Miniero",
+     "interpreti": "Claudio Bisio, Valentina Lodovini e Alessandro Siani",
+     "durata": 103,
+     "anno": 2026,
+     "giorni": {
+      "2026-12-25": [
+       "20:15"
+      ]
+     },
+     "scheda": "https://it.wikipedia.org/wiki/Bentornati_al_Sud",
+     "paese": "Italia"
+    },
+    {
      "titolo": "Dune: Parte Tre",
      "orari": [
-      "21:15"
+      "21:15",
+      "22:15"
      ],
      "versione": "",
      "genere": "Azione, Drammatico, Fantascienza",
@@ -1006,16 +1034,39 @@
      "anno": 2026,
      "giorni": {
       "2026-12-25": [
-       "21:15"
+       "21:15",
+       "22:15"
       ]
      },
      "paese": "USA",
      "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre"
     },
     {
+     "titolo": "Jumanji: Open world",
+     "orari": [
+      "17:30",
+      "22:15"
+     ],
+     "versione": "",
+     "genere": "Azione, Avventura, Commedia, Fantastico",
+     "regia": "Jake Kasdan",
+     "interpreti": "Dwayne Johnson, Karen Gillan e Jack Black",
+     "durata": 126,
+     "anno": 2026,
+     "giorni": {
+      "2026-12-25": [
+       "17:30",
+       "22:15"
+      ]
+     },
+     "scheda": "https://it.wikipedia.org/wiki/Jumanji%3A_Open_World",
+     "paese": "Stati Uniti"
+    },
+    {
      "titolo": "Nella gioia e nel dolore",
      "orari": [
       "19:00",
+      "19:45",
       "21:20"
      ],
      "versione": "",
@@ -1027,6 +1078,7 @@
      "giorni": {
       "2026-12-25": [
        "19:00",
+       "19:45",
        "21:20"
       ]
      },
@@ -1035,6 +1087,7 @@
     {
      "titolo": "Salute!",
      "orari": [
+      "15:30",
       "20:15"
      ],
      "versione": "",
@@ -1045,6 +1098,7 @@
      "anno": 2026,
      "giorni": {
       "2026-12-25": [
+       "15:30",
        "20:15"
       ]
      },
