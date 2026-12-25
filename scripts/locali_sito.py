@@ -496,19 +496,25 @@ def m_jsonld(c):
 _DATA_SCRITTA = re.compile(r"(?i)\b\d{1,2}(?:\s*[-–/]\s*\d{1,2})?\s+(?:%s)\b\.?(?:\s*,?\s*20\d\d)?|\b\d{1,2}[/.]\d{1,2}[/.]20\d\d\b" % MRX)
 
 
-def date_del_modello(testi, minimo=3, quota=0.4):
-    """25/12/2026 (Stefano: «cerca ogni errore possibile»). Le date scritte in tante pagine di eventi DIVERSI dello stesso sito
-    sono del modello (il riquadro «prossimi spettacoli», il banner, il menu), non dell'evento: all'Auditorium Conciliazione
-    sei spettacoli avevano tutti «16 dicembre – 10 gennaio», al Ponchielli di Cremona quattro «14 gennaio 10:30», al Camploy
-    di Verona nove «26 giugno 2027». → l'insieme delle scritte da non guardare (in almeno `minimo` pagine e nel 40%)."""
+def date_del_modello(scelte, minimo=3, quota=0.2):
+    """25/12/2026 (Stefano: «cerca ogni errore possibile»). `scelte`: la data letta in ogni pagina di evento di un sito. La stessa
+    data scelta in almeno `minimo` pagine diverse (e nel 20%) è del modello del sito (il riquadro «in evidenza», il banner),
+    non dell'evento: all'Auditorium Conciliazione sei spettacoli avevano tutti «16 dicembre – 10 gennaio», al Ponchielli di
+    Cremona quattro «14 gennaio 10:30», al Camploy di Verona nove «26 giugno 2027». Non basta che una data COMPAIA in tante
+    pagine: il giorno vero di uno spettacolo sta anche nel riquadro delle altre (Casa del Jazz, giro di prova del 25/12)."""
     n = {}
-    for t in testi:
-        for x in {re.sub(r"\s+", " ", m.group(0).lower()) for m in _DATA_SCRITTA.finditer(t or "")}: n[x] = n.get(x, 0) + 1
-    return {x for x, k in n.items() if k >= minimo and k >= quota * len(testi)}
+    for x in scelte:
+        if x and x[0]: n[x] = n.get(x, 0) + 1
+    return {x for x, k in n.items() if k >= minimo and k >= quota * len(scelte)}
 
 
-def senza_date_del_modello(t, comuni):
-    return _DATA_SCRITTA.sub(lambda m: " · " if re.sub(r"\s+", " ", m.group(0).lower()) in comuni else m.group(0), t or "")
+def giorni_scritti(t):
+    """I giorni (mese, giorno) scritti in un testo: serve a sapere se la pagina parla ancora del giorno che è in guida."""
+    out = set()
+    for m in re.finditer(r"(?i)\b(\d{1,2})(?:\s*(?:[-–/,e]|al)\s*(\d{1,2}))?\s+(%s)\b" % MRX, t or ""):
+        mm = MESI.get(m.group(3).lower().rstrip("."))
+        if mm: out |= {(mm, int(x)) for x in (m.group(1), m.group(2)) if x}
+    return out | {(int(m), int(g)) for g, m in re.findall(r"\b(\d{1,2})[/.](\d{1,2})(?:[/.](?:20)?\d\d)?\b", t or "") if int(m) <= 12}
 
 
 def data_indirizzo(u):
@@ -540,11 +546,33 @@ def m_elenco(c):
         f, h = pagina_evento(u)   # 22/12/2026: dalla memoria se letta da poco
         if h: pagine.append((u, f, h))
     dal_titolo = lambda h: testo(h[max(h.find("<h1"), 0):])
-    comuni = date_del_modello([dal_titolo(h)[:3000] for _, _, h in pagine])
+    c["_senza_data"] = []   # (pagina, data del modello): chi è già in guida con quella data l'ha presa dal riquadro del sito
     rx_md = r'itemprop="startDate"[^>]*content="([^"]+)"', r'<time[^>]+datetime="(20\d\d-\d\d-\d\d[^"]*)"'
-    segni = [{x[:16] for r in rx_md for x in re.findall(r, h)} for _, _, h in pagine]   # gli stessi segni «time» in tante pagine
-    segni_comuni = {x for s in segni for x in s if (k := sum(x in q for q in segni)) >= 3 and k >= 0.4 * len(pagine)}
-    c["_senza_data"] = []   # pagine lette dove l'unica data è del modello: le schede già in guida presi da lì hanno la data sbagliata
+
+    def scelta(h, t, salta=()):
+        """(inizio, fine, ora, sicura) della pagina, saltando le date del modello già riconosciute."""
+        for r in rx_md:
+            for m in re.finditer(r, h):
+                ini, ora = data_iso(m.group(1))
+                if ini and (ini, ini) not in salta: return ini, ini, ora or date_testo(t)[2], True
+        t = t[:3000]
+        for _ in range(6):
+            ini, fin, ora = date_testo(t)
+            if not ini or (ini, fin) not in salta: return ini, fin, ora, False
+            m = list(_DATA_SCRITTA.finditer(t))[:2]
+            if not m: break
+            t = t[m[-1].end() if fin != ini else m[0].end():]   # un periodo («dal… al…») sono due date
+        return "", "", "", False
+    senza_ld = [(u, h, dal_titolo(h)) for u, f, h in pagine if not any(data_iso(e["inizio"])[0] for e in jsonld(h))]
+    prime = {u: scelta(h, t) for u, h, t in senza_ld}
+    modello = date_del_modello([x[:2] for x in prime.values()])
+    if modello:   # seconda lettura per chi aveva la data del modello; anche questa vale solo se è di una pagina sola
+        seconde = {u: scelta(h, t, modello) if prime[u][:2] in modello else prime[u] for u, h, t in senza_ld}
+        for u in prime:
+            if prime[u][:2] in modello:
+                x = seconde[u]
+                if not x[0] or sum(1 for y in seconde.values() if y[:2] == x[:2]) > 1: seconde[u] = ("", "", "", False)
+        prima_di = {u: x[:2] for u, x in prime.items()}; prime = seconde
     for u, f, h in pagine:
         jl = [e for e in jsonld(h) if data_iso(e["inizio"])[0]]
         tit = ""
@@ -569,27 +597,25 @@ def m_elenco(c):
                         "biglietti": e["biglietti"] if re.search(BIGL, e["biglietti"], re.I) else link_biglietti(h, sito), "descrizione": testo(e["descrizione"])[:300], "stato": e["stato"], "testo_sala": dopo_titolo, "sede": e.get("sede", ""), "artisti": e.get("artisti", []),
                         "meta": html.unescape((re.search(r'<meta[^>]+(?:property|name)="(?:og:)?description"[^>]+content="([^"]*)"', h) or [None, ""])[1])})
             continue
-        md = next((m for r in rx_md for m in re.finditer(r, h) if m.group(1)[:16] not in segni_comuni), None)
         corpo = h
         i1 = h.find("<h1")
         if i1 > 0: corpo = h[i1:]
         t = testo(corpo)
-        if md:
-            ini, ora = data_iso(md.group(1)); fin = ini
-            if not ora: ora = date_testo(t)[2]
-        else:
-            ini, fin, ora = date_testo(senza_date_del_modello(t[:3000], comuni))
+        ini, fin, ora, certa = prime[u]
         di = data_indirizzo(u)
-        if di and di != ini and not (ini and ini <= di <= (fin or ini)): ini, fin = di, di
+        if di: 
+            if di != ini and not (ini and ini <= di <= (fin or ini)): ini, fin = di, di
+            certa = True
         if not ini:
-            if comuni or segni_comuni: c["_senza_data"].append(f)
+            if modello and prima_di[u] in modello: c["_senza_data"].append((f, prima_di[u][0]))
             continue
         ricorda_data(u, ini)
         dett = ""
         for p in re.findall(r"<p[^>]*>(.*?)</p>", corpo, re.S):
             p = testo(p)
             if len(p) > 60 and not re.search(r"cookie|privacy|newsletter|©", p, re.I): dett = p; break
-        out.append({"titolo": tit, "data": ini, "fino": fin or ini, "ora": ora, "fonte": f, "biglietti": link_biglietti(h, sito), "descrizione": dett[:300], "testo_sala": dopo_titolo})
+        out.append({"titolo": tit, "data": ini, "fino": fin or ini, "ora": ora, "fonte": f, "biglietti": link_biglietti(h, sito), "descrizione": dett[:300], "testo_sala": dopo_titolo,
+                    "certa": certa, "giorni": sorted(giorni_scritti(tit + " " + t))})
     return out
 
 
@@ -1138,7 +1164,7 @@ def leggi(c):
                 frase = f"«{tit}», serata al {_l}{' (' + _c + ')' if _c else ''}, {gg} {g.day} {mm}" + (f" dalle {ora}" if re.match(r"\d{1,2}[:.]\d{2}$", ora) else "") + f". {c.get('dai_fatti')}"
             except Exception:
                 pass
-        out.append({"luogo": luogo, "comune": com, "titolo": tit, "data": e["data"], "fino": max(e.get("fino") or e["data"], e["data"]), "ora": e.get("ora") or "",
+        out.append({"certa": e.get("certa", True), "giorni": e.get("giorni") or [], "luogo": luogo, "comune": com, "titolo": tit, "data": e["data"], "fino": max(e.get("fino") or e["data"], e["data"]), "ora": e.get("ora") or "",
                     "fonte": e.get("fonte") or "", "biglietti": e.get("biglietti") or "", "esaurito": esaurito,
                     "descrizione": frase, "categorie": e.get("categorie", ""), "artisti": e.get("artisti") or nomi_xceed((e.get("meta") or "") + " " + d)[1],
                     "stile": nomi_xceed((e.get("meta") or "") + " " + d)[0], "genere": e.get("genere", ""), "tipo_genere": e.get("tipo_genere", ""),

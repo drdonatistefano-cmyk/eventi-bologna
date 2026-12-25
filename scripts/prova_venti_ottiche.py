@@ -19,13 +19,20 @@ try:
     c = {"nome": "Teatro", "url": base, "metodo": "elenco", "link": r"/spettacolo/", "scopri": False}
     ev = LS.m_elenco(c)
     assert [e["data"] for e in ev] == [g(20 + i).isoformat() for i in range(4)] and all(e["ora"] == "21:00" for e in ev), ev
-    assert c["_senza_data"] == [base + "spettacolo/s4/"], c["_senza_data"]
+    assert c["_senza_data"] == [(base + "spettacolo/s4/", g(5).isoformat())], c["_senza_data"]
     # la data in fondo all'indirizzo vale più del riquadro (Club Modà: «…-sabato-26-12-26»)
     d = g(12); u = f"{base}spettacolo/festa-{d:%d-%m-%y}/"
     P[base] += f'<a href="{u}">f</a>'; P[u] = f"<h1>Festa grande</h1>{riq}"
     assert [e["data"] for e in LS.m_elenco(c) if e["fonte"] == u] == [d.isoformat()]
 finally: LS.get, LS.permesso, LS.RICORDO = veri
-assert LS.date_del_modello(["il 3 maggio 2027", "il 3 maggio 2027", "il 4 maggio 2027"]) == set(), "due pagine non bastano"
+assert LS.date_del_modello([("2027-05-03", "2027-05-03")] * 2 + [("2027-05-04", "2027-05-04")]) == set(), "due pagine non bastano"
+assert LS.giorni_scritti("Age Pride • 31 Dic 2026, dal 2 al 5 gennaio e 6/1") >= {(12, 31), (1, 5), (1, 6)}
+# Casa del Jazz: il giorno vero di ognuno sta anche nel riquadro delle altre pagine, ma ognuna ha il suo per primo → restano
+P2 = {base: "".join(f'<a href="/spettacolo/j{i}/">s</a>' for i in range(5))}
+for i in range(5): P2[f"{base}spettacolo/j{i}/"] = f"<h1>Quartetto {'abcde'[i]*4}</h1><p>{it(g(3 + i))}</p>" + "".join(f"<li>{it(g(3 + k))}</li>" for k in range(5))
+LS.get, LS.permesso, LS.RICORDO = (lambda u, n=0: (u, P2.get(u, ""))), (lambda u: True), ""
+try: assert [e["data"] for e in LS.m_elenco(dict(c))] == [g(3 + i).isoformat() for i in range(5)]
+finally: LS.get, LS.permesso, LS.RICORDO = veri
 assert LS.data_indirizzo("https://x.it/evento/capodanno-2027/") == "" and LS.data_indirizzo("https://x.it/e/99-99-26") == ""
 
 # 2. codifica vera, segni invisibili, link tecnici
@@ -48,14 +55,15 @@ src = open(os.path.join(R, "scripts", "eventi_auto.py"), encoding="utf-8").read(
 fn = next(n for n in ast.parse(src).body if isinstance(n, ast.FunctionDef) and n.name == "riconcilia")
 D = lambda n: g(n).isoformat(); F = base + "spettacolo/"
 s = lambda k, d, **x: {"data": D(d), "fino": D(x.get("f", d)), "ora": x.get("ora", "n.d."), "artista": k, "luogo": "Teatro", "fonte": F + k}
-ev = [s("spostato", 10), s("senzaora", 11), s("annullato", 12), s("nonsua", 13), s("altrafonte", 14), s("periodo", 15, f=30), {**s("elenco", 16), "fonte": base}, s("replica", 17), s("replica", 18), s("sparito", 19)]
+ev = [s("spostato", 10), s("senzaora", 11), s("annullato", 12), s("nonsua", 13), s("altrafonte", 14), s("periodo", 15, f=30), {**s("elenco", 16), "fonte": base}, s("replica", 17), s("replica", 18), s("sparito", 19), s("ancora", 21)]
 ns = {"re": re, "ev": ev, "R": {}, "OGGI": oggi.isoformat()}; exec(compile(ast.Module([fn], []), "r", "exec"), ns)
-c = {"nome": "Teatro", "url": base, "metodo": "elenco", "_annullati": [(F + "annullato", D(12))], "_senza_data": [F + "nonsua"]}
+c = {"nome": "Teatro", "url": base, "metodo": "elenco", "_annullati": [(F + "annullato", D(12))], "_senza_data": [(F + "nonsua", D(13)), (F + "sparito", D(1))]}
 e = lambda k, d, ora="", f=None: {"titolo": k, "data": D(d), "fino": D(f or d), "ora": ora, "fonte": F + k + "/"}
-letti = [e("spostato", 40, "20:30"), e("senzaora", 11, "21:00"), e("periodo", 15), e("replica", 25)]
-ns["riconcilia"](c, letti, "errore: x"); assert len(ev) == 10 and ev[0]["data"] == D(10), "se la fonte non risponde non si tocca niente"
+letti = [e("spostato", 40, "20:30"), e("senzaora", 11, "21:00"), e("periodo", 15), e("replica", 25), {**e("ancora", 26), "certa": False, "giorni": [[g(21).month, g(21).day]]}]
+ns["riconcilia"](c, letti, "errore: x"); assert len(ev) == 11 and ev[0]["data"] == D(10), "se la fonte non risponde non si tocca niente"
 ns["riconcilia"](c, letti, "ok"); per = {x["artista"]: x for x in ev}
 assert (per["spostato"]["data"], per["spostato"]["fino"], per["spostato"]["ora"]) == (D(40), D(40), "20:30") and per["senzaora"]["ora"] == "21:00"
+assert per["ancora"]["data"] == D(21), "se la pagina scrive ancora il giorno in guida non si cambia"
 assert "annullato" not in per and "nonsua" not in per and "altrafonte" in per and "elenco" in per and "sparito" in per
 assert per["periodo"]["fino"] == D(30), "un periodo già noto non si accorcia se la pagina dà un giorno solo"
 assert [x["data"] for x in ev if x["artista"] == "replica"] == [D(17), D(18)], "più repliche della stessa pagina non si toccano"

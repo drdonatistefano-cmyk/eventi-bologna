@@ -843,7 +843,7 @@ def riconcilia(c, evs, esito):
     """25/12/2026 (Stefano: «migliorare il meccanismo e consolidarlo»). Finora una scheda già in guida non cambiava MAI: uno
     spettacolo spostato restava nel giorno vecchio, uno annullato restava, l'ora mancante non arrivava. Ora ogni giro
     confronta le schede con la pagina da cui vengono (stesso indirizzo «fonte»):
-      - la pagina dà un altro giorno, una data sola → la data si corregge; l'ora mancante si riempie;
+      - la pagina dà un altro giorno e non scrive più quello vecchio → la data si corregge; l'ora mancante si riempie;
       - la pagina dice annullato → la scheda si toglie;
       - la pagina è stata letta ma l'unica data era del modello del sito (locali_sito.date_del_modello) → si toglie.
     Solo le schede con lo stesso indirizzo di UN evento: le pagine elenco e i luoghi letti da altre fonti non si toccano."""
@@ -852,25 +852,28 @@ def riconcilia(c, evs, esito):
     ann = {(chi(u), d) for u, d in c.get("_annullati", []) if u}; ann_u = {u for u, _ in ann}
     dalla = {}
     for e in evs: dalla.setdefault(chi(e.get("fonte")), []).append(e)
-    via = {chi(u) for u in c.get("_senza_data", [])} - set(dalla)
+    via = {(chi(u), d) for u, d in c.get("_senza_data", [])}
     elenco = {chi(u) for u in (c["url"] if isinstance(c["url"], list) else [c["url"]])}
     tieni = []
     for e in ev:
         k = chi(e.get("fonte"))
         if not k or k in elenco or (e.get("fino") or e["data"]) < OGGI: tieni.append(e); continue
         nota = f"{e['data']} {e['artista'][:60]} – {e['luogo'][:40]} ({c['nome'][:40]})"
-        if k in via: R.setdefault("tolte_data_non_sua", []).append(nota); continue
+        if (k, e["data"]) in via and k not in dalla: R.setdefault("tolte_data_non_sua", []).append(nota); continue
         if k in ann_u and k not in dalla and any(d == e["data"] for u, d in ann if u == k): R.setdefault("tolte_annullate", []).append(nota); continue
         nuovi = dalla.get(k, [])
         if len(nuovi) == 1 and sum(1 for x in ev if chi(x.get("fonte")) == k) == 1 and c["metodo"] in ("elenco", "jsonld", "tribe"):
             n = nuovi[0]
-            if n["data"] != e["data"] and not (e["data"] <= n["data"] <= (e.get("fino") or e["data"])):
+            # la pagina scrive ancora il giorno che è in guida (titolo, repliche): la data letta a parole non lo cambia
+            ancora = not n.get("certa", True) and (int(e["data"][5:7]), int(e["data"][8:10])) in {tuple(x) for x in n.get("giorni", [])}
+            if ancora: pass
+            elif n["data"] != e["data"] and not (e["data"] <= n["data"] <= (e.get("fino") or e["data"])):
                 R.setdefault("date_corrette", []).append(f"{nota} → {n['data']}")
                 e["data"], e["fino"] = n["data"], n["fino"]
                 if n.get("ora"): e["ora"] = n["ora"]
             elif n["fino"] != (e.get("fino") or e["data"]) and n["data"] == e["data"] < n["fino"]:   # solo un periodo scritto («dal… al…»)
                 R.setdefault("date_corrette", []).append(f"{nota} fine → {n['fino']}"); e["fino"] = n["fino"]
-            if (e.get("ora") or "n.d.") == "n.d." and n.get("ora"):
+            if (e.get("ora") or "n.d.") == "n.d." and n.get("ora") and n["data"] == e["data"]:
                 e["ora"] = n["ora"]; R["ore_trovate"] = R.get("ore_trovate", 0) + 1
         tieni.append(e)
     ev[:] = tieni
