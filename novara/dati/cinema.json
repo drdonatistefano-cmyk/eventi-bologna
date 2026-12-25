@@ -1,6 +1,6 @@
 {
- "aggiornato": "2026-12-24",
- "giorno_orari": "2026-12-24",
+ "aggiornato": "2026-12-25",
+ "giorno_orari": "2026-12-25",
  "sale": [
   {
    "id": "c002",
@@ -21,12 +21,6 @@
       "21:30"
      ],
      "giorni": {
-      "2026-12-24": [
-       "17:30",
-       "18:00",
-       "21:00",
-       "21:30"
-      ],
       "2026-12-25": [
        "17:30",
        "18:00",
@@ -62,7 +56,11 @@
     },
     {
      "titolo": "Bentornati al Sud",
-     "orari": [],
+     "orari": [
+      "17:10",
+      "19:45",
+      "22:15"
+     ],
      "giorni": {
       "2026-12-25": [
        "17:10",
@@ -95,18 +93,10 @@
     {
      "titolo": "Dune - Parte tre",
      "orari": [
-      "17:15",
       "18:20",
-      "20:30",
       "21:45"
      ],
      "giorni": {
-      "2026-12-24": [
-       "17:15",
-       "18:20",
-       "20:30",
-       "21:45"
-      ],
       "2026-12-25": [
        "18:20",
        "21:45"
@@ -135,14 +125,9 @@
     {
      "titolo": "Hexe - Il regno delle streghe",
      "orari": [
-      "17:10",
-      "19:40"
+      "17:15"
      ],
      "giorni": {
-      "2026-12-24": [
-       "17:10",
-       "19:40"
-      ],
       "2026-12-25": [
        "17:15"
       ],
@@ -165,7 +150,11 @@
     },
     {
      "titolo": "Jumanji: Open World",
-     "orari": [],
+     "orari": [
+      "16:30",
+      "19:30",
+      "22:10"
+     ],
      "giorni": {
       "2026-12-25": [
        "16:30",
@@ -196,26 +185,6 @@
      "anno": 2026
     },
     {
-     "titolo": "La notte delle fragole",
-     "orari": [
-      "22:15"
-     ],
-     "giorni": {
-      "2026-12-24": [
-       "22:15"
-      ]
-     },
-     "versione": "",
-     "genere": "Commedia",
-     "regia": "Alessandro Genovesi",
-     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/NO/5168",
-     "interpreti": "Vittoria Puccini, Anna Foglietta e Salvatore Ficarra",
-     "durata": 92,
-     "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/La_notte_delle_fragole",
-     "paese": "Italia"
-    },
-    {
      "titolo": "Nella gioia e nel dolore",
      "orari": [
       "16:20",
@@ -223,11 +192,6 @@
       "22:10"
      ],
      "giorni": {
-      "2026-12-24": [
-       "16:20",
-       "19:15",
-       "22:10"
-      ],
       "2026-12-25": [
        "16:20",
        "19:15",
@@ -255,7 +219,11 @@
     },
     {
      "titolo": "Salute!",
-     "orari": [],
+     "orari": [
+      "17:00",
+      "19:50",
+      "22:15"
+     ],
      "giorni": {
       "2026-12-25": [
        "17:00",
@@ -279,11 +247,11 @@
      "genere": "Commedia",
      "regia": "Riccardo Milani",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/NO/5168",
-     "scheda": "https://it.wikipedia.org/wiki/Salute%21_%28film%29",
+     "interpreti": "Antonio Albanese, Virginia Raffaele, Francesco Paolantoni e Biagio Izzo",
      "paese": "Italia",
-     "anno": 2026,
      "durata": 97,
-     "interpreti": "Antonio Albanese, Marina Confalone e Leo Gullotta"
+     "anno": 2026,
+     "scheda": "https://it.wikipedia.org/wiki/Salute%21_%28film%29"
     }
    ],
    "auto": true,
@@ -364,10 +332,6 @@
       "21:15"
      ],
      "giorni": {
-      "2026-12-24": [
-       "18:15",
-       "21:15"
-      ],
       "2026-12-25": [
        "18:15",
        "21:15"
@@ -410,12 +374,9 @@
     {
      "titolo": "Dune - Parte tre",
      "orari": [
-      "20:30"
+      "17:00"
      ],
      "giorni": {
-      "2026-12-24": [
-       "20:30"
-      ],
       "2026-12-25": [
        "17:00"
       ],
@@ -438,7 +399,9 @@
     },
     {
      "titolo": "Salute!",
-     "orari": [],
+     "orari": [
+      "21:00"
+     ],
      "giorni": {
       "2026-12-25": [
        "21:00"
@@ -458,8 +421,8 @@
      "interpreti": "Antonio Albanese, Marina Confalone e Leo Gullotta",
      "durata": 97,
      "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Salute%21_%28film%29",
-     "paese": "Italia"
+     "paese": "Italia",
+     "scheda": "https://it.wikipedia.org/wiki/Salute%21_%28film%29"
     }
    ],
    "auto": true,
@@ -482,10 +445,6 @@
       "21:00"
      ],
      "giorni": {
-      "2026-12-24": [
-       "17:30",
-       "21:00"
-      ],
       "2026-12-25": [
        "17:30",
        "21:00"
@@ -694,18 +653,11 @@
     {
      "titolo": "Avengers: Doomsday",
      "orari": [
-      "17:30",
       "18:00",
-      "21:00",
+      "20:30",
       "21:30"
      ],
      "giorni": {
-      "2026-12-24": [
-       "17:30",
-       "18:00",
-       "21:00",
-       "21:30"
-      ],
       "2026-12-25": [
        "18:00",
        "20:30",
@@ -738,7 +690,11 @@
     },
     {
      "titolo": "Bentornati al Sud",
-     "orari": [],
+     "orari": [
+      "17:10",
+      "19:45",
+      "22:20"
+     ],
      "giorni": {
       "2026-12-25": [
        "17:10",
@@ -771,18 +727,10 @@
     {
      "titolo": "Dune - Parte tre",
      "orari": [
-      "17:15",
       "18:20",
-      "20:30",
       "21:45"
      ],
      "giorni": {
-      "2026-12-24": [
-       "17:15",
-       "18:20",
-       "20:30",
-       "21:45"
-      ],
       "2026-12-25": [
        "18:20",
        "21:45"
@@ -811,14 +759,9 @@
     {
      "titolo": "Hexe - Il regno delle streghe",
      "orari": [
-      "17:00",
-      "19:20"
+      "17:30"
      ],
      "giorni": {
-      "2026-12-24": [
-       "17:00",
-       "19:20"
-      ],
       "2026-12-25": [
        "17:30"
       ],
@@ -840,28 +783,12 @@
      "interpreti": "Mariasole Pollio, Claudia Pandolfi, Isabella Ferrari e Hailee Steinfeld"
     },
     {
-     "titolo": "Hunger Games - L'alba sulla mietitura",
-     "orari": [
-      "21:45"
-     ],
-     "giorni": {
-      "2026-12-24": [
-       "21:45"
-      ]
-     },
-     "versione": "",
-     "genere": "Drammatico, Azione, Avventura",
-     "regia": "Francis Lawrence",
-     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/NO/5325",
-     "scheda": "https://it.wikipedia.org/wiki/Hunger_Games_-_L%27alba_sulla_mietitura",
-     "interpreti": "Joseph Zada, Whitney Peak e Mckenna Grace",
-     "paese": "Stati Uniti",
-     "durata": 158,
-     "anno": 2026
-    },
-    {
      "titolo": "Jumanji: Open World",
-     "orari": [],
+     "orari": [
+      "16:30",
+      "19:30",
+      "22:10"
+     ],
      "giorni": {
       "2026-12-25": [
        "16:30",
@@ -892,26 +819,6 @@
      "anno": 2026
     },
     {
-     "titolo": "La notte delle fragole",
-     "orari": [
-      "22:15"
-     ],
-     "giorni": {
-      "2026-12-24": [
-       "22:15"
-      ]
-     },
-     "versione": "",
-     "genere": "Commedia",
-     "regia": "Alessandro Genovesi",
-     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/NO/5325",
-     "scheda": "https://it.wikipedia.org/wiki/La_notte_delle_fragole",
-     "interpreti": "Salvatore Ficarra, Valentino Picone e Anna Foglietta",
-     "paese": "Italia",
-     "durata": 91,
-     "anno": 2026
-    },
-    {
      "titolo": "Nella gioia e nel dolore",
      "orari": [
       "16:20",
@@ -919,11 +826,6 @@
       "22:10"
      ],
      "giorni": {
-      "2026-12-24": [
-       "16:20",
-       "19:15",
-       "22:10"
-      ],
       "2026-12-25": [
        "16:20",
        "19:15",
@@ -951,7 +853,11 @@
     },
     {
      "titolo": "Salute!",
-     "orari": [],
+     "orari": [
+      "17:00",
+      "19:50",
+      "22:15"
+     ],
      "giorni": {
       "2026-12-25": [
        "17:00",
@@ -975,33 +881,11 @@
      "genere": "Commedia",
      "regia": "Riccardo Milani",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/NO/5325",
-     "scheda": "https://it.wikipedia.org/wiki/Salute%21_%28film%29",
+     "interpreti": "Antonio Albanese, Virginia Raffaele, Francesco Paolantoni e Biagio Izzo",
      "paese": "Italia",
-     "anno": 2026,
      "durata": 97,
-     "interpreti": "Antonio Albanese, Marina Confalone e Leo Gullotta"
-    },
-    {
-     "titolo": "Succederà questa notte",
-     "orari": [
-      "17:20",
-      "19:45"
-     ],
-     "giorni": {
-      "2026-12-24": [
-       "17:20",
-       "19:45"
-      ]
-     },
-     "versione": "",
-     "genere": "Drammatico, Romantico",
-     "regia": "Nanni Moretti",
-     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/NO/5325",
-     "scheda": "https://it.wikipedia.org/wiki/Succeder%C3%A0_questa_notte",
-     "interpreti": "Louis Garrel, Jasmine Trinca e Angela Finocchiaro",
-     "paese": "Italia, Francia",
-     "durata": 103,
-     "anno": 2026
+     "anno": 2026,
+     "scheda": "https://it.wikipedia.org/wiki/Salute%21_%28film%29"
     }
    ],
    "auto": true,
@@ -1062,8 +946,8 @@
      "interpreti": "Antonio Albanese, Marina Confalone e Leo Gullotta",
      "durata": 97,
      "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Salute%21_%28film%29",
-     "paese": "Italia"
+     "paese": "Italia",
+     "scheda": "https://it.wikipedia.org/wiki/Salute%21_%28film%29"
     }
    ],
    "auto": true
@@ -1101,7 +985,7 @@
      "durata": 150,
      "anno": 2026,
      "giorni": {
-      "2026-12-24": [
+      "2026-12-25": [
        "18:45",
        "21:30"
       ]
@@ -1121,7 +1005,7 @@
      "durata": 150,
      "anno": 2026,
      "giorni": {
-      "2026-12-24": [
+      "2026-12-25": [
        "21:15"
       ]
      },
@@ -1141,7 +1025,7 @@
      "durata": 136,
      "anno": 2026,
      "giorni": {
-      "2026-12-24": [
+      "2026-12-25": [
        "19:00",
        "21:20"
       ]
@@ -1160,12 +1044,12 @@
      "durata": 97,
      "anno": 2026,
      "giorni": {
-      "2026-12-24": [
+      "2026-12-25": [
        "20:15"
       ]
      },
-     "scheda": "https://it.wikipedia.org/wiki/Salute%21_%28film%29",
-     "paese": "Italia"
+     "paese": "Italia",
+     "scheda": "https://it.wikipedia.org/wiki/Salute%21_%28film%29"
     }
    ],
    "auto": true

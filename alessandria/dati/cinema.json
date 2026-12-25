@@ -1,6 +1,6 @@
 {
- "aggiornato": "2026-12-24",
- "giorno_orari": "2026-12-24",
+ "aggiornato": "2026-12-25",
+ "giorno_orari": "2026-12-25",
  "sale": [
   {
    "id": "c001",
@@ -14,7 +14,10 @@
    "film": [
     {
      "titolo": "Avengers: Doomsday",
-     "orari": [],
+     "orari": [
+      "18:00",
+      "21:00"
+     ],
      "giorni": {
       "2026-12-25": [
        "18:00",
@@ -41,7 +44,9 @@
     },
     {
      "titolo": "Jumanji: Open World",
-     "orari": [],
+     "orari": [
+      "15:30"
+     ],
      "giorni": {
       "2026-12-25": [
        "15:30"
@@ -79,7 +84,10 @@
    "film": [
     {
      "titolo": "Bentornati al Sud",
-     "orari": [],
+     "orari": [
+      "16:00",
+      "21:15"
+     ],
      "giorni": {
       "2026-12-25": [
        "16:00",
@@ -106,7 +114,9 @@
     },
     {
      "titolo": "Dune - Parte tre",
-     "orari": [],
+     "orari": [
+      "20:45"
+     ],
      "giorni": {
       "2026-12-25": [
        "20:45"
@@ -130,7 +140,9 @@
     },
     {
      "titolo": "Nella gioia e nel dolore",
-     "orari": [],
+     "orari": [
+      "18:15"
+     ],
      "giorni": {
       "2026-12-25": [
        "18:15"
@@ -146,14 +158,17 @@
      "genere": "Drammatico",
      "regia": "Ferzan Ozpetek",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/AL/5356",
+     "interpreti": "Vanessa Scalera, Sabrina Ferilli, Luca Argentero e Miguel Ángel Silvestre",
      "paese": "Italia",
-     "anno": 2026,
      "durata": 136,
-     "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero"
+     "anno": 2026
     },
     {
      "titolo": "Salute!",
-     "orari": [],
+     "orari": [
+      "15:45",
+      "18:00"
+     ],
      "giorni": {
       "2026-12-25": [
        "15:45",
@@ -172,11 +187,11 @@
      "genere": "Commedia",
      "regia": "Riccardo Milani",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/AL/5356",
-     "scheda": "https://it.wikipedia.org/wiki/Salute%21_%28film%29",
+     "interpreti": "Antonio Albanese, Virginia Raffaele, Francesco Paolantoni e Biagio Izzo",
      "paese": "Italia",
-     "anno": 2026,
      "durata": 97,
-     "interpreti": "Antonio Albanese, Marina Confalone e Leo Gullotta"
+     "anno": 2026,
+     "scheda": "https://it.wikipedia.org/wiki/Salute%21_%28film%29"
     }
    ],
    "auto": true,
@@ -200,7 +215,11 @@
    "film": [
     {
      "titolo": "Nella gioia e nel dolore",
-     "orari": [],
+     "orari": [
+      "15:30",
+      "18:00",
+      "20:30"
+     ],
      "giorni": {
       "2026-12-25": [
        "15:30",
@@ -222,14 +241,18 @@
      "genere": "Drammatico",
      "regia": "Ferzan Ozpetek",
      "biglietti": "https://www.anyticket.it/anyticketprod/Default.aspx?partner=MKTA",
+     "interpreti": "Vanessa Scalera, Sabrina Ferilli, Luca Argentero e Miguel Ángel Silvestre",
      "paese": "Italia",
-     "anno": 2026,
      "durata": 136,
-     "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero"
+     "anno": 2026
     },
     {
      "titolo": "Salute!",
-     "orari": [],
+     "orari": [
+      "16:00",
+      "18:15",
+      "20:15"
+     ],
      "giorni": {
       "2026-12-25": [
        "16:00",
@@ -251,11 +274,11 @@
      "genere": "Commedia",
      "regia": "Riccardo Milani",
      "biglietti": "https://www.anyticket.it/anyticketprod/Default.aspx?partner=MKTA",
-     "scheda": "https://it.wikipedia.org/wiki/Salute%21_%28film%29",
+     "interpreti": "Antonio Albanese, Virginia Raffaele, Francesco Paolantoni e Biagio Izzo",
      "paese": "Italia",
-     "anno": 2026,
      "durata": 97,
-     "interpreti": "Antonio Albanese, Marina Confalone e Leo Gullotta"
+     "anno": 2026,
+     "scheda": "https://it.wikipedia.org/wiki/Salute%21_%28film%29"
     }
    ],
    "auto": true,
@@ -281,23 +304,13 @@
      "titolo": "Avengers: Doomsday",
      "orari": [
       "14:00",
-      "15:30",
-      "16:30",
-      "17:30",
-      "20:00",
-      "20:30",
-      "21:00"
+      "15:20",
+      "17:20",
+      "19:00",
+      "20:40",
+      "22:15"
      ],
      "giorni": {
-      "2026-12-24": [
-       "14:00",
-       "15:30",
-       "16:30",
-       "17:30",
-       "20:00",
-       "20:30",
-       "21:00"
-      ],
       "2026-12-25": [
        "14:00",
        "15:20",
@@ -335,7 +348,12 @@
     },
     {
      "titolo": "Bentornati al Sud",
-     "orari": [],
+     "orari": [
+      "15:00",
+      "17:30",
+      "20:10",
+      "22:40"
+     ],
      "giorni": {
       "2026-12-25": [
        "15:00",
@@ -369,18 +387,11 @@
     {
      "titolo": "Dune - Parte tre",
      "orari": [
-      "14:00",
-      "17:10",
-      "18:30",
-      "20:20"
+      "15:40",
+      "19:00",
+      "22:15"
      ],
      "giorni": {
-      "2026-12-24": [
-       "14:00",
-       "17:10",
-       "18:30",
-       "20:20"
-      ],
       "2026-12-25": [
        "15:40",
        "19:00",
@@ -410,7 +421,8 @@
     {
      "titolo": "Hexe - Il regno delle streghe",
      "orari": [
-      "15:00"
+      "15:00",
+      "17:30"
      ],
      "giorni": {
       "2026-12-25": [
@@ -424,9 +436,6 @@
       "2026-12-27": [
        "15:00",
        "17:30"
-      ],
-      "2026-12-24": [
-       "15:00"
       ]
      },
      "versione": "",
@@ -441,7 +450,12 @@
     },
     {
      "titolo": "Jumanji: Open World",
-     "orari": [],
+     "orari": [
+      "14:10",
+      "17:00",
+      "20:00",
+      "22:45"
+     ],
      "giorni": {
       "2026-12-25": [
        "14:10",
@@ -473,40 +487,13 @@
      "anno": 2026
     },
     {
-     "titolo": "La notte delle fragole",
-     "orari": [
-      "15:30",
-      "17:40",
-      "20:30"
-     ],
-     "giorni": {
-      "2026-12-24": [
-       "15:30",
-       "17:40",
-       "20:30"
-      ]
-     },
-     "versione": "",
-     "genere": "Commedia",
-     "regia": "Alessandro Genovesi",
-     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/AL/5296",
-     "interpreti": "Vittoria Puccini, Anna Foglietta e Salvatore Ficarra",
-     "durata": 92,
-     "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/La_notte_delle_fragole",
-     "paese": "Italia"
-    },
-    {
      "titolo": "Nella gioia e nel dolore",
      "orari": [
-      "17:00",
-      "20:30"
+      "16:00",
+      "19:00",
+      "22:00"
      ],
      "giorni": {
-      "2026-12-24": [
-       "17:00",
-       "20:30"
-      ],
       "2026-12-25": [
        "16:00",
        "19:00",
@@ -524,7 +511,7 @@
       ]
      },
      "versione": "",
-     "genere": "Drammatico, Commedia",
+     "genere": "Drammatico",
      "regia": "Ferzan Ozpetek",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/AL/5296",
      "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero",
@@ -534,7 +521,12 @@
     },
     {
      "titolo": "Salute!",
-     "orari": [],
+     "orari": [
+      "14:50",
+      "17:20",
+      "20:00",
+      "22:30"
+     ],
      "giorni": {
       "2026-12-25": [
        "14:50",
@@ -559,17 +551,17 @@
      "genere": "Commedia",
      "regia": "Riccardo Milani",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/AL/5296",
-     "scheda": "https://it.wikipedia.org/wiki/Salute%21_%28film%29",
+     "interpreti": "Antonio Albanese, Virginia Raffaele, Francesco Paolantoni e Biagio Izzo",
      "paese": "Italia",
-     "anno": 2026,
      "durata": 97,
-     "interpreti": "Antonio Albanese, Marina Confalone e Leo Gullotta"
+     "anno": 2026,
+     "scheda": "https://it.wikipedia.org/wiki/Salute%21_%28film%29"
     },
     {
      "titolo": "Scrooge e gli spiriti del Natale",
      "orari": [
-      "14:40",
-      "17:20"
+      "20:00",
+      "22:40"
      ],
      "giorni": {
       "2026-12-25": [
@@ -583,10 +575,6 @@
       "2026-12-27": [
        "20:00",
        "22:40"
-      ],
-      "2026-12-24": [
-       "14:40",
-       "17:20"
       ]
      },
      "versione": "",
@@ -598,26 +586,6 @@
      "scheda": "https://it.wikipedia.org/wiki/Scrooge_e_gli_spiriti_del_Natale",
      "paese": "USA",
      "durata": 116
-    },
-    {
-     "titolo": "Succederà questa notte",
-     "orari": [
-      "20:10"
-     ],
-     "giorni": {
-      "2026-12-24": [
-       "20:10"
-      ]
-     },
-     "versione": "",
-     "genere": "Commedia, Drammatico, Romantico",
-     "regia": "Nanni Moretti",
-     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/AL/5296",
-     "interpreti": "Louis Garrel, Jasmine Trinca e Angela Finocchiaro",
-     "durata": 103,
-     "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Succeder%C3%A0_questa_notte",
-     "paese": "Italia"
     }
    ],
    "auto": true,
@@ -1198,14 +1166,10 @@
     {
      "titolo": "Avengers: Doomsday",
      "orari": [
-      "16:15",
-      "20:45"
+      "16:30",
+      "21:15"
      ],
      "giorni": {
-      "2026-12-24": [
-       "16:15",
-       "20:45"
-      ],
       "2026-12-25": [
        "16:30",
        "21:15"
@@ -1231,7 +1195,11 @@
     },
     {
      "titolo": "Bentornati al Sud",
-     "orari": [],
+     "orari": [
+      "16:15",
+      "18:30",
+      "21:30"
+     ],
      "giorni": {
       "2026-12-25": [
        "16:15",
@@ -1264,14 +1232,9 @@
     {
      "titolo": "Dune - Parte tre",
      "orari": [
-      "16:30",
       "21:00"
      ],
      "giorni": {
-      "2026-12-24": [
-       "16:30",
-       "21:00"
-      ],
       "2026-12-25": [
        "21:00"
       ],
@@ -1294,7 +1257,10 @@
     },
     {
      "titolo": "Jumanji: Open World",
-     "orari": [],
+     "orari": [
+      "16:00",
+      "18:40"
+     ],
      "giorni": {
       "2026-12-25": [
        "16:00",
@@ -1342,14 +1308,11 @@
     {
      "titolo": "Avengers: Doomsday",
      "orari": [
-      "20:30",
-      "21:30"
+      "15:10",
+      "18:10",
+      "21:10"
      ],
      "giorni": {
-      "2026-12-24": [
-       "20:30",
-       "21:30"
-      ],
       "2026-12-25": [
        "15:10",
        "18:10",
@@ -1378,7 +1341,12 @@
     },
     {
      "titolo": "Bentornati al Sud",
-     "orari": [],
+     "orari": [
+      "15:00",
+      "17:10",
+      "19:20",
+      "21:30"
+     ],
      "giorni": {
       "2026-12-25": [
        "15:00",
@@ -1412,14 +1380,10 @@
     {
      "titolo": "Dune - Parte tre",
      "orari": [
-      "20:30",
-      "21:30"
+      "17:30",
+      "20:40"
      ],
      "giorni": {
-      "2026-12-24": [
-       "20:30",
-       "21:30"
-      ],
       "2026-12-25": [
        "17:30",
        "20:40"
@@ -1445,7 +1409,11 @@
     },
     {
      "titolo": "Jumanji: Open World",
-     "orari": [],
+     "orari": [
+      "17:00",
+      "19:20",
+      "21:40"
+     ],
      "giorni": {
       "2026-12-25": [
        "17:00",
@@ -1476,12 +1444,11 @@
     {
      "titolo": "Nella gioia e nel dolore",
      "orari": [
+      "15:00",
+      "17:40",
       "21:00"
      ],
      "giorni": {
-      "2026-12-24": [
-       "21:00"
-      ],
       "2026-12-25": [
        "15:00",
        "17:40",
@@ -1499,7 +1466,7 @@
       ]
      },
      "versione": "",
-     "genere": "Drammatico, Commedia",
+     "genere": "Drammatico",
      "regia": "Ferzan Ozpetek",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/AL/5158",
      "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero",
@@ -1509,7 +1476,12 @@
     },
     {
      "titolo": "Salute!",
-     "orari": [],
+     "orari": [
+      "15:20",
+      "17:20",
+      "19:30",
+      "21:30"
+     ],
      "giorni": {
       "2026-12-25": [
        "15:20",
@@ -1534,15 +1506,17 @@
      "genere": "Commedia",
      "regia": "Riccardo Milani",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/AL/5158",
-     "scheda": "https://it.wikipedia.org/wiki/Salute%21_%28film%29",
+     "interpreti": "Antonio Albanese, Virginia Raffaele, Francesco Paolantoni e Biagio Izzo",
      "paese": "Italia",
-     "anno": 2026,
      "durata": 97,
-     "interpreti": "Antonio Albanese, Marina Confalone e Leo Gullotta"
+     "anno": 2026,
+     "scheda": "https://it.wikipedia.org/wiki/Salute%21_%28film%29"
     },
     {
      "titolo": "Scrooge e gli spiriti del Natale",
-     "orari": [],
+     "orari": [
+      "15:10"
+     ],
      "giorni": {
       "2026-12-25": [
        "15:10"
@@ -1567,14 +1541,9 @@
     {
      "titolo": "Un talento per il crimine",
      "orari": [
-      "19:31",
-      "21:30"
+      "15:00"
      ],
      "giorni": {
-      "2026-12-24": [
-       "19:31",
-       "21:30"
-      ],
       "2026-12-25": [
        "15:00"
       ],
@@ -1619,33 +1588,16 @@
      "titolo": "Avengers: Doomsday",
      "orari": [
       "15:00",
-      "15:30",
-      "16:15",
-      "17:10",
-      "17:40",
+      "16:00",
+      "17:15",
       "18:15",
-      "18:45",
-      "19:45",
-      "20:30",
-      "21:00",
+      "19:15",
+      "20:20",
       "21:30",
-      "22:00"
+      "22:30",
+      "23:30"
      ],
      "giorni": {
-      "2026-12-24": [
-       "15:00",
-       "15:30",
-       "16:15",
-       "17:10",
-       "17:40",
-       "18:15",
-       "18:45",
-       "19:45",
-       "20:30",
-       "21:00",
-       "21:30",
-       "22:00"
-      ],
       "2026-12-25": [
        "15:00",
        "16:00",
@@ -1693,7 +1645,15 @@
     },
     {
      "titolo": "Bentornati al Sud",
-     "orari": [],
+     "orari": [
+      "15:00",
+      "16:15",
+      "17:45",
+      "18:45",
+      "20:10",
+      "21:05",
+      "22:30"
+     ],
      "giorni": {
       "2026-12-25": [
        "15:00",
@@ -1731,7 +1691,7 @@
      "versione": "",
      "genere": "Commedia",
      "regia": "Luca Miniero",
-     "biglietti": "https://al.cineplexmoderno.cineplexmoderno.it/film/171893",
+     "biglietti": "https://al.cineplexmoderno.18tickets.it/film/171893",
      "interpreti": "Claudio Bisio, Valentina Lodovini e Alessandro Siani",
      "durata": 90,
      "anno": 2026,
@@ -1742,15 +1702,10 @@
      "titolo": "Dune - Parte tre",
      "orari": [
       "15:00",
-      "17:50",
-      "20:40"
+      "18:10",
+      "21:15"
      ],
      "giorni": {
-      "2026-12-24": [
-       "15:00",
-       "17:50",
-       "20:40"
-      ],
       "2026-12-25": [
        "15:00",
        "18:10",
@@ -1779,30 +1734,9 @@
      "paese": "USA"
     },
     {
-     "titolo": "Exit 8",
-     "orari": [
-      "22:10"
-     ],
-     "giorni": {
-      "2026-12-24": [
-       "22:10"
-      ]
-     },
-     "versione": "",
-     "genere": "Horror, Thriller",
-     "regia": "Genki Kawamura",
-     "biglietti": "https://al.cineplexmoderno.cineplexmoderno.it/film/174566",
-     "interpreti": "Kazunari Ninomiya, Yamato Kouchi e Nana Komatsu",
-     "durata": 95,
-     "anno": 2025,
-     "scheda": "https://it.wikipedia.org/wiki/Exit_8_%28film%29",
-     "paese": "Giappone"
-    },
-    {
      "titolo": "Hexe - Il regno delle streghe",
      "orari": [
-      "14:50",
-      "17:20"
+      "15:10"
      ],
      "giorni": {
       "2026-12-25": [
@@ -1815,16 +1749,12 @@
       ],
       "2026-12-27": [
        "15:15"
-      ],
-      "2026-12-24": [
-       "14:50",
-       "17:20"
       ]
      },
      "versione": "",
      "genere": "Fantasy, Commedia, Azione",
      "regia": "Fawn Veerasunthorn e Jason Hand",
-     "biglietti": "https://al.cineplexmoderno.cineplexmoderno.it/film/164501",
+     "biglietti": "https://al.cineplexmoderno.18tickets.it/film/164501",
      "interpreti": "Mariasole Pollio, Claudia Pandolfi, Isabella Ferrari e Hailee Steinfeld",
      "durata": 103,
      "anno": 2026,
@@ -1833,7 +1763,13 @@
     },
     {
      "titolo": "Jumanji: Open World",
-     "orari": [],
+     "orari": [
+      "15:10",
+      "17:35",
+      "20:00",
+      "22:35",
+      "23:25"
+     ],
      "giorni": {
       "2026-12-25": [
        "15:10",
@@ -1860,52 +1796,12 @@
      "versione": "",
      "genere": "Avventura, Commedia",
      "regia": "Jake Kasdan",
-     "biglietti": "https://al.cineplexmoderno.cineplexmoderno.it/film/175227",
+     "biglietti": "https://al.cineplexmoderno.18tickets.it/film/175227",
      "interpreti": "Jack Black e Kevin Hart",
      "durata": 121,
      "anno": 2026,
      "scheda": "https://it.wikipedia.org/wiki/Jumanji%3A_Open_World",
      "paese": "Stati Uniti"
-    },
-    {
-     "titolo": "Scrooge e gli spiriti del Natale",
-     "orari": [
-      "19:40"
-     ],
-     "giorni": {
-      "2026-12-24": [
-       "19:40"
-      ]
-     },
-     "versione": "",
-     "genere": "Fantasy",
-     "regia": "Ti West",
-     "biglietti": "https://al.cineplexmoderno.cineplexmoderno.it/film/161663",
-     "interpreti": "Johnny Depp, Andrea Riseborough e Tramell Tillman",
-     "durata": 116,
-     "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Scrooge_e_gli_spiriti_del_Natale",
-     "paese": "USA"
-    },
-    {
-     "titolo": "Ti presento i Fotter",
-     "orari": [
-      "15:00"
-     ],
-     "giorni": {
-      "2026-12-24": [
-       "15:00"
-      ]
-     },
-     "versione": "",
-     "genere": "Commedia",
-     "regia": "John Hamburg",
-     "biglietti": "https://al.cineplexmoderno.cineplexmoderno.it/film/165854",
-     "interpreti": "Robert De Niro, Ben Stiller e Teri Polo",
-     "durata": 105,
-     "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Ti_presento_i_Fotter",
-     "paese": "USA"
     }
    ],
    "auto": true
@@ -1922,7 +1818,9 @@
    "film": [
     {
      "titolo": "Bentornati al Sud",
-     "orari": [],
+     "orari": [
+      "18:00"
+     ],
      "giorni": {
       "2026-12-25": [
        "18:00"
@@ -1946,7 +1844,9 @@
     },
     {
      "titolo": "Jumanji: Open World",
-     "orari": [],
+     "orari": [
+      "15:30"
+     ],
      "giorni": {
       "2026-12-25": [
        "15:30"
@@ -1970,7 +1870,9 @@
     },
     {
      "titolo": "Nella gioia e nel dolore",
-     "orari": [],
+     "orari": [
+      "21:00"
+     ],
      "giorni": {
       "2026-12-25": [
        "21:00"
@@ -1986,10 +1888,10 @@
      "genere": "Drammatico",
      "regia": "Ferzan Ozpetek",
      "biglietti": "https://ovada.ccgenova.18tickets.it/film/110360",
+     "interpreti": "Vanessa Scalera, Sabrina Ferilli, Luca Argentero e Miguel Ángel Silvestre",
      "paese": "Italia",
-     "anno": 2026,
      "durata": 136,
-     "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero"
+     "anno": 2026
     }
    ],
    "auto": true,

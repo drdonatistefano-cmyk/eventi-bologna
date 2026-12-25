@@ -1,6 +1,6 @@
 {
- "aggiornato": "2026-12-24",
- "giorno_orari": "2026-12-24",
+ "aggiornato": "2026-12-25",
+ "giorno_orari": "2026-12-25",
  "sale": [
   {
    "id": "c001",
@@ -16,31 +16,15 @@
      "titolo": "Avengers: Doomsday",
      "orari": [
       "14:40",
-      "14:50",
-      "15:50",
-      "17:15",
+      "16:00",
       "18:00",
-      "19:00",
-      "19:25",
-      "20:45",
-      "21:10",
+      "19:10",
+      "20:30",
       "21:30",
-      "22:10"
+      "22:15",
+      "23:50"
      ],
      "giorni": {
-      "2026-12-24": [
-       "14:40",
-       "14:50",
-       "15:50",
-       "17:15",
-       "18:00",
-       "19:00",
-       "19:25",
-       "20:45",
-       "21:10",
-       "21:30",
-       "22:10"
-      ],
       "2026-12-25": [
        "14:40",
        "16:00",
@@ -85,7 +69,13 @@
     },
     {
      "titolo": "Bentornati al Sud",
-     "orari": [],
+     "orari": [
+      "14:35",
+      "15:10",
+      "17:05",
+      "19:35",
+      "22:35"
+     ],
      "giorni": {
       "2026-12-25": [
        "14:35",
@@ -123,26 +113,13 @@
     {
      "titolo": "Dune - Parte tre",
      "orari": [
-      "14:30",
-      "15:15",
-      "17:30",
+      "15:10",
+      "16:10",
       "18:15",
       "19:15",
-      "20:40",
-      "21:15",
-      "22:15"
+      "21:20"
      ],
      "giorni": {
-      "2026-12-24": [
-       "14:30",
-       "15:15",
-       "17:30",
-       "18:15",
-       "19:15",
-       "20:40",
-       "21:15",
-       "22:15"
-      ],
       "2026-12-25": [
        "15:10",
        "16:10",
@@ -182,7 +159,7 @@
     {
      "titolo": "Hunger Games - L'alba sulla mietitura",
      "orari": [
-      "16:00"
+      "22:30"
      ],
      "giorni": {
       "2026-12-25": [
@@ -193,9 +170,6 @@
       ],
       "2026-12-27": [
        "22:30"
-      ],
-      "2026-12-24": [
-       "16:00"
       ]
      },
      "versione": "",
@@ -210,7 +184,13 @@
     },
     {
      "titolo": "Jumanji: Open World",
-     "orari": [],
+     "orari": [
+      "14:30",
+      "17:10",
+      "17:25",
+      "19:55",
+      "22:35"
+     ],
      "giorni": {
       "2026-12-25": [
        "14:30",
@@ -246,21 +226,17 @@
      "durata": 121,
      "anno": 2026,
      "scheda": "https://it.wikipedia.org/wiki/Jumanji%3A_Open_World",
-     "paese": "Stati Uniti"
+     "paese": "USA"
     },
     {
      "titolo": "Nella gioia e nel dolore",
      "orari": [
-      "15:15",
-      "18:10",
-      "21:05"
+      "14:00",
+      "16:55",
+      "19:45",
+      "22:05"
      ],
      "giorni": {
-      "2026-12-24": [
-       "15:15",
-       "18:10",
-       "21:05"
-      ],
       "2026-12-25": [
        "14:00",
        "16:55",
@@ -291,7 +267,12 @@
     },
     {
      "titolo": "Salute!",
-     "orari": [],
+     "orari": [
+      "15:30",
+      "17:45",
+      "20:05",
+      "22:20"
+     ],
      "giorni": {
       "2026-12-25": [
        "15:30",
@@ -320,50 +301,8 @@
      "interpreti": "Antonio Albanese, Marina Confalone e Leo Gullotta",
      "durata": 97,
      "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Salute%21_%28film%29",
-     "paese": "Italia"
-    },
-    {
-     "titolo": "Hexe - Il regno delle streghe",
-     "orari": [
-      "14:35",
-      "17:00"
-     ],
-     "giorni": {
-      "2026-12-24": [
-       "14:35",
-       "17:00"
-      ]
-     },
-     "versione": "",
-     "genere": "Fantasy, Commedia, Azione",
-     "regia": "Fawn Veerasunthorn e Jason Hand",
-     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/PN/7507",
-     "interpreti": "Hailee Steinfeld e Rashida Jones",
-     "durata": 103,
-     "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Hexe_-_Il_regno_delle_streghe",
-     "paese": "USA"
-    },
-    {
-     "titolo": "Se domani non torno",
-     "orari": [
-      "14:25"
-     ],
-     "giorni": {
-      "2026-12-24": [
-       "14:25"
-      ]
-     },
-     "versione": "",
-     "genere": "Drammatico",
-     "regia": "Paola Randi",
-     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/PN/7507",
-     "interpreti": "Tommaso Allione, Tecla Bossi, Sabrina Martina e Filippo Timi",
-     "durata": 107,
-     "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Se_domani_non_torno",
-     "paese": "Italia"
+     "paese": "Italia",
+     "scheda": "https://it.wikipedia.org/wiki/Salute%21_%28film%29"
     }
    ],
    "auto": true,
@@ -386,10 +325,6 @@
       "20:45"
      ],
      "giorni": {
-      "2026-12-24": [
-       "18:30",
-       "20:45"
-      ],
       "2026-12-25": [
        "18:30",
        "20:45"
@@ -415,16 +350,10 @@
     {
      "titolo": "I Swear",
      "orari": [
-      "16:15",
-      "19:00",
-      "21:15"
+      "16:30",
+      "19:00"
      ],
      "giorni": {
-      "2026-12-24": [
-       "16:15",
-       "19:00",
-       "21:15"
-      ],
       "2026-12-25": [
        "16:30",
        "19:00"
@@ -478,11 +407,6 @@
       "21:00"
      ],
      "giorni": {
-      "2026-12-24": [
-       "16:00",
-       "18:30",
-       "21:00"
-      ],
       "2026-12-25": [
        "16:00",
        "18:30",
@@ -512,7 +436,10 @@
     },
     {
      "titolo": "Salute!",
-     "orari": [],
+     "orari": [
+      "16:30",
+      "21:15"
+     ],
      "giorni": {
       "2026-12-25": [
        "16:30",
@@ -536,8 +463,8 @@
      "interpreti": "Antonio Albanese, Marina Confalone e Leo Gullotta",
      "durata": 97,
      "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Salute%21_%28film%29",
-     "paese": "Italia"
+     "paese": "Italia",
+     "scheda": "https://it.wikipedia.org/wiki/Salute%21_%28film%29"
     },
     {
      "titolo": "Succederà questa notte",
@@ -546,10 +473,6 @@
       "21:15"
      ],
      "giorni": {
-      "2026-12-24": [
-       "17:00",
-       "21:15"
-      ],
       "2026-12-25": [
        "17:00",
        "21:15"
@@ -589,7 +512,6 @@
     {
      "titolo": "Un talento per il crimine",
      "orari": [
-      "16:45",
       "18:45"
      ],
      "giorni": {
@@ -602,10 +524,6 @@
       ],
       "2026-12-27": [
        "14:00",
-       "18:45"
-      ],
-      "2026-12-24": [
-       "16:45",
        "18:45"
       ]
      },
@@ -698,7 +616,27 @@
    "sito": "https://www.cineforum-maniaghese.it/",
    "fonte": "https://movieplayer.it/cinema/manzoni_1081/",
    "cinemap": "https://www.cinemap.it/maniago/cinema/manzoni-maniago",
-   "film": [],
+   "film": [
+    {
+     "titolo": "Avengers: Doomsday",
+     "orari": [
+      "21:00"
+     ],
+     "versione": "",
+     "genere": "Azione, Avventura, Fantascienza",
+     "regia": "Anthony Russo e Joe Russo",
+     "interpreti": "Robert Downey Jr., Pedro Pascal e Chris Hemsworth",
+     "durata": 150,
+     "anno": 2026,
+     "giorni": {
+      "2026-12-25": [
+       "21:00"
+      ]
+     },
+     "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday",
+     "paese": "USA"
+    }
+   ],
    "auto": true,
    "fonti_altre": [
     "https://www.cinemap.it/maniago/cinema/manzoni-maniago"
@@ -798,7 +736,7 @@
      "durata": 150,
      "anno": 2026,
      "giorni": {
-      "2026-12-24": [
+      "2026-12-25": [
        "18:30",
        "20:45"
       ]
@@ -809,9 +747,8 @@
     {
      "titolo": "Fjord",
      "orari": [
-      "16:15",
-      "19:00",
-      "21:15"
+      "16:30",
+      "19:00"
      ],
      "versione": "Versione originale",
      "genere": "Drammatico, Thriller",
@@ -820,14 +757,13 @@
      "durata": 146,
      "anno": 2026,
      "giorni": {
-      "2026-12-24": [
-       "16:15",
-       "19:00",
-       "21:15"
+      "2026-12-25": [
+       "16:30",
+       "19:00"
       ]
      },
      "scheda": "https://it.wikipedia.org/wiki/Fjord_%28film%29",
-     "paese": "Norvegia"
+     "paese": "Norvegia-Romania-Svezia-Finlandia-Danimarca-Francia"
     },
     {
      "titolo": "Nella gioia e nel dolore",
@@ -843,13 +779,34 @@
      "durata": 136,
      "anno": 2026,
      "giorni": {
-      "2026-12-24": [
+      "2026-12-25": [
        "16:00",
        "18:30",
        "21:00"
       ]
      },
      "paese": "Italia"
+    },
+    {
+     "titolo": "Salute!",
+     "orari": [
+      "16:30",
+      "21:15"
+     ],
+     "versione": "",
+     "genere": "Commedia",
+     "regia": "Riccardo Milani",
+     "interpreti": "Antonio Albanese, Marina Confalone e Leo Gullotta",
+     "durata": 97,
+     "anno": 2026,
+     "giorni": {
+      "2026-12-25": [
+       "16:30",
+       "21:15"
+      ]
+     },
+     "paese": "Italia",
+     "scheda": "https://it.wikipedia.org/wiki/Salute%21_%28film%29"
     },
     {
      "titolo": "Succederà questa notte",
@@ -864,7 +821,7 @@
      "durata": 103,
      "anno": 2026,
      "giorni": {
-      "2026-12-24": [
+      "2026-12-25": [
        "17:00",
        "21:15"
       ]
@@ -875,7 +832,6 @@
     {
      "titolo": "Switzerland",
      "orari": [
-      "16:45",
       "18:45"
      ],
      "versione": "",
@@ -885,8 +841,7 @@
      "durata": null,
      "anno": 2026,
      "giorni": {
-      "2026-12-24": [
-       "16:45",
+      "2026-12-25": [
        "18:45"
       ]
      }

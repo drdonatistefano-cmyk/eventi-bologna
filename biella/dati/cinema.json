@@ -1,6 +1,6 @@
 {
- "aggiornato": "2026-12-24",
- "giorno_orari": "2026-12-24",
+ "aggiornato": "2026-12-25",
+ "giorno_orari": "2026-12-25",
  "sale": [
   {
    "id": "c001",
@@ -14,7 +14,11 @@
    "film": [
     {
      "titolo": "Bentornati al Sud",
-     "orari": [],
+     "orari": [
+      "16:00",
+      "18:30",
+      "21:30"
+     ],
      "giorni": {
       "2026-12-25": [
        "16:00",
@@ -36,23 +40,18 @@
      "genere": "Commedia",
      "regia": "Luca Miniero",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/BI/5475",
-     "scheda": "https://it.wikipedia.org/wiki/Bentornati_al_Sud",
+     "interpreti": "Claudio Bisio, Alessandro Siani, Angela Finocchiaro e Nunzia Schiano",
      "paese": "Italia",
-     "durata": 90,
+     "durata": 103,
      "anno": 2026,
-     "interpreti": "Claudio Bisio, Valentina Lodovini e Alessandro Siani"
+     "scheda": "https://it.wikipedia.org/wiki/Bentornati_al_Sud"
     },
     {
      "titolo": "Dune - Parte tre",
      "orari": [
-      "18:00",
-      "21:00"
+      "21:15"
      ],
      "giorni": {
-      "2026-12-24": [
-       "18:00",
-       "21:00"
-      ],
       "2026-12-25": [
        "21:15"
       ],
@@ -75,7 +74,10 @@
     },
     {
      "titolo": "Jumanji: Open World",
-     "orari": [],
+     "orari": [
+      "15:30",
+      "22:15"
+     ],
      "giorni": {
       "2026-12-25": [
        "15:30",
@@ -90,26 +92,22 @@
       ]
      },
      "versione": "",
-     "genere": "Avventura, Commedia",
+     "genere": "Azione, Avventura, Commedia",
      "regia": "Jake Kasdan",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/BI/5475",
-     "scheda": "https://it.wikipedia.org/wiki/Jumanji%3A_Open_World",
-     "interpreti": "Jack Black e Kevin Hart",
-     "paese": "Stati Uniti",
-     "durata": 121,
-     "anno": 2026
+     "interpreti": "Jack Black, Dwayne Johnson, Kevin Hart e Karen Gillan",
+     "paese": "USA",
+     "durata": 126,
+     "anno": 2026,
+     "scheda": "https://it.wikipedia.org/wiki/Jumanji%3A_Open_World"
     },
     {
      "titolo": "Nella gioia e nel dolore",
      "orari": [
-      "18:00",
-      "21:00"
+      "15:45",
+      "18:15"
      ],
      "giorni": {
-      "2026-12-24": [
-       "18:00",
-       "21:00"
-      ],
       "2026-12-25": [
        "15:45",
        "18:15"
@@ -134,7 +132,10 @@
     },
     {
      "titolo": "Salute!",
-     "orari": [],
+     "orari": [
+      "18:00",
+      "20:00"
+     ],
      "giorni": {
       "2026-12-25": [
        "18:00",
@@ -154,33 +155,11 @@
      "genere": "Commedia",
      "regia": "Riccardo Milani",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/BI/5475",
-     "scheda": "https://it.wikipedia.org/wiki/Salute%21_%28film%29",
+     "interpreti": "Antonio Albanese, Virginia Raffaele, Francesco Paolantoni e Biagio Izzo",
      "paese": "Italia",
-     "anno": 2026,
      "durata": 97,
-     "interpreti": "Antonio Albanese, Marina Confalone e Leo Gullotta"
-    },
-    {
-     "titolo": "Scrooge e gli spiriti del Natale",
-     "orari": [
-      "18:00",
-      "21:00"
-     ],
-     "giorni": {
-      "2026-12-24": [
-       "18:00",
-       "21:00"
-      ]
-     },
-     "versione": "",
-     "genere": "Drammatico, Fantasy",
-     "regia": "Ti West",
-     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/BI/5475",
-     "interpreti": "Johnny Depp, Sam Claflin e Daisy Ridley",
      "anno": 2026,
-     "paese": "USA",
-     "durata": 116,
-     "scheda": "https://it.wikipedia.org/wiki/Scrooge_e_gli_spiriti_del_Natale"
+     "scheda": "https://it.wikipedia.org/wiki/Salute%21_%28film%29"
     }
    ],
    "auto": true,
@@ -212,7 +191,7 @@
      "durata": 150,
      "anno": 2026,
      "giorni": {
-      "2026-12-24": [
+      "2026-12-25": [
        "17:00",
        "21:00"
       ]
@@ -260,12 +239,10 @@
     {
      "titolo": "Nella gioia e nel dolore",
      "orari": [
+      "18:15",
       "21:00"
      ],
      "giorni": {
-      "2026-12-24": [
-       "21:00"
-      ],
       "2026-12-25": [
        "18:15",
        "21:00"
@@ -290,7 +267,11 @@
     },
     {
      "titolo": "Salute!",
-     "orari": [],
+     "orari": [
+      "15:30",
+      "19:30",
+      "21:30"
+     ],
      "giorni": {
       "2026-12-25": [
        "15:30",
@@ -312,15 +293,17 @@
      "genere": "Commedia",
      "regia": "Riccardo Milani",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/BI/5330",
-     "scheda": "https://it.wikipedia.org/wiki/Salute%21_%28film%29",
+     "interpreti": "Antonio Albanese, Virginia Raffaele, Francesco Paolantoni e Biagio Izzo",
      "paese": "Italia",
-     "anno": 2026,
      "durata": 97,
-     "interpreti": "Antonio Albanese, Marina Confalone e Leo Gullotta"
+     "anno": 2026,
+     "scheda": "https://it.wikipedia.org/wiki/Salute%21_%28film%29"
     },
     {
      "titolo": "Succederà questa notte",
-     "orari": [],
+     "orari": [
+      "16:00"
+     ],
      "giorni": {
       "2026-12-25": [
        "16:00"
@@ -342,12 +325,9 @@
     {
      "titolo": "Un talento per il crimine",
      "orari": [
-      "21:00"
+      "17:30"
      ],
      "giorni": {
-      "2026-12-24": [
-       "21:00"
-      ],
       "2026-12-25": [
        "17:30"
       ],

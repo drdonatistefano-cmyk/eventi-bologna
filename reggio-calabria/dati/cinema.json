@@ -1,6 +1,6 @@
 {
- "aggiornato": "2026-12-24",
- "giorno_orari": "2026-12-24",
+ "aggiornato": "2026-12-25",
+ "giorno_orari": "2026-12-25",
  "sale": [
   {
    "id": "c001",
@@ -404,7 +404,7 @@
      "durata": 158,
      "anno": 2026,
      "giorni": {
-      "2026-12-24": [
+      "2026-12-25": [
        "19:00"
       ]
      },
@@ -423,7 +423,7 @@
      "durata": 103,
      "anno": 2026,
      "giorni": {
-      "2026-12-24": [
+      "2026-12-25": [
        "17:00"
       ]
      },
@@ -452,7 +452,9 @@
     {
      "titolo": "Avengers: Doomsday",
      "orari": [
-      "16:30"
+      "16:30",
+      "19:00",
+      "22:00"
      ],
      "giorni": {
       "2026-12-25": [
@@ -469,9 +471,6 @@
        "16:30",
        "19:00",
        "22:00"
-      ],
-      "2026-12-24": [
-       "16:30"
       ]
      },
      "versione": "",
@@ -486,7 +485,11 @@
     },
     {
      "titolo": "Bentornati al Sud",
-     "orari": [],
+     "orari": [
+      "16:00",
+      "18:00",
+      "20:00"
+     ],
      "giorni": {
       "2026-12-25": [
        "16:00",
@@ -519,14 +522,11 @@
     {
      "titolo": "Dune - Parte tre",
      "orari": [
-      "17:00"
+      "22:00"
      ],
      "giorni": {
       "2026-12-25": [
        "22:00"
-      ],
-      "2026-12-24": [
-       "17:00"
       ]
      },
      "versione": "",
@@ -640,7 +640,7 @@
       "21:45"
      ],
      "giorni": {
-      "2026-12-24": [
+      "2026-12-25": [
        "15:45",
        "18:45",
        "21:45"
@@ -657,6 +657,32 @@
      "anno": 2026
     },
     {
+     "titolo": "Bentornati al Sud",
+     "orari": [
+      "16:00",
+      "18:00",
+      "20:00",
+      "22:00"
+     ],
+     "giorni": {
+      "2026-12-25": [
+       "16:00",
+       "18:00",
+       "20:00",
+       "22:00"
+      ]
+     },
+     "versione": "",
+     "genere": "Commedia",
+     "regia": "Luca Miniero",
+     "biglietti": "https://www.cinemamultisalalumiere.it/now-playing/",
+     "scheda": "https://it.wikipedia.org/wiki/Bentornati_al_Sud",
+     "paese": "Italia",
+     "durata": 90,
+     "anno": 2026,
+     "interpreti": "Claudio Bisio, Valentina Lodovini e Alessandro Siani"
+    },
+    {
      "titolo": "Dune - Parte tre",
      "orari": [
       "16:15",
@@ -664,7 +690,7 @@
       "21:45"
      ],
      "giorni": {
-      "2026-12-24": [
+      "2026-12-25": [
        "16:15",
        "19:00",
        "21:45"
@@ -681,6 +707,32 @@
      "anno": 2026
     },
     {
+     "titolo": "Jumanji: Open World",
+     "orari": [
+      "15:45",
+      "18:00",
+      "20:15",
+      "22:30"
+     ],
+     "giorni": {
+      "2026-12-25": [
+       "15:45",
+       "18:00",
+       "20:15",
+       "22:30"
+      ]
+     },
+     "versione": "",
+     "genere": "Avventura, Commedia",
+     "regia": "Jake Kasdan",
+     "biglietti": "https://www.cinemamultisalalumiere.it/now-playing/",
+     "scheda": "https://it.wikipedia.org/wiki/Jumanji%3A_Open_World",
+     "interpreti": "Jack Black e Kevin Hart",
+     "paese": "Stati Uniti",
+     "durata": 121,
+     "anno": 2026
+    },
+    {
      "titolo": "Nella gioia e nel dolore",
      "orari": [
       "16:30",
@@ -688,7 +740,7 @@
       "21:30"
      ],
      "giorni": {
-      "2026-12-24": [
+      "2026-12-25": [
        "16:30",
        "19:00",
        "21:30"
@@ -700,8 +752,34 @@
      "biglietti": "https://www.cinemamultisalalumiere.it/now-playing/",
      "paese": "Italia",
      "anno": 2026,
-     "durata": 136,
+     "durata": 90,
      "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero"
+    },
+    {
+     "titolo": "Salute!",
+     "orari": [
+      "16:00",
+      "18:00",
+      "20:00",
+      "22:00"
+     ],
+     "giorni": {
+      "2026-12-25": [
+       "16:00",
+       "18:00",
+       "20:00",
+       "22:00"
+      ]
+     },
+     "versione": "",
+     "genere": "Commedia",
+     "regia": "Riccardo Milani",
+     "biglietti": "https://www.cinemamultisalalumiere.it/now-playing/",
+     "scheda": "https://it.wikipedia.org/wiki/Salute%21_%28film%29",
+     "paese": "Italia",
+     "anno": 2026,
+     "durata": 97,
+     "interpreti": "Antonio Albanese, Marina Confalone e Leo Gullotta"
     }
    ],
    "auto": true,
@@ -725,19 +803,15 @@
     {
      "titolo": "Avengers: Doomsday",
      "orari": [
-      "15:45",
-      "18:55",
+      "16:00",
       "19:00",
-      "22:00",
-      "22:05"
+      "22:00"
      ],
      "giorni": {
-      "2026-12-24": [
-       "15:45",
-       "18:55",
+      "2026-12-25": [
+       "16:00",
        "19:00",
-       "22:00",
-       "22:05"
+       "22:00"
       ]
      },
      "versione": "",

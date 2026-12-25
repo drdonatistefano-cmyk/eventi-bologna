@@ -1,6 +1,6 @@
 {
- "aggiornato": "2026-12-24",
- "giorno_orari": "2026-12-24",
+ "aggiornato": "2026-12-25",
+ "giorno_orari": "2026-12-25",
  "sale": [
   {
    "id": "c001",
@@ -15,14 +15,12 @@
     {
      "titolo": "Avengers: Doomsday",
      "orari": [
+      "17:30",
+      "18:00",
       "21:00",
       "21:30"
      ],
      "giorni": {
-      "2026-12-24": [
-       "21:00",
-       "21:30"
-      ],
       "2026-12-25": [
        "17:30",
        "18:00",
@@ -58,7 +56,11 @@
     },
     {
      "titolo": "Bentornati al Sud",
-     "orari": [],
+     "orari": [
+      "17:10",
+      "19:45",
+      "22:20"
+     ],
      "giorni": {
       "2026-12-25": [
        "17:10",
@@ -91,14 +93,11 @@
     {
      "titolo": "Dune - Parte tre",
      "orari": [
+      "18:20",
       "20:30",
       "21:45"
      ],
      "giorni": {
-      "2026-12-24": [
-       "20:30",
-       "21:45"
-      ],
       "2026-12-25": [
        "18:20",
        "20:30",
@@ -132,12 +131,9 @@
     {
      "titolo": "Hexe - Il regno delle streghe",
      "orari": [
-      "19:40"
+      "17:30"
      ],
      "giorni": {
-      "2026-12-24": [
-       "19:40"
-      ],
       "2026-12-25": [
        "17:30"
       ],
@@ -159,28 +155,12 @@
      "durata": 103
     },
     {
-     "titolo": "Hunger Games - L'alba sulla mietitura",
-     "orari": [
-      "21:15"
-     ],
-     "giorni": {
-      "2026-12-24": [
-       "21:15"
-      ]
-     },
-     "versione": "",
-     "genere": "Azione, Avventura, Fantastico",
-     "regia": "Francis Lawrence",
-     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/VC/5169",
-     "interpreti": "Joseph Zada, Mckenna Grace e Ralph Fiennes",
-     "durata": 158,
-     "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Hunger_Games_-_L%27alba_sulla_mietitura",
-     "paese": "USA"
-    },
-    {
      "titolo": "Jumanji: Open World",
-     "orari": [],
+     "orari": [
+      "16:30",
+      "19:30",
+      "22:10"
+     ],
      "giorni": {
       "2026-12-25": [
        "16:30",
@@ -209,115 +189,6 @@
      "paese": "Stati Uniti",
      "durata": 121,
      "anno": 2026
-    },
-    {
-     "titolo": "La notte delle fragole",
-     "orari": [
-      "22:15"
-     ],
-     "giorni": {
-      "2026-12-24": [
-       "22:15"
-      ]
-     },
-     "versione": "",
-     "genere": "Commedia",
-     "regia": "Alessandro Genovesi",
-     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/VC/5169",
-     "interpreti": "Vittoria Puccini, Anna Foglietta e Salvatore Ficarra",
-     "durata": 92,
-     "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/La_notte_delle_fragole",
-     "paese": "Italia"
-    },
-    {
-     "titolo": "Nella gioia e nel dolore",
-     "orari": [
-      "18:00",
-      "21:00"
-     ],
-     "giorni": {
-      "2026-12-24": [
-       "18:00",
-       "21:00"
-      ],
-      "2026-12-25": [
-       "18:00",
-       "21:00"
-      ],
-      "2026-12-26": [
-       "15:00",
-       "18:00",
-       "21:00"
-      ],
-      "2026-12-27": [
-       "15:00",
-       "18:00",
-       "21:00"
-      ]
-     },
-     "versione": "",
-     "genere": "Drammatico",
-     "regia": "Ferzan Ozpetek",
-     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/VC/5334",
-     "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero",
-     "durata": 90,
-     "anno": 2026,
-     "paese": "Italia"
-    },
-    {
-     "titolo": "Salute!",
-     "orari": [],
-     "giorni": {
-      "2026-12-25": [
-       "17:15",
-       "19:30",
-       "21:45"
-      ],
-      "2026-12-26": [
-       "14:45",
-       "17:15",
-       "19:30",
-       "21:45"
-      ],
-      "2026-12-27": [
-       "14:45",
-       "17:15",
-       "19:30",
-       "21:45"
-      ]
-     },
-     "versione": "",
-     "genere": "Commedia",
-     "regia": "Riccardo Milani",
-     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/VC/5334",
-     "interpreti": "Antonio Albanese, Marina Confalone e Leo Gullotta",
-     "durata": 97,
-     "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Salute%21_%28film%29",
-     "paese": "Italia"
-    },
-    {
-     "titolo": "Succederà questa notte",
-     "orari": [
-      "18:30",
-      "21:30"
-     ],
-     "giorni": {
-      "2026-12-24": [
-       "18:30",
-       "21:30"
-      ]
-     },
-     "versione": "",
-     "genere": "Drammatico",
-     "regia": "Nanni Moretti",
-     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/VC/5334",
-     "interpreti": "Louis Garrel, Jasmine Trinca, Hippolyte Girardot e Angela Finocchiaro",
-     "durata": 103,
-     "anno": 2026,
-     "paese": "Italia",
-     "scheda": "https://it.wikipedia.org/wiki/Succeder%C3%A0_questa_notte"
     }
    ],
    "auto": true,
@@ -355,24 +226,49 @@
    "mymovies": "https://www.mymovies.it/cinema/vercelli/varallo/6558/",
    "film": [
     {
-     "titolo": "Succederà questa notte",
+     "titolo": "Bentornati al Sud",
      "orari": [
       "21:00"
      ],
      "giorni": {
-      "2026-12-22": [
+      "2026-12-25": [
+       "21:00"
+      ],
+      "2026-12-26": [
+       "21:00"
+      ],
+      "2026-12-27": [
+       "18:00",
        "21:00"
       ]
      },
      "versione": "",
-     "genere": "Drammatico",
-     "regia": "Nanni Moretti",
-     "biglietti": "https://www.cinemasottoriva.com/succedera-questa-notte/",
-     "interpreti": "Louis Garrel, Jasmine Trinca e Angela Finocchiaro",
+     "genere": "Commedia",
+     "regia": "Luca Miniero",
+     "biglietti": "https://www.cinemasottoriva.com/bentornati-al-sud/",
+     "scheda": "https://it.wikipedia.org/wiki/Bentornati_al_Sud",
+     "paese": "Italia",
+     "durata": 90,
+     "anno": 2026,
+     "interpreti": "Claudio Bisio, Valentina Lodovini e Alessandro Siani"
+    },
+    {
+     "titolo": "Hexe - Il regno delle streghe",
+     "orari": [],
+     "giorni": {
+      "2026-12-26": [
+       "16:00"
+      ]
+     },
+     "versione": "",
+     "genere": "Fantasy, Commedia, Azione",
+     "regia": "Fawn Veerasunthorn e Jason Hand",
+     "biglietti": "https://www.cinemasottoriva.com/hexe-il-regno-delle-streghe/",
+     "scheda": "https://it.wikipedia.org/wiki/Hexe_-_Il_regno_delle_streghe",
+     "paese": "Stati Uniti",
      "durata": 103,
      "anno": 2026,
-     "paese": "Italia",
-     "scheda": "https://it.wikipedia.org/wiki/Succeder%C3%A0_questa_notte"
+     "interpreti": "Hailee Steinfeld e Rashida Jones"
     }
    ],
    "auto": true,
@@ -395,10 +291,6 @@
       "21:00"
      ],
      "giorni": {
-      "2026-12-24": [
-       "18:00",
-       "21:00"
-      ],
       "2026-12-25": [
        "18:00",
        "21:00"
@@ -425,7 +317,11 @@
     },
     {
      "titolo": "Salute!",
-     "orari": [],
+     "orari": [
+      "17:15",
+      "19:30",
+      "21:45"
+     ],
      "giorni": {
       "2026-12-25": [
        "17:15",
@@ -452,30 +348,8 @@
      "interpreti": "Antonio Albanese, Marina Confalone e Leo Gullotta",
      "durata": 97,
      "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Salute%21_%28film%29",
-     "paese": "Italia"
-    },
-    {
-     "titolo": "Succederà questa notte",
-     "orari": [
-      "18:30",
-      "21:30"
-     ],
-     "giorni": {
-      "2026-12-24": [
-       "18:30",
-       "21:30"
-      ]
-     },
-     "versione": "",
-     "genere": "Drammatico",
-     "regia": "Nanni Moretti",
-     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/VC/5334",
-     "interpreti": "Louis Garrel, Jasmine Trinca, Hippolyte Girardot e Angela Finocchiaro",
-     "durata": 103,
-     "anno": 2026,
      "paese": "Italia",
-     "scheda": "https://it.wikipedia.org/wiki/Succeder%C3%A0_questa_notte"
+     "scheda": "https://it.wikipedia.org/wiki/Salute%21_%28film%29"
     }
    ],
    "auto": true,
@@ -503,7 +377,7 @@
      "durata": 136,
      "anno": 2026,
      "giorni": {
-      "2026-12-24": [
+      "2026-12-25": [
        "18:00",
        "21:00"
       ]
@@ -517,19 +391,19 @@
       "21:30"
      ],
      "versione": "",
-     "genere": "Drammatico",
+     "genere": "Commedia, Drammatico, Romantico",
      "regia": "Nanni Moretti",
      "interpreti": "Louis Garrel, Jasmine Trinca e Angela Finocchiaro",
      "durata": 103,
      "anno": 2026,
      "giorni": {
-      "2026-12-24": [
+      "2026-12-25": [
        "18:30",
        "21:30"
       ]
      },
-     "paese": "Italia",
-     "scheda": "https://it.wikipedia.org/wiki/Succeder%C3%A0_questa_notte"
+     "scheda": "https://it.wikipedia.org/wiki/Succeder%C3%A0_questa_notte",
+     "paese": "Italia"
     }
    ],
    "auto": true

@@ -1,6 +1,6 @@
 {
- "aggiornato": "2026-12-24",
- "giorno_orari": "2026-12-24",
+ "aggiornato": "2026-12-25",
+ "giorno_orari": "2026-12-25",
  "sale": [
   {
    "id": "c001",
@@ -15,22 +15,11 @@
     {
      "titolo": "Avengers: Doomsday",
      "orari": [
-      "17:40",
-      "18:20",
-      "20:45",
-      "21:20",
-      "22:00",
-      "23:45"
+      "15:30",
+      "18:30",
+      "21:30"
      ],
      "giorni": {
-      "2026-12-24": [
-       "17:40",
-       "18:20",
-       "20:45",
-       "21:20",
-       "22:00",
-       "23:45"
-      ],
       "2026-12-25": [
        "15:30",
        "18:30",
@@ -61,10 +50,15 @@
     },
     {
      "titolo": "Bentornati al Sud",
-     "orari": [],
+     "orari": [
+      "14:20",
+      "16:30",
+      "18:30",
+      "20:40",
+      "22:40"
+     ],
      "giorni": {
       "2026-12-25": [
-       "00:05",
        "14:20",
        "16:30",
        "18:30",
@@ -97,20 +91,11 @@
     {
      "titolo": "Dune - Parte tre",
      "orari": [
-      "17:20",
-      "18:15",
-      "20:30",
-      "21:15",
-      "23:30"
+      "16:20",
+      "19:30",
+      "22:30"
      ],
      "giorni": {
-      "2026-12-24": [
-       "17:20",
-       "18:15",
-       "20:30",
-       "21:15",
-       "23:30"
-      ],
       "2026-12-25": [
        "16:20",
        "19:30",
@@ -140,7 +125,7 @@
     {
      "titolo": "Hexe - Il regno delle streghe",
      "orari": [
-      "17:30"
+      "14:20"
      ],
      "giorni": {
       "2026-12-25": [
@@ -151,9 +136,6 @@
       ],
       "2026-12-27": [
        "14:20"
-      ],
-      "2026-12-24": [
-       "17:30"
       ]
      },
      "versione": "",
@@ -168,10 +150,14 @@
     },
     {
      "titolo": "Jumanji: Open World",
-     "orari": [],
+     "orari": [
+      "15:15",
+      "17:40",
+      "20:10",
+      "22:30"
+     ],
      "giorni": {
       "2026-12-25": [
-       "00:15",
        "15:15",
        "17:40",
        "20:10",
@@ -201,36 +187,13 @@
      "paese": "Stati Uniti"
     },
     {
-     "titolo": "La notte delle fragole",
-     "orari": [
-      "20:00"
-     ],
-     "giorni": {
-      "2026-12-24": [
-       "20:00"
-      ]
-     },
-     "versione": "",
-     "genere": "Commedia",
-     "regia": "Alessandro Genovesi",
-     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/PU/5586",
-     "interpreti": "Salvatore Ficarra, Valentino Picone e Anna Foglietta",
-     "durata": 91,
-     "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/La_notte_delle_fragole",
-     "paese": "Italia"
-    },
-    {
      "titolo": "Nella gioia e nel dolore",
      "orari": [
+      "15:00",
       "18:00",
       "21:00"
      ],
      "giorni": {
-      "2026-12-24": [
-       "18:00",
-       "21:00"
-      ],
       "2026-12-25": [
        "15:00",
        "18:00",
@@ -258,10 +221,14 @@
     },
     {
      "titolo": "Salute!",
-     "orari": [],
+     "orari": [
+      "15:30",
+      "17:40",
+      "20:00",
+      "22:00"
+     ],
      "giorni": {
       "2026-12-25": [
-       "00:20",
        "15:30",
        "17:40",
        "20:00",
@@ -305,7 +272,12 @@
    "film": [
     {
      "titolo": "Bentornati al Sud",
-     "orari": [],
+     "orari": [
+      "16:30",
+      "18:30",
+      "20:30",
+      "22:45"
+     ],
      "giorni": {
       "2026-12-25": [
        "16:30",
@@ -339,7 +311,9 @@
     {
      "titolo": "La venere elettrica",
      "orari": [
-      "18:00"
+      "16:15",
+      "18:30",
+      "20:40"
      ],
      "giorni": {
       "2026-12-25": [
@@ -355,9 +329,6 @@
       "2026-12-27": [
        "17:15",
        "21:30"
-      ],
-      "2026-12-24": [
-       "18:00"
       ]
      },
      "versione": "",
@@ -366,13 +337,16 @@
      "biglietti": "https://www.liveticket.it/evento.aspx?Id=724695",
      "paese": "Francia",
      "anno": 2026,
-     "durata": 123,
-     "interpreti": "Pio Marmaï, Anaïs Demoustier e Gilles Lellouche"
+     "durata": 122,
+     "interpreti": "Pio Marmaï, Anaïs Demoustier, Gilles Lellouche e Vimala Pons"
     },
     {
      "titolo": "Nella gioia e nel dolore",
      "orari": [
-      "18:00"
+      "16:00",
+      "18:45",
+      "21:15",
+      "22:30"
      ],
      "giorni": {
       "2026-12-25": [
@@ -394,9 +368,6 @@
        "18:45",
        "20:10",
        "22:30"
-      ],
-      "2026-12-24": [
-       "18:00"
       ]
      },
      "versione": "",
@@ -405,7 +376,7 @@
      "biglietti": "https://www.liveticket.it/evento.aspx?Id=724559",
      "paese": "Italia",
      "anno": 2026,
-     "durata": 136,
+     "durata": 90,
      "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero"
     },
     {
@@ -445,16 +416,13 @@
     {
      "titolo": "Avengers: Doomsday",
      "orari": [
-      "15:30"
+      "18:00"
      ],
      "giorni": {
       "2026-12-25": [
        "18:00"
       ],
       "2026-12-26": [
-       "15:30"
-      ],
-      "2026-12-24": [
        "15:30"
       ]
      },
@@ -470,7 +438,9 @@
     },
     {
      "titolo": "Dune - Parte tre",
-     "orari": [],
+     "orari": [
+      "15:30"
+     ],
      "giorni": {
       "2026-12-25": [
        "15:30"
@@ -509,7 +479,9 @@
     },
     {
      "titolo": "Salute!",
-     "orari": [],
+     "orari": [
+      "21:15"
+     ],
      "giorni": {
       "2026-12-25": [
        "21:15"
@@ -554,22 +526,12 @@
     {
      "titolo": "Avengers: Doomsday",
      "orari": [
-      "17:40",
-      "18:20",
-      "20:45",
-      "21:20",
-      "22:00",
-      "23:45"
+      "15:30",
+      "18:30",
+      "21:30",
+      "22:30"
      ],
      "giorni": {
-      "2026-12-24": [
-       "17:40",
-       "18:20",
-       "20:45",
-       "21:20",
-       "22:00",
-       "23:45"
-      ],
       "2026-12-25": [
        "15:30",
        "18:30",
@@ -601,10 +563,15 @@
     },
     {
      "titolo": "Bentornati al Sud",
-     "orari": [],
+     "orari": [
+      "14:20",
+      "16:30",
+      "18:30",
+      "20:40",
+      "22:40"
+     ],
      "giorni": {
       "2026-12-25": [
-       "00:05",
        "14:20",
        "16:30",
        "18:30",
@@ -639,20 +606,11 @@
     {
      "titolo": "Dune - Parte tre",
      "orari": [
-      "17:20",
-      "18:15",
-      "20:30",
-      "21:15",
-      "23:30"
+      "16:30",
+      "19:30",
+      "22:30"
      ],
      "giorni": {
-      "2026-12-24": [
-       "17:20",
-       "18:15",
-       "20:30",
-       "21:15",
-       "23:30"
-      ],
       "2026-12-25": [
        "16:30",
        "19:30",
@@ -682,7 +640,7 @@
     {
      "titolo": "Hexe - Il regno delle streghe",
      "orari": [
-      "17:30"
+      "14:20"
      ],
      "giorni": {
       "2026-12-25": [
@@ -693,9 +651,6 @@
       ],
       "2026-12-27": [
        "14:20"
-      ],
-      "2026-12-24": [
-       "17:30"
       ]
      },
      "versione": "",
@@ -710,10 +665,14 @@
     },
     {
      "titolo": "Jumanji: Open World",
-     "orari": [],
+     "orari": [
+      "14:20",
+      "15:15",
+      "17:40",
+      "20:10"
+     ],
      "giorni": {
       "2026-12-25": [
-       "00:15",
        "14:20",
        "15:15",
        "17:40",
@@ -742,36 +701,13 @@
      "paese": "Stati Uniti"
     },
     {
-     "titolo": "La notte delle fragole",
-     "orari": [
-      "20:00"
-     ],
-     "giorni": {
-      "2026-12-24": [
-       "20:00"
-      ]
-     },
-     "versione": "",
-     "genere": "Commedia",
-     "regia": "Alessandro Genovesi",
-     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/PU/5602",
-     "interpreti": "Salvatore Ficarra, Valentino Picone e Anna Foglietta",
-     "durata": 91,
-     "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/La_notte_delle_fragole",
-     "paese": "Italia"
-    },
-    {
      "titolo": "Nella gioia e nel dolore",
      "orari": [
-      "18:00",
-      "21:00"
+      "16:20",
+      "19:00",
+      "21:40"
      ],
      "giorni": {
-      "2026-12-24": [
-       "18:00",
-       "21:00"
-      ],
       "2026-12-25": [
        "16:20",
        "19:00",
@@ -799,10 +735,14 @@
     },
     {
      "titolo": "Salute!",
-     "orari": [],
+     "orari": [
+      "14:20",
+      "17:40",
+      "20:40",
+      "22:40"
+     ],
      "giorni": {
       "2026-12-25": [
-       "00:20",
        "14:20",
        "17:40",
        "20:40",
@@ -869,7 +809,10 @@
     },
     {
      "titolo": "Salute!",
-     "orari": [],
+     "orari": [
+      "19:00",
+      "21:15"
+     ],
      "giorni": {
       "2026-12-25": [
        "19:00",
@@ -897,7 +840,9 @@
     },
     {
      "titolo": "Succederà questa notte",
-     "orari": [],
+     "orari": [
+      "17:00"
+     ],
      "giorni": {
       "2026-12-25": [
        "17:00"
@@ -1004,7 +949,9 @@
    "film": [
     {
      "titolo": "Avengers: Doomsday",
-     "orari": [],
+     "orari": [
+      "18:00"
+     ],
      "giorni": {
       "2026-12-25": [
        "18:00"
@@ -1022,7 +969,9 @@
     },
     {
      "titolo": "Bentornati al Sud",
-     "orari": [],
+     "orari": [
+      "21:15"
+     ],
      "giorni": {
       "2026-12-25": [
        "21:15"
@@ -1103,7 +1052,7 @@
      "durata": 103,
      "anno": 2026,
      "giorni": {
-      "2026-12-24": [
+      "2026-12-25": [
        "19:00"
       ]
      },
@@ -1139,7 +1088,7 @@
      "durata": 150,
      "anno": 2026,
      "giorni": {
-      "2026-12-24": [
+      "2026-12-25": [
        "17:40",
        "18:20",
        "20:45",
@@ -1167,7 +1116,7 @@
      "durata": 150,
      "anno": 2026,
      "giorni": {
-      "2026-12-24": [
+      "2026-12-25": [
        "17:20",
        "18:15",
        "20:30",
@@ -1190,7 +1139,7 @@
      "durata": 103,
      "anno": 2026,
      "giorni": {
-      "2026-12-24": [
+      "2026-12-25": [
        "17:30"
       ]
      },
@@ -1209,7 +1158,7 @@
      "durata": 92,
      "anno": 2026,
      "giorni": {
-      "2026-12-24": [
+      "2026-12-25": [
        "20:00"
       ]
      },
@@ -1226,10 +1175,10 @@
      "genere": "Drammatico, Commedia",
      "regia": "Ferzan Ozpetek",
      "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero",
-     "durata": 136,
+     "durata": 90,
      "anno": 2026,
      "giorni": {
-      "2026-12-24": [
+      "2026-12-25": [
        "18:00",
        "21:00"
       ]
@@ -1287,7 +1236,7 @@
      "durata": 150,
      "anno": 2026,
      "giorni": {
-      "2026-12-24": [
+      "2026-12-25": [
        "17:40",
        "18:20",
        "20:45",
@@ -1311,7 +1260,7 @@
      "durata": 90,
      "anno": 2026,
      "giorni": {
-      "2026-12-24": [
+      "2026-12-25": [
        "00:05"
       ]
      },
@@ -1334,7 +1283,7 @@
      "durata": 150,
      "anno": 2026,
      "giorni": {
-      "2026-12-24": [
+      "2026-12-25": [
        "17:20",
        "18:15",
        "20:30",
@@ -1357,7 +1306,7 @@
      "durata": 103,
      "anno": 2026,
      "giorni": {
-      "2026-12-24": [
+      "2026-12-25": [
        "17:30"
       ]
      },
@@ -1376,7 +1325,7 @@
      "durata": 126,
      "anno": 2026,
      "giorni": {
-      "2026-12-24": [
+      "2026-12-25": [
        "00:15"
       ]
      },
@@ -1395,7 +1344,7 @@
      "durata": 92,
      "anno": 2026,
      "giorni": {
-      "2026-12-24": [
+      "2026-12-25": [
        "20:00"
       ]
      },
@@ -1412,10 +1361,10 @@
      "genere": "Drammatico, Commedia",
      "regia": "Ferzan Ozpetek",
      "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero",
-     "durata": 136,
+     "durata": 90,
      "anno": 2026,
      "giorni": {
-      "2026-12-24": [
+      "2026-12-25": [
        "18:00",
        "21:00"
       ]
@@ -1434,7 +1383,7 @@
      "durata": 97,
      "anno": 2026,
      "giorni": {
-      "2026-12-24": [
+      "2026-12-25": [
        "00:20"
       ]
      },

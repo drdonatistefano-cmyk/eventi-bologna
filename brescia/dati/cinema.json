@@ -1,6 +1,6 @@
 {
- "aggiornato": "2026-12-24",
- "giorno_orari": "2026-12-24",
+ "aggiornato": "2026-12-25",
+ "giorno_orari": "2026-12-25",
  "sale": [
   {
    "id": "c003",
@@ -14,7 +14,12 @@
    "film": [
     {
      "titolo": "Bentornati al Sud",
-     "orari": [],
+     "orari": [
+      "14:00",
+      "17:10",
+      "17:15",
+      "19:35"
+     ],
      "giorni": {
       "2026-12-25": [
        "14:00",
@@ -39,17 +44,17 @@
      "genere": "Commedia",
      "regia": "Luca Miniero",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/BS/5431",
-     "scheda": "https://it.wikipedia.org/wiki/Bentornati_al_Sud",
-     "paese": "Italia",
-     "durata": 90,
+     "interpreti": "Claudio Bisio, Valentina Lodovini e Alessandro Siani",
      "anno": 2026,
-     "interpreti": "Claudio Bisio, Valentina Lodovini e Alessandro Siani"
+     "paese": "Italia",
+     "durata": 103,
+     "scheda": "https://it.wikipedia.org/wiki/Bentornati_al_Sud"
     },
     {
      "titolo": "Club Kid",
      "orari": [
-      "11:00",
-      "16:50"
+      "10:50",
+      "15:00"
      ],
      "giorni": {
       "2026-12-25": [
@@ -61,10 +66,6 @@
       ],
       "2026-12-27": [
        "17:10"
-      ],
-      "2026-12-24": [
-       "11:00",
-       "16:50"
       ]
      },
      "versione": "",
@@ -85,11 +86,6 @@
       "21:35"
      ],
      "giorni": {
-      "2026-12-24": [
-       "11:00",
-       "18:40",
-       "21:35"
-      ],
       "2026-12-25": [
        "11:00",
        "18:40",
@@ -119,14 +115,9 @@
     {
      "titolo": "I Swear",
      "orari": [
-      "13:40",
-      "21:40"
+      "15:00"
      ],
      "giorni": {
-      "2026-12-24": [
-       "13:40",
-       "21:40"
-      ],
       "2026-12-25": [
        "15:00"
       ],
@@ -151,7 +142,7 @@
     {
      "titolo": "Il rumore delle cose nuove",
      "orari": [
-      "14:30"
+      "13:00"
      ],
      "giorni": {
       "2026-12-25": [
@@ -162,9 +153,6 @@
       ],
       "2026-12-27": [
        "13:00"
-      ],
-      "2026-12-24": [
-       "14:30"
       ]
      },
      "versione": "",
@@ -178,27 +166,6 @@
      "scheda": "https://it.wikipedia.org/wiki/Il_rumore_delle_cose_nuove"
     },
     {
-     "titolo": "La venere elettrica",
-     "orari": [
-      "17:10",
-      "19:15"
-     ],
-     "giorni": {
-      "2026-12-24": [
-       "17:10",
-       "19:15"
-      ]
-     },
-     "versione": "",
-     "genere": "Commedia",
-     "regia": "Pierre Salvadori",
-     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/BS/5431",
-     "interpreti": "Pio Marmaï, Anaïs Demoustier e Gilles Lellouche",
-     "durata": 123,
-     "anno": 2026,
-     "paese": "Francia"
-    },
-    {
      "titolo": "Nella gioia e nel dolore",
      "orari": [
       "11:00",
@@ -207,12 +174,6 @@
       "21:30"
      ],
      "giorni": {
-      "2026-12-24": [
-       "11:00",
-       "16:00",
-       "18:50",
-       "21:30"
-      ],
       "2026-12-25": [
        "11:00",
        "16:00",
@@ -243,7 +204,12 @@
     },
     {
      "titolo": "Salute!",
-     "orari": [],
+     "orari": [
+      "11:00",
+      "14:45",
+      "16:45",
+      "21:40"
+     ],
      "giorni": {
       "2026-12-25": [
        "11:00",
@@ -268,25 +234,19 @@
      "genere": "Commedia",
      "regia": "Riccardo Milani",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/BS/5431",
-     "scheda": "https://it.wikipedia.org/wiki/Salute%21_%28film%29",
-     "paese": "Italia",
+     "interpreti": "Antonio Albanese, Marina Confalone e Leo Gullotta",
      "anno": 2026,
+     "paese": "Italia",
      "durata": 97,
-     "interpreti": "Antonio Albanese, Marina Confalone e Leo Gullotta"
+     "scheda": "https://it.wikipedia.org/wiki/Salute%21_%28film%29"
     },
     {
      "titolo": "Succederà questa notte",
      "orari": [
-      "12:50",
-      "14:45",
-      "19:35"
+      "13:00",
+      "19:15"
      ],
      "giorni": {
-      "2026-12-24": [
-       "12:50",
-       "14:45",
-       "19:35"
-      ],
       "2026-12-25": [
        "13:00",
        "19:15"
@@ -314,16 +274,9 @@
     {
      "titolo": "Un talento per il crimine",
      "orari": [
-      "10:50",
-      "16:40",
-      "21:35"
+      "21:20"
      ],
      "giorni": {
-      "2026-12-24": [
-       "10:50",
-       "16:40",
-       "21:35"
-      ],
       "2026-12-25": [
        "21:20"
       ],
@@ -341,26 +294,6 @@
      "durata": 106,
      "anno": 2026,
      "scheda": "https://it.wikipedia.org/wiki/Un_talento_per_il_crimine"
-    },
-    {
-     "titolo": "Wild Horse Nine",
-     "orari": [
-      "14:50"
-     ],
-     "giorni": {
-      "2026-12-24": [
-       "14:50"
-      ]
-     },
-     "versione": "",
-     "genere": "Commedia, Drammatico",
-     "regia": "Martin McDonagh",
-     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/BS/5431",
-     "interpreti": "Sam Rockwell, Parker Posey e Steve Buscemi",
-     "anno": 2026,
-     "paese": "Regno Unito",
-     "durata": 118,
-     "scheda": "https://it.wikipedia.org/wiki/Wild_Horse_Nine"
     }
    ],
    "auto": true,
@@ -381,7 +314,9 @@
    "film": [
     {
      "titolo": "Dio ride",
-     "orari": [],
+     "orari": [
+      "18:45"
+     ],
      "giorni": {
       "2026-12-25": [
        "18:45"
@@ -394,19 +329,19 @@
       ]
      },
      "versione": "",
-     "genere": "Drammatico",
+     "genere": "Commedia",
      "regia": "Giovanni Veronesi",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/BS/5209",
-     "scheda": "https://it.wikipedia.org/wiki/Dio_ride",
-     "interpreti": "Pierfrancesco Favino, Silvio Orlando e Francesco Gheghi",
-     "paese": "Italia",
      "anno": 2026,
-     "durata": 114
+     "interpreti": "Pierfrancesco Favino, Silvio Orlando, Alma Noce e Francesco Gheghi",
+     "paese": "Italia",
+     "durata": 114,
+     "scheda": "https://it.wikipedia.org/wiki/Dio_ride"
     },
     {
      "titolo": "Fjord",
      "orari": [
-      "16:00"
+      "18:15"
      ],
      "giorni": {
       "2026-12-25": [
@@ -417,9 +352,6 @@
       ],
       "2026-12-27": [
        "16:45"
-      ],
-      "2026-12-24": [
-       "16:00"
       ]
      },
      "versione": "",
@@ -435,7 +367,7 @@
     {
      "titolo": "Il fuoco che ti porti dentro",
      "orari": [
-      "17:00"
+      "21:15"
      ],
      "giorni": {
       "2026-12-25": [
@@ -446,9 +378,6 @@
       ],
       "2026-12-27": [
        "19:30"
-      ],
-      "2026-12-24": [
-       "17:00"
       ]
      },
      "versione": "",
@@ -463,7 +392,9 @@
     },
     {
      "titolo": "L'estranea",
-     "orari": [],
+     "orari": [
+      "21:00"
+     ],
      "giorni": {
       "2026-12-25": [
        "21:00"
@@ -476,11 +407,11 @@
      "genere": "Thriller",
      "regia": "Paolo Strippoli",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/BS/5209",
-     "scheda": "https://it.wikipedia.org/wiki/L%27estranea_%28film_2026%29",
-     "interpreti": "Jasmine Trinca, Adriano Giannini e Romana Maggiora Vergano",
-     "paese": "Italia, Francia",
+     "interpreti": "Jasmine Trinca, Romana Maggiora Vergano e Adriano Giannini",
      "durata": 115,
-     "anno": 2026
+     "anno": 2026,
+     "paese": "Italia",
+     "scheda": "https://it.wikipedia.org/wiki/L%27estranea_%28film_2026%29"
     },
     {
      "titolo": "La Gabbianella e il Gatto",
@@ -520,7 +451,9 @@
     },
     {
      "titolo": "Mustang",
-     "orari": [],
+     "orari": [
+      "16:15"
+     ],
      "giorni": {
       "2026-12-25": [
        "16:15"
@@ -536,13 +469,15 @@
      "genere": "Documentario",
      "regia": "Kasia Smutniak",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/BS/5209",
-     "paese": "Italia",
      "anno": 2026,
+     "paese": "Italia",
      "durata": 105
     },
     {
      "titolo": "Storie parallele",
-     "orari": [],
+     "orari": [
+      "16:00"
+     ],
      "giorni": {
       "2026-12-25": [
        "16:00"
@@ -555,14 +490,14 @@
       ]
      },
      "versione": "",
-     "genere": "Drammatico",
+     "genere": "Drammatico, Thriller",
      "regia": "Asghar Farhadi",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/BS/5209",
-     "scheda": "https://it.wikipedia.org/wiki/Storie_parallele",
      "interpreti": "Isabelle Huppert, Virginie Efira e Vincent Cassel",
-     "paese": "Francia, Belgio",
      "durata": 139,
-     "anno": 2026
+     "anno": 2027,
+     "paese": "Francia",
+     "scheda": "https://it.wikipedia.org/wiki/Storie_parallele"
     }
    ],
    "auto": true,
@@ -637,14 +572,10 @@
     {
      "titolo": "Avengers: Doomsday",
      "orari": [
-      "18:00",
-      "21:00"
+      "18:50",
+      "21:20"
      ],
      "giorni": {
-      "2026-12-24": [
-       "18:00",
-       "21:00"
-      ],
       "2026-12-25": [
        "18:50",
        "21:20"
@@ -670,7 +601,11 @@
     },
     {
      "titolo": "Bentornati al Sud",
-     "orari": [],
+     "orari": [
+      "15:00",
+      "17:00",
+      "21:10"
+     ],
      "giorni": {
       "2026-12-25": [
        "15:00",
@@ -692,23 +627,18 @@
      "genere": "Commedia",
      "regia": "Luca Miniero",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/BS/5160",
-     "scheda": "https://it.wikipedia.org/wiki/Bentornati_al_Sud",
-     "paese": "Italia",
-     "durata": 90,
+     "interpreti": "Claudio Bisio, Valentina Lodovini e Alessandro Siani",
      "anno": 2026,
-     "interpreti": "Claudio Bisio, Valentina Lodovini e Alessandro Siani"
+     "paese": "Italia",
+     "durata": 103,
+     "scheda": "https://it.wikipedia.org/wiki/Bentornati_al_Sud"
     },
     {
      "titolo": "Dune - Parte tre",
      "orari": [
-      "18:00",
-      "21:00"
+      "14:30"
      ],
      "giorni": {
-      "2026-12-24": [
-       "18:00",
-       "21:00"
-      ],
       "2026-12-25": [
        "14:30"
       ],
@@ -731,7 +661,10 @@
     },
     {
      "titolo": "Jumanji: Open World",
-     "orari": [],
+     "orari": [
+      "16:30",
+      "19:00"
+     ],
      "giorni": {
       "2026-12-25": [
        "16:30",
@@ -747,26 +680,22 @@
       ]
      },
      "versione": "",
-     "genere": "Avventura, Commedia",
+     "genere": "Azione, Avventura, Commedia",
      "regia": "Jake Kasdan",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/BS/5160",
-     "scheda": "https://it.wikipedia.org/wiki/Jumanji%3A_Open_World",
-     "interpreti": "Jack Black e Kevin Hart",
-     "paese": "Stati Uniti",
-     "durata": 121,
-     "anno": 2026
+     "interpreti": "Jack Black, Dwayne Johnson, Kevin Hart e Karen Gillan",
+     "paese": "USA",
+     "durata": 126,
+     "anno": 2026,
+     "scheda": "https://it.wikipedia.org/wiki/Jumanji%3A_Open_World"
     },
     {
      "titolo": "Nella gioia e nel dolore",
      "orari": [
-      "18:40",
-      "21:05"
+      "17:10",
+      "21:20"
      ],
      "giorni": {
-      "2026-12-24": [
-       "18:40",
-       "21:05"
-      ],
       "2026-12-25": [
        "17:10",
        "21:20"
@@ -791,7 +720,10 @@
     },
     {
      "titolo": "Salute!",
-     "orari": [],
+     "orari": [
+      "14:45",
+      "19:30"
+     ],
      "giorni": {
       "2026-12-25": [
        "14:45",
@@ -810,11 +742,11 @@
      "genere": "Commedia",
      "regia": "Riccardo Milani",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/BS/5160",
-     "scheda": "https://it.wikipedia.org/wiki/Salute%21_%28film%29",
-     "paese": "Italia",
+     "interpreti": "Antonio Albanese, Marina Confalone e Leo Gullotta",
      "anno": 2026,
+     "paese": "Italia",
      "durata": 97,
-     "interpreti": "Antonio Albanese, Marina Confalone e Leo Gullotta"
+     "scheda": "https://it.wikipedia.org/wiki/Salute%21_%28film%29"
     }
    ],
    "auto": true,
@@ -871,28 +803,11 @@
     {
      "titolo": "Avengers: Doomsday",
      "orari": [
-      "13:30",
-      "14:45",
-      "16:00",
-      "17:00",
-      "18:00",
-      "20:00",
-      "20:30",
-      "21:00",
-      "21:30"
+      "14:20",
+      "17:40",
+      "21:15"
      ],
      "giorni": {
-      "2026-12-24": [
-       "13:30",
-       "14:45",
-       "16:00",
-       "17:00",
-       "18:00",
-       "20:00",
-       "20:30",
-       "21:00",
-       "21:30"
-      ],
       "2026-12-25": [
        "14:20",
        "17:40",
@@ -921,7 +836,12 @@
     },
     {
      "titolo": "Bentornati al Sud",
-     "orari": [],
+     "orari": [
+      "14:40",
+      "17:40",
+      "20:20",
+      "22:50"
+     ],
      "giorni": {
       "2026-12-25": [
        "14:40",
@@ -946,25 +866,20 @@
      "genere": "Commedia",
      "regia": "Luca Miniero",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/BS/5084",
-     "scheda": "https://it.wikipedia.org/wiki/Bentornati_al_Sud",
-     "paese": "Italia",
-     "durata": 90,
+     "interpreti": "Claudio Bisio, Valentina Lodovini e Alessandro Siani",
      "anno": 2026,
-     "interpreti": "Claudio Bisio, Valentina Lodovini e Alessandro Siani"
+     "paese": "Italia",
+     "durata": 103,
+     "scheda": "https://it.wikipedia.org/wiki/Bentornati_al_Sud"
     },
     {
      "titolo": "Dune - Parte tre",
      "orari": [
-      "14:30",
-      "17:50",
-      "21:20"
+      "15:00",
+      "18:10",
+      "21:30"
      ],
      "giorni": {
-      "2026-12-24": [
-       "14:30",
-       "17:50",
-       "21:20"
-      ],
       "2026-12-25": [
        "15:00",
        "18:10",
@@ -993,7 +908,12 @@
     },
     {
      "titolo": "Jumanji: Open World",
-     "orari": [],
+     "orari": [
+      "14:30",
+      "17:20",
+      "20:00",
+      "22:40"
+     ],
      "giorni": {
       "2026-12-25": [
        "14:30",
@@ -1015,26 +935,23 @@
       ]
      },
      "versione": "",
-     "genere": "Avventura, Commedia",
+     "genere": "Azione, Avventura, Commedia",
      "regia": "Jake Kasdan",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/BS/5084",
-     "scheda": "https://it.wikipedia.org/wiki/Jumanji%3A_Open_World",
-     "interpreti": "Jack Black e Kevin Hart",
-     "paese": "Stati Uniti",
-     "durata": 121,
-     "anno": 2026
+     "interpreti": "Dwayne Johnson, Karen Gillan e Jack Black",
+     "durata": 126,
+     "anno": 2026,
+     "paese": "USA",
+     "scheda": "https://it.wikipedia.org/wiki/Jumanji%3A_Open_World"
     },
     {
      "titolo": "Nella gioia e nel dolore",
      "orari": [
-      "18:20",
-      "21:10"
+      "15:10",
+      "18:00",
+      "21:00"
      ],
      "giorni": {
-      "2026-12-24": [
-       "18:20",
-       "21:10"
-      ],
       "2026-12-25": [
        "15:10",
        "18:00",
@@ -1062,7 +979,12 @@
     },
     {
      "titolo": "Salute!",
-     "orari": [],
+     "orari": [
+      "14:50",
+      "17:10",
+      "20:10",
+      "22:30"
+     ],
      "giorni": {
       "2026-12-25": [
        "14:50",
@@ -1087,31 +1009,11 @@
      "genere": "Commedia",
      "regia": "Riccardo Milani",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/BS/5084",
-     "scheda": "https://it.wikipedia.org/wiki/Salute%21_%28film%29",
+     "interpreti": "Antonio Albanese, Marina Confalone e Leo Gullotta",
+     "anno": 2026,
      "paese": "Italia",
-     "anno": 2026,
      "durata": 97,
-     "interpreti": "Antonio Albanese, Marina Confalone e Leo Gullotta"
-    },
-    {
-     "titolo": "Hexe - Il regno delle streghe",
-     "orari": [
-      "17:20"
-     ],
-     "giorni": {
-      "2026-12-24": [
-       "17:20"
-      ]
-     },
-     "versione": "",
-     "genere": "Animazione, Avventura, Commedia, Ragazzi, Fantastico",
-     "regia": "Jason Hand e Josie Trinidad",
-     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/BS/5084",
-     "interpreti": "Hailee Steinfeld e Rashida Jones",
-     "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Hexe_-_Il_regno_delle_streghe",
-     "paese": "USA",
-     "durata": 103
+     "scheda": "https://it.wikipedia.org/wiki/Salute%21_%28film%29"
     }
    ],
    "auto": true,
@@ -1135,7 +1037,9 @@
    "film": [
     {
      "titolo": "Bentornati al Sud",
-     "orari": [],
+     "orari": [
+      "20:30"
+     ],
      "giorni": {
       "2026-12-25": [
        "20:30"
@@ -1156,8 +1060,8 @@
      "interpreti": "Claudio Bisio, Valentina Lodovini e Alessandro Siani",
      "durata": 90,
      "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Bentornati_al_Sud",
-     "paese": "Italia"
+     "paese": "Italia",
+     "scheda": "https://it.wikipedia.org/wiki/Bentornati_al_Sud"
     }
    ],
    "auto": true,
@@ -1175,7 +1079,10 @@
    "film": [
     {
      "titolo": "Avengers: Doomsday",
-     "orari": [],
+     "orari": [
+      "16:00",
+      "20:45"
+     ],
      "giorni": {
       "2026-12-25": [
        "16:00",
@@ -1216,7 +1123,10 @@
    "film": [
     {
      "titolo": "Bentornati al Sud",
-     "orari": [],
+     "orari": [
+      "17:00",
+      "21:00"
+     ],
      "giorni": {
       "2026-12-25": [
        "17:00",
@@ -1237,8 +1147,8 @@
      "interpreti": "Claudio Bisio, Valentina Lodovini e Alessandro Siani",
      "durata": 90,
      "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Bentornati_al_Sud",
-     "paese": "Italia"
+     "paese": "Italia",
+     "scheda": "https://it.wikipedia.org/wiki/Bentornati_al_Sud"
     }
    ],
    "auto": true,
@@ -1257,34 +1167,19 @@
     {
      "titolo": "Avengers: Doomsday",
      "orari": [
-      "14:35",
-      "14:50",
-      "16:25",
-      "17:40",
-      "18:10",
-      "19:45",
+      "11:00",
+      "13:10",
+      "14:00",
+      "16:15",
+      "17:00",
+      "18:30",
+      "19:25",
       "20:00",
-      "20:45",
-      "21:00",
       "21:30",
-      "21:35",
-      "22:50"
+      "22:30",
+      "23:00"
      ],
      "giorni": {
-      "2026-12-24": [
-       "14:35",
-       "14:50",
-       "16:25",
-       "17:40",
-       "18:10",
-       "19:45",
-       "20:00",
-       "20:45",
-       "21:00",
-       "21:30",
-       "21:35",
-       "22:50"
-      ],
       "2026-12-25": [
        "11:00",
        "13:10",
@@ -1337,7 +1232,18 @@
     },
     {
      "titolo": "Bentornati al Sud",
-     "orari": [],
+     "orari": [
+      "11:30",
+      "14:10",
+      "15:20",
+      "16:20",
+      "17:30",
+      "18:30",
+      "19:35",
+      "20:45",
+      "21:40",
+      "23:00"
+     ],
      "giorni": {
       "2026-12-25": [
        "11:30",
@@ -1383,30 +1289,19 @@
      "interpreti": "Claudio Bisio, Valentina Lodovini e Alessandro Siani",
      "durata": 90,
      "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Bentornati_al_Sud",
-     "paese": "Italia"
+     "paese": "Italia",
+     "scheda": "https://it.wikipedia.org/wiki/Bentornati_al_Sud"
     },
     {
      "titolo": "Dune - Parte tre",
      "orari": [
-      "14:20",
-      "15:30",
-      "17:15",
-      "18:30",
-      "20:00",
-      "21:30",
-      "22:50"
+      "11:15",
+      "14:10",
+      "17:10",
+      "20:10",
+      "23:00"
      ],
      "giorni": {
-      "2026-12-24": [
-       "14:20",
-       "15:30",
-       "17:15",
-       "18:30",
-       "20:00",
-       "21:30",
-       "22:50"
-      ],
       "2026-12-25": [
        "11:15",
        "14:10",
@@ -1441,7 +1336,18 @@
     },
     {
      "titolo": "Jumanji: Open World",
-     "orari": [],
+     "orari": [
+      "11:00",
+      "12:00",
+      "13:15",
+      "15:25",
+      "16:45",
+      "17:50",
+      "19:10",
+      "20:25",
+      "21:35",
+      "22:50"
+     ],
      "giorni": {
       "2026-12-25": [
        "11:00",
@@ -1481,18 +1387,21 @@
       ]
      },
      "versione": "",
-     "genere": "Avventura, Commedia",
+     "genere": "Azione, Avventura, Commedia",
      "regia": "Jake Kasdan",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/BS/5059",
      "interpreti": "Jack Black e Kevin Hart",
      "durata": 121,
      "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Jumanji%3A_Open_World",
-     "paese": "Stati Uniti"
+     "paese": "USA",
+     "scheda": "https://it.wikipedia.org/wiki/Jumanji%3A_Open_World"
     },
     {
      "titolo": "King",
-     "orari": [],
+     "orari": [
+      "11:30",
+      "14:30"
+     ],
      "giorni": {
       "2026-12-25": [
        "11:30",
@@ -1519,18 +1428,13 @@
     {
      "titolo": "Nella gioia e nel dolore",
      "orari": [
-      "15:15",
-      "17:00",
-      "20:00",
-      "22:50"
+      "11:10",
+      "14:35",
+      "17:25",
+      "20:15",
+      "23:00"
      ],
      "giorni": {
-      "2026-12-24": [
-       "15:15",
-       "17:00",
-       "20:00",
-       "22:50"
-      ],
       "2026-12-25": [
        "11:10",
        "14:35",
@@ -1564,7 +1468,13 @@
     },
     {
      "titolo": "Salute!",
-     "orari": [],
+     "orari": [
+      "11:35",
+      "14:40",
+      "16:40",
+      "18:50",
+      "21:00"
+     ],
      "giorni": {
       "2026-12-25": [
        "11:35",
@@ -1595,24 +1505,16 @@
      "interpreti": "Antonio Albanese, Marina Confalone e Leo Gullotta",
      "durata": 97,
      "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Salute%21_%28film%29",
-     "paese": "Italia"
+     "paese": "Italia",
+     "scheda": "https://it.wikipedia.org/wiki/Salute%21_%28film%29"
     },
     {
      "titolo": "Scrooge e gli spiriti del Natale",
      "orari": [
-      "14:20",
-      "17:50",
-      "20:25",
-      "22:45"
+      "11:20",
+      "14:20"
      ],
      "giorni": {
-      "2026-12-24": [
-       "14:20",
-       "17:50",
-       "20:25",
-       "22:45"
-      ],
       "2026-12-25": [
        "11:20",
        "14:20"
@@ -1635,132 +1537,6 @@
      "anno": 2026,
      "paese": "USA",
      "scheda": "https://it.wikipedia.org/wiki/Scrooge_e_gli_spiriti_del_Natale"
-    },
-    {
-     "titolo": "Ti presento i Fotter",
-     "orari": [
-      "15:00",
-      "17:15",
-      "19:30"
-     ],
-     "giorni": {
-      "2026-12-24": [
-       "15:00",
-       "17:15",
-       "19:30"
-      ]
-     },
-     "versione": "",
-     "genere": "Commedia",
-     "regia": "John Hamburg",
-     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/BS/5059",
-     "interpreti": "Robert De Niro, Ben Stiller e Teri Polo",
-     "durata": 105,
-     "anno": 2026,
-     "paese": "USA",
-     "scheda": "https://it.wikipedia.org/wiki/Ti_presento_i_Fotter"
-    },
-    {
-     "titolo": "Un talento per il crimine",
-     "orari": [
-      "16:50",
-      "19:00"
-     ],
-     "giorni": {
-      "2026-12-24": [
-       "16:50",
-       "19:00"
-      ]
-     },
-     "versione": "",
-     "genere": "Drammatico",
-     "regia": "Anton Corbijn",
-     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/BS/5059",
-     "interpreti": "Helen Mirren, Alden Ehrenreich e Olivia Cooke",
-     "durata": 106,
-     "anno": 2026,
-     "paese": "Australia",
-     "scheda": "https://it.wikipedia.org/wiki/Un_talento_per_il_crimine"
-    },
-    {
-     "titolo": "Hunger Games - L'alba sulla mietitura",
-     "orari": [
-      "16:45"
-     ],
-     "giorni": {
-      "2026-12-24": [
-       "16:45"
-      ]
-     },
-     "versione": "",
-     "genere": "Azione, Avventura, Fantasy",
-     "regia": "Francis Lawrence",
-     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/BS/5059",
-     "interpreti": "Mckenna Grace, Jennifer Lawrence, Joseph Zada e Josh Hutcherson",
-     "durata": 158,
-     "anno": 2026,
-     "paese": "USA",
-     "scheda": "https://it.wikipedia.org/wiki/Hunger_Games_-_L%27alba_sulla_mietitura"
-    },
-    {
-     "titolo": "La notte delle fragole",
-     "orari": [
-      "15:00"
-     ],
-     "giorni": {
-      "2026-12-24": [
-       "15:00"
-      ]
-     },
-     "versione": "",
-     "genere": "Commedia",
-     "regia": "Alessandro Genovesi",
-     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/BS/5059",
-     "interpreti": "Valentino Picone, Salvo Ficarra, Anna Foglietta e Vittoria Puccini",
-     "durata": 92,
-     "anno": 2026,
-     "paese": "Italia",
-     "scheda": "https://it.wikipedia.org/wiki/La_notte_delle_fragole"
-    },
-    {
-     "titolo": "Succederà questa notte",
-     "orari": [
-      "14:45"
-     ],
-     "giorni": {
-      "2026-12-24": [
-       "14:45"
-      ]
-     },
-     "versione": "",
-     "genere": "Drammatico",
-     "regia": "Nanni Moretti",
-     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/BS/5059",
-     "interpreti": "Louis Garrel, Jasmine Trinca, Hippolyte Girardot e Angela Finocchiaro",
-     "durata": 103,
-     "anno": 2026,
-     "paese": "Italia",
-     "scheda": "https://it.wikipedia.org/wiki/Succeder%C3%A0_questa_notte"
-    },
-    {
-     "titolo": "Exit 8",
-     "orari": [
-      "14:20"
-     ],
-     "giorni": {
-      "2026-12-24": [
-       "14:20"
-      ]
-     },
-     "versione": "",
-     "genere": "Thriller",
-     "regia": "Genki Kawamura",
-     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/BS/5059",
-     "interpreti": "Kazunari Ninomiya, Yamato Kouchi e Nana Komatsu",
-     "durata": 95,
-     "anno": 2025,
-     "paese": "Giappone",
-     "scheda": "https://it.wikipedia.org/wiki/Exit_8_%28film%29"
     }
    ],
    "auto": true,
@@ -1798,7 +1574,7 @@
      "paese": "Italia",
      "durata": 107,
      "anno": 2026,
-     "interpreti": "Filippo Timi, Tecla Bossi e Tommaso Allione"
+     "interpreti": "Tommaso Allione, Tecla Bossi, Sabrina Martina e Filippo Timi"
     }
    ],
    "auto": true,
@@ -1821,7 +1597,9 @@
    "film": [
     {
      "titolo": "I Swear",
-     "orari": [],
+     "orari": [
+      "21:35"
+     ],
      "giorni": {
       "2026-12-25": [
        "21:35"
@@ -1837,15 +1615,18 @@
      "genere": "Drammatico",
      "regia": "Kirk Jones",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/BS/5174",
-     "interpreti": "Robert Aramayo, Maxine Peake, Shirley Henderson e Peter Mullan",
-     "paese": "Gran Bretagna",
+     "interpreti": "Robert Aramayo, Peter Mullan e Maxine Peake",
      "durata": 120,
-     "anno": 2025,
+     "anno": 2026,
+     "paese": "Gran Bretagna",
      "scheda": "https://it.wikipedia.org/wiki/I_Swear_%28film%29"
     },
     {
      "titolo": "La venere elettrica",
-     "orari": [],
+     "orari": [
+      "16:45",
+      "19:10"
+     ],
      "giorni": {
       "2026-12-25": [
        "16:45",
@@ -1861,57 +1642,19 @@
       ]
      },
      "versione": "",
-     "genere": "Commedia",
+     "genere": "Commedia, Romantico",
      "regia": "Pierre Salvadori",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/BS/5174",
-     "interpreti": "Pio Marmaï, Anaïs Demoustier, Gilles Lellouche e Vimala Pons",
-     "paese": "Francia",
-     "durata": 122,
-     "anno": 2026
-    },
-    {
-     "titolo": "Succederà questa notte",
-     "orari": [
-      "21:10"
-     ],
-     "giorni": {
-      "2026-12-24": [
-       "21:10"
-      ]
-     },
-     "versione": "",
-     "genere": "Drammatico",
-     "regia": "Nanni Moretti",
-     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/BS/5174",
-     "interpreti": "Louis Garrel, Jasmine Trinca e Angela Finocchiaro",
-     "durata": 103,
+     "interpreti": "Pio Marmaï, Anaïs Demoustier e Gilles Lellouche",
+     "durata": 123,
      "anno": 2026,
-     "paese": "Italia",
-     "scheda": "https://it.wikipedia.org/wiki/Succeder%C3%A0_questa_notte"
-    },
-    {
-     "titolo": "Un talento per il crimine",
-     "orari": [
-      "19:00"
-     ],
-     "giorni": {
-      "2026-12-24": [
-       "19:00"
-      ]
-     },
-     "versione": "",
-     "genere": "Drammatico",
-     "regia": "Anton Corbijn",
-     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/BS/5174",
-     "interpreti": "Helen Mirren, Olivia Cooke, Alden Ehrenreich e Juliet Stevenson",
-     "paese": "Australia",
-     "durata": 106,
-     "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Un_talento_per_il_crimine"
+     "paese": "Francia"
     },
     {
      "titolo": "Wild Horse Nine",
-     "orari": [],
+     "orari": [
+      "14:30"
+     ],
      "giorni": {
       "2026-12-25": [
        "14:30"
@@ -1927,10 +1670,10 @@
      "genere": "Commedia, Drammatico",
      "regia": "Martin McDonagh",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/BS/5174",
-     "interpreti": "John Malkovich, Sam Rockwell, Steve Buscemi e Bastián Bodenhöfer",
+     "interpreti": "Sam Rockwell, Parker Posey e Steve Buscemi",
+     "anno": 2026,
      "paese": "Regno Unito",
      "durata": 118,
-     "anno": 2026,
      "scheda": "https://it.wikipedia.org/wiki/Wild_Horse_Nine"
     }
    ],
@@ -1951,7 +1694,9 @@
    "film": [
     {
      "titolo": "Il re dei re - La più grande storia mai raccontata",
-     "orari": [],
+     "orari": [
+      "21:00"
+     ],
      "giorni": {
       "2026-12-25": [
        "21:00"
@@ -2005,25 +1750,6 @@
      "anno": 2026,
      "paese": "USA",
      "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday"
-    },
-    {
-     "titolo": "Il re dei re - La più grande storia mai raccontata",
-     "orari": [
-      "16:00"
-     ],
-     "giorni": {
-      "2026-12-24": [
-       "16:00"
-      ]
-     },
-     "versione": "",
-     "genere": "Animazione",
-     "regia": "Seong-ho Jang",
-     "biglietti": "https://www.cinema-aurora.it/film/il-re-dei-re-la-pi-grande-storia-mai-raccontata",
-     "interpreti": "Pierce Brosnan, Oscar Isaac, Kenneth Branagh e Uma Thurman",
-     "durata": 103,
-     "anno": 2025,
-     "paese": "Corea del sud"
     }
    ],
    "auto": true
@@ -2040,7 +1766,10 @@
    "film": [
     {
      "titolo": "Bentornati al Sud",
-     "orari": [],
+     "orari": [
+      "17:30",
+      "21:00"
+     ],
      "giorni": {
       "2026-12-25": [
        "17:30",
@@ -2062,8 +1791,8 @@
      "interpreti": "Claudio Bisio, Valentina Lodovini e Alessandro Siani",
      "durata": 90,
      "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Bentornati_al_Sud",
-     "paese": "Italia"
+     "paese": "Italia",
+     "scheda": "https://it.wikipedia.org/wiki/Bentornati_al_Sud"
     }
    ],
    "auto": true
@@ -2080,7 +1809,9 @@
    "film": [
     {
      "titolo": "Bentornati al Sud",
-     "orari": [],
+     "orari": [
+      "21:00"
+     ],
      "giorni": {
       "2026-12-25": [
        "21:00"
@@ -2098,11 +1829,11 @@
      "genere": "Commedia",
      "regia": "Luca Miniero",
      "biglietti": "https://www.cipiesse-bs.it/luogo/auditorium-gaber/",
-     "scheda": "https://it.wikipedia.org/wiki/Bentornati_al_Sud",
+     "interpreti": "Claudio Bisio, Alessandro Siani, Angela Finocchiaro e Nunzia Schiano",
      "paese": "Italia",
-     "durata": 90,
+     "durata": 103,
      "anno": 2026,
-     "interpreti": "Claudio Bisio, Valentina Lodovini e Alessandro Siani"
+     "scheda": "https://it.wikipedia.org/wiki/Bentornati_al_Sud"
     }
    ],
    "auto": true,
@@ -2125,7 +1856,9 @@
    "film": [
     {
      "titolo": "Salute!",
-     "orari": [],
+     "orari": [
+      "21:00"
+     ],
      "giorni": {
       "2026-12-25": [
        "21:00"
@@ -2145,8 +1878,8 @@
      "interpreti": "Antonio Albanese, Marina Confalone e Leo Gullotta",
      "durata": 97,
      "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Salute%21_%28film%29",
-     "paese": "Italia"
+     "paese": "Italia",
+     "scheda": "https://it.wikipedia.org/wiki/Salute%21_%28film%29"
     }
    ],
    "auto": true
@@ -2164,14 +1897,11 @@
     {
      "titolo": "Avengers: Doomsday",
      "orari": [
+      "15:00",
       "18:00",
       "21:00"
      ],
      "giorni": {
-      "2026-12-24": [
-       "18:00",
-       "21:00"
-      ],
       "2026-12-25": [
        "15:00",
        "18:00",
@@ -2200,7 +1930,11 @@
     },
     {
      "titolo": "Bentornati al Sud",
-     "orari": [],
+     "orari": [
+      "15:30",
+      "18:00",
+      "20:30"
+     ],
      "giorni": {
       "2026-12-25": [
        "15:30",
@@ -2222,23 +1956,20 @@
      "genere": "Commedia",
      "regia": "Luca Miniero",
      "biglietti": "https://multisalegardeniride.it/",
-     "scheda": "https://it.wikipedia.org/wiki/Bentornati_al_Sud",
-     "paese": "Italia",
-     "durata": 90,
+     "interpreti": "Claudio Bisio, Valentina Lodovini e Alessandro Siani",
      "anno": 2026,
-     "interpreti": "Claudio Bisio, Valentina Lodovini e Alessandro Siani"
+     "paese": "Italia",
+     "durata": 103,
+     "scheda": "https://it.wikipedia.org/wiki/Bentornati_al_Sud"
     },
     {
      "titolo": "Dune - Parte tre",
      "orari": [
+      "15:00",
       "18:00",
       "21:00"
      ],
      "giorni": {
-      "2026-12-24": [
-       "18:00",
-       "21:00"
-      ],
       "2026-12-25": [
        "15:00",
        "18:00",
@@ -2266,30 +1997,12 @@
      "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre"
     },
     {
-     "titolo": "I Swear",
+     "titolo": "Jumanji: Open World",
      "orari": [
+      "15:30",
       "18:00",
       "20:30"
      ],
-     "giorni": {
-      "2026-12-24": [
-       "18:00",
-       "20:30"
-      ]
-     },
-     "versione": "",
-     "genere": "Drammatico",
-     "regia": "Kirk Jones",
-     "biglietti": "https://multisalegardeniride.it/",
-     "interpreti": "Robert Aramayo, Peter Mullan e Maxine Peake",
-     "durata": 120,
-     "anno": 2026,
-     "paese": "Gran Bretagna",
-     "scheda": "https://it.wikipedia.org/wiki/I_Swear_%28film%29"
-    },
-    {
-     "titolo": "Jumanji: Open World",
-     "orari": [],
      "giorni": {
       "2026-12-25": [
        "15:30",
@@ -2308,35 +2021,14 @@
       ]
      },
      "versione": "",
-     "genere": "Avventura, Commedia",
+     "genere": "Azione, Avventura, Commedia",
      "regia": "Jake Kasdan",
      "biglietti": "https://multisalegardeniride.it/",
-     "scheda": "https://it.wikipedia.org/wiki/Jumanji%3A_Open_World",
-     "interpreti": "Jack Black e Kevin Hart",
-     "paese": "Stati Uniti",
-     "durata": 121,
-     "anno": 2026
-    },
-    {
-     "titolo": "Nella gioia e nel dolore",
-     "orari": [
-      "18:00",
-      "20:30"
-     ],
-     "giorni": {
-      "2026-12-24": [
-       "18:00",
-       "20:30"
-      ]
-     },
-     "versione": "",
-     "genere": "Drammatico",
-     "regia": "Ferzan Ozpetek",
-     "biglietti": "https://multisalegardeniride.it/",
-     "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero",
+     "interpreti": "Dwayne Johnson, Karen Gillan e Jack Black",
+     "durata": 126,
      "anno": 2026,
-     "paese": "Italia",
-     "durata": 136
+     "paese": "USA",
+     "scheda": "https://it.wikipedia.org/wiki/Jumanji%3A_Open_World"
     }
    ],
    "auto": true,
@@ -2392,7 +2084,9 @@
    "film": [
     {
      "titolo": "Hexe - Il regno delle streghe",
-     "orari": [],
+     "orari": [
+      "20:30"
+     ],
      "giorni": {
       "2026-12-25": [
        "20:30"
@@ -2486,7 +2180,7 @@
      "durata": 164,
      "anno": 1961,
      "scheda": "https://it.wikipedia.org/wiki/Il_re_dei_re_%28film_1961%29",
-     "paese": "Stati Uniti"
+     "paese": "Corea del sud"
     }
    ],
    "auto": true
@@ -2563,16 +2257,12 @@
     {
      "titolo": "Avengers: Doomsday",
      "orari": [
-      "16:30",
-      "18:45",
-      "20:00"
+      "14:20",
+      "17:45",
+      "18:25",
+      "21:15"
      ],
      "giorni": {
-      "2026-12-24": [
-       "16:30",
-       "18:45",
-       "20:00"
-      ],
       "2026-12-25": [
        "14:20",
        "17:45",
@@ -2604,7 +2294,11 @@
     },
     {
      "titolo": "Bentornati al Sud",
-     "orari": [],
+     "orari": [
+      "14:00",
+      "19:00",
+      "21:40"
+     ],
      "giorni": {
       "2026-12-25": [
        "14:00",
@@ -2629,20 +2323,16 @@
      "interpreti": "Claudio Bisio, Valentina Lodovini e Alessandro Siani",
      "durata": 90,
      "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Bentornati_al_Sud",
-     "paese": "Italia"
+     "paese": "Italia",
+     "scheda": "https://it.wikipedia.org/wiki/Bentornati_al_Sud"
     },
     {
      "titolo": "Dune - Parte tre",
      "orari": [
-      "16:30",
-      "19:45"
+      "16:00",
+      "21:25"
      ],
      "giorni": {
-      "2026-12-24": [
-       "16:30",
-       "19:45"
-      ],
       "2026-12-25": [
        "16:00",
        "21:25"
@@ -2669,7 +2359,7 @@
     {
      "titolo": "Hexe - Il regno delle streghe",
      "orari": [
-      "16:30"
+      "14:00"
      ],
      "giorni": {
       "2026-12-25": [
@@ -2680,9 +2370,6 @@
       ],
       "2026-12-27": [
        "14:00"
-      ],
-      "2026-12-24": [
-       "16:30"
       ]
      },
      "versione": "",
@@ -2697,7 +2384,11 @@
     },
     {
      "titolo": "Jumanji: Open World",
-     "orari": [],
+     "orari": [
+      "15:50",
+      "19:00",
+      "21:40"
+     ],
      "giorni": {
       "2026-12-25": [
        "15:50",
@@ -2716,26 +2407,23 @@
       ]
      },
      "versione": "",
-     "genere": "Avventura, Commedia",
+     "genere": "Azione, Avventura, Commedia",
      "regia": "Jake Kasdan",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/BS/5517",
      "interpreti": "Jack Black e Kevin Hart",
      "durata": 121,
      "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Jumanji%3A_Open_World",
-     "paese": "Stati Uniti"
+     "paese": "USA",
+     "scheda": "https://it.wikipedia.org/wiki/Jumanji%3A_Open_World"
     },
     {
      "titolo": "Nella gioia e nel dolore",
      "orari": [
-      "17:15",
-      "20:00"
+      "14:00",
+      "16:15",
+      "18:50"
      ],
      "giorni": {
-      "2026-12-24": [
-       "17:15",
-       "20:00"
-      ],
       "2026-12-25": [
        "14:00",
        "16:15",
@@ -2763,7 +2451,11 @@
     },
     {
      "titolo": "Salute!",
-     "orari": [],
+     "orari": [
+      "14:00",
+      "16:40",
+      "21:40"
+     ],
      "giorni": {
       "2026-12-25": [
        "14:00",
@@ -2788,48 +2480,8 @@
      "interpreti": "Antonio Albanese, Marina Confalone e Leo Gullotta",
      "durata": 97,
      "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Salute%21_%28film%29",
-     "paese": "Italia"
-    },
-    {
-     "titolo": "Ti presento i Fotter",
-     "orari": [
-      "20:00"
-     ],
-     "giorni": {
-      "2026-12-24": [
-       "20:00"
-      ]
-     },
-     "versione": "",
-     "genere": "Commedia",
-     "regia": "John Hamburg",
-     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/BS/5517",
-     "interpreti": "Robert De Niro, Ben Stiller e Teri Polo",
-     "durata": 105,
-     "anno": 2026,
-     "paese": "USA",
-     "scheda": "https://it.wikipedia.org/wiki/Ti_presento_i_Fotter"
-    },
-    {
-     "titolo": "Hunger Games - L'alba sulla mietitura",
-     "orari": [
-      "17:00"
-     ],
-     "giorni": {
-      "2026-12-24": [
-       "17:00"
-      ]
-     },
-     "versione": "",
-     "genere": "Azione, Avventura, Fantasy",
-     "regia": "Francis Lawrence",
-     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/BS/5517",
-     "interpreti": "Joseph Zada, Whitney Peak e Mckenna Grace",
-     "durata": 158,
-     "anno": 2026,
-     "paese": "USA",
-     "scheda": "https://it.wikipedia.org/wiki/Hunger_Games_-_L%27alba_sulla_mietitura"
+     "paese": "Italia",
+     "scheda": "https://it.wikipedia.org/wiki/Salute%21_%28film%29"
     }
    ],
    "auto": true,
@@ -2898,7 +2550,9 @@
    "film": [
     {
      "titolo": "Bentornati al Sud",
-     "orari": [],
+     "orari": [
+      "20:30"
+     ],
      "giorni": {
       "2026-12-25": [
        "20:30"
@@ -2919,8 +2573,8 @@
      "interpreti": "Claudio Bisio, Valentina Lodovini e Alessandro Siani",
      "durata": 90,
      "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Bentornati_al_Sud",
-     "paese": "Italia"
+     "paese": "Italia",
+     "scheda": "https://it.wikipedia.org/wiki/Bentornati_al_Sud"
     }
    ],
    "auto": true
@@ -2950,8 +2604,8 @@
      "interpreti": "Pierfrancesco Favino, Silvio Orlando, Alma Noce e Francesco Gheghi",
      "durata": 114,
      "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Dio_ride",
-     "paese": "Italia"
+     "paese": "Italia",
+     "scheda": "https://it.wikipedia.org/wiki/Dio_ride"
     }
    ],
    "auto": true
@@ -2968,7 +2622,10 @@
    "film": [
     {
      "titolo": "Salute!",
-     "orari": [],
+     "orari": [
+      "17:00",
+      "21:00"
+     ],
      "giorni": {
       "2026-12-25": [
        "17:00",
@@ -2989,8 +2646,8 @@
      "interpreti": "Antonio Albanese, Marina Confalone e Leo Gullotta",
      "durata": 97,
      "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Salute%21_%28film%29",
-     "paese": "Italia"
+     "paese": "Italia",
+     "scheda": "https://it.wikipedia.org/wiki/Salute%21_%28film%29"
     }
    ],
    "auto": true
@@ -3047,7 +2704,9 @@
    "film": [
     {
      "titolo": "Dune - Parte tre",
-     "orari": [],
+     "orari": [
+      "21:15"
+     ],
      "giorni": {
       "2026-12-25": [
        "21:15"
@@ -3065,7 +2724,10 @@
     },
     {
      "titolo": "Salute!",
-     "orari": [],
+     "orari": [
+      "15:30",
+      "21:15"
+     ],
      "giorni": {
       "2026-12-25": [
        "15:30",
@@ -3084,11 +2746,11 @@
      "genere": "Commedia",
      "regia": "Riccardo Milani",
      "biglietti": "https://www.cinemacristal.it/",
-     "scheda": "https://it.wikipedia.org/wiki/Salute%21_%28film%29",
-     "paese": "Italia",
+     "interpreti": "Antonio Albanese, Marina Confalone e Leo Gullotta",
      "anno": 2026,
+     "paese": "Italia",
      "durata": 97,
-     "interpreti": "Antonio Albanese, Marina Confalone e Leo Gullotta"
+     "scheda": "https://it.wikipedia.org/wiki/Salute%21_%28film%29"
     }
    ],
    "auto": true,
@@ -3126,7 +2788,9 @@
     },
     {
      "titolo": "Bentornati al Sud",
-     "orari": [],
+     "orari": [
+      "21:00"
+     ],
      "giorni": {
       "2026-12-25": [
        "21:00"
@@ -3145,8 +2809,8 @@
      "interpreti": "Claudio Bisio, Valentina Lodovini e Alessandro Siani",
      "durata": 90,
      "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Bentornati_al_Sud",
-     "paese": "Italia"
+     "paese": "Italia",
+     "scheda": "https://it.wikipedia.org/wiki/Bentornati_al_Sud"
     },
     {
      "titolo": "Hexe - Il regno delle streghe",
@@ -3168,7 +2832,9 @@
     },
     {
      "titolo": "Jumanji: Open World",
-     "orari": [],
+     "orari": [
+      "16:00"
+     ],
      "giorni": {
       "2026-12-25": [
        "16:00"
@@ -3181,37 +2847,20 @@
       ]
      },
      "versione": "",
-     "genere": "Avventura, Commedia",
+     "genere": "Azione, Avventura, Commedia",
      "regia": "Jake Kasdan",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/BS/5212",
      "interpreti": "Jack Black e Kevin Hart",
      "durata": 121,
      "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Jumanji%3A_Open_World",
-     "paese": "Stati Uniti"
-    },
-    {
-     "titolo": "Nella gioia e nel dolore",
-     "orari": [
-      "20:30"
-     ],
-     "giorni": {
-      "2026-12-24": [
-       "20:30"
-      ]
-     },
-     "versione": "",
-     "genere": "Drammatico",
-     "regia": "Ferzan Ozpetek",
-     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/BS/5212",
-     "interpreti": "Vanessa Scalera, Sabrina Ferilli, Luca Argentero e Miguel Ángel Silvestre",
-     "durata": 136,
-     "anno": 2026,
-     "paese": "Italia"
+     "paese": "USA",
+     "scheda": "https://it.wikipedia.org/wiki/Jumanji%3A_Open_World"
     },
     {
      "titolo": "Salute!",
-     "orari": [],
+     "orari": [
+      "18:30"
+     ],
      "giorni": {
       "2026-12-25": [
        "18:30"
@@ -3230,48 +2879,8 @@
      "interpreti": "Antonio Albanese, Marina Confalone e Leo Gullotta",
      "durata": 97,
      "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Salute%21_%28film%29",
-     "paese": "Italia"
-    },
-    {
-     "titolo": "Il gatto col cappello",
-     "orari": [
-      "16:00"
-     ],
-     "giorni": {
-      "2026-12-24": [
-       "16:00"
-      ]
-     },
-     "versione": "",
-     "genere": "Fantasy, Ragazzi, Commedia",
-     "regia": "Erica Rivinoja e Alessandro Carloni",
-     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/BS/5212",
-     "interpreti": "Stefano Fresi, Luigi Luciano, Bill Hader e Matt Berry",
-     "durata": 107,
-     "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Il_gatto_col_cappello_%28film%29",
-     "paese": "Stati Uniti"
-    },
-    {
-     "titolo": "Scrooge e gli spiriti del Natale",
-     "orari": [
-      "18:00"
-     ],
-     "giorni": {
-      "2026-12-24": [
-       "18:00"
-      ]
-     },
-     "versione": "",
-     "genere": "Drammatico, Fantasy",
-     "regia": "Ti West",
-     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/BS/5212",
-     "interpreti": "Johnny Depp, Ian McKellen, Sam Claflin e Arthur Conti",
-     "durata": 116,
-     "anno": 2026,
-     "paese": "USA",
-     "scheda": "https://it.wikipedia.org/wiki/Scrooge_e_gli_spiriti_del_Natale"
+     "paese": "Italia",
+     "scheda": "https://it.wikipedia.org/wiki/Salute%21_%28film%29"
     }
    ],
    "auto": true
@@ -3288,7 +2897,9 @@
    "film": [
     {
      "titolo": "La notte delle fragole",
-     "orari": [],
+     "orari": [
+      "20:30"
+     ],
      "giorni": {
       "2026-12-25": [
        "20:30"
@@ -3308,28 +2919,8 @@
      "interpreti": "Valentino Picone, Salvo Ficarra, Anna Foglietta e Vittoria Puccini",
      "durata": 92,
      "anno": 2026,
-     "paese": "Italia",
-     "scheda": "https://it.wikipedia.org/wiki/La_notte_delle_fragole"
-    },
-    {
-     "titolo": "Il corsetto",
-     "orari": [
-      "16:00"
-     ],
-     "giorni": {
-      "2026-12-24": [
-       "16:00"
-      ]
-     },
-     "versione": "",
-     "genere": "Azione",
-     "regia": "Louis Clichy",
-     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/BS/5956",
-     "interpreti": "Alexandre Astier, Rod Paradot, Brune Moulin e Dimitris Golas",
-     "durata": 91,
-     "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Il_corsetto",
-     "paese": "Francia, Belgio"
+     "scheda": "https://it.wikipedia.org/wiki/La_notte_delle_fragole",
+     "paese": "Italia"
     }
    ],
    "auto": true
@@ -3357,14 +2948,14 @@
       ]
      },
      "versione": "",
-     "genere": "Avventura, Commedia",
+     "genere": "Azione, Avventura, Commedia",
      "regia": "Jake Kasdan",
      "biglietti": "https://www.liveticket.it/evento.aspx?Id=723082",
-     "scheda": "https://it.wikipedia.org/wiki/Jumanji%3A_Open_World",
-     "interpreti": "Jack Black e Kevin Hart",
-     "paese": "Stati Uniti",
-     "durata": 121,
-     "anno": 2026
+     "interpreti": "Jack Black, Dwayne Johnson, Kevin Hart e Karen Gillan",
+     "paese": "USA",
+     "durata": 126,
+     "anno": 2026,
+     "scheda": "https://it.wikipedia.org/wiki/Jumanji%3A_Open_World"
     }
    ],
    "auto": true,
@@ -3409,18 +3000,17 @@
     {
      "titolo": "Avengers: Doomsday",
      "orari": [
-      "14:35",
-      "14:50",
-      "16:25",
-      "17:40",
-      "18:10",
-      "19:45",
+      "11:00",
+      "13:10",
+      "14:00",
+      "16:15",
+      "17:00",
+      "18:30",
+      "19:25",
       "20:00",
-      "20:45",
-      "21:00",
       "21:30",
-      "21:35",
-      "22:50"
+      "22:30",
+      "23:00"
      ],
      "versione": "",
      "genere": "Azione, Fantascienza",
@@ -3429,34 +3019,68 @@
      "durata": 150,
      "anno": 2026,
      "giorni": {
-      "2026-12-24": [
-       "14:35",
-       "14:50",
-       "16:25",
-       "17:40",
-       "18:10",
-       "19:45",
+      "2026-12-25": [
+       "11:00",
+       "13:10",
+       "14:00",
+       "16:15",
+       "17:00",
+       "18:30",
+       "19:25",
        "20:00",
-       "20:45",
-       "21:00",
        "21:30",
-       "21:35",
-       "22:50"
+       "22:30",
+       "23:00"
       ]
      },
      "paese": "USA",
      "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday"
     },
     {
+     "titolo": "Bentornati al Sud",
+     "orari": [
+      "11:30",
+      "14:10",
+      "15:20",
+      "16:20",
+      "17:30",
+      "18:30",
+      "19:35",
+      "20:45",
+      "21:40",
+      "23:00"
+     ],
+     "versione": "",
+     "genere": "Commedia",
+     "regia": "Luca Miniero",
+     "interpreti": "Claudio Bisio, Valentina Lodovini e Alessandro Siani",
+     "durata": 103,
+     "anno": 2026,
+     "giorni": {
+      "2026-12-25": [
+       "11:30",
+       "14:10",
+       "15:20",
+       "16:20",
+       "17:30",
+       "18:30",
+       "19:35",
+       "20:45",
+       "21:40",
+       "23:00"
+      ]
+     },
+     "paese": "Italia",
+     "scheda": "https://it.wikipedia.org/wiki/Bentornati_al_Sud"
+    },
+    {
      "titolo": "Dune: Parte Tre",
      "orari": [
-      "14:20",
-      "15:30",
-      "17:15",
-      "18:30",
-      "20:00",
-      "21:30",
-      "22:50"
+      "11:15",
+      "14:10",
+      "17:10",
+      "20:10",
+      "23:00"
      ],
      "versione": "",
      "genere": "Azione, Drammatico, Fantascienza",
@@ -3465,83 +3089,62 @@
      "durata": 150,
      "anno": 2026,
      "giorni": {
-      "2026-12-24": [
-       "14:20",
-       "15:30",
-       "17:15",
-       "18:30",
-       "20:00",
-       "21:30",
-       "22:50"
+      "2026-12-25": [
+       "11:15",
+       "14:10",
+       "17:10",
+       "20:10",
+       "23:00"
       ]
      },
      "paese": "USA",
      "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre"
     },
     {
-     "titolo": "Exit 8",
+     "titolo": "Jumanji: Open world",
      "orari": [
-      "14:20"
+      "11:00",
+      "12:00",
+      "13:15",
+      "15:25",
+      "16:45",
+      "17:50",
+      "19:10",
+      "20:25",
+      "21:35",
+      "22:50"
      ],
      "versione": "",
-     "genere": "Thriller",
-     "regia": "Genki Kawamura",
-     "interpreti": "Kazunari Ninomiya, Yamato Kôchi e Naru Asanuma",
-     "durata": 95,
-     "anno": 2025,
-     "giorni": {
-      "2026-12-24": [
-       "14:20"
-      ]
-     },
-     "paese": "Giappone",
-     "scheda": "https://it.wikipedia.org/wiki/Exit_8_%28film%29"
-    },
-    {
-     "titolo": "Hunger Games: L'alba sulla mietitura",
-     "orari": [
-      "16:45"
-     ],
-     "versione": "",
-     "genere": "Azione, Avventura, Fantasy",
-     "regia": "Francis Lawrence",
-     "interpreti": "Joseph Zada, Mckenna Grace e Ralph Fiennes",
-     "durata": 158,
+     "genere": "Azione, Avventura, Commedia",
+     "regia": "Jake Kasdan",
+     "interpreti": "Dwayne Johnson, Karen Gillan e Jack Black",
+     "durata": 126,
      "anno": 2026,
      "giorni": {
-      "2026-12-24": [
-       "16:45"
+      "2026-12-25": [
+       "11:00",
+       "12:00",
+       "13:15",
+       "15:25",
+       "16:45",
+       "17:50",
+       "19:10",
+       "20:25",
+       "21:35",
+       "22:50"
       ]
      },
      "paese": "USA",
-     "scheda": "https://it.wikipedia.org/wiki/Hunger_Games_-_L%27alba_sulla_mietitura"
-    },
-    {
-     "titolo": "La notte delle fragole",
-     "orari": [
-      "15:00"
-     ],
-     "versione": "",
-     "genere": "Commedia",
-     "regia": "Alessandro Genovesi",
-     "interpreti": "Vittoria Puccini, Anna Foglietta e Salvatore Ficarra",
-     "durata": 92,
-     "anno": 2026,
-     "giorni": {
-      "2026-12-24": [
-       "15:00"
-      ]
-     },
-     "paese": "Italia",
-     "scheda": "https://it.wikipedia.org/wiki/La_notte_delle_fragole"
+     "scheda": "https://it.wikipedia.org/wiki/Jumanji%3A_Open_World"
     },
     {
      "titolo": "Nella gioia e nel dolore",
      "orari": [
-      "15:15",
-      "17:00",
-      "20:00",
-      "22:50"
+      "11:10",
+      "14:35",
+      "17:25",
+      "20:15",
+      "23:00"
      ],
      "versione": "",
      "genere": "Drammatico",
@@ -3550,22 +3153,48 @@
      "durata": 136,
      "anno": 2026,
      "giorni": {
-      "2026-12-24": [
-       "15:15",
-       "17:00",
-       "20:00",
-       "22:50"
+      "2026-12-25": [
+       "11:10",
+       "14:35",
+       "17:25",
+       "20:15",
+       "23:00"
       ]
      },
      "paese": "Italia"
     },
     {
+     "titolo": "Salute!",
+     "orari": [
+      "11:35",
+      "14:40",
+      "16:40",
+      "18:50",
+      "21:00"
+     ],
+     "versione": "",
+     "genere": "Commedia",
+     "regia": "Riccardo Milani",
+     "interpreti": "Antonio Albanese, Marina Confalone e Leo Gullotta",
+     "durata": 97,
+     "anno": 2026,
+     "giorni": {
+      "2026-12-25": [
+       "11:35",
+       "14:40",
+       "16:40",
+       "18:50",
+       "21:00"
+      ]
+     },
+     "paese": "Italia",
+     "scheda": "https://it.wikipedia.org/wiki/Salute%21_%28film%29"
+    },
+    {
      "titolo": "Scrooge e gli spiriti del Natale",
      "orari": [
-      "14:20",
-      "17:50",
-      "20:25",
-      "22:45"
+      "11:20",
+      "14:20"
      ],
      "versione": "",
      "genere": "Drammatico, Fantasy",
@@ -3574,76 +3203,13 @@
      "durata": 116,
      "anno": 2026,
      "giorni": {
-      "2026-12-24": [
-       "14:20",
-       "17:50",
-       "20:25",
-       "22:45"
+      "2026-12-25": [
+       "11:20",
+       "14:20"
       ]
      },
      "paese": "USA",
      "scheda": "https://it.wikipedia.org/wiki/Scrooge_e_gli_spiriti_del_Natale"
-    },
-    {
-     "titolo": "Succederà questa notte",
-     "orari": [
-      "14:45"
-     ],
-     "versione": "",
-     "genere": "Drammatico",
-     "regia": "Nanni Moretti",
-     "interpreti": "Louis Garrel, Jasmine Trinca e Angela Finocchiaro",
-     "durata": 103,
-     "anno": 2026,
-     "giorni": {
-      "2026-12-24": [
-       "14:45"
-      ]
-     },
-     "paese": "Italia",
-     "scheda": "https://it.wikipedia.org/wiki/Succeder%C3%A0_questa_notte"
-    },
-    {
-     "titolo": "Ti presento i Fotter",
-     "orari": [
-      "15:00",
-      "17:15",
-      "19:30"
-     ],
-     "versione": "",
-     "genere": "Commedia",
-     "regia": "John Hamburg",
-     "interpreti": "Robert De Niro, Owen Wilson e Ben Stiller",
-     "durata": 105,
-     "anno": 2026,
-     "giorni": {
-      "2026-12-24": [
-       "15:00",
-       "17:15",
-       "19:30"
-      ]
-     },
-     "paese": "USA",
-     "scheda": "https://it.wikipedia.org/wiki/Ti_presento_i_Fotter"
-    },
-    {
-     "titolo": "Switzerland",
-     "orari": [
-      "16:50",
-      "19:00"
-     ],
-     "versione": "",
-     "genere": "",
-     "regia": "Anton Corbijn",
-     "interpreti": "Helen Mirren, Olivia Cooke e Alden Ehrenreich",
-     "durata": null,
-     "anno": 2026,
-     "giorni": {
-      "2026-12-24": [
-       "16:50",
-       "19:00"
-      ]
-     }
     }
    ],
    "auto": true
@@ -3689,27 +3255,7 @@
    "tipo": "Sala di comunità",
    "sito": "",
    "fonte": "https://movieplayer.it/cinema/teatro-pax_2549/",
-   "film": [
-    {
-     "titolo": "L'essere amato",
-     "orari": [
-      "20:45"
-     ],
-     "versione": "",
-     "genere": "Drammatico",
-     "regia": "Rodrigo Sorogoyen",
-     "interpreti": "Javier Bardem, Melina Matthews e Marina Foïs",
-     "durata": 135,
-     "anno": 2026,
-     "giorni": {
-      "2026-12-24": [
-       "20:45"
-      ]
-     },
-     "scheda": "https://it.wikipedia.org/wiki/L%27essere_amato",
-     "paese": "Spagna"
-    }
-   ],
+   "film": [],
    "auto": true
   },
   {

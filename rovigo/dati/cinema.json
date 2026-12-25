@@ -1,6 +1,6 @@
 {
- "aggiornato": "2026-12-24",
- "giorno_orari": "2026-12-24",
+ "aggiornato": "2026-12-25",
+ "giorno_orari": "2026-12-25",
  "sale": [
   {
    "id": "c001",
@@ -14,7 +14,9 @@
    "film": [
     {
      "titolo": "Avengers: Doomsday",
-     "orari": [],
+     "orari": [
+      "18:45"
+     ],
      "giorni": {
       "2026-12-25": [
        "18:45"
@@ -38,7 +40,11 @@
     },
     {
      "titolo": "Bentornati al Sud",
-     "orari": [],
+     "orari": [
+      "15:15",
+      "17:00",
+      "21:30"
+     ],
      "giorni": {
       "2026-12-25": [
        "15:15",
@@ -60,15 +66,17 @@
      "genere": "Commedia",
      "regia": "Luca Miniero",
      "biglietti": "https://www.multisalapoliteama.it/",
-     "scheda": "https://it.wikipedia.org/wiki/Bentornati_al_Sud",
+     "interpreti": "Claudio Bisio, Alessandro Siani, Angela Finocchiaro e Nunzia Schiano",
      "paese": "Italia",
-     "durata": 90,
+     "durata": 103,
      "anno": 2026,
-     "interpreti": "Claudio Bisio, Valentina Lodovini e Alessandro Siani"
+     "scheda": "https://it.wikipedia.org/wiki/Bentornati_al_Sud"
     },
     {
      "titolo": "Dune - Parte tre",
-     "orari": [],
+     "orari": [
+      "21:30"
+     ],
      "giorni": {
       "2026-12-25": [
        "21:30"
@@ -92,7 +100,9 @@
     },
     {
      "titolo": "Nella gioia e nel dolore",
-     "orari": [],
+     "orari": [
+      "17:15"
+     ],
      "giorni": {
       "2026-12-25": [
        "17:15"
@@ -115,7 +125,10 @@
     },
     {
      "titolo": "Salute!",
-     "orari": [],
+     "orari": [
+      "15:30",
+      "19:45"
+     ],
      "giorni": {
       "2026-12-25": [
        "15:30",
@@ -134,11 +147,11 @@
      "genere": "Commedia",
      "regia": "Riccardo Milani",
      "biglietti": "https://www.multisalapoliteama.it/",
-     "scheda": "https://it.wikipedia.org/wiki/Salute%21_%28film%29",
+     "interpreti": "Antonio Albanese, Virginia Raffaele, Francesco Paolantoni e Biagio Izzo",
      "paese": "Italia",
-     "anno": 2026,
      "durata": 97,
-     "interpreti": "Antonio Albanese, Marina Confalone e Leo Gullotta"
+     "anno": 2026,
+     "scheda": "https://it.wikipedia.org/wiki/Salute%21_%28film%29"
     }
    ],
    "auto": true,
@@ -162,7 +175,9 @@
    "film": [
     {
      "titolo": "I Swear",
-     "orari": [],
+     "orari": [
+      "21:00"
+     ],
      "giorni": {
       "2026-12-25": [
        "21:00"
@@ -186,7 +201,9 @@
     },
     {
      "titolo": "La Gabbianella e il Gatto",
-     "orari": [],
+     "orari": [
+      "17:00"
+     ],
      "giorni": {
       "2026-12-25": [
        "17:00"
@@ -204,7 +221,9 @@
     },
     {
      "titolo": "Nella gioia e nel dolore",
-     "orari": [],
+     "orari": [
+      "18:30"
+     ],
      "giorni": {
       "2026-12-25": [
        "18:30"
@@ -251,25 +270,13 @@
      "titolo": "Avengers: Doomsday",
      "orari": [
       "14:35",
-      "17:00",
+      "15:45",
       "18:00",
-      "19:25",
-      "19:35",
-      "20:30",
-      "21:30",
-      "22:00"
+      "19:10",
+      "21:20",
+      "23:45"
      ],
      "giorni": {
-      "2026-12-24": [
-       "14:35",
-       "17:00",
-       "18:00",
-       "19:25",
-       "19:35",
-       "20:30",
-       "21:30",
-       "22:00"
-      ],
       "2026-12-25": [
        "14:35",
        "15:45",
@@ -308,7 +315,12 @@
     },
     {
      "titolo": "Bentornati al Sud",
-     "orari": [],
+     "orari": [
+      "15:00",
+      "17:30",
+      "20:00",
+      "22:30"
+     ],
      "giorni": {
       "2026-12-25": [
        "15:00",
@@ -337,31 +349,20 @@
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/RO/5484",
      "interpreti": "Claudio Bisio, Valentina Lodovini e Alessandro Siani",
      "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Bentornati_al_Sud",
      "paese": "Italia",
-     "durata": 90
+     "durata": 103,
+     "scheda": "https://it.wikipedia.org/wiki/Bentornati_al_Sud"
     },
     {
      "titolo": "Dune - Parte tre",
      "orari": [
       "14:30",
-      "15:45",
       "17:30",
-      "18:20",
-      "18:50",
+      "19:10",
       "20:40",
-      "21:30"
+      "22:15"
      ],
      "giorni": {
-      "2026-12-24": [
-       "14:30",
-       "15:45",
-       "17:30",
-       "18:20",
-       "18:50",
-       "20:40",
-       "21:30"
-      ],
       "2026-12-25": [
        "14:30",
        "17:30",
@@ -399,8 +400,7 @@
     {
      "titolo": "Hexe - Il regno delle streghe",
      "orari": [
-      "14:30",
-      "16:10"
+      "14:00"
      ],
      "giorni": {
       "2026-12-25": [
@@ -413,10 +413,6 @@
       "2026-12-27": [
        "10:50",
        "14:00"
-      ],
-      "2026-12-24": [
-       "14:30",
-       "16:10"
       ]
      },
      "versione": "",
@@ -432,7 +428,7 @@
     {
      "titolo": "Hunger Games - L'alba sulla mietitura",
      "orari": [
-      "16:10"
+      "22:25"
      ],
      "giorni": {
       "2026-12-25": [
@@ -443,9 +439,6 @@
       ],
       "2026-12-27": [
        "22:25"
-      ],
-      "2026-12-24": [
-       "16:10"
       ]
      },
      "versione": "",
@@ -460,7 +453,12 @@
     },
     {
      "titolo": "Jumanji: Open World",
-     "orari": [],
+     "orari": [
+      "14:20",
+      "17:00",
+      "19:40",
+      "22:20"
+     ],
      "giorni": {
       "2026-12-25": [
        "14:20",
@@ -486,28 +484,23 @@
       ]
      },
      "versione": "",
-     "genere": "Avventura, Commedia",
+     "genere": "Azione, Avventura, Commedia",
      "regia": "Jake Kasdan",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/RO/5484",
-     "scheda": "https://it.wikipedia.org/wiki/Jumanji%3A_Open_World",
-     "interpreti": "Jack Black e Kevin Hart",
-     "paese": "Stati Uniti",
-     "durata": 121,
-     "anno": 2026
+     "interpreti": "Jack Black, Dwayne Johnson, Kevin Hart e Karen Gillan",
+     "paese": "USA",
+     "durata": 126,
+     "anno": 2026,
+     "scheda": "https://it.wikipedia.org/wiki/Jumanji%3A_Open_World"
     },
     {
      "titolo": "Nella gioia e nel dolore",
      "orari": [
-      "15:10",
-      "18:10",
-      "21:10"
+      "16:55",
+      "19:45",
+      "22:35"
      ],
      "giorni": {
-      "2026-12-24": [
-       "15:10",
-       "18:10",
-       "21:10"
-      ],
       "2026-12-25": [
        "16:55",
        "19:45",
@@ -535,7 +528,12 @@
     },
     {
      "titolo": "Salute!",
-     "orari": [],
+     "orari": [
+      "15:15",
+      "17:35",
+      "20:00",
+      "22:25"
+     ],
      "giorni": {
       "2026-12-25": [
        "15:15",
@@ -560,16 +558,16 @@
      "genere": "Commedia",
      "regia": "Riccardo Milani",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/RO/5484",
-     "scheda": "https://it.wikipedia.org/wiki/Salute%21_%28film%29",
+     "interpreti": "Antonio Albanese, Virginia Raffaele, Francesco Paolantoni e Biagio Izzo",
      "paese": "Italia",
-     "anno": 2026,
      "durata": 97,
-     "interpreti": "Antonio Albanese, Marina Confalone e Leo Gullotta"
+     "anno": 2026,
+     "scheda": "https://it.wikipedia.org/wiki/Salute%21_%28film%29"
     },
     {
      "titolo": "Scrooge e gli spiriti del Natale",
      "orari": [
-      "15:35"
+      "16:30"
      ],
      "giorni": {
       "2026-12-25": [
@@ -580,9 +578,6 @@
       ],
       "2026-12-27": [
        "16:30"
-      ],
-      "2026-12-24": [
-       "15:35"
       ]
      },
      "versione": "",
@@ -597,7 +592,9 @@
     },
     {
      "titolo": "Se domani non torno",
-     "orari": [],
+     "orari": [
+      "14:20"
+     ],
      "giorni": {
       "2026-12-25": [
        "14:20"
@@ -613,11 +610,11 @@
      "genere": "Drammatico",
      "regia": "Paola Randi",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/RO/5484",
-     "scheda": "https://it.wikipedia.org/wiki/Se_domani_non_torno",
+     "interpreti": "Tommaso Allione, Tecla Bossi, Sabrina Martina e Filippo Timi",
      "paese": "Italia",
      "durata": 107,
      "anno": 2026,
-     "interpreti": "Filippo Timi, Tecla Bossi e Tommaso Allione"
+     "scheda": "https://it.wikipedia.org/wiki/Se_domani_non_torno"
     }
    ],
    "auto": true,
@@ -659,7 +656,7 @@
      "durata": 150,
      "anno": 2026,
      "giorni": {
-      "2026-12-24": [
+      "2026-12-25": [
        "16:00",
        "16:30",
        "17:00",
@@ -692,7 +689,7 @@
      "durata": 150,
      "anno": 2026,
      "giorni": {
-      "2026-12-24": [
+      "2026-12-25": [
        "16:00",
        "16:50",
        "17:30",
@@ -716,7 +713,7 @@
      "durata": 103,
      "anno": 2026,
      "giorni": {
-      "2026-12-24": [
+      "2026-12-25": [
        "16:30"
       ]
      },
@@ -739,7 +736,7 @@
      "durata": 136,
      "anno": 2026,
      "giorni": {
-      "2026-12-24": [
+      "2026-12-25": [
        "16:30",
        "17:20",
        "19:10",

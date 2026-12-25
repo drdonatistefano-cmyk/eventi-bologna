@@ -13,6 +13,94 @@
    "mymovies": "https://www.mymovies.it/cinema/cagliari/5604/",
    "film": [
     {
+     "titolo": "I Swear",
+     "orari": [
+      "20:30"
+     ],
+     "giorni": {
+      "2026-12-25": [
+       "20:30"
+      ],
+      "2026-12-26": [
+       "17:00",
+       "19:15"
+      ],
+      "2026-12-27": [
+       "17:00",
+       "19:00",
+       "21:30"
+      ]
+     },
+     "versione": "",
+     "genere": "Drammatico",
+     "regia": "Kirk Jones",
+     "biglietti": "https://www.liveticket.it/evento.aspx?Id=725610",
+     "interpreti": "Robert Aramayo, Peter Mullan e Maxine Peake",
+     "durata": 120,
+     "anno": 2026,
+     "paese": "Gran Bretagna",
+     "scheda": "https://it.wikipedia.org/wiki/I_Swear_%28film%29"
+    },
+    {
+     "titolo": "Succederà questa notte",
+     "orari": [
+      "18:30",
+      "20:30"
+     ],
+     "giorni": {
+      "2026-12-25": [
+       "18:30",
+       "20:30"
+      ],
+      "2026-12-26": [
+       "21:30"
+      ],
+      "2026-12-27": [
+       "19:00"
+      ]
+     },
+     "versione": "",
+     "genere": "Drammatico",
+     "regia": "Nanni Moretti",
+     "biglietti": "https://www.liveticket.it/evento.aspx?Id=725609",
+     "interpreti": "Louis Garrel, Jasmine Trinca, Hippolyte Girardot e Angela Finocchiaro",
+     "paese": "Italia",
+     "durata": 103,
+     "anno": 2026,
+     "scheda": "https://it.wikipedia.org/wiki/Succeder%C3%A0_questa_notte"
+    },
+    {
+     "titolo": "Un talento per il crimine",
+     "orari": [
+      "18:30",
+      "20:30"
+     ],
+     "giorni": {
+      "2026-12-25": [
+       "18:30",
+       "20:30"
+      ],
+      "2026-12-26": [
+       "17:00",
+       "19:00",
+       "21:00"
+      ],
+      "2026-12-27": [
+       "17:00",
+       "21:00"
+      ]
+     },
+     "versione": "",
+     "genere": "Drammatico",
+     "regia": "Anton Corbijn",
+     "biglietti": "https://www.liveticket.it/evento.aspx?Id=725593",
+     "interpreti": "Helen Mirren, Olivia Cooke, Alden Ehrenreich e Juliet Stevenson",
+     "paese": "Australia",
+     "durata": 106,
+     "anno": 2026,
+     "scheda": "https://it.wikipedia.org/wiki/Un_talento_per_il_crimine"
+    },
+    {
      "titolo": "Club Kid",
      "orari": [
       "18:15"
@@ -48,27 +136,6 @@
       ]
      },
      "paese": "Francia"
-    },
-    {
-     "titolo": "Succederà questa notte",
-     "orari": [
-      "18:30",
-      "20:30"
-     ],
-     "versione": "",
-     "genere": "Drammatico",
-     "regia": "Nanni Moretti",
-     "interpreti": "Louis Garrel, Jasmine Trinca e Angela Finocchiaro",
-     "durata": 103,
-     "anno": 2026,
-     "giorni": {
-      "2026-12-25": [
-       "18:30",
-       "20:30"
-      ]
-     },
-     "paese": "Italia",
-     "scheda": "https://it.wikipedia.org/wiki/Succeder%C3%A0_questa_notte"
     }
    ],
    "auto": true,
@@ -116,10 +183,10 @@
      "genere": "Drammatico",
      "regia": "Ferzan Ozpetek",
      "biglietti": "https://www.cinemaodissea.it/booking-calendar/nella-gioia-e-nel-dolore",
-     "interpreti": "Vanessa Scalera, Sabrina Ferilli, Luca Argentero e Miguel Ángel Silvestre",
+     "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero",
+     "anno": 2026,
      "paese": "Italia",
-     "durata": 136,
-     "anno": 2026
+     "durata": 136
     },
     {
      "titolo": "Salute!",
@@ -146,10 +213,10 @@
      "genere": "Commedia",
      "regia": "Riccardo Milani",
      "biglietti": "https://www.cinemaodissea.it/booking-calendar/salute",
-     "interpreti": "Antonio Albanese, Virginia Raffaele, Francesco Paolantoni e Biagio Izzo",
+     "interpreti": "Antonio Albanese, Marina Confalone e Leo Gullotta",
+     "anno": 2026,
      "paese": "Italia",
      "durata": 97,
-     "anno": 2026,
      "scheda": "https://it.wikipedia.org/wiki/Salute%21_%28film%29"
     }
    ],
@@ -211,8 +278,8 @@
      "interpreti": "Chris Hemsworth",
      "durata": 150,
      "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday",
-     "paese": "USA"
+     "paese": "USA",
+     "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday"
     },
     {
      "titolo": "Bentornati al Sud",
@@ -255,8 +322,8 @@
      "interpreti": "Claudio Bisio, Valentina Lodovini e Alessandro Siani",
      "durata": 90,
      "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Bentornati_al_Sud",
-     "paese": "Italia"
+     "paese": "Italia",
+     "scheda": "https://it.wikipedia.org/wiki/Bentornati_al_Sud"
     },
     {
      "titolo": "Dune - Parte tre",
@@ -297,8 +364,8 @@
      "interpreti": "Timothée Chalamet, Zendaya, Rebecca Ferguson e Josh Brolin",
      "durata": 166,
      "anno": 2024,
-     "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre",
-     "paese": "USA"
+     "paese": "USA",
+     "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre"
     },
     {
      "titolo": "Hunger Games - L'alba sulla mietitura",
@@ -323,8 +390,8 @@
      "interpreti": "Mckenna Grace, Jennifer Lawrence, Joseph Zada e Josh Hutcherson",
      "durata": 158,
      "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Hunger_Games_-_L%27alba_sulla_mietitura",
-     "paese": "USA"
+     "paese": "USA",
+     "scheda": "https://it.wikipedia.org/wiki/Hunger_Games_-_L%27alba_sulla_mietitura"
     },
     {
      "titolo": "Jumanji: Open World",
@@ -363,14 +430,14 @@
       ]
      },
      "versione": "",
-     "genere": "Avventura, Commedia",
+     "genere": "Azione, Avventura, Commedia",
      "regia": "Jake Kasdan",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/CA/5631",
      "interpreti": "Jack Black e Kevin Hart",
      "durata": 121,
      "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Jumanji%3A_Open_World",
-     "paese": "Stati Uniti"
+     "paese": "USA",
+     "scheda": "https://it.wikipedia.org/wiki/Jumanji%3A_Open_World"
     },
     {
      "titolo": "Nella gioia e nel dolore",
@@ -472,8 +539,8 @@
      "interpreti": "Johnny Depp, Ian McKellen, Sam Claflin e Arthur Conti",
      "durata": 116,
      "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Scrooge_e_gli_spiriti_del_Natale",
-     "paese": "USA"
+     "paese": "USA",
+     "scheda": "https://it.wikipedia.org/wiki/Scrooge_e_gli_spiriti_del_Natale"
     },
     {
      "titolo": "Succederà questa notte",
@@ -756,7 +823,7 @@
     {
      "titolo": "Il Re dei Re - La più grande storia mai raccontata",
      "orari": [
-      "11:25"
+      "11:00"
      ],
      "versione": "",
      "genere": "Animazione",
@@ -790,7 +857,7 @@
     {
      "titolo": "Hexe - Il regno delle streghe",
      "orari": [
-      "11:55"
+      "11:00"
      ],
      "versione": "",
      "genere": "Animazione",
@@ -933,20 +1000,24 @@
      "titolo": "Avengers: Doomsday",
      "orari": [
       "11:00",
-      "11:35",
-      "12:00",
-      "12:40",
-      "13:00",
-      "14:00",
+      "11:15",
+      "11:50",
+      "12:50",
+      "13:45",
       "14:30",
-      "15:00",
-      "15:30",
-      "16:20",
-      "17:00",
+      "15:20",
+      "16:35",
       "17:20",
-      "17:50",
       "18:00",
-      "18:40"
+      "18:20",
+      "18:50",
+      "20:15",
+      "20:20",
+      "21:00",
+      "21:45",
+      "22:20",
+      "23:00",
+      "23:40"
      ],
      "giorni": {
       "2026-12-20": [
@@ -1113,12 +1184,10 @@
     {
      "titolo": "Dune - Parte tre",
      "orari": [
-      "11:00",
-      "12:10",
-      "14:25",
-      "15:35",
-      "17:45",
-      "18:55"
+      "11:40",
+      "15:00",
+      "18:35",
+      "22:00"
      ],
      "giorni": {
       "2026-12-20": [
@@ -1189,9 +1258,9 @@
     {
      "titolo": "Nella gioia e nel dolore",
      "orari": [
-      "14:50",
-      "16:20",
-      "19:00"
+      "14:30",
+      "17:40",
+      "20:50"
      ],
      "giorni": {
       "2026-12-20": [
@@ -1243,7 +1312,20 @@
     },
     {
      "titolo": "Bentornati al Sud",
-     "orari": [],
+     "orari": [
+      "11:50",
+      "12:50",
+      "14:40",
+      "15:30",
+      "16:20",
+      "17:20",
+      "18:10",
+      "19:00",
+      "20:45",
+      "21:40",
+      "22:30",
+      "23:25"
+     ],
      "giorni": {
       "2026-12-25": [
        "11:50",
@@ -1302,7 +1384,18 @@
     },
     {
      "titolo": "Jumanji: Open World",
-     "orari": [],
+     "orari": [
+      "11:30",
+      "12:35",
+      "13:35",
+      "14:30",
+      "15:30",
+      "17:10",
+      "18:30",
+      "20:00",
+      "21:30",
+      "23:45"
+     ],
      "giorni": {
       "2026-12-25": [
        "11:30",
@@ -1343,7 +1436,7 @@
       ]
      },
      "versione": "",
-     "genere": "Avventura, Commedia",
+     "genere": "Azione, Avventura, Commedia",
      "regia": "Jake Kasdan",
      "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1029/HO00003605/75845",
      "interpreti": "Jack Black e Kevin Hart",
@@ -1372,7 +1465,14 @@
     },
     {
      "titolo": "Salute!",
-     "orari": [],
+     "orari": [
+      "11:00",
+      "13:30",
+      "16:00",
+      "17:30",
+      "20:00",
+      "21:45"
+     ],
      "giorni": {
       "2026-12-25": [
        "11:00",
@@ -1500,8 +1600,8 @@
      "interpreti": "Chris Hemsworth",
      "durata": 150,
      "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday",
-     "paese": "USA"
+     "paese": "USA",
+     "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday"
     },
     {
      "titolo": "Bentornati al Sud",
@@ -1561,8 +1661,8 @@
      "interpreti": "Claudio Bisio, Valentina Lodovini e Alessandro Siani",
      "durata": 90,
      "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Bentornati_al_Sud",
-     "paese": "Italia"
+     "paese": "Italia",
+     "scheda": "https://it.wikipedia.org/wiki/Bentornati_al_Sud"
     },
     {
      "titolo": "Dune - Parte tre",
@@ -1603,8 +1703,8 @@
      "interpreti": "Timothée Chalamet, Zendaya, Rebecca Ferguson e Josh Brolin",
      "durata": 166,
      "anno": 2024,
-     "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre",
-     "paese": "USA"
+     "paese": "USA",
+     "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre"
     },
     {
      "titolo": "Hexe - Il regno delle streghe",
@@ -1629,8 +1729,8 @@
      "interpreti": "Mariasole Pollio, Claudia Pandolfi, Isabella Ferrari e Hailee Steinfeld",
      "durata": 103,
      "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Hexe_-_Il_regno_delle_streghe",
-     "paese": "USA"
+     "paese": "USA",
+     "scheda": "https://it.wikipedia.org/wiki/Hexe_-_Il_regno_delle_streghe"
     },
     {
      "titolo": "Il re dei re - La più grande storia mai raccontata",
@@ -1709,14 +1809,14 @@
       ]
      },
      "versione": "",
-     "genere": "Avventura, Commedia",
+     "genere": "Azione, Avventura, Commedia",
      "regia": "Jake Kasdan",
      "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1014/HO00003605/73527",
      "interpreti": "Jack Black e Kevin Hart",
      "durata": 121,
      "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Jumanji%3A_Open_World",
-     "paese": "Stati Uniti"
+     "paese": "USA",
+     "scheda": "https://it.wikipedia.org/wiki/Jumanji%3A_Open_World"
     },
     {
      "titolo": "Nella gioia e nel dolore",
@@ -2041,8 +2141,8 @@
      "interpreti": "Chris Hemsworth",
      "durata": 150,
      "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday",
-     "paese": "USA"
+     "paese": "USA",
+     "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday"
     },
     {
      "titolo": "Bentornati al Sud",
@@ -2113,8 +2213,8 @@
      "interpreti": "Claudio Bisio, Valentina Lodovini e Alessandro Siani",
      "durata": 90,
      "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Bentornati_al_Sud",
-     "paese": "Italia"
+     "paese": "Italia",
+     "scheda": "https://it.wikipedia.org/wiki/Bentornati_al_Sud"
     },
     {
      "titolo": "Dune - Parte tre",
@@ -2152,8 +2252,8 @@
      "interpreti": "Timothée Chalamet, Zendaya, Rebecca Ferguson e Josh Brolin",
      "durata": 166,
      "anno": 2024,
-     "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre",
-     "paese": "USA"
+     "paese": "USA",
+     "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre"
     },
     {
      "titolo": "Hexe - Il regno delle streghe",
@@ -2178,8 +2278,8 @@
      "interpreti": "Mariasole Pollio, Claudia Pandolfi, Isabella Ferrari e Hailee Steinfeld",
      "durata": 103,
      "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Hexe_-_Il_regno_delle_streghe",
-     "paese": "USA"
+     "paese": "USA",
+     "scheda": "https://it.wikipedia.org/wiki/Hexe_-_Il_regno_delle_streghe"
     },
     {
      "titolo": "Il re dei re - La più grande storia mai raccontata",
@@ -2260,14 +2360,14 @@
       ]
      },
      "versione": "",
-     "genere": "Avventura, Commedia",
+     "genere": "Azione, Avventura, Commedia",
      "regia": "Jake Kasdan",
      "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1029/HO00003605/75993",
      "interpreti": "Jack Black e Kevin Hart",
      "durata": 121,
      "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Jumanji%3A_Open_World",
-     "paese": "Stati Uniti"
+     "paese": "USA",
+     "scheda": "https://it.wikipedia.org/wiki/Jumanji%3A_Open_World"
     },
     {
      "titolo": "Nella gioia e nel dolore",
@@ -2393,23 +2493,38 @@
      "titolo": "Avengers: Doomsday",
      "orari": [
       "11:00",
+      "11:15",
       "11:35",
+      "11:50",
       "12:00",
       "12:40",
+      "12:50",
       "13:00",
+      "13:45",
       "14:00",
       "14:30",
       "15:00",
+      "15:20",
       "15:30",
       "16:20",
+      "16:35",
       "17:00",
       "17:20",
       "17:50",
       "18:00",
-      "18:40"
+      "18:20",
+      "18:40",
+      "18:50",
+      "20:15",
+      "20:20",
+      "21:00",
+      "21:45",
+      "22:20",
+      "23:00",
+      "23:40"
      ],
      "versione": "",
-     "genere": "Azione, Avventura, Fantascienza",
+     "genere": "Azione, Fantascienza",
      "regia": "Anthony Russo e Joe Russo",
      "interpreti": "Robert Downey Jr., Pedro Pascal e Chris Hemsworth",
      "durata": 150,
@@ -2417,37 +2532,97 @@
      "giorni": {
       "2026-12-25": [
        "11:00",
+       "11:15",
        "11:35",
+       "11:50",
        "12:00",
        "12:40",
+       "12:50",
        "13:00",
+       "13:45",
        "14:00",
        "14:30",
        "15:00",
+       "15:20",
        "15:30",
        "16:20",
+       "16:35",
        "17:00",
        "17:20",
        "17:50",
        "18:00",
-       "18:40"
+       "18:20",
+       "18:40",
+       "18:50",
+       "20:15",
+       "20:20",
+       "21:00",
+       "21:45",
+       "22:20",
+       "23:00",
+       "23:40"
       ]
      },
-     "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday",
-     "paese": "USA"
+     "paese": "USA",
+     "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday"
+    },
+    {
+     "titolo": "Bentornati al Sud",
+     "orari": [
+      "11:50",
+      "12:50",
+      "14:40",
+      "15:30",
+      "16:20",
+      "17:20",
+      "18:10",
+      "19:00",
+      "20:45",
+      "21:40",
+      "22:30",
+      "23:25"
+     ],
+     "versione": "",
+     "genere": "Commedia",
+     "regia": "Luca Miniero",
+     "interpreti": "Claudio Bisio, Valentina Lodovini e Alessandro Siani",
+     "durata": 103,
+     "anno": 2026,
+     "giorni": {
+      "2026-12-25": [
+       "11:50",
+       "12:50",
+       "14:40",
+       "15:30",
+       "16:20",
+       "17:20",
+       "18:10",
+       "19:00",
+       "20:45",
+       "21:40",
+       "22:30",
+       "23:25"
+      ]
+     },
+     "paese": "Italia",
+     "scheda": "https://it.wikipedia.org/wiki/Bentornati_al_Sud"
     },
     {
      "titolo": "Dune: Parte Tre",
      "orari": [
       "11:00",
+      "11:40",
       "12:10",
       "14:25",
+      "15:00",
       "15:35",
       "17:45",
-      "18:55"
+      "18:35",
+      "18:55",
+      "22:00"
      ],
      "versione": "",
-     "genere": "Azione, Avventura, Drammatico, Fantascienza, Thriller",
+     "genere": "Azione, Drammatico, Fantascienza",
      "regia": "Denis Villeneuve",
      "interpreti": "Jason Momoa, Timothée Chalamet e Anya Taylor-Joy",
      "durata": 150,
@@ -2455,59 +2630,107 @@
      "giorni": {
       "2026-12-25": [
        "11:00",
+       "11:40",
        "12:10",
        "14:25",
+       "15:00",
        "15:35",
        "17:45",
-       "18:55"
+       "18:35",
+       "18:55",
+       "22:00"
       ]
      },
-     "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre",
-     "paese": "USA"
+     "paese": "USA",
+     "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre"
     },
     {
      "titolo": "Hexe: Il regno delle streghe",
      "orari": [
+      "11:00",
       "11:55"
      ],
      "versione": "",
-     "genere": "Animazione, Avventura, Commedia, Ragazzi, Fantastico",
+     "genere": "Animazione",
      "regia": "Jason Hand e Josie Trinidad",
      "interpreti": "Hailee Steinfeld e Rashida Jones",
      "durata": 103,
      "anno": 2026,
      "giorni": {
       "2026-12-25": [
+       "11:00",
        "11:55"
       ]
      },
-     "scheda": "https://it.wikipedia.org/wiki/Hexe_-_Il_regno_delle_streghe",
-     "paese": "USA"
+     "paese": "USA",
+     "scheda": "https://it.wikipedia.org/wiki/Hexe_-_Il_regno_delle_streghe"
     },
     {
      "titolo": "Il Re dei Re. La più grande storia mai raccontata",
      "orari": [
+      "11:00",
       "11:25"
      ],
      "versione": "",
-     "genere": "Animazione, Ragazzi",
+     "genere": "Animazione",
      "regia": "Seong-ho Jang",
      "interpreti": "Kenneth Branagh, Oscar Isaac e Uma Thurman",
      "durata": 104,
      "anno": 2025,
      "giorni": {
       "2026-12-25": [
+       "11:00",
        "11:25"
       ]
      },
      "paese": "Corea del sud"
     },
     {
+     "titolo": "Jumanji: Open world",
+     "orari": [
+      "11:30",
+      "12:35",
+      "13:35",
+      "14:30",
+      "15:30",
+      "17:10",
+      "18:30",
+      "20:00",
+      "21:30",
+      "23:45"
+     ],
+     "versione": "",
+     "genere": "Azione, Avventura, Commedia",
+     "regia": "Jake Kasdan",
+     "interpreti": "Dwayne Johnson, Karen Gillan e Jack Black",
+     "durata": 126,
+     "anno": 2026,
+     "giorni": {
+      "2026-12-25": [
+       "11:30",
+       "12:35",
+       "13:35",
+       "14:30",
+       "15:30",
+       "17:10",
+       "18:30",
+       "20:00",
+       "21:30",
+       "23:45"
+      ]
+     },
+     "paese": "USA",
+     "scheda": "https://it.wikipedia.org/wiki/Jumanji%3A_Open_World"
+    },
+    {
      "titolo": "Nella gioia e nel dolore",
      "orari": [
+      "14:30",
       "14:50",
       "16:20",
-      "19:00"
+      "17:40",
+      "19:00",
+      "20:50"
      ],
      "versione": "",
      "genere": "Drammatico",
@@ -2517,12 +2740,44 @@
      "anno": 2026,
      "giorni": {
       "2026-12-25": [
+       "14:30",
        "14:50",
        "16:20",
-       "19:00"
+       "17:40",
+       "19:00",
+       "20:50"
       ]
      },
      "paese": "Italia"
+    },
+    {
+     "titolo": "Salute!",
+     "orari": [
+      "11:00",
+      "13:30",
+      "16:00",
+      "17:30",
+      "20:00",
+      "21:45"
+     ],
+     "versione": "",
+     "genere": "Commedia",
+     "regia": "Riccardo Milani",
+     "interpreti": "Antonio Albanese, Marina Confalone e Leo Gullotta",
+     "durata": 97,
+     "anno": 2026,
+     "giorni": {
+      "2026-12-25": [
+       "11:00",
+       "13:30",
+       "16:00",
+       "17:30",
+       "20:00",
+       "21:45"
+      ]
+     },
+     "paese": "Italia",
+     "scheda": "https://it.wikipedia.org/wiki/Salute%21_%28film%29"
     },
     {
      "titolo": "Succederà questa notte",
@@ -2563,25 +2818,38 @@
      "titolo": "Avengers: Doomsday",
      "orari": [
       "11:00",
+      "11:55",
       "12:00",
       "12:20",
       "12:40",
+      "12:45",
       "13:10",
+      "13:50",
       "14:10",
       "14:40",
+      "14:45",
       "15:00",
       "15:15",
+      "15:20",
       "15:40",
       "16:20",
       "16:50",
       "17:15",
+      "17:20",
       "17:50",
+      "18:10",
       "18:20",
       "18:40",
-      "19:00"
+      "18:50",
+      "19:00",
+      "20:00",
+      "21:00",
+      "21:35",
+      "22:20",
+      "22:45"
      ],
      "versione": "",
-     "genere": "Azione, Avventura, Fantascienza",
+     "genere": "Azione, Fantascienza",
      "regia": "Anthony Russo e Joe Russo",
      "interpreti": "Robert Downey Jr., Pedro Pascal e Chris Hemsworth",
      "durata": 150,
@@ -2589,39 +2857,92 @@
      "giorni": {
       "2026-12-25": [
        "11:00",
+       "11:55",
        "12:00",
        "12:20",
        "12:40",
+       "12:45",
        "13:10",
+       "13:50",
        "14:10",
        "14:40",
+       "14:45",
        "15:00",
        "15:15",
+       "15:20",
        "15:40",
        "16:20",
        "16:50",
        "17:15",
+       "17:20",
        "17:50",
+       "18:10",
        "18:20",
        "18:40",
-       "19:00"
+       "18:50",
+       "19:00",
+       "20:00",
+       "21:00",
+       "21:35",
+       "22:20",
+       "22:45"
       ]
      },
-     "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday",
-     "paese": "USA"
+     "paese": "USA",
+     "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday"
+    },
+    {
+     "titolo": "Bentornati al Sud",
+     "orari": [
+      "11:15",
+      "12:20",
+      "14:20",
+      "15:10",
+      "16:20",
+      "17:50",
+      "19:00",
+      "20:30",
+      "21:40",
+      "22:30"
+     ],
+     "versione": "",
+     "genere": "Commedia",
+     "regia": "Luca Miniero",
+     "interpreti": "Claudio Bisio, Valentina Lodovini e Alessandro Siani",
+     "durata": 103,
+     "anno": 2026,
+     "giorni": {
+      "2026-12-25": [
+       "11:15",
+       "12:20",
+       "14:20",
+       "15:10",
+       "16:20",
+       "17:50",
+       "19:00",
+       "20:30",
+       "21:40",
+       "22:30"
+      ]
+     },
+     "paese": "Italia",
+     "scheda": "https://it.wikipedia.org/wiki/Bentornati_al_Sud"
     },
     {
      "titolo": "Dune: Parte Tre",
      "orari": [
       "11:50",
       "14:30",
+      "15:15",
       "15:30",
       "17:50",
       "18:40",
-      "19:00"
+      "19:00",
+      "19:15",
+      "22:00"
      ],
      "versione": "",
-     "genere": "Azione, Avventura, Drammatico, Fantascienza, Thriller",
+     "genere": "Azione, Drammatico, Fantascienza",
      "regia": "Denis Villeneuve",
      "interpreti": "Jason Momoa, Timothée Chalamet e Anya Taylor-Joy",
      "durata": 150,
@@ -2630,61 +2951,108 @@
       "2026-12-25": [
        "11:50",
        "14:30",
+       "15:15",
        "15:30",
        "17:50",
        "18:40",
-       "19:00"
+       "19:00",
+       "19:15",
+       "22:00"
       ]
      },
-     "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre",
-     "paese": "USA"
+     "paese": "USA",
+     "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre"
     },
     {
      "titolo": "Hexe: Il regno delle streghe",
      "orari": [
+      "11:05",
       "12:15",
       "13:20"
      ],
      "versione": "",
-     "genere": "Animazione, Avventura, Commedia, Ragazzi, Fantastico",
+     "genere": "Animazione",
      "regia": "Jason Hand e Josie Trinidad",
      "interpreti": "Hailee Steinfeld e Rashida Jones",
      "durata": 103,
      "anno": 2026,
      "giorni": {
       "2026-12-25": [
+       "11:05",
        "12:15",
        "13:20"
       ]
      },
-     "scheda": "https://it.wikipedia.org/wiki/Hexe_-_Il_regno_delle_streghe",
-     "paese": "USA"
+     "paese": "USA",
+     "scheda": "https://it.wikipedia.org/wiki/Hexe_-_Il_regno_delle_streghe"
     },
     {
      "titolo": "Il Re dei Re. La più grande storia mai raccontata",
      "orari": [
-      "11:15"
+      "11:15",
+      "11:35"
      ],
      "versione": "",
-     "genere": "Animazione, Ragazzi",
+     "genere": "Animazione",
      "regia": "Seong-ho Jang",
      "interpreti": "Kenneth Branagh, Oscar Isaac e Uma Thurman",
      "durata": 104,
      "anno": 2025,
      "giorni": {
       "2026-12-25": [
-       "11:15"
+       "11:15",
+       "11:35"
       ]
      },
      "paese": "Corea del sud"
+    },
+    {
+     "titolo": "Jumanji: Open world",
+     "orari": [
+      "11:20",
+      "12:30",
+      "13:20",
+      "15:30",
+      "17:00",
+      "18:30",
+      "19:45",
+      "21:30",
+      "22:40",
+      "23:10"
+     ],
+     "versione": "",
+     "genere": "Azione, Avventura, Commedia",
+     "regia": "Jake Kasdan",
+     "interpreti": "Dwayne Johnson, Karen Gillan e Jack Black",
+     "durata": 126,
+     "anno": 2026,
+     "giorni": {
+      "2026-12-25": [
+       "11:20",
+       "12:30",
+       "13:20",
+       "15:30",
+       "17:00",
+       "18:30",
+       "19:45",
+       "21:30",
+       "22:40",
+       "23:10"
+      ]
+     },
+     "paese": "USA",
+     "scheda": "https://it.wikipedia.org/wiki/Jumanji%3A_Open_World"
     },
     {
      "titolo": "Nella gioia e nel dolore",
      "orari": [
       "11:00",
       "14:05",
+      "14:30",
       "15:50",
-      "18:35"
+      "17:40",
+      "18:35",
+      "20:50"
      ],
      "versione": "",
      "genere": "Drammatico",
@@ -2696,11 +3064,43 @@
       "2026-12-25": [
        "11:00",
        "14:05",
+       "14:30",
        "15:50",
-       "18:35"
+       "17:40",
+       "18:35",
+       "20:50"
       ]
      },
      "paese": "Italia"
+    },
+    {
+     "titolo": "Salute!",
+     "orari": [
+      "11:10",
+      "13:45",
+      "15:00",
+      "17:30",
+      "20:00",
+      "23:20"
+     ],
+     "versione": "",
+     "genere": "Commedia",
+     "regia": "Riccardo Milani",
+     "interpreti": "Antonio Albanese, Marina Confalone e Leo Gullotta",
+     "durata": 97,
+     "anno": 2026,
+     "giorni": {
+      "2026-12-25": [
+       "11:10",
+       "13:45",
+       "15:00",
+       "17:30",
+       "20:00",
+       "23:20"
+      ]
+     },
+     "paese": "Italia",
+     "scheda": "https://it.wikipedia.org/wiki/Salute%21_%28film%29"
     },
     {
      "titolo": "Succederà questa notte",
@@ -2708,6 +3108,7 @@
       "11:25",
       "12:35",
       "16:00",
+      "16:30",
       "19:15"
      ],
      "versione": "",
@@ -2721,6 +3122,7 @@
        "11:25",
        "12:35",
        "16:00",
+       "16:30",
        "19:15"
       ]
      },
