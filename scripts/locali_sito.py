@@ -53,9 +53,22 @@ def get(u, n=1_500_000):
     try:
         r = urllib.request.Request(u, headers={"User-Agent": UA, "Accept-Language": "it-IT,it;q=0.9"})
         with urllib.request.urlopen(r, timeout=20) as x:
-            return x.geturl(), x.read(n).decode("utf-8", "replace")
+            return x.geturl(), decodifica(x.read(n), x.headers.get_content_charset())
     except Exception:
         return u, ""
+
+
+def decodifica(b, dichiarata=None):
+    """Il testo di una pagina con la sua codifica vera. 25/12/2026 (Comune di Prato: «mercoled\ufffd 6 gennaio», «M\ufffd Leonardo
+    Gabuzzini»): si leggeva tutto come UTF-8 e nei siti vecchi (Latin-1) le lettere accentate si perdevano."""
+    m = re.search(rb"<meta[^>]+charset=[\"']?([\w-]+)", b[:4000], re.I)
+    for cod in ("utf-8", dichiarata, m.group(1).decode("ascii", "ignore") if m else None, "cp1252"):
+        try: return b.decode(cod) if cod else (_ for _ in ()).throw(LookupError())
+        except UnicodeDecodeError as ex:
+            # una pagina UTF-8 tagliata a metà lettera o con un solo byte rotto resta UTF-8
+            if cod == "utf-8" and (ex.start >= len(b) - 4 or b.decode("utf-8", "ignore").count("\u00e0") + b.decode("utf-8", "ignore").count("\u00e8") > 5): return b.decode("utf-8", "replace")
+        except LookupError: pass   # muto: codifica non scritta o sconosciuta, si prova la prossima
+    return b.decode("utf-8", "replace")
 
 
 # ---------- 22/12/2026: memoria delle pagine degli eventi ----------
@@ -129,7 +142,7 @@ def pagina_evento(u, adesso=None):
         vicino = bool(v[1]) and datetime.date.fromtimestamp(adesso).isoformat() <= v[1] <= fra3
         if eta < (RICORDO_VICINO if vicino else RICORDO_GIORNI + zlib.crc32(u.encode("utf-8")) % RICORDO_GIORNI):
             r = _ricordata(k)
-            if r:
+            if r and "\ufffd" not in r[1]:   # 25/12/2026: una pagina ricordata con le lettere accentate perse si rilegge
                 CONTI["memoria"] += 1
                 return r
     CONTI["rete"] += 1
@@ -206,7 +219,8 @@ def _comuni():
 def pulisci_titolo(t, sito=""):
     # 8/12/2026 (Xceed Torino: «💛𝐁𝐀𝐃𝐁𝐑𝐀𝐙𝐈𝗟💚»): lettere «decorate» riportate a normali, emoji e simboli via
     import unicodedata
-    t = unicodedata.normalize("NFKC", t or "")
+    t = unicodedata.normalize("NFKC", html.unescape(t or ""))
+    t = re.sub("[\u00ad\u200b-\u200f\u2060\ufeff]", "", t)   # 25/12/2026: i segni invisibili di «a capo» («Un Gioco da Ragaz-zi») rompevano ricerca e doppioni
     t = "".join(ch for ch in t if not (unicodedata.category(ch) in ("So", "Cs", "Co") or 0x1F000 <= ord(ch) <= 0x1FAFF or 0x2600 <= ord(ch) <= 0x27BF or ch == "\ufe0f") or ch == "°")   # 15/12: «50°» resta
     # 14/12/2026: prima si decodifica e poi si tolgono i tag (Pistoia: «&lt;BR/&gt;» diventava «<BR/>» nel titolo)
     t = re.sub(r"<[^>]+>", " ", html.unescape(html.unescape(re.sub(r"<[^>]+>", " ", t or "")))); t = re.sub(r"\s+", " ", t).strip()   # 8/12: Balarm codifica due volte (&amp;#x20;)
@@ -350,6 +364,7 @@ def link_biglietti(h, sito):
     for u in re.findall(r'href="(https?://[^"]+)"', h):
         u = html.unescape(u)
         if urllib.parse.urlparse(u).netloc.endswith(sito.replace("www.", "")) and not re.search(r"/(?:biglietti|tickets?|shop)/", u): continue
+        if re.search(r"/wp-json/|/api/|\.(?:css|js|json|xml|ico)(?:\?|$)", u): continue   # 25/12/2026 (Demodè Club: 19 «Acquista» portavano a un indirizzo tecnico)
         if re.search(r"awin1\.com|facebook|instagram|twitter|whatsapp|mailto|tesser|preadesione|newsletter|tiktok\.com|calendar\.google|google\.[a-z]+/|youtube|linkedin", u): continue   # 11/12/2026: tiktok di Xceed, calendario Google di Verona
         if re.search(r"search\?|/b2b\.htm|^https?://(www\.)?(dice\.fm|happyticket\.it|vivaticket\.com|ticketone\.it|webtic\.it)/?(#.*)?$|/biglietti/?$", u, re.I): continue
         if re.search(BIGL, u, re.I):
@@ -478,6 +493,35 @@ def m_jsonld(c):
     return out
 
 
+_DATA_SCRITTA = re.compile(r"(?i)\b\d{1,2}(?:\s*[-–/]\s*\d{1,2})?\s+(?:%s)\b\.?(?:\s*,?\s*20\d\d)?|\b\d{1,2}[/.]\d{1,2}[/.]20\d\d\b" % MRX)
+
+
+def date_del_modello(testi, minimo=3, quota=0.4):
+    """25/12/2026 (Stefano: «cerca ogni errore possibile»). Le date scritte in tante pagine di eventi DIVERSI dello stesso sito
+    sono del modello (il riquadro «prossimi spettacoli», il banner, il menu), non dell'evento: all'Auditorium Conciliazione
+    sei spettacoli avevano tutti «16 dicembre – 10 gennaio», al Ponchielli di Cremona quattro «14 gennaio 10:30», al Camploy
+    di Verona nove «26 giugno 2027». → l'insieme delle scritte da non guardare (in almeno `minimo` pagine e nel 40%)."""
+    n = {}
+    for t in testi:
+        for x in {re.sub(r"\s+", " ", m.group(0).lower()) for m in _DATA_SCRITTA.finditer(t or "")}: n[x] = n.get(x, 0) + 1
+    return {x for x, k in n.items() if k >= minimo and k >= quota * len(testi)}
+
+
+def senza_date_del_modello(t, comuni):
+    return _DATA_SCRITTA.sub(lambda m: " · " if re.sub(r"\s+", " ", m.group(0).lower()) in comuni else m.group(0), t or "")
+
+
+def data_indirizzo(u):
+    """La data scritta in fondo all'indirizzo della pagina («…/fuck-moda-sabato-26-12-26/», Club Modà) o ""."""
+    s = [x for x in urllib.parse.urlparse(u).path.split("/") if x]
+    m = re.search(r"(?:^|[-_])(\d{1,2})[-_.](\d{1,2})[-_.](20\d\d|\d\d)$", s[-1] if s else "") 
+    if not m: return ""
+    y = int(m.group(3)); y += 2000 if y < 100 else 0
+    try: d = datetime.date(y, int(m.group(2)), int(m.group(1)))
+    except ValueError: return ""
+    return d.isoformat() if abs((d - datetime.date.fromisoformat(OGGI)).days) < 550 else ""
+
+
 def m_elenco(c):
     sito = urllib.parse.urlparse(c["url"] if isinstance(c["url"], str) else c["url"][0]).netloc
     rx = re.compile(c.get("link") or EVLINK, re.I)
@@ -490,11 +534,18 @@ def m_elenco(c):
             if re.search(r"/(?:category|categoria|tag|feed|page|author)/|\.(?:jpe?g|png|pdf|webp)$", a, re.I): continue
             if a.rstrip("/") in (f.rstrip("/"),) or a in links: continue
             links.append(a)
-    out = []
+    out = []; pagine = []
     for u in links[:int(c.get("max", 60))]:
         if not permesso(u): continue
         f, h = pagina_evento(u)   # 22/12/2026: dalla memoria se letta da poco
-        if not h: continue
+        if h: pagine.append((u, f, h))
+    dal_titolo = lambda h: testo(h[max(h.find("<h1"), 0):])
+    comuni = date_del_modello([dal_titolo(h)[:3000] for _, _, h in pagine])
+    rx_md = r'itemprop="startDate"[^>]*content="([^"]+)"', r'<time[^>]+datetime="(20\d\d-\d\d-\d\d[^"]*)"'
+    segni = [{x[:16] for r in rx_md for x in re.findall(r, h)} for _, _, h in pagine]   # gli stessi segni «time» in tante pagine
+    segni_comuni = {x for s in segni for x in s if (k := sum(x in q for q in segni)) >= 3 and k >= 0.4 * len(pagine)}
+    c["_senza_data"] = []   # pagine lette dove l'unica data è del modello: le schede già in guida presi da lì hanno la data sbagliata
+    for u, f, h in pagine:
         jl = [e for e in jsonld(h) if data_iso(e["inizio"])[0]]
         tit = ""
         if c.get("titolo_url"):   # sito senza titolo leggibile (es. Estragon): il titolo è nell'indirizzo della pagina
@@ -518,7 +569,7 @@ def m_elenco(c):
                         "biglietti": e["biglietti"] if re.search(BIGL, e["biglietti"], re.I) else link_biglietti(h, sito), "descrizione": testo(e["descrizione"])[:300], "stato": e["stato"], "testo_sala": dopo_titolo, "sede": e.get("sede", ""), "artisti": e.get("artisti", []),
                         "meta": html.unescape((re.search(r'<meta[^>]+(?:property|name)="(?:og:)?description"[^>]+content="([^"]*)"', h) or [None, ""])[1])})
             continue
-        md = re.search(r'itemprop="startDate"[^>]*content="([^"]+)"', h) or re.search(r'<time[^>]+datetime="(20\d\d-\d\d-\d\d[^"]*)"', h)
+        md = next((m for r in rx_md for m in re.finditer(r, h) if m.group(1)[:16] not in segni_comuni), None)
         corpo = h
         i1 = h.find("<h1")
         if i1 > 0: corpo = h[i1:]
@@ -527,8 +578,12 @@ def m_elenco(c):
             ini, ora = data_iso(md.group(1)); fin = ini
             if not ora: ora = date_testo(t)[2]
         else:
-            ini, fin, ora = date_testo(t[:3000])
-        if not ini: continue
+            ini, fin, ora = date_testo(senza_date_del_modello(t[:3000], comuni))
+        di = data_indirizzo(u)
+        if di and di != ini and not (ini and ini <= di <= (fin or ini)): ini, fin = di, di
+        if not ini:
+            if comuni or segni_comuni: c["_senza_data"].append(f)
+            continue
         ricorda_data(u, ini)
         dett = ""
         for p in re.findall(r"<p[^>]*>(.*?)</p>", corpo, re.S):
@@ -1023,6 +1078,8 @@ def leggi(c):
         tit, esaurito = pulisci_titolo(e["titolo"], sito)
         if not tit or len(tit) < 2: continue
         st = (e.get("stato") or "").lower()
+        if "cancel" in st or re.search(r"(?i)^\W*(annullat|cancellat)[oaie]\b|\b(annullat|cancellat)[oaie]\W*$", e["titolo"].strip()):
+            c.setdefault("_annullati", []).append((e.get("fonte") or "", e["data"]))   # 25/12/2026: chi è già in guida si toglie (eventi_auto.riconcilia)
         if "cancel" in st or "postpon" in st or "reschedul" in st or re.search(r"(?i)\bannullat", e["titolo"]): continue   # 16/12/2026: anche rinviati (schema.org EventPostponed)
         if "soldout" in st.replace(" ", "") or "sold out" in st: esaurito = True
         k = (e["data"], tit.lower())
@@ -1245,6 +1302,7 @@ def config(citta, tutte=False):
     r = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
     p = os.path.join(r, "dati", "locali_sito.json")
     conf = json.load(open(p)).get(citta, []) if os.path.exists(p) else []
+    conf = [c for c in conf if not c.get("ferma")]   # 25/12/2026: portale o sito di un altro luogo, il perché è in «ferma»
     if tutte or os.environ.get("TUTTE_LE_FONTI") == "1": return conf
     try:   # 22/12/2026: una fonte smentita dalla biglietteria (date sbagliate) resta ferma finché non è sistemata
         import verifica_link as _VL

@@ -395,14 +395,33 @@ SI_SP = re.compile(r"(?i)\bconcert|\bspettacol|\bcommedi|\bmonolog|\bregia\b|\bd
     r"\bsaggio\b|\bpianist|\bumorismo|quadri di un|\bsinfoni|\bquartett|\btrio\b")
 
 
+# 25/12/2026 (Stefano: «cerca ogni errore possibile»): voci di un sito che non sono un evento: posti auto, abbonamenti, pagine di
+# servizio, giorni di chiusura (trovati in guida: «Parcheggio AC/DC Imola», «Abbonamento 6 spettacoli», «Biglietti Stagione
+# 26/27», «Documenti allegati», «Capodanno Chiuso», «Ticket Mattina»). «Fuori abbonamento» è uno spettacolo e resta.
+NON_EVENTO = re.compile(r"(?i)^\W*(?:parcheggio|official parking|navetta|shuttle|carnet|abbonament[oi]|gift card|buono regalo|biglietti stagione|"
+    r"documenti allegati|campagna abbonamenti|visite guidate)\b|\bparcheggio\b(?=.*\b(?:anfiteatro|arena|stadio|ufficiale)\b)|"
+    r"[-–:]\s*abbonament[oi](?:\s+20\d\d.*)?$|\b(?:morning ticket|ticket mattina)\b|^\W*(?:\w+\s+)?chiuso\W*$")
+
+
 def tipo_non_spettacolo(titolo, descr=""):
     """«mostra», «visita», «altro» (mercatini, laboratori) o "" se è uno spettacolo. Guarda il titolo e l'inizio della descrizione;
     una parola da spettacolo (concerto, commedia, show, regia…) lo lascia sempre negli Spettacoli."""
     t = titolo or ""; d = (descr or "")[:220]
+    if NON_EVENTO.search(t): return "altro"
     if SI_SP.search(t) or SI_SP.search(d): return ""
     for rx, k in ((NON_SP_ALTRO, "altro"), (NON_SP_VISITA, "visita"), (NON_SP_MOSTRA, "mostra")):
         if rx.search(t) or rx.search(d): return k
     return ""
+
+
+# 25/12/2026: un concerto, un workshop o un corso non è una mostra («Concerto di Natale dei giovani della parrocchia»,
+# «Workshop di Litografia», «Lezioni introduttive al corso di fotografia»). «Nel corso dei secoli» è una mostra.
+NON_MOSTRA = re.compile(r"(?i)^\W*(?:concerto|workshop|laboratorio|corso|lezion[ei]|conferenza|mercatino|visita guidata|presentazione del (?:libro|volume))\b|[-–]\s*workshop\b")
+
+
+def non_mostra(titolo):
+    t = titolo or ""
+    return bool(NON_MOSTRA.search(t)) and not re.search(r"(?i)\bmostra\b|\besposizione\b", t)
 
 
 # categorie delle mostre dalle parole del titolo e della descrizione (prima in eventi_auto.py)
