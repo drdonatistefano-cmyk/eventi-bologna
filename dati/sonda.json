@@ -1,81 +1,53 @@
 [
  {
-  "nome": "https://www.teatrostabile.umbria.it/calendario/?mese=2027-02",
+  "nome": "umb post",
   "passi": [
    {
-    "url": "https://www.teatrostabile.umbria.it/calendario/?mese=2027-02",
+    "url": "https://www.teatrostabile.umbria.it/calendario/",
+    "metodo": "POST",
+    "dati": {
+     "from": "2027-01-31",
+     "to": "2027-07-31"
+    },
     "intera": true
    }
   ]
  },
  {
-  "nome": "https://www.teatrostabile.umbria.it/calendario/page/2/",
+  "nome": "umb get",
   "passi": [
    {
-    "url": "https://www.teatrostabile.umbria.it/calendario/page/2/",
+    "url": "https://www.teatrostabile.umbria.it/calendario/?from=2027-01-31&to=2027-07-31",
     "intera": true
    }
   ]
  },
  {
-  "nome": "https://www.myarteven.it/risultati-ricerca?clear=all",
+  "nome": "umb js",
   "passi": [
    {
-    "url": "https://www.myarteven.it/risultati-ricerca?clear=all",
+    "url": "https://www.teatrostabile.umbria.it/calendario/",
+    "trova": "<script[^>]+src=\"([^\"]+)\"",
+    "trovati_max": 2000
+   }
+  ]
+ },
+ {
+  "nome": "arteven",
+  "passi": [
+   {
+    "url": "https://www.myarteven.it/",
+    "massimo": 15000000,
     "intera": true
    }
   ]
  },
  {
-  "nome": "https://www.myarteven.it/risultati-ricerca?clear=all&provincia=BL",
+  "nome": "arteven cal",
   "passi": [
    {
-    "url": "https://www.myarteven.it/risultati-ricerca?clear=all&provincia=BL",
-    "intera": true
-   }
-  ]
- },
- {
-  "nome": "https://www.myarteven.it/rassegne",
-  "passi": [
-   {
-    "url": "https://www.myarteven.it/rassegne",
-    "intera": true
-   }
-  ]
- },
- {
-  "nome": "https://www.ater.emr.it/it/teatri-e-stagioni/stagione-2026-2027-russi",
-  "passi": [
-   {
-    "url": "https://www.ater.emr.it/it/teatri-e-stagioni/stagione-2026-2027-russi",
-    "intera": true
-   }
-  ]
- },
- {
-  "nome": "https://www.ater.emr.it/it/progetti-speciali/sciroppo-di-teatro-2027",
-  "passi": [
-   {
-    "url": "https://www.ater.emr.it/it/progetti-speciali/sciroppo-di-teatro-2027",
-    "intera": true
-   }
-  ]
- },
- {
-  "nome": "https://www.ater.emr.it/it/festival-e-rassegne/teatro-per-famiglie-2026-2027",
-  "passi": [
-   {
-    "url": "https://www.ater.emr.it/it/festival-e-rassegne/teatro-per-famiglie-2026-2027",
-    "intera": true
-   }
-  ]
- },
- {
-  "nome": "https://www.ater.emr.it/it/teatri-e-stagioni/stagione-2026-2027-cattolica-regina",
-  "passi": [
-   {
-    "url": "https://www.ater.emr.it/it/teatri-e-stagioni/stagione-2026-2027-cattolica-regina",
+    "url": "https://www.myarteven.it/risultati-ricerca?clear=all&spettacolo=1a93ce9f-b329-4c50-8f78-4f59fb07b70f",
+    "massimo": 15000000,
     "intera": true
    }
   ]

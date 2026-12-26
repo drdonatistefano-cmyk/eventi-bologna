@@ -33,7 +33,7 @@ def esegui(prova, stampa=print):
                                                              "Referer": p.get("referer", p["url"])})
         try:
             with op.open(req, timeout=40) as r:
-                ultimo = r.read(3_000_000).decode("utf-8", "replace"); stato = r.status
+                ultimo = r.read(int(p.get("massimo", 3_000_000))).decode("utf-8", "replace"); stato = r.status
         except Exception as ex:
             stampa(f"   {p.get('metodo','GET')} {u[:120]} → errore {str(ex)[:120]}"); ultimo = ""; continue
         stampa(f"   {p.get('metodo','GET')} {u[:120]} → {stato}, {len(ultimo)} caratteri")
