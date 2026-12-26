@@ -162579,86 +162579,385 @@
 "comune": "Bassiano"
 }
 ],
-"Palazzo Sortino Trono, Ragusa": [
+"O|Palacongressi di Riva del Garda|Riva del Garda": [
 {
-"lat": 36.9266636,
-"lon": 14.7374722,
-"tipo": "manor",
-"nome": "Palazzo Sortino-Trono",
-"classe": "historic",
-"comune": "Ragusa"
+"nome": "Cantiere Palacongressi",
+"lat": 45.8843907,
+"lon": 10.8457609
 }
 ],
-"Ottone, provincia di Piacenza": [
+"O|The Club|Milano": [],
+"O|Apollo Club Milano|Milano": [
 {
-"lat": 44.6232492,
-"lon": 9.3326598,
-"tipo": "administrative",
-"nome": "Ottone",
-"classe": "boundary",
-"comune": "Ottone"
-}
-],
-"Chiesa S. Marziano, Ottone": [
-{
-"lat": 44.6437221,
-"lon": 9.2168592,
-"tipo": "place_of_worship",
-"nome": "Chiesa di S. Marziano",
-"classe": "amenity",
-"comune": "Ottone"
-}
-],
-"Sala Polifunzionale, Remanzacco": [],
-"P|Sala Polifunzionale, Remanzacco": [
-{
-"lat": 46.204241,
-"lon": 12.3030698,
-"tipo": "events_venue",
-"nome": "Sala polifunzionale",
-"classe": "amenity",
-"comune": "Soverzene",
-"fonte": "photon"
+"nome": "Apollo",
+"lat": 45.4473231,
+"lon": 9.1747092
 },
 {
-"lat": 46.1427552,
-"lon": 8.4659094,
-"tipo": "community_centre",
-"nome": "Sala Polifunzionale",
-"classe": "amenity",
-"comune": "Toceno",
-"fonte": "photon"
-},
-{
-"lat": 43.5851452,
-"lon": 13.5137529,
-"tipo": "conference_centre",
-"nome": "Sala Polifunzionale Aule Sud",
-"classe": "amenity",
-"comune": "Ancona",
-"fonte": "photon"
+"nome": "Hotel Apollo",
+"lat": 45.4404582,
+"lon": 9.1996106
 }
 ],
-"W|Sala Polifunzionale|Remanzacco": [],
-"Street Club 19, Cupramontana": [],
-"P|Street Club 19, Cupramontana": [],
-"W|Street Club 19|Cupramontana": [],
-"Cupramontana, provincia di Ancona": [
+"O|Casottel|Milano": [
 {
-"lat": 43.4485127,
-"lon": 13.1211571,
-"tipo": "administrative",
-"nome": "Cupramontana",
-"classe": "boundary",
-"comune": "Cupramontana"
+"nome": "Cascina Casottello",
+"lat": 45.4348562,
+"lon": 9.227892
+}
+],
+"O|MIND Milano Innovation District Milano|Milano": [
+{
+"nome": "MIND - Milano Innovation District",
+"lat": 45.5196347,
+"lon": 9.1033098
+}
+],
+"O|Larg_o|Milano": [
+{
+"nome": "Largo Boccioni",
+"lat": 45.512012,
+"lon": 9.1283266
 },
 {
-"lat": 43.4455544,
-"lon": 13.1155997,
-"tipo": "village",
-"nome": "Cupramontana",
-"classe": "place",
-"comune": "Cupramontana"
+"nome": "Largo Mattei",
+"lat": 45.5139737,
+"lon": 9.2212588
+},
+{
+"nome": "Largo's caffe",
+"lat": 45.4807579,
+"lon": 9.2364606
+},
+{
+"nome": "Largo Callas - Foro Buonaparte",
+"lat": 45.4675078,
+"lon": 9.1815391
+},
+{
+"nome": "Lloyds Farmacia Largo Augusto",
+"lat": 45.4628724,
+"lon": 9.1968133
+},
+{
+"nome": "Largo Mattei",
+"lat": 45.5140157,
+"lon": 9.2211457
+},
+{
+"nome": "Largo Mahler",
+"lat": 45.4460095,
+"lon": 9.179395
+},
+{
+"nome": "Via Larga",
+"lat": 45.4623065,
+"lon": 9.1935237
+},
+{
+"nome": "Via Larga",
+"lat": 45.4627066,
+"lon": 9.1943145
+},
+{
+"nome": "Largo Boccioni",
+"lat": 45.5117113,
+"lon": 9.1279819
+},
+{
+"nome": "Largo Boccioni",
+"lat": 45.5114684,
+"lon": 9.1283449
+}
+],
+"O|Sam - Sampling Moods|Milano": [],
+"O|Cucina Franca|Milano": [],
+"O|Money Club Milano|Milano": [
+{
+"nome": "Mini Market, Internet Point, Money Transfer",
+"lat": 45.500229,
+"lon": 9.1975842
+},
+{
+"nome": "Bar Money",
+"lat": 45.472198,
+"lon": 9.1497928
+},
+{
+"nome": "moneyfarm",
+"lat": 45.4835604,
+"lon": 9.2038242
+},
+{
+"nome": "Lusso Money Transfer",
+"lat": 45.4943597,
+"lon": 9.1866789
+},
+{
+"nome": "Ria Money Transfer",
+"lat": 45.5033541,
+"lon": 9.1883906
+}
+],
+"O|Dancing Vallechiara Cusano Milanino|Cusano Milanino": [],
+"O|Teatro Linguaggicreativi|Milano": [],
+"O|UnipolDome Milano|Milano": [],
+"O|Tieffe Teatro Menotti|Milano": [],
+"O|MIND Live Theatre|Milano": [],
+"O|Fiera Milano Milano|Milano": [
+{
+"nome": "Lotto (Fieramilanocity) M1 M5",
+"lat": 45.4798211,
+"lon": 9.1429709
+},
+{
+"nome": "Hotel San Siro Fiera",
+"lat": 45.4825293,
+"lon": 9.0910049
+},
+{
+"nome": "Fiera di Sinigaglia",
+"lat": 45.4503272,
+"lon": 9.1682724
+},
+{
+"nome": "Lotto (Fieramilanocity) M1 M5",
+"lat": 45.4788755,
+"lon": 9.1441718
+},
+{
+"nome": "Via Gattamelata (Fieramilanocity)",
+"lat": 45.4829468,
+"lon": 9.1540393
+},
+{
+"nome": "Hotel Fiera Congressi",
+"lat": 45.4752966,
+"lon": 9.1532864
+},
+{
+"nome": "Amendola (Fieramilanocity) M1",
+"lat": 45.474795,
+"lon": 9.1514494
+}
+],
+"O|vari luoghi|Milano": [],
+"O|Borghi e chiese dei Municipi di Milano|Milano": [],
+"O|Galleria Six Milano|Milano": [
+{
+"nome": "Sixt",
+"lat": 45.4499539,
+"lon": 9.2079552
+},
+{
+"nome": "Sixt",
+"lat": 45.4537944,
+"lon": 9.1701921
+},
+{
+"nome": "Sixt",
+"lat": 45.4833391,
+"lon": 9.2010825
+},
+{
+"nome": "Sixt",
+"lat": 45.485585,
+"lon": 9.2036306
+},
+{
+"nome": "Sixth Sense",
+"lat": 45.4489859,
+"lon": 9.1767525
+},
+{
+"nome": "Miss Sixty",
+"lat": 45.4653252,
+"lon": 9.1936796
+},
+{
+"nome": "SIXT",
+"lat": 45.4811538,
+"lon": 9.1855154
+}
+],
+"O|Bonvini 1909 Milano|Milano": [],
+"O|Galleria Lombardi Roma|Milano": [],
+"O|Spazio HUS|Milano": [
+{
+"nome": "Agapanthus",
+"lat": 45.4641057,
+"lon": 9.1987351
+},
+{
+"nome": "KTM and Husqvarna",
+"lat": 45.4911636,
+"lon": 9.189494
+},
+{
+"nome": "Poliambulatorio Cardinal Schuster",
+"lat": 45.4960836,
+"lon": 9.1702657
+},
+{
+"nome": "Largo Ildefonso Schuster",
+"lat": 45.462705,
+"lon": 9.19245
+},
+{
+"nome": "Agapanthus",
+"lat": 45.479857,
+"lon": 9.1862324
+},
+{
+"nome": "Carthusia",
+"lat": 45.4724258,
+"lon": 9.1874309
+},
+{
+"nome": "Ali Elhusseini",
+"lat": 45.4368656,
+"lon": 9.2173836
+},
+{
+"nome": "Centro Giovanile Cardinale Schuster",
+"lat": 45.4898324,
+"lon": 9.2504508
+},
+{
+"nome": "Casa Cardinale Ildefonso Schuster",
+"lat": 45.4614986,
+"lon": 9.1939
+}
+],
+"O|Paula Seegy Gallery|Milano": [],
+"O|Spazio Leonardo|Milano": [
+{
+"nome": "San Leonardo M1",
+"lat": 45.5001836,
+"lon": 9.1010289
+},
+{
+"nome": "Biblioteca Campus Leonardo",
+"lat": 45.4795274,
+"lon": 9.2268098
+},
+{
+"nome": "Statua di Leonardo da Vinci",
+"lat": 45.4669725,
+"lon": 9.1900063
+},
+{
+"nome": "Teatro Leonardo da Vinci",
+"lat": 45.4795266,
+"lon": 9.2263901
+},
+{
+"nome": "Piazza Leonardo Da Vinci - Politecnico",
+"lat": 45.4793113,
+"lon": 9.2268225
+},
+{
+"nome": "Piazza Leonardo Da Vinci - Politecnico",
+"lat": 45.4790591,
+"lon": 9.2257093
+},
+{
+"nome": "Via Pascoli - Piazza Leonardo da Vinci",
+"lat": 45.4771648,
+"lon": 9.2256949
+},
+{
+"nome": "Via Pascoli - Piazza Leonardo da Vinci",
+"lat": 45.4767691,
+"lon": 9.2253873
+},
+{
+"nome": "Leonardo Hotel",
+"lat": 45.4824609,
+"lon": 9.1757479
+},
+{
+"nome": "Hotel Leonardo da Vinci",
+"lat": 45.4772201,
+"lon": 9.2255237
+},
+{
+"nome": "Quartiere San Leonardo",
+"lat": 45.5047218,
+"lon": 9.0998112
+},
+{
+"nome": "Cavallo di Leonardo da Vinci",
+"lat": 45.4808682,
+"lon": 9.1296455
+},
+{
+"nome": "Scuola Leonardo da Vinci Milano",
+"lat": 45.4524911,
+"lon": 9.196552
+},
+{
+"nome": "Leonardo3 Museum - Il Mondo di Leonardo",
+"lat": 45.4665338,
+"lon": 9.1897113
+},
+{
+"nome": "Biglietteria Museo Leonardo da Vinci",
+"lat": 45.4628889,
+"lon": 9.1707523
+},
+{
+"nome": "Casa dello Studente \"Leonardo da Vinci\"",
+"lat": 45.4765578,
+"lon": 9.2241609
+},
+{
+"nome": "Leonardo Bistrot",
+"lat": 45.4657529,
+"lon": 9.1691864
+},
+{
+"nome": "Antica Locanda Leonardo",
+"lat": 45.4657856,
+"lon": 9.169102
+},
+{
+"nome": "Campus Leonardo",
+"lat": 45.4786011,
+"lon": 9.2296734
+},
+{
+"nome": "S. Leonardo",
+"lat": 45.501235,
+"lon": 9.1013452
+}
+],
+"O|Factory NoLo|Milano": [],
+"O|Cfa|Milano": [],
+"O|Tube Culture Hall|Milano": [],
+"O|Plan X Art Gallery|Milano": [],
+"O|Chezplinio|Milano": [],
+"O|51n4e|Milano": [],
+"O|Oxilia Gallery|Milano": [],
+"O|Subplace|Milano": [],
+"O|Tecno Milano Showroom|Milano": [],
+"O|Mimmo Scognamiglio Arte Contemporanea|Milano": [],
+"O|Camilla Prini Gallery|Milano": [],
+"O|Glenda Cinquegrana Art Consulting|Milano": [],
+"O|Galleria Francesca Minini|Milano": [],
+"O|Prometeo Gallery|Milano": [
+{
+"nome": "Prometeo Gallery",
+"lat": 45.4836362,
+"lon": 9.2438813
+}
+],
+"O|Martina Simeti|Milano": [],
+"O|Galleria Thaddaeus Ropac Milan|Milano": [
+{
+"nome": "Thaddaeus Ropac",
+"lat": 45.4674895,
+"lon": 9.1926427
 }
 ]
 }
