@@ -3723,11 +3723,24 @@
    "genere": "Teatro"
   },
   {
+   "metodo": "modello",
+   "citta": "rm",
+   "max": 120,
+   "genere": "Teatro",
+   "tipo": "Opera",
    "nome": "Teatro dell'Opera di Roma",
-   "comune": "Roma",
-   "metodo": "elenco",
    "url": "https://www.operaroma.it/",
-   "genere": "Classica"
+   "comune": "Roma",
+   "luogo": "",
+   "luogo_da_evento": true,
+   "sedi": {
+    "costanzi": "Teatro dell'Opera di Roma, Roma",
+    "nazionale": "Teatro Nazionale, Roma"
+   },
+   "escludi": "(?i)lezioni? d.opera|visita|laborator",
+   "modello": "(?m)^(?P<data>\\d\\d?\\n(?:gennaio|febbraio|marzo|aprile|maggio|giugno|settembre|ottobre|novembre|dicembre))\\n(?P<cat>[^\\n]+)\\n(?P<tit>[^\\n]+)\\n(?:[^\\n]+\\n)?(?P<sede>Teatro (?:Costanzi|Nazionale))\\nOre (?P<ora>\\d\\d:\\d\\d)",
+   "note": "26/12/2026: il lettore «elenco» prendeva le date di «Ti può interessare anche» (Raymonda di ottobre diventava febbraio); ora si legge il calendario della pagina principale",
+   "avanti": true
   },
   {
    "nome": "Accademia di Santa Cecilia",

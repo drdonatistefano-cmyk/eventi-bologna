@@ -130,6 +130,9 @@ assert dd("12 martedì gennaio") == ["27-01-12"] and dd("03-01-2027") == ["27-01
 v = {"url": "https://t.it/s/", "luogo": "T", "comune": "C", "in_ordine": True, "modello": r"(?m)^(?P<tit>\w+)\n(?P<data>\d+ \w+)$"}
 r = C.modello(v, "<p>Vecchio</p><p>14 maggio</p><p>Oscar</p><p>28 dicembre</p><p>Fedra</p><p>23 febbraio</p><p>Finale</p><p>16 maggio</p>", O)
 assert [x["titolo"] for x in r] == ["Oscar", "Fedra", "Finale"], r
+v = {"url": "https://t.it/s/", "luogo": "T", "comune": "C", "avanti": True, "modello": r"(?m)^(?P<tit>\w+)\n(?P<data>\d+ \w+)$"}
+assert [x["data"] for x in C.modello(v, "<p>Fedra</p><p>30 giugno</p><p>Rondine</p><p>18 settembre</p>", O)] == ["2027-06-30", "2027-09-18"]
+assert C.genere_certo("Opere") == ("Teatro", "Opera")
 # biglietterie SecuTix: il cinema resta fuori (avviso, giorni di fila, versione originale), il comune si ricava dalla sala
 q = lambda t, d, s, x="": f'<section id="prod_1" class="p product_season_Z"><a class="title ">{t}</a><p class="sem date">{d}</p><p><span class="site">{s}</span></p>{x}</section>'  # noqa: E731
 G1 = '<span class="unique"><span class="day">domenica 7 marzo 2027</span> <span class="time"> 17:30 </span></span>'

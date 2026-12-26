@@ -92,7 +92,7 @@ def genere_certo(cat):
     c = (cat or "").lower()
     for r, g in ((r"danza|ballett", ("Teatro", "Danza")), (r"musical", ("Teatro", "Musical")), (r"cabaret|comic", ("Teatro", "Comicità")),
                  (r"prosa|variet|commedia|tragedia|teatro|bambini", ("Teatro", "Prosa")), (r"\bjazz", ("Jazz", "Concerto jazz")), (r"classica|sinfon", ("Classica", "Concerto di musica classica")),
-                 (r"concert|music|aper\w*tiv", ("Pop e altra musica", "Concerto")), (r"opera\b|melodramma|liric|operett", ("Teatro", "Opera"))):
+                 (r"concert|music|aper\w*tiv", ("Pop e altra musica", "Concerto")), (r"oper[ae]\b|melodramma|liric|operett", ("Teatro", "Opera"))):
         if re.search(r, c): return g
     return None
 
@@ -361,6 +361,12 @@ def modello(c, h, oggi=None):
             s["chi"], s["genere_certo"] = nomi(g.get("chi", "")), genere_certo(g.get("cat", ""))
             if g.get("sede"): s["sede"] = next((v for r, v in (c.get("sedi") or {}).items() if re.search(r, g["sede"], re.I)), re.sub(r"\s+[-–]\s+", ", ", g["sede"]))
             out.append(s)
+    if c.get("avanti"):   # calendario che va sempre avanti: dopo il 30 giugno 2027, «18 settembre» è del 2027
+        prima = ""
+        for s in out:
+            if prima and s["data"] < prima and (datetime.date.fromisoformat(prima) - datetime.date.fromisoformat(s["data"])).days > 180:
+                s["data"] = s["fino"] = (datetime.date.fromisoformat(s["data"]) + datetime.timedelta(days=365)).isoformat()
+            prima = max(prima, s["data"])
     if c.get("in_ordine"):   # elenco in ordine di data senza anno, che comincia dalla stagione passata: «14 maggio» in cima è già stato
         limite, buone = "9999", []
         for s in reversed(out):
