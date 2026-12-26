@@ -21336,7 +21336,9 @@
 "Teatro E. Balzan, Badia Polesine": "2026-12-26",
 "P|Teatro E. Balzan, Badia Polesine": "2026-12-26",
 "Auditorium Comunale di Assemini, Assemini": "2026-12-26",
-"HI.CLUB, Napoli": "2026-12-26"
+"HI.CLUB, Napoli": "2026-12-26",
+"Cineteatro Olbia, Olbia": "2026-12-26",
+"Teatro Civico Oriana Fallaci, Ozieri": "2026-12-26"
 },
 "Vicolo Alemagna, Bologna": [
 {
@@ -164320,5 +164322,28 @@
 }
 ],
 "O|Alfonso Artiaco|Napoli": [],
-"O|Edicola480|Napoli": []
+"O|Edicola480|Napoli": [],
+"Cineteatro Olbia, Olbia": [],
+"P|Cineteatro Olbia, Olbia": [
+{
+"lat": 40.9232659,
+"lon": 9.5027442,
+"tipo": "town",
+"nome": "Terranoa/Olbia",
+"classe": "place",
+"comune": "",
+"fonte": "photon"
+},
+{
+"lat": 40.899377,
+"lon": 9.5177467,
+"tipo": "aerodrome",
+"nome": "Aeroporto di Olbia-Costa Smeralda",
+"classe": "aeroway",
+"comune": "Terranoa/Olbia",
+"fonte": "photon"
+}
+],
+"W|Cineteatro Olbia|Olbia": [],
+"Teatro Civico Oriana Fallaci, Ozieri": []
 }
