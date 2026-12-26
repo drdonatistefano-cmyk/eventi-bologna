@@ -698,7 +698,7 @@ def genere_evento(c, e, TIPO_G, genere_mb):
     d200 = low + " " + (e.get("descrizione") or "")[:200].lower()
     dlow = low + " " + (e.get("descrizione") or "")[:300].lower()
     if non_spettacolo(e["titolo"], e.get("descrizione") or ""): return "non è uno spettacolo"
-    if re.search(r"stand[- ]?up|comedy|comic|cabaret", low): return "Teatro", "Comicità"
+    if re.search(r"stand[- ]?up|comedy|(?<!cos)(?<!os)comic|cabaret", low): return "Teatro", "Comicità"
     if re.search(r"\bdj\b|dj set|party|clubbing|\bnight\b|serata", low) and c.get("genere") != "Teatro": return "Serate e club", "Serata"
     if re.search(r"danza|balletto|dance company", low) and c.get("genere") == "Teatro": return "Teatro", "Danza"
     if re.search(r"\bopera\b|lirica", low) and c.get("genere") in ("Teatro", "Classica"): return "Teatro", "Opera"
@@ -760,12 +760,16 @@ def comune_vero(e, x, capoluogo):
     return True
 
 
+# nomi che hanno tanti teatri d'Italia: da soli non dicono il comune (il Teatro Astra è a Schio e anche a Vicenza)
+LUOGO_DIFFUSI = set("astra italia verdi giuseppe rossini gioachino concordia politeama eliseo ariston apollo goldoni carlo garibaldi puccini giacomo manzoni alfieri dante excelsior don bosco fenice moderno odeon corso splendor metropolitan massimo umberto margherita regina europa impero centrale parco popolo accademia arena stabile storico san santa".split())
+
+
 def comune_dal_luogo(nome, comune, capoluogo, in_guida):
     """Il comune di una scheda nuova arrivata «nel capoluogo»: se in guida lo stesso teatro, col suo nome proprio, sta solo in un
     altro comune della provincia, vale quello (Teatro Vaccaj → Tolentino, non Macerata)."""
     if comune != capoluogo or not re.match(r"(?i)(cinema |cine)?teatro\b", nome or ""): return comune
     if any(k == capoluogo and stesso_teatro(nome, l, capoluogo) for (l, k) in in_guida): return comune
-    altri = {k for (l, k) in in_guida if k and k != capoluogo and nucleo_luogo(nome, k) - LUOGO_COMUNI and stesso_teatro(nome, l, k)}
+    altri = {k for (l, k) in in_guida if k and k != capoluogo and nucleo_luogo(nome, k) - LUOGO_COMUNI - LUOGO_DIFFUSI and stesso_teatro(nome, l, k)}
     return altri.pop() if len(altri) == 1 else comune
 
 

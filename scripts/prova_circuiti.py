@@ -69,5 +69,10 @@ assert RA.comune_vero(e, {"luogo": "Teatro Feronia", "citta": "San Severino Marc
 assert not RA.comune_vero({"luogo": "Teatro Lauro Rossi", "citta": "Macerata"}, {"luogo": "Teatro Vaccaj", "citta": "Tolentino"}, "Macerata")
 Q = {("Teatro Vaccaj", "Tolentino"), ("Teatro Comunale", "Carpi"), ("Teatro Verdi", "Pollenza"), ("Teatro Verdi", "Macerata")}
 assert RA.comune_dal_luogo("Teatro Vaccaj", "Macerata", "Macerata", Q) == "Tolentino" and RA.comune_dal_luogo("Teatro Comunale", "Modena", "Modena", Q) == "Modena"
+assert RA.comune_dal_luogo("Teatro Astra", "Vicenza", "Vicenza", {("Teatro Astra", "Schio")}) == "Vicenza"
 assert RA.comune_dal_luogo("Teatro Verdi", "Macerata", "Macerata", Q) == "Macerata"
+for a, b in (("VE NE DICO QUATTRO", "Ve ne Dico Quattro"), ("IL RITRATTO DI DORIAN GRAY", "Il Ritratto di Dorian Gray"), ("RICCARDO III", "Riccardo III"), ("L’ATTRICE", "L’Attrice"),
+             ("Onora i padri– Una nuova Satira", "Onora i padri – Una nuova Satira"), ("Napoleon- Il fantasma", "Napoleon. Il fantasma"), ("MOLIÈRE. L’arte della beffa", "Molière. L’arte della beffa"), ("DITEGLI SEMPRE DI SÌ", "Ditegli Sempre di Sì"),
+             ("Al Cavallino Bianco", "Al Cavallino Bianco"), ("Win for life", "Win for life"), ("ARIANNA E TESEO. UNA STORIA", "Arianna e Teseo. Una Storia"), ("Caravaggio – di chiaro", "Caravaggio. Di chiaro")):
+    assert C.titolo(a) == b, (a, C.titolo(a))
 print("prova_circuiti: riuscita")

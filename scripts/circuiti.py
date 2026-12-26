@@ -45,8 +45,36 @@ def nome_luogo(t):
     return re.sub(r"(?<=\s)(Di|Del|Dei|Degli|Delle|Della|Dell|Dello|De|Da|Al|Alla|E|La|Le|Il|In)(?=[\s’'])", lambda m: m.group(0).lower(), t)
 
 
-def serata(titolo, d, ora, fonte, teatro, comune, categorie="", artisti="", biglietti="", **altro):
-    return {"titolo": titolo, "data": d.isoformat(), "fino": d.isoformat(), "ora": ora, "fonte": fonte, "biglietti": biglietti,
+PICCOLE = set("il lo la i gli le l un uno una di del dello della dei degli delle d da dal dallo dalla dai dagli dalle a al allo alla ai agli alle in nel nello nella nei negli nelle con su sul sullo sulla sui sugli sulle per tra fra e ed o ma se che chi non ne ci vi si mi ti c ho ha è né nè come the of and an on to for".split())
+
+
+ROMANI = re.compile(r"(?=.)X{0,3}(?:IX|IV|V?I{0,3})")
+
+
+def titolo(t):
+    """26/12/2026: «VE NE DICO QUATTRO» → «Ve ne Dico Quattro», «IL RITRATTO DI DORIAN GRAY» → «Il Ritratto di Dorian Gray»;
+    «MOLIÈRE. L’arte della beffa» → «Molière. L’arte della beffa»; il trattino attaccato («imperatore– Il») si stacca."""
+    t = re.sub(r"\s+", " ", t or "").strip()
+    t = re.sub(r"(?<=[a-zà-ùA-Z])\s*[–-]\s+(?=[A-Z])", " – ", t)
+    if " – " in t and len(t.split(" – ")[0]) < 12: t = re.sub(r" – (.)", lambda m: ". " + m.group(1).upper(), t, count=1)   # «Napoleon. Il fantasma dell’imperatore»
+    def parola(w, inizio):
+        if len(w) > 1 and w != "VI" and ROMANI.fullmatch(w): return w   # Riccardo III
+        if w.lower() in PICCOLE and not inizio: return w.lower()
+        return w[:1].upper() + w[1:].lower()
+    if t.isupper():
+        out, inizio = [], True
+        for x in re.findall(r"[^\W\d_]+|[\W\d_]+", t):
+            if x[0].isalpha(): out.append(parola(x, inizio)); inizio = False
+            else:
+                out.append(x)
+                if re.search(r"[.!?:/]\s|[–(«“\"]", x): inizio = True
+        return "".join(out)
+    # titolo misto: solo le parole lunghe gridate (non le sigle)
+    return re.sub(r"\b[A-ZÀ-Ý]{4,}\b", lambda m: m.group(0) if m.group(0) in ("FORM", "RAI") or ROMANI.fullmatch(m.group(0)) else m.group(0).capitalize(), t)
+
+
+def serata(tit, d, ora, fonte, teatro, comune, categorie="", artisti="", biglietti="", **altro):
+    return {"titolo": titolo(tit), "data": d.isoformat(), "fino": d.isoformat(), "ora": ora, "fonte": fonte, "biglietti": biglietti,
             "descrizione": "", "categorie": f"{categorie} {artisti}".strip(), "chi": artisti, "sede": f"{teatro}, {comune}", **altro}
 
 
