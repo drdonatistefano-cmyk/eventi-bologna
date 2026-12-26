@@ -361,6 +361,7 @@ def modello(c, h, oggi=None):
         if g.get("com") and g.get("sede"): g["sede"] = f"{g['sede']}, {g['com']}"   # «Frascati - Teatro Capocroce»: prima il comune, poi il luogo
         for d, ora in sue:
             k = (tit.lower(), d, ora)
+            if re.sub(r"\W", "", tit.lower()) == re.sub(r"\W", "", (c.get("luogo") or "-").lower()): continue   # «ArTeatro» all'Arteatro: il nome del teatro al posto del titolo
             if not tit or re.search(r"(?i)\bnewsletter\b|^(?:privacy|cookie)", tit) or re.fullmatch(r"(?i)il|lo|la|le|i|gli|un|una|l['’]", tit) or k in visti or per_le_scuole(d, ora): continue
             visti.add(k)
             s = serata(tit, d, ora, urllib_join(c["url"], g.get("link", "")), c.get("luogo") or "", c.get("comune") or "", g.get("cat", ""), "")

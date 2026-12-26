@@ -20,4 +20,16 @@ assert LS.sede_ld({"name": "Cineteatro Erios", "address": [{"streetAddress": "Vi
 O = datetime.date(2026, 12, 26); n = lambda s: (len(CI.date_it(s, O)), str(CI.date_it(s, O)[-1]))
 assert n("3-5 febbraio") == (3, "2027-02-05") and n("12 gennaio– 7 febbraio") == (27, "2027-02-07") and n("9- 21 febbraio") == (13, "2027-02-21"), "due giorni col trattino: un periodo"
 assert n("19-20-21 Febbraio 2027") == (3, "2027-02-21") and n("21-22 gennaio") == (2, "2027-01-22")
+r = CI.modello({"modello": r"(?m)^(?P<data>\d\d \w+ 20\d\d)\n(?P<tit>[^\n]+)", "luogo": "Arteatro", "comune": "Solofra", "genere": "Teatro", "nome": "x", "url": "x"}, "<p>17 aprile 2027</p><p>ArTeatro</p><p>18 aprile 2027</p><p>Sogno</p>", O)
+assert [x["titolo"] for x in r] == ["Sogno"], f"il nome del teatro non è un titolo: {r}"
+import json, tempfile, unittest.mock as M
+class G(datetime.date):
+    @classmethod
+    def today(cls): return cls(2026, 12, 26)
+with tempfile.TemporaryDirectory() as d:
+    os.makedirs(os.path.join(d, "dati")); os.makedirs(os.path.join(d, "scripts"))
+    json.dump({"rm": [{"nome": "Teatro Sette", "metodo": "modello", "url": "x"}, {"nome": "Vuoto", "metodo": "elenco", "url": "y"}]}, open(os.path.join(d, "dati", "locali_sito.json"), "w"))
+    json.dump({"rm": ["Teatro Sette", "Vuoto"]}, open(os.path.join(d, "dati", "fonti_in_pausa.json"), "w"))
+    with M.patch.object(LS, "__file__", os.path.join(d, "scripts", "locali_sito.py")), M.patch.object(LS.datetime, "date", G), M.patch.dict(os.environ, {"TUTTE_LE_FONTI": ""}):
+        assert [c["nome"] for c in LS.config("rm")] == ["Teatro Sette"], "una fonte a modello non resta in pausa"
 print("prova_data_del_sito: riuscita")

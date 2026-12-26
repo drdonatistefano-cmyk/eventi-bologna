@@ -1420,7 +1420,8 @@ def config(citta, tutte=False):
     if datetime.date.today().day <= 7: return conf
     try: pausa = set(json.load(open(os.path.join(r, "dati", "fonti_in_pausa.json"))).get(citta, []))
     except Exception: pausa = set()
-    return [c for c in conf if c["nome"] not in pausa]
+    # 26/12/2026: il Teatro Sette, passato da «elenco» a «modello» con lo stesso nome, restava in pausa coi vecchi zeri e non si leggeva
+    return [c for c in conf if c["nome"] not in pausa or c.get("metodo") in ("circuito", "atcl", "ertfvg", "modello")]
 
 
 if __name__ == "__main__":
