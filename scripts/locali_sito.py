@@ -1229,7 +1229,7 @@ def leggi(c):
                     "descrizione": frase, "categorie": e.get("categorie", ""), "artisti": e.get("artisti") or nomi_xceed((e.get("meta") or "") + " " + d)[1],
                     "stile": nomi_xceed((e.get("meta") or "") + " " + d)[0], "genere": e.get("genere", ""), "tipo_genere": e.get("tipo_genere", ""),
                     # 22/12/2026: il tipo scritto dalla fonte (regole_auto.tipo_fonte) e l'ingresso, per le agende pubbliche
-                    **({"chi": e.get("chi") or ""} if c["metodo"] in ("circuito", "modello") else {}), **({"tipo_fonte": e["tipo_fonte"]} if e.get("tipo_fonte") else {}), **({"ingresso": e["ingresso"]} if e.get("ingresso") else {})})
+                    **({"chi": e.get("chi") or "", "genere_certo": e.get("genere_certo")} if c["metodo"] in ("circuito", "modello") else {}), **({"tipo_fonte": e["tipo_fonte"]} if e.get("tipo_fonte") else {}), **({"ingresso": e["ingresso"]} if e.get("ingresso") else {})})
     out.sort(key=lambda e: (e["titolo"].lower(), e["comune"] or "", e["data"]))
     unite = []
     for e in out:

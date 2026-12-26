@@ -60,6 +60,7 @@ def titolo(t):
     """26/12/2026: «VE NE DICO QUATTRO» → «Ve ne Dico Quattro», «IL RITRATTO DI DORIAN GRAY» → «Il Ritratto di Dorian Gray»;
     «MOLIÈRE. L’arte della beffa» → «Molière. L’arte della beffa»; il trattino attaccato («imperatore– Il») si stacca."""
     t = re.sub(r"\s+", " ", re.sub(r"_(?=[A-Z])", ". ", t or "")).strip()
+    t = re.sub(r"\b(Finch|Perch|Poich|Affinch|Cosicch)è\b", lambda m: m.group(1) + ("É" if m.group(1).isupper() else "é"), t, flags=re.I)
     t = re.sub(r"(?<=[a-zà-ùA-Z])\s*[–-]\s+(?=[A-Z])", " – ", t)
     if " – " in t and len(t.split(" – ")[0]) < 12: t = re.sub(r" – (.)", lambda m: ". " + m.group(1).upper(), t, count=1)   # «Napoleon. Il fantasma dell’imperatore»
     def parola(w, inizio):
@@ -69,7 +70,9 @@ def titolo(t):
     def gridato(t):
         out, inizio = [], True
         for x in re.findall(r"[^\W\d_]+|[\W\d_]+", t):
-            if x[0].isalpha(): out.append(parola(x, inizio)); inizio = False
+            if x[0].isalpha():
+                inglese = out and out[-1] in ("'", "’") and x in ("M", "S", "T", "RE", "LL", "VE")   # I'm, don't
+                out.append(x.lower() if inglese else parola(x, inizio)); inizio = False
             else:
                 out.append(x)
                 if re.search(r"[.!?:/]\s|[–(«“\"]", x): inizio = True
@@ -80,6 +83,17 @@ def titolo(t):
         x = m.group(0); w = re.findall(r"[^\W\d_]+", x)
         return x if len(w) == 1 and (len(x) < 4 or x in ("FORM",)) or all(ROMANI.fullmatch(y) for y in w) else gridato(x)
     return re.sub(r"\b[A-ZÀ-Ý]+(?:[ ’'&]+[A-ZÀ-Ý]+)*\b(?![’'][a-z])", tratto, t)
+
+
+def genere_certo(cat):
+    """Genere e tipo quando la fonte li scrive («Prosa», «Danza», «opera», «concerto classica»): valgono più dell'indovinare dal
+    titolo (26/12/2026: Mentelocale dava «Ridi, piangi, ti ecciti» per rock e «Anna dei miracoli» per pop)."""
+    c = (cat or "").lower()
+    for r, g in ((r"danza|ballett", ("Teatro", "Danza")), (r"musical", ("Teatro", "Musical")), (r"\bjazz", ("Jazz", "Concerto jazz")), (r"classica|sinfon", ("Classica", "Concerto di musica classica")),
+                 (r"concert|music|aper\w*tiv", ("Pop e altra musica", "Concerto")), (r"opera\b|melodramma|liric|operett", ("Teatro", "Opera")), (r"cabaret|comic", ("Teatro", "Comicità")),
+                 (r"prosa|variet|commedia|tragedia|teatro|bambini", ("Teatro", "Prosa"))):
+        if re.search(r, c): return g
+    return None
 
 
 def serata(tit, d, ora, fonte, teatro, comune, categorie="", artisti="", biglietti="", **altro):
@@ -321,7 +335,8 @@ def modello(c, h, oggi=None):
             k = (tit.lower(), d, ora)
             if not tit or k in visti or per_le_scuole(d, ora): continue
             visti.add(k)
-            s = serata(tit, d, ora, urllib_join(c["url"], g.get("link", "")), c.get("luogo") or "", c.get("comune") or "", g.get("cat", ""), g.get("chi", "").strip(" ."))
+            s = serata(tit, d, ora, urllib_join(c["url"], g.get("link", "")), c.get("luogo") or "", c.get("comune") or "", g.get("cat", ""), "")
+            s["chi"], s["genere_certo"] = g.get("chi", "").strip(" ."), genere_certo(g.get("cat", ""))
             if g.get("sede"): s["sede"] = next((v for r, v in (c.get("sedi") or {}).items() if re.search(r, g["sede"], re.I)), re.sub(r"\s+[-–]\s+", ", ", g["sede"]))
             out.append(s)
     return out
@@ -346,7 +361,9 @@ def letti(pagine):
         mese, giorni = v[0][:8], v[0][8:].split("+")
         for g in giorni:
             d = datetime.date.fromisoformat(mese + g)
-            out.append(serata(v[2], d, v[1], tea[2], tea[0], tea[1], v[4] if len(v) > 4 else "", v[3] if len(v) > 3 else ""))
+            s = serata(v[2], d, v[1], tea[2], tea[0], tea[1], v[4] if len(v) > 4 else "")
+            s["chi"], s["genere_certo"] = v[3] if len(v) > 3 else "", genere_certo(v[4]) if len(v) > 4 else None
+            out.append(s)
     return out
 
 

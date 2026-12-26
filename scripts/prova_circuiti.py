@@ -97,6 +97,12 @@ assert dd("Ven 29/01 2027") == ["27-01-29"] and dd("31 gennaio e 1 febbraio 2025
 for t, a in (("ALESSANDRO HABER in LA COSCIENZA DI ZENO", "Alessandro Haber in La Coscienza di Zeno"), ("ABP in Concerto", "ABP in Concerto"), ("ENRICO IV_Una commedia", "Enrico IV. Una commedia"), ("MM Contemporary Dance", "MM Contemporary Dance")):
     assert C.titolo(t) == a, C.titolo(t)
 
+assert C.titolo("FINCHÈ GIUDICE NON CI SEPARI") == "Finché Giudice non ci Separi" and C.titolo("I'M NOT A HERO") == "I'm Not a Hero"
+assert [C.genere_certo(x) and C.genere_certo(x)[1] for x in ("Prosa", "danza", "Teatro Ragazzi", "opera", "concerto classica", "jazz", "eventi", "")] == ["Prosa", "Danza", "Prosa", "Opera", "Concerto di musica classica", "Concerto jazz", None, None]
+# la guida ha l'artista, il circuito il titolo e gli interpreti: stessa serata
+tk = lambda s: {w for w in s.lower().replace(",", " ").split() if len(w) > 2}  # noqa: E731
+assert RA.stessa_serata("Nuzzo e Di Biase", "Corrado Nuzzo, Maria Di Biase", tk) and RA.stessa_serata("Ettore Bassi - Il sindaco pescatore", "Ettore Bassi", tk) and not RA.stessa_serata("Il badante", "Paolo Ruffini", tk) and not RA.stessa_serata("Aida", "", tk)
+
 # lettore «a modello»: una riga dell'elenco basta per un teatro
 v = {"url": "https://t.it/s/", "luogo": "Teatro Civico", "comune": "Vercelli", "modello": r"(?m)^(?P<data>\d{1,2} \w+ 20\d\d)(?: ore (?P<ora>[\d.]+))? - (?P<tit>.+)$"}
 r = C.modello(v, "<style>x</style><p>21 gennaio 2027 - Ditegli sempre di sì</p><p>16 maggio 2027 ore 17.30 - Di Whisky e di vino</p>", O)

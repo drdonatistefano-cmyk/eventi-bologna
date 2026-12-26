@@ -12165,14 +12165,14 @@
    "comune": "Novara",
    "luogo": "Teatro Coccia",
    "su": "html",
-   "escludi": "incontriamoci",
+   "escludi": "incontriamoci|parlapi",
    "comune_obbligatorio": true,
    "sedi": {
     "piccolo": "Piccolo Coccia, Novara",
     "gaudenzio": "Basilica di San Gaudenzio, Novara",
     "coccia": "Teatro Coccia, Novara"
    },
-   "modello": "(?s)<div class=\"evento-desc\">\\s*<h3><a href=\"(?P<link>[^\"]+)\">(?P<tit>.*?)</a></h3>\\s*<div class=\"date-evento\">(?P<data>(?:(?!<br|</div>).)*)<br ?/?>(?P<sede>[^<]+)</div>",
+   "modello": "(?s)cl-(?P<cat>[a-z]+)[^\">]*\">\\s*<div class=\"grid-inner\">(?:(?!grid-inner).)*?<h3><a href=\"(?P<link>stagione-2[6-9]-[^\"]+)\">(?P<tit>(?:(?!</h3>).)*?)</a></h3>\\s*<div class=\"date-evento\">(?P<data>(?:(?!<br|</div>).)*)<br ?/?>(?P<sede>[^<]+)</div>",
    "note": "26/12/2026: pagina di stagione letta «a modello» (circuiti.modello)",
    "luogo_da_evento": true
   }
@@ -17281,7 +17281,7 @@
    "comune": "Aosta",
    "luogo": "Teatro Splendor",
    "su": "html",
-   "modello": "(?s)href=\"(?P<link>/spettacoli/(?!cinema|letteratura|didattica)[^\"/]+/[^\"]+)\" title=\"(?P<tit>[^\"]+)\"> <p class=.uk-text-medium uk-margin-small-top.{0,700}?(?P<data>\\d\\d</p>\\s*<p[^>]*>[A-Z]+ 20\\d\\d)</p>\\s*<p[^>]*>(?P<sede>[^<]+)</p>\\s*<p[^>]*>(?P<ora>[^<]+)</p>",
+   "modello": "(?s)href=\"(?P<link>/spettacoli/(?!cinema|letteratura|didattica)(?P<cat>[^\"/]+)/[^\"]+)\" title=\"(?P<tit>[^\"]+)\"> <p class=.uk-text-medium uk-margin-small-top.{0,700}?(?P<data>\\d\\d</p>\\s*<p[^>]*>[A-Z]+ 20\\d\\d)</p>\\s*<p[^>]*>(?P<sede>[^<]+)</p>\\s*<p[^>]*>(?P<ora>[^<]+)</p>",
    "comune_obbligatorio": true,
    "sedi": {
     "splendor": "Teatro Splendor, Aosta",
