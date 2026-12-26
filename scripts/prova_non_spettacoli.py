@@ -61,6 +61,13 @@ atteso("Mentelocale: itinerario", _ml("Itinerari", "Castello di Babbo Natale"), 
 atteso("Mentelocale: concerto al museo resta", _ml("Musica", "Concerto al Museo"), "")
 atteso("indirizzo di una mostra", RA.tipo_scheda({"artista": "Yu Nishimura. Pause", "fonte": "https://centropecci.it/programma/mostre/yu-nishimura-pause/"}), "mostra")
 atteso("indirizzo di un concerto", RA.tipo_scheda({"artista": "Carl Brave", "fonte": "https://centropecci.it/programma/musica/carl-brave/"}), "")
+_n = lambda tit, da, a, g="Pop e altra musica", de="": RA.tipo_scheda({"artista": tit, "data": da, "fino": a, "genere": g, "descrizione": de, "fonte": ""})
+atteso("programma di Natale di un comune", _n("Natale a Oliena", "2026-12-08", "2027-01-06"), "altro")
+atteso("programma di Natale in sardo", _n("Naddali a l’Isthintini", "2026-12-05", "2026-12-31"), "altro")
+atteso("una sera di Capodanno resta", _n("Capodanno a Iglesias", "2026-12-31", "2026-12-31"), "")
+atteso("Canto di Natale a teatro resta", _n("Canto di Natale", "2026-12-05", "2026-12-30", "Teatro"), "")
+atteso("festival di circo a Natale resta", _n("Trac Festival: teatro e circo nel periodo natalizio", "2026-12-25", "2027-01-17"), "")
+atteso("rassegna di concerti di Natale resta", _n("Natale in Jazz", "2026-12-05", "2027-01-06", de="Dodici concerti in città"), "")
 atteso("schede controllate alla fonte", all(v.get("tipo") in ("mostra", "visita", "altro") and v.get("perche") for v in RA.SEZIONI_VERIFICATE.values()) and len(RA.SEZIONI_VERIFICATE) > 0, True)
 
 # Incontri (19/12/2026): mostre e visite fuori, incontri veri dentro

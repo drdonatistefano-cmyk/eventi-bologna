@@ -450,6 +450,24 @@ def _sezioni_verificate():
 SEZIONI_VERIFICATE = _sezioni_verificate()
 
 
+# 26/12/2026 (Stefano «Sì»): «Natale a Oliena», «Natale a Carbonia» (Sardegna Turismo) sono il calendario di un mese di un comune,
+# luminarie e villaggi compresi, non un concerto: restavano in cima agli Spettacoli per settimane. Una serata («Capodanno a
+# Iglesias») e uno spettacolo («Canto di Natale», teatro) restano.
+NATALE = re.compile(r"(?i)natal|nadal|naddal|cap d.any|\bcapodanno\b|presep|illumin|\bin luce\b|christmas wonderland")
+
+
+def programma_di_natale(e, giorni=14):
+    """Vero se la scheda è il programma natalizio di un comune o un villaggio di Natale: dura almeno «giorni» giorni, il titolo è
+    di Natale e niente parla di uno spettacolo."""
+    import datetime as _dt
+    if e.get("genere") not in ("Pop e altra musica", "Rock", "Serate e club"): return False
+    t = e.get("artista") or ""
+    if re.search(r"(?i)\bteatro\b|\bcirco\b|\bfestival\b", t): return False   # «Trac Festival… rassegna di teatro e circo nel periodo natalizio»
+    if not NATALE.search(t) or SI_SP.search(t) or SI_SP.search((e.get("descrizione") or "")[:220]): return False
+    try: return (_dt.date.fromisoformat(e.get("fino") or e["data"]) - _dt.date.fromisoformat(e["data"])).days >= giorni
+    except (KeyError, ValueError): return False   # muto: senza date leggibili la scheda resta dov'è
+
+
 def tipo_scheda(e):
     """Come tipo_non_spettacolo, ma per una scheda intera: prima le schede controllate alla fonte (dati/sezioni_verificate.json,
     per indirizzo), poi l'indirizzo della pagina («/mostre/», «/mostra-di-…»), poi le parole."""
@@ -457,6 +475,7 @@ def tipo_scheda(e):
     v = SEZIONI_VERIFICATE.get(f)
     if v: return v["tipo"]
     if re.search(r"(?i)/mostre/[^/]|/mostra-(?:di|fotografica|collettiva|personale)-", f): return "mostra"
+    if programma_di_natale(e): return "altro"
     return tipo_non_spettacolo(e.get("artista", ""), e.get("descrizione", ""))
 
 
