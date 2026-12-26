@@ -838,6 +838,8 @@ def m_ertfvg(c, pagine=None):
         # 26/12/2026: genere e interpreti li scrive il riquadro (la prosa risultava «Pop · Concerto» perché il titolo non lo dice)
         cat = testo((re.search(r'data-categoria="([^"]*)"', art) or ["", ""])[1]).lower(); par = testo((re.search(r'data-keywords="([^"]*)"', art) or ["", ""])[1])
         t1 = testo(tit.group(1)).strip(); chi = par[len(t1):].strip(" ,;–-") if par.lower().startswith(t1.lower()) else ""
+        # le parole chiave danno anche l'autore, il regista o il sottotitolo («Molière», «Questo terribile amore per la guerra»): in scena si scrive solo chi è in più d'uno
+        chi = html.unescape(chi) if re.fullmatch(r"(?:[A-ZÀ-Ý][\w'’č-]+ ?){2,4}(?:(?:, | e )(?:[A-ZÀ-Ý][\w'’č-]+ ?){2,4})+", html.unescape(chi)) else ""
         certo = (("Teatro", "Danza") if "danza" in cat else ("Jazz", "Concerto jazz") if "jazz" in cat else ("Classica", "Concerto di musica classica") if "mozart" in cat
                  else ("Teatro", "Prosa") if re.search(r"teatro|piccolipalchi|in-scena|circo|lenghis|carnia", cat) else ("Pop e altra musica", "Concerto") if "musica" in cat else None)
         # le date si leggono nel riquadro del calendario (la scheda dello spettacolo le scrive in un altro modo, teatro per teatro)
