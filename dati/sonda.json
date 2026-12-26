@@ -1,516 +1,186 @@
 [
 {
-"nome": "grandi teatri quasi vuoti in guida",
+"nome": "pagine giuste dei grandi teatri",
 "esplora": [
 {
-"s": "fi",
-"nome": "Teatro del Maggio Musicale Fiorentino",
-"comune": "Firenze",
-"sito": "https://www.maggiofiorentino.com"
+"s": "pa",
+"nome": "Teatro Biondo cal",
+"comune": "Palermo",
+"sito": "https://teatrobiondo.it/calendario/"
 },
 {
-"s": "ve",
-"nome": "Teatro La Fenice",
-"comune": "Venezia",
-"sito": "https://www.teatrolafenice.it"
+"s": "rm",
+"nome": "Teatro Vascello st",
+"comune": "Roma",
+"sito": "https://www.teatrovascello.it/stagione-teatrale-2026-2027/"
 },
 {
-"s": "ct",
-"nome": "Teatro Massimo Bellini",
-"comune": "Catania",
-"sito": "https://www.teatromassimobellini.it"
+"s": "rm",
+"nome": "Teatro Manzoni pr",
+"comune": "Roma",
+"sito": "https://teatromanzoniroma.it/programma/"
 },
 {
-"s": "ct",
-"nome": "Teatro Verga",
-"comune": "Catania",
-"sito": "https://www.teatrostabilecatania.it"
+"s": "na",
+"nome": "Teatro Sannazaro pr",
+"comune": "Napoli",
+"sito": "https://www.teatrosannazaro.it/prossimi-spettacoli-2026-2027/"
 },
 {
-"s": "ct",
-"nome": "Teatro Brancati",
-"comune": "Catania",
-"sito": "https://www.teatrobrancati.it"
+"s": "pn",
+"nome": "Teatro Verdi pr",
+"comune": "Pordenone",
+"sito": "https://teatroverdipordenone.it/programmazione-2026-2027_/"
+},
+{
+"s": "to",
+"nome": "Casa Teatro Ragazzi st",
+"comune": "Torino",
+"sito": "https://casateatroragazzi.it/stagioni/oltre-i-venti-stagione-teatrale-2026-27/"
 },
 {
 "s": "pa",
-"nome": "Teatro Biondo",
+"nome": "Teatro Libero st",
 "comune": "Palermo",
-"sito": "https://www.teatrobiondo.it"
-},
-{
-"s": "pa",
-"nome": "Teatro Libero",
-"comune": "Palermo",
-"sito": "https://www.teatroliberopalermo.com"
-},
-{
-"s": "pa",
-"nome": "Teatro Jolly",
-"comune": "Palermo",
-"sito": "https://www.teatrojolly.it"
+"sito": "https://teatroliberopalermo.com/stagioni/2026-2027/"
 },
 {
 "s": "rm",
-"nome": "Teatro Argentina",
+"nome": "Teatro Argentina st",
 "comune": "Roma",
-"sito": "https://www.teatrodiroma.net"
+"sito": "https://www.teatrodiroma.net/spettacoli/il-teatro-e-vita-la-stagione-2026-2027-del-teatro-di-roma/teatro-argentina/"
 },
 {
 "s": "rm",
-"nome": "Teatro Quirino",
+"nome": "Teatro India st",
 "comune": "Roma",
-"sito": "https://www.teatroquirino.it"
-},
-{
-"s": "rm",
-"nome": "Teatro Vascello",
-"comune": "Roma",
-"sito": "https://www.teatrovascello.it"
-},
-{
-"s": "rm",
-"nome": "Il Parioli",
-"comune": "Roma",
-"sito": "https://www.ilparioli.it"
-},
-{
-"s": "rm",
-"nome": "Teatro Manzoni",
-"comune": "Roma",
-"sito": "https://www.teatromanzoniroma.it"
-},
-{
-"s": "rm",
-"nome": "Teatro de' Servi",
-"comune": "Roma",
-"sito": "https://www.teatroservi.it"
-},
-{
-"s": "rm",
-"nome": "Teatro Belli",
-"comune": "Roma",
-"sito": "https://www.teatrobelli.it"
-},
-{
-"s": "rm",
-"nome": "Teatro Marconi",
-"comune": "Roma",
-"sito": "https://www.teatromarconi.it"
-},
-{
-"s": "rm",
-"nome": "Teatro Lo Spazio",
-"comune": "Roma",
-"sito": "https://www.teatrolospazio.it"
-},
-{
-"s": "rm",
-"nome": "Teatro Tor Bella Monaca",
-"comune": "Roma",
-"sito": "https://www.teatriincomune.roma.it"
-},
-{
-"s": "rm",
-"nome": "Teatro Cometa Off",
-"comune": "Roma",
-"sito": "https://www.cometaoff.it"
-},
-{
-"s": "rm",
-"nome": "Spazio Diamante",
-"comune": "Roma",
-"sito": "https://www.spaziodiamante.it"
-},
-{
-"s": "rm",
-"nome": "Teatro Trastevere",
-"comune": "Roma",
-"sito": "https://www.teatrotrastevere.it"
-},
-{
-"s": "rm",
-"nome": "Altrove Teatro Studio",
-"comune": "Roma",
-"sito": "https://www.altroveteatrostudio.it"
-},
-{
-"s": "to",
-"nome": "Teatro Carignano",
-"comune": "Torino",
-"sito": "https://www.teatrostabiletorino.it"
-},
-{
-"s": "to",
-"nome": "Casa Teatro Ragazzi",
-"comune": "Torino",
-"sito": "https://casateatroragazzi.it"
-},
-{
-"s": "to",
-"nome": "Teatro Vittoria",
-"comune": "Torino",
-"sito": "https://www.unionemusicale.it"
-},
-{
-"s": "to",
-"nome": "Auditorium Rai Arturo Toscanini",
-"comune": "Torino",
-"sito": "https://www.orchestrasinfonica.rai.it"
-},
-{
-"s": "to",
-"nome": "Teatro Murat",
-"comune": "Torino",
-"sito": "https://www.teatromurat.it"
-},
-{
-"s": "mi",
-"nome": "Piccolo Teatro",
-"comune": "Milano",
-"sito": "https://www.piccoloteatro.org"
-},
-{
-"s": "mi",
-"nome": "Teatro Menotti",
-"comune": "Milano",
-"sito": "https://www.teatromenotti.org"
-},
-{
-"s": "mi",
-"nome": "Teatro Litta",
-"comune": "Milano",
-"sito": "https://www.mtmteatro.it"
-},
-{
-"s": "mi",
-"nome": "Teatro Fontana",
-"comune": "Milano",
-"sito": "https://www.teatrofontana.it"
-},
-{
-"s": "mi",
-"nome": "Teatro Delfino",
-"comune": "Milano",
-"sito": "https://www.teatrodelfino.it"
-},
-{
-"s": "mi",
-"nome": "Fabbrique",
-"comune": "Milano",
-"sito": "https://www.fabbrique.it"
-},
-{
-"s": "na",
-"nome": "Teatro Sannazaro",
-"comune": "Napoli",
-"sito": "https://www.teatrosannazaro.it"
-},
-{
-"s": "na",
-"nome": "Teatro Bracco",
-"comune": "Napoli",
-"sito": "https://www.teatrobracco.it"
-},
-{
-"s": "na",
-"nome": "Sala Ferrari",
-"comune": "Napoli",
-"sito": "https://www.teatrosalaferrari.com"
-},
-{
-"s": "na",
-"nome": "TAM Tunnel",
-"comune": "Napoli",
-"sito": "https://www.tunnelcabaret.it"
-},
-{
-"s": "na",
-"nome": "Teatro delle Palme",
-"comune": "Napoli",
-"sito": "https://www.teatrodellepalme.net"
-},
-{
-"s": "fi",
-"nome": "Teatro Cantiere Florida",
-"comune": "Firenze",
-"sito": "https://www.teatroflorida.it"
-},
-{
-"s": "fi",
-"nome": "Teatro di Rifredi",
-"comune": "Firenze",
-"sito": "https://www.toscanateatro.it"
-},
-{
-"s": "fi",
-"nome": "Teatro di Rifredi",
-"comune": "Firenze",
-"sito": "https://www.teatrodirifredi.it"
-},
-{
-"s": "fi",
-"nome": "Teatro Cartiere Carrara",
-"comune": "Firenze",
-"sito": "https://www.teatrocartierecarrara.it"
-},
-{
-"s": "ba",
-"nome": "Teatro Purgatorio",
-"comune": "Bari",
-"sito": "https://www.teatropurgatorio.it"
-},
-{
-"s": "ge",
-"nome": "Teatro dell'Archivolto",
-"comune": "Genova",
-"sito": "https://www.teatronazionalegenova.it/calendario/"
-},
-{
-"s": "ve",
-"nome": "Teatro Momo",
-"comune": "Venezia",
-"sito": "https://www.culturavenezia.it"
-},
-{
-"s": "pg",
-"nome": "Teatro del Pavone",
-"comune": "Perugia",
-"sito": "https://www.teatrodelpavone.it"
-},
-{
-"s": "pg",
-"nome": "Afterlife Club",
-"comune": "Perugia",
-"sito": "https://www.afterlifeclub.it"
-},
-{
-"s": "ca",
-"nome": "Teatro TsE",
-"comune": "Cagliari",
-"sito": "https://www.teatrodallarmadio.it"
-},
-{
-"s": "ca",
-"nome": "Teatro Adriano",
-"comune": "Cagliari",
-"sito": "https://www.teatroadriano.it"
-},
-{
-"s": "pd",
-"nome": "MPX",
-"comune": "Padova",
-"sito": "https://www.multisalampx.it"
-},
-{
-"s": "pd",
-"nome": "Auditorium Pollini",
-"comune": "Padova",
-"sito": "https://www.opvorchestra.it"
-},
-{
-"s": "pr",
-"nome": "Teatro Europa",
-"comune": "Parma",
-"sito": "https://www.europateatri.it"
-},
-{
-"s": "pr",
-"nome": "Lenz Teatro",
-"comune": "Parma",
-"sito": "https://www.lenzfondazione.it"
+"sito": "https://www.teatrodiroma.net/spettacoli/il-teatro-e-vita-la-stagione-2026-2027-del-teatro-di-roma/teatro-india/"
 },
 {
 "s": "mo",
-"nome": "Teatro delle Passioni",
-"comune": "Modena",
-"sito": "https://modena.emiliaromagnateatro.com"
+"nome": "Dadà st",
+"comune": "Castelfranco Emilia",
+"sito": "https://castelfranco.emiliaromagnateatro.com/la-stagione-2026-2027/"
+},
+{
+"s": "to",
+"nome": "Teatro Stabile cal",
+"comune": "Torino",
+"sito": "https://www.teatrostabiletorino.it/calendario/"
+},
+{
+"s": "fi",
+"nome": "Maggio cal",
+"comune": "Firenze",
+"sito": "https://www.maggiofiorentino.com/calendario"
+},
+{
+"s": "fi",
+"nome": "Maggio events",
+"comune": "Firenze",
+"sito": "https://www.maggiofiorentino.com/events"
+},
+{
+"s": "ve",
+"nome": "Fenice cal",
+"comune": "Venezia",
+"sito": "https://www.teatrolafenice.it/calendario/"
+},
+{
+"s": "fi",
+"nome": "Florida prosa",
+"comune": "Firenze",
+"sito": "https://www.teatroflorida.it/index.php/stagione-teatrale/prosa"
+},
+{
+"s": "mi",
+"nome": "Piccolo stagione",
+"comune": "Milano",
+"sito": "https://www.piccoloteatro.org/it/seasons/2026-2027"
+},
+{
+"s": "mi",
+"nome": "MTM stagione",
+"comune": "Milano",
+"sito": "https://www.mtmteatro.it/progetti/stagione-2026-2027/"
+},
+{
+"s": "to",
+"nome": "Unione Musicale c",
+"comune": "Torino",
+"sito": "https://unionemusicale.it/concerti/"
+},
+{
+"s": "vi",
+"nome": "Quartetto cal",
+"comune": "Vicenza",
+"sito": "https://quartettovicenza.org/calendario/"
+},
+{
+"s": "pd",
+"nome": "OPV cal",
+"comune": "Padova",
+"sito": "https://www.opvorchestra.it/calendario"
+},
+{
+"s": "mn",
+"nome": "OCM cal",
+"comune": "Mantova",
+"sito": "https://www.oficinaocm.com/calendario"
+},
+{
+"s": "ca",
+"nome": "TsE",
+"comune": "Cagliari",
+"sito": "https://teatrodallarmadio.it"
+},
+{
+"s": "rm",
+"nome": "Lo Spazio",
+"comune": "Roma",
+"sito": "https://teatrolospazio.it"
 },
 {
 "s": "fe",
 "nome": "Ferrara Off",
 "comune": "Ferrara",
-"sito": "https://www.ferraraoff.it"
+"sito": "https://ferraraoff.it"
 },
 {
-"s": "rn",
-"nome": "Teatro degli Atti",
-"comune": "Rimini",
-"sito": "https://www.teatrogalli.it"
+"s": "na",
+"nome": "Bracco",
+"comune": "Napoli",
+"sito": "https://teatrobracco.it"
 },
 {
-"s": "lu",
-"nome": "Teatro San Girolamo",
-"comune": "Lucca",
-"sito": "https://www.teatrodelgiglio.it"
+"s": "na",
+"nome": "Sala Ferrari",
+"comune": "Napoli",
+"sito": "https://teatrosalaferrari.com"
 },
 {
-"s": "lu",
-"nome": "Politeama",
-"comune": "Viareggio",
-"sito": "https://www.politeamaviareggio.it"
-},
-{
-"s": "pi",
-"nome": "Teatro Rossini",
-"comune": "Pontasserchio",
-"sito": "https://www.teatrorossini.it"
-},
-{
-"s": "ar",
-"nome": "Teatro Signorelli",
-"comune": "Cortona",
-"sito": "https://www.teatrosignorelli.it"
-},
-{
-"s": "bg",
-"nome": "ChorusLife Arena",
-"comune": "Bergamo",
-"sito": "https://www.choruslife.com"
-},
-{
-"s": "bs",
-"nome": "Teatro Santa Chiara Mina Mezzadri",
-"comune": "Brescia",
-"sito": "https://www.centroteatralebresciano.it"
-},
-{
-"s": "bs",
-"nome": "Teatro Colonna",
-"comune": "Brescia",
-"sito": "https://www.teatrocolonna.it"
-},
-{
-"s": "cr",
-"nome": "Teatro Monteverdi",
-"comune": "Cremona",
-"sito": "https://www.teatromonteverdi.it"
-},
-{
-"s": "sa",
-"nome": "Teatro Arbostella",
-"comune": "Salerno",
-"sito": "https://www.teatroarbostella.it"
-},
-{
-"s": "sa",
-"nome": "Teatro Genovesi",
-"comune": "Salerno",
-"sito": "https://www.teatrogenovesi.it"
-},
-{
-"s": "ce",
-"nome": "Teatro Jovinelli",
-"comune": "Caiazzo",
-"sito": "https://www.teatrojovinelli.it"
-},
-{
-"s": "pe",
-"nome": "Teatro Cordova",
-"comune": "Pescara",
-"sito": "https://www.teatrocordova.it"
-},
-{
-"s": "pe",
-"nome": "Teatro Massimo",
-"comune": "Pescara",
-"sito": "https://www.luigibarbara.it"
-},
-{
-"s": "me",
-"nome": "Teatro Mandanici",
-"comune": "Barcellona Pozzo di Gotto",
-"sito": "https://www.teatromandanici.it"
-},
-{
-"s": "tp",
-"nome": "Teatro Selinus",
-"comune": "Castelvetrano",
-"sito": "https://www.teatroselinus.it"
-},
-{
-"s": "ts",
-"nome": "Teatro Orazio Bobbio",
-"comune": "Trieste",
-"sito": "https://www.contrada.it"
-},
-{
-"s": "ud",
-"nome": "Teatro San Giorgio",
-"comune": "Udine",
-"sito": "https://www.cssudine.it"
-},
-{
-"s": "rg",
-"nome": "Teatro Donnafugata",
-"comune": "Ragusa",
-"sito": "https://www.teatrodonnafugata.it"
-},
-{
-"s": "cb",
-"nome": "Teatro Savoia",
-"comune": "Campobasso",
-"sito": "https://www.fondazionemolisecultura.it"
-},
-{
-"s": "mt",
-"nome": "Teatro Duni",
-"comune": "Matera",
-"sito": "https://www.teatroduni.it"
+"s": "mi",
+"nome": "Delfino",
+"comune": "Milano",
+"sito": "https://teatrodelfino.it"
 },
 {
 "s": "lc",
-"nome": "Teatro Sociale",
+"nome": "Sociale",
 "comune": "Lecco",
-"sito": "https://www.teatrosocialelecco.it"
-},
-{
-"s": "bi",
-"nome": "Teatro Sociale Villani",
-"comune": "Biella",
-"sito": "https://www.ilcontato.it"
-},
-{
-"s": "vi",
-"nome": "Teatro Olimpico",
-"comune": "Vicenza",
-"sito": "https://www.teatrolimpicovicenza.it"
-},
-{
-"s": "vi",
-"nome": "Società del Quartetto",
-"comune": "Vicenza",
-"sito": "https://www.quartettovicenza.org"
-},
-{
-"s": "mn",
-"nome": "Teatro Bibiena",
-"comune": "Mantova",
-"sito": "https://www.oficinaocm.com"
-},
-{
-"s": "pn",
-"nome": "Teatro Verdi",
-"comune": "Pordenone",
-"sito": "https://teatroverdipordenone.it/prosa-2026-2027/"
+"sito": "https://teatrosocialelecco.it"
 },
 {
 "s": "bn",
-"nome": "Teatro Comunale",
+"nome": "Comunale",
 "comune": "Benevento",
-"sito": "https://www.teatrocomunalebenevento.it"
+"sito": "https://teatrocomunalebenevento.it"
 },
 {
-"s": "nu",
-"nome": "Teatro Eliseo",
-"comune": "Nuoro",
-"sito": "https://www.teatroeliseonuoro.it"
-},
-{
-"s": "fr",
-"nome": "Teatro Comunale Vittoria",
-"comune": "Frosinone",
-"sito": "https://www.atcllazio.it"
+"s": "cb",
+"nome": "Savoia",
+"comune": "Campobasso",
+"sito": "https://fondazionemolisecultura.it"
 }
 ]
 }
