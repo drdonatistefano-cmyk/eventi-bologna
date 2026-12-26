@@ -17087,8 +17087,8 @@
 "Altrove Teatro Studio, Roma": "2026-12-09",
 "Centro Congressi Roma La Nuvola, Roma": "2026-12-09",
 "Auditorium Parco della Musica, Roma": "2026-12-23",
-"Teatro Nazionale Italiana Assicurazioni, Roma": "2026-12-09",
-"P|Teatro Nazionale Italiana Assicurazioni, Roma": "2026-12-09",
+"Teatro Nazionale Italiana Assicurazioni, Roma": "2026-12-26",
+"P|Teatro Nazionale Italiana Assicurazioni, Roma": "2026-12-26",
 "Spazio Diamante White, Roma": "2026-12-09",
 "Nuovo Teatro Ateneo, Roma": "2026-12-09",
 "Traffic Live Club, Roma": "2026-12-09",
@@ -17929,7 +17929,7 @@
 "Pettirosso Cocktail Bar, Lugo": "2026-12-10",
 "P|Pettirosso Cocktail Bar, Lugo": "2026-12-10",
 "Cala Zingaro, Cervia": "2026-12-24",
-"692 Secret Garden, Roma": "2026-12-10",
+"692 Secret Garden, Roma": "2026-12-26",
 "Qvinto, Roma": "2026-12-24",
 "P|Qvinto, Roma": "2026-12-24",
 "Spazio Mecenate, Roma": "2026-12-24",
@@ -21410,14 +21410,11 @@
 "Auditorium della Scuola Media di Zenson di Piave, Zenson di Piave": "2026-12-26",
 "Area Sportiva Sala Polivalente, Niella Tanaro": "2026-12-26",
 "P|Area Sportiva Sala Polivalente, Niella Tanaro": "2026-12-26",
-"Accademia dei Trasformati, Como": "2026-12-26",
-"Palasettembre, Chiuduno": "2026-12-26",
-"P|Palasettembre, Chiuduno": "2026-12-26",
-"Ridotto del Teatro Comunale, L'Aquila": "2026-12-26",
-"Sala della comunità, Lomagna": "2026-12-26",
-"Aud. San Vigilio, Calco": "2026-12-26",
-"Teatro Lina Wertmüller, Ariano Irpino": "2026-12-26",
-"P|Teatro Lina Wertmüller, Ariano Irpino": "2026-12-26"
+"Piccolo Teatro Domenico Micali, Ciampino": "2026-12-26",
+"P|Piccolo Teatro Domenico Micali, Ciampino": "2026-12-26",
+"Teatro Santa Eurosia, Lariano": "2026-12-26",
+"Lariano, provincia di Roma": "2026-12-26",
+"Ridotto del Mercadante, Napoli": "2026-12-26"
 },
 "Vicolo Alemagna, Bologna": [
 {
@@ -166447,186 +166444,364 @@
 "comune": "Niella Tanaro"
 }
 ],
-"Accademia dei Trasformati, Como": [],
-"P|Accademia dei Trasformati, Como": [
+"O|Teatro Nazionale Italiana Assicurazioni|Roma": [],
+"O|Profumo|Roma": [
 {
-"lat": 45.070927,
-"lon": 11.7903578,
-"tipo": "museum",
-"nome": "Accademia dei Concordi",
-"classe": "tourism",
-"comune": "Rovigo",
-"fonte": "photon"
+"nome": "Profumo di pane",
+"lat": 41.9291599,
+"lon": 12.5678536
 },
 {
-"lat": 45.070927,
-"lon": 11.7903578,
-"tipo": "library",
-"nome": "Accademia dei Concordi",
-"classe": "amenity",
-"comune": "Rovigo",
-"fonte": "photon"
+"nome": "Profumo Maison d'Hotes",
+"lat": 41.889061,
+"lon": 12.497476
 },
 {
-"lat": 44.3659063,
-"lon": 7.5222397,
-"tipo": "association",
-"nome": "Accademia dei Giocatori",
-"classe": "office",
-"comune": "Cuneo",
-"fonte": "photon"
-}
-],
-"W|Accademia dei Trasformati|Como": [],
-"Palasettembre, Chiuduno": [],
-"P|Palasettembre, Chiuduno": [],
-"W|Palasettembre|Chiuduno": [],
-"Palalemine, Almenno San Bartolomeo": [
-{
-"lat": 45.7363015,
-"lon": 9.5754925,
-"tipo": "sports_centre",
-"nome": "Palalemine",
-"classe": "leisure",
-"comune": "Almenno San Bartolomeo"
-}
-],
-"Pala CBL di Costa Volpino, Costa Volpino": [
-{
-"lat": 45.8268022,
-"lon": 10.101728,
-"tipo": "sports_hall",
-"nome": "PALA CBL",
-"classe": "leisure",
-"comune": "Piano"
-}
-],
-"W|Pala CBL di Costa Volpino|Costa Volpino": [],
-"Teatro Comunale di L'Aquila, L'Aquila": [
-{
-"lat": 42.3512996,
-"lon": 13.4021708,
-"tipo": "theatre",
-"nome": "Teatro comunale Nazareno De Angelis",
-"classe": "amenity",
-"comune": "L'Aquila"
+"nome": "Profumo di carta",
+"lat": 42.0378707,
+"lon": 12.3107932
 },
 {
-"lat": 42.0611326,
-"lon": 13.627383,
-"tipo": "theatre",
-"nome": "Teatro Comunale",
-"classe": "amenity",
-"comune": "Collarmele"
-}
-],
-"W|Teatro Comunale di L'Aquila|L'Aquila": [],
-"Ridotto del Teatro Comunale, L'Aquila": [],
-"P|Ridotto del Teatro Comunale, L'Aquila": [
-{
-"lat": 42.3513532,
-"lon": 13.4018002,
-"tipo": "theatre",
-"nome": "Ridotto del teatro comunale Vittorio Antonellini",
-"classe": "amenity",
-"comune": "L'Aquila",
-"fonte": "photon"
-}
-],
-"W|Ridotto del Teatro Comunale|L'Aquila": [],
-"Sala della comunità, Lomagna": [],
-"P|Sala della comunità, Lomagna": [
-{
-"lat": 45.8902141,
-"lon": 10.8400863,
-"tipo": "events_venue",
-"nome": "Sala della comunità",
-"classe": "amenity",
-"comune": "Riva del Garda",
-"fonte": "photon"
+"nome": "Profumo di caffè",
+"lat": 41.8932795,
+"lon": 12.5639107
 },
 {
-"lat": 45.8190566,
-"lon": 9.597928,
-"tipo": "cinema",
-"nome": "sala della comunità",
-"classe": "amenity",
-"comune": "Val Brembilla",
-"fonte": "photon"
+"nome": "Erboristeria Il Profumo della Natura, Laboratorio Fitoterapico",
+"lat": 41.8780279,
+"lon": 12.5413271
 },
 {
-"lat": 45.6410179,
-"lon": 9.5031294,
-"tipo": "theatre",
-"nome": "Sala della Comunità",
-"classe": "amenity",
-"comune": "Bottanuco",
-"fonte": "photon"
+"nome": "Profumo di Mirto",
+"lat": 41.8774661,
+"lon": 12.5252998
+},
+{
+"nome": "Officina Profumo Farmaceutica di Santa Maria Novella",
+"lat": 41.9055256,
+"lon": 12.479639
+},
+{
+"nome": "Profumo di grano... e di caffè",
+"lat": 41.864821,
+"lon": 12.6881857
+},
+{
+"nome": "Profumo Spazio Sensoriale",
+"lat": 41.9506969,
+"lon": 12.4611259
 }
 ],
-"W|Sala della comunità|Lomagna": [],
-"Lomagna, provincia di Lecco": [
+"O|Antica Stamperia Rubattino Roma|Roma": [],
+"O|Basilica di Santa Maria in Ara Coeli Roma|Roma": [
 {
-"lat": 45.667978,
-"lon": 9.376047,
-"tipo": "administrative",
-"nome": "Lomagna",
-"classe": "boundary",
-"comune": "Lomagna"
+"nome": "Basilica di Santa Prassede",
+"lat": 41.8963999,
+"lon": 12.4988494
+},
+{
+"nome": "Basilica di Santa Maria Regina degli Apostoli alla Montagnola",
+"lat": 41.8533711,
+"lon": 12.483153
+},
+{
+"nome": "Basilica di Santa Maria sopra Minerva",
+"lat": 41.8979917,
+"lon": 12.4783662
+},
+{
+"nome": "Basilica di Santa Maria Ausiliatrice",
+"lat": 41.8744371,
+"lon": 12.5301858
+},
+{
+"nome": "Basilica di Santa Prassede",
+"lat": 41.8962403,
+"lon": 12.4986933
+},
+{
+"nome": "Basilica di Santa Maria in Trastevere",
+"lat": 41.8894264,
+"lon": 12.4694941
+},
+{
+"nome": "Basilica di Santa Balbina",
+"lat": 41.8805378,
+"lon": 12.4896712
+},
+{
+"nome": "Basilica di Santa Maria del Popolo",
+"lat": 41.9114573,
+"lon": 12.476551
+},
+{
+"nome": "Basilica di Santa Cecilia in Trastevere",
+"lat": 41.8875608,
+"lon": 12.4758567
+},
+{
+"nome": "Basilica di Santa Pudenziana al Viminale",
+"lat": 41.8984577,
+"lon": 12.4954286
+},
+{
+"nome": "Basilica di Santa Maria Maggiore",
+"lat": 41.8976084,
+"lon": 12.4984576
+},
+{
+"nome": "Basilica di Santa Croce a Via Flaminia",
+"lat": 41.9287431,
+"lon": 12.467852
+},
+{
+"nome": "Basilica di Santa Maria degli Angeli e dei Martiri",
+"lat": 41.9034429,
+"lon": 12.4973373
+},
+{
+"nome": "Basilica di Santa Teresa d'Avila",
+"lat": 41.9114964,
+"lon": 12.4950908
+},
+{
+"nome": "Basilica di Santa Sofia",
+"lat": 41.9116959,
+"lon": 12.3975079
+},
+{
+"nome": "Basilica di Santa Croce in Gerusalemme",
+"lat": 41.8882257,
+"lon": 12.5158571
+},
+{
+"nome": "Basilica di Santa Francesca Romana",
+"lat": 41.8911705,
+"lon": 12.4887901
+},
+{
+"nome": "Basilica di Santa Sabina all'Aventino",
+"lat": 41.8845057,
+"lon": 12.4797363
+},
+{
+"nome": "Centro storico di Roma, le proprietà extraterritoriali della Santa Sede e la basilica di San Paolo fuori le mura",
+"lat": 41.8927727,
+"lon": 12.4866242
 }
 ],
-"Aud. San Vigilio, Calco": [],
-"P|Aud. San Vigilio, Calco": [
+"O|Qvinto|Roma": [],
+"O|Teatro in casa|Roma": [],
+"O|Teatro 1|Roma": [],
+"O|Instituto Cervantes Roma|Roma": [],
+"O|Secret Location|Roma": [],
+"O|Maison Rosé|Roma": [],
+"O|Teatro Belli di Antonio Salines Roma|Roma": [],
+"O|Chiesa di Sant'Ignazio di Loyola|Roma": [
 {
-"lat": 45.7257487,
-"lon": 9.4132003,
+"nome": "Sant'Ignazio di Loyola a Campo Marzio",
+"lat": 41.8988027,
+"lon": 12.4797833
+}
+],
+"O|Rhizome|Roma": [],
+"O|Location varie presenti nell'articolo|Roma": [],
+"O|Chiesa di San Paolo entro le Mura Roma|Roma": [
+{
+"nome": "Centro del materasso Di Paolo",
+"lat": 42.0387707,
+"lon": 12.3091038
+},
+{
+"nome": "San Paolo dentro le Mura",
+"lat": 41.9010653,
+"lon": 12.4942747
+},
+{
+"nome": "Centro Federale Valco San Paolo",
+"lat": 41.856647,
+"lon": 12.4647771
+},
+{
+"nome": "Centro storico di Roma, le proprietà extraterritoriali della Santa Sede e la basilica di San Paolo fuori le mura",
+"lat": 41.8927727,
+"lon": 12.4866242
+}
+],
+"O|EUR Music Fest|Roma": [],
+"O|Roma luoghi vari|Roma": [],
+"Piccolo Teatro Domenico Micali, Ciampino": [],
+"P|Piccolo Teatro Domenico Micali, Ciampino": [],
+"W|Piccolo Teatro Domenico Micali|Ciampino": [],
+"O|692 Secret Garden|Roma": [],
+"Teatro Santa Eurosia, Lariano": [],
+"P|Teatro Santa Eurosia, Lariano": [
+{
+"lat": 41.72751,
+"lon": 12.8335114,
 "tipo": "place_of_worship",
-"nome": "Chiesa di San Vigilio",
+"nome": "Santa Maria Immacolata",
 "classe": "amenity",
-"comune": "Calco",
-"fonte": "photon"
-},
-{
-"lat": 45.7249938,
-"lon": 9.4105857,
-"tipo": "primary",
-"nome": "Via San Vigilio",
-"classe": "highway",
-"comune": "Calco",
-"fonte": "photon"
-},
-{
-"lat": 45.7249932,
-"lon": 9.4149131,
-"tipo": "bus_stop",
-"nome": "Calco - via virgilio",
-"classe": "highway",
-"comune": "Calco",
+"comune": "Lariano",
 "fonte": "photon"
 }
 ],
-"W|Aud. San Vigilio|Calco": [],
-"Calco, provincia di Lecco": [
+"W|Teatro Santa Eurosia|Lariano": [],
+"O|Teatro Santa Eurosia|Lariano": [],
+"Lariano, provincia di Roma": [],
+"P|Lariano, provincia di Roma": [
 {
-"lat": 45.7248681,
-"lon": 9.4159051,
-"tipo": "administrative",
-"nome": "Calco",
-"classe": "boundary",
-"comune": "Calco"
+"lat": 41.7345601,
+"lon": 12.8409803,
+"tipo": "cemetery",
+"nome": "Cimitero di Lariano",
+"classe": "landuse",
+"comune": "Lariano",
+"fonte": "photon"
+},
+{
+"lat": 41.7206801,
+"lon": 12.8213171,
+"tipo": "unclassified",
+"nome": "Via di Colle Paccione",
+"classe": "highway",
+"comune": "Lariano",
+"fonte": "photon"
+},
+{
+"lat": 41.7186063,
+"lon": 12.8305072,
+"tipo": "residential",
+"nome": "Via di Colle Cagioli",
+"classe": "highway",
+"comune": "Lariano",
+"fonte": "photon"
 }
 ],
-"Teatro Lina Wertmüller, Ariano Irpino": [],
-"P|Teatro Lina Wertmüller, Ariano Irpino": [],
-"W|Teatro Lina Wertmüller|Ariano Irpino": [],
-"Ariano Irpino, provincia di Avellino": [
+"Lariano, città metropolitana di Roma": [
 {
-"lat": 41.1526668,
-"lon": 15.0885633,
+"lat": 41.7251135,
+"lon": 12.8312761,
 "tipo": "administrative",
-"nome": "Ariano Irpino",
+"nome": "Lariano",
 "classe": "boundary",
-"comune": "Ariano Irpino"
+"comune": "Lariano"
 }
-]
+],
+"O|Casa Museo Boncompagni Ludovisi|Roma": [
+{
+"nome": "Museo Boncompagni Ludovisi per le arti decorative",
+"lat": 41.9086748,
+"lon": 12.4951494
+},
+{
+"nome": "Palazzo Ludovisi Boncompagni",
+"lat": 41.9067347,
+"lon": 12.4802528
+},
+{
+"nome": "Villino Boncompagni Ludovisi",
+"lat": 41.9086167,
+"lon": 12.4951754
+},
+{
+"nome": "Borgo Boncompagni Ludovisi",
+"lat": 42.0654756,
+"lon": 12.5326374
+}
+],
+"O|Galleria Lombardi Roma|Roma": [],
+"O|MLAC – Museo Laboratorio di Arte Contemporanea|Roma": [],
+"O|Club The Vision|Roma": [
+{
+"nome": "Aurelio Car Centro Revisioni",
+"lat": 41.9050859,
+"lon": 12.3882633
+},
+{
+"nome": "Autofficina Servizio Revisioni",
+"lat": 41.8530642,
+"lon": 12.4782046
+},
+{
+"nome": "[Terra-vision] Buses for Rome Airport",
+"lat": 41.9017153,
+"lon": 12.5033243
+},
+{
+"nome": "Ottica New Vision",
+"lat": 41.7385457,
+"lon": 12.2745669
+},
+{
+"nome": "Centro Revisioni Renzo Valentini",
+"lat": 41.8644378,
+"lon": 12.6379161
+},
+{
+"nome": "Ottica Visione",
+"lat": 41.8547866,
+"lon": 12.4788894
+},
+{
+"nome": "GrandVision Avanzi",
+"lat": 41.7631438,
+"lon": 12.3078844
+},
+{
+"nome": "Bus da aeroporto di Roma Fiumicino (Terravision, Schiaffini Travel)",
+"lat": 41.8987647,
+"lon": 12.5033221
+},
+{
+"nome": "Centro Revisioni",
+"lat": 42.0058367,
+"lon": 12.3795016
+},
+{
+"nome": "Centro Revisioni - Non solo gomme",
+"lat": 41.7382948,
+"lon": 12.2934834
+},
+{
+"nome": "GranVision",
+"lat": 41.9331585,
+"lon": 12.4682798
+},
+{
+"nome": "CENTRO REVISIONI PIETRALATA",
+"lat": 41.9263723,
+"lon": 12.5371381
+},
+{
+"nome": "Ottica vision",
+"lat": 41.9344531,
+"lon": 12.5279137
+}
+],
+"O|Arsenale Cenci|Roma": [],
+"O|Cerveteri|Cerveteri": [],
+"O|Bracciano|Bracciano": [],
+"Ridotto del Mercadante, Napoli": [],
+"P|Ridotto del Mercadante, Napoli": [
+{
+"lat": 40.8570315,
+"lon": 14.1081092,
+"tipo": "building",
+"nome": "Massertia Ricettone",
+"classe": "historic",
+"comune": "Pozzuoli",
+"fonte": "photon"
+},
+{
+"lat": 40.8263762,
+"lon": 14.1220094,
+"tipo": "steps",
+"nome": "Gradoni dei Turchi Ricotti (Scalandrone)",
+"classe": "highway",
+"comune": "Pozzuoli",
+"fonte": "photon"
+}
+],
+"W|Ridotto del Mercadante|Napoli": []
 }
