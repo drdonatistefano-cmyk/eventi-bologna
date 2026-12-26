@@ -61,9 +61,9 @@ STESSO_LUOGO = {
     "Teatro Arena del Sole": "Arena del Sole", "Teatro Auditorium Manzoni": "Auditorium Manzoni", "Estragon": "Estragon Club",
     "Teatro San Leonardo (Centro di Ricerca Musicale)": "Teatro San Leonardo",
     "Gate": "Gate Milano", "Teatro dal Verme": "Teatro Dal Verme", "EcoTeatro": "Ecoteatro",
-    "Teatro Nazionale": "Teatro Nazionale Italiana Assicurazioni",
     "Teatro Sociale di Como Como": "Teatro Sociale", "Teatro Sociale di Como": "Teatro Sociale",   # 16/12/2026: un luogo solo a Como
 }
+if _CK == "mi": STESSO_LUOGO["Teatro Nazionale"] = "Teatro Nazionale Italiana Assicurazioni"   # 26/12/2026: solo a Milano, quello di Roma è del Teatro dell'Opera
 def unici_ok_nuova_provincia(ora, prima):
     """Un calo piccolo da pochi eventi (prima meno del doppio del minimo) non è una fonte rotta."""
     return prima < 2 * MINIMO and ora >= prima // 2

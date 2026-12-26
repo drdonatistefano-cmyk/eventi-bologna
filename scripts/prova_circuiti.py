@@ -152,4 +152,10 @@ for s, voci in json.load(open(os.path.join(os.path.dirname(C.FILE_LETTI), "local
             g = re.compile(c["modello"]).groupindex
             assert "tit" in g and ("data" in g or "iso" in g) and (c.get("comune") or c.get("comune_obbligatorio")), (s, c["nome"])
 
+# il nome lungo del Nazionale di Milano non vale a Roma
+import subprocess  # noqa: E402
+for s, a in (("mi", "Teatro Nazionale Italiana Assicurazioni"), ("rm", "None")):
+    x = subprocess.run([sys.executable, "-B", "-c", "import aggiorna as A; print(A.STESSO_LUOGO.get('Teatro Nazionale'))", "--citta", s], capture_output=True, text=True, cwd=os.path.dirname(os.path.abspath(__file__)))
+    assert x.stdout.strip().endswith(a), (s, x.stdout[-200:], x.stderr[-300:])
+
 print("prova_circuiti: riuscita")
