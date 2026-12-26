@@ -373,7 +373,8 @@
    "scopri": false,
    "max": 40,
    "escludi": "(?i)\\bcors[oi]\\b|laborator|presentazione del libro|\\blibro\\b|pranzo|cenone|cena con|soggiorno|pacchetto|visit[ae] guidat|esam[ei]|abilitazion|film club|\\bcinema\\b|incontro con|premiazion|tickets, tour|acquista online|per le scuole|scuol[ae]|sportello|quiz|karaoke|tai chi|boxe|tango|conferenz|seminari|mostra\\b|eventi 20|prossimi eventi",
-   "genere": "Teatro"
+   "genere": "Teatro",
+   "ferma": "26/12/2026: stessa pagina letta due volte; resta «Palazzo Minerva di Minerbio – stagione»"
   },
   {
    "nome": "Teatro Comunale Ferdinando Bibiena",
@@ -1630,7 +1631,8 @@
    "comune": "Ferrara",
    "genere": "Teatro",
    "tipo": "Prosa",
-   "escludi": "^tutti gli|spettacoli per famiglie|calendario|abbonament|^note per la ricerca"
+   "escludi": "^tutti gli|spettacoli per famiglie|calendario|abbonament|^note per la ricerca",
+   "ferma": "26/12/2026: stessa pagina letta due volte; resta «Teatro Comunale di Ferrara – calendario»"
   },
   {
    "nome": "Teatro Nuovo",
@@ -1642,14 +1644,18 @@
    "tipo": "Prosa"
   },
   {
-   "nome": "Ferrara Musica",
-   "url": "https://www.ferraramusica.it",
-   "metodo": "elenco",
-   "scopri": true,
-   "comune": "Ferrara",
+   "metodo": "modello",
+   "citta": "fe",
+   "max": 80,
    "genere": "Classica",
+   "tipo": "Concerto",
+   "note": "26/12/2026 sera: Stefano «continua con la ricerca fonti … organizzazione puntuale delle fonti»",
+   "nome": "Ferrara Musica",
+   "comune": "Ferrara",
    "luogo": "Teatro Comunale Claudio Abbado",
-   "escludi": "raccontare la musica|guida all.ascolto|incontr|conferenz|presentazion"
+   "url": "https://ferraramusica.it/calendario/",
+   "modello": "(?m)^20\\d{6}\\n(?:[^\\n]+\\n)?[^\\n]*20\\d\\d/20\\d\\d\\n(?P<data>\\d\\d (?i:gennaio|febbraio|marzo|aprile|maggio|giugno|ottobre|novembre|dicembre))\\n(?:Ridotto del )?Teatro Comunale[^\\n]*\\n(?P<tit>(?!COMPRA)[^\\n]+)",
+   "escludi": "(?i)raccontare la musica|guida all.ascolto|incontr|conferenz|presentazion"
   },
   {
    "nome": "Auditorium Pandurera",
@@ -3875,7 +3881,8 @@
    "genere": "Teatro",
    "tipo": "Prosa",
    "nome": "Teatro Garibaldi di Figline – stagione",
-   "modello": "(?m)^(?P<data>\\d\\d (?i:(?:gennaio|febbraio|marzo|aprile|maggio|giugno|settembre|ottobre|novembre|dicembre)) 20\\d\\d)\\nOre: (?P<ora>\\d\\d:\\d\\d)\\n(?i:(?!Fuori scena|[^\\n]*(?:ORCHESTRA DELLA TOSCANA|QUARTETTO|QUINTETTO|TRIO|SEBASTIAN BACH|pianoforte|violon)))(?P<tit>[^\\n]{3,140})"
+   "modello": "(?m)^(?P<data>\\d\\d (?i:(?:gennaio|febbraio|marzo|aprile|maggio|giugno|settembre|ottobre|novembre|dicembre)) 20\\d\\d)\\nOre: (?P<ora>\\d\\d:\\d\\d)\\n(?i:(?!Fuori scena|[^\\n]*(?:ORCHESTRA DELLA TOSCANA|QUARTETTO|QUINTETTO|TRIO|SEBASTIAN BACH|pianoforte|violon)))(?P<tit>[^\\n]{3,140})",
+   "stessa_pagina": "stagione e concerti hanno due generi"
   },
   {
    "metodo": "modello",
@@ -3888,7 +3895,21 @@
    "genere": "Classica",
    "tipo": "Concerto",
    "nome": "Teatro Garibaldi di Figline – concerti",
-   "modello": "(?m)^(?P<data>\\d\\d (?i:(?:gennaio|febbraio|marzo|aprile|maggio|giugno|settembre|ottobre|novembre|dicembre)) 20\\d\\d)\\nOre: (?P<ora>\\d\\d:\\d\\d)\\n(?i:(?=[^\\n]*(?:ORCHESTRA DELLA TOSCANA|QUARTETTO|QUINTETTO|TRIO|SEBASTIAN BACH|pianoforte|violon))(?![^\\n]*ORCHESTRA DELLA TOSCANA))(?P<tit>[^\\n]{3,140})"
+   "modello": "(?m)^(?P<data>\\d\\d (?i:(?:gennaio|febbraio|marzo|aprile|maggio|giugno|settembre|ottobre|novembre|dicembre)) 20\\d\\d)\\nOre: (?P<ora>\\d\\d:\\d\\d)\\n(?i:(?=[^\\n]*(?:ORCHESTRA DELLA TOSCANA|QUARTETTO|QUINTETTO|TRIO|SEBASTIAN BACH|pianoforte|violon))(?![^\\n]*ORCHESTRA DELLA TOSCANA))(?P<tit>[^\\n]{3,140})",
+   "stessa_pagina": "stagione e concerti hanno due generi"
+  },
+  {
+   "metodo": "modello",
+   "citta": "fi",
+   "max": 80,
+   "genere": "Teatro",
+   "tipo": "Prosa",
+   "note": "26/12/2026 sera: Stefano «continua con la ricerca fonti … organizzazione puntuale delle fonti»",
+   "nome": "Nuovo Teatro Pacini – stagione",
+   "comune": "Fucecchio",
+   "luogo": "Nuovo Teatro Pacini",
+   "url": "https://www.nuovoteatropacini.it/",
+   "modello": "(?m)^(?P<tit>[^\\n]+)\\n(?P<data>\\d\\d? (?i:gennaio|febbraio|marzo|aprile|maggio|giugno|ottobre|novembre|dicembre) 20\\d\\d), (?P<ora>\\d\\d:\\d\\d)$"
   }
  ],
  "rm": [
@@ -4317,7 +4338,8 @@
    "scopri": false,
    "max": 40,
    "escludi": "(?i)\\bcors[oi]\\b|laborator|presentazione del libro|\\blibro\\b|pranzo|cenone|cena con|soggiorno|pacchetto|visit[ae] guidat|esam[ei]|abilitazion|film club|\\bcinema\\b|incontro con|premiazion|tickets, tour|acquista online|per le scuole|scuol[ae]|sportello|quiz|karaoke|tai chi|boxe|tango|conferenz|seminari|mostra\\b|eventi 20|prossimi eventi",
-   "genere": "Teatro"
+   "genere": "Teatro",
+   "ferma": "26/12/2026: stessa pagina letta due volte; resta «Teatro Vittoria – stagione»"
   },
   {
    "nome": "Teatro Salone Margherita",
@@ -4331,15 +4353,17 @@
    "genere": "Teatro"
   },
   {
+   "metodo": "modello",
+   "citta": "rm",
+   "max": 80,
+   "genere": "Teatro",
+   "tipo": "Prosa",
    "nome": "Teatro Sette",
    "comune": "Roma",
-   "url": "https://www.teatro7.it/",
-   "metodo": "elenco",
-   "nota": "14/12/2026: dal censimento dei luoghi, esplorato (Stefano 15:47 «se non funziona un modo procedo in un altro»)",
-   "scopri": false,
-   "max": 40,
-   "escludi": "(?i)\\bcors[oi]\\b|laborator|presentazione del libro|\\blibro\\b|pranzo|cenone|cena con|soggiorno|pacchetto|visit[ae] guidat|esam[ei]|abilitazion|film club|\\bcinema\\b|incontro con|premiazion|tickets, tour|acquista online|per le scuole|scuol[ae]|sportello|quiz|karaoke|tai chi|boxe|tango|conferenz|seminari|mostra\\b|eventi 20|prossimi eventi",
-   "genere": "Teatro"
+   "luogo": "Teatro 7",
+   "url": "https://www.teatro7.it/spettacoli/",
+   "modello": "(?m)^(?P<tit>[^\\na-z]+)\\nPosted at[^\\n]*\\n(?:[^\\n]*\\n){1,6}?(?P<data>\\d\\d?(?: ?(?i:gennaio|febbraio|marzo|aprile|maggio|giugno))? ?[-–] ?\\d\\d? (?i:gennaio|febbraio|marzo|aprile|maggio|giugno))",
+   "note": "26/12/2026 sera: Stefano «organizzazione puntuale delle fonti»"
   },
   {
    "nome": "Teatro Sistina",
@@ -5006,7 +5030,8 @@
    "comune": "Napoli",
    "metodo": "elenco",
    "url": "https://www.teatrodinapoli.it/la-stagione/",
-   "genere": "Teatro"
+   "genere": "Teatro",
+   "stessa_pagina": "due modi di leggere: uno dà le sale, l’altro gli spettacoli dentro le pagine"
   },
   {
    "nome": "Teatro Nuovo",
@@ -5226,7 +5251,8 @@
     "mercadante": "Teatro Mercadante, Napoli"
    },
    "note": "26/12/2026: trovato con esplora_teatri.py o con la ricerca comune per comune; una riga «a modello»",
-   "luogo_da_evento": true
+   "luogo_da_evento": true,
+   "stessa_pagina": "due modi di leggere: uno dà le sale, l’altro gli spettacoli dentro le pagine"
   },
   {
    "metodo": "modello",
@@ -5602,11 +5628,17 @@
    "genere": "Classica"
   },
   {
+   "metodo": "modello",
+   "citta": "ge",
+   "max": 80,
+   "genere": "Teatro",
+   "tipo": "Prosa",
+   "note": "26/12/2026 sera: Stefano «continua con la ricerca fonti … organizzazione puntuale delle fonti»",
    "nome": "Teatro della Tosse",
    "comune": "Genova",
-   "metodo": "elenco",
-   "url": "https://teatrodellatosse.it/rassegne/teatri-di-sant-agostino.htm",
-   "genere": "Teatro"
+   "luogo": "Teatro della Tosse",
+   "url": "https://teatrodellatosse.it/news/anticipazioni-spettacoli-gennaio-maggio.htm",
+   "modello": "(?m)^(?P<data>\\d\\d?(?:-\\d\\d?)? (?i:gennaio|febbraio|marzo|aprile|maggio|giugno|ottobre|novembre|dicembre)) [-–] Sala Trionfo\\n(?P<tit>[^\\n]+)\\n(?P<chi>[^\\n]+)"
   },
   {
    "nome": "Crazy Bull",
@@ -6142,11 +6174,18 @@
    "misto": true
   },
   {
+   "metodo": "modello",
+   "citta": "le",
+   "max": 80,
+   "genere": "Teatro",
+   "tipo": "Prosa",
+   "note": "26/12/2026 sera: Stefano «continua con la ricerca fonti … organizzazione puntuale delle fonti»",
    "nome": "Cantieri Teatrali Koreja",
    "comune": "Lecce",
-   "metodo": "elenco",
-   "url": "https://www.teatrokoreja.it/rassegna/strade-maestre-26_27/",
-   "genere": "Teatro"
+   "luogo": "Cantieri Teatrali Koreja",
+   "url": "https://www.teatrokoreja.it/",
+   "modello": "(?m)^(?P<data>\\d\\d? (?:Gen|Feb|Mar|Apr|Mag|Giu|Ott|Nov|Dic))\\n(?P<chi>[^\\n]+)\\n(?P<tit>[^\\n]+)\\n(?:Teatro in tasca|Strade Maestre)[^\\n]*//$",
+   "escludi": "(?i)virtual|mosaico errante|inaugurazione"
   },
   {
    "nome": "Officine Cantelmo",
@@ -8261,15 +8300,17 @@
    "genere": "Teatro"
   },
   {
+   "metodo": "modello",
+   "citta": "va",
+   "max": 80,
+   "genere": "Teatro",
+   "tipo": "Prosa",
+   "note": "26/12/2026 sera: Stefano «continua con la ricerca fonti … organizzazione puntuale delle fonti»",
    "nome": "Teatro Comunale",
    "comune": "Cassano Valcuvia",
+   "luogo": "Teatro Comunale",
    "url": "https://teatroperiferico.it/programmazione/",
-   "metodo": "elenco",
-   "nota": "14/12/2026: dal censimento dei luoghi, esplorato (Stefano 15:47 «se non funziona un modo procedo in un altro»)",
-   "scopri": false,
-   "max": 40,
-   "escludi": "(?i)\\bcors[oi]\\b|laborator|presentazione del libro|\\blibro\\b|pranzo|cenone|cena con|soggiorno|pacchetto|visit[ae] guidat|esam[ei]|abilitazion|film club|\\bcinema\\b|incontro con|premiazion|tickets, tour|acquista online|per le scuole|scuol[ae]|sportello|quiz|karaoke|tai chi|boxe|tango|conferenz|seminari|mostra\\b|eventi 20|prossimi eventi",
-   "genere": "Teatro"
+   "modello": "(?m)^(?P<tit>[^\\n]+)\\nDATA: (?P<data>\\d\\d/\\d\\d/20\\d\\d)\\nH: (?P<ora>\\d\\d:\\d\\d)\\n(?:[^\\n]+\\n){1,3}Teatro Comunale\\nCassano Valcuvia"
   },
   {
    "nome": "Cine-Teatro Sala della Comunità San Pio",
@@ -8549,7 +8590,8 @@
    "nota": "14/12/2026: dal censimento dei luoghi, esplorato (Stefano 15:47 «se non funziona un modo procedo in un altro»)",
    "scopri": false,
    "max": 40,
-   "escludi": "(?i)\\bcors[oi]\\b|laborator|presentazione del libro|\\blibro\\b|pranzo|cenone|cena con|soggiorno|pacchetto|visit[ae] guidat|esam[ei]|abilitazion|film club|\\bcinema\\b|incontro con|premiazion|tickets, tour|acquista online|per le scuole|scuol[ae]|sportello|quiz|karaoke|tai chi|boxe|tango|conferenz|seminari|mostra\\b|eventi 20|prossimi eventi"
+   "escludi": "(?i)\\bcors[oi]\\b|laborator|presentazione del libro|\\blibro\\b|pranzo|cenone|cena con|soggiorno|pacchetto|visit[ae] guidat|esam[ei]|abilitazion|film club|\\bcinema\\b|incontro con|premiazion|tickets, tour|acquista online|per le scuole|scuol[ae]|sportello|quiz|karaoke|tai chi|boxe|tango|conferenz|seminari|mostra\\b|eventi 20|prossimi eventi",
+   "ferma": "26/12/2026: stessa pagina letta due volte; resta «La Città del Teatro di Cascina – programma»"
   },
   {
    "nome": "Anfiteatro aperto",
@@ -9143,7 +9185,8 @@
    "comune": "Siena",
    "luogo": "Teatro dei Rinnovati",
    "modello": "(?m)^(?P<tit>[^\\n]+)\\n(?P<data>\\d\\d?(?: - \\d\\d?)* (?:GEN|FEB|MAR|APR|MAG|DIC|NOV|OTT))$(?=[\\s\\S]*VISUALIZZA STAGIONE SIPARIO ROSSO)",
-   "note": "26/12/2026: Stefano «continua con la ricerca fonti»"
+   "note": "26/12/2026: Stefano «continua con la ricerca fonti»",
+   "stessa_pagina": "due teatri"
   },
   {
    "metodo": "modello",
@@ -9156,7 +9199,8 @@
    "comune": "Siena",
    "luogo": "Teatro dei Rozzi",
    "modello": "(?m)^(?P<tit>[^\\n]+)\\n(?P<data>\\d\\d?(?: - \\d\\d?)* (?:GEN|FEB|MAR|APR|MAG|DIC|NOV|OTT))$(?![\\s\\S]*VISUALIZZA STAGIONE SIPARIO ROSSO)",
-   "note": "26/12/2026: Stefano «continua con la ricerca fonti»"
+   "note": "26/12/2026: Stefano «continua con la ricerca fonti»",
+   "stessa_pagina": "due teatri"
   }
  ],
  "ar": [
@@ -10403,6 +10447,20 @@
    "genere": "Teatro",
    "tipo": "Prosa",
    "note": "26/12/2026: solo i comuni della provincia (scripts/circuiti.py)"
+  },
+  {
+   "metodo": "modello",
+   "citta": "im",
+   "max": 80,
+   "genere": "Teatro",
+   "tipo": "Prosa",
+   "note": "26/12/2026 sera: Stefano «continua con la ricerca fonti … organizzazione puntuale delle fonti»",
+   "nome": "FITA Imperia – stagione di Diano Castello",
+   "comune": "Diano Castello",
+   "luogo": "Teatro Concordia",
+   "url": "https://imperia.fitaliguria.it/le-nostre-attivita/autunno-inverno/autunno-inverno-2026-2027/",
+   "ora_solita": "21:00",
+   "modello": "(?m)^(?P<data>Sabato \\d\\d? (?i:gennaio|febbraio|marzo|aprile|maggio|giugno|ottobre|novembre|dicembre)) (?P<tit>[^\\n]+)"
   }
  ],
  "mt": [
@@ -11500,7 +11558,8 @@
    "scopri": false,
    "max": 40,
    "escludi": "(?i)\\bcors[oi]\\b|laborator|presentazione del libro|\\blibro\\b|pranzo|cenone|cena con|soggiorno|pacchetto|visit[ae] guidat|esam[ei]|abilitazion|film club|\\bcinema\\b|incontro con|premiazion|tickets, tour|acquista online|per le scuole|scuol[ae]|sportello|quiz|karaoke|tai chi|boxe|tango|conferenz|seminari|mostra\\b|eventi 20|prossimi eventi",
-   "genere": "Teatro"
+   "genere": "Teatro",
+   "ferma": "26/12/2026: stessa pagina letta due volte; resta «ERT FVG – calendario»"
   },
   {
    "nome": "Oooh.events – biglietteria",
@@ -11731,7 +11790,8 @@
    "luogo": "Teatro Palamostre",
    "modello": "(?m)^Udine \\|\\n(?:Teatro Pala|Teatro Paso)[^\\n]*\\n(?P<data>\\d\\d? (?:gennaio|febbraio|marzo|aprile|maggio|giugno|settembre|ottobre|novembre|dicembre) 20\\d\\d) ore (?P<ora>\\d\\d:\\d\\d)\\n(?!La scuola dello)(?:(?P<chi>[^\\n]+?) / )?(?P<tit>[^\\n/]+)$",
    "escludi": "(?i)laborator|masterclass|incontro",
-   "note": "26/12/2026: ricerca comune per comune"
+   "note": "26/12/2026: ricerca comune per comune",
+   "stessa_pagina": "due teatri"
   },
   {
    "metodo": "modello",
@@ -11745,7 +11805,8 @@
    "luogo": "Teatro Pasolini",
    "modello": "(?m)^Cervignano \\|\\n(?:Teatro Pala|Teatro Paso)[^\\n]*\\n(?P<data>\\d\\d? (?:gennaio|febbraio|marzo|aprile|maggio|giugno|settembre|ottobre|novembre|dicembre) 20\\d\\d) ore (?P<ora>\\d\\d:\\d\\d)\\n(?!La scuola dello)(?:(?P<chi>[^\\n]+?) / )?(?P<tit>[^\\n/]+)$",
    "escludi": "(?i)laborator|masterclass|incontro",
-   "note": "26/12/2026: ricerca comune per comune"
+   "note": "26/12/2026: ricerca comune per comune",
+   "stessa_pagina": "due teatri"
   },
   {
    "metodo": "modello",
@@ -14489,6 +14550,19 @@
    "comune_obbligatorio": true,
    "note": "26/12/2026: Stefano «continua con la ricerca fonti»",
    "luogo_da_evento": true
+  },
+  {
+   "metodo": "modello",
+   "citta": "vc",
+   "max": 80,
+   "genere": "Teatro",
+   "tipo": "Prosa",
+   "note": "26/12/2026 sera: Stefano «continua con la ricerca fonti … organizzazione puntuale delle fonti»",
+   "nome": "Pro Loco Borgosesia – stagione",
+   "comune": "Borgosesia",
+   "luogo": "Teatro Pro Loco",
+   "url": "https://prolocoborgosesia.it/",
+   "modello": "(?ms)^(?P<tit>[^\\na-z]{5,60})\\n(?:[^\\n]*\\n){0,3}?[^\\n]*?(?P<data>\\d\\d? (?:Gennaio|Febbraio|Marzo|Aprile|Maggio|Giugno) 20\\d\\d) ore (?P<ora>\\d\\d\\.\\d\\d)"
   }
  ],
  "fr": [
@@ -16551,7 +16625,8 @@
    "max": 60,
    "escludi": "(?i)laborator|corso di|mercatin|assemblea|stage|lezion",
    "note": "13/12/2026 (Stefano 09:09 e 10:14, finire le province; regola del cambio di metodo): teatro o locale del censimento trovato con esplora_siti; confermato con prova_lettori il 13/12",
-   "dai_fatti": "Il programma è sul sito di Teatro Comunale di Lonigo."
+   "dai_fatti": "Il programma è sul sito di Teatro Comunale di Lonigo.",
+   "ferma": "26/12/2026: stessa pagina letta due volte; resta «Teatro Comunale di Lonigo – stagione»"
   },
   {
    "nome": "Teatro comunale Città di Vicenza",
@@ -21067,7 +21142,8 @@
    "comune": "Acireale",
    "luogo": "Teatro Turi Ferro",
    "modello": "(?m)^(?P<data>\\d\\d? (?i:(?:gennaio|febbraio|marzo|aprile|maggio|giugno|settembre|ottobre|novembre|dicembre))) ?- ?Turno (?:A|B) h\\. ?(?P<ora>\\d\\d:\\d\\d) ?(?:[–-] ?h\\. ?\\d\\d:\\d\\d ?)?[–-] ?(?P<tit>[^\\n]+)$",
-   "note": "26/12/2026: trovato con esplora_teatri.py o con la ricerca comune per comune; una riga «a modello»"
+   "note": "26/12/2026: trovato con esplora_teatri.py o con la ricerca comune per comune; una riga «a modello»",
+   "stessa_pagina": "due teatri"
   },
   {
    "metodo": "modello",
@@ -21080,7 +21156,8 @@
    "comune": "Aci Bonaccorsi",
    "luogo": "Teatro Leonardo Sciascia",
    "modello": "(?m)^(?P<data>\\d\\d? (?i:(?:gennaio|febbraio|marzo|aprile|maggio|giugno|settembre|ottobre|novembre|dicembre))) ?- ?Turno (?:C|D|E) h\\. ?(?P<ora>\\d\\d:\\d\\d) ?(?:[–-] ?h\\. ?\\d\\d:\\d\\d ?)?[–-] ?(?P<tit>[^\\n]+)$",
-   "note": "26/12/2026: trovato con esplora_teatri.py o con la ricerca comune per comune; una riga «a modello»"
+   "note": "26/12/2026: trovato con esplora_teatri.py o con la ricerca comune per comune; una riga «a modello»",
+   "stessa_pagina": "due teatri"
   },
   {
    "nome": "Stagioni lette in chat",
@@ -21522,7 +21599,8 @@
    "luogo": "Teatro Massimo Città di Siracusa",
    "modello": "(?m)^(?P<data>Dal \\d{1,2} \\w{3} al \\d{1,2} \\w{3})\\n(?P<tit>[^\\n]+)(?:\\n(?!con )[^\\n]+)?(?:\\ncon (?P<chi>[^\\n]+))?",
    "note": "26/12/2026: pagina di stagione letta «a modello» (circuiti.modello)",
-   "luogo_da_evento": false
+   "luogo_da_evento": false,
+   "ferma": "26/12/2026: stessa pagina letta due volte; resta «Teatro Massimo di Siracusa – stagione»"
   },
   {
    "nome": "Stagioni lette in chat",
@@ -21718,7 +21796,8 @@
    "luogo": "CineTeatro Ariston",
    "modello": "(?m)^“(?P<tit>[^”\\n]+)”\\n(?P<data>\\d{1,2} [A-Z]+ 20\\d\\d)\\n(?P<chi>[^\\n]{3,70})$",
    "note": "26/12/2026: pagina di stagione letta «a modello» (circuiti.modello)",
-   "luogo_da_evento": false
+   "luogo_da_evento": false,
+   "ferma": "26/12/2026: stessa pagina letta due volte; resta «Cineteatro Ariston di Trapani – rassegna teatrale»"
   },
   {
    "nome": "Stagioni lette in chat",
@@ -21880,7 +21959,8 @@
    "scopri": false,
    "max": 40,
    "escludi": "(?i)\\bcors[oi]\\b|laborator|presentazione del libro|\\blibro\\b|pranzo|cenone|cena con|soggiorno|pacchetto|visit[ae] guidat|esam[ei]|abilitazion|film club|\\bcinema\\b|incontro con|premiazion|tickets, tour|acquista online|per le scuole|scuol[ae]|sportello|quiz|karaoke|tai chi|boxe|tango|conferenz|seminari|mostra\\b|eventi 20|prossimi eventi",
-   "genere": "Teatro"
+   "genere": "Teatro",
+   "ferma": "26/12/2026: stessa pagina letta due volte; resta «Teatro Vittorio Emanuele di Messina – Sala Grande»"
   },
   {
    "nome": "Mentelocale – agenda della provincia",
@@ -22788,7 +22868,8 @@
    "scopri": false,
    "max": 40,
    "escludi": "(?i)\\bcors[oi]\\b|laborator|presentazione del libro|\\blibro\\b|pranzo|cenone|cena con|soggiorno|pacchetto|visit[ae] guidat|esam[ei]|abilitazion|film club|\\bcinema\\b|incontro con|premiazion|tickets, tour|acquista online|per le scuole|scuol[ae]|sportello|quiz|karaoke|tai chi|boxe|tango|conferenz|seminari|mostra\\b|eventi 20|prossimi eventi",
-   "genere": "Teatro"
+   "genere": "Teatro",
+   "ferma": "26/12/2026: stessa pagina letta due volte; resta «Bottega degli Apocrifi – stagione di Manfredonia»"
   },
   {
    "nome": "Oooh.events – biglietteria",
@@ -22831,7 +22912,8 @@
    "comune": "Manfredonia",
    "luogo": "Teatro Comunale Lucio Dalla",
    "modello": "(?mi)^(?P<tit>[^\\n]{3,100})\\nin scena\\n(?P<data>\\d[^\\n]*(?:gennaio|febbraio|marzo|aprile|maggio|giugno|settembre|ottobre|novembre|dicembre) 20\\d\\d)",
-   "note": "26/12/2026: trovato con esplora_teatri.py o con la ricerca comune per comune; una riga «a modello»"
+   "note": "26/12/2026: trovato con esplora_teatri.py o con la ricerca comune per comune; una riga «a modello»",
+   "ferma": "26/12/2026: stessa pagina letta due volte; resta «Bottega degli Apocrifi – stagione di Manfredonia»"
   },
   {
    "metodo": "modello",
@@ -24000,7 +24082,8 @@
    "comune": "Lodi",
    "luogo": "Teatro alle Vigne",
    "modello": "(?m)^(?P<cat>[^\\n]+)\\n(?P<data>\\w+[iì]?, \\d\\d? (?i:(?:gennaio|febbraio|marzo|aprile|maggio|giugno|settembre|ottobre|novembre|dicembre)) 20\\d\\d) - (?P<ora>\\d\\d:\\d\\d)\\n(?P<tit>[^\\n]{3,100})",
-   "note": "26/12/2026: trovato con esplora_teatri.py o con la ricerca comune per comune; una riga «a modello»"
+   "note": "26/12/2026: trovato con esplora_teatri.py o con la ricerca comune per comune; una riga «a modello»",
+   "ferma": "26/12/2026: stessa pagina letta due volte; resta «Teatro alle Vigne di Lodi – tutta la stagione»"
   },
   {
    "metodo": "modello",
@@ -24828,7 +24911,8 @@
    "scopri": false,
    "max": 40,
    "escludi": "(?i)\\bcors[oi]\\b|laborator|presentazione del libro|\\blibro\\b|pranzo|cenone|cena con|soggiorno|pacchetto|visit[ae] guidat|esam[ei]|abilitazion|film club|\\bcinema\\b|incontro con|premiazion|tickets, tour|acquista online|per le scuole|scuol[ae]|sportello|quiz|karaoke|tai chi|boxe|tango|conferenz|seminari|mostra\\b|eventi 20|prossimi eventi",
-   "genere": "Teatro"
+   "genere": "Teatro",
+   "ferma": "26/12/2026: stessa pagina letta due volte; resta «Teatro Binario 7 – stagione»"
   },
   {
    "nome": "Teatro Binario Nova",

@@ -74,4 +74,4 @@ jobs:
           python3 scripts/copertura.py >/dev/null   # tabella provincia × sezione (dati/COPERTURA.md)
       - name: Salva
         if: ${{ github.event.inputs.lavoro != 'visitromagna' && github.event.inputs.lavoro != 'sonda' && github.event.inputs.lavoro != 'comuni' }}
-        run: bash scripts/salva.sh "Censimento dei luoghi $(date +%F)" dati/censimento_luoghi dati/cinema.json $(ls -d */dati/cinema.json 2>/dev/null) dati/fonti.json dati/sentinella.json dati/FONTI.md dati/COPERTURA.md
+        run: bash scripts/salva.sh "Censimento dei luoghi $(date +%F)" dati/censimento_luoghi dati/cinema.json $(ls -d */dati/cinema.json 2>/dev/null) dati/fonti.json dati/sentinella.json dati/FONTI.md dati/registro dati/COPERTURA.md

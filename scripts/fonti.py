@@ -14,7 +14,7 @@ Uso:
   python3 scripts/fonti.py --citta fi      tutte le fonti di una città (pagine, flussi, buchi noti)
   python3 scripts/fonti.py --novita [fi]   che cosa è cambiato all'ultima sentinella (pagine cambiate e link nuovi)
   python3 scripts/fonti.py --url fi        gli indirizzi da passare all'officina (segnaposti già riempiti per oggi)
-  python3 scripts/fonti.py --md            scrive dati/FONTI.md (la mappa da leggere)
+  python3 scripts/fonti.py --md            scrive il registro: dati/FONTI.md (indice e che cosa guardare) e dati/registro/<regione>.md
   python3 scripts/fonti.py --scrivi        rigenera dati/sentinella.json dalla mappa (lo usano sentinella e cartelloni)
   python3 scripts/fonti.py --controlla     la mappa è in ordine? (esce con 1 se no; lo usa prova_verifica.py)
 """
@@ -91,6 +91,7 @@ def controlla(rad=RADICE):
     for k in CC.attive(rad):
         if not any(p["citta"] == k and p.get("sorveglia") for p in m.get("pagine", [])):
             err.append(f"{nome_citta(k)}: città accesa senza nessuna pagina sorvegliata")
+    err += doppie(letture(rad))   # 26/12/2026: la stessa pagina letta due volte
     for f in m.get("flussi", []):
         if not os.path.exists(os.path.join(rad, ".github", "workflows", f["flusso"])):
             err.append(f"flusso inesistente: {f['flusso']}")
@@ -162,27 +163,113 @@ def novita(k=None, rad=RADICE):
     return "\n".join(r) if len(r) > 2 else r[0] + "\nNessuna pagina cambiata."
 
 
-def markdown(m):
-    r = ["# Mappa delle fonti di Events", "",
-         "Generata da `dati/fonti.json` con `python3 scripts/fonti.py --md`: si cambia la mappa, non questo file.", "",
-         "**Come si controlla, gratis:** ogni domenica e mercoledì sera la sentinella (GitHub, minuti gratuiti del repository pubblico) legge le "
-         "pagine sorvegliate e segna quelle cambiate con i link nuovi; il flusso Cartelloni le apre con un browser e legge TicketOne. "
-         "Il lunedì basta `python3 scripts/fonti.py --novita` per sapere che cosa aprire. Le fonti «a mano» si leggono dall'officina "
-         "(`python3 strumenti/leggi_online.py $(python3 scripts/fonti.py --url XX)` nel repository privato), solo quando servono.", ""]
-    for k in list(CC.TUTTE) + ["tutte"]:
-        ps = [p for p in m["pagine"] if p["citta"] == k]
-        if not ps:
-            continue
-        r += [f"## {nome_citta(k).capitalize()}", "", "| fonte | tipo | copre | controllo |", "|---|---|---|---|"]
-        for p in ps:
-            r.append(f"| [{p['nome']}]({p['url']}) | {p['tipo']} | {', '.join(p['copre'])} | {'domenica e mercoledì' if p.get('sorveglia') else "a mano"} |")
-        r.append("")
-    r += ["## Flussi automatici", "", "| flusso | quando | città | fonti |", "|---|---|---|---|"]
-    for f in m["flussi"]:
-        r.append(f"| `{f['flusso']}` | {f['quando']} | {f['citta']} | {'; '.join(f['fonti'])} |")
-    r += ["", "## Buchi noti", ""] + [f"- **{nome_citta(x['citta'])}**: {x['cosa']}" for x in m.get("buchi", [])]
-    r += ["", "## Note sulle fonti", ""] + [f"- **{p['nome']}**: {p['note']}" for p in m["pagine"] if p.get("note")]
-    return "\n".join(r) + "\n"
+# ---------------------------------------------------------------- registro di tutte le letture (26/12/2026)
+# Stefano: «Mi raccomando organizzazione puntuale delle fonti». La mappa (dati/fonti.json) conosceva le pagine sorvegliate ma non le
+# circa 2.000 letture automatiche (dati/locali_sito.json) né le stagioni lette in chat (dati/stagioni_lette.txt): tre elenchi separati.
+# Il registro li mette insieme, regione per regione, con lo stato vero preso dagli ultimi giri (dati/resa_fonti.json).
+GRUPPI = ["Teatri e luoghi", "Circuiti regionali", "Agende, giornali e biglietterie", "Stagioni lette in chat"]
+STATI = {"viva": "🟢 dà spettacoli", "vuota": "🟡 letta, 0 spettacoli", "pausa": "⚪ in pausa", "guasta": "🔴 errore", "nuova": "🔵 nuova", "ferma": "⛔ ferma", "a mano": "✍️ letta in chat", "scaduta": "🔴 da rileggere"}
+
+
+def _json(rad, nome, vuoto):
+    p = os.path.join(rad, "dati", nome)
+    return json.load(open(p, encoding="utf-8")) if os.path.exists(p) else vuoto
+
+
+def gruppo(c):
+    if c.get("metodo") in ("circuito", "atcl", "ertfvg"): return GRUPPI[1]
+    if c.get("metodo") in ("nazionale", "citynews", "comune", "opencity", "sardegna_turismo") or c.get("luogo_da_evento") and c.get("metodo") != "modello" or \
+       re.search(r"(?i)tacco di bacco|xceed|songkick|mentelocale|ticket|giornale|biglietteria|agenda", c["nome"]): return GRUPPI[2]
+    return GRUPPI[0]
+
+
+def letture(rad=RADICE, oggi=None):
+    """Ogni lettura automatica e ogni stagione letta in chat: {citta, nome, comune, url, gruppo, stato, spettacoli, letta, nota}."""
+    oggi = (oggi or datetime.date.today()).isoformat()
+    conf, resa, pausa = _json(rad, "locali_sito.json", {}), _json(rad, "resa_fonti.json", {}), _json(rad, "fonti_in_pausa.json", {})
+    out = []
+    for k, voci in conf.items():
+        if not isinstance(voci, list): continue
+        for c in voci:
+            if c.get("circuito") == "letti": continue   # il contenitore: le stagioni si scrivono una per una, sotto
+            g = (resa.get(k, {}).get(c["nome"]) or [])[-3:]; u = c["url"][0] if isinstance(c["url"], list) else c["url"]
+            esito, n = (g[-1].get("esito") or "" if g else ""), (g[-1].get("sul_sito") or 0 if g else 0)
+            st = "ferma" if c.get("ferma") else "nuova" if not g else "guasta" if not esito.startswith("ok") else "viva" if n else "pausa" if c["nome"] in pausa.get(k, []) else "vuota"
+            out.append({"citta": k, "nome": c["nome"], "comune": c.get("comune") or "", "url": u, "gruppo": gruppo(c), "stato": st, "spettacoli": n,
+                        "letta": g[-1]["data"][:10] if g else "", "nota": c.get("ferma") or (esito if st == "guasta" else ""), "stessa_pagina": c.get("stessa_pagina", ""), "pagina": json.dumps(c["url"])})
+    p = os.path.join(rad, "dati", "stagioni_lette.txt")
+    if os.path.exists(p):
+        import locali_sito as LS
+        testa = None
+        for r in open(p, encoding="utf-8").read().split("\n") + ["# "]:
+            if r.startswith("# "):
+                if testa: out.append(dict(testa, stato="a mano" if testa["ultima"] >= oggi else "scaduta"))
+                v = [x.strip() for x in r[2:].split("|")]
+                testa = None if len(v) < 4 else {"citta": next((k for k in CC.TUTTE if v[1].lower().replace("’", "'") in {x.lower().replace("’", "'") for x in LS.comuni_di(k)}), ""), "nome": v[0], "comune": v[1], "url": v[2],
+                                                 "gruppo": GRUPPI[3], "spettacoli": 0, "letta": v[3], "nota": "", "ultima": "", "stessa_pagina": "", "pagina": ""}
+            elif testa and re.match(r"20\d\d-\d\d-\d\d", r):
+                giorni = r.split("|")[0].strip(); testa["spettacoli"] += giorni.count("+") + 1
+                testa["ultima"] = max(testa["ultima"], giorni[:8] + giorni[8:].split("+")[-1])
+    return out
+
+
+def doppie(voci):
+    """La stessa pagina letta due volte nella stessa provincia senza un perché scritto («stessa_pagina»)."""
+    visti, err = {}, []
+    for x in voci:
+        if x["stato"] == "ferma" or not x["pagina"] or x["stessa_pagina"]: continue
+        k = (x["citta"], x["pagina"].rstrip('/"'))
+        if k in visti: err.append(f"{nome_citta(x['citta'])}: «{x['nome']}» e «{visti[k]}» leggono la stessa pagina {x['url']}")
+        visti.setdefault(k, x["nome"])
+    return err
+
+
+def _riga(x):
+    nota = x["nota"] or (f"ultima data {x['ultima']}" if x.get("ultima") else "")
+    return f"| {x['comune'] or '—'} | [{x['nome'].replace('|', '/')}]({x['url'].replace(' ', '%20').replace('|', '%7C')}) | {STATI[x['stato']]} | {x['spettacoli'] or ''} | {x['letta']} | {nota.replace('|', '/')} |"
+
+
+def registro(m, voci):
+    """{percorso: testo}: l'indice (dati/FONTI.md) e un foglio per regione (dati/registro/<regione>.md)."""
+    file_, conta = {}, lambda vv: {s: sum(1 for x in vv if x["stato"] == s) for s in STATI}
+    regioni = {}
+    for k in CC.TUTTE: regioni.setdefault(CC.regione(k) or "Altro", []).append(k)
+    ind = ["# Registro delle fonti di Events", "",
+           "Lo scrive da solo `python3 scripts/fonti.py --md` dopo ogni lettura automatica (lunedì e giovedì): non si corregge a mano. Si cambiano "
+           "`dati/locali_sito.json` (letture automatiche), `dati/stagioni_lette.txt` (stagioni lette in chat, da rifare a ottobre) e `dati/fonti.json` (pagine sorvegliate).", "",
+           "Stati: " + " · ".join(STATI.values()) + ". In pausa = 0 spettacoli per tre giri di fila: si rilegge da sola nella prima settimana del mese.", "",
+           "| Regione | Province | Fonti | Danno spettacoli | Lette in chat | Vuote | In pausa | Errori o da rileggere | Ferme |", "|---|---|---|---|---|---|---|---|---|"]
+    tot = conta(voci)
+    riga = lambda a, b, vv, c: f"| {a} | {b} | {len(vv)} | {c['viva']} | {c['a mano']} | {c['vuota'] + c['nuova']} | {c['pausa']} | {c['guasta'] + c['scaduta']} | {c['ferma']} |"
+    for reg in sorted(regioni):
+        vr = [x for x in voci if x["citta"] in regioni[reg]]; slug = re.sub(r"[^a-z]+", "-", reg.lower().replace("'", "-")).strip("-")
+        ind.append(riga(f"[{reg}](registro/{slug}.md)", len(regioni[reg]), vr, conta(vr)))
+        r = [f"# Fonti di Events: {reg}", "", "Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).", ""]
+        for k in sorted(regioni[reg], key=nome_citta):
+            vk = [x for x in vr if x["citta"] == k]; ps = [p for p in m["pagine"] if p["citta"] == k]
+            if not vk and not ps: continue
+            r += [f"## {nome_citta(k)}", "", f"{sum(1 for x in vk if x['stato'] in ('viva', 'a mano'))} fonti danno spettacoli su {len(vk)}.", ""]
+            for g in GRUPPI:
+                vg = sorted((x for x in vk if x["gruppo"] == g), key=lambda x: (list(STATI).index(x["stato"]), x["comune"], x["nome"]))
+                if vg: r += [f"### {g}", "", "| comune | fonte | stato | spettacoli | letta il | nota |", "|---|---|---|---|---|---|"] + [_riga(x) for x in vg] + [""]
+            if ps:
+                r += ["### Pagine sorvegliate (la sentinella dice se cambiano)", "", "| fonte | tipo | copre | controllo | nota |", "|---|---|---|---|---|"]
+                r += [f"| [{p['nome'].replace('|', '/')}]({p['url']}) | {p['tipo']} | {', '.join(p['copre'])} | {'domenica e mercoledì' if p.get('sorveglia') else 'a mano'} | {(p.get('note') or '').replace('|', '/').replace(chr(10), ' ')} |" for p in ps] + [""]
+        file_[os.path.join("dati", "registro", slug + ".md")] = "\n".join(r).rstrip() + "\n"
+    ind += [riga("**Italia**", sum(len(x) for x in regioni.values()), voci, tot), "", "## Da guardare", ""]
+    guai = [x for x in voci if x["stato"] in ("guasta", "scaduta")]
+    ind += [f"- {STATI[x['stato']]} · {nome_citta(x['citta']) if x['citta'] else x['comune']}: [{x['nome']}]({x['url']}) {x['nota']}" for x in guai] or ["- Nessun errore nell'ultimo giro."]
+    ind += [f"- Pagina doppia · {x}" for x in doppie(voci)]
+    muti = [x for x in voci if x["gruppo"] == GRUPPI[0] and x["stato"] in ("pausa", "vuota")]
+    ind += ["", f"## Teatri e luoghi muti ({len(muti)})", "", "Il sito si legge ma non dà date: indirizzo da cambiare, stagione non uscita o luogo senza spettacoli. Si riesplorano con `scripts/esplora_teatri.py`.", ""]
+    ind += [f"- {nome_citta(x['citta'])}, {x['comune'] or '—'}: [{x['nome']}]({x['url'].replace(' ', '%20')})" for x in sorted(muti, key=lambda x: (nome_citta(x["citta"]), x["comune"]))]
+    tutte = [p for p in m["pagine"] if p["citta"] == "tutte"]
+    ind += ["", "## Fonti per tutta Italia", ""] + [f"- [{p['nome']}]({p['url']}) ({', '.join(p['copre'])})" for p in tutte]
+    ind += ["", "## Flussi automatici", "", "| flusso | quando | città | fonti |", "|---|---|---|---|"]
+    ind += [f"| `{f['flusso']}` | {f['quando']} | {f['citta']} | {'; '.join(f['fonti'])} |" for f in m["flussi"]]
+    ind += ["", "## Buchi noti", ""] + [f"- **{nome_citta(x['citta'])}**: {x['cosa']}" for x in m.get("buchi", [])]
+    file_[os.path.join("dati", "FONTI.md")] = "\n".join(ind) + "\n"
+    return file_
 
 
 def main(a):
@@ -199,8 +286,10 @@ def main(a):
         print(f"dati/sentinella.json: {len(sentinella_da_mappa(m)['pagine'])} pagine ({'riscritto' if nuovo != vecchio else 'invariato'})")
         return
     if "--md" in a:
-        open(os.path.join(RADICE, "dati", "FONTI.md"), "w", encoding="utf-8").write(markdown(m))
-        print("scritto dati/FONTI.md")
+        os.makedirs(os.path.join(RADICE, "dati", "registro"), exist_ok=True)
+        voci = letture(); file_ = registro(m, voci)
+        for p, testo in file_.items(): open(os.path.join(RADICE, p), "w", encoding="utf-8").write(testo)
+        print(f"registro scritto: {len(voci)} fonti, {len(file_)} file (indice dati/FONTI.md)")
         return
     k = next((x for x in a if not x.startswith("--")), None)
     if "--novita" in a:
