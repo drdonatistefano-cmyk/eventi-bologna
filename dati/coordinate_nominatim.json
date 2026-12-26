@@ -21429,7 +21429,10 @@
 "Precenicco, città metropolitana di Udine": "2026-12-26",
 "P|Precenicco, città metropolitana di Udine": "2026-12-26",
 "Sala della Comunità, Carvico": "2026-12-26",
-"Teatro Parrocchiale di Gargnano, Gargnano": "2026-12-26"
+"Teatro Parrocchiale di Gargnano, Gargnano": "2026-12-26",
+"Ebbro Birreria Indipendente, Foggia": "2026-12-26",
+"P|Ebbro Birreria Indipendente, Foggia": "2026-12-26",
+"Teatro al Polo, Arezzo": "2026-12-26"
 },
 "Vicolo Alemagna, Bologna": [
 {
@@ -167716,5 +167719,61 @@
 "classe": "boundary",
 "comune": "Gargnano"
 }
-]
+],
+"Teatro Mancinelli, Orvieto": [
+{
+"lat": 42.7183489,
+"lon": 12.1128348,
+"tipo": "theatre",
+"nome": "Teatro Mancinelli",
+"classe": "amenity",
+"comune": "Orvieto"
+}
+],
+"Teatro Sociale di Amelia, Amelia": [
+{
+"lat": 42.5583179,
+"lon": 12.4108279,
+"tipo": "theatre",
+"nome": "Teatro Sociale",
+"classe": "amenity",
+"comune": "Amelia"
+}
+],
+"Amelia, provincia di Terni": [
+{
+"lat": 42.5535279,
+"lon": 12.4167756,
+"tipo": "administrative",
+"nome": "Amelia",
+"classe": "boundary",
+"comune": "Amelia"
+}
+],
+"Ebbro Birreria Indipendente, Foggia": [],
+"P|Ebbro Birreria Indipendente, Foggia": [],
+"W|Ebbro Birreria Indipendente|Foggia": [],
+"Teatro delle Arti, Gallarate": [
+{
+"lat": 45.6585739,
+"lon": 8.7922931,
+"tipo": "cinema",
+"nome": "Cinema Teatro delle Arti",
+"classe": "amenity",
+"comune": "Gallarate"
+}
+],
+"Teatro al Polo, Arezzo": [],
+"P|Teatro al Polo, Arezzo": [
+{
+"lat": 43.5706585,
+"lon": 12.1442745,
+"tipo": "theatre",
+"nome": "Teatro alla Misericordia",
+"classe": "amenity",
+"comune": "Sansepolcro",
+"fonte": "photon"
+}
+],
+"W|Teatro al Polo|Arezzo": []
 }
