@@ -1243,7 +1243,8 @@
     "gerolamo": "Teatro Gerolamo, Milano",
     "atelier": "Atelier Carlo Colla & Figli, Milano"
    },
-   "note": "26/12/2026: trovato con esplora_teatri.py o con la ricerca comune per comune; una riga «a modello»"
+   "note": "26/12/2026: trovato con esplora_teatri.py o con la ricerca comune per comune; una riga «a modello»",
+   "luogo_da_evento": true
   },
   {
    "metodo": "modello",
@@ -1261,7 +1262,8 @@
     "munari": "Teatro Bruno Munari, Milano"
    },
    "escludi": "(?i)che musica milano",
-   "note": "26/12/2026: trovato con esplora_teatri.py o con la ricerca comune per comune; una riga «a modello»"
+   "note": "26/12/2026: trovato con esplora_teatri.py o con la ricerca comune per comune; una riga «a modello»",
+   "luogo_da_evento": true
   },
   {
    "metodo": "modello",
@@ -1314,7 +1316,8 @@
    "luogo": "",
    "modello": "(?m)^(?P<data>(?i:(?:Luned[iì]|Marted[iì]|Mercoled[iì]|Gioved[iì]|Venerd[iì]|Sabat+o|Domenica|Lun|Mar|Mer|Gio|Ven|Sab|Dom)['’]?) \\d\\d? (?i:(?:gennaio|febbraio|marzo|aprile|maggio|giugno|settembre|ottobre|novembre|dicembre)))\\nore (?P<ora>\\d\\d:\\d\\d)\\n(?P<tit>[^\\n]+)\\n(?P<sede>[^\\n]+)\\n(?:\\w+ di (?=Vimercate))?(?P<com>[^\\n(]+?)(?: \\(\\w\\w\\))?\\n",
    "comune_obbligatorio": true,
-   "note": "26/12/2026: ricerca comune per comune"
+   "note": "26/12/2026: ricerca comune per comune",
+   "luogo_da_evento": true
   }
  ],
  "ra": [
@@ -2086,7 +2089,8 @@
    "luogo": "",
    "modello": "(?m)^(?:luned[iì]|marted[iì]|mercoled[iì]|gioved[iì]|venerd[iì]|sabato|domenica)\\n(?P<tit>[^\\n]+)\\nData:\\n(?P<data>\\d\\d \\w\\w\\w 20\\d\\d)\\nOre:\\n(?P<ora>\\d\\d:\\d\\d)\\nTeatro:\\n(?P<sede>[^\\n]+?) [–-] (?P<com>[^\\n–(-]+?)(?: \\(?[A-Z]{2}\\)?)?\\nCategoria\\n(?P<chi>[^\\n]+)",
    "comune_obbligatorio": true,
-   "note": "26/12/2026: ricerca comune per comune"
+   "note": "26/12/2026: ricerca comune per comune",
+   "luogo_da_evento": true
   },
   {
    "metodo": "modello",
@@ -3357,7 +3361,8 @@
     "madonna del lago": "Santuario della Madonna del Lago, Bertinoro"
    },
    "comune_obbligatorio": true,
-   "note": "26/12/2026: ricerca comune per comune"
+   "note": "26/12/2026: ricerca comune per comune",
+   "luogo_da_evento": true
   }
  ],
  "fi": [
@@ -4259,7 +4264,8 @@
    "su": "html",
    "comune_obbligatorio": true,
    "escludi": "(?i)workshop|presep|visita|laborator|tombola|mercatin",
-   "note": "26/12/2026: trovato con esplora_teatri.py o con la ricerca comune per comune; una riga «a modello»"
+   "note": "26/12/2026: trovato con esplora_teatri.py o con la ricerca comune per comune; una riga «a modello»",
+   "luogo_da_evento": true
   },
   {
    "metodo": "modello",
@@ -4925,7 +4931,8 @@
     "san ferdinando": "Teatro San Ferdinando, Napoli",
     "mercadante": "Teatro Mercadante, Napoli"
    },
-   "note": "26/12/2026: trovato con esplora_teatri.py o con la ricerca comune per comune; una riga «a modello»"
+   "note": "26/12/2026: trovato con esplora_teatri.py o con la ricerca comune per comune; una riga «a modello»",
+   "luogo_da_evento": true
   },
   {
    "metodo": "modello",
@@ -5255,7 +5262,8 @@
    "luogo": "",
    "modello": "(?m)^In tour\\n(?P<data>\\d\\d? (?i:(?:gennaio|febbraio|marzo|aprile|maggio|giugno|settembre|ottobre|novembre|dicembre)) 20\\d\\d)(?: · (?:(?P<ora>\\d\\d[.:]\\d\\d)|[^\\n]*))?\\n(?P<tit>[^\\n]+)\\n(?P<sede>[^\\n]+)\\n(?:[^\\n]*, )?\\d{5} (?P<com>[^\\n]+?),? \\w\\w\\n",
    "comune_obbligatorio": true,
-   "note": "26/12/2026: ricerca comune per comune"
+   "note": "26/12/2026: ricerca comune per comune",
+   "luogo_da_evento": true
   }
  ],
  "ge": [
@@ -5522,7 +5530,8 @@
    },
    "comune_obbligatorio": true,
    "in_ordine": true,
-   "note": "26/12/2026: ricerca comune per comune"
+   "note": "26/12/2026: ricerca comune per comune",
+   "luogo_da_evento": true
   }
  ],
  "ba": [
@@ -5800,7 +5809,8 @@
     "rota": "Auditorium Nino Rota, Bari"
    },
    "comune_obbligatorio": true,
-   "note": "26/12/2026: ricerca comune per comune"
+   "note": "26/12/2026: ricerca comune per comune",
+   "luogo_da_evento": true
   }
  ],
  "le": [
@@ -6025,7 +6035,8 @@
     "paisiello": "Teatro Paisiello, Lecce"
    },
    "comune_obbligatorio": true,
-   "note": "26/12/2026: ricerca comune per comune"
+   "note": "26/12/2026: ricerca comune per comune",
+   "luogo_da_evento": true
   }
  ],
  "pa": [
@@ -6250,7 +6261,8 @@
     "cuticchio": "Teatro dei Pupi di Mimmo Cuticchio, Palermo",
     "zisa|franco": "Spazio Franco, Palermo"
    },
-   "note": "26/12/2026: trovato con esplora_teatri.py o con la ricerca comune per comune; una riga «a modello»"
+   "note": "26/12/2026: trovato con esplora_teatri.py o con la ricerca comune per comune; una riga «a modello»",
+   "luogo_da_evento": true
   },
   {
    "metodo": "modello",
@@ -6521,7 +6533,8 @@
    "luogo": "",
    "modello": "(?m)^(?P<data>(?i:(?:Luned[iì]|Marted[iì]|Mercoled[iì]|Gioved[iì]|Venerd[iì]|Sabat+o|Domenica|Lun|Mar|Mer|Gio|Ven|Sab|Dom)['’]?) \\d\\d? (?i:(?:gennaio|febbraio|marzo|aprile|maggio|giugno|settembre|ottobre|novembre|dicembre)))\\nore (?P<ora>\\d\\d:\\d\\d)\\n(?P<tit>[^\\n]+)\\n(?P<sede>[^\\n]+)\\n(?:\\w+ di (?=Vimercate))?(?P<com>[^\\n(]+?)(?: \\(\\w\\w\\))?\\n",
    "comune_obbligatorio": true,
-   "note": "26/12/2026: ricerca comune per comune"
+   "note": "26/12/2026: ricerca comune per comune",
+   "luogo_da_evento": true
   }
  ],
  "pd": [
@@ -6773,7 +6786,8 @@
    "luogo": "",
    "modello": "(?m)^In tour\\n(?P<data>\\d\\d? (?i:(?:gennaio|febbraio|marzo|aprile|maggio|giugno|settembre|ottobre|novembre|dicembre)) 20\\d\\d)(?: · (?:(?P<ora>\\d\\d[.:]\\d\\d)|[^\\n]*))?\\n(?P<tit>[^\\n]+)\\n(?P<sede>[^\\n]+)\\n(?:[^\\n]*, )?\\d{5} (?P<com>[^\\n]+?),? \\w\\w\\n",
    "comune_obbligatorio": true,
-   "note": "26/12/2026: ricerca comune per comune"
+   "note": "26/12/2026: ricerca comune per comune",
+   "luogo_da_evento": true
   }
  ],
  "ca": [
@@ -8170,7 +8184,8 @@
     "vittoria": "Teatro Vittoria, Buti",
     "bartolo": "Teatro Francesco di Bartolo, Buti"
    },
-   "note": "26/12/2026: trovato con esplora_teatri.py o con la ricerca comune per comune; una riga «a modello»"
+   "note": "26/12/2026: trovato con esplora_teatri.py o con la ricerca comune per comune; una riga «a modello»",
+   "luogo_da_evento": true
   },
   {
    "metodo": "modello",
@@ -9390,7 +9405,8 @@
     "lyrick": "Teatro Lyrick, Assisi"
    },
    "escludi": "(?i)abbonament|card|visita|museo|carnet",
-   "note": "26/12/2026: trovato con esplora_teatri.py o con la ricerca comune per comune; una riga «a modello»"
+   "note": "26/12/2026: trovato con esplora_teatri.py o con la ricerca comune per comune; una riga «a modello»",
+   "luogo_da_evento": true
   },
   {
    "nome": "Stagioni lette in chat",
@@ -10506,7 +10522,8 @@
    "luogo": "",
    "modello": "(?m)^(?P<data>(?i:(?:Luned[iì]|Marted[iì]|Mercoled[iì]|Gioved[iì]|Venerd[iì]|Sabat+o|Domenica|Lun|Mar|Mer|Gio|Ven|Sab|Dom)['’]?) \\d\\d? (?i:(?:gennaio|febbraio|marzo|aprile|maggio|giugno|settembre|ottobre|novembre|dicembre)))\\nore (?P<ora>\\d\\d:\\d\\d)\\n(?P<tit>[^\\n]+)\\n(?P<sede>[^\\n]+)\\n(?:\\w+ di (?=Vimercate))?(?P<com>[^\\n(]+?)(?: \\(\\w\\w\\))?\\n",
    "comune_obbligatorio": true,
-   "note": "26/12/2026: ricerca comune per comune"
+   "note": "26/12/2026: ricerca comune per comune",
+   "luogo_da_evento": true
   }
  ],
  "tv": [
@@ -10715,7 +10732,8 @@
    "luogo": "",
    "modello": "(?m)^In tour\\n(?P<data>\\d\\d? (?i:(?:gennaio|febbraio|marzo|aprile|maggio|giugno|settembre|ottobre|novembre|dicembre)) 20\\d\\d)(?: · (?:(?P<ora>\\d\\d[.:]\\d\\d)|[^\\n]*))?\\n(?P<tit>[^\\n]+)\\n(?P<sede>[^\\n]+)\\n(?:[^\\n]*, )?\\d{5} (?P<com>[^\\n]+?),? \\w\\w\\n",
    "comune_obbligatorio": true,
-   "note": "26/12/2026: ricerca comune per comune"
+   "note": "26/12/2026: ricerca comune per comune",
+   "luogo_da_evento": true
   }
  ],
  "pn": [
@@ -10922,7 +10940,8 @@
    "modello": "(?s)<div class=\\\"atf-cal-date\\\">(?P<data>\\d\\d/\\d\\d/20\\d\\d) · (?P<ora>\\d\\d:\\d\\d)</div>\\s*<h3 class=\\\"atf-cal-title\\\">(?P<tit>[^<]+)</h3>(?:(?!atf-cal-date).)*?atf-cal-compagnia-text\\\">(?P<chi>[^<]+)</span>(?:(?!atf-cal-date).)*?atf-cal-dove\\\">(?P<sede>[^<]+)</div>\\s*<div class=\\\"atf-cal-citta\\\">(?P<com>[^<(]+?)(?: \\(\\w\\w\\))?</div>",
    "su": "html",
    "comune_obbligatorio": true,
-   "note": "26/12/2026: ricerca comune per comune"
+   "note": "26/12/2026: ricerca comune per comune",
+   "luogo_da_evento": true
   },
   {
    "metodo": "modello",
@@ -10936,7 +10955,8 @@
    "luogo": "",
    "modello": "(?m)^In tour\\n(?P<data>\\d\\d? (?i:(?:gennaio|febbraio|marzo|aprile|maggio|giugno|settembre|ottobre|novembre|dicembre)) 20\\d\\d)(?: · (?:(?P<ora>\\d\\d[.:]\\d\\d)|[^\\n]*))?\\n(?P<tit>[^\\n]+)\\n(?P<sede>[^\\n]+)\\n(?:[^\\n]*, )?\\d{5} (?P<com>[^\\n]+?),? \\w\\w\\n",
    "comune_obbligatorio": true,
-   "note": "26/12/2026: ricerca comune per comune"
+   "note": "26/12/2026: ricerca comune per comune",
+   "luogo_da_evento": true
   }
  ],
  "ud": [
@@ -11151,7 +11171,8 @@
    "modello": "(?s)<div class=\\\"atf-cal-date\\\">(?P<data>\\d\\d/\\d\\d/20\\d\\d) · (?P<ora>\\d\\d:\\d\\d)</div>\\s*<h3 class=\\\"atf-cal-title\\\">(?P<tit>[^<]+)</h3>(?:(?!atf-cal-date).)*?atf-cal-compagnia-text\\\">(?P<chi>[^<]+)</span>(?:(?!atf-cal-date).)*?atf-cal-dove\\\">(?P<sede>[^<]+)</div>\\s*<div class=\\\"atf-cal-citta\\\">(?P<com>[^<(]+?)(?: \\(\\w\\w\\))?</div>",
    "su": "html",
    "comune_obbligatorio": true,
-   "note": "26/12/2026: ricerca comune per comune"
+   "note": "26/12/2026: ricerca comune per comune",
+   "luogo_da_evento": true
   }
  ],
  "vt": [
@@ -13320,7 +13341,8 @@
    "luogo": "",
    "modello": "(?m)^(?:luned[iì]|marted[iì]|mercoled[iì]|gioved[iì]|venerd[iì]|sabato|domenica)\\n(?P<tit>[^\\n]+)\\nData:\\n(?P<data>\\d\\d \\w\\w\\w 20\\d\\d)\\nOre:\\n(?P<ora>\\d\\d:\\d\\d)\\nTeatro:\\n(?P<sede>[^\\n]+?) [–-] (?P<com>[^\\n–(-]+?)(?: \\(?[A-Z]{2}\\)?)?\\nCategoria\\n(?P<chi>[^\\n]+)",
    "comune_obbligatorio": true,
-   "note": "26/12/2026: ricerca comune per comune"
+   "note": "26/12/2026: ricerca comune per comune",
+   "luogo_da_evento": true
   }
  ],
  "no": [
@@ -15217,7 +15239,8 @@
     "teatro comunale": "Teatro Comunale, L'Aquila"
    },
    "comune_obbligatorio": true,
-   "note": "26/12/2026: ricerca comune per comune"
+   "note": "26/12/2026: ricerca comune per comune",
+   "luogo_da_evento": true
   }
  ],
  "pe": [
@@ -15782,7 +15805,8 @@
    "luogo": "",
    "modello": "(?m)^In tour\\n(?P<data>\\d\\d? (?i:(?:gennaio|febbraio|marzo|aprile|maggio|giugno|settembre|ottobre|novembre|dicembre)) 20\\d\\d)(?: · (?:(?P<ora>\\d\\d[.:]\\d\\d)|[^\\n]*))?\\n(?P<tit>[^\\n]+)\\n(?P<sede>[^\\n]+)\\n(?:[^\\n]*, )?\\d{5} (?P<com>[^\\n]+?),? \\w\\w\\n",
    "comune_obbligatorio": true,
-   "note": "26/12/2026: ricerca comune per comune"
+   "note": "26/12/2026: ricerca comune per comune",
+   "luogo_da_evento": true
   }
  ],
  "ro": [
@@ -18729,7 +18753,8 @@
    "modello": "(?s)<div class=\\\"atf-cal-date\\\">(?P<data>\\d\\d/\\d\\d/20\\d\\d) · (?P<ora>\\d\\d:\\d\\d)</div>\\s*<h3 class=\\\"atf-cal-title\\\">(?P<tit>[^<]+)</h3>(?:(?!atf-cal-date).)*?atf-cal-compagnia-text\\\">(?P<chi>[^<]+)</span>(?:(?!atf-cal-date).)*?atf-cal-dove\\\">(?P<sede>[^<]+)</div>\\s*<div class=\\\"atf-cal-citta\\\">(?P<com>[^<(]+?)(?: \\(\\w\\w\\))?</div>",
    "su": "html",
    "comune_obbligatorio": true,
-   "note": "26/12/2026: ricerca comune per comune"
+   "note": "26/12/2026: ricerca comune per comune",
+   "luogo_da_evento": true
   }
  ],
  "ao": [
@@ -19104,7 +19129,8 @@
     "lyrick": "Teatro Lyrick, Assisi"
    },
    "escludi": "(?i)abbonament|card|visita|museo|carnet",
-   "note": "26/12/2026: trovato con esplora_teatri.py o con la ricerca comune per comune; una riga «a modello»"
+   "note": "26/12/2026: trovato con esplora_teatri.py o con la ricerca comune per comune; una riga «a modello»",
+   "luogo_da_evento": true
   }
  ],
  "ag": [
@@ -19829,7 +19855,8 @@
     "metropolitan": "Teatro Metropolitan, Catania",
     "bellini": "Teatro Massimo Bellini, Catania"
    },
-   "note": "26/12/2026: trovato con esplora_teatri.py o con la ricerca comune per comune; una riga «a modello»"
+   "note": "26/12/2026: trovato con esplora_teatri.py o con la ricerca comune per comune; una riga «a modello»",
+   "luogo_da_evento": true
   },
   {
    "metodo": "modello",
@@ -22946,7 +22973,8 @@
    "luogo": "",
    "modello": "(?m)^(?P<data>(?i:(?:Luned[iì]|Marted[iì]|Mercoled[iì]|Gioved[iì]|Venerd[iì]|Sabat+o|Domenica|Lun|Mar|Mer|Gio|Ven|Sab|Dom)['’]?) \\d\\d? (?i:(?:gennaio|febbraio|marzo|aprile|maggio|giugno|settembre|ottobre|novembre|dicembre)))\\nore (?P<ora>\\d\\d:\\d\\d)\\n(?P<tit>[^\\n]+)\\n(?P<sede>[^\\n]+)\\n(?:\\w+ di (?=Vimercate))?(?P<com>[^\\n(]+?)(?: \\(\\w\\w\\))?\\n",
    "comune_obbligatorio": true,
-   "note": "26/12/2026: ricerca comune per comune"
+   "note": "26/12/2026: ricerca comune per comune",
+   "luogo_da_evento": true
   }
  ],
  "so": [
@@ -23436,7 +23464,8 @@
    "luogo": "",
    "modello": "(?m)^(?P<data>(?i:(?:Luned[iì]|Marted[iì]|Mercoled[iì]|Gioved[iì]|Venerd[iì]|Sabat+o|Domenica|Lun|Mar|Mer|Gio|Ven|Sab|Dom)['’]?) \\d\\d? (?i:(?:gennaio|febbraio|marzo|aprile|maggio|giugno|settembre|ottobre|novembre|dicembre)))\\nore (?P<ora>\\d\\d:\\d\\d)\\n(?P<tit>[^\\n]+)\\n(?P<sede>[^\\n]+)\\n(?:\\w+ di (?=Vimercate))?(?P<com>[^\\n(]+?)(?: \\(\\w\\w\\))?\\n",
    "comune_obbligatorio": true,
-   "note": "26/12/2026: ricerca comune per comune"
+   "note": "26/12/2026: ricerca comune per comune",
+   "luogo_da_evento": true
   }
  ]
 }
