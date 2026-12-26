@@ -1,146 +1,161 @@
 [
  {
-  "nome": "Alto Adige ODH: argomenti (nome e codice)",
+  "nome": "cedac comune",
   "passi": [
    {
-    "url": "https://tourism.api.opendatahub.com/v1/EventTopics?language=it",
-    "lungo": 3400,
-    "cerca": "[",
-    "volte": 1
+    "url": "https://www.cedacsardegna.it/macomer/",
+    "cerca": "17 gennaio",
+    "lungo": 3500
    }
   ]
  },
  {
-  "nome": "Alto Adige ODH: 60 eventi dei prossimi 30 giorni, campi utili",
+  "nome": "cedac elenco dei teatri",
   "passi": [
    {
-    "url": "https://tourism.api.opendatahub.com/v1/Event?pagenumber=1&begindate=2026-12-24&enddate=2027-01-23&language=it&active=true&odhactive=true&pagesize=60&fields=Id,Detail.it.Title,DateBegin,DateEnd,TopicRIDs,LocationInfo.MunicipalityInfo.Name.it,ContactInfos.it.CompanyName,ContactInfos.it.City,ContactInfos.it.Url,OrganizerInfos.it.CompanyName,EventAdditionalInfos.it.Location,EventAdditionalInfos.it.Mplace,VenueIds",
-    "lungo": 9000,
-    "cerca": "\"Items\"",
-    "volte": 1,
-    "trova": "\"TopicRIDs\": \\[\\s*\"([A-F0-9]{32})\"",
-    "trovati_max": 2000
+    "url": "https://www.cedacsardegna.it/",
+    "cerca": "menu",
+    "lungo": 9000
    }
   ]
  },
  {
-  "nome": "Alto Adige ODH: un concerto intero (dove sta il luogo)",
+  "nome": "cedac scheda",
   "passi": [
    {
-    "url": "https://tourism.api.opendatahub.com/v1/Event?pagenumber=1&begindate=2026-12-24&enddate=2027-01-23&language=it&active=true&odhactive=true&pagesize=1&searchfilter=concerto",
-    "lungo": 1300,
-    "cerca": "\"TotalResults\"",
-    "volte": 1
-   },
-   {
-    "url": "https://tourism.api.opendatahub.com/v1/Event?pagenumber=1&begindate=2026-12-24&enddate=2027-01-23&language=it&active=true&odhactive=true&pagesize=1&searchfilter=concerto",
-    "lungo": 1300,
-    "cerca": "\"EventAdditionalInfos\"",
-    "volte": 1
-   },
-   {
-    "url": "https://tourism.api.opendatahub.com/v1/Event?pagenumber=1&begindate=2026-12-24&enddate=2027-01-23&language=it&active=true&odhactive=true&pagesize=1&searchfilter=concerto",
-    "lungo": 1300,
-    "cerca": "\"OrganizerInfos\"",
-    "volte": 1
-   },
-   {
-    "url": "https://tourism.api.opendatahub.com/v1/Event?pagenumber=1&begindate=2026-12-24&enddate=2027-01-23&language=it&active=true&odhactive=true&pagesize=1&searchfilter=concerto",
-    "lungo": 1300,
-    "cerca": "\"TopicRIDs\"",
-    "volte": 1
-   },
-   {
-    "url": "https://tourism.api.opendatahub.com/v1/Event?pagenumber=1&begindate=2026-12-24&enddate=2027-01-23&language=it&active=true&odhactive=true&pagesize=1&searchfilter=concerto",
-    "lungo": 1300,
-    "cerca": "\"Detail\"",
-    "volte": 1
-   },
-   {
-    "url": "https://tourism.api.opendatahub.com/v1/Event?pagenumber=1&begindate=2026-12-24&enddate=2027-01-23&language=it&active=true&odhactive=true&pagesize=1&searchfilter=concerto",
-    "lungo": 1300,
-    "cerca": "\"EventUrls\"",
-    "volte": 1
-   },
-   {
-    "url": "https://tourism.api.opendatahub.com/v1/Event?pagenumber=1&begindate=2026-12-24&enddate=2027-01-23&language=it&active=true&odhactive=true&pagesize=1&searchfilter=concerto",
-    "lungo": 1300,
-    "cerca": "\"VenueIds\"",
-    "volte": 1
+    "url": "https://www.cedacsardegna.it/le-maschere/",
+    "cerca": "Tempio Pausania",
+    "lungo": 3000
    }
   ]
  },
  {
-  "nome": "Alto Adige ODH: quanti di teatro e musica (filtro per argomento)",
+  "nome": "piemonte dal vivo",
   "passi": [
    {
-    "url": "https://tourism.api.opendatahub.com/v1/Event?pagenumber=1&begindate=2026-12-24&enddate=2027-01-23&language=it&active=true&odhactive=true&pagesize=1&topicfilter=1",
-    "lungo": 300,
-    "cerca": "TotalResults",
-    "volte": 1
-   },
-   {
-    "url": "https://tourism.api.opendatahub.com/v1/Event?pagenumber=1&begindate=2026-12-24&enddate=2027-01-23&language=it&active=true&odhactive=true&pagesize=1&topicfilter=2",
-    "lungo": 300,
-    "cerca": "TotalResults",
-    "volte": 1
-   },
-   {
-    "url": "https://tourism.api.opendatahub.com/v1/Event?pagenumber=1&begindate=2026-12-24&enddate=2027-01-23&language=it&active=true&odhactive=true&pagesize=1",
-    "lungo": 300,
-    "cerca": "TotalResults",
-    "volte": 1
+    "url": "https://piemontedalvivo.it/agenda/",
+    "cerca": "ERANO TUTTI",
+    "lungo": 4000
    }
   ]
  },
  {
-  "nome": "Circuiti WordPress: Arteven spettacoli, CLAPS eventi, TSU rappresentazioni",
+  "nome": "puglia culture",
   "passi": [
    {
-    "url": "https://www.arteven.it/wp-json/wp/v2/spettacolo?per_page=3&_fields=id,link,title,acf,meta,date",
-    "lungo": 2500,
-    "cerca": "[",
-    "volte": 1
-   },
+    "url": "https://www.pugliaculture.it/rassegna/san-severo-stagione-teatrale-2026-27/",
+    "cerca": "gennaio",
+    "lungo": 4500
+   }
+  ]
+ },
+ {
+  "nome": "puglia culture rassegne",
+  "passi": [
    {
-    "url": "https://www.claps.lombardia.it/wp-json/wp/v2/ajde_events?per_page=3",
-    "lungo": 2500,
-    "cerca": "[",
-    "volte": 1
-   },
+    "url": "https://www.pugliaculture.it/aree-di-intervento/circuito-e-stagioni-teatrali/",
+    "cerca": "rassegna/",
+    "lungo": 4000
+   }
+  ]
+ },
+ {
+  "nome": "campano caserta",
+  "passi": [
    {
-    "url": "https://www.claps.lombardia.it/calendario/",
-    "lungo": 1200,
-    "cerca": "application/ld+json",
-    "volte": 2
-   },
+    "url": "https://www.teatropubblicocampano.com/teatri/programma-teatro-comunale-costantino-parravano-caserta/",
+    "cerca": "NON TI PAGO",
+    "lungo": 3500
+   }
+  ]
+ },
+ {
+  "nome": "campano teatri",
+  "passi": [
    {
-    "url": "https://teatrostabile.umbria.it/wp-json/wp/v2/_cty_rappresent?per_page=5&orderby=date&order=desc&_fields=id,link,title,meta,acf,_cty_citta,_cty_teatro",
-    "lungo": 2500,
-    "cerca": "[",
-    "volte": 1
-   },
+    "url": "https://www.teatropubblicocampano.com/teatri/",
+    "cerca": "programma-",
+    "lungo": 6000
+   }
+  ]
+ },
+ {
+  "nome": "toscana spettacolo",
+  "passi": [
    {
-    "url": "https://teatrostabile.umbria.it/calendario/",
-    "lungo": 1500,
-    "cerca": "<main",
-    "volte": 1
-   },
+    "url": "https://www.toscanaspettacolo.it/",
+    "cerca": "spettacol",
+    "lungo": 4000
+   }
+  ]
+ },
+ {
+  "nome": "ciaotickets toscana",
+  "passi": [
    {
-    "url": "https://www.postoriservato.it/elenco-date.html?idProductCategory=10",
-    "lungo": 1500,
-    "cerca": "\"@type\":\"",
-    "volte": 2,
-    "trova": "\"addressLocality\":\\s*\"([^\"]+)\"",
-    "trovati_max": 1500
-   },
+    "url": "https://www.ciaotickets.com/en/fondazione-toscana-spettacolo",
+    "cerca": "Sinalunga",
+    "lungo": 3000
+   }
+  ]
+ },
+ {
+  "nome": "amat",
+  "passi": [
    {
-    "url": "https://oooh.events/",
-    "lungo": 900,
-    "cerca": "\"startDate\"",
-    "volte": 2,
-    "trova": "\"addressLocality\":\\s*\"([^\"]+)\"",
-    "trovati_max": 1500
+    "url": "https://www.amatmarche.net/",
+    "cerca": "2027",
+    "lungo": 4000
+   }
+  ]
+ },
+ {
+  "nome": "arteven",
+  "passi": [
+   {
+    "url": "https://www.arteven.it/",
+    "cerca": "2027",
+    "lungo": 4000
+   }
+  ]
+ },
+ {
+  "nome": "ater",
+  "passi": [
+   {
+    "url": "https://www.ater.emr.it/",
+    "cerca": "2027",
+    "lungo": 4000
+   }
+  ]
+ },
+ {
+  "nome": "umbria",
+  "passi": [
+   {
+    "url": "https://www.teatrostabile.umbria.it/",
+    "cerca": "2027",
+    "lungo": 4000
+   }
+  ]
+ },
+ {
+  "nome": "claps",
+  "passi": [
+   {
+    "url": "https://www.claps.lombardia.it/",
+    "cerca": "2027",
+    "lungo": 4000
+   }
+  ]
+ },
+ {
+  "nome": "abruzzo acs",
+  "passi": [
+   {
+    "url": "https://www.acsabruzzo.it/",
+    "cerca": "2027",
+    "lungo": 3000
    }
   ]
  }
