@@ -698,7 +698,7 @@ def genere_evento(c, e, TIPO_G, genere_mb):
     d200 = low + " " + (e.get("descrizione") or "")[:200].lower()
     dlow = low + " " + (e.get("descrizione") or "")[:300].lower()
     if non_spettacolo(e["titolo"], e.get("descrizione") or ""): return "non è uno spettacolo"
-    if re.search(r"stand[- ]?up|comedy|comic|cabaret", low): return "Teatro", "Comicità"
+    if re.search(r"stand[- ]?up|comedy|(?<!cos)(?<!os)comic|cabaret", low): return "Teatro", "Comicità"
     if re.search(r"\bdj\b|dj set|party|clubbing|\bnight\b|serata", low) and c.get("genere") != "Teatro": return "Serate e club", "Serata"
     if re.search(r"danza|balletto|dance company", low) and c.get("genere") == "Teatro": return "Teatro", "Danza"
     if re.search(r"\bopera\b|lirica", low) and c.get("genere") in ("Teatro", "Classica"): return "Teatro", "Opera"
@@ -716,6 +716,86 @@ def genere_evento(c, e, TIPO_G, genere_mb):
     if (e.get("ora") or "") >= "23:00": return "Serate e club", "Serata"
     g = genere_mb(e["titolo"]) or "Pop e altra musica"
     return g, TIPO_G[g]
+
+
+# --- teatri dei circuiti regionali (26/12/2026) ---
+LUOGO_VUOTE = set("teatro teatri cinema cine cineteatro il lo la le i gli di del dello della dei degli delle de d l a al citta e".split())
+LUOGO_COMUNI = set("comunale civico sociale nuovo piccolo auditorium sala biblioteca centro civica municipale parrocchiale palazzetto sport".split())
+
+
+def _parole_luogo(t):
+    import unicodedata
+    t = "".join(ch for ch in unicodedata.normalize("NFD", (t or "").lower()) if not unicodedata.combining(ch))
+    return [w for w in re.findall(r"[a-z0-9]+", t) if len(w) > 1]
+
+
+def nucleo_luogo(nome, comune):
+    """Le parole che distinguono un teatro: «Teatro Civico Schio» a Schio → {civico}; «Teatro R. Pascutto» → {pascutto}."""
+    return set(_parole_luogo(nome)) - LUOGO_VUOTE - set(_parole_luogo(comune))
+
+
+def stesso_teatro(a, b, comune):
+    """Due nomi dello stesso teatro nello stesso comune: uguali le parole che contano, o in comune una parola propria."""
+    na, nb = nucleo_luogo(a, comune), nucleo_luogo(b, comune)
+    if na == nb: return bool(na) or _parole_luogo(a) == _parole_luogo(b)
+    return bool((na & nb) - LUOGO_COMUNI) and (na <= nb or nb <= na or (na - LUOGO_COMUNI) == (nb - LUOGO_COMUNI))
+
+
+def luogo_del_circuito(nome, comune, in_guida):
+    """Il nome del teatro da scrivere: quello già in guida per lo stesso teatro di quel comune (in_guida: {(luogo, comune):
+    quante schede}); altrimenti il suo, col comune se da solo non dice quale («Teatro Comunale» → «Teatro Comunale di Thiene»)."""
+    c = [(n, l) for (l, k), n in in_guida.items() if k == comune and stesso_teatro(nome, l, comune)]
+    if c: return max(c, key=lambda x: (x[0], -len(x[1])))[1]
+    if nucleo_luogo(nome, comune) <= LUOGO_COMUNI and not (set(_parole_luogo(comune)) - LUOGO_VUOTE) & set(_parole_luogo(nome)): return f"{nome} di {comune}"
+    return nome
+
+
+def comune_vero(e, x, capoluogo):
+    """26/12/2026 (Marche: il Teatro Feronia di San Severino e il Persiani di Recanati erano «a Macerata»): una scheda messa nel
+    capoluogo da un'agenda che non scrive il comune prende teatro e comune dal circuito, se è lo stesso teatro. Vero se cambia."""
+    if e.get("citta") != capoluogo or x.get("citta") in ("", None, capoluogo): return False
+    a, b = nucleo_luogo(e["luogo"], x["citta"]), nucleo_luogo(x["luogo"], x["citta"])
+    if not (((a & b) - LUOGO_COMUNI) or a == b): return False
+    e["luogo"], e["citta"] = x["luogo"], x["citta"]
+    return True
+
+
+# nomi che hanno tanti teatri d'Italia: da soli non dicono il comune (il Teatro Astra è a Schio e anche a Vicenza)
+LUOGO_DIFFUSI = set("astra italia verdi giuseppe rossini gioachino concordia politeama eliseo ariston apollo goldoni carlo garibaldi puccini giacomo manzoni alfieri dante excelsior don bosco fenice moderno odeon corso splendor metropolitan massimo umberto margherita regina europa impero centrale parco popolo accademia arena stabile storico san santa".split())
+
+
+def comune_dal_luogo(nome, comune, capoluogo, in_guida):
+    """Il comune di una scheda nuova arrivata «nel capoluogo»: se in guida lo stesso teatro, col suo nome proprio, sta solo in un
+    altro comune della provincia, vale quello (Teatro Vaccaj → Tolentino, non Macerata)."""
+    if comune != capoluogo or not re.match(r"(?i)(cinema |cine)?teatro\b", nome or ""): return comune
+    if any(k == capoluogo and stesso_teatro(nome, l, capoluogo) for (l, k) in in_guida): return comune
+    altri = {k for (l, k) in in_guida if k and k != capoluogo and nucleo_luogo(nome, k) - LUOGO_COMUNI - LUOGO_DIFFUSI and stesso_teatro(nome, l, k)}
+    return altri.pop() if len(altri) == 1 else comune
+
+
+def al_luogo(luogo):
+    """«al Teatro Garau», «all'Auditorium Comunale», «alla Rocca», «alle Sale Apollinee»."""
+    p = (luogo or "").split(" ")[0].lower()
+    if p[:1] in "aeiouàèéìòù": return f"all'{luogo}"
+    if p in ("biblioteca", "sala", "rocca", "chiesa", "villa", "tecnogas", "casa", "corte", "palestra", "fondazione"): return (f"al {luogo}" if p == "tecnogas" else f"alla {luogo}")
+    if p == "sale": return f"alle {luogo}"
+    return f"al {luogo}"
+
+
+def frase_circuito(e, luogo, comune, coda):
+    """La descrizione di uno spettacolo di circuito, dai soli fatti: chi c'è in scena, dove e quando."""
+    import datetime
+    G = ["lunedì", "martedì", "mercoledì", "giovedì", "venerdì", "sabato", "domenica"]
+    M = ["gennaio", "febbraio", "marzo", "aprile", "maggio", "giugno", "luglio", "agosto", "settembre", "ottobre", "novembre", "dicembre"]
+    a, b = datetime.date.fromisoformat(e["data"]), datetime.date.fromisoformat(e.get("fino") or e["data"])
+    if a == b: q = f"{G[a.weekday()]} {a.day}{'°' if a.day == 1 else ''} {M[a.month - 1]}" + (f" alle {e['ora']}" if e.get("ora") else "")
+    elif a.month == b.month: q = f"dal{'l’' if a.day in (8, 11) else ' '}{a.day} al{'l’' if b.day in (8, 11) else ' '}{b.day} {M[a.month - 1]}"
+    else: q = f"dal{'l’' if a.day in (8, 11) else ' '}{a.day} {M[a.month - 1]} al{'l’' if b.day in (8, 11) else ' '}{b.day} {M[b.month - 1]}"
+    chi = re.sub(r"\s+", " ", e.get("chi") or "").strip(" ,;.")
+    if chi.isupper(): chi = chi.title()
+    if not (3 <= len(chi) <= 140) or re.search(r"(?i)\b(regia|testo|drammaturgia|scritto|coreografi|produzione|ideazione|tratto da|di e con|con|musiche)\b", chi) or chi.lower() in e["titolo"].lower(): chi = ""
+    dove = al_luogo(luogo) + ("" if set(_parole_luogo(comune)) <= set(_parole_luogo(luogo)) else f", {'ad' if comune[:1] in 'AÀ' else 'a'} {comune},")
+    return (f"In scena {chi}, {dove} {q}. {coda}" if chi else f"Appuntamento {dove} {q}. {coda}").replace(",,", ",")
 
 
 def stessa_mostra(t1, t2, dove1, dove2):

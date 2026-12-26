@@ -287,7 +287,7 @@ CITTA = {
             "Venezia": ["Venezia"],
             "Provincia": ["Annone Veneto", "Campagna Lupia", "Campolongo Maggiore", "Camponogara", "Caorle", "Cavallino-Treporti", "Cavarzere", "Ceggia", "Chioggia", "Cinto Caomaggiore", "Cona", "Concordia Sagittaria", "Dolo", "Eraclea", "Fiesso d'Artico", "Fossalta di Piave", "Fossalta di Portogruaro", "Fossò", "Gruaro", "Jesolo", "Marcon", "Martellago", "Meolo", "Mira", "Mirano", "Musile di Piave", "Noale", "Noventa di Piave", "Pianiga", "Portogruaro", "Pramaggiore", "Quarto d'Altino", "Salzano", "San Donà di Piave", "San Michele al Tagliamento", "San Stino di Livenza", "Santa Maria di Sala", "Scorzè", "Spinea", "Stra", "Teglio Veneto", "Torre di Mosto", "Vigonovo"],
         },
-        "alias": {"venezia (ve)": "Venezia"},
+        "alias": {"venezia (ve)": "Venezia", "mestre": "Venezia", "marghera": "Venezia"},
     },
     # preparata con scripts/nuova_provincia.py il giorno del censimento: perimetro dal censimento (OpenStreetMap)
     "ge": {
@@ -618,7 +618,7 @@ CITTA = {
                           "Sigillo", "Spello", "Spoleto", "Todi", "Torgiano", "Trevi", "Tuoro sul Trasimeno",
                           "Umbertide", "Valfabbrica", "Vallo di Nera", "Valtopina"],
         },
-        "alias": {"perugia (pg)": "Perugia"},
+        "alias": {"perugia (pg)": "Perugia", "solomeo": "Corciano"},
     },
     # preparata con scripts/nuova_provincia.py il 2026-12-10: perimetro dal censimento (OpenStreetMap)
     "co": {

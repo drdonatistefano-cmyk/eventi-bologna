@@ -788,6 +788,27 @@ def m_atcl(c, pagine=None):
     return out
 
 
+_CIRCUITI, _CHIAVE_CIRCUITI = {}, threading.Lock()
+
+
+def m_circuito(c, prendi=None):
+    """26/12/2026: il calendario di un circuito teatrale regionale (scripts/circuiti.py; voce «circuito»). La stessa fonte serve
+    tutte le province della regione: in un giro si legge una volta sola."""
+    import circuiti as CI
+    def dal_sito(u, dati=None):
+        if not permesso(u): return ""
+        if not dati: return get(u, 15_000_000)[1] or ""
+        try:
+            r = urllib.request.Request(u, data=urllib.parse.urlencode(dati).encode(), headers={"User-Agent": UA, "Accept-Language": "it-IT,it;q=0.9"})
+            with urllib.request.urlopen(r, timeout=40) as x: return decodifica(x.read(15_000_000), x.headers.get_content_charset())
+        except Exception as ex:
+            raise RuntimeError(f"circuito {c['circuito']}: {ex}")
+    if prendi: return CI.leggi(c["circuito"], c["url"], prendi)
+    with _CHIAVE_CIRCUITI:
+        if c["circuito"] not in _CIRCUITI: _CIRCUITI[c["circuito"]] = CI.leggi(c["circuito"], c["url"], dal_sito)
+    return [dict(e) for e in _CIRCUITI[c["circuito"]]]
+
+
 def m_ertfvg(c, pagine=None):
     """14/12/2026 (Gorizia, ultime province spente): il calendario del circuito regionale ERT FVG (ertfvg.it/calendario/).
     Ogni spettacolo è un riquadro con titolo, genere e le prossime date «18/12 — Lestizza». Il luogo è il comune (solo_comune: deve essere della provincia); l'anno è quello che mette la data
@@ -1106,7 +1127,7 @@ def m_nazionale(c, file=None):
     return [dict(e) for e in ev]
 
 
-METODI = {"comune": m_comune, "plone": m_plone, "opencity": m_opencity, "tribe": m_tribe, "ics": m_ics, "jsonld": m_jsonld, "elenco": m_elenco, "ics_pagine": m_ics_pagine, "sardegna_turismo": m_sardegna_turismo, "citynews": m_citynews, "atcl": m_atcl, "ertfvg": m_ertfvg, "righe": m_righe, "nazionale": m_nazionale}
+METODI = {"comune": m_comune, "plone": m_plone, "opencity": m_opencity, "tribe": m_tribe, "ics": m_ics, "jsonld": m_jsonld, "elenco": m_elenco, "ics_pagine": m_ics_pagine, "sardegna_turismo": m_sardegna_turismo, "citynews": m_citynews, "atcl": m_atcl, "ertfvg": m_ertfvg, "righe": m_righe, "nazionale": m_nazionale, "circuito": m_circuito}
 
 
 def leggi(c):
@@ -1135,7 +1156,8 @@ def leggi(c):
             c.setdefault("_annullati", []).append((e.get("fonte") or "", e["data"]))   # 25/12/2026: chi è già in guida si toglie (eventi_auto.riconcilia)
         if "cancel" in st or "postpon" in st or "reschedul" in st or re.search(r"(?i)\bannullat", e["titolo"]): continue   # 16/12/2026: anche rinviati (schema.org EventPostponed)
         if "soldout" in st.replace(" ", "") or "sold out" in st: esaurito = True
-        k = (e["data"], tit.lower())
+        # 26/12/2026: un circuito porta lo stesso titolo in due comuni la stessa sera, o la stessa recita alle 16 e alle 21
+        k = (e["data"], tit.lower()) + ((e.get("sede") or "",) if c["metodo"] == "circuito" else ())
         if k in visti: continue
         visti.add(k)
         d = re.sub(r"\s+", " ", e.get("descrizione") or "").strip()
@@ -1196,12 +1218,13 @@ def leggi(c):
                     "descrizione": frase, "categorie": e.get("categorie", ""), "artisti": e.get("artisti") or nomi_xceed((e.get("meta") or "") + " " + d)[1],
                     "stile": nomi_xceed((e.get("meta") or "") + " " + d)[0], "genere": e.get("genere", ""), "tipo_genere": e.get("tipo_genere", ""),
                     # 22/12/2026: il tipo scritto dalla fonte (regole_auto.tipo_fonte) e l'ingresso, per le agende pubbliche
-                    **({"tipo_fonte": e["tipo_fonte"]} if e.get("tipo_fonte") else {}), **({"ingresso": e["ingresso"]} if e.get("ingresso") else {})})
-    out.sort(key=lambda e: (e["titolo"].lower(), e["data"]))
+                    **({"chi": e.get("chi") or ""} if c["metodo"] == "circuito" else {}), **({"tipo_fonte": e["tipo_fonte"]} if e.get("tipo_fonte") else {}), **({"ingresso": e["ingresso"]} if e.get("ingresso") else {})})
+    out.sort(key=lambda e: (e["titolo"].lower(), e["comune"] or "", e["data"]))
     unite = []
     for e in out:
         u = unite[-1] if unite else None
-        if u and u["titolo"].lower() == e["titolo"].lower() and e["data"] <= (datetime.date.fromisoformat(u["fino"]) + datetime.timedelta(days=3)).isoformat():
+        # 26/12/2026: due comuni diversi non sono repliche («Basta poco» a Carbonia il 15 e a San Gavino il 17)
+        if u and u["titolo"].lower() == e["titolo"].lower() and (not u["comune"] or not e["comune"] or u["comune"] == e["comune"]) and e["data"] <= (datetime.date.fromisoformat(u["fino"]) + datetime.timedelta(days=3)).isoformat():
             u["fino"] = max(u["fino"], e["fino"]); u["repliche"] = u.get("repliche", 1) + 1
             if not u["biglietti"]: u["biglietti"] = e["biglietti"]
             continue

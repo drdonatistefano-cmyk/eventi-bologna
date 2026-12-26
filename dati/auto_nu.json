@@ -1,5 +1,8 @@
 {
- "aggiunti": [],
+ "aggiunti": [
+  "2026-10-17 Legarti – Ulassai (Sardegna Turismo – eventi)",
+  "2026-11-07 Edina Altara – Nuoro (Sardegna Turismo – eventi)"
+ ],
  "link_biglietti": 0,
  "fonti": {
   "DICE locali": {
@@ -10,13 +13,13 @@
   },
   "Ticketmaster": "manca la chiave TICKETMASTER_KEY",
   "arte.it": {
-   "letti": 455,
+   "letti": 457,
    "aggiunti": 0,
    "scartate": {
     "già in guida": 2,
-    "fuori perimetro": 453
+    "fuori perimetro": 455
    },
-   "pagine nazionali (tutta Italia)": 455
+   "pagine nazionali (tutta Italia)": 457
   },
   "Citynews – mostre": {
    "letti": 0,
@@ -54,7 +57,7 @@
    "Sardegna Turismo – eventi": {
     "sul_sito": 8,
     "in_guida": 0,
-    "aggiunti": 0,
+    "aggiunti": 2,
     "esito": "ok",
     "secondi": 8
    },
@@ -72,6 +75,13 @@
     "esito": "ok",
     "secondi": 0
    },
+   "CeDAC – circuito della Sardegna": {
+    "sul_sito": 36,
+    "in_guida": 0,
+    "aggiunti": 0,
+    "esito": "ok",
+    "secondi": 4
+   },
    "Mentelocale – schede degli ultimi mesi": {
     "sul_sito": 0,
     "in_guida": 0,
@@ -82,12 +92,14 @@
   }
  },
  "errori": [],
- "non_spettacoli": [
-  "Museo d'arte della provincia di Nuoro: Luigi Mazzarelli. Il Libro Bianco (genere non riconoscibile)",
-  "Museo d'arte della provincia di Nuoro: Paolo Cavinato. Hall of Mirrors (genere non riconoscibile)",
-  "Museo d'arte della provincia di Nuoro: Il museo segreto. Opere dalla collezione del MAN con un omaggio a Zaza Calzia (genere non riconoscibile)",
-  "Museo d'arte della provincia di Nuoro: Ugo La Pietra. Domus, Domo (genere non riconoscibile)"
- ],
+ "non_spettacoli": {
+  "mostra": [
+   "2026-10-17 Legarti – CaMuC – Casa Museo Cannas",
+   "2026-11-07 Edina Altara. Una fantasia moderna – Spazio Ilisso"
+  ],
+  "visita": [],
+  "altro": []
+ },
  "memoria_pagine": {
   "rete": 0,
   "memoria": 17,
@@ -96,7 +108,7 @@
  "link_ticketone": 0,
  "dai_cartelloni": 0,
  "scartate": [],
- "data": "2026-12-25T16:35",
- "eventi_totali": 6,
- "mostre_totali": 8
+ "data": "2026-12-26T09:41",
+ "eventi_totali": 43,
+ "mostre_totali": 10
 }
