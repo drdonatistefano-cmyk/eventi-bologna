@@ -1,342 +1,1212 @@
 [
 {
-"nome": "siti ufficiali nuovi",
+"nome": "teatri muti",
 "esplora": [
 {
-"s": "fi",
-"nome": "Teatro Manzoni",
-"comune": "Calenzano",
-"sito": "https://teatromanzonicalenzano.it"
+"s": "an",
+"nome": "Teatro Gaspare Spontini",
+"comune": "Maiolati Spontini",
+"sito": "https://www.museospontini.it"
 },
 {
-"s": "rm",
-"nome": "Teatro Vittoria Colonna",
-"comune": "Marino",
-"sito": "https://teatrovittoriacolonna.it"
+"s": "an",
+"nome": "Teatro Vittorio Alfieri",
+"comune": "Montemarciano",
+"sito": "http://www.montemarcianoturismo.it"
 },
 {
-"s": "rm",
-"nome": "Teatro Tirso de Molina",
-"comune": "Roma",
-"sito": "https://www.teatrotirsodemolina.it"
+"s": "an",
+"nome": "Teatro del Sentino",
+"comune": "Sassoferrato",
+"sito": "https://www.sassoferratoturismo.it"
 },
 {
-"s": "go",
-"nome": "Teatro Verdi",
-"comune": "Gorizia",
-"sito": "https://www.teatroverdi.gorizia.it"
+"s": "ba",
+"nome": "Palazzo Starita",
+"comune": "Bari",
+"sito": "https://www.palazzostarita.it"
 },
 {
-"s": "rc",
-"nome": "Teatro Primo",
-"comune": "Villa San Giovanni",
-"sito": "https://www.teatroprimo.it"
+"s": "ba",
+"nome": "Teatro Margherita",
+"comune": "Bari",
+"sito": "https://www.spaziomurat.it"
 },
 {
-"s": "mi",
-"nome": "Cinema Teatro Galleria",
-"comune": "Legnano",
-"sito": "https://www.teatrogalleria.it"
+"s": "ba",
+"nome": "Tenuta Barberio",
+"comune": "Castellana Grotte",
+"sito": "https://www.tenutabarberio.com"
 },
 {
-"s": "pd",
-"nome": "Tecnogas Auditorium",
-"comune": "Albignasego",
-"sito": "https://www.auditoriumalbignasego.it"
+"s": "bt",
+"nome": "Villa Ciardi",
+"comune": "Bisceglie",
+"sito": "https://villaciardi.it"
 },
 {
-"s": "pg",
-"nome": "Teatro Cucinelli",
-"comune": "Corciano",
-"sito": "https://teatrocucinelli.it"
+"s": "bl",
+"nome": "Centro culturale Bice Lazzari",
+"comune": "Setteville",
+"sito": "https://centroculturalequero.it"
 },
 {
-"s": "br",
-"nome": "Teatro Palazzo Roma",
-"comune": "Ostuni",
-"sito": "https://www.palazzoromaostuni.com"
-},
-{
-"s": "rc",
-"nome": "Teatro Gentile",
-"comune": "Cittanova",
-"sito": "https://www.associazionekalomena.it"
-},
-{
-"s": "sr",
-"nome": "Teatro Garibaldi",
-"comune": "Avola",
-"sito": "https://www.teatrogaribaldiavola.it"
-},
-{
-"s": "vt",
-"nome": "Teatro Comunale Alessandro Farnese",
-"comune": "Gradoli",
-"sito": "https://teatrofarnesedigradoli.it"
-},
-{
-"s": "so",
-"nome": "Cinema Teatro Mignon",
-"comune": "Tirano",
-"sito": "https://mignontirano.it"
-},
-{
-"s": "pv",
-"nome": "Cinema Teatro Politeama",
-"comune": "Pavia",
-"sito": "https://www.politeamapavia.it"
-},
-{
-"s": "to",
-"nome": "Teatro Cardinal Massaia",
-"comune": "Torino",
-"sito": "https://teatrocardinalmassaia.com"
-},
-{
-"s": "re",
-"nome": "Teatro Piccolo Orologio",
-"comune": "Reggio nell'Emilia",
-"sito": "https://www.mamimo.it"
-},
-{
-"s": "fc",
-"nome": "Teatro Comunale di Cesenatico",
-"comune": "Cesenatico",
-"sito": "https://teatrocomunalecesenatico.it"
-},
-{
-"s": "li",
-"nome": "Modigliani Forum",
-"comune": "Livorno",
-"sito": "https://www.modiglianiforum.com"
-},
-{
-"s": "tv",
-"nome": "Teatro Sant'Anna",
-"comune": "Treviso",
-"sito": "https://live.alcuni.it"
-},
-{
-"s": "fg",
-"nome": "Teatro Regio di Capitanata",
-"comune": "Foggia",
-"sito": "https://teatroregiodicapitanata.it"
-},
-{
-"s": "ss",
-"nome": "Teatro Politeama Verdi",
-"comune": "Sassari",
-"sito": "https://teatroverdisassari.it"
-},
-{
-"s": "ar",
-"nome": "Auditorium Le Fornaci",
-"comune": "Terranuova Bracciolini",
-"sito": "https://www.lefornaci.org"
-},
-{
-"s": "pi",
-"nome": "Cinema Teatro Nuovo",
-"comune": "Pisa",
-"sito": "https://www.teatronuovopisa.it"
-},
-{
-"s": "pe",
-"nome": "Teatro Immediato",
-"comune": "Pescara",
-"sito": "https://www.teatroimmediato.it"
-},
-{
-"s": "na",
-"nome": "Teatro Nexus",
-"comune": "Torre Annunziata",
-"sito": "https://teatro.nexuspompeii.it"
-},
-{
-"s": "sa",
-"nome": "Teatro Diana",
-"comune": "Nocera Inferiore",
-"sito": "https://artenautateatro.it"
-},
-{
-"s": "pu",
-"nome": "Teatro Battelli",
-"comune": "Macerata Feltria",
-"sito": "https://www.teatrobattelli.it"
-},
-{
-"s": "ct",
-"nome": "Cine Teatro Garibaldi",
-"comune": "Giarre",
-"sito": "https://www.cineteatrogaribaldi.com"
-},
-{
-"s": "ct",
-"nome": "Cine Teatro Rex",
-"comune": "Giarre",
-"sito": "https://cineteatrorex.com"
-},
-{
-"s": "to",
-"nome": "Teatro Agnelli",
-"comune": "Torino",
-"sito": "https://www.cineteatroagnelli.it"
-},
-{
-"s": "ar",
-"nome": "Teatro Rosini",
-"comune": "Lucignano",
-"sito": "https://www.officinedellacultura.org"
-},
-{
-"s": "fc",
-"nome": "Teatro delle Forchette",
-"comune": "Forlì",
-"sito": "https://teatrodelleforchette.it"
-},
-{
-"s": "na",
-"nome": "Cinema Teatro Roma",
-"comune": "Portici",
-"sito": "https://www.cinemateatroroma.it"
-},
-{
-"s": "sa",
-"nome": "Cinema Teatro Italia",
-"comune": "Eboli",
-"sito": "https://www.cinemateatroitalia.com"
-},
-{
-"s": "ce",
-"nome": "Fazio Open Theater",
-"comune": "Capua",
-"sito": "https://www.faziopentheater.it"
-},
-{
-"s": "pu",
-"nome": "Auditorium Scavolini",
-"comune": "Pesaro",
-"sito": "https://www.auditoriumscavolini.it"
-},
-{
-"s": "al",
-"nome": "Nova Arena",
-"comune": "Tortona",
-"sito": "https://www.cittadelladellosport.it"
-},
-{
-"s": "br",
-"nome": "TEX",
-"comune": "San Vito dei Normanni",
-"sito": "https://teatromenzati.com"
-},
-{
-"s": "va",
-"nome": "Teatro Condominio Vittorio Gassman",
-"comune": "Gallarate",
-"sito": "https://teatrocondominio.com"
-},
-{
-"s": "bz",
-"nome": "Teatro Comunale Bolzano",
-"comune": "Bolzano",
-"sito": "https://www.fondazioneteatro.bolzano.it"
-},
-{
-"s": "go",
-"nome": "Teatro Comunale",
-"comune": "Monfalcone",
-"sito": "https://www.teatromonfalcone.it"
-},
-{
-"s": "so",
-"nome": "Teatro Società Democratica Operaia",
-"comune": "Chiavenna",
-"sito": "https://www.societaoperaiachiavenna.com"
+"s": "bg",
+"nome": "gres art 671",
+"comune": "Bergamo",
+"sito": "https://gresart671.org"
 },
 {
 "s": "bo",
-"nome": "Teatro Spazio Reno",
-"comune": "Calderara di Reno",
-"sito": "https://www.culturara.it"
+"nome": "Accademia Filarmonica",
+"comune": "—",
+"sito": "https://www.accademiafilarmonica.it"
 },
 {
-"s": "ct",
-"nome": "Nuovo Teatro Sipario Blu",
-"comune": "Catania",
-"sito": "https://www.istitutoventorino.it"
+"s": "bo",
+"nome": "Camere D'Aria",
+"comune": "Bologna",
+"sito": "https://cameredaria.net"
 },
 {
-"s": "cb",
-"nome": "Teatro Risorgimento",
-"comune": "Larino",
-"sito": "https://www.frentaniateatri.it"
+"s": "bo",
+"nome": "Dispositivo Arti Sperimentali",
+"comune": "Bologna",
+"sito": "https://www.dasbologna.org"
+},
+{
+"s": "bo",
+"nome": "Teatro Dehon",
+"comune": "Bologna",
+"sito": "https://www.teatrodehon.it"
+},
+{
+"s": "bo",
+"nome": "Teatro Comunale Ferdinando Bibiena",
+"comune": "Sant'Agata Bolognese",
+"sito": "https://teatrobibiena.it"
+},
+{
+"s": "bo",
+"nome": "Teatro delle Ariette",
+"comune": "Valsamoggia",
+"sito": "https://www.teatrodelleariette.it"
+},
+{
+"s": "bz",
+"nome": "Stanglerhof",
+"comune": "Fiè allo Sciliar",
+"sito": "https://www.stanglerhof.bz.it"
+},
+{
+"s": "bs",
+"nome": "Brixia Forum",
+"comune": "Brescia",
+"sito": "https://brixiaforum.it"
+},
+{
+"s": "bs",
+"nome": "Teatro Sociale",
+"comune": "Brescia",
+"sito": "https://teatrogrande.it"
+},
+{
+"s": "bs",
+"nome": "Teatro Sicomoro",
+"comune": "Montirone",
+"sito": "https://teatrosicomoro.it"
+},
+{
+"s": "bs",
+"nome": "Teatro di Psicodramma",
+"comune": "Provaglio d'Iseo",
+"sito": "http://www.psicosociodramma.it"
 },
 {
 "s": "br",
-"nome": "Teatro Comunale",
-"comune": "Ceglie Messapica",
-"sito": "https://www.paginebiancheteatro.it"
+"nome": "0831",
+"comune": "Brindisi",
+"sito": "https://www.0831space.com"
+},
+{
+"s": "ca",
+"nome": "Teatro Lirico di Cagliari",
+"comune": "Cagliari",
+"sito": "https://www.liricocagliari.it"
+},
+{
+"s": "ce",
+"nome": "Teatro Distinto",
+"comune": "Capodrise",
+"sito": "https://www.teatrodistinto.com"
+},
+{
+"s": "ct",
+"nome": "Mercati Generali",
+"comune": "Catania",
+"sito": "https://www.mercatigenerali.org"
+},
+{
+"s": "ct",
+"nome": "Piccolo Teatro della Città",
+"comune": "Catania",
+"sito": "http://piccoloteatrogiannisalvo.it"
+},
+{
+"s": "cz",
+"nome": "Cinema Teatro Comunale",
+"comune": "Catanzaro",
+"sito": "https://www.ilcomunalecz.it"
+},
+{
+"s": "ch",
+"nome": "New Gilda",
+"comune": "Chieti",
+"sito": "https://www.newgilda.it"
+},
+{
+"s": "ch",
+"nome": "Invizin",
+"comune": "Tornareccio",
+"sito": "https://invizin.it"
+},
+{
+"s": "co",
+"nome": "Joshua Blues Club",
+"comune": "Como",
+"sito": "https://www.joshuabc.it"
+},
+{
+"s": "co",
+"nome": "Teatro Sociale di Como",
+"comune": "Como",
+"sito": "https://teatrosocialecomo.it"
+},
+{
+"s": "cs",
+"nome": "Teatro Alfonso Rendano",
+"comune": "Cosenza",
+"sito": "https://www.teatrorendanocosenza.it"
+},
+{
+"s": "cr",
+"nome": "Magika Disco Club",
+"comune": "Bagnolo Cremasco",
+"sito": "https://www.magikadisco.com"
+},
+{
+"s": "cn",
+"nome": "Filatoio di Caraglio",
+"comune": "Caraglio",
+"sito": "https://www.filatoiocaraglio.it"
+},
+{
+"s": "fm",
+"nome": "Villa Bianca",
+"comune": "Montegranaro",
+"sito": "https://ristorantevillabianca.it"
+},
+{
+"s": "fm",
+"nome": "Mormora Bay",
+"comune": "Porto Sant'Elpidio",
+"sito": "https://www.mormorabay.it"
+},
+{
+"s": "fe",
+"nome": "Teatro dei Fluttuanti",
+"comune": "Argenta",
+"sito": "https://www.teatrodeifluttuanti.com"
+},
+{
+"s": "fe",
+"nome": "Jazz Club Ferrara",
+"comune": "Ferrara",
+"sito": "https://www.jazzclubferrara.com"
+},
+{
+"s": "fe",
+"nome": "Teatro Nuovo",
+"comune": "Ferrara",
+"sito": "https://www.teatronuovoferrara.com"
+},
+{
+"s": "fe",
+"nome": "Laboratorio Aperto di Ferrara (ex Teatro Verdi)",
+"comune": "Ferrara",
+"sito": "https://laboratorioapertoferrara.it"
+},
+{
+"s": "fi",
+"nome": "Politeama e Teatro del Popolo – stagione della Valdelsa",
+"comune": "—",
+"sito": "https://valdelsacinema.it"
+},
+{
+"s": "fi",
+"nome": "Nuovo Teatro Comunale",
+"comune": "Bagno a Ripoli",
+"sito": "https://www.archetipoac.it"
+},
+{
+"s": "fi",
+"nome": "Teatro C'art",
+"comune": "Castelfiorentino",
+"sito": "https://teatrocart.com"
+},
+{
+"s": "fi",
+"nome": "Teatro Cartiere Carrara",
+"comune": "Firenze",
+"sito": "https://www.teatrocartierecarrara.it"
+},
+{
+"s": "fi",
+"nome": "Teatro Niccolini",
+"comune": "Firenze",
+"sito": "https://www.teatroniccolini.com"
+},
+{
+"s": "fi",
+"nome": "Teatro dell'Affratellamento",
+"comune": "Firenze",
+"sito": "https://www.affratellamento.it"
+},
+{
+"s": "ge",
+"nome": "museo del convento di Santa Maria di Castello",
+"comune": "Genova",
+"sito": "https://www.santamariadicastello.it"
+},
+{
+"s": "ge",
+"nome": "Teatro Akropolis",
+"comune": "Genova",
+"sito": "https://www.teatroakropolis.com"
+},
+{
+"s": "ge",
+"nome": "Teatro dell'Ortica",
+"comune": "Genova",
+"sito": "https://www.teatrortica.it"
+},
+{
+"s": "go",
+"nome": "Associazione Teatrale Friulana – calendario",
+"comune": "—",
+"sito": "https://associazioneteatralefriulana.com"
+},
+{
+"s": "im",
+"nome": "Club Tenco",
+"comune": "Sanremo",
+"sito": "https://www.clubtenco.it"
+},
+{
+"s": "aq",
+"nome": "Spazio Nobelperlapace",
+"comune": "San Demetrio ne' Vestini",
+"sito": "https://www.artiespettacolo.org"
+},
+{
+"s": "sp",
+"nome": "Fondazione Devlata",
+"comune": "Sarzana",
+"sito": "https://www.fondazionedevlata.eu"
+},
+{
+"s": "lt",
+"nome": "Teatro Amilcare Ponchielli",
+"comune": "Latina",
+"sito": "https://www.icvoltalatina.edu.it"
 },
 {
 "s": "le",
-"nome": "Teatro Comunale di Nardò",
-"comune": "Nardò",
-"sito": "https://terrammareteatro.it"
+"nome": "Cave del Duca",
+"comune": "Cavallino",
+"sito": "https://cavedelduca.it"
+},
+{
+"s": "le",
+"nome": "Teatro Politeama Greco",
+"comune": "Lecce",
+"sito": "https://www.politeamagreco.it"
+},
+{
+"s": "le",
+"nome": "Tenuta Caradonna",
+"comune": "Lequile",
+"sito": "https://www.produzione.online"
+},
+{
+"s": "le",
+"nome": "Malè Costa del Sud",
+"comune": "Santa Cesarea Terme",
+"sito": "https://malediscoteca.it"
 },
 {
 "s": "lc",
-"nome": "Cinema Teatro Fabrizio De André",
-"comune": "Mandello del Lario",
-"sito": "https://www.cinemamandellodellario.it"
+"nome": "Teatro della Società",
+"comune": "Lecco",
+"sito": "https://teatrosocietalecco.it"
 },
 {
-"s": "gr",
-"nome": "Teatro degli Industri",
-"comune": "Grosseto",
-"sito": "https://www.teatroindustri.it"
+"s": "lu",
+"nome": "Teatro di San Girolamo",
+"comune": "—",
+"sito": "https://www.teatrodelgigliogiacomopuccini.it"
 },
 {
-"s": "fc",
-"nome": "Magazzino Parallelo",
-"comune": "Cesena",
-"sito": "https://magazzinoparallelo.it"
+"s": "lu",
+"nome": "Villa Bertelli",
+"comune": "Forte dei Marmi",
+"sito": "https://www.villabertelli.it"
+},
+{
+"s": "mn",
+"nome": "Teatro Telaio – calendario",
+"comune": "—",
+"sito": "https://www.teatrotelaio.it"
+},
+{
+"s": "mn",
+"nome": "Vanità Club",
+"comune": "Mantova",
+"sito": "https://rivieradisco.it"
 },
 {
 "s": "mn",
 "nome": "Teatro Sociale",
-"comune": "Castiglione delle Stiviere",
-"sito": "https://www.valorecastiglione.it"
+"comune": "Mantova",
+"sito": "https://www.teatrosocialemantova.it"
 },
 {
-"s": "so",
+"s": "ms",
+"nome": "Teatro Ferdinando Quartieri",
+"comune": "—",
+"sito": "https://teatroquartieribagnone.wordpress.com"
+},
+{
+"s": "mt",
+"nome": "Conservatorio Egidio Romualdo Duni",
+"comune": "Matera",
+"sito": "https://www.conservatoriomatera.it"
+},
+{
+"s": "mi",
+"nome": "Teatro Out Off",
+"comune": "—",
+"sito": "https://www.teatrooutoff.it"
+},
+{
+"s": "mi",
+"nome": "BASE Milano",
+"comune": "—",
+"sito": "https://base.milano.it"
+},
+{
+"s": "mi",
+"nome": "Teatro Repower",
+"comune": "Assago",
+"sito": "https://www.teatrorepower.com"
+},
+{
+"s": "mi",
+"nome": "La Cripta Club",
+"comune": "Cusano Milanino",
+"sito": "https://www.criptaclub.com"
+},
+{
+"s": "mi",
+"nome": "Casa Occupata Gorizia",
+"comune": "Milano",
+"sito": "https://puntello.org"
+},
+{
+"s": "mi",
+"nome": "Amnesia",
+"comune": "Milano",
+"sito": "https://amnesiamilano.com"
+},
+{
+"s": "mi",
+"nome": "Circolo Arci Biko",
+"comune": "Milano",
+"sito": "https://www.bikoclub.net"
+},
+{
+"s": "mi",
+"nome": "Volt Club",
+"comune": "Milano",
+"sito": "https://www.voltclub.it"
+},
+{
+"s": "mi",
+"nome": "Atelier Carlo Colla & Figli",
+"comune": "Milano",
+"sito": "https://marionettecolla.org"
+},
+{
+"s": "mi",
+"nome": "Auditorium San Fedele",
+"comune": "Milano",
+"sito": "https://www.sanfedele.net"
+},
+{
+"s": "mi",
+"nome": "Fabbrica dell'esperienza",
+"comune": "Milano",
+"sito": "https://www.fabbricaesperienza.it"
+},
+{
+"s": "mi",
+"nome": "Lab Arca",
+"comune": "Milano",
+"sito": "https://www.lab-arca.it"
+},
+{
+"s": "mi",
+"nome": "Pacta Salone",
+"comune": "Milano",
+"sito": "https://www.pacta.org"
+},
+{
+"s": "mi",
+"nome": "Palazzo Citterio - Grande Brera",
+"comune": "Milano",
+"sito": "https://palazzocitterio.org"
+},
+{
+"s": "mi",
+"nome": "Salone Margherita",
+"comune": "Milano",
+"sito": "https://ambrosianeum.org"
+},
+{
+"s": "mi",
+"nome": "Teatro Dal Verme",
+"comune": "Milano",
+"sito": "https://www.ipomeriggi.it"
+},
+{
+"s": "mi",
+"nome": "Teatro PIM OFF",
+"comune": "Milano",
+"sito": "http://www.pimoff.it"
+},
+{
+"s": "mi",
+"nome": "Teatro San Babila",
+"comune": "Milano",
+"sito": "https://teatrosanbabilamilano.it"
+},
+{
+"s": "mi",
+"nome": "Teatro del Vigentino",
+"comune": "Milano",
+"sito": "https://www.teatrodelvigentino.it"
+},
+{
+"s": "mi",
+"nome": "Teatro della Contraddizione",
+"comune": "Milano",
+"sito": "https://teatrodellacontraddizione.it"
+},
+{
+"s": "mi",
+"nome": "civico museo-studio Francesco Messina",
+"comune": "Milano",
+"sito": "https://www.piccoloteatro.org"
+},
+{
+"s": "mi",
+"nome": "Zelig",
+"comune": "Milano",
+"sito": "https://www.areazelig.it"
+},
+{
+"s": "mi",
+"nome": "Extasià",
+"comune": "Milano",
+"sito": "https://extasiadiscotopless.com"
+},
+{
+"s": "mi",
+"nome": "Pineta Milano",
+"comune": "Milano",
+"sito": "https://pinetamilano.com"
+},
+{
+"s": "mi",
+"nome": "The Beach Milano",
+"comune": "Milano",
+"sito": "https://www.thebeachmilano.it"
+},
+{
+"s": "mi",
+"nome": "Centro Ceco",
+"comune": "Milano",
+"sito": "https://milano.czechcentres.gov.cz"
+},
+{
+"s": "mi",
+"nome": "Ecomuseo della Vettabbia",
+"comune": "Milano",
+"sito": "https://www.mumi-ecomuseo.it"
+},
+{
+"s": "mi",
+"nome": "Teatro Alta Luce",
+"comune": "Milano",
+"sito": "https://www.altaluceteatro.com"
+},
+{
+"s": "mi",
+"nome": "Teatro La Cucina",
+"comune": "Milano",
+"sito": "https://teatrolacucina.org"
+},
+{
+"s": "mi",
+"nome": "Teatro i",
+"comune": "Milano",
+"sito": "https://www.teatroi.org"
+},
+{
+"s": "mi",
+"nome": "Della Quattordicesima",
+"comune": "San Donato Milanese",
+"sito": "https://teatrodellaquattordicesima.it"
+},
+{
+"s": "mi",
+"nome": "Palazzo del Ghiaccio",
+"comune": "Segrate",
+"sito": "http://www.frigoriferimilanesi.it"
+},
+{
+"s": "mi",
+"nome": "Teatro Officina",
+"comune": "Sesto San Giovanni",
+"sito": "https://teatroofficina.it"
+},
+{
+"s": "mi",
+"nome": "Le cave del ceppo",
+"comune": "Trezzo sull'Adda",
+"sito": "https://www.lecavedelceppo.it"
+},
+{
+"s": "mi",
+"nome": "Live Club",
+"comune": "Trezzo sull'Adda",
+"sito": "https://www.liveclub.it"
+},
+{
+"s": "mo",
+"nome": "Museo della Società dell'Ottavo Reparto 1919",
+"comune": "Modena",
+"sito": "https://www.sandrone.net"
+},
+{
+"s": "mo",
+"nome": "Teatro Carani",
+"comune": "Sassuolo",
+"sito": "https://www.teatrocarani.it"
+},
+{
+"s": "mb",
+"nome": "Teatro Antonio Belloni",
+"comune": "Barlassina",
+"sito": "https://www.teatrobelloni.it"
+},
+{
+"s": "mb",
+"nome": "Teatro Binario Nova",
+"comune": "Nova Milanese",
+"sito": "https://www.teatrobinarionova.com"
+},
+{
+"s": "mb",
+"nome": "M'Ama Danza Arte Terapia",
+"comune": "Seveso",
+"sito": "https://www.mamadanza.it"
+},
+{
+"s": "na",
+"nome": "Villa del Vecchio Pozzo",
+"comune": "Napoli",
+"sito": "https://www.villadelvecchiopozzo.it"
+},
+{
+"s": "na",
+"nome": "Terraza Flegrea",
+"comune": "Napoli",
+"sito": "https://www.arenaflegrea.com"
+},
+{
+"s": "na",
+"nome": "Centro culturale «Domus Ars»",
+"comune": "Napoli",
+"sito": "https://www.fondazioneilcantodivirgilio.it"
+},
+{
+"s": "na",
+"nome": "Teatro Troisi",
+"comune": "Napoli",
+"sito": "https://www.teatrotroisinapoli.it"
+},
+{
+"s": "na",
+"nome": "Centro Teatro Spazio",
+"comune": "San Giorgio a Cremano",
+"sito": "https://www.centroteatrospazio.it"
+},
+{
+"s": "na",
+"nome": "Teatro Tasso",
+"comune": "Sorrento",
+"sito": "https://www.teatrotassosorrento.it"
+},
+{
+"s": "nu",
+"nome": "Bocheteatro",
+"comune": "Nuoro",
+"sito": "https://www.bocheteatro.com"
+},
+{
+"s": "pd",
+"nome": "Teatro Da Ponte – in tour",
+"comune": "—",
+"sito": "https://teatrolorenzodaponte.it"
+},
+{
+"s": "pd",
+"nome": "CRC – Anima & Musica",
+"comune": "Abano Terme",
+"sito": "https://www.animaemusica.com"
+},
+{
+"s": "pd",
+"nome": "Centro Culturale Altinate/San Gaetano",
+"comune": "Padova",
+"sito": "https://www.taleateatro.eu"
+},
+{
+"s": "pd",
+"nome": "Hall Padova",
+"comune": "Padova",
+"sito": "https://www.hallpadova.it"
+},
+{
+"s": "pd",
+"nome": "Istituto di Cultura Italo Tedesco",
+"comune": "Padova",
+"sito": "https://www.icit.it"
+},
+{
+"s": "pa",
+"nome": "Teatro dei pupi di Angelo Sicilia",
+"comune": "Cefalù",
+"sito": "https://fondazionemandralisca.it"
+},
+{
+"s": "pa",
+"nome": "Circ'Opificio",
+"comune": "Palermo",
+"sito": "https://www.circopificio.it"
+},
+{
+"s": "pa",
+"nome": "Teatro AppArte",
+"comune": "Palermo",
+"sito": "https://www.teatroapparte.com"
+},
+{
+"s": "pr",
+"nome": "Corale G. Verdi",
+"comune": "Parma",
+"sito": "https://www.coraleverdiparma.it"
+},
+{
+"s": "pg",
+"nome": "Teatro Morlacchi",
+"comune": "Perugia",
+"sito": "https://www.teatrostabile.umbria.it"
+},
+{
+"s": "pu",
+"nome": "Baia Imperiale",
+"comune": "Gabicce Mare",
+"sito": "https://baiaimperiale.net"
+},
+{
+"s": "pe",
+"nome": "Il Dollaro",
+"comune": "Cepagatti",
+"sito": "https://discotecaildollaro.it"
+},
+{
+"s": "pe",
+"nome": "Spazio Matta",
+"comune": "Pescara",
+"sito": "https://www.spaziomatta.it"
+},
+{
+"s": "pi",
+"nome": "Borderline Club",
+"comune": "Pisa",
+"sito": "https://www.borderlineclubpisa.it"
+},
+{
+"s": "pt",
+"nome": "Teatro Verdi",
+"comune": "Montecatini Terme",
+"sito": "http://www.teatroverdimontecatini.it"
+},
+{
+"s": "pt",
+"nome": "Fondazione nazionale \"Carlo Collodi\"",
+"comune": "Pescia",
+"sito": "https://www.pomaliberatutti.it"
+},
+{
+"s": "pn",
+"nome": "Multi-Purpose P. A. S. (The old barn)",
+"comune": "Chions",
+"sito": "https://artaiafvg.wordpress.com"
+},
+{
+"s": "pz",
+"nome": "Cineteatro Don Bosco",
+"comune": "Potenza",
+"sito": "http://www.cineteatrodonbosco.com"
+},
+{
+"s": "pz",
+"nome": "Cineteatro Don Bosco di Potenza – teatro",
+"comune": "Potenza",
+"sito": "https://www.cineteatrodonbosco.com"
+},
+{
+"s": "po",
+"nome": "Polisportiva Bacchereto",
+"comune": "Carmignano",
+"sito": "https://www.bacchereto.it"
+},
+{
+"s": "po",
+"nome": "Teatro Fabbrichino",
+"comune": "Prato",
+"sito": "https://www.metastasio.it"
+},
+{
+"s": "ra",
+"nome": "Sala Fellini Faenza",
+"comune": "Faenza",
+"sito": "https://compagniadellefeste.it"
+},
+{
+"s": "rc",
+"nome": "Arena dello Stretto",
+"comune": "Reggio di Calabria",
+"sito": "https://turismo.reggiocal.it"
+},
+{
+"s": "re",
+"nome": "teatrino del Convitto Nazionale Rinaldo Corso",
+"comune": "Correggio",
+"sito": "https://www.convittocorreggio.edu.it"
+},
+{
+"s": "re",
 "nome": "Teatro Sociale",
-"comune": "Sondrio",
-"sito": "https://visitasondrio.it"
+"comune": "Gualtieri",
+"sito": "https://www.teatrosocialegualtieri.it"
+},
+{
+"s": "re",
+"nome": "Teatro Municipale Valli",
+"comune": "Reggio Emilia",
+"sito": "https://www.iteatri.re.it"
+},
+{
+"s": "rn",
+"nome": "Teatro dimora dell‘Arboreto",
+"comune": "Mondaino",
+"sito": "https://www.arboreto.org"
+},
+{
+"s": "rn",
+"nome": "Teatro Vittoria",
+"comune": "Pennabilli",
+"sito": "http://www.teatrivalmarecchia.it"
+},
+{
+"s": "rn",
+"nome": "Casa Motus",
+"comune": "San Giovanni in Marignano",
+"sito": "https://www.casamotus.com"
+},
+{
+"s": "rm",
+"nome": "Orion",
+"comune": "Ciampino",
+"sito": "https://www.orionliveclub.com"
+},
+{
+"s": "rm",
+"nome": "Il fantastico mondo del fantastico",
+"comune": "Roma",
+"sito": "https://www.fantasticomondo.it"
+},
+{
+"s": "rm",
+"nome": "Largo Venue",
+"comune": "Roma",
+"sito": "https://largovenue.com"
+},
+{
+"s": "rm",
+"nome": "Relevé Danza",
+"comune": "Roma",
+"sito": "https://www.relevedanza.it"
+},
+{
+"s": "rm",
+"nome": "Trenta Formiche",
+"comune": "Roma",
+"sito": "http://www.30formiche.it"
+},
+{
+"s": "rm",
+"nome": "Amici Del Teatro Di Documenti",
+"comune": "Roma",
+"sito": "https://www.teatrodidocumenti.org"
+},
+{
+"s": "rm",
+"nome": "Galleria Umberto Mastroianni",
+"comune": "Roma",
+"sito": "https://salaumberto.com"
+},
+{
+"s": "rm",
+"nome": "Il Mitreo - Arte contemporanea",
+"comune": "Roma",
+"sito": "https://www.mitreoiside.com"
+},
+{
+"s": "rm",
+"nome": "Motori... Ciak, Azione !",
+"comune": "Roma",
+"sito": "https://www.teatrociakroma.it"
+},
+{
+"s": "rm",
+"nome": "Museo Nazionale Romano - Terme di Diocleziano",
+"comune": "Roma",
+"sito": "https://villamedici.it"
+},
+{
+"s": "rm",
+"nome": "Tavola Rotonda",
+"comune": "Roma",
+"sito": "https://www.tavolarotonda.org"
+},
+{
+"s": "rm",
+"nome": "Teatro Ambra Jovinelli",
+"comune": "Roma",
+"sito": "https://www.ambrajovinelli.org"
+},
+{
+"s": "rm",
+"nome": "Teatro Eduardo De Filippo",
+"comune": "Roma",
+"sito": "https://officinapasolini.it"
+},
+{
+"s": "rm",
+"nome": "Teatro Garbatella",
+"comune": "Roma",
+"sito": "https://www.teatrogarbatella.it"
+},
+{
+"s": "rm",
+"nome": "Teatro Sistina",
+"comune": "Roma",
+"sito": "https://ilsistina.it"
+},
+{
+"s": "rm",
+"nome": "basilica sotterranea di Porta Maggiore",
+"comune": "Roma",
+"sito": "https://soprintendenzaspecialeroma.it"
+},
+{
+"s": "rm",
+"nome": "Baia incantata",
+"comune": "Valmontone",
+"sito": "https://magicland.it"
 },
 {
 "s": "sa",
-"nome": "Cineteatro Eduardo De Filippo",
-"comune": "Agropoli",
-"sito": "https://www.cineteatroeduardo.it"
+"nome": "Teatro Centro Sociale",
+"comune": "Pagani",
+"sito": "https://www.casababylon.it"
 },
 {
-"s": "le",
-"nome": "Teatro Cavallino Bianco",
-"comune": "Galatina",
-"sito": "https://teatrocavallinobianco.it"
+"s": "si",
+"nome": "Teatro Mascagni",
+"comune": "Chiusi",
+"sito": "http://www.fondazioneorizzonti.it"
 },
 {
-"s": "bo",
-"nome": "Link",
-"comune": "Bologna",
-"sito": "https://www.link.bo.it"
+"s": "sr",
+"nome": "Tenuta San Marco",
+"comune": "Noto",
+"sito": "https://www.tenutasanmarco.com"
 },
 {
-"s": "ba",
-"nome": "Demodè Club",
-"comune": "Bari",
-"sito": "https://demodeclub.it"
+"s": "su",
+"nome": "Museo del Cavallino della Giara",
+"comune": "Genoni",
+"sito": "https://museocavallinodellagiara.it"
+},
+{
+"s": "ta",
+"nome": "TaTà",
+"comune": "Statte",
+"sito": "https://www.teatrocrest.it"
+},
+{
+"s": "tr",
+"nome": "Teatro degli occhi",
+"comune": "Calvi dell'Umbria",
+"sito": "https://teatrodegliocchi.com"
+},
+{
+"s": "to",
+"nome": "Lago dei Camosci",
+"comune": "Sant'Ambrogio di Torino",
+"sito": "https://www.lagodeicamosci.it"
+},
+{
+"s": "to",
+"nome": "sPAZIO211",
+"comune": "Torino",
+"sito": "https://www.spazio211.com"
+},
+{
+"s": "to",
+"nome": "Officine Grandi Riparazioni di Torino",
+"comune": "Torino",
+"sito": "https://www.officinecaos.net"
+},
+{
+"s": "to",
+"nome": "Teatro Piccolo Valdocco",
+"comune": "Torino",
+"sito": "https://teatrovaldocco.it"
+},
+{
+"s": "tp",
+"nome": "Dance Works",
+"comune": "Mazara del Vallo",
+"sito": "https://www.danceworks.it"
+},
+{
+"s": "tn",
+"nome": "Arte Sella",
+"comune": "Borgo Valsugana",
+"sito": "https://artesella.it"
+},
+{
+"s": "tn",
+"nome": "PalaLevico",
+"comune": "Levico Terme",
+"sito": "https://www.palalevico.com"
+},
+{
+"s": "tn",
+"nome": "Teatro-oratorio parrocchiale",
+"comune": "Rovereto",
+"sito": "https://parrocchielizzanamarco.diocesitn.it"
+},
+{
+"s": "tn",
+"nome": "Museo di arte moderna e contemporanea di Trento e Rovereto",
+"comune": "Rovereto",
+"sito": "https://www.mart.tn.it"
+},
+{
+"s": "tn",
+"nome": "Palazzo della Filarmonica",
+"comune": "Trento",
+"sito": "https://www.filarmonica-trento.it"
+},
+{
+"s": "tn",
+"nome": "Teatro San Marco",
+"comune": "Trento",
+"sito": "https://teatrosanmarco.it"
+},
+{
+"s": "tn",
+"nome": "Spazio PierA",
+"comune": "Trento",
+"sito": "https://spaziopiera.com"
+},
+{
+"s": "tv",
+"nome": "Casa di Cultura Goffredo Parise",
+"comune": "Salgareda",
+"sito": "https://www.goffredoparise.it"
+},
+{
+"s": "ts",
+"nome": "Slovensko stalno gledališče / Teatro Stabile Sloveno",
+"comune": "Trieste",
+"sito": "https://www.teaterssg.com"
+},
+{
+"s": "ts",
+"nome": "Teatro Lirico Giuseppe Verdi",
+"comune": "Trieste",
+"sito": "https://www.teatroverdi-trieste.com"
+},
+{
+"s": "ts",
+"nome": "Teatro Miela Bonawentura",
+"comune": "Trieste",
+"sito": "https://www.icsufficiorifugiati.org"
+},
+{
+"s": "ts",
+"nome": "Teatro Rojan",
+"comune": "Trieste",
+"sito": "https://parrocchiaroiano.it"
+},
+{
+"s": "va",
+"nome": "Teatro Blu",
+"comune": "Cadegliano-Viconago",
+"sito": "https://www.teatroblu.it"
+},
+{
+"s": "va",
+"nome": "Cine-Teatro Sala della Comunità San Pio",
+"comune": "Uboldo",
+"sito": "https://teatrosanpio.uboldo.info"
+},
+{
+"s": "va",
+"nome": "Discoteca Picasso",
+"comune": "Vergiate",
+"sito": "https://discotecapicasso.it"
+},
+{
+"s": "ve",
+"nome": "King's Club",
+"comune": "Jesolo",
+"sito": "https://www.kingsclubjesolo.it"
+},
+{
+"s": "ve",
+"nome": "Teatro La Fenice",
+"comune": "Venezia",
+"sito": "https://www.teatrolafenice.it"
+},
+{
+"s": "ve",
+"nome": "Teatro Goldoni",
+"comune": "Venezia",
+"sito": "https://www.teatrostabileveneto.it"
+},
+{
+"s": "ve",
+"nome": "Teatro Corso",
+"comune": "Venezia",
+"sito": "https://www.teatrocorso.it"
+},
+{
+"s": "ve",
+"nome": "Teatro Toniolo",
+"comune": "Venezia",
+"sito": "https://www.culturavenezia.it"
+},
+{
+"s": "ve",
+"nome": "Museo della Musica",
+"comune": "Venezia",
+"sito": "https://www.museodellamusica.com"
+},
+{
+"s": "ve",
+"nome": "Fortuny Showroom and Factory",
+"comune": "Venezia",
+"sito": "https://fortuny.visitmuve.it"
+},
+{
+"s": "vb",
+"nome": "Teatro Il Maggiore",
+"comune": "Verbania",
+"sito": "https://ilmaggioreverbania.it"
+},
+{
+"s": "vc",
+"nome": "Il Contato del Canavese – prossimamente in scena",
+"comune": "—",
+"sito": "https://www.ilcontato.it"
+},
+{
+"s": "vc",
+"nome": "Studio 10",
+"comune": "Vercelli",
+"sito": "https://studiodiecivercelli.org"
+},
+{
+"s": "vr",
+"nome": "CEA - centro educazione artistica",
+"comune": "Grezzana",
+"sito": "https://prolocogrezzana.it"
+},
+{
+"s": "vr",
+"nome": "ValART - Valpantena arts centre",
+"comune": "Grezzana",
+"sito": "https://www.valart.it"
+},
+{
+"s": "vr",
+"nome": "Arena di Verona",
+"comune": "Verona",
+"sito": "https://www.arena.it"
+},
+{
+"s": "vr",
+"nome": "Teatro Nuovo",
+"comune": "Verona",
+"sito": "https://www.teatronuovoverona.it"
+},
+{
+"s": "vr",
+"nome": "Teatro Santa Teresa",
+"comune": "Verona",
+"sito": "https://www.teatrosantateresa.org"
+},
+{
+"s": "vt",
+"nome": "Teatro dell'Unione",
+"comune": "Viterbo",
+"sito": "http://www.teatrounioneviterbo.it"
+},
+{
+"s": "vt",
+"nome": "area archeologica antica città di Ferento",
+"comune": "Viterbo",
+"sito": "https://www.teatroferento.it"
 }
 ]
 }
