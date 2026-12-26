@@ -21409,7 +21409,13 @@
 "P|Teatro Celotto Grosso, Arcade": "2026-12-26",
 "Auditorium della Scuola Media di Zenson di Piave, Zenson di Piave": "2026-12-26",
 "Area Sportiva Sala Polivalente, Niella Tanaro": "2026-12-26",
-"P|Area Sportiva Sala Polivalente, Niella Tanaro": "2026-12-26"
+"P|Area Sportiva Sala Polivalente, Niella Tanaro": "2026-12-26",
+"Accademia dei Trasformati, Como": "2026-12-26",
+"Palasettembre, Chiuduno": "2026-12-26",
+"P|Palasettembre, Chiuduno": "2026-12-26",
+"Ridotto del Teatro Comunale, L'Aquila": "2026-12-26",
+"Sala della comunità, Lomagna": "2026-12-26",
+"Aud. San Vigilio, Calco": "2026-12-26"
 },
 "Vicolo Alemagna, Bologna": [
 {
@@ -166437,6 +166443,175 @@
 "nome": "Niella Tanaro",
 "classe": "boundary",
 "comune": "Niella Tanaro"
+}
+],
+"Accademia dei Trasformati, Como": [],
+"P|Accademia dei Trasformati, Como": [
+{
+"lat": 45.070927,
+"lon": 11.7903578,
+"tipo": "museum",
+"nome": "Accademia dei Concordi",
+"classe": "tourism",
+"comune": "Rovigo",
+"fonte": "photon"
+},
+{
+"lat": 45.070927,
+"lon": 11.7903578,
+"tipo": "library",
+"nome": "Accademia dei Concordi",
+"classe": "amenity",
+"comune": "Rovigo",
+"fonte": "photon"
+},
+{
+"lat": 44.3659063,
+"lon": 7.5222397,
+"tipo": "association",
+"nome": "Accademia dei Giocatori",
+"classe": "office",
+"comune": "Cuneo",
+"fonte": "photon"
+}
+],
+"W|Accademia dei Trasformati|Como": [],
+"Palasettembre, Chiuduno": [],
+"P|Palasettembre, Chiuduno": [],
+"W|Palasettembre|Chiuduno": [],
+"Palalemine, Almenno San Bartolomeo": [
+{
+"lat": 45.7363015,
+"lon": 9.5754925,
+"tipo": "sports_centre",
+"nome": "Palalemine",
+"classe": "leisure",
+"comune": "Almenno San Bartolomeo"
+}
+],
+"Pala CBL di Costa Volpino, Costa Volpino": [
+{
+"lat": 45.8268022,
+"lon": 10.101728,
+"tipo": "sports_hall",
+"nome": "PALA CBL",
+"classe": "leisure",
+"comune": "Piano"
+}
+],
+"W|Pala CBL di Costa Volpino|Costa Volpino": [],
+"Teatro Comunale di L'Aquila, L'Aquila": [
+{
+"lat": 42.3512996,
+"lon": 13.4021708,
+"tipo": "theatre",
+"nome": "Teatro comunale Nazareno De Angelis",
+"classe": "amenity",
+"comune": "L'Aquila"
+},
+{
+"lat": 42.0611326,
+"lon": 13.627383,
+"tipo": "theatre",
+"nome": "Teatro Comunale",
+"classe": "amenity",
+"comune": "Collarmele"
+}
+],
+"W|Teatro Comunale di L'Aquila|L'Aquila": [],
+"Ridotto del Teatro Comunale, L'Aquila": [],
+"P|Ridotto del Teatro Comunale, L'Aquila": [
+{
+"lat": 42.3513532,
+"lon": 13.4018002,
+"tipo": "theatre",
+"nome": "Ridotto del teatro comunale Vittorio Antonellini",
+"classe": "amenity",
+"comune": "L'Aquila",
+"fonte": "photon"
+}
+],
+"W|Ridotto del Teatro Comunale|L'Aquila": [],
+"Sala della comunità, Lomagna": [],
+"P|Sala della comunità, Lomagna": [
+{
+"lat": 45.8902141,
+"lon": 10.8400863,
+"tipo": "events_venue",
+"nome": "Sala della comunità",
+"classe": "amenity",
+"comune": "Riva del Garda",
+"fonte": "photon"
+},
+{
+"lat": 45.8190566,
+"lon": 9.597928,
+"tipo": "cinema",
+"nome": "sala della comunità",
+"classe": "amenity",
+"comune": "Val Brembilla",
+"fonte": "photon"
+},
+{
+"lat": 45.6410179,
+"lon": 9.5031294,
+"tipo": "theatre",
+"nome": "Sala della Comunità",
+"classe": "amenity",
+"comune": "Bottanuco",
+"fonte": "photon"
+}
+],
+"W|Sala della comunità|Lomagna": [],
+"Lomagna, provincia di Lecco": [
+{
+"lat": 45.667978,
+"lon": 9.376047,
+"tipo": "administrative",
+"nome": "Lomagna",
+"classe": "boundary",
+"comune": "Lomagna"
+}
+],
+"Aud. San Vigilio, Calco": [],
+"P|Aud. San Vigilio, Calco": [
+{
+"lat": 45.7257487,
+"lon": 9.4132003,
+"tipo": "place_of_worship",
+"nome": "Chiesa di San Vigilio",
+"classe": "amenity",
+"comune": "Calco",
+"fonte": "photon"
+},
+{
+"lat": 45.7249938,
+"lon": 9.4105857,
+"tipo": "primary",
+"nome": "Via San Vigilio",
+"classe": "highway",
+"comune": "Calco",
+"fonte": "photon"
+},
+{
+"lat": 45.7249932,
+"lon": 9.4149131,
+"tipo": "bus_stop",
+"nome": "Calco - via virgilio",
+"classe": "highway",
+"comune": "Calco",
+"fonte": "photon"
+}
+],
+"W|Aud. San Vigilio|Calco": [],
+"Calco, provincia di Lecco": [
+{
+"lat": 45.7248681,
+"lon": 9.4159051,
+"tipo": "administrative",
+"nome": "Calco",
+"classe": "boundary",
+"comune": "Calco"
 }
 ]
 }
