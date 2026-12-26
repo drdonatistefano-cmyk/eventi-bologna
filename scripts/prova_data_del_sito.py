@@ -22,6 +22,8 @@ assert n("3-5 febbraio") == (3, "2027-02-05") and n("12 gennaio– 7 febbraio") 
 assert n("19-20-21 Febbraio 2027") == (3, "2027-02-21") and n("21-22 gennaio") == (2, "2027-01-22")
 r = CI.modello({"modello": r"(?m)^(?P<data>\d\d \w+ 20\d\d)\n(?P<tit>[^\n]+)", "luogo": "Arteatro", "comune": "Solofra", "genere": "Teatro", "nome": "x", "url": "x"}, "<p>17 aprile 2027</p><p>ArTeatro</p><p>18 aprile 2027</p><p>Sogno</p>", O)
 assert [x["titolo"] for x in r] == ["Sogno"], f"il nome del teatro non è un titolo: {r}"
+import regole_auto as RA
+assert RA.luogo_del_circuito("Teatro 7", "Roma", {("Teatro 1", "Roma"): 3}) == "Teatro 7" and RA.luogo_del_circuito("teatro 7", "Roma", {("Teatro 7", "Roma"): 3}) == "Teatro 7", "un numero diverso è un altro teatro"
 import json, tempfile, unittest.mock as M
 class G(datetime.date):
     @classmethod

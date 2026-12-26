@@ -161,7 +161,7 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 | Cuneo | [Teatro Toselli – programmazione](https://www.cuneocultura.it/teatri/teatro-toselli/programmazione/) | 🟢 dà spettacoli | 11 | 2026-12-26 |  |
 | Vicoforte | [Carpenterie Musicali](https://carpenteriemusicali.it/) | 🟢 dà spettacoli | 1 | 2026-12-26 |  |
 | Caraglio | [Filatoio di Caraglio](https://www.filatoiocaraglio.it/calendario/) | 🟡 letta, 0 spettacoli |  | 2026-12-26 |  |
-| Bra | [Teatro Politeama Boglione](https://www.turismoinbra.it/eventi) | ⚪ in pausa |  | 2026-12-17 |  |
+| Bra | [Teatro Politeama Boglione](https://www.turismoinbra.it/eventi) | ⛔ ferma |  | 2026-12-17 | 26/12/2026: non dava più niente; il teatro lo legge «Teatro Politeama Boglione di Bra – stagione» |
 
 ### Agende, giornali e biglietterie
 

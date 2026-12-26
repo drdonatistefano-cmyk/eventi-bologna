@@ -176,11 +176,11 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 | Roma | [Teatro Eduardo De Filippo](https://officinapasolini.it/eventi/) | ⚪ in pausa |  | 2026-12-24 |  |
 | Roma | [Teatro Garbatella](https://www.teatrogarbatella.it/events/?ical=1) | ⚪ in pausa |  | 2026-12-17 |  |
 | Roma | [Teatro Sistina](https://ilsistina.it/) | ⚪ in pausa |  | 2026-12-17 |  |
-| Roma | [Teatro de' Servi](https://teatroservi.it/eventi/show-26-27) | ⚪ in pausa |  | 2026-12-17 |  |
 | Roma | [Trenta Formiche](http://www.30formiche.it/events) | ⚪ in pausa |  | 2026-12-26 |  |
 | Roma | [basilica sotterranea di Porta Maggiore](https://soprintendenzaspecialeroma.it/luoghi/basilica-sotterranea-di-porta-maggiore/) | ⚪ in pausa |  | 2026-12-17 |  |
 | Valmontone | [Baia incantata](https://magicland.it/it/eventi) | ⚪ in pausa |  | 2026-12-17 |  |
 | Roma | [Teatro Vittoria](https://www.teatrovittoria.it/) | ⛔ ferma | 2 | 2026-12-26 | 26/12/2026: stessa pagina letta due volte; resta «Teatro Vittoria – stagione» |
+| Roma | [Teatro de' Servi](https://teatroservi.it/eventi/show-26-27) | ⛔ ferma |  | 2026-12-17 | 26/12/2026: non dava più niente; il teatro lo legge «Teatro de’ Servi – stagione» |
 
 ### Agende, giornali e biglietterie
 

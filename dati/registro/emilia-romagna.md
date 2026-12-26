@@ -135,7 +135,7 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 ## Ferrara
 
-9 fonti danno spettacoli su 20.
+8 fonti danno spettacoli su 20.
 
 ### Teatri e luoghi
 
@@ -143,12 +143,12 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 |---|---|---|---|---|---|
 | Cento | [Auditorium Pandurera](https://www.fondazioneteatroborgatti.it/spettacoli-teatrali/) | 🟢 dà spettacoli | 11 | 2026-12-26 |  |
 | Copparo | [Teatro De Micheli](https://www.iteatrideldelta.it/eventi) | 🟢 dà spettacoli | 10 | 2026-12-26 |  |
-| Ferrara | [Ferrara Musica](https://ferraramusica.it/calendario/) | 🟢 dà spettacoli | 20 | 2026-12-26 |  |
 | Ferrara | [Teatro Comunale di Ferrara – calendario](https://www.teatrocomunaleferrara.it/) | 🟢 dà spettacoli | 26 | 2026-12-26 |  |
 | Argenta | [Teatro dei Fluttuanti](https://www.teatrodeifluttuanti.com/events/?ical=1) | ⚪ in pausa |  | 2026-12-17 |  |
 | Ferrara | [Jazz Club Ferrara](https://www.jazzclubferrara.com) | ⚪ in pausa |  | 2026-12-24 |  |
 | Ferrara | [Laboratorio Aperto di Ferrara (ex Teatro Verdi)](https://laboratorioapertoferrara.it/events/?ical=1) | ⚪ in pausa |  | 2026-12-17 |  |
 | Ferrara | [Teatro Nuovo](https://www.teatronuovoferrara.com) | ⚪ in pausa |  | 2026-12-11 |  |
+| Ferrara | [Ferrara Musica](https://ferraramusica.it/calendario/) | ⛔ ferma | 20 | 2026-12-26 | 26/12/2026: gli stessi concerti, con ora e titolo, li dà «Teatro Comunale di Ferrara – calendario» |
 | Ferrara | [Teatro Comunale Claudio Abbado](https://www.teatrocomunaleferrara.it) | ⛔ ferma |  | 2026-12-11 | 26/12/2026: stessa pagina letta due volte; resta «Teatro Comunale di Ferrara – calendario» |
 
 ### Circuiti regionali
@@ -590,8 +590,8 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 | Reggio Emilia | [Teatro Municipale Valli](https://www.iteatri.re.it/rassegna/stagione-2026-2027/?month=all) | 🟡 letta, 0 spettacoli |  | 2026-12-26 |  |
 | Correggio | [teatrino del Convitto Nazionale Rinaldo Corso](https://www.convittocorreggio.edu.it/evento/) | ⚪ in pausa |  | 2026-12-17 |  |
 | Gualtieri | [Teatro Sociale](https://www.teatrosocialegualtieri.it/biglietteria/) | ⚪ in pausa |  | 2026-12-25 |  |
-| Rubiera | [Teatro Herberia](https://corteospitale.org/site/it/il-teatro/) | ⚪ in pausa |  | 2026-12-17 |  |
 | Canossa | [Arena Bosco dell'Impero](https://spettacolo.emiliaromagnacultura.it/it/) | ⛔ ferma | 3 | 2026-12-24 | 25/12/2026: portale della Regione: eventi in tutta l'Emilia-Romagna |
+| Rubiera | [Teatro Herberia](https://corteospitale.org/site/it/il-teatro/) | ⛔ ferma |  | 2026-12-17 | 26/12/2026: non dava più niente; il teatro lo legge «Teatro Herberia di Rubiera – prosa» |
 
 ### Circuiti regionali
 

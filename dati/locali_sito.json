@@ -1657,7 +1657,8 @@
    "luogo": "Teatro Comunale Claudio Abbado",
    "url": "https://ferraramusica.it/calendario/",
    "modello": "(?m)^20\\d{6}\\n(?:[^\\n]+\\n)?[^\\n]*20\\d\\d/20\\d\\d\\n(?P<data>\\d\\d (?i:gennaio|febbraio|marzo|aprile|maggio|giugno|ottobre|novembre|dicembre))\\n(?:Ridotto del )?Teatro Comunale[^\\n]*\\n(?P<tit>(?!COMPRA)[^\\n]+)",
-   "escludi": "(?i)raccontare la musica|guida all.ascolto|incontr|conferenz|presentazion"
+   "escludi": "(?i)raccontare la musica|guida all.ascolto|incontr|conferenz|presentazion",
+   "ferma": "26/12/2026: gli stessi concerti, con ora e titolo, li dà «Teatro Comunale di Ferrara – calendario»"
   },
   {
    "nome": "Auditorium Pandurera",

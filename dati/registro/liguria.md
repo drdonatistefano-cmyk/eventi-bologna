@@ -85,8 +85,8 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 | comune | fonte | stato | spettacoli | letta il | nota |
 |---|---|---|---|---|---|
 | Imperia | [Teatro Cavour – calendario del Comune](https://www.comune.imperia.it/it/page/calendario-della-stagione-teatrale-2026-2027) | 🟢 dà spettacoli | 13 | 2026-12-26 |  |
-| Imperia | [Ridotto Teatro Cavour](https://www.teatrocavour.it/) | ⚪ in pausa |  | 2026-12-16 |  |
 | Sanremo | [Club Tenco](https://www.clubtenco.it/agenda/?ical=1) | ⚪ in pausa |  | 2026-12-16 |  |
+| Imperia | [Ridotto Teatro Cavour](https://www.teatrocavour.it/) | ⛔ ferma |  | 2026-12-16 | 26/12/2026: non dava più niente; il teatro lo legge «Teatro Cavour – calendario del Comune» |
 
 ### Agende, giornali e biglietterie
 

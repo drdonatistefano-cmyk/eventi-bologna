@@ -399,9 +399,9 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 | Pontedera | [Teatro Era – stagione](https://www.teatroera.it/) | 🟢 dà spettacoli | 13 | 2026-12-26 |  |
 | San Miniato | [Teatro Quaranthana – stagione](https://www.teatrinodeifondi.it/stagione-quaranthana-26-27/) | 🟢 dà spettacoli | 5 | 2026-12-26 |  |
 | Pisa | [Borderline Club](https://www.borderlineclubpisa.it/programma_del_mese.php) | ⚪ in pausa |  | 2026-12-17 |  |
-| San Miniato | [Teatro di Quaranthana](https://www.teatrinodeifondi.it/) | ⚪ in pausa |  | 2026-12-17 |  |
 | Cascina | [Città del Teatro](https://cittadelteatro.com/programmazione) | ⛔ ferma |  | 2026-12-17 | 26/12/2026: stessa pagina letta due volte; resta «La Città del Teatro di Cascina – programma» |
 | Pontedera | [Anfiteatro aperto](https://www.teatrodellatoscana.it/it/teatri/teatro-della-pergola) | ⛔ ferma | 20 | 2026-12-24 | 25/12/2026: il sito è del Teatro della Pergola di Firenze (già fonte a Firenze) |
+| San Miniato | [Teatro di Quaranthana](https://www.teatrinodeifondi.it/) | ⛔ ferma |  | 2026-12-17 | 26/12/2026: non dava più niente; il teatro lo legge «Teatro Quaranthana – stagione» |
 
 ### Agende, giornali e biglietterie
 

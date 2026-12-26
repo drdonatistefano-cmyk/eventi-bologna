@@ -15,10 +15,10 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 | Ancona | [MarcheTeatro – prosa e danza di Ancona](https://www.marcheteatro.it/stagione-2026-27-di-ancona-prosa-danza/) | 🟢 dà spettacoli | 14 | 2026-12-26 |  |
 | Fabriano | [Teatro San Giovanni Bosco di Fabriano – stagione](https://www.teatrosangiovannibosco.it/) | 🟢 dà spettacoli | 13 | 2026-12-26 |  |
 | Senigallia | [Teatro Nuovo Melograno](https://www.nuovomelograno.it/stagione-teatrale-2023-2024.html) | 🟢 dà spettacoli | 2 | 2026-12-26 |  |
-| Fabriano | [Teatro San Giovanni Bosco](https://www.teatrosangiovannibosco.it/category/spettacoli/spettacoli-interni/stagione-di-prosa/) | ⚪ in pausa |  | 2026-12-17 |  |
 | Maiolati Spontini | [Teatro Gaspare Spontini](https://www.museospontini.it/eventi/mostre-ed-eventi-passati/) | ⚪ in pausa |  | 2026-12-17 |  |
 | Montemarciano | [Teatro Vittorio Alfieri](http://www.montemarcianoturismo.it/category/news/eventi/) | ⚪ in pausa |  | 2026-12-17 |  |
 | Sassoferrato | [Teatro del Sentino](https://www.sassoferratoturismo.it/events/?ical=1) | ⚪ in pausa |  | 2026-12-17 |  |
+| Fabriano | [Teatro San Giovanni Bosco](https://www.teatrosangiovannibosco.it/category/spettacoli/spettacoli-interni/stagione-di-prosa/) | ⛔ ferma |  | 2026-12-17 | 26/12/2026: non dava più niente; il teatro lo legge «Teatro San Giovanni Bosco di Fabriano – stagione» |
 
 ### Agende, giornali e biglietterie
 

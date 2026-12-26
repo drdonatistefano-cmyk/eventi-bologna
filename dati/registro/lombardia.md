@@ -242,7 +242,7 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 | Crema | [Teatro San Domenico di Crema – stagione](https://biglietti.teatrosandomenico.com/categorie/stagione-teatro-san-domenico.htm) | 🟢 dà spettacoli | 6 | 2026-12-26 |  |
 | Cremona | [Teatro Ponchielli di Cremona – calendario](https://www.teatroponchielli.it/calendario-eventi/) | 🟢 dà spettacoli | 40 | 2026-12-26 |  |
 | Bagnolo Cremasco | [Magika Disco Club](https://www.magikadisco.com/events/?ical=1) | ⚪ in pausa |  | 2026-12-17 |  |
-| Crema | [Teatro San Domenico](https://teatrosandomenico.com/concerto-di-capodanno-con-lorchestra-filarmonica-italiana-29-dicembre-ore-2100/) | ⚪ in pausa |  | 2026-12-17 |  |
+| Crema | [Teatro San Domenico](https://teatrosandomenico.com/concerto-di-capodanno-con-lorchestra-filarmonica-italiana-29-dicembre-ore-2100/) | ⛔ ferma |  | 2026-12-17 | 26/12/2026: non dava più niente; il teatro lo legge «Teatro San Domenico di Crema – stagione» |
 | Cremona | [Teatro Ponchielli](https://www.teatroponchielli.it/) | ⛔ ferma | 15 | 2026-12-26 | 26/12/2026: dava date sbagliate (Circe il 10 marzo, Cavalleria il 17 maggio); la sostituisce il calendario ufficiale, voce «Teatro Ponchielli di Cremona – calendario» |
 
 ### Circuiti regionali
@@ -503,11 +503,9 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 | Milano | [Salone Margherita](https://ambrosianeum.org) | ⚪ in pausa |  | 2026-12-22 |  |
 | Milano | [Teatro Alta Luce](https://www.altaluceteatro.com/stagione/) | ⚪ in pausa |  | 2026-12-16 |  |
 | Milano | [Teatro La Cucina](https://teatrolacucina.org/laboratori-teatro-milano/) | ⚪ in pausa |  | 2026-12-16 |  |
-| Milano | [Teatro Nazionale](https://teatronazionale.it/rassegna-stampa/) | ⚪ in pausa |  | 2026-12-16 |  |
 | Milano | [Teatro PIM OFF](http://www.pimoff.it/stagione-18) | ⚪ in pausa |  | 2026-12-16 |  |
 | Milano | [Teatro San Babila](https://teatrosanbabilamilano.it/events/?ical=1) | ⚪ in pausa |  | 2026-12-16 |  |
 | Milano | [Teatro della Contraddizione](https://teatrodellacontraddizione.it/programma/archivio/) | ⚪ in pausa |  | 2026-12-16 |  |
-| Milano | [Teatro della Memoria](https://teatrodellamemoria.it/events/?ical=1) | ⚪ in pausa |  | 2026-12-16 |  |
 | Milano | [Teatro i](https://www.teatroi.org/stagioni/020-021/) | ⚪ in pausa |  | 2026-12-16 |  |
 | Milano | [The Beach Milano](https://www.thebeachmilano.it/events) | ⚪ in pausa |  | 2026-12-16 |  |
 | Milano | [Volt Club](https://www.voltclub.it/) | ⚪ in pausa |  | 2026-12-16 |  |
@@ -516,6 +514,8 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 | Segrate | [Palazzo del Ghiaccio](http://www.frigoriferimilanesi.it/it/eventi/) | ⚪ in pausa |  | 2026-12-16 |  |
 | Sesto San Giovanni | [Teatro Officina](https://teatroofficina.it/eventi-spettacoli/il-comico/) | ⚪ in pausa |  | 2026-12-16 |  |
 | Trezzo sull'Adda | [Live Club](https://www.liveclub.it/tutti-gli-eventi/) | ⚪ in pausa |  | 2026-12-16 |  |
+| Milano | [Teatro Nazionale](https://teatronazionale.it/rassegna-stampa/) | ⛔ ferma |  | 2026-12-16 | 26/12/2026: non dava più niente; il teatro lo legge «Teatro Nazionale – stagione» |
+| Milano | [Teatro della Memoria](https://teatrodellamemoria.it/events/?ical=1) | ⛔ ferma |  | 2026-12-16 | 26/12/2026: non dava più niente; il teatro lo legge «Teatro della Memoria – calendario» |
 
 ### Circuiti regionali
 

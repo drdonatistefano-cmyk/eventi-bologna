@@ -756,6 +756,8 @@ def nucleo_luogo(nome, comune):
 def stesso_teatro(a, b, comune):
     """Due nomi dello stesso teatro nello stesso comune: uguali le parole che contano, o in comune una parola propria."""
     if (" al " in a.lower()) != (" al " in b.lower()) and nucleo_luogo(a, comune) == nucleo_luogo(b, comune): return False   # a Palermo «Teatro Al Massimo» non è il «Teatro Massimo»
+    ca, cb = set(re.findall(r"\b\d+\b", a)), set(re.findall(r"\b\d+\b", b))
+    if ca and cb and ca != cb: return False   # 26/12/2026: il «Teatro 7» di Roma non è il «Teatro 1» di Cinecittà World
     na, nb = nucleo_luogo(a, comune), nucleo_luogo(b, comune)
     if na == nb: return bool(na) or _parole_luogo(a) == _parole_luogo(b)
     return bool((na & nb) - LUOGO_COMUNI) and (na <= nb or nb <= na or (na - LUOGO_COMUNI) == (nb - LUOGO_COMUNI))
@@ -767,7 +769,7 @@ def luogo_del_circuito(nome, comune, in_guida):
     if any(l.lower() == nome.lower() and k == comune for l, k in in_guida): return next(l for l, k in in_guida if l.lower() == nome.lower() and k == comune)
     c = [(n, l) for (l, k), n in in_guida.items() if k == comune and stesso_teatro(nome, l, comune)]
     if c: return max(c, key=lambda x: (x[0], -len(x[1])))[1]
-    if nucleo_luogo(nome, comune) <= LUOGO_COMUNI and not (set(_parole_luogo(comune)) - LUOGO_VUOTE) & set(_parole_luogo(nome)): return f"{nome} di {comune}"
+    if not re.search(r"\d", nome) and nucleo_luogo(nome, comune) <= LUOGO_COMUNI and not (set(_parole_luogo(comune)) - LUOGO_VUOTE) & set(_parole_luogo(nome)): return f"{nome} di {comune}"
     return nome
 
 
