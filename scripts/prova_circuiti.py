@@ -156,6 +156,10 @@ r = C.modello(v, "<p>FAUSTO LEALI</p><p>in concerto</p><p>Ven01Gen</p>", O)
 assert [(x["titolo"], x["data"][5:]) for x in r] == [("Fausto Leali in concerto", "01-01")], r
 r = C.modello({"url": "https://t.it/", "luogo": "T", "comune": "C", "modello": r"(?m)^(?P<tit>[^\n]+)\n(?P<data>\w+)$"}, "<p>La Fanciulla di Neve</p><p>6GEN2027</p>", O)
 assert [(x["titolo"], x["data"]) for x in r] == [("La Fanciulla di Neve", "2027-01-06")], r   # 26/12/2026: visitasondrio.it
+# 27/12/2026: due periodi con la «e» in mezzo (Teatro Troisi), le repliche di due settimane in una scheda sola (Ambra Jovinelli)
+assert [d.isoformat()[5:] for d in C.date_it("17 - 20 dicembre 2026 e 1 - 3 gennaio 2027", O)] == ["12-17", "12-18", "12-19", "12-20", "01-01", "01-02", "01-03"]
+r = C.modello({"url": "https://t.it/", "luogo": "T", "comune": "C", "periodo": True, "modello": r"(?m)^(?P<tit>[^\n]+)\n(?P<data>Dal [^\n]+)$"}, "<p>La Cosa Giusta</p><p>Dal 13 al 24 gennaio 2027</p>", O)
+assert [(x["data"], x["fino"]) for x in r] == [("2027-01-13", "2027-01-24")], r
 
 # ogni voce «a modello» ha l'espressione che si compila, con titolo e data
 import re  # noqa: E402

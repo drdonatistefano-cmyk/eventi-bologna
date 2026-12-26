@@ -299,6 +299,9 @@ def date_it(t, oggi=None):
     t = re.sub(r"(?i)\b(\d{1,2})\s+((?:lune|marte|mercole|giove|vener)d[iì]|sabato|domenica)\s+(?=" + MRX + ")", r"\2 \1 ", t)   # «12 martedì gennaio»: il numero grande accanto
     t = re.sub(r"(?i)\b(\d{1,2})[./](\d{1,2})\s+(?=" + MRX + ")", r"\1 e \2 ", t)   # «22.23 Febbraio» (Capo d'Orlando), «18/19 Gennaio» (Fondi)
     # «7 > 17 gennaio», «27 → 31 gennaio», «29 gennaio / 7 febbraio», «28 gennaio - 31 gennaio 2027», «16 — 24 gennaio», «3-5 febbraio» (Tosse), «12 gennaio– 7 febbraio» (Teatro 7): due giorni soli con un segno in mezzo sono un periodo
+    due = re.split(r"\s+e\s+", t)   # 27/12/2026, Teatro Troisi: «17 - 20 dicembre 2026 e 1 - 10 gennaio 2027», due periodi
+    if len(due) > 1 and all(re.fullmatch(r"(?i)\s*\d{1,2}\s*[–—-]\s*\d{1,2}\s+" + MRX + r"(?:\s+20\d\d)?\s*", x) for x in due):
+        return [d for x in due for d in date_it(x, oggi)]
     if re.fullmatch(r"(?i)\s*\d{1,2}(?:\s+" + MRX + r")?(?:\s+20\d\d)?(?:\s+[>→/–—-]\s+|\s*[–—-]\s*)\d{1,2}\s+" + MRX + r"(?:\s+20\d\d)?\s*", t):
         t = "dal " + re.sub(r"\s*[>→/–—-]\s*", " al ", t.strip())
     x = [[m.group(1), int(m.group(2)), m.group(3), m.group(4)] for m in re.finditer(
@@ -335,7 +338,7 @@ def modello(c, h, oggi=None):
     """26/12/2026, Stefano: «consolida le fonti»: la pagina di stagione di un teatro si legge con UNA riga dell'elenco, senza un
     programma nuovo. Voce: «modello» = espressione coi nomi (?P<tit>) (?P<data>) e, se ci sono, (?P<ora>) (?P<chi>) (?P<sede>)
     (?P<link>) (?P<cat>) (?P<iso>: data e ora in un pezzo); «sedi» = {espressione: "Teatro, Comune"}; «su» = "righe" (il testo della pagina, una riga per blocco: la norma) o "html"; «luogo» e «comune»
-    se la pagina non li scrive; «ora_solita» se la dice una volta sola."""
+    se la pagina non li scrive; «ora_solita» se la dice una volta sola; «periodo»: le repliche di più di sei giorni stanno in una scheda sola."""
     if c.get("su") != "html":
         h = re.sub(r"(?s)<(script|style|svg|noscript|head)\b.*?</\1>", " ", h or "")
         h = re.sub(r"(?i)<(?:br|/?(?:p|div|li|ul|h\d|tr|td|section|article|header|a))\b[^>]*>", "\n", h)
@@ -360,6 +363,12 @@ def modello(c, h, oggi=None):
               [(d, ora_it(o)) for x, o in re.findall(r"(?i)(.+?)\bore\s+(\d{1,2}(?:[.:]\d\d)?)(?!\d)", g.get("data", "")) for d in date_it(x, oggi)] or \
               [(d, ora) for d in date_it(g.get("data", ""), oggi)]   # «sab 10 aprile ore 20:45 dom 11 aprile ore 18:00»: ogni sera la sua ora
         if g.get("com") and g.get("sede"): g["sede"] = f"{g['sede']}, {g['com']}"   # «Frascati - Teatro Capocroce»: prima il comune, poi il luogo
+        lunghi = {}
+        if c.get("periodo") and not iso:   # «Dal 13 al 24 gennaio», «11 - 27 gennaio e 2 - 10 febbraio»: non si sa in quali sere, una scheda sola dal primo all'ultimo giorno
+            for pezzo in re.split(r"\s+e\s+", g.get("data", "")):
+                gg = date_it(pezzo, oggi)
+                if len(gg) > 6 and (gg[-1] - gg[0]).days == len(gg) - 1:
+                    lunghi[gg[0]] = gg[-1]; sue = [x for x in sue if x[0] not in gg[1:]]
         for d, ora in sue:
             k = (tit.lower(), d, ora)
             if re.sub(r"\W", "", tit.lower()) == re.sub(r"\W", "", (c.get("luogo") or "-").lower()): continue   # «ArTeatro» all'Arteatro: il nome del teatro al posto del titolo
@@ -367,6 +376,7 @@ def modello(c, h, oggi=None):
             visti.add(k)
             s = serata(tit, d, ora, urllib_join(c["url"], g.get("link", "")), c.get("luogo") or "", c.get("comune") or "", g.get("cat", ""), "")
             s["chi"], s["genere_certo"] = nomi(g.get("chi", "")), genere_certo(g.get("cat", ""))
+            if d in lunghi: s["fino"] = lunghi[d].isoformat()
             if g.get("sede"): s["sede"] = next((v for r, v in (c.get("sedi") or {}).items() if re.search(r, g["sede"], re.I)), re.sub(r"\s+[-–]\s+", ", ", g["sede"]))
             out.append(s)
     if c.get("avanti"):   # calendario che va sempre avanti: dopo il 30 giugno 2027, «18 settembre» è del 2027

@@ -385,7 +385,8 @@
    "scopri": false,
    "max": 40,
    "escludi": "(?i)\\bcors[oi]\\b|laborator|presentazione del libro|\\blibro\\b|pranzo|cenone|cena con|soggiorno|pacchetto|visit[ae] guidat|esam[ei]|abilitazion|film club|\\bcinema\\b|incontro con|premiazion|tickets, tour|acquista online|per le scuole|scuol[ae]|sportello|quiz|karaoke|tai chi|boxe|tango|conferenz|seminari|mostra\\b|eventi 20|prossimi eventi",
-   "genere": "Teatro"
+   "genere": "Teatro",
+   "ferma": "27/12/2026: non dava più niente; il teatro lo legge «Teatro Bibiena di Sant’Agata – programmazione»"
   },
   {
    "nome": "Teatro delle Ariette",
@@ -518,6 +519,19 @@
    "luogo": "Teatro Spazio Reno",
    "modello": "(?m)^(?P<data>(?i:Luned[iì]|Marted[iì]|Mercoled[iì]|Gioved[iì]|Venerd[iì]|Sabato|Domenica) \\d\\d? (?i:gennaio|febbraio|marzo|aprile|maggio|giugno|settembre|ottobre|novembre|dicembre) 20\\d\\d), ORE (?P<ora>\\d\\d\\.\\d\\d)\\n(?P<tit>[^\\n|]{3,100}?) \\| (?P<chi>[^\\n]+)",
    "note": "26/12/2026: sito ufficiale trovato cercando le email dei luoghi (Stefano «ritrovare tutti gli appuntamenti con relative fonti»)"
+  },
+  {
+   "metodo": "modello",
+   "citta": "bo",
+   "max": 80,
+   "genere": "Teatro",
+   "tipo": "Prosa",
+   "nome": "Teatro Bibiena di Sant’Agata – programmazione",
+   "url": "https://teatrobibiena.it/programmazione/",
+   "comune": "Sant'Agata Bolognese",
+   "luogo": "Teatro Comunale Ferdinando Bibiena",
+   "modello": "(?m)^(?P<tit>[^\\n]{3,120})\\n(?P<chi>[^\\n]{3,90})\\n(?P<data>\\d\\d? (?i:Gen|Feb|Mar|Apr|Mag|Giu|Set|Ott|Nov|Dic) 20\\d\\d)\\nore\\n(?P<ora>\\d\\d:\\d\\d)",
+   "note": "26/12/2026: teatro muto riesplorato (Stefano «ritrovare tutti gli appuntamenti con relative fonti»)"
   }
  ],
  "mi": [
@@ -844,7 +858,8 @@
    "scopri": false,
    "max": 40,
    "escludi": "(?i)\\bcors[oi]\\b|laborator|presentazione del libro|\\blibro\\b|pranzo|cenone|cena con|soggiorno|pacchetto|visit[ae] guidat|esam[ei]|abilitazion|film club|\\bcinema\\b|incontro con|premiazion|tickets, tour|acquista online|per le scuole|scuol[ae]|sportello|quiz|karaoke|tai chi|boxe|tango|conferenz|seminari|mostra\\b|eventi 20|prossimi eventi",
-   "genere": "Teatro"
+   "genere": "Teatro",
+   "ferma": "27/12/2026: non dava più niente; il teatro lo legge «Teatro Repower – stagione»"
   },
   {
    "nome": "Teatro La Bolla",
@@ -1030,7 +1045,8 @@
    "metodo": "ics",
    "nota": "14/12/2026: dal censimento dei luoghi, esplorato (Stefano 15:47 «se non funziona un modo procedo in un altro»)",
    "escludi": "(?i)\\bcors[oi]\\b|laborator|presentazione del libro|\\blibro\\b|pranzo|cenone|cena con|soggiorno|pacchetto|visit[ae] guidat|esam[ei]|abilitazion|film club|\\bcinema\\b|incontro con|premiazion|tickets, tour|acquista online|per le scuole|scuol[ae]|sportello|quiz|karaoke|tai chi|boxe|tango|conferenz|seminari|mostra\\b|eventi 20|prossimi eventi",
-   "genere": "Teatro"
+   "genere": "Teatro",
+   "ferma": "27/12/2026: non dava più niente; il teatro lo legge «Teatro San Babila – stagione 26-27»"
   },
   {
    "nome": "Teatro del Vigentino",
@@ -1084,7 +1100,8 @@
    "scopri": false,
    "max": 40,
    "escludi": "(?i)\\bcors[oi]\\b|laborator|presentazione del libro|\\blibro\\b|pranzo|cenone|cena con|soggiorno|pacchetto|visit[ae] guidat|esam[ei]|abilitazion|film club|\\bcinema\\b|incontro con|premiazion|tickets, tour|acquista online|per le scuole|scuol[ae]|sportello|quiz|karaoke|tai chi|boxe|tango|conferenz|seminari|mostra\\b|eventi 20|prossimi eventi",
-   "genere": "Teatro"
+   "genere": "Teatro",
+   "ferma": "27/12/2026: non dava più niente; il teatro lo legge «Teatro della Quattordicesima – eventi»"
   },
   {
    "nome": "Zelig",
@@ -1431,6 +1448,45 @@
    "luogo": "Cinema Teatro Galleria",
    "modello": "(?m)^(?P<data>\\d\\d? (?i:gennaio|febbraio|marzo|aprile|maggio|giugno|settembre|ottobre|novembre|dicembre) 20\\d\\d) - (?P<ora>\\d\\d:\\d\\d)\\n(?P<tit>[^\\n]{3,120})",
    "note": "26/12/2026: sito ufficiale trovato cercando le email dei luoghi (Stefano «ritrovare tutti gli appuntamenti con relative fonti»)"
+  },
+  {
+   "metodo": "modello",
+   "citta": "mi",
+   "max": 80,
+   "genere": "Teatro",
+   "tipo": "Prosa",
+   "nome": "Teatro Repower – stagione",
+   "url": "https://www.teatrorepower.com/stagione20262027",
+   "comune": "Assago",
+   "luogo": "Teatro Repower",
+   "modello": "(?m)^(?P<data>(?:dal )?\\d\\d?(?:[^\\n]{0,30}) 20\\d\\d)\\n(?P<chi>[^\\n]{3,90})\\n(?P<tit>[^\\n]{3,120})",
+   "note": "26/12/2026: teatro muto riesplorato (Stefano «ritrovare tutti gli appuntamenti con relative fonti»)"
+  },
+  {
+   "metodo": "modello",
+   "citta": "mi",
+   "max": 80,
+   "genere": "Teatro",
+   "tipo": "Prosa",
+   "nome": "Teatro San Babila – stagione 26-27",
+   "url": "https://teatrosanbabilamilano.it/stagione26-27/",
+   "comune": "Milano",
+   "luogo": "Teatro San Babila",
+   "modello": "(?m)^(?P<tit>[^\\n]{3,100})\\n(?P<data>(?:Dal )?\\d\\d?[-\\d al]* (?:(?i:gennaio|febbraio|marzo|aprile|maggio|giugno|settembre|ottobre|novembre|dicembre) )?(?:al \\d\\d? )?(?:(?i:gennaio|febbraio|marzo|aprile|maggio|giugno|settembre|ottobre|novembre|dicembre) )?20\\d\\d)\\n",
+   "note": "26/12/2026: teatro muto riesplorato (Stefano «ritrovare tutti gli appuntamenti con relative fonti»)"
+  },
+  {
+   "metodo": "modello",
+   "citta": "mi",
+   "max": 80,
+   "genere": "Teatro",
+   "tipo": "Prosa",
+   "nome": "Teatro della Quattordicesima – eventi",
+   "url": "https://teatrodellaquattordicesima.it/eventi-alla-quattordicesima/",
+   "comune": "Milano",
+   "luogo": "Teatro della Quattordicesima",
+   "modello": "(?m)^(?P<data>\\d\\d? (?i:gennaio|febbraio|marzo|aprile|maggio|giugno|settembre|ottobre|novembre|dicembre) 20\\d\\d)\\nore (?P<ora>\\d\\d:\\d\\d)\\n(?P<tit>[^\\n]{3,120})\\n(?P<cat>[^\\n]{3,30})\\n",
+   "note": "26/12/2026: teatro muto riesplorato (Stefano «ritrovare tutti gli appuntamenti con relative fonti»)"
   }
  ],
  "ra": [
@@ -2127,7 +2183,8 @@
    "metodo": "ics",
    "nota": "14/12/2026: dal censimento dei luoghi, esplorato (Stefano 15:47 «se non funziona un modo procedo in un altro»)",
    "escludi": "(?i)\\bcors[oi]\\b|laborator|presentazione del libro|\\blibro\\b|pranzo|cenone|cena con|soggiorno|pacchetto|visit[ae] guidat|esam[ei]|abilitazion|film club|\\bcinema\\b|incontro con|premiazion|tickets, tour|acquista online|per le scuole|scuol[ae]|sportello|quiz|karaoke|tai chi|boxe|tango|conferenz|seminari|mostra\\b|eventi 20|prossimi eventi",
-   "genere": "Teatro"
+   "genere": "Teatro",
+   "ferma": "27/12/2026: non dava più niente; il teatro lo legge «Teatro Piccolo Valdocco – eventi»"
   },
   {
    "nome": "Teatro della Concordia",
@@ -2278,6 +2335,19 @@
    "luogo": "Teatro Cardinal Massaia",
    "modello": "(?m)^(?P<tit>[^\\n]{3,100})\\n(?P<data>\\d\\d? (?i:gennaio|febbraio|marzo|aprile|maggio|giugno|settembre|ottobre|novembre|dicembre) 20\\d\\d)\\n- ore (?P<ora>\\d\\d[.:]\\d\\d)",
    "note": "26/12/2026: sito ufficiale trovato cercando le email dei luoghi (Stefano «ritrovare tutti gli appuntamenti con relative fonti»)"
+  },
+  {
+   "metodo": "modello",
+   "citta": "to",
+   "max": 80,
+   "genere": "Teatro",
+   "tipo": "Prosa",
+   "nome": "Teatro Piccolo Valdocco – eventi",
+   "url": "https://teatrovaldocco.it/eventi/",
+   "comune": "Torino",
+   "luogo": "Teatro Valdocco Sala Grande",
+   "modello": "(?m)^In evidenza\\n(?P<tit>[^\\n]{3,120}) – \\d\\d? (?i:gennaio|febbraio|marzo|aprile|maggio|giugno|settembre|ottobre|novembre|dicembre) 20\\d\\d\\n(?P<data>(?i:Luned[iì]|Marted[iì]|Mercoled[iì]|Gioved[iì]|Venerd[iì]|Sabato|Domenica) \\d\\d? (?i:gennaio|febbraio|marzo|aprile|maggio|giugno|settembre|ottobre|novembre|dicembre)(?: 20\\d\\d)?) ore (?P<ora>\\d\\d:\\d\\d)",
+   "note": "26/12/2026: teatro muto riesplorato (Stefano «ritrovare tutti gli appuntamenti con relative fonti»)"
   }
  ],
  "pr": [
@@ -2897,7 +2967,8 @@
     "Sala Verdi": "Sala Verdi",
     "Reggiane": "Reggiane Parco Innovazione"
    },
-   "genere": "Teatro"
+   "genere": "Teatro",
+   "ferma": "27/12/2026: non dava più niente; il teatro lo legge «I Teatri di Reggio Emilia – stagione»"
   },
   {
    "nome": "Teatro Asioli",
@@ -3148,6 +3219,24 @@
    "comune": "Reggio nell'Emilia",
    "escludi": "(?i)laborator|cors[oi]\\b|open day|presentazion|matin[eé]e|scuol",
    "note": "26/12/2026: sito ufficiale trovato cercando le email dei luoghi (Stefano «ritrovare tutti gli appuntamenti con relative fonti»)"
+  },
+  {
+   "metodo": "modello",
+   "citta": "re",
+   "max": 80,
+   "genere": "Teatro",
+   "tipo": "Prosa",
+   "nome": "I Teatri di Reggio Emilia – stagione",
+   "url": "https://www.iteatri.re.it/rassegna/stagione-2026-2027/?month=all",
+   "comune": "Reggio nell'Emilia",
+   "luogo": "",
+   "modello": "(?m)^(?P<data>\\d\\d? (?i:gennaio|febbraio|marzo|aprile|maggio|giugno|settembre|ottobre|novembre|dicembre))H (?P<ora>\\d\\d:\\d\\d)\\n(?P<tit>[^\\n]{3,140})\\n(?:Stagione: )?(?P<cat>[^\\n]+)\\n(?P<sede>Teatro [^\\n]+)",
+   "sedi": {
+    "Ariosto": "Teatro Ariosto, Reggio nell'Emilia",
+    "Cavallerizza": "Teatro Cavallerizza, Reggio nell'Emilia",
+    "Valli": "Teatro Municipale Valli, Reggio nell'Emilia"
+   },
+   "note": "26/12/2026: teatro muto riesplorato (Stefano «ritrovare tutti gli appuntamenti con relative fonti»)"
   }
  ],
  "mo": [
@@ -4228,7 +4317,8 @@
    "nota": "14/12/2026: dal censimento dei luoghi, esplorato (Stefano 15:47 «se non funziona un modo procedo in un altro»)",
    "scopri": false,
    "max": 40,
-   "escludi": "(?i)\\bcors[oi]\\b|laborator|presentazione del libro|\\blibro\\b|pranzo|cenone|cena con|soggiorno|pacchetto|visit[ae] guidat|esam[ei]|abilitazion|film club|\\bcinema\\b|incontro con|premiazion|tickets, tour|acquista online|per le scuole|scuol[ae]|sportello|quiz|karaoke|tai chi|boxe|tango|conferenz|seminari|mostra\\b|eventi 20|prossimi eventi"
+   "escludi": "(?i)\\bcors[oi]\\b|laborator|presentazione del libro|\\blibro\\b|pranzo|cenone|cena con|soggiorno|pacchetto|visit[ae] guidat|esam[ei]|abilitazion|film club|\\bcinema\\b|incontro con|premiazion|tickets, tour|acquista online|per le scuole|scuol[ae]|sportello|quiz|karaoke|tai chi|boxe|tango|conferenz|seminari|mostra\\b|eventi 20|prossimi eventi",
+   "ferma": "27/12/2026: non dava più niente; il teatro lo legge «Orion Live Club – calendario»"
   },
   {
    "nome": "Olimpo Club",
@@ -4291,7 +4381,8 @@
    "url": "https://www.teatrodidocumenti.org/stagione-2026-2027-2/",
    "metodo": "jsonld",
    "nota": "14/12/2026: dal censimento dei luoghi, esplorato (Stefano 15:47 «se non funziona un modo procedo in un altro»)",
-   "escludi": "(?i)\\bcors[oi]\\b|laborator|presentazione del libro|\\blibro\\b|pranzo|cenone|cena con|soggiorno|pacchetto|visit[ae] guidat|esam[ei]|abilitazion|film club|\\bcinema\\b|incontro con|premiazion|tickets, tour|acquista online|per le scuole|scuol[ae]|sportello|quiz|karaoke|tai chi|boxe|tango|conferenz|seminari|mostra\\b|eventi 20|prossimi eventi"
+   "escludi": "(?i)\\bcors[oi]\\b|laborator|presentazione del libro|\\blibro\\b|pranzo|cenone|cena con|soggiorno|pacchetto|visit[ae] guidat|esam[ei]|abilitazion|film club|\\bcinema\\b|incontro con|premiazion|tickets, tour|acquista online|per le scuole|scuol[ae]|sportello|quiz|karaoke|tai chi|boxe|tango|conferenz|seminari|mostra\\b|eventi 20|prossimi eventi",
+   "ferma": "27/12/2026: non dava più niente; il teatro lo legge «Teatro di Documenti – calendario»"
   },
   {
    "nome": "Auditorium Conciliazione",
@@ -4378,7 +4469,8 @@
    "scopri": false,
    "max": 40,
    "escludi": "(?i)\\bcors[oi]\\b|laborator|presentazione del libro|\\blibro\\b|pranzo|cenone|cena con|soggiorno|pacchetto|visit[ae] guidat|esam[ei]|abilitazion|film club|\\bcinema\\b|incontro con|premiazion|tickets, tour|acquista online|per le scuole|scuol[ae]|sportello|quiz|karaoke|tai chi|boxe|tango|conferenz|seminari|mostra\\b|eventi 20|prossimi eventi",
-   "genere": "Teatro"
+   "genere": "Teatro",
+   "ferma": "27/12/2026: non dava più niente; il teatro lo legge «Teatro Ambra Jovinelli – stagione in corso»"
   },
   {
    "nome": "Teatro Eduardo De Filippo",
@@ -4655,6 +4747,46 @@
    "luogo": "Teatro Tirso de Molina",
    "modello": "(?m)^(?P<tit>[^\\n]{3,100})\\n(?P<data>DAL \\d\\d? (?:(?i:gennaio|febbraio|marzo|aprile|maggio|giugno|settembre|ottobre|novembre|dicembre) )?AL \\d\\d? (?i:gennaio|febbraio|marzo|aprile|maggio|giugno|settembre|ottobre|novembre|dicembre))$",
    "note": "26/12/2026: sito ufficiale trovato cercando le email dei luoghi (Stefano «ritrovare tutti gli appuntamenti con relative fonti»)"
+  },
+  {
+   "metodo": "modello",
+   "citta": "rm",
+   "max": 80,
+   "genere": "Teatro",
+   "tipo": "Prosa",
+   "nome": "Teatro Ambra Jovinelli – stagione in corso",
+   "url": "https://www.ambrajovinelli.org/category/stagione-in-corso/",
+   "comune": "Roma",
+   "luogo": "Teatro Ambra Jovinelli",
+   "modello": "(?m)^Stagione 2026/2027\\n(?P<tit>[^\\n]{3,140})\\n(?P<data>(?i:dal \\d\\d?[^\\n]* al \\d\\d? (?i:gennaio|febbraio|marzo|aprile|maggio|giugno|settembre|ottobre|novembre|dicembre) 20\\d\\d|\\d\\d?[^\\n]{0,25} (?i:gennaio|febbraio|marzo|aprile|maggio|giugno|settembre|ottobre|novembre|dicembre) 20\\d\\d))$",
+   "periodo": true,
+   "note": "26/12/2026: teatro muto riesplorato (Stefano «ritrovare tutti gli appuntamenti con relative fonti»)"
+  },
+  {
+   "metodo": "modello",
+   "citta": "rm",
+   "max": 80,
+   "genere": "Teatro",
+   "tipo": "Prosa",
+   "nome": "Teatro di Documenti – calendario",
+   "url": "https://www.teatrodidocumenti.org",
+   "comune": "Roma",
+   "luogo": "Teatro di Documenti",
+   "modello": "(?m)^(?P<data>\\d\\d?(?: (?:(?i:gennaio|febbraio|marzo|aprile|maggio|giugno|settembre|ottobre|novembre|dicembre) )?- \\d\\d?)? (?i:gennaio|febbraio|marzo|aprile|maggio|giugno|settembre|ottobre|novembre|dicembre))\\n(?P<ora>\\d\\d:\\d\\d)\\nTeatro Di Documenti\\n(?P<tit>[^\\n]{3,120})",
+   "note": "26/12/2026: teatro muto riesplorato (Stefano «ritrovare tutti gli appuntamenti con relative fonti»)"
+  },
+  {
+   "metodo": "modello",
+   "citta": "rm",
+   "max": 80,
+   "genere": "Rock",
+   "tipo": "Concerto",
+   "nome": "Orion Live Club – calendario",
+   "url": "https://www.orionliveclub.com/tutti-gli-eventi/",
+   "comune": "Ciampino",
+   "luogo": "Orion",
+   "modello": "(?m)^(?P<data>\\d\\d? (?i:gennaio|febbraio|marzo|aprile|maggio|giugno|settembre|ottobre|novembre|dicembre) 20\\d\\d)\\n(?P<tit>[^\\n]{3,120})",
+   "note": "26/12/2026: teatro muto riesplorato (Stefano «ritrovare tutti gli appuntamenti con relative fonti»)"
   }
  ],
  "vr": [
@@ -5265,7 +5397,8 @@
    "scopri": false,
    "max": 40,
    "escludi": "(?i)\\bcors[oi]\\b|laborator|presentazione del libro|\\blibro\\b|pranzo|cenone|cena con|soggiorno|pacchetto|visit[ae] guidat|esam[ei]|abilitazion|film club|\\bcinema\\b|incontro con|premiazion|tickets, tour|acquista online|per le scuole|scuol[ae]|sportello|quiz|karaoke|tai chi|boxe|tango|conferenz|seminari|mostra\\b|eventi 20|prossimi eventi",
-   "genere": "Teatro"
+   "genere": "Teatro",
+   "ferma": "27/12/2026: non dava più niente; il teatro lo legge «Teatro Troisi di Napoli – spettacoli»"
   },
   {
    "nome": "Centro Teatro Spazio",
@@ -5401,6 +5534,20 @@
    "luogo": "Teatro Nexus",
    "modello": "(?m)^(?P<data>(?i:Luned[iì]|Marted[iì]|Mercoled[iì]|Gioved[iì]|Venerd[iì]|Sabato|Domenica) \\d\\d? (?i:gennaio|febbraio|marzo|aprile|maggio|giugno|settembre|ottobre|novembre|dicembre))\\n(?P<tit>[^\\n]{3,100})",
    "note": "26/12/2026: sito ufficiale trovato cercando le email dei luoghi (Stefano «ritrovare tutti gli appuntamenti con relative fonti»)"
+  },
+  {
+   "metodo": "modello",
+   "citta": "na",
+   "max": 80,
+   "genere": "Teatro",
+   "tipo": "Prosa",
+   "nome": "Teatro Troisi di Napoli – spettacoli",
+   "url": "https://www.teatrotroisinapoli.it/spettacoli/",
+   "comune": "Napoli",
+   "luogo": "Teatro Troisi",
+   "modello": "(?m)^(?P<tit>[^\\n]{3,100})\\n(?P<chi>[^\\n]{3,100})\\n(?P<data>\\d\\d?[^\\n]{0,60} 20\\d\\d)$",
+   "periodo": true,
+   "note": "26/12/2026: teatro muto riesplorato (Stefano «ritrovare tutti gli appuntamenti con relative fonti»)"
   }
  ],
  "ve": [
@@ -5454,7 +5601,8 @@
    "url": "https://www.teatrostabileveneto.it/",
    "genere": "Teatro",
    "scopri": true,
-   "misto": true
+   "misto": true,
+   "ferma": "27/12/2026: non dava più niente; il teatro lo legge «Teatro Stabile del Veneto – Venezia»"
   },
   {
    "nome": "Teatro Corso",
@@ -5705,6 +5853,20 @@
    "comune_obbligatorio": true,
    "note": "26/12/2026: ricerca comune per comune",
    "luogo_da_evento": true
+  },
+  {
+   "metodo": "modello",
+   "citta": "ve",
+   "max": 80,
+   "genere": "Teatro",
+   "tipo": "Prosa",
+   "nome": "Teatro Stabile del Veneto – Venezia",
+   "url": "https://www.teatrostabileveneto.it/programma-stagione-26-27-teatro-stabile-del-veneto",
+   "comune": "Venezia",
+   "luogo": "Teatro Goldoni",
+   "modello": "(?m)^(?P<chi>[A-Z][^\\n]{3,90})\\n(?P<tit>[A-ZÀ-Ù0-9][^\\na-zà-ù]{2,80}(?:\\n[A-ZÀ-Ù0-9][^\\na-zà-ù→]{1,80})?)\\n(?P<data>\\d\\d? [^\\n]{0,12}→ \\d\\d? \\w+ 20\\d\\d)(?![\\s\\S]*\\nTeatro Goldoni - Venezia\\nSTAG)",
+   "stessa_pagina": "una pagina per tre teatri: ogni voce legge il suo pezzo",
+   "note": "26/12/2026: teatro muto riesplorato (Stefano «ritrovare tutti gli appuntamenti con relative fonti»)"
   }
  ],
  "ge": [
@@ -6441,7 +6603,8 @@
    "scopri": false,
    "max": 40,
    "escludi": "(?i)\\bcors[oi]\\b|laborator|presentazione del libro|\\blibro\\b|pranzo|cenone|cena con|soggiorno|pacchetto|visit[ae] guidat|esam[ei]|abilitazion|film club|\\bcinema\\b|incontro con|premiazion|tickets, tour|acquista online|per le scuole|scuol[ae]|sportello|quiz|karaoke|tai chi|boxe|tango|conferenz|seminari|mostra\\b|eventi 20|prossimi eventi",
-   "genere": "Teatro"
+   "genere": "Teatro",
+   "ferma": "27/12/2026: non dava più niente; il teatro lo legge «Teatro Politeama Greco – in programmazione»"
   },
   {
    "nome": "Oooh.events – biglietteria",
@@ -6506,6 +6669,19 @@
    "comune_obbligatorio": true,
    "note": "26/12/2026: Stefano «continua con la ricerca fonti»",
    "luogo_da_evento": true
+  },
+  {
+   "metodo": "modello",
+   "citta": "le",
+   "max": 80,
+   "genere": "Teatro",
+   "tipo": "Prosa",
+   "nome": "Teatro Politeama Greco – in programmazione",
+   "url": "https://www.politeamagreco.it",
+   "comune": "Lecce",
+   "luogo": "Teatro Politeama Greco",
+   "modello": "(?m)^(?P<tit>(?!STAGIONE)[^\\n]{3,120})\\ndal (?P<data>\\d\\d/\\d\\d/20\\d\\d) al \\d\\d/\\d\\d/20\\d\\d - [^\\n]+\\n(?:[^\\n]*?20\\d\\d, ore (?P<ora>\\d\\d?\\.\\d\\d))?",
+   "note": "26/12/2026: teatro muto riesplorato (Stefano «ritrovare tutti gli appuntamenti con relative fonti»)"
   }
  ],
  "pa": [
@@ -7340,6 +7516,20 @@
    "luogo": "Tecnogas Auditorium",
    "modello": "(?m)^(?P<tit>[^\\n]{3,120})\\n(?P<data>(?i:Luned[iì]|Marted[iì]|Mercoled[iì]|Gioved[iì]|Venerd[iì]|Sabato|Domenica) \\d\\d? (?i:gennaio|febbraio|marzo|aprile|maggio|giugno|settembre|ottobre|novembre|dicembre) 20\\d\\d)\\n(?P<ora>\\d\\d:\\d\\d)",
    "note": "26/12/2026: sito ufficiale trovato cercando le email dei luoghi (Stefano «ritrovare tutti gli appuntamenti con relative fonti»)"
+  },
+  {
+   "metodo": "modello",
+   "citta": "pd",
+   "max": 80,
+   "genere": "Teatro",
+   "tipo": "Prosa",
+   "nome": "Teatro Stabile del Veneto – Padova",
+   "url": "https://www.teatrostabileveneto.it/programma-stagione-26-27-teatro-stabile-del-veneto",
+   "comune": "Padova",
+   "luogo": "Teatro Verdi",
+   "modello": "(?m)^(?P<chi>[A-Z][^\\n]{3,90})\\n(?P<tit>[A-ZÀ-Ù0-9][^\\na-zà-ù]{2,80}(?:\\n[A-ZÀ-Ù0-9][^\\na-zà-ù→]{1,80})?)\\n(?P<data>\\d\\d? [^\\n]{0,12}→ \\d\\d? \\w+ 20\\d\\d)(?=[\\s\\S]*\\nTeatro Del Monaco - Treviso\\nSTAG)",
+   "stessa_pagina": "una pagina per tre teatri: ogni voce legge il suo pezzo",
+   "note": "26/12/2026: teatro muto riesplorato (Stefano «ritrovare tutti gli appuntamenti con relative fonti»)"
   }
  ],
  "ca": [
@@ -8255,7 +8445,8 @@
    "scopri": false,
    "max": 40,
    "escludi": "(?i)\\bcors[oi]\\b|laborator|presentazione del libro|\\blibro\\b|pranzo|cenone|cena con|soggiorno|pacchetto|visit[ae] guidat|esam[ei]|abilitazion|film club|\\bcinema\\b|incontro con|premiazion|tickets, tour|acquista online|per le scuole|scuol[ae]|sportello|quiz|karaoke|tai chi|boxe|tango|conferenz|seminari|mostra\\b|eventi 20|prossimi eventi",
-   "genere": "Teatro"
+   "genere": "Teatro",
+   "ferma": "27/12/2026: non dava più niente; il teatro lo legge «Teatro Lirico Verdi di Trieste – calendario»"
   },
   {
    "nome": "Teatro Miela Bonawentura",
@@ -8302,6 +8493,19 @@
    "luogo": "Teatro Verdi",
    "modello": "(?m)^(?P<data>\\d\\d? \\w\\w\\w 20\\d\\d) - STAGIONE CONCERTISTICA \\d+\\n(?P<tit>[^\\n]+?)(?: - (?P<chi>[^\\n]+))?$",
    "note": "26/12/2026: ricerca comune per comune"
+  },
+  {
+   "metodo": "modello",
+   "citta": "ts",
+   "max": 80,
+   "genere": "Classica",
+   "tipo": "Concerto",
+   "nome": "Teatro Lirico Verdi di Trieste – calendario",
+   "url": "https://www.teatroverdi-trieste.com/it/calendario-spettacoli",
+   "comune": "Trieste",
+   "luogo": "Teatro Lirico Giuseppe Verdi",
+   "modello": "(?m)^Stagione (?P<cat>Lirica|Sinfonica)[^\\n]*\\n(?P<tit>[^\\n]{3,120})\\n(?P<data>[^\\n]*?\\d\\d? (?i:gennaio|febbraio|marzo|aprile|maggio|giugno|settembre|ottobre|novembre|dicembre) 20\\d\\d)(?: ore (?P<ora>\\d\\d\\.\\d\\d))?",
+   "note": "26/12/2026: teatro muto riesplorato (Stefano «ritrovare tutti gli appuntamenti con relative fonti»)"
   }
  ],
  "va": [
@@ -9241,7 +9445,8 @@
    "metodo": "ics",
    "nota": "14/12/2026: dal censimento dei luoghi, esplorato (Stefano 15:47 «se non funziona un modo procedo in un altro»)",
    "escludi": "(?i)\\bcors[oi]\\b|laborator|presentazione del libro|\\blibro\\b|pranzo|cenone|cena con|soggiorno|pacchetto|visit[ae] guidat|esam[ei]|abilitazion|film club|\\bcinema\\b|incontro con|premiazion|tickets, tour|acquista online|per le scuole|scuol[ae]|sportello|quiz|karaoke|tai chi|boxe|tango|conferenz|seminari|mostra\\b|eventi 20|prossimi eventi",
-   "genere": "Teatro"
+   "genere": "Teatro",
+   "ferma": "27/12/2026: non dava più niente; il teatro lo legge «Teatro Mascagni di Chiusi – stagione»"
   },
   {
    "nome": "LaLut",
@@ -9375,6 +9580,19 @@
    "modello": "(?m)^(?P<tit>[^\\n]+)\\n(?P<data>\\d\\d?(?: - \\d\\d?)* (?:GEN|FEB|MAR|APR|MAG|DIC|NOV|OTT))$(?![\\s\\S]*VISUALIZZA STAGIONE SIPARIO ROSSO)",
    "note": "26/12/2026: Stefano «continua con la ricerca fonti»",
    "stessa_pagina": "due teatri"
+  },
+  {
+   "metodo": "modello",
+   "citta": "si",
+   "max": 80,
+   "genere": "Teatro",
+   "tipo": "Prosa",
+   "nome": "Teatro Mascagni di Chiusi – stagione",
+   "url": "http://www.fondazioneorizzonti.it/stagione-teatrale/",
+   "comune": "Chiusi",
+   "luogo": "Teatro Mascagni",
+   "modello": "(?m)^(?P<data>(?i:Luned[iì]|Marted[iì]|Mercoled[iì]|Gioved[iì]|Venerd[iì]|Sabato|Domenica) \\d\\d? (?i:gennaio|febbraio|marzo|aprile|maggio|giugno|settembre|ottobre|novembre|dicembre)),? ore (?P<ora>\\d\\d[.,]\\d\\d)\\n(?P<chi>[^\\n]+?) in (?P<tit>[A-ZÀ-Ù’' ]{4,100})",
+   "note": "26/12/2026: teatro muto riesplorato (Stefano «ritrovare tutti gli appuntamenti con relative fonti»)"
   }
  ],
  "ar": [
@@ -10951,7 +11169,8 @@
    "scopri": false,
    "max": 40,
    "escludi": "(?i)\\bcors[oi]\\b|laborator|presentazione del libro|\\blibro\\b|pranzo|cenone|cena con|soggiorno|pacchetto|visit[ae] guidat|esam[ei]|abilitazion|film club|\\bcinema\\b|incontro con|premiazion|tickets, tour|acquista online|per le scuole|scuol[ae]|sportello|quiz|karaoke|tai chi|boxe|tango|conferenz|seminari|mostra\\b|eventi 20|prossimi eventi",
-   "genere": "Teatro"
+   "genere": "Teatro",
+   "ferma": "27/12/2026: non dava più niente; il teatro lo legge «Teatro Grande di Brescia – prossimi spettacoli»"
   },
   {
    "nome": "Teatro Stabile di Brescia",
@@ -11093,6 +11312,19 @@
    "comune_obbligatorio": true,
    "note": "26/12/2026: Stefano «continua con la ricerca fonti»",
    "luogo_da_evento": true
+  },
+  {
+   "metodo": "modello",
+   "citta": "bs",
+   "max": 80,
+   "genere": "Classica",
+   "tipo": "Concerto",
+   "nome": "Teatro Grande di Brescia – prossimi spettacoli",
+   "url": "https://teatrogrande.it",
+   "comune": "Brescia",
+   "luogo": "Teatro Grande",
+   "modello": "(?m)^(?:Acquista online|Scopri di più)\\n(?P<tit>(?!Acquista|Scopri|(?i:Luned[iì]|Marted[iì]|Mercoled[iì]|Gioved[iì]|Venerd[iì]|Sabato|Domenica) |Tutt|Caric)[^\\n]{3,120})(?:\\n(?P<chi>(?!(?i:Luned[iì]|Marted[iì]|Mercoled[iì]|Gioved[iì]|Venerd[iì]|Sabato|Domenica) )[^\\n]{3,90}))?(?:\\n(?!(?i:Luned[iì]|Marted[iì]|Mercoled[iì]|Gioved[iì]|Venerd[iì]|Sabato|Domenica) )[^\\n]{3,90})*?\\n(?P<data>(?i:Luned[iì]|Marted[iì]|Mercoled[iì]|Gioved[iì]|Venerd[iì]|Sabato|Domenica) \\d\\d? (?i:gennaio|febbraio|marzo|aprile|maggio|giugno|settembre|ottobre|novembre|dicembre) 20\\d\\d)\\n(?P<ora>\\d\\d:\\d\\d), Sala",
+   "note": "26/12/2026: teatro muto riesplorato (Stefano «ritrovare tutti gli appuntamenti con relative fonti»)"
   }
  ],
  "bg": [
@@ -11560,6 +11792,20 @@
    "comune_obbligatorio": true,
    "note": "26/12/2026: ricerca comune per comune",
    "luogo_da_evento": true
+  },
+  {
+   "metodo": "modello",
+   "citta": "tv",
+   "max": 80,
+   "genere": "Teatro",
+   "tipo": "Prosa",
+   "nome": "Teatro Stabile del Veneto – Treviso",
+   "url": "https://www.teatrostabileveneto.it/programma-stagione-26-27-teatro-stabile-del-veneto",
+   "comune": "Treviso",
+   "luogo": "Teatro Comunale Mario Del Monaco",
+   "modello": "(?m)^(?P<chi>[A-Z][^\\n]{3,90})\\n(?P<tit>[A-ZÀ-Ù0-9][^\\na-zà-ù]{2,80}(?:\\n[A-ZÀ-Ù0-9][^\\na-zà-ù→]{1,80})?)\\n(?P<data>\\d\\d? [^\\n]{0,12}→ \\d\\d? \\w+ 20\\d\\d)(?=[\\s\\S]*\\nTeatro Goldoni - Venezia\\nSTAG)(?![\\s\\S]*\\nTeatro Del Monaco - Treviso\\nSTAG)",
+   "stessa_pagina": "una pagina per tre teatri: ogni voce legge il suo pezzo",
+   "note": "26/12/2026: teatro muto riesplorato (Stefano «ritrovare tutti gli appuntamenti con relative fonti»)"
   }
  ],
  "pn": [
@@ -25198,7 +25444,8 @@
    "scopri": false,
    "max": 40,
    "escludi": "(?i)\\bcors[oi]\\b|laborator|presentazione del libro|\\blibro\\b|pranzo|cenone|cena con|soggiorno|pacchetto|visit[ae] guidat|esam[ei]|abilitazion|film club|\\bcinema\\b|incontro con|premiazion|tickets, tour|acquista online|per le scuole|scuol[ae]|sportello|quiz|karaoke|tai chi|boxe|tango|conferenz|seminari|mostra\\b|eventi 20|prossimi eventi",
-   "genere": "Teatro"
+   "genere": "Teatro",
+   "ferma": "27/12/2026: non dava più niente; il teatro lo legge «Teatro Binario Nova – stagione»"
   },
   {
    "nome": "Mentelocale – agenda della provincia",
@@ -25325,6 +25572,19 @@
    "luogo": "Teatro Civico",
    "modello": "(?m)^(?P<cat>Bambine e Bambini|Prosa|Musica|Danza|Teatro|Comico)\\n(?P<tit>[^\\n]+)\\n(?P<data>\\d\\d? (?i:(?:gennaio|febbraio|marzo|aprile|maggio|giugno|settembre|ottobre|novembre|dicembre)) 20\\d\\d)\\n(?P<ora>\\d\\d:\\d\\d)",
    "note": "26/12/2026: Stefano «continua con la ricerca fonti»"
+  },
+  {
+   "metodo": "modello",
+   "citta": "mb",
+   "max": 80,
+   "genere": "Teatro",
+   "tipo": "Prosa",
+   "nome": "Teatro Binario Nova – stagione",
+   "url": "https://www.teatrobinarionova.com/stagione-2026-27",
+   "comune": "Nova Milanese",
+   "luogo": "Teatro Comunale",
+   "modello": "(?m)^(?:(?P<chi>[A-Z][a-z]+ [A-Z][a-z]+) in )?(?P<tit>[A-ZÀ-Ù0-9][^\\na-z]{3,100})\\n(?P<data>(?i:Luned[iì]|Marted[iì]|Mercoled[iì]|Gioved[iì]|Venerd[iì]|Sabato|Domenica) \\d\\d? (?i:gennaio|febbraio|marzo|aprile|maggio|giugno|settembre|ottobre|novembre|dicembre) 20\\d\\d)",
+   "note": "26/12/2026: teatro muto riesplorato (Stefano «ritrovare tutti gli appuntamenti con relative fonti»)"
   }
  ]
 }
