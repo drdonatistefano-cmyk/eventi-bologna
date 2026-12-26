@@ -623,7 +623,8 @@
    "metodo": "elenco",
    "scopri": true,
    "genere": "Teatro",
-   "tipo": "Prosa"
+   "tipo": "Prosa",
+   "ferma": "27/12/2026: non dava più niente; il teatro lo legge «Teatro Carcano – stagione 26-27»"
   },
   {
    "nome": "Ecoteatro",
@@ -840,7 +841,8 @@
    "nota": "14/12/2026: dal censimento dei luoghi, esplorato (Stefano 15:47 «se non funziona un modo procedo in un altro»)",
    "scopri": false,
    "max": 40,
-   "escludi": "(?i)\\bcors[oi]\\b|laborator|presentazione del libro|\\blibro\\b|pranzo|cenone|cena con|soggiorno|pacchetto|visit[ae] guidat|esam[ei]|abilitazion|film club|\\bcinema\\b|incontro con|premiazion|tickets, tour|acquista online|per le scuole|scuol[ae]|sportello|quiz|karaoke|tai chi|boxe|tango|conferenz|seminari|mostra\\b|eventi 20|prossimi eventi"
+   "escludi": "(?i)\\bcors[oi]\\b|laborator|presentazione del libro|\\blibro\\b|pranzo|cenone|cena con|soggiorno|pacchetto|visit[ae] guidat|esam[ei]|abilitazion|film club|\\bcinema\\b|incontro con|premiazion|tickets, tour|acquista online|per le scuole|scuol[ae]|sportello|quiz|karaoke|tai chi|boxe|tango|conferenz|seminari|mostra\\b|eventi 20|prossimi eventi",
+   "ferma": "27/12/2026: non dava più niente; il teatro lo legge «Blue Note Milano – calendario»"
   },
   {
    "nome": "Circolo Arci Biko",
@@ -1194,7 +1196,8 @@
    "nota": "14/12/2026: dal censimento dei luoghi, esplorato (Stefano 15:47 «se non funziona un modo procedo in un altro»)",
    "scopri": false,
    "max": 40,
-   "escludi": "(?i)\\bcors[oi]\\b|laborator|presentazione del libro|\\blibro\\b|pranzo|cenone|cena con|soggiorno|pacchetto|visit[ae] guidat|esam[ei]|abilitazion|film club|\\bcinema\\b|incontro con|premiazion|tickets, tour|acquista online|per le scuole|scuol[ae]|sportello|quiz|karaoke|tai chi|boxe|tango|conferenz|seminari|mostra\\b|eventi 20|prossimi eventi"
+   "escludi": "(?i)\\bcors[oi]\\b|laborator|presentazione del libro|\\blibro\\b|pranzo|cenone|cena con|soggiorno|pacchetto|visit[ae] guidat|esam[ei]|abilitazion|film club|\\bcinema\\b|incontro con|premiazion|tickets, tour|acquista online|per le scuole|scuol[ae]|sportello|quiz|karaoke|tai chi|boxe|tango|conferenz|seminari|mostra\\b|eventi 20|prossimi eventi",
+   "ferma": "27/12/2026: non dava più niente; il teatro lo legge «Live Club di Trezzo – tutti gli eventi»"
   },
   {
    "nome": "Centro Ceco",
@@ -1572,6 +1575,52 @@
     "Grassi": "Piccolo Teatro Grassi, Milano",
     "Melato": "Piccolo Teatro Studio Melato, Milano"
    },
+   "note": "27/12/2026: sito ufficiale trovato con la ricerca web (Stefano «ritrovare tutti gli appuntamenti con relative fonti»)"
+  },
+  {
+   "metodo": "modello",
+   "citta": "mi",
+   "max": 80,
+   "genere": "Jazz",
+   "tipo": "Concerto jazz",
+   "nome": "Blue Note Milano – calendario",
+   "url": [
+    "https://bluenotemilano.com/category/show/?anno=2027&mese=01",
+    "https://bluenotemilano.com/category/show/?anno=2027&mese=02",
+    "https://bluenotemilano.com/category/show/?anno=2027&mese=03",
+    "https://bluenotemilano.com/category/show/?anno=2027&mese=04",
+    "https://bluenotemilano.com/category/show/?anno=2027&mese=05"
+   ],
+   "comune": "Milano",
+   "luogo": "Blue Note Milano",
+   "modello": "(?m)^(?P<tit>(?!Lista|Calendario|Nice price|Sold|Acquista|Dettagli|(?:Lun|Mar|Mer|Gio|Ven|Sab|Dom) )[^\\n]{3,120})\\n(?:(?!Acquista|(?:Lun|Mar|Mer|Gio|Ven|Sab|Dom) \\d)[^\\n]{3,60}\\n)?(?P<data>(?:Lun|Mar|Mer|Gio|Ven|Sab|Dom) \\d\\d (?i:Gen|Feb|Mar|Apr|Mag|Giu|Set|Ott|Nov|Dic)(?:\\n(?:Lun|Mar|Mer|Gio|Ven|Sab|Dom) \\d\\d (?i:Gen|Feb|Mar|Apr|Mag|Giu|Set|Ott|Nov|Dic))*)\\n",
+   "note": "27/12/2026: sito ufficiale trovato con la ricerca web (Stefano «ritrovare tutti gli appuntamenti con relative fonti»)"
+  },
+  {
+   "metodo": "modello",
+   "citta": "mi",
+   "max": 80,
+   "genere": "Rock",
+   "tipo": "Concerto",
+   "nome": "Live Club di Trezzo – tutti gli eventi",
+   "url": "https://www.liveclub.it/tutti-gli-eventi/",
+   "comune": "Trezzo sull'Adda",
+   "luogo": "Live Club",
+   "modello": "(?m)^(?P<data>(?:luned|marted|mercoled|gioved|venerd)ì \\d\\d? (?i:gennaio|febbraio|marzo|aprile|maggio|giugno|settembre|ottobre|novembre|dicembre)|(?:sabato|domenica) \\d\\d? (?i:gennaio|febbraio|marzo|aprile|maggio|giugno|settembre|ottobre|novembre|dicembre))\\n(?P<tit>(?![^\\n]*(?i:never die|anni 90|party|travesura|nostalgia|reggaeton))[^\\n]{3,120})\\n",
+   "note": "27/12/2026: sito ufficiale trovato con la ricerca web (Stefano «ritrovare tutti gli appuntamenti con relative fonti»)"
+  },
+  {
+   "metodo": "modello",
+   "citta": "mi",
+   "max": 80,
+   "genere": "Teatro",
+   "tipo": "Prosa",
+   "nome": "Teatro Carcano – stagione 26-27",
+   "url": "https://www.teatrocarcano.com/rassegne/stagione-26-27.htm",
+   "comune": "Milano",
+   "luogo": "Teatro Carcano",
+   "modello": "(?m)^(?P<tit>[A-ZÀ-Ù0-9][^\\na-z]{3,100})\\n(?:(?!scopri)[^\\n]*\\n){0,7}?(?P<data>(?:Dal \\d\\d? (?:(?i:gennaio|febbraio|marzo|aprile|maggio|giugno|settembre|ottobre|novembre|dicembre) )?al \\d\\d? (?i:gennaio|febbraio|marzo|aprile|maggio|giugno|settembre|ottobre|novembre|dicembre)|\\d\\d?(?: e \\d\\d?)? (?i:gennaio|febbraio|marzo|aprile|maggio|giugno|settembre|ottobre|novembre|dicembre)))\\nscopri",
+   "periodo": true,
    "note": "27/12/2026: sito ufficiale trovato con la ricerca web (Stefano «ritrovare tutti gli appuntamenti con relative fonti»)"
   }
  ],
@@ -2020,7 +2069,8 @@
    "comune": "Torino",
    "metodo": "elenco",
    "url": "https://www.teatroregio.torino.it/calendario",
-   "genere": "Classica"
+   "genere": "Classica",
+   "ferma": "27/12/2026: non dava più niente; il teatro lo legge «Teatro Regio di Torino – in cartellone»"
   },
   {
    "nome": "Teatro Alfieri",
@@ -2460,6 +2510,20 @@
    "luogo": "Teatro Garybaldi",
    "modello": "(?m)^(?P<data>(?:\\d\\d? e )?\\d\\d?/\\d\\d/20\\d\\d) – (?P<chi>[^\\n–]{3,90}) – (?P<tit>[^\\n]{3,120})$",
    "note": "27/12/2026: sito ufficiale trovato cercando le email (Stefano «ritrovare tutti gli appuntamenti con relative fonti»)"
+  },
+  {
+   "metodo": "modello",
+   "citta": "to",
+   "max": 80,
+   "genere": "Classica",
+   "tipo": "Opera",
+   "nome": "Teatro Regio di Torino – in cartellone",
+   "url": "https://www.teatroregio.torino.it/news/fatale",
+   "comune": "Torino",
+   "luogo": "Teatro Regio",
+   "modello": "(?m)^(?P<cat>Opera e balletto|Concerti|Opera|Balletto|Danza|Musical)[^\\n|]* \\| (?P<data>[^\\n]*20\\d\\d)\\n(?:(?:di|musica di) [^\\n]+\\n)?(?P<tit>[^\\n]{3,120})\\n",
+   "periodo": true,
+   "note": "27/12/2026: sito ufficiale trovato con la ricerca web (Stefano «ritrovare tutti gli appuntamenti con relative fonti»)"
   }
  ],
  "pr": [
@@ -2482,7 +2546,8 @@
    "comune": "Parma",
    "metodo": "jsonld",
    "url": "https://www.teatrodelcerchio.it/",
-   "genere": "Teatro"
+   "genere": "Teatro",
+   "ferma": "27/12/2026: non dava più niente; il teatro lo legge «Teatro del Cerchio – ragazzi»"
   },
   {
    "nome": "Il Tacco di Bacco – concerti",
@@ -2691,6 +2756,19 @@
     "CATTEDRALE": "Cattedrale, Parma",
     "PAGANINI": "Auditorium Paganini, Parma"
    },
+   "note": "27/12/2026: sito ufficiale trovato con la ricerca web (Stefano «ritrovare tutti gli appuntamenti con relative fonti»)"
+  },
+  {
+   "metodo": "modello",
+   "citta": "pr",
+   "max": 80,
+   "genere": "Teatro",
+   "tipo": "Prosa",
+   "nome": "Teatro del Cerchio – ragazzi",
+   "url": "https://www.teatrodelcerchio.it/stagione-ragazzi-bozza/",
+   "comune": "Parma",
+   "luogo": "Teatro del Cerchio",
+   "modello": "(?m)^(?P<data>(?i:Luned[iì]|Marted[iì]|Mercoled[iì]|Gioved[iì]|Venerd[iì]|Sabato|Domenica)\\n\\d\\d? (?i:gennaio|febbraio|marzo|aprile|maggio|giugno|settembre|ottobre|novembre|dicembre)\\n20\\d\\d)\\n(?P<tit>[^\\n]{3,120})",
    "note": "27/12/2026: sito ufficiale trovato con la ricerca web (Stefano «ritrovare tutti gli appuntamenti con relative fonti»)"
   }
  ],
@@ -4681,7 +4759,8 @@
    "scopri": false,
    "max": 40,
    "escludi": "(?i)\\bcors[oi]\\b|laborator|presentazione del libro|\\blibro\\b|pranzo|cenone|cena con|soggiorno|pacchetto|visit[ae] guidat|esam[ei]|abilitazion|film club|\\bcinema\\b|incontro con|premiazion|tickets, tour|acquista online|per le scuole|scuol[ae]|sportello|quiz|karaoke|tai chi|boxe|tango|conferenz|seminari|mostra\\b|eventi 20|prossimi eventi",
-   "genere": "Teatro"
+   "genere": "Teatro",
+   "ferma": "27/12/2026: non dava più niente; il teatro lo legge «Teatro Le Maschere – cartellone»"
   },
   {
    "nome": "Teatro Palladium",
@@ -5121,6 +5200,20 @@
     "Teatro Valle": "Teatro Valle, Roma",
     "Teatro Elsa Morante": "Teatro Elsa Morante, Roma"
    },
+   "note": "27/12/2026: sito ufficiale trovato con la ricerca web (Stefano «ritrovare tutti gli appuntamenti con relative fonti»)"
+  },
+  {
+   "metodo": "modello",
+   "citta": "rm",
+   "max": 80,
+   "genere": "Teatro",
+   "tipo": "Prosa",
+   "nome": "Teatro Le Maschere – cartellone",
+   "url": "https://www.teatrolemaschere.it/",
+   "comune": "Roma",
+   "luogo": "Teatro Le Maschere",
+   "modello": "(?m)^(?P<tit>(?!di )[^\\n]{3,120})\\n(?:di [^\\n]+\\n)?(?P<data>D(?:AL|al)[^\\n]* 20\\d\\d)\\nScopri",
+   "periodo": true,
    "note": "27/12/2026: sito ufficiale trovato con la ricerca web (Stefano «ritrovare tutti gli appuntamenti con relative fonti»)"
   }
  ],
@@ -6276,7 +6369,8 @@
    "comune": "Genova",
    "metodo": "elenco",
    "url": "https://www.carlofelice.it/",
-   "genere": "Classica"
+   "genere": "Classica",
+   "ferma": "27/12/2026: non dava più niente; il teatro lo legge «Teatro Carlo Felice – cartellone»"
   },
   {
    "metodo": "modello",
@@ -6509,6 +6603,20 @@
    "in_ordine": true,
    "note": "26/12/2026: ricerca comune per comune",
    "luogo_da_evento": true
+  },
+  {
+   "metodo": "modello",
+   "citta": "ge",
+   "max": 80,
+   "genere": "Classica",
+   "tipo": "Opera",
+   "nome": "Teatro Carlo Felice – cartellone",
+   "url": "https://www.carlofelice.it/",
+   "comune": "Genova",
+   "luogo": "Teatro Carlo Felice",
+   "modello": "(?m)^(?P<tit>[^\\n]{3,120})\\n(?P<data>(?:Dal )?\\d\\d?[^\\n]{0,30}(?i:gennaio|febbraio|marzo|aprile|maggio|giugno|settembre|ottobre|novembre|dicembre) 20\\d\\d)$",
+   "periodo": true,
+   "note": "27/12/2026: sito ufficiale trovato con la ricerca web (Stefano «ritrovare tutti gli appuntamenti con relative fonti»)"
   }
  ],
  "ba": [
@@ -6550,7 +6658,8 @@
    "comune": "Bari",
    "metodo": "elenco",
    "url": "https://www.fondazionepetruzzelli.it/",
-   "genere": "Classica"
+   "genere": "Classica",
+   "ferma": "27/12/2026: non dava più niente; il teatro lo legge «Fondazione Petruzzelli – eventi»"
   },
   {
    "nome": "Il Tacco di Bacco – nightlife",
@@ -6801,6 +6910,19 @@
    "luogo": "TeatroTeam",
    "modello": "(?m)^(?P<data>\\d\\d?(?:-\\d\\d?)* (?i:gennaio|febbraio|marzo|aprile|maggio|giugno|settembre|ottobre|novembre|dicembre) 20\\d\\d)\\n(?P<tit>[^\\n]{3,120})\\n(?:[^\\n]{2,120}\\n)?(?:Acquista i Biglietti|IN vendita)",
    "note": "27/12/2026: sito ufficiale trovato cercando le email (Stefano «ritrovare tutti gli appuntamenti con relative fonti»)"
+  },
+  {
+   "metodo": "modello",
+   "citta": "ba",
+   "max": 80,
+   "genere": "Classica",
+   "tipo": "Concerto",
+   "nome": "Fondazione Petruzzelli – eventi",
+   "url": "https://www.fondazionepetruzzelli.it/category/eventi/",
+   "comune": "Bari",
+   "luogo": "Teatro Petruzzelli",
+   "modello": "(?m)^(?P<tit>(?!Continua|Singola)[^\\n|]{3,140})(?:\\|[^\\n]*)?\\n(?:(?!Continua)[^\\n]*\\n)?Singola Data:\\n(?P<data>(?i:Luned[iì]|Marted[iì]|Mercoled[iì]|Gioved[iì]|Venerd[iì]|Sabato|Domenica) \\d\\d? (?i:gennaio|febbraio|marzo|aprile|maggio|giugno|settembre|ottobre|novembre|dicembre) 20\\d\\d)",
+   "note": "27/12/2026: sito ufficiale trovato con la ricerca web (Stefano «ritrovare tutti gli appuntamenti con relative fonti»)"
   }
  ],
  "le": [
@@ -11630,7 +11752,8 @@
    "scopri": false,
    "max": 40,
    "escludi": "(?i)\\bcors[oi]\\b|laborator|presentazione del libro|\\blibro\\b|pranzo|cenone|cena con|soggiorno|pacchetto|visit[ae] guidat|esam[ei]|abilitazion|film club|\\bcinema\\b|incontro con|premiazion|tickets, tour|acquista online|per le scuole|scuol[ae]|sportello|quiz|karaoke|tai chi|boxe|tango|conferenz|seminari|mostra\\b|eventi 20|prossimi eventi",
-   "genere": "Teatro"
+   "genere": "Teatro",
+   "ferma": "27/12/2026: non dava più niente; il teatro lo legge «Teatro di Pontevico – spettacoli»"
   },
   {
    "nome": "Teatro di Psicodramma",
@@ -11754,6 +11877,19 @@
    "luogo": "Teatro Grande",
    "modello": "(?m)^(?:Acquista online|Scopri di più)\\n(?P<tit>(?!Acquista|Scopri|(?i:Luned[iì]|Marted[iì]|Mercoled[iì]|Gioved[iì]|Venerd[iì]|Sabato|Domenica) |Tutt|Caric)[^\\n]{3,120})(?:\\n(?P<chi>(?!(?i:Luned[iì]|Marted[iì]|Mercoled[iì]|Gioved[iì]|Venerd[iì]|Sabato|Domenica) )[^\\n]{3,90}))?(?:\\n(?!(?i:Luned[iì]|Marted[iì]|Mercoled[iì]|Gioved[iì]|Venerd[iì]|Sabato|Domenica) )[^\\n]{3,90})*?\\n(?P<data>(?i:Luned[iì]|Marted[iì]|Mercoled[iì]|Gioved[iì]|Venerd[iì]|Sabato|Domenica) \\d\\d? (?i:gennaio|febbraio|marzo|aprile|maggio|giugno|settembre|ottobre|novembre|dicembre) 20\\d\\d)\\n(?P<ora>\\d\\d:\\d\\d), Sala",
    "note": "26/12/2026: teatro muto riesplorato (Stefano «ritrovare tutti gli appuntamenti con relative fonti»)"
+  },
+  {
+   "metodo": "modello",
+   "citta": "bs",
+   "max": 80,
+   "genere": "Teatro",
+   "tipo": "Prosa",
+   "nome": "Teatro di Pontevico – spettacoli",
+   "url": "https://teatropontevico.it/",
+   "comune": "Pontevico",
+   "luogo": "Teatro Comunale",
+   "modello": "(?m)^(?P<tit>[^\\n]{3,120})\\n[^\\n]+\\n(?P<data>(?i:Luned[iì]|Marted[iì]|Mercoled[iì]|Gioved[iì]|Venerd[iì]|Sabato|Domenica) \\d\\d? (?i:gennaio|febbraio|marzo|aprile|maggio|giugno|settembre|ottobre|novembre|dicembre) 20\\d\\d) · Ore (?P<ora>\\d\\d:\\d\\d)",
+   "note": "27/12/2026: sito ufficiale trovato con la ricerca web (Stefano «ritrovare tutti gli appuntamenti con relative fonti»)"
   }
  ],
  "bg": [
@@ -18632,7 +18768,8 @@
    "scopri": false,
    "max": 40,
    "escludi": "(?i)\\bcors[oi]\\b|laborator|presentazione del libro|\\blibro\\b|pranzo|cenone|cena con|soggiorno|pacchetto|visit[ae] guidat|esam[ei]|abilitazion|film club|\\bcinema\\b|incontro con|premiazion|tickets, tour|acquista online|per le scuole|scuol[ae]|sportello|quiz|karaoke|tai chi|boxe|tango|conferenz|seminari|mostra\\b|eventi 20|prossimi eventi",
-   "genere": "Teatro"
+   "genere": "Teatro",
+   "ferma": "27/12/2026: non dava più niente; il teatro lo legge «Teatro Nuovo Melograno – stagione»"
   },
   {
    "nome": "Fondazione Pergolesi Spontini (Jesi)",
@@ -18776,6 +18913,19 @@
     "Muse": "Teatro delle Muse, Ancona",
     "Tamburi": "Auditorium Tamburi – Mole Vanvitelliana, Ancona"
    },
+   "note": "27/12/2026: sito ufficiale trovato con la ricerca web (Stefano «ritrovare tutti gli appuntamenti con relative fonti»)"
+  },
+  {
+   "metodo": "modello",
+   "citta": "an",
+   "max": 80,
+   "genere": "Teatro",
+   "tipo": "Prosa",
+   "nome": "Teatro Nuovo Melograno – stagione",
+   "url": "https://www.nuovomelograno.it/stagione-teatrale-2026-2027.html",
+   "comune": "Senigallia",
+   "luogo": "Teatro Nuovo Melograno",
+   "modello": "(?m)^(?P<tit>[^\\n]{3,120})\\n(?P<data>(?i:Luned[iì]|Marted[iì]|Mercoled[iì]|Gioved[iì]|Venerd[iì]|Sabato|Domenica) \\d\\d?[^\\n]*20\\d\\d)\\nTeatro Nuovo Melograno",
    "note": "27/12/2026: sito ufficiale trovato con la ricerca web (Stefano «ritrovare tutti gli appuntamenti con relative fonti»)"
   }
  ],
