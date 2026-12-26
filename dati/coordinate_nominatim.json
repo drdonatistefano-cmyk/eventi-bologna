@@ -21417,7 +21417,11 @@
 "Ridotto del Mercadante, Napoli": "2026-12-26",
 "Nuovo Cinema Vittoria, Foligno": "2026-12-26",
 "Palasettembre, Chiuduno": "2026-12-26",
-"P|Palasettembre, Chiuduno": "2026-12-26"
+"P|Palasettembre, Chiuduno": "2026-12-26",
+"Sala della comunità, Lomagna": "2026-12-26",
+"Aud. San Vigilio, Calco": "2026-12-26",
+"Teatro Lina Wertmüller, Ariano Irpino": "2026-12-26",
+"P|Teatro Lina Wertmüller, Ariano Irpino": "2026-12-26"
 },
 "Vicolo Alemagna, Bologna": [
 {
@@ -166868,5 +166872,149 @@
 "comune": "Piano"
 }
 ],
-"W|Pala CBL di Costa Volpino|Costa Volpino": []
+"W|Pala CBL di Costa Volpino|Costa Volpino": [],
+"Teatro Mancinelli, Orvieto": [
+{
+"lat": 42.7183489,
+"lon": 12.1128348,
+"tipo": "theatre",
+"nome": "Teatro Mancinelli",
+"classe": "amenity",
+"comune": "Orvieto"
+}
+],
+"Teatro Sociale di Amelia, Amelia": [
+{
+"lat": 42.5583179,
+"lon": 12.4108279,
+"tipo": "theatre",
+"nome": "Teatro Sociale",
+"classe": "amenity",
+"comune": "Amelia"
+}
+],
+"Amelia, provincia di Terni": [
+{
+"lat": 42.5535279,
+"lon": 12.4167756,
+"tipo": "administrative",
+"nome": "Amelia",
+"classe": "boundary",
+"comune": "Amelia"
+}
+],
+"Sala della comunità, Lomagna": [],
+"P|Sala della comunità, Lomagna": [
+{
+"lat": 45.8902141,
+"lon": 10.8400863,
+"tipo": "events_venue",
+"nome": "Sala della comunità",
+"classe": "amenity",
+"comune": "Riva del Garda",
+"fonte": "photon"
+},
+{
+"lat": 45.8190566,
+"lon": 9.597928,
+"tipo": "cinema",
+"nome": "sala della comunità",
+"classe": "amenity",
+"comune": "Val Brembilla",
+"fonte": "photon"
+},
+{
+"lat": 45.6410179,
+"lon": 9.5031294,
+"tipo": "theatre",
+"nome": "Sala della Comunità",
+"classe": "amenity",
+"comune": "Bottanuco",
+"fonte": "photon"
+}
+],
+"W|Sala della comunità|Lomagna": [],
+"Lomagna, provincia di Lecco": [
+{
+"lat": 45.667978,
+"lon": 9.376047,
+"tipo": "administrative",
+"nome": "Lomagna",
+"classe": "boundary",
+"comune": "Lomagna"
+}
+],
+"Aud. San Vigilio, Calco": [],
+"P|Aud. San Vigilio, Calco": [
+{
+"lat": 45.7257487,
+"lon": 9.4132003,
+"tipo": "place_of_worship",
+"nome": "Chiesa di San Vigilio",
+"classe": "amenity",
+"comune": "Calco",
+"fonte": "photon"
+},
+{
+"lat": 45.7249938,
+"lon": 9.4105857,
+"tipo": "primary",
+"nome": "Via San Vigilio",
+"classe": "highway",
+"comune": "Calco",
+"fonte": "photon"
+},
+{
+"lat": 45.7249932,
+"lon": 9.4149131,
+"tipo": "bus_stop",
+"nome": "Calco - via virgilio",
+"classe": "highway",
+"comune": "Calco",
+"fonte": "photon"
+}
+],
+"W|Aud. San Vigilio|Calco": [],
+"Calco, provincia di Lecco": [
+{
+"lat": 45.7248681,
+"lon": 9.4159051,
+"tipo": "administrative",
+"nome": "Calco",
+"classe": "boundary",
+"comune": "Calco"
+}
+],
+"Teatro Lina Wertmüller, Ariano Irpino": [],
+"P|Teatro Lina Wertmüller, Ariano Irpino": [],
+"W|Teatro Lina Wertmüller|Ariano Irpino": [],
+"Ariano Irpino, provincia di Avellino": [
+{
+"lat": 41.1526668,
+"lon": 15.0885633,
+"tipo": "administrative",
+"nome": "Ariano Irpino",
+"classe": "boundary",
+"comune": "Ariano Irpino"
+}
+],
+"Teatro Comunale di L'Aquila, L'Aquila": [
+{
+"lat": 42.3512996,
+"lon": 13.4021708,
+"tipo": "theatre",
+"nome": "Teatro comunale Nazareno De Angelis",
+"classe": "amenity",
+"comune": "L'Aquila"
+},
+{
+"lat": 42.0611326,
+"lon": 13.627383,
+"tipo": "theatre",
+"nome": "Teatro Comunale",
+"classe": "amenity",
+"comune": "Collarmele"
+}
+],
+"W|Teatro Comunale di L'Aquila|L'Aquila": []
 }
