@@ -10,7 +10,7 @@ Fonti (tutte lette nel rispetto dei robots.txt):
 Regole: non toglie mai eventi o mostre (lo fa aggiorna.py solo per quelli finiti),
 aggiunge solo ciò che manca, completa il link biglietti dove manca, e scrive solo
 se aggiorna.py convalida tutto. Riepilogo in dati/auto_<città>.json."""
-import json, re, sys, os, time, datetime, unicodedata, urllib.request, urllib.parse, subprocess, html
+import collections, json, re, sys, os, time, datetime, unicodedata, urllib.request, urllib.parse, subprocess, html
 if __name__ not in ("__main__", "eventi_auto_prova"):   # 8/12/2026 (prova_dati_events carica solo le funzioni): importato da un altro programma faceva partire un giro intero e riscriveva i dati
     raise ImportError("eventi_auto.py è un programma, non un modulo: non si importa (le funzioni comuni stanno in testi.py e regole_auto.py)")
 
@@ -102,6 +102,8 @@ def gia(x):
         if not (e["data"] <= x["fino"] and x["data"] <= (e.get("fino") or e["data"])): continue
         te = tok(e["artista"])
         stesso_luogo = e["luogo"] == x["luogo"] or bool(vx & vtok(e["luogo"]))
+        # 26/12/2026: «Teatro Comunale» di Thiene e «Teatro Comunale» di Vicenza non sono lo stesso luogo
+        if stesso_luogo and x.get("citta") and e.get("citta") and x["citta"] != e["citta"] and (vx & vtok(e["luogo"])) <= RA.LUOGO_COMUNI: stesso_luogo = False
         q = len(tx & te) / max(1, min(len(tx), len(te))) if tx and te else 0
         if stesso_luogo and q > 0: return e
         if q >= 0.8 and e["data"] == x["data"]: return e
@@ -914,6 +916,10 @@ def siti_locali():
             elif e.get("artisti"):   # 8/12/2026: Xceed, Tacco: i nomi in cartellone dal JSON-LD (performer)
                 dn = descr_nomi(e["artisti"], e["titolo"], g, e.get("stile", ""))
                 if dn: x["descrizione"] = dn
+            if c["metodo"] == "circuito":   # 26/12/2026: circuiti teatrali regionali (scripts/circuiti.py)
+                in_guida = collections.Counter((y["luogo"], y.get("citta")) for y in ev if y.get("sezione") != "v")
+                x["luogo"] = RA.luogo_del_circuito(x["luogo"], x["citta"], in_guida)
+                x["descrizione"] = RA.frase_circuito(e, x["luogo"], x["citta"], c.get("coda") or "")
             if tf in ("mostra", "visita"):
                 # 26/12/2026: la scheda che era già negli Spettacoli con lo stesso indirizzo segue il tipo scritto dalla fonte
                 for y in [y for y in ev if x["fonte"] and y.get("fonte") == x["fonte"] and y.get("sezione") != "v"]:
