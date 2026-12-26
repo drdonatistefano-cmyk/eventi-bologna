@@ -1102,7 +1102,8 @@
    "scopri": false,
    "max": 40,
    "escludi": "(?i)\\bcors[oi]\\b|laborator|presentazione del libro|\\blibro\\b|pranzo|cenone|cena con|soggiorno|pacchetto|visit[ae] guidat|esam[ei]|abilitazion|film club|\\bcinema\\b|incontro con|premiazion|tickets, tour|acquista online|per le scuole|scuol[ae]|sportello|quiz|karaoke|tai chi|boxe|tango|conferenz|seminari|mostra\\b|eventi 20|prossimi eventi",
-   "genere": "Teatro"
+   "genere": "Teatro",
+   "ferma": "27/12/2026: non dava più niente; il teatro lo legge «Piccolo Teatro di Milano – stagione»"
   },
   {
    "nome": "Della Quattordicesima",
@@ -1519,6 +1520,58 @@
    "comune": "Milano",
    "luogo": "Società Umanitaria",
    "modello": "(?m)^(?P<data>\\d\\d? [A-Z]{3} 20\\d\\d)\\n(?P<tit>[^\\n]{3,120})\\n[^\\n]*Concerti dell",
+   "note": "27/12/2026: sito ufficiale trovato con la ricerca web (Stefano «ritrovare tutti gli appuntamenti con relative fonti»)"
+  },
+  {
+   "metodo": "modello",
+   "citta": "mi",
+   "max": 80,
+   "genere": "Teatro",
+   "tipo": "Prosa",
+   "nome": "Teatro Fontana – prosa",
+   "url": "https://teatrofontana.it/prosa/",
+   "comune": "Milano",
+   "luogo": "Teatro Fontana",
+   "modello": "(?m)^(?P<tit>[^\\n]{3,120})\\n(?P<data>\\d[^\\n/]*?(?i:gennaio|febbraio|marzo|aprile|maggio|giugno|settembre|ottobre|novembre|dicembre))(?: /(?![^\\n]*presso)[^\\n]*)?\\nScopri",
+   "periodo": true,
+   "note": "27/12/2026: sito ufficiale trovato con la ricerca web (Stefano «ritrovare tutti gli appuntamenti con relative fonti»)"
+  },
+  {
+   "metodo": "modello",
+   "citta": "mi",
+   "max": 80,
+   "genere": "Teatro",
+   "tipo": "Prosa",
+   "nome": "Manifatture Teatrali Milanesi – in scena",
+   "url": "https://www.mtmteatro.it",
+   "comune": "Milano",
+   "luogo": "",
+   "modello": "(?m)^(?P<tit>[^\\n]{3,100})\\n(?P<sede>La Cavallerizza|Teatro Litta|Teatro Leonardo), (?P<data>\\d[^\\n]*?(?i:gennaio|febbraio|marzo|aprile|maggio|giugno|settembre|ottobre|novembre|dicembre))\\nScopri",
+   "periodo": true,
+   "sedi": {
+    "Cavallerizza": "La Cavallerizza, Milano",
+    "Litta": "Teatro Litta, Milano",
+    "Leonardo": "Teatro Leonardo, Milano"
+   },
+   "note": "27/12/2026: sito ufficiale trovato con la ricerca web (Stefano «ritrovare tutti gli appuntamenti con relative fonti»)"
+  },
+  {
+   "metodo": "modello",
+   "citta": "mi",
+   "max": 80,
+   "genere": "Teatro",
+   "tipo": "Prosa",
+   "nome": "Piccolo Teatro di Milano – stagione",
+   "url": "https://www.piccoloteatro.org/it/seasons/stagione-202627?sort_bef_combine=period_DESC",
+   "comune": "Milano",
+   "luogo": "",
+   "modello": "(?m)^(?P<tit>[^\\n]{3,120})\\n(?P<data>\\d\\d?[^\\n]{0,40}(?i:gennaio|febbraio|marzo|aprile|maggio|giugno|settembre|ottobre|novembre|dicembre) 20\\d\\d)\\n(?P<sede>Teatro (?:Strehler|Grassi|Studio Melato))",
+   "periodo": true,
+   "sedi": {
+    "Strehler": "Piccolo Teatro Strehler, Milano",
+    "Grassi": "Piccolo Teatro Grassi, Milano",
+    "Melato": "Piccolo Teatro Studio Melato, Milano"
+   },
    "note": "27/12/2026: sito ufficiale trovato con la ricerca web (Stefano «ritrovare tutti gli appuntamenti con relative fonti»)"
   }
  ],
@@ -3524,11 +3577,33 @@
    "max": 80,
    "genere": "Teatro",
    "tipo": "Prosa",
-   "nome": "Teatro Dadà – stagione",
-   "url": "https://castelfranco.emiliaromagnateatro.com/",
+   "nome": "ERT Modena – stagione",
+   "url": "https://modena.emiliaromagnateatro.com/la-stagione-2026-2027/",
+   "comune": "Modena",
+   "luogo": "",
+   "modello": "(?m)^(?P<sede>Teatro (?:Storchi|delle Passioni)[^\\n]*)\\n(?P<tit>[^\\n|]{3,120})(?: ?\\|[^\\n]*)?\\n(?P<chi>[^\\n]{3,120})\\n(?:(?!Teatro |Arena |\\+\\n)[^\\n]*\\n)*?(?P<data>(?:dal )?\\d\\d/\\d\\d/20\\d\\d(?:\\nal \\d\\d/\\d\\d/20\\d\\d)?)\\n\\+",
+   "periodo": true,
+   "sedi": {
+    "Storchi": "Teatro Storchi, Modena",
+    "Passioni": "Teatro delle Passioni, Modena"
+   },
+   "note": "27/12/2026: sito ufficiale trovato con la ricerca web (Stefano «ritrovare tutti gli appuntamenti con relative fonti»)"
+  },
+  {
+   "metodo": "modello",
+   "citta": "mo",
+   "max": 80,
+   "genere": "Teatro",
+   "tipo": "Prosa",
+   "nome": "ERT Castelfranco – stagione",
+   "url": "https://castelfranco.emiliaromagnateatro.com/la-stagione-2026-2027/",
    "comune": "Castelfranco Emilia",
-   "luogo": "Teatro Dadà",
-   "modello": "(?m)^(?P<chi>[^\\n]{3,90})\\n(?P<tit>[^\\n]{3,120}) // (?P<data>\\d\\d?[^\\n]{0,20}(?i:gennaio|febbraio|marzo|aprile|maggio|giugno|settembre|ottobre|novembre|dicembre))",
+   "luogo": "",
+   "modello": "(?m)^(?P<sede>Teatro Dadà[^\\n]*)\\n(?P<tit>[^\\n|]{3,120})(?: ?\\|[^\\n]*)?\\n(?P<chi>[^\\n]{3,120})\\n(?:(?!Teatro |Arena |\\+\\n)[^\\n]*\\n)*?(?P<data>(?:dal )?\\d\\d/\\d\\d/20\\d\\d(?:\\nal \\d\\d/\\d\\d/20\\d\\d)?)\\n\\+",
+   "periodo": true,
+   "sedi": {
+    "Dad": "Teatro Dadà, Castelfranco Emilia"
+   },
    "note": "27/12/2026: sito ufficiale trovato con la ricerca web (Stefano «ritrovare tutti gli appuntamenti con relative fonti»)"
   }
  ],
@@ -4182,6 +4257,19 @@
    "luogo": "Teatro Manzoni",
    "modello": "(?m)^(?P<data>(?i:Luned[iì]|Marted[iì]|Mercoled[iì]|Gioved[iì]|Venerd[iì]|Sabato|Domenica) \\d\\d? (?i:gennaio|febbraio|marzo|aprile|maggio|giugno|settembre|ottobre|novembre|dicembre) 20\\d\\d) ore (?P<ora>\\d\\d[,.:]\\d\\d)\\n(?P<tit>[^\\n]{3,100})",
    "note": "26/12/2026: sito ufficiale trovato cercando le email dei luoghi (Stefano «ritrovare tutti gli appuntamenti con relative fonti»)"
+  },
+  {
+   "metodo": "modello",
+   "citta": "fi",
+   "max": 80,
+   "genere": "Teatro",
+   "tipo": "Prosa",
+   "nome": "Teatro di Rifredi – in programma",
+   "url": "https://www.teatrodirifredi.it/it/in-programma",
+   "comune": "Firenze",
+   "luogo": "Teatro di Rifredi",
+   "modello": "(?m)^(?:Acquista|Dettagli)\\n(?P<tit>(?!Acquista|Dettagli|LETTER)[^\\n]{3,90})\\n(?:(?!Dettagli|Acquista)[^\\n]*\\n){0,3}?(?:Nuovo Rifredi|Teatro di Rifredi)[^\\n]*\\n(?P<data>[^\\n]*20\\d\\d)\\nDettagli",
+   "note": "27/12/2026: sito ufficiale trovato con la ricerca web (Stefano «ritrovare tutti gli appuntamenti con relative fonti»)"
   }
  ],
  "rm": [
@@ -4229,7 +4317,8 @@
    "comune": "Roma",
    "metodo": "elenco",
    "url": "https://www.teatrodiroma.net/la-fondazione/teatro-argentina/",
-   "genere": "Teatro"
+   "genere": "Teatro",
+   "ferma": "27/12/2026: non dava più niente; il teatro lo legge «Teatro di Roma – stagione»"
   },
   {
    "metodo": "modello",
@@ -4277,7 +4366,8 @@
    "comune": "Roma",
    "metodo": "elenco",
    "url": "https://www.teatroquirino.it/cetegorie-eventi/stagione-2026-7/",
-   "genere": "Teatro"
+   "genere": "Teatro",
+   "ferma": "27/12/2026: non dava più niente; il teatro lo legge «Teatro Quirino – stagione 26-27»"
   },
   {
    "nome": "Spazio Rossellini",
@@ -4915,6 +5005,122 @@
    "comune": "Civitavecchia",
    "luogo": "Teatro Nuovo Sala Gassman",
    "modello": "(?m)^(?P<tit>[^\\n]{3,120})\\n(?P<chi>[^\\n]*regia[^\\n]*)\\n(?P<data>(?i:Luned[iì]|Marted[iì]|Mercoled[iì]|Gioved[iì]|Venerd[iì]|Sabato|Domenica)[^\\n]*?20\\d\\d) — ore (?P<ora>\\d\\d:\\d\\d)",
+   "note": "27/12/2026: sito ufficiale trovato con la ricerca web (Stefano «ritrovare tutti gli appuntamenti con relative fonti»)"
+  },
+  {
+   "metodo": "modello",
+   "citta": "rm",
+   "max": 80,
+   "genere": "Teatro",
+   "tipo": "Prosa",
+   "nome": "Teatro Quirino – stagione 26-27",
+   "url": "https://www.teatroquirino.it/stagione-2026-2027/",
+   "comune": "Roma",
+   "luogo": "Teatro Quirino",
+   "modello": "(?m)^(?P<tit>[^\\n]{3,120})\\n(?P<data>\\d[^\\n]{3,40}(?i:gennaio|febbraio|marzo|aprile|maggio|giugno|settembre|ottobre|novembre|dicembre))\\n(?P=data)\\n(?P<chi>[^\\n]{3,90})",
+   "periodo": true,
+   "note": "27/12/2026: sito ufficiale trovato con la ricerca web (Stefano «ritrovare tutti gli appuntamenti con relative fonti»)"
+  },
+  {
+   "metodo": "modello",
+   "citta": "rm",
+   "max": 80,
+   "genere": "Teatro",
+   "tipo": "Prosa",
+   "nome": "Il Parioli – stagione 26-27",
+   "url": "https://www.ilparioli.it/mec-category/stagione-teatrale-2026-27/",
+   "comune": "Roma",
+   "luogo": "Teatro Parioli",
+   "modello": "(?m)^(?P<data>\\d\\d?(?: (?i:gennaio|febbraio|marzo|aprile|maggio|giugno|settembre|ottobre|novembre|dicembre))?(?: - \\d\\d? (?i:gennaio|febbraio|marzo|aprile|maggio|giugno|settembre|ottobre|novembre|dicembre)| (?i:gennaio|febbraio|marzo|aprile|maggio|giugno|settembre|ottobre|novembre|dicembre)))\\n(?P<tit>[^\\n]{3,120})\\n(?:Compagnia|Autore|Regia)",
+   "periodo": true,
+   "note": "27/12/2026: sito ufficiale trovato con la ricerca web (Stefano «ritrovare tutti gli appuntamenti con relative fonti»)"
+  },
+  {
+   "metodo": "modello",
+   "citta": "rm",
+   "max": 80,
+   "genere": "Teatro",
+   "tipo": "Prosa",
+   "nome": "Teatro Marconi – stagione 26-27",
+   "url": "https://www.teatromarconi.it/spettacoli/stagione-teatrale/2026-2027",
+   "comune": "Roma",
+   "luogo": "Teatro Marconi",
+   "modello": "(?m)^(?P<tit>[^\\n]{3,120})\\n(?P<data>(?:il \\d\\d/\\d\\d/20\\d\\d|dal \\d\\d/\\d\\d/20\\d\\d al \\d\\d/\\d\\d/20\\d\\d))",
+   "periodo": true,
+   "note": "27/12/2026: sito ufficiale trovato con la ricerca web (Stefano «ritrovare tutti gli appuntamenti con relative fonti»)"
+  },
+  {
+   "metodo": "modello",
+   "citta": "rm",
+   "max": 80,
+   "genere": "Teatro",
+   "tipo": "Prosa",
+   "nome": "Teatro Cometa Off – stagione",
+   "url": "https://www.cometaoff.it",
+   "comune": "Roma",
+   "luogo": "Teatro Cometa Off",
+   "modello": "(?m)^(?P<data>\\d\\d? (?i:gennaio|febbraio|marzo|aprile|maggio|giugno|settembre|ottobre|novembre|dicembre)(?:\\n- \\d\\d? (?i:gennaio|febbraio|marzo|aprile|maggio|giugno|settembre|ottobre|novembre|dicembre))?)\\n(?P<tit>[^\\n]{3,120})\\n",
+   "note": "27/12/2026: sito ufficiale trovato con la ricerca web (Stefano «ritrovare tutti gli appuntamenti con relative fonti»)"
+  },
+  {
+   "metodo": "modello",
+   "citta": "rm",
+   "max": 80,
+   "genere": "Teatro",
+   "tipo": "Prosa",
+   "nome": "Spazio Diamante – stagione",
+   "url": "https://www.spaziodiamante.it",
+   "comune": "Roma",
+   "luogo": "Spazio Diamante",
+   "modello": "(?m)^(?P<data>Dal \\d\\d?[^\\n]*(?i:gennaio|febbraio|marzo|aprile|maggio|giugno|settembre|ottobre|novembre|dicembre) 20\\d\\d|(?:Il )?\\d\\d? (?i:gennaio|febbraio|marzo|aprile|maggio|giugno|settembre|ottobre|novembre|dicembre) 20\\d\\d)\\n(?P<chi>[^\\n]{3,150})\\n(?P<tit>[^\\n]{3,120})\\n",
+   "periodo": true,
+   "note": "27/12/2026: sito ufficiale trovato con la ricerca web (Stefano «ritrovare tutti gli appuntamenti con relative fonti»)"
+  },
+  {
+   "metodo": "modello",
+   "citta": "rm",
+   "max": 80,
+   "genere": "Teatro",
+   "tipo": "Prosa",
+   "nome": "Teatro Trastevere – la stagione",
+   "url": "https://www.teatrotrastevere.it/la-stagione/",
+   "comune": "Roma",
+   "luogo": "Teatro Trastevere",
+   "modello": "(?m)^(?P<data>\\d\\d?(?:-\\d\\d?)? (?:(?i:gennaio|febbraio|marzo|aprile|maggio|giugno|settembre|ottobre|novembre|dicembre)))\\n(?P<tit>[^\\n]{3,100})\\n(?=(?:di|regia|scritto|con|un|adatt|testo|dramm)\\b)",
+   "note": "27/12/2026: sito ufficiale trovato con la ricerca web (Stefano «ritrovare tutti gli appuntamenti con relative fonti»)"
+  },
+  {
+   "metodo": "modello",
+   "citta": "rm",
+   "max": 80,
+   "genere": "Teatro",
+   "tipo": "Prosa",
+   "nome": "Teatro di Roma – stagione",
+   "url": "https://www.teatrodiroma.net/spettacoli/il-teatro-e-vita-la-stagione-2026-2027-del-teatro-di-roma/teatro-argentina/",
+   "comune": "Roma",
+   "luogo": "Teatro Argentina",
+   "modello": "(?m)^(?P<tit>[^\\n]{3,120})\\n(?P<data>\\d\\d?[^\\n]{0,30}(?i:gennaio|febbraio|marzo|aprile|maggio|giugno|settembre|ottobre|novembre|dicembre) 20\\d\\d)\\nScopri",
+   "periodo": true,
+   "note": "27/12/2026: sito ufficiale trovato con la ricerca web (Stefano «ritrovare tutti gli appuntamenti con relative fonti»)"
+  },
+  {
+   "metodo": "modello",
+   "citta": "rm",
+   "max": 80,
+   "genere": "Teatro",
+   "tipo": "Prosa",
+   "nome": "Teatro di Roma – altre sale",
+   "url": "https://www.teatrodiroma.net",
+   "comune": "Roma",
+   "luogo": "",
+   "modello": "(?m)^(?P<sede>Teatro [^\\n]{3,40})\\n(?P<data>\\d\\d? [a-z]{3} 20\\d\\d(?: – \\d\\d? [a-z]{3} 20\\d\\d)?)\\n(?P<tit>[^\\n]{3,120})\\nScopri",
+   "periodo": true,
+   "sedi": {
+    "Teatro India": "Teatro India, Roma",
+    "Teatro Torlonia": "Teatro Torlonia, Roma",
+    "Teatro Valle": "Teatro Valle, Roma",
+    "Teatro Elsa Morante": "Teatro Elsa Morante, Roma"
+   },
    "note": "27/12/2026: sito ufficiale trovato con la ricerca web (Stefano «ritrovare tutti gli appuntamenti con relative fonti»)"
   }
  ],
@@ -5735,7 +5941,8 @@
    "genere": "Classica",
    "link": "/(it/|en/)?event/[a-z0-9-]+/?$",
    "misto": true,
-   "max": 80
+   "max": 80,
+   "ferma": "27/12/2026: non dava più niente; il teatro lo legge «Teatro La Fenice – calendario»"
   },
   {
    "nome": "Teatro Goldoni",
@@ -6010,6 +6217,24 @@
    "modello": "(?m)^(?P<chi>[A-Z][^\\n]{3,90})\\n(?P<tit>[A-ZÀ-Ù0-9][^\\na-zà-ù]{2,80}(?:\\n[A-ZÀ-Ù0-9][^\\na-zà-ù→]{1,80})?)\\n(?P<data>\\d\\d? [^\\n]{0,12}→ \\d\\d? \\w+ 20\\d\\d)(?![\\s\\S]*\\nTeatro Goldoni - Venezia\\nSTAG)",
    "stessa_pagina": "una pagina per tre teatri: ogni voce legge il suo pezzo",
    "note": "26/12/2026: teatro muto riesplorato (Stefano «ritrovare tutti gli appuntamenti con relative fonti»)"
+  },
+  {
+   "metodo": "modello",
+   "citta": "ve",
+   "max": 150,
+   "genere": "Classica",
+   "tipo": "Concerto",
+   "nome": "Teatro La Fenice – calendario",
+   "url": "https://www.teatrolafenice.it/calendario/",
+   "comune": "Venezia",
+   "luogo": "",
+   "modello": "(?m)^(?P<data>\\d\\d (?i:gennaio|febbraio|marzo|aprile|maggio|giugno|settembre|ottobre|novembre|dicembre) [a-zì]+)\\nOrario: (?P<ora>\\d\\d:\\d\\d)\\n(?!Fenice education|conferenze|tourn|Presentaz)(?P<cat>[^\\n]+)\\n(?P<tit>[^\\n]{3,150})\\n(?P<sede>Teatro La Fenice|Teatro Malibran|Sale Apollinee)\\n(?!Riservato)",
+   "sedi": {
+    "La Fenice": "Teatro La Fenice, Venezia",
+    "Malibran": "Teatro Malibran, Venezia",
+    "Apollinee": "Sale Apollinee del Teatro La Fenice, Venezia"
+   },
+   "note": "27/12/2026: sito ufficiale trovato con la ricerca web (Stefano «ritrovare tutti gli appuntamenti con relative fonti»)"
   }
  ],
  "ge": [
@@ -7406,6 +7631,23 @@
    "luogo": "Teatro Sociale - Castiglione delle Stiviere",
    "modello": "(?m)^(?P<tit>[^\\n]{3,120})\\n[^\\n\\w]*(?P<data>(?i:Luned[iì]|Marted[iì]|Mercoled[iì]|Gioved[iì]|Venerd[iì]|Sabato|Domenica) \\d\\d? (?i:gennaio|febbraio|marzo|aprile|maggio|giugno|settembre|ottobre|novembre|dicembre)(?: 20\\d\\d)?)[^\\n\\w]*Ore (?P<ora>\\d\\d\\.\\d\\d)[^\\n\\w]*Teatro [sS]ociale",
    "note": "26/12/2026: sito ufficiale trovato cercando le email dei luoghi (Stefano «ritrovare tutti gli appuntamenti con relative fonti»)"
+  },
+  {
+   "metodo": "modello",
+   "citta": "mn",
+   "max": 80,
+   "genere": "Classica",
+   "tipo": "Concerto",
+   "nome": "Orchestra da Camera di Mantova – appuntamenti",
+   "url": "https://www.oficinaocm.com",
+   "comune": "Mantova",
+   "luogo": "",
+   "modello": "(?m)^(?P<data>(?i:Luned[iì]|Marted[iì]|Mercoled[iì]|Gioved[iì]|Venerd[iì]|Sabato|Domenica) \\d\\d? (?i:gennaio|febbraio|marzo|aprile|maggio|giugno|settembre|ottobre|novembre|dicembre) 20\\d\\d)\\n(?P<ora>\\d\\d:\\d\\d)\\n(?P<tit>[^\\n]{3,150})\\n(?P<sede>Teatro [^\\n]+)",
+   "sedi": {
+    "Bibiena": "Teatro Bibiena, Mantova",
+    "Sociale": "Teatro Sociale, Mantova"
+   },
+   "note": "27/12/2026: sito ufficiale trovato con la ricerca web (Stefano «ritrovare tutti gli appuntamenti con relative fonti»)"
   }
  ],
  "pd": [
@@ -7686,6 +7928,24 @@
    "modello": "(?m)^(?P<chi>[A-Z][^\\n]{3,90})\\n(?P<tit>[A-ZÀ-Ù0-9][^\\na-zà-ù]{2,80}(?:\\n[A-ZÀ-Ù0-9][^\\na-zà-ù→]{1,80})?)\\n(?P<data>\\d\\d? [^\\n]{0,12}→ \\d\\d? \\w+ 20\\d\\d)(?=[\\s\\S]*\\nTeatro Del Monaco - Treviso\\nSTAG)",
    "stessa_pagina": "una pagina per tre teatri: ogni voce legge il suo pezzo",
    "note": "26/12/2026: teatro muto riesplorato (Stefano «ritrovare tutti gli appuntamenti con relative fonti»)"
+  },
+  {
+   "metodo": "modello",
+   "citta": "pd",
+   "max": 80,
+   "genere": "Classica",
+   "tipo": "Concerto",
+   "nome": "Orchestra di Padova e del Veneto – calendario",
+   "url": "https://www.opvorchestra.it",
+   "comune": "Padova",
+   "luogo": "",
+   "modello": "(?m)^(?P<data>\\d\\d? [A-Z]{3} 20\\d\\d)\\n(?:CICLO COMPLETO\\n|PARZIALE \\w+\\n)*(?P<tit>[^\\n]{3,150})\\n(?P<sede>Padova, (?:Auditorium|Teatro|Sala)[^\\n]+)",
+   "sedi": {
+    "Pollini": "Auditorium Cesare Pollini, Padova",
+    "Verdi": "Teatro Verdi, Padova",
+    "Sala dei Giganti": "Sala dei Giganti al Liviano, Padova"
+   },
+   "note": "27/12/2026: sito ufficiale trovato con la ricerca web (Stefano «ritrovare tutti gli appuntamenti con relative fonti»)"
   }
  ],
  "ca": [
@@ -12199,6 +12459,19 @@
    "comune_obbligatorio": true,
    "note": "26/12/2026: ricerca comune per comune",
    "luogo_da_evento": true
+  },
+  {
+   "metodo": "modello",
+   "citta": "pn",
+   "max": 80,
+   "genere": "Teatro",
+   "tipo": "Prosa",
+   "nome": "Teatro Verdi di Pordenone – programmazione",
+   "url": "https://teatroverdipordenone.it/programmazione-2026-2027_/",
+   "comune": "Pordenone",
+   "luogo": "Teatro Comunale Giuseppe Verdi",
+   "modello": "(?m)^(?P<data>\\d\\d ?(?i:Gen|Feb|Mar|Apr|Mag|Giu|Set|Ott|Nov|Dic)(?: ?/ ?\\d\\d ?(?i:Gen|Feb|Mar|Apr|Mag|Giu|Set|Ott|Nov|Dic))*)\\n(?P<tit>[^\\n]{3,120})\\n?",
+   "note": "27/12/2026: sito ufficiale trovato con la ricerca web (Stefano «ritrovare tutti gli appuntamenti con relative fonti»)"
   }
  ],
  "ud": [

@@ -160,6 +160,11 @@ r = C.modello({"url": "https://t.it/", "luogo": "T", "comune": "C", "modello": r
 assert [(x["titolo"], x["data"]) for x in r] == [("Human Error", "2027-01-09")], r   # 27/12/2026: audiodromealiveclub.it
 r = C.modello({"url": "https://t.it/", "luogo": "T", "comune": "C", "modello": r"(?m)^(?P<tit>[^\n]+)\n(?P<data>\d[^\n]+)$"}, "<p>🌸 tootsie il musical 🌸</p><p>3.4.8 Aprile 2027</p>", O)
 assert [(x["titolo"], x["data"]) for x in r] == [("Tootsie il musical", "2027-04-0" + g) for g in "348"], r   # 27/12/2026: Teatro ABC di Catania
+r = C.modello({"url": "https://t.it/", "luogo": "T", "comune": "C", "genere": "Classica", "modello": r"(?m)^(?P<data>\d\d \w+ \w+)\n(?P<cat>[^\n]+)\n(?P<tit>[^\n]+)$"}, "<p>08 gennaio venerdì</p><p>Concerti 2026/27</p><p>Quartetto</p><p>08 gennaio giovedì</p><p>Concerti</p><p>Vecchio</p>", O)
+assert [(x["titolo"], x["data"], x["genere_certo"][0]) for x in r] == [("Quartetto", "2027-01-08", "Classica")], r   # La Fenice: il giorno della settimana dice l'anno
+for t, attese in (("19. 21 gennaio", 3), ("22>24 gennaio", 3), ("20 / 24 gennaio", 5), ("12Gen / 13Gen", 2)):   # Quirino, Fontana, Litta, Pordenone
+    r = C.modello({"url": "https://t.it/", "luogo": "T", "comune": "C", "modello": r"(?m)^(?P<data>\d[^\n]+)\n(?P<tit>[^\n]+)$"}, f"<p>{t.replace('>', '&gt;')}</p><p>Carmen</p>", O)
+    assert len(r) == attese, (t, r)
 # 27/12/2026: due periodi con la «e» in mezzo (Teatro Troisi), le repliche di due settimane in una scheda sola (Ambra Jovinelli)
 assert [d.isoformat()[5:] for d in C.date_it("17 - 20 dicembre 2026 e 1 - 3 gennaio 2027", O)] == ["12-17", "12-18", "12-19", "12-20", "01-01", "01-02", "01-03"]
 r = C.modello({"url": "https://t.it/", "luogo": "T", "comune": "C", "periodo": True, "modello": r"(?m)^(?P<tit>[^\n]+)\n(?P<data>Dal [^\n]+)$"}, "<p>La Cosa Giusta</p><p>Dal 13 al 24 gennaio 2027</p>", O)
