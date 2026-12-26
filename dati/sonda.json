@@ -1,29 +1,340 @@
-[
- {
-  "nome": "https://www.quaranthana.it/",
-  "passi": [
-   {
-    "url": "https://www.quaranthana.it/",
-    "intera": true
-   }
-  ]
- },
- {
-  "nome": "https://www.montalcinoteatro.it/",
-  "passi": [
-   {
-    "url": "https://www.montalcinoteatro.it/",
-    "intera": true
-   }
-  ]
- },
- {
-  "nome": "https://www.teatrocinemapuccini.it/",
-  "passi": [
-   {
-    "url": "https://www.teatrocinemapuccini.it/",
-    "intera": true
-   }
-  ]
- }
-]
+{
+ "esplora": [
+  {
+   "s": "fi",
+   "nome": "Teatro Manzoni",
+   "comune": "Calenzano",
+   "sito": "https://teatromanzonicalenzano.it"
+  },
+  {
+   "s": "rm",
+   "nome": "Teatro Vittoria Colonna",
+   "comune": "Marino",
+   "sito": "https://teatrovittoriacolonna.it"
+  },
+  {
+   "s": "rm",
+   "nome": "Teatro Tirso de Molina",
+   "comune": "Roma",
+   "sito": "https://www.teatrotirsodemolina.it"
+  },
+  {
+   "s": "go",
+   "nome": "Teatro Verdi",
+   "comune": "Gorizia",
+   "sito": "https://www.teatroverdi.gorizia.it"
+  },
+  {
+   "s": "rc",
+   "nome": "Teatro Primo",
+   "comune": "Villa San Giovanni",
+   "sito": "https://www.teatroprimo.it"
+  },
+  {
+   "s": "mi",
+   "nome": "Cinema Teatro Galleria",
+   "comune": "Legnano",
+   "sito": "https://www.teatrogalleria.it"
+  },
+  {
+   "s": "pd",
+   "nome": "Tecnogas Auditorium",
+   "comune": "Albignasego",
+   "sito": "https://www.auditoriumalbignasego.it"
+  },
+  {
+   "s": "pg",
+   "nome": "Teatro Cucinelli",
+   "comune": "Corciano",
+   "sito": "https://teatrocucinelli.it"
+  },
+  {
+   "s": "br",
+   "nome": "Teatro Palazzo Roma",
+   "comune": "Ostuni",
+   "sito": "https://www.palazzoromaostuni.com"
+  },
+  {
+   "s": "rc",
+   "nome": "Teatro Gentile",
+   "comune": "Cittanova",
+   "sito": "https://www.associazionekalomena.it"
+  },
+  {
+   "s": "sr",
+   "nome": "Teatro Garibaldi",
+   "comune": "Avola",
+   "sito": "https://www.teatrogaribaldiavola.it"
+  },
+  {
+   "s": "vt",
+   "nome": "Teatro Comunale Alessandro Farnese",
+   "comune": "Gradoli",
+   "sito": "https://teatrofarnesedigradoli.it"
+  },
+  {
+   "s": "so",
+   "nome": "Cinema Teatro Mignon",
+   "comune": "Tirano",
+   "sito": "https://mignontirano.it"
+  },
+  {
+   "s": "pv",
+   "nome": "Cinema Teatro Politeama",
+   "comune": "Pavia",
+   "sito": "https://www.politeamapavia.it"
+  },
+  {
+   "s": "to",
+   "nome": "Teatro Cardinal Massaia",
+   "comune": "Torino",
+   "sito": "https://teatrocardinalmassaia.com"
+  },
+  {
+   "s": "re",
+   "nome": "Teatro Piccolo Orologio",
+   "comune": "Reggio nell'Emilia",
+   "sito": "https://www.mamimo.it"
+  },
+  {
+   "s": "fc",
+   "nome": "Teatro Comunale di Cesenatico",
+   "comune": "Cesenatico",
+   "sito": "https://teatrocomunalecesenatico.it"
+  },
+  {
+   "s": "li",
+   "nome": "Modigliani Forum",
+   "comune": "Livorno",
+   "sito": "https://www.modiglianiforum.com"
+  },
+  {
+   "s": "tv",
+   "nome": "Teatro Sant'Anna",
+   "comune": "Treviso",
+   "sito": "https://live.alcuni.it"
+  },
+  {
+   "s": "fg",
+   "nome": "Teatro Regio di Capitanata",
+   "comune": "Foggia",
+   "sito": "https://teatroregiodicapitanata.it"
+  },
+  {
+   "s": "ss",
+   "nome": "Teatro Politeama Verdi",
+   "comune": "Sassari",
+   "sito": "https://teatroverdisassari.it"
+  },
+  {
+   "s": "ar",
+   "nome": "Auditorium Le Fornaci",
+   "comune": "Terranuova Bracciolini",
+   "sito": "https://www.lefornaci.org"
+  },
+  {
+   "s": "pi",
+   "nome": "Cinema Teatro Nuovo",
+   "comune": "Pisa",
+   "sito": "https://www.teatronuovopisa.it"
+  },
+  {
+   "s": "pe",
+   "nome": "Teatro Immediato",
+   "comune": "Pescara",
+   "sito": "https://www.teatroimmediato.it"
+  },
+  {
+   "s": "na",
+   "nome": "Teatro Nexus",
+   "comune": "Torre Annunziata",
+   "sito": "https://teatro.nexuspompeii.it"
+  },
+  {
+   "s": "sa",
+   "nome": "Teatro Diana",
+   "comune": "Nocera Inferiore",
+   "sito": "https://artenautateatro.it"
+  },
+  {
+   "s": "pu",
+   "nome": "Teatro Battelli",
+   "comune": "Macerata Feltria",
+   "sito": "https://www.teatrobattelli.it"
+  },
+  {
+   "s": "ct",
+   "nome": "Cine Teatro Garibaldi",
+   "comune": "Giarre",
+   "sito": "https://www.cineteatrogaribaldi.com"
+  },
+  {
+   "s": "ct",
+   "nome": "Cine Teatro Rex",
+   "comune": "Giarre",
+   "sito": "https://cineteatrorex.com"
+  },
+  {
+   "s": "to",
+   "nome": "Teatro Agnelli",
+   "comune": "Torino",
+   "sito": "https://www.cineteatroagnelli.it"
+  },
+  {
+   "s": "ar",
+   "nome": "Teatro Rosini",
+   "comune": "Lucignano",
+   "sito": "https://www.officinedellacultura.org"
+  },
+  {
+   "s": "fc",
+   "nome": "Teatro delle Forchette",
+   "comune": "Forlì",
+   "sito": "https://teatrodelleforchette.it"
+  },
+  {
+   "s": "na",
+   "nome": "Cinema Teatro Roma",
+   "comune": "Portici",
+   "sito": "https://www.cinemateatroroma.it"
+  },
+  {
+   "s": "sa",
+   "nome": "Cinema Teatro Italia",
+   "comune": "Eboli",
+   "sito": "https://www.cinemateatroitalia.com"
+  },
+  {
+   "s": "ce",
+   "nome": "Fazio Open Theater",
+   "comune": "Capua",
+   "sito": "https://www.faziopentheater.it"
+  },
+  {
+   "s": "pu",
+   "nome": "Auditorium Scavolini",
+   "comune": "Pesaro",
+   "sito": "https://www.auditoriumscavolini.it"
+  },
+  {
+   "s": "al",
+   "nome": "Nova Arena",
+   "comune": "Tortona",
+   "sito": "https://www.cittadelladellosport.it"
+  },
+  {
+   "s": "br",
+   "nome": "TEX",
+   "comune": "San Vito dei Normanni",
+   "sito": "https://teatromenzati.com"
+  },
+  {
+   "s": "va",
+   "nome": "Teatro Condominio Vittorio Gassman",
+   "comune": "Gallarate",
+   "sito": "https://teatrocondominio.com"
+  },
+  {
+   "s": "bz",
+   "nome": "Teatro Comunale Bolzano",
+   "comune": "Bolzano",
+   "sito": "https://www.fondazioneteatro.bolzano.it"
+  },
+  {
+   "s": "go",
+   "nome": "Teatro Comunale",
+   "comune": "Monfalcone",
+   "sito": "https://www.teatromonfalcone.it"
+  },
+  {
+   "s": "so",
+   "nome": "Teatro Società Democratica Operaia",
+   "comune": "Chiavenna",
+   "sito": "https://www.societaoperaiachiavenna.com"
+  },
+  {
+   "s": "bo",
+   "nome": "Teatro Spazio Reno",
+   "comune": "Calderara di Reno",
+   "sito": "https://www.culturara.it"
+  },
+  {
+   "s": "ct",
+   "nome": "Nuovo Teatro Sipario Blu",
+   "comune": "Catania",
+   "sito": "https://www.istitutoventorino.it"
+  },
+  {
+   "s": "cb",
+   "nome": "Teatro Risorgimento",
+   "comune": "Larino",
+   "sito": "https://www.frentaniateatri.it"
+  },
+  {
+   "s": "br",
+   "nome": "Teatro Comunale",
+   "comune": "Ceglie Messapica",
+   "sito": "https://www.paginebiancheteatro.it"
+  },
+  {
+   "s": "le",
+   "nome": "Teatro Comunale di Nardò",
+   "comune": "Nardò",
+   "sito": "https://terrammareteatro.it"
+  },
+  {
+   "s": "lc",
+   "nome": "Cinema Teatro Fabrizio De André",
+   "comune": "Mandello del Lario",
+   "sito": "https://www.cinemamandellodellario.it"
+  },
+  {
+   "s": "gr",
+   "nome": "Teatro degli Industri",
+   "comune": "Grosseto",
+   "sito": "https://www.teatroindustri.it"
+  },
+  {
+   "s": "fc",
+   "nome": "Magazzino Parallelo",
+   "comune": "Cesena",
+   "sito": "https://magazzinoparallelo.it"
+  },
+  {
+   "s": "mn",
+   "nome": "Teatro Sociale",
+   "comune": "Castiglione delle Stiviere",
+   "sito": "https://www.valorecastiglione.it"
+  },
+  {
+   "s": "so",
+   "nome": "Teatro Sociale",
+   "comune": "Sondrio",
+   "sito": "https://visitasondrio.it"
+  },
+  {
+   "s": "sa",
+   "nome": "Cineteatro Eduardo De Filippo",
+   "comune": "Agropoli",
+   "sito": "https://www.cineteatroeduardo.it"
+  },
+  {
+   "s": "le",
+   "nome": "Teatro Cavallino Bianco",
+   "comune": "Galatina",
+   "sito": "https://teatrocavallinobianco.it"
+  },
+  {
+   "s": "bo",
+   "nome": "Link",
+   "comune": "Bologna",
+   "sito": "https://www.link.bo.it"
+  },
+  {
+   "s": "ba",
+   "nome": "Demodè Club",
+   "comune": "Bari",
+   "sito": "https://demodeclub.it"
+  }
+ ]
+}
