@@ -5,7 +5,7 @@ Legge dati/sonda.json: [{"nome":..., "passi":[{"url":..., "metodo":"GET|POST", "
 Nei dati, il valore «@token» prende il _token dell'ultima pagina letta (Laravel). I biscotti restano fra i passi.
 Non salva niente: serve solo a capire come leggere una fonte prima di scriverne il lettore.
 22/12/2026: in un passo, «lungo» (quanto testo mostrare), «segui» N con «cerca_dopo» [testi] (apre le prime N pagine trovate)."""
-import http.cookiejar, json, os, re, sys, urllib.parse, urllib.request
+import base64, http.cookiejar, json, os, re, sys, urllib.parse, urllib.request, zlib
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import locali_sito as LS  # noqa: E402
@@ -37,6 +37,8 @@ def esegui(prova, stampa=print):
         except Exception as ex:
             stampa(f"   {p.get('metodo','GET')} {u[:120]} → errore {str(ex)[:120]}"); ultimo = ""; continue
         stampa(f"   {p.get('metodo','GET')} {u[:120]} → {stato}, {len(ultimo)} caratteri")
+        if p.get("intera"):   # 26/12/2026: la pagina intera, compressa (per scrivere il lettore e la sua prova senza tornare sul sito)
+            stampa("   INTERA " + u + " " + base64.b64encode(zlib.compress(ultimo.encode(), 9)).decode())
         lungo = int(p.get("lungo", 1500))   # 22/12/2026: quanto testo mostrare dopo il punto trovato
         if p.get("trova"):   # 17/12/2026: tutte le corrispondenze diverse di un'espressione (es. le province di un sito)
             tutte = sorted(set(_uno(x) for x in re.findall(p["trova"], ultimo)))
