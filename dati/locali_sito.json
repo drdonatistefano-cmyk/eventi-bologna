@@ -1876,6 +1876,21 @@
    "modello": "(?m)^(?P<data>\\d{1,2} (?:gennaio|febbraio|marzo|aprile|maggio|giugno|settembre|ottobre|novembre|dicembre) 20\\d\\d)(?: ore (?P<ora>[\\d.]+))?(?: [–-] (?:Teatro No Limits|We Speak Dance))?\\n(?P<tit>[^\\n]+)(?:\\n(?:di e )?[Cc]on (?P<chi>[^\\n]+))?",
    "note": "26/12/2026: pagina di stagione letta «a modello» (circuiti.modello)",
    "luogo_da_evento": false
+  },
+  {
+   "nome": "Stagioni lette in chat",
+   "metodo": "circuito",
+   "circuito": "letti",
+   "url": "https://comune.nichelino.to.it/novita/teatro-superga-la-stagione-20262027/",
+   "citta": "to",
+   "comune": "",
+   "max": 400,
+   "luogo_da_evento": true,
+   "comune_obbligatorio": true,
+   "coda": "",
+   "genere": "Teatro",
+   "tipo": "Prosa",
+   "note": "26/12/2026: solo i comuni della provincia (scripts/circuiti.py)"
   }
  ],
  "pr": [
