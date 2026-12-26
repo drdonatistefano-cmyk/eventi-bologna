@@ -61,6 +61,10 @@ for nome, com, atteso in (("Teatro Bonifazio Asioli", "Correggio", "Teatro Asiol
                           ("Teatro Civico", "Schio", "Teatro Civico"), ("Teatro Toniolo", "Venezia", "Teatro Toniolo"), ("Teatro Garau", "Oristano", "Teatro Garau"), ("Teatro Comunale di Russi", "Russi", "Teatro Comunale di Russi")):
     assert RA.luogo_del_circuito(nome, com, G) == atteso, (nome, com, RA.luogo_del_circuito(nome, com, G))
 assert not RA.stesso_teatro("Teatro Civico", "Teatro Civico Oriana Fallaci", "Ozieri") and RA.stesso_teatro("Teatro Oriana Fallaci", "Teatro Civico Oriana Fallaci", "Ozieri")
+assert not RA.stesso_teatro("Teatro Al Massimo", "Teatro Massimo", "Palermo") and RA.luogo_del_circuito("Teatro Al Massimo", "Palermo", {("Teatro Massimo", "Palermo"): 40, ("Teatro Al Massimo", "Palermo"): 3}) == "Teatro Al Massimo"
+s = lambda a, o, f, l="Teatro Lyrick": {"artista": a, "ora": o, "fonte": f, "luogo": l, "citta": "Assisi", "data": "2027-01-05"}  # noqa: E731
+assert RA.stessa_sala_e_ora(s("Titizé", "21:15", "https://www.a.it/x"), s("Compagnia Finzi Pasca", "21:15", "https://shop.b.it/y")) and RA.stessa_sala_e_ora(s("Leonardo Manera - Corto circuito", "21:00", "https://a.it"), s("Cortocircuito", "", "https://a.it"))
+assert not RA.stessa_sala_e_ora(s("Uno", "21:00", "https://a.it/1"), s("Due", "21:00", "https://a.it/2")) and not RA.stessa_sala_e_ora(s("Uno", "n.d.", "https://a.it"), s("Due", "n.d.", "https://b.it")) and not RA.stessa_sala_e_ora(s("Uno", "21:00", "https://a.it"), s("Due", "21:00", "https://b.it", "Altro"))
 f = RA.frase_circuito({"titolo": "Uno", "data": "2027-01-08", "fino": "2027-01-08", "ora": "20:45", "chi": "Anna Rossi"}, "Auditorium Comunale", "Assemini", "Coda.")
 assert f == "In scena Anna Rossi, all'Auditorium Comunale, ad Assemini, venerdì 8 gennaio alle 20:45. Coda.", f
 assert "dal 12 al 14 gennaio" in RA.frase_circuito({"titolo": "U", "data": "2027-01-12", "fino": "2027-01-14", "chi": "regia X"}, "Teatro Comunale di Thiene", "Thiene", "")

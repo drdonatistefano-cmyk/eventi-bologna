@@ -107,6 +107,7 @@ def gia(x):
         q = len(tx & te) / max(1, min(len(tx), len(te))) if tx and te else 0
         if stesso_luogo and q > 0: return e
         if stesso_luogo and x.get("_circuito") and x.get("citta") == e.get("citta") and RA.stessa_serata(e["artista"], x.get("_chi"), tok): return e
+        if x.get("_circuito") and RA.stessa_sala_e_ora(e, x): return e
         if q >= 0.8 and e["data"] == x["data"]: return e
         # 23/11/2026: siti con più sale (TCBO, ERT): titolo quasi uguale («Tao Dance Theatre» / «TAO Dance Theater»), date che si
         # toccano e la stessa pagina d'acquisto o la fonte sullo stesso sito di teatro

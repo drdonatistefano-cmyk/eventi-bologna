@@ -726,6 +726,18 @@ def stessa_serata(titolo_in_guida, chi, tok):
     return bool(a and b) and (a <= b or b <= a)
 
 
+def stessa_sala_e_ora(e, x):
+    """26/12/2026 (Lyrick di Assisi: «Titizé» e «Compagnia Finzi Pasca»; Velletri: «Bodies and Notes» e «Corpi e note»): stesso
+    luogo, stesso giorno, stessa ora scritta da due siti diversi è lo stesso spettacolo, anche se il titolo non somiglia. Dello
+    stesso sito no: un teatro con due sale. Vale anche il titolo attaccato («Cortocircuito» / «Corto circuito»)."""
+    if (e.get("luogo"), e.get("citta"), e.get("data")) != (x.get("luogo"), x.get("citta"), x.get("data")): return False
+    sito = lambda f: re.sub(r"^https?://(?:www\.)?([^/]*).*$", r"\1", f or "")  # noqa: E731
+    corto = lambda s: "".join(_parole_luogo(s))  # noqa: E731
+    a, b = sorted((corto(e.get("artista")), corto(x.get("artista"))), key=len)
+    if len(a) >= 8 and a in b: return True
+    return e.get("ora") == x.get("ora") and bool(re.match(r"\d", x.get("ora") or "")) and sito(e.get("fonte")) != sito(x.get("fonte"))
+
+
 LUOGO_VUOTE = set("teatro teatri cinema cine cineteatro il lo la le i gli di del dello della dei degli delle de d l a al citta e".split())
 LUOGO_COMUNI = set("comunale civico sociale nuovo piccolo auditorium sala biblioteca centro civica municipale parrocchiale palazzetto sport".split())
 
@@ -743,6 +755,7 @@ def nucleo_luogo(nome, comune):
 
 def stesso_teatro(a, b, comune):
     """Due nomi dello stesso teatro nello stesso comune: uguali le parole che contano, o in comune una parola propria."""
+    if (" al " in a.lower()) != (" al " in b.lower()) and nucleo_luogo(a, comune) == nucleo_luogo(b, comune): return False   # a Palermo «Teatro Al Massimo» non è il «Teatro Massimo»
     na, nb = nucleo_luogo(a, comune), nucleo_luogo(b, comune)
     if na == nb: return bool(na) or _parole_luogo(a) == _parole_luogo(b)
     return bool((na & nb) - LUOGO_COMUNI) and (na <= nb or nb <= na or (na - LUOGO_COMUNI) == (nb - LUOGO_COMUNI))
@@ -751,6 +764,7 @@ def stesso_teatro(a, b, comune):
 def luogo_del_circuito(nome, comune, in_guida):
     """Il nome del teatro da scrivere: quello già in guida per lo stesso teatro di quel comune (in_guida: {(luogo, comune):
     quante schede}); altrimenti il suo, col comune se da solo non dice quale («Teatro Comunale» → «Teatro Comunale di Thiene»)."""
+    if any(l.lower() == nome.lower() and k == comune for l, k in in_guida): return next(l for l, k in in_guida if l.lower() == nome.lower() and k == comune)
     c = [(n, l) for (l, k), n in in_guida.items() if k == comune and stesso_teatro(nome, l, comune)]
     if c: return max(c, key=lambda x: (x[0], -len(x[1])))[1]
     if nucleo_luogo(nome, comune) <= LUOGO_COMUNI and not (set(_parole_luogo(comune)) - LUOGO_VUOTE) & set(_parole_luogo(nome)): return f"{nome} di {comune}"

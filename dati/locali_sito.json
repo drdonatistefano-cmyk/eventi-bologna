@@ -1301,7 +1301,7 @@
    "url": "https://www.teatrodelburatto.com/insieme-a-teatro-26-27",
    "comune": "Milano",
    "luogo": "Teatro Bruno Munari",
-   "modello": "(?m)^(?P<data>(?:(?i:(?:Luned[iì]|Marted[iì]|Mercoled[iì]|Gioved[iì]|Venerd[iì]|Sabat+o|Domenica|Lun|Mar|Mer|Gio|Ven|Sab|Dom)['’]?) \\d\\d? (?i:(?:gennaio|febbraio|marzo|aprile|maggio|giugno|settembre|ottobre|novembre|dicembre)) 20\\d\\d ore \\d\\d:\\d\\d[^\\n]*\\n)+)(?P<tit>[^\\n]+)",
+   "modello": "(?m)^(?P<data>(?:(?i:(?:Luned[iì]|Marted[iì]|Mercoled[iì]|Gioved[iì]|Venerd[iì]|Sabat+o|Domenica|Lun|Mar|Mer|Gio|Ven|Sab|Dom)['’]?) \\d\\d? (?i:(?:gennaio|febbraio|marzo|aprile|maggio|giugno|settembre|ottobre|novembre|dicembre)) 20\\d\\d (?:ore )?\\d\\d:\\d\\d[^\\n]*\\n)+)(?P<tit>(?!(?:Sabato|Domenica|Lunedì) \\d)[^\\n]+)",
    "note": "26/12/2026: ricerca comune per comune",
    "escludi": "(?i)^nuova produzione"
   },
@@ -16775,7 +16775,8 @@
    "comune": "Ancona",
    "luogo": "Teatro delle Muse",
    "modello": "(?mi)^(?P<data>dal[l’' ]*\\d[^\\n]*(?:gennaio|febbraio|marzo|aprile|maggio|giugno|settembre|ottobre|novembre|dicembre) 2027|\\d[^\\n]*(?:gennaio|febbraio|marzo|aprile|maggio|giugno|settembre|ottobre|novembre|dicembre) 2027)\\n(?P<tit>[^\\n]{3,100})",
-   "note": "26/12/2026: trovato con esplora_teatri.py o con la ricerca comune per comune; una riga «a modello»"
+   "note": "26/12/2026: trovato con esplora_teatri.py o con la ricerca comune per comune; una riga «a modello»",
+   "escludi": "^chora"
   },
   {
    "metodo": "modello",
