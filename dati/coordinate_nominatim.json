@@ -21424,7 +21424,15 @@
 "Lariano, provincia di Roma": "2026-12-26",
 "Ridotto del Mercadante, Napoli": "2026-12-26",
 "Nuovo Cinema Vittoria, Foligno": "2026-12-26",
-"Salone Municipale, Bollengo": "2026-12-26"
+"Salone Municipale, Bollengo": "2026-12-26",
+"Precenicco, provincia di Udine": "2026-12-26",
+"Precenicco, città metropolitana di Udine": "2026-12-26",
+"P|Precenicco, città metropolitana di Udine": "2026-12-26",
+"Sala della Comunità, Carvico": "2026-12-26",
+"Teatro Parrocchiale di Gargnano, Gargnano": "2026-12-26",
+"Ebbro Birreria Indipendente, Foggia": "2026-12-26",
+"P|Ebbro Birreria Indipendente, Foggia": "2026-12-26",
+"Teatro al Polo, Arezzo": "2026-12-26"
 },
 "Vicolo Alemagna, Bologna": [
 {
@@ -168026,5 +168034,229 @@
 "O|1m2_Martina Franca|Martina Franca": [],
 "O|Supermercato La Mela|Leporano": [],
 "O|Grottaglie|Grottaglie": [],
-"O|Centro Fieristico Ortolini|Martina Franca": []
+"O|Centro Fieristico Ortolini|Martina Franca": [],
+"Nuovo Cinema Vittoria, Foligno": [],
+"P|Nuovo Cinema Vittoria, Foligno": [
+{
+"lat": 37.6817817,
+"lon": 13.3818499,
+"tipo": "artwork",
+"nome": "Nuovo Cinema Paradiso - Totò e i suoi amico",
+"classe": "tourism",
+"comune": "Palazzo Adriano",
+"fonte": "photon"
+},
+{
+"lat": 37.6822266,
+"lon": 13.3827152,
+"tipo": "artwork",
+"nome": "Nuovo Cinema Paradiso - Mama che chiama",
+"classe": "tourism",
+"comune": "Palazzo Adriano",
+"fonte": "photon"
+}
+],
+"W|Nuovo Cinema Vittoria|Foligno": [],
+"The Village Pub, Gubbio": [
+{
+"lat": 43.3531331,
+"lon": 12.5767322,
+"tipo": "pub",
+"nome": "The Village",
+"classe": "amenity",
+"comune": "Gubbio"
+}
+],
+"W|The Village Pub|Gubbio": [
+[
+51.744643,
+-1.890513
+]
+],
+"Precenicco, Precenicco": [
+{
+"lat": 45.7439251,
+"lon": 13.0701804,
+"tipo": "canal",
+"nome": "Canale Sec.10 (Idrovore Lame di precenicco e Val Pantani)",
+"classe": "waterway",
+"comune": "Precenicco"
+},
+{
+"lat": 45.7346669,
+"lon": 13.0653398,
+"tipo": "canal",
+"nome": "Canale Secondario 17 (Idrovore Lame di Precenicco e Val Pantani)",
+"classe": "waterway",
+"comune": "Precenicco"
+},
+{
+"lat": 45.7429689,
+"lon": 13.0515917,
+"tipo": "drain",
+"nome": "Canale affluente canale secondario 10 (Idrovore Lame di Precenicco e Va",
+"classe": "waterway",
+"comune": "Precenicco"
+}
+],
+"W|Precenicco|Precenicco": [
+[
+45.756803,
+13.059668
+],
+[
+45.79694,
+13.07554
+]
+],
+"Precenicco, provincia di Udine": [],
+"P|Precenicco, provincia di Udine": [
+{
+"lat": 45.7346669,
+"lon": 13.0653398,
+"tipo": "canal",
+"nome": "Canale Secondario 17 (Idrovore Lame di Precenicco e Val Pantani)",
+"classe": "waterway",
+"comune": "Precenicco",
+"fonte": "photon"
+},
+{
+"lat": 45.7439251,
+"lon": 13.0701804,
+"tipo": "canal",
+"nome": "Canale Sec.10 (Idrovore Lame di precenicco e Val Pantani)",
+"classe": "waterway",
+"comune": "Precenicco",
+"fonte": "photon"
+},
+{
+"lat": 45.7389273,
+"lon": 13.0542822,
+"tipo": "drain",
+"nome": "Canale Sec.10 (Idrovore Lame di precenicco e Val Pantani)",
+"classe": "waterway",
+"comune": "Precenicco",
+"fonte": "photon"
+}
+],
+"Precenicco, città metropolitana di Udine": [],
+"P|Precenicco, città metropolitana di Udine": [],
+"Precenicco, Udine": [
+{
+"lat": 45.788913,
+"lon": 13.077429,
+"tipo": "administrative",
+"nome": "Precenicco",
+"classe": "boundary",
+"comune": "Precenicco"
+}
+],
+"Sala della Comunità, Carvico": [],
+"P|Sala della Comunità, Carvico": [
+{
+"lat": 45.8902141,
+"lon": 10.8400863,
+"tipo": "events_venue",
+"nome": "Sala della comunità",
+"classe": "amenity",
+"comune": "Riva del Garda",
+"fonte": "photon"
+},
+{
+"lat": 45.8190566,
+"lon": 9.597928,
+"tipo": "cinema",
+"nome": "sala della comunità",
+"classe": "amenity",
+"comune": "Val Brembilla",
+"fonte": "photon"
+},
+{
+"lat": 45.6410179,
+"lon": 9.5031294,
+"tipo": "theatre",
+"nome": "Sala della Comunità",
+"classe": "amenity",
+"comune": "Bottanuco",
+"fonte": "photon"
+}
+],
+"W|Sala della Comunità|Carvico": [],
+"Carvico, provincia di Bergamo": [
+{
+"lat": 45.703462,
+"lon": 9.4815169,
+"tipo": "administrative",
+"nome": "Carvico",
+"classe": "boundary",
+"comune": "Carvico"
+}
+],
+"Teatro Parrocchiale di Gargnano, Gargnano": [],
+"P|Teatro Parrocchiale di Gargnano, Gargnano": [
+{
+"lat": 45.4983079,
+"lon": 9.140542,
+"tipo": "place_of_worship",
+"nome": "Chiesa parrocchiale di Santa Marcellina e San Giuseppe alla Certosa",
+"classe": "amenity",
+"comune": "Milano",
+"fonte": "photon"
+},
+{
+"lat": 45.4180699,
+"lon": 9.0134387,
+"tipo": "place_of_worship",
+"nome": "Chiesa parrocchiale di San Vito Martire",
+"classe": "amenity",
+"comune": "Gaggiano",
+"fonte": "photon"
+},
+{
+"lat": 45.4171783,
+"lon": 8.9967295,
+"tipo": "place_of_worship",
+"nome": "Chiesa parrocchiale dei Santi Andrea e Rocco",
+"classe": "amenity",
+"comune": "Gaggiano",
+"fonte": "photon"
+}
+],
+"W|Teatro Parrocchiale di Gargnano|Gargnano": [],
+"Gargnano, provincia di Brescia": [
+{
+"lat": 45.688138,
+"lon": 10.6635006,
+"tipo": "administrative",
+"nome": "Gargnano",
+"classe": "boundary",
+"comune": "Gargnano"
+}
+],
+"Ebbro Birreria Indipendente, Foggia": [],
+"P|Ebbro Birreria Indipendente, Foggia": [],
+"W|Ebbro Birreria Indipendente|Foggia": [],
+"Teatro delle Arti, Gallarate": [
+{
+"lat": 45.6585739,
+"lon": 8.7922931,
+"tipo": "cinema",
+"nome": "Cinema Teatro delle Arti",
+"classe": "amenity",
+"comune": "Gallarate"
+}
+],
+"Teatro al Polo, Arezzo": [],
+"P|Teatro al Polo, Arezzo": [
+{
+"lat": 43.5706585,
+"lon": 12.1442745,
+"tipo": "theatre",
+"nome": "Teatro alla Misericordia",
+"classe": "amenity",
+"comune": "Sansepolcro",
+"fonte": "photon"
+}
+],
+"W|Teatro al Polo|Arezzo": []
 }
