@@ -99,7 +99,7 @@ def tabella(oggi=None):
 OTTICHE = [
     ("aggregatori nazionali", "Tacco di Bacco, Xceed, Cose di Casa, arte.it, Ticketmaster: accesi per tutte le province"),
     ("giornale cittadino", "agenda Citynews (scripts/citynews.py, metodo «citynews»): 55 città"),
-    ("circuito regionale", "ATCL (Lazio), ERT FVG (Friuli), AMA Calabria, AMAT (Marche), Toscana Spettacolo, Piemonte dal Vivo, TSA, Teatro Pubblico Pugliese"),
+    ("circuito regionale", "registro regione per regione in dati/catalogo_fonti.json («circuiti») e in testa a dati/COPERTURA.md: prima si chiude quello"),
     ("calendario del sito", "per ogni teatro, club, museo o biblioteca: /events.ics, ?ical=1, The Events Calendar (tribe), dati schema.org"),
     ("pagina a righe o a schede", "metodi «righe», «elenco», «atcl», «ertfvg», «sardegna_turismo» in locali_sito.py"),
     ("pagine di zona", "technoairlines (north-italy, central-italy, south-italy, sicily, sardinia) e località per le serate"),
@@ -127,6 +127,36 @@ OTTICHE_MOSTRE = [
 ]
 
 
+METODI_CIRCUITO = ("circuito", "atcl", "ertfvg")
+APERTI = ("da fare", "chiuso", "da cercare")
+
+
+def circuiti(cat=None, legge=None):
+    """26/12/2026 (Stefano: «Possibile che li trovi solo adesso? Consolida le fonti»): il circuito teatrale di ogni regione, con
+    lo stato e le date lette nell'ultimo giro. «caduto» = un circuito che legge da solo e ha dato zero in tutte le sue province."""
+    cat = cat or json.load(open(os.path.join(RADICE, "dati", "catalogo_fonti.json"), encoding="utf-8"))
+    if legge is None:
+        conf = json.load(open(os.path.join(RADICE, "dati", "locali_sito.json"), encoding="utf-8"))
+        def legge(r):
+            sito = r["sito"].split("//")[1].split("/")[0].replace("www.", ""); n, letto = 0, False
+            for s in r["province"].split():
+                nomi = {c["nome"] for c in conf.get(s, []) if sito in str(c["url"])}
+                rep = (leggi_json(f"auto_{s}.json").get("fonti") or {}).get("siti dei locali") or {}
+                for k, v in rep.items():
+                    if k in nomi: n += int(v.get("sul_sito") or 0); letto = True
+            return n if letto else None
+    out = []
+    for r in cat["circuiti"]["regioni"]:
+        n = legge(r) if r["stato"] == "letto" else None
+        out.append(dict(r, date=n, caduto=n == 0))
+    return out
+
+
+def leggi_json(nome):
+    try: return json.load(open(os.path.join(RADICE, "dati", nome), encoding="utf-8"))
+    except (OSError, ValueError): return {}   # muto: una provincia mai letta non ha ancora il suo registro
+
+
 def scrivi(righe, oggi=None):
     oggi = oggi or datetime.date.today()
     seg = {"vuota": "🔴", "debole": "🟠", "ok": "🟢"}
@@ -136,6 +166,17 @@ def scrivi(righe, oggi=None):
          "| Provincia | " + " | ".join(t_ for _, t_, _ in SEZIONI) + " |", "|---|" + "---|" * len(SEZIONI)]
     for r in righe:
         t.append(f"| {r['nome']} | " + " | ".join(f"{seg[c['stato']]} {c['voci']}" for c in r["celle"].values()) + " |")
+    t += ["", "## Circuiti teatrali, regione per regione (la prima fonte degli spettacoli)", "",
+          "Prima di dire che una provincia ha pochi spettacoli si chiudono le righe 🔴 della sua regione. Registro: `dati/catalogo_fonti.json`, voce «circuiti».", "",
+          "| Regione | Circuito | Stato | Date lette | Nota |", "|---|---|---|---|---|"]
+    for c in circuiti():
+        s = "🔴 caduto a zero" if c["caduto"] else ("🔴 " if c["stato"] in APERTI else "🟠 " if c["stato"] == "a mano" else "🟢 ") + c["stato"]
+        t.append(f"| {c['regione']} | {c['nome'] or '—'} | {s} | {'—' if c['date'] is None else c['date']} | {c['nota']} |")
+    # la tabella qui sopra guarda 30 giorni: una stagione teatrale ne dura 180, e il vuoto da febbraio in poi non si vedeva
+    lunga = (oggi + datetime.timedelta(days=180)).isoformat()
+    poveri = sorted((conta(os.path.join(RADICE, CC.TUTTE[r["sigla"]][1]) if CC.TUTTE[r["sigla"]][1] else RADICE, "spettacoli", SEZIONI[0][2],
+                           (oggi + datetime.timedelta(days=31)).isoformat(), lunga), r["nome"]) for r in righe)
+    t += ["", "## Spettacoli da 31 a 180 giorni: le venti province più povere", "", ", ".join(f"{n} {k}" for k, n in poveri[:20])]
     t += ["", "## Caselle da riempire", ""]
     for r in righe:
         for sez, c in r["celle"].items():
@@ -156,4 +197,6 @@ def scrivi(righe, oggi=None):
 
 
 if __name__ == "__main__":
+    if "--caduti" in sys.argv:   # per l'allarme del lunedì (ripasso.yml): i circuiti che non danno più niente
+        print("; ".join(f"{c['regione']} ({c['nome']})" for c in circuiti() if c["caduto"])); sys.exit(0)
     print("\n".join(scrivi(tabella())[:16]))

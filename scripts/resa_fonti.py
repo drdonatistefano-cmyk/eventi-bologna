@@ -31,11 +31,18 @@ def aggiorna(sigle, resa, oggi):
     return resa
 
 
-def in_pausa(resa):
-    pausa = {}
+def circuiti():
+    """26/12/2026: i circuiti regionali non vanno mai in pausa (una provincia oggi senza date può averne a ottobre, e la
+    pagina si legge comunque per le altre province della regione)."""
+    conf = carica(os.path.join(R, "dati", "locali_sito.json"), {})
+    return {c["nome"] for v in conf.values() if isinstance(v, list) for c in v if c.get("metodo") in ("circuito", "atcl", "ertfvg")}
+
+
+def in_pausa(resa, mai=None):
+    pausa, mai = {}, circuiti() if mai is None else mai
     for s, fonti in resa.items():
         for nome, st in fonti.items():
-            if len(st) >= VUOTI and all(x["sul_sito"] == 0 for x in st[-VUOTI:]):
+            if nome not in mai and len(st) >= VUOTI and all(x["sul_sito"] == 0 for x in st[-VUOTI:]):
                 pausa.setdefault(s, []).append(nome)
     return {s: sorted(v) for s, v in pausa.items()}
 

@@ -24,5 +24,11 @@ jobs:
         with: { python-version: "3.12" }
       - name: Copertura
         run: python3 scripts/copertura.py >/dev/null && python3 scripts/completezza.py > /dev/null || true
+      # 26/12/2026: un circuito regionale che dà zero date toglie gli spettacoli a una regione intera: si avvisa subito
+      - name: Circuiti caduti
+        env: { GH_TOKEN: "${{ github.token }}" }
+        run: |
+          C=$(python3 scripts/copertura.py --caduti)
+          if [ -n "$C" ]; then bash scripts/allarme.sh "Events: circuito teatrale caduto a zero" "Nessuna data nell'ultimo giro: $C. Vedi dati/COPERTURA.md e scripts/circuiti.py."; fi
       - name: Salva
         run: bash scripts/salva.sh "Ripasso del lunedì $(date +%F)" dati/COPERTURA.md

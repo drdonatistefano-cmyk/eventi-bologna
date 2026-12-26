@@ -288,6 +288,202 @@
    "province": "tutte (solo serate col comune della provincia)",
    "programma": "serate.py pagine_extra()",
    "accensione": "automatico (14/12/2026)"
+  },
+  {
+   "id": "circuiti",
+   "nome": "Circuiti teatrali regionali: gli spettacoli comune per comune",
+   "sezioni": [
+    "spettacoli"
+   ],
+   "ambito": "regione",
+   "province": "ca ss or su nu ba bt br fg le ta pg tr bo mo re pr pc fe ra fc rn ve pd vr vi tv ro bl vt fr lt ri go ts pn ud cz vv an pu mc fm ap",
+   "programma": "circuiti.py (metodi «circuito», «atcl», «ertfvg» di locali_sito.py)",
+   "accensione": "una voce in dati/locali_sito.json per ogni provincia della regione; stato di ogni regione nella voce «circuiti» di questo file"
   }
- ]
+ ],
+ "circuiti": {
+  "nota": "26/12/2026 (Stefano 11:09: «Possibile che li trovi solo adesso? Consolida le fonti»). Una riga per regione, venti su venti: è la prima fonte degli spettacoli. stato: «letto» = gira da solo in ogni provincia scritta; «a mano» = la chat rilegge la stagione, il programma non basta; «da fare» = la fonte c'è, manca il lettore; «chiuso» = il sito rifiuta GitHub, serve un'altra strada; «da cercare» = nessun circuito trovato ancora. scripts/prova_registro_circuiti.py ferma chi lascia una regione fuori o ne aggiunge fra le aperte; scripts/copertura.py scrive la tabella ogni lunedì e segnala un circuito caduto a zero.",
+  "regioni": [
+   {
+    "regione": "Sardegna",
+    "nome": "CeDAC",
+    "sito": "https://www.cedacsardegna.it/",
+    "stato": "letto",
+    "province": "ca ss or su nu",
+    "nota": "porta dati di WordPress",
+    "guardato": "26/12/2026"
+   },
+   {
+    "regione": "Puglia",
+    "nome": "Puglia Culture",
+    "sito": "https://www.pugliaculture.it/",
+    "stato": "letto",
+    "province": "ba bt br fg le ta",
+    "nota": "rassegne dalla porta dati",
+    "guardato": "26/12/2026"
+   },
+   {
+    "regione": "Umbria",
+    "nome": "Teatro Stabile dell'Umbria",
+    "sito": "https://www.teatrostabile.umbria.it/calendario/",
+    "stato": "letto",
+    "province": "pg tr",
+    "nota": "calendario col filtro delle date",
+    "guardato": "26/12/2026"
+   },
+   {
+    "regione": "Emilia-Romagna",
+    "nome": "ATER",
+    "sito": "https://www.ater.emr.it/it",
+    "stato": "letto",
+    "province": "bo mo re pr pc fe ra fc rn",
+    "nota": "pagine delle stagioni; Piacenza e Ferrara non hanno comuni nel circuito",
+    "guardato": "26/12/2026"
+   },
+   {
+    "regione": "Veneto",
+    "nome": "Arteven",
+    "sito": "https://www.myarteven.it/",
+    "stato": "letto",
+    "province": "ve pd vr vi tv ro bl",
+    "nota": "il programma sta su myarteven.it, non su arteven.it (per questo il 24/12 era «senza date»); Belluno senza date",
+    "guardato": "26/12/2026"
+   },
+   {
+    "regione": "Lazio",
+    "nome": "ATCL",
+    "sito": "https://www.atcllazio.it/",
+    "stato": "letto",
+    "province": "vt fr lt ri",
+    "nota": "Roma non accesa: da misurare",
+    "guardato": "26/12/2026"
+   },
+   {
+    "regione": "Friuli-Venezia Giulia",
+    "nome": "ERT FVG",
+    "sito": "https://ertfvg.it/calendario/",
+    "stato": "letto",
+    "province": "go ts pn ud",
+    "nota": "",
+    "guardato": "26/12/2026"
+   },
+   {
+    "regione": "Marche",
+    "nome": "AMAT",
+    "sito": "https://www.amatmarche.net/",
+    "stato": "a mano",
+    "province": "an pu mc fm ap",
+    "nota": "ogni stagione è scritta in modo diverso: 53 pagine rilette dalla chat il 26/12/2026, stagione 2026-27; da rifare a ottobre",
+    "guardato": "26/12/2026"
+   },
+   {
+    "regione": "Calabria",
+    "nome": "AMA Calabria",
+    "sito": "https://www.amaeventi.org/",
+    "stato": "letto",
+    "province": "cz vv",
+    "nota": "solo Lamezia Terme e Vibo Valentia; per cs, kr e rc cercare altro",
+    "guardato": "26/12/2026"
+   },
+   {
+    "regione": "Lombardia",
+    "nome": "CLAPS",
+    "sito": "https://www.claps.lombardia.it/",
+    "stato": "da fare",
+    "province": "",
+    "nota": "una pagina per evento con data e teatro; province viste: mi bs va",
+    "guardato": "26/12/2026"
+   },
+   {
+    "regione": "Toscana",
+    "nome": "Fondazione Toscana Spettacolo",
+    "sito": "https://www.toscanaspettacolo.it/",
+    "stato": "chiuso",
+    "province": "",
+    "nota": "il sito chiude la connessione a GitHub; su Ciaotickets 13 date a Sinalunga e Chiusi",
+    "guardato": "26/12/2026"
+   },
+   {
+    "regione": "Piemonte",
+    "nome": "Piemonte dal Vivo",
+    "sito": "https://www.piemontedalvivo.it/",
+    "stato": "chiuso",
+    "province": "",
+    "nota": "il sito chiude la connessione a GitHub; pagine per comune in /le-stagioni-comunali/",
+    "guardato": "26/12/2026"
+   },
+   {
+    "regione": "Campania",
+    "nome": "Teatro Pubblico Campano",
+    "sito": "https://www.teatropubblicocampano.com/",
+    "stato": "chiuso",
+    "province": "",
+    "nota": "il sito chiude la connessione a GitHub; una pagina per teatro",
+    "guardato": "26/12/2026"
+   },
+   {
+    "regione": "Abruzzo",
+    "nome": "ACS Abruzzo",
+    "sito": "https://www.acsabruzzo.it/",
+    "stato": "da fare",
+    "province": "",
+    "nota": "la pagina iniziale risponde quasi vuota: cercare quella del programma",
+    "guardato": "26/12/2026"
+   },
+   {
+    "regione": "Trentino-Alto Adige",
+    "nome": "Trentino Cultura (agenda della Provincia)",
+    "sito": "https://www.cultura.trentino.it/",
+    "stato": "da fare",
+    "province": "",
+    "nota": "Trento è già letta dall'agenda; manca Bolzano: Open Data Hub, 2.203 eventi con licenza CC0",
+    "guardato": "26/12/2026"
+   },
+   {
+    "regione": "Liguria",
+    "nome": "",
+    "sito": "",
+    "stato": "da cercare",
+    "province": "",
+    "nota": "",
+    "guardato": "26/12/2026"
+   },
+   {
+    "regione": "Sicilia",
+    "nome": "",
+    "sito": "",
+    "stato": "da cercare",
+    "province": "",
+    "nota": "",
+    "guardato": "26/12/2026"
+   },
+   {
+    "regione": "Basilicata",
+    "nome": "",
+    "sito": "",
+    "stato": "da cercare",
+    "province": "",
+    "nota": "",
+    "guardato": "26/12/2026"
+   },
+   {
+    "regione": "Molise",
+    "nome": "",
+    "sito": "",
+    "stato": "da cercare",
+    "province": "",
+    "nota": "",
+    "guardato": "26/12/2026"
+   },
+   {
+    "regione": "Valle d'Aosta",
+    "nome": "",
+    "sito": "",
+    "stato": "da cercare",
+    "province": "",
+    "nota": "",
+    "guardato": "26/12/2026"
+   }
+  ]
+ }
 }
