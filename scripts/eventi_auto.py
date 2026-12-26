@@ -233,7 +233,7 @@ def aggiungi(x, fonte_nome):
     e = gia(x)
     chi, certo = x.pop("_chi", ""), x.pop("_certo", None)
     if e:
-        if certo and certo[0] != e.get("genere") and "Teatro" in (certo[0], e.get("genere")) and e.get("sezione") != "v" and A.stesso_titolo(e["artista"], x["artista"]):
+        if certo and certo[0] == "Teatro" != e.get("genere") and e.get("sezione") != "v" and A.stesso_titolo(e["artista"], x["artista"]):
             R.setdefault("generi_corretti", []).append(f'{e["data"]} {e["artista"]}: {e.get("genere")} → {certo[0]}'); e["genere"], e["tipo"] = certo
         if x.get("_circuito") and e.get("ora") in ("", "n.d.", None) and x.get("ora") not in ("", "n.d.", None) and e["data"] == x["data"] and e["luogo"] == x["luogo"]: e["ora"] = x["ora"]
         if x.get("_circuito") and RA.comune_vero(e, x, CFG["nome"]): R.setdefault("comuni_corretti", []).append(f'{e["data"]} {e["artista"]} – {e["luogo"]}, {e["citta"]}')
@@ -916,7 +916,9 @@ def siti_locali():
             tf = e.get("tipo_fonte") or ""
             gt = RA.genere_con_tipo(c, e, TIPO_G, genere_mb)   # 16/12/2026: regole in regole_auto (con la prova)
             if isinstance(gt, str): R.setdefault("non_spettacoli", []).append(f"{c['nome']}: {e['titolo'][:80]} ({gt})"); continue
-            g, t = gt = e.get("genere_certo") or gt   # 26/12/2026: scritto dal teatro
+            certo = e.get("genere_certo")   # 26/12/2026: scritto dal teatro; se dice solo «concerto», il titolo può dire quale musica
+            if certo and not (certo[0] == "Pop e altra musica" and gt[0] in ("Jazz", "Rock", "Classica") and not re.search(r"(?i)\btrio\b", e["titolo"])): gt = tuple(certo)
+            g, t = gt
             bl = e["biglietti"]
             x = nuovo(e["titolo"], e["data"], e["fino"], e["ora"] or "n.d.", e.get("luogo") or luogo, e.get("comune") or com, g, t, bl,
                       "sold out" if e["esaurito"] else ("disponibile" if bl else "da verificare"), e["fonte"] or (c["url"] if isinstance(c["url"], str) else c["url"][0]))

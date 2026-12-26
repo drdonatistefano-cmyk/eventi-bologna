@@ -89,9 +89,9 @@ def genere_certo(cat):
     """Genere e tipo quando la fonte li scrive («Prosa», «Danza», «opera», «concerto classica»): valgono più dell'indovinare dal
     titolo (26/12/2026: Mentelocale dava «Ridi, piangi, ti ecciti» per rock e «Anna dei miracoli» per pop)."""
     c = (cat or "").lower()
-    for r, g in ((r"danza|ballett", ("Teatro", "Danza")), (r"musical", ("Teatro", "Musical")), (r"\bjazz", ("Jazz", "Concerto jazz")), (r"classica|sinfon", ("Classica", "Concerto di musica classica")),
-                 (r"concert|music|aper\w*tiv", ("Pop e altra musica", "Concerto")), (r"opera\b|melodramma|liric|operett", ("Teatro", "Opera")), (r"cabaret|comic", ("Teatro", "Comicità")),
-                 (r"prosa|variet|commedia|tragedia|teatro|bambini", ("Teatro", "Prosa"))):
+    for r, g in ((r"danza|ballett", ("Teatro", "Danza")), (r"musical", ("Teatro", "Musical")), (r"cabaret|comic", ("Teatro", "Comicità")),
+                 (r"prosa|variet|commedia|tragedia|teatro|bambini", ("Teatro", "Prosa")), (r"\bjazz", ("Jazz", "Concerto jazz")), (r"classica|sinfon", ("Classica", "Concerto di musica classica")),
+                 (r"concert|music|aper\w*tiv", ("Pop e altra musica", "Concerto")), (r"opera\b|melodramma|liric|operett", ("Teatro", "Opera"))):
         if re.search(r, c): return g
     return None
 

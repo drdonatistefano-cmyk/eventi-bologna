@@ -98,7 +98,7 @@ for t, a in (("ALESSANDRO HABER in LA COSCIENZA DI ZENO", "Alessandro Haber in L
     assert C.titolo(t) == a, C.titolo(t)
 
 assert C.titolo("FINCHÈ GIUDICE NON CI SEPARI") == "Finché Giudice non ci Separi" and C.titolo("I'M NOT A HERO") == "I'm Not a Hero"
-assert [C.genere_certo(x) and C.genere_certo(x)[1] for x in ("Prosa", "danza", "Teatro Ragazzi", "opera", "concerto classica", "jazz", "eventi", "")] == ["Prosa", "Danza", "Prosa", "Opera", "Concerto di musica classica", "Concerto jazz", None, None]
+assert [C.genere_certo(x) and C.genere_certo(x)[1] for x in ("Prosa", "danza", "Teatro Ragazzi", "opera", "Tragedia classica", "concerto classica", "jazz", "eventi", "")] == ["Prosa", "Danza", "Prosa", "Opera", "Prosa", "Concerto di musica classica", "Concerto jazz", None, None]
 # la guida ha l'artista, il circuito il titolo e gli interpreti: stessa serata
 tk = lambda s: {w for w in s.lower().replace(",", " ").split() if len(w) > 2}  # noqa: E731
 assert RA.stessa_serata("Nuzzo e Di Biase", "Corrado Nuzzo, Maria Di Biase", tk) and RA.stessa_serata("Ettore Bassi - Il sindaco pescatore", "Ettore Bassi", tk) and not RA.stessa_serata("Il badante", "Paolo Ruffini", tk) and not RA.stessa_serata("Aida", "", tk)
