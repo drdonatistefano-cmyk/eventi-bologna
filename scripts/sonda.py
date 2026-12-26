@@ -73,4 +73,6 @@ def esegui(prova, stampa=print):
 if __name__ == "__main__":
     for prova in json.load(open(sys.argv[1] if len(sys.argv) > 1 else "dati/sonda.json", encoding="utf-8")):
         print("\n=== " + prova["nome"], flush=True)
+        if prova.get("esplora"):   # 26/12/2026: tanti teatri insieme, vedi esplora_teatri.py
+            import esplora_teatri; esplora_teatri.tutti(prova["esplora"]); continue
         esegui(prova)
