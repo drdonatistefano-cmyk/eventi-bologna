@@ -3686,7 +3686,8 @@
    "scopri": false,
    "max": 40,
    "escludi": "(?i)\\bcors[oi]\\b|laborator|presentazione del libro|\\blibro\\b|pranzo|cenone|cena con|soggiorno|pacchetto|visit[ae] guidat|esam[ei]|abilitazion|film club|\\bcinema\\b|incontro con|premiazion|tickets, tour|acquista online|per le scuole|scuol[ae]|sportello|quiz|karaoke|tai chi|boxe|tango|conferenz|seminari|mostra\\b|eventi 20|prossimi eventi",
-   "genere": "Teatro"
+   "genere": "Teatro",
+   "ferma": "26/12/2026: dava a ogni spettacolo la data del prossimo; la sostituiscono le due voci «Teatro Garibaldi di Figline»"
   },
   {
    "nome": "Teatro Cartiere Carrara",
@@ -3862,6 +3863,32 @@
    "note": "26/12/2026: Stefano «continua con la ricerca fonti»",
    "luogo_da_evento": true,
    "escludi": "(?i)^teatro a merenda"
+  },
+  {
+   "metodo": "modello",
+   "citta": "fi",
+   "max": 80,
+   "url": "https://www.teatrogaribaldi.org/",
+   "comune": "Figline e Incisa Valdarno",
+   "luogo": "Teatro Garibaldi",
+   "note": "26/12/2026: Stefano «continua con la ricerca fonti»; date dal sito del teatro. L’Orchestra della Toscana c’è già",
+   "genere": "Teatro",
+   "tipo": "Prosa",
+   "nome": "Teatro Garibaldi di Figline – stagione",
+   "modello": "(?m)^(?i:(?!Fuori scena|[^\\n]*(?:ORCHESTRA DELLA TOSCANA|QUARTETTO|QUINTETTO|TRIO|SEBASTIAN BACH|pianoforte|violon)))(?P<tit>[^\\n]{3,140})\\n(?P<data>\\d\\d/\\d\\d/\\d\\d)\\nOre: ?(?P<ora>\\d\\d:\\d\\d)"
+  },
+  {
+   "metodo": "modello",
+   "citta": "fi",
+   "max": 80,
+   "url": "https://www.teatrogaribaldi.org/",
+   "comune": "Figline e Incisa Valdarno",
+   "luogo": "Teatro Garibaldi",
+   "note": "26/12/2026: Stefano «continua con la ricerca fonti»; date dal sito del teatro. L’Orchestra della Toscana c’è già",
+   "genere": "Classica",
+   "tipo": "Concerto",
+   "nome": "Teatro Garibaldi di Figline – concerti",
+   "modello": "(?m)^(?i:(?=[^\\n]*(?:ORCHESTRA DELLA TOSCANA|QUARTETTO|QUINTETTO|TRIO|SEBASTIAN BACH|pianoforte|violon))(?![^\\n]*ORCHESTRA DELLA TOSCANA))(?P<tit>[^\\n]{3,140})\\n(?P<data>\\d\\d/\\d\\d/\\d\\d)\\nOre: ?(?P<ora>\\d\\d:\\d\\d)"
   }
  ],
  "rm": [

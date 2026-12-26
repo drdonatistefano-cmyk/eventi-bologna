@@ -1,0 +1,16 @@
+#!/usr/bin/env python3
+"""26/12/2026: la data del «prossimo spettacolo» ripetuta in ogni pagina del sito non è la data dello spettacolo."""
+import os, sys
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import locali_sito as LS
+
+def e(t, d, o, l="Teatro Garibaldi"): return {"titolo": t, "data": d, "ora": o, "luogo": l, "comune": "Figline"}
+
+ev = [e("Amletino", "2027-01-02", "17:00"), e("Belle Ripiene", "2027-01-02", "17:00"), e("Un gioco da ragazzi", "2027-01-02", "17:00"), e("La tigre", "2027-01-16", "21:00")]
+assert [x["titolo"] for x in LS.data_del_sito(ev)] == ["La tigre"], "tre titoli diversi alla stessa ora: data del sito, non dello spettacolo"
+assert len(LS.data_del_sito(ev[1:])) == 3, "due titoli alla stessa ora restano"
+assert len(LS.data_del_sito([e("A", "2027-01-02", "23:00"), e("B", "2027-01-02", "23:00"), e("C", "2027-01-02", "23:00")])) == 3, "serate di club in più sale: restano"
+assert len(LS.data_del_sito([e("A", "2027-01-02", "17:00", "Uno"), e("B", "2027-01-02", "17:00", "Due"), e("C", "2027-01-02", "17:00", "Tre")])) == 3, "teatri diversi: restano"
+for t in ("Calendario eventi", "Sold Out", "Gennaio 2027"): assert LS.GENERICI.match(t), t
+for t in ("Gennaio", "Dicembre 1943", "Sold Out Tour"): assert not LS.GENERICI.match(t), t
+print("prova_data_del_sito: riuscita")

@@ -645,7 +645,7 @@ def m_elenco(c):
     return out
 
 
-GENERICI = re.compile(r"(?i)^\s*(\d{1,2}[/.]\d{1,2}[/.]\d{2,4}|\d{1,2}\s+\w+\s+20\d\d|spettacoli|eventi|evento|programma|calendario|stagione.*|home|homepage|prosa|family|extra|altri eventi|note d'autore|ridere alla grande|teatro \w+|biglietti|news|concerti|prossimi spettacoli|tutti gli spettacoli|art ?bonus|sostienici|dona(zioni)?|abbonamenti|abbonati|newsletter|contatti|chi siamo)\s*$")
+GENERICI = re.compile(r"(?i)^\s*(\d{1,2}[/.]\d{1,2}[/.]\d{2,4}|\d{1,2}\s+\w+\s+20\d\d|spettacoli|eventi|evento|programma|calendario|stagione.*|home|homepage|prosa|family|extra|altri eventi|note d'autore|ridere alla grande|teatro \w+|biglietti|news|concerti|prossimi spettacoli|tutti gli spettacoli|art ?bonus|sostienici|dona(zioni)?|abbonamenti|abbonati|newsletter|contatti|chi siamo|calendario eventi|sold ?out|esaurito|(?:gennaio|febbraio|marzo|aprile|maggio|giugno|luglio|agosto|settembre|ottobre|novembre|dicembre) 20\d\d)\s*$")
 
 
 
@@ -1248,9 +1248,22 @@ def leggi(c):
             continue
         unite.append(dict(e))
     unite = [e for e in unite if not GENERICI.match(e["titolo"])]
+    if c["metodo"] == "elenco": unite = data_del_sito(unite)
     link_del_modello(unite)
     unite.sort(key=lambda e: (e["data"], e["ora"]))
     return unite, "ok"
+
+
+def data_del_sito(eventi, minimo=3):
+    """26/12/2026 (Ponchielli e Garibaldi di Figline: cinque spettacoli tutti il 2 gennaio alle 17): se tre o più titoli DIVERSI
+    dello stesso luogo hanno la stessa data e la stessa ora prima delle 22, quella è la data del «prossimo spettacolo» scritta
+    in ogni pagina del sito, non quella dello spettacolo. Meglio nessuna data che una sbagliata: si scartano tutti."""
+    gruppi = {}
+    for e in eventi:
+        if e.get("ora") and re.match(r"(?:0[6-9]|1\d|2[01])[:.]", e["ora"]):
+            gruppi.setdefault((e["data"], e["ora"], e.get("luogo") or "", e.get("comune") or ""), set()).add(e["titolo"].lower().strip())
+    falsi = {k for k, v in gruppi.items() if len(v) >= minimo}
+    return [e for e in eventi if (e["data"], e.get("ora"), e.get("luogo") or "", e.get("comune") or "") not in falsi]
 
 
 def link_del_modello(eventi, minimo=3):
