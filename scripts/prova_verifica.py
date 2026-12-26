@@ -298,6 +298,9 @@ for desc, atteso in [
     ("Il conflitto tra Antonio Salieri, musicista stimato, e il giovane Mozart.", ""),
     # 22/12/2026 (Cobra): l'autore che presenta il suo ultimo lavoro è in scena
     ("La quarta porta, l’ultimo lavoro di Lorenzo Antonazzo, sarà presentato per la prima volta a Lecce.", "Lorenzo Antonazzo"),
+    # 26/12/2026 (Cobra): «di X» senza sapere il ruolo → le parole della fonte, mai un dubbio lasciato alla mattina dopo
+    ("In scena di Stefano Massini, al Cinema Teatro Boiardo, a Scandiano, martedì 2 febbraio alle 21:00.", "di Stefano Massini"),
+    ("Una delle fiabe più belle di Hans Christian Andersen, che ci accompagna in un mondo di ghiaccio.", "di Hans Christian Andersen"),
 ]:
     prova(f"protagonisti: «{desc[:40]}» → «{atteso}»", PR.chi({"artista": "Titolo qualsiasi", "descrizione": desc}) == atteso)
 # REGOLA 25/11/2026 (Stefano: «fai in modo che non si verifichi più»): sui dati veri di tutte le città nessuna persona
