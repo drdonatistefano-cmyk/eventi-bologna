@@ -21320,7 +21320,22 @@
 "Teatro Alcanices, Ginosa": "2026-12-26",
 "Teatro Comunale Karol Wojtyla, Palagiano": "2026-12-26",
 "P|Teatro Comunale Karol Wojtyla, Palagiano": "2026-12-26",
-"Centro Storico di Martina Franca, Martina Franca": "2026-12-26"
+"Centro Storico di Martina Franca, Martina Franca": "2026-12-26",
+"Street Club 19, Cupramontana": "2026-12-26",
+"P|Street Club 19, Cupramontana": "2026-12-26",
+"Teatro Sociale di Novafeltria, Novafeltria": "2026-12-26",
+"Teatro Cavallino Bianco, Galatina": "2026-12-26",
+"P|Teatro Cavallino Bianco, Galatina": "2026-12-26",
+"Teatro Comunale Domenico Modugno, Aradeo": "2026-12-26",
+"P|Teatro Comunale Domenico Modugno, Aradeo": "2026-12-26",
+"Tecnogas Auditorium, Albignasego": "2026-12-26",
+"Teatro Palazzo Roma, Ostuni": "2026-12-26",
+"Teatro J. F. Kennedy, Fasano": "2026-12-26",
+"Teatro Sociale di Fasano, Fasano": "2026-12-26",
+"P|Teatro Sociale di Fasano, Fasano": "2026-12-26",
+"Teatro E. Balzan, Badia Polesine": "2026-12-26",
+"P|Teatro E. Balzan, Badia Polesine": "2026-12-26",
+"Auditorium Comunale di Assemini, Assemini": "2026-12-26"
 },
 "Vicolo Alemagna, Bologna": [
 {
@@ -163657,5 +163672,289 @@
 "comune": "Ginosa"
 }
 ],
-"Centro Storico di Martina Franca, Martina Franca": []
+"Centro Storico di Martina Franca, Martina Franca": [],
+"P|Centro Storico di Martina Franca, Martina Franca": [
+{
+"lat": 40.6607238,
+"lon": 17.286701,
+"tipo": "industrial",
+"nome": "Centro Radio Martina Franca - Rai Way",
+"classe": "landuse",
+"comune": "Martina Franca",
+"fonte": "photon"
+},
+{
+"lat": 40.7039015,
+"lon": 17.3448771,
+"tipo": "defibrillator",
+"nome": "DAE presso CRI Comitato di Martina Franca",
+"classe": "emergency",
+"comune": "Martina Franca",
+"fonte": "photon"
+},
+{
+"lat": 40.6896976,
+"lon": 17.325142,
+"tipo": "fire_station",
+"nome": "Comando Vigili del Fuoco - Distaccamento di Martina Franca",
+"classe": "amenity",
+"comune": "Martina Franca",
+"fonte": "photon"
+}
+],
+"W|Centro Storico di Martina Franca|Martina Franca": [],
+"Teatro Orfeo Taranto, Taranto": [
+{
+"lat": 40.4734661,
+"lon": 17.2410203,
+"tipo": "cinema",
+"nome": "Cinema Teatro Orfeo",
+"classe": "amenity",
+"comune": "Taranto"
+}
+],
+"Street Club 19, Cupramontana": [],
+"P|Street Club 19, Cupramontana": [],
+"W|Street Club 19|Cupramontana": [],
+"Cupramontana, provincia di Ancona": [
+{
+"lat": 43.4485127,
+"lon": 13.1211571,
+"tipo": "administrative",
+"nome": "Cupramontana",
+"classe": "boundary",
+"comune": "Cupramontana"
+},
+{
+"lat": 43.4455544,
+"lon": 13.1155997,
+"tipo": "village",
+"nome": "Cupramontana",
+"classe": "place",
+"comune": "Cupramontana"
+}
+],
+"Teatro Sociale di Novafeltria, Novafeltria": [],
+"P|Teatro Sociale di Novafeltria, Novafeltria": [
+{
+"lat": 43.8922401,
+"lon": 12.2907697,
+"tipo": "cinema",
+"nome": "Cinema - Teatro Parrocchiale di Novafeltria",
+"classe": "amenity",
+"comune": "Novafeltria",
+"fonte": "photon"
+}
+],
+"W|Teatro Sociale di Novafeltria|Novafeltria": [
+[
+43.893667,
+12.29045
+]
+],
+"Teatro Cavallino Bianco, Galatina": [],
+"P|Teatro Cavallino Bianco, Galatina": [],
+"W|Teatro Cavallino Bianco|Galatina": [],
+"Teatro Comunale di Nardò, Nardò": [
+{
+"lat": 40.1791556,
+"lon": 18.0319944,
+"tipo": "theatre",
+"nome": "Teatro Comunale",
+"classe": "amenity",
+"comune": "Nardò"
+}
+],
+"Teatro Comunale Domenico Modugno, Aradeo": [],
+"P|Teatro Comunale Domenico Modugno, Aradeo": [],
+"W|Teatro Comunale Domenico Modugno|Aradeo": [],
+"Aradeo, provincia di Lecce": [
+{
+"lat": 40.130922,
+"lon": 18.129625,
+"tipo": "administrative",
+"nome": "Aradeo",
+"classe": "boundary",
+"comune": "Aradeo"
+}
+],
+"Tecnogas Auditorium, Albignasego": [],
+"P|Tecnogas Auditorium, Albignasego": [
+{
+"lat": 45.3448636,
+"lon": 11.8589078,
+"tipo": "pitch",
+"nome": "Teatro Auditorium",
+"classe": "leisure",
+"comune": "Albignasego",
+"fonte": "photon"
+}
+],
+"W|Tecnogas Auditorium|Albignasego": [],
+"Albignasego, provincia di Padova": [
+{
+"lat": 45.3553486,
+"lon": 11.8558285,
+"tipo": "administrative",
+"nome": "Albignasego",
+"classe": "boundary",
+"comune": "Albignasego"
+},
+{
+"lat": 45.347492,
+"lon": 11.867209,
+"tipo": "town",
+"nome": "Albignasego",
+"classe": "place",
+"comune": "Albignasego"
+}
+],
+"Teatro Comunale di Ceglie Messapica, Ceglie Messapica": [
+{
+"lat": 40.647063,
+"lon": 17.5136587,
+"tipo": "theatre",
+"nome": "Teatro Comunale",
+"classe": "amenity",
+"comune": "Ceglie Messapica"
+}
+],
+"Ceglie Messapica, provincia di Brindisi": [
+{
+"lat": 40.6460444,
+"lon": 17.5170566,
+"tipo": "administrative",
+"nome": "Ceglie Messapica",
+"classe": "boundary",
+"comune": "Ceglie Messapica"
+}
+],
+"Teatro Palazzo Roma, Ostuni": [],
+"P|Teatro Palazzo Roma, Ostuni": [
+{
+"lat": 41.8914083,
+"lon": 12.5760057,
+"tipo": "theatre",
+"nome": "Teatro Biblioteca Quarticciolo",
+"classe": "amenity",
+"comune": "Roma",
+"fonte": "photon"
+},
+{
+"lat": 40.7331714,
+"lon": 17.5763671,
+"tipo": "cinema",
+"nome": "Cinema Teatro Roma",
+"classe": "amenity",
+"comune": "Ostuni",
+"fonte": "photon"
+},
+{
+"lat": 44.6230091,
+"lon": 11.4890115,
+"tipo": "theatre",
+"nome": "Cinema Teatro Palazzo Minerva",
+"classe": "amenity",
+"comune": "Minerbio",
+"fonte": "photon"
+}
+],
+"W|Teatro Palazzo Roma|Ostuni": [],
+"Teatro J. F. Kennedy, Fasano": [],
+"P|Teatro J. F. Kennedy, Fasano": [
+{
+"lat": 40.8320933,
+"lon": 17.3580316,
+"tipo": "square",
+"nome": "Piazzale John Fitzgerald Kennedy",
+"classe": "place",
+"comune": "Fasano",
+"fonte": "photon"
+},
+{
+"lat": 40.8321122,
+"lon": 17.3581025,
+"tipo": "residential",
+"nome": "Piazzale John Fitzgerald Kennedy",
+"classe": "highway",
+"comune": "Fasano",
+"fonte": "photon"
+},
+{
+"lat": 40.8319605,
+"lon": 17.3581333,
+"tipo": "service",
+"nome": "Piazzale John Fitzgerald Kennedy",
+"classe": "highway",
+"comune": "Fasano",
+"fonte": "photon"
+}
+],
+"W|Teatro J. F. Kennedy|Fasano": [],
+"Teatro Sociale di Fasano, Fasano": [],
+"P|Teatro Sociale di Fasano, Fasano": [],
+"W|Teatro Sociale di Fasano|Fasano": [],
+"Castello degli Ezzelini, Bassano del Grappa": [
+{
+"lat": 45.7690102,
+"lon": 11.7325263,
+"tipo": "attraction",
+"nome": "Castello degli Ezzelini",
+"classe": "tourism",
+"comune": "Bassano del Grappa"
+}
+],
+"Teatro E. Balzan, Badia Polesine": [],
+"P|Teatro E. Balzan, Badia Polesine": [],
+"W|Teatro E. Balzan|Badia Polesine": [],
+"Teatro Politeama, Adria": [
+{
+"lat": 45.0512627,
+"lon": 12.0576287,
+"tipo": "memorial",
+"nome": "Carcere Teatro Politeama",
+"classe": "historic",
+"comune": "Adria"
+},
+{
+"lat": 45.0512865,
+"lon": 12.0575065,
+"tipo": "cinema",
+"nome": "Cinema Teatro Politeama",
+"classe": "amenity",
+"comune": "Adria"
+}
+],
+"Teatro Comunale di Marzabotto, Marzabotto": [
+{
+"lat": 44.3420614,
+"lon": 11.2066343,
+"tipo": "theatre",
+"nome": "Teatro Comunale",
+"classe": "amenity",
+"comune": "Pànico"
+}
+],
+"W|Teatro Comunale di Marzabotto|Marzabotto": [],
+"Auditorium Comunale di Assemini, Assemini": [],
+"P|Auditorium Comunale di Assemini, Assemini": [
+{
+"lat": 39.2934814,
+"lon": 9.0070315,
+"tipo": "sports_centre",
+"nome": "Stadio comunale di Assemini",
+"classe": "leisure",
+"comune": "Assemini",
+"fonte": "photon"
+},
+{
+"lat": 39.2876283,
+"lon": 9.004731,
+"tipo": "library",
+"nome": "Biblioteca Comunale di Assemini",
+"classe": "amenity",
+"comune": "Assèmini/Assemini",
+"fonte": "photon"
+}
+]
 }
