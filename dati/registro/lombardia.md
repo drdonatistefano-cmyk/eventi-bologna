@@ -75,7 +75,7 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 ## Brescia
 
-14 fonti danno spettacoli su 25.
+14 fonti danno spettacoli su 26.
 
 ### Teatri e luoghi
 
@@ -90,9 +90,10 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 | Montichiari | [Teatro Bonoris di Montichiari – calendario](https://www.teatrobonoris.com/calendario-completo/) | 🟢 dà spettacoli | 10 | 2026-12-26 |  |
 | Pontevico | [Teatro Comunale](https://teatropontevico.it/) | 🟢 dà spettacoli | 2 | 2026-12-26 |  |
 | Brescia | [Brixia Forum](https://brixiaforum.it/calendario/) | ⚪ in pausa |  | 2026-12-17 |  |
-| Brescia | [Teatro Sociale](https://teatrogrande.it/it) | ⚪ in pausa |  | 2026-12-17 |  |
 | Montirone | [Teatro Sicomoro](https://teatrosicomoro.it/events/?ical=1) | ⚪ in pausa |  | 2026-12-17 |  |
 | Provaglio d'Iseo | [Teatro di Psicodramma](http://www.psicosociodramma.it/teatro/) | ⚪ in pausa |  | 2026-12-17 |  |
+| Brescia | [Teatro Grande di Brescia – prossimi spettacoli](https://teatrogrande.it) | 🔵 nuova |  |  |  |
+| Brescia | [Teatro Sociale](https://teatrogrande.it/it) | ⛔ ferma |  | 2026-12-17 | 27/12/2026: non dava più niente; il teatro lo legge «Teatro Grande di Brescia – prossimi spettacoli» |
 
 ### Circuiti regionali
 
@@ -440,7 +441,7 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 ## Milano
 
-50 fonti danno spettacoli su 85.
+49 fonti danno spettacoli su 88.
 
 ### Teatri e luoghi
 
@@ -480,7 +481,6 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 | Milano | [Teatro del Vigentino](https://www.teatrodelvigentino.it/) | 🟢 dà spettacoli | 20 | 2026-12-26 |  |
 | Milano | [The Club](https://www.theclubmilano.com/events) | 🟢 dà spettacoli | 14 | 2026-12-26 |  |
 | Rho | [Teatro Civico Rho – stagione](https://www.teatrocivicorho.com/la-stagione-2026-27) | 🟢 dà spettacoli | 9 | 2026-12-26 |  |
-| San Donato Milanese | [Della Quattordicesima](https://teatrodellaquattordicesima.it/programma/) | 🟢 dà spettacoli | 1 | 2026-12-26 |  |
 | Segrate | [Circolo Magnolia](https://www.circolomagnolia.it) | 🟢 dà spettacoli | 21 | 2026-12-26 |  |
 | Trezzo sull'Adda | [Le cave del ceppo](https://www.lecavedelceppo.it/it_it/eventi/) | 🟢 dà spettacoli | 2 | 2026-12-26 |  |
 | — | [Teatro Telaio – calendario](https://www.teatrotelaio.it/calendario/) | 🟡 letta, 0 spettacoli |  | 2026-12-26 |  |
@@ -488,7 +488,6 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 | Milano | [Teatro della Memoria – calendario](https://teatrodellamemoria.it/) | 🟡 letta, 0 spettacoli |  | 2026-12-26 |  |
 | — | [BASE Milano](https://base.milano.it) | ⚪ in pausa |  | 2026-12-26 |  |
 | — | [Teatro Out Off](https://www.teatrooutoff.it) | ⚪ in pausa |  | 2026-12-11 |  |
-| Assago | [Teatro Repower](https://www.teatrorepower.com) | ⚪ in pausa |  | 2026-12-16 |  |
 | Cusano Milanino | [La Cripta Club](https://www.criptaclub.com/events/?ical=1) | ⚪ in pausa |  | 2026-12-16 |  |
 | Milano | [Amnesia](https://amnesiamilano.com/) | ⚪ in pausa |  | 2026-12-16 |  |
 | Milano | [Atelier Carlo Colla & Figli](https://marionettecolla.org/spettacolo/128/don-chisciotte/) | ⚪ in pausa |  | 2026-12-16 |  |
@@ -506,7 +505,6 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 | Milano | [Teatro Alta Luce](https://www.altaluceteatro.com/stagione/) | ⚪ in pausa |  | 2026-12-16 |  |
 | Milano | [Teatro La Cucina](https://teatrolacucina.org/laboratori-teatro-milano/) | ⚪ in pausa |  | 2026-12-16 |  |
 | Milano | [Teatro PIM OFF](http://www.pimoff.it/stagione-18) | ⚪ in pausa |  | 2026-12-16 |  |
-| Milano | [Teatro San Babila](https://teatrosanbabilamilano.it/events/?ical=1) | ⚪ in pausa |  | 2026-12-16 |  |
 | Milano | [Teatro della Contraddizione](https://teatrodellacontraddizione.it/programma/archivio/) | ⚪ in pausa |  | 2026-12-16 |  |
 | Milano | [Teatro i](https://www.teatroi.org/stagioni/020-021/) | ⚪ in pausa |  | 2026-12-16 |  |
 | Milano | [The Beach Milano](https://www.thebeachmilano.it/events) | ⚪ in pausa |  | 2026-12-16 |  |
@@ -516,8 +514,14 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 | Segrate | [Palazzo del Ghiaccio](http://www.frigoriferimilanesi.it/it/eventi/) | ⚪ in pausa |  | 2026-12-16 |  |
 | Sesto San Giovanni | [Teatro Officina](https://teatroofficina.it/eventi-spettacoli/il-comico/) | ⚪ in pausa |  | 2026-12-16 |  |
 | Trezzo sull'Adda | [Live Club](https://www.liveclub.it/tutti-gli-eventi/) | ⚪ in pausa |  | 2026-12-16 |  |
+| Assago | [Teatro Repower – stagione](https://www.teatrorepower.com/stagione20262027) | 🔵 nuova |  |  |  |
+| Milano | [Teatro San Babila – stagione 26-27](https://teatrosanbabilamilano.it/stagione26-27/) | 🔵 nuova |  |  |  |
+| Milano | [Teatro della Quattordicesima – eventi](https://teatrodellaquattordicesima.it/eventi-alla-quattordicesima/) | 🔵 nuova |  |  |  |
+| Assago | [Teatro Repower](https://www.teatrorepower.com) | ⛔ ferma |  | 2026-12-16 | 27/12/2026: non dava più niente; il teatro lo legge «Teatro Repower – stagione» |
 | Milano | [Teatro Nazionale](https://teatronazionale.it/rassegna-stampa/) | ⛔ ferma |  | 2026-12-16 | 26/12/2026: non dava più niente; il teatro lo legge «Teatro Nazionale – stagione» |
+| Milano | [Teatro San Babila](https://teatrosanbabilamilano.it/events/?ical=1) | ⛔ ferma |  | 2026-12-16 | 27/12/2026: non dava più niente; il teatro lo legge «Teatro San Babila – stagione 26-27» |
 | Milano | [Teatro della Memoria](https://teatrodellamemoria.it/events/?ical=1) | ⛔ ferma |  | 2026-12-16 | 26/12/2026: non dava più niente; il teatro lo legge «Teatro della Memoria – calendario» |
+| San Donato Milanese | [Della Quattordicesima](https://teatrodellaquattordicesima.it/programma/) | ⛔ ferma | 1 | 2026-12-26 | 27/12/2026: non dava più niente; il teatro lo legge «Teatro della Quattordicesima – eventi» |
 
 ### Circuiti regionali
 
@@ -623,7 +627,7 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 ## Monza e Brianza
 
-8 fonti danno spettacoli su 24.
+8 fonti danno spettacoli su 25.
 
 ### Teatri e luoghi
 
@@ -636,9 +640,10 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 | — | [Il Socco e la Maschera – prossime date](https://www.ilsoccoelamaschera.it/prossime-date/) | 🟡 letta, 0 spettacoli |  | 2026-12-26 |  |
 | Barlassina | [Teatro Antonio Belloni](https://www.teatrobelloni.it/) | ⚪ in pausa |  | 2026-12-17 |  |
 | Limbiate | [Teatro comunale di Limbiate](https://teatro.comune.limbiate.mb.it/stagione/) | ⚪ in pausa |  | 2026-12-17 |  |
-| Nova Milanese | [Teatro Binario Nova](https://www.teatrobinarionova.com/abbonatale-teatro-nova-milanese) | ⚪ in pausa |  | 2026-12-17 |  |
 | Seveso | [M'Ama Danza Arte Terapia](https://www.mamadanza.it/eventi/?ical=1) | ⚪ in pausa |  | 2026-12-17 |  |
+| Nova Milanese | [Teatro Binario Nova – stagione](https://www.teatrobinarionova.com/stagione-2026-27) | 🔵 nuova |  |  |  |
 | Monza | [Teatro Binario 7](https://teatro.binario7.org/) | ⛔ ferma |  | 2026-12-17 | 26/12/2026: stessa pagina letta due volte; resta «Teatro Binario 7 – stagione» |
+| Nova Milanese | [Teatro Binario Nova](https://www.teatrobinarionova.com/abbonatale-teatro-nova-milanese) | ⛔ ferma |  | 2026-12-17 | 27/12/2026: non dava più niente; il teatro lo legge «Teatro Binario Nova – stagione» |
 
 ### Circuiti regionali
 

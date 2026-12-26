@@ -142,7 +142,7 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 ## Napoli
 
-31 fonti danno spettacoli su 43.
+31 fonti danno spettacoli su 44.
 
 ### Teatri e luoghi
 
@@ -160,12 +160,13 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 | Nola | [Teatro Umberto di Nola – stagione](http://www.clubbingitalia.it/umberto/) | 🟢 dà spettacoli | 5 | 2026-12-26 |  |
 | Torre Annunziata | [Teatro Nexus di Torre Annunziata – stagione](https://teatro.nexuspompeii.it) | 🟢 dà spettacoli | 5 | 2026-12-26 |  |
 | Napoli | [Centro culturale «Domus Ars»](https://www.fondazioneilcantodivirgilio.it/spettacoli/stagione-2026) | ⚪ in pausa |  | 2026-12-24 |  |
-| Napoli | [Teatro Troisi](https://www.teatrotroisinapoli.it/spettacoli/) | ⚪ in pausa |  | 2026-12-17 |  |
 | Napoli | [Terraza Flegrea](https://www.arenaflegrea.com/events/?ical=1) | ⚪ in pausa |  | 2026-12-17 |  |
 | Napoli | [Villa del Vecchio Pozzo](https://www.villadelvecchiopozzo.it/eventi/) | ⚪ in pausa |  | 2026-12-17 |  |
 | San Giorgio a Cremano | [Centro Teatro Spazio](https://www.centroteatrospazio.it/events/?ical=1) | ⚪ in pausa |  | 2026-12-17 |  |
 | Sorrento | [Teatro Tasso](https://www.teatrotassosorrento.it/spettacoli-2025-2026/) | ⚪ in pausa |  | 2026-12-17 |  |
+| Napoli | [Teatro Troisi di Napoli – spettacoli](https://www.teatrotroisinapoli.it/spettacoli/) | 🔵 nuova |  |  |  |
 | Napoli | [Cinema Galleria Toledo](https://www.galleriatoledo.it/pages/biglietteria) | ⛔ ferma |  | 2026-12-17 | 26/12/2026: non dava più niente; il teatro lo legge «Galleria Toledo – stagione» |
+| Napoli | [Teatro Troisi](https://www.teatrotroisinapoli.it/spettacoli/) | ⛔ ferma |  | 2026-12-17 | 27/12/2026: non dava più niente; il teatro lo legge «Teatro Troisi di Napoli – spettacoli» |
 
 ### Agende, giornali e biglietterie
 

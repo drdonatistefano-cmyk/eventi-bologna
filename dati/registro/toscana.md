@@ -563,7 +563,7 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 ## Siena
 
-11 fonti danno spettacoli su 22.
+11 fonti danno spettacoli su 23.
 
 ### Teatri e luoghi
 
@@ -576,7 +576,8 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 | Siena | [Teatri di Siena – Sipario Blu ed Extra](https://teatridisiena.it/) | 🟢 dà spettacoli | 12 | 2026-12-26 |  |
 | Siena | [Teatri di Siena – Sipario Rosso](https://teatridisiena.it/) | 🟢 dà spettacoli | 6 | 2026-12-26 |  |
 | Siena | [Teatro Play](https://www.straligut.it/spettacoli/cercasogni/) | 🟢 dà spettacoli | 7 | 2026-12-26 |  |
-| Chiusi | [Teatro Mascagni](http://www.fondazioneorizzonti.it/events/?ical=1) | ⚪ in pausa |  | 2026-12-17 |  |
+| Chiusi | [Teatro Mascagni di Chiusi – stagione](http://www.fondazioneorizzonti.it/stagione-teatrale/) | 🔵 nuova |  |  |  |
+| Chiusi | [Teatro Mascagni](http://www.fondazioneorizzonti.it/events/?ical=1) | ⛔ ferma |  | 2026-12-17 | 27/12/2026: non dava più niente; il teatro lo legge «Teatro Mascagni di Chiusi – stagione» |
 
 ### Agende, giornali e biglietterie
 

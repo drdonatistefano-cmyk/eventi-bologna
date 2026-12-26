@@ -253,7 +253,7 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 ## Torino
 
-29 fonti danno spettacoli su 39.
+29 fonti danno spettacoli su 40.
 
 ### Teatri e luoghi
 
@@ -279,8 +279,9 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 | Venaria Reale | [Teatro della Concordia](https://www.teatrodellaconcordia.it/?ical=1) | 🟡 letta, 0 spettacoli |  | 2026-12-26 |  |
 | Sant'Ambrogio di Torino | [Lago dei Camosci](https://www.lagodeicamosci.it/eventi/) | ⚪ in pausa |  | 2026-12-17 |  |
 | Torino | [Officine Grandi Riparazioni di Torino](https://www.officinecaos.net/index.php/events/?ical=1) | ⚪ in pausa |  | 2026-12-17 |  |
-| Torino | [Teatro Piccolo Valdocco](https://teatrovaldocco.it/events/?ical=1) | ⚪ in pausa |  | 2026-12-17 |  |
 | Torino | [sPAZIO211](https://www.spazio211.com/) | ⚪ in pausa |  | 2026-12-17 |  |
+| Torino | [Teatro Piccolo Valdocco – eventi](https://teatrovaldocco.it/eventi/) | 🔵 nuova |  |  |  |
+| Torino | [Teatro Piccolo Valdocco](https://teatrovaldocco.it/events/?ical=1) | ⛔ ferma |  | 2026-12-17 | 27/12/2026: non dava più niente; il teatro lo legge «Teatro Piccolo Valdocco – eventi» |
 
 ### Agende, giornali e biglietterie
 

@@ -131,7 +131,7 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 ## Roma
 
-40 fonti danno spettacoli su 59.
+40 fonti danno spettacoli su 62.
 
 ### Teatri e luoghi
 
@@ -163,8 +163,6 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 | Roma | [Teatro de’ Servi – stagione](https://teatroservi.it/prosa/stagione-de-servi-2026-27) | 🟢 dà spettacoli | 14 | 2026-12-26 |  |
 | Roma | [Teatro di Roma](https://www.teatrodiroma.net/la-fondazione/teatro-argentina/) | 🟢 dà spettacoli | 9 | 2026-12-26 |  |
 | Roma | [The Cotton Club](https://www.romaaccommodation.com/it/cottonclubroma/) | 🟢 dà spettacoli | 2 | 2026-12-26 |  |
-| Ciampino | [Orion](https://www.orionliveclub.com/storico-eventi/) | ⚪ in pausa |  | 2026-12-17 |  |
-| Roma | [Amici Del Teatro Di Documenti](https://www.teatrodidocumenti.org/stagione-2026-2027-2/) | ⚪ in pausa |  | 2026-12-17 |  |
 | Roma | [Galleria Umberto Mastroianni](https://salaumberto.com/stagione-sezione/stagione-2026-2027/) | ⚪ in pausa |  | 2026-12-17 |  |
 | Roma | [Il Mitreo - Arte contemporanea](https://www.mitreoiside.com/wp-content/uploads/2022/05/eventi-2021.pdf) | ⚪ in pausa |  | 2026-12-17 |  |
 | Roma | [Il fantastico mondo del fantastico](https://www.fantasticomondo.it/) | ⚪ in pausa |  | 2026-12-17 |  |
@@ -173,13 +171,18 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 | Roma | [Museo Nazionale Romano - Terme di Diocleziano](https://villamedici.it/programme/francois-morellet/) | ⚪ in pausa |  | 2026-12-17 |  |
 | Roma | [Relevé Danza](https://www.relevedanza.it/events/?ical=1) | ⚪ in pausa |  | 2026-12-17 |  |
 | Roma | [Tavola Rotonda](https://www.tavolarotonda.org/category/per-stare-insieme/eventi/) | ⚪ in pausa |  | 2026-12-17 |  |
-| Roma | [Teatro Ambra Jovinelli](https://www.ambrajovinelli.org/) | ⚪ in pausa |  | 2026-12-17 |  |
 | Roma | [Teatro Eduardo De Filippo](https://officinapasolini.it/eventi/) | ⚪ in pausa |  | 2026-12-24 |  |
 | Roma | [Teatro Garbatella](https://www.teatrogarbatella.it/events/?ical=1) | ⚪ in pausa |  | 2026-12-17 |  |
 | Roma | [Teatro Sistina](https://ilsistina.it/) | ⚪ in pausa |  | 2026-12-17 |  |
 | Roma | [Trenta Formiche](http://www.30formiche.it/events) | ⚪ in pausa |  | 2026-12-26 |  |
 | Roma | [basilica sotterranea di Porta Maggiore](https://soprintendenzaspecialeroma.it/luoghi/basilica-sotterranea-di-porta-maggiore/) | ⚪ in pausa |  | 2026-12-17 |  |
 | Valmontone | [Baia incantata](https://magicland.it/it/eventi) | ⚪ in pausa |  | 2026-12-17 |  |
+| Ciampino | [Orion Live Club – calendario](https://www.orionliveclub.com/tutti-gli-eventi/) | 🔵 nuova |  |  |  |
+| Roma | [Teatro Ambra Jovinelli – stagione in corso](https://www.ambrajovinelli.org/category/stagione-in-corso/) | 🔵 nuova |  |  |  |
+| Roma | [Teatro di Documenti – calendario](https://www.teatrodidocumenti.org) | 🔵 nuova |  |  |  |
+| Ciampino | [Orion](https://www.orionliveclub.com/storico-eventi/) | ⛔ ferma |  | 2026-12-17 | 27/12/2026: non dava più niente; il teatro lo legge «Orion Live Club – calendario» |
+| Roma | [Amici Del Teatro Di Documenti](https://www.teatrodidocumenti.org/stagione-2026-2027-2/) | ⛔ ferma |  | 2026-12-17 | 27/12/2026: non dava più niente; il teatro lo legge «Teatro di Documenti – calendario» |
+| Roma | [Teatro Ambra Jovinelli](https://www.ambrajovinelli.org/) | ⛔ ferma |  | 2026-12-17 | 27/12/2026: non dava più niente; il teatro lo legge «Teatro Ambra Jovinelli – stagione in corso» |
 | Roma | [Teatro Vittoria](https://www.teatrovittoria.it/) | ⛔ ferma | 2 | 2026-12-26 | 26/12/2026: stessa pagina letta due volte; resta «Teatro Vittoria – stagione» |
 | Roma | [Teatro de' Servi](https://teatroservi.it/eventi/show-26-27) | ⛔ ferma |  | 2026-12-17 | 26/12/2026: non dava più niente; il teatro lo legge «Teatro de’ Servi – stagione» |
 

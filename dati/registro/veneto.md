@@ -61,7 +61,7 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 ## Padova
 
-11 fonti danno spettacoli su 22.
+12 fonti danno spettacoli su 23.
 
 ### Teatri e luoghi
 
@@ -71,6 +71,7 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 | Padova | [Big Club](https://www.big-club.com/calendario) | 🟢 dà spettacoli | 5 | 2026-12-26 |  |
 | Padova | [Gran Teatro GEOX di Padova](https://zedlive.com/eventi/) | 🟢 dà spettacoli | 31 | 2026-12-26 |  |
 | Padova | [Hall](https://rivieradisco.it/tickets/hall-disco/) | 🟢 dà spettacoli | 9 | 2026-12-26 |  |
+| Padova | [Teatro Stabile del Veneto – Padova](https://www.teatrostabileveneto.it/programma-stagione-26-27-teatro-stabile-del-veneto) | 🟢 dà spettacoli | 10 | 2026-12-26 |  |
 | — | [Teatro Da Ponte – in tour](https://teatrolorenzodaponte.it/in-tour-2/) | 🟡 letta, 0 spettacoli |  | 2026-12-26 |  |
 | Abano Terme | [CRC – Anima & Musica](https://www.animaemusica.com/events/?ical=1) | ⚪ in pausa |  | 2026-12-17 |  |
 | Padova | [Centro Culturale Altinate/San Gaetano](https://www.taleateatro.eu/spettacoli/) | ⚪ in pausa |  | 2026-12-17 |  |
@@ -173,7 +174,7 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 ## Treviso
 
-10 fonti danno spettacoli su 17.
+11 fonti danno spettacoli su 18.
 
 ### Teatri e luoghi
 
@@ -182,6 +183,7 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 | — | [Teatro Da Ponte – in tour](https://teatrolorenzodaponte.it/in-tour-2/) | 🟢 dà spettacoli | 9 | 2026-12-26 |  |
 | Conegliano | [Teatro Accademia](https://teatroaccademia.it) | 🟢 dà spettacoli | 27 | 2026-12-26 |  |
 | Roncade | [New Age Club](https://www.newageclub.it/events/) | 🟢 dà spettacoli | 27 | 2026-12-26 |  |
+| Treviso | [Teatro Stabile del Veneto – Treviso](https://www.teatrostabileveneto.it/programma-stagione-26-27-teatro-stabile-del-veneto) | 🟢 dà spettacoli | 9 | 2026-12-26 |  |
 | Villorba | [Gigglemugs - Teatro Del Pane](https://www.teatrodelpane.it/spettacoli/spettacoli.aspx) | 🟢 dà spettacoli | 1 | 2026-12-26 |  |
 | Salgareda | [Casa di Cultura Goffredo Parise](https://www.goffredoparise.it/index.php?area=66&amp;menu=30) | ⚪ in pausa |  | 2026-12-17 |  |
 
@@ -228,7 +230,7 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 ## Venezia
 
-11 fonti danno spettacoli su 27.
+11 fonti danno spettacoli su 28.
 
 ### Teatri e luoghi
 
@@ -244,9 +246,10 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 | Venezia | [Fortuny Showroom and Factory](https://fortuny.visitmuve.it/evento/) | ⚪ in pausa |  | 2026-12-17 |  |
 | Venezia | [Museo della Musica](https://www.museodellamusica.com/i-tours/xxxv-stagione-concertistica-interpreti-veneziani) | ⚪ in pausa |  | 2026-12-17 |  |
 | Venezia | [Teatro Corso](https://www.teatrocorso.it/) | ⚪ in pausa |  | 2026-12-10 |  |
-| Venezia | [Teatro Goldoni](https://www.teatrostabileveneto.it/) | ⚪ in pausa |  | 2026-12-10 |  |
 | Venezia | [Teatro La Fenice](https://www.teatrolafenice.it/calendario/) | ⚪ in pausa |  | 2026-12-10 |  |
 | Venezia | [Teatro Toniolo](https://www.culturavenezia.it/toniolo) | ⚪ in pausa |  | 2026-12-11 |  |
+| Venezia | [Teatro Stabile del Veneto – Venezia](https://www.teatrostabileveneto.it/programma-stagione-26-27-teatro-stabile-del-veneto) | 🔵 nuova |  |  |  |
+| Venezia | [Teatro Goldoni](https://www.teatrostabileveneto.it/) | ⛔ ferma |  | 2026-12-10 | 27/12/2026: non dava più niente; il teatro lo legge «Teatro Stabile del Veneto – Venezia» |
 
 ### Circuiti regionali
 
