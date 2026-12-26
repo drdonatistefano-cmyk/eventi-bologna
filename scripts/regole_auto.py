@@ -688,6 +688,40 @@ def genere_da_tipo(categorie, titolo, TIPO_G, genere_mb):
     return None
 
 
+_MUSICISTI = {}
+
+
+def chiave_nome(t):
+    return re.sub(r"\W+", " ", (t or "").lower()).strip()
+
+
+def musicista_noto(titolo, schede=None):
+    """27/12/2026 (Teatro Galleria di Legnano: De Gregori, Nomadi e Masini usciti come «Prosa»): chi nelle altre schede della
+    guida suona, suona anche qui. Vale con almeno tre concerti (Pop, Rock, Jazz) e più del doppio delle volte che è teatro."""
+    if schede is None:
+        if not _MUSICISTI:
+            import glob
+            casa = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+            for f in [os.path.join(casa, "eventi.js")] + glob.glob(os.path.join(casa, "*", "eventi.js")):
+                try:
+                    t = open(f, encoding="utf-8").read(); _conta_musica(json.JSONDecoder().raw_decode(t[t.index("{"):])[0].get("eventi", []), _MUSICISTI)
+                except (ValueError, AttributeError): pass   # muto: un file che non è un elenco di eventi
+            _MUSICISTI.setdefault("", {})
+        conti = _MUSICISTI
+    else: conti = _conta_musica(schede, {})
+    n = conti.get(chiave_nome(titolo)) or {}
+    suona = {g: v for g, v in n.items() if g != "Teatro"}
+    return max(suona, key=suona.get) if sum(suona.values()) >= 3 and sum(suona.values()) > 2 * n.get("Teatro", 0) else ""
+
+
+def _conta_musica(schede, conti):
+    for x in schede:
+        g = x.get("genere") if x.get("genere") in ("Teatro", "Pop e altra musica", "Rock", "Jazz") else ""
+        if g and len(chiave_nome(x.get("artista"))) > 3:
+            n = conti.setdefault(chiave_nome(x["artista"]), {}); n[g] = n.get(g, 0) + 1
+    return conti
+
+
 def genere_evento(c, e, TIPO_G, genere_mb):
     """16/12/2026 (Stefano 12:48: «vedi bene la classificazione»): genere e tipo di uno spettacolo letto dal calendario di un
     luogo (dati/locali_sito.json, scripts/locali_sito.py). Restituisce (genere, tipo), oppure una stringa col motivo se non è
@@ -704,7 +738,7 @@ def genere_evento(c, e, TIPO_G, genere_mb):
     if re.search(r"\bopera\b|lirica", low) and c.get("genere") in ("Teatro", "Classica"): return "Teatro", "Opera"
     if mus and re.search(r"musical", low): return "Teatro", "Musical"
     if mus and re.search(r"gospel|tribut|cover band|zampogn", low): return "Pop e altra musica", TIPO_G.get("Pop e altra musica", "")   # 7/12: non è classica
-    if mus and re.search(r"pianofort|violin|violoncell|orchestra|filarmonic|quartett|\btrio\b|ensemble|sinfoni|concerto|musicisti|academy|conservatorio", low): return "Classica", TIPO_G.get("Classica", "")
+    if mus and re.search(r"pianofort|violin|violoncell|orchestra|filarmonic|quartet|\bcoro\b|polifonic|\btrio\b|ensemble|sinfoni|concerto|musicisti|academy|conservatorio", low): return "Classica", TIPO_G.get("Classica", "")
     if c.get("misto") and re.search(r"\bballett|schiaccianoci", d200): return "Teatro", "Danza"   # 14/12/2026: agende miste (mentelocale)
     if c.get("misto") and re.search(r"\bspettacol|commedi|monolog|\bregia\b|\bprosa\b|teatral", d200): return "Teatro", "Prosa"   # 14/12/2026: le commedie non sono «musica»
     if mus and re.search(r"pink floyd|tribute|queen|beatles|rock", low): return "Rock", TIPO_G.get("Rock", "")
@@ -712,6 +746,9 @@ def genere_evento(c, e, TIPO_G, genere_mb):
     if e.get("genere"): return e["genere"], e.get("tipo_genere") or TIPO_G.get(e["genere"], "")   # 14/12/2026: genere scritto dalla fonte (Citynews)
     if c.get("misto") and not re.search(r"\blive\b|dal vivo|in concerto|\bband\b|cantautor|cantant|musica|music\b|\bdj\b|serata|tour\b|recital", dlow):
         return "genere non riconoscibile"   # 16/12/2026: agenda mista, nessun segno di spettacolo: fuori, e si scrive
+    if mus:
+        g = musicista_noto(e["titolo"])
+        if g: return g, TIPO_G.get(g, "")
     if c.get("genere"): return c["genere"], c.get("tipo") or TIPO_G.get(c["genere"], "")
     if (e.get("ora") or "") >= "23:00": return "Serate e club", "Serata"
     g = genere_mb(e["titolo"]) or "Pop e altra musica"

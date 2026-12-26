@@ -18,4 +18,9 @@ casi["Alfabeto delle emozioni Lo spettacolo teatrale per famiglie"] = "Teatro"  
 assert '(e.get("descrizione") or "")[:200]' in T, "le agende miste devono guardare anche la prima frase della scheda"
 sbagli = [(t, genere(t), g) for t, g in casi.items() if genere(t) != g]
 for x in sbagli: print("SBAGLIATO:", x)
+# 27/12/2026: chi suona nelle altre schede suona anche in un teatro (Teatro Galleria di Legnano)
+import regole_auto as _R  # noqa: E402
+_pop = {"artista": "I Nomadi di prova", "genere": "Rock"}; _tea = {"artista": "I Nomadi di prova", "genere": "Teatro"}
+if _R.musicista_noto("I Nomadi di prova", [_pop] * 3 + [_tea]) != "Rock" or _R.musicista_noto("I Nomadi di prova", [_pop] * 2) or _R.musicista_noto("I Nomadi di prova", [_pop] * 3 + [_tea] * 2):
+    sbagli.append(("musicista_noto", "", "Rock"))
 print("tutto giusto" if not sbagli else f"{len(sbagli)} sbagliati"); sys.exit(1 if sbagli else 0)
