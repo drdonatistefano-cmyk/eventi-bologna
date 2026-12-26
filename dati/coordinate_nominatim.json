@@ -21342,7 +21342,11 @@
 "P|Teatro Civico Oriana Fallaci, Ozieri": "2026-12-26",
 "Teatro dei Sozofili, Modigliana": "2026-12-26",
 "P|Teatro dei Sozofili, Modigliana": "2026-12-26",
-"Teatro Italia, Rocca San Casciano": "2026-12-26"
+"Teatro Italia, Rocca San Casciano": "2026-12-26",
+"Oratorio FMA, Barcellona Pozzo di Gotto": "2026-12-26",
+"Auditorium Rita Levi Montalcini, Mirandola": "2026-12-26",
+"Spazio CTI TEATRO, Firenze": "2026-12-26",
+"P|Spazio CTI TEATRO, Firenze": "2026-12-26"
 },
 "Vicolo Alemagna, Bologna": [
 {
@@ -164444,5 +164448,62 @@
 "classe": "boundary",
 "comune": "Rocca San Casciano"
 }
-]
+],
+"Oratorio FMA, Barcellona Pozzo di Gotto": [],
+"P|Oratorio FMA, Barcellona Pozzo di Gotto": [
+{
+"lat": 38.1497861,
+"lon": 15.2244061,
+"tipo": "place_of_worship",
+"nome": "Oratorio delle Anime del Purgatorio",
+"classe": "amenity",
+"comune": "Barcellona Pozzo di Gotto",
+"fonte": "photon"
+}
+],
+"W|Oratorio FMA|Barcellona Pozzo di Gotto": [],
+"Auditorium Rita Levi Montalcini, Mirandola": [],
+"P|Auditorium Rita Levi Montalcini, Mirandola": [
+{
+"lat": 44.8781668,
+"lon": 11.0786818,
+"tipo": "theatre",
+"nome": "Aula Magna Rita Levi Montalcini",
+"classe": "amenity",
+"comune": "Mirandola",
+"fonte": "photon"
+}
+],
+"W|Auditorium Rita Levi Montalcini|Mirandola": [],
+"Mirandola, provincia di Modena": [
+{
+"lat": 44.8872071,
+"lon": 11.0661063,
+"tipo": "administrative",
+"nome": "Mirandola",
+"classe": "boundary",
+"comune": "Mirandola"
+},
+{
+"lat": 44.8916681,
+"lon": 11.1118719,
+"tipo": "station",
+"nome": "Mirandola",
+"classe": "railway",
+"comune": "Mirandola"
+}
+],
+"Concordia sulla Secchia, provincia di Modena": [
+{
+"lat": 44.913174,
+"lon": 10.983297,
+"tipo": "administrative",
+"nome": "Concordia sulla Secchia",
+"classe": "boundary",
+"comune": "Concordia sulla Secchia"
+}
+],
+"Spazio CTI TEATRO, Firenze": [],
+"P|Spazio CTI TEATRO, Firenze": [],
+"W|Spazio CTI TEATRO|Firenze": []
 }
