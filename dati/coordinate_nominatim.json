@@ -21404,7 +21404,12 @@
 "Trasaghis, provincia di Udine": "2026-12-26",
 "Trasaghis, città metropolitana di Udine": "2026-12-26",
 "P|Trasaghis, città metropolitana di Udine": "2026-12-26",
-"Auditorium Boccherini, Lucca": "2026-12-26"
+"Auditorium Boccherini, Lucca": "2026-12-26",
+"Teatro Celotto Grosso, Arcade": "2026-12-26",
+"P|Teatro Celotto Grosso, Arcade": "2026-12-26",
+"Auditorium della Scuola Media di Zenson di Piave, Zenson di Piave": "2026-12-26",
+"Area Sportiva Sala Polivalente, Niella Tanaro": "2026-12-26",
+"P|Area Sportiva Sala Polivalente, Niella Tanaro": "2026-12-26"
 },
 "Vicolo Alemagna, Bologna": [
 {
@@ -166368,5 +166373,70 @@
 "fonte": "photon"
 }
 ],
-"W|Auditorium Boccherini|Lucca": []
+"W|Auditorium Boccherini|Lucca": [],
+"Teatro Celotto Grosso, Arcade": [],
+"P|Teatro Celotto Grosso, Arcade": [],
+"W|Teatro Celotto Grosso|Arcade": [],
+"Arcade, provincia di Treviso": [
+{
+"lat": 45.7794499,
+"lon": 12.222028,
+"tipo": "administrative",
+"nome": "Arcade",
+"classe": "boundary",
+"comune": "Arcade"
+},
+{
+"lat": 45.7850486,
+"lon": 12.2193601,
+"tipo": "village",
+"nome": "Arcade",
+"classe": "place",
+"comune": "Arcade"
+}
+],
+"Auditorium della Scuola Media di Zenson di Piave, Zenson di Piave": [],
+"P|Auditorium della Scuola Media di Zenson di Piave, Zenson di Piave": [
+{
+"lat": 45.6798658,
+"lon": 12.4930484,
+"tipo": "school",
+"nome": "Scuola Media",
+"classe": "building",
+"comune": "Zenson di Piave",
+"fonte": "photon"
+}
+],
+"W|Auditorium della Scuola Media di Zenson di Piave|Zenson di Piave": [],
+"Zenson di Piave, provincia di Treviso": [
+{
+"lat": 45.6779403,
+"lon": 12.4789612,
+"tipo": "administrative",
+"nome": "Zenson di Piave",
+"classe": "boundary",
+"comune": "Zenson di Piave"
+},
+{
+"lat": 45.6789734,
+"lon": 12.4920994,
+"tipo": "village",
+"nome": "Zenson di Piave",
+"classe": "place",
+"comune": "Zenson di Piave"
+}
+],
+"Area Sportiva Sala Polivalente, Niella Tanaro": [],
+"P|Area Sportiva Sala Polivalente, Niella Tanaro": [],
+"W|Area Sportiva Sala Polivalente|Niella Tanaro": [],
+"Niella Tanaro, provincia di Cuneo": [
+{
+"lat": 44.4106216,
+"lon": 7.9217657,
+"tipo": "administrative",
+"nome": "Niella Tanaro",
+"classe": "boundary",
+"comune": "Niella Tanaro"
+}
+]
 }
