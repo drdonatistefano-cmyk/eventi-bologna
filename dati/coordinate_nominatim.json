@@ -21304,9 +21304,11 @@
 "Chiesa parrocchiale di San Giacomo Apostolo, Istrana": "2026-12-26",
 "Santo Stefano di Aspromonte, Reggio di Calabria": "2026-12-26",
 "Auditorium comunale, Bassiano": "2026-12-26",
-"Sala Polifunzionale, Remanzacco": "2026-12-26",
-"Street Club 19, Cupramontana": "2026-12-26",
-"P|Street Club 19, Cupramontana": "2026-12-26"
+"Teatro Comunale Luca Ronconi, Gubbio": "2026-12-26",
+"P|Teatro Comunale Luca Ronconi, Gubbio": "2026-12-26",
+"Teatro dell'Accademia, Tuoro sul Trasimeno": "2026-12-26",
+"Parco di San Matteo degli Armeni, Perugia": "2026-12-26",
+"Teatro Talia, Gualdo Tadino": "2026-12-26"
 },
 "Vicolo Alemagna, Bologna": [
 {
@@ -162984,86 +162986,431 @@
 }
 ],
 "W|CaMuC – Casa Museo Cannas|Ulassai": [],
-"Palazzo Sortino Trono, Ragusa": [
+"Teatro Cucinelli, Corciano": [
 {
-"lat": 36.9266636,
-"lon": 14.7374722,
-"tipo": "attraction",
-"nome": "Palazzo Sortino-Trono",
-"classe": "tourism",
-"comune": "Ragusa"
+"lat": 43.0825981,
+"lon": 12.2777943,
+"tipo": "theatre",
+"nome": "Teatro Brunello Cucinelli",
+"classe": "amenity",
+"comune": "Solomeo"
 }
 ],
-"Ottone, provincia di Piacenza": [
+"W|Teatro Cucinelli|Corciano": [],
+"O|Teatro Cucinelli|Corciano": [
 {
-"lat": 44.6232492,
-"lon": 9.3326598,
+"nome": "Brunello Cucinelli",
+"lat": 43.0871208,
+"lon": 12.2782774
+},
+{
+"nome": "Teatro Brunello Cucinelli",
+"lat": 43.0825981,
+"lon": 12.2777943
+},
+{
+"nome": "Cantina Cucinelli",
+"lat": 43.090884,
+"lon": 12.2652037
+}
+],
+"Teatro Concordia, Marsciano": [
+{
+"lat": 42.9095735,
+"lon": 12.3371891,
+"tipo": "theatre",
+"nome": "Teatro della Concordia",
+"classe": "amenity",
+"comune": "Marsciano"
+}
+],
+"Teatro degli Illuminati, Città di Castello": [
+{
+"lat": 43.4583995,
+"lon": 12.2378049,
+"tipo": "theatre",
+"nome": "Teatro degli Illuminati",
+"classe": "amenity",
+"comune": "Città di Castello"
+}
+],
+"Teatro Mengoni, Magione": [
+{
+"lat": 43.1426546,
+"lon": 12.2047065,
+"tipo": "theatre",
+"nome": "Teatro Mengoni",
+"classe": "amenity",
+"comune": "Magione"
+}
+],
+"O|Teatro Excelsior|Bettona": [
+{
+"nome": "Teatro Excelsior",
+"lat": 43.0216219,
+"lon": 12.5053314
+},
+{
+"nome": "Teatro Excelsior",
+"lat": 43.0216219,
+"lon": 12.5053314
+}
+],
+"Teatro Comunale di Todi, Todi": [
+{
+"lat": 42.78129,
+"lon": 12.4067577,
+"tipo": "theatre",
+"nome": "Teatro Comunale",
+"classe": "amenity",
+"comune": "Todi"
+}
+],
+"Teatro Don Bosco, Gualdo Tadino": [
+{
+"lat": 43.233043,
+"lon": 12.7842271,
+"tipo": "yes",
+"nome": "Teatro Don Bosco",
+"classe": "building",
+"comune": "Gualdo Tadino"
+},
+{
+"lat": 43.2330523,
+"lon": 12.7842322,
+"tipo": "theatre",
+"nome": "Teatro Don Bosco",
+"classe": "amenity",
+"comune": "Gualdo Tadino"
+}
+],
+"Teatro Caporali, Panicale": [
+{
+"lat": 43.0285528,
+"lon": 12.0986508,
+"tipo": "theatre",
+"nome": "Teatro Cesare Caporali",
+"classe": "amenity",
+"comune": "Panicale"
+}
+],
+"Panicale, provincia di Perugia": [
+{
+"lat": 43.0290588,
+"lon": 12.0983637,
 "tipo": "administrative",
-"nome": "Ottone",
+"nome": "Panicale",
 "classe": "boundary",
-"comune": "Ottone"
+"comune": "Panicale"
 }
 ],
-"Chiesa S. Marziano, Ottone": [
+"Teatro della Filarmonica, Corciano": [
 {
-"lat": 44.6437221,
-"lon": 9.2168592,
+"lat": 43.1294835,
+"lon": 12.2860419,
+"tipo": "theatre",
+"nome": "Teatro della Filarmonica",
+"classe": "amenity",
+"comune": "San Pietro"
+}
+],
+"W|Teatro della Filarmonica|Corciano": [],
+"O|Teatro della Filarmonica|Corciano": [
+{
+"nome": "Teatro della Filarmonica",
+"lat": 43.1295443,
+"lon": 12.2861222
+}
+],
+"Teatro Torti, Bevagna": [
+{
+"lat": 42.9326561,
+"lon": 12.6082502,
+"tipo": "theatre",
+"nome": "Teatro Francesco Torti",
+"classe": "amenity",
+"comune": "Bevagna"
+}
+],
+"Teatro Civico di Norcia, Norcia": [
+{
+"lat": 42.7930986,
+"lon": 13.0929601,
+"tipo": "theatre",
+"nome": "Teatro civico",
+"classe": "amenity",
+"comune": "Norcia"
+},
+{
+"lat": 42.793088,
+"lon": 13.0929911,
+"tipo": "theatre",
+"nome": "Teatro Civico",
+"classe": "amenity",
+"comune": "Norcia"
+}
+],
+"Teatro Comunale Luca Ronconi, Gubbio": [],
+"P|Teatro Comunale Luca Ronconi, Gubbio": [],
+"W|Teatro Comunale Luca Ronconi|Gubbio": [],
+"O|Teatro Comunale Luca Ronconi|Gubbio": [],
+"Teatro dell'Accademia, Tuoro sul Trasimeno": [],
+"P|Teatro dell'Accademia, Tuoro sul Trasimeno": [
+{
+"lat": 43.21137,
+"lon": 12.0719927,
+"tipo": "restaurant",
+"nome": "Osteria dell'Accademia",
+"classe": "amenity",
+"comune": "Tuoro sul Trasimeno",
+"fonte": "photon"
+}
+],
+"Tuoro sul Trasimeno, provincia di Perugia": [
+{
+"lat": 43.2068477,
+"lon": 12.0746146,
+"tipo": "administrative",
+"nome": "Tuoro sul Trasimeno",
+"classe": "boundary",
+"comune": "Tuoro sul Trasimeno"
+}
+],
+"O|Urban Club|Perugia": [
+{
+"nome": "Urban Center Perugia",
+"lat": 43.109104,
+"lon": 12.3898283
+},
+{
+"nome": "Urban Live Music Club",
+"lat": 43.0753111,
+"lon": 12.3426126
+},
+{
+"nome": "Urban Food",
+"lat": 43.1159862,
+"lon": 12.4005179
+},
+{
+"nome": "Biblioteca Villa Urbani",
+"lat": 43.1043776,
+"lon": 12.3822779
+},
+{
+"nome": "Vigili Urbani",
+"lat": 43.0919455,
+"lon": 12.3625515
+}
+],
+"O|Gubbio|Gubbio": [],
+"O|Chiesa di San Bartolomeo Torgiano|Torgiano": [
+{
+"nome": "Chiesa di San Bartolomeo",
+"lat": 43.0254493,
+"lon": 12.4351621
+},
+{
+"nome": "Sala san Bartolomeo",
+"lat": 43.0252989,
+"lon": 12.435065
+}
+],
+"O|Teatro della Concordia|Monte Castello di Vibio": [
+{
+"nome": "Teatro della Concordia",
+"lat": 42.8407529,
+"lon": 12.3519438
+}
+],
+"O|MUVIT Museo del Vino Torgiano|Torgiano": [],
+"O|Castello di Montignano|Perugia": [],
+"Teatro Caio Melisso, Spoleto": [
+{
+"lat": 42.7350928,
+"lon": 12.7394869,
+"tipo": "theatre",
+"nome": "Teatro Caio Melisso",
+"classe": "amenity",
+"comune": "Spoleto"
+}
+],
+"Parco di San Matteo degli Armeni, Perugia": [],
+"P|Parco di San Matteo degli Armeni, Perugia": [
+{
+"lat": 43.1199819,
+"lon": 12.3835238,
 "tipo": "place_of_worship",
-"nome": "Chiesa di S. Marziano",
+"nome": "Chiesa di San Matteo degli Armeni",
 "classe": "amenity",
-"comune": "Ottone"
-}
-],
-"Sala Polifunzionale, Remanzacco": [],
-"P|Sala Polifunzionale, Remanzacco": [
-{
-"lat": 46.204241,
-"lon": 12.3030698,
-"tipo": "events_venue",
-"nome": "Sala polifunzionale",
-"classe": "amenity",
-"comune": "Soverzene",
+"comune": "Perugia",
 "fonte": "photon"
 },
 {
-"lat": 46.1427552,
-"lon": 8.4659094,
-"tipo": "community_centre",
-"nome": "Sala Polifunzionale",
+"lat": 43.1200723,
+"lon": 12.3832959,
+"tipo": "library",
+"nome": "Biblioteca San Matteo degli Armeni",
 "classe": "amenity",
-"comune": "Toceno",
+"comune": "Perugia",
 "fonte": "photon"
 },
 {
-"lat": 43.5851452,
-"lon": 13.5137529,
-"tipo": "conference_centre",
-"nome": "Sala Polifunzionale Aule Sud",
+"lat": 43.0730725,
+"lon": 12.6552542,
+"tipo": "parking",
+"nome": "Parcheggio degli Stazzi",
 "classe": "amenity",
-"comune": "Ancona",
+"comune": "Assisi",
 "fonte": "photon"
 }
 ],
-"W|Sala Polifunzionale|Remanzacco": [],
-"Street Club 19, Cupramontana": [],
-"P|Street Club 19, Cupramontana": [],
-"W|Street Club 19|Cupramontana": [],
-"Cupramontana, provincia di Ancona": [
+"W|Parco di San Matteo degli Armeni|Perugia": [],
+"O|Parco di San Matteo degli Armeni|Perugia": [
 {
-"lat": 43.4485127,
-"lon": 13.1211571,
-"tipo": "administrative",
-"nome": "Cupramontana",
-"classe": "boundary",
-"comune": "Cupramontana"
+"nome": "Biblioteca San Matteo degli Armeni",
+"lat": 43.1200452,
+"lon": 12.3832891
 },
 {
-"lat": 43.4455544,
-"lon": 13.1155997,
-"tipo": "village",
-"nome": "Cupramontana",
-"classe": "place",
-"comune": "Cupramontana"
+"nome": "Chiesa di San Matteo degli Armeni",
+"lat": 43.1199845,
+"lon": 12.3834972
 }
+],
+"Teatro Talia, Gualdo Tadino": [],
+"P|Teatro Talia, Gualdo Tadino": [
+{
+"lat": 43.2330523,
+"lon": 12.7842322,
+"tipo": "theatre",
+"nome": "Teatro Don Bosco",
+"classe": "amenity",
+"comune": "Gualdo Tadino",
+"fonte": "photon"
+},
+{
+"lat": 43.233043,
+"lon": 12.7842271,
+"tipo": "yes",
+"nome": "Teatro Don Bosco",
+"classe": "building",
+"comune": "Gualdo Tadino",
+"fonte": "photon"
+},
+{
+"lat": 43.2313788,
+"lon": 12.7786157,
+"tipo": "residential",
+"nome": "Via Tagliamento",
+"classe": "highway",
+"comune": "Gualdo Tadino",
+"fonte": "photon"
+}
+],
+"W|Teatro Talia|Gualdo Tadino": [
+[
+41.3752,
+2.16504
+],
+[
+42.067972,
+13.250389
+],
+[
+38.745012,
+-9.16933
 ]
+],
+"O|Teatro Talia|Gualdo Tadino": [
+{
+"nome": "Poste Italiane",
+"lat": 43.2308672,
+"lon": 12.7827606
+},
+{
+"nome": "Poste Italiane",
+"lat": 43.2386567,
+"lon": 12.7738459
+},
+{
+"nome": "Posta Italiane",
+"lat": 43.2347084,
+"lon": 12.6933557
+},
+{
+"nome": "Club Alpino Italiano - Sezione Gualdo Tadino",
+"lat": 43.2313404,
+"lon": 12.7855704
+},
+{
+"nome": "Sentiero europeo E1, Italia - Umbria/Marche",
+"lat": 43.1719068,
+"lon": 12.7166594
+}
+],
+"O|Norcia|Norcia": [],
+"O|Palazzo Graziani-Baglioni Torgiano|Torgiano": [],
+"O|Bettona|Bettona": [],
+"O|Bevagna|Bevagna": [],
+"O|Città di Castello|Città di Castello": [],
+"O|Mostra diffusa|Spoleto": [],
+"O|Palazzo Graziani-Baglioni|Torgiano": [],
+"O|The Space Cinema|Corciano": [
+{
+"nome": "The Space Cinema",
+"lat": 43.0985969,
+"lon": 12.3143491
+},
+{
+"nome": "Space 23",
+"lat": 43.0988307,
+"lon": 12.3126353
+}
+],
+"O|Venezia|Venezia": [],
+"O|Teatro Toniolo di Mestre|Venezia": [],
+"O|Cinema Teatro Auditorium A. Vivaldi|Jesolo": [
+{
+"nome": "Teatro Antonio Vivaldi",
+"lat": 45.5032057,
+"lon": 12.6285046
+}
+],
+"O|Al Vapore di Marghera|Venezia": [],
+"O|Auditorium 'lo Squero' Fondazione Cini|Venezia": [],
+"O|Portogruaro|Portogruaro": [],
+"O|Caorle|Caorle": [],
+"O|Jesolo|Jesolo": [],
+"O|Venezia e Oderzo|Venezia": [],
+"O|Biblioteca dell’Accademia di Belle Arti|Venezia": [],
+"O|Galleria d’Arte Contini|Venezia": [],
+"O|Kooch Gallery|Venezia": [],
+"O|Terzospazio|Venezia": [],
+"O|Galleria Michela Rizzo|Venezia": [],
+"O|Marina Bastianello Gallery Venice|Venezia": [],
+"O|Casa Yali|Venezia": [],
+"O|Patricia Low Contemporary|Venezia": [],
+"O|A Plus a Gallery|Venezia": [],
+"O|Marignana Arte|Venezia": [],
+"O|Scuola Piccola Zattere|Venezia": [],
+"O|Museo archeologico nazionale Concordiese di Portogruaro|Portogruaro": [],
+"O|Spazio Malvasia|Venezia": [
+{
+"nome": "Malvasia all'adriatico mar",
+"lat": 45.4361605,
+"lon": 12.3245919
+}
+],
+"O|L'era Gallery|Venezia": [],
+"O|Galleria Internazionale D'arte Moderna di Ca' Pesaro|Venezia": [
+{
+"nome": "Galleria internazionale di arte moderna",
+"lat": 45.4411055,
+"lon": 12.3318118
+}
+],
+"O|Dantebus|Venezia": [],
+"O|Fondazione Maddalena Di Giacomo|Venezia": [],
+"O|Giardino Bianco Art Space|Venezia": []
 }
