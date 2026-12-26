@@ -6,8 +6,8 @@ R = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.join(R, "scripts"))
 import citta_cfg as CC, copertura as K, resa_fonti as F  # noqa: E402,E401
 
-TETTO_APERTE = 11   # 26/12/2026: si abbassa quando una regione si chiude, non si alza mai
-D, V = [], ("letto", "a mano") + K.APERTI
+TETTO_APERTE = 1   # 26/12/2026: si abbassa quando una regione si chiude, non si alza mai
+D, V = [], ("letto", "a mano", "per teatri") + K.APERTI
 cat = json.load(open(os.path.join(R, "dati", "catalogo_fonti.json"), encoding="utf-8"))
 conf = json.load(open(os.path.join(R, "dati", "locali_sito.json"), encoding="utf-8"))
 reg = cat["circuiti"]["regioni"]
@@ -18,7 +18,7 @@ for r in reg:
     if r["stato"] not in V: D.append(f"{r['regione']}: stato «{r['stato']}» sconosciuto")
     if r["stato"] != "da cercare" and not (r["nome"] and r["sito"].startswith("https://") and r["guardato"]): D.append(f"{r['regione']}: mancano nome, sito o data")
     if r["stato"] in ("da fare", "chiuso", "a mano") and not r["nota"]: D.append(f"{r['regione']}: manca il perché")
-    if r["stato"] in ("letto", "a mano") and not r["province"]: D.append(f"{r['regione']}: mancano le province")
+    if r["stato"] in ("letto", "a mano", "per teatri") and not r["province"]: D.append(f"{r['regione']}: mancano le province")
     for s in r["province"].split():
         if CC.regione(s) != r["regione"]: D.append(f"{r['regione']}: la provincia {s} è di un'altra regione")
         sito = r["sito"].split("//")[1].split("/")[0].replace("www.", "")

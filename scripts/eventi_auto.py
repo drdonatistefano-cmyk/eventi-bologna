@@ -106,6 +106,7 @@ def gia(x):
         if stesso_luogo and x.get("citta") and e.get("citta") and x["citta"] != e["citta"] and (vx & vtok(e["luogo"])) <= RA.LUOGO_COMUNI: stesso_luogo = False
         q = len(tx & te) / max(1, min(len(tx), len(te))) if tx and te else 0
         if stesso_luogo and q > 0: return e
+        if stesso_luogo and x.get("_circuito") and x.get("citta") == e.get("citta") and RA.stessa_serata(e["artista"], x.get("_chi"), tok): return e
         if q >= 0.8 and e["data"] == x["data"]: return e
         # 23/11/2026: siti con più sale (TCBO, ERT): titolo quasi uguale («Tao Dance Theatre» / «TAO Dance Theater»), date che si
         # toccano e la stessa pagina d'acquisto o la fonte sullo stesso sito di teatro
@@ -230,7 +231,11 @@ def aggiungi(x, fonte_nome):
     if x.get("citta") == CFG["nome"]:   # 26/12/2026: il teatro è di un altro comune, e la guida lo sa già
         x["citta"] = RA.comune_dal_luogo(x["luogo"], x["citta"], CFG["nome"], {(y["luogo"], y.get("citta")) for y in ev if y.get("sezione") != "v"})
     e = gia(x)
+    chi, certo = x.pop("_chi", ""), x.pop("_certo", None)
     if e:
+        if certo and certo[0] == "Teatro" != e.get("genere") and e.get("sezione") != "v" and A.stesso_titolo(e["artista"], x["artista"]):
+            R.setdefault("generi_corretti", []).append(f'{e["data"]} {e["artista"]}: {e.get("genere")} → {certo[0]}'); e["genere"], e["tipo"] = certo
+        if x.get("_circuito") and e.get("ora") in ("", "n.d.", None) and x.get("ora") not in ("", "n.d.", None) and e["data"] == x["data"] and e["luogo"] == x["luogo"]: e["ora"] = x["ora"]
         if x.get("_circuito") and RA.comune_vero(e, x, CFG["nome"]): R.setdefault("comuni_corretti", []).append(f'{e["data"]} {e["artista"]} – {e["luogo"]}, {e["citta"]}')
         if not re.match(r"^https://", e.get("biglietti") or "") and x["biglietti"]:
             e["biglietti"], e["biglietti_tipo"] = x["biglietti"], "Acquista"
@@ -241,6 +246,8 @@ def aggiungi(x, fonte_nome):
             e["descrizione"] = x["descrizione"]; R.setdefault("descrizioni_migliorate", 0); R["descrizioni_migliorate"] += 1
         return False
     x.pop("_circuito", None)
+    m = re.fullmatch(r"(.{4,}?)(?: di)? (.+?) \2", x["luogo"])   # «Teatro Pasolini di Salerno Salerno» (Tacco di Bacco)
+    if m and m.group(2).lower() == (x.get("citta") or "").lower(): x["luogo"] = m.group(1)
     ev.append(x)
     R["aggiunti"].append(f'{x["data"]} {x["artista"]} – {x["luogo"]} ({fonte_nome})')
     return True
@@ -909,6 +916,8 @@ def siti_locali():
             tf = e.get("tipo_fonte") or ""
             gt = RA.genere_con_tipo(c, e, TIPO_G, genere_mb)   # 16/12/2026: regole in regole_auto (con la prova)
             if isinstance(gt, str): R.setdefault("non_spettacoli", []).append(f"{c['nome']}: {e['titolo'][:80]} ({gt})"); continue
+            certo = e.get("genere_certo")   # 26/12/2026: scritto dal teatro; se dice solo «concerto», il titolo può dire quale musica
+            if certo and not (certo[0] == "Pop e altra musica" and gt[0] in ("Jazz", "Rock", "Classica") and not re.search(r"(?i)\btrio\b", e["titolo"])): gt = tuple(certo)
             g, t = gt
             bl = e["biglietti"]
             x = nuovo(e["titolo"], e["data"], e["fino"], e["ora"] or "n.d.", e.get("luogo") or luogo, e.get("comune") or com, g, t, bl,
@@ -920,10 +929,10 @@ def siti_locali():
             elif e.get("artisti"):   # 8/12/2026: Xceed, Tacco: i nomi in cartellone dal JSON-LD (performer)
                 dn = descr_nomi(e["artisti"], e["titolo"], g, e.get("stile", ""))
                 if dn: x["descrizione"] = dn
-            if c["metodo"] == "circuito":   # 26/12/2026: circuiti teatrali regionali (scripts/circuiti.py)
+            if c["metodo"] in ("circuito", "modello"):   # 26/12/2026: circuiti teatrali regionali (scripts/circuiti.py)
                 in_guida = collections.Counter((y["luogo"], y.get("citta")) for y in ev if y.get("sezione") != "v")
                 x["luogo"] = RA.luogo_del_circuito(x["luogo"], x["citta"], in_guida)
-                x["_circuito"] = True
+                x["_circuito"], x["_chi"], x["_certo"] = True, e.get("chi") or "", e.get("genere_certo")
                 x["descrizione"] = RA.frase_circuito(e, x["luogo"], x["citta"], c.get("coda") or "")
             if tf in ("mostra", "visita"):
                 # 26/12/2026: la scheda che era già negli Spettacoli con lo stesso indirizzo segue il tipo scritto dalla fonte

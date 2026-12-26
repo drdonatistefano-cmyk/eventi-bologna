@@ -719,6 +719,13 @@ def genere_evento(c, e, TIPO_G, genere_mb):
 
 
 # --- teatri dei circuiti regionali (26/12/2026) ---
+def stessa_serata(titolo_in_guida, chi, tok):
+    """Stesso teatro e stessa sera: la guida ha il nome dell'artista («Nuzzo e Di Biase»), il circuito il titolo dello spettacolo
+    e il nome fra gli interpreti. È la stessa serata: niente seconda scheda."""
+    a, b = tok(titolo_in_guida), tok(chi or "")
+    return bool(a and b) and (a <= b or b <= a)
+
+
 LUOGO_VUOTE = set("teatro teatri cinema cine cineteatro il lo la le i gli di del dello della dei degli delle de d l a al citta e".split())
 LUOGO_COMUNI = set("comunale civico sociale nuovo piccolo auditorium sala biblioteca centro civica municipale parrocchiale palazzetto sport".split())
 

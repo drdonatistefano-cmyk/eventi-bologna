@@ -809,6 +809,17 @@ def m_circuito(c, prendi=None):
     return [dict(e) for e in _CIRCUITI[c["circuito"]]]
 
 
+def m_modello(c, pagine=None):
+    """26/12/2026: la stagione di un teatro da una pagina qualunque, con l'espressione scritta nella voce (circuiti.modello).
+    «url» può essere un elenco di pagine; una che non risponde non ferma le altre."""
+    import circuiti as CI
+    out = []
+    for u in [c["url"]] if isinstance(c["url"], str) else c["url"]:
+        h = pagine.get(u, "") if pagine is not None else (get(u, 6_000_000)[1] or "") if permesso(u) else ""
+        out += CI.modello(dict(c, url=u), h)
+    return out
+
+
 def m_ertfvg(c, pagine=None):
     """14/12/2026 (Gorizia, ultime province spente): il calendario del circuito regionale ERT FVG (ertfvg.it/calendario/).
     Ogni spettacolo è un riquadro con titolo, genere e le prossime date «18/12 — Lestizza». Il luogo è il comune (solo_comune: deve essere della provincia); l'anno è quello che mette la data
@@ -1127,7 +1138,7 @@ def m_nazionale(c, file=None):
     return [dict(e) for e in ev]
 
 
-METODI = {"comune": m_comune, "plone": m_plone, "opencity": m_opencity, "tribe": m_tribe, "ics": m_ics, "jsonld": m_jsonld, "elenco": m_elenco, "ics_pagine": m_ics_pagine, "sardegna_turismo": m_sardegna_turismo, "citynews": m_citynews, "atcl": m_atcl, "ertfvg": m_ertfvg, "righe": m_righe, "nazionale": m_nazionale, "circuito": m_circuito}
+METODI = {"comune": m_comune, "plone": m_plone, "opencity": m_opencity, "tribe": m_tribe, "ics": m_ics, "jsonld": m_jsonld, "elenco": m_elenco, "ics_pagine": m_ics_pagine, "sardegna_turismo": m_sardegna_turismo, "citynews": m_citynews, "atcl": m_atcl, "ertfvg": m_ertfvg, "righe": m_righe, "nazionale": m_nazionale, "circuito": m_circuito, "modello": m_modello}
 
 
 def leggi(c):
@@ -1218,7 +1229,7 @@ def leggi(c):
                     "descrizione": frase, "categorie": e.get("categorie", ""), "artisti": e.get("artisti") or nomi_xceed((e.get("meta") or "") + " " + d)[1],
                     "stile": nomi_xceed((e.get("meta") or "") + " " + d)[0], "genere": e.get("genere", ""), "tipo_genere": e.get("tipo_genere", ""),
                     # 22/12/2026: il tipo scritto dalla fonte (regole_auto.tipo_fonte) e l'ingresso, per le agende pubbliche
-                    **({"chi": e.get("chi") or ""} if c["metodo"] == "circuito" else {}), **({"tipo_fonte": e["tipo_fonte"]} if e.get("tipo_fonte") else {}), **({"ingresso": e["ingresso"]} if e.get("ingresso") else {})})
+                    **({"chi": e.get("chi") or "", "genere_certo": e.get("genere_certo")} if c["metodo"] in ("circuito", "modello") else {}), **({"tipo_fonte": e["tipo_fonte"]} if e.get("tipo_fonte") else {}), **({"ingresso": e["ingresso"]} if e.get("ingresso") else {})})
     out.sort(key=lambda e: (e["titolo"].lower(), e["comune"] or "", e["data"]))
     unite = []
     for e in out:

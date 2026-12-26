@@ -1159,6 +1159,21 @@
    "standard": true,
    "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|cenone|\\bcena\\b|pranzo|abbonament|\\bcarnet\\b|gift card|buono regalo|parcheggio|navetta",
    "peso": 3000000
+  },
+  {
+   "nome": "CLAPS – circuito lombardo",
+   "metodo": "circuito",
+   "circuito": "claps",
+   "url": "https://www.claps.lombardia.it/wp-json/wp/v2/ajde_events?per_page=100&_fields=link",
+   "citta": "mi",
+   "comune": "",
+   "max": 400,
+   "luogo_da_evento": true,
+   "comune_obbligatorio": true,
+   "coda": "Stagione del circuito CLAPS.",
+   "genere": "Teatro",
+   "tipo": "Prosa",
+   "note": "26/12/2026: solo i comuni della provincia (scripts/circuiti.py)"
   }
  ],
  "ra": [
@@ -1846,6 +1861,36 @@
    "standard": true,
    "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|cenone|\\bcena\\b|pranzo|abbonament|\\bcarnet\\b|gift card|buono regalo|parcheggio|navetta",
    "peso": 3000000
+  },
+  {
+   "metodo": "modello",
+   "citta": "to",
+   "max": 80,
+   "genere": "Teatro",
+   "tipo": "Prosa",
+   "nome": "Teatro Sociale di Pinerolo – stagione",
+   "url": "https://www.comune.pinerolo.to.it/novita/comunicati/teatro-civile-temi-attualita-ma-anche-danza-contemporanea-accessibilita-nella",
+   "comune": "Pinerolo",
+   "luogo": "Teatro Sociale",
+   "ora_solita": "21:00",
+   "modello": "(?m)^(?P<data>\\d{1,2} (?:gennaio|febbraio|marzo|aprile|maggio|giugno|settembre|ottobre|novembre|dicembre) 20\\d\\d)(?: ore (?P<ora>[\\d.]+))?(?: [–-] (?:Teatro No Limits|We Speak Dance))?\\n(?P<tit>[^\\n]+)(?:\\n(?:di e )?[Cc]on (?P<chi>[^\\n]+))?",
+   "note": "26/12/2026: pagina di stagione letta «a modello» (circuiti.modello)",
+   "luogo_da_evento": false
+  },
+  {
+   "nome": "Stagioni lette in chat",
+   "metodo": "circuito",
+   "circuito": "letti",
+   "url": "https://comune.nichelino.to.it/novita/teatro-superga-la-stagione-20262027/",
+   "citta": "to",
+   "comune": "",
+   "max": 400,
+   "luogo_da_evento": true,
+   "comune_obbligatorio": true,
+   "coda": "",
+   "genere": "Teatro",
+   "tipo": "Prosa",
+   "note": "26/12/2026: solo i comuni della provincia (scripts/circuiti.py)"
   }
  ],
  "pr": [
@@ -3252,6 +3297,21 @@
    "standard": true,
    "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|cenone|\\bcena\\b|pranzo|abbonament|\\bcarnet\\b|gift card|buono regalo|parcheggio|navetta",
    "peso": 3000000
+  },
+  {
+   "nome": "Stagioni lette in chat",
+   "metodo": "circuito",
+   "circuito": "letti",
+   "url": "https://www.toscanaspettacolo.it/calendario/",
+   "citta": "fi",
+   "comune": "",
+   "max": 400,
+   "luogo_da_evento": true,
+   "comune_obbligatorio": true,
+   "coda": "",
+   "genere": "Teatro",
+   "tipo": "Prosa",
+   "note": "26/12/2026: solo i comuni della provincia (scripts/circuiti.py)"
   }
  ],
  "rm": [
@@ -4351,6 +4411,21 @@
    "standard": true,
    "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|cenone|\\bcena\\b|pranzo|abbonament|\\bcarnet\\b|gift card|buono regalo|parcheggio|navetta",
    "peso": 3000000
+  },
+  {
+   "nome": "Stagioni lette in chat",
+   "metodo": "circuito",
+   "circuito": "letti",
+   "url": "https://www.teatropubblicocampano.com/",
+   "citta": "na",
+   "comune": "",
+   "max": 400,
+   "luogo_da_evento": true,
+   "comune_obbligatorio": true,
+   "coda": "",
+   "genere": "Teatro",
+   "tipo": "Prosa",
+   "note": "26/12/2026: solo i comuni della provincia (scripts/circuiti.py)"
   }
  ],
  "ve": [
@@ -5711,6 +5786,21 @@
    "standard": true,
    "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|cenone|\\bcena\\b|pranzo|abbonament|\\bcarnet\\b|gift card|buono regalo|parcheggio|navetta",
    "peso": 3000000
+  },
+  {
+   "nome": "CLAPS – circuito lombardo",
+   "metodo": "circuito",
+   "circuito": "claps",
+   "url": "https://www.claps.lombardia.it/wp-json/wp/v2/ajde_events?per_page=100&_fields=link",
+   "citta": "mn",
+   "comune": "",
+   "max": 400,
+   "luogo_da_evento": true,
+   "comune_obbligatorio": true,
+   "coda": "Stagione del circuito CLAPS.",
+   "genere": "Teatro",
+   "tipo": "Prosa",
+   "note": "26/12/2026: solo i comuni della provincia (scripts/circuiti.py)"
   }
  ],
  "pd": [
@@ -6328,6 +6418,21 @@
    "standard": true,
    "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|cenone|\\bcena\\b|pranzo|abbonament|\\bcarnet\\b|gift card|buono regalo|parcheggio|navetta",
    "peso": 3000000
+  },
+  {
+   "nome": "Teatro Stabile di Bolzano – calendario",
+   "metodo": "circuito",
+   "circuito": "bolzano",
+   "url": "https://www.teatro-bolzano.it/calendario",
+   "citta": "bz",
+   "comune": "",
+   "max": 400,
+   "luogo_da_evento": true,
+   "comune_obbligatorio": true,
+   "coda": "Stagione del Teatro Stabile di Bolzano.",
+   "genere": "Teatro",
+   "tipo": "Prosa",
+   "note": "26/12/2026: solo i comuni della provincia (scripts/circuiti.py)"
   }
  ],
  "tn": [
@@ -7023,6 +7128,21 @@
    "standard": true,
    "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|cenone|\\bcena\\b|pranzo|abbonament|\\bcarnet\\b|gift card|buono regalo|parcheggio|navetta",
    "peso": 3000000
+  },
+  {
+   "nome": "CLAPS – circuito lombardo",
+   "metodo": "circuito",
+   "circuito": "claps",
+   "url": "https://www.claps.lombardia.it/wp-json/wp/v2/ajde_events?per_page=100&_fields=link",
+   "citta": "va",
+   "comune": "",
+   "max": 400,
+   "luogo_da_evento": true,
+   "comune_obbligatorio": true,
+   "coda": "Stagione del circuito CLAPS.",
+   "genere": "Teatro",
+   "tipo": "Prosa",
+   "note": "26/12/2026: solo i comuni della provincia (scripts/circuiti.py)"
   }
  ],
  "pi": [
@@ -7215,6 +7335,21 @@
    "standard": true,
    "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|cenone|\\bcena\\b|pranzo|abbonament|\\bcarnet\\b|gift card|buono regalo|parcheggio|navetta",
    "peso": 3000000
+  },
+  {
+   "nome": "Stagioni lette in chat",
+   "metodo": "circuito",
+   "circuito": "letti",
+   "url": "https://www.toscanaspettacolo.it/calendario/",
+   "citta": "pi",
+   "comune": "",
+   "max": 400,
+   "luogo_da_evento": true,
+   "comune_obbligatorio": true,
+   "coda": "",
+   "genere": "Teatro",
+   "tipo": "Prosa",
+   "note": "26/12/2026: solo i comuni della provincia (scripts/circuiti.py)"
   }
  ],
  "li": [
@@ -7393,6 +7528,21 @@
    "standard": true,
    "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|cenone|\\bcena\\b|pranzo|abbonament|\\bcarnet\\b|gift card|buono regalo|parcheggio|navetta",
    "peso": 3000000
+  },
+  {
+   "nome": "Stagioni lette in chat",
+   "metodo": "circuito",
+   "circuito": "letti",
+   "url": "https://www.toscanaspettacolo.it/calendario/",
+   "citta": "li",
+   "comune": "",
+   "max": 400,
+   "luogo_da_evento": true,
+   "comune_obbligatorio": true,
+   "coda": "",
+   "genere": "Teatro",
+   "tipo": "Prosa",
+   "note": "26/12/2026: solo i comuni della provincia (scripts/circuiti.py)"
   }
  ],
  "si": [
@@ -7591,6 +7741,37 @@
    "standard": true,
    "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|cenone|\\bcena\\b|pranzo|abbonament|\\bcarnet\\b|gift card|buono regalo|parcheggio|navetta",
    "peso": 3000000
+  },
+  {
+   "nome": "Stagioni lette in chat",
+   "metodo": "circuito",
+   "circuito": "letti",
+   "url": "https://www.toscanaspettacolo.it/calendario/",
+   "citta": "si",
+   "comune": "",
+   "max": 400,
+   "luogo_da_evento": true,
+   "comune_obbligatorio": true,
+   "coda": "",
+   "genere": "Teatro",
+   "tipo": "Prosa",
+   "note": "26/12/2026: solo i comuni della provincia (scripts/circuiti.py)"
+  },
+  {
+   "metodo": "modello",
+   "citta": "si",
+   "max": 80,
+   "genere": "Teatro",
+   "tipo": "Prosa",
+   "nome": "Toscana Spettacolo – biglietti (Sinalunga, Chiusi)",
+   "url": "https://www.ciaotickets.com/it/fondazione-toscana-spettacolo",
+   "comune": "",
+   "luogo": "",
+   "su": "html",
+   "comune_obbligatorio": true,
+   "modello": "(?s)<h3 class=\"field-content\"><a href=\"(?P<link>[^\"]+)\">(?P<tit>[^<]+)</a></h3>.*?content=\"(?P<iso>[^\"]+)\".*?views-field-field-luogo\">\\s*<span class=\"field-content\">(?P<sede>[^<]+)<",
+   "note": "26/12/2026: pagina di stagione letta «a modello» (circuiti.modello)",
+   "luogo_da_evento": true
   }
  ],
  "ar": [
@@ -7761,6 +7942,21 @@
    "standard": true,
    "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|cenone|\\bcena\\b|pranzo|abbonament|\\bcarnet\\b|gift card|buono regalo|parcheggio|navetta",
    "peso": 3000000
+  },
+  {
+   "nome": "Stagioni lette in chat",
+   "metodo": "circuito",
+   "circuito": "letti",
+   "url": "https://www.toscanaspettacolo.it/calendario/",
+   "citta": "ar",
+   "comune": "",
+   "max": 400,
+   "luogo_da_evento": true,
+   "comune_obbligatorio": true,
+   "coda": "",
+   "genere": "Teatro",
+   "tipo": "Prosa",
+   "note": "26/12/2026: solo i comuni della provincia (scripts/circuiti.py)"
   }
  ],
  "ss": [
@@ -8471,6 +8667,21 @@
    "standard": true,
    "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|cenone|\\bcena\\b|pranzo|abbonament|\\bcarnet\\b|gift card|buono regalo|parcheggio|navetta",
    "peso": 3000000
+  },
+  {
+   "nome": "CLAPS – circuito lombardo",
+   "metodo": "circuito",
+   "circuito": "claps",
+   "url": "https://www.claps.lombardia.it/wp-json/wp/v2/ajde_events?per_page=100&_fields=link",
+   "citta": "co",
+   "comune": "",
+   "max": 400,
+   "luogo_da_evento": true,
+   "comune_obbligatorio": true,
+   "coda": "Stagione del circuito CLAPS.",
+   "genere": "Teatro",
+   "tipo": "Prosa",
+   "note": "26/12/2026: solo i comuni della provincia (scripts/circuiti.py)"
   }
  ],
  "im": [
@@ -8635,6 +8846,21 @@
    "standard": true,
    "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|cenone|\\bcena\\b|pranzo|abbonament|\\bcarnet\\b|gift card|buono regalo|parcheggio|navetta",
    "peso": 3000000
+  },
+  {
+   "metodo": "modello",
+   "citta": "im",
+   "max": 80,
+   "genere": "Teatro",
+   "tipo": "Prosa",
+   "nome": "Teatro Cavour – calendario del Comune",
+   "url": "https://www.comune.imperia.it/it/page/calendario-della-stagione-teatrale-2026-2027",
+   "comune": "Imperia",
+   "luogo": "Teatro Cavour",
+   "su": "html",
+   "modello": "(?s)<div class=\"tc-date\">(?P<data>[^<]+)</div>\\s*<div class=\"tc-name\">(?P<tit>(?:(?!</div>).)+)</div>(?:\\s*<div class=\"tc-sub\">(?:Con )?(?P<chi>[A-Z][a-zì]+ [A-Z][^<]{2,60})?[^<]*</div>)?(?:(?:(?!tc-date).)*?Ore (?P<ora>[\\d:.]+)</span>)?(?:\\s*<span class=\"tc-tag tc-kind\">(?P<cat>[^<]*))?",
+   "note": "26/12/2026: pagina di stagione letta «a modello» (circuiti.modello)",
+   "luogo_da_evento": false
   }
  ],
  "mt": [
@@ -8772,6 +8998,18 @@
    "standard": true,
    "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|cenone|\\bcena\\b|pranzo|abbonament|\\bcarnet\\b|gift card|buono regalo|parcheggio|navetta",
    "peso": 3000000
+  },
+  {
+   "nome": "CineTeatro Bellocchio – Teatro Festival «A Mimì»",
+   "metodo": "jsonld",
+   "url": "https://www.postoriservato.it/elenco-date.html?idSpace=705",
+   "citta": "mt",
+   "comune": "Ferrandina",
+   "luogo": "CineTeatro Bellocchio",
+   "genere": "Teatro",
+   "tipo": "Prosa",
+   "max": 30,
+   "note": "26/12/2026: biglietteria del teatro; le date di febbraio e marzo si aggiungono da sole quando vanno in vendita"
   }
  ],
  "bs": [
@@ -8994,6 +9232,21 @@
    "standard": true,
    "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|cenone|\\bcena\\b|pranzo|abbonament|\\bcarnet\\b|gift card|buono regalo|parcheggio|navetta",
    "peso": 3000000
+  },
+  {
+   "nome": "CLAPS – circuito lombardo",
+   "metodo": "circuito",
+   "circuito": "claps",
+   "url": "https://www.claps.lombardia.it/wp-json/wp/v2/ajde_events?per_page=100&_fields=link",
+   "citta": "bs",
+   "comune": "",
+   "max": 400,
+   "luogo_da_evento": true,
+   "comune_obbligatorio": true,
+   "coda": "Stagione del circuito CLAPS.",
+   "genere": "Teatro",
+   "tipo": "Prosa",
+   "note": "26/12/2026: solo i comuni della provincia (scripts/circuiti.py)"
   }
  ],
  "bg": [
@@ -9166,6 +9419,21 @@
    "standard": true,
    "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|cenone|\\bcena\\b|pranzo|abbonament|\\bcarnet\\b|gift card|buono regalo|parcheggio|navetta",
    "peso": 3000000
+  },
+  {
+   "nome": "CLAPS – circuito lombardo",
+   "metodo": "circuito",
+   "circuito": "claps",
+   "url": "https://www.claps.lombardia.it/wp-json/wp/v2/ajde_events?per_page=100&_fields=link",
+   "citta": "bg",
+   "comune": "",
+   "max": 400,
+   "luogo_da_evento": true,
+   "comune_obbligatorio": true,
+   "coda": "Stagione del circuito CLAPS.",
+   "genere": "Teatro",
+   "tipo": "Prosa",
+   "note": "26/12/2026: solo i comuni della provincia (scripts/circuiti.py)"
   }
  ],
  "tv": [
@@ -10060,6 +10328,21 @@
    "standard": true,
    "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|cenone|\\bcena\\b|pranzo|abbonament|\\bcarnet\\b|gift card|buono regalo|parcheggio|navetta",
    "peso": 3000000
+  },
+  {
+   "nome": "Stagioni lette in chat",
+   "metodo": "circuito",
+   "circuito": "letti",
+   "url": "https://www.quotidianomolise.com/articolo/larino-presenta-la-stagione-teatrale-frentana-2027-11-spettacoli-al-teatro-risorgimento",
+   "citta": "cb",
+   "comune": "",
+   "max": 400,
+   "luogo_da_evento": true,
+   "comune_obbligatorio": true,
+   "coda": "",
+   "genere": "Teatro",
+   "tipo": "Prosa",
+   "note": "26/12/2026: solo i comuni della provincia (scripts/circuiti.py)"
   }
  ],
  "bn": [
@@ -10204,6 +10487,35 @@
    "standard": true,
    "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|cenone|\\bcena\\b|pranzo|abbonament|\\bcarnet\\b|gift card|buono regalo|parcheggio|navetta",
    "peso": 3000000
+  },
+  {
+   "nome": "Stagioni lette in chat",
+   "metodo": "circuito",
+   "circuito": "letti",
+   "url": "https://www.teatropubblicocampano.com/teatri/teatro-modernissimo-telese-terme/",
+   "citta": "bn",
+   "comune": "",
+   "max": 400,
+   "luogo_da_evento": true,
+   "comune_obbligatorio": true,
+   "coda": "",
+   "genere": "Teatro",
+   "tipo": "Prosa",
+   "note": "26/12/2026: solo i comuni della provincia (scripts/circuiti.py)"
+  },
+  {
+   "metodo": "modello",
+   "citta": "bn",
+   "max": 80,
+   "genere": "Teatro",
+   "tipo": "Prosa",
+   "nome": "Città Spettacolo – Teatro Comunale di Benevento",
+   "url": "https://www.sanniointheworld.it/benevento-citt-spettacolo-stagione-teatrale-2026/2027",
+   "comune": "Benevento",
+   "luogo": "Teatro Comunale Vittorio Emmanuele",
+   "modello": "(?m)^(?P<data>(?:Luned[iì]|Marted[iì]|Mercoled[iì]|Gioved[iì]|Venerd[iì]|Sabato|Domenica) [^\\n]*20\\d\\d) ?- ?ore (?P<ora>[\\d:]+)\\n(?P<tit>[^\\n]+)",
+   "note": "26/12/2026: pagina di stagione letta «a modello» (circuiti.modello)",
+   "luogo_da_evento": false
   }
  ],
  "rc": [
@@ -10369,6 +10681,56 @@
    "standard": true,
    "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|cenone|\\bcena\\b|pranzo|abbonament|\\bcarnet\\b|gift card|buono regalo|parcheggio|navetta",
    "peso": 3000000
+  },
+  {
+   "nome": "Stagioni lette in chat",
+   "metodo": "circuito",
+   "circuito": "letti",
+   "url": "https://www.civediamoincalabria.it/eventi/stagione-teatrale-della-locride-caulonia-marina",
+   "citta": "rc",
+   "comune": "",
+   "max": 400,
+   "luogo_da_evento": true,
+   "comune_obbligatorio": true,
+   "coda": "",
+   "genere": "Teatro",
+   "tipo": "Prosa",
+   "note": "26/12/2026: solo i comuni della provincia (scripts/circuiti.py)"
+  },
+  {
+   "metodo": "modello",
+   "citta": "rc",
+   "max": 80,
+   "genere": "Teatro",
+   "tipo": "Prosa",
+   "nome": "Catonateatro – stagione al Teatro Cilea",
+   "url": "https://www.catonateatro.it/edizione/2027/",
+   "comune": "Reggio Calabria",
+   "luogo": "Teatro Francesco Cilea",
+   "su": "html",
+   "modello": "(?s)class=\"tile__wrap__link\" href=\"(?P<link>[^\"]+)\" title=\"(?P<tit>[^\"]+)\">.*?<span class=\"data small\">(?P<data>[^<]+)</span>",
+   "note": "26/12/2026: pagina di stagione letta «a modello» (circuiti.modello)",
+   "luogo_da_evento": false
+  },
+  {
+   "metodo": "modello",
+   "citta": "rc",
+   "max": 80,
+   "genere": "Teatro",
+   "tipo": "Prosa",
+   "nome": "Dracma – Filadelfia e Roccella Jonica",
+   "url": "https://www.dracma.org/stagioni/2026-2027/",
+   "comune": "",
+   "luogo": "",
+   "su": "html",
+   "comune_obbligatorio": true,
+   "sedi": {
+    "filadelfia": "Auditorium Comunale, Filadelfia",
+    "roccella": "Auditorium Comunale, Roccella Ionica"
+   },
+   "modello": "(?s)>\\s*(?P<cat>Prosa|Danza|Musica|Domenica a teatro|Teatro Ragazzi)\\s*</div>(?:(?!<li ).)*?<p[^>]*>(?P<data>[a-zì]+ \\d\\d [a-z]+ 20\\d\\d)</p>.*?<p[^>]*>(?P<sede>Auditorium[^<]*)</p>.*?<h2[^>]*><a href=\"(?P<link>[^\"]+)\"[^>]*>(?P<tit>[^<]+)</a></h2>.*?<p[^>]*>(?P<chi>[^<]*)</p>",
+   "note": "26/12/2026: pagina di stagione letta «a modello» (circuiti.modello)",
+   "luogo_da_evento": true
   }
  ],
  "al": [
@@ -10496,6 +10858,65 @@
    "standard": true,
    "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|cenone|\\bcena\\b|pranzo|abbonament|\\bcarnet\\b|gift card|buono regalo|parcheggio|navetta",
    "peso": 3000000
+  },
+  {
+   "nome": "Stagioni lette in chat",
+   "metodo": "circuito",
+   "circuito": "letti",
+   "url": "https://www.piemontedalvivo.it/",
+   "citta": "al",
+   "comune": "",
+   "max": 400,
+   "luogo_da_evento": true,
+   "comune_obbligatorio": true,
+   "coda": "",
+   "genere": "Teatro",
+   "tipo": "Prosa",
+   "note": "26/12/2026: solo i comuni della provincia (scripts/circuiti.py)"
+  },
+  {
+   "metodo": "modello",
+   "citta": "al",
+   "max": 80,
+   "genere": "Teatro",
+   "tipo": "Prosa",
+   "nome": "Teatro Sociale di Valenza – stagione",
+   "url": "https://www.alexala.it/it/eventi/stagione-teatrale-2026-2027-valenza/02eadc1811e79f536998ef5f6a9add5e",
+   "comune": "Valenza",
+   "luogo": "Teatro Sociale",
+   "modello": "- (?P<data>\\d{1,2} (?:gennaio|febbraio|marzo|aprile|maggio|giugno|settembre|ottobre|novembre|dicembre) 20\\d\\d) alle ore (?P<ora>\\d+) andrà in scena lo spettacolo \"(?P<tit>[^\"]+)\"",
+   "note": "26/12/2026: pagina di stagione letta «a modello» (circuiti.modello)",
+   "luogo_da_evento": false
+  },
+  {
+   "metodo": "modello",
+   "citta": "al",
+   "max": 80,
+   "genere": "Teatro",
+   "tipo": "Prosa",
+   "nome": "Teatro Comunale di Ovada – calendario",
+   "url": "https://www.teatrocomunaleovada.it/eventi/",
+   "comune": "Ovada",
+   "luogo": "Teatro Comunale Dino Crocco",
+   "su": "html",
+   "modello": "(?s)<div class=\"evl-dates\">(?P<data>\\w+ \\d\\d/\\d\\d 20\\d\\d)[^<]*<small>.*?</i>\\s*(?P<ora>[\\d:]+)</small></div>\\s*<a href=\"(?P<link>[^\"]+)\" title=\"(?P<tit>[^\"]+)\"(?:(?!evl-location).)*?(?:<div class=\"evl-subheading\">con (?P<chi>[^<]+)</div>)?\\s*<div class=\"evl-location\"",
+   "note": "26/12/2026: pagina di stagione letta «a modello» (circuiti.modello)",
+   "luogo_da_evento": false
+  },
+  {
+   "metodo": "modello",
+   "citta": "al",
+   "max": 80,
+   "genere": "Teatro",
+   "tipo": "Prosa",
+   "nome": "Teatro Romualdo Marenco – stagione",
+   "url": "https://www.teatroromualdomarenco.it/programma-ouverture",
+   "comune": "Novi Ligure",
+   "luogo": "Teatro Romualdo Marenco",
+   "su": "html",
+   "modello": "(?s)<span class=\"h5 text-capitalize\">(?P<data>[^<]+)</span>\\s*<a href=\"(?P<link>[^\"]+)\"><h4[^>]*>(?P<tit>[^<]+)</h4>",
+   "note": "26/12/2026: pagina di stagione letta «a modello» (circuiti.modello)",
+   "luogo_da_evento": false
   }
  ],
  "at": [
@@ -10649,6 +11070,49 @@
    "standard": true,
    "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|cenone|\\bcena\\b|pranzo|abbonament|\\bcarnet\\b|gift card|buono regalo|parcheggio|navetta",
    "peso": 3000000
+  },
+  {
+   "metodo": "modello",
+   "citta": "at",
+   "max": 80,
+   "genere": "Teatro",
+   "tipo": "Prosa",
+   "nome": "Teatro Alfieri di Asti – stagione",
+   "url": "https://www.comune.asti.it/novita/comunicati/stagione-teatrale-20262027-teatro-alfieri",
+   "comune": "Asti",
+   "luogo": "Teatro Alfieri",
+   "modello": "(?m)^(?P<data>(?:Luned[iì]|Marted[iì]|Mercoled[iì]|Gioved[iì]|Venerd[iì]|Sabato|Domenica) \\d{1,2} (?:gennaio|febbraio|marzo|aprile|maggio|giugno|settembre|ottobre|novembre|dicembre) 20\\d\\d) ore (?P<ora>[\\d.,]+)(?! Altri percorsi \\(rimandato)[^\\n]*\\n(?P<tit>[^\\n]+)",
+   "note": "26/12/2026: pagina di stagione letta «a modello» (circuiti.modello)",
+   "luogo_da_evento": false
+  },
+  {
+   "nome": "Stagioni lette in chat",
+   "metodo": "circuito",
+   "circuito": "letti",
+   "url": "https://www.laluna.it/teatro-sociale-di-nizza-monferrato-26-27/",
+   "citta": "at",
+   "comune": "",
+   "max": 400,
+   "luogo_da_evento": true,
+   "comune_obbligatorio": true,
+   "coda": "",
+   "genere": "Teatro",
+   "tipo": "Prosa",
+   "note": "26/12/2026: solo i comuni della provincia (scripts/circuiti.py)"
+  },
+  {
+   "metodo": "modello",
+   "citta": "at",
+   "max": 80,
+   "genere": "Teatro",
+   "tipo": "Prosa",
+   "nome": "Canelli in Teatro – stagione",
+   "url": "https://www.canellieventi.it/eventi/cultura-e-teatro/",
+   "comune": "Canelli",
+   "luogo": "Teatro Balbo",
+   "modello": "(?P<data>\\d{1,2}\\s+(?i:(?:gennaio|febbraio|marzo|aprile|maggio|giugno|settembre|ottobre|novembre|dicembre))\\s+2027) ore (?P<ora>[\\d.,]+)\\n(?P<tit>[^|]{4,90}?)\\s*\\| (?P<cat>danza|prosa(?: e danza)?|musica e prosa|teatro d.ombre e musica)",
+   "note": "26/12/2026: pagina di stagione letta «a modello» (circuiti.modello)",
+   "luogo_da_evento": false
   }
  ],
  "bi": [
@@ -10813,6 +11277,21 @@
    "standard": true,
    "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|cenone|\\bcena\\b|pranzo|abbonament|\\bcarnet\\b|gift card|buono regalo|parcheggio|navetta",
    "peso": 3000000
+  },
+  {
+   "nome": "Stagioni lette in chat",
+   "metodo": "circuito",
+   "circuito": "letti",
+   "url": "https://comune.biella.it/wp-content/uploads/sites/150/2026/10/Libretto-Biella-26-27-def-1.pdf",
+   "citta": "bi",
+   "comune": "",
+   "max": 400,
+   "luogo_da_evento": true,
+   "comune_obbligatorio": true,
+   "coda": "",
+   "genere": "Teatro",
+   "tipo": "Prosa",
+   "note": "26/12/2026: solo i comuni della provincia (scripts/circuiti.py)"
   }
  ],
  "vb": [
@@ -10997,6 +11476,21 @@
    "standard": true,
    "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|cenone|\\bcena\\b|pranzo|abbonament|\\bcarnet\\b|gift card|buono regalo|parcheggio|navetta",
    "peso": 3000000
+  },
+  {
+   "metodo": "modello",
+   "citta": "vb",
+   "max": 80,
+   "genere": "Teatro",
+   "tipo": "Prosa",
+   "nome": "Teatro La Fabbrica di Villadossola – stagione",
+   "url": "https://www.comune.villadossola.vb.it/it-it/vivere-il-comune/eventi/stagione-teatrale-comunale-2026-2027-130194-1-adcdf0f777fa3f89cad5240e241844f9",
+   "comune": "Villadossola",
+   "luogo": "Teatro La Fabbrica",
+   "ora_solita": "21:00",
+   "modello": "(?P<data>\\d{1,2}\\s+(?:gennaio|febbraio|marzo|aprile|maggio|giugno|settembre|ottobre|novembre|dicembre)\\s+20\\d\\d)\\s*[\"“”]\\s*(?P<tit>[^\"“”]+?)\\s*[\"“”](?:\\s*(?:di e )?con (?P<chi>[^\\n]+))?",
+   "note": "26/12/2026: pagina di stagione letta «a modello» (circuiti.modello)",
+   "luogo_da_evento": false
   }
  ],
  "sp": [
@@ -11161,6 +11655,21 @@
    "standard": true,
    "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|cenone|\\bcena\\b|pranzo|abbonament|\\bcarnet\\b|gift card|buono regalo|parcheggio|navetta",
    "peso": 3000000
+  },
+  {
+   "metodo": "modello",
+   "citta": "sp",
+   "max": 80,
+   "genere": "Teatro",
+   "tipo": "Prosa",
+   "nome": "Teatro Civico della Spezia – prosa",
+   "url": "https://teatrocivico.it/stagione-di-prosa-26-27/",
+   "comune": "La Spezia",
+   "luogo": "Teatro Civico",
+   "su": "html",
+   "modello": "(?s)<h1>(?:\\s*<[^>]+>)*(?P<tit>[^<]+)</span>(?:(?!<h1>).)*?<p><strong>(?:\\s|<br ?/>)*(?P<data>[A-Z]{3,4} \\d{1,2} [A-Z]+ 20\\d\\d ORE (?:(?!</p>).)*)</p>",
+   "note": "26/12/2026: pagina di stagione letta «a modello» (circuiti.modello)",
+   "luogo_da_evento": false
   }
  ],
  "sv": [
@@ -11493,6 +12002,35 @@
    "standard": true,
    "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|cenone|\\bcena\\b|pranzo|abbonament|\\bcarnet\\b|gift card|buono regalo|parcheggio|navetta",
    "peso": 3000000
+  },
+  {
+   "nome": "Stagioni lette in chat",
+   "metodo": "circuito",
+   "circuito": "letti",
+   "url": "https://www.piemontedalvivo.it/",
+   "citta": "cn",
+   "comune": "",
+   "max": 400,
+   "luogo_da_evento": true,
+   "comune_obbligatorio": true,
+   "coda": "",
+   "genere": "Teatro",
+   "tipo": "Prosa",
+   "note": "26/12/2026: solo i comuni della provincia (scripts/circuiti.py)"
+  },
+  {
+   "metodo": "modello",
+   "citta": "cn",
+   "max": 80,
+   "genere": "Teatro",
+   "tipo": "Prosa",
+   "nome": "Teatro Toselli – programmazione",
+   "url": "https://www.cuneocultura.it/teatri/teatro-toselli/programmazione/",
+   "comune": "Cuneo",
+   "luogo": "Teatro Toselli",
+   "modello": "(?m)^(?P<data>(?:Dal\\s)?\\d{1,2} (?:gennaio|febbraio|marzo|aprile|maggio|giugno|settembre|ottobre|novembre|dicembre) 20\\d\\d(?:\\s+Al\\s\\d{1,2} (?:gennaio|febbraio|marzo|aprile|maggio|giugno|settembre|ottobre|novembre|dicembre) 20\\d\\d)?)\\n(?P<tit>[^\\n]+)\\nTeatro Toselli",
+   "note": "26/12/2026: pagina di stagione letta «a modello» (circuiti.modello)",
+   "luogo_da_evento": false
   }
  ],
  "no": [
@@ -11630,6 +12168,28 @@
    "standard": true,
    "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|cenone|\\bcena\\b|pranzo|abbonament|\\bcarnet\\b|gift card|buono regalo|parcheggio|navetta",
    "peso": 3000000
+  },
+  {
+   "metodo": "modello",
+   "citta": "no",
+   "max": 80,
+   "genere": "Teatro",
+   "tipo": "Prosa",
+   "nome": "Teatro Coccia – cartellone",
+   "url": "https://www.fondazioneteatrococcia.it/spettacoli.html",
+   "comune": "Novara",
+   "luogo": "Teatro Coccia",
+   "su": "html",
+   "escludi": "incontriamoci|parlapi",
+   "comune_obbligatorio": true,
+   "sedi": {
+    "piccolo": "Piccolo Coccia, Novara",
+    "gaudenzio": "Basilica di San Gaudenzio, Novara",
+    "coccia": "Teatro Coccia, Novara"
+   },
+   "modello": "(?s)cl-(?P<cat>[a-z]+)[^\">]*\">\\s*<div class=\"grid-inner\">(?:(?!grid-inner).)*?<h3><a href=\"(?P<link>stagione-2[6-9]-[^\"]+)\">(?P<tit>(?:(?!</h3>).)*?)</a></h3>\\s*<div class=\"date-evento\">(?P<data>(?:(?!<br|</div>).)*)<br ?/?>(?P<sede>[^<]+)</div>",
+   "note": "26/12/2026: pagina di stagione letta «a modello» (circuiti.modello)",
+   "luogo_da_evento": true
   }
  ],
  "vc": [
@@ -11785,6 +12345,35 @@
    "standard": true,
    "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|cenone|\\bcena\\b|pranzo|abbonament|\\bcarnet\\b|gift card|buono regalo|parcheggio|navetta",
    "peso": 3000000
+  },
+  {
+   "metodo": "modello",
+   "citta": "vc",
+   "max": 80,
+   "genere": "Teatro",
+   "tipo": "Prosa",
+   "nome": "Teatro Civico di Vercelli – stagione",
+   "url": "https://www.comune.vercelli.it/novita/notizie/stagione-teatro-civico-20262027",
+   "comune": "Vercelli",
+   "luogo": "Teatro Civico",
+   "modello": "(?m)^(?P<data>\\d{1,2} (?:gennaio|febbraio|marzo|aprile|maggio|giugno|settembre|ottobre|novembre|dicembre) 20\\d\\d)(?: ore (?P<ora>[\\d.]+))? ?- ?(?P<tit>.+?)(?: - (?:Teatro No Limits|We Speak Dance))?$",
+   "note": "26/12/2026: pagina di stagione letta «a modello» (circuiti.modello)",
+   "luogo_da_evento": false
+  },
+  {
+   "nome": "Stagioni lette in chat",
+   "metodo": "circuito",
+   "circuito": "letti",
+   "url": "https://comune.varallo.vc.it/Dettaglionews?IDNews=401823",
+   "citta": "vc",
+   "comune": "",
+   "max": 400,
+   "luogo_da_evento": true,
+   "comune_obbligatorio": true,
+   "coda": "",
+   "genere": "Teatro",
+   "tipo": "Prosa",
+   "note": "26/12/2026: solo i comuni della provincia (scripts/circuiti.py)"
   }
  ],
  "fr": [
@@ -12477,6 +13066,21 @@
    "standard": true,
    "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|cenone|\\bcena\\b|pranzo|abbonament|\\bcarnet\\b|gift card|buono regalo|parcheggio|navetta",
    "peso": 3000000
+  },
+  {
+   "nome": "Stagioni lette in chat",
+   "metodo": "circuito",
+   "circuito": "letti",
+   "url": "https://napolive.it/2026/10/gesualdo-di-avellino-otto-appuntamenti-tra-musica-e-teatro-con-grandi-nomi-della-scena-nazionale/",
+   "citta": "av",
+   "comune": "",
+   "max": 400,
+   "luogo_da_evento": true,
+   "comune_obbligatorio": true,
+   "coda": "",
+   "genere": "Teatro",
+   "tipo": "Prosa",
+   "note": "26/12/2026: solo i comuni della provincia (scripts/circuiti.py)"
   }
  ],
  "ce": [
@@ -12635,6 +13239,21 @@
    "standard": true,
    "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|cenone|\\bcena\\b|pranzo|abbonament|\\bcarnet\\b|gift card|buono regalo|parcheggio|navetta",
    "peso": 3000000
+  },
+  {
+   "nome": "Stagioni lette in chat",
+   "metodo": "circuito",
+   "circuito": "letti",
+   "url": "https://www.teatropubblicocampano.com/",
+   "citta": "ce",
+   "comune": "",
+   "max": 400,
+   "luogo_da_evento": true,
+   "comune_obbligatorio": true,
+   "coda": "",
+   "genere": "Teatro",
+   "tipo": "Prosa",
+   "note": "26/12/2026: solo i comuni della provincia (scripts/circuiti.py)"
   }
  ],
  "sa": [
@@ -12783,6 +13402,21 @@
    "standard": true,
    "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|cenone|\\bcena\\b|pranzo|abbonament|\\bcarnet\\b|gift card|buono regalo|parcheggio|navetta",
    "peso": 3000000
+  },
+  {
+   "nome": "Stagioni lette in chat",
+   "metodo": "circuito",
+   "circuito": "letti",
+   "url": "https://www.teatropubblicocampano.com/",
+   "citta": "sa",
+   "comune": "",
+   "max": 400,
+   "luogo_da_evento": true,
+   "comune_obbligatorio": true,
+   "coda": "",
+   "genere": "Teatro",
+   "tipo": "Prosa",
+   "note": "26/12/2026: solo i comuni della provincia (scripts/circuiti.py)"
   }
  ],
  "ch": [
@@ -12966,6 +13600,21 @@
    "standard": true,
    "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|cenone|\\bcena\\b|pranzo|abbonament|\\bcarnet\\b|gift card|buono regalo|parcheggio|navetta",
    "peso": 3000000
+  },
+  {
+   "nome": "Stagioni lette in chat",
+   "metodo": "circuito",
+   "circuito": "letti",
+   "url": "https://www.teatrofenaroli.it/stagione-teatrale-2026-2027-teatro-comunale-fedele-fenaroli/",
+   "citta": "ch",
+   "comune": "",
+   "max": 400,
+   "luogo_da_evento": true,
+   "comune_obbligatorio": true,
+   "coda": "",
+   "genere": "Teatro",
+   "tipo": "Prosa",
+   "note": "26/12/2026: solo i comuni della provincia (scripts/circuiti.py)"
   }
  ],
  "aq": [
@@ -13137,6 +13786,21 @@
    "standard": true,
    "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|cenone|\\bcena\\b|pranzo|abbonament|\\bcarnet\\b|gift card|buono regalo|parcheggio|navetta",
    "peso": 3000000
+  },
+  {
+   "nome": "Stagioni lette in chat",
+   "metodo": "circuito",
+   "circuito": "letti",
+   "url": "https://www.thewalkoffame.it/blog/al-via-la-stagione-di-prosa-2026-2027-del-teatro-maria-caniglia-di-sulmona-guidata-da-meta-aps-cartellone-grandi-ospiti-e-la-sinergia-con-avezzano-e-tagliacozzo/",
+   "citta": "aq",
+   "comune": "",
+   "max": 400,
+   "luogo_da_evento": true,
+   "comune_obbligatorio": true,
+   "coda": "",
+   "genere": "Teatro",
+   "tipo": "Prosa",
+   "note": "26/12/2026: solo i comuni della provincia (scripts/circuiti.py)"
   }
  ],
  "pe": [
@@ -13450,6 +14114,21 @@
    "standard": true,
    "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|cenone|\\bcena\\b|pranzo|abbonament|\\bcarnet\\b|gift card|buono regalo|parcheggio|navetta",
    "peso": 3000000
+  },
+  {
+   "nome": "Stagioni lette in chat",
+   "metodo": "circuito",
+   "circuito": "letti",
+   "url": "https://www.comune.atri.te.it/it/news/146955/il-teatro-specchio-della-vita-sei-grandi-storie-per-la-stagione-di-prosa",
+   "citta": "te",
+   "comune": "",
+   "max": 400,
+   "luogo_da_evento": true,
+   "comune_obbligatorio": true,
+   "coda": "",
+   "genere": "Teatro",
+   "tipo": "Prosa",
+   "note": "26/12/2026: solo i comuni della provincia (scripts/circuiti.py)"
   }
  ],
  "vi": [
@@ -14143,6 +14822,21 @@
    "standard": true,
    "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|cenone|\\bcena\\b|pranzo|abbonament|\\bcarnet\\b|gift card|buono regalo|parcheggio|navetta",
    "peso": 3000000
+  },
+  {
+   "nome": "Stagioni lette in chat",
+   "metodo": "circuito",
+   "circuito": "letti",
+   "url": "https://www.toscanaspettacolo.it/calendario/",
+   "citta": "pt",
+   "comune": "",
+   "max": 400,
+   "luogo_da_evento": true,
+   "comune_obbligatorio": true,
+   "coda": "",
+   "genere": "Teatro",
+   "tipo": "Prosa",
+   "note": "26/12/2026: solo i comuni della provincia (scripts/circuiti.py)"
   }
  ],
  "po": [
@@ -15382,6 +16076,21 @@
    "standard": true,
    "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|cenone|\\bcena\\b|pranzo|abbonament|\\bcarnet\\b|gift card|buono regalo|parcheggio|navetta",
    "peso": 3000000
+  },
+  {
+   "nome": "Stagioni lette in chat",
+   "metodo": "circuito",
+   "circuito": "letti",
+   "url": "https://www.toscanaspettacolo.it/calendario/",
+   "citta": "lu",
+   "comune": "",
+   "max": 400,
+   "luogo_da_evento": true,
+   "comune_obbligatorio": true,
+   "coda": "",
+   "genere": "Teatro",
+   "tipo": "Prosa",
+   "note": "26/12/2026: solo i comuni della provincia (scripts/circuiti.py)"
   }
  ],
  "gr": [
@@ -15537,6 +16246,21 @@
    "standard": true,
    "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|cenone|\\bcena\\b|pranzo|abbonament|\\bcarnet\\b|gift card|buono regalo|parcheggio|navetta",
    "peso": 3000000
+  },
+  {
+   "nome": "Stagioni lette in chat",
+   "metodo": "circuito",
+   "circuito": "letti",
+   "url": "https://www.toscanaspettacolo.it/calendario/",
+   "citta": "gr",
+   "comune": "",
+   "max": 400,
+   "luogo_da_evento": true,
+   "comune_obbligatorio": true,
+   "coda": "",
+   "genere": "Teatro",
+   "tipo": "Prosa",
+   "note": "26/12/2026: solo i comuni della provincia (scripts/circuiti.py)"
   }
  ],
  "ms": [
@@ -15692,6 +16416,21 @@
    "standard": true,
    "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|cenone|\\bcena\\b|pranzo|abbonament|\\bcarnet\\b|gift card|buono regalo|parcheggio|navetta",
    "peso": 3000000
+  },
+  {
+   "nome": "Stagioni lette in chat",
+   "metodo": "circuito",
+   "circuito": "letti",
+   "url": "https://www.toscanaspettacolo.it/calendario/",
+   "citta": "ms",
+   "comune": "",
+   "max": 400,
+   "luogo_da_evento": true,
+   "comune_obbligatorio": true,
+   "coda": "",
+   "genere": "Teatro",
+   "tipo": "Prosa",
+   "note": "26/12/2026: solo i comuni della provincia (scripts/circuiti.py)"
   }
  ],
  "nu": [
@@ -16535,6 +17274,38 @@
    "standard": true,
    "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|cenone|\\bcena\\b|pranzo|abbonament|\\bcarnet\\b|gift card|buono regalo|parcheggio|navetta",
    "peso": 3000000
+  },
+  {
+   "metodo": "modello",
+   "citta": "ao",
+   "max": 80,
+   "genere": "Teatro",
+   "tipo": "Prosa",
+   "nome": "Saison Culturelle",
+   "url": [
+    "https://www.saisonculturellevda.it/spettacoli/",
+    "https://www.saisonculturellevda.it/spettacoli/page2/",
+    "https://www.saisonculturellevda.it/spettacoli/page3/",
+    "https://www.saisonculturellevda.it/spettacoli/page4/",
+    "https://www.saisonculturellevda.it/spettacoli/page5/",
+    "https://www.saisonculturellevda.it/spettacoli/page6/",
+    "https://www.saisonculturellevda.it/spettacoli/page7/",
+    "https://www.saisonculturellevda.it/spettacoli/page8/",
+    "https://www.saisonculturellevda.it/spettacoli/page9/"
+   ],
+   "comune": "Aosta",
+   "luogo": "Teatro Splendor",
+   "su": "html",
+   "modello": "(?s)href=\"(?P<link>/spettacoli/(?!cinema|letteratura|didattica)(?P<cat>[^\"/]+)/[^\"]+)\" title=\"(?P<tit>[^\"]+)\"> <p class=.uk-text-medium uk-margin-small-top.{0,700}?(?P<data>\\d\\d</p>\\s*<p[^>]*>[A-Z]+ 20\\d\\d)</p>\\s*<p[^>]*>(?P<sede>[^<]+)</p>\\s*<p[^>]*>(?P<ora>[^<]+)</p>",
+   "comune_obbligatorio": true,
+   "sedi": {
+    "splendor": "Teatro Splendor, Aosta",
+    "pont-saint-martin": "Auditorium, Pont-Saint-Martin",
+    "saint-vincent": "CVAdome, Saint-Vincent",
+    "giacosa": "Teatro Giacosa, Aosta"
+   },
+   "note": "26/12/2026: pagina di stagione letta «a modello» (circuiti.modello)",
+   "luogo_da_evento": true
   }
  ],
  "tr": [
@@ -16869,6 +17640,36 @@
    "standard": true,
    "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|cenone|\\bcena\\b|pranzo|abbonament|\\bcarnet\\b|gift card|buono regalo|parcheggio|navetta",
    "peso": 3000000
+  },
+  {
+   "nome": "Stagioni lette in chat",
+   "metodo": "circuito",
+   "circuito": "letti",
+   "url": "https://fondazioneteatropirandello.it/blog/",
+   "citta": "ag",
+   "comune": "",
+   "max": 400,
+   "luogo_da_evento": true,
+   "comune_obbligatorio": true,
+   "coda": "",
+   "genere": "Teatro",
+   "tipo": "Prosa",
+   "note": "26/12/2026: solo i comuni della provincia (scripts/circuiti.py)"
+  },
+  {
+   "metodo": "modello",
+   "citta": "ag",
+   "max": 80,
+   "genere": "Teatro",
+   "tipo": "Prosa",
+   "nome": "Teatro Sociale di Canicattì – stagione",
+   "url": "https://canicatti.stagioneteatrale.com/spettacoli-singoli-2026-2027/",
+   "comune": "Canicattì",
+   "luogo": "Teatro Sociale",
+   "su": "html",
+   "modello": "(?s)font-size:40px[^>]*>\\s*<p[^>]*>(?P<tit>.*?)</p>(?:(?!font-size:40px).)*?<p style=\"font-weight: 800;\">(?P<data>[^<]+)</p>",
+   "note": "26/12/2026: pagina di stagione letta «a modello» (circuiti.modello)",
+   "luogo_da_evento": false
   }
  ],
  "cl": [
@@ -17013,6 +17814,20 @@
    "standard": true,
    "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|cenone|\\bcena\\b|pranzo|abbonament|\\bcarnet\\b|gift card|buono regalo|parcheggio|navetta",
    "peso": 3000000
+  },
+  {
+   "metodo": "modello",
+   "citta": "cl",
+   "max": 80,
+   "genere": "Teatro",
+   "tipo": "Prosa",
+   "nome": "Teatro Regina Margherita – stagione",
+   "url": "https://www.comune.caltanissetta.it/it/news/100648/teatro-regina-margherita-presentata-la-stagione-teatrale-nazionale-2026-27",
+   "comune": "Caltanissetta",
+   "luogo": "Teatro Regina Margherita",
+   "modello": "(?P<data>(?:Luned[iì]|Marted[iì]|Mercoled[iì]|Gioved[iì]|Venerd[iì]|Sabato|Domenica) \\d{1,2} (?:gennaio|febbraio|marzo|aprile|maggio|giugno|settembre|ottobre|novembre|dicembre) 20\\d\\d)\\n«(?P<tit>[^»]+)»[^\\n]*(?:\\n\\.)?(?:\\nCon:? ?(?P<chi>[^\\n]+))?",
+   "note": "26/12/2026: pagina di stagione letta «a modello» (circuiti.modello)",
+   "luogo_da_evento": false
   }
  ],
  "en": [
@@ -17157,6 +17972,21 @@
    "standard": true,
    "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|cenone|\\bcena\\b|pranzo|abbonament|\\bcarnet\\b|gift card|buono regalo|parcheggio|navetta",
    "peso": 3000000
+  },
+  {
+   "metodo": "modello",
+   "citta": "en",
+   "max": 30,
+   "genere": "Teatro",
+   "tipo": "Prosa",
+   "nome": "Teatro Neglia – La stagione più vicina alle stelle",
+   "url": "https://ennavivi.it/ennatale-2026-e-la-stagione-piu-vicina-alle-stelle",
+   "comune": "Enna",
+   "luogo": "Teatro Francesco Paolo Neglia",
+   "modello": "(?m)(?P<data>(?:Luned[iì]|Marted[iì]|Mercoled[iì]|Gioved[iì]|Venerd[iì]|Sabato|Domenica) \\d{1,2} (?:gennaio|febbraio|marzo|aprile|maggio)) \\| ore (?P<ora>[\\d:]+) \\| Teatro F\\.P\\. Neglia\\n(?:(?P<chi>[^\\n|]+)\\n(?!(?:Lun|Mar|Mer|Gio|Ven|Sab|Dom)[^\\n]*\\||[A-Z][a-z]+\\n|Di |La prel|\\d)(?P<tit>[^\\n|]+)|(?P<tit2>[^\\n|–-]+)$)",
+   "escludi": "proiezion",
+   "note": "26/12/2026: pagina di stagione letta «a modello» (circuiti.modello)",
+   "luogo_da_evento": false
   }
  ],
  "ct": [
@@ -17477,6 +18307,36 @@
    "standard": true,
    "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|cenone|\\bcena\\b|pranzo|abbonament|\\bcarnet\\b|gift card|buono regalo|parcheggio|navetta",
    "peso": 3000000
+  },
+  {
+   "metodo": "modello",
+   "citta": "rg",
+   "max": 80,
+   "genere": "Teatro",
+   "tipo": "Prosa",
+   "nome": "Teatro Duemila – stagione",
+   "url": "https://ragusa.stagioneteatrale.com/",
+   "comune": "Ragusa",
+   "luogo": "Teatro Duemila",
+   "su": "html",
+   "modello": "(?s)font-size:\\s*18px[^>]*>(?:\\s*<[^>]+>)*\\s*(?P<data>\\d{1,2} [A-Z][a-z]+ 20\\d\\d)\\s*<(?P<x>.{0,2600}?)font-size:\\s*22px[^>]*>(?P<tit>.*?)</(?:p|h\\d|div)>",
+   "note": "26/12/2026: pagina di stagione letta «a modello» (circuiti.modello)",
+   "luogo_da_evento": false
+  },
+  {
+   "metodo": "modello",
+   "citta": "rg",
+   "max": 80,
+   "genere": "Teatro",
+   "tipo": "Prosa",
+   "nome": "Teatro Perracchio – stagione",
+   "url": "https://perracchio.stagioneteatrale.com/",
+   "comune": "Ragusa",
+   "luogo": "Teatro Perracchio",
+   "su": "html",
+   "modello": "(?s)font-size:\\s*18px[^>]*>(?:\\s*<[^>]+>)*\\s*(?P<data>\\d{1,2} [A-Z][a-z]+ 20\\d\\d)\\s*<(?P<x>.{0,2600}?)font-size:\\s*22px[^>]*>(?P<tit>.*?)</(?:p|h\\d|div)>",
+   "note": "26/12/2026: pagina di stagione letta «a modello» (circuiti.modello)",
+   "luogo_da_evento": false
   }
  ],
  "sr": [
@@ -17631,6 +18491,20 @@
    "standard": true,
    "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|cenone|\\bcena\\b|pranzo|abbonament|\\bcarnet\\b|gift card|buono regalo|parcheggio|navetta",
    "peso": 3000000
+  },
+  {
+   "metodo": "modello",
+   "citta": "sr",
+   "max": 80,
+   "genere": "Teatro",
+   "tipo": "Prosa",
+   "nome": "Teatro Massimo Città di Siracusa – stagione",
+   "url": "https://www.teatromassimosiracusa.it/stagione-teatrale-2026-27/",
+   "comune": "Siracusa",
+   "luogo": "Teatro Massimo Città di Siracusa",
+   "modello": "(?m)^(?P<data>Dal \\d{1,2} \\w{3} al \\d{1,2} \\w{3})\\n(?P<tit>[^\\n]+)(?:\\n(?!con )[^\\n]+)?(?:\\ncon (?P<chi>[^\\n]+))?",
+   "note": "26/12/2026: pagina di stagione letta «a modello» (circuiti.modello)",
+   "luogo_da_evento": false
   }
  ],
  "tp": [
@@ -17785,6 +18659,20 @@
    "standard": true,
    "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|cenone|\\bcena\\b|pranzo|abbonament|\\bcarnet\\b|gift card|buono regalo|parcheggio|navetta",
    "peso": 3000000
+  },
+  {
+   "metodo": "modello",
+   "citta": "tp",
+   "max": 80,
+   "genere": "Teatro",
+   "tipo": "Prosa",
+   "nome": "CineTeatro Ariston – rassegna teatrale",
+   "url": "https://www.cineteatroariston.trapani.it/rassegna-teatrale-2026-2027/",
+   "comune": "Trapani",
+   "luogo": "CineTeatro Ariston",
+   "modello": "(?m)^“(?P<tit>[^”\\n]+)”\\n(?P<data>\\d{1,2} [A-Z]+ 20\\d\\d)\\n(?P<chi>[^\\n]{3,70})$",
+   "note": "26/12/2026: pagina di stagione letta «a modello» (circuiti.modello)",
+   "luogo_da_evento": false
   }
  ],
  "me": [
@@ -17950,6 +18838,21 @@
    "standard": true,
    "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|cenone|\\bcena\\b|pranzo|abbonament|\\bcarnet\\b|gift card|buono regalo|parcheggio|navetta",
    "peso": 3000000
+  },
+  {
+   "nome": "Stagioni lette in chat",
+   "metodo": "circuito",
+   "circuito": "letti",
+   "url": "https://www.milazzoincomune.it/2026/10/23/teatro-trifiletti-luni-19-al-via-la-vendita-degli-abbonamenti-per-la-stagione-2026-2027/",
+   "citta": "me",
+   "comune": "",
+   "max": 400,
+   "luogo_da_evento": true,
+   "comune_obbligatorio": true,
+   "coda": "",
+   "genere": "Teatro",
+   "tipo": "Prosa",
+   "note": "26/12/2026: solo i comuni della provincia (scripts/circuiti.py)"
   }
  ],
  "cs": [
@@ -18105,6 +19008,21 @@
    "standard": true,
    "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|cenone|\\bcena\\b|pranzo|abbonament|\\bcarnet\\b|gift card|buono regalo|parcheggio|navetta",
    "peso": 3000000
+  },
+  {
+   "nome": "Stagioni lette in chat",
+   "metodo": "circuito",
+   "circuito": "letti",
+   "url": "https://www.unical.it/contents/news/view/25502-cosenza-e-unical-insieme-per-il-grande-teatro-17-spettacoli-tra-il-rendano-e-il-tau/",
+   "citta": "cs",
+   "comune": "",
+   "max": 400,
+   "luogo_da_evento": true,
+   "comune_obbligatorio": true,
+   "coda": "",
+   "genere": "Teatro",
+   "tipo": "Prosa",
+   "note": "26/12/2026: solo i comuni della provincia (scripts/circuiti.py)"
   }
  ],
  "kr": [
@@ -18232,6 +19150,21 @@
    "standard": true,
    "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|cenone|\\bcena\\b|pranzo|abbonament|\\bcarnet\\b|gift card|buono regalo|parcheggio|navetta",
    "peso": 3000000
+  },
+  {
+   "nome": "Stagioni lette in chat",
+   "metodo": "circuito",
+   "circuito": "letti",
+   "url": "https://www.crotoneok.it/cotronei-torna-la-stagione-teatrale-sei-appuntamenti-nel-2027",
+   "citta": "kr",
+   "comune": "",
+   "max": 400,
+   "luogo_da_evento": true,
+   "comune_obbligatorio": true,
+   "coda": "",
+   "genere": "Teatro",
+   "tipo": "Prosa",
+   "note": "26/12/2026: solo i comuni della provincia (scripts/circuiti.py)"
   }
  ],
  "cz": [
@@ -18550,6 +19483,26 @@
    "standard": true,
    "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|cenone|\\bcena\\b|pranzo|abbonament|\\bcarnet\\b|gift card|buono regalo|parcheggio|navetta",
    "peso": 3000000
+  },
+  {
+   "metodo": "modello",
+   "citta": "vv",
+   "max": 80,
+   "genere": "Teatro",
+   "tipo": "Prosa",
+   "nome": "Dracma – Filadelfia e Roccella Jonica",
+   "url": "https://www.dracma.org/stagioni/2026-2027/",
+   "comune": "",
+   "luogo": "",
+   "su": "html",
+   "comune_obbligatorio": true,
+   "sedi": {
+    "filadelfia": "Auditorium Comunale, Filadelfia",
+    "roccella": "Auditorium Comunale, Roccella Ionica"
+   },
+   "modello": "(?s)>\\s*(?P<cat>Prosa|Danza|Musica|Domenica a teatro|Teatro Ragazzi)\\s*</div>(?:(?!<li ).)*?<p[^>]*>(?P<data>[a-zì]+ \\d\\d [a-z]+ 20\\d\\d)</p>.*?<p[^>]*>(?P<sede>Auditorium[^<]*)</p>.*?<h2[^>]*><a href=\"(?P<link>[^\"]+)\"[^>]*>(?P<tit>[^<]+)</a></h2>.*?<p[^>]*>(?P<chi>[^<]*)</p>",
+   "note": "26/12/2026: pagina di stagione letta «a modello» (circuiti.modello)",
+   "luogo_da_evento": true
   }
  ],
  "fg": [
@@ -19349,6 +20302,21 @@
    "standard": true,
    "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|cenone|\\bcena\\b|pranzo|abbonament|\\bcarnet\\b|gift card|buono regalo|parcheggio|navetta",
    "peso": 3000000
+  },
+  {
+   "nome": "Stagioni lette in chat",
+   "metodo": "circuito",
+   "circuito": "letti",
+   "url": "https://www.molisenews24.it/isernia-auditorium-2026-27-da-lor3n-a-fiorella-mannoia-141285.html",
+   "citta": "is",
+   "comune": "",
+   "max": 400,
+   "luogo_da_evento": true,
+   "comune_obbligatorio": true,
+   "coda": "",
+   "genere": "Teatro",
+   "tipo": "Prosa",
+   "note": "26/12/2026: solo i comuni della provincia (scripts/circuiti.py)"
   }
  ],
  "cr": [
@@ -19523,6 +20491,21 @@
    "standard": true,
    "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|cenone|\\bcena\\b|pranzo|abbonament|\\bcarnet\\b|gift card|buono regalo|parcheggio|navetta",
    "peso": 3000000
+  },
+  {
+   "nome": "CLAPS – circuito lombardo",
+   "metodo": "circuito",
+   "circuito": "claps",
+   "url": "https://www.claps.lombardia.it/wp-json/wp/v2/ajde_events?per_page=100&_fields=link",
+   "citta": "cr",
+   "comune": "",
+   "max": 400,
+   "luogo_da_evento": true,
+   "comune_obbligatorio": true,
+   "coda": "Stagione del circuito CLAPS.",
+   "genere": "Teatro",
+   "tipo": "Prosa",
+   "note": "26/12/2026: solo i comuni della provincia (scripts/circuiti.py)"
   }
  ],
  "lo": [
@@ -19667,6 +20650,21 @@
    "standard": true,
    "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|cenone|\\bcena\\b|pranzo|abbonament|\\bcarnet\\b|gift card|buono regalo|parcheggio|navetta",
    "peso": 3000000
+  },
+  {
+   "nome": "CLAPS – circuito lombardo",
+   "metodo": "circuito",
+   "circuito": "claps",
+   "url": "https://www.claps.lombardia.it/wp-json/wp/v2/ajde_events?per_page=100&_fields=link",
+   "citta": "lo",
+   "comune": "",
+   "max": 400,
+   "luogo_da_evento": true,
+   "comune_obbligatorio": true,
+   "coda": "Stagione del circuito CLAPS.",
+   "genere": "Teatro",
+   "tipo": "Prosa",
+   "note": "26/12/2026: solo i comuni della provincia (scripts/circuiti.py)"
   }
  ],
  "pv": [
@@ -19838,6 +20836,21 @@
    "standard": true,
    "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|cenone|\\bcena\\b|pranzo|abbonament|\\bcarnet\\b|gift card|buono regalo|parcheggio|navetta",
    "peso": 3000000
+  },
+  {
+   "nome": "CLAPS – circuito lombardo",
+   "metodo": "circuito",
+   "circuito": "claps",
+   "url": "https://www.claps.lombardia.it/wp-json/wp/v2/ajde_events?per_page=100&_fields=link",
+   "citta": "pv",
+   "comune": "",
+   "max": 400,
+   "luogo_da_evento": true,
+   "comune_obbligatorio": true,
+   "coda": "Stagione del circuito CLAPS.",
+   "genere": "Teatro",
+   "tipo": "Prosa",
+   "note": "26/12/2026: solo i comuni della provincia (scripts/circuiti.py)"
   }
  ],
  "lc": [
@@ -20003,6 +21016,21 @@
    "standard": true,
    "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|cenone|\\bcena\\b|pranzo|abbonament|\\bcarnet\\b|gift card|buono regalo|parcheggio|navetta",
    "peso": 3000000
+  },
+  {
+   "nome": "CLAPS – circuito lombardo",
+   "metodo": "circuito",
+   "circuito": "claps",
+   "url": "https://www.claps.lombardia.it/wp-json/wp/v2/ajde_events?per_page=100&_fields=link",
+   "citta": "lc",
+   "comune": "",
+   "max": 400,
+   "luogo_da_evento": true,
+   "comune_obbligatorio": true,
+   "coda": "Stagione del circuito CLAPS.",
+   "genere": "Teatro",
+   "tipo": "Prosa",
+   "note": "26/12/2026: solo i comuni della provincia (scripts/circuiti.py)"
   }
  ],
  "so": [
@@ -20177,6 +21205,21 @@
    "standard": true,
    "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|cenone|\\bcena\\b|pranzo|abbonament|\\bcarnet\\b|gift card|buono regalo|parcheggio|navetta",
    "peso": 3000000
+  },
+  {
+   "nome": "CLAPS – circuito lombardo",
+   "metodo": "circuito",
+   "circuito": "claps",
+   "url": "https://www.claps.lombardia.it/wp-json/wp/v2/ajde_events?per_page=100&_fields=link",
+   "citta": "so",
+   "comune": "",
+   "max": 400,
+   "luogo_da_evento": true,
+   "comune_obbligatorio": true,
+   "coda": "Stagione del circuito CLAPS.",
+   "genere": "Teatro",
+   "tipo": "Prosa",
+   "note": "26/12/2026: solo i comuni della provincia (scripts/circuiti.py)"
   }
  ],
  "mb": [
@@ -20394,6 +21437,21 @@
    "standard": true,
    "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|cenone|\\bcena\\b|pranzo|abbonament|\\bcarnet\\b|gift card|buono regalo|parcheggio|navetta",
    "peso": 3000000
+  },
+  {
+   "nome": "CLAPS – circuito lombardo",
+   "metodo": "circuito",
+   "circuito": "claps",
+   "url": "https://www.claps.lombardia.it/wp-json/wp/v2/ajde_events?per_page=100&_fields=link",
+   "citta": "mb",
+   "comune": "",
+   "max": 400,
+   "luogo_da_evento": true,
+   "comune_obbligatorio": true,
+   "coda": "Stagione del circuito CLAPS.",
+   "genere": "Teatro",
+   "tipo": "Prosa",
+   "note": "26/12/2026: solo i comuni della provincia (scripts/circuiti.py)"
   }
  ]
 }
