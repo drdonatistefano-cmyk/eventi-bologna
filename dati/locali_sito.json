@@ -2348,6 +2348,19 @@
    "luogo": "Teatro Valdocco Sala Grande",
    "modello": "(?m)^In evidenza\\n(?P<tit>[^\\n]{3,120}) – \\d\\d? (?i:gennaio|febbraio|marzo|aprile|maggio|giugno|settembre|ottobre|novembre|dicembre) 20\\d\\d\\n(?P<data>(?i:Luned[iì]|Marted[iì]|Mercoled[iì]|Gioved[iì]|Venerd[iì]|Sabato|Domenica) \\d\\d? (?i:gennaio|febbraio|marzo|aprile|maggio|giugno|settembre|ottobre|novembre|dicembre)(?: 20\\d\\d)?) ore (?P<ora>\\d\\d:\\d\\d)",
    "note": "26/12/2026: teatro muto riesplorato (Stefano «ritrovare tutti gli appuntamenti con relative fonti»)"
+  },
+  {
+   "metodo": "modello",
+   "citta": "to",
+   "max": 80,
+   "genere": "Rock",
+   "tipo": "Concerto",
+   "nome": "Audiodrome Alive Club – concerti",
+   "url": "https://audiodromealiveclub.it",
+   "comune": "Moncalieri",
+   "luogo": "Audiodrome Alive Club",
+   "modello": "(?m)^(?P<data>\\d\\d\\.\\d\\d\\.27)\\n(?P<tit>[^\\n]{3,120})\\n[^\\n]*dalle (?P<ora>(?:1\\d|2[01]):\\d\\d)",
+   "note": "27/12/2026: sito ufficiale trovato cercando le email (Stefano «ritrovare tutti gli appuntamenti con relative fonti»)"
   }
  ],
  "pr": [
@@ -7756,6 +7769,19 @@
    "luogo": "Teatro delle Saline",
    "modello": "(?m)^(?P<data>\\d[\\d/]* (?i:(?:gennaio|febbraio|marzo|aprile|maggio|giugno|settembre|ottobre|novembre|dicembre)) 20\\d\\d)\\n(?P<chi>[^\\n]+)\\n(?P<tit>[^\\n]+)",
    "note": "26/12/2026: Stefano «continua con la ricerca fonti»"
+  },
+  {
+   "metodo": "modello",
+   "citta": "ca",
+   "max": 80,
+   "genere": "Classica",
+   "tipo": "Concerto",
+   "nome": "Teatro Lirico di Cagliari – calendario",
+   "url": "https://www.teatroliricodicagliari.it",
+   "comune": "Cagliari",
+   "luogo": "Teatro Lirico",
+   "modello": "(?m)^(?P<cat>Opera|Concerti|Danza|Balletto)\\n(?P<tit>[^\\n]{3,120})\\n(?:(?P<chi>(?!(?i:Luned[iì]|Marted[iì]|Mercoled[iì]|Gioved[iì]|Venerd[iì]|Sabato|Domenica) )[^\\n]{3,90})\\n)?(?P<data>(?i:Luned[iì]|Marted[iì]|Mercoled[iì]|Gioved[iì]|Venerd[iì]|Sabato|Domenica) \\d\\d? (?i:gennaio|febbraio|marzo|aprile|maggio|giugno|settembre|ottobre|novembre|dicembre)) h(?P<ora>\\d\\d?(?:[.:]\\d\\d)?)$",
+   "note": "27/12/2026: sito ufficiale trovato cercando le email (Stefano «ritrovare tutti gli appuntamenti con relative fonti»)"
   }
  ],
  "bz": [
@@ -13810,7 +13836,8 @@
    "comune": "Verbania",
    "luogo": "Teatro Il Maggiore",
    "max": 40,
-   "note": "14/12/2026: stagione 2026/27"
+   "note": "14/12/2026: stagione 2026/27",
+   "ferma": "27/12/2026: non dava più niente; il teatro lo legge «Il Maggiore di Verbania – eventi»"
   },
   {
    "nome": "Centro Eventi Multifunzionale \"Il Maggiore\"",
@@ -13821,7 +13848,8 @@
    "scopri": false,
    "max": 40,
    "escludi": "(?i)\\bcors[oi]\\b|laborator|presentazione del libro|\\blibro\\b|pranzo|cenone|cena con|soggiorno|pacchetto|visit[ae] guidat|esam[ei]|abilitazion|film club|\\bcinema\\b|incontro con|premiazion|tickets, tour|acquista online|per le scuole|scuol[ae]|sportello|quiz|karaoke|tai chi|boxe|tango|conferenz|seminari|mostra\\b|eventi 20|prossimi eventi",
-   "genere": "Teatro"
+   "genere": "Teatro",
+   "ferma": "27/12/2026: non dava più niente; il teatro lo legge «Il Maggiore di Verbania – eventi»"
   },
   {
    "nome": "Mentelocale – agenda della provincia",
@@ -13941,6 +13969,19 @@
    "modello": "(?m)^(?P<data>\\d\\d?°? (?i:(?:gennaio|febbraio|marzo|aprile|maggio|giugno|settembre|ottobre|novembre|dicembre)) 20\\d\\d): (?P<tit>[^\\n]+?) - (?P<chi>Conessenza[^\\n(]*|Compagnia [^\\n(]+)",
    "ora_solita": "",
    "note": "26/12/2026: Stefano «continua con la ricerca fonti»"
+  },
+  {
+   "metodo": "modello",
+   "citta": "vb",
+   "max": 80,
+   "genere": "Teatro",
+   "tipo": "Prosa",
+   "nome": "Il Maggiore di Verbania – eventi",
+   "url": "https://ilmaggioreverbania.it/eventi/",
+   "comune": "Verbania",
+   "luogo": "Teatro Il Maggiore",
+   "modello": "(?m)^(?P<data>\\d\\d? (?i:gennaio|febbraio|marzo|aprile|maggio|giugno|settembre|ottobre|novembre|dicembre) 20\\d\\d) · Ore (?P<ora>\\d\\d?[.:]\\d\\d)\\n(?P<tit>[^\\n]{3,120})",
+   "note": "27/12/2026: sito ufficiale trovato cercando le email (Stefano «ritrovare tutti gli appuntamenti con relative fonti»)"
   }
  ],
  "sp": [
