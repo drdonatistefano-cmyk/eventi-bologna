@@ -144,6 +144,14 @@ assert prende(r) == [("Pedala", "2027-03-07", "17:30", "Teatro Zandonai, Roveret
 r = C.letti([open(C.FILE_LETTI, encoding="utf-8").read()])
 comuni = {x.lower() for x in json.load(open(os.path.join(os.path.dirname(C.FILE_LETTI), "comuni_italia.json"), encoding="utf-8"))["comuni"]}
 assert len(r) > 200 and all(x["fonte"].startswith("https://") and x["titolo"] and x["sede"].rsplit(", ", 1)[1].lower().replace("’", "'") in comuni for x in r), [x for x in r if x["sede"].rsplit(", ", 1)[1].lower().replace("’", "'") not in comuni][:3]
+# 26/12/2026: «6 Gennaio ore 17 / 6 Gennaio ore 19» (Modica), «Ven01Gen» (Il Contato), «Fausto Leali / in concerto» (Orfeo)
+v = {"url": "https://t.it/", "luogo": "T", "comune": "C", "modello": r"(?m)^(?P<data>(?:\d\d? \w+ ore \d\d?(?:[:.]\d\d)?\n)+)(?P<tit>[^\n]+)"}
+r = C.modello(v, "<p>6 Gennaio ore 17</p><p>7 Gennaio ore 18:30</p><p>Biancaneve</p>", O)
+assert [(x["data"][5:], x["ora"]) for x in r] == [("01-06", "17:00"), ("01-07", "18:30")], r
+v = {"url": "https://t.it/", "luogo": "T", "comune": "C", "modello": r"(?m)^(?P<chi>[^\n]+)\n(?P<tit>[^\n]+)\n(?P<data>\w+)$"}
+r = C.modello(v, "<p>FAUSTO LEALI</p><p>in concerto</p><p>Ven01Gen</p>", O)
+assert [(x["titolo"], x["data"][5:]) for x in r] == [("Fausto Leali in concerto", "01-01")], r
+
 # ogni voce «a modello» ha l'espressione che si compila, con titolo e data
 import re  # noqa: E402
 for s, voci in json.load(open(os.path.join(os.path.dirname(C.FILE_LETTI), "locali_sito.json"), encoding="utf-8")).items():

@@ -835,6 +835,11 @@ def m_ertfvg(c, pagine=None):
         tit = re.search(r"(?s)<h2[^>]*>(.*?)</h2>", art); a = re.search(r'href="(https://ertfvg\.it/spettacoli/[^"]+)"', art)
         if not tit or not a: continue
         gen = testo((re.search(r'class="item--catbadge[^"]*"[^>]*>(.*?)<', art, re.S) or [None, ""])[1]).strip()
+        # 26/12/2026: genere e interpreti li scrive il riquadro (la prosa risultava «Pop · Concerto» perché il titolo non lo dice)
+        cat = testo((re.search(r'data-categoria="([^"]*)"', art) or ["", ""])[1]).lower(); par = testo((re.search(r'data-keywords="([^"]*)"', art) or ["", ""])[1])
+        t1 = testo(tit.group(1)).strip(); chi = par[len(t1):].strip(" ,;–-") if par.lower().startswith(t1.lower()) else ""
+        certo = (("Teatro", "Danza") if "danza" in cat else ("Jazz", "Concerto jazz") if "jazz" in cat else ("Classica", "Concerto di musica classica") if "mozart" in cat
+                 else ("Teatro", "Prosa") if re.search(r"teatro|piccolipalchi|in-scena|circo|lenghis|carnia", cat) else ("Pop e altra musica", "Concerto") if "musica" in cat else None)
         # le date si leggono nel riquadro del calendario (la scheda dello spettacolo le scrive in un altro modo, teatro per teatro)
         for g, m, com in re.findall(r"<li>\s*(\d{1,2})/(\d{1,2})\s*(?:&mdash;|—|-)\s*([^<]+?)\s*</li>", art):
             try:
@@ -846,7 +851,7 @@ def m_ertfvg(c, pagine=None):
             visti.add(k)
             out.append({"titolo": testo(tit.group(1)).strip(),   # i titoli in maiuscolo li sistema chi legge, come per ATCL
                         "data": d.isoformat(), "fino": d.isoformat(), "ora": "", "fonte": a.group(1), "biglietti": "", "descrizione": "",
-                        "categorie": gen, "sede": html.unescape(com.strip()), "solo_comune": True})
+                        "categorie": gen, "sede": html.unescape(com.strip()), "solo_comune": True, "chi": chi, "genere_certo": certo})
     return out
 
 
@@ -1229,7 +1234,7 @@ def leggi(c):
                     "descrizione": frase, "categorie": e.get("categorie", ""), "artisti": e.get("artisti") or nomi_xceed((e.get("meta") or "") + " " + d)[1],
                     "stile": nomi_xceed((e.get("meta") or "") + " " + d)[0], "genere": e.get("genere", ""), "tipo_genere": e.get("tipo_genere", ""),
                     # 22/12/2026: il tipo scritto dalla fonte (regole_auto.tipo_fonte) e l'ingresso, per le agende pubbliche
-                    **({"chi": e.get("chi") or "", "genere_certo": e.get("genere_certo")} if c["metodo"] in ("circuito", "modello") else {}), **({"tipo_fonte": e["tipo_fonte"]} if e.get("tipo_fonte") else {}), **({"ingresso": e["ingresso"]} if e.get("ingresso") else {})})
+                    **({"chi": e.get("chi") or "", "genere_certo": e.get("genere_certo")} if c["metodo"] in ("circuito", "modello", "ertfvg") else {}), **({"tipo_fonte": e["tipo_fonte"]} if e.get("tipo_fonte") else {}), **({"ingresso": e["ingresso"]} if e.get("ingresso") else {})})
     out.sort(key=lambda e: (e["titolo"].lower(), e["comune"] or "", e["data"]))
     unite = []
     for e in out:

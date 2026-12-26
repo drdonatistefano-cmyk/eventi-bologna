@@ -815,7 +815,8 @@ def frase_circuito(e, luogo, comune, coda):
     chi = re.sub(r"\s+", " ", e.get("chi") or "").strip(" ,;.")
     if chi.isupper(): chi = chi.title()
     if not (3 <= len(chi) <= 140) or re.search(r"(?i)\b(regia|testo|drammaturgia|scritto|coreografi|produzione|ideazione|tratto da|di e con|con|musiche)\b", chi) or chi.lower() in e["titolo"].lower(): chi = ""
-    dove = al_luogo(luogo) + ("" if set(_parole_luogo(comune)) <= set(_parole_luogo(luogo)) else f", {'ad' if comune[:1] in 'AÀ' else 'a'} {comune},")
+    if _parole_luogo(luogo) == _parole_luogo(comune): dove = f"{'ad' if comune[:1] in 'AÀ' else 'a'} {comune}"   # 26/12/2026: la fonte dà solo il paese («serata al Tolmezzo (Tolmezzo)»)
+    else: dove = al_luogo(luogo) + ("" if set(_parole_luogo(comune)) <= set(_parole_luogo(luogo)) else f", {'ad' if comune[:1] in 'AÀ' else 'a'} {comune},")
     return (f"In scena {chi}, {dove} {q}. {coda}" if chi else f"Appuntamento {dove} {q}. {coda}").replace(",,", ",")
 
 

@@ -2106,6 +2106,32 @@
    "modello": "(?m)^(?P<data>\\d\\d \\w\\w\\w 20\\d\\d)\\n(?P<tit>(?!Capodanno)[^\\n]+)(?:\\n(?!INFO)(?P<chi>[^\\n]+))?\\nINFO SPETTACOLO",
    "escludi": "(?i)lab zelig|cena|corso|open mic|tlgs",
    "note": "26/12/2026: ricerca comune per comune"
+  },
+  {
+   "metodo": "modello",
+   "citta": "to",
+   "max": 80,
+   "genere": "Teatro",
+   "tipo": "Prosa",
+   "nome": "Il Contato del Canavese – prossimamente in scena",
+   "url": "https://www.ilcontato.it/",
+   "comune": "",
+   "luogo": "",
+   "modello": "(?m)^(?:Musica|Variet[àa]|Prosa|Comico|Danza|Musical|Teatro|Operetta)\\n(?P<tit>[^\\n]+)\\n(?:(?!Ore \\d)[^\\n]+\\n){0,14}?(?P<sede>(?:Teatro|Auditorium|Salone|CVA|Sala|Chiesa|Palazzo)[^\\n]*)\\nOre (?P<ora>\\d\\d:\\d\\d)\\n(?P<data>\\w\\w\\w\\d\\d\\w\\w\\w)\\nAcquista",
+   "sedi": {
+    "odeon": "Teatro Odeon, Biella",
+    "giacosa": "Teatro Giacosa, Ivrea",
+    "officina h": "Auditorium Officina H, Ivrea",
+    "nuovo - borgomanero": "Teatro Nuovo, Borgomanero",
+    "cossato": "Teatro Comunale, Cossato",
+    "omegna": "Teatro Sociale, Omegna",
+    "civico - vercelli": "Teatro Civico, Vercelli",
+    "bollengo": "Salone Municipale, Bollengo",
+    "cva": "CVAdome, Saint-Vincent"
+   },
+   "comune_obbligatorio": true,
+   "note": "26/12/2026: Stefano «continua con la ricerca fonti»",
+   "luogo_da_evento": true
   }
  ],
  "pr": [
@@ -2298,6 +2324,28 @@
    "luogo": "Teatro Due",
    "modello": "(?m)^(?P<data>\\d[^\\n]*(?i:(?:gennaio|febbraio|marzo|aprile|maggio|giugno|settembre|ottobre|novembre|dicembre)))\\n(?P<chi>[^\\n]{3,60})\\n(?P<tit>[A-ZÀ-Ù][A-ZÀ-Ù0-9 ’',.!?:–-]{3,100})$",
    "note": "26/12/2026: trovato con esplora_teatri.py o con la ricerca comune per comune; una riga «a modello»"
+  },
+  {
+   "metodo": "modello",
+   "citta": "pr",
+   "max": 80,
+   "genere": "Teatro",
+   "tipo": "Prosa",
+   "nome": "Nuovo Teatro Verdi di Montecatini – spettacoli",
+   "url": "https://www.teatroverdimontecatini.it/",
+   "comune": "",
+   "luogo": "",
+   "modello": "(?m)^(?P<data>\\d\\d (?i:(?:gennaio|febbraio|marzo|aprile|maggio|giugno|settembre|ottobre|novembre|dicembre)) 2\\d) - (?P<ora>\\d\\d:\\d\\d)\\n(?P<tit>[^\\n]+)\\n(?P<chi>[^\\n]+)\\n(?P<sede>[^\\n]+)\\nApri scheda",
+   "sedi": {
+    "montecatini": "Nuovo Teatro Verdi, Montecatini Terme",
+    "lamporecchio": "Teatro Comunale, Lamporecchio",
+    "cartiere": "Teatro Cartiere Carrara, Firenze",
+    "paganini": "Auditorium Paganini, Parma",
+    "nuovo - verona": "Teatro Nuovo, Verona"
+   },
+   "comune_obbligatorio": true,
+   "note": "26/12/2026: Stefano «continua con la ricerca fonti»",
+   "luogo_da_evento": true
   }
  ],
  "pc": [
@@ -3673,6 +3721,28 @@
    "luogo": "Teatro Comunale di Antella",
    "modello": "(?m)^(?P<data>(?:Luned[iì]|Marted[iì]|Mercoled[iì]|Gioved[iì]|Venerd[iì]|Sabat+o|Domenica|Lun|Mar|Mer|Gio|Ven|Sab|Dom)['’]? \\d\\d? (?i:(?:gennaio|febbraio|marzo|aprile|maggio|giugno|settembre|ottobre|novembre|dicembre))) ore (?P<ora>\\d\\d[,.:]\\d\\d)\\n(?P<tit>[^\\n]{3,100})",
    "note": "26/12/2026: trovato con esplora_teatri.py o con la ricerca comune per comune; una riga «a modello»"
+  },
+  {
+   "metodo": "modello",
+   "citta": "fi",
+   "max": 80,
+   "genere": "Teatro",
+   "tipo": "Prosa",
+   "nome": "Nuovo Teatro Verdi di Montecatini – spettacoli",
+   "url": "https://www.teatroverdimontecatini.it/",
+   "comune": "",
+   "luogo": "",
+   "modello": "(?m)^(?P<data>\\d\\d (?i:(?:gennaio|febbraio|marzo|aprile|maggio|giugno|settembre|ottobre|novembre|dicembre)) 2\\d) - (?P<ora>\\d\\d:\\d\\d)\\n(?P<tit>[^\\n]+)\\n(?P<chi>[^\\n]+)\\n(?P<sede>[^\\n]+)\\nApri scheda",
+   "sedi": {
+    "montecatini": "Nuovo Teatro Verdi, Montecatini Terme",
+    "lamporecchio": "Teatro Comunale, Lamporecchio",
+    "cartiere": "Teatro Cartiere Carrara, Firenze",
+    "paganini": "Auditorium Paganini, Parma",
+    "nuovo - verona": "Teatro Nuovo, Verona"
+   },
+   "comune_obbligatorio": true,
+   "note": "26/12/2026: Stefano «continua con la ricerca fonti»",
+   "luogo_da_evento": true
   }
  ],
  "rm": [
@@ -4620,6 +4690,28 @@
    "coda": "Stagione del circuito regionale Arteven.",
    "genere": "Teatro",
    "tipo": "Prosa"
+  },
+  {
+   "metodo": "modello",
+   "citta": "vr",
+   "max": 80,
+   "genere": "Teatro",
+   "tipo": "Prosa",
+   "nome": "Nuovo Teatro Verdi di Montecatini – spettacoli",
+   "url": "https://www.teatroverdimontecatini.it/",
+   "comune": "",
+   "luogo": "",
+   "modello": "(?m)^(?P<data>\\d\\d (?i:(?:gennaio|febbraio|marzo|aprile|maggio|giugno|settembre|ottobre|novembre|dicembre)) 2\\d) - (?P<ora>\\d\\d:\\d\\d)\\n(?P<tit>[^\\n]+)\\n(?P<chi>[^\\n]+)\\n(?P<sede>[^\\n]+)\\nApri scheda",
+   "sedi": {
+    "montecatini": "Nuovo Teatro Verdi, Montecatini Terme",
+    "lamporecchio": "Teatro Comunale, Lamporecchio",
+    "cartiere": "Teatro Cartiere Carrara, Firenze",
+    "paganini": "Auditorium Paganini, Parma",
+    "nuovo - verona": "Teatro Nuovo, Verona"
+   },
+   "comune_obbligatorio": true,
+   "note": "26/12/2026: Stefano «continua con la ricerca fonti»",
+   "luogo_da_evento": true
   }
  ],
  "na": [
@@ -6305,6 +6397,22 @@
    "genere": "Teatro",
    "tipo": "Prosa",
    "note": "26/12/2026: solo i comuni della provincia (scripts/circuiti.py)"
+  },
+  {
+   "metodo": "modello",
+   "citta": "pa",
+   "max": 80,
+   "genere": "Classica",
+   "tipo": "Concerto di musica classica",
+   "nome": "Amici della Musica di Palermo – stagioni",
+   "url": [
+    "https://www.amicidellamusicapalermo.net/stagione-serale-2026-2027/",
+    "https://www.amicidellamusicapalermo.net/stagione-pomeridiana-2026-2027/"
+   ],
+   "comune": "Palermo",
+   "luogo": "Politeama Garibaldi",
+   "modello": "(?m)^(?P<tit>[^\\n]+)\\n(?P<data>(?i:(?:Luned[iì]|Marted[iì]|Mercoled[iì]|Gioved[iì]|Venerd[iì]|Sabat+o|Domenica|Lun|Mar|Mer|Gio|Ven|Sab|Dom)['’]?) \\d\\d?°? (?i:(?:gennaio|febbraio|marzo|aprile|maggio|giugno|settembre|ottobre|novembre|dicembre)) 20\\d\\d)\\nore (?P<ora>\\d\\d:\\d\\d)",
+   "note": "26/12/2026: Stefano «continua con la ricerca fonti»"
   }
  ],
  "mn": [
@@ -6549,6 +6657,32 @@
    "comune_obbligatorio": true,
    "note": "26/12/2026: ricerca comune per comune",
    "luogo_da_evento": true
+  },
+  {
+   "metodo": "modello",
+   "citta": "mn",
+   "max": 80,
+   "genere": "Teatro",
+   "tipo": "Prosa",
+   "nome": "Gonzaga – eventi di teatro del Comune",
+   "url": "https://www.comune.gonzaga.mn.it/it/events-category/80933",
+   "comune": "Gonzaga",
+   "luogo": "Teatro Comunale",
+   "modello": "(?m)^(?P<data>\\d\\d?°? (?i:(?:gennaio|febbraio|marzo|aprile|maggio|giugno|settembre|ottobre|novembre|dicembre)) 20\\d\\d)\\nSpettacolo teatrale\\n(?P<tit>[^\\n]+)",
+   "note": "26/12/2026: Stefano «continua con la ricerca fonti»"
+  },
+  {
+   "metodo": "modello",
+   "citta": "mn",
+   "max": 80,
+   "genere": "Teatro",
+   "tipo": "Prosa",
+   "nome": "Teatro Sociale di Mantova – stagione",
+   "url": "https://www.mantovateatro.it/teatro-sociale-stagione-2026-2027/",
+   "comune": "Mantova",
+   "luogo": "Teatro Sociale",
+   "modello": "(?m)^(?P<data>(?i:(?:Luned[iì]|Marted[iì]|Mercoled[iì]|Gioved[iì]|Venerd[iì]|Sabat+o|Domenica|Lun|Mar|Mer|Gio|Ven|Sab|Dom)['’]?) \\d\\d? (?i:(?:gennaio|febbraio|marzo|aprile|maggio|giugno|settembre|ottobre|novembre|dicembre)) 20\\d\\d), ore (?P<ora>\\d\\d:\\d\\d)\\n(?P<tit>[^\\n]+)",
+   "note": "26/12/2026: Stefano «continua con la ricerca fonti»"
   }
  ],
  "pd": [
@@ -7649,8 +7783,8 @@
    "comune": "",
    "luogo_da_evento": true,
    "max": 120,
-   "dai_fatti": "Spettacolo del circuito regionale ERT FVG; teatro e orario sul sito del circuito.",
-   "note": "14/12/2026: circuito teatrale regionale, solo i comuni della provincia"
+   "note": "14/12/2026: circuito teatrale regionale, solo i comuni della provincia",
+   "coda": "Spettacolo del circuito regionale ERT FVG: teatro e orario sul suo sito."
   },
   {
    "nome": "Sala Lelio Luttazzi",
@@ -7975,6 +8109,46 @@
    "genere": "Teatro",
    "tipo": "Prosa",
    "note": "26/12/2026: ricerca comune per comune"
+  },
+  {
+   "metodo": "modello",
+   "citta": "va",
+   "max": 80,
+   "genere": "Teatro",
+   "tipo": "Prosa",
+   "nome": "Cinema Teatro Manzoni di Busto Arsizio – teatro",
+   "url": "https://www.cinemateatromanzoni.it/manzoni/teatro.php",
+   "comune": "Busto Arsizio",
+   "luogo": "Cinema Teatro Manzoni",
+   "modello": "(?m)^(?P<data>\\d\\d? (?i:(?:gennaio|febbraio|marzo|aprile|maggio|giugno|settembre|ottobre|novembre|dicembre)) 20\\d\\d)\\n(?P<tit>[A-ZÀ-Ù][^\\n]+)\\n(?P<chi>[^\\n]+)",
+   "ora_solita": "21:00",
+   "note": "26/12/2026: Stefano «continua con la ricerca fonti»"
+  },
+  {
+   "metodo": "modello",
+   "citta": "va",
+   "max": 80,
+   "genere": "Teatro",
+   "tipo": "Prosa",
+   "nome": "Teatro delle Arti di Gallarate – stagione",
+   "url": "https://www.teatrodellearti.it/teatro/stagione-teatrale.html?r=STAGIONE",
+   "comune": "Gallarate",
+   "luogo": "Teatro delle Arti",
+   "modello": "(?m)^(?P<data>\\d\\d\\n\\w\\w\\w 20\\d\\d)\\n\\w+Ì?\\n(?P<ora>\\d\\d:\\d\\d)\\nBIGLIETTI\\n[^\\n]*STAGIONE TEATRALE\\n(?P<tit>[^\\n]+)(?:\\n(?!Con:)[^\\n]+)?(?:\\nCon: (?P<chi>[^\\n]+))?",
+   "note": "26/12/2026: Stefano «continua con la ricerca fonti»"
+  },
+  {
+   "metodo": "modello",
+   "citta": "va",
+   "max": 80,
+   "genere": "Teatro",
+   "tipo": "Prosa",
+   "nome": "Teatro Nuovo di Gallarate – stagione",
+   "url": "https://www.teatronuovogallarate.it/stagione-artistica-2026-2027/",
+   "comune": "Gallarate",
+   "luogo": "Teatro Nuovo",
+   "modello": "(?m)^(?P<data>\\d\\d?\\n\\w\\w\\w)\\n(?i:(?:Luned[iì]|Marted[iì]|Mercoled[iì]|Gioved[iì]|Venerd[iì]|Sabat+o|Domenica|Lun|Mar|Mer|Gio|Ven|Sab|Dom)['’]?) · h\\. (?P<ora>\\d\\d\\.\\d\\d)\\n(?P<tit>[^\\n]+)\\n(?P<chi>Compagnia [^\\n]+)?(?=[\\s\\S]*Già andati in scena)",
+   "note": "26/12/2026: Stefano «continua con la ricerca fonti»"
   }
  ],
  "pi": [
@@ -8663,6 +8837,52 @@
    "modello": "(?s)<h3 class=\"field-content\"><a href=\"(?P<link>[^\"]+)\">(?P<tit>[^<]+)</a></h3>.*?content=\"(?P<iso>[^\"]+)\".*?views-field-field-luogo\">\\s*<span class=\"field-content\">(?P<sede>[^<]+)<",
    "note": "26/12/2026: pagina di stagione letta «a modello» (circuiti.modello)",
    "luogo_da_evento": true
+  },
+  {
+   "metodo": "modello",
+   "citta": "si",
+   "max": 80,
+   "genere": "Teatro",
+   "tipo": "Prosa",
+   "nome": "Politeama e Teatro del Popolo – stagione della Valdelsa",
+   "url": "https://valdelsacinema.it/stagione-teatrale",
+   "comune": "",
+   "luogo": "",
+   "modello": "(?m)^(?P<tit>[^\\n]+)\\n(?P<sede>(?:Teatro|Multisala)[^\\n—]+?) — (?P<data>(?i:(?:Luned[iì]|Marted[iì]|Mercoled[iì]|Gioved[iì]|Venerd[iì]|Sabat+o|Domenica|Lun|Mar|Mer|Gio|Ven|Sab|Dom)['’]?) \\d\\d? (?i:(?:gennaio|febbraio|marzo|aprile|maggio|giugno|settembre|ottobre|novembre|dicembre)))",
+   "sedi": {
+    "politeama": "Teatro Politeama, Poggibonsi",
+    "popolo": "Teatro del Popolo, Colle di Val d'Elsa",
+    "boccaccio": "Multisala Boccaccio, Colle di Val d'Elsa"
+   },
+   "comune_obbligatorio": true,
+   "note": "26/12/2026: Stefano «continua con la ricerca fonti»",
+   "luogo_da_evento": true
+  },
+  {
+   "metodo": "modello",
+   "citta": "si",
+   "max": 80,
+   "genere": "Teatro",
+   "tipo": "Prosa",
+   "nome": "Teatri di Siena – Sipario Rosso",
+   "url": "https://teatridisiena.it/",
+   "comune": "Siena",
+   "luogo": "Teatro dei Rinnovati",
+   "modello": "(?m)^(?P<tit>[^\\n]+)\\n(?P<data>\\d\\d?(?: - \\d\\d?)* (?:GEN|FEB|MAR|APR|MAG|DIC|NOV|OTT))$(?=[\\s\\S]*VISUALIZZA STAGIONE SIPARIO ROSSO)",
+   "note": "26/12/2026: Stefano «continua con la ricerca fonti»"
+  },
+  {
+   "metodo": "modello",
+   "citta": "si",
+   "max": 80,
+   "genere": "Teatro",
+   "tipo": "Prosa",
+   "nome": "Teatri di Siena – Sipario Blu ed Extra",
+   "url": "https://teatridisiena.it/",
+   "comune": "Siena",
+   "luogo": "Teatro dei Rozzi",
+   "modello": "(?m)^(?P<tit>[^\\n]+)\\n(?P<data>\\d\\d?(?: - \\d\\d?)* (?:GEN|FEB|MAR|APR|MAG|DIC|NOV|OTT))$(?![\\s\\S]*VISUALIZZA STAGIONE SIPARIO ROSSO)",
+   "note": "26/12/2026: Stefano «continua con la ricerca fonti»"
   }
  ],
  "ar": [
@@ -8861,6 +9081,19 @@
    "luogo": "Teatro al Polo",
    "modello": "(?m)^(?P<tit>[^\\n]+)\\nDate dello spettacolo (?P<data>[^\\n]+)",
    "note": "26/12/2026: ricerca comune per comune"
+  },
+  {
+   "metodo": "modello",
+   "citta": "ar",
+   "max": 80,
+   "genere": "Teatro",
+   "tipo": "Prosa",
+   "nome": "Cinema Teatro Dante di Sansepolcro – stagione",
+   "url": "https://www.cinemateatrodante.net/teatro/stagione-teatrale/",
+   "comune": "Sansepolcro",
+   "luogo": "Cinema Teatro Dante",
+   "modello": "(?m)(?:^Scopri lo spettacolo\\n)(?P<tit>[^\\n]+)\\n(?P<chi>[^\\n]+)\\n(?:(?!(?i:(?:Luned[iì]|Marted[iì]|Mercoled[iì]|Gioved[iì]|Venerd[iì]|Sabat+o|Domenica|Lun|Mar|Mer|Gio|Ven|Sab|Dom)['’]?) \\d)[^\\n]+\\n){0,20}?(?P<data>(?i:(?:Luned[iì]|Marted[iì]|Mercoled[iì]|Gioved[iì]|Venerd[iì]|Sabat+o|Domenica|Lun|Mar|Mer|Gio|Ven|Sab|Dom)['’]?) \\d\\d? (?i:(?:gennaio|febbraio|marzo|aprile|maggio|giugno|settembre|ottobre|novembre|dicembre))) · ore (?P<ora>\\d\\d:\\d\\d)",
+   "note": "26/12/2026: Stefano «continua con la ricerca fonti»"
   }
  ],
  "ss": [
@@ -10900,8 +11133,8 @@
    "comune": "",
    "luogo_da_evento": true,
    "max": 120,
-   "dai_fatti": "Spettacolo del circuito regionale ERT FVG; teatro e orario sul sito del circuito.",
-   "note": "14/12/2026: circuito teatrale regionale, solo i comuni della provincia"
+   "note": "14/12/2026: circuito teatrale regionale, solo i comuni della provincia",
+   "coda": "Spettacolo del circuito regionale ERT FVG: teatro e orario sul suo sito."
   },
   {
    "nome": "Multi-Purpose P. A. S. (The old barn)",
@@ -11104,8 +11337,8 @@
    "comune": "",
    "luogo_da_evento": true,
    "max": 120,
-   "dai_fatti": "Spettacolo del circuito regionale ERT FVG; teatro e orario sul sito del circuito.",
-   "note": "14/12/2026: circuito teatrale regionale, solo i comuni della provincia"
+   "note": "14/12/2026: circuito teatrale regionale, solo i comuni della provincia",
+   "coda": "Spettacolo del circuito regionale ERT FVG: teatro e orario sul suo sito."
   },
   {
    "nome": "Nuovo Teatro Monsignor Lavaroni",
@@ -12521,6 +12754,32 @@
    "genere": "Teatro",
    "tipo": "Prosa",
    "note": "26/12/2026: solo i comuni della provincia (scripts/circuiti.py)"
+  },
+  {
+   "metodo": "modello",
+   "citta": "bi",
+   "max": 80,
+   "genere": "Teatro",
+   "tipo": "Prosa",
+   "nome": "Il Contato del Canavese – prossimamente in scena",
+   "url": "https://www.ilcontato.it/",
+   "comune": "",
+   "luogo": "",
+   "modello": "(?m)^(?:Musica|Variet[àa]|Prosa|Comico|Danza|Musical|Teatro|Operetta)\\n(?P<tit>[^\\n]+)\\n(?:(?!Ore \\d)[^\\n]+\\n){0,14}?(?P<sede>(?:Teatro|Auditorium|Salone|CVA|Sala|Chiesa|Palazzo)[^\\n]*)\\nOre (?P<ora>\\d\\d:\\d\\d)\\n(?P<data>\\w\\w\\w\\d\\d\\w\\w\\w)\\nAcquista",
+   "sedi": {
+    "odeon": "Teatro Odeon, Biella",
+    "giacosa": "Teatro Giacosa, Ivrea",
+    "officina h": "Auditorium Officina H, Ivrea",
+    "nuovo - borgomanero": "Teatro Nuovo, Borgomanero",
+    "cossato": "Teatro Comunale, Cossato",
+    "omegna": "Teatro Sociale, Omegna",
+    "civico - vercelli": "Teatro Civico, Vercelli",
+    "bollengo": "Salone Municipale, Bollengo",
+    "cva": "CVAdome, Saint-Vincent"
+   },
+   "comune_obbligatorio": true,
+   "note": "26/12/2026: Stefano «continua con la ricerca fonti»",
+   "luogo_da_evento": true
   }
  ],
  "vb": [
@@ -12735,6 +12994,46 @@
    "genere": "Teatro",
    "tipo": "Prosa",
    "note": "26/12/2026: solo i comuni della provincia (scripts/circuiti.py)"
+  },
+  {
+   "metodo": "modello",
+   "citta": "vb",
+   "max": 80,
+   "genere": "Teatro",
+   "tipo": "Prosa",
+   "nome": "Il Contato del Canavese – prossimamente in scena",
+   "url": "https://www.ilcontato.it/",
+   "comune": "",
+   "luogo": "",
+   "modello": "(?m)^(?:Musica|Variet[àa]|Prosa|Comico|Danza|Musical|Teatro|Operetta)\\n(?P<tit>[^\\n]+)\\n(?:(?!Ore \\d)[^\\n]+\\n){0,14}?(?P<sede>(?:Teatro|Auditorium|Salone|CVA|Sala|Chiesa|Palazzo)[^\\n]*)\\nOre (?P<ora>\\d\\d:\\d\\d)\\n(?P<data>\\w\\w\\w\\d\\d\\w\\w\\w)\\nAcquista",
+   "sedi": {
+    "odeon": "Teatro Odeon, Biella",
+    "giacosa": "Teatro Giacosa, Ivrea",
+    "officina h": "Auditorium Officina H, Ivrea",
+    "nuovo - borgomanero": "Teatro Nuovo, Borgomanero",
+    "cossato": "Teatro Comunale, Cossato",
+    "omegna": "Teatro Sociale, Omegna",
+    "civico - vercelli": "Teatro Civico, Vercelli",
+    "bollengo": "Salone Municipale, Bollengo",
+    "cva": "CVAdome, Saint-Vincent"
+   },
+   "comune_obbligatorio": true,
+   "note": "26/12/2026: Stefano «continua con la ricerca fonti»",
+   "luogo_da_evento": true
+  },
+  {
+   "metodo": "modello",
+   "citta": "vb",
+   "max": 80,
+   "genere": "Teatro",
+   "tipo": "Prosa",
+   "nome": "Teatro che passione – Verbania",
+   "url": "https://www.distrettolaghi.it/it/eventi/verbania-teatro-che-passione-stagione-2026/2027",
+   "comune": "Verbania",
+   "luogo": "Spazio Sant'Anna",
+   "modello": "(?m)^(?P<data>\\d\\d?°? (?i:(?:gennaio|febbraio|marzo|aprile|maggio|giugno|settembre|ottobre|novembre|dicembre)) 20\\d\\d): (?P<tit>[^\\n]+?) - (?P<chi>Conessenza[^\\n(]*|Compagnia [^\\n(]+)",
+   "ora_solita": "",
+   "note": "26/12/2026: Stefano «continua con la ricerca fonti»"
   }
  ],
  "sp": [
@@ -12914,6 +13213,19 @@
    "modello": "(?s)<h1>(?:\\s*<[^>]+>)*(?P<tit>[^<]+)</span>(?:(?!<h1>).)*?<p><strong>(?:\\s|<br ?/>)*(?P<data>[A-Z]{3,4} \\d{1,2} [A-Z]+ 20\\d\\d ORE (?:(?!</p>).)*)</p>",
    "note": "26/12/2026: pagina di stagione letta «a modello» (circuiti.modello)",
    "luogo_da_evento": false
+  },
+  {
+   "metodo": "modello",
+   "citta": "sp",
+   "max": 80,
+   "genere": "Teatro",
+   "tipo": "Prosa",
+   "nome": "Teatro Civico della Spezia – fuori abbonamento",
+   "url": "https://teatrocivico.it/calendario_stagione_teatrale/",
+   "comune": "La Spezia",
+   "luogo": "Teatro Civico",
+   "modello": "(?m)^(?P<tit>[^\\n]+)\\n(?P<data>\\d\\d? (?i:(?:gennaio|febbraio|marzo|aprile|maggio|giugno|settembre|ottobre|novembre|dicembre)) 20\\d\\d)\\nScheduled\\nical\\nGoogle\\noutlook\\nSpettacoli Extra",
+   "note": "26/12/2026: Stefano «continua con la ricerca fonti»"
   }
  ],
  "sv": [
@@ -13530,6 +13842,32 @@
    "luogo": "Nuovo Teatro Faraggiana",
    "modello": "(?m)^(?P<cat>Teatro|Musica|Danza|Comicità)\\n(?P<data>\\w+[ìa-z]* \\d\\d?[°]? (?:gennaio|febbraio|marzo|aprile|maggio|giugno|settembre|ottobre|novembre|dicembre)) ore (?P<ora>\\d\\d(?:[.:]\\d\\d)?)\\n(?P<tit>[^\\n]{3,100})",
    "note": "26/12/2026: trovato con esplora_teatri.py o con la ricerca comune per comune; una riga «a modello»"
+  },
+  {
+   "metodo": "modello",
+   "citta": "no",
+   "max": 80,
+   "genere": "Teatro",
+   "tipo": "Prosa",
+   "nome": "Il Contato del Canavese – prossimamente in scena",
+   "url": "https://www.ilcontato.it/",
+   "comune": "",
+   "luogo": "",
+   "modello": "(?m)^(?:Musica|Variet[àa]|Prosa|Comico|Danza|Musical|Teatro|Operetta)\\n(?P<tit>[^\\n]+)\\n(?:(?!Ore \\d)[^\\n]+\\n){0,14}?(?P<sede>(?:Teatro|Auditorium|Salone|CVA|Sala|Chiesa|Palazzo)[^\\n]*)\\nOre (?P<ora>\\d\\d:\\d\\d)\\n(?P<data>\\w\\w\\w\\d\\d\\w\\w\\w)\\nAcquista",
+   "sedi": {
+    "odeon": "Teatro Odeon, Biella",
+    "giacosa": "Teatro Giacosa, Ivrea",
+    "officina h": "Auditorium Officina H, Ivrea",
+    "nuovo - borgomanero": "Teatro Nuovo, Borgomanero",
+    "cossato": "Teatro Comunale, Cossato",
+    "omegna": "Teatro Sociale, Omegna",
+    "civico - vercelli": "Teatro Civico, Vercelli",
+    "bollengo": "Salone Municipale, Bollengo",
+    "cva": "CVAdome, Saint-Vincent"
+   },
+   "comune_obbligatorio": true,
+   "note": "26/12/2026: Stefano «continua con la ricerca fonti»",
+   "luogo_da_evento": true
   }
  ],
  "vc": [
@@ -13714,6 +14052,32 @@
    "genere": "Teatro",
    "tipo": "Prosa",
    "note": "26/12/2026: solo i comuni della provincia (scripts/circuiti.py)"
+  },
+  {
+   "metodo": "modello",
+   "citta": "vc",
+   "max": 80,
+   "genere": "Teatro",
+   "tipo": "Prosa",
+   "nome": "Il Contato del Canavese – prossimamente in scena",
+   "url": "https://www.ilcontato.it/",
+   "comune": "",
+   "luogo": "",
+   "modello": "(?m)^(?:Musica|Variet[àa]|Prosa|Comico|Danza|Musical|Teatro|Operetta)\\n(?P<tit>[^\\n]+)\\n(?:(?!Ore \\d)[^\\n]+\\n){0,14}?(?P<sede>(?:Teatro|Auditorium|Salone|CVA|Sala|Chiesa|Palazzo)[^\\n]*)\\nOre (?P<ora>\\d\\d:\\d\\d)\\n(?P<data>\\w\\w\\w\\d\\d\\w\\w\\w)\\nAcquista",
+   "sedi": {
+    "odeon": "Teatro Odeon, Biella",
+    "giacosa": "Teatro Giacosa, Ivrea",
+    "officina h": "Auditorium Officina H, Ivrea",
+    "nuovo - borgomanero": "Teatro Nuovo, Borgomanero",
+    "cossato": "Teatro Comunale, Cossato",
+    "omegna": "Teatro Sociale, Omegna",
+    "civico - vercelli": "Teatro Civico, Vercelli",
+    "bollengo": "Salone Municipale, Bollengo",
+    "cva": "CVAdome, Saint-Vincent"
+   },
+   "comune_obbligatorio": true,
+   "note": "26/12/2026: Stefano «continua con la ricerca fonti»",
+   "luogo_da_evento": true
   }
  ],
  "fr": [
@@ -14450,6 +14814,19 @@
    "genere": "Teatro",
    "tipo": "Prosa",
    "note": "26/12/2026: solo i comuni della provincia (scripts/circuiti.py)"
+  },
+  {
+   "metodo": "modello",
+   "citta": "av",
+   "max": 80,
+   "genere": "Teatro",
+   "tipo": "Prosa",
+   "nome": "Arteatro di Solofra – cartellone",
+   "url": "https://www.arteatrosolofra.it/",
+   "comune": "Solofra",
+   "luogo": "Arteatro",
+   "modello": "(?m)^dal (?P<data>\\d\\d?°? (?i:(?:gennaio|febbraio|marzo|aprile|maggio|giugno|settembre|ottobre|novembre|dicembre)) 20\\d\\d)\\n(?P<tit>[^\\n]+)",
+   "note": "26/12/2026: Stefano «continua con la ricerca fonti»"
   }
  ],
  "ce": [
@@ -16189,6 +16566,26 @@
    "genere": "Teatro",
    "tipo": "Prosa",
    "note": "26/12/2026: solo i comuni della provincia (scripts/circuiti.py)"
+  },
+  {
+   "metodo": "modello",
+   "citta": "bl",
+   "max": 80,
+   "genere": "Teatro",
+   "tipo": "Prosa",
+   "nome": "Circolo Cultura e Stampa Bellunese – eventi",
+   "url": "https://circoloculturaestampabellunese.it/events/",
+   "comune": "",
+   "luogo": "",
+   "modello": "(?m)^(?P<tit>[^\\n]+)\\n(?P<data>\\d\\d? (?i:(?:gennaio|febbraio|marzo|aprile|maggio|giugno|settembre|ottobre|novembre|dicembre)), 20\\d\\d) \\| (?P<ora>\\d\\d:\\d\\d) - \\d\\d:\\d\\d\\n(?P<sede>[^\\n]+)",
+   "sedi": {
+    "buzzati": "Teatro Dino Buzzati, Belluno",
+    "pierobon": "Piccolo Teatro Pierobon, Ponte nelle Alpi",
+    "puos": "Casa della Gioventù, Alpago"
+   },
+   "comune_obbligatorio": true,
+   "note": "26/12/2026: Stefano «continua con la ricerca fonti»",
+   "luogo_da_evento": true
   }
  ],
  "pt": [
@@ -16365,6 +16762,28 @@
    "genere": "Teatro",
    "tipo": "Prosa",
    "note": "26/12/2026: solo i comuni della provincia (scripts/circuiti.py)"
+  },
+  {
+   "metodo": "modello",
+   "citta": "pt",
+   "max": 80,
+   "genere": "Teatro",
+   "tipo": "Prosa",
+   "nome": "Nuovo Teatro Verdi di Montecatini – spettacoli",
+   "url": "https://www.teatroverdimontecatini.it/",
+   "comune": "",
+   "luogo": "",
+   "modello": "(?m)^(?P<data>\\d\\d (?i:(?:gennaio|febbraio|marzo|aprile|maggio|giugno|settembre|ottobre|novembre|dicembre)) 2\\d) - (?P<ora>\\d\\d:\\d\\d)\\n(?P<tit>[^\\n]+)\\n(?P<chi>[^\\n]+)\\n(?P<sede>[^\\n]+)\\nApri scheda",
+   "sedi": {
+    "montecatini": "Nuovo Teatro Verdi, Montecatini Terme",
+    "lamporecchio": "Teatro Comunale, Lamporecchio",
+    "cartiere": "Teatro Cartiere Carrara, Firenze",
+    "paganini": "Auditorium Paganini, Parma",
+    "nuovo - verona": "Teatro Nuovo, Verona"
+   },
+   "comune_obbligatorio": true,
+   "note": "26/12/2026: Stefano «continua con la ricerca fonti»",
+   "luogo_da_evento": true
   }
  ],
  "po": [
@@ -16553,6 +16972,28 @@
    "standard": true,
    "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|cenone|\\bcena\\b|pranzo|abbonament|\\bcarnet\\b|gift card|buono regalo|parcheggio|navetta",
    "peso": 3000000
+  },
+  {
+   "metodo": "modello",
+   "citta": "po",
+   "max": 80,
+   "genere": "Teatro",
+   "tipo": "Prosa",
+   "nome": "Teatro Metastasio di Prato – biglietteria",
+   "url": "https://ticka.metastasio.it/Article.php?id=1",
+   "comune": "",
+   "luogo": "",
+   "modello": "(?m)^(?P<tit>[^\\n]+)\\n(?P<sede>Teatro \\w+)\\n(?P<data>(?:dal \\d[^\\n]+? al \\d\\d? (?i:(?:gennaio|febbraio|marzo|aprile|maggio|giugno|settembre|ottobre|novembre|dicembre)) 20\\d\\d)|(?:(?i:(?:Luned[iì]|Marted[iì]|Mercoled[iì]|Gioved[iì]|Venerd[iì]|Sabat+o|Domenica|Lun|Mar|Mer|Gio|Ven|Sab|Dom)['’]?) \\d\\d? (?i:(?:gennaio|febbraio|marzo|aprile|maggio|giugno|settembre|ottobre|novembre|dicembre)) 20\\d\\d))(?: ore (?P<ora>\\d\\d:\\d\\d))?",
+   "sedi": {
+    "metastasio": "Teatro Metastasio, Prato",
+    "fabbricone": "Teatro Fabbricone, Prato",
+    "magnolfi": "Teatro Magnolfi, Prato",
+    "fluid": "Teatro Fluid, Prato",
+    "fabbrichino": "Teatro Fabbrichino, Prato"
+   },
+   "comune_obbligatorio": true,
+   "note": "26/12/2026: Stefano «continua con la ricerca fonti»",
+   "luogo_da_evento": true
   }
  ],
  "an": [
@@ -16803,6 +17244,42 @@
    "luogo": "Teatro San Giovanni Bosco",
    "modello": "(?m)^(?P<data>(?:LUNED[IÌ]|MARTED[IÌ]|MERCOLED[IÌ]|GIOVED[IÌ]|VENERD[IÌ]|SABAT+O|DOMENICA|LUN|MAR|MER|GIO|VEN|SAB|DOM) \\d\\d? (?i:(?:gennaio|febbraio|marzo|aprile|maggio|giugno|settembre|ottobre|novembre|dicembre))) h(?P<ora>\\d\\d:\\d\\d)\\n(?P<tit>[^\\n]{3,100})\\n(?P<chi>[^\\n]+)",
    "note": "26/12/2026: trovato con esplora_teatri.py o con la ricerca comune per comune; una riga «a modello»"
+  },
+  {
+   "metodo": "modello",
+   "citta": "an",
+   "max": 80,
+   "genere": "Classica",
+   "tipo": "Concerto di musica classica",
+   "nome": "Filarmonica Marchigiana – stagione",
+   "url": "https://www.filarmonicamarchigiana.com/stagione",
+   "comune": "",
+   "luogo": "",
+   "modello": "(?m)^(?P<tit>[A-ZÀ-Ù][^\\na-z]{4,}?)(?: [-–] [A-ZÀ-Ù' ]+)?\\n(?P<chi>[^\\n]+)\\n(?:(?!(?:Lun|Mar|Mer|Gio|Ven|Sab|Dom)$)[^\\n]+\\n){0,14}?(?:Lun|Mar|Mer|Gio|Ven|Sab|Dom)\\n(?P<data>\\d\\d?\\n?\\s?\\w\\w\\w\\n20\\d\\d)\\n(?P<sede>[^\\n]+)",
+   "sedi": {
+    "aquila": "Teatro dell'Aquila, Fermo",
+    "rossini": "Teatro Rossini, Pesaro",
+    "rossi": "Teatro Lauro Rossi, Macerata",
+    "nuova fenice": "Teatro La Nuova Fenice, Osimo",
+    "la fenice": "Teatro La Fenice, Senigallia",
+    "raffaello": "Teatro Raffaello Sanzio, Urbino",
+    "perla": "Teatro La Perla, Montegranaro",
+    "vaccaj": "Teatro Vaccaj, Tolentino",
+    "rotonda": "Rotonda a Mare, Senigallia",
+    "sperimentale": "Teatro Sperimentale, Ancona",
+    "serpente": "Teatro Serpente Aureo, Offida",
+    "concordia": "Teatro Concordia, San Benedetto del Tronto",
+    "guido bossi": "Aula Magna Guido Bossi, Ancona",
+    "misa": "Teatro Misa, Arcevia",
+    "pergolesi": "Teatro Pergolesi, Jesi",
+    "feronia": "Teatro Feronia, San Severino Marche",
+    "giacconi": "Teatro Tullio Giacconi, Chiaravalle",
+    "gentile": "Teatro Gentile, Fabriano",
+    "muse": "Teatro delle Muse, Ancona"
+   },
+   "comune_obbligatorio": true,
+   "note": "26/12/2026: Stefano «continua con la ricerca fonti»",
+   "luogo_da_evento": true
   }
  ],
  "pu": [
@@ -16989,6 +17466,42 @@
    "standard": true,
    "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|cenone|\\bcena\\b|pranzo|abbonament|\\bcarnet\\b|gift card|buono regalo|parcheggio|navetta",
    "peso": 3000000
+  },
+  {
+   "metodo": "modello",
+   "citta": "pu",
+   "max": 80,
+   "genere": "Classica",
+   "tipo": "Concerto di musica classica",
+   "nome": "Filarmonica Marchigiana – stagione",
+   "url": "https://www.filarmonicamarchigiana.com/stagione",
+   "comune": "",
+   "luogo": "",
+   "modello": "(?m)^(?P<tit>[A-ZÀ-Ù][^\\na-z]{4,}?)(?: [-–] [A-ZÀ-Ù' ]+)?\\n(?P<chi>[^\\n]+)\\n(?:(?!(?:Lun|Mar|Mer|Gio|Ven|Sab|Dom)$)[^\\n]+\\n){0,14}?(?:Lun|Mar|Mer|Gio|Ven|Sab|Dom)\\n(?P<data>\\d\\d?\\n?\\s?\\w\\w\\w\\n20\\d\\d)\\n(?P<sede>[^\\n]+)",
+   "sedi": {
+    "aquila": "Teatro dell'Aquila, Fermo",
+    "rossini": "Teatro Rossini, Pesaro",
+    "rossi": "Teatro Lauro Rossi, Macerata",
+    "nuova fenice": "Teatro La Nuova Fenice, Osimo",
+    "la fenice": "Teatro La Fenice, Senigallia",
+    "raffaello": "Teatro Raffaello Sanzio, Urbino",
+    "perla": "Teatro La Perla, Montegranaro",
+    "vaccaj": "Teatro Vaccaj, Tolentino",
+    "rotonda": "Rotonda a Mare, Senigallia",
+    "sperimentale": "Teatro Sperimentale, Ancona",
+    "serpente": "Teatro Serpente Aureo, Offida",
+    "concordia": "Teatro Concordia, San Benedetto del Tronto",
+    "guido bossi": "Aula Magna Guido Bossi, Ancona",
+    "misa": "Teatro Misa, Arcevia",
+    "pergolesi": "Teatro Pergolesi, Jesi",
+    "feronia": "Teatro Feronia, San Severino Marche",
+    "giacconi": "Teatro Tullio Giacconi, Chiaravalle",
+    "gentile": "Teatro Gentile, Fabriano",
+    "muse": "Teatro delle Muse, Ancona"
+   },
+   "comune_obbligatorio": true,
+   "note": "26/12/2026: Stefano «continua con la ricerca fonti»",
+   "luogo_da_evento": true
   }
  ],
  "mc": [
@@ -17207,6 +17720,42 @@
    "genere": "Teatro",
    "tipo": "Prosa",
    "note": "26/12/2026: solo i comuni della provincia (scripts/circuiti.py)"
+  },
+  {
+   "metodo": "modello",
+   "citta": "mc",
+   "max": 80,
+   "genere": "Classica",
+   "tipo": "Concerto di musica classica",
+   "nome": "Filarmonica Marchigiana – stagione",
+   "url": "https://www.filarmonicamarchigiana.com/stagione",
+   "comune": "",
+   "luogo": "",
+   "modello": "(?m)^(?P<tit>[A-ZÀ-Ù][^\\na-z]{4,}?)(?: [-–] [A-ZÀ-Ù' ]+)?\\n(?P<chi>[^\\n]+)\\n(?:(?!(?:Lun|Mar|Mer|Gio|Ven|Sab|Dom)$)[^\\n]+\\n){0,14}?(?:Lun|Mar|Mer|Gio|Ven|Sab|Dom)\\n(?P<data>\\d\\d?\\n?\\s?\\w\\w\\w\\n20\\d\\d)\\n(?P<sede>[^\\n]+)",
+   "sedi": {
+    "aquila": "Teatro dell'Aquila, Fermo",
+    "rossini": "Teatro Rossini, Pesaro",
+    "rossi": "Teatro Lauro Rossi, Macerata",
+    "nuova fenice": "Teatro La Nuova Fenice, Osimo",
+    "la fenice": "Teatro La Fenice, Senigallia",
+    "raffaello": "Teatro Raffaello Sanzio, Urbino",
+    "perla": "Teatro La Perla, Montegranaro",
+    "vaccaj": "Teatro Vaccaj, Tolentino",
+    "rotonda": "Rotonda a Mare, Senigallia",
+    "sperimentale": "Teatro Sperimentale, Ancona",
+    "serpente": "Teatro Serpente Aureo, Offida",
+    "concordia": "Teatro Concordia, San Benedetto del Tronto",
+    "guido bossi": "Aula Magna Guido Bossi, Ancona",
+    "misa": "Teatro Misa, Arcevia",
+    "pergolesi": "Teatro Pergolesi, Jesi",
+    "feronia": "Teatro Feronia, San Severino Marche",
+    "giacconi": "Teatro Tullio Giacconi, Chiaravalle",
+    "gentile": "Teatro Gentile, Fabriano",
+    "muse": "Teatro delle Muse, Ancona"
+   },
+   "comune_obbligatorio": true,
+   "note": "26/12/2026: Stefano «continua con la ricerca fonti»",
+   "luogo_da_evento": true
   }
  ],
  "ap": [
@@ -17351,6 +17900,42 @@
    "standard": true,
    "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|cenone|\\bcena\\b|pranzo|abbonament|\\bcarnet\\b|gift card|buono regalo|parcheggio|navetta",
    "peso": 3000000
+  },
+  {
+   "metodo": "modello",
+   "citta": "ap",
+   "max": 80,
+   "genere": "Classica",
+   "tipo": "Concerto di musica classica",
+   "nome": "Filarmonica Marchigiana – stagione",
+   "url": "https://www.filarmonicamarchigiana.com/stagione",
+   "comune": "",
+   "luogo": "",
+   "modello": "(?m)^(?P<tit>[A-ZÀ-Ù][^\\na-z]{4,}?)(?: [-–] [A-ZÀ-Ù' ]+)?\\n(?P<chi>[^\\n]+)\\n(?:(?!(?:Lun|Mar|Mer|Gio|Ven|Sab|Dom)$)[^\\n]+\\n){0,14}?(?:Lun|Mar|Mer|Gio|Ven|Sab|Dom)\\n(?P<data>\\d\\d?\\n?\\s?\\w\\w\\w\\n20\\d\\d)\\n(?P<sede>[^\\n]+)",
+   "sedi": {
+    "aquila": "Teatro dell'Aquila, Fermo",
+    "rossini": "Teatro Rossini, Pesaro",
+    "rossi": "Teatro Lauro Rossi, Macerata",
+    "nuova fenice": "Teatro La Nuova Fenice, Osimo",
+    "la fenice": "Teatro La Fenice, Senigallia",
+    "raffaello": "Teatro Raffaello Sanzio, Urbino",
+    "perla": "Teatro La Perla, Montegranaro",
+    "vaccaj": "Teatro Vaccaj, Tolentino",
+    "rotonda": "Rotonda a Mare, Senigallia",
+    "sperimentale": "Teatro Sperimentale, Ancona",
+    "serpente": "Teatro Serpente Aureo, Offida",
+    "concordia": "Teatro Concordia, San Benedetto del Tronto",
+    "guido bossi": "Aula Magna Guido Bossi, Ancona",
+    "misa": "Teatro Misa, Arcevia",
+    "pergolesi": "Teatro Pergolesi, Jesi",
+    "feronia": "Teatro Feronia, San Severino Marche",
+    "giacconi": "Teatro Tullio Giacconi, Chiaravalle",
+    "gentile": "Teatro Gentile, Fabriano",
+    "muse": "Teatro delle Muse, Ancona"
+   },
+   "comune_obbligatorio": true,
+   "note": "26/12/2026: Stefano «continua con la ricerca fonti»",
+   "luogo_da_evento": true
   }
  ],
  "fm": [
@@ -17522,6 +18107,42 @@
    "standard": true,
    "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|cenone|\\bcena\\b|pranzo|abbonament|\\bcarnet\\b|gift card|buono regalo|parcheggio|navetta",
    "peso": 3000000
+  },
+  {
+   "metodo": "modello",
+   "citta": "fm",
+   "max": 80,
+   "genere": "Classica",
+   "tipo": "Concerto di musica classica",
+   "nome": "Filarmonica Marchigiana – stagione",
+   "url": "https://www.filarmonicamarchigiana.com/stagione",
+   "comune": "",
+   "luogo": "",
+   "modello": "(?m)^(?P<tit>[A-ZÀ-Ù][^\\na-z]{4,}?)(?: [-–] [A-ZÀ-Ù' ]+)?\\n(?P<chi>[^\\n]+)\\n(?:(?!(?:Lun|Mar|Mer|Gio|Ven|Sab|Dom)$)[^\\n]+\\n){0,14}?(?:Lun|Mar|Mer|Gio|Ven|Sab|Dom)\\n(?P<data>\\d\\d?\\n?\\s?\\w\\w\\w\\n20\\d\\d)\\n(?P<sede>[^\\n]+)",
+   "sedi": {
+    "aquila": "Teatro dell'Aquila, Fermo",
+    "rossini": "Teatro Rossini, Pesaro",
+    "rossi": "Teatro Lauro Rossi, Macerata",
+    "nuova fenice": "Teatro La Nuova Fenice, Osimo",
+    "la fenice": "Teatro La Fenice, Senigallia",
+    "raffaello": "Teatro Raffaello Sanzio, Urbino",
+    "perla": "Teatro La Perla, Montegranaro",
+    "vaccaj": "Teatro Vaccaj, Tolentino",
+    "rotonda": "Rotonda a Mare, Senigallia",
+    "sperimentale": "Teatro Sperimentale, Ancona",
+    "serpente": "Teatro Serpente Aureo, Offida",
+    "concordia": "Teatro Concordia, San Benedetto del Tronto",
+    "guido bossi": "Aula Magna Guido Bossi, Ancona",
+    "misa": "Teatro Misa, Arcevia",
+    "pergolesi": "Teatro Pergolesi, Jesi",
+    "feronia": "Teatro Feronia, San Severino Marche",
+    "giacconi": "Teatro Tullio Giacconi, Chiaravalle",
+    "gentile": "Teatro Gentile, Fabriano",
+    "muse": "Teatro delle Muse, Ancona"
+   },
+   "comune_obbligatorio": true,
+   "note": "26/12/2026: Stefano «continua con la ricerca fonti»",
+   "luogo_da_evento": true
   }
  ],
  "lu": [
@@ -18719,8 +19340,8 @@
    "comune": "",
    "luogo_da_evento": true,
    "max": 80,
-   "dai_fatti": "Spettacolo del circuito regionale ERT FVG; teatro e orario sul sito del circuito.",
-   "note": "14/12/2026: circuito teatrale regionale, solo i comuni della provincia"
+   "note": "14/12/2026: circuito teatrale regionale, solo i comuni della provincia",
+   "coda": "Spettacolo del circuito regionale ERT FVG: teatro e orario sul suo sito."
   },
   {
    "nome": "Mentelocale – agenda della provincia",
@@ -18946,6 +19567,32 @@
     "giacosa": "Teatro Giacosa, Aosta"
    },
    "note": "26/12/2026: pagina di stagione letta «a modello» (circuiti.modello)",
+   "luogo_da_evento": true
+  },
+  {
+   "metodo": "modello",
+   "citta": "ao",
+   "max": 80,
+   "genere": "Teatro",
+   "tipo": "Prosa",
+   "nome": "Il Contato del Canavese – prossimamente in scena",
+   "url": "https://www.ilcontato.it/",
+   "comune": "",
+   "luogo": "",
+   "modello": "(?m)^(?:Musica|Variet[àa]|Prosa|Comico|Danza|Musical|Teatro|Operetta)\\n(?P<tit>[^\\n]+)\\n(?:(?!Ore \\d)[^\\n]+\\n){0,14}?(?P<sede>(?:Teatro|Auditorium|Salone|CVA|Sala|Chiesa|Palazzo)[^\\n]*)\\nOre (?P<ora>\\d\\d:\\d\\d)\\n(?P<data>\\w\\w\\w\\d\\d\\w\\w\\w)\\nAcquista",
+   "sedi": {
+    "odeon": "Teatro Odeon, Biella",
+    "giacosa": "Teatro Giacosa, Ivrea",
+    "officina h": "Auditorium Officina H, Ivrea",
+    "nuovo - borgomanero": "Teatro Nuovo, Borgomanero",
+    "cossato": "Teatro Comunale, Cossato",
+    "omegna": "Teatro Sociale, Omegna",
+    "civico - vercelli": "Teatro Civico, Vercelli",
+    "bollengo": "Salone Municipale, Bollengo",
+    "cva": "CVAdome, Saint-Vincent"
+   },
+   "comune_obbligatorio": true,
+   "note": "26/12/2026: Stefano «continua con la ricerca fonti»",
    "luogo_da_evento": true
   }
  ],
@@ -19504,6 +20151,32 @@
    "genere": "Teatro",
    "tipo": "Prosa",
    "note": "26/12/2026: solo i comuni della provincia (scripts/circuiti.py)"
+  },
+  {
+   "metodo": "modello",
+   "citta": "cl",
+   "max": 80,
+   "genere": "Teatro",
+   "tipo": "Prosa",
+   "nome": "Stagione teatrale nazionale di Caltanissetta",
+   "url": "https://comune.caltanissetta.it/it/eventi/stagione-teatrale-2026-27",
+   "comune": "Caltanissetta",
+   "luogo": "Teatro Regina Margherita",
+   "modello": "(?m)^\\* (?P<data>\\d\\d?°? (?i:(?:gennaio|febbraio|marzo|aprile|maggio|giugno|settembre|ottobre|novembre|dicembre)) 20\\d\\d) – (?P<chi>[^\\n“]+), “(?P<tit>[^\\n”]+)”",
+   "note": "26/12/2026: Stefano «continua con la ricerca fonti»"
+  },
+  {
+   "metodo": "modello",
+   "citta": "cl",
+   "max": 80,
+   "genere": "Teatro",
+   "tipo": "Prosa",
+   "nome": "Teatro Antidoto di Gela – stagione",
+   "url": "https://gela.stagioneteatrale.com/",
+   "comune": "Gela",
+   "luogo": "Teatro Antidoto",
+   "modello": "(?m)^(?P<data>\\d\\d?°? (?i:(?:gennaio|febbraio|marzo|aprile|maggio|giugno|settembre|ottobre|novembre|dicembre)) 20\\d\\d)\\n(?P<chi>(?:(?!di |regia )[^\\n]+\\n)?(?!di |regia )[^\\n]+)\\n(?P<tit>(?!di |regia )[^\\n]+)\\n(?:di|regia) ",
+   "note": "26/12/2026: Stefano «continua con la ricerca fonti»"
   }
  ],
  "en": [
@@ -20142,6 +20815,19 @@
    "genere": "Teatro",
    "tipo": "Prosa",
    "note": "26/12/2026: solo i comuni della provincia (scripts/circuiti.py)"
+  },
+  {
+   "metodo": "modello",
+   "citta": "rg",
+   "max": 80,
+   "genere": "Teatro",
+   "tipo": "Prosa",
+   "nome": "Teatro Garibaldi di Modica – stagione",
+   "url": "https://www.fondazioneteatrogaribaldi.it/",
+   "comune": "Modica",
+   "luogo": "Teatro Garibaldi",
+   "modello": "(?m)^(?P<data>(?:\\d\\d? (?i:(?:gennaio|febbraio|marzo|aprile|maggio|giugno|settembre|ottobre|novembre|dicembre))(?: 20\\d\\d)? ore \\d\\d?(?:[:.]\\d\\d)?\\n)+)(?!\\d)(?P<tit>[^\\n]+)(?:\\n(?=[Dd]i )(?P<chi>[^\\n]+))?",
+   "note": "26/12/2026: Stefano «continua con la ricerca fonti»"
   }
  ],
  "sr": [
@@ -20325,6 +21011,19 @@
    "genere": "Teatro",
    "tipo": "Prosa",
    "note": "26/12/2026: solo i comuni della provincia (scripts/circuiti.py)"
+  },
+  {
+   "metodo": "modello",
+   "citta": "sr",
+   "max": 80,
+   "genere": "Teatro",
+   "tipo": "Prosa",
+   "nome": "Teatro Massimo di Siracusa – stagione",
+   "url": "https://www.teatromassimosiracusa.it/stagione-teatrale-2026-27/",
+   "comune": "Siracusa",
+   "luogo": "Teatro Massimo",
+   "modello": "(?m)^(?P<data>Dal \\d\\d \\w\\w\\w al \\d\\d \\w\\w\\w)\\n(?P<tit>[^\\n]+)(?:\\ndi [^\\n]+)?(?:\\n(?:con|diretto e interpretato da) (?P<chi>[^\\n]+))?",
+   "note": "26/12/2026: Stefano «continua con la ricerca fonti»"
   }
  ],
  "tp": [
@@ -20508,6 +21207,19 @@
    "genere": "Teatro",
    "tipo": "Prosa",
    "note": "26/12/2026: solo i comuni della provincia (scripts/circuiti.py)"
+  },
+  {
+   "metodo": "modello",
+   "citta": "tp",
+   "max": 80,
+   "genere": "Teatro",
+   "tipo": "Prosa",
+   "nome": "Cineteatro Ariston di Trapani – rassegna teatrale",
+   "url": "https://www.cineteatroariston.trapani.it/rassegna-teatrale-2026-2027/",
+   "comune": "Trapani",
+   "luogo": "Cine Teatro Ariston",
+   "modello": "(?m)^[“\\\"](?P<tit>[^\\n”]+)[”\\\"]\\n(?P<data>\\d\\d?°? (?i:(?:gennaio|febbraio|marzo|aprile|maggio|giugno|settembre|ottobre|novembre|dicembre)) 20\\d\\d)\\n(?P<chi>[^\\n]+)",
+   "note": "26/12/2026: Stefano «continua con la ricerca fonti»"
   }
  ],
  "me": [
@@ -21179,6 +21891,32 @@
    "genere": "Teatro",
    "tipo": "Prosa",
    "note": "26/12/2026: solo i comuni della provincia (scripts/circuiti.py)"
+  },
+  {
+   "metodo": "modello",
+   "citta": "cz",
+   "max": 80,
+   "genere": "Teatro",
+   "tipo": "Prosa",
+   "nome": "Teatro del Grillo di Soverato – stagione",
+   "url": "https://www.teatrodelgrillo.it/",
+   "comune": "Soverato",
+   "luogo": "Teatro del Grillo",
+   "modello": "(?m)^(?P<data>(?:\\d\\d? e )?\\d\\d?°? (?i:(?:gennaio|febbraio|marzo|aprile|maggio|giugno|settembre|ottobre|novembre|dicembre)) 20\\d\\d)\\n(?P<tit>[^\\n]+)",
+   "note": "26/12/2026: Stefano «continua con la ricerca fonti»"
+  },
+  {
+   "metodo": "modello",
+   "citta": "cz",
+   "max": 80,
+   "genere": "Teatro",
+   "tipo": "Prosa",
+   "nome": "Fondazione Politeama di Catanzaro – spettacoli",
+   "url": "https://www.politeamacatanzaro.net/",
+   "comune": "Catanzaro",
+   "luogo": "Teatro Politeama",
+   "modello": "(?m)^(?P<tit>[^\\n]+)\\n(?:Spettacolo teatrale|(?P<chi>[^\\n]+))\\n(?P<data>(?i:(?:Luned[iì]|Marted[iì]|Mercoled[iì]|Gioved[iì]|Venerd[iì]|Sabat+o|Domenica|Lun|Mar|Mer|Gio|Ven|Sab|Dom)['’]?) \\d\\d?°? (?i:(?:gennaio|febbraio|marzo|aprile|maggio|giugno|settembre|ottobre|novembre|dicembre)) 20\\d\\d)\\nOre (?P<ora>\\d\\d:\\d\\d)",
+   "note": "26/12/2026: Stefano «continua con la ricerca fonti»"
   }
  ],
  "vv": [
@@ -21541,6 +22279,45 @@
    "luogo": "Teatro Comunale Lucio Dalla",
    "modello": "(?mi)^(?P<tit>[^\\n]{3,100})\\nin scena\\n(?P<data>\\d[^\\n]*(?:gennaio|febbraio|marzo|aprile|maggio|giugno|settembre|ottobre|novembre|dicembre) 20\\d\\d)",
    "note": "26/12/2026: trovato con esplora_teatri.py o con la ricerca comune per comune; una riga «a modello»"
+  },
+  {
+   "metodo": "modello",
+   "citta": "fg",
+   "max": 80,
+   "genere": "Teatro",
+   "tipo": "Prosa",
+   "nome": "Bottega degli Apocrifi – stagione di Manfredonia",
+   "url": "https://www.bottegadegliapocrifi.it/stagione-2026-27/",
+   "comune": "Manfredonia",
+   "luogo": "Teatro Comunale Lucio Dalla",
+   "modello": "(?m)^(?P<tit>[^\\n]+)\\nin scena\\n(?P<data>\\d\\d? (?i:(?:gennaio|febbraio|marzo|aprile|maggio|giugno|settembre|ottobre|novembre|dicembre)) 20\\d\\d(?:\\n?- \\d\\d? (?i:(?:gennaio|febbraio|marzo|aprile|maggio|giugno|settembre|ottobre|novembre|dicembre)) 20\\d\\d)?)",
+   "note": "26/12/2026: Stefano «continua con la ricerca fonti»"
+  },
+  {
+   "metodo": "modello",
+   "citta": "fg",
+   "max": 80,
+   "genere": "Teatro",
+   "tipo": "Prosa",
+   "nome": "Teatro dei Limoni di Foggia – stagione",
+   "url": "https://www.teatrodeilimoni.it/stagione",
+   "comune": "Foggia",
+   "luogo": "Teatro dei Limoni",
+   "modello": "(?m)^(?:Giallocoraggioso|Merende da Favola)\\n(?P<tit>(?!\\d+ spettacoli)[^\\n]+)\\n(?:(?!\\d\\d?[–-])[^\\n]+\\n){0,5}?(?P<data>\\d\\d?[–-]\\d\\d? (?i:(?:gennaio|febbraio|marzo|aprile|maggio|giugno|settembre|ottobre|novembre|dicembre)) 20\\d\\d)",
+   "note": "26/12/2026: Stefano «continua con la ricerca fonti»"
+  },
+  {
+   "metodo": "modello",
+   "citta": "fg",
+   "max": 80,
+   "genere": "Teatro",
+   "tipo": "Prosa",
+   "nome": "Teatro Mercadante di Cerignola – in programma",
+   "url": "https://www.teatromercadantecerignola.it/",
+   "comune": "Cerignola",
+   "luogo": "Teatro Comunale Saverio Mercadante",
+   "modello": "(?m)^(?:Stagione Teatrale|[^\\n]*)\\n(?P<data>(?i:(?:Luned[iì]|Marted[iì]|Mercoled[iì]|Gioved[iì]|Venerd[iì]|Sabat+o|Domenica|Lun|Mar|Mer|Gio|Ven|Sab|Dom)['’]?) \\d\\d? (?i:(?:gennaio|febbraio|marzo|aprile|maggio|giugno|settembre|ottobre|novembre|dicembre)) 20\\d\\d)\\nore (?P<ora>\\d\\d:\\d\\d)\\n(?P<tit>[^\\n]+)\\n(?!scopri)(?P<chi>[^\\n]+)",
+   "note": "26/12/2026: Stefano «continua con la ricerca fonti»"
   }
  ],
  "bt": [
@@ -21883,6 +22660,19 @@
    "genere": "Teatro",
    "tipo": "Prosa",
    "note": "26/12/2026: solo i comuni della provincia (scripts/circuiti.py)"
+  },
+  {
+   "metodo": "modello",
+   "citta": "ta",
+   "max": 80,
+   "genere": "Teatro",
+   "tipo": "Prosa",
+   "nome": "Teatro Orfeo di Taranto – stagione",
+   "url": "https://www.teatrorfeo.it/stagione-teatrale-2026-2027/",
+   "comune": "Taranto",
+   "luogo": "Teatro Orfeo",
+   "modello": "(?m)(?:^ACQUISTA TICKET\\n)(?P<chi>[^\\n]+)\\n(?P<tit>(?!Costi)[^\\n]+)\\nCosti Ticket:\\n(?:[^\\n]+\\n){0,5}?Data:\\n(?P<data>(?i:(?:Luned[iì]|Marted[iì]|Mercoled[iì]|Gioved[iì]|Venerd[iì]|Sabat+o|Domenica|Lun|Mar|Mer|Gio|Ven|Sab|Dom)['’]?) \\d\\d? (?i:(?:gennaio|febbraio|marzo|aprile|maggio|giugno|settembre|ottobre|novembre|dicembre)) 20\\d\\d) – ore (?P<ora>\\d\\d:\\d\\d)",
+   "note": "26/12/2026: Stefano «continua con la ricerca fonti»"
   }
  ],
  "pz": [
@@ -22051,6 +22841,19 @@
    "genere": "Teatro",
    "tipo": "Prosa",
    "note": "26/12/2026: solo i comuni della provincia (scripts/circuiti.py)"
+  },
+  {
+   "metodo": "modello",
+   "citta": "pz",
+   "max": 80,
+   "genere": "Teatro",
+   "tipo": "Prosa",
+   "nome": "Cineteatro Don Bosco di Potenza – teatro",
+   "url": "https://www.cineteatrodonbosco.com/teatro/",
+   "comune": "Potenza",
+   "luogo": "Cine Teatro Don Bosco",
+   "modello": "(?m)^(?P<tit>[^\\n]+)\\n(?P<data>(?i:(?:Luned[iì]|Marted[iì]|Mercoled[iì]|Gioved[iì]|Venerd[iì]|Sabat+o|Domenica|Lun|Mar|Mer|Gio|Ven|Sab|Dom)['’]?), \\d\\d? (?i:(?:gennaio|febbraio|marzo|aprile|maggio|giugno|settembre|ottobre|novembre|dicembre)) 20\\d\\d)\\nIngresso:[^\\n]*\\nSipario: (?P<ora>\\d\\d[.:]\\d\\d)",
+   "note": "26/12/2026: Stefano «continua con la ricerca fonti»"
   }
  ],
  "is": [
@@ -22399,6 +23202,66 @@
    "genere": "Teatro",
    "tipo": "Prosa",
    "note": "26/12/2026: solo i comuni della provincia (scripts/circuiti.py)"
+  },
+  {
+   "metodo": "modello",
+   "citta": "cr",
+   "max": 80,
+   "genere": "Teatro",
+   "tipo": "Prosa",
+   "nome": "Teatro San Domenico di Crema – stagione",
+   "url": "https://biglietti.teatrosandomenico.com/categorie/stagione-teatro-san-domenico.htm",
+   "comune": "Crema",
+   "luogo": "Teatro San Domenico",
+   "modello": "(?m)(?:^Acquista\\n|Stagione Teatro San Domenico\\nLa stagione[^\\n]*\\n)(?P<tit>[^\\n]+)\\n(?:(?!\\d\\d/\\d\\d/)[^\\n]+\\n){0,8}?(?:Attori: (?P<chi>[^\\n]+)\\n)?(?P<data>\\d\\d/\\d\\d/20\\d\\d) - (?P<ora>\\d\\d:\\d\\d)",
+   "note": "26/12/2026: Stefano «continua con la ricerca fonti»"
+  },
+  {
+   "metodo": "modello",
+   "citta": "cr",
+   "max": 80,
+   "genere": "Teatro",
+   "tipo": "Prosa",
+   "nome": "Teatro del Viale – Sifasera",
+   "url": "https://teatrodelviale.it/events/",
+   "comune": "",
+   "luogo": "",
+   "modello": "(?m)^Visualizza dettaglio\\n(?:\\w+ 20\\d\\d\\n)?(?P<tit>(?!\\w+ 20\\d\\d$)[^\\n]+)\\n(?:(?!\\d\\d \\w\\w\\w$)[^\\n]+\\n){0,10}?(?P<data>\\d\\d \\w\\w\\w)\\n(?P<ora>\\d\\d:\\d\\d)\\n(?P<sede>[^\\n]+)",
+   "sedi": {
+    "soresina": "Teatro Sociale, Soresina",
+    "leone": "Teatro Leone, Castelleone",
+    "castelleone": "Teatro del Viale, Castelleone"
+   },
+   "comune_obbligatorio": true,
+   "note": "26/12/2026: Stefano «continua con la ricerca fonti»",
+   "luogo_da_evento": true
+  },
+  {
+   "metodo": "modello",
+   "citta": "cr",
+   "max": 80,
+   "genere": "Teatro",
+   "tipo": "Prosa",
+   "nome": "Teatro Comunale di Casalmaggiore – calendario",
+   "url": "https://www.teatrocasalmaggiore.it/it/calendario/index.html?stagione=stagioni%2F2026-2027%2Fstagione-teatrale%2F",
+   "comune": "Casalmaggiore",
+   "luogo": "Teatro Comunale",
+   "modello": "(?m)^(?P<data>(?i:(?:Luned[iì]|Marted[iì]|Mercoled[iì]|Gioved[iì]|Venerd[iì]|Sabat+o|Domenica|Lun|Mar|Mer|Gio|Ven|Sab|Dom)['’]?) \\d\\d? (?i:(?:gennaio|febbraio|marzo|aprile|maggio|giugno|settembre|ottobre|novembre|dicembre)) 20\\d\\d)\\nStagione Teatrale\\n(?P<tit>[^\\n]+)",
+   "note": "26/12/2026: Stefano «continua con la ricerca fonti»"
+  },
+  {
+   "metodo": "modello",
+   "citta": "cr",
+   "max": 80,
+   "genere": "Teatro",
+   "tipo": "Prosa",
+   "nome": "Teatro Ponchielli di Cremona – calendario",
+   "url": "https://www.teatroponchielli.it/calendario-eventi/",
+   "comune": "Cremona",
+   "luogo": "Teatro Amilcare Ponchielli",
+   "modello": "(?m)^(?P<data>\\d\\d? (?i:(?:gennaio|febbraio|marzo|aprile|maggio|giugno|settembre|ottobre|novembre|dicembre)) 20\\d\\d)\\nH\\. (?P<ora>\\d\\d:\\d\\d)\\n(?P<tit>[^\\n]+)\\n(?P<cat>[^\\n]+)\\nScopri",
+   "escludi": "(?i)^presentazione|incontro|laboratorio",
+   "note": "26/12/2026: Stefano «continua con la ricerca fonti»"
   }
  ],
  "lo": [
@@ -22584,6 +23447,19 @@
    "luogo": "Teatro alle Vigne",
    "modello": "(?m)^(?P<cat>[^\\n]+)\\n(?P<data>\\w+[iì]?, \\d\\d? (?i:(?:gennaio|febbraio|marzo|aprile|maggio|giugno|settembre|ottobre|novembre|dicembre)) 20\\d\\d) - (?P<ora>\\d\\d:\\d\\d)\\n(?P<tit>[^\\n]{3,100})",
    "note": "26/12/2026: trovato con esplora_teatri.py o con la ricerca comune per comune; una riga «a modello»"
+  },
+  {
+   "metodo": "modello",
+   "citta": "lo",
+   "max": 80,
+   "genere": "Teatro",
+   "tipo": "Prosa",
+   "nome": "Teatro alle Vigne di Lodi – tutta la stagione",
+   "url": "https://www.teatroallevigne.com/spettacoli/stagione-2026-2027/tutti",
+   "comune": "Lodi",
+   "luogo": "Teatro alle Vigne",
+   "modello": "(?m)^(?P<data>(?i:(?:Luned[iì]|Marted[iì]|Mercoled[iì]|Gioved[iì]|Venerd[iì]|Sabat+o|Domenica|Lun|Mar|Mer|Gio|Ven|Sab|Dom)['’]?), \\d\\d? (?i:(?:gennaio|febbraio|marzo|aprile|maggio|giugno|settembre|ottobre|novembre|dicembre)) 20\\d\\d) - (?P<ora>\\d\\d:\\d\\d)\\n(?P<tit>[^\\n]+)",
+   "note": "26/12/2026: Stefano «continua con la ricerca fonti»"
   }
  ],
  "pv": [
@@ -22770,6 +23646,19 @@
    "genere": "Teatro",
    "tipo": "Prosa",
    "note": "26/12/2026: solo i comuni della provincia (scripts/circuiti.py)"
+  },
+  {
+   "metodo": "modello",
+   "citta": "pv",
+   "max": 80,
+   "genere": "Teatro",
+   "tipo": "Prosa",
+   "nome": "Teatro Valentino Garavani di Voghera – eventi",
+   "url": "https://www.teatrovalentinogaravani.it/eventi/",
+   "comune": "Voghera",
+   "luogo": "Teatro Valentino Garavani",
+   "modello": "(?m)^(?P<tit>[^\\n]+)\\n(?P<data>\\d\\d? (?i:(?:gennaio|febbraio|marzo|aprile|maggio|giugno|settembre|ottobre|novembre|dicembre)) 20\\d\\d)\\nTeatro Valentino Garavani\\n[^\\n]+\\n[^\\n]*?ore (?P<ora>\\d\\d[.:]\\d\\d)",
+   "note": "26/12/2026: Stefano «continua con la ricerca fonti»"
   }
  ],
  "lc": [
@@ -22991,6 +23880,19 @@
    "comune_obbligatorio": true,
    "note": "26/12/2026: ricerca comune per comune",
    "luogo_da_evento": true
+  },
+  {
+   "metodo": "modello",
+   "citta": "lc",
+   "max": 80,
+   "genere": "Teatro",
+   "tipo": "Prosa",
+   "nome": "Artesfera di Valmadrera – teatro",
+   "url": "https://www.artesfera.it/programmazione/teatro",
+   "comune": "Valmadrera",
+   "luogo": "Artesfera",
+   "modello": "(?m)^Teatro\\n(?P<chi>[^\\n“]+) “(?P<tit>[^\\n”]+)”\\n(?P<data>\\w\\w\\w \\d\\d? \\w\\w\\w) - (?P<ora>\\d\\d:\\d\\d)",
+   "note": "26/12/2026: Stefano «continua con la ricerca fonti»"
   }
  ],
  "so": [

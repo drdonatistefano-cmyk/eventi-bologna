@@ -341,16 +341,19 @@ def modello(c, h, oggi=None):
     out, visti = [], set()
     for m in re.finditer(c["modello"], h or ""):
         g = {k.rstrip("2"): testo(v).rstrip(" ,;") for k, v in m.groupdict().items() if v}   # «tit2»: la seconda forma dello stesso campo
+        if g.get("data"): g["data"] = re.sub(r"^(?:[A-Z][a-z]{2})?(\d\d)([A-Z][a-z]{2})$", r"\1 \2", g["data"])   # «Ven01Gen»: il riquadro attacca giorno e mese
         if g.get("data"): g["data"] = re.sub(r"(?i)(" + MRX + r"(?:\s+20\d\d)?)\s+(\d{1,2}[.:]\d\d)", r"\1 ore \g<%d>" % (re.compile("(" + MRX + r"(?:\s+20\d\d)?)").groups + 1), g["data"])   # «Venerdì 8 Gennaio 20.45 Sabato 9 Gennaio 20.45»
         ora = ora_it((re.search(r"\d{1,2}(?:[.:,h]\d{2})?", g.get("ora", "").replace("H", ":")) or [""])[0]) or c.get("ora_solita", "")
         if "03:00" < ora < "09:00": ora = ""   # «La Ninetta del Verzee, 8:00»: un refuso del sito, meglio nessuna ora che una sbagliata
         tit = g.get("tit", "").strip(" –-")
         if re.fullmatch(r"[\"“«][^\"“”«»]+[\"”»]", tit): tit = tit[1:-1].strip()
+        gen = re.fullmatch(r"(?i)(spettacolo teatrale|(?:live )?in concerto)", tit)   # «Fausto Leali / in concerto»: il titolo è chi c'è, non la parola generica
+        if gen: tit = (g.get("chi", "") + (" in concerto" if "concerto" in tit.lower() else "")).strip() if g.get("chi") else ""; g["chi"] = ""
         if tit.endswith("..."): tit = re.split(r"\. | [-–] ", tit)[0] if re.search(r"\. | [-–] ", tit) else ""   # titolo tagliato dall'elenco: mai a metà
         iso = re.match(r"(20\d\d-\d\d-\d\d)T(\d\d:\d\d)", g.get("iso", ""))
         if iso: ora = iso.group(2)
         sue = [(datetime.date.fromisoformat(iso.group(1)), ora)] if iso else \
-              [(d, ora_it(o)) for x, o in re.findall(r"(?i)(.+?)\bore\s+(\d{1,2}[.:]\d\d)", g.get("data", "")) for d in date_it(x, oggi)] or \
+              [(d, ora_it(o)) for x, o in re.findall(r"(?i)(.+?)\bore\s+(\d{1,2}(?:[.:]\d\d)?)(?!\d)", g.get("data", "")) for d in date_it(x, oggi)] or \
               [(d, ora) for d in date_it(g.get("data", ""), oggi)]   # «sab 10 aprile ore 20:45 dom 11 aprile ore 18:00»: ogni sera la sua ora
         if g.get("com") and g.get("sede"): g["sede"] = f"{g['sede']}, {g['com']}"   # «Frascati - Teatro Capocroce»: prima il comune, poi il luogo
         for d, ora in sue:

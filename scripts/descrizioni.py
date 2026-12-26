@@ -12,6 +12,7 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import testi as _TX
 
 GENERICHE = [
+    r"serata al ([^(),]+) \(\1\)",   # 26/12/2026: «serata al Tolmezzo (Tolmezzo)», la fonte dava solo il paese
     r"^Concerto\.?$",
     r"^Concerto dal vivo\.?$",
     r"^[^,.;]{1,60} dal vivo: [^,;]{1,70}\.?$",
