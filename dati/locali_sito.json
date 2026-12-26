@@ -1487,6 +1487,13 @@
    "luogo": "Teatro della Quattordicesima",
    "modello": "(?m)^(?P<data>\\d\\d? (?i:gennaio|febbraio|marzo|aprile|maggio|giugno|settembre|ottobre|novembre|dicembre) 20\\d\\d)\\nore (?P<ora>\\d\\d:\\d\\d)\\n(?P<tit>[^\\n]{3,120})\\n(?P<cat>[^\\n]{3,30})\\n",
    "note": "26/12/2026: teatro muto riesplorato (Stefano «ritrovare tutti gli appuntamenti con relative fonti»)"
+  },
+  {
+   "nome": "CIQ",
+   "comune": "Milano",
+   "url": "https://www.ciqmilano.it",
+   "metodo": "tribe",
+   "nota": "27/12/2026: calendario ufficiale trovato cercando l'email (Stefano «ritrovare tutti gli appuntamenti con relative fonti»)"
   }
  ],
  "ra": [
@@ -2360,6 +2367,19 @@
    "comune": "Moncalieri",
    "luogo": "Audiodrome Alive Club",
    "modello": "(?m)^(?P<data>\\d\\d\\.\\d\\d\\.27)\\n(?P<tit>[^\\n]{3,120})\\n[^\\n]*dalle (?P<ora>(?:1\\d|2[01]):\\d\\d)",
+   "note": "27/12/2026: sito ufficiale trovato cercando le email (Stefano «ritrovare tutti gli appuntamenti con relative fonti»)"
+  },
+  {
+   "metodo": "modello",
+   "citta": "to",
+   "max": 80,
+   "genere": "Teatro",
+   "tipo": "Prosa",
+   "nome": "Suoneria Settimo – stagione Garybaldi",
+   "url": "https://www.suoneriasettimo.it/in-vendita-i-carnet-per-la-stagione-2026-2027-della-suoneria-di-settimo-torinese/",
+   "comune": "Settimo Torinese",
+   "luogo": "Teatro Garybaldi",
+   "modello": "(?m)^(?P<data>(?:\\d\\d? e )?\\d\\d?/\\d\\d/20\\d\\d) – (?P<chi>[^\\n–]{3,90}) – (?P<tit>[^\\n]{3,120})$",
    "note": "27/12/2026: sito ufficiale trovato cercando le email (Stefano «ritrovare tutti gli appuntamenti con relative fonti»)"
   }
  ],
@@ -6433,6 +6453,19 @@
    "comune_obbligatorio": true,
    "note": "26/12/2026: ricerca comune per comune",
    "luogo_da_evento": true
+  },
+  {
+   "metodo": "modello",
+   "citta": "ba",
+   "max": 80,
+   "genere": "Teatro",
+   "tipo": "Prosa",
+   "nome": "TeatroTeam di Bari – calendario",
+   "url": "https://www.teatroteam.it",
+   "comune": "Bari",
+   "luogo": "TeatroTeam",
+   "modello": "(?m)^(?P<data>\\d\\d?(?:-\\d\\d?)* (?i:gennaio|febbraio|marzo|aprile|maggio|giugno|settembre|ottobre|novembre|dicembre) 20\\d\\d)\\n(?P<tit>[^\\n]{3,120})\\n(?:[^\\n]{2,120}\\n)?(?:Acquista i Biglietti|IN vendita)",
+   "note": "27/12/2026: sito ufficiale trovato cercando le email (Stefano «ritrovare tutti gli appuntamenti con relative fonti»)"
   }
  ],
  "le": [
