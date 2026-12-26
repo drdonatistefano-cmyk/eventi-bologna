@@ -10051,14 +10051,14 @@
    "escludi": "(?i)\\bcors[oi]\\b|laborator|presentazione del libro|\\blibro\\b|pranzo|cenone|cena con|soggiorno|pacchetto|visit[ae] guidat|esam[ei]|abilitazion|film club|\\bcinema\\b|incontro con|premiazion|tickets, tour|acquista online|per le scuole|scuol[ae]|sportello|quiz|karaoke|tai chi|boxe|tango|conferenz|seminari|mostra\\b|eventi 20|prossimi eventi"
   },
   {
-   "nome": "Teatro di S. Teodoro (ex)",
+   "nome": "Teatro Comunale San Teodoro",
    "comune": "Cantù",
    "url": "https://www.teatrosanteodoro.it/stagione/teatro/",
    "metodo": "elenco",
    "nota": "14/12/2026: dal censimento dei luoghi, esplorato (Stefano 15:47 «se non funziona un modo procedo in un altro»)",
    "scopri": false,
    "max": 40,
-   "escludi": "(?i)\\bcors[oi]\\b|laborator|presentazione del libro|\\blibro\\b|pranzo|cenone|cena con|soggiorno|pacchetto|visit[ae] guidat|esam[ei]|abilitazion|film club|\\bcinema\\b|incontro con|premiazion|tickets, tour|acquista online|per le scuole|scuol[ae]|sportello|quiz|karaoke|tai chi|boxe|tango|conferenz|seminari|mostra\\b|eventi 20|prossimi eventi",
+   "escludi": "(?i)\\bcors[oi]\\b|laborator|presentazione del libro|\\blibro\\b|pranzo|cenone|cena con|soggiorno|pacchetto|visit[ae] guidat|esam[ei]|abilitazion|film club|\\bcinema\\b|incontro con|premiazion|tickets, tour|acquista online|per le scuole|scuol[ae]|sportello|quiz|karaoke|tai chi|boxe|tango|conferenz|seminari|mostra\\b|eventi 20|prossimi eventi|^comedyficio|^fuori stagione|^teatro ragazzi|replica\\)",
    "genere": "Teatro"
   },
   {
@@ -23785,8 +23785,8 @@
    "url": "https://www.teatroponchielli.it/calendario-eventi/",
    "comune": "Cremona",
    "luogo": "Teatro Amilcare Ponchielli",
-   "modello": "(?m)^(?P<data>\\d\\d? (?i:(?:gennaio|febbraio|marzo|aprile|maggio|giugno|settembre|ottobre|novembre|dicembre)) 20\\d\\d)\\nH\\. (?P<ora>\\d\\d:\\d\\d)\\n(?:(?P<chi>[^\\n|]+) \\| )?(?P<tit>[^\\n]+)\\n(?P<cat>[^\\n]+)\\nScopri",
-   "escludi": "(?i)^presentazione|incontro|laboratorio|opera si rivela",
+   "modello": "(?m)^(?P<data>\\d\\d? (?i:(?:gennaio|febbraio|marzo|aprile|maggio|giugno|settembre|ottobre|novembre|dicembre)) 20\\d\\d)\\nH\\. (?P<ora>\\d\\d:\\d\\d)\\n(?!L['’]OPERA SI RIVELA)(?:(?P<chi>[^\\n|]+) \\| )?(?P<tit>[^\\n]+)\\n(?P<cat>[^\\n]+)\\nScopri",
+   "escludi": "(?i)^presentazione|incontro|laboratorio|opera si rivela|trittico contemporaneo|são paulo",
    "note": "26/12/2026: Stefano «continua con la ricerca fonti»"
   }
  ],

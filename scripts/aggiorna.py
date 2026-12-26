@@ -61,6 +61,7 @@ STESSO_LUOGO = {
     "Teatro Arena del Sole": "Arena del Sole", "Teatro Auditorium Manzoni": "Auditorium Manzoni", "Estragon": "Estragon Club",
     "Teatro San Leonardo (Centro di Ricerca Musicale)": "Teatro San Leonardo",
     "Gate": "Gate Milano", "Teatro dal Verme": "Teatro Dal Verme", "EcoTeatro": "Ecoteatro",
+    "Teatro di S. Teodoro (ex)": "Teatro Comunale San Teodoro",   # 26/12/2026: Cantù, il nome che il teatro si dà
     "Teatro Sociale di Como Como": "Teatro Sociale", "Teatro Sociale di Como": "Teatro Sociale",   # 16/12/2026: un luogo solo a Como
 }
 if _CK == "mi": STESSO_LUOGO["Teatro Nazionale"] = "Teatro Nazionale Italiana Assicurazioni"   # 26/12/2026: solo a Milano, quello di Roma è del Teatro dell'Opera
