@@ -120,6 +120,18 @@ v = {"url": "https://t.it/s/", "luogo": "", "comune": "", "su": "html", "modello
 r = C.modello(v, "<b>Viva la mamma</b><i>Aprilia - Teatro Europa</i>8 gennaio 2027<b>Closer</b><i>Aprilia - Teatro Europa</i>9 gennaio 2027<b>Le</b><i>A - T</i>9 gennaio 2027<", O)
 assert prende(r) == [("Viva la mamma", "2027-01-08", "", "Teatro Europa, Aprilia"), ("Closer", "2027-01-09", "", "Teatro Europa, Aprilia")], r
 
+assert dd("12 martedì gennaio") == ["27-01-12"] and dd("03-01-2027") == ["27-01-03"] and C.nomi("Di Marco Show") == "Di Marco Show"
+# elenco in ordine di data che comincia dalla stagione passata: il «14 maggio» in cima è già stato, quello in fondo no
+v = {"url": "https://t.it/s/", "luogo": "T", "comune": "C", "in_ordine": True, "modello": r"(?m)^(?P<tit>\w+)\n(?P<data>\d+ \w+)$"}
+r = C.modello(v, "<p>Vecchio</p><p>14 maggio</p><p>Oscar</p><p>28 dicembre</p><p>Fedra</p><p>23 febbraio</p><p>Finale</p><p>16 maggio</p>", O)
+assert [x["titolo"] for x in r] == ["Oscar", "Fedra", "Finale"], r
+# biglietterie SecuTix: il cinema resta fuori (avviso, giorni di fila, versione originale), il comune si ricava dalla sala
+q = lambda t, d, s, x="": f'<section id="prod_1" class="p product_season_Z"><a class="title ">{t}</a><p class="sem date">{d}</p><p><span class="site">{s}</span></p>{x}</section>'  # noqa: E731
+G1 = '<span class="unique"><span class="day">domenica 7 marzo 2027</span> <span class="time"> 17:30 </span></span>'
+GG = '<span class="range">da <span class="day">sabato 2 gennaio 2027</span> a <span class="day">martedì 5 gennaio 2027</span></span>'
+r = C.biglietteria([q("PEDALA", G1, "Teatro Zandonai") + q("FILM", GG, "Teatro Zandonai") + q("FILM", G1, "Teatro Comunale di Dambel") + q("HEXE", G1, "Teatro Zandonai", "Prima di confermare") + q("SCUSA", G1, "Teatro Comunale di Dambel") + q("KLM", G1, "Teatro Zandonai") + q("KLM VOS", G1, "Teatro Zandonai")])
+assert prende(r) == [("Pedala", "2027-03-07", "17:30", "Teatro Zandonai, Rovereto"), ("Scusa", "2027-03-07", "17:30", "Teatro Comunale di Dambel, Dambel")], r
+
 # stagioni lette in chat: il file è tutto leggibile, ogni testata ha teatro, comune vero, fonte e data
 r = C.letti([open(C.FILE_LETTI, encoding="utf-8").read()])
 comuni = {x.lower() for x in json.load(open(os.path.join(os.path.dirname(C.FILE_LETTI), "comuni_italia.json"), encoding="utf-8"))["comuni"]}

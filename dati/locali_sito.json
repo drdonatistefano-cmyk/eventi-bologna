@@ -476,6 +476,19 @@
    "luogo": "Teatro Ebe Stignani",
    "modello": "(?mi)^(?P<tit>[^\\n]{3,100})\\n(?:La recita[^\\n]*\\n)?(?:Prosa|Danza|Musica|Comico)\\n(?:©[^\\n]*\\n)?Località:\\nTeatro Stignani\\nData Evento:\\n(?P<data>(?:Dal\\n)?\\d\\d? (?:gennaio|febbraio|marzo|aprile|maggio|giugno|settembre|ottobre|novembre|dicembre) 20\\d\\d(?:\\n—\\nal\\n\\d\\d? (?:gennaio|febbraio|marzo|aprile|maggio|giugno|settembre|ottobre|novembre|dicembre) 20\\d\\d)?)",
    "note": "26/12/2026: trovato con esplora_teatri.py o con la ricerca comune per comune; una riga «a modello»"
+  },
+  {
+   "metodo": "modello",
+   "citta": "bo",
+   "max": 80,
+   "genere": "Teatro",
+   "tipo": "Prosa",
+   "nome": "Cinema Teatro Don Fiorentini – rassegna dialettale",
+   "url": "https://www.donfiorentini.com/2026/11/07/xxvii-rassegna-teatro-dialettale-don-romano-fiorentini/",
+   "comune": "Imola",
+   "luogo": "Cinema Teatro Don Fiorentini",
+   "modello": "(?m)^LUNED[IÌ],? (?P<data>\\d\\d? (?i:(?:gennaio|febbraio|marzo|aprile|maggio|giugno|settembre|ottobre|novembre|dicembre)) 20\\d\\d) – ORE (?P<ora>[\\d.]+)\\n(?P<chi>[^\\n]+)\\n(?P<tit>[^\\n]+)",
+   "note": "26/12/2026: ricerca comune per comune"
   }
  ],
  "mi": [
@@ -1275,6 +1288,33 @@
    "luogo": "Teatro della Memoria",
    "modello": "(?mi)^(?P<data>\\d\\d? (?:gennaio|febbraio|marzo|aprile|maggio|giugno|settembre|ottobre|novembre|dicembre) 20\\d\\d) (?P<ora>\\d\\d?:\\d\\d) - [\\d:]+\\n(?P<tit>[^\\n]{3,100})",
    "note": "26/12/2026: trovato con esplora_teatri.py o con la ricerca comune per comune; una riga «a modello»"
+  },
+  {
+   "metodo": "modello",
+   "citta": "mi",
+   "max": 80,
+   "genere": "Teatro",
+   "tipo": "Prosa",
+   "nome": "Teatro del Buratto – famiglie",
+   "url": "https://www.teatrodelburatto.com/insieme-a-teatro-26-27",
+   "comune": "Milano",
+   "luogo": "Teatro Bruno Munari",
+   "modello": "(?m)^(?P<data>(?:(?i:(?:Luned[iì]|Marted[iì]|Mercoled[iì]|Gioved[iì]|Venerd[iì]|Sabat+o|Domenica|Lun|Mar|Mer|Gio|Ven|Sab|Dom)['’]?) \\d\\d? (?i:(?:gennaio|febbraio|marzo|aprile|maggio|giugno|settembre|ottobre|novembre|dicembre)) 20\\d\\d ore \\d\\d:\\d\\d[^\\n]*\\n)+)(?P<tit>[^\\n]+)",
+   "note": "26/12/2026: ricerca comune per comune"
+  },
+  {
+   "metodo": "modello",
+   "citta": "mi",
+   "max": 80,
+   "genere": "Teatro",
+   "tipo": "Prosa",
+   "nome": "Il Socco e la Maschera – prossime date",
+   "url": "https://www.ilsoccoelamaschera.it/prossime-date/",
+   "comune": "",
+   "luogo": "",
+   "modello": "(?m)^(?P<data>(?i:(?:Luned[iì]|Marted[iì]|Mercoled[iì]|Gioved[iì]|Venerd[iì]|Sabat+o|Domenica|Lun|Mar|Mer|Gio|Ven|Sab|Dom)['’]?) \\d\\d? (?i:(?:gennaio|febbraio|marzo|aprile|maggio|giugno|settembre|ottobre|novembre|dicembre)))\\nore (?P<ora>\\d\\d:\\d\\d)\\n(?P<tit>[^\\n]+)\\n(?P<sede>[^\\n]+)\\n(?:\\w+ di (?=Vimercate))?(?P<com>[^\\n(]+?)(?: \\(\\w\\w\\))?\\n",
+   "comune_obbligatorio": true,
+   "note": "26/12/2026: ricerca comune per comune"
   }
  ],
  "ra": [
@@ -2033,6 +2073,34 @@
    "modello": "(?m)^(?P<tit>[^\\n]{3,100})\\n(?P<data>(?:DAL?L?[’' ]*)?\\d[^\\n]*(?:GENNAIO|FEBBRAIO|MARZO|APRILE|MAGGIO|GIUGNO|SETTEMBRE|OTTOBRE|NOVEMBRE|DICEMBRE) 20\\d\\d)$",
    "escludi": "(?i)abbonament|gift",
    "note": "26/12/2026: trovato con esplora_teatri.py o con la ricerca comune per comune; una riga «a modello»"
+  },
+  {
+   "metodo": "modello",
+   "citta": "to",
+   "max": 80,
+   "genere": "Teatro",
+   "tipo": "Prosa",
+   "nome": "UILT Piemonte – compagnie in cartellone",
+   "url": "https://www.uiltpiemonte.it/in-cartellone/",
+   "comune": "",
+   "luogo": "",
+   "modello": "(?m)^(?:luned[iì]|marted[iì]|mercoled[iì]|gioved[iì]|venerd[iì]|sabato|domenica)\\n(?P<tit>[^\\n]+)\\nData:\\n(?P<data>\\d\\d \\w\\w\\w 20\\d\\d)\\nOre:\\n(?P<ora>\\d\\d:\\d\\d)\\nTeatro:\\n(?P<sede>[^\\n]+?) [–-] (?P<com>[^\\n–(-]+?)(?: \\(?[A-Z]{2}\\)?)?\\nCategoria\\n(?P<chi>[^\\n]+)",
+   "comune_obbligatorio": true,
+   "note": "26/12/2026: ricerca comune per comune"
+  },
+  {
+   "metodo": "modello",
+   "citta": "to",
+   "max": 80,
+   "genere": "Teatro",
+   "tipo": "Comicità",
+   "nome": "Teatro Q77 – programma",
+   "url": "https://www.teatroq77.it/programma.html",
+   "comune": "Torino",
+   "luogo": "Teatro Q77",
+   "modello": "(?m)^(?P<data>\\d\\d \\w\\w\\w 20\\d\\d)\\n(?P<tit>(?!Capodanno)[^\\n]+)(?:\\n(?!INFO)(?P<chi>[^\\n]+))?\\nINFO SPETTACOLO",
+   "escludi": "(?i)lab zelig|cena|corso|open mic|tlgs",
+   "note": "26/12/2026: ricerca comune per comune"
   }
  ],
  "pr": [
@@ -2411,6 +2479,19 @@
    "coda": "Stagione del circuito regionale ATER.",
    "genere": "Teatro",
    "tipo": "Prosa"
+  },
+  {
+   "metodo": "modello",
+   "citta": "pc",
+   "max": 80,
+   "genere": "Teatro",
+   "tipo": "Prosa",
+   "nome": "Rassegna dialettale Corrado Sforza Fogliani",
+   "url": "https://www.piacenza24.eu/rassegna-dialettale-corrado-sforza-fogliani-dal-27-dicembre-all8-maggio-2027/",
+   "comune": "Piacenza",
+   "luogo": "Teatro President",
+   "modello": "(?m)^(?P<data>(?:Luned[iì]|Marted[iì]|Mercoled[iì]|Gioved[iì]|Venerd[iì]|Sabat+o|Domenica|Lun|Mar|Mer|Gio|Ven|Sab|Dom)['’]?[^\\n]*? \\d\\d? (?:gennaio|febbraio|marzo|aprile|maggio|giugno|settembre|ottobre|novembre|dicembre)(?: 20\\d\\d)?), ore (?P<ora>\\d\\d)\\n(?P<chi>[^\\n]+?) p(?:r)?esenta [“\\\"](?P<tit>[^”“\\\"]+)",
+   "note": "26/12/2026: ricerca comune per comune"
   }
  ],
  "rn": [
@@ -3252,6 +3333,31 @@
    "genere": "Teatro",
    "tipo": "Prosa",
    "note": "26/12/2026: solo i comuni della provincia (scripts/circuiti.py)"
+  },
+  {
+   "metodo": "modello",
+   "citta": "fc",
+   "max": 80,
+   "genere": "Jazz",
+   "tipo": "Concerto jazz",
+   "nome": "Artusi Jazz Inverno",
+   "url": "https://www.daidejazz.it/artusi-jazz-inverno-um-unlimited-music-2027/",
+   "comune": "",
+   "luogo": "",
+   "modello": "(?m)^(?P<tit>[^\\n]+)\\n(?P<data>\\d\\d-\\d\\d-20\\d\\d) ore (?P<ora>\\d\\d:\\d\\d)\\n(?P<sede>[^\\n]+)",
+   "sedi": {
+    "mentore": "Teatro Mentore, Santa Sofia",
+    "pertini": "Aula Pertini, Santa Sofia",
+    "corniolo": "Chiesa di San Pietro in Corniolo, Santa Sofia",
+    "galeata": "Teatro Comunale, Galeata",
+    "dragoni": "Teatro Dragoni, Meldola",
+    "colonna": "Enoteca Bistrot Colonna, Bertinoro",
+    "servi": "Chiesa dei Servi, Forlimpopoli",
+    "candele": "Fabbrica delle Candele, Forlì",
+    "madonna del lago": "Santuario della Madonna del Lago, Bertinoro"
+   },
+   "comune_obbligatorio": true,
+   "note": "26/12/2026: ricerca comune per comune"
   }
  ],
  "fi": [
@@ -5136,6 +5242,20 @@
    "coda": "Stagione del circuito regionale Arteven.",
    "genere": "Teatro",
    "tipo": "Prosa"
+  },
+  {
+   "metodo": "modello",
+   "citta": "ve",
+   "max": 80,
+   "genere": "Teatro",
+   "tipo": "Prosa",
+   "nome": "Teatro Da Ponte – in tour",
+   "url": "https://teatrolorenzodaponte.it/in-tour-2/",
+   "comune": "",
+   "luogo": "",
+   "modello": "(?m)^In tour\\n(?P<data>\\d\\d? (?i:(?:gennaio|febbraio|marzo|aprile|maggio|giugno|settembre|ottobre|novembre|dicembre)) 20\\d\\d)(?: · (?:(?P<ora>\\d\\d[.:]\\d\\d)|[^\\n]*))?\\n(?P<tit>[^\\n]+)\\n(?P<sede>[^\\n]+)\\n(?:[^\\n]*, )?\\d{5} (?P<com>[^\\n]+?),? \\w\\w\\n",
+   "comune_obbligatorio": true,
+   "note": "26/12/2026: ricerca comune per comune"
   }
  ],
  "ge": [
@@ -5178,13 +5298,6 @@
    "metodo": "elenco",
    "url": "https://www.carlofelice.it/",
    "genere": "Classica"
-  },
-  {
-   "nome": "Teatro Nazionale di Genova",
-   "comune": "Genova",
-   "metodo": "elenco",
-   "url": "https://www.teatronazionalegenova.it/rassegne/cartellone-2026-27.htm",
-   "genere": "Teatro"
   },
   {
    "nome": "Teatro della Tosse",
@@ -5388,6 +5501,28 @@
    "luogo": "Teatro di Cicagna",
    "modello": "(?mi)^(?P<tit>[^\\n]{3,100})\\n(?P<data>(?:Luned[iì]|Marted[iì]|Mercoled[iì]|Gioved[iì]|Venerd[iì]|Sabat+o|Domenica|Lun|Mar|Mer|Gio|Ven|Sab|Dom)['’]? \\d\\d? (?:gennaio|febbraio|marzo|aprile|maggio|giugno|settembre|ottobre|novembre|dicembre)) ore (?P<ora>\\d\\d[,.:]\\d\\d)",
    "note": "26/12/2026: trovato con esplora_teatri.py o con la ricerca comune per comune; una riga «a modello»"
+  },
+  {
+   "metodo": "modello",
+   "citta": "ge",
+   "max": 80,
+   "genere": "Teatro",
+   "tipo": "Prosa",
+   "nome": "Teatro Nazionale di Genova – stagione",
+   "url": "https://www.teatronazionalegenova.it/stagione-2026-2027/",
+   "comune": "",
+   "luogo": "",
+   "modello": "(?m)^(?P<tit>(?![^\\n]*- ore \\d)[^\\n]{2,90})\\n(?P<data>\\d\\d?(?: (?i:(?:gennaio|febbraio|marzo|aprile|maggio|giugno|settembre|ottobre|novembre|dicembre)))?(?: - \\d\\d?)? (?i:(?:gennaio|febbraio|marzo|aprile|maggio|giugno|settembre|ottobre|novembre|dicembre)))\\n(?P<sede>(?:Teatro|Sala|Foyer)[^\\n]*)",
+   "sedi": {
+    "foyer": "Foyer del Teatro Ivo Chiesa, Genova",
+    "chiesa": "Teatro Ivo Chiesa, Genova",
+    "duse": "Teatro Eleonora Duse, Genova",
+    "modena": "Teatro Gustavo Modena, Genova",
+    "mercato": "Sala Mercato, Genova"
+   },
+   "comune_obbligatorio": true,
+   "in_ordine": true,
+   "note": "26/12/2026: ricerca comune per comune"
   }
  ],
  "ba": [
@@ -5646,6 +5781,26 @@
    "genere": "Teatro",
    "tipo": "Prosa",
    "escludi": "\\blaborator|\\bmasterclass|comunità globale|educare al futuro|inattualità di|solo dio ci può salvare"
+  },
+  {
+   "metodo": "modello",
+   "citta": "ba",
+   "max": 80,
+   "genere": "Classica",
+   "tipo": "Concerto di musica classica",
+   "nome": "Camerata Musicale Barese – stagione",
+   "url": "https://www.cameratamusicalebarese.it/il-programma/",
+   "comune": "",
+   "luogo": "",
+   "modello": "(?m)^(?P<data>(?i:(?:Luned[iì]|Marted[iì]|Mercoled[iì]|Gioved[iì]|Venerd[iì]|Sabat+o|Domenica|Lun|Mar|Mer|Gio|Ven|Sab|Dom)['’]?) \\d\\d?°? (?i:(?:gennaio|febbraio|marzo|aprile|maggio|giugno|settembre|ottobre|novembre|dicembre))) – (?P<sede>[^\\n,]+), ore (?P<ora>\\d\\d\\.\\d\\d)\\n(?P<tit>[^\\n]+)",
+   "sedi": {
+    "piccinni": "Teatro Piccinni, Bari",
+    "petruzzelli": "Teatro Petruzzelli, Bari",
+    "kursaal": "Teatro Kursaal Santalucia, Bari",
+    "rota": "Auditorium Nino Rota, Bari"
+   },
+   "comune_obbligatorio": true,
+   "note": "26/12/2026: ricerca comune per comune"
   }
  ],
  "le": [
@@ -5853,6 +6008,24 @@
    "genere": "Teatro",
    "tipo": "Prosa",
    "escludi": "\\blaborator|\\bmasterclass|comunità globale|educare al futuro|inattualità di|solo dio ci può salvare"
+  },
+  {
+   "metodo": "modello",
+   "citta": "le",
+   "max": 80,
+   "genere": "Classica",
+   "tipo": "Concerto di musica classica",
+   "nome": "Camerata Musicale Salentina – stagione",
+   "url": "https://www.cameratamusicalesalentina.com/eventi/categoria/57-stagione-concertistica/",
+   "comune": "",
+   "luogo": "",
+   "modello": "(?m)^(?P<data>\\d\\d? (?i:(?:gennaio|febbraio|marzo|aprile|maggio|giugno|settembre|ottobre|novembre|dicembre)) 20\\d\\d) @ (?P<ora>\\d\\d:\\d\\d)\\n(?P<tit>[^\\n]+)\\n(?P<sede>Teatro [^\\n]+)\\n[^\\n]*, Lecce\\n(?P<chi>(?!\\w+ 20\\d\\d$)[^\\n]+)",
+   "sedi": {
+    "apollo": "Teatro Apollo, Lecce",
+    "paisiello": "Teatro Paisiello, Lecce"
+   },
+   "comune_obbligatorio": true,
+   "note": "26/12/2026: ricerca comune per comune"
   }
  ],
  "pa": [
@@ -6335,6 +6508,20 @@
    "genere": "Teatro",
    "tipo": "Prosa",
    "note": "26/12/2026: solo i comuni della provincia (scripts/circuiti.py)"
+  },
+  {
+   "metodo": "modello",
+   "citta": "mn",
+   "max": 80,
+   "genere": "Teatro",
+   "tipo": "Prosa",
+   "nome": "Il Socco e la Maschera – prossime date",
+   "url": "https://www.ilsoccoelamaschera.it/prossime-date/",
+   "comune": "",
+   "luogo": "",
+   "modello": "(?m)^(?P<data>(?i:(?:Luned[iì]|Marted[iì]|Mercoled[iì]|Gioved[iì]|Venerd[iì]|Sabat+o|Domenica|Lun|Mar|Mer|Gio|Ven|Sab|Dom)['’]?) \\d\\d? (?i:(?:gennaio|febbraio|marzo|aprile|maggio|giugno|settembre|ottobre|novembre|dicembre)))\\nore (?P<ora>\\d\\d:\\d\\d)\\n(?P<tit>[^\\n]+)\\n(?P<sede>[^\\n]+)\\n(?:\\w+ di (?=Vimercate))?(?P<com>[^\\n(]+?)(?: \\(\\w\\w\\))?\\n",
+   "comune_obbligatorio": true,
+   "note": "26/12/2026: ricerca comune per comune"
   }
  ],
  "pd": [
@@ -6573,6 +6760,20 @@
    "coda": "Stagione del circuito regionale Arteven.",
    "genere": "Teatro",
    "tipo": "Prosa"
+  },
+  {
+   "metodo": "modello",
+   "citta": "pd",
+   "max": 80,
+   "genere": "Teatro",
+   "tipo": "Prosa",
+   "nome": "Teatro Da Ponte – in tour",
+   "url": "https://teatrolorenzodaponte.it/in-tour-2/",
+   "comune": "",
+   "luogo": "",
+   "modello": "(?m)^In tour\\n(?P<data>\\d\\d? (?i:(?:gennaio|febbraio|marzo|aprile|maggio|giugno|settembre|ottobre|novembre|dicembre)) 20\\d\\d)(?: · (?:(?P<ora>\\d\\d[.:]\\d\\d)|[^\\n]*))?\\n(?P<tit>[^\\n]+)\\n(?P<sede>[^\\n]+)\\n(?:[^\\n]*, )?\\d{5} (?P<com>[^\\n]+?),? \\w\\w\\n",
+   "comune_obbligatorio": true,
+   "note": "26/12/2026: ricerca comune per comune"
   }
  ],
  "ca": [
@@ -7261,6 +7462,21 @@
    "standard": true,
    "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|cenone|\\bcena\\b|pranzo|abbonament|\\bcarnet\\b|gift card|buono regalo|parcheggio|navetta",
    "peso": 3000000
+  },
+  {
+   "nome": "Coordinamento Teatrale Trentino – biglietteria",
+   "metodo": "circuito",
+   "circuito": "biglietteria",
+   "url": "https://biglietteria.trentinospettacoli.it/list/events",
+   "citta": "tn",
+   "comune": "",
+   "max": 400,
+   "luogo_da_evento": true,
+   "comune_obbligatorio": true,
+   "coda": "",
+   "genere": "Teatro",
+   "tipo": "Prosa",
+   "note": "26/12/2026: ricerca comune per comune"
   }
  ],
  "ts": [
@@ -7479,6 +7695,19 @@
    "standard": true,
    "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|cenone|\\bcena\\b|pranzo|abbonament|\\bcarnet\\b|gift card|buono regalo|parcheggio|navetta",
    "peso": 3000000
+  },
+  {
+   "metodo": "modello",
+   "citta": "ts",
+   "max": 80,
+   "genere": "Classica",
+   "tipo": "Concerto di musica classica",
+   "nome": "Società dei Concerti di Trieste – stagione",
+   "url": "https://www.societadeiconcerti.it/all26",
+   "comune": "Trieste",
+   "luogo": "Teatro Verdi",
+   "modello": "(?m)^(?P<data>\\d\\d? \\w\\w\\w 20\\d\\d) - STAGIONE CONCERTISTICA \\d+\\n(?P<tit>[^\\n]+?)(?: - (?P<chi>[^\\n]+))?$",
+   "note": "26/12/2026: ricerca comune per comune"
   }
  ],
  "va": [
@@ -7703,6 +7932,21 @@
    "genere": "Teatro",
    "tipo": "Prosa",
    "note": "26/12/2026: solo i comuni della provincia (scripts/circuiti.py)"
+  },
+  {
+   "nome": "Teatro Giuditta Pasta – biglietteria",
+   "metodo": "circuito",
+   "circuito": "biglietteria",
+   "url": "https://biglietteria.teatrogiudittapasta.it/list/events",
+   "citta": "va",
+   "comune": "",
+   "max": 400,
+   "luogo_da_evento": true,
+   "comune_obbligatorio": true,
+   "coda": "",
+   "genere": "Teatro",
+   "tipo": "Prosa",
+   "note": "26/12/2026: ricerca comune per comune"
   }
  ],
  "pi": [
@@ -7953,6 +8197,21 @@
    "luogo": "Teatro Quaranthana",
    "modello": "(?m)^(?P<data>(?:Luned[iì]|Marted[iì]|Mercoled[iì]|Gioved[iì]|Venerd[iì]|Sabat+o|Domenica|Lun|Mar|Mer|Gio|Ven|Sab|Dom)['’]? \\d\\d? (?i:(?:gennaio|febbraio|marzo|aprile|maggio|giugno|settembre|ottobre|novembre|dicembre))) ore (?P<ora>\\d\\d:\\d\\d)\\n(?P<chi>[^\\n]+)\\n(?P<tit>[A-ZÀ-Ù][A-ZÀ-Ù0-9 ’',.!?:\\n–-]{3,100})(?=\\n(?:(?:Luned[iì]|Marted[iì]|Mercoled[iì]|Gioved[iì]|Venerd[iì]|Sabat+o|Domenica|Lun|Mar|Mer|Gio|Ven|Sab|Dom)['’]?|Info))",
    "note": "26/12/2026: trovato con esplora_teatri.py o con la ricerca comune per comune; una riga «a modello»"
+  },
+  {
+   "metodo": "modello",
+   "citta": "pi",
+   "max": 80,
+   "genere": "Teatro",
+   "tipo": "Prosa",
+   "nome": "La Città del Teatro di Cascina – programma",
+   "url": "https://cittadelteatro.com/programmazione",
+   "comune": "Cascina",
+   "luogo": "La Città del Teatro",
+   "modello": "(?m)^(?P<data>(?i:(?:Luned[iì]|Marted[iì]|Mercoled[iì]|Gioved[iì]|Venerd[iì]|Sabat+o|Domenica|Lun|Mar|Mer|Gio|Ven|Sab|Dom)['’]?) \\d\\d? (?:gennaio|febbraio|marzo|aprile|maggio|giugno|settembre|ottobre|novembre|dicembre) 20\\d\\d) - (?P<ora>\\d\\d:\\d\\d)\\n(?P<chi>[^\\n]+)\\n(?P<tit>[^\\n]+)",
+   "escludi": "(?i)laborator|incontro",
+   "spazi": true,
+   "note": "26/12/2026: ricerca comune per comune"
   }
  ],
  "li": [
@@ -8560,6 +8819,19 @@
    "genere": "Teatro",
    "tipo": "Prosa",
    "note": "26/12/2026: solo i comuni della provincia (scripts/circuiti.py)"
+  },
+  {
+   "metodo": "modello",
+   "citta": "ar",
+   "max": 80,
+   "genere": "Teatro",
+   "tipo": "Prosa",
+   "nome": "Teatro al Polo (Atlas) – spettacoli",
+   "url": "https://www.teatroatlas.com/teatro-al-polo/",
+   "comune": "Arezzo",
+   "luogo": "Teatro al Polo",
+   "modello": "(?m)^(?P<tit>[^\\n]+)\\nDate dello spettacolo (?P<data>[^\\n]+)",
+   "note": "26/12/2026: ricerca comune per comune"
   }
  ],
  "ss": [
@@ -9360,6 +9632,32 @@
    "genere": "Teatro",
    "tipo": "Prosa",
    "note": "26/12/2026: solo i comuni della provincia (scripts/circuiti.py)"
+  },
+  {
+   "metodo": "modello",
+   "citta": "co",
+   "max": 80,
+   "genere": "Teatro",
+   "tipo": "Prosa",
+   "nome": "Accademia dei Trasformati – rassegna Gener-Azioni",
+   "url": "https://www.accademiadeitrasformati.org/rassegna-teatrale",
+   "comune": "Como",
+   "luogo": "Accademia dei Trasformati",
+   "modello": "(?m)^(?P<data>(?i:(?:Luned[iì]|Marted[iì]|Mercoled[iì]|Gioved[iì]|Venerd[iì]|Sabat+o|Domenica|Lun|Mar|Mer|Gio|Ven|Sab|Dom)['’]?)\\s\\d\\d?\\s(?i:(?:gennaio|febbraio|marzo|aprile|maggio|giugno|settembre|ottobre|novembre|dicembre)))(?:\\s20\\d\\d)?\\s?-\\s?ore (?P<ora>\\d\\d:\\d\\d)\\n(?:(?:SPETTACOLO|LETTURA|CONCERTO)[^\\n]*\\n)?(?P<tit>[^\\n]+)",
+   "note": "26/12/2026: ricerca comune per comune"
+  },
+  {
+   "metodo": "modello",
+   "citta": "co",
+   "max": 80,
+   "genere": "Teatro",
+   "tipo": "Prosa",
+   "nome": "Teatro Fumagalli di Cantù – programma",
+   "url": "https://www.teatrofumagalli.it/programma",
+   "comune": "Cantù",
+   "luogo": "Teatro Fumagalli",
+   "modello": "(?m)^(?P<data>\\d\\d?\\n(?i:(?:Luned[iì]|Marted[iì]|Mercoled[iì]|Gioved[iì]|Venerd[iì]|Sabat+o|Domenica|Lun|Mar|Mer|Gio|Ven|Sab|Dom)['’]?) (?:gennaio|febbraio|marzo|aprile|maggio|giugno|settembre|ottobre|novembre|dicembre))\\nore (?P<ora>\\d\\d:\\d\\d)\\n(?:In abbonamento|Evento speciale|Eventi speciali|Fuori abbonamento)\\n(?P<tit>[^\\n]+)",
+   "note": "26/12/2026: ricerca comune per comune"
   }
  ],
  "im": [
@@ -9982,6 +10280,19 @@
    "genere": "Teatro",
    "tipo": "Prosa",
    "note": "26/12/2026: solo i comuni della provincia (scripts/circuiti.py)"
+  },
+  {
+   "metodo": "modello",
+   "citta": "bs",
+   "max": 80,
+   "genere": "Teatro",
+   "tipo": "Prosa",
+   "nome": "Vers e Ùs – rassegna di Lumezzane",
+   "url": "https://www.visitvalletrompia.it/esperienze/eventi/rassegna-vers-e-us/",
+   "comune": "Lumezzane",
+   "luogo": "Teatro Comunale Odeon",
+   "modello": "(?m)^(?P<data>(?i:(?:Luned[iì]|Marted[iì]|Mercoled[iì]|Gioved[iì]|Venerd[iì]|Sabat+o|Domenica|Lun|Mar|Mer|Gio|Ven|Sab|Dom)['’]?) \\d[^\\n]*? (?i:(?:gennaio|febbraio|marzo|aprile|maggio|giugno|settembre|ottobre|novembre|dicembre)) 20\\d\\d)(?: –)? ore (?P<ora>\\d\\d:\\d\\d)\\n(?!Nuova Prod)(?P<tit>[^\\n|]+?) \\| (?P<chi>(?:G\\.T\\.O\\. )?[^\\n.,]{3,})",
+   "note": "26/12/2026: ricerca comune per comune"
   }
  ],
  "bg": [
@@ -10182,6 +10493,20 @@
    "luogo": "Teatro Nuovo Treviglio",
    "modello": "(?m)^(?P<data>(?:Luned[iì]|Marted[iì]|Mercoled[iì]|Gioved[iì]|Venerd[iì]|Sabat+o|Domenica|Lun|Mar|Mer|Gio|Ven|Sab|Dom)['’]? \\d\\d? (?:gennaio|febbraio|marzo|aprile|maggio|giugno|settembre|ottobre|novembre|dicembre) 20\\d\\d), ore (?P<ora>[\\d.]+)\\n(?P<tit>[^\\n]{3,100})(?:\\ncon (?P<chi>[^\\n]+))?",
    "note": "26/12/2026: trovato con esplora_teatri.py o con la ricerca comune per comune; una riga «a modello»"
+  },
+  {
+   "metodo": "modello",
+   "citta": "bg",
+   "max": 80,
+   "genere": "Teatro",
+   "tipo": "Prosa",
+   "nome": "Il Socco e la Maschera – prossime date",
+   "url": "https://www.ilsoccoelamaschera.it/prossime-date/",
+   "comune": "",
+   "luogo": "",
+   "modello": "(?m)^(?P<data>(?i:(?:Luned[iì]|Marted[iì]|Mercoled[iì]|Gioved[iì]|Venerd[iì]|Sabat+o|Domenica|Lun|Mar|Mer|Gio|Ven|Sab|Dom)['’]?) \\d\\d? (?i:(?:gennaio|febbraio|marzo|aprile|maggio|giugno|settembre|ottobre|novembre|dicembre)))\\nore (?P<ora>\\d\\d:\\d\\d)\\n(?P<tit>[^\\n]+)\\n(?P<sede>[^\\n]+)\\n(?:\\w+ di (?=Vimercate))?(?P<com>[^\\n(]+?)(?: \\(\\w\\w\\))?\\n",
+   "comune_obbligatorio": true,
+   "note": "26/12/2026: ricerca comune per comune"
   }
  ],
  "tv": [
@@ -10377,6 +10702,20 @@
    "coda": "Stagione del circuito regionale Arteven.",
    "genere": "Teatro",
    "tipo": "Prosa"
+  },
+  {
+   "metodo": "modello",
+   "citta": "tv",
+   "max": 80,
+   "genere": "Teatro",
+   "tipo": "Prosa",
+   "nome": "Teatro Da Ponte – in tour",
+   "url": "https://teatrolorenzodaponte.it/in-tour-2/",
+   "comune": "",
+   "luogo": "",
+   "modello": "(?m)^In tour\\n(?P<data>\\d\\d? (?i:(?:gennaio|febbraio|marzo|aprile|maggio|giugno|settembre|ottobre|novembre|dicembre)) 20\\d\\d)(?: · (?:(?P<ora>\\d\\d[.:]\\d\\d)|[^\\n]*))?\\n(?P<tit>[^\\n]+)\\n(?P<sede>[^\\n]+)\\n(?:[^\\n]*, )?\\d{5} (?P<com>[^\\n]+?),? \\w\\w\\n",
+   "comune_obbligatorio": true,
+   "note": "26/12/2026: ricerca comune per comune"
   }
  ],
  "pn": [
@@ -10566,6 +10905,38 @@
    "standard": true,
    "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|cenone|\\bcena\\b|pranzo|abbonament|\\bcarnet\\b|gift card|buono regalo|parcheggio|navetta",
    "peso": 3000000
+  },
+  {
+   "metodo": "modello",
+   "citta": "pn",
+   "max": 80,
+   "genere": "Teatro",
+   "tipo": "Prosa",
+   "nome": "Associazione Teatrale Friulana – calendario",
+   "url": [
+    "https://associazioneteatralefriulana.com/calendario/",
+    "https://associazioneteatralefriulana.com/"
+   ],
+   "comune": "",
+   "luogo": "",
+   "modello": "(?s)<div class=\\\"atf-cal-date\\\">(?P<data>\\d\\d/\\d\\d/20\\d\\d) · (?P<ora>\\d\\d:\\d\\d)</div>\\s*<h3 class=\\\"atf-cal-title\\\">(?P<tit>[^<]+)</h3>(?:(?!atf-cal-date).)*?atf-cal-compagnia-text\\\">(?P<chi>[^<]+)</span>(?:(?!atf-cal-date).)*?atf-cal-dove\\\">(?P<sede>[^<]+)</div>\\s*<div class=\\\"atf-cal-citta\\\">(?P<com>[^<(]+?)(?: \\(\\w\\w\\))?</div>",
+   "su": "html",
+   "comune_obbligatorio": true,
+   "note": "26/12/2026: ricerca comune per comune"
+  },
+  {
+   "metodo": "modello",
+   "citta": "pn",
+   "max": 80,
+   "genere": "Teatro",
+   "tipo": "Prosa",
+   "nome": "Teatro Da Ponte – in tour",
+   "url": "https://teatrolorenzodaponte.it/in-tour-2/",
+   "comune": "",
+   "luogo": "",
+   "modello": "(?m)^In tour\\n(?P<data>\\d\\d? (?i:(?:gennaio|febbraio|marzo|aprile|maggio|giugno|settembre|ottobre|novembre|dicembre)) 20\\d\\d)(?: · (?:(?P<ora>\\d\\d[.:]\\d\\d)|[^\\n]*))?\\n(?P<tit>[^\\n]+)\\n(?P<sede>[^\\n]+)\\n(?:[^\\n]*, )?\\d{5} (?P<com>[^\\n]+?),? \\w\\w\\n",
+   "comune_obbligatorio": true,
+   "note": "26/12/2026: ricerca comune per comune"
   }
  ],
  "ud": [
@@ -10735,6 +11106,52 @@
    "standard": true,
    "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|cenone|\\bcena\\b|pranzo|abbonament|\\bcarnet\\b|gift card|buono regalo|parcheggio|navetta",
    "peso": 3000000
+  },
+  {
+   "metodo": "modello",
+   "citta": "ud",
+   "max": 80,
+   "genere": "Teatro",
+   "tipo": "Prosa",
+   "nome": "CSS Teatro stabile – Udine",
+   "url": "https://www.cssudine.it/",
+   "comune": "Udine",
+   "luogo": "Teatro Palamostre",
+   "modello": "(?m)^Udine \\|\\n(?:Teatro Pala|Teatro Paso)[^\\n]*\\n(?P<data>\\d\\d? (?:gennaio|febbraio|marzo|aprile|maggio|giugno|settembre|ottobre|novembre|dicembre) 20\\d\\d) ore (?P<ora>\\d\\d:\\d\\d)\\n(?:(?P<chi>[^\\n]+?) / )?(?P<tit>[^\\n/]+)$",
+   "escludi": "(?i)laborator|masterclass|incontro",
+   "note": "26/12/2026: ricerca comune per comune"
+  },
+  {
+   "metodo": "modello",
+   "citta": "ud",
+   "max": 80,
+   "genere": "Teatro",
+   "tipo": "Prosa",
+   "nome": "CSS Teatro stabile – Cervignano",
+   "url": "https://www.cssudine.it/",
+   "comune": "Cervignano del Friuli",
+   "luogo": "Teatro Pasolini",
+   "modello": "(?m)^Cervignano \\|\\n(?:Teatro Pala|Teatro Paso)[^\\n]*\\n(?P<data>\\d\\d? (?:gennaio|febbraio|marzo|aprile|maggio|giugno|settembre|ottobre|novembre|dicembre) 20\\d\\d) ore (?P<ora>\\d\\d:\\d\\d)\\n(?:(?P<chi>[^\\n]+?) / )?(?P<tit>[^\\n/]+)$",
+   "escludi": "(?i)laborator|masterclass|incontro",
+   "note": "26/12/2026: ricerca comune per comune"
+  },
+  {
+   "metodo": "modello",
+   "citta": "ud",
+   "max": 80,
+   "genere": "Teatro",
+   "tipo": "Prosa",
+   "nome": "Associazione Teatrale Friulana – calendario",
+   "url": [
+    "https://associazioneteatralefriulana.com/calendario/",
+    "https://associazioneteatralefriulana.com/"
+   ],
+   "comune": "",
+   "luogo": "",
+   "modello": "(?s)<div class=\\\"atf-cal-date\\\">(?P<data>\\d\\d/\\d\\d/20\\d\\d) · (?P<ora>\\d\\d:\\d\\d)</div>\\s*<h3 class=\\\"atf-cal-title\\\">(?P<tit>[^<]+)</h3>(?:(?!atf-cal-date).)*?atf-cal-compagnia-text\\\">(?P<chi>[^<]+)</span>(?:(?!atf-cal-date).)*?atf-cal-dove\\\">(?P<sede>[^<]+)</div>\\s*<div class=\\\"atf-cal-citta\\\">(?P<com>[^<(]+?)(?: \\(\\w\\w\\))?</div>",
+   "su": "html",
+   "comune_obbligatorio": true,
+   "note": "26/12/2026: ricerca comune per comune"
   }
  ],
  "vt": [
@@ -12877,6 +13294,33 @@
    "modello": "(?m)^(?P<data>\\d\\d (?:Dec|Jan|Feb|Mar|Apr|May|Jun) \\d\\d)\\n(?P<tit>[^\\n]+)\\nAcquista",
    "escludi": "(?i)abbonament",
    "note": "26/12/2026: trovato con esplora_teatri.py o con la ricerca comune per comune; una riga «a modello»"
+  },
+  {
+   "metodo": "modello",
+   "citta": "cn",
+   "max": 80,
+   "genere": "Teatro",
+   "tipo": "Prosa",
+   "nome": "Teatro Salomone di Cherasco – stagione",
+   "url": "https://www.teatrodelledieci.it/teatro-salomone/",
+   "comune": "Cherasco",
+   "luogo": "Teatro Salomone",
+   "modello": "(?m)^(?:Una sera a teatro|Le domeniche tranquille|Teatro per famiglie|Teatro del Territorio|Domeniche per Ragazzi)\\n(?P<tit>[^a-z\\n]+)\\n(?P<chi>[^\\n]+)\\n(?:(?!Tariffe)[^\\n]+\\n){0,6}?(?P<data>\\d\\d? (?:gennaio|febbraio|marzo|aprile|maggio|giugno|settembre|ottobre|novembre|dicembre) 20\\d\\d) - ore (?P<ora>\\d\\d:\\d\\d)",
+   "note": "26/12/2026: ricerca comune per comune"
+  },
+  {
+   "metodo": "modello",
+   "citta": "cn",
+   "max": 80,
+   "genere": "Teatro",
+   "tipo": "Prosa",
+   "nome": "UILT Piemonte – compagnie in cartellone",
+   "url": "https://www.uiltpiemonte.it/in-cartellone/",
+   "comune": "",
+   "luogo": "",
+   "modello": "(?m)^(?:luned[iì]|marted[iì]|mercoled[iì]|gioved[iì]|venerd[iì]|sabato|domenica)\\n(?P<tit>[^\\n]+)\\nData:\\n(?P<data>\\d\\d \\w\\w\\w 20\\d\\d)\\nOre:\\n(?P<ora>\\d\\d:\\d\\d)\\nTeatro:\\n(?P<sede>[^\\n]+?) [–-] (?P<com>[^\\n–(-]+?)(?: \\(?[A-Z]{2}\\)?)?\\nCategoria\\n(?P<chi>[^\\n]+)",
+   "comune_obbligatorio": true,
+   "note": "26/12/2026: ricerca comune per comune"
   }
  ],
  "no": [
@@ -14742,6 +15186,38 @@
    "modello": "(?m)^(?P<data>\\d\\d/\\d\\d/20\\d\\d) h\\. (?P<ora>\\d\\d:\\d\\d) - [“\\\"]?\\s*(?P<tit>[^”\\\"\\n]+)[”\\\"]?(?: - (?P<chi>[^\\n]+))?",
    "escludi": "(?i)in cerca d.autore",
    "note": "26/12/2026: trovato con esplora_teatri.py o con la ricerca comune per comune; una riga «a modello»"
+  },
+  {
+   "metodo": "modello",
+   "citta": "aq",
+   "max": 80,
+   "genere": "Classica",
+   "tipo": "Concerto di musica classica",
+   "nome": "Solisti Aquilani – Musica per la città",
+   "url": "https://www.solistiaquilani.it/mxc-musica-per-la-citta/",
+   "comune": "L'Aquila",
+   "luogo": "Auditorium del Parco",
+   "modello": "(?m)^(?i:(?:Luned[iì]|Marted[iì]|Mercoled[iì]|Gioved[iì]|Venerd[iì]|Sabat+o|Domenica|Lun|Mar|Mer|Gio|Ven|Sab|Dom)['’]?)\\n(?P<data>\\d\\d? (?i:(?:gennaio|febbraio|marzo|aprile|maggio|giugno|settembre|ottobre|novembre|dicembre)) 20\\d\\d)\\n(?P<tit>I Solisti Aquilani[^\\n]*)\\n(?P<chi>[^\\n]+)",
+   "note": "26/12/2026: ricerca comune per comune"
+  },
+  {
+   "metodo": "modello",
+   "citta": "aq",
+   "max": 80,
+   "genere": "Classica",
+   "tipo": "Concerto di musica classica",
+   "nome": "Società dei Concerti Barattelli – prossimi eventi",
+   "url": "https://barattelli.it/ente/",
+   "comune": "",
+   "luogo": "",
+   "modello": "(?m)^(?P<data>\\d\\d? (?i:(?:gennaio|febbraio|marzo|aprile|maggio|giugno|settembre|ottobre|novembre|dicembre)) 20\\d\\d)\\n(?P<ora>\\d\\d:\\d\\d)\\n(?:Natale in Jazz )?(?P<tit>[^\\n]+)\\nL'Aquila - (?P<sede>[^\\n]+)",
+   "sedi": {
+    "auditorium del parco": "Auditorium del Parco, L'Aquila",
+    "ridotto": "Ridotto del Teatro Comunale, L'Aquila",
+    "teatro comunale": "Teatro Comunale, L'Aquila"
+   },
+   "comune_obbligatorio": true,
+   "note": "26/12/2026: ricerca comune per comune"
   }
  ],
  "pe": [
@@ -15293,6 +15769,20 @@
    "luogo": "Teatro Comunale",
    "modello": "(?m)^(?:Gen|Feb|Mar|Apr|Mag|Dic)\\n(?P<chi>[^\\n]+)\\n(?P<tit>[^\\n]+)\\n(?:[^\\n]*\\n)?(?P<data>\\d\\d/\\d\\d/20\\d\\d)\\n– Ore (?P<ora>\\d\\d:\\d\\d)",
    "note": "26/12/2026: trovato con esplora_teatri.py o con la ricerca comune per comune; una riga «a modello»"
+  },
+  {
+   "metodo": "modello",
+   "citta": "vi",
+   "max": 80,
+   "genere": "Teatro",
+   "tipo": "Prosa",
+   "nome": "Teatro Da Ponte – in tour",
+   "url": "https://teatrolorenzodaponte.it/in-tour-2/",
+   "comune": "",
+   "luogo": "",
+   "modello": "(?m)^In tour\\n(?P<data>\\d\\d? (?i:(?:gennaio|febbraio|marzo|aprile|maggio|giugno|settembre|ottobre|novembre|dicembre)) 20\\d\\d)(?: · (?:(?P<ora>\\d\\d[.:]\\d\\d)|[^\\n]*))?\\n(?P<tit>[^\\n]+)\\n(?P<sede>[^\\n]+)\\n(?:[^\\n]*, )?\\d{5} (?P<com>[^\\n]+?),? \\w\\w\\n",
+   "comune_obbligatorio": true,
+   "note": "26/12/2026: ricerca comune per comune"
   }
  ],
  "ro": [
@@ -17170,6 +17660,19 @@
    "genere": "Teatro",
    "tipo": "Prosa",
    "note": "26/12/2026: solo i comuni della provincia (scripts/circuiti.py)"
+  },
+  {
+   "metodo": "modello",
+   "citta": "lu",
+   "max": 80,
+   "genere": "Classica",
+   "tipo": "Concerto di musica classica",
+   "nome": "Associazione Musicale Lucchese – stagione",
+   "url": "https://www.associazionemusicalelucchese.it/stagioni/stagioni-musicali/stagione-dei-concerti/",
+   "comune": "Lucca",
+   "luogo": "Auditorium Boccherini",
+   "modello": "(?m)^Stagione 20\\d\\d \\| (?P<tit>[^\\n]+)\\n(?P<data>\\d\\d? (?i:(?:gennaio|febbraio|marzo|aprile|maggio|giugno|settembre|ottobre|novembre|dicembre)) 20\\d\\d)\\n(?P<ora>\\d\\d:\\d\\d)",
+   "note": "26/12/2026: ricerca comune per comune"
   }
  ],
  "gr": [
@@ -18209,6 +18712,24 @@
    "standard": true,
    "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|cenone|\\bcena\\b|pranzo|abbonament|\\bcarnet\\b|gift card|buono regalo|parcheggio|navetta",
    "peso": 3000000
+  },
+  {
+   "metodo": "modello",
+   "citta": "go",
+   "max": 80,
+   "genere": "Teatro",
+   "tipo": "Prosa",
+   "nome": "Associazione Teatrale Friulana – calendario",
+   "url": [
+    "https://associazioneteatralefriulana.com/calendario/",
+    "https://associazioneteatralefriulana.com/"
+   ],
+   "comune": "",
+   "luogo": "",
+   "modello": "(?s)<div class=\\\"atf-cal-date\\\">(?P<data>\\d\\d/\\d\\d/20\\d\\d) · (?P<ora>\\d\\d:\\d\\d)</div>\\s*<h3 class=\\\"atf-cal-title\\\">(?P<tit>[^<]+)</h3>(?:(?!atf-cal-date).)*?atf-cal-compagnia-text\\\">(?P<chi>[^<]+)</span>(?:(?!atf-cal-date).)*?atf-cal-dove\\\">(?P<sede>[^<]+)</div>\\s*<div class=\\\"atf-cal-citta\\\">(?P<com>[^<(]+?)(?: \\(\\w\\w\\))?</div>",
+   "su": "html",
+   "comune_obbligatorio": true,
+   "note": "26/12/2026: ricerca comune per comune"
   }
  ],
  "ao": [
@@ -19350,6 +19871,32 @@
    "genere": "Teatro",
    "tipo": "Prosa",
    "note": "26/12/2026: solo i comuni della provincia (scripts/circuiti.py)"
+  },
+  {
+   "metodo": "modello",
+   "citta": "ct",
+   "max": 80,
+   "genere": "Jazz",
+   "tipo": "Concerto jazz",
+   "nome": "Catania Jazz – stagione",
+   "url": "https://www.cataniajazz.com/concerti-jazz-a-catania/categoria/programma/stagione-43/",
+   "comune": "Catania",
+   "luogo": "Teatro Metropolitan",
+   "modello": "(?m)^(?P<data>\\d\\d? (?i:(?:gennaio|febbraio|marzo|aprile|maggio|giugno|settembre|ottobre|novembre|dicembre)) 20\\d\\d) - h:(?P<ora>\\d\\d:\\d\\d)[^\\n]*\\n(?P<tit>[^\\n]+)\\nTeatro Metropolitan",
+   "note": "26/12/2026: ricerca comune per comune"
+  },
+  {
+   "metodo": "modello",
+   "citta": "ct",
+   "max": 80,
+   "genere": "Jazz",
+   "tipo": "Concerto jazz",
+   "nome": "Associazione Musikante – Liberty in Jazz",
+   "url": "https://musikante.eu/eventi-2026-associazione-musikante/",
+   "comune": "Catania",
+   "luogo": "Villa Ardizzone",
+   "modello": "(?m)^Liberty in Jazz\\n(?P<data>\\d\\d? (?i:(?:gennaio|febbraio|marzo|aprile|maggio|giugno|settembre|ottobre|novembre|dicembre)) 20\\d\\d) · ore (?P<ora>\\d\\d:\\d\\d)\\n(?P<tit>[^\\n]+)",
+   "note": "26/12/2026: ricerca comune per comune"
   }
  ],
  "rg": [
@@ -22386,6 +22933,20 @@
    "luogo": "Auditorium",
    "modello": "(?m)^(?P<data>(?:Luned[iì]|Marted[iì]|Mercoled[iì]|Gioved[iì]|Venerd[iì]|Sabat+o|Domenica|Lun|Mar|Mer|Gio|Ven|Sab|Dom)['’]? \\d\\d? (?:gennaio|febbraio|marzo|aprile|maggio|giugno|settembre|ottobre|novembre|dicembre) 2027)\\n(?P<tit>[^\\n]+(?:\\n[a-z][^\\n]*)?)",
    "note": "26/12/2026: trovato con esplora_teatri.py o con la ricerca comune per comune; una riga «a modello»"
+  },
+  {
+   "metodo": "modello",
+   "citta": "lc",
+   "max": 80,
+   "genere": "Teatro",
+   "tipo": "Prosa",
+   "nome": "Il Socco e la Maschera – prossime date",
+   "url": "https://www.ilsoccoelamaschera.it/prossime-date/",
+   "comune": "",
+   "luogo": "",
+   "modello": "(?m)^(?P<data>(?i:(?:Luned[iì]|Marted[iì]|Mercoled[iì]|Gioved[iì]|Venerd[iì]|Sabat+o|Domenica|Lun|Mar|Mer|Gio|Ven|Sab|Dom)['’]?) \\d\\d? (?i:(?:gennaio|febbraio|marzo|aprile|maggio|giugno|settembre|ottobre|novembre|dicembre)))\\nore (?P<ora>\\d\\d:\\d\\d)\\n(?P<tit>[^\\n]+)\\n(?P<sede>[^\\n]+)\\n(?:\\w+ di (?=Vimercate))?(?P<com>[^\\n(]+?)(?: \\(\\w\\w\\))?\\n",
+   "comune_obbligatorio": true,
+   "note": "26/12/2026: ricerca comune per comune"
   }
  ],
  "so": [
@@ -22862,6 +23423,20 @@
    "luogo": "Teatro Comunale",
    "modello": "(?m)^(?P<data>(?:Luned[iì]|Marted[iì]|Mercoled[iì]|Gioved[iì]|Venerd[iì]|Sabat+o|Domenica|Lun|Mar|Mer|Gio|Ven|Sab|Dom)['’]? \\d\\d? (?i:(?:gennaio|febbraio|marzo|aprile|maggio|giugno|settembre|ottobre|novembre|dicembre)))\\n(?P<tit>[^\\n]{3,100})\\nore (?P<ora>\\d\\d?:\\d\\d)",
    "note": "26/12/2026: trovato con esplora_teatri.py o con la ricerca comune per comune; una riga «a modello»"
+  },
+  {
+   "metodo": "modello",
+   "citta": "mb",
+   "max": 80,
+   "genere": "Teatro",
+   "tipo": "Prosa",
+   "nome": "Il Socco e la Maschera – prossime date",
+   "url": "https://www.ilsoccoelamaschera.it/prossime-date/",
+   "comune": "",
+   "luogo": "",
+   "modello": "(?m)^(?P<data>(?i:(?:Luned[iì]|Marted[iì]|Mercoled[iì]|Gioved[iì]|Venerd[iì]|Sabat+o|Domenica|Lun|Mar|Mer|Gio|Ven|Sab|Dom)['’]?) \\d\\d? (?i:(?:gennaio|febbraio|marzo|aprile|maggio|giugno|settembre|ottobre|novembre|dicembre)))\\nore (?P<ora>\\d\\d:\\d\\d)\\n(?P<tit>[^\\n]+)\\n(?P<sede>[^\\n]+)\\n(?:\\w+ di (?=Vimercate))?(?P<com>[^\\n(]+?)(?: \\(\\w\\w\\))?\\n",
+   "comune_obbligatorio": true,
+   "note": "26/12/2026: ricerca comune per comune"
   }
  ]
 }

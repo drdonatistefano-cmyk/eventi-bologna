@@ -292,7 +292,8 @@ def date_it(t, oggi=None):
     non vale (gli anni sbagliati dei comunicati: «giovedì 25 febbraio 2026» per il 2027)."""
     oggi = oggi or datetime.date.today()
     t = re.sub(r"\b(\d\d) (Dec|Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov) (\d\d)\b", lambda m: f"{m.group(1)} {INGLESI.get(m.group(2), m.group(2))} 20{m.group(3)}", t or "")   # 12 Jan 27
-    t = re.sub(r"\b(\d{1,2})/(\d{1,2})[/ ](20\d\d)\b", lambda m: f"{m.group(1)} {list(MESI)[(int(m.group(2)) - 1) % 12]} {m.group(3)}", t or "")   # 29/01 2027
+    t = re.sub(r"\b(\d{1,2})[/-](\d{1,2})[/ -](20\d\d)\b", lambda m: f"{m.group(1)} {list(MESI)[(int(m.group(2)) - 1) % 12]} {m.group(3)}", t or "")   # 29/01 2027
+    t = re.sub(r"(?i)\b(\d{1,2})\s+((?:lune|marte|mercole|giove|vener)d[iì]|sabato|domenica)\s+(?=" + MRX + ")", r"\2 \1 ", t)   # «12 martedì gennaio»: il numero grande accanto
     # «7 > 17 gennaio», «27 → 31 gennaio», «29 gennaio / 7 febbraio», «28 gennaio - 31 gennaio 2027»: due giorni soli con un segno in mezzo sono un periodo
     if re.fullmatch(r"(?i)\s*\d{1,2}(?:\s+" + MRX + r")?(?:\s+20\d\d)?\s+[>→/–-]\s+\d{1,2}\s+" + MRX + r"(?:\s+20\d\d)?\s*", t):
         t = "dal " + re.sub(r"\s+[>→/–-]\s+", " al ", t.strip())
@@ -318,7 +319,7 @@ def date_it(t, oggi=None):
 
 def nomi(t):
     """Gli interpreti come si scrivono: «DI E CON FRANCESCA PIERANTONI» → «Francesca Pierantoni», una sigla resta com'è."""
-    t = re.sub(r"(?i)^(?:di e con|con|di)\s+", "", (t or "").strip(" .,"))
+    t = re.sub(r"^(?:(?i:di e con|con)|di|DI)\s+", "", (t or "").strip(" .,"))   # «Di Marco Show» è un nome
     grandi = re.findall(r"[^\W\d_a-zà-ù]{3,}", t)
     if len(t) > 9 and len(grandi) > 1:   # «ENZO CASERTANO e Beatrice FAZI»; una sigla sola (BTS, FORM) resta com'è
         t = re.sub(r"[^\W\d_]+", lambda m: m.group(0).capitalize() if m.group(0).isupper() and len(m.group(0)) > 2 else m.group(0), t)
@@ -358,6 +359,12 @@ def modello(c, h, oggi=None):
             s["chi"], s["genere_certo"] = nomi(g.get("chi", "")), genere_certo(g.get("cat", ""))
             if g.get("sede"): s["sede"] = next((v for r, v in (c.get("sedi") or {}).items() if re.search(r, g["sede"], re.I)), re.sub(r"\s+[-–]\s+", ", ", g["sede"]))
             out.append(s)
+    if c.get("in_ordine"):   # elenco in ordine di data senza anno, che comincia dalla stagione passata: «14 maggio» in cima è già stato
+        limite, buone = "9999", []
+        for s in reversed(out):
+            if s["data"] <= limite: buone.append(s)
+            limite = min(limite, (datetime.date.fromisoformat(s["data"]) + datetime.timedelta(days=45)).isoformat())
+        out = buone[::-1]
     return out
 
 
@@ -386,7 +393,38 @@ def letti(pagine):
     return out
 
 
-LETTORI = {"cedac": cedac, "puglia": puglia, "umbria": umbria, "ater": ater, "arteven": arteven, "claps": claps, "bolzano": bolzano, "letti": letti}
+SALE = {"Zandonai": "Teatro Zandonai, Rovereto", "Valle dei Laghi": "Teatro Valle dei Laghi, Vallelaghi", "Locca di Concei": "Centro Culturale Locca di Concei, Ledro",
+        "di Nago": "Casa della Comunità, Nago-Torbole", "Congressi Pin": "Centro Congressi Piné 1000, Baselga di Pinè", "Giacomo Sartori": "Teatro Giacomo Sartori, Ala",
+        "Bassa Anaunia": "Auditorium Istituto Comprensivo Bassa Anaunia, Denno", "Rallo": "Teatro Parrocchiale di Rallo, Ville d'Anaunia", "Pala.?anaunia": "Palanaunia, Borgo d'Anaunia",
+        "Bersone": "Teatro Comunale di Bersone, Valdaone", "Preore": "Teatro Casa Mondrone, Tre Ville", "di Olle": "Teatro Parrocchiale di Olle, Borgo Valsugana", "Borgo Valsugana": "Teatro di Borgo Valsugana, Borgo Valsugana",
+        "Conservatorio di Riva": "Auditorium del Conservatorio, Riva del Garda", "Riva del Garda|Sala 1000": "Palazzo dei Congressi, Riva del Garda", "Scolastico Russel": "Auditorium Polo Scolastico Russell, Cles",
+        "Dar[eè]$": "Centro Scolastico di Darè, Porte di Rendena", "Taio": "Teatro Cinema Comunale di Taio, Predaia", "Coredo": "Cinema Teatro Dolomiti, Predaia", "Tione": "Teatro Comunale, Tione di Trento",
+        "Giuditta Pasta": "Teatro Giuditta Pasta, Saronno", "Dorsino": "Teatro Comunale, San Lorenzo Dorsino", "Predazzo": "Teatro Comunale, Predazzo", "Lavis$": "Auditorium Comunale di Lavis, Lavis",
+        "Cembra": "Teatro Cinema Cembra Lisignago, Cembra Lisignago", "Cartiera": "Teatro alla Cartiera, Rovereto"}
+
+
+def biglietteria(pagine):
+    """Le biglietterie «/list/events» (SecuTix: Coordinamento Teatrale Trentino, Teatro Giuditta Pasta): un riquadro per spettacolo.
+    Dove si vende anche il cinema i film hanno l'avviso «Prima di confermare, verifica…» o vanno per giorni di fila: restano fuori."""
+    pezzi = [p for h in pagine for p in re.split(r'<section id="prod_', h or "")[1:]]
+    prendi = lambda p, r: testo((re.search(r, p, re.S) or [None, ""])[1])  # noqa: E731
+    cinema = any("Prima di confermare" in p for p in pezzi)
+    film = {re.sub(r" VOS$", "", prendi(p, r'class="title ">([^<]*)')).lower() for p in pezzi if cinema and "TERZI" not in p[:400] and ("Prima di confermare" in p or 'class="range"' in p or re.search(r'class="title ">[^<]* VOS<', p))}
+    out = []
+    for p in pezzi:
+        tit = prendi(p, r'class="title ">([^<]*)')
+        sala = " ".join(dict.fromkeys(re.findall(r'class="(?:space|site)">([^<]*)', p)))
+        sala = html.unescape(sala)
+        sede = next((v for r, v in SALE.items() if re.search(r, sala)), "") or re.sub(r"^((?:\S+ )+?)(?:di|Parrocchiale|don Bosco di) (\S+(?: Terme)?)$", lambda m: f"{m[0]}, {m[2]}", sala)
+        giorni = date_it(prendi(p, r'(<p class="[^"]*\bdate">.*?</p>)').replace(" a ", " al "))
+        ora = ora_it(prendi(p, r'class="time">([^<]*)'))
+        if not tit or re.sub(r" VOS$", "", tit).lower() in film or "," not in sede: continue
+        for d in giorni:
+            if not per_le_scuole(d, ora): out.append(dict(serata(tit, d, ora, "", *sede.rsplit(", ", 1)), genere_certo=None, chi=""))
+    return out
+
+
+LETTORI = {"cedac": cedac, "puglia": puglia, "umbria": umbria, "ater": ater, "arteven": arteven, "claps": claps, "bolzano": bolzano, "letti": letti, "biglietteria": biglietteria}
 # le pagine da aprire partendo dall'indirizzo della voce: nome del circuito → (come trovarle, si tiene anche la prima)
 SEGUE = {"puglia": (puglia_rassegne, False), "ater": (ater_stagioni, False), "claps": (claps_pagine, False)}
 
