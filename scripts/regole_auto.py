@@ -418,6 +418,48 @@ def tipo_non_spettacolo(titolo, descr=""):
     return ""
 
 
+# 26/12/2026 (Stefano «Sì»: «correzione per le visite a musei e palazzi che compaiono come Concerto»): la fonte dice già che cosa è.
+# Mentelocale scrive la categoria sopra il titolo («Mostre», «Itinerari») e il Centro Pecci nell'indirizzo («/programma/mostre/»):
+# prima non si leggevano e ingressi a musei, rocche e duomi restavano «Pop · Concerto» per mesi. «Mostre» di Mentelocale vale anche
+# per l'ingresso a un monumento: se il titolo è quello del luogo è una visita, altrimenti una mostra.
+LUOGO_DA_VISITARE = re.compile(r"(?i)\b(?:visita|visite|ingresso|percorso|complesso|muse[oi]|fortezza|rocca|castello|duomo|cattedrale|abbazia|"
+    r"palazzo|villa|torre|torri|cripta|pass|parco archeologico|area archeologica)\b")
+
+
+def tipo_mentelocale(pagina, titolo):
+    """«mostra», «visita» o "" dalla categoria scritta sopra il titolo di una scheda di Mentelocale. Le altre categorie (Musica,
+    Teatro…) non cambiano niente: per quelle decidono le regole di sempre."""
+    h = pagina or ""; i = h.find("<h1")
+    if i < 0: return ""
+    prima = h[max(h.rfind("<article", 0, i), 0):i]
+    prima = re.sub(r"(?s)<(script|style|svg)\b.*?</\1>", " ", prima)
+    cat = [x for x in (re.sub(r"\s+", " ", x).strip().lower() for x in re.sub(r"<[^>]+>", "\n", prima).split("\n")) if x]
+    cat = cat[-1] if cat else ""
+    if cat == "itinerari": return "visita"
+    if cat == "mostre": return "visita" if LUOGO_DA_VISITARE.search(titolo or "") else "mostra"
+    return ""
+
+
+def _sezioni_verificate():
+    import json, os
+    p = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "dati", "sezioni_verificate.json")
+    try: return json.load(open(p, encoding="utf-8")).get("schede", {})
+    except (OSError, ValueError): return {}   # muto: senza il file valgono le regole delle parole
+
+
+SEZIONI_VERIFICATE = _sezioni_verificate()
+
+
+def tipo_scheda(e):
+    """Come tipo_non_spettacolo, ma per una scheda intera: prima le schede controllate alla fonte (dati/sezioni_verificate.json,
+    per indirizzo), poi l'indirizzo della pagina («/mostre/», «/mostra-di-…»), poi le parole."""
+    f = e.get("fonte") or ""
+    v = SEZIONI_VERIFICATE.get(f)
+    if v: return v["tipo"]
+    if re.search(r"(?i)/mostre/[^/]|/mostra-(?:di|fotografica|collettiva|personale)-", f): return "mostra"
+    return tipo_non_spettacolo(e.get("artista", ""), e.get("descrizione", ""))
+
+
 # 25/12/2026: un concerto, un workshop o un corso non è una mostra («Concerto di Natale dei giovani della parrocchia»,
 # «Workshop di Litografia», «Lezioni introduttive al corso di fotografia»). «Nel corso dei secoli» è una mostra.
 NON_MOSTRA = re.compile(r"(?i)^\W*(?:concerto|workshop|laboratorio|corso|lezion[ei]|conferenza|mercatino|visita guidata|presentazione del (?:libro|volume))\b|[-–]\s*workshop\b")

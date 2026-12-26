@@ -915,6 +915,11 @@ def siti_locali():
                 dn = descr_nomi(e["artisti"], e["titolo"], g, e.get("stile", ""))
                 if dn: x["descrizione"] = dn
             if tf in ("mostra", "visita"):
+                # 26/12/2026: la scheda che era già negli Spettacoli con lo stesso indirizzo segue il tipo scritto dalla fonte
+                for y in [y for y in ev if x["fonte"] and y.get("fonte") == x["fonte"] and y.get("sezione") != "v"]:
+                    R.setdefault("sezione_dalla_fonte", []).append(f"{y['data']} {y['artista']} – {y['luogo']} → {tf}")
+                    if tf == "visita": y["sezione"] = "v"
+                    else: mostra_da_scheda(y); ev.remove(y)
                 if not (de and len(de) > 30): x["descrizione"] = ""   # mai «Concerto dal vivo al museo»: senza testo vero resta vuota
                 if tf == "mostra":
                     n += mostra_da_scheda(x, e.get("ingresso", "")); continue
@@ -1095,7 +1100,8 @@ try:
     _spostate = {"mostra": [], "visita": [], "altro": []}
     _tieni = []
     for e in ev:
-        k = RA.tipo_non_spettacolo(e.get("artista", ""), e.get("descrizione", ""))
+        k = RA.tipo_scheda(e)
+        e.update((RA.SEZIONI_VERIFICATE.get(e.get("fonte") or "") or {}).get("campi") or {})   # 26/12/2026: titolo, sede e testo controllati alla fonte
         if k == "visita": e["sezione"] = "v"
         if k: _spostate[k].append(f"{e.get('data', '')} {e.get('artista', '')} – {e.get('luogo', '')}")
         if k == "mostra":
