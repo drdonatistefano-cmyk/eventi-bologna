@@ -9,7 +9,9 @@ oggi = datetime.date.today(); MESI = "gennaio febbraio marzo aprile maggio giugn
 g = lambda n: oggi + datetime.timedelta(days=n); it = lambda d: f"{d.day} {MESI[d.month - 1]} {d.year}"
 
 # 1. il riquadro uguale in tutte le pagine non è la data dell'evento; chi non ha una data sua non entra e viene segnalato
-base = "https://teatro.example/"; riq = f"<div>In evidenza: Gala dal {it(g(5))} al {it(g(9))}</div>"
+# 26/12/2026: il riquadro finto non comincia a San Silvestro o a Capodanno, giorni che date_del_modello lascia stare apposta
+B = next(n for n in (5, 7) if g(n).strftime("%m-%d") not in ("12-31", "01-01"))
+base = "https://teatro.example/"; riq = f"<div>In evidenza: Gala dal {it(g(B))} al {it(g(9))}</div>"
 P = {base: "".join(f'<a href="/spettacolo/s{i}/">s</a>' for i in range(5))}
 for i in range(4): P[f"{base}spettacolo/s{i}/"] = f"<h1>Commedia numero {'abcd'[i]*4}</h1>{riq}<p>In scena il {it(g(20 + i))} ore 21:00</p>"
 P[base + "spettacolo/s4/"] = f"<h1>Senza giorno scritto</h1>{riq}<p>Date da annunciare</p>"
@@ -19,7 +21,7 @@ try:
     c = {"nome": "Teatro", "url": base, "metodo": "elenco", "link": r"/spettacolo/", "scopri": False}
     ev = LS.m_elenco(c)
     assert [e["data"] for e in ev] == [g(20 + i).isoformat() for i in range(4)] and all(e["ora"] == "21:00" for e in ev), ev
-    assert c["_senza_data"] == [(base + "spettacolo/s4/", g(5).isoformat())], c["_senza_data"]
+    assert c["_senza_data"] == [(base + "spettacolo/s4/", g(B).isoformat())], c["_senza_data"]
     # la data in fondo all'indirizzo vale più del riquadro (Club Modà: «…-sabato-26-12-26»)
     d = g(12); u = f"{base}spettacolo/festa-{d:%d-%m-%y}/"
     P[base] += f'<a href="{u}">f</a>'; P[u] = f"<h1>Festa grande</h1>{riq}"

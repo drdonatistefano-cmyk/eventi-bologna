@@ -499,11 +499,19 @@ def m_jsonld(c):
     out = []
     for f, h in pagine_calendario(c):
         for e in jsonld(h):
+            tm = tipo_dalla_pagina(f, h, e["titolo"]) if c.get("schede") else ""   # solo se la pagina è di UN evento
             ini, ora = data_iso(e["inizio"]); fin, _ = data_iso(e["fine"])
             out.append({"titolo": e["titolo"], "data": ini, "fino": fin or ini, "ora": ora, "fonte": e["url"] or f,
                         "biglietti": e["biglietti"] if re.search(BIGL, e["biglietti"], re.I) else "", "descrizione": testo(e["descrizione"])[:300],
-                        "stato": e["stato"], "sede": e.get("sede", ""), "artisti": e.get("artisti", [])})
+                        "stato": e["stato"], "sede": e.get("sede", ""), "artisti": e.get("artisti", []), **({"tipo_fonte": tm} if tm else {})})
     return out
+
+
+def tipo_dalla_pagina(u, h, titolo):
+    """26/12/2026: il tipo scritto nella pagina dell'evento, per i siti che lo scrivono (Mentelocale)."""
+    if "mentelocale.it/" not in (u or ""): return ""
+    import regole_auto as RA
+    return RA.tipo_mentelocale(h, titolo)
 
 
 _DATA_SCRITTA = re.compile(r"(?i)\b\d{1,2}(?:\s*[-–/]\s*\d{1,2})?\s+(?:%s)\b\.?(?:\s*,?\s*20\d\d)?|\b\d{1,2}[/.]\d{1,2}[/.]20\d\d\b" % MRX)
@@ -610,9 +618,10 @@ def m_elenco(c):
         if jl:
             e = jl[0]; ini, ora = data_iso(e["inizio"]); fin, _ = data_iso(e["fine"])
             ricorda_data(u, ini)
+            tm = tipo_dalla_pagina(u, h, e["titolo"] or tit)
             out.append({"titolo": e["titolo"] or tit, "data": ini, "fino": fin or ini, "ora": ora, "fonte": f,
                         "biglietti": e["biglietti"] if re.search(BIGL, e["biglietti"], re.I) else link_biglietti(h, sito), "descrizione": testo(e["descrizione"])[:300], "stato": e["stato"], "testo_sala": dopo_titolo, "sede": e.get("sede", ""), "artisti": e.get("artisti", []),
-                        "meta": html.unescape((re.search(r'<meta[^>]+(?:property|name)="(?:og:)?description"[^>]+content="([^"]*)"', h) or [None, ""])[1])})
+                        "meta": html.unescape((re.search(r'<meta[^>]+(?:property|name)="(?:og:)?description"[^>]+content="([^"]*)"', h) or [None, ""])[1]), **({"tipo_fonte": tm} if tm else {})})
             continue
         corpo = h
         i1 = h.find("<h1")

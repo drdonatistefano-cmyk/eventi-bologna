@@ -35,7 +35,7 @@ atteso("descrizione di icone", RA.sporca("clock-o facebook-square phone location
 atteso("descrizione vera", RA.sporca("La voce dei CCCP e dei CSI, in un concerto in basilica."), False)
 
 src = open(os.path.join(R, "scripts", "eventi_auto.py"), encoding="utf-8").read()
-atteso("il giro automatico smista i non spettacoli", "tipo_non_spettacolo(" in src and "come_mostra(" in src and 'e["sezione"] = "v"' in src, True)
+atteso("il giro automatico smista i non spettacoli", "tipo_scheda(" in src and "come_mostra(" in src and 'e["sezione"] = "v"' in src, True)
 atteso("tipo: mostra", RA.tipo_non_spettacolo("Segno e colore", "La mostra «segno e colore» riunisce"), "mostra")
 atteso("tipo: visita", RA.tipo_non_spettacolo("Musica da vedere", "propone una visita guidata alle collezioni"), "visita")
 atteso("tipo: altro", RA.tipo_non_spettacolo("Rail Market", ""), "altro")
@@ -51,6 +51,17 @@ atteso("aggiorna.py tiene il campo sezione", '"sezione"]' in ag, True)
 L = json.load(open(os.path.join(R, "dati", "locali_sito.json"), encoding="utf-8"))
 ep = [x for x in L.get("bg", []) if "Eppen" in x.get("nome", "")]
 atteso("Eppen: solo musica e spettacoli", bool(ep) and "musica|spettacoli" in ep[0].get("link", ""), True)
+
+# 26/12/2026: la categoria scritta da Mentelocale sopra il titolo, l'indirizzo della pagina, le schede controllate alla fonte
+def _ml(cat, tit): return RA.tipo_mentelocale(f'<h1>logo</h1><main><article class="a"><div><span class="t">{cat}</span></div><h1>{tit}</h1><p>Mostre</p></article>'.replace("<h1>logo</h1>", ""), tit)
+atteso("Mentelocale: monumento", _ml("Mostre", "Complesso Dei Musei Civici"), "visita")
+atteso("Mentelocale: rocca", _ml("Mostre", "Rocca Janula - Teatro Romano"), "visita")
+atteso("Mentelocale: mostra", _ml("Mostre", "Japan Pop"), "mostra")
+atteso("Mentelocale: itinerario", _ml("Itinerari", "Castello di Babbo Natale"), "visita")
+atteso("Mentelocale: concerto al museo resta", _ml("Musica", "Concerto al Museo"), "")
+atteso("indirizzo di una mostra", RA.tipo_scheda({"artista": "Yu Nishimura. Pause", "fonte": "https://centropecci.it/programma/mostre/yu-nishimura-pause/"}), "mostra")
+atteso("indirizzo di un concerto", RA.tipo_scheda({"artista": "Carl Brave", "fonte": "https://centropecci.it/programma/musica/carl-brave/"}), "")
+atteso("schede controllate alla fonte", all(v.get("tipo") in ("mostra", "visita", "altro") and v.get("perche") for v in RA.SEZIONI_VERIFICATE.values()) and len(RA.SEZIONI_VERIFICATE) > 0, True)
 
 # Incontri (19/12/2026): mostre e visite fuori, incontri veri dentro
 atteso("incontro: mostra", RA.tipo_non_incontro("Cleopatra: The Truth", "è una mostra immersiva dove storia e tecnologia si incontrano"), "mostra")
@@ -81,7 +92,7 @@ for f in fs:
     d = json.loads(t[len("window.EVENTI_DATA="):].rstrip().rstrip(";"))
     for e in d["eventi"]:
         n += 1
-        k = RA.tipo_non_spettacolo(e.get("artista", ""), e.get("descrizione", ""))
+        k = RA.tipo_scheda(e)
         if k and not (k == "visita" and e.get("sezione") == "v"):
             err.append(f"{f}: «{e.get('artista')}» è {k}, non uno spettacolo")
         if "clock-o" in (e.get("descrizione") or ""):
