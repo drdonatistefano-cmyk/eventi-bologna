@@ -474,7 +474,7 @@
    "url": "https://www.teatrostignani.it/spettacoli&_=1&IdCatEventi=3",
    "comune": "Imola",
    "luogo": "Teatro Ebe Stignani",
-   "modello": "(?mi)^(?P<tit>[^\\n]{3,100})\\n(?:La recita[^\\n]*\\n)?(?:Prosa|Danza|Musica|Comico)\\n(?:©[^\\n]*\\n)?Località:\\nTeatro Stignani\\nData Evento:\\n(?P<data>(?:Dal\\n)?\\d\\d? (?:gennaio|febbraio|marzo|aprile|maggio|giugno|settembre|ottobre|novembre|dicembre) 20\\d\\d(?:\\n—\\nal\\n\\d\\d? (?:gennaio|febbraio|marzo|aprile|maggio|giugno|settembre|ottobre|novembre|dicembre) 20\\d\\d)?)",
+   "modello": "(?mi)^(?P<tit>(?!Cambio data)[^\\n]{3,100})\\n(?:(?:La recita|Cambio data)[^\\n]*\\n)?(?:Prosa|Danza|Musica|Comico)\\n(?:©[^\\n]*\\n)?Località:\\nTeatro Stignani\\nData Evento:\\n(?P<data>(?:Dal\\n)?\\d\\d? (?:gennaio|febbraio|marzo|aprile|maggio|giugno|settembre|ottobre|novembre|dicembre) 20\\d\\d(?:\\n—\\nal\\n\\d\\d? (?:gennaio|febbraio|marzo|aprile|maggio|giugno|settembre|ottobre|novembre|dicembre) 20\\d\\d)?)",
    "note": "26/12/2026: trovato con esplora_teatri.py o con la ricerca comune per comune; una riga «a modello»"
   },
   {
@@ -1302,7 +1302,8 @@
    "comune": "Milano",
    "luogo": "Teatro Bruno Munari",
    "modello": "(?m)^(?P<data>(?:(?i:(?:Luned[iì]|Marted[iì]|Mercoled[iì]|Gioved[iì]|Venerd[iì]|Sabat+o|Domenica|Lun|Mar|Mer|Gio|Ven|Sab|Dom)['’]?) \\d\\d? (?i:(?:gennaio|febbraio|marzo|aprile|maggio|giugno|settembre|ottobre|novembre|dicembre)) 20\\d\\d ore \\d\\d:\\d\\d[^\\n]*\\n)+)(?P<tit>[^\\n]+)",
-   "note": "26/12/2026: ricerca comune per comune"
+   "note": "26/12/2026: ricerca comune per comune",
+   "escludi": "(?i)^nuova produzione"
   },
   {
    "metodo": "modello",
@@ -2494,7 +2495,7 @@
    "url": "https://www.piacenza24.eu/rassegna-dialettale-corrado-sforza-fogliani-dal-27-dicembre-all8-maggio-2027/",
    "comune": "Piacenza",
    "luogo": "Teatro President",
-   "modello": "(?m)^(?P<data>(?:Luned[iì]|Marted[iì]|Mercoled[iì]|Gioved[iì]|Venerd[iì]|Sabat+o|Domenica|Lun|Mar|Mer|Gio|Ven|Sab|Dom)['’]?[^\\n]*? \\d\\d? (?:gennaio|febbraio|marzo|aprile|maggio|giugno|settembre|ottobre|novembre|dicembre)(?: 20\\d\\d)?), ore (?P<ora>\\d\\d)\\n(?P<chi>[^\\n]+?) p(?:r)?esenta [“\\\"](?P<tit>[^”“\\\"]+)",
+   "modello": "(?m)^(?P<data>(?:Luned[iì]|Marted[iì]|Mercoled[iì]|Gioved[iì]|Venerd[iì]|Sabat+o|Domenica|Lun|Mar|Mer|Gio|Ven|Sab|Dom)['’]?[^\\n]*? \\d\\d? (?:gennaio|febbraio|marzo|aprile|maggio|giugno|settembre|ottobre|novembre|dicembre)(?: 20\\d\\d)?), ore (?P<ora>\\d\\d)\\n(?P<chi>[^\\n]+?) p(?:r)?esenta [“\\\"](?P<tit>[^”“\\\"\\n]+)",
    "note": "26/12/2026: ricerca comune per comune"
   }
  ],
@@ -9660,7 +9661,8 @@
    "comune": "Como",
    "luogo": "Accademia dei Trasformati",
    "modello": "(?m)^(?P<data>(?i:(?:Luned[iì]|Marted[iì]|Mercoled[iì]|Gioved[iì]|Venerd[iì]|Sabat+o|Domenica|Lun|Mar|Mer|Gio|Ven|Sab|Dom)['’]?)\\s\\d\\d?\\s(?i:(?:gennaio|febbraio|marzo|aprile|maggio|giugno|settembre|ottobre|novembre|dicembre)))(?:\\s20\\d\\d)?\\s?-\\s?ore (?P<ora>\\d\\d:\\d\\d)\\n(?:(?:SPETTACOLO|LETTURA|CONCERTO)[^\\n]*\\n)?(?P<tit>[^\\n]+)",
-   "note": "26/12/2026: ricerca comune per comune"
+   "note": "26/12/2026: ricerca comune per comune",
+   "escludi": "(?i)nuova produzione"
   },
   {
    "metodo": "modello",
@@ -11137,7 +11139,7 @@
    "url": "https://www.cssudine.it/",
    "comune": "Udine",
    "luogo": "Teatro Palamostre",
-   "modello": "(?m)^Udine \\|\\n(?:Teatro Pala|Teatro Paso)[^\\n]*\\n(?P<data>\\d\\d? (?:gennaio|febbraio|marzo|aprile|maggio|giugno|settembre|ottobre|novembre|dicembre) 20\\d\\d) ore (?P<ora>\\d\\d:\\d\\d)\\n(?:(?P<chi>[^\\n]+?) / )?(?P<tit>[^\\n/]+)$",
+   "modello": "(?m)^Udine \\|\\n(?:Teatro Pala|Teatro Paso)[^\\n]*\\n(?P<data>\\d\\d? (?:gennaio|febbraio|marzo|aprile|maggio|giugno|settembre|ottobre|novembre|dicembre) 20\\d\\d) ore (?P<ora>\\d\\d:\\d\\d)\\n(?!La scuola dello)(?:(?P<chi>[^\\n]+?) / )?(?P<tit>[^\\n/]+)$",
    "escludi": "(?i)laborator|masterclass|incontro",
    "note": "26/12/2026: ricerca comune per comune"
   },
@@ -11151,7 +11153,7 @@
    "url": "https://www.cssudine.it/",
    "comune": "Cervignano del Friuli",
    "luogo": "Teatro Pasolini",
-   "modello": "(?m)^Cervignano \\|\\n(?:Teatro Pala|Teatro Paso)[^\\n]*\\n(?P<data>\\d\\d? (?:gennaio|febbraio|marzo|aprile|maggio|giugno|settembre|ottobre|novembre|dicembre) 20\\d\\d) ore (?P<ora>\\d\\d:\\d\\d)\\n(?:(?P<chi>[^\\n]+?) / )?(?P<tit>[^\\n/]+)$",
+   "modello": "(?m)^Cervignano \\|\\n(?:Teatro Pala|Teatro Paso)[^\\n]*\\n(?P<data>\\d\\d? (?:gennaio|febbraio|marzo|aprile|maggio|giugno|settembre|ottobre|novembre|dicembre) 20\\d\\d) ore (?P<ora>\\d\\d:\\d\\d)\\n(?!La scuola dello)(?:(?P<chi>[^\\n]+?) / )?(?P<tit>[^\\n/]+)$",
    "escludi": "(?i)laborator|masterclass|incontro",
    "note": "26/12/2026: ricerca comune per comune"
   },

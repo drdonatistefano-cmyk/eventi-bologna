@@ -60,6 +60,7 @@ def titolo(t):
     """26/12/2026: «VE NE DICO QUATTRO» → «Ve ne Dico Quattro», «IL RITRATTO DI DORIAN GRAY» → «Il Ritratto di Dorian Gray»;
     «MOLIÈRE. L’arte della beffa» → «Molière. L’arte della beffa»; il trattino attaccato («imperatore– Il») si stacca."""
     t = re.sub(r"\s+", " ", re.sub(r"_(?=[A-Z])", ". ", t or "")).strip()
+    t = re.sub(r"(?<![\w'’])([eE])['’](?=\s)", lambda m: "È" if m.group(1) == "E" else "è", t)   # «Non e' Vero», «E' da ieri»
     t = re.sub(r"\b(Finch|Perch|Poich|Affinch|Cosicch)è\b", lambda m: m.group(1) + ("É" if m.group(1).isupper() else "é"), t, flags=re.I)
     t = re.sub(r"(?<=[a-zà-ùA-Z])\s*[–-]\s+(?=[A-Z])", " – ", t)
     if " – " in t and len(t.split(" – ")[0]) < 12: t = re.sub(r" – (.)", lambda m: ". " + m.group(1).upper(), t, count=1)   # «Napoleon. Il fantasma dell’imperatore»

@@ -97,6 +97,7 @@ assert dd("Ven 29/01 2027") == ["27-01-29"] and dd("31 gennaio e 1 febbraio 2025
 for t, a in (("ALESSANDRO HABER in LA COSCIENZA DI ZENO", "Alessandro Haber in La Coscienza di Zeno"), ("ABP in Concerto", "ABP in Concerto"), ("ENRICO IV_Una commedia", "Enrico IV. Una commedia"), ("MM Contemporary Dance", "MM Contemporary Dance")):
     assert C.titolo(t) == a, C.titolo(t)
 
+assert C.titolo("Non e' Vero ma ci Credo") == "Non è Vero ma ci Credo" and C.titolo("Pane e 'nduja") == "Pane e 'nduja"
 assert C.titolo("FINCHÈ GIUDICE NON CI SEPARI") == "Finché Giudice non ci Separi" and C.titolo("I'M NOT A HERO") == "I'm Not a Hero"
 assert [C.genere_certo(x) and C.genere_certo(x)[1] for x in ("Prosa", "danza", "Teatro Ragazzi", "opera", "Tragedia classica", "concerto classica", "jazz", "eventi", "")] == ["Prosa", "Danza", "Prosa", "Opera", "Prosa", "Concerto di musica classica", "Concerto jazz", None, None]
 # la guida ha l'artista, il circuito il titolo e gli interpreti: stessa serata
