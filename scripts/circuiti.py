@@ -342,6 +342,7 @@ def modello(c, h, oggi=None):
         g = {k.rstrip("2"): testo(v).rstrip(" ,;") for k, v in m.groupdict().items() if v}   # «tit2»: la seconda forma dello stesso campo
         if g.get("data"): g["data"] = re.sub(r"(?i)(" + MRX + r"(?:\s+20\d\d)?)\s+(\d{1,2}[.:]\d\d)", r"\1 ore \g<%d>" % (re.compile("(" + MRX + r"(?:\s+20\d\d)?)").groups + 1), g["data"])   # «Venerdì 8 Gennaio 20.45 Sabato 9 Gennaio 20.45»
         ora = ora_it((re.search(r"\d{1,2}(?:[.:,h]\d{2})?", g.get("ora", "").replace("H", ":")) or [""])[0]) or c.get("ora_solita", "")
+        if "03:00" < ora < "09:00": ora = ""   # «La Ninetta del Verzee, 8:00»: un refuso del sito, meglio nessuna ora che una sbagliata
         tit = g.get("tit", "").strip(" –-")
         if re.fullmatch(r"[\"“«][^\"“”«»]+[\"”»]", tit): tit = tit[1:-1].strip()
         if tit.endswith("..."): tit = re.split(r"\. | [-–] ", tit)[0] if re.search(r"\. | [-–] ", tit) else ""   # titolo tagliato dall'elenco: mai a metà

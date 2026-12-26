@@ -4263,7 +4263,7 @@
    "modello": "(?s)<div class=\\\"eventTitle\\\"><a href=\\\"(?P<link>[^\\\"]+)\\\">(?P<tit>[^<]+)</a></div>\\s*<div class=\\\"eventInfo\\\">.{0,200}?<a href=\\\"[^\\\"]*st=town[^\\\"]*\\\">(?P<com>[^<(]+?)(?: \\([^)]*\\))? - (?P<sede>[^<]*(?:Teatro|Auditorium|teatro)[^<]*)</a>.{0,200}?<div class=\\\"eventHour\\\">.{0,200}?<a[^>]*>\\s*(?P<data>[^<]+?)(?: (?P<ora>\\d\\d:\\d\\d))?\\s*</a>",
    "su": "html",
    "comune_obbligatorio": true,
-   "escludi": "(?i)workshop|presep|visita|laborator|tombola|mercatin",
+   "escludi": "(?i)workshop|presep|visita|laborator|tombola|mercatin|polenta|festa della",
    "note": "26/12/2026: trovato con esplora_teatri.py o con la ricerca comune per comune; una riga «a modello»",
    "luogo_da_evento": true
   },
