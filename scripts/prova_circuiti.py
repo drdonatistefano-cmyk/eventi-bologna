@@ -96,6 +96,7 @@ for t, a in (("19-20-21 Febbraio 2027", ["27-02-19", "27-02-20", "27-02-21"]), (
              ("da venerdì 30 aprile a domenica 2 maggio", ["27-04-30", "27-05-01", "27-05-02"]), ("giovedì 25 febbraio 2026", ["27-02-25"]), ("sabato 17 e domenica 18 gennaio", []), ("26, 27 e 28 febbraio", ["27-02-26", "27-02-27", "27-02-28"])):
     assert dd(t) == a, (t, dd(t))
 
+assert dd("16 — 24 Gennaio 2027") == [f"27-01-{g}" for g in range(16, 25)]
 assert dd("22.23 Febbraio 2027") == ["27-02-22", "27-02-23"] and dd("18/19 Gennaio 2027") == ["27-01-18", "27-01-19"] and dd("ore 20.45 9 gennaio 2027") == ["27-01-09"]
 assert dd("Ven 29/01 2027") == ["27-01-29"] and dd("31 gennaio e 1 febbraio 2025") == ["25-01-31", "25-02-01"] and dd("31 dicembre e 1 gennaio 2027") == ["26-12-31", "27-01-01"]
 # titoli gridati a tratti

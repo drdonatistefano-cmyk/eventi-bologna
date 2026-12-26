@@ -3860,7 +3860,8 @@
    },
    "comune_obbligatorio": true,
    "note": "26/12/2026: Stefano «continua con la ricerca fonti»",
-   "luogo_da_evento": true
+   "luogo_da_evento": true,
+   "escludi": "(?i)^teatro a merenda"
   }
  ],
  "rm": [
@@ -9101,7 +9102,8 @@
    },
    "comune_obbligatorio": true,
    "note": "26/12/2026: Stefano «continua con la ricerca fonti»",
-   "luogo_da_evento": true
+   "luogo_da_evento": true,
+   "escludi": "(?i)^teatro a merenda"
   },
   {
    "metodo": "modello",
@@ -13792,11 +13794,10 @@
    "genere": "Teatro",
    "tipo": "Prosa",
    "nome": "Alassio a teatro",
-   "url": "https://www.comune.alassio.sv.it/it-it/vivere-il-comune/eventi",
+   "url": "https://www.comune.alassio.sv.it/it-it/vivere-il-comune/eventi/alassio-a-teatro-lasciati-sorprendere-dalla-scena-132711-1-97db92deb3d3da2c875673ae5e8d9be6",
    "comune": "Alassio",
    "luogo": "Ex Chiesa Anglicana",
-   "modello": "(?m)^(?P<data>\\d\\d?\\n(?i:(?:gennaio|febbraio|marzo|aprile|maggio|giugno|settembre|ottobre|novembre|dicembre)))\\nTipo di evento:\\nAlassio a teatro\\n[\\\"“](?P<tit>[^\\n\\\"”]+)[\\\"”]",
-   "ora_solita": "21:00",
+   "modello": "(?m)^(?P<tit>[A-ZÀ-Ù][^\\na-z]+)\\n(?P<chi>[^\\n]+)\\n(?P<data>\\d\\d? (?i:gennaio|febbraio|marzo|aprile|maggio|giugno|settembre|ottobre|novembre|dicembre) 20\\d\\d), ore (?P<ora>\\d\\d\\.\\d\\d)",
    "note": "26/12/2026: Stefano «continua con la ricerca fonti»"
   }
  ],
@@ -15223,7 +15224,8 @@
    "comune": "Solofra",
    "luogo": "Arteatro",
    "modello": "(?m)^dal (?P<data>\\d\\d?°? (?i:(?:gennaio|febbraio|marzo|aprile|maggio|giugno|settembre|ottobre|novembre|dicembre)) 20\\d\\d)\\n(?P<tit>[^\\n]+)",
-   "note": "26/12/2026: Stefano «continua con la ricerca fonti»"
+   "note": "26/12/2026: Stefano «continua con la ricerca fonti»",
+   "escludi": "(?i)^arteatro$"
   }
  ],
  "ce": [
@@ -23783,8 +23785,8 @@
    "url": "https://www.teatroponchielli.it/calendario-eventi/",
    "comune": "Cremona",
    "luogo": "Teatro Amilcare Ponchielli",
-   "modello": "(?m)^(?P<data>\\d\\d? (?i:(?:gennaio|febbraio|marzo|aprile|maggio|giugno|settembre|ottobre|novembre|dicembre)) 20\\d\\d)\\nH\\. (?P<ora>\\d\\d:\\d\\d)\\n(?P<tit>[^\\n]+)\\n(?P<cat>[^\\n]+)\\nScopri",
-   "escludi": "(?i)^presentazione|incontro|laboratorio",
+   "modello": "(?m)^(?P<data>\\d\\d? (?i:(?:gennaio|febbraio|marzo|aprile|maggio|giugno|settembre|ottobre|novembre|dicembre)) 20\\d\\d)\\nH\\. (?P<ora>\\d\\d:\\d\\d)\\n(?:(?P<chi>[^\\n|]+) \\| )?(?P<tit>[^\\n]+)\\n(?P<cat>[^\\n]+)\\nScopri",
+   "escludi": "(?i)^presentazione|incontro|laboratorio|opera si rivela",
    "note": "26/12/2026: Stefano «continua con la ricerca fonti»"
   }
  ],
