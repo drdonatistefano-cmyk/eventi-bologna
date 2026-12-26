@@ -21338,7 +21338,11 @@
 "Auditorium Comunale di Assemini, Assemini": "2026-12-26",
 "HI.CLUB, Napoli": "2026-12-26",
 "Cineteatro Olbia, Olbia": "2026-12-26",
-"Teatro Civico Oriana Fallaci, Ozieri": "2026-12-26"
+"Teatro Civico Oriana Fallaci, Ozieri": "2026-12-26",
+"P|Teatro Civico Oriana Fallaci, Ozieri": "2026-12-26",
+"Teatro dei Sozofili, Modigliana": "2026-12-26",
+"P|Teatro dei Sozofili, Modigliana": "2026-12-26",
+"Teatro Italia, Rocca San Casciano": "2026-12-26"
 },
 "Vicolo Alemagna, Bologna": [
 {
@@ -164345,5 +164349,100 @@
 }
 ],
 "W|Cineteatro Olbia|Olbia": [],
-"Teatro Civico Oriana Fallaci, Ozieri": []
+"Teatro Civico Oriana Fallaci, Ozieri": [],
+"P|Teatro Civico Oriana Fallaci, Ozieri": [],
+"W|Teatro Civico Oriana Fallaci|Ozieri": [],
+"Ozieri, provincia di Sassari": [
+{
+"lat": 40.6130992,
+"lon": 8.9756704,
+"tipo": "river",
+"nome": "Riu Mannu di Ozieri",
+"classe": "waterway",
+"comune": ""
+}
+],
+"Ozieri, città metropolitana di Sassari": [
+{
+"lat": 40.5859373,
+"lon": 9.0010431,
+"tipo": "administrative",
+"nome": "Otieri/Ozieri",
+"classe": "boundary",
+"comune": "Otieri/Ozieri"
+}
+],
+"Ozieri, Sassari": [
+{
+"lat": 40.5859373,
+"lon": 9.0010431,
+"tipo": "administrative",
+"nome": "Otieri/Ozieri",
+"classe": "boundary",
+"comune": "Otieri/Ozieri"
+}
+],
+"Ozieri, Italia": [
+{
+"lat": 40.5859373,
+"lon": 9.0010431,
+"tipo": "administrative",
+"nome": "Otieri/Ozieri",
+"classe": "boundary",
+"comune": "Otieri/Ozieri"
+}
+],
+"Teatro dei Sozofili, Modigliana": [],
+"P|Teatro dei Sozofili, Modigliana": [],
+"W|Teatro dei Sozofili|Modigliana": [],
+"Teatro Italia, Rocca San Casciano": [],
+"P|Teatro Italia, Rocca San Casciano": [
+{
+"lat": 44.0590962,
+"lon": 11.8420614,
+"tipo": "village",
+"nome": "Rocca San Casciano",
+"classe": "place",
+"comune": "",
+"fonte": "photon"
+},
+{
+"lat": 44.0848588,
+"lon": 11.8364825,
+"tipo": "isolated_dwelling",
+"nome": "Limisano di Rocca San Casciano",
+"classe": "place",
+"comune": "Rocca San Casciano",
+"fonte": "photon"
+},
+{
+"lat": 43.6577377,
+"lon": 11.1841868,
+"tipo": "yes",
+"nome": "Teatro Niccolini",
+"classe": "building",
+"comune": "San Casciano in Val di Pesa",
+"fonte": "photon"
+}
+],
+"W|Teatro Italia|Rocca San Casciano": [
+[
+44.468855,
+12.082402
+],
+[
+41.910778,
+12.514889
+]
+],
+"Rocca San Casciano, provincia di Forlì-Cesena": [
+{
+"lat": 44.0590962,
+"lon": 11.8420614,
+"tipo": "administrative",
+"nome": "Rocca San Casciano",
+"classe": "boundary",
+"comune": "Rocca San Casciano"
+}
+]
 }
