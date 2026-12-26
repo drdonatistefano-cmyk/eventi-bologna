@@ -21414,7 +21414,10 @@
 "P|Piccolo Teatro Domenico Micali, Ciampino": "2026-12-26",
 "Teatro Santa Eurosia, Lariano": "2026-12-26",
 "Lariano, provincia di Roma": "2026-12-26",
-"Ridotto del Mercadante, Napoli": "2026-12-26"
+"Ridotto del Mercadante, Napoli": "2026-12-26",
+"Nuovo Cinema Vittoria, Foligno": "2026-12-26",
+"Palasettembre, Chiuduno": "2026-12-26",
+"P|Palasettembre, Chiuduno": "2026-12-26"
 },
 "Vicolo Alemagna, Bologna": [
 {
@@ -166803,5 +166806,67 @@
 "fonte": "photon"
 }
 ],
-"W|Ridotto del Mercadante|Napoli": []
+"W|Ridotto del Mercadante|Napoli": [],
+"Nuovo Cinema Vittoria, Foligno": [],
+"P|Nuovo Cinema Vittoria, Foligno": [
+{
+"lat": 37.6817817,
+"lon": 13.3818499,
+"tipo": "artwork",
+"nome": "Nuovo Cinema Paradiso - Totò e i suoi amico",
+"classe": "tourism",
+"comune": "Palazzo Adriano",
+"fonte": "photon"
+},
+{
+"lat": 37.6822266,
+"lon": 13.3827152,
+"tipo": "artwork",
+"nome": "Nuovo Cinema Paradiso - Mama che chiama",
+"classe": "tourism",
+"comune": "Palazzo Adriano",
+"fonte": "photon"
+}
+],
+"W|Nuovo Cinema Vittoria|Foligno": [],
+"The Village Pub, Gubbio": [
+{
+"lat": 43.3531331,
+"lon": 12.5767322,
+"tipo": "pub",
+"nome": "The Village",
+"classe": "amenity",
+"comune": "Gubbio"
+}
+],
+"W|The Village Pub|Gubbio": [
+[
+51.744643,
+-1.890513
+]
+],
+"Palasettembre, Chiuduno": [],
+"P|Palasettembre, Chiuduno": [],
+"W|Palasettembre|Chiuduno": [],
+"Palalemine, Almenno San Bartolomeo": [
+{
+"lat": 45.7363015,
+"lon": 9.5754925,
+"tipo": "sports_centre",
+"nome": "Palalemine",
+"classe": "leisure",
+"comune": "Almenno San Bartolomeo"
+}
+],
+"Pala CBL di Costa Volpino, Costa Volpino": [
+{
+"lat": 45.8268022,
+"lon": 10.101728,
+"tipo": "sports_hall",
+"nome": "PALA CBL",
+"classe": "leisure",
+"comune": "Piano"
+}
+],
+"W|Pala CBL di Costa Volpino|Costa Volpino": []
 }
