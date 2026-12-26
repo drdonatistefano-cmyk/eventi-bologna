@@ -92,6 +92,11 @@ for t, a in (("19-20-21 Febbraio 2027", ["27-02-19", "27-02-20", "27-02-21"]), (
              ("da venerdì 30 aprile a domenica 2 maggio", ["27-04-30", "27-05-01", "27-05-02"]), ("giovedì 25 febbraio 2026", ["27-02-25"]), ("sabato 17 e domenica 18 gennaio", []), ("26, 27 e 28 febbraio", ["27-02-26", "27-02-27", "27-02-28"])):
     assert dd(t) == a, (t, dd(t))
 
+assert dd("Ven 29/01 2027") == ["27-01-29"] and dd("31 gennaio e 1 febbraio 2025") == ["25-01-31", "25-02-01"] and dd("31 dicembre e 1 gennaio 2027") == ["26-12-31", "27-01-01"]
+# titoli gridati a tratti
+for t, a in (("ALESSANDRO HABER in LA COSCIENZA DI ZENO", "Alessandro Haber in La Coscienza di Zeno"), ("ABP in Concerto", "ABP in Concerto"), ("ENRICO IV_Una commedia", "Enrico IV. Una commedia"), ("MM Contemporary Dance", "MM Contemporary Dance")):
+    assert C.titolo(t) == a, C.titolo(t)
+
 # lettore «a modello»: una riga dell'elenco basta per un teatro
 v = {"url": "https://t.it/s/", "luogo": "Teatro Civico", "comune": "Vercelli", "modello": r"(?m)^(?P<data>\d{1,2} \w+ 20\d\d)(?: ore (?P<ora>[\d.]+))? - (?P<tit>.+)$"}
 r = C.modello(v, "<style>x</style><p>21 gennaio 2027 - Ditegli sempre di sì</p><p>16 maggio 2027 ore 17.30 - Di Whisky e di vino</p>", O)

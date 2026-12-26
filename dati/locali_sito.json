@@ -1861,6 +1861,21 @@
    "standard": true,
    "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|cenone|\\bcena\\b|pranzo|abbonament|\\bcarnet\\b|gift card|buono regalo|parcheggio|navetta",
    "peso": 3000000
+  },
+  {
+   "metodo": "modello",
+   "citta": "to",
+   "max": 80,
+   "genere": "Teatro",
+   "tipo": "Prosa",
+   "nome": "Teatro Sociale di Pinerolo – stagione",
+   "url": "https://www.comune.pinerolo.to.it/novita/comunicati/teatro-civile-temi-attualita-ma-anche-danza-contemporanea-accessibilita-nella",
+   "comune": "Pinerolo",
+   "luogo": "Teatro Sociale",
+   "ora_solita": "21:00",
+   "modello": "(?m)^(?P<data>\\d{1,2} (?:gennaio|febbraio|marzo|aprile|maggio|giugno|settembre|ottobre|novembre|dicembre) 20\\d\\d)(?: ore (?P<ora>[\\d.]+))?(?: [–-] (?:Teatro No Limits|We Speak Dance))?\\n(?P<tit>[^\\n]+)(?:\\n(?:di e )?[Cc]on (?P<chi>[^\\n]+))?",
+   "note": "26/12/2026: pagina di stagione letta «a modello» (circuiti.modello)",
+   "luogo_da_evento": false
   }
  ],
  "pr": [
@@ -8968,6 +8983,18 @@
    "standard": true,
    "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|cenone|\\bcena\\b|pranzo|abbonament|\\bcarnet\\b|gift card|buono regalo|parcheggio|navetta",
    "peso": 3000000
+  },
+  {
+   "nome": "CineTeatro Bellocchio – Teatro Festival «A Mimì»",
+   "metodo": "jsonld",
+   "url": "https://www.postoriservato.it/elenco-date.html?idSpace=705",
+   "citta": "mt",
+   "comune": "Ferrandina",
+   "luogo": "CineTeatro Bellocchio",
+   "genere": "Teatro",
+   "tipo": "Prosa",
+   "max": 30,
+   "note": "26/12/2026: biglietteria del teatro; le date di febbraio e marzo si aggiungono da sole quando vanno in vendita"
   }
  ],
  "bs": [
@@ -10286,6 +10313,21 @@
    "standard": true,
    "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|cenone|\\bcena\\b|pranzo|abbonament|\\bcarnet\\b|gift card|buono regalo|parcheggio|navetta",
    "peso": 3000000
+  },
+  {
+   "nome": "Stagioni lette in chat",
+   "metodo": "circuito",
+   "circuito": "letti",
+   "url": "https://www.quotidianomolise.com/articolo/larino-presenta-la-stagione-teatrale-frentana-2027-11-spettacoli-al-teatro-risorgimento",
+   "citta": "cb",
+   "comune": "",
+   "max": 400,
+   "luogo_da_evento": true,
+   "comune_obbligatorio": true,
+   "coda": "",
+   "genere": "Teatro",
+   "tipo": "Prosa",
+   "note": "26/12/2026: solo i comuni della provincia (scripts/circuiti.py)"
   }
  ],
  "bn": [
@@ -10654,6 +10696,26 @@
    "modello": "(?s)class=\"tile__wrap__link\" href=\"(?P<link>[^\"]+)\" title=\"(?P<tit>[^\"]+)\">.*?<span class=\"data small\">(?P<data>[^<]+)</span>",
    "note": "26/12/2026: pagina di stagione letta «a modello» (circuiti.modello)",
    "luogo_da_evento": false
+  },
+  {
+   "metodo": "modello",
+   "citta": "rc",
+   "max": 80,
+   "genere": "Teatro",
+   "tipo": "Prosa",
+   "nome": "Dracma – Filadelfia e Roccella Jonica",
+   "url": "https://www.dracma.org/stagioni/2026-2027/",
+   "comune": "",
+   "luogo": "",
+   "su": "html",
+   "comune_obbligatorio": true,
+   "sedi": {
+    "filadelfia": "Auditorium Comunale, Filadelfia",
+    "roccella": "Auditorium Comunale, Roccella Ionica"
+   },
+   "modello": "(?s)>\\s*(?P<cat>Prosa|Danza|Musica|Domenica a teatro|Teatro Ragazzi)\\s*</div>(?:(?!<li ).)*?<p[^>]*>(?P<data>[a-zì]+ \\d\\d [a-z]+ 20\\d\\d)</p>.*?<p[^>]*>(?P<sede>Auditorium[^<]*)</p>.*?<h2[^>]*><a href=\"(?P<link>[^\"]+)\"[^>]*>(?P<tit>[^<]+)</a></h2>.*?<p[^>]*>(?P<chi>[^<]*)</p>",
+   "note": "26/12/2026: pagina di stagione letta «a modello» (circuiti.modello)",
+   "luogo_da_evento": true
   }
  ],
  "al": [
@@ -10796,6 +10858,50 @@
    "genere": "Teatro",
    "tipo": "Prosa",
    "note": "26/12/2026: solo i comuni della provincia (scripts/circuiti.py)"
+  },
+  {
+   "metodo": "modello",
+   "citta": "al",
+   "max": 80,
+   "genere": "Teatro",
+   "tipo": "Prosa",
+   "nome": "Teatro Sociale di Valenza – stagione",
+   "url": "https://www.alexala.it/it/eventi/stagione-teatrale-2026-2027-valenza/02eadc1811e79f536998ef5f6a9add5e",
+   "comune": "Valenza",
+   "luogo": "Teatro Sociale",
+   "modello": "- (?P<data>\\d{1,2} (?:gennaio|febbraio|marzo|aprile|maggio|giugno|settembre|ottobre|novembre|dicembre) 20\\d\\d) alle ore (?P<ora>\\d+) andrà in scena lo spettacolo \"(?P<tit>[^\"]+)\"",
+   "note": "26/12/2026: pagina di stagione letta «a modello» (circuiti.modello)",
+   "luogo_da_evento": false
+  },
+  {
+   "metodo": "modello",
+   "citta": "al",
+   "max": 80,
+   "genere": "Teatro",
+   "tipo": "Prosa",
+   "nome": "Teatro Comunale di Ovada – calendario",
+   "url": "https://www.teatrocomunaleovada.it/eventi/",
+   "comune": "Ovada",
+   "luogo": "Teatro Comunale Dino Crocco",
+   "su": "html",
+   "modello": "(?s)<div class=\"evl-dates\">(?P<data>\\w+ \\d\\d/\\d\\d 20\\d\\d)[^<]*<small>.*?</i>\\s*(?P<ora>[\\d:]+)</small></div>\\s*<a href=\"(?P<link>[^\"]+)\" title=\"(?P<tit>[^\"]+)\"(?:(?!evl-location).)*?(?:<div class=\"evl-subheading\">con (?P<chi>[^<]+)</div>)?\\s*<div class=\"evl-location\"",
+   "note": "26/12/2026: pagina di stagione letta «a modello» (circuiti.modello)",
+   "luogo_da_evento": false
+  },
+  {
+   "metodo": "modello",
+   "citta": "al",
+   "max": 80,
+   "genere": "Teatro",
+   "tipo": "Prosa",
+   "nome": "Teatro Romualdo Marenco – stagione",
+   "url": "https://www.teatroromualdomarenco.it/programma-ouverture",
+   "comune": "Novi Ligure",
+   "luogo": "Teatro Romualdo Marenco",
+   "su": "html",
+   "modello": "(?s)<span class=\"h5 text-capitalize\">(?P<data>[^<]+)</span>\\s*<a href=\"(?P<link>[^\"]+)\"><h4[^>]*>(?P<tit>[^<]+)</h4>",
+   "note": "26/12/2026: pagina di stagione letta «a modello» (circuiti.modello)",
+   "luogo_da_evento": false
   }
  ],
  "at": [
@@ -10963,6 +11069,35 @@
    "modello": "(?m)^(?P<data>(?:Luned[iì]|Marted[iì]|Mercoled[iì]|Gioved[iì]|Venerd[iì]|Sabato|Domenica) \\d{1,2} (?:gennaio|febbraio|marzo|aprile|maggio|giugno|settembre|ottobre|novembre|dicembre) 20\\d\\d) ore (?P<ora>[\\d.,]+)(?! Altri percorsi \\(rimandato)[^\\n]*\\n(?P<tit>[^\\n]+)",
    "note": "26/12/2026: pagina di stagione letta «a modello» (circuiti.modello)",
    "luogo_da_evento": false
+  },
+  {
+   "nome": "Stagioni lette in chat",
+   "metodo": "circuito",
+   "circuito": "letti",
+   "url": "https://www.laluna.it/teatro-sociale-di-nizza-monferrato-26-27/",
+   "citta": "at",
+   "comune": "",
+   "max": 400,
+   "luogo_da_evento": true,
+   "comune_obbligatorio": true,
+   "coda": "",
+   "genere": "Teatro",
+   "tipo": "Prosa",
+   "note": "26/12/2026: solo i comuni della provincia (scripts/circuiti.py)"
+  },
+  {
+   "metodo": "modello",
+   "citta": "at",
+   "max": 80,
+   "genere": "Teatro",
+   "tipo": "Prosa",
+   "nome": "Canelli in Teatro – stagione",
+   "url": "https://www.canellieventi.it/eventi/cultura-e-teatro/",
+   "comune": "Canelli",
+   "luogo": "Teatro Balbo",
+   "modello": "(?P<data>\\d{1,2}\\s+(?i:(?:gennaio|febbraio|marzo|aprile|maggio|giugno|settembre|ottobre|novembre|dicembre))\\s+2027) ore (?P<ora>[\\d.,]+)\\n(?P<tit>[^|]{4,90}?)\\s*\\| (?P<cat>danza|prosa(?: e danza)?|musica e prosa|teatro d.ombre e musica)",
+   "note": "26/12/2026: pagina di stagione letta «a modello» (circuiti.modello)",
+   "luogo_da_evento": false
   }
  ],
  "bi": [
@@ -11127,6 +11262,21 @@
    "standard": true,
    "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|cenone|\\bcena\\b|pranzo|abbonament|\\bcarnet\\b|gift card|buono regalo|parcheggio|navetta",
    "peso": 3000000
+  },
+  {
+   "nome": "Stagioni lette in chat",
+   "metodo": "circuito",
+   "circuito": "letti",
+   "url": "https://comune.biella.it/wp-content/uploads/sites/150/2026/10/Libretto-Biella-26-27-def-1.pdf",
+   "citta": "bi",
+   "comune": "",
+   "max": 400,
+   "luogo_da_evento": true,
+   "comune_obbligatorio": true,
+   "coda": "",
+   "genere": "Teatro",
+   "tipo": "Prosa",
+   "note": "26/12/2026: solo i comuni della provincia (scripts/circuiti.py)"
   }
  ],
  "vb": [
@@ -12003,6 +12153,28 @@
    "standard": true,
    "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|cenone|\\bcena\\b|pranzo|abbonament|\\bcarnet\\b|gift card|buono regalo|parcheggio|navetta",
    "peso": 3000000
+  },
+  {
+   "metodo": "modello",
+   "citta": "no",
+   "max": 80,
+   "genere": "Teatro",
+   "tipo": "Prosa",
+   "nome": "Teatro Coccia – cartellone",
+   "url": "https://www.fondazioneteatrococcia.it/spettacoli.html",
+   "comune": "Novara",
+   "luogo": "Teatro Coccia",
+   "su": "html",
+   "escludi": "incontriamoci",
+   "comune_obbligatorio": true,
+   "sedi": {
+    "piccolo": "Piccolo Coccia, Novara",
+    "gaudenzio": "Basilica di San Gaudenzio, Novara",
+    "coccia": "Teatro Coccia, Novara"
+   },
+   "modello": "(?s)<div class=\"evento-desc\">\\s*<h3><a href=\"(?P<link>[^\"]+)\">(?P<tit>.*?)</a></h3>\\s*<div class=\"date-evento\">(?P<data>(?:(?!<br|</div>).)*)<br ?/?>(?P<sede>[^<]+)</div>",
+   "note": "26/12/2026: pagina di stagione letta «a modello» (circuiti.modello)",
+   "luogo_da_evento": true
   }
  ],
  "vc": [
@@ -12172,6 +12344,21 @@
    "modello": "(?m)^(?P<data>\\d{1,2} (?:gennaio|febbraio|marzo|aprile|maggio|giugno|settembre|ottobre|novembre|dicembre) 20\\d\\d)(?: ore (?P<ora>[\\d.]+))? ?- ?(?P<tit>.+?)(?: - (?:Teatro No Limits|We Speak Dance))?$",
    "note": "26/12/2026: pagina di stagione letta «a modello» (circuiti.modello)",
    "luogo_da_evento": false
+  },
+  {
+   "nome": "Stagioni lette in chat",
+   "metodo": "circuito",
+   "circuito": "letti",
+   "url": "https://comune.varallo.vc.it/Dettaglionews?IDNews=401823",
+   "citta": "vc",
+   "comune": "",
+   "max": 400,
+   "luogo_da_evento": true,
+   "comune_obbligatorio": true,
+   "coda": "",
+   "genere": "Teatro",
+   "tipo": "Prosa",
+   "note": "26/12/2026: solo i comuni della provincia (scripts/circuiti.py)"
   }
  ],
  "fr": [
@@ -13584,6 +13771,21 @@
    "standard": true,
    "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|cenone|\\bcena\\b|pranzo|abbonament|\\bcarnet\\b|gift card|buono regalo|parcheggio|navetta",
    "peso": 3000000
+  },
+  {
+   "nome": "Stagioni lette in chat",
+   "metodo": "circuito",
+   "circuito": "letti",
+   "url": "https://www.thewalkoffame.it/blog/al-via-la-stagione-di-prosa-2026-2027-del-teatro-maria-caniglia-di-sulmona-guidata-da-meta-aps-cartellone-grandi-ospiti-e-la-sinergia-con-avezzano-e-tagliacozzo/",
+   "citta": "aq",
+   "comune": "",
+   "max": 400,
+   "luogo_da_evento": true,
+   "comune_obbligatorio": true,
+   "coda": "",
+   "genere": "Teatro",
+   "tipo": "Prosa",
+   "note": "26/12/2026: solo i comuni della provincia (scripts/circuiti.py)"
   }
  ],
  "pe": [
@@ -19266,6 +19468,26 @@
    "standard": true,
    "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|cenone|\\bcena\\b|pranzo|abbonament|\\bcarnet\\b|gift card|buono regalo|parcheggio|navetta",
    "peso": 3000000
+  },
+  {
+   "metodo": "modello",
+   "citta": "vv",
+   "max": 80,
+   "genere": "Teatro",
+   "tipo": "Prosa",
+   "nome": "Dracma – Filadelfia e Roccella Jonica",
+   "url": "https://www.dracma.org/stagioni/2026-2027/",
+   "comune": "",
+   "luogo": "",
+   "su": "html",
+   "comune_obbligatorio": true,
+   "sedi": {
+    "filadelfia": "Auditorium Comunale, Filadelfia",
+    "roccella": "Auditorium Comunale, Roccella Ionica"
+   },
+   "modello": "(?s)>\\s*(?P<cat>Prosa|Danza|Musica|Domenica a teatro|Teatro Ragazzi)\\s*</div>(?:(?!<li ).)*?<p[^>]*>(?P<data>[a-zì]+ \\d\\d [a-z]+ 20\\d\\d)</p>.*?<p[^>]*>(?P<sede>Auditorium[^<]*)</p>.*?<h2[^>]*><a href=\"(?P<link>[^\"]+)\"[^>]*>(?P<tit>[^<]+)</a></h2>.*?<p[^>]*>(?P<chi>[^<]*)</p>",
+   "note": "26/12/2026: pagina di stagione letta «a modello» (circuiti.modello)",
+   "luogo_da_evento": true
   }
  ],
  "fg": [

@@ -6,7 +6,7 @@ R = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.join(R, "scripts"))
 import citta_cfg as CC, copertura as K, resa_fonti as F  # noqa: E402,E401
 
-TETTO_APERTE = 4   # 26/12/2026: si abbassa quando una regione si chiude, non si alza mai
+TETTO_APERTE = 1   # 26/12/2026: si abbassa quando una regione si chiude, non si alza mai
 D, V = [], ("letto", "a mano", "per teatri") + K.APERTI
 cat = json.load(open(os.path.join(R, "dati", "catalogo_fonti.json"), encoding="utf-8"))
 conf = json.load(open(os.path.join(R, "dati", "locali_sito.json"), encoding="utf-8"))

@@ -59,14 +59,14 @@ ROMANI = re.compile(r"(?=.)X{0,3}(?:IX|IV|V?I{0,3})")
 def titolo(t):
     """26/12/2026: «VE NE DICO QUATTRO» → «Ve ne Dico Quattro», «IL RITRATTO DI DORIAN GRAY» → «Il Ritratto di Dorian Gray»;
     «MOLIÈRE. L’arte della beffa» → «Molière. L’arte della beffa»; il trattino attaccato («imperatore– Il») si stacca."""
-    t = re.sub(r"\s+", " ", t or "").strip()
+    t = re.sub(r"\s+", " ", re.sub(r"_(?=[A-Z])", ". ", t or "")).strip()
     t = re.sub(r"(?<=[a-zà-ùA-Z])\s*[–-]\s+(?=[A-Z])", " – ", t)
     if " – " in t and len(t.split(" – ")[0]) < 12: t = re.sub(r" – (.)", lambda m: ". " + m.group(1).upper(), t, count=1)   # «Napoleon. Il fantasma dell’imperatore»
     def parola(w, inizio):
         if len(w) > 1 and w != "VI" and ROMANI.fullmatch(w): return w   # Riccardo III
         if w.lower() in PICCOLE and not inizio: return w.lower()
         return w[:1].upper() + w[1:].lower()
-    if t.replace("è", "È").isupper():
+    def gridato(t):
         out, inizio = [], True
         for x in re.findall(r"[^\W\d_]+|[\W\d_]+", t):
             if x[0].isalpha(): out.append(parola(x, inizio)); inizio = False
@@ -74,8 +74,12 @@ def titolo(t):
                 out.append(x)
                 if re.search(r"[.!?:/]\s|[–(«“\"]", x): inizio = True
         return "".join(out)
-    # titolo misto: solo le parole lunghe gridate (non le sigle)
-    return re.sub(r"\b[A-ZÀ-Ý]{4,}\b", lambda m: m.group(0) if m.group(0) in ("FORM", "RAI") or ROMANI.fullmatch(m.group(0)) else m.group(0).capitalize(), t)
+    if t.replace("è", "È").isupper(): return gridato(t)
+    # titolo misto: i tratti gridati di più parole («ALESSANDRO HABER in LA COSCIENZA DI ZENO») o di una parola lunga, non le sigle
+    def tratto(m):
+        x = m.group(0); w = re.findall(r"[^\W\d_]+", x)
+        return x if len(w) == 1 and (len(x) < 4 or x in ("FORM",)) or all(ROMANI.fullmatch(y) for y in w) else gridato(x)
+    return re.sub(r"\b[A-ZÀ-Ý]+(?:[ ’'&]+[A-ZÀ-Ý]+)*\b(?![’'][a-z])", tratto, t)
 
 
 def serata(tit, d, ora, fonte, teatro, comune, categorie="", artisti="", biglietti="", **altro):
@@ -270,11 +274,14 @@ def date_it(t, oggi=None):
     nove avanti). Il giorno della settimana fa da controllo: se non torna con l'anno scritto né con quello vicino, la data
     non vale (gli anni sbagliati dei comunicati: «giovedì 25 febbraio 2026» per il 2027)."""
     oggi = oggi or datetime.date.today()
+    t = re.sub(r"\b(\d{1,2})/(\d{1,2})[/ ](20\d\d)\b", lambda m: f"{m.group(1)} {list(MESI)[(int(m.group(2)) - 1) % 12]} {m.group(3)}", t or "")   # 29/01 2027
     x = [[m.group(1), int(m.group(2)), m.group(3), m.group(4)] for m in re.finditer(
         r"(?i)(?:\b(lun|mar|mer|gio|ven|sab|dom)[a-zì]*\.?\s+)?(?<![\d:.])\b(\d{1,2})[°º]?(?![\d:.]*\d)(?:\s+" + MRX + r"(?![a-z]))?(?:\s+(20\d\d))?", t or "")]
     mese = anno = None
     for r in reversed(x):   # il mese e l'anno scritti una volta valgono anche per i giorni prima
-        if r[2]: anno = r[3] or (anno if mese == r[2] else None); mese = r[2]
+        if r[2]:   # «31 gennaio e 1 febbraio 2025»: l'anno scritto dopo vale anche per il mese prima («31 dicembre e 1 gennaio 2027»: 2026)
+            if not r[3] and anno and mese and MESI[r[2][:3].lower()] > MESI[mese[:3].lower()]: anno = str(int(anno) - 1)
+            anno = r[3] or anno; mese = r[2]
         r[2], r[3] = mese, r[3] or anno
     out = []
     for w, g, m, a in x:
@@ -302,7 +309,8 @@ def modello(c, h, oggi=None):
     for m in re.finditer(c["modello"], h or ""):
         g = {k.rstrip("2"): testo(v).rstrip(" ,;") for k, v in m.groupdict().items() if v}   # «tit2»: la seconda forma dello stesso campo
         ora = ora_it((re.search(r"\d{1,2}(?:[.:,h]\d{2})?", g.get("ora", "").replace("H", ":")) or [""])[0]) or c.get("ora_solita", "")
-        tit = g.get("tit", "").strip(" \"“”«»–-")
+        tit = g.get("tit", "").strip(" –-")
+        if re.fullmatch(r"[\"“«][^\"“”«»]+[\"”»]", tit): tit = tit[1:-1].strip()
         if tit.endswith("..."): tit = re.split(r"\. | [-–] ", tit)[0] if re.search(r"\. | [-–] ", tit) else ""   # titolo tagliato dall'elenco: mai a metà
         iso = re.match(r"(20\d\d-\d\d-\d\d)T(\d\d:\d\d)", g.get("iso", ""))
         if iso: ora = iso.group(2)
