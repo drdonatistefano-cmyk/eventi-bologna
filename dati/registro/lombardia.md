@@ -795,8 +795,8 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 | Saronno | [Teatro Giuditta Pasta](https://www.teatrogiudittapasta.it/studenti-in-scena/) | 🟢 dà spettacoli | 1 | 2026-12-26 |  |
 | Varese | [Associazione Amici di Piero Chiara-Premio Chiara-Festival del Racconto](https://www.premiochiara.it/festival/calendario-2026/) | 🟢 dà spettacoli | 1 | 2026-12-26 |  |
 | Varese | [Teatro di Varese](https://www.teatrodivarese.com/?ical=1) | 🟢 dà spettacoli | 29 | 2026-12-26 |  |
+| Cassano Valcuvia | [Teatro Comunale](https://teatroperiferico.it/programmazione/) | 🟡 letta, 0 spettacoli |  | 2026-12-17 |  |
 | Cadegliano-Viconago | [Teatro Blu](https://www.teatroblu.it/events/?ical=1) | ⚪ in pausa |  | 2026-12-17 |  |
-| Cassano Valcuvia | [Teatro Comunale](https://teatroperiferico.it/programmazione/) | ⚪ in pausa |  | 2026-12-17 |  |
 | Uboldo | [Cine-Teatro Sala della Comunità San Pio](https://teatrosanpio.uboldo.info) | ⚪ in pausa |  | 2026-12-17 |  |
 | Vergiate | [Discoteca Picasso](https://discotecapicasso.it/) | ⚪ in pausa |  | 2026-12-17 |  |
 

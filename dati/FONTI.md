@@ -10,29 +10,29 @@ Stati: 🟢 dà spettacoli · 🟡 letta, 0 spettacoli · ⚪ in pausa · 🔴 e
 | [Basilicata](registro/basilicata.md) | 2 | 26 | 13 | 1 | 3 | 9 | 0 | 0 |
 | [Calabria](registro/calabria.md) | 5 | 78 | 21 | 13 | 5 | 39 | 0 | 0 |
 | [Campania](registro/campania.md) | 5 | 117 | 44 | 33 | 5 | 35 | 0 | 0 |
-| [Emilia-Romagna](registro/emilia-romagna.md) | 9 | 185 | 103 | 1 | 15 | 61 | 0 | 5 |
+| [Emilia-Romagna](registro/emilia-romagna.md) | 9 | 185 | 102 | 1 | 17 | 60 | 0 | 5 |
 | [Friuli-Venezia Giulia](registro/friuli-venezia-giulia.md) | 4 | 69 | 33 | 0 | 5 | 29 | 0 | 2 |
-| [Lazio](registro/lazio.md) | 5 | 121 | 64 | 5 | 4 | 47 | 0 | 1 |
-| [Liguria](registro/liguria.md) | 4 | 76 | 29 | 8 | 4 | 34 | 0 | 1 |
-| [Lombardia](registro/lombardia.md) | 12 | 307 | 144 | 7 | 27 | 126 | 0 | 3 |
+| [Lazio](registro/lazio.md) | 5 | 121 | 59 | 5 | 9 | 47 | 0 | 1 |
+| [Liguria](registro/liguria.md) | 4 | 76 | 30 | 8 | 4 | 33 | 0 | 1 |
+| [Lombardia](registro/lombardia.md) | 12 | 307 | 144 | 7 | 28 | 125 | 0 | 3 |
 | [Marche](registro/marche.md) | 5 | 85 | 37 | 1 | 5 | 41 | 0 | 1 |
 | [Molise](registro/molise.md) | 2 | 26 | 4 | 3 | 2 | 17 | 0 | 0 |
 | [Piemonte](registro/piemonte.md) | 8 | 159 | 77 | 17 | 10 | 54 | 1 | 0 |
-| [Puglia](registro/puglia.md) | 6 | 105 | 69 | 1 | 6 | 27 | 0 | 2 |
+| [Puglia](registro/puglia.md) | 6 | 105 | 69 | 1 | 7 | 26 | 0 | 2 |
 | [Sardegna](registro/sardegna.md) | 5 | 73 | 27 | 0 | 6 | 40 | 0 | 0 |
 | [Sicilia](registro/sicilia.md) | 9 | 164 | 58 | 24 | 7 | 72 | 0 | 3 |
-| [Toscana](registro/toscana.md) | 10 | 204 | 77 | 31 | 11 | 81 | 0 | 4 |
+| [Toscana](registro/toscana.md) | 10 | 204 | 76 | 31 | 12 | 81 | 0 | 4 |
 | [Trentino-Alto Adige](registro/trentino-alto-adige.md) | 2 | 42 | 17 | 0 | 5 | 19 | 0 | 1 |
 | [Umbria](registro/umbria.md) | 2 | 33 | 15 | 1 | 3 | 14 | 0 | 0 |
 | [Valle d'Aosta](registro/valle-d-aosta.md) | 1 | 13 | 5 | 0 | 1 | 7 | 0 | 0 |
 | [Veneto](registro/veneto.md) | 7 | 144 | 70 | 3 | 8 | 62 | 0 | 1 |
-| **Italia** | 107 | 2097 | 923 | 160 | 137 | 852 | 1 | 24 |
+| **Italia** | 107 | 2097 | 917 | 160 | 147 | 848 | 1 | 24 |
 
 ## Da guardare
 
 - 🔴 errore · Biella: [Cineteatro Erios](https://comune.vigliano.bi.it/it-it/appuntamenti) errore: 'list' object has no attribute '
 
-## Teatri e luoghi muti (228)
+## Teatri e luoghi muti (235)
 
 Il sito si legge ma non dà date: indirizzo da cambiare, stagione non uscita o luogo senza spettacoli. Si riesplorano con `scripts/esplora_teatri.py`.
 
@@ -82,16 +82,18 @@ Il sito si legge ma non dà date: indirizzo da cambiare, stagione non uscita o l
 - Ferrara, Ferrara: [Teatro Nuovo](https://www.teatronuovoferrara.com)
 - Ferrara, Ferrara: [Ferrara Musica](https://ferraramusica.it/calendario/)
 - Ferrara, Ferrara: [Laboratorio Aperto di Ferrara (ex Teatro Verdi)](https://laboratorioapertoferrara.it/events/?ical=1)
+- Ferrara, Ferrara: [Teatro Comunale di Ferrara – calendario](https://www.teatrocomunaleferrara.it/)
+- Firenze, —: [Politeama e Teatro del Popolo – stagione della Valdelsa](https://valdelsacinema.it/stagione-teatrale)
 - Firenze, Bagno a Ripoli: [Nuovo Teatro Comunale](https://www.archetipoac.it/cartellone/)
 - Firenze, Castelfiorentino: [Teatro C'art](https://teatrocart.com/)
 - Firenze, Firenze: [Auditorium FLOG](webcal://www.flog.it/?post_type=tribe_events&#038;ical=1&#038;eventDisplay=list)
+- Firenze, Firenze: [Teatro Cartiere Carrara](https://www.teatrocartierecarrara.it/eventi/)
 - Firenze, Firenze: [Teatro Niccolini](https://www.teatroniccolini.com/)
 - Firenze, Firenze: [Teatro dell'Affratellamento](https://www.affratellamento.it/category/eventi/)
 - Genova, Genova: [Teatro della Tosse](https://teatrodellatosse.it/news/anticipazioni-spettacoli-gennaio-maggio.htm)
 - Genova, Genova: [museo del convento di Santa Maria di Castello](https://www.santamariadicastello.it/eventi/?ical=1)
 - Genova, Genova: [Teatro Akropolis](https://www.teatroakropolis.com)
 - Genova, Genova: [Teatro dell'Ortica](https://www.teatrortica.it/stagione-bambini-26-27/)
-- Genova, Genova: [teatro dell'Arca](https://www.teatronecessariogenova.org/tno-tda/teatro-dellarca/)
 - Gorizia, —: [Associazione Teatrale Friulana – calendario](https://associazioneteatralefriulana.com/calendario/)
 - Imperia, Imperia: [Ridotto Teatro Cavour](https://www.teatrocavour.it/)
 - Imperia, Sanremo: [Club Tenco](https://www.clubtenco.it/agenda/?ical=1)
@@ -200,9 +202,12 @@ Il sito si legge ma non dà date: indirizzo da cambiare, stagione non uscita o l
 - Rimini, Pennabilli: [Teatro Vittoria](http://www.teatrivalmarecchia.it/stagione.asp?tea=3&sta=4)
 - Rimini, San Giovanni in Marignano: [Casa Motus](https://www.casamotus.com/eventi)
 - Roma, Ciampino: [Orion](https://www.orionliveclub.com/storico-eventi/)
+- Roma, Ladispoli: [Olimpo Club](https://www.olimpoclub.com)
+- Roma, Roma: [Teatro Brancaccio](https://teatrobrancaccio.it/stagione-sezione/stagione-2026-2027/)
 - Roma, Roma: [Il fantastico mondo del fantastico](https://www.fantasticomondo.it/)
 - Roma, Roma: [Largo Venue](https://largovenue.com/)
 - Roma, Roma: [Relevé Danza](https://www.relevedanza.it/events/?ical=1)
+- Roma, Roma: [Trenta Formiche](http://www.30formiche.it/events)
 - Roma, Roma: [Amici Del Teatro Di Documenti](https://www.teatrodidocumenti.org/stagione-2026-2027-2/)
 - Roma, Roma: [Galleria Umberto Mastroianni](https://salaumberto.com/stagione-sezione/stagione-2026-2027/)
 - Roma, Roma: [Il Mitreo - Arte contemporanea](https://www.mitreoiside.com/wp-content/uploads/2022/05/eventi-2021.pdf)
@@ -212,6 +217,8 @@ Il sito si legge ma non dà date: indirizzo da cambiare, stagione non uscita o l
 - Roma, Roma: [Teatro Ambra Jovinelli](https://www.ambrajovinelli.org/)
 - Roma, Roma: [Teatro Eduardo De Filippo](https://officinapasolini.it/eventi/)
 - Roma, Roma: [Teatro Garbatella](https://www.teatrogarbatella.it/events/?ical=1)
+- Roma, Roma: [Teatro Le Maschere](https://www.teatrolemaschere.it/)
+- Roma, Roma: [Teatro Palladium](https://teatropalladium.uniroma3.it/stagione/accordi/)
 - Roma, Roma: [Teatro Sette](https://www.teatro7.it/spettacoli/)
 - Roma, Roma: [Teatro Sistina](https://ilsistina.it/)
 - Roma, Roma: [Teatro de' Servi](https://teatroservi.it/eventi/show-26-27)

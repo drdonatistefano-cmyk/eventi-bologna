@@ -57,29 +57,29 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 ## Firenze
 
-24 fonti danno spettacoli su 36.
+23 fonti danno spettacoli su 36.
 
 ### Teatri e luoghi
 
 | comune | fonte | stato | spettacoli | letta il | nota |
 |---|---|---|---|---|---|
 | — | [Nuovo Teatro Verdi di Montecatini – spettacoli](https://www.teatroverdimontecatini.it/) | 🟢 dà spettacoli | 1 | 2026-12-26 |  |
-| — | [Politeama e Teatro del Popolo – stagione della Valdelsa](https://valdelsacinema.it/stagione-teatrale) | 🟢 dà spettacoli | 4 | 2026-12-26 |  |
 | Bagno a Ripoli | [Teatro dell’Antella – stagione](https://www.archetipoac.it/) | 🟢 dà spettacoli | 11 | 2026-12-26 |  |
 | Figline e Incisa Valdarno | [Teatro Garibaldi di Figline – concerti](https://www.teatrogaribaldi.org/) | 🟢 dà spettacoli | 2 | 2026-12-26 |  |
 | Figline e Incisa Valdarno | [Teatro Garibaldi di Figline – stagione](https://www.teatrogaribaldi.org/) | 🟢 dà spettacoli | 11 | 2026-12-26 |  |
-| Firenze | [Teatro Cartiere Carrara](https://www.teatrocartierecarrara.it/eventi/) | 🟢 dà spettacoli | 6 | 2026-12-26 |  |
 | Firenze | [Teatro Lumière](https://www.teatrolumiere.it/calendario) | 🟢 dà spettacoli | 5 | 2026-12-26 |  |
 | Firenze | [Teatro Verdi](https://www.teatroverdifirenze.it/programma/) | 🟢 dà spettacoli | 35 | 2026-12-26 |  |
 | Firenze | [Teatro della Pergola](https://www.teatrodellatoscana.it/it) | 🟢 dà spettacoli | 13 | 2026-12-26 |  |
 | Firenze | [Teatro di Cestello – stagione](https://www.teatrocestello.it/stagione-2026-2027/) | 🟢 dà spettacoli | 26 | 2026-12-26 |  |
 | Firenze | [Viper Theatre](https://www.viperclub.eu/prossimi-eventi/) | 🟢 dà spettacoli | 11 | 2026-12-26 |  |
+| Fucecchio | [Nuovo Teatro Pacini – stagione](https://www.nuovoteatropacini.it/) | 🟢 dà spettacoli | 4 | 2026-12-26 |  |
+| — | [Politeama e Teatro del Popolo – stagione della Valdelsa](https://valdelsacinema.it/stagione-teatrale) | 🟡 letta, 0 spettacoli |  | 2026-12-26 |  |
+| Firenze | [Teatro Cartiere Carrara](https://www.teatrocartierecarrara.it/eventi/) | 🟡 letta, 0 spettacoli |  | 2026-12-26 |  |
 | Bagno a Ripoli | [Nuovo Teatro Comunale](https://www.archetipoac.it/cartellone/) | ⚪ in pausa |  | 2026-12-21 |  |
 | Castelfiorentino | [Teatro C'art](https://teatrocart.com/) | ⚪ in pausa |  | 2026-12-17 |  |
 | Firenze | [Auditorium FLOG](webcal://www.flog.it/?post_type=tribe_events&#038;ical=1&#038;eventDisplay=list) | ⚪ in pausa |  | 2026-12-17 |  |
 | Firenze | [Teatro Niccolini](https://www.teatroniccolini.com/) | ⚪ in pausa |  | 2026-12-17 |  |
 | Firenze | [Teatro dell'Affratellamento](https://www.affratellamento.it/category/eventi/) | ⚪ in pausa |  | 2026-12-17 |  |
-| Fucecchio | [Nuovo Teatro Pacini – stagione](https://www.nuovoteatropacini.it/) | 🔵 nuova |  |  |  |
 | Figline e Incisa Valdarno | [Teatro Garibaldi](http://www.teatrogaribaldi.org/) | ⛔ ferma | 1 | 2026-12-26 | 26/12/2026: dava a ogni spettacolo la data del prossimo; la sostituiscono le due voci «Teatro Garibaldi di Figline» |
 
 ### Agende, giornali e biglietterie
