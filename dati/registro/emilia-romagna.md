@@ -135,7 +135,7 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 ## Ferrara
 
-7 fonti danno spettacoli su 20.
+9 fonti danno spettacoli su 20.
 
 ### Teatri e luoghi
 
@@ -143,8 +143,8 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 |---|---|---|---|---|---|
 | Cento | [Auditorium Pandurera](https://www.fondazioneteatroborgatti.it/spettacoli-teatrali/) | 🟢 dà spettacoli | 11 | 2026-12-26 |  |
 | Copparo | [Teatro De Micheli](https://www.iteatrideldelta.it/eventi) | 🟢 dà spettacoli | 10 | 2026-12-26 |  |
-| Ferrara | [Ferrara Musica](https://ferraramusica.it/calendario/) | 🟡 letta, 0 spettacoli |  | 2026-12-11 |  |
-| Ferrara | [Teatro Comunale di Ferrara – calendario](https://www.teatrocomunaleferrara.it/) | 🟡 letta, 0 spettacoli |  | 2026-12-26 |  |
+| Ferrara | [Ferrara Musica](https://ferraramusica.it/calendario/) | 🟢 dà spettacoli | 20 | 2026-12-26 |  |
+| Ferrara | [Teatro Comunale di Ferrara – calendario](https://www.teatrocomunaleferrara.it/) | 🟢 dà spettacoli | 26 | 2026-12-26 |  |
 | Argenta | [Teatro dei Fluttuanti](https://www.teatrodeifluttuanti.com/events/?ical=1) | ⚪ in pausa |  | 2026-12-17 |  |
 | Ferrara | [Jazz Club Ferrara](https://www.jazzclubferrara.com) | ⚪ in pausa |  | 2026-12-24 |  |
 | Ferrara | [Laboratorio Aperto di Ferrara (ex Teatro Verdi)](https://laboratorioapertoferrara.it/events/?ical=1) | ⚪ in pausa |  | 2026-12-17 |  |

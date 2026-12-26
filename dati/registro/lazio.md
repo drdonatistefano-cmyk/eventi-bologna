@@ -131,7 +131,7 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 ## Roma
 
-34 fonti danno spettacoli su 58.
+39 fonti danno spettacoli su 58.
 
 ### Teatri e luoghi
 
@@ -139,6 +139,7 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 |---|---|---|---|---|---|
 | — | [Castelli Informa – teatro e musica ai Castelli Romani](https://www.castellinforma.it/home/?st=tag&tag=Teatro) | 🟢 dà spettacoli | 74 | 2026-12-26 |  |
 | Civitavecchia | [Teatro Traiano](https://www.teatrotraianocivitavecchia.it) | 🟢 dà spettacoli | 9 | 2026-12-26 |  |
+| Ladispoli | [Olimpo Club](https://www.olimpoclub.com) | 🟢 dà spettacoli | 19 | 2026-12-26 |  |
 | Monterotondo | [Teatro Ramarini di Monterotondo – stagione](https://www.icmcomune.it/icm/content/teatro-f-ramarini) | 🟢 dà spettacoli | 6 | 2026-12-26 |  |
 | Roma | [Accademia di Santa Cecilia](https://santacecilia.it/concerti/calendario-concerti/) | 🟢 dà spettacoli | 8 | 2026-12-26 |  |
 | Roma | [Auditorium Conciliazione](https://auditoriumconciliazione.it/) | 🟢 dà spettacoli | 5 | 2026-12-26 |  |
@@ -146,22 +147,21 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 | Roma | [Casa del Jazz](https://www.casadeljazz.com/eventi/) | 🟢 dà spettacoli | 21 | 2026-12-26 |  |
 | Roma | [Officine Fotografiche](https://roma.officinefotografiche.org/appuntamenti) | 🟢 dà spettacoli | 1 | 2026-12-26 |  |
 | Roma | [Spazio Rossellini](https://www.spaziorossellini.it) | 🟢 dà spettacoli | 9 | 2026-12-26 |  |
+| Roma | [Teatro Brancaccio](https://teatrobrancaccio.it/stagione-sezione/stagione-2026-2027/) | 🟢 dà spettacoli | 7 | 2026-12-26 |  |
 | Roma | [Teatro Golden – stagione](https://www.teatrogolden.it/) | 🟢 dà spettacoli | 7 | 2026-12-26 |  |
+| Roma | [Teatro Le Maschere](https://www.teatrolemaschere.it/) | 🟢 dà spettacoli | 4 | 2026-12-26 |  |
 | Roma | [Teatro Nino Manfredi – stagione](https://www.teatroninomanfredi.it/) | 🟢 dà spettacoli | 12 | 2026-12-26 |  |
 | Roma | [Teatro Olimpico](https://www.teatroolimpico.it) | 🟢 dà spettacoli | 39 | 2026-12-26 |  |
+| Roma | [Teatro Palladium](https://teatropalladium.uniroma3.it/stagione/accordi/) | 🟢 dà spettacoli | 12 | 2026-12-26 |  |
 | Roma | [Teatro Quirino](https://www.teatroquirino.it/cetegorie-eventi/stagione-2026-7/) | 🟢 dà spettacoli | 1 | 2026-12-26 |  |
 | Roma | [Teatro Salone Margherita](https://www.salonemargherita.com/?post_type=spettacoli) | 🟢 dà spettacoli | 1 | 2026-12-26 |  |
+| Roma | [Teatro Sette](https://www.teatro7.it/spettacoli/) | 🟢 dà spettacoli | 7 | 2026-12-26 |  |
 | Roma | [Teatro Verde](https://www.teatroverde.it/famiglie-a-teatro/cartellone-famiglie/) | 🟢 dà spettacoli | 16 | 2026-12-26 |  |
 | Roma | [Teatro Vittoria – stagione](https://www.teatrovittoria.it/) | 🟢 dà spettacoli | 16 | 2026-12-26 |  |
 | Roma | [Teatro dell'Opera di Roma](https://www.operaroma.it/) | 🟢 dà spettacoli | 20 | 2026-12-26 |  |
 | Roma | [Teatro de’ Servi – stagione](https://teatroservi.it/prosa/stagione-de-servi-2026-27) | 🟢 dà spettacoli | 14 | 2026-12-26 |  |
 | Roma | [Teatro di Roma](https://www.teatrodiroma.net/la-fondazione/teatro-argentina/) | 🟢 dà spettacoli | 9 | 2026-12-26 |  |
 | Roma | [The Cotton Club](https://www.romaaccommodation.com/it/cottonclubroma/) | 🟢 dà spettacoli | 2 | 2026-12-26 |  |
-| Ladispoli | [Olimpo Club](https://www.olimpoclub.com) | 🟡 letta, 0 spettacoli |  | 2026-12-26 |  |
-| Roma | [Teatro Brancaccio](https://teatrobrancaccio.it/stagione-sezione/stagione-2026-2027/) | 🟡 letta, 0 spettacoli |  | 2026-12-26 |  |
-| Roma | [Teatro Le Maschere](https://www.teatrolemaschere.it/) | 🟡 letta, 0 spettacoli |  | 2026-12-26 |  |
-| Roma | [Teatro Palladium](https://teatropalladium.uniroma3.it/stagione/accordi/) | 🟡 letta, 0 spettacoli |  | 2026-12-26 |  |
-| Roma | [Teatro Sette](https://www.teatro7.it/spettacoli/) | 🟡 letta, 0 spettacoli |  | 2026-12-17 |  |
 | Ciampino | [Orion](https://www.orionliveclub.com/storico-eventi/) | ⚪ in pausa |  | 2026-12-17 |  |
 | Roma | [Amici Del Teatro Di Documenti](https://www.teatrodidocumenti.org/stagione-2026-2027-2/) | ⚪ in pausa |  | 2026-12-17 |  |
 | Roma | [Galleria Umberto Mastroianni](https://salaumberto.com/stagione-sezione/stagione-2026-2027/) | ⚪ in pausa |  | 2026-12-17 |  |

@@ -10,15 +10,15 @@ Stati: 🟢 dà spettacoli · 🟡 letta, 0 spettacoli · ⚪ in pausa · 🔴 e
 | [Basilicata](registro/basilicata.md) | 2 | 26 | 13 | 1 | 3 | 9 | 0 | 0 |
 | [Calabria](registro/calabria.md) | 5 | 78 | 21 | 13 | 5 | 39 | 0 | 0 |
 | [Campania](registro/campania.md) | 5 | 117 | 44 | 33 | 5 | 35 | 0 | 0 |
-| [Emilia-Romagna](registro/emilia-romagna.md) | 9 | 185 | 102 | 1 | 17 | 60 | 0 | 5 |
+| [Emilia-Romagna](registro/emilia-romagna.md) | 9 | 185 | 104 | 1 | 15 | 60 | 0 | 5 |
 | [Friuli-Venezia Giulia](registro/friuli-venezia-giulia.md) | 4 | 72 | 32 | 3 | 6 | 29 | 0 | 2 |
-| [Lazio](registro/lazio.md) | 5 | 121 | 59 | 5 | 9 | 47 | 0 | 1 |
-| [Liguria](registro/liguria.md) | 4 | 76 | 30 | 8 | 4 | 33 | 0 | 1 |
-| [Lombardia](registro/lombardia.md) | 12 | 308 | 144 | 8 | 28 | 125 | 0 | 3 |
+| [Lazio](registro/lazio.md) | 5 | 121 | 64 | 5 | 4 | 47 | 0 | 1 |
+| [Liguria](registro/liguria.md) | 4 | 76 | 31 | 8 | 3 | 33 | 0 | 1 |
+| [Lombardia](registro/lombardia.md) | 12 | 308 | 145 | 8 | 27 | 125 | 0 | 3 |
 | [Marche](registro/marche.md) | 5 | 85 | 37 | 1 | 5 | 41 | 0 | 1 |
 | [Molise](registro/molise.md) | 2 | 26 | 4 | 3 | 2 | 17 | 0 | 0 |
 | [Piemonte](registro/piemonte.md) | 8 | 159 | 77 | 17 | 10 | 54 | 1 | 0 |
-| [Puglia](registro/puglia.md) | 6 | 105 | 69 | 1 | 7 | 26 | 0 | 2 |
+| [Puglia](registro/puglia.md) | 6 | 105 | 70 | 1 | 6 | 26 | 0 | 2 |
 | [Sardegna](registro/sardegna.md) | 5 | 73 | 27 | 0 | 6 | 40 | 0 | 0 |
 | [Sicilia](registro/sicilia.md) | 9 | 164 | 58 | 24 | 7 | 72 | 0 | 3 |
 | [Toscana](registro/toscana.md) | 10 | 204 | 76 | 31 | 12 | 81 | 0 | 4 |
@@ -26,13 +26,13 @@ Stati: 🟢 dà spettacoli · 🟡 letta, 0 spettacoli · ⚪ in pausa · 🔴 e
 | [Umbria](registro/umbria.md) | 2 | 33 | 15 | 1 | 3 | 14 | 0 | 0 |
 | [Valle d'Aosta](registro/valle-d-aosta.md) | 1 | 13 | 5 | 0 | 1 | 7 | 0 | 0 |
 | [Veneto](registro/veneto.md) | 7 | 144 | 70 | 3 | 8 | 62 | 0 | 1 |
-| **Italia** | 107 | 2101 | 916 | 164 | 148 | 848 | 1 | 24 |
+| **Italia** | 107 | 2101 | 926 | 164 | 138 | 848 | 1 | 24 |
 
 ## Da guardare
 
 - 🔴 errore · Biella: [Cineteatro Erios](https://comune.vigliano.bi.it/it-it/appuntamenti) errore: 'list' object has no attribute '
 
-## Teatri e luoghi muti (235)
+## Teatri e luoghi muti (225)
 
 Il sito si legge ma non dà date: indirizzo da cambiare, stagione non uscita o luogo senza spettacoli. Si riesplorano con `scripts/esplora_teatri.py`.
 
@@ -80,9 +80,7 @@ Il sito si legge ma non dà date: indirizzo da cambiare, stagione non uscita o l
 - Ferrara, Argenta: [Teatro dei Fluttuanti](https://www.teatrodeifluttuanti.com/events/?ical=1)
 - Ferrara, Ferrara: [Jazz Club Ferrara](https://www.jazzclubferrara.com)
 - Ferrara, Ferrara: [Teatro Nuovo](https://www.teatronuovoferrara.com)
-- Ferrara, Ferrara: [Ferrara Musica](https://ferraramusica.it/calendario/)
 - Ferrara, Ferrara: [Laboratorio Aperto di Ferrara (ex Teatro Verdi)](https://laboratorioapertoferrara.it/events/?ical=1)
-- Ferrara, Ferrara: [Teatro Comunale di Ferrara – calendario](https://www.teatrocomunaleferrara.it/)
 - Firenze, —: [Politeama e Teatro del Popolo – stagione della Valdelsa](https://valdelsacinema.it/stagione-teatrale)
 - Firenze, Bagno a Ripoli: [Nuovo Teatro Comunale](https://www.archetipoac.it/cartellone/)
 - Firenze, Castelfiorentino: [Teatro C'art](https://teatrocart.com/)
@@ -90,7 +88,6 @@ Il sito si legge ma non dà date: indirizzo da cambiare, stagione non uscita o l
 - Firenze, Firenze: [Teatro Cartiere Carrara](https://www.teatrocartierecarrara.it/eventi/)
 - Firenze, Firenze: [Teatro Niccolini](https://www.teatroniccolini.com/)
 - Firenze, Firenze: [Teatro dell'Affratellamento](https://www.affratellamento.it/category/eventi/)
-- Genova, Genova: [Teatro della Tosse](https://teatrodellatosse.it/news/anticipazioni-spettacoli-gennaio-maggio.htm)
 - Genova, Genova: [museo del convento di Santa Maria di Castello](https://www.santamariadicastello.it/eventi/?ical=1)
 - Genova, Genova: [Teatro Akropolis](https://www.teatroakropolis.com)
 - Genova, Genova: [Teatro dell'Ortica](https://www.teatrortica.it/stagione-bambini-26-27/)
@@ -101,7 +98,6 @@ Il sito si legge ma non dà date: indirizzo da cambiare, stagione non uscita o l
 - La Spezia, Sarzana: [Fondazione Devlata](https://www.fondazionedevlata.eu/it/)
 - Latina, Latina: [Teatro Amilcare Ponchielli](https://www.icvoltalatina.edu.it/evento/)
 - Lecce, Cavallino: [Cave del Duca](https://cavedelduca.it/events/?ical=1)
-- Lecce, Lecce: [Cantieri Teatrali Koreja](https://www.teatrokoreja.it/)
 - Lecce, Lecce: [Teatro Politeama Greco](https://www.politeamagreco.it/)
 - Lecce, Lequile: [Tenuta Caradonna](https://www.produzione.online/tenutacaradonna/eventi.html)
 - Lecce, Santa Cesarea Terme: [Malè Costa del Sud](https://malediscoteca.it/)
@@ -202,8 +198,6 @@ Il sito si legge ma non dà date: indirizzo da cambiare, stagione non uscita o l
 - Rimini, Pennabilli: [Teatro Vittoria](http://www.teatrivalmarecchia.it/stagione.asp?tea=3&sta=4)
 - Rimini, San Giovanni in Marignano: [Casa Motus](https://www.casamotus.com/eventi)
 - Roma, Ciampino: [Orion](https://www.orionliveclub.com/storico-eventi/)
-- Roma, Ladispoli: [Olimpo Club](https://www.olimpoclub.com)
-- Roma, Roma: [Teatro Brancaccio](https://teatrobrancaccio.it/stagione-sezione/stagione-2026-2027/)
 - Roma, Roma: [Il fantastico mondo del fantastico](https://www.fantasticomondo.it/)
 - Roma, Roma: [Largo Venue](https://largovenue.com/)
 - Roma, Roma: [Relevé Danza](https://www.relevedanza.it/events/?ical=1)
@@ -217,9 +211,6 @@ Il sito si legge ma non dà date: indirizzo da cambiare, stagione non uscita o l
 - Roma, Roma: [Teatro Ambra Jovinelli](https://www.ambrajovinelli.org/)
 - Roma, Roma: [Teatro Eduardo De Filippo](https://officinapasolini.it/eventi/)
 - Roma, Roma: [Teatro Garbatella](https://www.teatrogarbatella.it/events/?ical=1)
-- Roma, Roma: [Teatro Le Maschere](https://www.teatrolemaschere.it/)
-- Roma, Roma: [Teatro Palladium](https://teatropalladium.uniroma3.it/stagione/accordi/)
-- Roma, Roma: [Teatro Sette](https://www.teatro7.it/spettacoli/)
 - Roma, Roma: [Teatro Sistina](https://ilsistina.it/)
 - Roma, Roma: [Teatro de' Servi](https://teatroservi.it/eventi/show-26-27)
 - Roma, Roma: [basilica sotterranea di Porta Maggiore](https://soprintendenzaspecialeroma.it/luoghi/basilica-sotterranea-di-porta-maggiore/)
@@ -248,7 +239,6 @@ Il sito si legge ma non dà date: indirizzo da cambiare, stagione non uscita o l
 - Trieste, Trieste: [Teatro Miela Bonawentura](https://www.icsufficiorifugiati.org/)
 - Trieste, Trieste: [Teatro Rojan](https://parrocchiaroiano.it/calendario/gruppo-adolescenti-gr-ado-1)
 - Varese, Cadegliano-Viconago: [Teatro Blu](https://www.teatroblu.it/events/?ical=1)
-- Varese, Cassano Valcuvia: [Teatro Comunale](https://teatroperiferico.it/programmazione/)
 - Varese, Uboldo: [Cine-Teatro Sala della Comunità San Pio](https://teatrosanpio.uboldo.info)
 - Varese, Vergiate: [Discoteca Picasso](https://discotecapicasso.it/)
 - Venezia, Jesolo: [King's Club](https://www.kingsclubjesolo.it/eventi/)

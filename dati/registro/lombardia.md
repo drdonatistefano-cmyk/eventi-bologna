@@ -783,7 +783,7 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 ## Varese
 
-13 fonti danno spettacoli su 23.
+14 fonti danno spettacoli su 23.
 
 ### Teatri e luoghi
 
@@ -791,12 +791,12 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 |---|---|---|---|---|---|
 | Busto Arsizio | [Cinema Teatro Manzoni di Busto Arsizio – teatro](https://www.cinemateatromanzoni.it/manzoni/teatro.php) | 🟢 dà spettacoli | 3 | 2026-12-26 |  |
 | Cassano Magnago | [Cube Club](https://rivieradisco.it/tickets/cube-club/) | 🟢 dà spettacoli | 2 | 2026-12-26 |  |
+| Cassano Valcuvia | [Teatro Comunale](https://teatroperiferico.it/programmazione/) | 🟢 dà spettacoli | 2 | 2026-12-26 |  |
 | Gallarate | [Teatro Nuovo di Gallarate – stagione](https://www.teatronuovogallarate.it/stagione-artistica-2026-2027/) | 🟢 dà spettacoli | 9 | 2026-12-26 |  |
 | Gallarate | [Teatro delle Arti di Gallarate – stagione](https://www.teatrodellearti.it/teatro/stagione-teatrale.html?r=STAGIONE) | 🟢 dà spettacoli | 6 | 2026-12-26 |  |
 | Saronno | [Teatro Giuditta Pasta](https://www.teatrogiudittapasta.it/studenti-in-scena/) | 🟢 dà spettacoli | 1 | 2026-12-26 |  |
 | Varese | [Associazione Amici di Piero Chiara-Premio Chiara-Festival del Racconto](https://www.premiochiara.it/festival/calendario-2026/) | 🟢 dà spettacoli | 1 | 2026-12-26 |  |
 | Varese | [Teatro di Varese](https://www.teatrodivarese.com/?ical=1) | 🟢 dà spettacoli | 29 | 2026-12-26 |  |
-| Cassano Valcuvia | [Teatro Comunale](https://teatroperiferico.it/programmazione/) | 🟡 letta, 0 spettacoli |  | 2026-12-17 |  |
 | Cadegliano-Viconago | [Teatro Blu](https://www.teatroblu.it/events/?ical=1) | ⚪ in pausa |  | 2026-12-17 |  |
 | Uboldo | [Cine-Teatro Sala della Comunità San Pio](https://teatrosanpio.uboldo.info) | ⚪ in pausa |  | 2026-12-17 |  |
 | Vergiate | [Discoteca Picasso](https://discotecapicasso.it/) | ⚪ in pausa |  | 2026-12-17 |  |

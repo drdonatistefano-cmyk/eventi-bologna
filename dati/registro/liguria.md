@@ -4,7 +4,7 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 ## Genova
 
-13 fonti danno spettacoli su 24.
+14 fonti danno spettacoli su 24.
 
 ### Teatri e luoghi
 
@@ -16,8 +16,8 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 | Genova | [Crazy Bull](https://www.crazybullgenova.it/) | 🟢 dà spettacoli | 2 | 2026-12-26 |  |
 | Genova | [Teatro Carlo Felice](https://www.carlofelice.it/) | 🟢 dà spettacoli | 2 | 2026-12-26 |  |
 | Genova | [Teatro Garage – spettacoli](https://www.teatrogarage.it/spettacoli_tg/) | 🟢 dà spettacoli | 24 | 2026-12-26 |  |
+| Genova | [Teatro della Tosse](https://teatrodellatosse.it/news/anticipazioni-spettacoli-gennaio-maggio.htm) | 🟢 dà spettacoli | 8 | 2026-12-26 |  |
 | Genova | [teatro dell'Arca](https://www.teatronecessariogenova.org/tno-tda/teatro-dellarca/) | 🟢 dà spettacoli | 5 | 2026-12-26 |  |
-| Genova | [Teatro della Tosse](https://teatrodellatosse.it/news/anticipazioni-spettacoli-gennaio-maggio.htm) | 🟡 letta, 0 spettacoli |  | 2026-12-24 |  |
 | Genova | [Teatro Akropolis](https://www.teatroakropolis.com) | ⚪ in pausa |  | 2026-12-24 |  |
 | Genova | [Teatro dell'Ortica](https://www.teatrortica.it/stagione-bambini-26-27/) | ⚪ in pausa |  | 2026-12-17 |  |
 | Genova | [museo del convento di Santa Maria di Castello](https://www.santamariadicastello.it/eventi/?ical=1) | ⚪ in pausa |  | 2026-12-17 |  |

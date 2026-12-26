@@ -192,7 +192,7 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 ## Lecce
 
-13 fonti danno spettacoli su 21.
+14 fonti danno spettacoli su 21.
 
 ### Teatri e luoghi
 
@@ -200,8 +200,8 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 |---|---|---|---|---|---|
 | — | [Camerata Musicale Salentina – stagione](https://www.cameratamusicalesalentina.com/eventi/categoria/57-stagione-concertistica/) | 🟢 dà spettacoli | 11 | 2026-12-26 |  |
 | — | [Teatro Telaio – calendario](https://www.teatrotelaio.it/calendario/) | 🟢 dà spettacoli | 1 | 2026-12-26 |  |
+| Lecce | [Cantieri Teatrali Koreja](https://www.teatrokoreja.it/) | 🟢 dà spettacoli | 8 | 2026-12-26 |  |
 | Lecce | [Officine Cantelmo](https://www.officinecantelmo.it/eventi) | 🟢 dà spettacoli | 17 | 2026-12-26 |  |
-| Lecce | [Cantieri Teatrali Koreja](https://www.teatrokoreja.it/) | 🟡 letta, 0 spettacoli |  | 2026-12-26 |  |
 | Cavallino | [Cave del Duca](https://cavedelduca.it/events/?ical=1) | ⚪ in pausa |  | 2026-12-17 |  |
 | Lecce | [Teatro Politeama Greco](https://www.politeamagreco.it/) | ⚪ in pausa |  | 2026-12-17 |  |
 | Lequile | [Tenuta Caradonna](https://www.produzione.online/tenutacaradonna/eventi.html) | ⚪ in pausa |  | 2026-12-17 |  |
