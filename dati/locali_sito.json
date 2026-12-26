@@ -3909,7 +3909,7 @@
    "comune": "Fucecchio",
    "luogo": "Nuovo Teatro Pacini",
    "url": "https://www.nuovoteatropacini.it/",
-   "modello": "(?m)^(?P<tit>[^\\n]+)\\n(?P<data>\\d\\d? (?i:gennaio|febbraio|marzo|aprile|maggio|giugno|ottobre|novembre|dicembre) 20\\d\\d), (?P<ora>\\d\\d:\\d\\d)$"
+   "modello": "(?m)^(?P<tit>(?!Slide|Leggi)[^\\n\"»]+)\\n(?P<data>\\d\\d? (?i:gennaio|febbraio|marzo|aprile|maggio|giugno|ottobre|novembre|dicembre) 20\\d\\d), (?P<ora>\\d\\d:\\d\\d)$"
   }
  ],
  "rm": [
@@ -10447,20 +10447,6 @@
    "genere": "Teatro",
    "tipo": "Prosa",
    "note": "26/12/2026: solo i comuni della provincia (scripts/circuiti.py)"
-  },
-  {
-   "metodo": "modello",
-   "citta": "im",
-   "max": 80,
-   "genere": "Teatro",
-   "tipo": "Prosa",
-   "note": "26/12/2026 sera: Stefano «continua con la ricerca fonti … organizzazione puntuale delle fonti»",
-   "nome": "FITA Imperia – stagione di Diano Castello",
-   "comune": "Diano Castello",
-   "luogo": "Teatro Concordia",
-   "url": "https://imperia.fitaliguria.it/le-nostre-attivita/autunno-inverno/autunno-inverno-2026-2027/",
-   "ora_solita": "21:00",
-   "modello": "(?m)^(?P<data>Sabato \\d\\d? (?i:gennaio|febbraio|marzo|aprile|maggio|giugno|ottobre|novembre|dicembre)) (?P<tit>[^\\n]+)"
   }
  ],
  "mt": [
@@ -14550,19 +14536,6 @@
    "comune_obbligatorio": true,
    "note": "26/12/2026: Stefano «continua con la ricerca fonti»",
    "luogo_da_evento": true
-  },
-  {
-   "metodo": "modello",
-   "citta": "vc",
-   "max": 80,
-   "genere": "Teatro",
-   "tipo": "Prosa",
-   "note": "26/12/2026 sera: Stefano «continua con la ricerca fonti … organizzazione puntuale delle fonti»",
-   "nome": "Pro Loco Borgosesia – stagione",
-   "comune": "Borgosesia",
-   "luogo": "Teatro Pro Loco",
-   "url": "https://prolocoborgosesia.it/",
-   "modello": "(?ms)^(?P<tit>[^\\na-z]{5,60})\\n(?:[^\\n]*\\n){0,3}?[^\\n]*?(?P<data>\\d\\d? (?:Gennaio|Febbraio|Marzo|Aprile|Maggio|Giugno) 20\\d\\d) ore (?P<ora>\\d\\d\\.\\d\\d)"
   }
  ],
  "fr": [

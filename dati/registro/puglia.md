@@ -156,7 +156,7 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 | Foggia | [Teatro comunale Umberto Giordano](https://www.teatrogiordano.it/) | 🟢 dà spettacoli | 23 | 2026-12-26 |  |
 | Foggia | [Teatro dei Limoni di Foggia – stagione](https://www.teatrodeilimoni.it/stagione) | 🟢 dà spettacoli | 8 | 2026-12-26 |  |
 | Manfredonia | [Bottega degli Apocrifi – stagione di Manfredonia](https://www.bottegadegliapocrifi.it/stagione-2026-27/) | 🟢 dà spettacoli | 9 | 2026-12-26 |  |
-| Manfredonia | [Teatro Comunale Lucio Dalla](https://www.bottegadegliapocrifi.it/stagione-2026-27) | ⛔ ferma | 9 | 2026-12-26 | 26/12/2026: stessa pagina letta due volte; resta «Teatro Dalla di Manfredonia – stagione» |
+| Manfredonia | [Teatro Comunale Lucio Dalla](https://www.bottegadegliapocrifi.it/stagione-2026-27) | ⛔ ferma | 9 | 2026-12-26 | 26/12/2026: stessa pagina letta due volte; resta «Bottega degli Apocrifi – stagione di Manfredonia» |
 | Manfredonia | [Teatro Dalla di Manfredonia – stagione](https://www.bottegadegliapocrifi.it/stagione-2026-27) | ⛔ ferma | 9 | 2026-12-26 | 26/12/2026: stessa pagina letta due volte; resta «Bottega degli Apocrifi – stagione di Manfredonia» |
 
 ### Circuiti regionali

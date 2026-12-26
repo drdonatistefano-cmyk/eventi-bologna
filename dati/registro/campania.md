@@ -90,7 +90,7 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 ## Caserta
 
-14 fonti danno spettacoli su 19.
+15 fonti danno spettacoli su 20.
 
 ### Teatri e luoghi
 
@@ -125,6 +125,7 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 | Caserta | [Teatro Comunale Parravano](https://www.teatropubblicocampano.com/teatri/programma-teatro-comunale-costantino-parravano-caserta/) | ✍️ letta in chat | 24 | 2026-12-26 | ultima data 2027-05-02 |
 | Santa Maria Capua Vetere | [Teatro Garibaldi](https://www.teatropubblicocampano.com/teatri/programma-teatro-garibaldi-santa-maria-capua-vetere/) | ✍️ letta in chat | 8 | 2026-12-26 | ultima data 2027-04-03 |
 | Santa Maria a Vico | [Piccolo Teatro Aragonese](https://www.casertamusica.com/rubriche/teatro/2026/261017_teatro_aragonese_programma.asp) | ✍️ letta in chat | 9 | 2026-12-26 | ultima data 2027-05-14 |
+| Sant’Arpino | [Teatro Lendi](https://www.teatropubblicocampano.com/teatri/programma-teatro-lendi-santarpino/) | ✍️ letta in chat | 18 | 2026-12-26 | ultima data 2027-04-09 |
 
 ### Pagine sorvegliate (la sentinella dice se cambiano)
 

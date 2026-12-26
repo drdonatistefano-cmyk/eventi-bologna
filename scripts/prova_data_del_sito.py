@@ -16,4 +16,8 @@ for t in ("Gennaio", "Dicembre 1943", "Sold Out Tour"): assert not LS.GENERICI.m
 import circuiti as CI, datetime
 r = CI.modello({"modello": r"(?m)^(?P<data>\d\d \w+ 20\d\d)\n(?P<tit>[^\n]+)", "luogo": "Teatro Garibaldi", "comune": "Figline", "genere": "Teatro", "nome": "x", "url": "x"}, "<p>14 Mar\u00adzo 2027</p><p>AMLE\u00adTI\u00adNO</p>", datetime.date(2026, 12, 26))
 assert [(x["titolo"], x["data"]) for x in r] == [("Amletino", "2027-03-14")], f"trattini invisibili dentro le parole: {r}"
+assert LS.sede_ld({"name": "Cineteatro Erios", "address": [{"streetAddress": "Via Milano 1", "addressLocality": "Vigliano"}]}) == "Cineteatro Erios, Via Milano 1, Vigliano", "indirizzo scritto come lista"
+O = datetime.date(2026, 12, 26); n = lambda s: (len(CI.date_it(s, O)), str(CI.date_it(s, O)[-1]))
+assert n("3-5 febbraio") == (3, "2027-02-05") and n("12 gennaio– 7 febbraio") == (27, "2027-02-07") and n("9- 21 febbraio") == (13, "2027-02-21"), "due giorni col trattino: un periodo"
+assert n("19-20-21 Febbraio 2027") == (3, "2027-02-21") and n("21-22 gennaio") == (2, "2027-01-22")
 print("prova_data_del_sito: riuscita")

@@ -453,7 +453,7 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 ## Vercelli
 
-4 fonti danno spettacoli su 16.
+5 fonti danno spettacoli su 16.
 
 ### Teatri e luoghi
 
@@ -462,7 +462,6 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 | Vercelli | [Teatro Civico di Vercelli – stagione](https://www.comune.vercelli.it/novita/notizie/stagione-teatro-civico-20262027) | 🟢 dà spettacoli | 7 | 2026-12-26 |  |
 | — | [Il Contato del Canavese – prossimamente in scena](https://www.ilcontato.it/) | 🟡 letta, 0 spettacoli |  | 2026-12-26 |  |
 | Vercelli | [Studio 10](https://studiodiecivercelli.org/eventi/) | ⚪ in pausa |  | 2026-12-17 |  |
-| Borgosesia | [Pro Loco Borgosesia – stagione](https://prolocoborgosesia.it/) | 🔵 nuova |  |  |  |
 
 ### Agende, giornali e biglietterie
 
@@ -484,6 +483,7 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 | comune | fonte | stato | spettacoli | letta il | nota |
 |---|---|---|---|---|---|
+| Borgosesia | [Teatro Pro Loco](https://prolocoborgosesia.it/) | ✍️ letta in chat | 5 | 2026-12-26 | ultima data 2027-05-05 |
 | Varallo | [Teatro Civico](https://comune.varallo.vc.it/Dettaglionews?IDNews=401823) | ✍️ letta in chat | 5 | 2026-12-26 | ultima data 2027-04-23 |
 
 ### Pagine sorvegliate (la sentinella dice se cambiano)

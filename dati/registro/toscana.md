@@ -388,7 +388,7 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 ## Pisa
 
-10 fonti danno spettacoli su 21.
+11 fonti danno spettacoli su 22.
 
 ### Teatri e luoghi
 
@@ -425,6 +425,7 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 | comune | fonte | stato | spettacoli | letta il | nota |
 |---|---|---|---|---|---|
 | Pisa | [Teatro Verdi](https://www.toscanaspettacolo.it/calendario/) | ✍️ letta in chat | 7 | 2026-12-26 | ultima data 2027-03-21 |
+| Santa Croce sull’Arno | [Teatro Verdi](https://www.toscanaspettacolo.it/calendario/) | ✍️ letta in chat | 2 | 2026-12-26 | ultima data 2027-03-11 |
 
 ### Pagine sorvegliate (la sentinella dice se cambiano)
 

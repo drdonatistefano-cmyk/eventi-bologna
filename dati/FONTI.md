@@ -9,24 +9,24 @@ Stati: 🟢 dà spettacoli · 🟡 letta, 0 spettacoli · ⚪ in pausa · 🔴 e
 | [Abruzzo](registro/abruzzo.md) | 4 | 70 | 16 | 11 | 5 | 38 | 0 | 0 |
 | [Basilicata](registro/basilicata.md) | 2 | 26 | 13 | 1 | 3 | 9 | 0 | 0 |
 | [Calabria](registro/calabria.md) | 5 | 78 | 21 | 13 | 5 | 39 | 0 | 0 |
-| [Campania](registro/campania.md) | 5 | 116 | 44 | 32 | 5 | 35 | 0 | 0 |
+| [Campania](registro/campania.md) | 5 | 117 | 44 | 33 | 5 | 35 | 0 | 0 |
 | [Emilia-Romagna](registro/emilia-romagna.md) | 9 | 185 | 103 | 1 | 15 | 61 | 0 | 5 |
 | [Friuli-Venezia Giulia](registro/friuli-venezia-giulia.md) | 4 | 69 | 33 | 0 | 5 | 29 | 0 | 2 |
 | [Lazio](registro/lazio.md) | 5 | 121 | 64 | 5 | 4 | 47 | 0 | 1 |
-| [Liguria](registro/liguria.md) | 4 | 76 | 29 | 7 | 5 | 34 | 0 | 1 |
+| [Liguria](registro/liguria.md) | 4 | 76 | 29 | 8 | 4 | 34 | 0 | 1 |
 | [Lombardia](registro/lombardia.md) | 12 | 307 | 144 | 7 | 27 | 126 | 0 | 3 |
 | [Marche](registro/marche.md) | 5 | 85 | 37 | 1 | 5 | 41 | 0 | 1 |
 | [Molise](registro/molise.md) | 2 | 26 | 4 | 3 | 2 | 17 | 0 | 0 |
-| [Piemonte](registro/piemonte.md) | 8 | 159 | 77 | 16 | 11 | 54 | 1 | 0 |
+| [Piemonte](registro/piemonte.md) | 8 | 159 | 77 | 17 | 10 | 54 | 1 | 0 |
 | [Puglia](registro/puglia.md) | 6 | 105 | 69 | 1 | 6 | 27 | 0 | 2 |
 | [Sardegna](registro/sardegna.md) | 5 | 73 | 27 | 0 | 6 | 40 | 0 | 0 |
 | [Sicilia](registro/sicilia.md) | 9 | 164 | 58 | 24 | 7 | 72 | 0 | 3 |
-| [Toscana](registro/toscana.md) | 10 | 203 | 77 | 30 | 11 | 81 | 0 | 4 |
+| [Toscana](registro/toscana.md) | 10 | 204 | 77 | 31 | 11 | 81 | 0 | 4 |
 | [Trentino-Alto Adige](registro/trentino-alto-adige.md) | 2 | 42 | 17 | 0 | 5 | 19 | 0 | 1 |
 | [Umbria](registro/umbria.md) | 2 | 33 | 15 | 1 | 3 | 14 | 0 | 0 |
 | [Valle d'Aosta](registro/valle-d-aosta.md) | 1 | 13 | 5 | 0 | 1 | 7 | 0 | 0 |
 | [Veneto](registro/veneto.md) | 7 | 144 | 70 | 3 | 8 | 62 | 0 | 1 |
-| **Italia** | 107 | 2097 | 923 | 158 | 139 | 852 | 1 | 24 |
+| **Italia** | 107 | 2097 | 923 | 160 | 137 | 852 | 1 | 24 |
 
 ## Da guardare
 

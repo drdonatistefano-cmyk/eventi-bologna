@@ -255,6 +255,7 @@ def sede_ld(loc):
     if isinstance(loc, str): return loc
     if not isinstance(loc, dict): return ""
     ad = loc.get("address") or {}
+    if isinstance(ad, list): ad = ad[0] if ad else {}   # 26/12/2026: Vigliano Biellese e Minerbio scrivono una lista di indirizzi
     if isinstance(ad, str): return ", ".join(x for x in (str(loc.get("name") or ""), ad) if x)
     return ", ".join(x for x in (str(loc.get("name") or "").strip(), str(ad.get("streetAddress") or "").strip(),
                                  str(ad.get("addressLocality") or "").strip()) if x)

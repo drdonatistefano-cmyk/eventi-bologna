@@ -298,9 +298,9 @@ def date_it(t, oggi=None):
     t = re.sub(r"\b(\d{1,2})[/-](\d{1,2})[/ -](20\d\d)\b", lambda m: f"{m.group(1)} {list(MESI)[(int(m.group(2)) - 1) % 12]} {m.group(3)}", t or "")   # 29/01 2027
     t = re.sub(r"(?i)\b(\d{1,2})\s+((?:lune|marte|mercole|giove|vener)d[iì]|sabato|domenica)\s+(?=" + MRX + ")", r"\2 \1 ", t)   # «12 martedì gennaio»: il numero grande accanto
     t = re.sub(r"(?i)\b(\d{1,2})[./](\d{1,2})\s+(?=" + MRX + ")", r"\1 e \2 ", t)   # «22.23 Febbraio» (Capo d'Orlando), «18/19 Gennaio» (Fondi)
-    # «7 > 17 gennaio», «27 → 31 gennaio», «29 gennaio / 7 febbraio», «28 gennaio - 31 gennaio 2027», «16 — 24 gennaio»: due giorni soli con un segno in mezzo sono un periodo
-    if re.fullmatch(r"(?i)\s*\d{1,2}(?:\s+" + MRX + r")?(?:\s+20\d\d)?\s+[>→/–—-]\s+\d{1,2}\s+" + MRX + r"(?:\s+20\d\d)?\s*", t):
-        t = "dal " + re.sub(r"\s+[>→/–—-]\s+", " al ", t.strip())
+    # «7 > 17 gennaio», «27 → 31 gennaio», «29 gennaio / 7 febbraio», «28 gennaio - 31 gennaio 2027», «16 — 24 gennaio», «3-5 febbraio» (Tosse), «12 gennaio– 7 febbraio» (Teatro 7): due giorni soli con un segno in mezzo sono un periodo
+    if re.fullmatch(r"(?i)\s*\d{1,2}(?:\s+" + MRX + r")?(?:\s+20\d\d)?(?:\s+[>→/–—-]\s+|\s*[–—-]\s*)\d{1,2}\s+" + MRX + r"(?:\s+20\d\d)?\s*", t):
+        t = "dal " + re.sub(r"\s*[>→/–—-]\s*", " al ", t.strip())
     x = [[m.group(1), int(m.group(2)), m.group(3), m.group(4)] for m in re.finditer(
         r"(?i)(?:\b(lun|mar|mer|gio|ven|sab|dom)[a-zì]*\.?\s+)?(?<![\d:.])\b(\d{1,2})[°º]?(?![\d:.]*\d)(?:\s+" + MRX + r"(?![a-z]))?(?:\s+(20\d\d))?", t or "")]
     mese = anno = None

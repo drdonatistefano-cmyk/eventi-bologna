@@ -78,7 +78,7 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 ## Imperia
 
-9 fonti danno spettacoli su 20.
+10 fonti danno spettacoli su 20.
 
 ### Teatri e luoghi
 
@@ -87,7 +87,6 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 | Imperia | [Teatro Cavour – calendario del Comune](https://www.comune.imperia.it/it/page/calendario-della-stagione-teatrale-2026-2027) | 🟢 dà spettacoli | 13 | 2026-12-26 |  |
 | Imperia | [Ridotto Teatro Cavour](https://www.teatrocavour.it/) | ⚪ in pausa |  | 2026-12-16 |  |
 | Sanremo | [Club Tenco](https://www.clubtenco.it/agenda/?ical=1) | ⚪ in pausa |  | 2026-12-16 |  |
-| Diano Castello | [FITA Imperia – stagione di Diano Castello](https://imperia.fitaliguria.it/le-nostre-attivita/autunno-inverno/autunno-inverno-2026-2027/) | 🔵 nuova |  |  |  |
 
 ### Agende, giornali e biglietterie
 
@@ -110,6 +109,7 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 | comune | fonte | stato | spettacoli | letta il | nota |
 |---|---|---|---|---|---|
 | Bordighera | [Palazzo del Parco](https://rivieradeifiori.travel/events/category/cinema-e-teatro/) | ✍️ letta in chat | 3 | 2026-12-26 | ultima data 2027-02-05 |
+| Diano Castello | [Teatro Concordia](https://imperia.fitaliguria.it/le-nostre-attivita/autunno-inverno/autunno-inverno-2026-2027/) | ✍️ letta in chat | 7 | 2026-12-26 | ultima data 2027-04-03 |
 | Diano Marina | [Politeama Dianese](https://www.riviera24.it/2026/12/diano-marina-al-politeama-sei-spettacoli-in-cartellone-per-la-stagione-teatrale-2027-985778/) | ✍️ letta in chat | 6 | 2026-12-26 | ultima data 2027-04-06 |
 | Imperia | [Lo Spazio Vuoto](https://www.lavocediimperia.it/2026/12/18/leggi-notizia/argomenti/teatro-e-cinema-1/articolo/still-out-lo-spazio-vuoto-presenta-la-stagione-2027-nove-spettacoli-da-gennaio-a-aggio.html) | ✍️ letta in chat | 13 | 2026-12-26 | ultima data 2027-05-09 |
 | Sanremo | [Teatro del Casinò](https://www.viveresanremo.it/2026/10/24/casin-di-sanremo-sette-spettacoli-da-novembre-a-maggio-il-programma-della-stagione-teatrale/192908/) | ✍️ letta in chat | 5 | 2026-12-26 | ultima data 2027-05-06 |
