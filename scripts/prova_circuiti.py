@@ -111,6 +111,15 @@ v = {"url": "https://t.it/s/", "luogo": "T", "comune": "C", "su": "html", "model
 r = C.modello(v, "<h1>CARI GENITORI</h1>SAB 10 APRILE 2027 ORE 20:45<br/>DOM 11 APRILE 2027 ORE 18:00</p><h1>La scommessa. Dramma in...</h1>5 marzo 2027</p>", O)
 assert prende(r) == [("Cari Genitori", "2027-04-10", "20:45", "T, C"), ("Cari Genitori", "2027-04-11", "18:00", "T, C"), ("La scommessa", "2027-03-05", "", "T, C")], r
 
+# i periodi come li scrivono i teatri (26/12/2026): frecce, trattini, barre, mesi inglesi
+assert dd("7 > 17 gennaio")[::10] == ["27-01-07", "27-01-17"] and dd("27 → 31 gennaio")[-1] == "27-01-31" and dd("29 gennaio / 7 febbraio")[-1] == "27-02-07" and dd("28 gennaio - 31 gennaio 2027") == ["27-01-28", "27-01-29", "27-01-30", "27-01-31"]
+assert dd("12 Jan 27") == ["27-01-12"] and dd("02 May 27") == ["27-05-02"]
+# interpreti: maiuscoli a parole normali, senza «di e con»; il comune scritto prima del luogo; un articolo solo non è un titolo
+assert C.nomi("ENZO CASERTANO e BEATRICE FAZI") == "Enzo Casertano e Beatrice Fazi" and C.nomi("Claire & Anthony") == "Claire & Anthony" and C.nomi("BTS") == "BTS"
+v = {"url": "https://t.it/s/", "luogo": "", "comune": "", "su": "html", "modello": r"<b>(?P<tit>[^<]+)</b><i>(?P<com>[^<-]+) - (?P<sede>[^<]+)</i>(?P<data>[^<]+)(?=<)"}
+r = C.modello(v, "<b>Viva la mamma</b><i>Aprilia - Teatro Europa</i>8 gennaio 2027<b>Closer</b><i>Aprilia - Teatro Europa</i>9 gennaio 2027<b>Le</b><i>A - T</i>9 gennaio 2027<", O)
+assert prende(r) == [("Viva la mamma", "2027-01-08", "", "Teatro Europa, Aprilia"), ("Closer", "2027-01-09", "", "Teatro Europa, Aprilia")], r
+
 # stagioni lette in chat: il file è tutto leggibile, ogni testata ha teatro, comune vero, fonte e data
 r = C.letti([open(C.FILE_LETTI, encoding="utf-8").read()])
 comuni = {x.lower() for x in json.load(open(os.path.join(os.path.dirname(C.FILE_LETTI), "comuni_italia.json"), encoding="utf-8"))["comuni"]}

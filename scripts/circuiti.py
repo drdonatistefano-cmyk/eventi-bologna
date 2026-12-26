@@ -282,13 +282,20 @@ def bolzano(pagine):
 GIORNI = ["lun", "mar", "mer", "gio", "ven", "sab", "dom"]
 
 
+INGLESI = {"Jan": "gennaio", "May": "maggio", "Jun": "giugno", "Jul": "luglio", "Aug": "agosto", "Sep": "settembre", "Oct": "ottobre", "Dec": "dicembre"}
+
+
 def date_it(t, oggi=None):
     """Tutte le date di una frase, in ordine: «19-20-21 Febbraio 2027», «Martedì 16 e mercoledì 17 marzo 2027», «Dal 15 Gen al
-    17 Gen», «da venerdì 2 a domenica 4 ottobre», «Venerdì 22 gennaio». Senza anno vale quello più vicino (da tre mesi fa a
-    nove avanti). Il giorno della settimana fa da controllo: se non torna con l'anno scritto né con quello vicino, la data
+    17 Gen», «da venerdì 2 a domenica 4 ottobre», «Venerdì 22 gennaio». Senza anno vale quello più vicino (da quattro mesi fa a
+    otto avanti). Il giorno della settimana fa da controllo: se non torna con l'anno scritto né con quello vicino, la data
     non vale (gli anni sbagliati dei comunicati: «giovedì 25 febbraio 2026» per il 2027)."""
     oggi = oggi or datetime.date.today()
+    t = re.sub(r"\b(\d\d) (Dec|Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov) (\d\d)\b", lambda m: f"{m.group(1)} {INGLESI.get(m.group(2), m.group(2))} 20{m.group(3)}", t or "")   # 12 Jan 27
     t = re.sub(r"\b(\d{1,2})/(\d{1,2})[/ ](20\d\d)\b", lambda m: f"{m.group(1)} {list(MESI)[(int(m.group(2)) - 1) % 12]} {m.group(3)}", t or "")   # 29/01 2027
+    # «7 > 17 gennaio», «27 → 31 gennaio», «29 gennaio / 7 febbraio», «28 gennaio - 31 gennaio 2027»: due giorni soli con un segno in mezzo sono un periodo
+    if re.fullmatch(r"(?i)\s*\d{1,2}(?:\s+" + MRX + r")?(?:\s+20\d\d)?\s+[>→/–-]\s+\d{1,2}\s+" + MRX + r"(?:\s+20\d\d)?\s*", t):
+        t = "dal " + re.sub(r"\s+[>→/–-]\s+", " al ", t.strip())
     x = [[m.group(1), int(m.group(2)), m.group(3), m.group(4)] for m in re.finditer(
         r"(?i)(?:\b(lun|mar|mer|gio|ven|sab|dom)[a-zì]*\.?\s+)?(?<![\d:.])\b(\d{1,2})[°º]?(?![\d:.]*\d)(?:\s+" + MRX + r"(?![a-z]))?(?:\s+(20\d\d))?", t or "")]
     mese = anno = None
@@ -300,13 +307,23 @@ def date_it(t, oggi=None):
     out = []
     for w, g, m, a in x:
         if not m: continue
-        vicini = [d for d in (data_it(g, m, y) for y in (oggi.year - 1, oggi.year, oggi.year + 1)) if d and -92 <= (d - oggi).days <= 273]
+        vicini = [d for d in (data_it(g, m, y) for y in (oggi.year - 1, oggi.year, oggi.year + 1)) if d and -125 <= (d - oggi).days <= 240]
         prove = ([data_it(g, m, a)] if a else []) + vicini
         d = next((d for d in prove if d and (not w or GIORNI[d.weekday()] == w.lower())), None)
         if d and d not in out: out.append(d)
     if len(out) == 2 and re.search(r"(?i)\b(?:dal?|dall['’])\b.*\b(?:al?|all['’])\b", t) and 0 < (out[1] - out[0]).days < 40:
         out = [out[0] + datetime.timedelta(days=n) for n in range((out[1] - out[0]).days + 1)]
     return out
+
+
+def nomi(t):
+    """Gli interpreti come si scrivono: «DI E CON FRANCESCA PIERANTONI» → «Francesca Pierantoni», una sigla resta com'è."""
+    t = re.sub(r"(?i)^(?:di e con|con|di)\s+", "", (t or "").strip(" .,"))
+    grandi = re.findall(r"[^\W\d_a-zà-ù]{3,}", t)
+    if len(t) > 9 and len(grandi) > 1:   # «ENZO CASERTANO e Beatrice FAZI»; una sigla sola (BTS, FORM) resta com'è
+        t = re.sub(r"[^\W\d_]+", lambda m: m.group(0).capitalize() if m.group(0).isupper() and len(m.group(0)) > 2 else m.group(0), t)
+        t = re.sub(r"(?<=\s)(E|DI|DE|CON|Con)(?=\s)", lambda m: m.group(0).lower() if m.group(0) != "DE" else "De", t)
+    return t
 
 
 def modello(c, h, oggi=None):
@@ -317,11 +334,12 @@ def modello(c, h, oggi=None):
     if c.get("su") != "html":
         h = re.sub(r"(?s)<(script|style|svg|noscript|head)\b.*?</\1>", " ", h or "")
         h = re.sub(r"(?i)<(?:br|/?(?:p|div|li|ul|h\d|tr|td|section|article|header|a))\b[^>]*>", "\n", h)
-        h = html.unescape(re.sub(r"<[^>]+>", "", h)).replace("\u200b", "")
+        h = html.unescape(re.sub(r"<[^>]+>", " " if c.get("spazi") else "", h)).replace("\u200b", "")   # «spazi»: la pagina incolla le parole dei pezzi vicini
         h = "\n".join(r for r in (re.sub(r"\s+", " ", r).strip() for r in h.split("\n")) if r)
     out, visti = [], set()
     for m in re.finditer(c["modello"], h or ""):
         g = {k.rstrip("2"): testo(v).rstrip(" ,;") for k, v in m.groupdict().items() if v}   # «tit2»: la seconda forma dello stesso campo
+        if g.get("data"): g["data"] = re.sub(r"(?i)(" + MRX + r"(?:\s+20\d\d)?)\s+(\d{1,2}[.:]\d\d)", r"\1 ore \g<%d>" % (re.compile("(" + MRX + r"(?:\s+20\d\d)?)").groups + 1), g["data"])   # «Venerdì 8 Gennaio 20.45 Sabato 9 Gennaio 20.45»
         ora = ora_it((re.search(r"\d{1,2}(?:[.:,h]\d{2})?", g.get("ora", "").replace("H", ":")) or [""])[0]) or c.get("ora_solita", "")
         tit = g.get("tit", "").strip(" –-")
         if re.fullmatch(r"[\"“«][^\"“”«»]+[\"”»]", tit): tit = tit[1:-1].strip()
@@ -331,12 +349,13 @@ def modello(c, h, oggi=None):
         sue = [(datetime.date.fromisoformat(iso.group(1)), ora)] if iso else \
               [(d, ora_it(o)) for x, o in re.findall(r"(?i)(.+?)\bore\s+(\d{1,2}[.:]\d\d)", g.get("data", "")) for d in date_it(x, oggi)] or \
               [(d, ora) for d in date_it(g.get("data", ""), oggi)]   # «sab 10 aprile ore 20:45 dom 11 aprile ore 18:00»: ogni sera la sua ora
+        if g.get("com") and g.get("sede"): g["sede"] = f"{g['sede']}, {g['com']}"   # «Frascati - Teatro Capocroce»: prima il comune, poi il luogo
         for d, ora in sue:
             k = (tit.lower(), d, ora)
-            if not tit or k in visti or per_le_scuole(d, ora): continue
+            if not tit or re.fullmatch(r"(?i)il|lo|la|le|i|gli|un|una|l['’]", tit) or k in visti or per_le_scuole(d, ora): continue
             visti.add(k)
             s = serata(tit, d, ora, urllib_join(c["url"], g.get("link", "")), c.get("luogo") or "", c.get("comune") or "", g.get("cat", ""), "")
-            s["chi"], s["genere_certo"] = g.get("chi", "").strip(" ."), genere_certo(g.get("cat", ""))
+            s["chi"], s["genere_certo"] = nomi(g.get("chi", "")), genere_certo(g.get("cat", ""))
             if g.get("sede"): s["sede"] = next((v for r, v in (c.get("sedi") or {}).items() if re.search(r, g["sede"], re.I)), re.sub(r"\s+[-–]\s+", ", ", g["sede"]))
             out.append(s)
     return out

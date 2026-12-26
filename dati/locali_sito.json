@@ -437,6 +437,45 @@
    "coda": "Stagione del circuito regionale ATER.",
    "genere": "Teatro",
    "tipo": "Prosa"
+  },
+  {
+   "metodo": "modello",
+   "citta": "bo",
+   "max": 80,
+   "genere": "Teatro",
+   "tipo": "Prosa",
+   "nome": "TAG Teatro Granarolo – stagione",
+   "url": "https://www.teatroagranarolo.it/",
+   "comune": "Granarolo dell'Emilia",
+   "luogo": "TaG Teatro a Granarolo",
+   "modello": "(?m)^(?P<tit>[^\\n]{3,100})\\n(?P<chi>[^\\n]+)\\n(?P<data>\\d\\d? (?i:(?:gennaio|febbraio|marzo|aprile|maggio|giugno|settembre|ottobre|novembre|dicembre)) 20\\d\\d), ore (?P<ora>[\\d:]+)",
+   "note": "26/12/2026: trovato con esplora_teatri.py o con la ricerca comune per comune; una riga «a modello»"
+  },
+  {
+   "metodo": "modello",
+   "citta": "bo",
+   "max": 80,
+   "genere": "Teatro",
+   "tipo": "Prosa",
+   "nome": "Palazzo Minerva di Minerbio – stagione",
+   "url": "https://www.palazzominerva.it/it-it/stagioni-eventi/avvisi/2026/stagione-2026-2027/stagione-2026-2027-401046-1-1b1f75ffe2f5e937bba6c7c11b327b12",
+   "comune": "Minerbio",
+   "luogo": "Cinema Teatro Palazzo Minerva",
+   "modello": "(?m)^(?P<data>(?:Luned[iì]|Marted[iì]|Mercoled[iì]|Gioved[iì]|Venerd[iì]|Sabat+o|Domenica|Lun|Mar|Mer|Gio|Ven|Sab|Dom)['’]? \\d\\d? (?i:(?:gennaio|febbraio|marzo|aprile|maggio|giugno|settembre|ottobre|novembre|dicembre)) 20\\d\\d) ore (?P<ora>[\\d.]+)\\n(?P<tit>[^\\n]{3,100})(?:\\n[Cc]on (?P<chi>[^\\n]+))?",
+   "note": "26/12/2026: trovato con esplora_teatri.py o con la ricerca comune per comune; una riga «a modello»"
+  },
+  {
+   "metodo": "modello",
+   "citta": "bo",
+   "max": 80,
+   "genere": "Teatro",
+   "tipo": "Prosa",
+   "nome": "Teatro Stignani di Imola – stagione",
+   "url": "https://www.teatrostignani.it/spettacoli&_=1&IdCatEventi=3",
+   "comune": "Imola",
+   "luogo": "Teatro Ebe Stignani",
+   "modello": "(?mi)^(?P<tit>[^\\n]{3,100})\\n(?:La recita[^\\n]*\\n)?(?:Prosa|Danza|Musica|Comico)\\n(?:©[^\\n]*\\n)?Località:\\nTeatro Stignani\\nData Evento:\\n(?P<data>(?:Dal\\n)?\\d\\d? (?:gennaio|febbraio|marzo|aprile|maggio|giugno|settembre|ottobre|novembre|dicembre) 20\\d\\d(?:\\n—\\nal\\n\\d\\d? (?:gennaio|febbraio|marzo|aprile|maggio|giugno|settembre|ottobre|novembre|dicembre) 20\\d\\d)?)",
+   "note": "26/12/2026: trovato con esplora_teatri.py o con la ricerca comune per comune; una riga «a modello»"
   }
  ],
  "mi": [
@@ -1174,6 +1213,68 @@
    "genere": "Teatro",
    "tipo": "Prosa",
    "note": "26/12/2026: solo i comuni della provincia (scripts/circuiti.py)"
+  },
+  {
+   "metodo": "modello",
+   "citta": "mi",
+   "max": 80,
+   "genere": "Teatro",
+   "tipo": "Prosa",
+   "nome": "Marionette Colla – calendario",
+   "url": "https://marionettecolla.org/",
+   "comune": "Milano",
+   "luogo": "",
+   "modello": "(?m)^(?P<sede>[^\\n,]+), (?P<comune_sede>MILANO), (?P<data>dal [^\\n]+)\\n(?P<tit>(?!I fili)[^\\n]{3,100})",
+   "sedi": {
+    "grassi": "Piccolo Teatro Grassi, Milano",
+    "gerolamo": "Teatro Gerolamo, Milano",
+    "atelier": "Atelier Carlo Colla & Figli, Milano"
+   },
+   "note": "26/12/2026: trovato con esplora_teatri.py o con la ricerca comune per comune; una riga «a modello»"
+  },
+  {
+   "metodo": "modello",
+   "citta": "mi",
+   "max": 80,
+   "genere": "Teatro",
+   "tipo": "Prosa",
+   "nome": "Teatro del Buratto – serali",
+   "url": "https://www.teatrodelburatto.com/stagione-serali-2026-2027",
+   "comune": "Milano",
+   "luogo": "",
+   "modello": "(?mi)^(?P<sede>Teatro (?:Verdi|Bruno Munari))\\n(?P<data>\\d[^\\n]*(?:gennaio|febbraio|marzo|aprile|maggio|giugno|settembre|ottobre|novembre|dicembre) 20\\d\\d)(?: ore (?P<ora>[\\d:.]+))?[^\\n]*\\n(?P<tit>[^\\n]{3,100})",
+   "sedi": {
+    "verdi": "Teatro Verdi, Milano",
+    "munari": "Teatro Bruno Munari, Milano"
+   },
+   "escludi": "(?i)che musica milano",
+   "note": "26/12/2026: trovato con esplora_teatri.py o con la ricerca comune per comune; una riga «a modello»"
+  },
+  {
+   "metodo": "modello",
+   "citta": "mi",
+   "max": 80,
+   "genere": "Teatro",
+   "tipo": "Prosa",
+   "nome": "Teatro Nazionale – stagione",
+   "url": "https://www.teatronazionale.it/",
+   "comune": "Milano",
+   "luogo": "Teatro Nazionale",
+   "modello": "(?mi)^(?P<tit>[^\\n]{3,100})\\n(?P<data>(?:dal|dall['’]|il) ?\\d[^\\n]*(?:gennaio|febbraio|marzo|aprile|maggio|giugno|settembre|ottobre|novembre|dicembre)(?: 20\\d\\d)?)$",
+   "note": "26/12/2026: trovato con esplora_teatri.py o con la ricerca comune per comune; una riga «a modello»"
+  },
+  {
+   "metodo": "modello",
+   "citta": "mi",
+   "max": 80,
+   "genere": "Teatro",
+   "tipo": "Prosa",
+   "nome": "Teatro della Memoria – calendario",
+   "url": "https://teatrodellamemoria.it/",
+   "comune": "Milano",
+   "luogo": "Teatro della Memoria",
+   "modello": "(?mi)^(?P<data>\\d\\d? (?:gennaio|febbraio|marzo|aprile|maggio|giugno|settembre|ottobre|novembre|dicembre) 20\\d\\d) (?P<ora>\\d\\d?:\\d\\d) - [\\d:]+\\n(?P<tit>[^\\n]{3,100})",
+   "note": "26/12/2026: trovato con esplora_teatri.py o con la ricerca comune per comune; una riga «a modello»"
   }
  ],
  "ra": [
@@ -1578,6 +1679,20 @@
    "coda": "Stagione del circuito regionale ATER.",
    "genere": "Teatro",
    "tipo": "Prosa"
+  },
+  {
+   "metodo": "modello",
+   "citta": "fe",
+   "max": 80,
+   "genere": "Teatro",
+   "tipo": "Prosa",
+   "nome": "Teatro Comunale di Ferrara – calendario",
+   "url": "https://www.teatrocomunaleferrara.it/",
+   "comune": "Ferrara",
+   "luogo": "Teatro Comunale Claudio Abbado",
+   "modello": "(?mi)^(?P<data>(?:Luned[iì]|Marted[iì]|Mercoled[iì]|Gioved[iì]|Venerd[iì]|Sabat+o|Domenica|Lun|Mar|Mer|Gio|Ven|Sab|Dom)['’]? \\d\\d? (?:gennaio|febbraio|marzo|aprile|maggio|giugno|settembre|ottobre|novembre|dicembre))\\n(?!Prima della|Storie d)(?P<cat>[^\\n]+)\\n(?P<tit>[^\\n]{3,100})\\n(?:Acquista )?h\\. (?P<ora>[\\d.]+)",
+   "escludi": "(?i)prima della prima|storie d.opera|rassegna domenicale|visita|incontro",
+   "note": "26/12/2026: trovato con esplora_teatri.py o con la ricerca comune per comune; una riga «a modello»"
   }
  ],
  "to": [
@@ -1891,6 +2006,33 @@
    "genere": "Teatro",
    "tipo": "Prosa",
    "note": "26/12/2026: solo i comuni della provincia (scripts/circuiti.py)"
+  },
+  {
+   "metodo": "modello",
+   "citta": "to",
+   "max": 80,
+   "genere": "Teatro",
+   "tipo": "Prosa",
+   "nome": "Teatro Bossatis di Volvera – stagione",
+   "url": "https://www.teatrobossatis.com/contatti",
+   "comune": "Volvera",
+   "luogo": "Teatro Bossatis",
+   "modello": "(?m)^(?P<tit>[^\\n]{4,80}?) -? ?(?P<data>\\d\\d/\\d\\d/20\\d\\d)$",
+   "note": "26/12/2026: trovato con esplora_teatri.py o con la ricerca comune per comune; una riga «a modello»"
+  },
+  {
+   "metodo": "modello",
+   "citta": "to",
+   "max": 80,
+   "genere": "Teatro",
+   "tipo": "Prosa",
+   "nome": "Teatro Gioiello – stagione",
+   "url": "https://www.teatrogioiellotorino.it/",
+   "comune": "Torino",
+   "luogo": "Teatro Gioiello",
+   "modello": "(?m)^(?P<tit>[^\\n]{3,100})\\n(?P<data>(?:DAL?L?[’' ]*)?\\d[^\\n]*(?:GENNAIO|FEBBRAIO|MARZO|APRILE|MAGGIO|GIUGNO|SETTEMBRE|OTTOBRE|NOVEMBRE|DICEMBRE) 20\\d\\d)$",
+   "escludi": "(?i)abbonament|gift",
+   "note": "26/12/2026: trovato con esplora_teatri.py o con la ricerca comune per comune; una riga «a modello»"
   }
  ],
  "pr": [
@@ -2070,6 +2212,19 @@
    "coda": "Stagione del circuito regionale ATER.",
    "genere": "Teatro",
    "tipo": "Prosa"
+  },
+  {
+   "metodo": "modello",
+   "citta": "pr",
+   "max": 80,
+   "genere": "Teatro",
+   "tipo": "Prosa",
+   "nome": "Teatro Due – stagione",
+   "url": "https://www.teatrodue.org/teatro-due-2026-2027/",
+   "comune": "Parma",
+   "luogo": "Teatro Due",
+   "modello": "(?m)^(?P<data>\\d[^\\n]*(?i:(?:gennaio|febbraio|marzo|aprile|maggio|giugno|settembre|ottobre|novembre|dicembre)))\\n(?P<chi>[^\\n]{3,60})\\n(?P<tit>[A-ZÀ-Ù][A-ZÀ-Ù0-9 ’',.!?:–-]{3,100})$",
+   "note": "26/12/2026: trovato con esplora_teatri.py o con la ricerca comune per comune; una riga «a modello»"
   }
  ],
  "pc": [
@@ -2661,6 +2816,45 @@
    "coda": "Stagione del circuito regionale ATER.",
    "genere": "Teatro",
    "tipo": "Prosa"
+  },
+  {
+   "metodo": "modello",
+   "citta": "re",
+   "max": 80,
+   "genere": "Teatro",
+   "tipo": "Prosa",
+   "nome": "Teatro Comunale di Rio Saliceto – stagione",
+   "url": "https://teatrocomunaleriosaliceto.it/",
+   "comune": "Rio Saliceto",
+   "luogo": "Teatro Comunale",
+   "modello": "(?mi)^(?P<tit>[^\\n]{3,100})\\n(?P<chi>[^\\n]+)\\n(?P<data>(?:Luned[iì]|Marted[iì]|Mercoled[iì]|Gioved[iì]|Venerd[iì]|Sabat+o|Domenica|Lun|Mar|Mer|Gio|Ven|Sab|Dom)['’]? \\d\\d? (?:gennaio|febbraio|marzo|aprile|maggio|giugno|settembre|ottobre|novembre|dicembre)(?: 20\\d\\d)?) - ORE (?P<ora>[\\d.]+)",
+   "note": "26/12/2026: trovato con esplora_teatri.py o con la ricerca comune per comune; una riga «a modello»"
+  },
+  {
+   "metodo": "modello",
+   "citta": "re",
+   "max": 80,
+   "genere": "Teatro",
+   "tipo": "Prosa",
+   "nome": "Teatro Herberia di Rubiera – prosa",
+   "url": "https://corteospitale.org/site/category/stagione-di-prosa/stagione-di-prosa-2026-27/",
+   "comune": "Rubiera",
+   "luogo": "Teatro Herberia",
+   "modello": "(?mi)^(?P<tit>[^\\n]{3,100})\\n(?P<chi>[^\\n]+)\\n(?P<data>\\d\\d? (?:gennaio|febbraio|marzo|aprile|maggio|giugno|settembre|ottobre|novembre|dicembre) 20\\d\\d)$",
+   "note": "26/12/2026: trovato con esplora_teatri.py o con la ricerca comune per comune; una riga «a modello»"
+  },
+  {
+   "metodo": "modello",
+   "citta": "re",
+   "max": 80,
+   "genere": "Teatro",
+   "tipo": "Prosa",
+   "nome": "Teatro Bismantova – stagione",
+   "url": "https://www.teatrobismantova.it/spettacoli/stagione-teatrale-2027/",
+   "comune": "Castelnovo ne' Monti",
+   "luogo": "Teatro Bismantova",
+   "modello": "(?mi)^(?P<data>(?:Luned[iì]|Marted[iì]|Mercoled[iì]|Gioved[iì]|Venerd[iì]|Sabat+o|Domenica|Lun|Mar|Mer|Gio|Ven|Sab|Dom)['’]? \\d\\d? (?:gennaio|febbraio|marzo|aprile|maggio|giugno|settembre|ottobre|novembre|dicembre)) ORE (?P<ora>\\d\\d(?:[.:]\\d\\d)?)\\n(?P<tit>[^\\n]{3,100})(?:\\ncon (?P<chi>[^\\n]+))?",
+   "note": "26/12/2026: trovato con esplora_teatri.py o con la ricerca comune per comune; una riga «a modello»"
   }
  ],
  "mo": [
@@ -2850,6 +3044,20 @@
    "coda": "Stagione del circuito regionale ATER.",
    "genere": "Teatro",
    "tipo": "Prosa"
+  },
+  {
+   "metodo": "modello",
+   "citta": "mo",
+   "max": 80,
+   "genere": "Teatro",
+   "tipo": "Prosa",
+   "nome": "Drama Teatro – La corsa di fuochi",
+   "url": "https://dramateatro.it/la-corsa-di-fuochi-2027/",
+   "comune": "Modena",
+   "luogo": "Drama Teatro",
+   "modello": "(?mi)^(?P<data>(?:Luned[iì]|Marted[iì]|Mercoled[iì]|Gioved[iì]|Venerd[iì]|Sabat+o|Domenica|Lun|Mar|Mer|Gio|Ven|Sab|Dom)['’]? \\d\\d? (?:gennaio|febbraio|marzo|aprile|maggio|giugno|settembre|ottobre|novembre|dicembre)), ore (?P<ora>\\d\\d(?::\\d\\d)?)\\n(?P<tit>[^\\n]{3,100})",
+   "escludi": "(?i)laborator|il tempo di una cosa",
+   "note": "26/12/2026: trovato con esplora_teatri.py o con la ricerca comune per comune; una riga «a modello»"
   }
  ],
  "fc": [
@@ -3029,6 +3237,21 @@
    "coda": "Stagione del circuito regionale ATER.",
    "genere": "Teatro",
    "tipo": "Prosa"
+  },
+  {
+   "nome": "Stagioni lette in chat",
+   "metodo": "circuito",
+   "circuito": "letti",
+   "url": "https://fondazioneteatropirandello.it/blog/",
+   "citta": "fc",
+   "comune": "",
+   "max": 400,
+   "luogo_da_evento": true,
+   "comune_obbligatorio": true,
+   "coda": "",
+   "genere": "Teatro",
+   "tipo": "Prosa",
+   "note": "26/12/2026: solo i comuni della provincia (scripts/circuiti.py)"
   }
  ],
  "fi": [
@@ -3312,6 +3535,32 @@
    "genere": "Teatro",
    "tipo": "Prosa",
    "note": "26/12/2026: solo i comuni della provincia (scripts/circuiti.py)"
+  },
+  {
+   "metodo": "modello",
+   "citta": "fi",
+   "max": 80,
+   "genere": "Teatro",
+   "tipo": "Prosa",
+   "nome": "Teatro di Cestello – stagione",
+   "url": "https://www.teatrocestello.it/stagione-2026-2027/",
+   "comune": "Firenze",
+   "luogo": "Teatro di Cestello",
+   "modello": "(?m)^(?P<data>(?:(?:Luned[iì]|Marted[iì]|Mercoled[iì]|Gioved[iì]|Venerd[iì]|Sabat+o|Domenica|Lun|Mar|Mer|Gio|Ven|Sab|Dom)['’]? \\d\\d? (?i:(?:gennaio|febbraio|marzo|aprile|maggio|giugno|settembre|ottobre|novembre|dicembre)) \\d\\d\\.\\d\\d\\n)+)(?:[^\\n]*(?:presenta|PRESENTA)[^\\n]*\\n)?(?P<tit>[A-ZÀ-Ù0-9][A-ZÀ-Ù0-9 ’',.!?:–-]{4,90})$",
+   "note": "26/12/2026: trovato con esplora_teatri.py o con la ricerca comune per comune; una riga «a modello»"
+  },
+  {
+   "metodo": "modello",
+   "citta": "fi",
+   "max": 80,
+   "genere": "Teatro",
+   "tipo": "Prosa",
+   "nome": "Teatro dell’Antella – stagione",
+   "url": "https://www.archetipoac.it/",
+   "comune": "Bagno a Ripoli",
+   "luogo": "Teatro Comunale di Antella",
+   "modello": "(?m)^(?P<data>(?:Luned[iì]|Marted[iì]|Mercoled[iì]|Gioved[iì]|Venerd[iì]|Sabat+o|Domenica|Lun|Mar|Mer|Gio|Ven|Sab|Dom)['’]? \\d\\d? (?i:(?:gennaio|febbraio|marzo|aprile|maggio|giugno|settembre|ottobre|novembre|dicembre))) ore (?P<ora>\\d\\d[,.:]\\d\\d)\\n(?P<tit>[^\\n]{3,100})",
+   "note": "26/12/2026: trovato con esplora_teatri.py o con la ricerca comune per comune; una riga «a modello»"
   }
  ],
  "rm": [
@@ -3832,6 +4081,107 @@
    "standard": true,
    "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|cenone|\\bcena\\b|pranzo|abbonament|\\bcarnet\\b|gift card|buono regalo|parcheggio|navetta",
    "peso": 3000000
+  },
+  {
+   "metodo": "modello",
+   "citta": "rm",
+   "max": 80,
+   "genere": "Teatro",
+   "tipo": "Prosa",
+   "nome": "Teatro Vittoria – stagione",
+   "url": "https://www.teatrovittoria.it/",
+   "comune": "Roma",
+   "luogo": "Teatro Vittoria",
+   "modello": "(?mi)^(?P<tit>[^\\n]{3,100})\\n(?P<data>(?:dal|il|da|\\d)[^\\n]*(?:gennaio|febbraio|marzo|aprile|maggio|giugno|settembre|ottobre|novembre|dicembre) 20\\d\\d)$",
+   "escludi": "(?i)abbonament|gift|tè letterar|card",
+   "note": "26/12/2026: trovato con esplora_teatri.py o con la ricerca comune per comune; una riga «a modello»"
+  },
+  {
+   "metodo": "modello",
+   "citta": "rm",
+   "max": 80,
+   "genere": "Teatro",
+   "tipo": "Prosa",
+   "nome": "Teatro Golden – stagione",
+   "url": "https://www.teatrogolden.it/",
+   "comune": "Roma",
+   "luogo": "Teatro Golden",
+   "modello": "(?mi)^(?!.*(?:abbonamento|primavera|acquista|€))(?P<tit>[^\\n]{3,100})\\n(?P<data>(?:dal|dall['’]|\\d)[^\\n]*\\d [^\\n]*(?:gennaio|febbraio|marzo|aprile|maggio|giugno|settembre|ottobre|novembre|dicembre) 20\\d\\d)(?: ore (?P<ora>[\\d.:]+))?$",
+   "escludi": "(?i)abbonament|scuole|^capodanno",
+   "note": "26/12/2026: trovato con esplora_teatri.py o con la ricerca comune per comune; una riga «a modello»"
+  },
+  {
+   "metodo": "modello",
+   "citta": "rm",
+   "max": 80,
+   "genere": "Teatro",
+   "tipo": "Prosa",
+   "nome": "Teatro Nino Manfredi – stagione",
+   "url": "https://www.teatroninomanfredi.it/",
+   "comune": "Roma",
+   "luogo": "Teatro Nino Manfredi",
+   "modello": "(?m)^(?P<tit>[^\\n]{3,100})\\n(?P<data>(?:il|dal) \\d\\d/\\d\\d/20\\d\\d(?: al \\d\\d/\\d\\d/20\\d\\d)?)$",
+   "note": "26/12/2026: trovato con esplora_teatri.py o con la ricerca comune per comune; una riga «a modello»"
+  },
+  {
+   "metodo": "modello",
+   "citta": "rm",
+   "max": 80,
+   "genere": "Teatro",
+   "tipo": "Prosa",
+   "nome": "Teatro de’ Servi – stagione",
+   "url": "https://teatroservi.it/prosa/stagione-de-servi-2026-27",
+   "comune": "Roma",
+   "luogo": "Teatro de' Servi",
+   "modello": "(?mi)^(?P<data>\\d\\d? (?:gennaio|febbraio|marzo|aprile|maggio|giugno|settembre|ottobre|novembre|dicembre)(?: 20\\d\\d)? - \\d\\d? (?:gennaio|febbraio|marzo|aprile|maggio|giugno|settembre|ottobre|novembre|dicembre) 20\\d\\d)\\n(?P<tit>[^\\n]{3,100})(?:\\n(?:di e )?con (?P<chi>[^\\n]+))?",
+   "note": "26/12/2026: trovato con esplora_teatri.py o con la ricerca comune per comune; una riga «a modello»"
+  },
+  {
+   "metodo": "modello",
+   "citta": "rm",
+   "max": 80,
+   "genere": "Teatro",
+   "tipo": "Prosa",
+   "nome": "Castelli Informa – teatro e musica ai Castelli Romani",
+   "url": [
+    "https://www.castellinforma.it/home/?st=tag&tag=Teatro",
+    "https://www.castellinforma.it/home/?st=tag&tag=Musica"
+   ],
+   "comune": "",
+   "luogo": "",
+   "modello": "(?s)<div class=\\\"eventTitle\\\"><a href=\\\"(?P<link>[^\\\"]+)\\\">(?P<tit>[^<]+)</a></div>\\s*<div class=\\\"eventInfo\\\">.{0,200}?<a href=\\\"[^\\\"]*st=town[^\\\"]*\\\">(?P<com>[^<(]+?)(?: \\([^)]*\\))? - (?P<sede>[^<]*(?:Teatro|Auditorium|teatro)[^<]*)</a>.{0,200}?<div class=\\\"eventHour\\\">.{0,200}?<a[^>]*>\\s*(?P<data>[^<]+?)(?: (?P<ora>\\d\\d:\\d\\d))?\\s*</a>",
+   "su": "html",
+   "comune_obbligatorio": true,
+   "escludi": "(?i)workshop|presep|visita|laborator|tombola|mercatin",
+   "note": "26/12/2026: trovato con esplora_teatri.py o con la ricerca comune per comune; una riga «a modello»"
+  },
+  {
+   "metodo": "modello",
+   "citta": "rm",
+   "max": 80,
+   "genere": "Teatro",
+   "tipo": "Prosa",
+   "nome": "Teatro Ramarini di Monterotondo – stagione",
+   "url": "https://www.icmcomune.it/icm/content/teatro-f-ramarini",
+   "comune": "Monterotondo",
+   "luogo": "Teatro Francesco Ramarini",
+   "modello": "(?m)^(?P<data>\\w+[ìa-z]* \\d\\d? (?:gennaio|febbraio|marzo|aprile|maggio|giugno|settembre|ottobre|novembre|dicembre)(?: 20\\d\\d)?) ore (?P<ora>\\d\\d\\.\\d\\d)[^\\n]*\\n(?P<tit>[^\\n]{3,100})",
+   "note": "26/12/2026: trovato con esplora_teatri.py o con la ricerca comune per comune; una riga «a modello»"
+  },
+  {
+   "nome": "Stagioni lette in chat",
+   "metodo": "circuito",
+   "circuito": "letti",
+   "url": "https://fondazioneteatropirandello.it/blog/",
+   "citta": "rm",
+   "comune": "",
+   "max": 400,
+   "luogo_da_evento": true,
+   "comune_obbligatorio": true,
+   "coda": "",
+   "genere": "Teatro",
+   "tipo": "Prosa",
+   "note": "26/12/2026: solo i comuni della provincia (scripts/circuiti.py)"
   }
  ],
  "vr": [
@@ -4426,6 +4776,77 @@
    "genere": "Teatro",
    "tipo": "Prosa",
    "note": "26/12/2026: solo i comuni della provincia (scripts/circuiti.py)"
+  },
+  {
+   "metodo": "modello",
+   "citta": "na",
+   "max": 80,
+   "genere": "Teatro",
+   "tipo": "Prosa",
+   "nome": "Teatro Eduardo De Filippo di Arzano – stagione",
+   "url": "https://www.teatroeduardo.it/",
+   "comune": "Arzano",
+   "luogo": "Teatro Eduardo De Filippo",
+   "modello": "(?mi)^(?P<data>(?:Dal? )?\\d[^\\n]*?(?:gennaio|febbraio|marzo|aprile|maggio|giugno|settembre|ottobre|novembre|dicembre) 20\\d\\d)(?: · (?P<ora>\\d\\d:\\d\\d))?\\n(?P<tit>[^\\n]{3,100})",
+   "note": "26/12/2026: trovato con esplora_teatri.py o con la ricerca comune per comune; una riga «a modello»"
+  },
+  {
+   "metodo": "modello",
+   "citta": "na",
+   "max": 80,
+   "genere": "Teatro",
+   "tipo": "Prosa",
+   "nome": "Galleria Toledo – stagione",
+   "url": "https://www.galleriatoledo.it",
+   "comune": "Napoli",
+   "luogo": "Galleria Toledo",
+   "modello": "(?m)^(?P<tit>[^\\n]{3,100})\\n(?P<cat>TEATRO|MUSICA|DANZA|CONCERTO)\\n(?P<data>\\d\\d/\\d\\d/20\\d\\d) · (?P<ora>\\d\\d:\\d\\d)",
+   "note": "26/12/2026: trovato con esplora_teatri.py o con la ricerca comune per comune; una riga «a modello»"
+  },
+  {
+   "metodo": "modello",
+   "citta": "na",
+   "max": 80,
+   "genere": "Teatro",
+   "tipo": "Prosa",
+   "nome": "Teatro di Napoli (Mercadante, San Ferdinando) – stagione",
+   "url": "https://www.teatrodinapoli.it/la-stagione/",
+   "comune": "Napoli",
+   "luogo": "",
+   "modello": "(?mi)^(?P<data>\\d\\d?(?: (?:gennaio|febbraio|marzo|aprile|maggio|giugno|settembre|ottobre|novembre|dicembre))? > \\d\\d? (?:gennaio|febbraio|marzo|aprile|maggio|giugno|settembre|ottobre|novembre|dicembre))\\n(?P<tit>[^\\n]{3,100})\\n(?P<sede>Teatro (?:Mercadante|San Ferdinando)|Ridotto del Mercadante)",
+   "sedi": {
+    "ridotto": "Ridotto del Mercadante, Napoli",
+    "san ferdinando": "Teatro San Ferdinando, Napoli",
+    "mercadante": "Teatro Mercadante, Napoli"
+   },
+   "note": "26/12/2026: trovato con esplora_teatri.py o con la ricerca comune per comune; una riga «a modello»"
+  },
+  {
+   "metodo": "modello",
+   "citta": "na",
+   "max": 80,
+   "genere": "Teatro",
+   "tipo": "Prosa",
+   "nome": "Teatro Umberto di Nola – stagione",
+   "url": "http://www.clubbingitalia.it/umberto/",
+   "comune": "Nola",
+   "luogo": "Teatro Umberto",
+   "modello": "(?m)^(?P<tit>[A-ZÀ-Ù][A-ZÀ-Ù0-9 ’',.!?:–-]{4,90})\\n(?:[^\\n]+\\n)?(?P<data>(?:Luned[iì]|Marted[iì]|Mercoled[iì]|Gioved[iì]|Venerd[iì]|Sabat+o|Domenica|Lun|Mar|Mer|Gio|Ven|Sab|Dom)['’]? \\d\\d? (?i:(?:gennaio|febbraio|marzo|aprile|maggio|giugno|settembre|ottobre|novembre|dicembre))) ore (?P<ora>\\d\\d:\\d\\d)",
+   "note": "26/12/2026: trovato con esplora_teatri.py o con la ricerca comune per comune; una riga «a modello»"
+  },
+  {
+   "metodo": "modello",
+   "citta": "na",
+   "max": 80,
+   "genere": "Teatro",
+   "tipo": "Prosa",
+   "nome": "Teatro Trianon Viviani – programma",
+   "url": "https://www.teatrotrianon.org/programmazione-stagione-20262027/",
+   "comune": "Napoli",
+   "luogo": "Teatro Trianon Viviani",
+   "modello": "(?m)^(?P<data>[\\d ]+ (?:GENNAIO|FEBBRAIO|MARZO|APRILE|MAGGIO|GIUGNO|SETTEMBRE|OTTOBRE|NOVEMBRE|DICEMBRE))\\n(?P<tit>[^\\n]+?)(?: ?(?:di e con|di) (?P<chi>[A-ZÀ-Ù][A-ZÀ-Ù ]{3,}))?\\n(?P<cat>[^\\n]+)\\nTeatro Trianon",
+   "spazi": true,
+   "note": "26/12/2026: trovato con esplora_teatri.py o con la ricerca comune per comune; una riga «a modello»"
   }
  ],
  "ve": [
@@ -4941,6 +5362,32 @@
    "standard": true,
    "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|cenone|\\bcena\\b|pranzo|abbonament|\\bcarnet\\b|gift card|buono regalo|parcheggio|navetta",
    "peso": 3000000
+  },
+  {
+   "metodo": "modello",
+   "citta": "ge",
+   "max": 80,
+   "genere": "Teatro",
+   "tipo": "Prosa",
+   "nome": "Teatro Garage – spettacoli",
+   "url": "https://www.teatrogarage.it/spettacoli_tg/",
+   "comune": "Genova",
+   "luogo": "Teatro Garage Sala Diana",
+   "modello": "(?m)^(?P<data>(?:(?:Luned[iì]|Marted[iì]|Mercoled[iì]|Gioved[iì]|Venerd[iì]|Sabat+o|Domenica|Lun|Mar|Mer|Gio|Ven|Sab|Dom)['’]? \\d\\d? (?i:(?:gennaio|febbraio|marzo|aprile|maggio|giugno|settembre|ottobre|novembre|dicembre)) 20\\d\\d\\n(?:ore )?\\d\\d[.:]\\d\\d\\n)+)(?P<tit>[^\\n]{3,100})\\n[^\\n]*Sala Diana",
+   "note": "26/12/2026: trovato con esplora_teatri.py o con la ricerca comune per comune; una riga «a modello»"
+  },
+  {
+   "metodo": "modello",
+   "citta": "ge",
+   "max": 80,
+   "genere": "Teatro",
+   "tipo": "Prosa",
+   "nome": "Teatro di Cicagna – stagione",
+   "url": "https://www.teatrodicicagna.it/stagione-2026-2027/",
+   "comune": "Cicagna",
+   "luogo": "Teatro di Cicagna",
+   "modello": "(?mi)^(?P<tit>[^\\n]{3,100})\\n(?P<data>(?:Luned[iì]|Marted[iì]|Mercoled[iì]|Gioved[iì]|Venerd[iì]|Sabat+o|Domenica|Lun|Mar|Mer|Gio|Ven|Sab|Dom)['’]? \\d\\d? (?:gennaio|febbraio|marzo|aprile|maggio|giugno|settembre|ottobre|novembre|dicembre)) ore (?P<ora>\\d\\d[,.:]\\d\\d)",
+   "note": "26/12/2026: trovato con esplora_teatri.py o con la ricerca comune per comune; una riga «a modello»"
   }
  ],
  "ba": [
@@ -5614,6 +6061,51 @@
    "standard": true,
    "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|cenone|\\bcena\\b|pranzo|abbonament|\\bcarnet\\b|gift card|buono regalo|parcheggio|navetta",
    "peso": 3000000
+  },
+  {
+   "metodo": "modello",
+   "citta": "pa",
+   "max": 80,
+   "genere": "Teatro",
+   "tipo": "Prosa",
+   "nome": "Pupi di Mimmo Cuticchio – calendario",
+   "url": "https://www.figlidartecuticchio.com/calendario",
+   "comune": "Palermo",
+   "luogo": "",
+   "modello": "(?m)^(?P<tit>[^\\n]{3,100})\\n(?P<data>\\d\\d? (?i:(?:gennaio|febbraio|marzo|aprile|maggio|giugno|settembre|ottobre|novembre|dicembre))(?: 20\\d\\d)?), ore (?P<ora>\\d\\d:\\d\\d)\\n(?P<sede>[^\\n]+)",
+   "sedi": {
+    "cuticchio": "Teatro dei Pupi di Mimmo Cuticchio, Palermo",
+    "zisa|franco": "Spazio Franco, Palermo"
+   },
+   "note": "26/12/2026: trovato con esplora_teatri.py o con la ricerca comune per comune; una riga «a modello»"
+  },
+  {
+   "metodo": "modello",
+   "citta": "pa",
+   "max": 80,
+   "genere": "Teatro",
+   "tipo": "Prosa",
+   "nome": "Teatro Al Massimo – stagione",
+   "url": "https://www.teatroalmassimo.it/stagione/2026-2027/",
+   "comune": "Palermo",
+   "luogo": "Teatro Al Massimo",
+   "modello": "(?m)^(?P<data>Dal \\d\\d? (?i:(?:gennaio|febbraio|marzo|aprile|maggio|giugno|settembre|ottobre|novembre|dicembre)) al \\d\\d? (?i:(?:gennaio|febbraio|marzo|aprile|maggio|giugno|settembre|ottobre|novembre|dicembre)))\\n(?:[^\\n]+\\nin\\n)?(?P<tit>[^\\n]{3,100})",
+   "note": "26/12/2026: trovato con esplora_teatri.py o con la ricerca comune per comune; una riga «a modello»"
+  },
+  {
+   "nome": "Stagioni lette in chat",
+   "metodo": "circuito",
+   "circuito": "letti",
+   "url": "https://fondazioneteatropirandello.it/blog/",
+   "citta": "pa",
+   "comune": "",
+   "max": 400,
+   "luogo_da_evento": true,
+   "comune_obbligatorio": true,
+   "coda": "",
+   "genere": "Teatro",
+   "tipo": "Prosa",
+   "note": "26/12/2026: solo i comuni della provincia (scripts/circuiti.py)"
   }
  ],
  "mn": [
@@ -5798,6 +6290,48 @@
    "luogo_da_evento": true,
    "comune_obbligatorio": true,
    "coda": "Stagione del circuito CLAPS.",
+   "genere": "Teatro",
+   "tipo": "Prosa",
+   "note": "26/12/2026: solo i comuni della provincia (scripts/circuiti.py)"
+  },
+  {
+   "metodo": "modello",
+   "citta": "mn",
+   "max": 80,
+   "genere": "Teatro",
+   "tipo": "Prosa",
+   "nome": "Teatro Sociale di Asola – stagione",
+   "url": "https://www.comune.asola.mn.it/novita/stagione-teatrale-2026-2027/",
+   "comune": "Asola",
+   "luogo": "Teatro San Carlo",
+   "modello": "(?m)^(?P<data>\\d[^\\n|]*(?i:(?:gennaio|febbraio|marzo|aprile|maggio|giugno|settembre|ottobre|novembre|dicembre))) \\| (?P<ora>\\d\\d\\.\\d\\d)\\n(?P<tit>[^\\n]{3,100})",
+   "note": "26/12/2026: trovato con esplora_teatri.py o con la ricerca comune per comune; una riga «a modello»"
+  },
+  {
+   "metodo": "modello",
+   "citta": "mn",
+   "max": 80,
+   "genere": "Teatro",
+   "tipo": "Prosa",
+   "nome": "Teatro Vittoria di Viadana – stagione",
+   "url": "https://comune.viadana.mn.it/eventi/3669845/teatro-vittoria-viadana-via-nuova-stagione",
+   "comune": "Viadana",
+   "luogo": "Cinema Teatro Vittoria",
+   "modello": "(?m)^(?P<data>\\d\\d? (?:gennaio|febbraio|marzo|aprile|maggio|giugno|settembre|ottobre|novembre|dicembre) 20\\d\\d) – (?P<tit>[^\\n]+?)(?: con (?P<chi>[^\\n]+))?$",
+   "ora_solita": "21:00",
+   "note": "26/12/2026: trovato con esplora_teatri.py o con la ricerca comune per comune; una riga «a modello»"
+  },
+  {
+   "nome": "Stagioni lette in chat",
+   "metodo": "circuito",
+   "circuito": "letti",
+   "url": "https://fondazioneteatropirandello.it/blog/",
+   "citta": "mn",
+   "comune": "",
+   "max": 400,
+   "luogo_da_evento": true,
+   "comune_obbligatorio": true,
+   "coda": "",
    "genere": "Teatro",
    "tipo": "Prosa",
    "note": "26/12/2026: solo i comuni della provincia (scripts/circuiti.py)"
@@ -6433,6 +6967,32 @@
    "genere": "Teatro",
    "tipo": "Prosa",
    "note": "26/12/2026: solo i comuni della provincia (scripts/circuiti.py)"
+  },
+  {
+   "metodo": "modello",
+   "citta": "bz",
+   "max": 80,
+   "genere": "Classica",
+   "tipo": "Concerto",
+   "nome": "Centro culturale Euregio Dobbiaco – concerti",
+   "url": "https://www.kulturzentrum-toblach.eu/it/programma-culturale/festival-dolomites-1245.html",
+   "comune": "Dobbiaco",
+   "luogo": "Sala Gustav Mahler",
+   "modello": "(?mi)^(?P<tit>[^\\n]{3,100})\\n[^\\n]+\\n(?P<data>(?:Luned[iì]|Marted[iì]|Mercoled[iì]|Gioved[iì]|Venerd[iì]|Sabat+o|Domenica|Lun|Mar|Mer|Gio|Ven|Sab|Dom)['’]? \\d\\d? (?:gennaio|febbraio|marzo|aprile|maggio|giugno|settembre|ottobre|novembre|dicembre) 20\\d\\d) · ore (?P<ora>\\d\\d(?::\\d\\d)?)",
+   "note": "26/12/2026: trovato con esplora_teatri.py o con la ricerca comune per comune; una riga «a modello»"
+  },
+  {
+   "metodo": "modello",
+   "citta": "bz",
+   "max": 80,
+   "genere": "Teatro",
+   "tipo": "Prosa",
+   "nome": "Teatro delle Muse di Laives – rassegna",
+   "url": "https://www.teatrodellemusepineta.it/date/127/27%5E_RASSEGNA_TEATRALE_-_TATRO_IN_PIMETA_2026-27.html",
+   "comune": "Laives",
+   "luogo": "Teatro delle Muse",
+   "modello": "(?mi)^(?P<data>(?:Luned[iì]|Marted[iì]|Mercoled[iì]|Gioved[iì]|Venerd[iì]|Sabat+o|Domenica|Lun|Mar|Mer|Gio|Ven|Sab|Dom)['’]? \\d\\d? (?:gennaio|febbraio|marzo|aprile|maggio|giugno|settembre|ottobre|novembre|dicembre) 20\\d\\d)\\n(?P<chi>[^\\n]+)\\nPresenta\\s+[“\\\"]?\\s*(?P<tit>[^\\n”“\\\"]+)",
+   "note": "26/12/2026: trovato con esplora_teatri.py o con la ricerca comune per comune; una riga «a modello»"
   }
  ],
  "tn": [
@@ -7350,6 +7910,49 @@
    "genere": "Teatro",
    "tipo": "Prosa",
    "note": "26/12/2026: solo i comuni della provincia (scripts/circuiti.py)"
+  },
+  {
+   "metodo": "modello",
+   "citta": "pi",
+   "max": 80,
+   "genere": "Teatro",
+   "tipo": "Prosa",
+   "nome": "Teatro di Buti – stagione",
+   "url": "http://www.teatrodibuti.it",
+   "comune": "Buti",
+   "luogo": "",
+   "modello": "(?mi)^(?P<data>(?:Luned[iì]|Marted[iì]|Mercoled[iì]|Gioved[iì]|Venerd[iì]|Sabat+o|Domenica|Lun|Mar|Mer|Gio|Ven|Sab|Dom)['’]? \\d\\d? (?:gennaio|febbraio|marzo|aprile|maggio|giugno|settembre|ottobre|novembre|dicembre) 20\\d\\d)\\n(?P<tit>[^\\n]{3,100})\\n(?P<sede>TEATRO[^\\n]*)",
+   "sedi": {
+    "vittoria": "Teatro Vittoria, Buti",
+    "bartolo": "Teatro Francesco di Bartolo, Buti"
+   },
+   "note": "26/12/2026: trovato con esplora_teatri.py o con la ricerca comune per comune; una riga «a modello»"
+  },
+  {
+   "metodo": "modello",
+   "citta": "pi",
+   "max": 80,
+   "genere": "Teatro",
+   "tipo": "Prosa",
+   "nome": "Teatro Era – stagione",
+   "url": "https://www.teatroera.it/",
+   "comune": "Pontedera",
+   "luogo": "Teatro Era",
+   "modello": "(?mi)^(?P<tit>[^\\n]{3,100})\\n[^\\n]{20,}\\nTeatro Era\\n(?P<data>\\d[^\\n]*(?:gennaio|febbraio|marzo|aprile|maggio|giugno|settembre|ottobre|novembre|dicembre) 20\\d\\d|dal? \\d[^\\n]*(?:gennaio|febbraio|marzo|aprile|maggio|giugno|settembre|ottobre|novembre|dicembre) 20\\d\\d)",
+   "note": "26/12/2026: trovato con esplora_teatri.py o con la ricerca comune per comune; una riga «a modello»"
+  },
+  {
+   "metodo": "modello",
+   "citta": "pi",
+   "max": 80,
+   "genere": "Teatro",
+   "tipo": "Prosa",
+   "nome": "Teatro Quaranthana – stagione",
+   "url": "https://www.teatrinodeifondi.it/stagione-quaranthana-26-27/",
+   "comune": "San Miniato",
+   "luogo": "Teatro Quaranthana",
+   "modello": "(?m)^(?P<data>(?:Luned[iì]|Marted[iì]|Mercoled[iì]|Gioved[iì]|Venerd[iì]|Sabat+o|Domenica|Lun|Mar|Mer|Gio|Ven|Sab|Dom)['’]? \\d\\d? (?i:(?:gennaio|febbraio|marzo|aprile|maggio|giugno|settembre|ottobre|novembre|dicembre))) ore (?P<ora>\\d\\d:\\d\\d)\\n(?P<chi>[^\\n]+)\\n(?P<tit>[A-ZÀ-Ù][A-ZÀ-Ù0-9 ’',.!?:\\n–-]{3,100})(?=\\n(?:(?:Luned[iì]|Marted[iì]|Mercoled[iì]|Gioved[iì]|Venerd[iì]|Sabat+o|Domenica|Lun|Mar|Mer|Gio|Ven|Sab|Dom)['’]?|Info))",
+   "note": "26/12/2026: trovato con esplora_teatri.py o con la ricerca comune per comune; una riga «a modello»"
   }
  ],
  "li": [
@@ -8286,6 +8889,19 @@
    "genere": "Teatro",
    "tipo": "Prosa",
    "escludi": "\\blaborator|\\bmasterclass|comunità globale|educare al futuro|inattualità di|solo dio ci può salvare"
+  },
+  {
+   "metodo": "modello",
+   "citta": "br",
+   "max": 80,
+   "genere": "Teatro",
+   "tipo": "Prosa",
+   "nome": "Teatro Kopó – spettacoli",
+   "url": "https://www.brindisi.teatrokopo.it/spettacoli/",
+   "comune": "Brindisi",
+   "luogo": "Teatro Kopó",
+   "modello": "(?mi)^(?P<tit>[^\\n]{3,100})\\n(?P<data>\\d\\d? (?:gennaio|febbraio|marzo|aprile|maggio|giugno|settembre|ottobre|novembre|dicembre) 20\\d\\d ore [^\\n]+)$",
+   "note": "26/12/2026: trovato con esplora_teatri.py o con la ricerca comune per comune; una riga «a modello»"
   }
  ],
  "pg": [
@@ -8471,6 +9087,53 @@
    "coda": "Stagione del Teatro Stabile dell’Umbria.",
    "genere": "Teatro",
    "tipo": "Prosa"
+  },
+  {
+   "metodo": "modello",
+   "citta": "pg",
+   "max": 80,
+   "genere": "Teatro",
+   "tipo": "Prosa",
+   "nome": "Teatro San Carlo di Foligno – stagione",
+   "url": "https://www.teatrosancarlofoligno.it/stagioni/2026-27/stagione-teatrale-2026-27/",
+   "comune": "Foligno",
+   "luogo": "Teatro San Carlo",
+   "modello": "(?m)^(?P<data>dal \\d\\d? (?i:(?:gennaio|febbraio|marzo|aprile|maggio|giugno|settembre|ottobre|novembre|dicembre)) 20\\d\\d al \\d\\d? (?i:(?:gennaio|febbraio|marzo|aprile|maggio|giugno|settembre|ottobre|novembre|dicembre)) 20\\d\\d)\\n(?!\\d)(?P<tit>[^\\n]{3,100})",
+   "note": "26/12/2026: trovato con esplora_teatri.py o con la ricerca comune per comune; una riga «a modello»"
+  },
+  {
+   "metodo": "modello",
+   "citta": "pg",
+   "max": 80,
+   "genere": "Teatro",
+   "tipo": "Prosa",
+   "nome": "Ticket Italia – biglietti",
+   "url": "https://shop.ticketitalia.com/",
+   "comune": "",
+   "luogo": "",
+   "modello": "(?s)<h2>(?P<tit>[^<]+)</h2>\\s*<div class=\\\"description\\\">\\s*(?P<sede>[^<]+?)\\s*\\([A-Z]{2}\\)\\s*</div>\\s*<div class=\\\"extra_info\\\">\\s*(?P<data>[^<]+?)(?: ore (?P<ora>\\d\\d:\\d\\d))?\\s*</div>",
+   "su": "html",
+   "comune_obbligatorio": true,
+   "sedi": {
+    "lyrick": "Teatro Lyrick, Assisi"
+   },
+   "escludi": "(?i)abbonament|card|visita|museo|carnet",
+   "note": "26/12/2026: trovato con esplora_teatri.py o con la ricerca comune per comune; una riga «a modello»"
+  },
+  {
+   "nome": "Stagioni lette in chat",
+   "metodo": "circuito",
+   "circuito": "letti",
+   "url": "https://fondazioneteatropirandello.it/blog/",
+   "citta": "pg",
+   "comune": "",
+   "max": 400,
+   "luogo_da_evento": true,
+   "comune_obbligatorio": true,
+   "coda": "",
+   "genere": "Teatro",
+   "tipo": "Prosa",
+   "note": "26/12/2026: solo i comuni della provincia (scripts/circuiti.py)"
   }
  ],
  "co": [
@@ -8682,6 +9345,21 @@
    "genere": "Teatro",
    "tipo": "Prosa",
    "note": "26/12/2026: solo i comuni della provincia (scripts/circuiti.py)"
+  },
+  {
+   "nome": "Stagioni lette in chat",
+   "metodo": "circuito",
+   "circuito": "letti",
+   "url": "https://fondazioneteatropirandello.it/blog/",
+   "citta": "co",
+   "comune": "",
+   "max": 400,
+   "luogo_da_evento": true,
+   "comune_obbligatorio": true,
+   "coda": "",
+   "genere": "Teatro",
+   "tipo": "Prosa",
+   "note": "26/12/2026: solo i comuni della provincia (scripts/circuiti.py)"
   }
  ],
  "im": [
@@ -8861,6 +9539,21 @@
    "modello": "(?s)<div class=\"tc-date\">(?P<data>[^<]+)</div>\\s*<div class=\"tc-name\">(?P<tit>(?:(?!</div>).)+)</div>(?:\\s*<div class=\"tc-sub\">(?:Con )?(?P<chi>[A-Z][a-zì]+ [A-Z][^<]{2,60})?[^<]*</div>)?(?:(?:(?!tc-date).)*?Ore (?P<ora>[\\d:.]+)</span>)?(?:\\s*<span class=\"tc-tag tc-kind\">(?P<cat>[^<]*))?",
    "note": "26/12/2026: pagina di stagione letta «a modello» (circuiti.modello)",
    "luogo_da_evento": false
+  },
+  {
+   "nome": "Stagioni lette in chat",
+   "metodo": "circuito",
+   "circuito": "letti",
+   "url": "https://fondazioneteatropirandello.it/blog/",
+   "citta": "im",
+   "comune": "",
+   "max": 400,
+   "luogo_da_evento": true,
+   "comune_obbligatorio": true,
+   "coda": "",
+   "genere": "Teatro",
+   "tipo": "Prosa",
+   "note": "26/12/2026: solo i comuni della provincia (scripts/circuiti.py)"
   }
  ],
  "mt": [
@@ -9247,6 +9940,48 @@
    "genere": "Teatro",
    "tipo": "Prosa",
    "note": "26/12/2026: solo i comuni della provincia (scripts/circuiti.py)"
+  },
+  {
+   "metodo": "modello",
+   "citta": "bs",
+   "max": 80,
+   "genere": "Teatro",
+   "tipo": "Prosa",
+   "nome": "Teatro Bonoris di Montichiari – calendario",
+   "url": "https://www.teatrobonoris.com/calendario-completo/",
+   "comune": "Montichiari",
+   "luogo": "Teatro Bonoris",
+   "modello": "(?m)^(?P<data>\\d\\d (?i:(?:gennaio|febbraio|marzo|aprile|maggio|giugno|settembre|ottobre|novembre|dicembre)))\\n(?P<tit>[^\\n]{3,100})\\n(?P<ora>\\d\\d:\\d\\d)",
+   "escludi": "(?i)performer cup",
+   "note": "26/12/2026: trovato con esplora_teatri.py o con la ricerca comune per comune; una riga «a modello»"
+  },
+  {
+   "metodo": "modello",
+   "citta": "bs",
+   "max": 80,
+   "genere": "Teatro",
+   "tipo": "Prosa",
+   "nome": "Teatro Santa Giulia di Brescia – cartellone",
+   "url": "https://www.teatrosantagiulia.org/cartellone",
+   "comune": "Brescia",
+   "luogo": "Teatro Santa Giulia",
+   "modello": "(?m)^(?P<tit>[^\\n]{3,90})\\n(?P<data>(?:lun|mar|mer|gio|ven|sab|dom) \\d\\d? (?:gen|feb|mar|apr|mag|giu|dic))$",
+   "note": "26/12/2026: trovato con esplora_teatri.py o con la ricerca comune per comune; una riga «a modello»"
+  },
+  {
+   "nome": "Stagioni lette in chat",
+   "metodo": "circuito",
+   "circuito": "letti",
+   "url": "https://fondazioneteatropirandello.it/blog/",
+   "citta": "bs",
+   "comune": "",
+   "max": 400,
+   "luogo_da_evento": true,
+   "comune_obbligatorio": true,
+   "coda": "",
+   "genere": "Teatro",
+   "tipo": "Prosa",
+   "note": "26/12/2026: solo i comuni della provincia (scripts/circuiti.py)"
   }
  ],
  "bg": [
@@ -9434,6 +10169,19 @@
    "genere": "Teatro",
    "tipo": "Prosa",
    "note": "26/12/2026: solo i comuni della provincia (scripts/circuiti.py)"
+  },
+  {
+   "metodo": "modello",
+   "citta": "bg",
+   "max": 80,
+   "genere": "Teatro",
+   "tipo": "Prosa",
+   "nome": "TNT Teatro Nuovo Treviglio – stagione",
+   "url": "https://www.comune.treviglio.bg.it/it/news/nuova-stagione-teatrale-2026-2027-al-tnt-18-appuntamenti-tra-prosa-e-teatro-in-famiglia",
+   "comune": "Treviglio",
+   "luogo": "Teatro Nuovo Treviglio",
+   "modello": "(?m)^(?P<data>(?:Luned[iì]|Marted[iì]|Mercoled[iì]|Gioved[iì]|Venerd[iì]|Sabat+o|Domenica|Lun|Mar|Mer|Gio|Ven|Sab|Dom)['’]? \\d\\d? (?:gennaio|febbraio|marzo|aprile|maggio|giugno|settembre|ottobre|novembre|dicembre) 20\\d\\d), ore (?P<ora>[\\d.]+)\\n(?P<tit>[^\\n]{3,100})(?:\\ncon (?P<chi>[^\\n]+))?",
+   "note": "26/12/2026: trovato con esplora_teatri.py o con la ricerca comune per comune; una riga «a modello»"
   }
  ],
  "tv": [
@@ -10173,6 +10921,21 @@
    "standard": true,
    "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|cenone|\\bcena\\b|pranzo|abbonament|\\bcarnet\\b|gift card|buono regalo|parcheggio|navetta",
    "peso": 3000000
+  },
+  {
+   "nome": "Stagioni lette in chat",
+   "metodo": "circuito",
+   "circuito": "letti",
+   "url": "https://fondazioneteatropirandello.it/blog/",
+   "citta": "vt",
+   "comune": "",
+   "max": 400,
+   "luogo_da_evento": true,
+   "comune_obbligatorio": true,
+   "coda": "",
+   "genere": "Teatro",
+   "tipo": "Prosa",
+   "note": "26/12/2026: solo i comuni della provincia (scripts/circuiti.py)"
   }
  ],
  "cb": [
@@ -10516,6 +11279,19 @@
    "modello": "(?m)^(?P<data>(?:Luned[iì]|Marted[iì]|Mercoled[iì]|Gioved[iì]|Venerd[iì]|Sabato|Domenica) [^\\n]*20\\d\\d) ?- ?ore (?P<ora>[\\d:]+)\\n(?P<tit>[^\\n]+)",
    "note": "26/12/2026: pagina di stagione letta «a modello» (circuiti.modello)",
    "luogo_da_evento": false
+  },
+  {
+   "metodo": "modello",
+   "citta": "bn",
+   "max": 80,
+   "genere": "Teatro",
+   "tipo": "Prosa",
+   "nome": "Teatro San Marco di Benevento – stagione",
+   "url": "https://teatrosanmarco.com/spettacoli/",
+   "comune": "Benevento",
+   "luogo": "Teatro San Marco",
+   "modello": "(?m)^(?P<data>\\d\\d? (?:gennaio|febbraio|marzo|aprile|maggio|giugno|settembre|ottobre|novembre|dicembre))\\n(?P<tit>[^\\n]{3,100})",
+   "note": "26/12/2026: trovato con esplora_teatri.py o con la ricerca comune per comune; una riga «a modello»"
   }
  ],
  "rc": [
@@ -11491,6 +12267,21 @@
    "modello": "(?P<data>\\d{1,2}\\s+(?:gennaio|febbraio|marzo|aprile|maggio|giugno|settembre|ottobre|novembre|dicembre)\\s+20\\d\\d)\\s*[\"“”]\\s*(?P<tit>[^\"“”]+?)\\s*[\"“”](?:\\s*(?:di e )?con (?P<chi>[^\\n]+))?",
    "note": "26/12/2026: pagina di stagione letta «a modello» (circuiti.modello)",
    "luogo_da_evento": false
+  },
+  {
+   "nome": "Stagioni lette in chat",
+   "metodo": "circuito",
+   "circuito": "letti",
+   "url": "https://fondazioneteatropirandello.it/blog/",
+   "citta": "vb",
+   "comune": "",
+   "max": 400,
+   "luogo_da_evento": true,
+   "comune_obbligatorio": true,
+   "coda": "",
+   "genere": "Teatro",
+   "tipo": "Prosa",
+   "note": "26/12/2026: solo i comuni della provincia (scripts/circuiti.py)"
   }
  ],
  "sp": [
@@ -11844,6 +12635,21 @@
    "standard": true,
    "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|cenone|\\bcena\\b|pranzo|abbonament|\\bcarnet\\b|gift card|buono regalo|parcheggio|navetta",
    "peso": 3000000
+  },
+  {
+   "nome": "Stagioni lette in chat",
+   "metodo": "circuito",
+   "circuito": "letti",
+   "url": "https://fondazioneteatropirandello.it/blog/",
+   "citta": "sv",
+   "comune": "",
+   "max": 400,
+   "luogo_da_evento": true,
+   "comune_obbligatorio": true,
+   "coda": "",
+   "genere": "Teatro",
+   "tipo": "Prosa",
+   "note": "26/12/2026: solo i comuni della provincia (scripts/circuiti.py)"
   }
  ],
  "cn": [
@@ -12031,6 +12837,46 @@
    "modello": "(?m)^(?P<data>(?:Dal\\s)?\\d{1,2} (?:gennaio|febbraio|marzo|aprile|maggio|giugno|settembre|ottobre|novembre|dicembre) 20\\d\\d(?:\\s+Al\\s\\d{1,2} (?:gennaio|febbraio|marzo|aprile|maggio|giugno|settembre|ottobre|novembre|dicembre) 20\\d\\d)?)\\n(?P<tit>[^\\n]+)\\nTeatro Toselli",
    "note": "26/12/2026: pagina di stagione letta «a modello» (circuiti.modello)",
    "luogo_da_evento": false
+  },
+  {
+   "metodo": "modello",
+   "citta": "cn",
+   "max": 80,
+   "genere": "Teatro",
+   "tipo": "Prosa",
+   "nome": "Teatro Politeama Boglione di Bra – stagione",
+   "url": "https://turismoinbra.it/arte-e-cultura/il-teatro-politeama/",
+   "comune": "Bra",
+   "luogo": "Teatro Politeama Boglione",
+   "modello": "(?mi)^(?P<data>(?:Luned[iì]|Marted[iì]|Mercoled[iì]|Gioved[iì]|Venerd[iì]|Sabat+o|Domenica|Lun|Mar|Mer|Gio|Ven|Sab|Dom)['’]? \\d\\d? (?:gennaio|febbraio|marzo|aprile|maggio|giugno|settembre|ottobre|novembre|dicembre) 20\\d\\d), ore (?P<ora>\\d\\d(?:[.:]\\d\\d)?)\\n(?P<tit>[^\\n]{3,100})",
+   "note": "26/12/2026: trovato con esplora_teatri.py o con la ricerca comune per comune; una riga «a modello»"
+  },
+  {
+   "metodo": "modello",
+   "citta": "cn",
+   "max": 80,
+   "genere": "Teatro",
+   "tipo": "Prosa",
+   "nome": "Teatro Marenco di Ceva – programma",
+   "url": "https://www.teatromarenco.it/programma/",
+   "comune": "Ceva",
+   "luogo": "Teatro Carlo Marenco",
+   "modello": "(?m)^(?P<data>\\d\\d? (?:gennaio|febbraio|marzo|aprile|maggio|giugno|settembre|ottobre|novembre|dicembre) 20\\d\\d) ?ore (?P<ora>\\d\\d(?:[.:]\\d\\d)?)\\n(?P<tit>[^\\n]{3,100})",
+   "note": "26/12/2026: trovato con esplora_teatri.py o con la ricerca comune per comune; una riga «a modello»"
+  },
+  {
+   "metodo": "modello",
+   "citta": "cn",
+   "max": 80,
+   "genere": "Teatro",
+   "tipo": "Prosa",
+   "nome": "Percorsi a Teatro di Alba – biglietti",
+   "url": "https://ptk-ticket.it/rassegna/percorsi-a-teatro-2026-2027/",
+   "comune": "Alba",
+   "luogo": "Teatro Sociale Giorgio Busca",
+   "modello": "(?m)^(?P<data>\\d\\d (?:Dec|Jan|Feb|Mar|Apr|May|Jun) \\d\\d)\\n(?P<tit>[^\\n]+)\\nAcquista",
+   "escludi": "(?i)abbonament",
+   "note": "26/12/2026: trovato con esplora_teatri.py o con la ricerca comune per comune; una riga «a modello»"
   }
  ],
  "no": [
@@ -12190,6 +13036,19 @@
    "modello": "(?s)cl-(?P<cat>[a-z]+)[^\">]*\">\\s*<div class=\"grid-inner\">(?:(?!grid-inner).)*?<h3><a href=\"(?P<link>stagione-2[6-9]-[^\"]+)\">(?P<tit>(?:(?!</h3>).)*?)</a></h3>\\s*<div class=\"date-evento\">(?P<data>(?:(?!<br|</div>).)*)<br ?/?>(?P<sede>[^<]+)</div>",
    "note": "26/12/2026: pagina di stagione letta «a modello» (circuiti.modello)",
    "luogo_da_evento": true
+  },
+  {
+   "metodo": "modello",
+   "citta": "no",
+   "max": 80,
+   "genere": "Teatro",
+   "tipo": "Prosa",
+   "nome": "Nuovo Teatro Faraggiana – stagione",
+   "url": "https://www.teatrofaraggiana.it/stagione-2026-2027.php",
+   "comune": "Novara",
+   "luogo": "Nuovo Teatro Faraggiana",
+   "modello": "(?m)^(?P<cat>Teatro|Musica|Danza|Comicità)\\n(?P<data>\\w+[ìa-z]* \\d\\d?[°]? (?:gennaio|febbraio|marzo|aprile|maggio|giugno|settembre|ottobre|novembre|dicembre)) ore (?P<ora>\\d\\d(?:[.:]\\d\\d)?)\\n(?P<tit>[^\\n]{3,100})",
+   "note": "26/12/2026: trovato con esplora_teatri.py o con la ricerca comune per comune; una riga «a modello»"
   }
  ],
  "vc": [
@@ -12566,6 +13425,21 @@
    "standard": true,
    "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|cenone|\\bcena\\b|pranzo|abbonament|\\bcarnet\\b|gift card|buono regalo|parcheggio|navetta",
    "peso": 3000000
+  },
+  {
+   "nome": "Stagioni lette in chat",
+   "metodo": "circuito",
+   "circuito": "letti",
+   "url": "https://fondazioneteatropirandello.it/blog/",
+   "citta": "fr",
+   "comune": "",
+   "max": 400,
+   "luogo_da_evento": true,
+   "comune_obbligatorio": true,
+   "coda": "",
+   "genere": "Teatro",
+   "tipo": "Prosa",
+   "note": "26/12/2026: solo i comuni della provincia (scripts/circuiti.py)"
   }
  ],
  "lt": [
@@ -12741,6 +13615,20 @@
    "standard": true,
    "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|cenone|\\bcena\\b|pranzo|abbonament|\\bcarnet\\b|gift card|buono regalo|parcheggio|navetta",
    "peso": 3000000
+  },
+  {
+   "metodo": "modello",
+   "citta": "lt",
+   "max": 80,
+   "genere": "Teatro",
+   "tipo": "Prosa",
+   "nome": "Teatro Moderno di Latina – cartellone",
+   "url": "https://modernolatina.it/cartellone/2026-2027",
+   "comune": "Latina",
+   "luogo": "Teatro Moderno",
+   "modello": "(?m)^(?P<data>\\d\\d? (?:gennaio|febbraio|marzo|aprile|maggio|giugno|settembre|ottobre|novembre|dicembre)(?: 20\\d\\d)? - \\d\\d? (?:gennaio|febbraio|marzo|aprile|maggio|giugno|settembre|ottobre|novembre|dicembre) 20\\d\\d)\\n(?P<tit>[^\\n]+)",
+   "escludi": "(?i)abbonament|regala il teatro",
+   "note": "26/12/2026: trovato con esplora_teatri.py o con la ricerca comune per comune; una riga «a modello»"
   }
  ],
  "ri": [
@@ -13417,6 +14305,19 @@
    "genere": "Teatro",
    "tipo": "Prosa",
    "note": "26/12/2026: solo i comuni della provincia (scripts/circuiti.py)"
+  },
+  {
+   "metodo": "modello",
+   "citta": "sa",
+   "max": 80,
+   "genere": "Teatro",
+   "tipo": "Prosa",
+   "nome": "Teatro Italia di Eboli – stagione",
+   "url": "https://eventi-italiani.it/eventi/teatro/stagione-teatrale-teatro-italia-eboli/",
+   "comune": "Eboli",
+   "luogo": "Teatro Italia",
+   "modello": "(?m)^(?P<tit>[^\\n]{3,100})\\n– (?P<data>\\w+ \\d\\d? (?:gennaio|febbraio|marzo|aprile|maggio|giugno|settembre|ottobre|novembre|dicembre) 20\\d\\d), (?:ore (?P<ora>\\d\\d:\\d\\d)|orario)",
+   "note": "26/12/2026: trovato con esplora_teatri.py o con la ricerca comune per comune; una riga «a modello»"
   }
  ],
  "ch": [
@@ -13615,6 +14516,32 @@
    "genere": "Teatro",
    "tipo": "Prosa",
    "note": "26/12/2026: solo i comuni della provincia (scripts/circuiti.py)"
+  },
+  {
+   "metodo": "modello",
+   "citta": "ch",
+   "max": 80,
+   "genere": "Teatro",
+   "tipo": "Prosa",
+   "nome": "Teatro Marrucino – prosa",
+   "url": "https://www.teatromarrucino.eu/stagione-di-prosa/",
+   "comune": "Chieti",
+   "luogo": "Teatro Marrucino",
+   "modello": "(?mi)^(?P<tit>[^\\n]{3,100})\\n(?P<data>(?:Luned[iì]|Marted[iì]|Mercoled[iì]|Gioved[iì]|Venerd[iì]|Sabat+o|Domenica|Lun|Mar|Mer|Gio|Ven|Sab|Dom)['’]? \\d[^\\n]*(?:gennaio|febbraio|marzo|aprile|maggio|giugno|settembre|ottobre|novembre|dicembre))$",
+   "note": "26/12/2026: trovato con esplora_teatri.py o con la ricerca comune per comune; una riga «a modello»"
+  },
+  {
+   "metodo": "modello",
+   "citta": "ch",
+   "max": 80,
+   "genere": "Teatro",
+   "tipo": "Prosa",
+   "nome": "Teatro Rossetti di Vasto – cartellone",
+   "url": "https://teatrorossetti.it/cartellone-eventi/",
+   "comune": "Vasto",
+   "luogo": "Teatro Rossetti",
+   "modello": "(?m)^(?P<tit>[^\\n]{3,100})\\n(?P<data>\\d\\d? \\w\\w\\w 20\\d\\d) ore (?P<ora>\\d\\d:\\d\\d)\\nTeatro Rossetti\\n(?P<cat>[^\\n]+)",
+   "note": "26/12/2026: trovato con esplora_teatri.py o con la ricerca comune per comune; una riga «a modello»"
   }
  ],
  "aq": [
@@ -13801,6 +14728,20 @@
    "genere": "Teatro",
    "tipo": "Prosa",
    "note": "26/12/2026: solo i comuni della provincia (scripts/circuiti.py)"
+  },
+  {
+   "metodo": "modello",
+   "citta": "aq",
+   "max": 80,
+   "genere": "Teatro",
+   "tipo": "Prosa",
+   "nome": "Teatro Off Limits di Avezzano – stagione",
+   "url": "https://www.i-ticket.it/teatro-off-limits-avezzano-eventi-prosa-biglietteria",
+   "comune": "Avezzano",
+   "luogo": "Castello Orsini",
+   "modello": "(?m)^(?P<data>\\d\\d/\\d\\d/20\\d\\d) h\\. (?P<ora>\\d\\d:\\d\\d) - [“\\\"]?\\s*(?P<tit>[^”\\\"\\n]+)[”\\\"]?(?: - (?P<chi>[^\\n]+))?",
+   "escludi": "(?i)in cerca d.autore",
+   "note": "26/12/2026: trovato con esplora_teatri.py o con la ricerca comune per comune; una riga «a modello»"
   }
  ],
  "pe": [
@@ -13959,6 +14900,21 @@
    "standard": true,
    "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|cenone|\\bcena\\b|pranzo|abbonament|\\bcarnet\\b|gift card|buono regalo|parcheggio|navetta",
    "peso": 3000000
+  },
+  {
+   "nome": "Stagioni lette in chat",
+   "metodo": "circuito",
+   "circuito": "letti",
+   "url": "https://fondazioneteatropirandello.it/blog/",
+   "citta": "pe",
+   "comune": "",
+   "max": 400,
+   "luogo_da_evento": true,
+   "comune_obbligatorio": true,
+   "coda": "",
+   "genere": "Teatro",
+   "tipo": "Prosa",
+   "note": "26/12/2026: solo i comuni della provincia (scripts/circuiti.py)"
   }
  ],
  "te": [
@@ -14324,6 +15280,19 @@
    "coda": "Stagione del circuito regionale Arteven.",
    "genere": "Teatro",
    "tipo": "Prosa"
+  },
+  {
+   "metodo": "modello",
+   "citta": "vi",
+   "max": 80,
+   "genere": "Teatro",
+   "tipo": "Prosa",
+   "nome": "Teatro Comunale di Lonigo – stagione",
+   "url": "https://www.teatrodilonigo.it/stagioni/stagione-2026-2027/",
+   "comune": "Lonigo",
+   "luogo": "Teatro Comunale",
+   "modello": "(?m)^(?:Gen|Feb|Mar|Apr|Mag|Dic)\\n(?P<chi>[^\\n]+)\\n(?P<tit>[^\\n]+)\\n(?:[^\\n]*\\n)?(?P<data>\\d\\d/\\d\\d/20\\d\\d)\\n– Ore (?P<ora>\\d\\d:\\d\\d)",
+   "note": "26/12/2026: trovato con esplora_teatri.py o con la ricerca comune per comune; una riga «a modello»"
   }
  ],
  "ro": [
@@ -14483,6 +15452,21 @@
    "coda": "Stagione del circuito regionale Arteven.",
    "genere": "Teatro",
    "tipo": "Prosa"
+  },
+  {
+   "nome": "Stagioni lette in chat",
+   "metodo": "circuito",
+   "circuito": "letti",
+   "url": "https://fondazioneteatropirandello.it/blog/",
+   "citta": "ro",
+   "comune": "",
+   "max": 400,
+   "luogo_da_evento": true,
+   "comune_obbligatorio": true,
+   "coda": "",
+   "genere": "Teatro",
+   "tipo": "Prosa",
+   "note": "26/12/2026: solo i comuni della provincia (scripts/circuiti.py)"
   }
  ],
  "bl": [
@@ -14661,6 +15645,21 @@
    "coda": "Stagione del circuito regionale Arteven.",
    "genere": "Teatro",
    "tipo": "Prosa"
+  },
+  {
+   "nome": "Stagioni lette in chat",
+   "metodo": "circuito",
+   "circuito": "letti",
+   "url": "https://fondazioneteatropirandello.it/blog/",
+   "citta": "bl",
+   "comune": "",
+   "max": 400,
+   "luogo_da_evento": true,
+   "comune_obbligatorio": true,
+   "coda": "",
+   "genere": "Teatro",
+   "tipo": "Prosa",
+   "note": "26/12/2026: solo i comuni della provincia (scripts/circuiti.py)"
   }
  ],
  "pt": [
@@ -15248,6 +16247,32 @@
    "standard": true,
    "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|cenone|\\bcena\\b|pranzo|abbonament|\\bcarnet\\b|gift card|buono regalo|parcheggio|navetta",
    "peso": 3000000
+  },
+  {
+   "metodo": "modello",
+   "citta": "an",
+   "max": 80,
+   "genere": "Teatro",
+   "tipo": "Prosa",
+   "nome": "MarcheTeatro – prosa e danza di Ancona",
+   "url": "https://www.marcheteatro.it/stagione-2026-27-di-ancona-prosa-danza/",
+   "comune": "Ancona",
+   "luogo": "Teatro delle Muse",
+   "modello": "(?mi)^(?P<data>dal[l’' ]*\\d[^\\n]*(?:gennaio|febbraio|marzo|aprile|maggio|giugno|settembre|ottobre|novembre|dicembre) 2027|\\d[^\\n]*(?:gennaio|febbraio|marzo|aprile|maggio|giugno|settembre|ottobre|novembre|dicembre) 2027)\\n(?P<tit>[^\\n]{3,100})",
+   "note": "26/12/2026: trovato con esplora_teatri.py o con la ricerca comune per comune; una riga «a modello»"
+  },
+  {
+   "metodo": "modello",
+   "citta": "an",
+   "max": 80,
+   "genere": "Teatro",
+   "tipo": "Prosa",
+   "nome": "Teatro San Giovanni Bosco di Fabriano – stagione",
+   "url": "https://www.teatrosangiovannibosco.it/",
+   "comune": "Fabriano",
+   "luogo": "Teatro San Giovanni Bosco",
+   "modello": "(?m)^(?P<data>(?:LUNED[IÌ]|MARTED[IÌ]|MERCOLED[IÌ]|GIOVED[IÌ]|VENERD[IÌ]|SABAT+O|DOMENICA|LUN|MAR|MER|GIO|VEN|SAB|DOM) \\d\\d? (?i:(?:gennaio|febbraio|marzo|aprile|maggio|giugno|settembre|ottobre|novembre|dicembre))) h(?P<ora>\\d\\d:\\d\\d)\\n(?P<tit>[^\\n]{3,100})\\n(?P<chi>[^\\n]+)",
+   "note": "26/12/2026: trovato con esplora_teatri.py o con la ricerca comune per comune; una riga «a modello»"
   }
  ],
  "pu": [
@@ -15598,6 +16623,60 @@
    "standard": true,
    "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|cenone|\\bcena\\b|pranzo|abbonament|\\bcarnet\\b|gift card|buono regalo|parcheggio|navetta",
    "peso": 3000000
+  },
+  {
+   "metodo": "modello",
+   "citta": "mc",
+   "max": 80,
+   "genere": "Teatro",
+   "tipo": "Prosa",
+   "nome": "Teatri di Civitanova – prosa",
+   "url": "https://tdic.it/2026/10/02/stagione-di-prosa-2026-2027/",
+   "comune": "Civitanova Marche",
+   "luogo": "Teatro Rossini",
+   "modello": "(?m)^(?P<data>\\d\\d?(?: E \\d\\d?)? (?i:(?:gennaio|febbraio|marzo|aprile|maggio|giugno|settembre|ottobre|novembre|dicembre)))\\n(?:(?!\\d)[^\\n]*\\n){0,6}?(?P<chi>[A-ZÀ-Ù][A-ZÀ-Ù ,’'.]+(?: e [A-ZÀ-Ù ]+)?) in\\n(?P<tit>[A-ZÀ-Ù][^\\n]+)",
+   "note": "26/12/2026: trovato con esplora_teatri.py o con la ricerca comune per comune; una riga «a modello»"
+  },
+  {
+   "metodo": "modello",
+   "citta": "mc",
+   "max": 80,
+   "genere": "Teatro",
+   "tipo": "Prosa",
+   "nome": "Teatro Comunale di Treia – stagione",
+   "url": "https://www.treiamusei.it/eventi/",
+   "comune": "Treia",
+   "luogo": "Teatro Comunale",
+   "modello": "(?mi)^\\W*(?P<data>(?:Luned[iì]|Marted[iì]|Mercoled[iì]|Gioved[iì]|Venerd[iì]|Sabat+o|Domenica|Lun|Mar|Mer|Gio|Ven|Sab|Dom)['’]? \\d\\d? (?:gennaio|febbraio|marzo|aprile|maggio|giugno|settembre|ottobre|novembre|dicembre) 20\\d\\d) – (?P<tit>[^\\n(]+?)(?: (?:di e )?con (?P<chi>[^\\n(]+?)| da [A-Z][^\\n(]+)?(?: \\([^\\n]*)?$",
+   "note": "26/12/2026: trovato con esplora_teatri.py o con la ricerca comune per comune; una riga «a modello»"
+  },
+  {
+   "metodo": "modello",
+   "citta": "mc",
+   "max": 80,
+   "genere": "Teatro",
+   "tipo": "Prosa",
+   "nome": "Teatro Nicola Degli Angeli di Montelupone – stagione",
+   "url": "https://www.comune.montelupone.mc.it/novita/al-via-la-nuova-stagione-teatrale-2026-2027-di-montelupone-cinque-appuntamenti-dal-15-gennaio-al-3-aprile/",
+   "comune": "Montelupone",
+   "luogo": "Teatro Nicola Degli Angeli",
+   "modello": "(?mi)^(?P<data>(?:Luned[iì]|Marted[iì]|Mercoled[iì]|Gioved[iì]|Venerd[iì]|Sabat+o|Domenica|Lun|Mar|Mer|Gio|Ven|Sab|Dom)['’]? \\d\\d? (?:gennaio|febbraio|marzo|aprile|maggio|giugno|settembre|ottobre|novembre|dicembre)(?: 20\\d\\d)?), ore ?(?P<ora>\\d\\d:\\d\\d): “(?P<tit>[^”]+)”(?:,? (?:con )?(?P<chi>[^\\n;]+))?",
+   "note": "26/12/2026: trovato con esplora_teatri.py o con la ricerca comune per comune; una riga «a modello»"
+  },
+  {
+   "nome": "Stagioni lette in chat",
+   "metodo": "circuito",
+   "circuito": "letti",
+   "url": "https://fondazioneteatropirandello.it/blog/",
+   "citta": "mc",
+   "comune": "",
+   "max": 400,
+   "luogo_da_evento": true,
+   "comune_obbligatorio": true,
+   "coda": "",
+   "genere": "Teatro",
+   "tipo": "Prosa",
+   "note": "26/12/2026: solo i comuni della provincia (scripts/circuiti.py)"
   }
  ],
  "ap": [
@@ -17486,6 +18565,25 @@
    "coda": "Stagione del Teatro Stabile dell’Umbria.",
    "genere": "Teatro",
    "tipo": "Prosa"
+  },
+  {
+   "metodo": "modello",
+   "citta": "tr",
+   "max": 80,
+   "genere": "Teatro",
+   "tipo": "Prosa",
+   "nome": "Ticket Italia – biglietti",
+   "url": "https://shop.ticketitalia.com/",
+   "comune": "",
+   "luogo": "",
+   "modello": "(?s)<h2>(?P<tit>[^<]+)</h2>\\s*<div class=\\\"description\\\">\\s*(?P<sede>[^<]+?)\\s*\\([A-Z]{2}\\)\\s*</div>\\s*<div class=\\\"extra_info\\\">\\s*(?P<data>[^<]+?)(?: ore (?P<ora>\\d\\d:\\d\\d))?\\s*</div>",
+   "su": "html",
+   "comune_obbligatorio": true,
+   "sedi": {
+    "lyrick": "Teatro Lyrick, Assisi"
+   },
+   "escludi": "(?i)abbonament|card|visita|museo|carnet",
+   "note": "26/12/2026: trovato con esplora_teatri.py o con la ricerca comune per comune; una riga «a modello»"
   }
  ],
  "ag": [
@@ -17828,6 +18926,21 @@
    "modello": "(?P<data>(?:Luned[iì]|Marted[iì]|Mercoled[iì]|Gioved[iì]|Venerd[iì]|Sabato|Domenica) \\d{1,2} (?:gennaio|febbraio|marzo|aprile|maggio|giugno|settembre|ottobre|novembre|dicembre) 20\\d\\d)\\n«(?P<tit>[^»]+)»[^\\n]*(?:\\n\\.)?(?:\\nCon:? ?(?P<chi>[^\\n]+))?",
    "note": "26/12/2026: pagina di stagione letta «a modello» (circuiti.modello)",
    "luogo_da_evento": false
+  },
+  {
+   "nome": "Stagioni lette in chat",
+   "metodo": "circuito",
+   "circuito": "letti",
+   "url": "https://fondazioneteatropirandello.it/blog/",
+   "citta": "cl",
+   "comune": "",
+   "max": 400,
+   "luogo_da_evento": true,
+   "comune_obbligatorio": true,
+   "coda": "",
+   "genere": "Teatro",
+   "tipo": "Prosa",
+   "note": "26/12/2026: solo i comuni della provincia (scripts/circuiti.py)"
   }
  ],
  "en": [
@@ -17987,6 +19100,21 @@
    "escludi": "proiezion",
    "note": "26/12/2026: pagina di stagione letta «a modello» (circuiti.modello)",
    "luogo_da_evento": false
+  },
+  {
+   "nome": "Stagioni lette in chat",
+   "metodo": "circuito",
+   "circuito": "letti",
+   "url": "https://fondazioneteatropirandello.it/blog/",
+   "citta": "en",
+   "comune": "",
+   "max": 400,
+   "luogo_da_evento": true,
+   "comune_obbligatorio": true,
+   "coda": "",
+   "genere": "Teatro",
+   "tipo": "Prosa",
+   "note": "26/12/2026: solo i comuni della provincia (scripts/circuiti.py)"
   }
  ],
  "ct": [
@@ -18163,6 +19291,65 @@
    "standard": true,
    "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|cenone|\\bcena\\b|pranzo|abbonament|\\bcarnet\\b|gift card|buono regalo|parcheggio|navetta",
    "peso": 3000000
+  },
+  {
+   "metodo": "modello",
+   "citta": "ct",
+   "max": 80,
+   "genere": "Classica",
+   "tipo": "Opera",
+   "nome": "Teatro Massimo Bellini – opere e balletti",
+   "url": "https://www.teatromassimobellini.it/opere-e-balletto/",
+   "comune": "Catania",
+   "luogo": "",
+   "modello": "(?mi)^(?P<data>\\d\\d?(?: (?:gennaio|febbraio|marzo|aprile|maggio|giugno|settembre|ottobre|novembre|dicembre))? - \\d\\d? (?:gennaio|febbraio|marzo|aprile|maggio|giugno|settembre|ottobre|novembre|dicembre)|\\d\\d? (?:gennaio|febbraio|marzo|aprile|maggio|giugno|settembre|ottobre|novembre|dicembre))\\n(?P<sede>Teatro [^\\n]+)\\n(?:Luned[iì]|Marted[iì]|Mercoled[iì]|Gioved[iì]|Venerd[iì]|Sabat+o|Domenica|Lun|Mar|Mer|Gio|Ven|Sab|Dom)['’]?\\n(?P<tit>[^\\n]{3,100})",
+   "sedi": {
+    "sangiorgi": "Teatro Sangiorgi, Catania",
+    "metropolitan": "Teatro Metropolitan, Catania",
+    "bellini": "Teatro Massimo Bellini, Catania"
+   },
+   "note": "26/12/2026: trovato con esplora_teatri.py o con la ricerca comune per comune; una riga «a modello»"
+  },
+  {
+   "metodo": "modello",
+   "citta": "ct",
+   "max": 80,
+   "genere": "Teatro",
+   "tipo": "Prosa",
+   "nome": "Teatro Stabile di Acireale – Acireale",
+   "url": "https://www.teatrostabilediacireale.it/notizia/2026-08-11---TUTTE_LE_DATE_DELLA_STAGIONE_26-27",
+   "comune": "Acireale",
+   "luogo": "Teatro Turi Ferro",
+   "modello": "(?m)^(?P<data>\\d\\d? (?i:(?:gennaio|febbraio|marzo|aprile|maggio|giugno|settembre|ottobre|novembre|dicembre))) ?- ?Turno (?:A|B) h\\. ?(?P<ora>\\d\\d:\\d\\d) ?(?:[–-] ?h\\. ?\\d\\d:\\d\\d ?)?[–-] ?(?P<tit>[^\\n]+)$",
+   "note": "26/12/2026: trovato con esplora_teatri.py o con la ricerca comune per comune; una riga «a modello»"
+  },
+  {
+   "metodo": "modello",
+   "citta": "ct",
+   "max": 80,
+   "genere": "Teatro",
+   "tipo": "Prosa",
+   "nome": "Teatro Stabile di Acireale – Aci Bonaccorsi",
+   "url": "https://www.teatrostabilediacireale.it/notizia/2026-08-11---TUTTE_LE_DATE_DELLA_STAGIONE_26-27",
+   "comune": "Aci Bonaccorsi",
+   "luogo": "Teatro Leonardo Sciascia",
+   "modello": "(?m)^(?P<data>\\d\\d? (?i:(?:gennaio|febbraio|marzo|aprile|maggio|giugno|settembre|ottobre|novembre|dicembre))) ?- ?Turno (?:C|D|E) h\\. ?(?P<ora>\\d\\d:\\d\\d) ?(?:[–-] ?h\\. ?\\d\\d:\\d\\d ?)?[–-] ?(?P<tit>[^\\n]+)$",
+   "note": "26/12/2026: trovato con esplora_teatri.py o con la ricerca comune per comune; una riga «a modello»"
+  },
+  {
+   "nome": "Stagioni lette in chat",
+   "metodo": "circuito",
+   "circuito": "letti",
+   "url": "https://fondazioneteatropirandello.it/blog/",
+   "citta": "ct",
+   "comune": "",
+   "max": 400,
+   "luogo_da_evento": true,
+   "comune_obbligatorio": true,
+   "coda": "",
+   "genere": "Teatro",
+   "tipo": "Prosa",
+   "note": "26/12/2026: solo i comuni della provincia (scripts/circuiti.py)"
   }
  ],
  "rg": [
@@ -18337,6 +19524,34 @@
    "modello": "(?s)font-size:\\s*18px[^>]*>(?:\\s*<[^>]+>)*\\s*(?P<data>\\d{1,2} [A-Z][a-z]+ 20\\d\\d)\\s*<(?P<x>.{0,2600}?)font-size:\\s*22px[^>]*>(?P<tit>.*?)</(?:p|h\\d|div)>",
    "note": "26/12/2026: pagina di stagione letta «a modello» (circuiti.modello)",
    "luogo_da_evento": false
+  },
+  {
+   "metodo": "modello",
+   "citta": "rg",
+   "max": 80,
+   "genere": "Teatro",
+   "tipo": "Prosa",
+   "nome": "Spazio Naselli di Comiso – stagione",
+   "url": "https://spazionaselli.it/stagione-teatrale-2026-27/",
+   "comune": "Comiso",
+   "luogo": "Spazio Naselli",
+   "modello": "(?m)^(?P<data>(?:Luned[iì]|Marted[iì]|Mercoled[iì]|Gioved[iì]|Venerd[iì]|Sabat+o|Domenica|Lun|Mar|Mer|Gio|Ven|Sab|Dom)['’]? \\d\\d? (?i:(?:gennaio|febbraio|marzo|aprile|maggio|giugno|settembre|ottobre|novembre|dicembre)))\\n(?P<tit>[^\\n]{3,100})(?:\\ncon (?P<chi>[^\\n]+))?",
+   "note": "26/12/2026: trovato con esplora_teatri.py o con la ricerca comune per comune; una riga «a modello»"
+  },
+  {
+   "nome": "Stagioni lette in chat",
+   "metodo": "circuito",
+   "circuito": "letti",
+   "url": "https://fondazioneteatropirandello.it/blog/",
+   "citta": "rg",
+   "comune": "",
+   "max": 400,
+   "luogo_da_evento": true,
+   "comune_obbligatorio": true,
+   "coda": "",
+   "genere": "Teatro",
+   "tipo": "Prosa",
+   "note": "26/12/2026: solo i comuni della provincia (scripts/circuiti.py)"
   }
  ],
  "sr": [
@@ -18505,6 +19720,21 @@
    "modello": "(?m)^(?P<data>Dal \\d{1,2} \\w{3} al \\d{1,2} \\w{3})\\n(?P<tit>[^\\n]+)(?:\\n(?!con )[^\\n]+)?(?:\\ncon (?P<chi>[^\\n]+))?",
    "note": "26/12/2026: pagina di stagione letta «a modello» (circuiti.modello)",
    "luogo_da_evento": false
+  },
+  {
+   "nome": "Stagioni lette in chat",
+   "metodo": "circuito",
+   "circuito": "letti",
+   "url": "https://fondazioneteatropirandello.it/blog/",
+   "citta": "sr",
+   "comune": "",
+   "max": 400,
+   "luogo_da_evento": true,
+   "comune_obbligatorio": true,
+   "coda": "",
+   "genere": "Teatro",
+   "tipo": "Prosa",
+   "note": "26/12/2026: solo i comuni della provincia (scripts/circuiti.py)"
   }
  ],
  "tp": [
@@ -18673,6 +19903,21 @@
    "modello": "(?m)^“(?P<tit>[^”\\n]+)”\\n(?P<data>\\d{1,2} [A-Z]+ 20\\d\\d)\\n(?P<chi>[^\\n]{3,70})$",
    "note": "26/12/2026: pagina di stagione letta «a modello» (circuiti.modello)",
    "luogo_da_evento": false
+  },
+  {
+   "nome": "Stagioni lette in chat",
+   "metodo": "circuito",
+   "circuito": "letti",
+   "url": "https://fondazioneteatropirandello.it/blog/",
+   "citta": "tp",
+   "comune": "",
+   "max": 400,
+   "luogo_da_evento": true,
+   "comune_obbligatorio": true,
+   "coda": "",
+   "genere": "Teatro",
+   "tipo": "Prosa",
+   "note": "26/12/2026: solo i comuni della provincia (scripts/circuiti.py)"
   }
  ],
  "me": [
@@ -19329,6 +20574,21 @@
    "standard": true,
    "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|cenone|\\bcena\\b|pranzo|abbonament|\\bcarnet\\b|gift card|buono regalo|parcheggio|navetta",
    "peso": 3000000
+  },
+  {
+   "nome": "Stagioni lette in chat",
+   "metodo": "circuito",
+   "circuito": "letti",
+   "url": "https://fondazioneteatropirandello.it/blog/",
+   "citta": "cz",
+   "comune": "",
+   "max": 400,
+   "luogo_da_evento": true,
+   "comune_obbligatorio": true,
+   "coda": "",
+   "genere": "Teatro",
+   "tipo": "Prosa",
+   "note": "26/12/2026: solo i comuni della provincia (scripts/circuiti.py)"
   }
  ],
  "vv": [
@@ -19678,6 +20938,19 @@
    "genere": "Teatro",
    "tipo": "Prosa",
    "escludi": "\\blaborator|\\bmasterclass|comunità globale|educare al futuro|inattualità di|solo dio ci può salvare"
+  },
+  {
+   "metodo": "modello",
+   "citta": "fg",
+   "max": 80,
+   "genere": "Teatro",
+   "tipo": "Prosa",
+   "nome": "Teatro Dalla di Manfredonia – stagione",
+   "url": "https://www.bottegadegliapocrifi.it/stagione-2026-27",
+   "comune": "Manfredonia",
+   "luogo": "Teatro Comunale Lucio Dalla",
+   "modello": "(?mi)^(?P<tit>[^\\n]{3,100})\\nin scena\\n(?P<data>\\d[^\\n]*(?:gennaio|febbraio|marzo|aprile|maggio|giugno|settembre|ottobre|novembre|dicembre) 20\\d\\d)",
+   "note": "26/12/2026: trovato con esplora_teatri.py o con la ricerca comune per comune; una riga «a modello»"
   }
  ],
  "bt": [
@@ -20005,6 +21278,21 @@
    "genere": "Teatro",
    "tipo": "Prosa",
    "escludi": "\\blaborator|\\bmasterclass|comunità globale|educare al futuro|inattualità di|solo dio ci può salvare"
+  },
+  {
+   "nome": "Stagioni lette in chat",
+   "metodo": "circuito",
+   "circuito": "letti",
+   "url": "https://fondazioneteatropirandello.it/blog/",
+   "citta": "ta",
+   "comune": "",
+   "max": 400,
+   "luogo_da_evento": true,
+   "comune_obbligatorio": true,
+   "coda": "",
+   "genere": "Teatro",
+   "tipo": "Prosa",
+   "note": "26/12/2026: solo i comuni della provincia (scripts/circuiti.py)"
   }
  ],
  "pz": [
@@ -20158,6 +21446,21 @@
    "standard": true,
    "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|cenone|\\bcena\\b|pranzo|abbonament|\\bcarnet\\b|gift card|buono regalo|parcheggio|navetta",
    "peso": 3000000
+  },
+  {
+   "nome": "Stagioni lette in chat",
+   "metodo": "circuito",
+   "circuito": "letti",
+   "url": "https://fondazioneteatropirandello.it/blog/",
+   "citta": "pz",
+   "comune": "",
+   "max": 400,
+   "luogo_da_evento": true,
+   "comune_obbligatorio": true,
+   "coda": "",
+   "genere": "Teatro",
+   "tipo": "Prosa",
+   "note": "26/12/2026: solo i comuni della provincia (scripts/circuiti.py)"
   }
  ],
  "is": [
@@ -20665,6 +21968,32 @@
    "genere": "Teatro",
    "tipo": "Prosa",
    "note": "26/12/2026: solo i comuni della provincia (scripts/circuiti.py)"
+  },
+  {
+   "metodo": "modello",
+   "citta": "lo",
+   "max": 80,
+   "genere": "Teatro",
+   "tipo": "Prosa",
+   "nome": "Teatro Carlo Rossi di Casalpusterlengo – stagione",
+   "url": "https://www.teatrocasalpusterlengo.it/stagione-teatrale-2026-27/",
+   "comune": "Casalpusterlengo",
+   "luogo": "Teatro Comunale Carlo Rossi",
+   "modello": "(?m)^(?P<tit>[^\\n]{3,100})\\n(?:Prosa|Altri Percorsi|Musica|Danza|Famiglie)\\n(?P<data>\\d\\d? (?:gennaio|febbraio|marzo|aprile|maggio|giugno|settembre|ottobre|novembre|dicembre) 20\\d\\d)$",
+   "note": "26/12/2026: trovato con esplora_teatri.py o con la ricerca comune per comune; una riga «a modello»"
+  },
+  {
+   "metodo": "modello",
+   "citta": "lo",
+   "max": 80,
+   "genere": "Teatro",
+   "tipo": "Prosa",
+   "nome": "Teatro alle Vigne – stagione",
+   "url": "https://www.teatroallevigne.com/spettacoli/stagione-2026-2027/tutti",
+   "comune": "Lodi",
+   "luogo": "Teatro alle Vigne",
+   "modello": "(?m)^(?P<cat>[^\\n]+)\\n(?P<data>\\w+[iì]?, \\d\\d? (?i:(?:gennaio|febbraio|marzo|aprile|maggio|giugno|settembre|ottobre|novembre|dicembre)) 20\\d\\d) - (?P<ora>\\d\\d:\\d\\d)\\n(?P<tit>[^\\n]{3,100})",
+   "note": "26/12/2026: trovato con esplora_teatri.py o con la ricerca comune per comune; una riga «a modello»"
   }
  ],
  "pv": [
@@ -21031,6 +22360,32 @@
    "genere": "Teatro",
    "tipo": "Prosa",
    "note": "26/12/2026: solo i comuni della provincia (scripts/circuiti.py)"
+  },
+  {
+   "metodo": "modello",
+   "citta": "lc",
+   "max": 80,
+   "genere": "Teatro",
+   "tipo": "Prosa",
+   "nome": "Teatro Invito di Lecco – spettacoli",
+   "url": "https://www.teatroinvito.it/event_listing_category/ce-spettacolo-a-teatro/",
+   "comune": "Lecco",
+   "luogo": "Spazio Teatro Invito",
+   "modello": "(?m)^(?P<tit>[^\\n]{3,100})\\n(?P<data>\\d\\d? (?i:(?:gennaio|febbraio|marzo|aprile|maggio|giugno|settembre|ottobre|novembre|dicembre)) 20\\d\\d alle ore \\d\\d:\\d\\d(?: - \\d\\d? (?i:(?:gennaio|febbraio|marzo|aprile|maggio|giugno|settembre|ottobre|novembre|dicembre)) 20\\d\\d alle ore \\d\\d:\\d\\d)?)\\nSpazio Teatro Invito",
+   "note": "26/12/2026: trovato con esplora_teatri.py o con la ricerca comune per comune; una riga «a modello»"
+  },
+  {
+   "metodo": "modello",
+   "citta": "lc",
+   "max": 80,
+   "genere": "Teatro",
+   "tipo": "Prosa",
+   "nome": "Auditorium di Casatenovo – stagione",
+   "url": "https://auditoriumcasatenovo.com/eventi-2026-2027/stagione-teatrale.htm",
+   "comune": "Casatenovo",
+   "luogo": "Auditorium",
+   "modello": "(?m)^(?P<data>(?:Luned[iì]|Marted[iì]|Mercoled[iì]|Gioved[iì]|Venerd[iì]|Sabat+o|Domenica|Lun|Mar|Mer|Gio|Ven|Sab|Dom)['’]? \\d\\d? (?:gennaio|febbraio|marzo|aprile|maggio|giugno|settembre|ottobre|novembre|dicembre) 2027)\\n(?P<tit>[^\\n]+(?:\\n[a-z][^\\n]*)?)",
+   "note": "26/12/2026: trovato con esplora_teatri.py o con la ricerca comune per comune; una riga «a modello»"
   }
  ],
  "so": [
@@ -21217,6 +22572,21 @@
    "luogo_da_evento": true,
    "comune_obbligatorio": true,
    "coda": "Stagione del circuito CLAPS.",
+   "genere": "Teatro",
+   "tipo": "Prosa",
+   "note": "26/12/2026: solo i comuni della provincia (scripts/circuiti.py)"
+  },
+  {
+   "nome": "Stagioni lette in chat",
+   "metodo": "circuito",
+   "circuito": "letti",
+   "url": "https://fondazioneteatropirandello.it/blog/",
+   "citta": "so",
+   "comune": "",
+   "max": 400,
+   "luogo_da_evento": true,
+   "comune_obbligatorio": true,
+   "coda": "",
    "genere": "Teatro",
    "tipo": "Prosa",
    "note": "26/12/2026: solo i comuni della provincia (scripts/circuiti.py)"
@@ -21452,6 +22822,46 @@
    "genere": "Teatro",
    "tipo": "Prosa",
    "note": "26/12/2026: solo i comuni della provincia (scripts/circuiti.py)"
+  },
+  {
+   "metodo": "modello",
+   "citta": "mb",
+   "max": 80,
+   "genere": "Teatro",
+   "tipo": "Prosa",
+   "nome": "Teatro Binario 7 – stagione",
+   "url": "https://teatro.binario7.org/",
+   "comune": "Monza",
+   "luogo": "Teatro Binario 7",
+   "modello": "(?mi)^(?P<data>(?:Da )?(?:Luned[iì]|Marted[iì]|Mercoled[iì]|Gioved[iì]|Venerd[iì]|Sabat+o|Domenica|Lun|Mar|Mer|Gio|Ven|Sab|Dom)['’]? \\d\\d? (?:gennaio|febbraio|marzo|aprile|maggio|giugno|settembre|ottobre|novembre|dicembre)(?:\\na (?:Luned[iì]|Marted[iì]|Mercoled[iì]|Gioved[iì]|Venerd[iì]|Sabat+o|Domenica|Lun|Mar|Mer|Gio|Ven|Sab|Dom)['’]? \\d\\d? (?:gennaio|febbraio|marzo|aprile|maggio|giugno|settembre|ottobre|novembre|dicembre))?)\\n(?P<tit>[^\\n]{3,100})\\n(?P<cat>[^\\n]+)\\nsala ",
+   "escludi": "(?i)cineforum|corso|laborator",
+   "note": "26/12/2026: trovato con esplora_teatri.py o con la ricerca comune per comune; una riga «a modello»"
+  },
+  {
+   "metodo": "modello",
+   "citta": "mb",
+   "max": 80,
+   "genere": "Teatro",
+   "tipo": "Prosa",
+   "nome": "Teatro Manzoni di Monza – stagione",
+   "url": "https://www.teatromanzonimonza.it/stagione-teatrale",
+   "comune": "Monza",
+   "luogo": "Teatro Manzoni",
+   "modello": "(?m)^(?P<data>(?:Dal? )?\\d[^\\n]*(?i:(?:gennaio|febbraio|marzo|aprile|maggio|giugno|settembre|ottobre|novembre|dicembre)) 20\\d\\d)\\n(?:(?P<chi>[^\\n]+) in\\n)?(?P<tit>[^\\n]{3,100})",
+   "note": "26/12/2026: trovato con esplora_teatri.py o con la ricerca comune per comune; una riga «a modello»"
+  },
+  {
+   "metodo": "modello",
+   "citta": "mb",
+   "max": 80,
+   "genere": "Teatro",
+   "tipo": "Prosa",
+   "nome": "Teatro Comunale di Limbiate – stagione",
+   "url": "https://teatrocomunalelimbiate.it/",
+   "comune": "Limbiate",
+   "luogo": "Teatro Comunale",
+   "modello": "(?m)^(?P<data>(?:Luned[iì]|Marted[iì]|Mercoled[iì]|Gioved[iì]|Venerd[iì]|Sabat+o|Domenica|Lun|Mar|Mer|Gio|Ven|Sab|Dom)['’]? \\d\\d? (?i:(?:gennaio|febbraio|marzo|aprile|maggio|giugno|settembre|ottobre|novembre|dicembre)))\\n(?P<tit>[^\\n]{3,100})\\nore (?P<ora>\\d\\d?:\\d\\d)",
+   "note": "26/12/2026: trovato con esplora_teatri.py o con la ricerca comune per comune; una riga «a modello»"
   }
  ]
 }
