@@ -4,7 +4,7 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 ## Gorizia
 
-3 fonti danno spettacoli su 13.
+5 fonti danno spettacoli su 16.
 
 ### Teatri e luoghi
 
@@ -16,7 +16,7 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 | comune | fonte | stato | spettacoli | letta il | nota |
 |---|---|---|---|---|---|
-| — | [ERT FVG – calendario](https://ertfvg.it/calendario/) | 🟢 dà spettacoli | 13 | 2026-12-26 |  |
+| — | [ERT FVG – calendario](https://ertfvg.it/calendario/) | 🟡 letta, 0 spettacoli |  | 2026-12-26 |  |
 
 ### Agende, giornali e biglietterie
 
@@ -33,6 +33,14 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 | — | [Il Tacco di Bacco – nightlife](https://iltaccodibacco.it/gorizia/nightlife/) | ⚪ in pausa |  | 2026-12-15 |  |
 | — | [Il Tacco di Bacco – spettacoli](https://iltaccodibacco.it/gorizia/spettacoli/) | ⚪ in pausa |  | 2026-12-15 |  |
 | — | [Xceed – serate e club](https://xceed.me/it/gorizia/events) | ⚪ in pausa |  | 2026-12-15 |  |
+
+### Stagioni lette in chat
+
+| comune | fonte | stato | spettacoli | letta il | nota |
+|---|---|---|---|---|---|
+| Cormons | [Teatro Comunale](https://www.artistiassociatigorizia.it/events/presentazione-stagione-teatrale-26-27-cormons/) | ✍️ letta in chat | 10 | 2026-12-26 | ultima data 2027-04-14 |
+| Gradisca d'Isonzo | [Nuovo Teatro Comunale](https://www.artistiassociatigorizia.it/events/gradisca-presentazione-stagione-26-27/) | ✍️ letta in chat | 8 | 2026-12-26 | ultima data 2027-04-16 |
+| Gradisca d'Isonzo | [Sala Bergamas](https://www.artistiassociatigorizia.it/events/gradisca-presentazione-stagione-26-27/) | ✍️ letta in chat | 21 | 2026-12-26 | ultima data 2027-05-07 |
 
 ### Pagine sorvegliate (la sentinella dice se cambiano)
 

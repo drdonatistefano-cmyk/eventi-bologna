@@ -374,7 +374,7 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 ## Mantova
 
-9 fonti danno spettacoli su 22.
+10 fonti danno spettacoli su 23.
 
 ### Teatri e luoghi
 
@@ -417,6 +417,7 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 | comune | fonte | stato | spettacoli | letta il | nota |
 |---|---|---|---|---|---|
 | Castiglione delle Stiviere | [Teatro Sociale](https://castiglionedellestiviere-api.municipiumapp.it/s3/1792/allegati/cartella-stampa-stagione-2026-2027.pdf) | ✍️ letta in chat | 7 | 2026-12-26 | ultima data 2027-05-08 |
+| Goito | [Sala Verde](https://www.comune.goito.mn.it/it-it/vivere-il-comune/eventi/musica-e-teatro-in-sala-verde-133285-1-f17fb08e2b7d733fdf15d043050b5d46) | ✍️ letta in chat | 7 | 2026-12-26 | ultima data 2027-03-21 |
 
 ### Pagine sorvegliate (la sentinella dice se cambiano)
 

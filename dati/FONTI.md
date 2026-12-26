@@ -11,10 +11,10 @@ Stati: 🟢 dà spettacoli · 🟡 letta, 0 spettacoli · ⚪ in pausa · 🔴 e
 | [Calabria](registro/calabria.md) | 5 | 78 | 21 | 13 | 5 | 39 | 0 | 0 |
 | [Campania](registro/campania.md) | 5 | 117 | 44 | 33 | 5 | 35 | 0 | 0 |
 | [Emilia-Romagna](registro/emilia-romagna.md) | 9 | 185 | 102 | 1 | 17 | 60 | 0 | 5 |
-| [Friuli-Venezia Giulia](registro/friuli-venezia-giulia.md) | 4 | 69 | 33 | 0 | 5 | 29 | 0 | 2 |
+| [Friuli-Venezia Giulia](registro/friuli-venezia-giulia.md) | 4 | 72 | 32 | 3 | 6 | 29 | 0 | 2 |
 | [Lazio](registro/lazio.md) | 5 | 121 | 59 | 5 | 9 | 47 | 0 | 1 |
 | [Liguria](registro/liguria.md) | 4 | 76 | 30 | 8 | 4 | 33 | 0 | 1 |
-| [Lombardia](registro/lombardia.md) | 12 | 307 | 144 | 7 | 28 | 125 | 0 | 3 |
+| [Lombardia](registro/lombardia.md) | 12 | 308 | 144 | 8 | 28 | 125 | 0 | 3 |
 | [Marche](registro/marche.md) | 5 | 85 | 37 | 1 | 5 | 41 | 0 | 1 |
 | [Molise](registro/molise.md) | 2 | 26 | 4 | 3 | 2 | 17 | 0 | 0 |
 | [Piemonte](registro/piemonte.md) | 8 | 159 | 77 | 17 | 10 | 54 | 1 | 0 |
@@ -26,7 +26,7 @@ Stati: 🟢 dà spettacoli · 🟡 letta, 0 spettacoli · ⚪ in pausa · 🔴 e
 | [Umbria](registro/umbria.md) | 2 | 33 | 15 | 1 | 3 | 14 | 0 | 0 |
 | [Valle d'Aosta](registro/valle-d-aosta.md) | 1 | 13 | 5 | 0 | 1 | 7 | 0 | 0 |
 | [Veneto](registro/veneto.md) | 7 | 144 | 70 | 3 | 8 | 62 | 0 | 1 |
-| **Italia** | 107 | 2097 | 917 | 160 | 147 | 848 | 1 | 24 |
+| **Italia** | 107 | 2101 | 916 | 164 | 148 | 848 | 1 | 24 |
 
 ## Da guardare
 
