@@ -2546,8 +2546,7 @@
    "comune": "Parma",
    "metodo": "jsonld",
    "url": "https://www.teatrodelcerchio.it/",
-   "genere": "Teatro",
-   "ferma": "27/12/2026: non dava più niente; il teatro lo legge «Teatro del Cerchio – ragazzi»"
+   "genere": "Teatro"
   },
   {
    "nome": "Il Tacco di Bacco – concerti",
@@ -5337,7 +5336,8 @@
    "genere": "Classica",
    "misto": true,
    "max": 60,
-   "note": "8/12/2026: Fondazione Arena di Verona, stagione d'opera, balletto e sinfonica"
+   "note": "8/12/2026: Fondazione Arena di Verona, stagione d'opera, balletto e sinfonica",
+   "ferma": "27/12/2026: non dava più niente; il teatro lo legge «Fondazione Arena – Teatro Filarmonico 2027»"
   },
   {
    "nome": "Arena di Verona",
@@ -5591,6 +5591,34 @@
    "comune_obbligatorio": true,
    "note": "26/12/2026: Stefano «continua con la ricerca fonti»",
    "luogo_da_evento": true
+  },
+  {
+   "metodo": "modello",
+   "citta": "vr",
+   "max": 80,
+   "genere": "Classica",
+   "tipo": "Opera",
+   "nome": "Fondazione Arena – Teatro Filarmonico 2027",
+   "url": "https://www.arena.it/teatro-filarmonico-verona/biglietti/abbonamenti-e-carnet/",
+   "comune": "Verona",
+   "luogo": "Teatro Filarmonico",
+   "modello": "(?m)^(?:Lun|Mar|Mer|Gio|Ven|Sab|Dom) (?P<data>\\d\\d/\\d\\d/20\\d\\d) — (?P<tit>(?![^\\n]*Arena)(?!(?:MAHLER|RESPIGHI|[CČ]AJKOVSKIJ|SCHUMANN|WAGNER|STRAVINSKY|RACH|BEETHOVEN|BRAHMS|BRUCKNER|DVO))[^\\n]{3,120})$",
+   "note": "27/12/2026: sito ufficiale trovato con la ricerca web (Stefano «ritrovare tutti gli appuntamenti con relative fonti»)",
+   "stessa_pagina": "opere e concerti hanno un genere diverso: ogni voce legge i suoi"
+  },
+  {
+   "metodo": "modello",
+   "citta": "vr",
+   "max": 80,
+   "genere": "Classica",
+   "tipo": "Concerto",
+   "nome": "Fondazione Arena – concerti al Filarmonico 2027",
+   "url": "https://www.arena.it/teatro-filarmonico-verona/biglietti/abbonamenti-e-carnet/",
+   "comune": "Verona",
+   "luogo": "Teatro Filarmonico",
+   "modello": "(?m)^(?:Lun|Mar|Mer|Gio|Ven|Sab|Dom) (?P<data>\\d\\d/\\d\\d/20\\d\\d) — (?P<tit>(?![^\\n]*Arena)(?=(?:MAHLER|RESPIGHI|[CČ]AJKOVSKIJ|SCHUMANN|WAGNER|STRAVINSKY|RACH|BEETHOVEN|BRAHMS|BRUCKNER|DVO))[^\\n]{3,120})$",
+   "note": "27/12/2026: sito ufficiale trovato con la ricerca web (Stefano «ritrovare tutti gli appuntamenti con relative fonti»)",
+   "stessa_pagina": "opere e concerti hanno un genere diverso: ogni voce legge i suoi"
   }
  ],
  "na": [
@@ -7612,7 +7640,8 @@
    "scopri": false,
    "max": 40,
    "escludi": "(?i)\\bcors[oi]\\b|laborator|presentazione del libro|\\blibro\\b|pranzo|cenone|cena con|soggiorno|pacchetto|visit[ae] guidat|esam[ei]|abilitazion|film club|\\bcinema\\b|incontro con|premiazion|tickets, tour|acquista online|per le scuole|scuol[ae]|sportello|quiz|karaoke|tai chi|boxe|tango|conferenz|seminari|mostra\\b|eventi 20|prossimi eventi",
-   "genere": "Teatro"
+   "genere": "Teatro",
+   "ferma": "27/12/2026: non dava più niente; il teatro lo legge «Teatro Sociale di Mantova – spettacoli»"
   },
   {
    "nome": "Oooh.events – biglietteria",
@@ -7769,6 +7798,19 @@
     "Bibiena": "Teatro Bibiena, Mantova",
     "Sociale": "Teatro Sociale, Mantova"
    },
+   "note": "27/12/2026: sito ufficiale trovato con la ricerca web (Stefano «ritrovare tutti gli appuntamenti con relative fonti»)"
+  },
+  {
+   "metodo": "modello",
+   "citta": "mn",
+   "max": 80,
+   "genere": "Teatro",
+   "tipo": "Prosa",
+   "nome": "Teatro Sociale di Mantova – spettacoli",
+   "url": "https://www.teatrosocialemantova.it/it-it/spettacoli.aspx",
+   "comune": "Mantova",
+   "luogo": "Teatro Sociale",
+   "modello": "(?m)^(?P<tit>(?![^\\n]*RINVIATO)[A-Z][^\\n]{3,120}?)(?: - SPOSTAT[^\\n]*)?\\n(?:(?P<chi>[A-Z][^\\n]{3,90})\\n)?(?P<data>[a-z]{3} \\d\\d? [a-z]{3} 20\\d\\d) ?(?P<ora>\\d\\d:\\d\\d)",
    "note": "27/12/2026: sito ufficiale trovato con la ricerca web (Stefano «ritrovare tutti gli appuntamenti con relative fonti»)"
   }
  ],
@@ -11088,7 +11130,8 @@
    "scopri": false,
    "max": 40,
    "escludi": "(?i)\\bcors[oi]\\b|laborator|presentazione del libro|\\blibro\\b|pranzo|cenone|cena con|soggiorno|pacchetto|visit[ae] guidat|esam[ei]|abilitazion|film club|\\bcinema\\b|incontro con|premiazion|tickets, tour|acquista online|per le scuole|scuol[ae]|sportello|quiz|karaoke|tai chi|boxe|tango|conferenz|seminari|mostra\\b|eventi 20|prossimi eventi|^comedyficio|^fuori stagione|^teatro ragazzi|replica\\)",
-   "genere": "Teatro"
+   "genere": "Teatro",
+   "ferma": "27/12/2026: non dava più niente; il teatro lo legge «Teatro San Teodoro di Cantù – stagione 26-27»"
   },
   {
    "nome": "Joshua Blues Club",
@@ -11211,6 +11254,19 @@
    "luogo": "Teatro Comunale San Teodoro",
    "modello": "(?m)^(?P<cat>[^\\n]+)\\n(?P<tit>[^\\n]+)\\n(?:[^\\n]*(?:REPLICA|Tale)[^\\n]*\\n)?(?P<data>(?i:(?:Luned[iì]|Marted[iì]|Mercoled[iì]|Gioved[iì]|Venerd[iì]|Sabat+o|Domenica|Lun|Mar|Mer|Gio|Ven|Sab|Dom)['’]?) \\d\\d? (?i:(?:gennaio|febbraio|marzo|aprile|maggio|giugno|settembre|ottobre|novembre|dicembre)))\\nore (?P<ora>\\d\\d\\.\\d\\d)",
    "note": "26/12/2026: Stefano «continua con la ricerca fonti»"
+  },
+  {
+   "metodo": "modello",
+   "citta": "co",
+   "max": 80,
+   "genere": "Teatro",
+   "tipo": "Prosa",
+   "nome": "Teatro San Teodoro di Cantù – stagione 26-27",
+   "url": "https://www.teatrosanteodoro.it/anno/stagione-2026-27/",
+   "comune": "Cantù",
+   "luogo": "Teatro Comunale San Teodoro",
+   "modello": "(?m)^Stagione (?P<cat>\\w+)\\n(?P<data>(?i:Luned[iì]|Marted[iì]|Mercoled[iì]|Gioved[iì]|Venerd[iì]|Sabato|Domenica) \\d\\d? (?i:gennaio|febbraio|marzo|aprile|maggio|giugno|settembre|ottobre|novembre|dicembre))\\nore (?P<ora>\\d\\d\\.\\d\\d)\\n(?P<tit>[^\\n]{3,120})|^(?P<cat2>Teatro Ragazzi)\\n(?P<data2>(?i:Luned[iì]|Marted[iì]|Mercoled[iì]|Gioved[iì]|Venerd[iì]|Sabato|Domenica) \\d\\d? (?i:gennaio|febbraio|marzo|aprile|maggio|giugno|settembre|ottobre|novembre|dicembre))\\nore (?P<ora2>\\d\\d\\.\\d\\d)\\n(?P<tit2>[^\\n]{3,120})",
+   "note": "27/12/2026: sito ufficiale trovato con la ricerca web (Stefano «ritrovare tutti gli appuntamenti con relative fonti»)"
   }
  ],
  "im": [
