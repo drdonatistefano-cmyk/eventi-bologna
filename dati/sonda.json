@@ -1,54 +1,513 @@
 [
  {
-  "nome": "umb post",
+  "nome": "https://www.amatmarche.net/ancona-teatro-panettone-2026-27/",
   "passi": [
    {
-    "url": "https://www.teatrostabile.umbria.it/calendario/",
-    "metodo": "POST",
-    "dati": {
-     "from": "2027-01-31",
-     "to": "2027-07-31"
-    },
+    "url": "https://www.amatmarche.net/ancona-teatro-panettone-2026-27/",
     "intera": true
    }
   ]
  },
  {
-  "nome": "umb get",
+  "nome": "https://www.amatmarche.net/andar-per-fiabe-2026-27/",
   "passi": [
    {
-    "url": "https://www.teatrostabile.umbria.it/calendario/?from=2027-01-31&to=2027-07-31",
+    "url": "https://www.amatmarche.net/andar-per-fiabe-2026-27/",
     "intera": true
    }
   ]
  },
  {
-  "nome": "umb js",
+  "nome": "https://www.amatmarche.net/ascoli-piceno-2026-27/",
   "passi": [
    {
-    "url": "https://www.teatrostabile.umbria.it/calendario/",
-    "trova": "<script[^>]+src=\"([^\"]+)\"",
-    "trovati_max": 2000
-   }
-  ]
- },
- {
-  "nome": "arteven",
-  "passi": [
-   {
-    "url": "https://www.myarteven.it/",
-    "massimo": 15000000,
+    "url": "https://www.amatmarche.net/ascoli-piceno-2026-27/",
     "intera": true
    }
   ]
  },
  {
-  "nome": "arteven cal",
+  "nome": "https://www.amatmarche.net/ascoli-piceno-ragazzi-2026-27/",
   "passi": [
    {
-    "url": "https://www.myarteven.it/risultati-ricerca?clear=all&spettacolo=1a93ce9f-b329-4c50-8f78-4f59fb07b70f",
-    "massimo": 15000000,
+    "url": "https://www.amatmarche.net/ascoli-piceno-ragazzi-2026-27/",
     "intera": true
+   }
+  ]
+ },
+ {
+  "nome": "https://www.amatmarche.net/cagli-2026-2027/",
+  "passi": [
+   {
+    "url": "https://www.amatmarche.net/cagli-2026-2027/",
+    "intera": true
+   }
+  ]
+ },
+ {
+  "nome": "https://www.amatmarche.net/chiaravalle-2026-2027/",
+  "passi": [
+   {
+    "url": "https://www.amatmarche.net/chiaravalle-2026-2027/",
+    "intera": true
+   }
+  ]
+ },
+ {
+  "nome": "https://www.amatmarche.net/civitanova-marche-2026-27/",
+  "passi": [
+   {
+    "url": "https://www.amatmarche.net/civitanova-marche-2026-27/",
+    "intera": true
+   }
+  ]
+ },
+ {
+  "nome": "https://www.amatmarche.net/corinaldo-2026-27/",
+  "passi": [
+   {
+    "url": "https://www.amatmarche.net/corinaldo-2026-27/",
+    "intera": true
+   }
+  ]
+ },
+ {
+  "nome": "https://www.amatmarche.net/corridonia-2026-27/",
+  "passi": [
+   {
+    "url": "https://www.amatmarche.net/corridonia-2026-27/",
+    "intera": true
+   }
+  ]
+ },
+ {
+  "nome": "https://www.amatmarche.net/cupramontana-2026-2027/",
+  "passi": [
+   {
+    "url": "https://www.amatmarche.net/cupramontana-2026-2027/",
+    "intera": true
+   }
+  ]
+ },
+ {
+  "nome": "https://www.amatmarche.net/fabriano-2026-27/",
+  "passi": [
+   {
+    "url": "https://www.amatmarche.net/fabriano-2026-27/",
+    "intera": true
+   }
+  ]
+ },
+ {
+  "nome": "https://www.amatmarche.net/fano-2026-27/",
+  "passi": [
+   {
+    "url": "https://www.amatmarche.net/fano-2026-27/",
+    "intera": true
+   }
+  ]
+ },
+ {
+  "nome": "https://www.amatmarche.net/fano-ragazzi-2026-27/",
+  "passi": [
+   {
+    "url": "https://www.amatmarche.net/fano-ragazzi-2026-27/",
+    "intera": true
+   }
+  ]
+ },
+ {
+  "nome": "https://www.amatmarche.net/fermo-2026-27/",
+  "passi": [
+   {
+    "url": "https://www.amatmarche.net/fermo-2026-27/",
+    "intera": true
+   }
+  ]
+ },
+ {
+  "nome": "https://www.amatmarche.net/gradara-2026-27/",
+  "passi": [
+   {
+    "url": "https://www.amatmarche.net/gradara-2026-27/",
+    "intera": true
+   }
+  ]
+ },
+ {
+  "nome": "https://www.amatmarche.net/grottammare-2026-2027/",
+  "passi": [
+   {
+    "url": "https://www.amatmarche.net/grottammare-2026-2027/",
+    "intera": true
+   }
+  ]
+ },
+ {
+  "nome": "https://www.amatmarche.net/jesi-2026-27/",
+  "passi": [
+   {
+    "url": "https://www.amatmarche.net/jesi-2026-27/",
+    "intera": true
+   }
+  ]
+ },
+ {
+  "nome": "https://www.amatmarche.net/loreto-2026-2027/",
+  "passi": [
+   {
+    "url": "https://www.amatmarche.net/loreto-2026-2027/",
+    "intera": true
+   }
+  ]
+ },
+ {
+  "nome": "https://www.amatmarche.net/macerata-2026-27/",
+  "passi": [
+   {
+    "url": "https://www.amatmarche.net/macerata-2026-27/",
+    "intera": true
+   }
+  ]
+ },
+ {
+  "nome": "https://www.amatmarche.net/macerata-feltria-2026-27/",
+  "passi": [
+   {
+    "url": "https://www.amatmarche.net/macerata-feltria-2026-27/",
+    "intera": true
+   }
+  ]
+ },
+ {
+  "nome": "https://www.amatmarche.net/macerata-ragazzi-2026-27/",
+  "passi": [
+   {
+    "url": "https://www.amatmarche.net/macerata-ragazzi-2026-27/",
+    "intera": true
+   }
+  ]
+ },
+ {
+  "nome": "https://www.amatmarche.net/maiolati-spontini-2026-27/",
+  "passi": [
+   {
+    "url": "https://www.amatmarche.net/maiolati-spontini-2026-27/",
+    "intera": true
+   }
+  ]
+ },
+ {
+  "nome": "https://www.amatmarche.net/matelica-2026-2027/",
+  "passi": [
+   {
+    "url": "https://www.amatmarche.net/matelica-2026-2027/",
+    "intera": true
+   }
+  ]
+ },
+ {
+  "nome": "https://www.amatmarche.net/mombaroccio-2026-27/",
+  "passi": [
+   {
+    "url": "https://www.amatmarche.net/mombaroccio-2026-27/",
+    "intera": true
+   }
+  ]
+ },
+ {
+  "nome": "https://www.amatmarche.net/mondavio-2026-27/",
+  "passi": [
+   {
+    "url": "https://www.amatmarche.net/mondavio-2026-27/",
+    "intera": true
+   }
+  ]
+ },
+ {
+  "nome": "https://www.amatmarche.net/montalto-delle-marche-2026-2027/",
+  "passi": [
+   {
+    "url": "https://www.amatmarche.net/montalto-delle-marche-2026-2027/",
+    "intera": true
+   }
+  ]
+ },
+ {
+  "nome": "https://www.amatmarche.net/montegranaro-2026-27/",
+  "passi": [
+   {
+    "url": "https://www.amatmarche.net/montegranaro-2026-27/",
+    "intera": true
+   }
+  ]
+ },
+ {
+  "nome": "https://www.amatmarche.net/offida-colibri-festival-2026-27/",
+  "passi": [
+   {
+    "url": "https://www.amatmarche.net/offida-colibri-festival-2026-27/",
+    "intera": true
+   }
+  ]
+ },
+ {
+  "nome": "https://www.amatmarche.net/oltre-il-sipario-season-2027/",
+  "passi": [
+   {
+    "url": "https://www.amatmarche.net/oltre-il-sipario-season-2027/",
+    "intera": true
+   }
+  ]
+ },
+ {
+  "nome": "https://www.amatmarche.net/osimo-2026-27/",
+  "passi": [
+   {
+    "url": "https://www.amatmarche.net/osimo-2026-27/",
+    "intera": true
+   }
+  ]
+ },
+ {
+  "nome": "https://www.amatmarche.net/osimo-ragazzi-2026-27/",
+  "passi": [
+   {
+    "url": "https://www.amatmarche.net/osimo-ragazzi-2026-27/",
+    "intera": true
+   }
+  ]
+ },
+ {
+  "nome": "https://www.amatmarche.net/pergola-2027/",
+  "passi": [
+   {
+    "url": "https://www.amatmarche.net/pergola-2027/",
+    "intera": true
+   }
+  ]
+ },
+ {
+  "nome": "https://www.amatmarche.net/pesaro-2026-27-prosa/",
+  "passi": [
+   {
+    "url": "https://www.amatmarche.net/pesaro-2026-27-prosa/",
+    "intera": true
+   }
+  ]
+ },
+ {
+  "nome": "https://www.amatmarche.net/pesaro-danza-2026-27/",
+  "passi": [
+   {
+    "url": "https://www.amatmarche.net/pesaro-danza-2026-27/",
+    "intera": true
+   }
+  ]
+ },
+ {
+  "nome": "https://www.amatmarche.net/pesaro-ragazzi-2026-27/",
+  "passi": [
+   {
+    "url": "https://www.amatmarche.net/pesaro-ragazzi-2026-27/",
+    "intera": true
+   }
+  ]
+ },
+ {
+  "nome": "https://www.amatmarche.net/playlist-pesaro-2026-27/",
+  "passi": [
+   {
+    "url": "https://www.amatmarche.net/playlist-pesaro-2026-27/",
+    "intera": true
+   }
+  ]
+ },
+ {
+  "nome": "https://www.amatmarche.net/pollenza-2026-27/",
+  "passi": [
+   {
+    "url": "https://www.amatmarche.net/pollenza-2026-27/",
+    "intera": true
+   }
+  ]
+ },
+ {
+  "nome": "https://www.amatmarche.net/porto-san-giorgio-2026-27/",
+  "passi": [
+   {
+    "url": "https://www.amatmarche.net/porto-san-giorgio-2026-27/",
+    "intera": true
+   }
+  ]
+ },
+ {
+  "nome": "https://www.amatmarche.net/porto-santelpidio-2026-2027/",
+  "passi": [
+   {
+    "url": "https://www.amatmarche.net/porto-santelpidio-2026-2027/",
+    "intera": true
+   }
+  ]
+ },
+ {
+  "nome": "https://www.amatmarche.net/recanati-2026-2027/",
+  "passi": [
+   {
+    "url": "https://www.amatmarche.net/recanati-2026-2027/",
+    "intera": true
+   }
+  ]
+ },
+ {
+  "nome": "https://www.amatmarche.net/ripatransone-2026-27/",
+  "passi": [
+   {
+    "url": "https://www.amatmarche.net/ripatransone-2026-27/",
+    "intera": true
+   }
+  ]
+ },
+ {
+  "nome": "https://www.amatmarche.net/san-benedetto-del-tronto-2026-2027/",
+  "passi": [
+   {
+    "url": "https://www.amatmarche.net/san-benedetto-del-tronto-2026-2027/",
+    "intera": true
+   }
+  ]
+ },
+ {
+  "nome": "https://www.amatmarche.net/san-benedetto-del-tronto-ragazzi-2026-2027/",
+  "passi": [
+   {
+    "url": "https://www.amatmarche.net/san-benedetto-del-tronto-ragazzi-2026-2027/",
+    "intera": true
+   }
+  ]
+ },
+ {
+  "nome": "https://www.amatmarche.net/san-costanzo-2026-27/",
+  "passi": [
+   {
+    "url": "https://www.amatmarche.net/san-costanzo-2026-27/",
+    "intera": true
+   }
+  ]
+ },
+ {
+  "nome": "https://www.amatmarche.net/san-lorenzo-in-campo-2026-27/",
+  "passi": [
+   {
+    "url": "https://www.amatmarche.net/san-lorenzo-in-campo-2026-27/",
+    "intera": true
+   }
+  ]
+ },
+ {
+  "nome": "https://www.amatmarche.net/san-severino-marche-2026-27/",
+  "passi": [
+   {
+    "url": "https://www.amatmarche.net/san-severino-marche-2026-27/",
+    "intera": true
+   }
+  ]
+ },
+ {
+  "nome": "https://www.amatmarche.net/santelpidio-a-mare-2026-2027/",
+  "passi": [
+   {
+    "url": "https://www.amatmarche.net/santelpidio-a-mare-2026-2027/",
+    "intera": true
+   }
+  ]
+ },
+ {
+  "nome": "https://www.amatmarche.net/senigallia-2026-27/",
+  "passi": [
+   {
+    "url": "https://www.amatmarche.net/senigallia-2026-27/",
+    "intera": true
+   }
+  ]
+ },
+ {
+  "nome": "https://www.amatmarche.net/teatri-dautore-2026-27/",
+  "passi": [
+   {
+    "url": "https://www.amatmarche.net/teatri-dautore-2026-27/",
+    "intera": true
+   }
+  ]
+ },
+ {
+  "nome": "https://www.amatmarche.net/teatroltre-2027/",
+  "passi": [
+   {
+    "url": "https://www.amatmarche.net/teatroltre-2027/",
+    "intera": true
+   }
+  ]
+ },
+ {
+  "nome": "https://www.amatmarche.net/tolentino-2026-2027/",
+  "passi": [
+   {
+    "url": "https://www.amatmarche.net/tolentino-2026-2027/",
+    "intera": true
+   }
+  ]
+ },
+ {
+  "nome": "https://www.amatmarche.net/urbania-2026-27/",
+  "passi": [
+   {
+    "url": "https://www.amatmarche.net/urbania-2026-27/",
+    "intera": true
+   }
+  ]
+ },
+ {
+  "nome": "https://www.amatmarche.net/urbino-2026-27/",
+  "passi": [
+   {
+    "url": "https://www.amatmarche.net/urbino-2026-27/",
+    "intera": true
+   }
+  ]
+ },
+ {
+  "nome": "https://www.amatmarche.net/urbino-ragazzi-2026-27/",
+  "passi": [
+   {
+    "url": "https://www.amatmarche.net/urbino-ragazzi-2026-27/",
+    "intera": true
+   }
+  ]
+ },
+ {
+  "nome": "https://www.amatmarche.net/camerino-2026-27/",
+  "passi": [
+   {
+    "url": "https://www.amatmarche.net/camerino-2026-27/",
+    "intera": true
+   }
+  ]
+ },
+ {
+  "nome": "claps",
+  "passi": [
+   {
+    "url": "https://www.claps.lombardia.it/wp-json/wp/v2/ajde_events?per_page=100&_fields=link",
+    "trova": "\"link\":\"([^\"]+)\"",
+    "trovati_max": 10,
+    "segui": 100,
+    "cerca_dopo": [
+     "\"startDate\"",
+     "class=\"evo_location_address",
+     "itemprop=\"location\""
+    ],
+    "lungo": 420
    }
   ]
  }
