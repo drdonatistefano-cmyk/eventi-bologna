@@ -1319,6 +1319,19 @@
    "comune_obbligatorio": true,
    "note": "26/12/2026: ricerca comune per comune",
    "luogo_da_evento": true
+  },
+  {
+   "metodo": "modello",
+   "citta": "mi",
+   "max": 80,
+   "genere": "Teatro",
+   "tipo": "Prosa",
+   "nome": "EcoTeatro – stagione",
+   "url": "https://www.ecoteatro.com/stagione-26-27/",
+   "comune": "Milano",
+   "luogo": "Ecoteatro",
+   "modello": "(?m)^(?P<cat>Danza|Musica|Prosa)\\n(?P<tit>[^\\n]+)\\n(?:(?P<chi>(?!\\d)[^\\n]+)\\n)?(?P<data>\\d[^\\n]*(?i:(?:gennaio|febbraio|marzo|aprile|maggio|giugno|settembre|ottobre|novembre|dicembre)) 20\\d\\d)\\nScopri",
+   "note": "26/12/2026: Stefano «continua con la ricerca fonti»"
   }
  ],
  "ra": [
@@ -3743,6 +3756,26 @@
    "comune_obbligatorio": true,
    "note": "26/12/2026: Stefano «continua con la ricerca fonti»",
    "luogo_da_evento": true
+  },
+  {
+   "metodo": "modello",
+   "citta": "fi",
+   "max": 80,
+   "genere": "Teatro",
+   "tipo": "Prosa",
+   "nome": "Politeama e Teatro del Popolo – stagione della Valdelsa",
+   "url": "https://valdelsacinema.it/stagione-teatrale",
+   "comune": "",
+   "luogo": "",
+   "modello": "(?m)^(?P<tit>[^\\n]+)\\n(?P<sede>(?:Teatro|Multisala)[^\\n—]+?) — (?P<data>(?i:(?:Luned[iì]|Marted[iì]|Mercoled[iì]|Gioved[iì]|Venerd[iì]|Sabat+o|Domenica|Lun|Mar|Mer|Gio|Ven|Sab|Dom)['’]?) \\d\\d? (?i:(?:gennaio|febbraio|marzo|aprile|maggio|giugno|settembre|ottobre|novembre|dicembre)))",
+   "sedi": {
+    "politeama": "Teatro Politeama, Poggibonsi",
+    "popolo": "Teatro del Popolo, Colle di Val d'Elsa",
+    "boccaccio": "Cinema Teatro Boccaccio, Certaldo"
+   },
+   "comune_obbligatorio": true,
+   "note": "26/12/2026: Stefano «continua con la ricerca fonti»",
+   "luogo_da_evento": true
   }
  ],
  "rm": [
@@ -4712,6 +4745,33 @@
    "comune_obbligatorio": true,
    "note": "26/12/2026: Stefano «continua con la ricerca fonti»",
    "luogo_da_evento": true
+  },
+  {
+   "metodo": "modello",
+   "citta": "vr",
+   "max": 80,
+   "genere": "Teatro",
+   "tipo": "Prosa",
+   "nome": "Teatro Capitan Bovo di Isola della Scala – stagione",
+   "url": "https://capitanbovo.it/teatro",
+   "comune": "Isola della Scala",
+   "luogo": "Cinema Teatro Capitan Bovo",
+   "modello": "(?m)^(?P<tit>[^\\n]+)\\n(?P<data>\\d\\d/\\d\\d/20\\d\\d) (?P<ora>\\d\\d:\\d\\d)",
+   "note": "26/12/2026: Stefano «continua con la ricerca fonti»"
+  },
+  {
+   "metodo": "modello",
+   "citta": "vr",
+   "max": 80,
+   "genere": "Teatro",
+   "tipo": "Prosa",
+   "nome": "Teatro Ristori di Verona – prossimamente",
+   "url": "https://www.teatroristori.org/",
+   "comune": "Verona",
+   "luogo": "Teatro Ristori",
+   "modello": "(?m)^(?P<cat>[^\\n]+)\\n(?P<tit>[^\\n]+)\\n(?P<data>\\d\\d \\w\\w\\w 20\\d\\d)\\nOre: (?P<ora>\\d\\d:\\d\\d)",
+   "escludi": "(?i)sold out",
+   "note": "26/12/2026: Stefano «continua con la ricerca fonti»"
   }
  ],
  "na": [
@@ -8608,6 +8668,33 @@
    "genere": "Teatro",
    "tipo": "Prosa",
    "note": "26/12/2026: solo i comuni della provincia (scripts/circuiti.py)"
+  },
+  {
+   "metodo": "modello",
+   "citta": "li",
+   "max": 80,
+   "genere": "Teatro",
+   "tipo": "Prosa",
+   "nome": "Teatro Goldoni di Livorno – programma",
+   "url": "https://www.goldoniteatro.it/spettacoli/",
+   "comune": "Livorno",
+   "luogo": "Teatro Goldoni",
+   "modello": "(?m)^(?P<cat>[^\\n]+)\\n(?P<data>\\d\\d/\\d\\d/20\\d\\d)\\n(?P<tit>[^\\n]+)\\nTeatro Goldoni",
+   "note": "26/12/2026: Stefano «continua con la ricerca fonti»"
+  },
+  {
+   "metodo": "modello",
+   "citta": "li",
+   "max": 80,
+   "genere": "Teatro",
+   "tipo": "Prosa",
+   "nome": "Teatro Solvay di Rosignano – stagione",
+   "url": "https://www.visittuscany.com/it/eventi/rosignano-stagione-teatrale-al-teatro-solvay-dicembre-aprile-2027/",
+   "comune": "Rosignano Marittimo",
+   "luogo": "Teatro Solvay",
+   "modello": "(?m)^(?P<data>\\d\\d? (?i:(?:gennaio|febbraio|marzo|aprile|maggio|giugno|settembre|ottobre|novembre|dicembre))) - (?P<tit>[^\\n]+?), con (?P<chi>[^\\n]+)",
+   "ora_solita": "21:15",
+   "note": "26/12/2026: Stefano «continua con la ricerca fonti»"
   }
  ],
  "si": [
@@ -8852,7 +8939,7 @@
    "sedi": {
     "politeama": "Teatro Politeama, Poggibonsi",
     "popolo": "Teatro del Popolo, Colle di Val d'Elsa",
-    "boccaccio": "Multisala Boccaccio, Colle di Val d'Elsa"
+    "boccaccio": "Cinema Teatro Boccaccio, Certaldo"
    },
    "comune_obbligatorio": true,
    "note": "26/12/2026: Stefano «continua con la ricerca fonti»",
@@ -9922,6 +10009,19 @@
    "luogo": "Teatro Fumagalli",
    "modello": "(?m)^(?P<data>\\d\\d?\\n(?i:(?:Luned[iì]|Marted[iì]|Mercoled[iì]|Gioved[iì]|Venerd[iì]|Sabat+o|Domenica|Lun|Mar|Mer|Gio|Ven|Sab|Dom)['’]?) (?:gennaio|febbraio|marzo|aprile|maggio|giugno|settembre|ottobre|novembre|dicembre))\\nore (?P<ora>\\d\\d:\\d\\d)\\n(?:In abbonamento|Evento speciale|Eventi speciali|Fuori abbonamento)\\n(?P<tit>[^\\n]+)",
    "note": "26/12/2026: ricerca comune per comune"
+  },
+  {
+   "metodo": "modello",
+   "citta": "co",
+   "max": 80,
+   "genere": "Teatro",
+   "tipo": "Prosa",
+   "nome": "Teatro San Teodoro di Cantù – prossimi spettacoli",
+   "url": "https://www.teatrosanteodoro.it/",
+   "comune": "Cantù",
+   "luogo": "Teatro Comunale San Teodoro",
+   "modello": "(?m)^(?P<cat>[^\\n]+)\\n(?P<tit>[^\\n]+)\\n(?:[^\\n]*(?:REPLICA|Tale)[^\\n]*\\n)?(?P<data>(?i:(?:Luned[iì]|Marted[iì]|Mercoled[iì]|Gioved[iì]|Venerd[iì]|Sabat+o|Domenica|Lun|Mar|Mer|Gio|Ven|Sab|Dom)['’]?) \\d\\d? (?i:(?:gennaio|febbraio|marzo|aprile|maggio|giugno|settembre|ottobre|novembre|dicembre)))\\nore (?P<ora>\\d\\d\\.\\d\\d)",
+   "note": "26/12/2026: Stefano «continua con la ricerca fonti»"
   }
  ],
  "im": [
@@ -10772,6 +10872,33 @@
    "comune_obbligatorio": true,
    "note": "26/12/2026: ricerca comune per comune",
    "luogo_da_evento": true
+  },
+  {
+   "metodo": "modello",
+   "citta": "bg",
+   "max": 80,
+   "genere": "Teatro",
+   "tipo": "Prosa",
+   "nome": "Teatro Donizetti – stagione di prosa",
+   "url": "https://www.teatrodonizetti.it/programmazione/stagione-di-prosa/",
+   "comune": "Bergamo",
+   "luogo": "Teatro Donizetti",
+   "modello": "(?m)^Prosa\\n(?P<tit>[^\\n]+)\\n(?:(?!con )[^\\n]+\\n){0,4}?(?:con (?P<chi>[^\\n]+)\\n)?(?:(?!\\d\\d? —)[^\\n]+\\n){0,6}?(?P<data>\\d\\d? — \\d\\d? (?i:(?:gennaio|febbraio|marzo|aprile|maggio|giugno|settembre|ottobre|novembre|dicembre)) 20\\d\\d)",
+   "note": "26/12/2026: Stefano «continua con la ricerca fonti»"
+  },
+  {
+   "metodo": "modello",
+   "citta": "bg",
+   "max": 80,
+   "genere": "Teatro",
+   "tipo": "Prosa",
+   "nome": "Cinema Teatro Centrale di Leffe – rassegna",
+   "url": "https://www.valseriana.eu/eventi/rassegna-teatrale-a-leffe/",
+   "comune": "Leffe",
+   "luogo": "Cinema Teatro Centrale",
+   "modello": "(?m)^(?P<data>(?i:(?:Luned[iì]|Marted[iì]|Mercoled[iì]|Gioved[iì]|Venerd[iì]|Sabat+o|Domenica|Lun|Mar|Mer|Gio|Ven|Sab|Dom)['’]?) \\d\\d? (?i:(?:gennaio|febbraio|marzo|aprile|maggio|giugno|settembre|ottobre|novembre|dicembre)) 20\\d\\d) – (?P<tit>[^\\n]+)",
+   "ora_solita": "20:45",
+   "note": "26/12/2026: Stefano «continua con la ricerca fonti»"
   }
  ],
  "tv": [
@@ -12575,6 +12702,45 @@
    "modello": "(?P<data>\\d{1,2}\\s+(?i:(?:gennaio|febbraio|marzo|aprile|maggio|giugno|settembre|ottobre|novembre|dicembre))\\s+2027) ore (?P<ora>[\\d.,]+)\\n(?P<tit>[^|]{4,90}?)\\s*\\| (?P<cat>danza|prosa(?: e danza)?|musica e prosa|teatro d.ombre e musica)",
    "note": "26/12/2026: pagina di stagione letta «a modello» (circuiti.modello)",
    "luogo_da_evento": false
+  },
+  {
+   "metodo": "modello",
+   "citta": "at",
+   "max": 80,
+   "genere": "Teatro",
+   "tipo": "Prosa",
+   "nome": "Teatro Alfieri di Asti – calendario",
+   "url": "https://www.teatroalfieriasti.it/events/",
+   "comune": "Asti",
+   "luogo": "Teatro Alfieri",
+   "modello": "(?m)^(?P<tit>[^\\n]+)\\n(?P<data>\\d\\d/\\d\\d/20\\d\\d) @ (?P<ora>\\d\\d:\\d\\d)\\nTeatro Alfieri",
+   "note": "26/12/2026: Stefano «continua con la ricerca fonti»"
+  },
+  {
+   "metodo": "modello",
+   "citta": "at",
+   "max": 80,
+   "genere": "Teatro",
+   "tipo": "Prosa",
+   "nome": "Foro Boario di San Damiano d'Asti – stagione",
+   "url": "https://www.visitlmr.it/it/eventi/calendario-eventi/monferrato/dicembre/stagione-teatrale-2026-2027-san-damiano-d-asti",
+   "comune": "San Damiano d'Asti",
+   "luogo": "Foro Boario",
+   "modello": "(?m)^(?P<data>\\d\\d? (?i:(?:gennaio|febbraio|marzo|aprile|maggio|giugno|settembre|ottobre|novembre|dicembre))) ?- ore (?P<ora>\\d\\d\\.\\d\\d) - (?P<tit>[^\\n]+)",
+   "note": "26/12/2026: Stefano «continua con la ricerca fonti»"
+  },
+  {
+   "metodo": "modello",
+   "citta": "at",
+   "max": 80,
+   "genere": "Teatro",
+   "tipo": "Prosa",
+   "nome": "Teatro Civico di Moncalvo – stagione",
+   "url": "https://www.comune.moncalvo.at.it/it/news/124990/stagione-teatrale-2026-2027-teatro-civico-di-moncalvo",
+   "comune": "Moncalvo",
+   "luogo": "Teatro Civico di Moncalvo",
+   "modello": "(?m)^(?P<data>\\d\\d? (?i:(?:gennaio|febbraio|marzo|aprile|maggio|giugno|settembre|ottobre|novembre|dicembre)) 20\\d\\d) \\(ore (?P<ora>\\d\\d\\.\\d\\d)\\): (?P<tit>[^\\n–]+) – (?:con )?(?P<chi>[^\\n]+)",
+   "note": "26/12/2026: Stefano «continua con la ricerca fonti»"
   }
  ],
  "bi": [
@@ -13415,6 +13581,20 @@
    "genere": "Teatro",
    "tipo": "Prosa",
    "note": "26/12/2026: solo i comuni della provincia (scripts/circuiti.py)"
+  },
+  {
+   "metodo": "modello",
+   "citta": "sv",
+   "max": 80,
+   "genere": "Teatro",
+   "tipo": "Prosa",
+   "nome": "Alassio a teatro",
+   "url": "https://www.comune.alassio.sv.it/it-it/vivere-il-comune/eventi",
+   "comune": "Alassio",
+   "luogo": "Ex Chiesa Anglicana",
+   "modello": "(?m)^(?P<data>\\d\\d?\\n(?i:(?:gennaio|febbraio|marzo|aprile|maggio|giugno|settembre|ottobre|novembre|dicembre)))\\nTipo di evento:\\nAlassio a teatro\\n[\\\"“](?P<tit>[^\\n\\\"”]+)[\\\"”]",
+   "ora_solita": "21:00",
+   "note": "26/12/2026: Stefano «continua con la ricerca fonti»"
   }
  ],
  "cn": [
@@ -14474,6 +14654,20 @@
    "modello": "(?m)^(?P<data>\\d\\d? (?:gennaio|febbraio|marzo|aprile|maggio|giugno|settembre|ottobre|novembre|dicembre)(?: 20\\d\\d)? - \\d\\d? (?:gennaio|febbraio|marzo|aprile|maggio|giugno|settembre|ottobre|novembre|dicembre) 20\\d\\d)\\n(?P<tit>[^\\n]+)",
    "escludi": "(?i)abbonament|regala il teatro",
    "note": "26/12/2026: trovato con esplora_teatri.py o con la ricerca comune per comune; una riga «a modello»"
+  },
+  {
+   "metodo": "modello",
+   "citta": "lt",
+   "max": 80,
+   "genere": "Teatro",
+   "tipo": "Prosa",
+   "nome": "Teatro Comunale D'Annunzio di Latina – prossimi spettacoli",
+   "url": "https://www.teatrodannunziolatina.it/",
+   "comune": "Latina",
+   "luogo": "Teatro Comunale D'Annunzio",
+   "modello": "(?m)^(?P<cat>[^\\n]+)\\n(?P<tit>[^\\n]+)\\n(?P<data>\\d\\d? \\w\\w\\w\\. 20\\d\\d)\\n/\\n(?P<ora>\\d\\d:\\d\\d)",
+   "escludi": "(?i)brindisi",
+   "note": "26/12/2026: Stefano «continua con la ricerca fonti»"
   }
  ],
  "ri": [
@@ -15176,6 +15370,32 @@
    "luogo": "Teatro Italia",
    "modello": "(?m)^(?P<tit>[^\\n]{3,100})\\n– (?P<data>\\w+ \\d\\d? (?:gennaio|febbraio|marzo|aprile|maggio|giugno|settembre|ottobre|novembre|dicembre) 20\\d\\d), (?:ore (?P<ora>\\d\\d:\\d\\d)|orario)",
    "note": "26/12/2026: trovato con esplora_teatri.py o con la ricerca comune per comune; una riga «a modello»"
+  },
+  {
+   "metodo": "modello",
+   "citta": "sa",
+   "max": 80,
+   "genere": "Teatro",
+   "tipo": "Prosa",
+   "nome": "Piccolo Teatro del Giullare – stagione",
+   "url": "https://www.piccoloteatrodelgiullare.eu/stagione-2026-2027/",
+   "comune": "Salerno",
+   "luogo": "Piccolo Teatro del Giullare",
+   "modello": "(?m)^(?P<data>\\d\\d?(?:-\\d\\d?)* (?i:(?:gennaio|febbraio|marzo|aprile|maggio|giugno|settembre|ottobre|novembre|dicembre)) 20\\d\\d(?:\\n\\d[\\d-]* (?i:(?:gennaio|febbraio|marzo|aprile|maggio|giugno|settembre|ottobre|novembre|dicembre)) 20\\d\\d)?)\\n(?P<chi>[^\\n]+)\\n(?P<tit>[A-ZÀ-Ù][^\\na-z]+)$",
+   "note": "26/12/2026: Stefano «continua con la ricerca fonti»"
+  },
+  {
+   "metodo": "modello",
+   "citta": "sa",
+   "max": 80,
+   "genere": "Teatro",
+   "tipo": "Prosa",
+   "nome": "Il Piccolo di Battipaglia – stagione",
+   "url": "https://ilpiccolodibattipaglia.it/eventi/8/stagione-teatrale-20262027",
+   "comune": "Battipaglia",
+   "luogo": "Teatro Il Piccolo",
+   "modello": "(?m)^(?P<data>\\d\\d/\\d\\d/20\\d\\d)\\n(?P<tit>[^\\n]+)\\nSTAGIONE",
+   "note": "26/12/2026: Stefano «continua con la ricerca fonti»"
   }
  ],
  "ch": [
@@ -18334,6 +18554,33 @@
    "luogo": "Auditorium Boccherini",
    "modello": "(?m)^Stagione 20\\d\\d \\| (?P<tit>[^\\n]+)\\n(?P<data>\\d\\d? (?i:(?:gennaio|febbraio|marzo|aprile|maggio|giugno|settembre|ottobre|novembre|dicembre)) 20\\d\\d)\\n(?P<ora>\\d\\d:\\d\\d)",
    "note": "26/12/2026: ricerca comune per comune"
+  },
+  {
+   "metodo": "modello",
+   "citta": "lu",
+   "max": 80,
+   "genere": "Teatro",
+   "tipo": "Prosa",
+   "nome": "Teatro del Giglio Giacomo Puccini – cartellone",
+   "url": "https://www.teatrodelgigliogiacomopuccini.it/it/cartellone/stagione/2026-2027/",
+   "comune": "Lucca",
+   "luogo": "Teatro del Giglio",
+   "modello": "(?m)^TEATRO DEL GIGLIO\\n(?P<tit>[^\\n]+)\\nTeatro del Giglio\\n(?P<cat>[^\\n]+)\\n(?P<data>(?:Il \\d\\d? (?i:(?:gennaio|febbraio|marzo|aprile|maggio|giugno|settembre|ottobre|novembre|dicembre)) 20\\d\\d\\nOre \\d\\d:\\d\\d\\n(?:Acquista il biglietto\\n)?)+)",
+   "note": "26/12/2026: Stefano «continua con la ricerca fonti»"
+  },
+  {
+   "metodo": "modello",
+   "citta": "lu",
+   "max": 80,
+   "genere": "Teatro",
+   "tipo": "Prosa",
+   "nome": "Teatro Comunale di Pietrasanta – stagione",
+   "url": "https://versilianafestival.it/eventi/categoria/teatro-comunale-pietrasanta/",
+   "comune": "Pietrasanta",
+   "luogo": "Teatro Comunale",
+   "modello": "(?m)^(?:(?P<chi>[^\\n|]+) \\| )?(?P<tit>[^\\n|]+)\\n(?P<data>\\d\\d? (?i:(?:gennaio|febbraio|marzo|aprile|maggio|giugno|settembre|ottobre|novembre|dicembre)) 20\\d\\d) @ (?P<ora>\\d\\d:\\d\\d) - \\d\\d:\\d\\d",
+   "escludi": "(?i)intervistat|presentazione",
+   "note": "26/12/2026: Stefano «continua con la ricerca fonti»"
   }
  ],
  "gr": [
@@ -21400,6 +21647,32 @@
    "genere": "Teatro",
    "tipo": "Prosa",
    "note": "26/12/2026: solo i comuni della provincia (scripts/circuiti.py)"
+  },
+  {
+   "metodo": "modello",
+   "citta": "me",
+   "max": 80,
+   "genere": "Teatro",
+   "tipo": "Prosa",
+   "nome": "Teatro Vittorio Emanuele di Messina – Sala Grande",
+   "url": "https://www.teatrovittorioemanuele.it/stagione-vittorio-emanuele-2026-2027-sala-grande/",
+   "comune": "Messina",
+   "luogo": "Teatro Vittorio Emanuele",
+   "modello": "(?m)^(?P<tit>[^\\n]+)\\n(?P<data>\\d\\d-\\d\\d-20\\d\\d -(?:\\n\\d\\d-\\d\\d-20\\d\\d)?)\\nSala Grande[^\\n]*\\n(?P<cat>[^\\n]+)",
+   "note": "26/12/2026: Stefano «continua con la ricerca fonti»"
+  },
+  {
+   "metodo": "modello",
+   "citta": "me",
+   "max": 80,
+   "genere": "Teatro",
+   "tipo": "Prosa",
+   "nome": "Teatro di Capo d'Orlando – stagione",
+   "url": "https://capodorlando.stagioneteatrale.com/",
+   "comune": "Capo d'Orlando",
+   "luogo": "Cine Teatro Rosso di San Secondo",
+   "modello": "(?m)^(?P<data>\\d[\\d.]* (?i:(?:gennaio|febbraio|marzo|aprile|maggio|giugno|settembre|ottobre|novembre|dicembre)) 20\\d\\d)\\n(?P<chi>(?:(?!di |regia )[^\\n]+\\n)?(?!di |regia )[^\\n]+)\\n(?P<tit>(?!di |regia )[^\\n]+)\\n(?:di|regia) ",
+   "note": "26/12/2026: Stefano «continua con la ricerca fonti»"
   }
  ],
  "cs": [

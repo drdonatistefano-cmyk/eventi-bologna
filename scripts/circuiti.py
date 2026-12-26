@@ -62,6 +62,8 @@ def titolo(t):
     t = re.sub(r"\s+", " ", re.sub(r"_(?=[A-Z])", ". ", t or "")).strip()
     t = re.sub(r"(?<![\w'’])([eE])['’](?=\s)", lambda m: "È" if m.group(1) == "E" else "è", t)   # «Non e' Vero», «E' da ieri»
     t = re.sub(r"\b(Finch|Perch|Poich|Affinch|Cosicch)è\b", lambda m: m.group(1) + ("É" if m.group(1).isupper() else "é"), t, flags=re.I)
+    t = re.sub(r"\b([A-ZÀ-Ù])([A-ZÀ-Ù])(?=[a-zà-ù]{3,}\b)", lambda m: m.group(1) + m.group(2).lower(), t)   # «Michele SParacino»: refuso della fonte
+    t = re.sub(r"(?<=\w)\s+([!?])(?=\s|$)", r"\1", t)   # «VIVA LA MAMMA !»
     t = re.sub(r"(?<=[a-zà-ùA-Z])\s*[–-]\s+(?=[A-Z])", " – ", t)
     if " – " in t and len(t.split(" – ")[0]) < 12: t = re.sub(r" – (.)", lambda m: ". " + m.group(1).upper(), t, count=1)   # «Napoleon. Il fantasma dell’imperatore»
     def parola(w, inizio):
@@ -295,6 +297,7 @@ def date_it(t, oggi=None):
     t = re.sub(r"\b(\d\d) (Dec|Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov) (\d\d)\b", lambda m: f"{m.group(1)} {INGLESI.get(m.group(2), m.group(2))} 20{m.group(3)}", t or "")   # 12 Jan 27
     t = re.sub(r"\b(\d{1,2})[/-](\d{1,2})[/ -](20\d\d)\b", lambda m: f"{m.group(1)} {list(MESI)[(int(m.group(2)) - 1) % 12]} {m.group(3)}", t or "")   # 29/01 2027
     t = re.sub(r"(?i)\b(\d{1,2})\s+((?:lune|marte|mercole|giove|vener)d[iì]|sabato|domenica)\s+(?=" + MRX + ")", r"\2 \1 ", t)   # «12 martedì gennaio»: il numero grande accanto
+    t = re.sub(r"(?i)\b(\d{1,2})[./](\d{1,2})\s+(?=" + MRX + ")", r"\1 e \2 ", t)   # «22.23 Febbraio» (Capo d'Orlando), «18/19 Gennaio» (Fondi)
     # «7 > 17 gennaio», «27 → 31 gennaio», «29 gennaio / 7 febbraio», «28 gennaio - 31 gennaio 2027»: due giorni soli con un segno in mezzo sono un periodo
     if re.fullmatch(r"(?i)\s*\d{1,2}(?:\s+" + MRX + r")?(?:\s+20\d\d)?\s+[>→/–-]\s+\d{1,2}\s+" + MRX + r"(?:\s+20\d\d)?\s*", t):
         t = "dal " + re.sub(r"\s+[>→/–-]\s+", " al ", t.strip())

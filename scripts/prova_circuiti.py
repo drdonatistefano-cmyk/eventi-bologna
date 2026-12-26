@@ -96,6 +96,7 @@ for t, a in (("19-20-21 Febbraio 2027", ["27-02-19", "27-02-20", "27-02-21"]), (
              ("da venerdì 30 aprile a domenica 2 maggio", ["27-04-30", "27-05-01", "27-05-02"]), ("giovedì 25 febbraio 2026", ["27-02-25"]), ("sabato 17 e domenica 18 gennaio", []), ("26, 27 e 28 febbraio", ["27-02-26", "27-02-27", "27-02-28"])):
     assert dd(t) == a, (t, dd(t))
 
+assert dd("22.23 Febbraio 2027") == ["27-02-22", "27-02-23"] and dd("18/19 Gennaio 2027") == ["27-01-18", "27-01-19"] and dd("ore 20.45 9 gennaio 2027") == ["27-01-09"]
 assert dd("Ven 29/01 2027") == ["27-01-29"] and dd("31 gennaio e 1 febbraio 2025") == ["25-01-31", "25-02-01"] and dd("31 dicembre e 1 gennaio 2027") == ["26-12-31", "27-01-01"]
 # titoli gridati a tratti
 for t, a in (("ALESSANDRO HABER in LA COSCIENZA DI ZENO", "Alessandro Haber in La Coscienza di Zeno"), ("ABP in Concerto", "ABP in Concerto"), ("ENRICO IV_Una commedia", "Enrico IV. Una commedia"), ("MM Contemporary Dance", "MM Contemporary Dance")):
@@ -144,6 +145,7 @@ assert prende(r) == [("Pedala", "2027-03-07", "17:30", "Teatro Zandonai, Roveret
 r = C.letti([open(C.FILE_LETTI, encoding="utf-8").read()])
 comuni = {x.lower() for x in json.load(open(os.path.join(os.path.dirname(C.FILE_LETTI), "comuni_italia.json"), encoding="utf-8"))["comuni"]}
 assert len(r) > 200 and all(x["fonte"].startswith("https://") and x["titolo"] and x["sede"].rsplit(", ", 1)[1].lower().replace("’", "'") in comuni for x in r), [x for x in r if x["sede"].rsplit(", ", 1)[1].lower().replace("’", "'") not in comuni][:3]
+assert C.titolo("La tripla vita di Michele SParacino") == "La tripla vita di Michele Sparacino" and C.titolo("VIVA LA MAMMA !") == "Viva la Mamma!"
 # 26/12/2026: «6 Gennaio ore 17 / 6 Gennaio ore 19» (Modica), «Ven01Gen» (Il Contato), «Fausto Leali / in concerto» (Orfeo)
 v = {"url": "https://t.it/", "luogo": "T", "comune": "C", "modello": r"(?m)^(?P<data>(?:\d\d? \w+ ore \d\d?(?:[:.]\d\d)?\n)+)(?P<tit>[^\n]+)"}
 r = C.modello(v, "<p>6 Gennaio ore 17</p><p>7 Gennaio ore 18:30</p><p>Biancaneve</p>", O)
