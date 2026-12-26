@@ -227,8 +227,11 @@ def nomi_dice(x):
 
 
 def aggiungi(x, fonte_nome):
+    if x.get("citta") == CFG["nome"]:   # 26/12/2026: il teatro è di un altro comune, e la guida lo sa già
+        x["citta"] = RA.comune_dal_luogo(x["luogo"], x["citta"], CFG["nome"], {(y["luogo"], y.get("citta")) for y in ev if y.get("sezione") != "v"})
     e = gia(x)
     if e:
+        if x.get("_circuito") and RA.comune_vero(e, x, CFG["nome"]): R.setdefault("comuni_corretti", []).append(f'{e["data"]} {e["artista"]} – {e["luogo"]}, {e["citta"]}')
         if not re.match(r"^https://", e.get("biglietti") or "") and x["biglietti"]:
             e["biglietti"], e["biglietti_tipo"] = x["biglietti"], "Acquista"
             R["link_biglietti"] += 1
@@ -237,6 +240,7 @@ def aggiungi(x, fonte_nome):
         if DE.generica(e.get("descrizione", "")) and not DE.generica(x.get("descrizione", "")):
             e["descrizione"] = x["descrizione"]; R.setdefault("descrizioni_migliorate", 0); R["descrizioni_migliorate"] += 1
         return False
+    x.pop("_circuito", None)
     ev.append(x)
     R["aggiunti"].append(f'{x["data"]} {x["artista"]} – {x["luogo"]} ({fonte_nome})')
     return True
@@ -919,6 +923,7 @@ def siti_locali():
             if c["metodo"] == "circuito":   # 26/12/2026: circuiti teatrali regionali (scripts/circuiti.py)
                 in_guida = collections.Counter((y["luogo"], y.get("citta")) for y in ev if y.get("sezione") != "v")
                 x["luogo"] = RA.luogo_del_circuito(x["luogo"], x["citta"], in_guida)
+                x["_circuito"] = True
                 x["descrizione"] = RA.frase_circuito(e, x["luogo"], x["citta"], c.get("coda") or "")
             if tf in ("mostra", "visita"):
                 # 26/12/2026: la scheda che era già negli Spettacoli con lo stesso indirizzo segue il tipo scritto dalla fonte

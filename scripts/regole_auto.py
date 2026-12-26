@@ -746,8 +746,27 @@ def luogo_del_circuito(nome, comune, in_guida):
     quante schede}); altrimenti il suo, col comune se da solo non dice quale («Teatro Comunale» → «Teatro Comunale di Thiene»)."""
     c = [(n, l) for (l, k), n in in_guida.items() if k == comune and stesso_teatro(nome, l, comune)]
     if c: return max(c, key=lambda x: (x[0], -len(x[1])))[1]
-    if nucleo_luogo(nome, comune) <= LUOGO_COMUNI and not set(_parole_luogo(comune)) <= set(_parole_luogo(nome)): return f"{nome} di {comune}"
+    if nucleo_luogo(nome, comune) <= LUOGO_COMUNI and not (set(_parole_luogo(comune)) - LUOGO_VUOTE) & set(_parole_luogo(nome)): return f"{nome} di {comune}"
     return nome
+
+
+def comune_vero(e, x, capoluogo):
+    """26/12/2026 (Marche: il Teatro Feronia di San Severino e il Persiani di Recanati erano «a Macerata»): una scheda messa nel
+    capoluogo da un'agenda che non scrive il comune prende teatro e comune dal circuito, se è lo stesso teatro. Vero se cambia."""
+    if e.get("citta") != capoluogo or x.get("citta") in ("", None, capoluogo): return False
+    a, b = nucleo_luogo(e["luogo"], x["citta"]), nucleo_luogo(x["luogo"], x["citta"])
+    if not (((a & b) - LUOGO_COMUNI) or a == b): return False
+    e["luogo"], e["citta"] = x["luogo"], x["citta"]
+    return True
+
+
+def comune_dal_luogo(nome, comune, capoluogo, in_guida):
+    """Il comune di una scheda nuova arrivata «nel capoluogo»: se in guida lo stesso teatro, col suo nome proprio, sta solo in un
+    altro comune della provincia, vale quello (Teatro Vaccaj → Tolentino, non Macerata)."""
+    if comune != capoluogo or not re.match(r"(?i)(cinema |cine)?teatro\b", nome or ""): return comune
+    if any(k == capoluogo and stesso_teatro(nome, l, capoluogo) for (l, k) in in_guida): return comune
+    altri = {k for (l, k) in in_guida if k and k != capoluogo and nucleo_luogo(nome, k) - LUOGO_COMUNI and stesso_teatro(nome, l, k)}
+    return altri.pop() if len(altri) == 1 else comune
 
 
 def al_luogo(luogo):

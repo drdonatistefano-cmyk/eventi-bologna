@@ -64,4 +64,10 @@ assert not RA.stesso_teatro("Teatro Civico", "Teatro Civico Oriana Fallaci", "Oz
 f = RA.frase_circuito({"titolo": "Uno", "data": "2027-01-08", "fino": "2027-01-08", "ora": "20:45", "chi": "Anna Rossi"}, "Auditorium Comunale", "Assemini", "Coda.")
 assert f == "In scena Anna Rossi, all'Auditorium Comunale, ad Assemini, venerdì 8 gennaio alle 20:45. Coda.", f
 assert "dal 12 al 14 gennaio" in RA.frase_circuito({"titolo": "U", "data": "2027-01-12", "fino": "2027-01-14", "chi": "regia X"}, "Teatro Comunale di Thiene", "Thiene", "")
+e = {"luogo": "Teatro Feronia", "citta": "Macerata"}
+assert RA.comune_vero(e, {"luogo": "Teatro Feronia", "citta": "San Severino Marche"}, "Macerata") and e["citta"] == "San Severino Marche"
+assert not RA.comune_vero({"luogo": "Teatro Lauro Rossi", "citta": "Macerata"}, {"luogo": "Teatro Vaccaj", "citta": "Tolentino"}, "Macerata")
+Q = {("Teatro Vaccaj", "Tolentino"), ("Teatro Comunale", "Carpi"), ("Teatro Verdi", "Pollenza"), ("Teatro Verdi", "Macerata")}
+assert RA.comune_dal_luogo("Teatro Vaccaj", "Macerata", "Macerata", Q) == "Tolentino" and RA.comune_dal_luogo("Teatro Comunale", "Modena", "Modena", Q) == "Modena"
+assert RA.comune_dal_luogo("Teatro Verdi", "Macerata", "Macerata", Q) == "Macerata"
 print("prova_circuiti: riuscita")
