@@ -253,7 +253,7 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 ## Torino
 
-33 fonti danno spettacoli su 38.
+29 fonti danno spettacoli su 39.
 
 ### Teatri e luoghi
 
@@ -267,15 +267,16 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 | Pinerolo | [Teatro Sociale di Pinerolo – stagione](https://www.comune.pinerolo.to.it/novita/comunicati/teatro-civile-temi-attualita-ma-anche-danza-contemporanea-accessibilita-nella) | 🟢 dà spettacoli | 12 | 2026-12-26 |  |
 | Torino | [Blah Blah](https://www.blahblahtorino.com) | 🟢 dà spettacoli | 14 | 2026-12-26 |  |
 | Torino | [Casa Fools](https://www.casafools.it) | 🟢 dà spettacoli | 9 | 2026-12-26 |  |
-| Torino | [Hiroshima Mon Amour](https://hiroshimamonamour.org/eventi/) | 🟢 dà spettacoli | 10 | 2026-12-26 |  |
-| Torino | [Lingotto Musica](https://www.lingottomusica.it/) | 🟢 dà spettacoli | 16 | 2026-12-26 |  |
-| Torino | [Teatro Alfieri](https://www.torinospettacoli.com/) | 🟢 dà spettacoli | 9 | 2026-12-26 |  |
 | Torino | [Teatro Astra](https://www.fondazionetpe.it/stagione/) | 🟢 dà spettacoli | 20 | 2026-12-26 |  |
 | Torino | [Teatro Gioiello – stagione](https://www.teatrogioiellotorino.it/) | 🟢 dà spettacoli | 33 | 2026-12-26 |  |
 | Torino | [Teatro Q77 – programma](https://www.teatroq77.it/programma.html) | 🟢 dà spettacoli | 31 | 2026-12-26 |  |
 | Torino | [Teatro Regio](https://www.teatroregio.torino.it/calendario) | 🟢 dà spettacoli | 1 | 2026-12-26 |  |
-| Venaria Reale | [Teatro della Concordia](https://www.teatrodellaconcordia.it/?ical=1) | 🟢 dà spettacoli | 37 | 2026-12-26 |  |
 | Volvera | [Teatro Bossatis di Volvera – stagione](https://www.teatrobossatis.com/contatti) | 🟢 dà spettacoli | 5 | 2026-12-26 |  |
+| Torino | [Hiroshima Mon Amour](https://hiroshimamonamour.org/eventi/) | 🟡 letta, 0 spettacoli |  | 2026-12-26 |  |
+| Torino | [Lingotto Musica](https://www.lingottomusica.it/) | 🟡 letta, 0 spettacoli |  | 2026-12-26 |  |
+| Torino | [Teatro Alfieri](https://www.torinospettacoli.com/) | 🟡 letta, 0 spettacoli |  | 2026-12-26 |  |
+| Torino | [Teatro Cardinal Massaia – stagione](https://teatrocardinalmassaia.com/stagione/) | 🟡 letta, 0 spettacoli |  | 2026-12-26 |  |
+| Venaria Reale | [Teatro della Concordia](https://www.teatrodellaconcordia.it/?ical=1) | 🟡 letta, 0 spettacoli |  | 2026-12-26 |  |
 | Sant'Ambrogio di Torino | [Lago dei Camosci](https://www.lagodeicamosci.it/eventi/) | ⚪ in pausa |  | 2026-12-17 |  |
 | Torino | [Officine Grandi Riparazioni di Torino](https://www.officinecaos.net/index.php/events/?ical=1) | ⚪ in pausa |  | 2026-12-17 |  |
 | Torino | [Teatro Piccolo Valdocco](https://teatrovaldocco.it/events/?ical=1) | ⚪ in pausa |  | 2026-12-17 |  |

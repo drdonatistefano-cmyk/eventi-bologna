@@ -8,31 +8,31 @@ Stati: 🟢 dà spettacoli · 🟡 letta, 0 spettacoli · ⚪ in pausa · 🔴 e
 |---|---|---|---|---|---|---|---|---|
 | [Abruzzo](registro/abruzzo.md) | 4 | 70 | 16 | 11 | 5 | 38 | 0 | 0 |
 | [Basilicata](registro/basilicata.md) | 2 | 26 | 13 | 1 | 3 | 9 | 0 | 0 |
-| [Calabria](registro/calabria.md) | 5 | 78 | 21 | 13 | 5 | 39 | 0 | 0 |
-| [Campania](registro/campania.md) | 5 | 117 | 44 | 33 | 5 | 34 | 0 | 1 |
-| [Emilia-Romagna](registro/emilia-romagna.md) | 9 | 185 | 103 | 1 | 15 | 59 | 0 | 7 |
-| [Friuli-Venezia Giulia](registro/friuli-venezia-giulia.md) | 4 | 72 | 32 | 3 | 6 | 29 | 0 | 2 |
-| [Lazio](registro/lazio.md) | 5 | 121 | 64 | 5 | 4 | 46 | 0 | 2 |
+| [Calabria](registro/calabria.md) | 5 | 79 | 22 | 13 | 5 | 39 | 0 | 0 |
+| [Campania](registro/campania.md) | 5 | 119 | 46 | 33 | 5 | 34 | 0 | 1 |
+| [Emilia-Romagna](registro/emilia-romagna.md) | 9 | 189 | 107 | 1 | 15 | 59 | 0 | 7 |
+| [Friuli-Venezia Giulia](registro/friuli-venezia-giulia.md) | 4 | 73 | 34 | 3 | 5 | 29 | 0 | 2 |
+| [Lazio](registro/lazio.md) | 5 | 123 | 66 | 5 | 4 | 46 | 0 | 2 |
 | [Liguria](registro/liguria.md) | 4 | 76 | 31 | 8 | 3 | 32 | 0 | 2 |
-| [Lombardia](registro/lombardia.md) | 12 | 308 | 145 | 8 | 27 | 122 | 0 | 6 |
-| [Marche](registro/marche.md) | 5 | 85 | 37 | 1 | 5 | 40 | 0 | 2 |
+| [Lombardia](registro/lombardia.md) | 12 | 311 | 152 | 8 | 23 | 122 | 0 | 6 |
+| [Marche](registro/marche.md) | 5 | 87 | 39 | 1 | 5 | 40 | 0 | 2 |
 | [Molise](registro/molise.md) | 2 | 26 | 4 | 3 | 2 | 17 | 0 | 0 |
-| [Piemonte](registro/piemonte.md) | 8 | 159 | 77 | 17 | 10 | 53 | 1 | 1 |
+| [Piemonte](registro/piemonte.md) | 8 | 160 | 73 | 17 | 15 | 53 | 1 | 1 |
 | [Puglia](registro/puglia.md) | 6 | 105 | 70 | 1 | 6 | 26 | 0 | 2 |
 | [Sardegna](registro/sardegna.md) | 5 | 73 | 27 | 0 | 6 | 40 | 0 | 0 |
 | [Sicilia](registro/sicilia.md) | 9 | 164 | 58 | 24 | 7 | 72 | 0 | 3 |
-| [Toscana](registro/toscana.md) | 10 | 204 | 76 | 31 | 12 | 80 | 0 | 5 |
+| [Toscana](registro/toscana.md) | 10 | 208 | 82 | 31 | 10 | 80 | 0 | 5 |
 | [Trentino-Alto Adige](registro/trentino-alto-adige.md) | 2 | 42 | 17 | 0 | 5 | 19 | 0 | 1 |
 | [Umbria](registro/umbria.md) | 2 | 33 | 15 | 1 | 3 | 14 | 0 | 0 |
 | [Valle d'Aosta](registro/valle-d-aosta.md) | 1 | 13 | 5 | 0 | 1 | 7 | 0 | 0 |
-| [Veneto](registro/veneto.md) | 7 | 144 | 70 | 3 | 8 | 62 | 0 | 1 |
-| **Italia** | 107 | 2101 | 925 | 164 | 138 | 838 | 1 | 35 |
+| [Veneto](registro/veneto.md) | 7 | 145 | 71 | 3 | 8 | 62 | 0 | 1 |
+| **Italia** | 107 | 2122 | 948 | 164 | 136 | 838 | 1 | 35 |
 
 ## Da guardare
 
 - 🔴 errore · Biella: [Cineteatro Erios](https://comune.vigliano.bi.it/it-it/appuntamenti) errore: 'list' object has no attribute '
 
-## Teatri e luoghi muti (215)
+## Teatri e luoghi muti (214)
 
 Il sito si legge ma non dà date: indirizzo da cambiare, stagione non uscita o luogo senza spettacoli. Si riesplorano con `scripts/esplora_teatri.py`.
 
@@ -78,11 +78,9 @@ Il sito si legge ma non dà date: indirizzo da cambiare, stagione non uscita o l
 - Ferrara, Ferrara: [Jazz Club Ferrara](https://www.jazzclubferrara.com)
 - Ferrara, Ferrara: [Teatro Nuovo](https://www.teatronuovoferrara.com)
 - Ferrara, Ferrara: [Laboratorio Aperto di Ferrara (ex Teatro Verdi)](https://laboratorioapertoferrara.it/events/?ical=1)
-- Firenze, —: [Politeama e Teatro del Popolo – stagione della Valdelsa](https://valdelsacinema.it/stagione-teatrale)
 - Firenze, Bagno a Ripoli: [Nuovo Teatro Comunale](https://www.archetipoac.it/cartellone/)
 - Firenze, Castelfiorentino: [Teatro C'art](https://teatrocart.com/)
 - Firenze, Firenze: [Auditorium FLOG](webcal://www.flog.it/?post_type=tribe_events&#038;ical=1&#038;eventDisplay=list)
-- Firenze, Firenze: [Teatro Cartiere Carrara](https://www.teatrocartierecarrara.it/eventi/)
 - Firenze, Firenze: [Teatro Niccolini](https://www.teatroniccolini.com/)
 - Firenze, Firenze: [Teatro dell'Affratellamento](https://www.affratellamento.it/category/eventi/)
 - Genova, Genova: [museo del convento di Santa Maria di Castello](https://www.santamariadicastello.it/eventi/?ical=1)
@@ -111,8 +109,8 @@ Il sito si legge ma non dà date: indirizzo da cambiare, stagione non uscita o l
 - Milano, —: [BASE Milano](https://base.milano.it)
 - Milano, —: [Teatro Telaio – calendario](https://www.teatrotelaio.it/calendario/)
 - Milano, Assago: [Teatro Repower](https://www.teatrorepower.com)
-- Milano, Bollate: [Teatro La Bolla](https://labollateatro.it/)
 - Milano, Cusano Milanino: [La Cripta Club](https://www.criptaclub.com/events/?ical=1)
+- Milano, Legnano: [Teatro Tirinnanzi di Legnano – spettacoli](https://www.teatrotirinnanzi.it/spettacoli/)
 - Milano, Milano: [Casa Occupata Gorizia](https://puntello.org/tag/concerto)
 - Milano, Milano: [Amnesia](https://amnesiamilano.com/)
 - Milano, Milano: [Circolo Arci Biko](https://www.bikoclub.net/)
@@ -121,13 +119,10 @@ Il sito si legge ma non dà date: indirizzo da cambiare, stagione non uscita o l
 - Milano, Milano: [Auditorium San Fedele](https://www.sanfedele.net/sanfedele-calendario/)
 - Milano, Milano: [Fabbrica dell'esperienza](https://www.fabbricaesperienza.it/)
 - Milano, Milano: [Lab Arca](https://www.lab-arca.it/eventi)
-- Milano, Milano: [Pacta Salone](https://www.pacta.org)
 - Milano, Milano: [Palazzo Citterio - Grande Brera](https://palazzocitterio.org/stampa/rassegna-stampa/)
 - Milano, Milano: [Salone Margherita](https://ambrosianeum.org)
-- Milano, Milano: [Teatro Dal Verme](https://www.ipomeriggi.it/rassegna/stagione-2026-2027-prove-aperte-per-le-scuole/)
 - Milano, Milano: [Teatro PIM OFF](http://www.pimoff.it/stagione-18)
 - Milano, Milano: [Teatro San Babila](https://teatrosanbabilamilano.it/events/?ical=1)
-- Milano, Milano: [Teatro del Vigentino](https://www.teatrodelvigentino.it/)
 - Milano, Milano: [Teatro della Contraddizione](https://teatrodellacontraddizione.it/programma/archivio/)
 - Milano, Milano: [civico museo-studio Francesco Messina](https://www.piccoloteatro.org/it/calendar)
 - Milano, Milano: [Zelig](https://www.areazelig.it/)
@@ -139,10 +134,9 @@ Il sito si legge ma non dà date: indirizzo da cambiare, stagione non uscita o l
 - Milano, Milano: [Teatro Alta Luce](https://www.altaluceteatro.com/stagione/)
 - Milano, Milano: [Teatro La Cucina](https://teatrolacucina.org/laboratori-teatro-milano/)
 - Milano, Milano: [Teatro i](https://www.teatroi.org/stagioni/020-021/)
-- Milano, San Donato Milanese: [Della Quattordicesima](https://teatrodellaquattordicesima.it/programma/)
+- Milano, Milano: [Teatro della Memoria – calendario](https://teatrodellamemoria.it/)
 - Milano, Segrate: [Palazzo del Ghiaccio](http://www.frigoriferimilanesi.it/it/eventi/)
 - Milano, Sesto San Giovanni: [Teatro Officina](https://teatroofficina.it/eventi-spettacoli/il-comico/)
-- Milano, Trezzo sull'Adda: [Le cave del ceppo](https://www.lecavedelceppo.it/it_it/eventi/)
 - Milano, Trezzo sull'Adda: [Live Club](https://www.liveclub.it/tutti-gli-eventi/)
 - Modena, Modena: [Museo della Società dell'Ottavo Reparto 1919](https://www.sandrone.net/evento)
 - Modena, Sassuolo: [Teatro Carani](https://www.teatrocarani.it/)
@@ -212,9 +206,14 @@ Il sito si legge ma non dà date: indirizzo da cambiare, stagione non uscita o l
 - Taranto, Statte: [TaTà](https://www.teatrocrest.it/)
 - Terni, Calvi dell'Umbria: [Teatro degli occhi](https://teatrodegliocchi.com/spettacoli/)
 - Torino, Sant'Ambrogio di Torino: [Lago dei Camosci](https://www.lagodeicamosci.it/eventi/)
+- Torino, Torino: [Teatro Alfieri](https://www.torinospettacoli.com/)
+- Torino, Torino: [Hiroshima Mon Amour](https://hiroshimamonamour.org/eventi/)
+- Torino, Torino: [Lingotto Musica](https://www.lingottomusica.it/)
 - Torino, Torino: [sPAZIO211](https://www.spazio211.com/)
 - Torino, Torino: [Officine Grandi Riparazioni di Torino](https://www.officinecaos.net/index.php/events/?ical=1)
 - Torino, Torino: [Teatro Piccolo Valdocco](https://teatrovaldocco.it/events/?ical=1)
+- Torino, Torino: [Teatro Cardinal Massaia – stagione](https://teatrocardinalmassaia.com/stagione/)
+- Torino, Venaria Reale: [Teatro della Concordia](https://www.teatrodellaconcordia.it/?ical=1)
 - Trapani, Mazara del Vallo: [Dance Works](https://www.danceworks.it/category/spettacoli/)
 - Trento, Borgo Valsugana: [Arte Sella](https://artesella.it/calendario/)
 - Trento, Levico Terme: [PalaLevico](https://www.palalevico.com/eventi-valsugana-trentino-2025.htm)

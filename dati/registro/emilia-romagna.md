@@ -4,7 +4,7 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 ## Bologna
 
-28 fonti danno spettacoli su 40.
+29 fonti danno spettacoli su 41.
 
 ### Teatri e luoghi
 
@@ -18,6 +18,7 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 | — | [Teatro Telaio – calendario](https://www.teatrotelaio.it/calendario/) | 🟢 dà spettacoli | 1 | 2026-12-26 |  |
 | Bologna | [Circolo il Fossolo](https://www.fossolo.it/eventi-e-spettacoli/archivio-eventi/) | 🟢 dà spettacoli | 5 | 2026-12-26 |  |
 | Bologna | [Fondazione MAST](https://www.mast.org/archivio-eventi/) | 🟢 dà spettacoli | 1 | 2026-12-26 |  |
+| Calderara di Reno | [Teatro Spazio Reno – cartellone](https://www.culturara.it/la-nuova-stagione-del-teatro-spazio-reno) | 🟢 dà spettacoli | 8 | 2026-12-26 |  |
 | Casalecchio di Reno | [Teatro Comunale Laura Betti](https://www.teatrocasalecchio.it) | 🟢 dà spettacoli | 19 | 2026-12-26 |  |
 | Castenaso | [Circolo Red](https://www.redbologna.it/programma/archivio-eventi/) | 🟢 dà spettacoli | 1 | 2026-12-26 |  |
 | Castenaso | [Link](https://www.link.bo.it) | 🟢 dà spettacoli | 3 | 2026-12-26 |  |
@@ -206,14 +207,16 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 ## Forlì-Cesena
 
-11 fonti danno spettacoli su 17.
+13 fonti danno spettacoli su 19.
 
 ### Teatri e luoghi
 
 | comune | fonte | stato | spettacoli | letta il | nota |
 |---|---|---|---|---|---|
 | — | [Artusi Jazz Inverno](https://www.daidejazz.it/artusi-jazz-inverno-um-unlimited-music-2027/) | 🟢 dà spettacoli | 10 | 2026-12-26 |  |
+| Cesena | [Magazzino Parallelo](https://magazzinoparallelo.it) | 🟢 dà spettacoli | 4 | 2026-12-26 |  |
 | Cesena | [Teatro Alessandro Bonci](https://cesena.emiliaromagnateatro.com/la-stagione-2026-2027/) | 🟢 dà spettacoli | 24 | 2026-12-26 |  |
+| Cesenatico | [Teatro Comunale di Cesenatico – prossimi eventi](https://teatrocomunalecesenatico.it) | 🟢 dà spettacoli | 3 | 2026-12-26 |  |
 | Forlì | [Auditorium Conad Città di Forlì](https://auditoriumconadforli.it/) | 🟢 dà spettacoli | 8 | 2026-12-26 |  |
 
 ### Circuiti regionali
@@ -227,10 +230,10 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 | comune | fonte | stato | spettacoli | letta il | nota |
 |---|---|---|---|---|---|
 | — | [Giornale – cesenatoday.it](https://www.cesenatoday.it/eventi/) | 🟢 dà spettacoli | 6 | 2026-12-26 |  |
-| — | [Giornale – forlitoday.it](https://www.forlitoday.it/eventi/) | 🟢 dà spettacoli | 11 | 2026-12-26 |  |
+| — | [Giornale – forlitoday.it](https://www.forlitoday.it/eventi/) | 🟢 dà spettacoli | 12 | 2026-12-26 |  |
 | — | [Il Tacco di Bacco – concerti](https://iltaccodibacco.it/cesena/concerti/) | 🟢 dà spettacoli | 2 | 2026-12-26 |  |
-| — | [Il Tacco di Bacco – musical](https://iltaccodibacco.it/cesena/musical/) | 🟢 dà spettacoli | 2 | 2026-12-26 |  |
-| — | [Il Tacco di Bacco – spettacoli](https://iltaccodibacco.it/cesena/spettacoli/) | 🟢 dà spettacoli | 11 | 2026-12-26 |  |
+| — | [Il Tacco di Bacco – musical](https://iltaccodibacco.it/cesena/musical/) | 🟢 dà spettacoli | 1 | 2026-12-26 |  |
+| — | [Il Tacco di Bacco – spettacoli](https://iltaccodibacco.it/cesena/spettacoli/) | 🟢 dà spettacoli | 10 | 2026-12-26 |  |
 | Bagno di Romagna | [Agenda – bagnodiromagnaturismo.it](https://www.bagnodiromagnaturismo.it/eventi/) | 🟢 dà spettacoli | 1 | 2026-12-26 |  |
 | — | [Oooh.events – biglietteria](https://oooh.events/) | 🟡 letta, 0 spettacoli |  | 2026-12-26 |  |
 | — | [Il Tacco di Bacco – cabaret](https://iltaccodibacco.it/cesena/cabaret/) | ⚪ in pausa |  | 2026-12-11 |  |
@@ -575,7 +578,7 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 ## Reggio Emilia
 
-10 fonti danno spettacoli su 22.
+11 fonti danno spettacoli su 23.
 
 ### Teatri e luoghi
 
@@ -585,6 +588,7 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 | Castelnovo ne' Monti | [Teatro Bismantova – stagione](https://www.teatrobismantova.it/spettacoli/stagione-teatrale-2027/) | 🟢 dà spettacoli | 12 | 2026-12-26 |  |
 | Correggio | [Teatro Asioli](https://www.teatroasioli.it/stagioni/stagione-26-27/) | 🟢 dà spettacoli | 19 | 2026-12-26 |  |
 | Novellara | [Teatro Novellara](https://teatronovellara.it) | 🟢 dà spettacoli | 13 | 2026-12-26 |  |
+| Reggio nell'Emilia | [Teatro Piccolo Orologio](https://www.mamimo.it) | 🟢 dà spettacoli | 2 | 2026-12-26 |  |
 | Rio Saliceto | [Teatro Comunale di Rio Saliceto – stagione](https://teatrocomunaleriosaliceto.it/) | 🟢 dà spettacoli | 8 | 2026-12-26 |  |
 | Rubiera | [Teatro Herberia di Rubiera – prosa](https://corteospitale.org/site/category/stagione-di-prosa/stagione-di-prosa-2026-27/) | 🟢 dà spettacoli | 7 | 2026-12-26 |  |
 | Reggio Emilia | [Teatro Municipale Valli](https://www.iteatri.re.it/rassegna/stagione-2026-2027/?month=all) | 🟡 letta, 0 spettacoli |  | 2026-12-26 |  |
@@ -605,7 +609,7 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 |---|---|---|---|---|---|
 | — | [Il Tacco di Bacco – musical](https://iltaccodibacco.it/reggio-emilia/musical/) | 🟢 dà spettacoli | 1 | 2026-12-26 |  |
 | — | [Il Tacco di Bacco – spettacoli](https://iltaccodibacco.it/reggio-emilia/spettacoli/) | 🟢 dà spettacoli | 3 | 2026-12-26 |  |
-| Reggio Emilia | [Comune di Reggio Emilia – agenda](https://www.comune.reggioemilia.it) | 🟢 dà spettacoli | 66 | 2026-12-26 |  |
+| Reggio Emilia | [Comune di Reggio Emilia – agenda](https://www.comune.reggioemilia.it) | 🟢 dà spettacoli | 65 | 2026-12-26 |  |
 | — | [Oooh.events – biglietteria](https://oooh.events/) | 🟡 letta, 0 spettacoli |  | 2026-12-26 |  |
 | — | [Il Tacco di Bacco – cabaret](https://iltaccodibacco.it/reggio-emilia/cabaret/) | ⚪ in pausa |  | 2026-12-11 |  |
 | — | [Il Tacco di Bacco – classica-lirica-sinfonica](https://iltaccodibacco.it/reggio-emilia/classica-lirica-sinfonica/) | ⚪ in pausa |  | 2026-12-10 |  |

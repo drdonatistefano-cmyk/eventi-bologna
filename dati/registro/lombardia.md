@@ -374,13 +374,14 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 ## Mantova
 
-10 fonti danno spettacoli su 23.
+11 fonti danno spettacoli su 24.
 
 ### Teatri e luoghi
 
 | comune | fonte | stato | spettacoli | letta il | nota |
 |---|---|---|---|---|---|
 | Asola | [Teatro Sociale di Asola – stagione](https://www.comune.asola.mn.it/novita/stagione-teatrale-2026-2027/) | 🟢 dà spettacoli | 6 | 2026-12-26 |  |
+| Castiglione delle Stiviere | [Teatro Sociale di Castiglione delle Stiviere – eventi](https://www.valorecastiglione.it/mostre-spettacoli-eventi/) | 🟢 dà spettacoli | 2 | 2026-12-26 |  |
 | Gonzaga | [Gonzaga – eventi di teatro del Comune](https://www.comune.gonzaga.mn.it/it/events-category/80933) | 🟢 dà spettacoli | 6 | 2026-12-26 |  |
 | Mantova | [Teatro Sociale di Mantova – stagione](https://www.mantovateatro.it/teatro-sociale-stagione-2026-2027/) | 🟢 dà spettacoli | 20 | 2026-12-26 |  |
 | Viadana | [Teatro Vittoria di Viadana – stagione](https://comune.viadana.mn.it/eventi/3669845/teatro-vittoria-viadana-via-nuova-stagione) | 🟢 dà spettacoli | 8 | 2026-12-26 |  |
@@ -439,7 +440,7 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 ## Milano
 
-45 fonti danno spettacoli su 84.
+50 fonti danno spettacoli su 85.
 
 ### Teatri e luoghi
 
@@ -459,13 +460,16 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 | — | [Teatro Principe](https://www.teatroprincipe.com) | 🟢 dà spettacoli | 2 | 2026-12-26 |  |
 | — | [Teatro della Cooperativa](https://www.teatrodellacooperativa.it) | 🟢 dà spettacoli | 10 | 2026-12-26 |  |
 | — | [Unipol Dome](https://www.unipoldome.it) | 🟢 dà spettacoli | 9 | 2026-12-26 |  |
+| Bollate | [Teatro La Bolla](https://labollateatro.it/) | 🟢 dà spettacoli | 6 | 2026-12-26 |  |
 | Cinisello Balsamo | [Cineteatro Pax](https://www.cineteatropax.it/mec-category/teatro-fuoriabbonamento/) | 🟢 dà spettacoli | 8 | 2026-12-26 |  |
-| Legnano | [Teatro Tirinnanzi di Legnano – spettacoli](https://www.teatrotirinnanzi.it/spettacoli/) | 🟢 dà spettacoli | 5 | 2026-12-26 |  |
+| Legnano | [Teatro Cinema Galleria di Legnano – prossimi spettacoli](https://www.teatrogalleria.it/prossimi-spettacoli/) | 🟢 dà spettacoli | 41 | 2026-12-26 |  |
 | Melzo | [Teatro Trivulzio di Melzo – prossimi eventi](https://www.teatrotrivulzio.it/) | 🟢 dà spettacoli | 5 | 2026-12-26 |  |
 | Milano | [Blue Note](https://bluenotemilano.com/category/show/) | 🟢 dà spettacoli | 2 | 2026-12-26 |  |
 | Milano | [EcoTeatro – stagione](https://www.ecoteatro.com/stagione-26-27/) | 🟢 dà spettacoli | 13 | 2026-12-26 |  |
 | Milano | [Marionette Colla – calendario](https://marionettecolla.org/) | 🟢 dà spettacoli | 6 | 2026-12-26 |  |
+| Milano | [Pacta Salone](https://www.pacta.org) | 🟢 dà spettacoli | 43 | 2026-12-26 |  |
 | Milano | [Rosetum](https://rosetum.it/cosa-facciamo/concerti/musica-classica-progressione-armonica/) | 🟢 dà spettacoli | 4 | 2026-12-26 |  |
+| Milano | [Teatro Dal Verme](https://www.ipomeriggi.it/rassegna/stagione-2026-2027-prove-aperte-per-le-scuole/) | 🟢 dà spettacoli | 6 | 2026-12-26 |  |
 | Milano | [Teatro Degli Olivetani](https://www.teatrocolla.org/stagione) | 🟢 dà spettacoli | 5 | 2026-12-26 |  |
 | Milano | [Teatro Franco Parenti](https://teatrofrancoparenti.it/) | 🟢 dà spettacoli | 7 | 2026-12-26 |  |
 | Milano | [Teatro Menotti](https://www.teatromenotti.org/in-scena/tutti-gli-spettacoli.aspx) | 🟢 dà spettacoli | 2 | 2026-12-26 |  |
@@ -473,17 +477,15 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 | Milano | [Teatro Ringhiera](https://www.atirteatroringhiera.it) | 🟢 dà spettacoli | 5 | 2026-12-26 |  |
 | Milano | [Teatro del Buratto – famiglie](https://www.teatrodelburatto.com/insieme-a-teatro-26-27) | 🟢 dà spettacoli | 26 | 2026-12-26 |  |
 | Milano | [Teatro del Buratto – serali](https://www.teatrodelburatto.com/stagione-serali-2026-2027) | 🟢 dà spettacoli | 11 | 2026-12-26 |  |
-| Milano | [Teatro della Memoria – calendario](https://teatrodellamemoria.it/) | 🟢 dà spettacoli | 25 | 2026-12-26 |  |
-| Milano | [The Club](https://www.theclubmilano.com/events) | 🟢 dà spettacoli | 13 | 2026-12-26 |  |
+| Milano | [Teatro del Vigentino](https://www.teatrodelvigentino.it/) | 🟢 dà spettacoli | 20 | 2026-12-26 |  |
+| Milano | [The Club](https://www.theclubmilano.com/events) | 🟢 dà spettacoli | 14 | 2026-12-26 |  |
 | Rho | [Teatro Civico Rho – stagione](https://www.teatrocivicorho.com/la-stagione-2026-27) | 🟢 dà spettacoli | 9 | 2026-12-26 |  |
+| San Donato Milanese | [Della Quattordicesima](https://teatrodellaquattordicesima.it/programma/) | 🟢 dà spettacoli | 1 | 2026-12-26 |  |
 | Segrate | [Circolo Magnolia](https://www.circolomagnolia.it) | 🟢 dà spettacoli | 21 | 2026-12-26 |  |
+| Trezzo sull'Adda | [Le cave del ceppo](https://www.lecavedelceppo.it/it_it/eventi/) | 🟢 dà spettacoli | 2 | 2026-12-26 |  |
 | — | [Teatro Telaio – calendario](https://www.teatrotelaio.it/calendario/) | 🟡 letta, 0 spettacoli |  | 2026-12-26 |  |
-| Bollate | [Teatro La Bolla](https://labollateatro.it/) | 🟡 letta, 0 spettacoli |  | 2026-12-26 |  |
-| Milano | [Pacta Salone](https://www.pacta.org) | 🟡 letta, 0 spettacoli |  | 2026-12-26 |  |
-| Milano | [Teatro Dal Verme](https://www.ipomeriggi.it/rassegna/stagione-2026-2027-prove-aperte-per-le-scuole/) | 🟡 letta, 0 spettacoli |  | 2026-12-26 |  |
-| Milano | [Teatro del Vigentino](https://www.teatrodelvigentino.it/) | 🟡 letta, 0 spettacoli |  | 2026-12-26 |  |
-| San Donato Milanese | [Della Quattordicesima](https://teatrodellaquattordicesima.it/programma/) | 🟡 letta, 0 spettacoli |  | 2026-12-26 |  |
-| Trezzo sull'Adda | [Le cave del ceppo](https://www.lecavedelceppo.it/it_it/eventi/) | 🟡 letta, 0 spettacoli |  | 2026-12-26 |  |
+| Legnano | [Teatro Tirinnanzi di Legnano – spettacoli](https://www.teatrotirinnanzi.it/spettacoli/) | 🟡 letta, 0 spettacoli |  | 2026-12-26 |  |
+| Milano | [Teatro della Memoria – calendario](https://teatrodellamemoria.it/) | 🟡 letta, 0 spettacoli |  | 2026-12-26 |  |
 | — | [BASE Milano](https://base.milano.it) | ⚪ in pausa |  | 2026-12-26 |  |
 | — | [Teatro Out Off](https://www.teatrooutoff.it) | ⚪ in pausa |  | 2026-12-11 |  |
 | Assago | [Teatro Repower](https://www.teatrorepower.com) | ⚪ in pausa |  | 2026-12-16 |  |
@@ -537,7 +539,7 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 | — | [Il Tacco di Bacco – nightlife](https://iltaccodibacco.it/milano/nightlife/) | 🟢 dà spettacoli | 6 | 2026-12-26 |  |
 | — | [Il Tacco di Bacco – spettacoli](https://iltaccodibacco.it/milano/spettacoli/) | 🟢 dà spettacoli | 45 | 2026-12-26 |  |
 | — | [Oooh.events – biglietteria](https://oooh.events/) | 🟢 dà spettacoli | 1 | 2026-12-26 |  |
-| — | [Xceed – serate e club](https://xceed.me/it/milano/events) | 🟢 dà spettacoli | 41 | 2026-12-26 |  |
+| — | [Xceed – serate e club](https://xceed.me/it/milano/events) | 🟢 dà spettacoli | 40 | 2026-12-26 |  |
 | — | [Zero – agenda](https://zero.eu/it/milano/eventi/) | 🟢 dà spettacoli | 9 | 2026-12-26 |  |
 
 ### Pagine sorvegliate (la sentinella dice se cambiano)
@@ -783,7 +785,7 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 ## Varese
 
-14 fonti danno spettacoli su 23.
+15 fonti danno spettacoli su 24.
 
 ### Teatri e luoghi
 
@@ -792,6 +794,7 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 | Busto Arsizio | [Cinema Teatro Manzoni di Busto Arsizio – teatro](https://www.cinemateatromanzoni.it/manzoni/teatro.php) | 🟢 dà spettacoli | 3 | 2026-12-26 |  |
 | Cassano Magnago | [Cube Club](https://rivieradisco.it/tickets/cube-club/) | 🟢 dà spettacoli | 2 | 2026-12-26 |  |
 | Cassano Valcuvia | [Teatro Comunale](https://teatroperiferico.it/programmazione/) | 🟢 dà spettacoli | 2 | 2026-12-26 |  |
+| Gallarate | [Teatro Condominio di Gallarate – stagione](https://teatrocondominio.com/stagione/) | 🟢 dà spettacoli | 32 | 2026-12-26 |  |
 | Gallarate | [Teatro Nuovo di Gallarate – stagione](https://www.teatronuovogallarate.it/stagione-artistica-2026-2027/) | 🟢 dà spettacoli | 9 | 2026-12-26 |  |
 | Gallarate | [Teatro delle Arti di Gallarate – stagione](https://www.teatrodellearti.it/teatro/stagione-teatrale.html?r=STAGIONE) | 🟢 dà spettacoli | 6 | 2026-12-26 |  |
 | Saronno | [Teatro Giuditta Pasta](https://www.teatrogiudittapasta.it/studenti-in-scena/) | 🟢 dà spettacoli | 1 | 2026-12-26 |  |

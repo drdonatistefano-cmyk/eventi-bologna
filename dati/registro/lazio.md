@@ -131,7 +131,7 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 ## Roma
 
-39 fonti danno spettacoli su 58.
+40 fonti danno spettacoli su 59.
 
 ### Teatri e luoghi
 
@@ -156,6 +156,7 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 | Roma | [Teatro Quirino](https://www.teatroquirino.it/cetegorie-eventi/stagione-2026-7/) | 🟢 dà spettacoli | 1 | 2026-12-26 |  |
 | Roma | [Teatro Salone Margherita](https://www.salonemargherita.com/?post_type=spettacoli) | 🟢 dà spettacoli | 1 | 2026-12-26 |  |
 | Roma | [Teatro Sette](https://www.teatro7.it/spettacoli/) | 🟢 dà spettacoli | 7 | 2026-12-26 |  |
+| Roma | [Teatro Tirso de Molina – stagione](https://www.teatrotirsodemolina.it/stagione-26-27) | 🟢 dà spettacoli | 6 | 2026-12-26 |  |
 | Roma | [Teatro Verde](https://www.teatroverde.it/famiglie-a-teatro/cartellone-famiglie/) | 🟢 dà spettacoli | 16 | 2026-12-26 |  |
 | Roma | [Teatro Vittoria – stagione](https://www.teatrovittoria.it/) | 🟢 dà spettacoli | 16 | 2026-12-26 |  |
 | Roma | [Teatro dell'Opera di Roma](https://www.operaroma.it/) | 🟢 dà spettacoli | 20 | 2026-12-26 |  |
@@ -191,10 +192,10 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 | — | [Il Tacco di Bacco – classica-lirica-sinfonica](https://iltaccodibacco.it/roma/classica-lirica-sinfonica/) | 🟢 dà spettacoli | 43 | 2026-12-26 |  |
 | — | [Il Tacco di Bacco – concerti](https://iltaccodibacco.it/roma/concerti/) | 🟢 dà spettacoli | 48 | 2026-12-26 |  |
 | — | [Il Tacco di Bacco – danza](https://iltaccodibacco.it/roma/danza/) | 🟢 dà spettacoli | 1 | 2026-12-26 |  |
-| — | [Il Tacco di Bacco – jazz](https://iltaccodibacco.it/roma/jazz/) | 🟢 dà spettacoli | 4 | 2026-12-26 |  |
+| — | [Il Tacco di Bacco – jazz](https://iltaccodibacco.it/roma/jazz/) | 🟢 dà spettacoli | 3 | 2026-12-26 |  |
 | — | [Il Tacco di Bacco – musical](https://iltaccodibacco.it/roma/musical/) | 🟢 dà spettacoli | 6 | 2026-12-26 |  |
 | — | [Il Tacco di Bacco – nightlife](https://iltaccodibacco.it/roma/nightlife/) | 🟢 dà spettacoli | 2 | 2026-12-26 |  |
-| — | [Il Tacco di Bacco – spettacoli](https://iltaccodibacco.it/roma/spettacoli/) | 🟢 dà spettacoli | 52 | 2026-12-26 |  |
+| — | [Il Tacco di Bacco – spettacoli](https://iltaccodibacco.it/roma/spettacoli/) | 🟢 dà spettacoli | 53 | 2026-12-26 |  |
 | — | [Oooh.events – biglietteria](https://oooh.events/) | 🟢 dà spettacoli | 1 | 2026-12-26 |  |
 | — | [Visit Lazio – eventi della regione](https://www.visitlazio.com/eventi/) | 🟢 dà spettacoli | 1 | 2026-12-26 |  |
 | — | [Xceed – serate e club](https://xceed.me/it/roma/events) | 🟢 dà spettacoli | 33 | 2026-12-26 |  |
@@ -323,12 +324,13 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 ## Viterbo
 
-5 fonti danno spettacoli su 16.
+6 fonti danno spettacoli su 17.
 
 ### Teatri e luoghi
 
 | comune | fonte | stato | spettacoli | letta il | nota |
 |---|---|---|---|---|---|
+| Gradoli | [Teatro Farnese di Gradoli – stagione](https://teatrofarnesedigradoli.it) | 🟢 dà spettacoli | 8 | 2026-12-26 |  |
 | Viterbo | [Teatro dell'Unione](http://www.teatrounioneviterbo.it/la-stagione/) | ⚪ in pausa |  | 2026-12-17 |  |
 | Viterbo | [area archeologica antica città di Ferento](https://www.teatroferento.it/) | ⚪ in pausa |  | 2026-12-17 |  |
 

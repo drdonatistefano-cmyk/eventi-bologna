@@ -61,12 +61,13 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 ## Padova
 
-10 fonti danno spettacoli su 21.
+11 fonti danno spettacoli su 22.
 
 ### Teatri e luoghi
 
 | comune | fonte | stato | spettacoli | letta il | nota |
 |---|---|---|---|---|---|
+| Albignasego | [Tecnogas Auditorium di Albignasego – eventi](https://www.auditoriumalbignasego.it/eventi/) | 🟢 dà spettacoli | 8 | 2026-12-26 |  |
 | Padova | [Big Club](https://www.big-club.com/calendario) | 🟢 dà spettacoli | 5 | 2026-12-26 |  |
 | Padova | [Gran Teatro GEOX di Padova](https://zedlive.com/eventi/) | 🟢 dà spettacoli | 31 | 2026-12-26 |  |
 | Padova | [Hall](https://rivieradisco.it/tickets/hall-disco/) | 🟢 dà spettacoli | 9 | 2026-12-26 |  |

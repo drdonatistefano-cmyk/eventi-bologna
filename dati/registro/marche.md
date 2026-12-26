@@ -225,7 +225,7 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 ## Pesaro e Urbino
 
-4 fonti danno spettacoli su 16.
+6 fonti danno spettacoli su 18.
 
 ### Teatri e luoghi
 
@@ -233,6 +233,8 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 |---|---|---|---|---|---|
 | — | [Filarmonica Marchigiana – stagione](https://www.filarmonicamarchigiana.com/stagione) | 🟢 dà spettacoli | 2 | 2026-12-26 |  |
 | Fano | [Teatro della Fortuna](https://www.teatrodellafortuna.it/calendario/) | 🟢 dà spettacoli | 13 | 2026-12-26 |  |
+| Macerata Feltria | [Teatro Battelli di Macerata Feltria – stagione](https://www.teatrobattelli.it) | 🟢 dà spettacoli | 4 | 2026-12-26 |  |
+| Pesaro | [Auditorium Scavolini – prossimi eventi](https://www.auditoriumscavolini.it/prossimi-eventi/) | 🟢 dà spettacoli | 7 | 2026-12-26 |  |
 | Urbino | [Teatro Sanzio](https://www.teatrosanzio.it/events/) | 🟢 dà spettacoli | 11 | 2026-12-26 |  |
 | Gabicce Mare | [Baia Imperiale](https://baiaimperiale.net/) | ⚪ in pausa |  | 2026-12-17 |  |
 | Pesaro | [Museo Nazionale Rossini](https://www.comune.pesaro.pu.it/cultura/) | ⛔ ferma | 2 | 2026-12-24 | 25/12/2026: sito del Comune di Pesaro, non del museo |

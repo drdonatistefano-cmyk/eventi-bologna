@@ -142,7 +142,7 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 ## Napoli
 
-30 fonti danno spettacoli su 42.
+31 fonti danno spettacoli su 43.
 
 ### Teatri e luoghi
 
@@ -158,6 +158,7 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 | Napoli | [Teatro di Napoli (Mercadante, San Ferdinando) – stagione](https://www.teatrodinapoli.it/la-stagione/) | 🟢 dà spettacoli | 19 | 2026-12-26 |  |
 | Napoli | [Teatro di San Carlo](https://www.teatrosancarlo.it/) | 🟢 dà spettacoli | 6 | 2026-12-26 |  |
 | Nola | [Teatro Umberto di Nola – stagione](http://www.clubbingitalia.it/umberto/) | 🟢 dà spettacoli | 5 | 2026-12-26 |  |
+| Torre Annunziata | [Teatro Nexus di Torre Annunziata – stagione](https://teatro.nexuspompeii.it) | 🟢 dà spettacoli | 5 | 2026-12-26 |  |
 | Napoli | [Centro culturale «Domus Ars»](https://www.fondazioneilcantodivirgilio.it/spettacoli/stagione-2026) | ⚪ in pausa |  | 2026-12-24 |  |
 | Napoli | [Teatro Troisi](https://www.teatrotroisinapoli.it/spettacoli/) | ⚪ in pausa |  | 2026-12-17 |  |
 | Napoli | [Terraza Flegrea](https://www.arenaflegrea.com/events/?ical=1) | ⚪ in pausa |  | 2026-12-17 |  |
@@ -172,12 +173,12 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 |---|---|---|---|---|---|
 | — | [Giornale – napolitoday.it](https://www.napolitoday.it/eventi/) | 🟢 dà spettacoli | 22 | 2026-12-26 |  |
 | — | [Il Tacco di Bacco – cabaret](https://iltaccodibacco.it/napoli/cabaret/) | 🟢 dà spettacoli | 4 | 2026-12-26 |  |
-| — | [Il Tacco di Bacco – classica-lirica-sinfonica](https://iltaccodibacco.it/napoli/classica-lirica-sinfonica/) | 🟢 dà spettacoli | 19 | 2026-12-26 |  |
-| — | [Il Tacco di Bacco – concerti](https://iltaccodibacco.it/napoli/concerti/) | 🟢 dà spettacoli | 50 | 2026-12-26 |  |
+| — | [Il Tacco di Bacco – classica-lirica-sinfonica](https://iltaccodibacco.it/napoli/classica-lirica-sinfonica/) | 🟢 dà spettacoli | 18 | 2026-12-26 |  |
+| — | [Il Tacco di Bacco – concerti](https://iltaccodibacco.it/napoli/concerti/) | 🟢 dà spettacoli | 51 | 2026-12-26 |  |
 | — | [Il Tacco di Bacco – jazz](https://iltaccodibacco.it/napoli/jazz/) | 🟢 dà spettacoli | 2 | 2026-12-26 |  |
 | — | [Il Tacco di Bacco – musical](https://iltaccodibacco.it/napoli/musical/) | 🟢 dà spettacoli | 13 | 2026-12-26 |  |
-| — | [Il Tacco di Bacco – spettacoli](https://iltaccodibacco.it/napoli/spettacoli/) | 🟢 dà spettacoli | 30 | 2026-12-26 |  |
-| — | [Xceed – serate e club](https://xceed.me/it/napoli/events) | 🟢 dà spettacoli | 27 | 2026-12-26 |  |
+| — | [Il Tacco di Bacco – spettacoli](https://iltaccodibacco.it/napoli/spettacoli/) | 🟢 dà spettacoli | 29 | 2026-12-26 |  |
+| — | [Xceed – serate e club](https://xceed.me/it/napoli/events) | 🟢 dà spettacoli | 26 | 2026-12-26 |  |
 | — | [Oooh.events – biglietteria](https://oooh.events/) | 🟡 letta, 0 spettacoli |  | 2026-12-26 |  |
 | — | [Il Tacco di Bacco – danza](https://iltaccodibacco.it/napoli/danza/) | ⚪ in pausa |  | 2026-12-17 |  |
 | — | [Il Tacco di Bacco – nightlife](https://iltaccodibacco.it/napoli/nightlife/) | ⚪ in pausa |  | 2026-12-11 |  |
@@ -249,12 +250,13 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 ## Salerno
 
-14 fonti danno spettacoli su 22.
+15 fonti danno spettacoli su 23.
 
 ### Teatri e luoghi
 
 | comune | fonte | stato | spettacoli | letta il | nota |
 |---|---|---|---|---|---|
+| Agropoli | [Cineteatro Eduardo di Agropoli – acquista online](https://www.cineteatroeduardo.it/acquista-online/) | 🟢 dà spettacoli | 6 | 2026-12-26 |  |
 | Battipaglia | [Il Piccolo di Battipaglia – stagione](https://ilpiccolodibattipaglia.it/eventi/8/stagione-teatrale-20262027) | 🟢 dà spettacoli | 3 | 2026-12-26 |  |
 | Eboli | [Teatro Italia di Eboli – stagione](https://eventi-italiani.it/eventi/teatro/stagione-teatrale-teatro-italia-eboli/) | 🟢 dà spettacoli | 6 | 2026-12-26 |  |
 | Salerno | [Piccolo Teatro del Giullare – stagione](https://www.piccoloteatrodelgiullare.eu/stagione-2026-2027/) | 🟢 dà spettacoli | 13 | 2026-12-26 |  |

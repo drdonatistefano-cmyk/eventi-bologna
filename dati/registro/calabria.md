@@ -126,13 +126,14 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 ## Reggio Calabria
 
-13 fonti danno spettacoli su 20.
+14 fonti danno spettacoli su 21.
 
 ### Teatri e luoghi
 
 | comune | fonte | stato | spettacoli | letta il | nota |
 |---|---|---|---|---|---|
 | — | [Dracma – Filadelfia e Roccella Jonica](https://www.dracma.org/stagioni/2026-2027/) | 🟢 dà spettacoli | 13 | 2026-12-26 |  |
+| Cittanova | [Teatro Gentile di Cittanova – spettacoli](https://www.associazionekalomena.it/biglietti-singoli-spettacoli/) | 🟢 dà spettacoli | 6 | 2026-12-26 |  |
 | Reggio Calabria | [Catonateatro – stagione al Teatro Cilea](https://www.catonateatro.it/edizione/2027/) | 🟢 dà spettacoli | 10 | 2026-12-26 |  |
 | Reggio di Calabria | [Arena dello Stretto](https://turismo.reggiocal.it/eventi/cultura-musica-e-teatro) | ⚪ in pausa |  | 2026-12-17 |  |
 
@@ -144,7 +145,7 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 | — | [Il Tacco di Bacco – cabaret](https://iltaccodibacco.it/reggio-calabria/cabaret/) | 🟢 dà spettacoli | 3 | 2026-12-26 |  |
 | — | [Il Tacco di Bacco – concerti](https://iltaccodibacco.it/reggio-calabria/concerti/) | 🟢 dà spettacoli | 4 | 2026-12-26 |  |
 | — | [Il Tacco di Bacco – musical](https://iltaccodibacco.it/reggio-calabria/musical/) | 🟢 dà spettacoli | 2 | 2026-12-26 |  |
-| — | [Il Tacco di Bacco – spettacoli](https://iltaccodibacco.it/reggio-calabria/spettacoli/) | 🟢 dà spettacoli | 9 | 2026-12-26 |  |
+| — | [Il Tacco di Bacco – spettacoli](https://iltaccodibacco.it/reggio-calabria/spettacoli/) | 🟢 dà spettacoli | 8 | 2026-12-26 |  |
 | — | [Mentelocale – agenda della provincia](https://www.mentelocale.it/reggio-calabria/) | 🟢 dà spettacoli | 22 | 2026-12-26 |  |
 | — | [Oooh.events – biglietteria](https://oooh.events/) | 🟡 letta, 0 spettacoli |  | 2026-12-26 |  |
 | — | [Il Tacco di Bacco – classica-lirica-sinfonica](https://iltaccodibacco.it/reggio-calabria/classica-lirica-sinfonica/) | ⚪ in pausa |  | 2026-12-25 |  |

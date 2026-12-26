@@ -4,19 +4,20 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 ## Gorizia
 
-5 fonti danno spettacoli su 16.
+7 fonti danno spettacoli su 17.
 
 ### Teatri e luoghi
 
 | comune | fonte | stato | spettacoli | letta il | nota |
 |---|---|---|---|---|---|
+| Monfalcone | [Teatro Comunale di Monfalcone](https://www.teatromonfalcone.it/spettacoli-teatro/) | 🟢 dà spettacoli | 25 | 2026-12-26 |  |
 | — | [Associazione Teatrale Friulana – calendario](https://associazioneteatralefriulana.com/calendario/) | 🟡 letta, 0 spettacoli |  | 2026-12-26 |  |
 
 ### Circuiti regionali
 
 | comune | fonte | stato | spettacoli | letta il | nota |
 |---|---|---|---|---|---|
-| — | [ERT FVG – calendario](https://ertfvg.it/calendario/) | 🟡 letta, 0 spettacoli |  | 2026-12-26 |  |
+| — | [ERT FVG – calendario](https://ertfvg.it/calendario/) | 🟢 dà spettacoli | 13 | 2026-12-26 |  |
 
 ### Agende, giornali e biglietterie
 
