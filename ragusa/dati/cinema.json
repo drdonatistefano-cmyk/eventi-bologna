@@ -1,6 +1,6 @@
 {
- "aggiornato": "2026-12-25",
- "giorno_orari": "2026-12-25",
+ "aggiornato": "2026-12-26",
+ "giorno_orari": "2026-12-26",
  "sale": [
   {
    "id": "c001",
@@ -25,7 +25,7 @@
      "durata": 103,
      "anno": 2026,
      "giorni": {
-      "2026-12-25": [
+      "2026-12-26": [
        "19:00",
        "21:00"
       ]
@@ -63,7 +63,7 @@
      "durata": 103,
      "anno": 2026,
      "giorni": {
-      "2026-12-25": [
+      "2026-12-26": [
        "17:30",
        "19:30",
        "21:30"
@@ -106,7 +106,7 @@
      "durata": 150,
      "anno": 2026,
      "giorni": {
-      "2026-12-25": [
+      "2026-12-26": [
        "15:30",
        "18:00",
        "21:00"
@@ -172,10 +172,6 @@
       "21:30"
      ],
      "giorni": {
-      "2026-12-25": [
-       "19:00",
-       "21:30"
-      ],
       "2026-12-26": [
        "19:00",
        "21:30"
@@ -204,9 +200,6 @@
        "17:00"
       ],
       "2026-12-27": [
-       "17:00"
-      ],
-      "2026-12-25": [
        "17:00"
       ]
      },
@@ -245,29 +238,16 @@
      "orari": [
       "17:50",
       "18:35",
-      "19:00",
       "20:40",
       "21:25",
-      "21:50",
       "22:20"
      ],
      "giorni": {
-      "2026-12-25": [
-       "17:50",
-       "18:35",
-       "19:00",
-       "20:40",
-       "21:25",
-       "21:50",
-       "22:20"
-      ],
       "2026-12-26": [
        "17:50",
        "18:35",
-       "19:00",
        "20:40",
        "21:25",
-       "21:50",
        "22:20"
       ],
       "2026-12-27": [
@@ -296,9 +276,6 @@
       "22:30"
      ],
      "giorni": {
-      "2026-12-25": [
-       "22:30"
-      ],
       "2026-12-26": [
        "22:30"
       ],
@@ -318,10 +295,6 @@
       "22:30"
      ],
      "giorni": {
-      "2026-12-25": [
-       "17:45",
-       "22:30"
-      ],
       "2026-12-26": [
        "17:45",
        "22:30"
@@ -343,7 +316,9 @@
     },
     {
      "titolo": "Hexe - Il regno delle streghe",
-     "orari": [],
+     "orari": [
+      "16:30"
+     ],
      "giorni": {
       "2026-12-26": [
        "16:30"
@@ -353,39 +328,20 @@
       ]
      },
      "versione": "",
-     "genere": "Fantasy, Commedia, Azione",
-     "regia": "Fawn Veerasunthorn e Jason Hand",
+     "genere": "Animazione",
+     "regia": "Jason Hand e Fawn Veerasunthorn",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/RG/5537",
-     "scheda": "https://it.wikipedia.org/wiki/Hexe_-_Il_regno_delle_streghe",
-     "paese": "Stati Uniti",
+     "interpreti": "Mariasole Pollio, Claudia Pandolfi, Isabella Ferrari e Hailee Steinfeld",
+     "paese": "USA",
      "durata": 103,
      "anno": 2026,
-     "interpreti": "Hailee Steinfeld e Rashida Jones"
+     "scheda": "https://it.wikipedia.org/wiki/Hexe_-_Il_regno_delle_streghe"
     },
     {
      "titolo": "Il gatto col cappello",
-     "orari": [],
-     "giorni": {
-      "2026-12-26": [
-       "15:45"
-      ],
-      "2026-12-27": [
-       "15:45"
-      ]
-     },
-     "versione": "",
-     "genere": "Fantasy, Ragazzi, Commedia",
-     "regia": "Erica Rivinoja e Alessandro Carloni",
-     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/RG/5537",
-     "scheda": "https://it.wikipedia.org/wiki/Il_gatto_col_cappello_%28film%29",
-     "paese": "Stati Uniti",
-     "durata": 107,
-     "anno": 2026,
-     "interpreti": "Stefano Fresi, Luigi Luciano, Bill Hader e Matt Berry"
-    },
-    {
-     "titolo": "Il re dei re - La più grande storia mai raccontata",
-     "orari": [],
+     "orari": [
+      "15:45"
+     ],
      "giorni": {
       "2026-12-26": [
        "15:45"
@@ -396,16 +352,40 @@
      },
      "versione": "",
      "genere": "Animazione",
-     "regia": "Seong-ho Jang",
+     "regia": "Alessandro Carloni e Erica Rivinoja",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/RG/5537",
-     "anno": 2025,
+     "interpreti": "Stefano Fresi, Luigi Luciano, Bill Hader e Matt Berry",
+     "paese": "USA",
+     "durata": 107,
+     "anno": 2026,
+     "scheda": "https://it.wikipedia.org/wiki/Il_gatto_col_cappello_%28film%29"
+    },
+    {
+     "titolo": "Il re dei re - La più grande storia mai raccontata",
+     "orari": [
+      "15:45"
+     ],
+     "giorni": {
+      "2026-12-26": [
+       "15:45"
+      ],
+      "2026-12-27": [
+       "15:45"
+      ]
+     },
+     "versione": "",
+     "genere": "Animazione",
+     "regia": "Seongho Jang",
+     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/RG/5537",
+     "interpreti": "Pierce Brosnan, Oscar Isaac, Kenneth Branagh e Uma Thurman",
      "paese": "Corea del sud",
      "durata": 103,
-     "interpreti": "Pierce Brosnan, Oscar Isaac, Kenneth Branagh e Uma Thurman"
+     "anno": 2025
     },
     {
      "titolo": "Jumanji: Open World",
      "orari": [
+      "16:20",
       "17:40",
       "18:40",
       "20:00",
@@ -413,13 +393,6 @@
       "23:00"
      ],
      "giorni": {
-      "2026-12-25": [
-       "17:40",
-       "18:40",
-       "20:00",
-       "21:00",
-       "23:00"
-      ],
       "2026-12-26": [
        "16:20",
        "17:40",
@@ -450,14 +423,11 @@
     {
      "titolo": "Nella Gioia nel Dolore",
      "orari": [
+      "15:30",
       "18:00",
       "20:30"
      ],
      "giorni": {
-      "2026-12-25": [
-       "18:00",
-       "20:30"
-      ],
       "2026-12-26": [
        "15:30",
        "18:00",
@@ -480,9 +450,6 @@
       "21:30"
      ],
      "giorni": {
-      "2026-12-25": [
-       "21:30"
-      ],
       "2026-12-26": [
        "21:30"
       ],
@@ -506,9 +473,6 @@
       "23:30"
      ],
      "giorni": {
-      "2026-12-25": [
-       "23:30"
-      ],
       "2026-12-26": [
        "23:30"
       ],
@@ -529,18 +493,21 @@
     {
      "titolo": "Salute!",
      "orari": [
+      "15:00",
       "17:00",
-      "20:30"
+      "18:57",
+      "20:30",
+      "21:00",
+      "23:00"
      ],
      "giorni": {
-      "2026-12-25": [
-       "17:00",
-       "20:30"
-      ],
       "2026-12-26": [
        "15:00",
        "17:00",
-       "20:30"
+       "18:57",
+       "20:30",
+       "21:00",
+       "23:00"
       ],
       "2026-12-27": [
        "15:00",
@@ -560,7 +527,9 @@
     },
     {
      "titolo": "Scrooge e gli spiriti del Natale",
-     "orari": [],
+     "orari": [
+      "15:30"
+     ],
      "giorni": {
       "2026-12-26": [
        "15:30"
@@ -570,14 +539,14 @@
       ]
      },
      "versione": "",
-     "genere": "Fantasy",
+     "genere": "Drammatico, Fantasy",
      "regia": "Ti West",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/RG/5537",
-     "scheda": "https://it.wikipedia.org/wiki/Scrooge_e_gli_spiriti_del_Natale",
-     "interpreti": "Johnny Depp, Andrea Riseborough e Tramell Tillman",
-     "paese": "Regno Unito, Stati Uniti",
+     "interpreti": "Johnny Depp, Ian McKellen, Sam Claflin e Arthur Conti",
+     "paese": "USA",
      "durata": 116,
-     "anno": 2026
+     "anno": 2026,
+     "scheda": "https://it.wikipedia.org/wiki/Scrooge_e_gli_spiriti_del_Natale"
     },
     {
      "titolo": "The Mortuary Assistant",
@@ -585,9 +554,6 @@
       "23:20"
      ],
      "giorni": {
-      "2026-12-25": [
-       "23:20"
-      ],
       "2026-12-26": [
        "23:20"
       ],
@@ -637,7 +603,7 @@
      "durata": 150,
      "anno": 2026,
      "giorni": {
-      "2026-12-25": [
+      "2026-12-26": [
        "18:45",
        "21:30"
       ]
@@ -658,7 +624,7 @@
      "durata": 103,
      "anno": 2026,
      "giorni": {
-      "2026-12-25": [
+      "2026-12-26": [
        "17:30",
        "19:30"
       ]
@@ -678,7 +644,7 @@
      "durata": 150,
      "anno": 2026,
      "giorni": {
-      "2026-12-25": [
+      "2026-12-26": [
        "21:30"
       ]
      },
@@ -697,7 +663,7 @@
      "durata": 126,
      "anno": 2026,
      "giorni": {
-      "2026-12-25": [
+      "2026-12-26": [
        "16:30"
       ]
      },
@@ -708,10 +674,7 @@
      "titolo": "Nella gioia e nel dolore",
      "orari": [
       "18:15",
-      "19:00",
-      "21:15",
-      "21:30",
-      "22:15"
+      "21:15"
      ],
      "versione": "",
      "genere": "Drammatico",
@@ -720,12 +683,9 @@
      "durata": 136,
      "anno": 2026,
      "giorni": {
-      "2026-12-25": [
+      "2026-12-26": [
        "18:15",
-       "19:00",
-       "21:15",
-       "21:30",
-       "22:15"
+       "21:15"
       ]
      },
      "paese": "Italia"
@@ -743,32 +703,13 @@
      "durata": 97,
      "anno": 2026,
      "giorni": {
-      "2026-12-25": [
+      "2026-12-26": [
        "16:30",
        "20:30"
       ]
      },
      "paese": "Italia",
      "scheda": "https://it.wikipedia.org/wiki/Salute%21_%28film%29"
-    },
-    {
-     "titolo": "Succederà questa notte",
-     "orari": [
-      "17:00"
-     ],
-     "versione": "",
-     "genere": "Drammatico",
-     "regia": "Nanni Moretti",
-     "interpreti": "Louis Garrel, Jasmine Trinca, Hippolyte Girardot e Angela Finocchiaro",
-     "durata": 103,
-     "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Succeder%C3%A0_questa_notte",
-     "giorni": {
-      "2026-12-25": [
-       "17:00"
-      ]
-     },
-     "paese": "Italia"
     }
    ],
    "auto": true,
