@@ -142,7 +142,7 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 ## Napoli
 
-31 fonti danno spettacoli su 44.
+32 fonti danno spettacoli su 44.
 
 ### Teatri e luoghi
 
@@ -154,6 +154,7 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 | Napoli | [Teatro Cilea](https://teatrocilea.it) | 🟢 dà spettacoli | 8 | 2026-12-26 |  |
 | Napoli | [Teatro Nuovo](https://www.teatronuovonapoli.it/stagione/) | 🟢 dà spettacoli | 12 | 2026-12-26 |  |
 | Napoli | [Teatro Trianon Viviani – programma](https://www.teatrotrianon.org/programmazione-stagione-20262027/) | 🟢 dà spettacoli | 18 | 2026-12-26 |  |
+| Napoli | [Teatro Troisi di Napoli – spettacoli](https://www.teatrotroisinapoli.it/spettacoli/) | 🟢 dà spettacoli | 9 | 2026-12-26 |  |
 | Napoli | [Teatro di Napoli (Mercadante, San Ferdinando)](https://www.teatrodinapoli.it/la-stagione/) | 🟢 dà spettacoli | 25 | 2026-12-26 |  |
 | Napoli | [Teatro di Napoli (Mercadante, San Ferdinando) – stagione](https://www.teatrodinapoli.it/la-stagione/) | 🟢 dà spettacoli | 19 | 2026-12-26 |  |
 | Napoli | [Teatro di San Carlo](https://www.teatrosancarlo.it/) | 🟢 dà spettacoli | 6 | 2026-12-26 |  |
@@ -164,7 +165,6 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 | Napoli | [Villa del Vecchio Pozzo](https://www.villadelvecchiopozzo.it/eventi/) | ⚪ in pausa |  | 2026-12-17 |  |
 | San Giorgio a Cremano | [Centro Teatro Spazio](https://www.centroteatrospazio.it/events/?ical=1) | ⚪ in pausa |  | 2026-12-17 |  |
 | Sorrento | [Teatro Tasso](https://www.teatrotassosorrento.it/spettacoli-2025-2026/) | ⚪ in pausa |  | 2026-12-17 |  |
-| Napoli | [Teatro Troisi di Napoli – spettacoli](https://www.teatrotroisinapoli.it/spettacoli/) | 🔵 nuova |  |  |  |
 | Napoli | [Cinema Galleria Toledo](https://www.galleriatoledo.it/pages/biglietteria) | ⛔ ferma |  | 2026-12-17 | 26/12/2026: non dava più niente; il teatro lo legge «Galleria Toledo – stagione» |
 | Napoli | [Teatro Troisi](https://www.teatrotroisinapoli.it/spettacoli/) | ⛔ ferma |  | 2026-12-17 | 27/12/2026: non dava più niente; il teatro lo legge «Teatro Troisi di Napoli – spettacoli» |
 

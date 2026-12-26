@@ -563,20 +563,20 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 ## Siena
 
-11 fonti danno spettacoli su 23.
+10 fonti danno spettacoli su 23.
 
 ### Teatri e luoghi
 
 | comune | fonte | stato | spettacoli | letta il | nota |
 |---|---|---|---|---|---|
-| — | [Politeama e Teatro del Popolo – stagione della Valdelsa](https://valdelsacinema.it/stagione-teatrale) | 🟢 dà spettacoli | 18 | 2026-12-26 |  |
+| — | [Politeama e Teatro del Popolo – stagione della Valdelsa](https://valdelsacinema.it/stagione-teatrale) | 🟢 dà spettacoli | 17 | 2026-12-26 |  |
 | — | [Toscana Spettacolo – biglietti (Sinalunga, Chiusi)](https://www.ciaotickets.com/it/fondazione-toscana-spettacolo) | 🟢 dà spettacoli | 13 | 2026-12-26 |  |
+| Chiusi | [Teatro Mascagni di Chiusi – stagione](http://www.fondazioneorizzonti.it/stagione-teatrale/) | 🟢 dà spettacoli | 3 | 2026-12-26 |  |
 | Siena | [Corte dei Miracoli](https://www.lacortedeimiracoli.org/eventi/) | 🟢 dà spettacoli | 1 | 2026-12-26 |  |
 | Siena | [LaLut](https://www.lalut.org/spettacoli) | 🟢 dà spettacoli | 1 | 2026-12-26 |  |
-| Siena | [Teatri di Siena – Sipario Blu ed Extra](https://teatridisiena.it/) | 🟢 dà spettacoli | 12 | 2026-12-26 |  |
-| Siena | [Teatri di Siena – Sipario Rosso](https://teatridisiena.it/) | 🟢 dà spettacoli | 6 | 2026-12-26 |  |
 | Siena | [Teatro Play](https://www.straligut.it/spettacoli/cercasogni/) | 🟢 dà spettacoli | 7 | 2026-12-26 |  |
-| Chiusi | [Teatro Mascagni di Chiusi – stagione](http://www.fondazioneorizzonti.it/stagione-teatrale/) | 🔵 nuova |  |  |  |
+| Siena | [Teatri di Siena – Sipario Blu ed Extra](https://teatridisiena.it/) | 🟡 letta, 0 spettacoli |  | 2026-12-26 |  |
+| Siena | [Teatri di Siena – Sipario Rosso](https://teatridisiena.it/) | 🟡 letta, 0 spettacoli |  | 2026-12-26 |  |
 | Chiusi | [Teatro Mascagni](http://www.fondazioneorizzonti.it/events/?ical=1) | ⛔ ferma |  | 2026-12-17 | 27/12/2026: non dava più niente; il teatro lo legge «Teatro Mascagni di Chiusi – stagione» |
 
 ### Agende, giornali e biglietterie

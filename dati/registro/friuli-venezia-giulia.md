@@ -104,7 +104,7 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 ## Trieste
 
-11 fonti danno spettacoli su 21.
+12 fonti danno spettacoli su 21.
 
 ### Teatri e luoghi
 
@@ -113,10 +113,10 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 | Trieste | [Hangar teatri](https://www.hangarteatri.com) | 🟢 dà spettacoli | 36 | 2026-12-26 |  |
 | Trieste | [Sala Lelio Luttazzi](https://salaluttazzi.comune.trieste.it) | 🟢 dà spettacoli | 9 | 2026-12-26 |  |
 | Trieste | [Società dei Concerti di Trieste – stagione](https://www.societadeiconcerti.it/all26) | 🟢 dà spettacoli | 9 | 2026-12-26 |  |
+| Trieste | [Teatro Lirico Verdi di Trieste – calendario](https://www.teatroverdi-trieste.com/it/calendario-spettacoli) | 🟢 dà spettacoli | 26 | 2026-12-26 |  |
 | Trieste | [Slovensko stalno gledališče / Teatro Stabile Sloveno](https://www.teaterssg.com/) | ⚪ in pausa |  | 2026-12-17 |  |
 | Trieste | [Teatro Miela Bonawentura](https://www.icsufficiorifugiati.org/) | ⚪ in pausa |  | 2026-12-17 |  |
 | Trieste | [Teatro Rojan](https://parrocchiaroiano.it/calendario/gruppo-adolescenti-gr-ado-1) | ⚪ in pausa |  | 2026-12-17 |  |
-| Trieste | [Teatro Lirico Verdi di Trieste – calendario](https://www.teatroverdi-trieste.com/it/calendario-spettacoli) | 🔵 nuova |  |  |  |
 | Trieste | [Teatro Lirico Giuseppe Verdi](https://www.teatroverdi-trieste.com/it/spettacoli) | ⛔ ferma |  | 2026-12-22 | 27/12/2026: non dava più niente; il teatro lo legge «Teatro Lirico Verdi di Trieste – calendario» |
 
 ### Circuiti regionali

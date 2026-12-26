@@ -4,7 +4,7 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 ## Bari
 
-18 fonti danno spettacoli su 24.
+18 fonti danno spettacoli su 25.
 
 ### Teatri e luoghi
 
@@ -20,6 +20,7 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 | Bari | [Palazzo Starita](https://www.palazzostarita.it/concerti-al-tramonto/) | ⚪ in pausa |  | 2026-12-17 |  |
 | Bari | [Teatro Margherita](https://www.spaziomurat.it/) | ⚪ in pausa |  | 2026-12-17 |  |
 | Castellana Grotte | [Tenuta Barberio](https://www.tenutabarberio.com) | ⚪ in pausa |  | 2026-12-17 |  |
+| Bari | [TeatroTeam di Bari – calendario](https://www.teatroteam.it) | 🔵 nuova |  |  |  |
 
 ### Circuiti regionali
 
@@ -192,7 +193,7 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 ## Lecce
 
-14 fonti danno spettacoli su 22.
+15 fonti danno spettacoli su 22.
 
 ### Teatri e luoghi
 
@@ -202,10 +203,10 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 | — | [Teatro Telaio – calendario](https://www.teatrotelaio.it/calendario/) | 🟢 dà spettacoli | 1 | 2026-12-26 |  |
 | Lecce | [Cantieri Teatrali Koreja](https://www.teatrokoreja.it/) | 🟢 dà spettacoli | 8 | 2026-12-26 |  |
 | Lecce | [Officine Cantelmo](https://www.officinecantelmo.it/eventi) | 🟢 dà spettacoli | 17 | 2026-12-26 |  |
+| Lecce | [Teatro Politeama Greco – in programmazione](https://www.politeamagreco.it) | 🟢 dà spettacoli | 9 | 2026-12-26 |  |
 | Cavallino | [Cave del Duca](https://cavedelduca.it/events/?ical=1) | ⚪ in pausa |  | 2026-12-17 |  |
 | Lequile | [Tenuta Caradonna](https://www.produzione.online/tenutacaradonna/eventi.html) | ⚪ in pausa |  | 2026-12-17 |  |
 | Santa Cesarea Terme | [Malè Costa del Sud](https://malediscoteca.it/) | ⚪ in pausa |  | 2026-12-17 |  |
-| Lecce | [Teatro Politeama Greco – in programmazione](https://www.politeamagreco.it) | 🔵 nuova |  |  |  |
 | Lecce | [Teatro Politeama Greco](https://www.politeamagreco.it/) | ⛔ ferma |  | 2026-12-17 | 27/12/2026: non dava più niente; il teatro lo legge «Teatro Politeama Greco – in programmazione» |
 
 ### Circuiti regionali
@@ -221,10 +222,10 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 | — | [Giornale – lecceprima.it](https://www.lecceprima.it/eventi/) | 🟢 dà spettacoli | 11 | 2026-12-26 |  |
 | — | [Il Tacco di Bacco – cabaret](https://iltaccodibacco.it/lecce/cabaret/) | 🟢 dà spettacoli | 4 | 2026-12-26 |  |
 | — | [Il Tacco di Bacco – classica-lirica-sinfonica](https://iltaccodibacco.it/lecce/classica-lirica-sinfonica/) | 🟢 dà spettacoli | 7 | 2026-12-26 |  |
-| — | [Il Tacco di Bacco – concerti](https://iltaccodibacco.it/lecce/concerti/) | 🟢 dà spettacoli | 46 | 2026-12-26 |  |
+| — | [Il Tacco di Bacco – concerti](https://iltaccodibacco.it/lecce/concerti/) | 🟢 dà spettacoli | 44 | 2026-12-26 |  |
 | — | [Il Tacco di Bacco – jazz](https://iltaccodibacco.it/lecce/jazz/) | 🟢 dà spettacoli | 1 | 2026-12-26 |  |
 | — | [Il Tacco di Bacco – musical](https://iltaccodibacco.it/lecce/musical/) | 🟢 dà spettacoli | 1 | 2026-12-26 |  |
-| — | [Il Tacco di Bacco – nightlife](https://iltaccodibacco.it/lecce/nightlife/) | 🟢 dà spettacoli | 9 | 2026-12-26 |  |
+| — | [Il Tacco di Bacco – nightlife](https://iltaccodibacco.it/lecce/nightlife/) | 🟢 dà spettacoli | 8 | 2026-12-26 |  |
 | — | [Il Tacco di Bacco – spettacoli](https://iltaccodibacco.it/lecce/spettacoli/) | 🟢 dà spettacoli | 24 | 2026-12-26 |  |
 | — | [Xceed – serate e club](https://xceed.me/it/lecce/events) | 🟢 dà spettacoli | 6 | 2026-12-26 |  |
 | — | [Oooh.events – biglietteria](https://oooh.events/) | 🟡 letta, 0 spettacoli |  | 2026-12-26 |  |

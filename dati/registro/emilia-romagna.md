@@ -4,7 +4,7 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 ## Bologna
 
-29 fonti danno spettacoli su 42.
+30 fonti danno spettacoli su 42.
 
 ### Teatri e luoghi
 
@@ -28,13 +28,13 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 | Imola | [Teatro Ebe Stignani](https://www.teatrostignani.it) | 🟢 dà spettacoli | 6 | 2026-12-26 |  |
 | Imola | [Teatro Stignani di Imola – stagione](https://www.teatrostignani.it/spettacoli&_=1&IdCatEventi=3) | 🟢 dà spettacoli | 6 | 2026-12-26 |  |
 | Minerbio | [Palazzo Minerva di Minerbio – stagione](https://www.palazzominerva.it/it-it/stagioni-eventi/avvisi/2026/stagione-2026-2027/stagione-2026-2027-401046-1-1b1f75ffe2f5e937bba6c7c11b327b12) | 🟢 dà spettacoli | 6 | 2026-12-26 |  |
+| Sant'Agata Bolognese | [Teatro Bibiena di Sant’Agata – programmazione](https://teatrobibiena.it/programmazione/) | 🟢 dà spettacoli | 5 | 2026-12-26 |  |
 | Bologna | [Dispositivo Arti Sperimentali](https://www.dasbologna.org/eventi/) | 🟡 letta, 0 spettacoli |  | 2026-12-26 |  |
 | — | [Accademia Filarmonica](https://www.accademiafilarmonica.it) | ⚪ in pausa |  | 2026-12-17 |  |
 | Bologna | [Camere D'Aria](https://cameredaria.net/calendario/?ical=1) | ⚪ in pausa |  | 2026-12-17 |  |
 | Bologna | [Scuola di teatro Alessandra Galante Garrone](https://www.scuoladiteatrodibologna.it/eventi/) | ⚪ in pausa |  | 2026-12-17 |  |
 | Bologna | [Teatro Dehon](https://www.teatrodehon.it/) | ⚪ in pausa |  | 2026-12-17 |  |
 | Valsamoggia | [Teatro delle Ariette](https://www.teatrodelleariette.it/index.asp) | ⚪ in pausa |  | 2026-12-17 |  |
-| Sant'Agata Bolognese | [Teatro Bibiena di Sant’Agata – programmazione](https://teatrobibiena.it/programmazione/) | 🔵 nuova |  |  |  |
 | Minerbio | [Cinema Teatro Palazzo Minerva](https://www.palazzominerva.it/it-it/stagioni-eventi/avvisi/2026/stagione-2026-2027/stagione-2026-2027-401046-1-1b1f75ffe2f5e937bba6c7c11b327b12) | ⛔ ferma |  | 2026-12-17 | 26/12/2026: stessa pagina letta due volte; resta «Palazzo Minerva di Minerbio – stagione» |
 | Sant'Agata Bolognese | [Teatro Comunale Ferdinando Bibiena](https://teatrobibiena.it/programmazione/) | ⛔ ferma |  | 2026-12-17 | 27/12/2026: non dava più niente; il teatro lo legge «Teatro Bibiena di Sant’Agata – programmazione» |
 
@@ -579,22 +579,22 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 ## Reggio Emilia
 
-11 fonti danno spettacoli su 24.
+6 fonti danno spettacoli su 24.
 
 ### Teatri e luoghi
 
 | comune | fonte | stato | spettacoli | letta il | nota |
 |---|---|---|---|---|---|
-| Castelnovo ne' Monti | [Teatro Bismantova](https://www.teatrobismantova.it/) | 🟢 dà spettacoli | 1 | 2026-12-26 |  |
-| Castelnovo ne' Monti | [Teatro Bismantova – stagione](https://www.teatrobismantova.it/spettacoli/stagione-teatrale-2027/) | 🟢 dà spettacoli | 12 | 2026-12-26 |  |
-| Correggio | [Teatro Asioli](https://www.teatroasioli.it/stagioni/stagione-26-27/) | 🟢 dà spettacoli | 19 | 2026-12-26 |  |
 | Novellara | [Teatro Novellara](https://teatronovellara.it) | 🟢 dà spettacoli | 13 | 2026-12-26 |  |
-| Reggio nell'Emilia | [Teatro Piccolo Orologio](https://www.mamimo.it) | 🟢 dà spettacoli | 2 | 2026-12-26 |  |
+| Reggio nell'Emilia | [I Teatri di Reggio Emilia – stagione](https://www.iteatri.re.it/rassegna/stagione-2026-2027/?month=all) | 🟢 dà spettacoli | 36 | 2026-12-26 |  |
 | Rio Saliceto | [Teatro Comunale di Rio Saliceto – stagione](https://teatrocomunaleriosaliceto.it/) | 🟢 dà spettacoli | 8 | 2026-12-26 |  |
-| Rubiera | [Teatro Herberia di Rubiera – prosa](https://corteospitale.org/site/category/stagione-di-prosa/stagione-di-prosa-2026-27/) | 🟢 dà spettacoli | 7 | 2026-12-26 |  |
+| Castelnovo ne' Monti | [Teatro Bismantova](https://www.teatrobismantova.it/) | 🟡 letta, 0 spettacoli |  | 2026-12-26 |  |
+| Castelnovo ne' Monti | [Teatro Bismantova – stagione](https://www.teatrobismantova.it/spettacoli/stagione-teatrale-2027/) | 🟡 letta, 0 spettacoli |  | 2026-12-26 |  |
+| Correggio | [Teatro Asioli](https://www.teatroasioli.it/stagioni/stagione-26-27/) | 🟡 letta, 0 spettacoli |  | 2026-12-26 |  |
+| Reggio nell'Emilia | [Teatro Piccolo Orologio](https://www.mamimo.it) | 🟡 letta, 0 spettacoli |  | 2026-12-26 |  |
+| Rubiera | [Teatro Herberia di Rubiera – prosa](https://corteospitale.org/site/category/stagione-di-prosa/stagione-di-prosa-2026-27/) | 🟡 letta, 0 spettacoli |  | 2026-12-26 |  |
 | Correggio | [teatrino del Convitto Nazionale Rinaldo Corso](https://www.convittocorreggio.edu.it/evento/) | ⚪ in pausa |  | 2026-12-17 |  |
 | Gualtieri | [Teatro Sociale](https://www.teatrosocialegualtieri.it/biglietteria/) | ⚪ in pausa |  | 2026-12-25 |  |
-| Reggio nell'Emilia | [I Teatri di Reggio Emilia – stagione](https://www.iteatri.re.it/rassegna/stagione-2026-2027/?month=all) | 🔵 nuova |  |  |  |
 | Canossa | [Arena Bosco dell'Impero](https://spettacolo.emiliaromagnacultura.it/it/) | ⛔ ferma | 3 | 2026-12-24 | 25/12/2026: portale della Regione: eventi in tutta l'Emilia-Romagna |
 | Reggio Emilia | [Teatro Municipale Valli](https://www.iteatri.re.it/rassegna/stagione-2026-2027/?month=all) | ⛔ ferma |  | 2026-12-26 | 27/12/2026: non dava più niente; il teatro lo legge «I Teatri di Reggio Emilia – stagione» |
 | Rubiera | [Teatro Herberia](https://corteospitale.org/site/it/il-teatro/) | ⛔ ferma |  | 2026-12-17 | 26/12/2026: non dava più niente; il teatro lo legge «Teatro Herberia di Rubiera – prosa» |
@@ -611,8 +611,8 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 |---|---|---|---|---|---|
 | — | [Il Tacco di Bacco – musical](https://iltaccodibacco.it/reggio-emilia/musical/) | 🟢 dà spettacoli | 1 | 2026-12-26 |  |
 | — | [Il Tacco di Bacco – spettacoli](https://iltaccodibacco.it/reggio-emilia/spettacoli/) | 🟢 dà spettacoli | 3 | 2026-12-26 |  |
-| Reggio Emilia | [Comune di Reggio Emilia – agenda](https://www.comune.reggioemilia.it) | 🟢 dà spettacoli | 65 | 2026-12-26 |  |
 | — | [Oooh.events – biglietteria](https://oooh.events/) | 🟡 letta, 0 spettacoli |  | 2026-12-26 |  |
+| Reggio Emilia | [Comune di Reggio Emilia – agenda](https://www.comune.reggioemilia.it) | 🟡 letta, 0 spettacoli |  | 2026-12-26 |  |
 | — | [Il Tacco di Bacco – cabaret](https://iltaccodibacco.it/reggio-emilia/cabaret/) | ⚪ in pausa |  | 2026-12-11 |  |
 | — | [Il Tacco di Bacco – classica-lirica-sinfonica](https://iltaccodibacco.it/reggio-emilia/classica-lirica-sinfonica/) | ⚪ in pausa |  | 2026-12-10 |  |
 | — | [Il Tacco di Bacco – concerti](https://iltaccodibacco.it/reggio-emilia/concerti/) | ⚪ in pausa |  | 2026-12-10 |  |

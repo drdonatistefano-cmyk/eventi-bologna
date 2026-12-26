@@ -230,7 +230,7 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 ## Venezia
 
-11 fonti danno spettacoli su 28.
+12 fonti danno spettacoli su 28.
 
 ### Teatri e luoghi
 
@@ -241,6 +241,7 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 | Jesolo | [Villa Giulia](https://villagiuliajesolo.com/experience-category/appuntamenti/) | 🟢 dà spettacoli | 1 | 2026-12-26 |  |
 | Portogruaro | [Teatro Luigi Russolo](https://www.teatrorussolo.it) | 🟢 dà spettacoli | 16 | 2026-12-26 |  |
 | Venezia | [Argo16](https://argo16.it/eventi/) | 🟢 dà spettacoli | 1 | 2026-12-26 |  |
+| Venezia | [Teatro Stabile del Veneto – Venezia](https://www.teatrostabileveneto.it/programma-stagione-26-27-teatro-stabile-del-veneto) | 🟢 dà spettacoli | 9 | 2026-12-26 |  |
 | Jesolo | [King's Club](https://www.kingsclubjesolo.it/eventi/) | ⚪ in pausa |  | 2026-12-17 |  |
 | Venezia | [C.T.R. (centro teatrale di ricerca)](https://www.ctrteatro.it/news/) | ⚪ in pausa |  | 2026-12-17 |  |
 | Venezia | [Fortuny Showroom and Factory](https://fortuny.visitmuve.it/evento/) | ⚪ in pausa |  | 2026-12-17 |  |
@@ -248,14 +249,13 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 | Venezia | [Teatro Corso](https://www.teatrocorso.it/) | ⚪ in pausa |  | 2026-12-10 |  |
 | Venezia | [Teatro La Fenice](https://www.teatrolafenice.it/calendario/) | ⚪ in pausa |  | 2026-12-10 |  |
 | Venezia | [Teatro Toniolo](https://www.culturavenezia.it/toniolo) | ⚪ in pausa |  | 2026-12-11 |  |
-| Venezia | [Teatro Stabile del Veneto – Venezia](https://www.teatrostabileveneto.it/programma-stagione-26-27-teatro-stabile-del-veneto) | 🔵 nuova |  |  |  |
 | Venezia | [Teatro Goldoni](https://www.teatrostabileveneto.it/) | ⛔ ferma |  | 2026-12-10 | 27/12/2026: non dava più niente; il teatro lo legge «Teatro Stabile del Veneto – Venezia» |
 
 ### Circuiti regionali
 
 | comune | fonte | stato | spettacoli | letta il | nota |
 |---|---|---|---|---|---|
-| — | [Arteven – circuito del Veneto](https://www.myarteven.it/) | 🟢 dà spettacoli | 116 | 2026-12-26 |  |
+| — | [Arteven – circuito del Veneto](https://www.myarteven.it/) | 🟢 dà spettacoli | 115 | 2026-12-26 |  |
 
 ### Agende, giornali e biglietterie
 
@@ -264,7 +264,7 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 | — | [Giornale – veneziatoday.it](https://www.veneziatoday.it/eventi/) | 🟢 dà spettacoli | 18 | 2026-12-26 |  |
 | — | [Il Tacco di Bacco – classica-lirica-sinfonica](https://iltaccodibacco.it/venezia/classica-lirica-sinfonica/) | 🟢 dà spettacoli | 2 | 2026-12-26 |  |
 | — | [Il Tacco di Bacco – concerti](https://iltaccodibacco.it/venezia/concerti/) | 🟢 dà spettacoli | 10 | 2026-12-26 |  |
-| — | [Songkick – concerti](https://www.songkick.com/metro-areas/30387-italy-venice) | 🟢 dà spettacoli | 23 | 2026-12-26 |  |
+| — | [Songkick – concerti](https://www.songkick.com/metro-areas/30387-italy-venice) | 🟢 dà spettacoli | 22 | 2026-12-26 |  |
 | — | [Xceed – serate e club](https://xceed.me/it/venezia/events) | 🟢 dà spettacoli | 4 | 2026-12-26 |  |
 | — | [Il Tacco di Bacco – cabaret](https://iltaccodibacco.it/venezia/cabaret/) | ⚪ in pausa |  | 2026-12-10 |  |
 | — | [Il Tacco di Bacco – danza](https://iltaccodibacco.it/venezia/danza/) | ⚪ in pausa |  | 2026-12-10 |  |

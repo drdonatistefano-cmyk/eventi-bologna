@@ -4,7 +4,7 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 ## Cagliari
 
-11 fonti danno spettacoli su 18.
+11 fonti danno spettacoli su 19.
 
 ### Teatri e luoghi
 
@@ -13,6 +13,7 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 | Cagliari | [Lazzaretto di Cagliari](https://www.lazzarettodicagliari.it/events/?ical=1) | 🟢 dà spettacoli | 1 | 2026-12-26 |  |
 | Cagliari | [Teatro delle Saline – prosa](https://www.thotel.it/teatro-delle-saline) | 🟢 dà spettacoli | 2 | 2026-12-26 |  |
 | Cagliari | [Teatro Lirico di Cagliari](https://www.liricocagliari.it/archivio-stagioni/) | ⚪ in pausa |  | 2026-12-17 |  |
+| Cagliari | [Teatro Lirico di Cagliari – calendario](https://www.teatroliricodicagliari.it) | 🔵 nuova |  |  |  |
 
 ### Circuiti regionali
 

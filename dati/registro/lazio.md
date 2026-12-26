@@ -131,13 +131,14 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 ## Roma
 
-40 fonti danno spettacoli su 62.
+43 fonti danno spettacoli su 62.
 
 ### Teatri e luoghi
 
 | comune | fonte | stato | spettacoli | letta il | nota |
 |---|---|---|---|---|---|
 | — | [Castelli Informa – teatro e musica ai Castelli Romani](https://www.castellinforma.it/home/?st=tag&tag=Teatro) | 🟢 dà spettacoli | 74 | 2026-12-26 |  |
+| Ciampino | [Orion Live Club – calendario](https://www.orionliveclub.com/tutti-gli-eventi/) | 🟢 dà spettacoli | 5 | 2026-12-26 |  |
 | Civitavecchia | [Teatro Traiano](https://www.teatrotraianocivitavecchia.it) | 🟢 dà spettacoli | 9 | 2026-12-26 |  |
 | Ladispoli | [Olimpo Club](https://www.olimpoclub.com) | 🟢 dà spettacoli | 19 | 2026-12-26 |  |
 | Monterotondo | [Teatro Ramarini di Monterotondo – stagione](https://www.icmcomune.it/icm/content/teatro-f-ramarini) | 🟢 dà spettacoli | 6 | 2026-12-26 |  |
@@ -147,6 +148,7 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 | Roma | [Casa del Jazz](https://www.casadeljazz.com/eventi/) | 🟢 dà spettacoli | 21 | 2026-12-26 |  |
 | Roma | [Officine Fotografiche](https://roma.officinefotografiche.org/appuntamenti) | 🟢 dà spettacoli | 1 | 2026-12-26 |  |
 | Roma | [Spazio Rossellini](https://www.spaziorossellini.it) | 🟢 dà spettacoli | 9 | 2026-12-26 |  |
+| Roma | [Teatro Ambra Jovinelli – stagione in corso](https://www.ambrajovinelli.org/category/stagione-in-corso/) | 🟢 dà spettacoli | 10 | 2026-12-26 |  |
 | Roma | [Teatro Brancaccio](https://teatrobrancaccio.it/stagione-sezione/stagione-2026-2027/) | 🟢 dà spettacoli | 7 | 2026-12-26 |  |
 | Roma | [Teatro Golden – stagione](https://www.teatrogolden.it/) | 🟢 dà spettacoli | 7 | 2026-12-26 |  |
 | Roma | [Teatro Le Maschere](https://www.teatrolemaschere.it/) | 🟢 dà spettacoli | 4 | 2026-12-26 |  |
@@ -161,6 +163,7 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 | Roma | [Teatro Vittoria – stagione](https://www.teatrovittoria.it/) | 🟢 dà spettacoli | 16 | 2026-12-26 |  |
 | Roma | [Teatro dell'Opera di Roma](https://www.operaroma.it/) | 🟢 dà spettacoli | 20 | 2026-12-26 |  |
 | Roma | [Teatro de’ Servi – stagione](https://teatroservi.it/prosa/stagione-de-servi-2026-27) | 🟢 dà spettacoli | 14 | 2026-12-26 |  |
+| Roma | [Teatro di Documenti – calendario](https://www.teatrodidocumenti.org) | 🟢 dà spettacoli | 20 | 2026-12-26 |  |
 | Roma | [Teatro di Roma](https://www.teatrodiroma.net/la-fondazione/teatro-argentina/) | 🟢 dà spettacoli | 9 | 2026-12-26 |  |
 | Roma | [The Cotton Club](https://www.romaaccommodation.com/it/cottonclubroma/) | 🟢 dà spettacoli | 2 | 2026-12-26 |  |
 | Roma | [Galleria Umberto Mastroianni](https://salaumberto.com/stagione-sezione/stagione-2026-2027/) | ⚪ in pausa |  | 2026-12-17 |  |
@@ -177,9 +180,6 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 | Roma | [Trenta Formiche](http://www.30formiche.it/events) | ⚪ in pausa |  | 2026-12-26 |  |
 | Roma | [basilica sotterranea di Porta Maggiore](https://soprintendenzaspecialeroma.it/luoghi/basilica-sotterranea-di-porta-maggiore/) | ⚪ in pausa |  | 2026-12-17 |  |
 | Valmontone | [Baia incantata](https://magicland.it/it/eventi) | ⚪ in pausa |  | 2026-12-17 |  |
-| Ciampino | [Orion Live Club – calendario](https://www.orionliveclub.com/tutti-gli-eventi/) | 🔵 nuova |  |  |  |
-| Roma | [Teatro Ambra Jovinelli – stagione in corso](https://www.ambrajovinelli.org/category/stagione-in-corso/) | 🔵 nuova |  |  |  |
-| Roma | [Teatro di Documenti – calendario](https://www.teatrodidocumenti.org) | 🔵 nuova |  |  |  |
 | Ciampino | [Orion](https://www.orionliveclub.com/storico-eventi/) | ⛔ ferma |  | 2026-12-17 | 27/12/2026: non dava più niente; il teatro lo legge «Orion Live Club – calendario» |
 | Roma | [Amici Del Teatro Di Documenti](https://www.teatrodidocumenti.org/stagione-2026-2027-2/) | ⛔ ferma |  | 2026-12-17 | 27/12/2026: non dava più niente; il teatro lo legge «Teatro di Documenti – calendario» |
 | Roma | [Teatro Ambra Jovinelli](https://www.ambrajovinelli.org/) | ⛔ ferma |  | 2026-12-17 | 27/12/2026: non dava più niente; il teatro lo legge «Teatro Ambra Jovinelli – stagione in corso» |
@@ -201,7 +201,7 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 | — | [Il Tacco di Bacco – spettacoli](https://iltaccodibacco.it/roma/spettacoli/) | 🟢 dà spettacoli | 53 | 2026-12-26 |  |
 | — | [Oooh.events – biglietteria](https://oooh.events/) | 🟢 dà spettacoli | 1 | 2026-12-26 |  |
 | — | [Visit Lazio – eventi della regione](https://www.visitlazio.com/eventi/) | 🟢 dà spettacoli | 1 | 2026-12-26 |  |
-| — | [Xceed – serate e club](https://xceed.me/it/roma/events) | 🟢 dà spettacoli | 33 | 2026-12-26 |  |
+| — | [Xceed – serate e club](https://xceed.me/it/roma/events) | 🟢 dà spettacoli | 32 | 2026-12-26 |  |
 | — | [Zero – agenda](https://zero.eu/it/roma/eventi/) | 🟢 dà spettacoli | 9 | 2026-12-26 |  |
 
 ### Stagioni lette in chat
