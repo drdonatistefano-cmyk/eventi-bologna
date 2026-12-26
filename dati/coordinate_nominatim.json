@@ -21361,7 +21361,12 @@
 "Teatro Akinu Congia, Sanluri": "2026-12-26",
 "P|Teatro Akinu Congia, Sanluri": "2026-12-26",
 "Campo De Li Giochi, Terni": "2026-12-26",
-"Sala Polifunzionale, Remanzacco": "2026-12-26"
+"Sala Polifunzionale, Remanzacco": "2026-12-26",
+"Teatro Parrocchiale Fiavè, Fiavè": "2026-12-26",
+"Teatro Parrocchiale Spiazzo, Spiazzo": "2026-12-26",
+"Teatro Civico Cinecittà, Chivasso": "2026-12-26",
+"P|Teatro Civico Cinecittà, Chivasso": "2026-12-26",
+"Salone Comunale, Torrazza Piemonte": "2026-12-26"
 },
 "Vicolo Alemagna, Bologna": [
 {
@@ -164830,5 +164835,644 @@
 "fonte": "photon"
 }
 ],
-"W|Sala Polifunzionale|Remanzacco": []
+"W|Sala Polifunzionale|Remanzacco": [],
+"Teatro Comunale di Tione di Trento, Tione di Trento": [
+{
+"lat": 46.0339343,
+"lon": 10.7272846,
+"tipo": "cinema",
+"nome": "Cinema teatro comunale",
+"classe": "amenity",
+"comune": "Tione di Trento"
+}
+],
+"Borgo d'Anaunia, provincia di Trento": [
+{
+"lat": 46.4631852,
+"lon": 11.1491239,
+"tipo": "administrative",
+"nome": "Borgo d'Anaunia",
+"classe": "boundary",
+"comune": "Borgo d'Anaunia"
+}
+],
+"Teatro Parrocchiale Fiavè, Fiavè": [],
+"P|Teatro Parrocchiale Fiavè, Fiavè": [
+{
+"lat": 45.7641414,
+"lon": 6.9864616,
+"tipo": "place_of_worship",
+"nome": "Chiesa parrocchiale di San Lorenzo",
+"classe": "amenity",
+"comune": "Pré-Saint-Didier",
+"fonte": "photon"
+}
+],
+"W|Teatro Parrocchiale Fiavè|Fiavè": [],
+"O|Teatro Parrocchiale Fiavè|Fiavè": [],
+"Fiavè, provincia di Trento": [
+{
+"lat": 45.9901061,
+"lon": 10.8354821,
+"tipo": "administrative",
+"nome": "Fiavé",
+"classe": "boundary",
+"comune": "Fiavé"
+},
+{
+"lat": 46.0045798,
+"lon": 10.8420518,
+"tipo": "village",
+"nome": "Fiavé",
+"classe": "place",
+"comune": "Fiavé"
+}
+],
+"Teatro Parrocchiale Spiazzo, Spiazzo": [],
+"P|Teatro Parrocchiale Spiazzo, Spiazzo": [
+{
+"lat": 45.5455243,
+"lon": 11.5305652,
+"tipo": "theatre",
+"nome": "Teatro Spazio Bixio",
+"classe": "amenity",
+"comune": "Vicenza",
+"fonte": "photon"
+},
+{
+"lat": 45.4812199,
+"lon": 9.2281129,
+"tipo": "theatre",
+"nome": "Spazio Teatro No'hma Teresa Pomodoro",
+"classe": "amenity",
+"comune": "Milano",
+"fonte": "photon"
+},
+{
+"lat": 45.4710765,
+"lon": 9.1093713,
+"tipo": "theatre",
+"nome": "Spazio Teatro 89",
+"classe": "amenity",
+"comune": "Milano",
+"fonte": "photon"
+}
+],
+"W|Teatro Parrocchiale Spiazzo|Spiazzo": [],
+"O|Teatro Parrocchiale Spiazzo|Spiazzo": [],
+"O|Teatro Q77|Torino": [
+{
+"nome": "Q77 Milonga La boca",
+"lat": 45.0805532,
+"lon": 7.6956037
+}
+],
+"O|Torino|Torino": [],
+"Teatro Civico Cinecittà, Chivasso": [],
+"P|Teatro Civico Cinecittà, Chivasso": [],
+"W|Teatro Civico Cinecittà|Chivasso": [],
+"O|Teatro Civico Cinecittà|Chivasso": [],
+"O|Parco Certosa Reale|Collegno": [
+{
+"nome": "Certosa reale di Collegno",
+"lat": 45.0828587,
+"lon": 7.5784756
+}
+],
+"O|Pick-Up|Torino": [
+{
+"nome": "Caffetteria Mary Pickford",
+"lat": 45.074609,
+"lon": 7.6148213
+}
+],
+"O|Audiodrome Alive Club|Moncalieri": [],
+"O|Cinema Teatro Gioiello|Torino": [
+{
+"nome": "Roberto Gioiello Tabacchi e Brioches di Qualità",
+"lat": 45.0735135,
+"lon": 7.7174154
+}
+],
+"Salone Comunale, Torrazza Piemonte": [],
+"P|Salone Comunale, Torrazza Piemonte": [
+{
+"lat": 45.6398722,
+"lon": 8.1144659,
+"tipo": "yes",
+"nome": "Salone Comunale",
+"classe": "building",
+"comune": "Veglio",
+"fonte": "photon"
+},
+{
+"lat": 44.5628826,
+"lon": 7.5779868,
+"tipo": "yes",
+"nome": "Salone polivalente comunale",
+"classe": "building",
+"comune": "Vottignasco",
+"fonte": "photon"
+},
+{
+"lat": 45.5618218,
+"lon": 7.8083564,
+"tipo": "conference_centre",
+"nome": "Salone comunale delle feste e delle tradizioni",
+"classe": "amenity",
+"comune": "Quincinetto",
+"fonte": "photon"
+}
+],
+"W|Salone Comunale|Torrazza Piemonte": [],
+"O|Salone Comunale|Torrazza Piemonte": [],
+"Torrazza Piemonte, provincia di Torino": [
+{
+"lat": 45.2154216,
+"lon": 7.9745034,
+"tipo": "administrative",
+"nome": "Torrazza Piemonte",
+"classe": "boundary",
+"comune": "Torrazza Piemonte"
+}
+],
+"O|Teatro Juvarra|Torino": [
+{
+"nome": "Quartieri Militari di Juvarra",
+"lat": 45.0761072,
+"lon": 7.6746199
+}
+],
+"O|Spazio 211|Torino": [
+{
+"nome": "sPAZIO211",
+"lat": 45.0986001,
+"lon": 7.6894642
+}
+],
+"O|Gate Club|Torino": [
+{
+"nome": "Sixlove Gate Thovez",
+"lat": 45.053213,
+"lon": 7.7049057
+}
+],
+"O|Nomad|Torino": [
+{
+"nome": "Nomad - The Colonial",
+"lat": 45.0317018,
+"lon": 7.6787261
+},
+{
+"nome": "Campo Nomadi",
+"lat": 45.0096874,
+"lon": 7.6225482
+},
+{
+"nome": "Campo nomadi di strada dell'Aeroporto",
+"lat": 45.1245257,
+"lon": 7.6571116
+},
+{
+"nome": "Informa Stranieri e Nomadi",
+"lat": 45.0828985,
+"lon": 7.6960165
+},
+{
+"nome": "Ex campo nomadi Lungo Stura Lazio",
+"lat": 45.107345,
+"lon": 7.7138076
+}
+],
+"O|Piccolo Teatro Comico|Torino": [],
+"O|SET|Torino": [
+{
+"nome": "Settembrini",
+"lat": 45.0222469,
+"lon": 7.6344459
+},
+{
+"nome": "Caltanissetta",
+"lat": 45.1100934,
+"lon": 7.6591348
+},
+{
+"nome": "Largo Grosseto Nord",
+"lat": 45.1058308,
+"lon": 7.662767
+}
+],
+"O|Suoneria - Combo|Settimo Torinese": [],
+"O|Palavela Torino|Torino": [
+{
+"nome": "Palavela",
+"lat": 45.0234015,
+"lon": 7.669162
+},
+{
+"nome": "Car Wash Palavela - Autolavaggio a mano",
+"lat": 45.0113365,
+"lon": 7.6292226
+}
+],
+"O|Parco Dora Torino|Torino": [
+{
+"nome": "Commissariato di P. S. Dora Vanchiglia",
+"lat": 45.0749835,
+"lon": 7.6841844
+},
+{
+"nome": "Borgo Dora",
+"lat": 45.0794123,
+"lon": 7.6852979
+},
+{
+"nome": "Caffè Lungodora",
+"lat": 45.085642,
+"lon": 7.6804788
+},
+{
+"nome": "Il Ponte sulla Dora",
+"lat": 45.0749705,
+"lon": 7.6947609
+},
+{
+"nome": "Farmacia Dora",
+"lat": 45.0926327,
+"lon": 7.6860267
+},
+{
+"nome": "caffetteria Dora",
+"lat": 45.0897962,
+"lon": 7.6837042
+},
+{
+"nome": "Bar Dora",
+"lat": 45.0894711,
+"lon": 7.6779172
+},
+{
+"nome": "La Dora",
+"lat": 45.0666289,
+"lon": 7.6820053
+},
+{
+"nome": "Parco Dora (Spina 3)",
+"lat": 45.0893165,
+"lon": 7.6707133
+},
+{
+"nome": "Borgo Dora",
+"lat": 45.0812652,
+"lon": 7.6834097
+},
+{
+"nome": "Basse di Dora",
+"lat": 45.0884545,
+"lon": 7.6242816
+},
+{
+"nome": "Dora",
+"lat": 45.0886221,
+"lon": 7.6765181
+},
+{
+"nome": "Torino Dora",
+"lat": 45.0886053,
+"lon": 7.6765656
+},
+{
+"nome": "Torino Dora",
+"lat": 45.0886121,
+"lon": 7.6765415
+},
+{
+"nome": "Dock dora",
+"lat": 45.0797319,
+"lon": 7.6949671
+}
+],
+"O|Piazza Italia|Carmagnola": [
+{
+"nome": "Bar Italia",
+"lat": 44.8487008,
+"lon": 7.7194089
+},
+{
+"nome": "Club Alpino Italiano - Sezione Carmagnola",
+"lat": 44.8472198,
+"lon": 7.7204128
+},
+{
+"nome": "Hotel Italia",
+"lat": 44.8528895,
+"lon": 7.7240569
+}
+],
+"O|OGR|Torino": [
+{
+"nome": "Fontana del melograno",
+"lat": 45.048638,
+"lon": 7.685041
+},
+{
+"nome": "Università di Torino - Mineralogia Petrografia Geochimica",
+"lat": 45.0636236,
+"lon": 7.6887448
+},
+{
+"nome": "Stilografiche De Melchiorre",
+"lat": 45.0711722,
+"lon": 7.6802405
+},
+{
+"nome": "Camera - Centro Italiano per la fotografia",
+"lat": 45.0642368,
+"lon": 7.6907554
+},
+{
+"nome": "Il Melograno",
+"lat": 45.0639401,
+"lon": 7.6763498
+},
+{
+"nome": "Barbara Vallone - ecografista",
+"lat": 45.0617193,
+"lon": 7.6899999
+},
+{
+"nome": "PuroStile fotografia",
+"lat": 45.070666,
+"lon": 7.647572
+},
+{
+"nome": "OGR Snodo",
+"lat": 45.0666858,
+"lon": 7.659651
+},
+{
+"nome": "Il Melograno",
+"lat": 45.0693189,
+"lon": 7.6935818
+},
+{
+"nome": "Autogrup S",
+"lat": 45.107579,
+"lon": 7.7044147
+},
+{
+"nome": "Autogrup",
+"lat": 45.1079842,
+"lon": 7.7046615
+},
+{
+"nome": "Parafarmacia Olistica Melograno",
+"lat": 45.0665436,
+"lon": 7.6524213
+},
+{
+"nome": "OGR Tech",
+"lat": 45.066109,
+"lon": 7.6598106
+},
+{
+"nome": "Mersa Photography Studio",
+"lat": 45.0182605,
+"lon": 7.6651508
+},
+{
+"nome": "RTP fotografia",
+"lat": 45.0679308,
+"lon": 7.6859624
+},
+{
+"nome": "Soogreen",
+"lat": 45.0467645,
+"lon": 7.6783431
+}
+],
+"O|Cappella di Sant'Uberto|Venaria Reale": [],
+"O|Castello di San Giorgio Canavese|Torino": [],
+"O|Zenit club|Torino": [],
+"O|The Beach|Torino": [
+{
+"nome": "TheBeach",
+"lat": 45.0652322,
+"lon": 7.6985132
+},
+{
+"nome": "Beach",
+"lat": 45.0682664,
+"lon": 7.719357
+},
+{
+"nome": "Beach",
+"lat": 45.0680257,
+"lon": 7.719347
+}
+],
+"O|Gianca|Torino": [
+{
+"nome": "Gianca Murazzi",
+"lat": 45.0628559,
+"lon": 7.6953274
+},
+{
+"nome": "Donna Rosa e Madama Giancarla",
+"lat": 45.0558262,
+"lon": 7.6720208
+},
+{
+"nome": "Giardino Giancarlo Pajetta",
+"lat": 45.0398829,
+"lon": 7.641826
+},
+{
+"nome": "Scuola dell'infanzia Statale \"Giancarlo Perempruner\"",
+"lat": 45.0848631,
+"lon": 7.6938044
+}
+],
+"O|Chalet Monsoleil|Torino": [],
+"O|Studio54|Torino": [],
+"Teatro Comunale di Cambiano, Cambiano": [
+{
+"lat": 44.9693559,
+"lon": 7.7797548,
+"tipo": "theatre",
+"nome": "Teatro Comunale",
+"classe": "amenity",
+"comune": "Cambiano"
+}
+],
+"Cambiano, provincia di Torino": [
+{
+"lat": 44.9714155,
+"lon": 7.7786983,
+"tipo": "administrative",
+"nome": "Cambiano",
+"classe": "boundary",
+"comune": "Cambiano"
+}
+],
+"O|Luci d’Artista Torino Torino|Torino": [],
+"O|Rivoli|Rivoli": [],
+"O|Cumiana|Cumiana": [],
+"O|Visitor Centre|Ivrea": [
+{
+"nome": "Ivrea UNESCO Visitor Centre",
+"lat": 45.459449,
+"lon": 7.8747926
+}
+],
+"O|Ufficio del turismo|Ivrea": [],
+"O|Ufficio del turismo|Susa": [],
+"O|Archivio Storico|Torino": [
+{
+"nome": "Archivio Storico della Città di Torino",
+"lat": 45.0727173,
+"lon": 7.6789462
+}
+],
+"O|TAIT Gallery Torino|Torino": [],
+"O|Palazzo Faletti di Barolo|Torino": [],
+"O|Musei Reali di Torino - Sale Chiablese|Torino": [],
+"O|Cefalù e Torino|Torino": [],
+"O|OGR Torino|Torino": [
+{
+"nome": "Fontana del melograno",
+"lat": 45.048638,
+"lon": 7.685041
+},
+{
+"nome": "Università di Torino - Mineralogia Petrografia Geochimica",
+"lat": 45.0636236,
+"lon": 7.6887448
+},
+{
+"nome": "Stilografiche De Melchiorre",
+"lat": 45.0711722,
+"lon": 7.6802405
+},
+{
+"nome": "Camera - Centro Italiano per la fotografia",
+"lat": 45.0642368,
+"lon": 7.6907554
+},
+{
+"nome": "Il Melograno",
+"lat": 45.0639401,
+"lon": 7.6763498
+},
+{
+"nome": "Barbara Vallone - ecografista",
+"lat": 45.0617193,
+"lon": 7.6899999
+},
+{
+"nome": "PuroStile fotografia",
+"lat": 45.070666,
+"lon": 7.647572
+},
+{
+"nome": "OGR Snodo",
+"lat": 45.0666858,
+"lon": 7.659651
+},
+{
+"nome": "Il Melograno",
+"lat": 45.0693189,
+"lon": 7.6935818
+},
+{
+"nome": "Autogrup S",
+"lat": 45.107579,
+"lon": 7.7044147
+},
+{
+"nome": "Autogrup",
+"lat": 45.1079842,
+"lon": 7.7046615
+},
+{
+"nome": "Parafarmacia Olistica Melograno",
+"lat": 45.0665436,
+"lon": 7.6524213
+},
+{
+"nome": "OGR Tech",
+"lat": 45.066109,
+"lon": 7.6598106
+},
+{
+"nome": "Mersa Photography Studio",
+"lat": 45.0182605,
+"lon": 7.6651508
+},
+{
+"nome": "RTP fotografia",
+"lat": 45.0679308,
+"lon": 7.6859624
+},
+{
+"nome": "Soogreen",
+"lat": 45.0467645,
+"lon": 7.6783431
+}
+],
+"O|Seconda Soluzione Art Gallery|Torino": [],
+"O|Galleria Mazzoleni|Torino": [],
+"O|Spazio Musa|Torino": [],
+"O|Metroquadro|Torino": [],
+"O|Castello di Aglie’|Agliè": [
+{
+"nome": "Giardino del Castello Ducale di Agliè",
+"lat": 45.3618723,
+"lon": 7.7707043
+},
+{
+"nome": "Parco del Castello Ducale di Agliè",
+"lat": 45.3619242,
+"lon": 7.7708239
+},
+{
+"nome": "Bar Castello",
+"lat": 45.3597856,
+"lon": 7.7656249
+},
+{
+"nome": "Parco e Castello di Agliè",
+"lat": 45.363364,
+"lon": 7.774949
+},
+{
+"nome": "Piazza Castello",
+"lat": 45.3620088,
+"lon": 7.7690135
+},
+{
+"nome": "Castello ducale di Agliè",
+"lat": 45.361359,
+"lon": 7.7694439
+}
+],
+"O|Palazzo della Promotrice delle Belle Arti|Torino": [
+{
+"nome": "Società Promotrice delle Belle Arti",
+"lat": 45.0532606,
+"lon": 7.6853168
+}
+],
+"O|Musei reali di Torino|Torino": [
+{
+"nome": "Duomo - Musei Reali",
+"lat": 45.0743305,
+"lon": 7.6852852
+},
+{
+"nome": "Uffici Informazioni Musei Reali",
+"lat": 45.0727663,
+"lon": 7.6861512
+}
+]
 }
