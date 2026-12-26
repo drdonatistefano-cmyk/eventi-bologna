@@ -1,161 +1,159 @@
 [
  {
-  "nome": "cedac comune",
+  "nome": "cedac api",
   "passi": [
    {
-    "url": "https://www.cedacsardegna.it/macomer/",
-    "cerca": "17 gennaio",
-    "lungo": 3500
+    "url": "https://www.cedacsardegna.it/wp-json/wp/v2/posts?per_page=100&after=2026-08-01T00:00:00&_fields=link,title,content",
+    "trova": "♦[^♦<]{5,160}|\\\\u2666.{5,160}",
+    "trovati_max": 9000,
+    "cerca": "\"link\"",
+    "lungo": 900,
+    "volte": 1
    }
   ]
  },
  {
-  "nome": "cedac elenco dei teatri",
+  "nome": "puglia tipi",
   "passi": [
    {
-    "url": "https://www.cedacsardegna.it/",
-    "cerca": "menu",
-    "lungo": 9000
+    "url": "https://www.pugliaculture.it/wp-json/wp/v2/types",
+    "trova": "\"rest_base\":\"([^\"]+)\"",
+    "trovati_max": 900
+   },
+   {
+    "url": "https://www.pugliaculture.it/wp-json/tribe/events/v1/events?per_page=2&start_date=2027-01-10",
+    "cerca": "\"title\"",
+    "lungo": 700,
+    "volte": 1
+   },
+   {
+    "url": "https://www.pugliaculture.it/robots.txt",
+    "cerca": "isallow",
+    "lungo": 300,
+    "volte": 1
    }
   ]
  },
  {
-  "nome": "cedac scheda",
+  "nome": "amat tipi",
   "passi": [
    {
-    "url": "https://www.cedacsardegna.it/le-maschere/",
-    "cerca": "Tempio Pausania",
-    "lungo": 3000
+    "url": "https://www.amatmarche.net/wp-json/wp/v2/types",
+    "trova": "\"rest_base\":\"([^\"]+)\"",
+    "trovati_max": 900
+   },
+   {
+    "url": "https://www.amatmarche.net/wp-json/tribe/events/v1/events?per_page=2&start_date=2027-01-10",
+    "cerca": "\"title\"",
+    "lungo": 700,
+    "volte": 1
+   },
+   {
+    "url": "https://www.amatmarche.net/robots.txt",
+    "cerca": "isallow",
+    "lungo": 300,
+    "volte": 1
    }
   ]
  },
  {
-  "nome": "piemonte dal vivo",
+  "nome": "arteven tipi",
   "passi": [
    {
-    "url": "https://piemontedalvivo.it/agenda/",
-    "cerca": "ERANO TUTTI",
-    "lungo": 4000
+    "url": "https://www.arteven.it/wp-json/wp/v2/types",
+    "trova": "\"rest_base\":\"([^\"]+)\"",
+    "trovati_max": 900
+   },
+   {
+    "url": "https://www.arteven.it/wp-json/tribe/events/v1/events?per_page=2&start_date=2027-01-10",
+    "cerca": "\"title\"",
+    "lungo": 700,
+    "volte": 1
+   },
+   {
+    "url": "https://www.arteven.it/robots.txt",
+    "cerca": "isallow",
+    "lungo": 300,
+    "volte": 1
    }
   ]
  },
  {
-  "nome": "puglia culture",
+  "nome": "ater tipi",
+  "passi": [
+   {
+    "url": "https://www.ater.emr.it/wp-json/wp/v2/types",
+    "trova": "\"rest_base\":\"([^\"]+)\"",
+    "trovati_max": 900
+   },
+   {
+    "url": "https://www.ater.emr.it/wp-json/tribe/events/v1/events?per_page=2&start_date=2027-01-10",
+    "cerca": "\"title\"",
+    "lungo": 700,
+    "volte": 1
+   },
+   {
+    "url": "https://www.ater.emr.it/robots.txt",
+    "cerca": "isallow",
+    "lungo": 300,
+    "volte": 1
+   }
+  ]
+ },
+ {
+  "nome": "umbria tipi",
+  "passi": [
+   {
+    "url": "https://www.teatrostabile.umbria.it/wp-json/wp/v2/types",
+    "trova": "\"rest_base\":\"([^\"]+)\"",
+    "trovati_max": 900
+   },
+   {
+    "url": "https://www.teatrostabile.umbria.it/wp-json/tribe/events/v1/events?per_page=2&start_date=2027-01-10",
+    "cerca": "\"title\"",
+    "lungo": 700,
+    "volte": 1
+   },
+   {
+    "url": "https://www.teatrostabile.umbria.it/robots.txt",
+    "cerca": "isallow",
+    "lungo": 300,
+    "volte": 1
+   }
+  ]
+ },
+ {
+  "nome": "claps tipi",
+  "passi": [
+   {
+    "url": "https://www.claps.lombardia.it/wp-json/wp/v2/types",
+    "trova": "\"rest_base\":\"([^\"]+)\"",
+    "trovati_max": 900
+   },
+   {
+    "url": "https://www.claps.lombardia.it/wp-json/tribe/events/v1/events?per_page=2&start_date=2027-01-10",
+    "cerca": "\"title\"",
+    "lungo": 700,
+    "volte": 1
+   },
+   {
+    "url": "https://www.claps.lombardia.it/robots.txt",
+    "cerca": "isallow",
+    "lungo": 300,
+    "volte": 1
+   }
+  ]
+ },
+ {
+  "nome": "puglia rassegna",
   "passi": [
    {
     "url": "https://www.pugliaculture.it/rassegna/san-severo-stagione-teatrale-2026-27/",
-    "cerca": "gennaio",
-    "lungo": 4500
-   }
-  ]
- },
- {
-  "nome": "puglia culture rassegne",
-  "passi": [
-   {
-    "url": "https://www.pugliaculture.it/aree-di-intervento/circuito-e-stagioni-teatrali/",
-    "cerca": "rassegna/",
-    "lungo": 4000
-   }
-  ]
- },
- {
-  "nome": "campano caserta",
-  "passi": [
-   {
-    "url": "https://www.teatropubblicocampano.com/teatri/programma-teatro-comunale-costantino-parravano-caserta/",
-    "cerca": "NON TI PAGO",
-    "lungo": 3500
-   }
-  ]
- },
- {
-  "nome": "campano teatri",
-  "passi": [
-   {
-    "url": "https://www.teatropubblicocampano.com/teatri/",
-    "cerca": "programma-",
-    "lungo": 6000
-   }
-  ]
- },
- {
-  "nome": "toscana spettacolo",
-  "passi": [
-   {
-    "url": "https://www.toscanaspettacolo.it/",
-    "cerca": "spettacol",
-    "lungo": 4000
-   }
-  ]
- },
- {
-  "nome": "ciaotickets toscana",
-  "passi": [
-   {
-    "url": "https://www.ciaotickets.com/en/fondazione-toscana-spettacolo",
-    "cerca": "Sinalunga",
-    "lungo": 3000
-   }
-  ]
- },
- {
-  "nome": "amat",
-  "passi": [
-   {
-    "url": "https://www.amatmarche.net/",
+    "trova": "href=\"(https://www.pugliaculture.it/[^\"]+)\"",
+    "trovati_max": 3500,
     "cerca": "2027",
-    "lungo": 4000
-   }
-  ]
- },
- {
-  "nome": "arteven",
-  "passi": [
-   {
-    "url": "https://www.arteven.it/",
-    "cerca": "2027",
-    "lungo": 4000
-   }
-  ]
- },
- {
-  "nome": "ater",
-  "passi": [
-   {
-    "url": "https://www.ater.emr.it/",
-    "cerca": "2027",
-    "lungo": 4000
-   }
-  ]
- },
- {
-  "nome": "umbria",
-  "passi": [
-   {
-    "url": "https://www.teatrostabile.umbria.it/",
-    "cerca": "2027",
-    "lungo": 4000
-   }
-  ]
- },
- {
-  "nome": "claps",
-  "passi": [
-   {
-    "url": "https://www.claps.lombardia.it/",
-    "cerca": "2027",
-    "lungo": 4000
-   }
-  ]
- },
- {
-  "nome": "abruzzo acs",
-  "passi": [
-   {
-    "url": "https://www.acsabruzzo.it/",
-    "cerca": "2027",
-    "lungo": 3000
+    "lungo": 1200,
+    "volte": 2
    }
   ]
  }
