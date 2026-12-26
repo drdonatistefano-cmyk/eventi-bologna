@@ -505,6 +505,19 @@
    "comune_obbligatorio": true,
    "note": "26/12/2026: Stefano «continua con la ricerca fonti»",
    "luogo_da_evento": true
+  },
+  {
+   "metodo": "modello",
+   "citta": "bo",
+   "max": 80,
+   "genere": "Teatro",
+   "tipo": "Prosa",
+   "nome": "Teatro Spazio Reno – cartellone",
+   "url": "https://www.culturara.it/la-nuova-stagione-del-teatro-spazio-reno",
+   "comune": "Calderara di Reno",
+   "luogo": "Teatro Spazio Reno",
+   "modello": "(?m)^(?P<data>(?i:Luned[iì]|Marted[iì]|Mercoled[iì]|Gioved[iì]|Venerd[iì]|Sabato|Domenica) \\d\\d? (?i:gennaio|febbraio|marzo|aprile|maggio|giugno|settembre|ottobre|novembre|dicembre) 20\\d\\d), ORE (?P<ora>\\d\\d\\.\\d\\d)\\n(?P<tit>[^\\n|]{3,100}?) \\| (?P<chi>[^\\n]+)",
+   "note": "26/12/2026: sito ufficiale trovato cercando le email dei luoghi (Stefano «ritrovare tutti gli appuntamenti con relative fonti»)"
   }
  ],
  "mi": [
@@ -1405,6 +1418,19 @@
    "luogo": "Teatro Trivulzio",
    "modello": "(?m)^(?P<tit>[^\\n]+)\\n(?P<data>\\d\\d/\\d\\d/20\\d\\d) alle (?P<ora>\\d\\d:\\d\\d)\\nTeatro Trivulzio",
    "note": "26/12/2026: Stefano «continua con la ricerca fonti»"
+  },
+  {
+   "metodo": "modello",
+   "citta": "mi",
+   "max": 80,
+   "genere": "Teatro",
+   "tipo": "Prosa",
+   "nome": "Teatro Cinema Galleria di Legnano – prossimi spettacoli",
+   "url": "https://www.teatrogalleria.it/prossimi-spettacoli/",
+   "comune": "Legnano",
+   "luogo": "Cinema Teatro Galleria",
+   "modello": "(?m)^(?P<data>\\d\\d? (?i:gennaio|febbraio|marzo|aprile|maggio|giugno|settembre|ottobre|novembre|dicembre) 20\\d\\d) - (?P<ora>\\d\\d:\\d\\d)\\n(?P<tit>[^\\n]{3,120})",
+   "note": "26/12/2026: sito ufficiale trovato cercando le email dei luoghi (Stefano «ritrovare tutti gli appuntamenti con relative fonti»)"
   }
  ],
  "ra": [
@@ -2239,6 +2265,19 @@
    "comune_obbligatorio": true,
    "note": "26/12/2026: Stefano «continua con la ricerca fonti»",
    "luogo_da_evento": true
+  },
+  {
+   "metodo": "modello",
+   "citta": "to",
+   "max": 80,
+   "genere": "Teatro",
+   "tipo": "Prosa",
+   "nome": "Teatro Cardinal Massaia – stagione",
+   "url": "https://teatrocardinalmassaia.com/stagione/",
+   "comune": "Torino",
+   "luogo": "Teatro Cardinal Massaia",
+   "modello": "(?m)^(?P<tit>[^\\n]{3,100})\\n(?P<data>\\d\\d? (?i:gennaio|febbraio|marzo|aprile|maggio|giugno|settembre|ottobre|novembre|dicembre) 20\\d\\d)\\n- ore (?P<ora>\\d\\d[.:]\\d\\d)",
+   "note": "26/12/2026: sito ufficiale trovato cercando le email dei luoghi (Stefano «ritrovare tutti gli appuntamenti con relative fonti»)"
   }
  ],
  "pr": [
@@ -3097,6 +3136,18 @@
    "luogo": "Teatro Bismantova",
    "modello": "(?mi)^(?P<data>(?:Luned[iì]|Marted[iì]|Mercoled[iì]|Gioved[iì]|Venerd[iì]|Sabat+o|Domenica|Lun|Mar|Mer|Gio|Ven|Sab|Dom)['’]? \\d\\d? (?:gennaio|febbraio|marzo|aprile|maggio|giugno|settembre|ottobre|novembre|dicembre)) ORE (?P<ora>\\d\\d(?:[.:]\\d\\d)?)\\n(?P<tit>[^\\n]{3,100})(?:\\ncon (?P<chi>[^\\n]+))?",
    "note": "26/12/2026: trovato con esplora_teatri.py o con la ricerca comune per comune; una riga «a modello»"
+  },
+  {
+   "metodo": "tribe",
+   "citta": "re",
+   "max": 80,
+   "genere": "Teatro",
+   "tipo": "Prosa",
+   "nome": "Teatro Piccolo Orologio",
+   "url": "https://www.mamimo.it",
+   "comune": "Reggio nell'Emilia",
+   "escludi": "(?i)laborator|cors[oi]\\b|open day|presentazion|matin[eé]e|scuol",
+   "note": "26/12/2026: sito ufficiale trovato cercando le email dei luoghi (Stefano «ritrovare tutti gli appuntamenti con relative fonti»)"
   }
  ],
  "mo": [
@@ -3520,6 +3571,31 @@
    "comune_obbligatorio": true,
    "note": "26/12/2026: ricerca comune per comune",
    "luogo_da_evento": true
+  },
+  {
+   "metodo": "modello",
+   "citta": "fc",
+   "max": 80,
+   "genere": "Teatro",
+   "tipo": "Prosa",
+   "nome": "Teatro Comunale di Cesenatico – prossimi eventi",
+   "url": "https://teatrocomunalecesenatico.it",
+   "comune": "Cesenatico",
+   "luogo": "Teatro Comunale di Cesenatico",
+   "modello": "(?m)^(?P<tit>[^\\n]{3,120})\\n(?P<data>\\d\\d? (?i:gennaio|febbraio|marzo|aprile|maggio|giugno|settembre|ottobre|novembre|dicembre)) -\\n(?P<cat>[^\\n]+)\\n/\\n[^\\n]+\\nOrario: (?P<ora>\\d\\d:\\d\\d)",
+   "note": "26/12/2026: sito ufficiale trovato cercando le email dei luoghi (Stefano «ritrovare tutti gli appuntamenti con relative fonti»)"
+  },
+  {
+   "metodo": "tribe",
+   "citta": "fc",
+   "max": 80,
+   "genere": "Rock",
+   "tipo": "Concerto",
+   "nome": "Magazzino Parallelo",
+   "url": "https://magazzinoparallelo.it",
+   "comune": "Cesena",
+   "escludi": "(?i)laborator|cors[oi]\\b|mercat|assemblea",
+   "note": "26/12/2026: sito ufficiale trovato cercando le email dei luoghi (Stefano «ritrovare tutti gli appuntamenti con relative fonti»)"
   }
  ],
  "fi": [
@@ -3914,6 +3990,19 @@
    "luogo": "Nuovo Teatro Pacini",
    "url": "https://www.nuovoteatropacini.it/",
    "modello": "(?m)^(?P<tit>(?!Slide|Leggi)[^\\n\"»]+)\\n(?P<data>\\d\\d? (?i:gennaio|febbraio|marzo|aprile|maggio|giugno|ottobre|novembre|dicembre) 20\\d\\d), (?P<ora>\\d\\d:\\d\\d)$"
+  },
+  {
+   "metodo": "modello",
+   "citta": "fi",
+   "max": 80,
+   "genere": "Teatro",
+   "tipo": "Prosa",
+   "nome": "Teatro Manzoni di Calenzano – teatro ragazzi",
+   "url": "https://www.teatromanzonicalenzano.it/2026/09/16/stagione-di-teatro-ragazzi-2026-27/",
+   "comune": "Calenzano",
+   "luogo": "Teatro Manzoni",
+   "modello": "(?m)^(?P<data>(?i:Luned[iì]|Marted[iì]|Mercoled[iì]|Gioved[iì]|Venerd[iì]|Sabato|Domenica) \\d\\d? (?i:gennaio|febbraio|marzo|aprile|maggio|giugno|settembre|ottobre|novembre|dicembre) 20\\d\\d) ore (?P<ora>\\d\\d[,.:]\\d\\d)\\n(?P<tit>[^\\n]{3,100})",
+   "note": "26/12/2026: sito ufficiale trovato cercando le email dei luoghi (Stefano «ritrovare tutti gli appuntamenti con relative fonti»)"
   }
  ],
  "rm": [
@@ -4553,6 +4642,19 @@
    "genere": "Teatro",
    "tipo": "Prosa",
    "note": "26/12/2026: solo i comuni della provincia (scripts/circuiti.py)"
+  },
+  {
+   "metodo": "modello",
+   "citta": "rm",
+   "max": 80,
+   "genere": "Teatro",
+   "tipo": "Prosa",
+   "nome": "Teatro Tirso de Molina – stagione",
+   "url": "https://www.teatrotirsodemolina.it/stagione-26-27",
+   "comune": "Roma",
+   "luogo": "Teatro Tirso de Molina",
+   "modello": "(?m)^(?P<tit>[^\\n]{3,100})\\n(?P<data>DAL \\d\\d? (?:(?i:gennaio|febbraio|marzo|aprile|maggio|giugno|settembre|ottobre|novembre|dicembre) )?AL \\d\\d? (?i:gennaio|febbraio|marzo|aprile|maggio|giugno|settembre|ottobre|novembre|dicembre))$",
+   "note": "26/12/2026: sito ufficiale trovato cercando le email dei luoghi (Stefano «ritrovare tutti gli appuntamenti con relative fonti»)"
   }
  ],
  "vr": [
@@ -5286,6 +5388,19 @@
    "modello": "(?m)^(?P<data>[\\d ]+ (?:GENNAIO|FEBBRAIO|MARZO|APRILE|MAGGIO|GIUGNO|SETTEMBRE|OTTOBRE|NOVEMBRE|DICEMBRE))\\n(?P<tit>[^\\n]+?)(?: ?(?:di e con|di) (?P<chi>[A-ZÀ-Ù][A-ZÀ-Ù ]{3,}))?\\n(?P<cat>[^\\n]+)\\nTeatro Trianon",
    "spazi": true,
    "note": "26/12/2026: trovato con esplora_teatri.py o con la ricerca comune per comune; una riga «a modello»"
+  },
+  {
+   "metodo": "modello",
+   "citta": "na",
+   "max": 80,
+   "genere": "Teatro",
+   "tipo": "Prosa",
+   "nome": "Teatro Nexus di Torre Annunziata – stagione",
+   "url": "https://teatro.nexuspompeii.it",
+   "comune": "Torre Annunziata",
+   "luogo": "Teatro Nexus",
+   "modello": "(?m)^(?P<data>(?i:Luned[iì]|Marted[iì]|Mercoled[iì]|Gioved[iì]|Venerd[iì]|Sabato|Domenica) \\d\\d? (?i:gennaio|febbraio|marzo|aprile|maggio|giugno|settembre|ottobre|novembre|dicembre))\\n(?P<tit>[^\\n]{3,100})",
+   "note": "26/12/2026: sito ufficiale trovato cercando le email dei luoghi (Stefano «ritrovare tutti gli appuntamenti con relative fonti»)"
   }
  ],
  "ve": [
@@ -6946,6 +7061,19 @@
    "comune_obbligatorio": true,
    "note": "26/12/2026: Stefano «continua con la ricerca fonti»",
    "luogo_da_evento": true
+  },
+  {
+   "metodo": "modello",
+   "citta": "mn",
+   "max": 80,
+   "genere": "Teatro",
+   "tipo": "Prosa",
+   "nome": "Teatro Sociale di Castiglione delle Stiviere – eventi",
+   "url": "https://www.valorecastiglione.it/mostre-spettacoli-eventi/",
+   "comune": "Castiglione delle Stiviere",
+   "luogo": "Teatro Sociale - Castiglione delle Stiviere",
+   "modello": "(?m)^(?P<tit>[^\\n]{3,120})\\n[^\\n\\w]*(?P<data>(?i:Luned[iì]|Marted[iì]|Mercoled[iì]|Gioved[iì]|Venerd[iì]|Sabato|Domenica) \\d\\d? (?i:gennaio|febbraio|marzo|aprile|maggio|giugno|settembre|ottobre|novembre|dicembre)(?: 20\\d\\d)?)[^\\n\\w]*Ore (?P<ora>\\d\\d\\.\\d\\d)[^\\n\\w]*Teatro [sS]ociale",
+   "note": "26/12/2026: sito ufficiale trovato cercando le email dei luoghi (Stefano «ritrovare tutti gli appuntamenti con relative fonti»)"
   }
  ],
  "pd": [
@@ -7199,6 +7327,19 @@
    "comune_obbligatorio": true,
    "note": "26/12/2026: ricerca comune per comune",
    "luogo_da_evento": true
+  },
+  {
+   "metodo": "modello",
+   "citta": "pd",
+   "max": 80,
+   "genere": "Teatro",
+   "tipo": "Prosa",
+   "nome": "Tecnogas Auditorium di Albignasego – eventi",
+   "url": "https://www.auditoriumalbignasego.it/eventi/",
+   "comune": "Albignasego",
+   "luogo": "Tecnogas Auditorium",
+   "modello": "(?m)^(?P<tit>[^\\n]{3,120})\\n(?P<data>(?i:Luned[iì]|Marted[iì]|Mercoled[iì]|Gioved[iì]|Venerd[iì]|Sabato|Domenica) \\d\\d? (?i:gennaio|febbraio|marzo|aprile|maggio|giugno|settembre|ottobre|novembre|dicembre) 20\\d\\d)\\n(?P<ora>\\d\\d:\\d\\d)",
+   "note": "26/12/2026: sito ufficiale trovato cercando le email dei luoghi (Stefano «ritrovare tutti gli appuntamenti con relative fonti»)"
   }
  ],
  "ca": [
@@ -8442,6 +8583,19 @@
    "luogo": "Teatro Nuovo",
    "modello": "(?m)^(?P<data>\\d\\d?\\n\\w\\w\\w)\\n(?i:(?:Luned[iì]|Marted[iì]|Mercoled[iì]|Gioved[iì]|Venerd[iì]|Sabat+o|Domenica|Lun|Mar|Mer|Gio|Ven|Sab|Dom)['’]?) · h\\. (?P<ora>\\d\\d\\.\\d\\d)\\n(?P<tit>[^\\n]+)\\n(?P<chi>Compagnia [^\\n]+)?(?=[\\s\\S]*Già andati in scena)",
    "note": "26/12/2026: Stefano «continua con la ricerca fonti»"
+  },
+  {
+   "metodo": "modello",
+   "citta": "va",
+   "max": 80,
+   "genere": "Teatro",
+   "tipo": "Prosa",
+   "nome": "Teatro Condominio di Gallarate – stagione",
+   "url": "https://teatrocondominio.com/stagione/",
+   "comune": "Gallarate",
+   "luogo": "Teatro Condominio Vittorio Gassman",
+   "modello": "(?m)^(?P<tit>[^\\n]{3,120})\\n\\d\\d? [A-Z]+ 20\\d\\d ORE [^\\n]+\\n(?P<data>\\d\\d/\\d\\d/20\\d\\d) (?P<ora>\\d\\d:\\d\\d)",
+   "note": "26/12/2026: sito ufficiale trovato cercando le email dei luoghi (Stefano «ritrovare tutti gli appuntamenti con relative fonti»)"
   }
  ],
  "pi": [
@@ -8930,6 +9084,19 @@
    "modello": "(?m)^(?P<data>\\d\\d? (?i:(?:gennaio|febbraio|marzo|aprile|maggio|giugno|settembre|ottobre|novembre|dicembre))) - (?P<tit>[^\\n]+?), con (?P<chi>[^\\n]+)",
    "ora_solita": "21:15",
    "note": "26/12/2026: Stefano «continua con la ricerca fonti»"
+  },
+  {
+   "metodo": "modello",
+   "citta": "li",
+   "max": 80,
+   "genere": "Pop e altra musica",
+   "tipo": "Concerto",
+   "nome": "Modigliani Forum – eventi",
+   "url": "https://www.modiglianiforum.com/eventi-live/",
+   "comune": "Livorno",
+   "luogo": "Modigliani Forum",
+   "modello": "(?m)^(?P<data>\\d\\d? (?i:gennaio|febbraio|marzo|aprile|maggio|giugno|settembre|ottobre|novembre|dicembre) 20\\d\\d)\\n(?P<tit>[^\\n]{3,100})\\nModigliani Forum",
+   "note": "26/12/2026: sito ufficiale trovato cercando le email dei luoghi (Stefano «ritrovare tutti gli appuntamenti con relative fonti»)"
   }
  ],
  "si": [
@@ -9419,6 +9586,21 @@
    "luogo": "Cinema Teatro Dante",
    "modello": "(?m)(?:^Scopri lo spettacolo\\n)(?P<tit>[^\\n]+)\\n(?P<chi>[^\\n]+)\\n(?:(?!(?i:(?:Luned[iì]|Marted[iì]|Mercoled[iì]|Gioved[iì]|Venerd[iì]|Sabat+o|Domenica|Lun|Mar|Mer|Gio|Ven|Sab|Dom)['’]?) \\d)[^\\n]+\\n){0,20}?(?P<data>(?i:(?:Luned[iì]|Marted[iì]|Mercoled[iì]|Gioved[iì]|Venerd[iì]|Sabat+o|Domenica|Lun|Mar|Mer|Gio|Ven|Sab|Dom)['’]?) \\d\\d? (?i:(?:gennaio|febbraio|marzo|aprile|maggio|giugno|settembre|ottobre|novembre|dicembre))) · ore (?P<ora>\\d\\d:\\d\\d)",
    "note": "26/12/2026: Stefano «continua con la ricerca fonti»"
+  },
+  {
+   "metodo": "modello",
+   "citta": "ar",
+   "max": 80,
+   "genere": "Teatro",
+   "tipo": "Prosa",
+   "nome": "Officine della Cultura – spettacoli",
+   "url": "https://www.officinedellacultura.org",
+   "comune": "",
+   "luogo": "",
+   "modello": "(?m)^(?P<data>\\d\\d?\\n(?i:\\w{3}))\\n(?i:gennaio|febbraio|marzo|aprile|maggio|giugno|settembre|ottobre|novembre|dicembre)\\n20\\d\\d\\n(?P<tit>[^\\n]{3,120})\\n(?P<sede>[^\\n|]+?) - (?P<com>[^\\n|(]+?)(?: \\([A-Z]{2}\\))? \\| (?P<ora>\\d\\d:\\d\\d)",
+   "comune_obbligatorio": true,
+   "luogo_da_evento": true,
+   "note": "26/12/2026: sito ufficiale trovato cercando le email dei luoghi (Stefano «ritrovare tutti gli appuntamenti con relative fonti»)"
   }
  ],
  "ss": [
@@ -12036,6 +12218,19 @@
    "genere": "Teatro",
    "tipo": "Prosa",
    "note": "26/12/2026: solo i comuni della provincia (scripts/circuiti.py)"
+  },
+  {
+   "metodo": "modello",
+   "citta": "vt",
+   "max": 80,
+   "genere": "Teatro",
+   "tipo": "Prosa",
+   "nome": "Teatro Farnese di Gradoli – stagione",
+   "url": "https://teatrofarnesedigradoli.it",
+   "comune": "Gradoli",
+   "luogo": "Teatro Comunale Alessandro Farnese",
+   "modello": "(?m)^(?P<data>\\d\\d? (?i:gennaio|febbraio|marzo|aprile|maggio|giugno|settembre|ottobre|novembre|dicembre))(?:(?i:Luned[iì]|Marted[iì]|Mercoled[iì]|Gioved[iì]|Venerd[iì]|Sabato|Domenica)) · ore (?P<ora>\\d\\d?(?:\\.\\d\\d)?)\\n(?P<tit>[^\\n]{3,100})",
+   "note": "26/12/2026: sito ufficiale trovato cercando le email dei luoghi (Stefano «ritrovare tutti gli appuntamenti con relative fonti»)"
   }
  ],
  "cb": [
@@ -12607,6 +12802,19 @@
    "modello": "(?s)>\\s*(?P<cat>Prosa|Danza|Musica|Domenica a teatro|Teatro Ragazzi)\\s*</div>(?:(?!<li ).)*?<p[^>]*>(?P<data>[a-zì]+ \\d\\d [a-z]+ 20\\d\\d)</p>.*?<p[^>]*>(?P<sede>Auditorium[^<]*)</p>.*?<h2[^>]*><a href=\"(?P<link>[^\"]+)\"[^>]*>(?P<tit>[^<]+)</a></h2>.*?<p[^>]*>(?P<chi>[^<]*)</p>",
    "note": "26/12/2026: pagina di stagione letta «a modello» (circuiti.modello)",
    "luogo_da_evento": true
+  },
+  {
+   "metodo": "modello",
+   "citta": "rc",
+   "max": 80,
+   "genere": "Teatro",
+   "tipo": "Prosa",
+   "nome": "Teatro Gentile di Cittanova – spettacoli",
+   "url": "https://www.associazionekalomena.it/biglietti-singoli-spettacoli/",
+   "comune": "Cittanova",
+   "luogo": "Teatro Gentile",
+   "modello": "(?m)^(?P<chi>[^\\n]{3,90})\\n[“\\\"](?P<tit>[^\\n]+?)[”\\\"]\\n(?P<data>(?i:Luned[iì]|Marted[iì]|Mercoled[iì]|Gioved[iì]|Venerd[iì]|Sabato|Domenica) \\d\\d? (?i:gennaio|febbraio|marzo|aprile|maggio|giugno|settembre|ottobre|novembre|dicembre) 20\\d\\d)",
+   "note": "26/12/2026: sito ufficiale trovato cercando le email dei luoghi (Stefano «ritrovare tutti gli appuntamenti con relative fonti»)"
   }
  ],
  "al": [
@@ -15684,6 +15892,19 @@
    "luogo": "Teatro Il Piccolo",
    "modello": "(?m)^(?P<data>\\d\\d/\\d\\d/20\\d\\d)\\n(?P<tit>[^\\n]+)\\nSTAGIONE",
    "note": "26/12/2026: Stefano «continua con la ricerca fonti»"
+  },
+  {
+   "metodo": "modello",
+   "citta": "sa",
+   "max": 80,
+   "genere": "Teatro",
+   "tipo": "Prosa",
+   "nome": "Cineteatro Eduardo di Agropoli – acquista online",
+   "url": "https://www.cineteatroeduardo.it/acquista-online/",
+   "comune": "Agropoli",
+   "luogo": "Cineteatro Eduardo De Filippo",
+   "modello": "(?m)^(?P<tit>[^\\n]{3,120})\\n(?P<data>(?i:Luned[iì]|Marted[iì]|Mercoled[iì]|Gioved[iì]|Venerd[iì]|Sabato|Domenica) \\d\\d? (?i:gennaio|febbraio|marzo|aprile|maggio|giugno|settembre|ottobre|novembre|dicembre))\\nACQUISTA ONLINE",
+   "note": "26/12/2026: sito ufficiale trovato cercando le email dei luoghi (Stefano «ritrovare tutti gli appuntamenti con relative fonti»)"
   }
  ],
  "ch": [
@@ -18027,6 +18248,32 @@
    "comune_obbligatorio": true,
    "note": "26/12/2026: Stefano «continua con la ricerca fonti»",
    "luogo_da_evento": true
+  },
+  {
+   "metodo": "modello",
+   "citta": "pu",
+   "max": 80,
+   "genere": "Teatro",
+   "tipo": "Prosa",
+   "nome": "Teatro Battelli di Macerata Feltria – stagione",
+   "url": "https://www.teatrobattelli.it",
+   "comune": "Macerata Feltria",
+   "luogo": "Teatro Battelli",
+   "modello": "(?m)^(?P<chi>[^\\n]{3,60})\\n(?P<tit>[^\\n]{3,120})\\n(?P<data>(?i:Luned[iì]|Marted[iì]|Mercoled[iì]|Gioved[iì]|Venerd[iì]|Sabato|Domenica) \\d\\d? (?i:gennaio|febbraio|marzo|aprile|maggio|giugno|settembre|ottobre|novembre|dicembre) 20\\d\\d), ore (?P<ora>\\d\\d:\\d\\d)",
+   "note": "26/12/2026: sito ufficiale trovato cercando le email dei luoghi (Stefano «ritrovare tutti gli appuntamenti con relative fonti»)"
+  },
+  {
+   "metodo": "modello",
+   "citta": "pu",
+   "max": 80,
+   "genere": "Teatro",
+   "tipo": "Prosa",
+   "nome": "Auditorium Scavolini – prossimi eventi",
+   "url": "https://www.auditoriumscavolini.it/prossimi-eventi/",
+   "comune": "Pesaro",
+   "luogo": "Auditorium Scavolini",
+   "modello": "(?m)^(?P<data>\\d\\d? (?i:Gen|Feb|Mar|Apr|Mag|Giu|Set|Ott|Nov|Dic) 20\\d\\d), (?P<ora>\\d\\d:\\d\\d)\\n(?P<tit>[^\\n]{3,120})",
+   "note": "26/12/2026: sito ufficiale trovato cercando le email dei luoghi (Stefano «ritrovare tutti gli appuntamenti con relative fonti»)"
   }
  ],
  "mc": [
@@ -19071,6 +19318,23 @@
    "genere": "Teatro",
    "tipo": "Prosa",
    "note": "26/12/2026: solo i comuni della provincia (scripts/circuiti.py)"
+  },
+  {
+   "metodo": "modello",
+   "citta": "gr",
+   "max": 80,
+   "genere": "Teatro",
+   "tipo": "Prosa",
+   "nome": "Teatri di Grosseto – prossimi spettacoli",
+   "url": "https://www.teatroindustri.it",
+   "comune": "Grosseto",
+   "luogo": "",
+   "modello": "(?m)^(?P<tit>[^\\n]{3,120})\\n(?P<data>\\d\\d? (?i:Gen|Feb|Mar|Apr|Mag|Giu|Set|Ott|Nov|Dic), 20\\d\\d\\n\\d\\d? (?i:Gen|Feb|Mar|Apr|Mag|Giu|Set|Ott|Nov|Dic), 20\\d\\d)\\n(?P<sede>Teatro [^\\n]+)",
+   "sedi": {
+    "Industri": "Teatro degli Industri, Grosseto",
+    "Moderno": "Teatro Moderno, Grosseto"
+   },
+   "note": "26/12/2026: sito ufficiale trovato cercando le email dei luoghi (Stefano «ritrovare tutti gli appuntamenti con relative fonti»)"
   }
  ],
  "ms": [
@@ -19974,6 +20238,18 @@
    "genere": "Teatro",
    "tipo": "Prosa",
    "note": "26/12/2026: solo i comuni della provincia (scripts/circuiti.py)"
+  },
+  {
+   "metodo": "jsonld",
+   "citta": "go",
+   "max": 80,
+   "genere": "Teatro",
+   "tipo": "Prosa",
+   "nome": "Teatro Comunale di Monfalcone",
+   "url": "https://www.teatromonfalcone.it/spettacoli-teatro/",
+   "comune": "Monfalcone",
+   "escludi": "(?i)dentro la scena|laborator|cors[oi]\\b|incontro",
+   "note": "26/12/2026: sito ufficiale trovato cercando le email dei luoghi (Stefano «ritrovare tutti gli appuntamenti con relative fonti»)"
   }
  ],
  "ao": [

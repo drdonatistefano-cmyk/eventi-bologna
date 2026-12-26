@@ -154,6 +154,8 @@ assert [(x["data"][5:], x["ora"]) for x in r] == [("01-06", "17:00"), ("01-07", 
 v = {"url": "https://t.it/", "luogo": "T", "comune": "C", "modello": r"(?m)^(?P<chi>[^\n]+)\n(?P<tit>[^\n]+)\n(?P<data>\w+)$"}
 r = C.modello(v, "<p>FAUSTO LEALI</p><p>in concerto</p><p>Ven01Gen</p>", O)
 assert [(x["titolo"], x["data"][5:]) for x in r] == [("Fausto Leali in concerto", "01-01")], r
+r = C.modello({"url": "https://t.it/", "luogo": "T", "comune": "C", "modello": r"(?m)^(?P<tit>[^\n]+)\n(?P<data>\w+)$"}, "<p>La Fanciulla di Neve</p><p>6GEN2027</p>", O)
+assert [(x["titolo"], x["data"]) for x in r] == [("La Fanciulla di Neve", "2027-01-06")], r   # 26/12/2026: visitasondrio.it
 
 # ogni voce «a modello» ha l'espressione che si compila, con titolo e data
 import re  # noqa: E402
