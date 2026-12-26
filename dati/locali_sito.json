@@ -489,6 +489,21 @@
    "luogo": "Cinema Teatro Don Fiorentini",
    "modello": "(?m)^LUNED[IÌ],? (?P<data>\\d\\d? (?i:(?:gennaio|febbraio|marzo|aprile|maggio|giugno|settembre|ottobre|novembre|dicembre)) 20\\d\\d) – ORE (?P<ora>[\\d.]+)\\n(?P<chi>[^\\n]+)\\n(?P<tit>[^\\n]+)",
    "note": "26/12/2026: ricerca comune per comune"
+  },
+  {
+   "metodo": "modello",
+   "citta": "bo",
+   "max": 80,
+   "genere": "Teatro",
+   "tipo": "Prosa",
+   "nome": "Teatro Telaio – calendario",
+   "url": "https://www.teatrotelaio.it/calendario/",
+   "comune": "",
+   "luogo": "",
+   "modello": "(?m)^(?P<data>\\d\\d? (?i:(?:gennaio|febbraio|marzo|aprile|maggio|giugno|settembre|ottobre|novembre|dicembre))(?: 20\\d\\d)?)\\n(?P<tit>[^\\n]+)\\nore (?P<ora>\\d\\d:\\d\\d)\\n(?P<com>[^\\n(]+?) \\(\\w\\w\\) ?- (?P<sede>(?!RSA|Scuola|Salone Infanzia)[^\\n]+)",
+   "comune_obbligatorio": true,
+   "note": "26/12/2026: Stefano «continua con la ricerca fonti»",
+   "luogo_da_evento": true
   }
  ],
  "mi": [
@@ -1332,6 +1347,61 @@
    "luogo": "Ecoteatro",
    "modello": "(?m)^(?P<cat>Danza|Musica|Prosa)\\n(?P<tit>[^\\n]+)\\n(?:(?P<chi>(?!\\d)[^\\n]+)\\n)?(?P<data>\\d[^\\n]*(?i:(?:gennaio|febbraio|marzo|aprile|maggio|giugno|settembre|ottobre|novembre|dicembre)) 20\\d\\d)\\nScopri",
    "note": "26/12/2026: Stefano «continua con la ricerca fonti»"
+  },
+  {
+   "metodo": "modello",
+   "citta": "mi",
+   "max": 80,
+   "genere": "Teatro",
+   "tipo": "Prosa",
+   "nome": "Teatro Telaio – calendario",
+   "url": "https://www.teatrotelaio.it/calendario/",
+   "comune": "",
+   "luogo": "",
+   "modello": "(?m)^(?P<data>\\d\\d? (?i:(?:gennaio|febbraio|marzo|aprile|maggio|giugno|settembre|ottobre|novembre|dicembre))(?: 20\\d\\d)?)\\n(?P<tit>[^\\n]+)\\nore (?P<ora>\\d\\d:\\d\\d)\\n(?P<com>[^\\n(]+?) \\(\\w\\w\\) ?- (?P<sede>(?!RSA|Scuola|Salone Infanzia)[^\\n]+)",
+   "comune_obbligatorio": true,
+   "note": "26/12/2026: Stefano «continua con la ricerca fonti»",
+   "luogo_da_evento": true
+  },
+  {
+   "metodo": "modello",
+   "citta": "mi",
+   "max": 80,
+   "genere": "Teatro",
+   "tipo": "Prosa",
+   "nome": "Teatro Civico Rho – stagione",
+   "url": "https://www.teatrocivicorho.com/la-stagione-2026-27",
+   "comune": "Rho",
+   "luogo": "Teatro Civico Roberto De Silva",
+   "modello": "(?m)^(?P<data>\\d\\d \\w\\w\\w 20\\d\\d) \\| (?P<cat>[^\\n]+)\\n(?!Veglione)[^\\n]+\\n(?P<chi>[^\\n]+)\\n(?P<tit>[A-ZÀ-Ù][^\\na-z]+)$",
+   "ora_solita": "21:00",
+   "note": "26/12/2026: Stefano «continua con la ricerca fonti»"
+  },
+  {
+   "metodo": "modello",
+   "citta": "mi",
+   "max": 80,
+   "genere": "Teatro",
+   "tipo": "Prosa",
+   "nome": "Teatro Tirinnanzi di Legnano – spettacoli",
+   "url": "https://www.teatrotirinnanzi.it/spettacoli/",
+   "comune": "Legnano",
+   "luogo": "Teatro Città di Legnano Talisio Tirinnanzi",
+   "modello": "(?m)^(?P<data>\\d\\d? (?i:(?:gennaio|febbraio|marzo|aprile|maggio|giugno|settembre|ottobre|novembre|dicembre)) 20\\d\\d) - (?P<ora>\\d\\d:\\d\\d)\\n(?:(?P<chi>[^\\n–]+) – )?(?P<tit>[^\\n]+)",
+   "note": "26/12/2026: Stefano «continua con la ricerca fonti»"
+  },
+  {
+   "metodo": "modello",
+   "citta": "mi",
+   "max": 80,
+   "genere": "Teatro",
+   "tipo": "Prosa",
+   "nome": "Teatro Trivulzio di Melzo – prossimi eventi",
+   "url": "https://www.teatrotrivulzio.it/",
+   "comune": "Melzo",
+   "luogo": "Teatro Trivulzio",
+   "modello": "(?m)^(?P<tit>[^\\n]+)\\n(?P<data>\\d\\d/\\d\\d/20\\d\\d) alle (?P<ora>\\d\\d:\\d\\d)\\nTeatro Trivulzio",
+   "note": "26/12/2026: Stefano «continua con la ricerca fonti»"
   }
  ],
  "ra": [
@@ -1526,6 +1596,21 @@
    "coda": "Stagione del circuito regionale ATER.",
    "genere": "Teatro",
    "tipo": "Prosa"
+  },
+  {
+   "metodo": "modello",
+   "citta": "ra",
+   "max": 80,
+   "genere": "Teatro",
+   "tipo": "Prosa",
+   "nome": "Teatro Telaio – calendario",
+   "url": "https://www.teatrotelaio.it/calendario/",
+   "comune": "",
+   "luogo": "",
+   "modello": "(?m)^(?P<data>\\d\\d? (?i:(?:gennaio|febbraio|marzo|aprile|maggio|giugno|settembre|ottobre|novembre|dicembre))(?: 20\\d\\d)?)\\n(?P<tit>[^\\n]+)\\nore (?P<ora>\\d\\d:\\d\\d)\\n(?P<com>[^\\n(]+?) \\(\\w\\w\\) ?- (?P<sede>(?!RSA|Scuola|Salone Infanzia)[^\\n]+)",
+   "comune_obbligatorio": true,
+   "note": "26/12/2026: Stefano «continua con la ricerca fonti»",
+   "luogo_da_evento": true
   }
  ],
  "fe": [
@@ -4772,6 +4857,21 @@
    "modello": "(?m)^(?P<cat>[^\\n]+)\\n(?P<tit>[^\\n]+)\\n(?P<data>\\d\\d \\w\\w\\w 20\\d\\d)\\nOre: (?P<ora>\\d\\d:\\d\\d)",
    "escludi": "(?i)sold out",
    "note": "26/12/2026: Stefano «continua con la ricerca fonti»"
+  },
+  {
+   "metodo": "modello",
+   "citta": "vr",
+   "max": 80,
+   "genere": "Teatro",
+   "tipo": "Prosa",
+   "nome": "Teatro Telaio – calendario",
+   "url": "https://www.teatrotelaio.it/calendario/",
+   "comune": "",
+   "luogo": "",
+   "modello": "(?m)^(?P<data>\\d\\d? (?i:(?:gennaio|febbraio|marzo|aprile|maggio|giugno|settembre|ottobre|novembre|dicembre))(?: 20\\d\\d)?)\\n(?P<tit>[^\\n]+)\\nore (?P<ora>\\d\\d:\\d\\d)\\n(?P<com>[^\\n(]+?) \\(\\w\\w\\) ?- (?P<sede>(?!RSA|Scuola|Salone Infanzia)[^\\n]+)",
+   "comune_obbligatorio": true,
+   "note": "26/12/2026: Stefano «continua con la ricerca fonti»",
+   "luogo_da_evento": true
   }
  ],
  "na": [
@@ -6203,6 +6303,21 @@
    "comune_obbligatorio": true,
    "note": "26/12/2026: ricerca comune per comune",
    "luogo_da_evento": true
+  },
+  {
+   "metodo": "modello",
+   "citta": "le",
+   "max": 80,
+   "genere": "Teatro",
+   "tipo": "Prosa",
+   "nome": "Teatro Telaio – calendario",
+   "url": "https://www.teatrotelaio.it/calendario/",
+   "comune": "",
+   "luogo": "",
+   "modello": "(?m)^(?P<data>\\d\\d? (?i:(?:gennaio|febbraio|marzo|aprile|maggio|giugno|settembre|ottobre|novembre|dicembre))(?: 20\\d\\d)?)\\n(?P<tit>[^\\n]+)\\nore (?P<ora>\\d\\d:\\d\\d)\\n(?P<com>[^\\n(]+?) \\(\\w\\w\\) ?- (?P<sede>(?!RSA|Scuola|Salone Infanzia)[^\\n]+)",
+   "comune_obbligatorio": true,
+   "note": "26/12/2026: Stefano «continua con la ricerca fonti»",
+   "luogo_da_evento": true
   }
  ],
  "pa": [
@@ -6743,6 +6858,21 @@
    "luogo": "Teatro Sociale",
    "modello": "(?m)^(?P<data>(?i:(?:Luned[iì]|Marted[iì]|Mercoled[iì]|Gioved[iì]|Venerd[iì]|Sabat+o|Domenica|Lun|Mar|Mer|Gio|Ven|Sab|Dom)['’]?) \\d\\d? (?i:(?:gennaio|febbraio|marzo|aprile|maggio|giugno|settembre|ottobre|novembre|dicembre)) 20\\d\\d), ore (?P<ora>\\d\\d:\\d\\d)\\n(?P<tit>[^\\n]+)",
    "note": "26/12/2026: Stefano «continua con la ricerca fonti»"
+  },
+  {
+   "metodo": "modello",
+   "citta": "mn",
+   "max": 80,
+   "genere": "Teatro",
+   "tipo": "Prosa",
+   "nome": "Teatro Telaio – calendario",
+   "url": "https://www.teatrotelaio.it/calendario/",
+   "comune": "",
+   "luogo": "",
+   "modello": "(?m)^(?P<data>\\d\\d? (?i:(?:gennaio|febbraio|marzo|aprile|maggio|giugno|settembre|ottobre|novembre|dicembre))(?: 20\\d\\d)?)\\n(?P<tit>[^\\n]+)\\nore (?P<ora>\\d\\d:\\d\\d)\\n(?P<com>[^\\n(]+?) \\(\\w\\w\\) ?- (?P<sede>(?!RSA|Scuola|Salone Infanzia)[^\\n]+)",
+   "comune_obbligatorio": true,
+   "note": "26/12/2026: Stefano «continua con la ricerca fonti»",
+   "luogo_da_evento": true
   }
  ],
  "pd": [
@@ -7209,6 +7339,19 @@
    "coda": "Stagione di teatro, danza e musica del circuito CeDAC Sardegna.",
    "genere": "Teatro",
    "tipo": "Prosa"
+  },
+  {
+   "metodo": "modello",
+   "citta": "ca",
+   "max": 80,
+   "genere": "Teatro",
+   "tipo": "Prosa",
+   "nome": "Teatro delle Saline – prosa",
+   "url": "https://www.thotel.it/teatro-delle-saline",
+   "comune": "Cagliari",
+   "luogo": "Teatro delle Saline",
+   "modello": "(?m)^(?P<data>\\d[\\d/]* (?i:(?:gennaio|febbraio|marzo|aprile|maggio|giugno|settembre|ottobre|novembre|dicembre)) 20\\d\\d)\\n(?P<chi>[^\\n]+)\\n(?P<tit>[^\\n]+)",
+   "note": "26/12/2026: Stefano «continua con la ricerca fonti»"
   }
  ],
  "bz": [
@@ -7699,6 +7842,21 @@
    "genere": "Teatro",
    "tipo": "Prosa",
    "note": "26/12/2026: ricerca comune per comune"
+  },
+  {
+   "metodo": "modello",
+   "citta": "tn",
+   "max": 80,
+   "genere": "Teatro",
+   "tipo": "Prosa",
+   "nome": "Teatro Telaio – calendario",
+   "url": "https://www.teatrotelaio.it/calendario/",
+   "comune": "",
+   "luogo": "",
+   "modello": "(?m)^(?P<data>\\d\\d? (?i:(?:gennaio|febbraio|marzo|aprile|maggio|giugno|settembre|ottobre|novembre|dicembre))(?: 20\\d\\d)?)\\n(?P<tit>[^\\n]+)\\nore (?P<ora>\\d\\d:\\d\\d)\\n(?P<com>[^\\n(]+?) \\(\\w\\w\\) ?- (?P<sede>(?!RSA|Scuola|Salone Infanzia)[^\\n]+)",
+   "comune_obbligatorio": true,
+   "note": "26/12/2026: Stefano «continua con la ricerca fonti»",
+   "luogo_da_evento": true
   }
  ],
  "ts": [
@@ -10657,6 +10815,21 @@
    "luogo": "Teatro Comunale Odeon",
    "modello": "(?m)^(?P<data>(?i:(?:Luned[iì]|Marted[iì]|Mercoled[iì]|Gioved[iì]|Venerd[iì]|Sabat+o|Domenica|Lun|Mar|Mer|Gio|Ven|Sab|Dom)['’]?) \\d[^\\n]*? (?i:(?:gennaio|febbraio|marzo|aprile|maggio|giugno|settembre|ottobre|novembre|dicembre)) 20\\d\\d)(?: –)? ore (?P<ora>\\d\\d:\\d\\d)\\n(?!Nuova Prod)(?P<tit>[^\\n|]+?) \\| (?P<chi>(?:G\\.T\\.O\\. )?[^\\n.,]{3,})",
    "note": "26/12/2026: ricerca comune per comune"
+  },
+  {
+   "metodo": "modello",
+   "citta": "bs",
+   "max": 80,
+   "genere": "Teatro",
+   "tipo": "Prosa",
+   "nome": "Teatro Telaio – calendario",
+   "url": "https://www.teatrotelaio.it/calendario/",
+   "comune": "",
+   "luogo": "",
+   "modello": "(?m)^(?P<data>\\d\\d? (?i:(?:gennaio|febbraio|marzo|aprile|maggio|giugno|settembre|ottobre|novembre|dicembre))(?: 20\\d\\d)?)\\n(?P<tit>[^\\n]+)\\nore (?P<ora>\\d\\d:\\d\\d)\\n(?P<com>[^\\n(]+?) \\(\\w\\w\\) ?- (?P<sede>(?!RSA|Scuola|Salone Infanzia)[^\\n]+)",
+   "comune_obbligatorio": true,
+   "note": "26/12/2026: Stefano «continua con la ricerca fonti»",
+   "luogo_da_evento": true
   }
  ],
  "bg": [
@@ -10899,6 +11072,21 @@
    "modello": "(?m)^(?P<data>(?i:(?:Luned[iì]|Marted[iì]|Mercoled[iì]|Gioved[iì]|Venerd[iì]|Sabat+o|Domenica|Lun|Mar|Mer|Gio|Ven|Sab|Dom)['’]?) \\d\\d? (?i:(?:gennaio|febbraio|marzo|aprile|maggio|giugno|settembre|ottobre|novembre|dicembre)) 20\\d\\d) – (?P<tit>[^\\n]+)",
    "ora_solita": "20:45",
    "note": "26/12/2026: Stefano «continua con la ricerca fonti»"
+  },
+  {
+   "metodo": "modello",
+   "citta": "bg",
+   "max": 80,
+   "genere": "Teatro",
+   "tipo": "Prosa",
+   "nome": "Teatro Telaio – calendario",
+   "url": "https://www.teatrotelaio.it/calendario/",
+   "comune": "",
+   "luogo": "",
+   "modello": "(?m)^(?P<data>\\d\\d? (?i:(?:gennaio|febbraio|marzo|aprile|maggio|giugno|settembre|ottobre|novembre|dicembre))(?: 20\\d\\d)?)\\n(?P<tit>[^\\n]+)\\nore (?P<ora>\\d\\d:\\d\\d)\\n(?P<com>[^\\n(]+?) \\(\\w\\w\\) ?- (?P<sede>(?!RSA|Scuola|Salone Infanzia)[^\\n]+)",
+   "comune_obbligatorio": true,
+   "note": "26/12/2026: Stefano «continua con la ricerca fonti»",
+   "luogo_da_evento": true
   }
  ],
  "tv": [
@@ -11547,6 +11735,21 @@
    "su": "html",
    "comune_obbligatorio": true,
    "note": "26/12/2026: ricerca comune per comune",
+   "luogo_da_evento": true
+  },
+  {
+   "metodo": "modello",
+   "citta": "ud",
+   "max": 80,
+   "genere": "Teatro",
+   "tipo": "Prosa",
+   "nome": "Teatro Telaio – calendario",
+   "url": "https://www.teatrotelaio.it/calendario/",
+   "comune": "",
+   "luogo": "",
+   "modello": "(?m)^(?P<data>\\d\\d? (?i:(?:gennaio|febbraio|marzo|aprile|maggio|giugno|settembre|ottobre|novembre|dicembre))(?: 20\\d\\d)?)\\n(?P<tit>[^\\n]+)\\nore (?P<ora>\\d\\d:\\d\\d)\\n(?P<com>[^\\n(]+?) \\(\\w\\w\\) ?- (?P<sede>(?!RSA|Scuola|Salone Infanzia)[^\\n]+)",
+   "comune_obbligatorio": true,
+   "note": "26/12/2026: Stefano «continua con la ricerca fonti»",
    "luogo_da_evento": true
   }
  ],
@@ -17500,6 +17703,21 @@
    "comune_obbligatorio": true,
    "note": "26/12/2026: Stefano «continua con la ricerca fonti»",
    "luogo_da_evento": true
+  },
+  {
+   "metodo": "modello",
+   "citta": "an",
+   "max": 80,
+   "genere": "Teatro",
+   "tipo": "Prosa",
+   "nome": "Teatro Telaio – calendario",
+   "url": "https://www.teatrotelaio.it/calendario/",
+   "comune": "",
+   "luogo": "",
+   "modello": "(?m)^(?P<data>\\d\\d? (?i:(?:gennaio|febbraio|marzo|aprile|maggio|giugno|settembre|ottobre|novembre|dicembre))(?: 20\\d\\d)?)\\n(?P<tit>[^\\n]+)\\nore (?P<ora>\\d\\d:\\d\\d)\\n(?P<com>[^\\n(]+?) \\(\\w\\w\\) ?- (?P<sede>(?!RSA|Scuola|Salone Infanzia)[^\\n]+)",
+   "comune_obbligatorio": true,
+   "note": "26/12/2026: Stefano «continua con la ricerca fonti»",
+   "luogo_da_evento": true
   }
  ],
  "pu": [
@@ -18153,6 +18371,21 @@
     "gentile": "Teatro Gentile, Fabriano",
     "muse": "Teatro delle Muse, Ancona"
    },
+   "comune_obbligatorio": true,
+   "note": "26/12/2026: Stefano «continua con la ricerca fonti»",
+   "luogo_da_evento": true
+  },
+  {
+   "metodo": "modello",
+   "citta": "ap",
+   "max": 80,
+   "genere": "Teatro",
+   "tipo": "Prosa",
+   "nome": "Teatro Telaio – calendario",
+   "url": "https://www.teatrotelaio.it/calendario/",
+   "comune": "",
+   "luogo": "",
+   "modello": "(?m)^(?P<data>\\d\\d? (?i:(?:gennaio|febbraio|marzo|aprile|maggio|giugno|settembre|ottobre|novembre|dicembre))(?: 20\\d\\d)?)\\n(?P<tit>[^\\n]+)\\nore (?P<ora>\\d\\d:\\d\\d)\\n(?P<com>[^\\n(]+?) \\(\\w\\w\\) ?- (?P<sede>(?!RSA|Scuola|Salone Infanzia)[^\\n]+)",
    "comune_obbligatorio": true,
    "note": "26/12/2026: Stefano «continua con la ricerca fonti»",
    "luogo_da_evento": true
@@ -20860,6 +21093,24 @@
    "luogo": "Villa Ardizzone",
    "modello": "(?m)^Liberty in Jazz\\n(?P<data>\\d\\d? (?i:(?:gennaio|febbraio|marzo|aprile|maggio|giugno|settembre|ottobre|novembre|dicembre)) 20\\d\\d) · ore (?P<ora>\\d\\d:\\d\\d)\\n(?P<tit>[^\\n]+)",
    "note": "26/12/2026: ricerca comune per comune"
+  },
+  {
+   "metodo": "modello",
+   "citta": "ct",
+   "max": 80,
+   "genere": "Teatro",
+   "tipo": "Prosa",
+   "nome": "Teatro Stabile di Catania – cartellone",
+   "url": "https://www.teatrostabilecatania.it/spettacoli/",
+   "comune": "Catania",
+   "luogo": "",
+   "modello": "(?m)^dal[^\\n]*\\n(?P<cat>Spettacolo|Prosa|Danza|Musica)(?P<sede>Teatro \\w+?)(?P<data>\\d\\d? — \\d\\d? (?i:(?:gennaio|febbraio|marzo|aprile|maggio|giugno|settembre|ottobre|novembre|dicembre)))\\n(?P<tit>[^\\n]+)",
+   "sedi": {
+    "verga": "Teatro Verga, Catania"
+   },
+   "comune_obbligatorio": false,
+   "note": "26/12/2026: Stefano «continua con la ricerca fonti»",
+   "luogo_da_evento": true
   }
  ],
  "rg": [
@@ -24370,6 +24621,21 @@
    "genere": "Teatro",
    "tipo": "Prosa",
    "note": "26/12/2026: solo i comuni della provincia (scripts/circuiti.py)"
+  },
+  {
+   "metodo": "modello",
+   "citta": "so",
+   "max": 80,
+   "genere": "Teatro",
+   "tipo": "Prosa",
+   "nome": "Teatro Telaio – calendario",
+   "url": "https://www.teatrotelaio.it/calendario/",
+   "comune": "",
+   "luogo": "",
+   "modello": "(?m)^(?P<data>\\d\\d? (?i:(?:gennaio|febbraio|marzo|aprile|maggio|giugno|settembre|ottobre|novembre|dicembre))(?: 20\\d\\d)?)\\n(?P<tit>[^\\n]+)\\nore (?P<ora>\\d\\d:\\d\\d)\\n(?P<com>[^\\n(]+?) \\(\\w\\w\\) ?- (?P<sede>(?!RSA|Scuola|Salone Infanzia)[^\\n]+)",
+   "comune_obbligatorio": true,
+   "note": "26/12/2026: Stefano «continua con la ricerca fonti»",
+   "luogo_da_evento": true
   }
  ],
  "mb": [
@@ -24657,6 +24923,19 @@
    "comune_obbligatorio": true,
    "note": "26/12/2026: ricerca comune per comune",
    "luogo_da_evento": true
+  },
+  {
+   "metodo": "modello",
+   "citta": "mb",
+   "max": 80,
+   "genere": "Teatro",
+   "tipo": "Prosa",
+   "nome": "Teatro Civico di Vimercate – calendario",
+   "url": "https://www.teatrocivicovimercate.it/calendario",
+   "comune": "Vimercate",
+   "luogo": "Teatro Civico",
+   "modello": "(?m)^(?P<cat>Bambine e Bambini|Prosa|Musica|Danza|Teatro|Comico)\\n(?P<tit>[^\\n]+)\\n(?P<data>\\d\\d? (?i:(?:gennaio|febbraio|marzo|aprile|maggio|giugno|settembre|ottobre|novembre|dicembre)) 20\\d\\d)\\n(?P<ora>\\d\\d:\\d\\d)",
+   "note": "26/12/2026: Stefano «continua con la ricerca fonti»"
   }
  ]
 }
