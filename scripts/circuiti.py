@@ -339,7 +339,7 @@ def modello(c, h, oggi=None):
     if c.get("su") != "html":
         h = re.sub(r"(?s)<(script|style|svg|noscript|head)\b.*?</\1>", " ", h or "")
         h = re.sub(r"(?i)<(?:br|/?(?:p|div|li|ul|h\d|tr|td|section|article|header|a))\b[^>]*>", "\n", h)
-        h = html.unescape(re.sub(r"<[^>]+>", " " if c.get("spazi") else "", h)).replace("\u200b", "")   # «spazi»: la pagina incolla le parole dei pezzi vicini
+        h = html.unescape(re.sub(r"<[^>]+>", " " if c.get("spazi") else "", h)).replace("\u200b", "").replace("\u00ad", "")   # «spazi»: la pagina incolla le parole dei pezzi vicini
         h = "\n".join(r for r in (re.sub(r"\s+", " ", r).strip() for r in h.split("\n")) if r)
     out, visti = [], set()
     for m in re.finditer(c["modello"], h or ""):

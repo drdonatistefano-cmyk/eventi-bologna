@@ -13,4 +13,7 @@ assert len(LS.data_del_sito([e("A", "2027-01-02", "23:00"), e("B", "2027-01-02",
 assert len(LS.data_del_sito([e("A", "2027-01-02", "17:00", "Uno"), e("B", "2027-01-02", "17:00", "Due"), e("C", "2027-01-02", "17:00", "Tre")])) == 3, "teatri diversi: restano"
 for t in ("Calendario eventi", "Sold Out", "Gennaio 2027"): assert LS.GENERICI.match(t), t
 for t in ("Gennaio", "Dicembre 1943", "Sold Out Tour"): assert not LS.GENERICI.match(t), t
+import circuiti as CI, datetime
+r = CI.modello({"modello": r"(?m)^(?P<data>\d\d \w+ 20\d\d)\n(?P<tit>[^\n]+)", "luogo": "Teatro Garibaldi", "comune": "Figline", "genere": "Teatro", "nome": "x", "url": "x"}, "<p>14 Mar\u00adzo 2027</p><p>AMLE\u00adTI\u00adNO</p>", datetime.date(2026, 12, 26))
+assert [(x["titolo"], x["data"]) for x in r] == [("Amletino", "2027-03-14")], f"trattini invisibili dentro le parole: {r}"
 print("prova_data_del_sito: riuscita")

@@ -3875,7 +3875,7 @@
    "genere": "Teatro",
    "tipo": "Prosa",
    "nome": "Teatro Garibaldi di Figline – stagione",
-   "modello": "(?m)^(?i:(?!Fuori scena|[^\\n]*(?:ORCHESTRA DELLA TOSCANA|QUARTETTO|QUINTETTO|TRIO|SEBASTIAN BACH|pianoforte|violon)))(?P<tit>[^\\n]{3,140})\\n(?P<data>\\d\\d/\\d\\d/\\d\\d)\\nOre: ?(?P<ora>\\d\\d:\\d\\d)"
+   "modello": "(?m)^(?P<data>\\d\\d (?i:(?:gennaio|febbraio|marzo|aprile|maggio|giugno|settembre|ottobre|novembre|dicembre)) 20\\d\\d)\\nOre: (?P<ora>\\d\\d:\\d\\d)\\n(?i:(?!Fuori scena|[^\\n]*(?:ORCHESTRA DELLA TOSCANA|QUARTETTO|QUINTETTO|TRIO|SEBASTIAN BACH|pianoforte|violon)))(?P<tit>[^\\n]{3,140})"
   },
   {
    "metodo": "modello",
@@ -3888,7 +3888,7 @@
    "genere": "Classica",
    "tipo": "Concerto",
    "nome": "Teatro Garibaldi di Figline – concerti",
-   "modello": "(?m)^(?i:(?=[^\\n]*(?:ORCHESTRA DELLA TOSCANA|QUARTETTO|QUINTETTO|TRIO|SEBASTIAN BACH|pianoforte|violon))(?![^\\n]*ORCHESTRA DELLA TOSCANA))(?P<tit>[^\\n]{3,140})\\n(?P<data>\\d\\d/\\d\\d/\\d\\d)\\nOre: ?(?P<ora>\\d\\d:\\d\\d)"
+   "modello": "(?m)^(?P<data>\\d\\d (?i:(?:gennaio|febbraio|marzo|aprile|maggio|giugno|settembre|ottobre|novembre|dicembre)) 20\\d\\d)\\nOre: (?P<ora>\\d\\d:\\d\\d)\\n(?i:(?=[^\\n]*(?:ORCHESTRA DELLA TOSCANA|QUARTETTO|QUINTETTO|TRIO|SEBASTIAN BACH|pianoforte|violon))(?![^\\n]*ORCHESTRA DELLA TOSCANA))(?P<tit>[^\\n]{3,140})"
   }
  ],
  "rm": [
