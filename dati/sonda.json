@@ -1,159 +1,140 @@
 [
  {
-  "nome": "cedac api",
+  "nome": "puglia",
   "passi": [
    {
-    "url": "https://www.cedacsardegna.it/wp-json/wp/v2/posts?per_page=100&after=2026-08-01T00:00:00&_fields=link,title,content",
-    "trova": "♦[^♦<]{5,160}|\\\\u2666.{5,160}",
-    "trovati_max": 9000,
-    "cerca": "\"link\"",
-    "lungo": 900,
-    "volte": 1
-   }
-  ]
- },
- {
-  "nome": "puglia tipi",
-  "passi": [
-   {
-    "url": "https://www.pugliaculture.it/wp-json/wp/v2/types",
-    "trova": "\"rest_base\":\"([^\"]+)\"",
-    "trovati_max": 900
-   },
-   {
-    "url": "https://www.pugliaculture.it/wp-json/tribe/events/v1/events?per_page=2&start_date=2027-01-10",
-    "cerca": "\"title\"",
-    "lungo": 700,
+    "url": "https://www.pugliaculture.it/wp-json/wp/v2/rassegna?per_page=100&_fields=link,title,date&after=2026-07-01T00:00:00",
+    "cerca": "[",
+    "lungo": 6000,
     "volte": 1
    },
    {
-    "url": "https://www.pugliaculture.it/robots.txt",
-    "cerca": "isallow",
-    "lungo": 300,
-    "volte": 1
-   }
-  ]
- },
- {
-  "nome": "amat tipi",
-  "passi": [
-   {
-    "url": "https://www.amatmarche.net/wp-json/wp/v2/types",
-    "trova": "\"rest_base\":\"([^\"]+)\"",
-    "trovati_max": 900
+    "url": "https://www.pugliaculture.it/comuni-circuito",
+    "trova": "href=\"(https://www.pugliaculture.it/circuito/[^\"]+)\"",
+    "trovati_max": 6000
    },
    {
-    "url": "https://www.amatmarche.net/wp-json/tribe/events/v1/events?per_page=2&start_date=2027-01-10",
-    "cerca": "\"title\"",
-    "lungo": 700,
-    "volte": 1
-   },
-   {
-    "url": "https://www.amatmarche.net/robots.txt",
-    "cerca": "isallow",
-    "lungo": 300,
-    "volte": 1
-   }
-  ]
- },
- {
-  "nome": "arteven tipi",
-  "passi": [
-   {
-    "url": "https://www.arteven.it/wp-json/wp/v2/types",
-    "trova": "\"rest_base\":\"([^\"]+)\"",
-    "trovati_max": 900
-   },
-   {
-    "url": "https://www.arteven.it/wp-json/tribe/events/v1/events?per_page=2&start_date=2027-01-10",
-    "cerca": "\"title\"",
-    "lungo": 700,
-    "volte": 1
-   },
-   {
-    "url": "https://www.arteven.it/robots.txt",
-    "cerca": "isallow",
-    "lungo": 300,
-    "volte": 1
-   }
-  ]
- },
- {
-  "nome": "ater tipi",
-  "passi": [
-   {
-    "url": "https://www.ater.emr.it/wp-json/wp/v2/types",
-    "trova": "\"rest_base\":\"([^\"]+)\"",
-    "trovati_max": 900
-   },
-   {
-    "url": "https://www.ater.emr.it/wp-json/tribe/events/v1/events?per_page=2&start_date=2027-01-10",
-    "cerca": "\"title\"",
-    "lungo": 700,
-    "volte": 1
-   },
-   {
-    "url": "https://www.ater.emr.it/robots.txt",
-    "cerca": "isallow",
-    "lungo": 300,
-    "volte": 1
-   }
-  ]
- },
- {
-  "nome": "umbria tipi",
-  "passi": [
-   {
-    "url": "https://www.teatrostabile.umbria.it/wp-json/wp/v2/types",
-    "trova": "\"rest_base\":\"([^\"]+)\"",
-    "trovati_max": 900
-   },
-   {
-    "url": "https://www.teatrostabile.umbria.it/wp-json/tribe/events/v1/events?per_page=2&start_date=2027-01-10",
-    "cerca": "\"title\"",
-    "lungo": 700,
-    "volte": 1
-   },
-   {
-    "url": "https://www.teatrostabile.umbria.it/robots.txt",
-    "cerca": "isallow",
-    "lungo": 300,
-    "volte": 1
-   }
-  ]
- },
- {
-  "nome": "claps tipi",
-  "passi": [
-   {
-    "url": "https://www.claps.lombardia.it/wp-json/wp/v2/types",
-    "trova": "\"rest_base\":\"([^\"]+)\"",
-    "trovati_max": 900
-   },
-   {
-    "url": "https://www.claps.lombardia.it/wp-json/tribe/events/v1/events?per_page=2&start_date=2027-01-10",
-    "cerca": "\"title\"",
-    "lungo": 700,
-    "volte": 1
-   },
-   {
-    "url": "https://www.claps.lombardia.it/robots.txt",
-    "cerca": "isallow",
-    "lungo": 300,
-    "volte": 1
-   }
-  ]
- },
- {
-  "nome": "puglia rassegna",
-  "passi": [
-   {
-    "url": "https://www.pugliaculture.it/rassegna/san-severo-stagione-teatrale-2026-27/",
-    "trova": "href=\"(https://www.pugliaculture.it/[^\"]+)\"",
-    "trovati_max": 3500,
-    "cerca": "2027",
-    "lungo": 1200,
+    "url": "https://www.pugliaculture.it/circuito/san-severo",
+    "cerca": "data_event_single",
+    "lungo": 600,
     "volte": 2
+   },
+   {
+    "url": "https://www.pugliaculture.it/wp-json/wp/v2/evento?per_page=2",
+    "cerca": "\"link\"",
+    "lungo": 1800,
+    "volte": 1
+   }
+  ]
+ },
+ {
+  "nome": "umbria",
+  "passi": [
+   {
+    "url": "https://www.teatrostabile.umbria.it/wp-json/wp/v2/_cty_rappresent?per_page=3",
+    "cerca": "[",
+    "lungo": 3500,
+    "volte": 1
+   },
+   {
+    "url": "https://www.teatrostabile.umbria.it/",
+    "trova": "href=\"(https://www.teatrostabile.umbria.it/[^\"#]+)\"",
+    "trovati_max": 6000
+   },
+   {
+    "url": "https://www.teatrostabile.umbria.it/wp-json/wp/v2/_cty_spettacolo?per_page=3&_fields=link,title,content",
+    "cerca": "[",
+    "lungo": 2500,
+    "volte": 1
+   },
+   {
+    "url": "https://www.teatrostabile.umbria.it/wp-json/wp/v2/_cty_citta?per_page=100&_fields=link,slug",
+    "cerca": "[",
+    "lungo": 3000,
+    "volte": 1
+   }
+  ]
+ },
+ {
+  "nome": "claps",
+  "passi": [
+   {
+    "url": "https://www.claps.lombardia.it/wp-json/wp/v2/ajde_events?per_page=2",
+    "cerca": "[",
+    "lungo": 3500,
+    "volte": 1
+   },
+   {
+    "url": "https://www.claps.lombardia.it/",
+    "trova": "href=\"(https://www.claps.lombardia.it/[^\"#]+)\"",
+    "trovati_max": 5000,
+    "cerca": "evcal_event",
+    "lungo": 1500,
+    "volte": 1
+   }
+  ]
+ },
+ {
+  "nome": "arteven",
+  "passi": [
+   {
+    "url": "https://www.arteven.it/wp-json/wp/v2/spettacolo?per_page=2&orderby=modified",
+    "cerca": "[",
+    "lungo": 3500,
+    "volte": 1
+   },
+   {
+    "url": "https://www.arteven.it/",
+    "trova": "href=\"(https://www.arteven.it/[^\"#]+)\"",
+    "trovati_max": 6000
+   }
+  ]
+ },
+ {
+  "nome": "ater",
+  "passi": [
+   {
+    "url": "https://www.ater.emr.it/",
+    "trova": "href=\"([^\"#]+)\"",
+    "trovati_max": 6000
+   }
+  ]
+ },
+ {
+  "nome": "amat",
+  "passi": [
+   {
+    "url": "https://www.amatmarche.net/wp-json/wp/v2/posts?per_page=100&_fields=link&after=2026-08-01T00:00:00",
+    "trova": "\"link\":\"([^\"]+)\"",
+    "trovati_max": 8000
+   },
+   {
+    "url": "https://www.amatmarche.net/",
+    "trova": "href=\"(https://www.amatmarche.net/[^\"#]+)\"",
+    "trovati_max": 8000
+   }
+  ]
+ },
+ {
+  "nome": "acs",
+  "passi": [
+   {
+    "url": "https://www.acsabruzzo.it/",
+    "trova": "href=\"([^\"#]+)\"",
+    "trovati_max": 2000,
+    "cerca": "<body",
+    "lungo": 2500,
+    "volte": 1
+   }
+  ]
+ },
+ {
+  "nome": "cedac menu",
+  "passi": [
+   {
+    "url": "https://www.cedacsardegna.it/macomer/",
+    "trova": "href=\"(https://www.cedacsardegna.it/[a-z-]+/)\"",
+    "trovati_max": 5000
    }
   ]
  }
