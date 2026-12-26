@@ -1,1 +1,1 @@
-window.EVENTI_DATA={"aggiornato":"2026-12-26","parziale":true,"fino_a":"2027-01-08","eventi":[{"id":"e021","data":"2026-12-27","fino":"2026-12-27","ora":"n.d.","artista":"U contra","luogo":"Teatro Perracchio","citta":"Ragusa","genere":"Teatro","tipo":"Prosa","descrizione":"Appuntamento al Teatro Perracchio, a Ragusa, domenica 27 dicembre.","fonte":"https://perracchio.stagioneteatrale.com/","disp":"da verificare"}]};
+window.EVENTI_DATA={"aggiornato":"2026-12-25","parziale":true,"fino_a":"2027-01-08","eventi":[]};
