@@ -1,8 +1,28 @@
 {
  "aggiunti": [
-  "2027-03-19 Barrilete cósmico. Maradona pedagogista – Spazio Tondelli (Spazio Tondelli)",
   "2027-01-30 PanPers – Teatro Nuovo Dogana (Il Tacco di Bacco – spettacoli)",
-  "2027-04-30 Giorgio Panariello – Teatro Nuovo Dogana (Il Tacco di Bacco – cabaret)"
+  "2027-04-30 Giorgio Panariello – Teatro Nuovo Dogana (Il Tacco di Bacco – cabaret)",
+  "2027-01-23 Animali umani (un monologo su tutti noi) – Auditorium Pina Renzi (ATER – circuito dell’Emilia-Romagna)",
+  "2027-01-24 Il paese senza parole – Teatro Sociale di Novafeltria (ATER – circuito dell’Emilia-Romagna)",
+  "2027-01-31 Gli stivali di Amanda – Teatro Il Lavatoio (ATER – circuito dell’Emilia-Romagna)",
+  "2027-01-31 Mago per svago – Auditorium Pina Renzi (ATER – circuito dell’Emilia-Romagna)",
+  "2027-02-03 Caravaggio – di chiaro e di oscuro – Auditorium Pina Renzi (ATER – circuito dell’Emilia-Romagna)",
+  "2027-02-11 Alien Cowboy – Salone Snaporaz (ATER – circuito dell’Emilia-Romagna)",
+  "2027-02-14 Le nuove avventure dei Musicanti di Brema – Teatro Sociale di Novafeltria (ATER – circuito dell’Emilia-Romagna)",
+  "2027-02-21 Magma. Un’avventura claustrocomica – Teatro Degli Atti (ATER – circuito dell’Emilia-Romagna)",
+  "2027-02-24 Il cotto e il crudo – Auditorium Pina Renzi (ATER – circuito dell’Emilia-Romagna)",
+  "2027-02-28 L'oca Lucia – Auditorium Pina Renzi (ATER – circuito dell’Emilia-Romagna)",
+  "2027-02-28 PAM! Parole a matita – Teatro Il Lavatoio (ATER – circuito dell’Emilia-Romagna)",
+  "2027-03-11 Barok' N' Roll – Salone Snaporaz (ATER – circuito dell’Emilia-Romagna)",
+  "2027-03-14 Notturna – Teatro Il Lavatoio (ATER – circuito dell’Emilia-Romagna)",
+  "2027-03-17 Se non posso ballare... non è la mia rivoluzione – Auditorium Pina Renzi (ATER – circuito dell’Emilia-Romagna)",
+  "2027-03-21 L'omino del pane e l'omino della mela – Auditorium Pina Renzi (ATER – circuito dell’Emilia-Romagna)",
+  "2027-03-21 La bambola e la bambina – Teatro Degli Atti (ATER – circuito dell’Emilia-Romagna)",
+  "2027-03-21 A pesca di emozioni – Teatro Sociale di Novafeltria (ATER – circuito dell’Emilia-Romagna)",
+  "2027-03-30 LApocaLISSE – Auditorium Pina Renzi (ATER – circuito dell’Emilia-Romagna)",
+  "2027-04-04 Pierino e il lupo – Teatro Degli Atti (ATER – circuito dell’Emilia-Romagna)",
+  "2027-04-09 Iliade open mic – Auditorium Pina Renzi (ATER – circuito dell’Emilia-Romagna)",
+  "2027-04-17 Ombrelloni – Auditorium Pina Renzi (ATER – circuito dell’Emilia-Romagna)"
  ],
  "link_biglietti": 0,
  "fonti": {
@@ -14,13 +34,13 @@
   },
   "Ticketmaster": "manca la chiave TICKETMASTER_KEY",
   "arte.it": {
-   "letti": 455,
+   "letti": 457,
    "aggiunti": 0,
    "scartate": {
     "già in guida": 1,
-    "fuori perimetro": 454
+    "fuori perimetro": 456
    },
-   "pagine nazionali (tutta Italia)": 455
+   "pagine nazionali (tutta Italia)": 457
   },
   "Il Tacco di Bacco – mostre": {
    "letti": 2,
@@ -63,23 +83,23 @@
    "Spazio Tondelli": {
     "sul_sito": 11,
     "in_guida": 12,
-    "aggiunti": 1,
+    "aggiunti": 0,
     "esito": "ok",
-    "secondi": 30
+    "secondi": 29
    },
    "Teatro della Regina": {
     "sul_sito": 17,
     "in_guida": 21,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 4
+    "secondi": 3
    },
    "Teatro dimora dell‘Arboreto": {
     "sul_sito": 0,
     "in_guida": 0,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 4
+    "secondi": 3
    },
    "Il Tacco di Bacco – concerti": {
     "sul_sito": 2,
@@ -103,11 +123,11 @@
     "secondi": 4
    },
    "Giornale – riminitoday.it": {
-    "sul_sito": 14,
+    "sul_sito": 13,
     "in_guida": 0,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 13
+    "secondi": 20
    },
    "Oooh.events – biglietteria": {
     "sul_sito": 0,
@@ -115,26 +135,30 @@
     "aggiunti": 0,
     "esito": "ok",
     "secondi": 0
+   },
+   "ATER – circuito dell’Emilia-Romagna": {
+    "sul_sito": 36,
+    "in_guida": 0,
+    "aggiunti": 21,
+    "esito": "ok",
+    "secondi": 32
    }
   }
  },
  "errori": [],
- "tolte_data_non_sua": [
-  "2027-03-06 Categorie – Teatro dimora dell‘Arboreto (Teatro dimora dell‘Arboreto)"
- ],
  "non_spettacoli": [
   "Il Tacco di Bacco – concerti: ABBAdream (genere non riconoscibile)",
   "Il Tacco di Bacco – concerti: Filippo Graziani (genere non riconoscibile)"
  ],
  "memoria_pagine": {
-  "rete": 7,
-  "memoria": 150,
+  "rete": 12,
+  "memoria": 145,
   "salvagente": 0
  },
  "link_ticketone": 0,
  "dai_cartelloni": 0,
  "scartate": [],
- "data": "2026-12-25T16:18",
- "eventi_totali": 57,
+ "data": "2026-12-26T09:48",
+ "eventi_totali": 78,
  "mostre_totali": 11
 }

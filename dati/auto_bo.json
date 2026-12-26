@@ -2,7 +2,13 @@
  "aggiunti": [
   "2027-01-13 Serata Privata – Bravo Caffè (Bravo Caffè)",
   "2027-03-11 Serata Privata – Bravo Caffè (Bravo Caffè)",
-  "2026-12-11 Non posso lasciare questa città – Museo internazionale e biblioteca della musica Bologna (Il Tacco di Bacco – concerti)"
+  "2026-12-11 Non posso lasciare questa città – Museo internazionale e biblioteca della musica Bologna (Il Tacco di Bacco – concerti)",
+  "2027-01-10 Momo, il dio della burla – teatro comunale (ATER – circuito dell’Emilia-Romagna)",
+  "2027-01-24 Quattro volte Andersen – teatro comunale (ATER – circuito dell’Emilia-Romagna)",
+  "2027-02-21 Unci, dunci, trinci – teatro comunale (ATER – circuito dell’Emilia-Romagna)",
+  "2027-02-28 Gli stivali di Amanda – Teatro Comunale di Castiglione dei Pepoli (ATER – circuito dell’Emilia-Romagna)",
+  "2027-03-14 Piccolo Gesto – Teatro Comunale di Castiglione dei Pepoli (ATER – circuito dell’Emilia-Romagna)",
+  "2027-04-04 Rosso a spasso – Teatro Comunale di Castiglione dei Pepoli (ATER – circuito dell’Emilia-Romagna)"
  ],
  "link_biglietti": 0,
  "fonti": {
@@ -18,13 +24,13 @@
   },
   "Ticketmaster": "manca la chiave TICKETMASTER_KEY",
   "arte.it": {
-   "letti": 455,
+   "letti": 457,
    "aggiunti": 0,
    "scartate": {
     "già in guida": 24,
-    "fuori perimetro": 431
+    "fuori perimetro": 433
    },
-   "pagine nazionali (tutta Italia)": 455
+   "pagine nazionali (tutta Italia)": 457
   },
   "Il Tacco di Bacco – mostre": {
    "letti": 14,
@@ -32,9 +38,9 @@
    "esito": "ok"
   },
   "Citynews – mostre": {
-   "letti": 20,
+   "letti": 19,
    "aggiunti": 0,
-   "esito": "23 schede, 20 con dati"
+   "esito": "22 schede, 19 con dati"
   },
   "cosedicasa": {
    "schede": 14,
@@ -49,7 +55,7 @@
   },
   "mic": {
    "regione": "regione-emilia-romagna",
-   "risultati": 2,
+   "risultati": 0,
    "schede della provincia": 0,
    "aggiunti": 0
   },
@@ -124,7 +130,7 @@
     "in_guida": 48,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 6
+    "secondi": 5
    },
    "Il Tacco di Bacco – concerti": {
     "sul_sito": 58,
@@ -145,7 +151,7 @@
     "in_guida": 0,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 2
+    "secondi": 1
    },
    "Il Tacco di Bacco – cabaret": {
     "sul_sito": 9,
@@ -166,14 +172,14 @@
     "in_guida": 0,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 2
+    "secondi": 4
    },
    "ViviBO – locali": {
-    "sul_sito": 13,
+    "sul_sito": 11,
     "in_guida": 0,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 79
+    "secondi": 78
    },
    "Zero – agenda": {
     "sul_sito": 8,
@@ -222,14 +228,14 @@
     "in_guida": 5,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 3
+    "secondi": 2
    },
    "Fondazione MAST": {
     "sul_sito": 1,
     "in_guida": 1,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 2
+    "secondi": 4
    },
    "Comune di Imola – agenda": {
     "sul_sito": 3,
@@ -244,13 +250,19 @@
     "aggiunti": 0,
     "esito": "ok",
     "secondi": 0
+   },
+   "ATER – circuito dell’Emilia-Romagna": {
+    "sul_sito": 9,
+    "in_guida": 0,
+    "aggiunti": 6,
+    "esito": "ok",
+    "secondi": 32
    }
   }
  },
  "errori": [
   "https://www.locomotivclub.it/robots.txt: HTTP Error 404: Not Found"
  ],
- "ore_trovate": 4,
  "non_spettacoli": {
   "mostra": [
    "2026-12-11 Non posso lasciare questa città – Museo internazionale e biblioteca della musica Bologna"
@@ -264,34 +276,15 @@
   ],
   "altro": []
  },
- "tolte_gia_passate": [
-  "2027-05-29 Bunny Club – Parco delle Acque Minerali (Parco delle Acque Minerali)",
-  "2027-06-21 Lova Social Park – Parco delle Acque Minerali (Parco delle Acque Minerali)",
-  "2027-06-26 Ovrtm ft Smk Crw – Parco delle Acque Minerali (Parco delle Acque Minerali)",
-  "2027-07-24 Ovrtm ft Smkng Crw – Parco delle Acque Minerali (Parco delle Acque Minerali)",
-  "2027-02-14 Collagene #5 – Dispositivo Arti Sperimentali (Dispositivo Arti Sperimentali)",
-  "2027-02-28 Collagene #6 – Dispositivo Arti Sperimentali (Dispositivo Arti Sperimentali)",
-  "2027-03-08 Collagene #9 – Dispositivo Arti Sperimentali (Dispositivo Arti Sperimentali)",
-  "2027-03-14 Collagene #7 – Dispositivo Arti Sperimentali (Dispositivo Arti Sperimentali)",
-  "2027-03-22 Collagene #10 – Dispositivo Arti Sperimentali (Dispositivo Arti Sperimentali)",
-  "2027-03-28 Collagene #8 – Dispositivo Arti Sperimentali (Dispositivo Arti Sperimentali)",
-  "2027-04-11 Collagene #9 – Dispositivo Arti Sperimentali (Dispositivo Arti Sperimentali)",
-  "2027-04-26 Collagene #12 – Dispositivo Arti Sperimentali (Dispositivo Arti Sperimentali)",
-  "2027-05-02 Collagene #10 – Dispositivo Arti Sperimentali (Dispositivo Arti Sperimentali)",
-  "2027-05-10 Collagene #13 – Dispositivo Arti Sperimentali (Dispositivo Arti Sperimentali)",
-  "2027-05-15 audiodas – Dispositivo Arti Sperimentali (Dispositivo Arti Sperimentali)",
-  "2027-05-17 Collagene #11 – Dispositivo Arti Sperimentali (Dispositivo Arti Sperimentali)"
- ],
  "memoria_pagine": {
-  "rete": 2,
-  "memoria": 402,
+  "rete": 6,
+  "memoria": 396,
   "salvagente": 0
  },
  "link_ticketone": 3,
  "dai_cartelloni": 0,
- "ore_dal_testo": 1,
  "scartate": [],
- "data": "2026-12-25T16:22",
- "eventi_totali": 769,
+ "data": "2026-12-26T09:47",
+ "eventi_totali": 773,
  "mostre_totali": 53
 }
