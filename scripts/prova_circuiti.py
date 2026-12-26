@@ -158,6 +158,8 @@ r = C.modello({"url": "https://t.it/", "luogo": "T", "comune": "C", "modello": r
 assert [(x["titolo"], x["data"]) for x in r] == [("La Fanciulla di Neve", "2027-01-06")], r   # 26/12/2026: visitasondrio.it
 r = C.modello({"url": "https://t.it/", "luogo": "T", "comune": "C", "modello": r"(?m)^(?P<data>[\d.]+)\n(?P<tit>[^\n]+)$"}, "<p>09.01.27</p><p>Human Error</p>", O)
 assert [(x["titolo"], x["data"]) for x in r] == [("Human Error", "2027-01-09")], r   # 27/12/2026: audiodromealiveclub.it
+r = C.modello({"url": "https://t.it/", "luogo": "T", "comune": "C", "modello": r"(?m)^(?P<tit>[^\n]+)\n(?P<data>\d[^\n]+)$"}, "<p>🌸 tootsie il musical 🌸</p><p>3.4.8 Aprile 2027</p>", O)
+assert [(x["titolo"], x["data"]) for x in r] == [("Tootsie il musical", "2027-04-0" + g) for g in "348"], r   # 27/12/2026: Teatro ABC di Catania
 # 27/12/2026: due periodi con la «e» in mezzo (Teatro Troisi), le repliche di due settimane in una scheda sola (Ambra Jovinelli)
 assert [d.isoformat()[5:] for d in C.date_it("17 - 20 dicembre 2026 e 1 - 3 gennaio 2027", O)] == ["12-17", "12-18", "12-19", "12-20", "01-01", "01-02", "01-03"]
 r = C.modello({"url": "https://t.it/", "luogo": "T", "comune": "C", "periodo": True, "modello": r"(?m)^(?P<tit>[^\n]+)\n(?P<data>Dal [^\n]+)$"}, "<p>La Cosa Giusta</p><p>Dal 13 al 24 gennaio 2027</p>", O)

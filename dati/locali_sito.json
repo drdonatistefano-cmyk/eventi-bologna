@@ -532,6 +532,19 @@
    "luogo": "Teatro Comunale Ferdinando Bibiena",
    "modello": "(?m)^(?P<tit>[^\\n]{3,120})\\n(?P<chi>[^\\n]{3,90})\\n(?P<data>\\d\\d? (?i:Gen|Feb|Mar|Apr|Mag|Giu|Set|Ott|Nov|Dic) 20\\d\\d)\\nore\\n(?P<ora>\\d\\d:\\d\\d)",
    "note": "26/12/2026: teatro muto riesplorato (Stefano «ritrovare tutti gli appuntamenti con relative fonti»)"
+  },
+  {
+   "metodo": "modello",
+   "citta": "bo",
+   "max": 80,
+   "genere": "Rock",
+   "tipo": "Concerto",
+   "nome": "Freakout Club – biglietti",
+   "url": "https://www.freakoutbologna.com/tickets",
+   "comune": "Bologna",
+   "luogo": "Freakout Club",
+   "modello": "(?m)^(?P<data>\\d\\d? (?i:gennaio|febbraio|marzo|aprile|maggio|giugno|settembre|ottobre|novembre|dicembre) 20\\d\\d)\\n(?P<tit>[^\\n]{3,120})\\nFreakout",
+   "note": "27/12/2026: sito ufficiale trovato con la ricerca web (Stefano «ritrovare tutti gli appuntamenti con relative fonti»)"
   }
  ],
  "mi": [
@@ -1494,6 +1507,19 @@
    "url": "https://www.ciqmilano.it",
    "metodo": "tribe",
    "nota": "27/12/2026: calendario ufficiale trovato cercando l'email (Stefano «ritrovare tutti gli appuntamenti con relative fonti»)"
+  },
+  {
+   "metodo": "modello",
+   "citta": "mi",
+   "max": 80,
+   "genere": "Classica",
+   "tipo": "Concerto",
+   "nome": "Società Umanitaria – concerti",
+   "url": "https://www.umanitaria.it/milano/cultura/musica/",
+   "comune": "Milano",
+   "luogo": "Società Umanitaria",
+   "modello": "(?m)^(?P<data>\\d\\d? [A-Z]{3} 20\\d\\d)\\n(?P<tit>[^\\n]{3,120})\\n[^\\n]*Concerti dell",
+   "note": "27/12/2026: sito ufficiale trovato con la ricerca web (Stefano «ritrovare tutti gli appuntamenti con relative fonti»)"
   }
  ],
  "ra": [
@@ -2595,6 +2621,24 @@
    "comune_obbligatorio": true,
    "note": "26/12/2026: Stefano «continua con la ricerca fonti»",
    "luogo_da_evento": true
+  },
+  {
+   "metodo": "modello",
+   "citta": "pr",
+   "max": 80,
+   "genere": "Classica",
+   "tipo": "Concerto",
+   "nome": "Società dei Concerti di Parma – in programmazione",
+   "url": "https://www.societaconcertiparma.com/in-programmazione",
+   "comune": "Parma",
+   "luogo": "",
+   "modello": "(?m)^(?P<tit>[^\\n]{3,150})\\n[^\\n|]+\\| (?P<data>[A-ZÌ]+ \\d\\d? (?i:gennaio|febbraio|marzo|aprile|maggio|giugno|settembre|ottobre|novembre|dicembre)),? ore (?P<ora>\\d\\d(?:\\.\\d\\d)?) \\| (?P<sede>[^\\n]+)",
+   "sedi": {
+    "REGIO": "Teatro Regio, Parma",
+    "CATTEDRALE": "Cattedrale, Parma",
+    "PAGANINI": "Auditorium Paganini, Parma"
+   },
+   "note": "27/12/2026: sito ufficiale trovato con la ricerca web (Stefano «ritrovare tutti gli appuntamenti con relative fonti»)"
   }
  ],
  "pc": [
@@ -3473,6 +3517,19 @@
    "modello": "(?mi)^(?P<data>(?:Luned[iì]|Marted[iì]|Mercoled[iì]|Gioved[iì]|Venerd[iì]|Sabat+o|Domenica|Lun|Mar|Mer|Gio|Ven|Sab|Dom)['’]? \\d\\d? (?:gennaio|febbraio|marzo|aprile|maggio|giugno|settembre|ottobre|novembre|dicembre)), ore (?P<ora>\\d\\d(?::\\d\\d)?)\\n(?P<tit>[^\\n]{3,100})",
    "escludi": "(?i)laborator|il tempo di una cosa",
    "note": "26/12/2026: trovato con esplora_teatri.py o con la ricerca comune per comune; una riga «a modello»"
+  },
+  {
+   "metodo": "modello",
+   "citta": "mo",
+   "max": 80,
+   "genere": "Teatro",
+   "tipo": "Prosa",
+   "nome": "Teatro Dadà – stagione",
+   "url": "https://castelfranco.emiliaromagnateatro.com/",
+   "comune": "Castelfranco Emilia",
+   "luogo": "Teatro Dadà",
+   "modello": "(?m)^(?P<chi>[^\\n]{3,90})\\n(?P<tit>[^\\n]{3,120}) // (?P<data>\\d\\d?[^\\n]{0,20}(?i:gennaio|febbraio|marzo|aprile|maggio|giugno|settembre|ottobre|novembre|dicembre))",
+   "note": "27/12/2026: sito ufficiale trovato con la ricerca web (Stefano «ritrovare tutti gli appuntamenti con relative fonti»)"
   }
  ],
  "fc": [
@@ -4820,6 +4877,45 @@
    "luogo": "Orion",
    "modello": "(?m)^(?P<data>\\d\\d? (?i:gennaio|febbraio|marzo|aprile|maggio|giugno|settembre|ottobre|novembre|dicembre) 20\\d\\d)\\n(?P<tit>[^\\n]{3,120})",
    "note": "26/12/2026: teatro muto riesplorato (Stefano «ritrovare tutti gli appuntamenti con relative fonti»)"
+  },
+  {
+   "metodo": "modello",
+   "citta": "rm",
+   "max": 80,
+   "genere": "Teatro",
+   "tipo": "Prosa",
+   "nome": "Teatrosophia – stagione",
+   "url": "https://teatrosophia.it/index.php/le-stagioni/2026-2027",
+   "comune": "Roma",
+   "luogo": "Teatrosophia",
+   "modello": "(?m)^(?:evento[^\\n]*\\ne )?(?P<data>dal \\d\\d?[^\\n]{0,50} (?i:gennaio|febbraio|marzo|aprile|maggio|giugno|settembre|ottobre|novembre|dicembre) 20\\d\\d)\\n(?P<tit>[^\\n]{3,120})\\n",
+   "note": "27/12/2026: sito ufficiale trovato con la ricerca web (Stefano «ritrovare tutti gli appuntamenti con relative fonti»)"
+  },
+  {
+   "metodo": "modello",
+   "citta": "rm",
+   "max": 80,
+   "genere": "Rock",
+   "tipo": "Concerto",
+   "nome": "Station Live Club – eventi",
+   "url": "https://www.stationliveclub.com/eventi",
+   "comune": "Roma",
+   "luogo": "Station Live Club",
+   "modello": "(?m)^(?P<tit>[^\\n]{3,140})\\n(?P<data>(?:lun|mar|mer|gio|ven|sab|dom) \\d\\d? [a-z]{3})\\nSTATION",
+   "note": "27/12/2026: sito ufficiale trovato con la ricerca web (Stefano «ritrovare tutti gli appuntamenti con relative fonti»)"
+  },
+  {
+   "metodo": "modello",
+   "citta": "rm",
+   "max": 80,
+   "genere": "Teatro",
+   "tipo": "Prosa",
+   "nome": "Nuovo Sala Gassman – calendario",
+   "url": "https://www.nuovosalagassman.com/spettacoli/calendario/grande-stagione/",
+   "comune": "Civitavecchia",
+   "luogo": "Teatro Nuovo Sala Gassman",
+   "modello": "(?m)^(?P<tit>[^\\n]{3,120})\\n(?P<chi>[^\\n]*regia[^\\n]*)\\n(?P<data>(?i:Luned[iì]|Marted[iì]|Mercoled[iì]|Gioved[iì]|Venerd[iì]|Sabato|Domenica)[^\\n]*?20\\d\\d) — ore (?P<ora>\\d\\d:\\d\\d)",
+   "note": "27/12/2026: sito ufficiale trovato con la ricerca web (Stefano «ritrovare tutti gli appuntamenti con relative fonti»)"
   }
  ],
  "vr": [
@@ -5581,6 +5677,20 @@
    "modello": "(?m)^(?P<tit>[^\\n]{3,100})\\n(?P<chi>[^\\n]{3,100})\\n(?P<data>\\d\\d?[^\\n]{0,60} 20\\d\\d)$",
    "periodo": true,
    "note": "26/12/2026: teatro muto riesplorato (Stefano «ritrovare tutti gli appuntamenti con relative fonti»)"
+  },
+  {
+   "metodo": "modello",
+   "citta": "na",
+   "max": 80,
+   "genere": "Teatro",
+   "tipo": "Prosa",
+   "nome": "Teatro Elicantropo – stagione",
+   "url": "https://www.teatroelicantropo.com/stagione-2026-2027/",
+   "comune": "Napoli",
+   "luogo": "Teatro Elicantropo",
+   "modello": "(?m)^(?P<data>[Dd]all?[’' ][^\\n]*?20\\d\\d|\\d\\d? e \\d\\d? (?i:gennaio|febbraio|marzo|aprile|maggio|giugno|settembre|ottobre|novembre|dicembre) 20\\d\\d) ore (?P<ora>\\d\\d:\\d\\d)[^\\n]*\\n(?P<chi>[^\\n]*?) presentan?o?\\n(?P<tit>[^\\n]{3,120})",
+   "periodo": true,
+   "note": "27/12/2026: sito ufficiale trovato con la ricerca web (Stefano «ritrovare tutti gli appuntamenti con relative fonti»)"
   }
  ],
  "ve": [
@@ -12322,6 +12432,23 @@
    "comune_obbligatorio": true,
    "note": "26/12/2026: Stefano «continua con la ricerca fonti»",
    "luogo_da_evento": true
+  },
+  {
+   "metodo": "modello",
+   "citta": "ud",
+   "max": 80,
+   "genere": "Classica",
+   "tipo": "Concerto",
+   "nome": "Amici della Musica di Udine – stagione",
+   "url": "https://www.amicimusica.ud.it/it/it/node/60",
+   "comune": "Udine",
+   "luogo": "",
+   "modello": "(?m)^(?P<data>(?:Lunedi|Martedi|Mercoled[iì]|Giovedi|Venerd[iì]|Sabato|Domenica) \\d\\d? (?i:gennaio|febbraio|marzo|aprile|maggio|giugno|settembre|ottobre|novembre|dicembre) 20\\d\\d) (?:\\* )?(?P<tit>[^\\n]{3,140})\\n(?P<sede>Torre|Teatro Palamostre)[^\\n]*?ore (?P<ora>\\d\\d\\.\\d\\d) (?P<chi>[^\\n]{3,140})",
+   "sedi": {
+    "Torre": "Torre di Santa Maria, Udine",
+    "Palamostre": "Teatro Palamostre, Udine"
+   },
+   "note": "27/12/2026: sito ufficiale trovato con la ricerca web (Stefano «ritrovare tutti gli appuntamenti con relative fonti»)"
   }
  ],
  "vt": [
@@ -18346,6 +18473,37 @@
    "comune_obbligatorio": true,
    "note": "26/12/2026: Stefano «continua con la ricerca fonti»",
    "luogo_da_evento": true
+  },
+  {
+   "metodo": "modello",
+   "citta": "an",
+   "max": 80,
+   "genere": "Rock",
+   "tipo": "Concerto",
+   "nome": "Mamamia – concerti",
+   "url": "https://www.mamamia.it/eventi",
+   "comune": "Senigallia",
+   "luogo": "Mamamia",
+   "modello": "(?m)^(?P<tit>[^\\n]{3,120})\\n(?P<data>[a-zì]+, \\d\\d? (?i:gennaio|febbraio|marzo|aprile|maggio|giugno|settembre|ottobre|novembre|dicembre) 20\\d\\d)\\n(?P<ora>(?:1\\d|2[01]):\\d\\d) -",
+   "note": "27/12/2026: sito ufficiale trovato con la ricerca web (Stefano «ritrovare tutti gli appuntamenti con relative fonti»)"
+  },
+  {
+   "metodo": "modello",
+   "citta": "an",
+   "max": 80,
+   "genere": "Classica",
+   "tipo": "Concerto",
+   "nome": "Amici della Musica di Ancona – stagione",
+   "url": "https://www.amicimusica.an.it/events/stagione-concertistica-2026-2027",
+   "comune": "Ancona",
+   "luogo": "",
+   "modello": "(?m)^\\]\\n(?P<tit>[^\\n]{3,140})\\n(?P<data>\\d\\d? (?i:gennaio|febbraio|marzo|aprile|maggio|giugno|settembre|ottobre|novembre|dicembre) 20\\d\\d) ore\\n(?P<ora>\\d\\d:\\d\\d)\\n[^\\n]*\\n(?P<sede>[^\\n]+)",
+   "sedi": {
+    "Sperimentale": "Teatro Sperimentale, Ancona",
+    "Muse": "Teatro delle Muse, Ancona",
+    "Tamburi": "Auditorium Tamburi – Mole Vanvitelliana, Ancona"
+   },
+   "note": "27/12/2026: sito ufficiale trovato con la ricerca web (Stefano «ritrovare tutti gli appuntamenti con relative fonti»)"
   }
  ],
  "pu": [
@@ -21811,6 +21969,20 @@
    "comune_obbligatorio": false,
    "note": "26/12/2026: Stefano «continua con la ricerca fonti»",
    "luogo_da_evento": true
+  },
+  {
+   "metodo": "modello",
+   "citta": "ct",
+   "max": 80,
+   "genere": "Teatro",
+   "tipo": "Prosa",
+   "nome": "Teatro ABC di Catania – stagione",
+   "url": "https://teatroabc.eu/",
+   "comune": "Catania",
+   "luogo": "Teatro ABC",
+   "modello": "(?m)^(?P<chi>[^\\n]{3,60})\\n(?P<tit>(?!di |Scritto|regia|adattamento|prod)[^\\n]{3,120})\\n(?:(?:di |Scritto|regia|adattamento|prod)[^\\n]*\\n)*(?P<data>\\d[^\\n]*20\\d\\d)\\nAcquista",
+   "periodo": true,
+   "note": "27/12/2026: sito ufficiale trovato con la ricerca web (Stefano «ritrovare tutti gli appuntamenti con relative fonti»)"
   }
  ],
  "rg": [

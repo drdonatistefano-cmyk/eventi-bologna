@@ -349,11 +349,13 @@ def modello(c, h, oggi=None):
         g = {k.rstrip("2"): testo(v).rstrip(" ,;") for k, v in m.groupdict().items() if v}   # «tit2»: la seconda forma dello stesso campo
         if g.get("data"): g["data"] = re.sub(r"^(?:[A-Z][a-z]{2})?(\d\d)([A-Z][a-z]{2})$", r"\1 \2", g["data"])   # «Ven01Gen»: il riquadro attacca giorno e mese
         if g.get("data"): g["data"] = re.sub(r"(?i)^(\d\d?)(gen|feb|mar|apr|mag|giu|lug|ago|set|ott|nov|dic)(20\d\d)$", r"\1 \2 \3", g["data"])   # «6GEN2027» (visitasondrio.it)
+        if g.get("data"): g["data"] = re.sub(r"^(?:\d\d?\.){2,}(?=\d\d? [A-Za-z])", lambda m: m.group(0).replace(".", "-"), g["data"])   # «3.4.8.9 Aprile 2027» (Teatro ABC di Catania)
         if g.get("data"): g["data"] = re.sub(r"^(\d\d?)\.(\d\d?)\.(\d\d)$", r"\1/\2/20\3", g["data"])   # «09.01.27» (Audiodrome di Moncalieri)
         if g.get("data"): g["data"] = re.sub(r"(?i)(" + MRX + r"(?:\s+20\d\d)?)\s+(\d{1,2}[.:]\d\d)", r"\1 ore \g<%d>" % (re.compile("(" + MRX + r"(?:\s+20\d\d)?)").groups + 1), g["data"])   # «Venerdì 8 Gennaio 20.45 Sabato 9 Gennaio 20.45»
         ora = ora_it((re.search(r"\d{1,2}(?:[.:,h]\d{2})?", g.get("ora", "").replace("H", ":")) or [""])[0]) or c.get("ora_solita", "")
         if "03:00" < ora < "09:00": ora = ""   # «La Ninetta del Verzee, 8:00»: un refuso del sito, meglio nessuna ora che una sbagliata
-        tit = g.get("tit", "").strip(" –-")
+        tit = re.sub(r"[\U0001F000-\U0001FAFF\u2600-\u27BF\uFE0F]", "", g.get("tit", "")).strip(" –-")   # «🌸 LEO CALABASH 🌸»
+        if re.match(r"[a-zà-ù]+(?:\s|$)", tit): tit = tit[0].upper() + tit[1:]   # «tootsie – il musical»
         if re.fullmatch(r"[\"“«][^\"“”«»]+[\"”»]", tit): tit = tit[1:-1].strip()
         gen = re.fullmatch(r"(?i)(spettacolo teatrale|(?:live )?in concerto)", tit)   # «Fausto Leali / in concerto»: il titolo è chi c'è, non la parola generica
         if gen: tit = (g.get("chi", "") + (" in concerto" if "concerto" in tit.lower() else "")).strip() if g.get("chi") else ""; g["chi"] = ""
