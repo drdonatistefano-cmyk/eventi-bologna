@@ -21335,7 +21335,25 @@
 "P|Teatro Sociale di Fasano, Fasano": "2026-12-26",
 "Teatro E. Balzan, Badia Polesine": "2026-12-26",
 "P|Teatro E. Balzan, Badia Polesine": "2026-12-26",
-"Auditorium Comunale di Assemini, Assemini": "2026-12-26"
+"Auditorium Comunale di Assemini, Assemini": "2026-12-26",
+"Cineteatro Olbia, Olbia": "2026-12-26",
+"Teatro Civico Oriana Fallaci, Ozieri": "2026-12-26",
+"P|Teatro Civico Oriana Fallaci, Ozieri": "2026-12-26",
+"Teatro dei Sozofili, Modigliana": "2026-12-26",
+"P|Teatro dei Sozofili, Modigliana": "2026-12-26",
+"Teatro Italia, Rocca San Casciano": "2026-12-26",
+"Auditorium Rita Levi Montalcini, Mirandola": "2026-12-26",
+"Centro Civico Gino Pellegrini, Conselice": "2026-12-26",
+"P|Centro Civico Gino Pellegrini, Conselice": "2026-12-26",
+"Teatro Comunale Pompeo Piazza, Fontanellato": "2026-12-26",
+"Teatro Comunale Ruggeri, Guastalla": "2026-12-26",
+"Teatro Comunale S. Mercadante, Cerignola": "2026-12-26",
+"Sala delle Udienze del Castello Ducale di Torremaggiore, Torremaggiore": "2026-12-26",
+"P|Sala delle Udienze del Castello Ducale di Torremaggiore, Torremaggiore": "2026-12-26",
+"Teatro Raffaele Lembo, Canosa di Puglia": "2026-12-26",
+"Teatro Comunale Garibaldi, Bisceglie": "2026-12-26",
+"Teatro Akinu Congia, Sanluri": "2026-12-26",
+"P|Teatro Akinu Congia, Sanluri": "2026-12-26"
 },
 "Vicolo Alemagna, Bologna": [
 {
@@ -163956,5 +163974,378 @@
 "comune": "Assèmini/Assemini",
 "fonte": "photon"
 }
+],
+"Cineteatro Olbia, Olbia": [],
+"P|Cineteatro Olbia, Olbia": [
+{
+"lat": 40.9232659,
+"lon": 9.5027442,
+"tipo": "town",
+"nome": "Terranoa/Olbia",
+"classe": "place",
+"comune": "",
+"fonte": "photon"
+},
+{
+"lat": 40.899377,
+"lon": 9.5177467,
+"tipo": "aerodrome",
+"nome": "Aeroporto di Olbia-Costa Smeralda",
+"classe": "aeroway",
+"comune": "Terranoa/Olbia",
+"fonte": "photon"
+}
+],
+"W|Cineteatro Olbia|Olbia": [],
+"Teatro Civico Oriana Fallaci, Ozieri": [],
+"P|Teatro Civico Oriana Fallaci, Ozieri": [],
+"W|Teatro Civico Oriana Fallaci|Ozieri": [],
+"Ozieri, provincia di Sassari": [
+{
+"lat": 40.6130992,
+"lon": 8.9756704,
+"tipo": "river",
+"nome": "Riu Mannu di Ozieri",
+"classe": "waterway",
+"comune": ""
+}
+],
+"Ozieri, città metropolitana di Sassari": [
+{
+"lat": 40.5859373,
+"lon": 9.0010431,
+"tipo": "administrative",
+"nome": "Otieri/Ozieri",
+"classe": "boundary",
+"comune": "Otieri/Ozieri"
+}
+],
+"Ozieri, Sassari": [
+{
+"lat": 40.5859373,
+"lon": 9.0010431,
+"tipo": "administrative",
+"nome": "Otieri/Ozieri",
+"classe": "boundary",
+"comune": "Otieri/Ozieri"
+}
+],
+"Ozieri, Italia": [
+{
+"lat": 40.5859373,
+"lon": 9.0010431,
+"tipo": "administrative",
+"nome": "Otieri/Ozieri",
+"classe": "boundary",
+"comune": "Otieri/Ozieri"
+}
+],
+"Teatro dei Sozofili, Modigliana": [],
+"P|Teatro dei Sozofili, Modigliana": [],
+"W|Teatro dei Sozofili|Modigliana": [],
+"Teatro Italia, Rocca San Casciano": [],
+"P|Teatro Italia, Rocca San Casciano": [
+{
+"lat": 44.0590962,
+"lon": 11.8420614,
+"tipo": "village",
+"nome": "Rocca San Casciano",
+"classe": "place",
+"comune": "",
+"fonte": "photon"
+},
+{
+"lat": 44.0848588,
+"lon": 11.8364825,
+"tipo": "isolated_dwelling",
+"nome": "Limisano di Rocca San Casciano",
+"classe": "place",
+"comune": "Rocca San Casciano",
+"fonte": "photon"
+},
+{
+"lat": 43.6577377,
+"lon": 11.1841868,
+"tipo": "yes",
+"nome": "Teatro Niccolini",
+"classe": "building",
+"comune": "San Casciano in Val di Pesa",
+"fonte": "photon"
+}
+],
+"W|Teatro Italia|Rocca San Casciano": [
+[
+44.468855,
+12.082402
+],
+[
+41.910778,
+12.514889
 ]
+],
+"Rocca San Casciano, provincia di Forlì-Cesena": [
+{
+"lat": 44.0590962,
+"lon": 11.8420614,
+"tipo": "administrative",
+"nome": "Rocca San Casciano",
+"classe": "boundary",
+"comune": "Rocca San Casciano"
+}
+],
+"Auditorium Rita Levi Montalcini, Mirandola": [],
+"P|Auditorium Rita Levi Montalcini, Mirandola": [
+{
+"lat": 44.8781668,
+"lon": 11.0786818,
+"tipo": "theatre",
+"nome": "Aula Magna Rita Levi Montalcini",
+"classe": "amenity",
+"comune": "Mirandola",
+"fonte": "photon"
+}
+],
+"W|Auditorium Rita Levi Montalcini|Mirandola": [],
+"Mirandola, provincia di Modena": [
+{
+"lat": 44.8872071,
+"lon": 11.0661063,
+"tipo": "administrative",
+"nome": "Mirandola",
+"classe": "boundary",
+"comune": "Mirandola"
+},
+{
+"lat": 44.8916681,
+"lon": 11.1118719,
+"tipo": "station",
+"nome": "Mirandola",
+"classe": "railway",
+"comune": "Mirandola"
+}
+],
+"Concordia sulla Secchia, provincia di Modena": [
+{
+"lat": 44.913174,
+"lon": 10.983297,
+"tipo": "administrative",
+"nome": "Concordia sulla Secchia",
+"classe": "boundary",
+"comune": "Concordia sulla Secchia"
+}
+],
+"Centro Civico Gino Pellegrini, Conselice": [],
+"P|Centro Civico Gino Pellegrini, Conselice": [],
+"W|Centro Civico Gino Pellegrini|Conselice": [],
+"Conselice, provincia di Ravenna": [
+{
+"lat": 44.5127578,
+"lon": 11.8291743,
+"tipo": "administrative",
+"nome": "Conselice",
+"classe": "boundary",
+"comune": "Conselice"
+}
+],
+"Teatro Girolamo Magnani, Fidenza": [
+{
+"lat": 44.8658571,
+"lon": 10.0600237,
+"tipo": "theatre",
+"nome": "Teatro Girolamo Magnani",
+"classe": "amenity",
+"comune": "Fidenza"
+}
+],
+"Teatro Comunale Pompeo Piazza, Fontanellato": [],
+"P|Teatro Comunale Pompeo Piazza, Fontanellato": [
+{
+"lat": 44.8816487,
+"lon": 10.1718005,
+"tipo": "theatre",
+"nome": "Teatro Pompeo Piazza",
+"classe": "amenity",
+"comune": "Fontanellato",
+"fonte": "photon"
+}
+],
+"Teatro Giuseppe Verdi, Busseto": [
+{
+"lat": 44.9815241,
+"lon": 10.0412111,
+"tipo": "theatre",
+"nome": "Teatro Giuseppe Verdi",
+"classe": "amenity",
+"comune": "Busseto"
+}
+],
+"Busseto, provincia di Parma": [
+{
+"lat": 44.9809569,
+"lon": 10.0424746,
+"tipo": "administrative",
+"nome": "Busseto",
+"classe": "boundary",
+"comune": "Busseto"
+}
+],
+"Bibbiano, provincia di Reggio Emilia": [
+{
+"lat": 44.6634303,
+"lon": 10.4727188,
+"tipo": "administrative",
+"nome": "Bibbiano",
+"classe": "boundary",
+"comune": "Bibbiano"
+},
+{
+"lat": 44.6607499,
+"lon": 10.4748738,
+"tipo": "administrative",
+"nome": "Bibbiano",
+"classe": "boundary",
+"comune": "Bibbiano"
+}
+],
+"Teatro Comunale Ruggeri, Guastalla": [],
+"P|Teatro Comunale Ruggeri, Guastalla": [
+{
+"lat": 43.4814789,
+"lon": 13.1387148,
+"tipo": "theatre",
+"nome": "Teatro comunale Beniamino Gigli",
+"classe": "amenity",
+"comune": "Monte Roberto",
+"fonte": "photon"
+}
+],
+"W|Teatro Comunale Ruggeri|Guastalla": [],
+"Guastalla, provincia di Reggio Emilia": [
+{
+"lat": 44.9213206,
+"lon": 10.654197,
+"tipo": "administrative",
+"nome": "Guastalla",
+"classe": "boundary",
+"comune": "Guastalla"
+}
+],
+"Teatro Comunale S. Mercadante, Cerignola": [],
+"P|Teatro Comunale S. Mercadante, Cerignola": [
+{
+"lat": 41.2661506,
+"lon": 15.8981509,
+"tipo": "theatre",
+"nome": "Teatro Saverio Mercadante",
+"classe": "amenity",
+"comune": "Cerignola",
+"fonte": "photon"
+}
+],
+"W|Teatro Comunale S. Mercadante|Cerignola": [],
+"Sala delle Udienze del Castello Ducale di Torremaggiore, Torremaggiore": [],
+"P|Sala delle Udienze del Castello Ducale di Torremaggiore, Torremaggiore": [],
+"W|Sala delle Udienze del Castello Ducale di Torremaggiore|Torremaggiore": [],
+"Torremaggiore, provincia di Foggia": [
+{
+"lat": 41.6874769,
+"lon": 15.292956,
+"tipo": "administrative",
+"nome": "Torremaggiore",
+"classe": "boundary",
+"comune": "Torremaggiore"
+},
+{
+"lat": 41.6151403,
+"lon": 15.2221322,
+"tipo": "administrative",
+"nome": "Torremaggiore",
+"classe": "boundary",
+"comune": "Torremaggiore"
+}
+],
+"Teatro Comunale Giuseppe Verdi, San Severo": [
+{
+"lat": 41.6879233,
+"lon": 15.3806137,
+"tipo": "theatre",
+"nome": "Teatro Comunale Giuseppe Verdi",
+"classe": "amenity",
+"comune": "San Severo"
+}
+],
+"Teatro Raffaele Lembo, Canosa di Puglia": [],
+"P|Teatro Raffaele Lembo, Canosa di Puglia": [
+{
+"lat": 41.2223609,
+"lon": 16.0655273,
+"tipo": "theatre",
+"nome": "Teatro Lembo",
+"classe": "amenity",
+"comune": "Canosa di Puglia",
+"fonte": "photon"
+}
+],
+"W|Teatro Raffaele Lembo|Canosa di Puglia": [],
+"Teatro Comunale Garibaldi, Bisceglie": [],
+"P|Teatro Comunale Garibaldi, Bisceglie": [
+{
+"lat": 41.2404681,
+"lon": 16.5032256,
+"tipo": "theatre",
+"nome": "Teatro Garibaldi",
+"classe": "amenity",
+"comune": "Bisceglie",
+"fonte": "photon"
+},
+{
+"lat": 43.6193579,
+"lon": 11.4694888,
+"tipo": "library",
+"nome": "Biblioteca del Teatro comunale Garibaldi",
+"classe": "amenity",
+"comune": "Figline e Incisa Valdarno",
+"fonte": "photon"
+},
+{
+"lat": 43.4741008,
+"lon": 10.7284334,
+"tipo": "theatre",
+"nome": "Teatro Comunale",
+"classe": "amenity",
+"comune": "Lajatico",
+"fonte": "photon"
+}
+],
+"W|Teatro Comunale Garibaldi|Bisceglie": [
+[
+43.61921,
+11.46943
+],
+[
+41.240553,
+16.503025
+],
+[
+36.9082,
+15.13561
+],
+[
+37.237983,
+14.512587
+]
+],
+"Teatro Centrale, Carbonia": [
+{
+"lat": 39.1655229,
+"lon": 8.5267554,
+"tipo": "theatre",
+"nome": "Teatro Centrale",
+"classe": "amenity",
+"comune": "Carbonia"
+}
+],
+"Teatro Akinu Congia, Sanluri": [],
+"P|Teatro Akinu Congia, Sanluri": [],
+"W|Teatro Akinu Congia|Sanluri": []
 }
