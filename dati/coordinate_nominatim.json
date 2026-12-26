@@ -17929,7 +17929,7 @@
 "Pettirosso Cocktail Bar, Lugo": "2026-12-10",
 "P|Pettirosso Cocktail Bar, Lugo": "2026-12-10",
 "Cala Zingaro, Cervia": "2026-12-24",
-"692 Secret Garden, Roma": "2026-12-10",
+"692 Secret Garden, Roma": "2026-12-26",
 "Qvinto, Roma": "2026-12-24",
 "P|Qvinto, Roma": "2026-12-24",
 "Spazio Mecenate, Roma": "2026-12-24",
@@ -21417,7 +21417,11 @@
 "Sala della comunità, Lomagna": "2026-12-26",
 "Aud. San Vigilio, Calco": "2026-12-26",
 "Teatro Lina Wertmüller, Ariano Irpino": "2026-12-26",
-"P|Teatro Lina Wertmüller, Ariano Irpino": "2026-12-26"
+"P|Teatro Lina Wertmüller, Ariano Irpino": "2026-12-26",
+"Piccolo Teatro Domenico Micali, Ciampino": "2026-12-26",
+"P|Piccolo Teatro Domenico Micali, Ciampino": "2026-12-26",
+"Teatro Santa Eurosia, Lariano": "2026-12-26",
+"Lariano, provincia di Roma": "2026-12-26"
 },
 "Vicolo Alemagna, Bologna": [
 {
@@ -166628,5 +166632,338 @@
 "classe": "boundary",
 "comune": "Ariano Irpino"
 }
-]
+],
+"O|Profumo|Roma": [
+{
+"nome": "Profumo di pane",
+"lat": 41.9291599,
+"lon": 12.5678536
+},
+{
+"nome": "Profumo Maison d'Hotes",
+"lat": 41.889061,
+"lon": 12.497476
+},
+{
+"nome": "Profumo di carta",
+"lat": 42.0378707,
+"lon": 12.3107932
+},
+{
+"nome": "Profumo di caffè",
+"lat": 41.8932795,
+"lon": 12.5639107
+},
+{
+"nome": "Erboristeria Il Profumo della Natura, Laboratorio Fitoterapico",
+"lat": 41.8780279,
+"lon": 12.5413271
+},
+{
+"nome": "Profumo di Mirto",
+"lat": 41.8774661,
+"lon": 12.5252998
+},
+{
+"nome": "Officina Profumo Farmaceutica di Santa Maria Novella",
+"lat": 41.9055256,
+"lon": 12.479639
+},
+{
+"nome": "Profumo di grano... e di caffè",
+"lat": 41.864821,
+"lon": 12.6881857
+},
+{
+"nome": "Profumo Spazio Sensoriale",
+"lat": 41.9506969,
+"lon": 12.4611259
+}
+],
+"O|Antica Stamperia Rubattino Roma|Roma": [],
+"O|Basilica di Santa Maria in Ara Coeli Roma|Roma": [],
+"O|Qvinto|Roma": [],
+"O|Teatro in casa|Roma": [],
+"O|Teatro 1|Roma": [],
+"O|Instituto Cervantes Roma|Roma": [],
+"O|Secret Location|Roma": [],
+"O|Maison Rosé|Roma": [],
+"O|Teatro Belli di Antonio Salines Roma|Roma": [],
+"O|Rhizome|Roma": [],
+"O|Location varie presenti nell'articolo|Roma": [],
+"O|EUR Music Fest|Roma": [],
+"O|Roma luoghi vari|Roma": [],
+"Piccolo Teatro Domenico Micali, Ciampino": [],
+"P|Piccolo Teatro Domenico Micali, Ciampino": [],
+"W|Piccolo Teatro Domenico Micali|Ciampino": [],
+"O|Piccolo Teatro Domenico Micali|Ciampino": [],
+"O|692 Secret Garden|Roma": [],
+"Teatro Santa Eurosia, Lariano": [],
+"P|Teatro Santa Eurosia, Lariano": [
+{
+"lat": 41.72751,
+"lon": 12.8335114,
+"tipo": "place_of_worship",
+"nome": "Santa Maria Immacolata",
+"classe": "amenity",
+"comune": "Lariano",
+"fonte": "photon"
+}
+],
+"W|Teatro Santa Eurosia|Lariano": [],
+"O|Teatro Santa Eurosia|Lariano": [],
+"Lariano, provincia di Roma": [],
+"P|Lariano, provincia di Roma": [
+{
+"lat": 41.7345601,
+"lon": 12.8409803,
+"tipo": "cemetery",
+"nome": "Cimitero di Lariano",
+"classe": "landuse",
+"comune": "Lariano",
+"fonte": "photon"
+},
+{
+"lat": 41.7206801,
+"lon": 12.8213171,
+"tipo": "unclassified",
+"nome": "Via di Colle Paccione",
+"classe": "highway",
+"comune": "Lariano",
+"fonte": "photon"
+},
+{
+"lat": 41.7186063,
+"lon": 12.8305072,
+"tipo": "residential",
+"nome": "Via di Colle Cagioli",
+"classe": "highway",
+"comune": "Lariano",
+"fonte": "photon"
+}
+],
+"Lariano, città metropolitana di Roma": [
+{
+"lat": 41.7251135,
+"lon": 12.8312761,
+"tipo": "administrative",
+"nome": "Lariano",
+"classe": "boundary",
+"comune": "Lariano"
+}
+],
+"O|Casa Museo Boncompagni Ludovisi|Roma": [
+{
+"nome": "Museo Boncompagni Ludovisi per le arti decorative",
+"lat": 41.9086748,
+"lon": 12.4951494
+},
+{
+"nome": "Palazzo Ludovisi Boncompagni",
+"lat": 41.9067347,
+"lon": 12.4802528
+},
+{
+"nome": "Villino Boncompagni Ludovisi",
+"lat": 41.9086167,
+"lon": 12.4951754
+},
+{
+"nome": "Borgo Boncompagni Ludovisi",
+"lat": 42.0654756,
+"lon": 12.5326374
+}
+],
+"O|Galleria Lombardi Roma|Roma": [],
+"O|MLAC – Museo Laboratorio di Arte Contemporanea|Roma": [],
+"O|Sedi varie|Roma": [],
+"O|Medina Art Gallery|Roma": [],
+"O|Club The Vision|Roma": [
+{
+"nome": "Aurelio Car Centro Revisioni",
+"lat": 41.9050859,
+"lon": 12.3882633
+},
+{
+"nome": "Autofficina Servizio Revisioni",
+"lat": 41.8530642,
+"lon": 12.4782046
+},
+{
+"nome": "[Terra-vision] Buses for Rome Airport",
+"lat": 41.9017153,
+"lon": 12.5033243
+},
+{
+"nome": "Ottica New Vision",
+"lat": 41.7385457,
+"lon": 12.2745669
+},
+{
+"nome": "Centro Revisioni Renzo Valentini",
+"lat": 41.8644378,
+"lon": 12.6379161
+},
+{
+"nome": "Ottica Visione",
+"lat": 41.8547866,
+"lon": 12.4788894
+},
+{
+"nome": "GrandVision Avanzi",
+"lat": 41.7631438,
+"lon": 12.3078844
+},
+{
+"nome": "Bus da aeroporto di Roma Fiumicino (Terravision, Schiaffini Travel)",
+"lat": 41.8987647,
+"lon": 12.5033221
+},
+{
+"nome": "Centro Revisioni",
+"lat": 42.0058367,
+"lon": 12.3795016
+},
+{
+"nome": "Centro Revisioni - Non solo gomme",
+"lat": 41.7382948,
+"lon": 12.2934834
+},
+{
+"nome": "GranVision",
+"lat": 41.9331585,
+"lon": 12.4682798
+},
+{
+"nome": "CENTRO REVISIONI PIETRALATA",
+"lat": 41.9263723,
+"lon": 12.5371381
+},
+{
+"nome": "Ottica vision",
+"lat": 41.9344531,
+"lon": 12.5279137
+}
+],
+"O|Arsenale Cenci|Roma": [],
+"O|Mattatoio di Testaccio Roma|Roma": [],
+"O|Cerveteri|Cerveteri": [],
+"O|Museo Ninfeo|Roma": [
+{
+"nome": "Ninfeo di Egeria",
+"lat": 41.8591593,
+"lon": 12.5242611
+},
+{
+"nome": "Fontana del Ninfeo",
+"lat": 41.8370952,
+"lon": 12.4678314
+},
+{
+"nome": "Ninfeo di Caligola (Horti Lamiani)",
+"lat": 41.8935388,
+"lon": 12.5058244
+},
+{
+"nome": "Museo Ninfeo di Piazza Vittorio (Horti Lamiani)",
+"lat": 41.8933609,
+"lon": 12.5055419
+},
+{
+"nome": "Cisterna Ninfeo",
+"lat": 41.8663539,
+"lon": 12.5263512
+},
+{
+"nome": "Il Ninfeo di Egeria",
+"lat": 41.859247,
+"lon": 12.5243906
+},
+{
+"nome": "Ninfeo della Lucchina",
+"lat": 41.9595473,
+"lon": 12.3903968
+},
+{
+"nome": "Ninfeo di Porta Marina (IV,VIII,3)",
+"lat": 41.750731,
+"lon": 12.2853832
+},
+{
+"nome": "Ninfeo della Pioggia",
+"lat": 41.8905969,
+"lon": 12.4874046
+},
+{
+"nome": "Ninfeo Bella Cenci",
+"lat": 41.8600455,
+"lon": 12.6143388
+},
+{
+"nome": "Ninfeo degli Eroti",
+"lat": 41.7532816,
+"lon": 12.2891164
+},
+{
+"nome": "Ninfeo",
+"lat": 41.9179891,
+"lon": 12.4785421
+},
+{
+"nome": "Ninfeo Bella Cenci",
+"lat": 41.8607692,
+"lon": 12.6149082
+},
+{
+"nome": "Ninfeo degli Annibaldi",
+"lat": 41.8917191,
+"lon": 12.4920286
+}
+],
+"O|Bracciano|Bracciano": [],
+"O|Studio Sales|Roma": [],
+"O|Galleria Mr. Chance|Roma": [],
+"O|Officine Nove|Roma": [],
+"O|Spazio Mecenate|Roma": [
+{
+"nome": "Tempio di Mecenate",
+"lat": 41.8941828,
+"lon": 12.5012021
+},
+{
+"nome": "Bar Mecenate",
+"lat": 41.8933488,
+"lon": 12.5010084
+},
+{
+"nome": "Mecenate Palace Hotel",
+"lat": 41.8967555,
+"lon": 12.4999163
+},
+{
+"nome": "Auditorium di Mecenate",
+"lat": 41.8939885,
+"lon": 12.5013438
+}
+],
+"O|Gazometro Ostiense|Roma": [],
+"O|Teldil Art Gallery|Roma": [],
+"O|Galleria Latina|Roma": [
+{
+"nome": "Porta Latina",
+"lat": 41.8765186,
+"lon": 12.5024875
+}
+],
+"O|Sant'andrea De Scaphis|Roma": [],
+"O|Drugstore Museum e Circuito Necropoli Portuense|Roma": [],
+"O|Von Buren Contemporary|Roma": [],
+"O|Musei di San Salvatore in Lauro|Roma": [
+{
+"nome": "Chiesa di San Salvatore in Lauro",
+"lat": 41.9007463,
+"lon": 12.469568
+}
+],
+"O|Sala 1 - Centro Internazionale d'Arte Contemporanea|Roma": []
 }
