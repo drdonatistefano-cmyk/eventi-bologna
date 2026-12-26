@@ -920,7 +920,7 @@ def siti_locali():
             elif e.get("artisti"):   # 8/12/2026: Xceed, Tacco: i nomi in cartellone dal JSON-LD (performer)
                 dn = descr_nomi(e["artisti"], e["titolo"], g, e.get("stile", ""))
                 if dn: x["descrizione"] = dn
-            if c["metodo"] == "circuito":   # 26/12/2026: circuiti teatrali regionali (scripts/circuiti.py)
+            if c["metodo"] in ("circuito", "modello"):   # 26/12/2026: circuiti teatrali regionali (scripts/circuiti.py)
                 in_guida = collections.Counter((y["luogo"], y.get("citta")) for y in ev if y.get("sezione") != "v")
                 x["luogo"] = RA.luogo_del_circuito(x["luogo"], x["citta"], in_guida)
                 x["_circuito"] = True

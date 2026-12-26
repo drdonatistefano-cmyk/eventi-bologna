@@ -35,7 +35,7 @@ def circuiti():
     """26/12/2026: i circuiti regionali non vanno mai in pausa (una provincia oggi senza date può averne a ottobre, e la
     pagina si legge comunque per le altre province della regione)."""
     conf = carica(os.path.join(R, "dati", "locali_sito.json"), {})
-    return {c["nome"] for v in conf.values() if isinstance(v, list) for c in v if c.get("metodo") in ("circuito", "atcl", "ertfvg")}
+    return {c["nome"] for v in conf.values() if isinstance(v, list) for c in v if c.get("metodo") in ("circuito", "atcl", "ertfvg", "modello")}
 
 
 def in_pausa(resa, mai=None):

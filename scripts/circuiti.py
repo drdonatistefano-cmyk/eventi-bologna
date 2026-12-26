@@ -9,9 +9,14 @@ tiene solo i comuni della provincia (comune_obbligatorio). Si usa dal metodo «c
   umbria    Umbria         teatrostabile.umbria.it/calendario/   «Gio 7 Gen 2027 - 21:00 - Teatro - Comune»
   ater      Emilia-Romagna ater.emr.it           pagine delle stagioni «Comune (RE), Teatro … Venerdì 13 Novembre 2026 Ore 20:30»
   arteven   Veneto         myarteven.it          elenco completo dentro la pagina iniziale (data, ora, teatro, comune, biglietti)
+  claps     Lombardia      claps.lombardia.it    una pagina per spettacolo (dati strutturati; il comune è nel nome del teatro)
+  bolzano   Alto Adige     teatro-bolzano.it     calendario a mesi, col comune (Bolzano, Merano, Bressanone, Brunico, Vipiteno)
+  letti     tutta Italia   dati/stagioni_lette.txt   stagioni scritte a frasi o in siti che GitHub non apre: lette in chat, coi soli fatti
+
+Per un teatro solo non serve un lettore: basta il metodo «modello» (una riga in dati/locali_sito.json, funzione modello).
 
 Le serate del mattino nei giorni di scuola (matinée per le classi) non sono per il pubblico: non entrano."""
-import datetime, html, json, re
+import datetime, html, json, os, re
 
 MESI = {m: i for i, m in enumerate("gen feb mar apr mag giu lug ago set ott nov dic".split(), 1)}
 MRX = r"(gen|feb|mar|apr|mag|giu|lug|ago|set|ott|nov|dic)[a-z]*\.?"
@@ -45,7 +50,7 @@ def nome_luogo(t):
     return re.sub(r"(?<=\s)(Di|Del|Dei|Degli|Delle|Della|Dell|Dello|De|Da|Al|Alla|E|La|Le|Il|In)(?=[\s’'])", lambda m: m.group(0).lower(), t)
 
 
-PICCOLE = set("il lo la i gli le l un uno una di del dello della dei degli delle d da dal dallo dalla dai dagli dalle a al allo alla ai agli alle in nel nello nella nei negli nelle con su sul sullo sulla sui sugli sulle per tra fra e ed o ma se che chi non ne ci vi si mi ti c ho ha è né nè come the of and an on to for".split())
+PICCOLE = set("il lo la i gli le l un uno una di del dello della dei degli delle d da dal dallo dalla dai dagli dalle a al allo alla ai agli alle in nel nello nella nei negli nelle con su sul sullo sulla sui sugli sulle per tra fra dell all dall nell sull du des e ed o ma se che chi non ne ci vi si mi ti c ho ha è né nè come the of and an on to for".split())
 
 
 ROMANI = re.compile(r"(?=.)X{0,3}(?:IX|IV|V?I{0,3})")
@@ -61,7 +66,7 @@ def titolo(t):
         if len(w) > 1 and w != "VI" and ROMANI.fullmatch(w): return w   # Riccardo III
         if w.lower() in PICCOLE and not inizio: return w.lower()
         return w[:1].upper() + w[1:].lower()
-    if t.isupper():
+    if t.replace("è", "È").isupper():
         out, inizio = [], True
         for x in re.findall(r"[^\W\d_]+|[\W\d_]+", t):
             if x[0].isalpha(): out.append(parola(x, inizio)); inizio = False
@@ -200,9 +205,146 @@ def arteven(pagine):
     return out
 
 
-LETTORI = {"cedac": cedac, "puglia": puglia, "umbria": umbria, "ater": ater, "arteven": arteven}
+# --- Lombardia --------------------------------------------------------------------------------------------------------
+def claps_pagine(p):
+    try: return [x["link"] for x in json.loads(p)]
+    except (ValueError, TypeError, KeyError): return []
+
+
+CLAPS_COMUNI = {"teatro linguaggicreativi": ("Teatro Linguaggicreativi", "Milano"), "pacta salone": ("PACTA Salone", "Milano"),
+                "teatro sant'afra": ("Teatro Sant'Afra", "Brescia"), "teatro comunale odeon lumezzane": ("Teatro Comunale Odeon", "Lumezzane")}   # comune non scritto o senza segno
+
+
+def comune_nel_nome(t):
+    """«Teatro del Tiracollo - Lonato del Garda (BS)», «Teatro Marconi | Calcinato (BS)», «Teatro Lirico di Magenta»."""
+    t = re.sub(r"\s*\((?:BS|MI|VA|BG|CO|CR|LC|LO|MN|MB|PV|SO)\)\s*$", "", t.strip())
+    if t.lower().replace("’", "'") in CLAPS_COMUNI: return CLAPS_COMUNI[t.lower().replace("’", "'")]
+    m = re.match(r"(.+?)\s*(?:\s[-–|]\s|,)\s*([A-Z][^,|]+)$", t) or re.match(r"(Teatro \w+) di ([A-Z][\w' ]+)$", t)
+    return (m.group(1).strip(), m.group(2).strip()) if m else (t, "")
+
+
+def claps(pagine):
+    out, visti = [], set()
+    for h in pagine:
+        l = re.search(r'(?s)itemprop="location".*?itemprop="name">(.*?)</span>', h or "")
+        tea, com = comune_nel_nome(testo(l.group(1))) if l else ("", "")
+        for n, u, a, m, g, o in re.findall(r'(?s)"@type": "Event",.{0,600}?"name": "([^"]*)",\s*"url": "([^"]*)",\s*"startDate": "(\d{4})-(\d{1,2})-(\d{1,2})T(\d{1,2}:\d\d)', h or ""):
+            try: d = datetime.date(int(a), int(m), int(g))
+            except ValueError: continue   # muto: data impossibile, scritta male nella pagina
+            k = (u, d, o)
+            if not com or k in visti or per_le_scuole(d, o.zfill(5)): continue
+            visti.add(k); out.append(serata(testo(n), d, o.zfill(5), u, tea, com))
+    return out
+
+
+# --- Alto Adige -------------------------------------------------------------------------------------------------------
+BOLZANO_TEATRI = {"Bolzano": "Teatro Comunale di Bolzano", "Merano": "Teatro Puccini", "Bressanone": "Forum Brixen", "Brunico": "Nobis", "Vipiteno": "Teatro Comunale di Vipiteno"}
+
+
+def bolzano(pagine):
+    """Calendario a mesi: «<h2>Gennaio 2027</h2>», i giorni, e in ogni giorno titolo e «20:30 - Merano»."""
+    out, visti = [], set()
+    for h in pagine:
+        pezzi = re.split(r"(?s)<h2>\s*([A-Z][a-z]+ 20\d\d)\s*</h2>", h or "")
+        for mese, corpo in zip(pezzi[1::2], pezzi[2::2]):
+            m, a = mese.split()
+            for giorno in re.split(r'<span class="day-number', corpo)[1:]:
+                g = re.search(r">\s*(\d{1,2})\s*</span>", giorno); d = data_it(g.group(1), m, a) if g else None
+                if not d: continue
+                for u, tit, det in re.findall(r'(?s)<a href="([^"]+)">\s*<div class="event">\s*<div class="event-title">(.*?)</div>\s*<div class="event-details">(.*?)</div>', giorno):
+                    x = re.match(r"(\d{1,2}[:.]\d\d) - (.+)$", testo(det)); tit = testo(re.sub(r"<br\s*/?>", ": ", tit)).replace(" : ", ": ")
+                    if not x or per_le_scuole(d, ora_it(x.group(1))): continue
+                    com = x.group(2).strip(); k = (u, d, x.group(1), com)
+                    if com not in BOLZANO_TEATRI or k in visti or re.match(r"Wednesday Theater Club|Sottosopra il Teatro|Teatro e letteratura", tit): continue   # incontri, non spettacoli
+                    visti.add(k); out.append(serata(tit, d, ora_it(x.group(1)), "https://www.teatro-bolzano.it" + u, BOLZANO_TEATRI[com], com))
+    return out
+
+
+# --- Date scritte a parole, modello, stagioni lette ------------------------------------------------------------------------
+GIORNI = ["lun", "mar", "mer", "gio", "ven", "sab", "dom"]
+
+
+def date_it(t, oggi=None):
+    """Tutte le date di una frase, in ordine: «19-20-21 Febbraio 2027», «Martedì 16 e mercoledì 17 marzo 2027», «Dal 15 Gen al
+    17 Gen», «da venerdì 2 a domenica 4 ottobre», «Venerdì 22 gennaio». Senza anno vale quello più vicino (da tre mesi fa a
+    nove avanti). Il giorno della settimana fa da controllo: se non torna con l'anno scritto né con quello vicino, la data
+    non vale (gli anni sbagliati dei comunicati: «giovedì 25 febbraio 2026» per il 2027)."""
+    oggi = oggi or datetime.date.today()
+    x = [[m.group(1), int(m.group(2)), m.group(3), m.group(4)] for m in re.finditer(
+        r"(?i)(?:\b(lun|mar|mer|gio|ven|sab|dom)[a-zì]*\.?\s+)?(?<![\d:.])\b(\d{1,2})[°º]?(?![\d:.]*\d)(?:\s+" + MRX + r"(?![a-z]))?(?:\s+(20\d\d))?", t or "")]
+    mese = anno = None
+    for r in reversed(x):   # il mese e l'anno scritti una volta valgono anche per i giorni prima
+        if r[2]: anno = r[3] or (anno if mese == r[2] else None); mese = r[2]
+        r[2], r[3] = mese, r[3] or anno
+    out = []
+    for w, g, m, a in x:
+        if not m: continue
+        vicini = [d for d in (data_it(g, m, y) for y in (oggi.year - 1, oggi.year, oggi.year + 1)) if d and -92 <= (d - oggi).days <= 273]
+        prove = ([data_it(g, m, a)] if a else []) + vicini
+        d = next((d for d in prove if d and (not w or GIORNI[d.weekday()] == w.lower())), None)
+        if d and d not in out: out.append(d)
+    if len(out) == 2 and re.search(r"(?i)\b(?:dal?|dall['’])\b.*\b(?:al?|all['’])\b", t) and 0 < (out[1] - out[0]).days < 40:
+        out = [out[0] + datetime.timedelta(days=n) for n in range((out[1] - out[0]).days + 1)]
+    return out
+
+
+def modello(c, h, oggi=None):
+    """26/12/2026, Stefano: «consolida le fonti»: la pagina di stagione di un teatro si legge con UNA riga dell'elenco, senza un
+    programma nuovo. Voce: «modello» = espressione coi nomi (?P<tit>) (?P<data>) e, se ci sono, (?P<ora>) (?P<chi>) (?P<sede>)
+    (?P<link>) (?P<cat>) (?P<iso>: data e ora in un pezzo); «sedi» = {espressione: "Teatro, Comune"}; «su» = "righe" (il testo della pagina, una riga per blocco: la norma) o "html"; «luogo» e «comune»
+    se la pagina non li scrive; «ora_solita» se la dice una volta sola."""
+    if c.get("su") != "html":
+        h = re.sub(r"(?s)<(script|style|svg|noscript|head)\b.*?</\1>", " ", h or "")
+        h = re.sub(r"(?i)<(?:br|/?(?:p|div|li|ul|h\d|tr|td|section|article|header|a))\b[^>]*>", "\n", h)
+        h = html.unescape(re.sub(r"<[^>]+>", "", h)).replace("\u200b", "")
+        h = "\n".join(r for r in (re.sub(r"\s+", " ", r).strip() for r in h.split("\n")) if r)
+    out, visti = [], set()
+    for m in re.finditer(c["modello"], h or ""):
+        g = {k.rstrip("2"): testo(v).rstrip(" ,;") for k, v in m.groupdict().items() if v}   # «tit2»: la seconda forma dello stesso campo
+        ora = ora_it((re.search(r"\d{1,2}(?:[.:,h]\d{2})?", g.get("ora", "").replace("H", ":")) or [""])[0]) or c.get("ora_solita", "")
+        tit = g.get("tit", "").strip(" \"“”«»–-")
+        if tit.endswith("..."): tit = re.split(r"\. | [-–] ", tit)[0] if re.search(r"\. | [-–] ", tit) else ""   # titolo tagliato dall'elenco: mai a metà
+        iso = re.match(r"(20\d\d-\d\d-\d\d)T(\d\d:\d\d)", g.get("iso", ""))
+        if iso: ora = iso.group(2)
+        sue = [(datetime.date.fromisoformat(iso.group(1)), ora)] if iso else \
+              [(d, ora_it(o)) for x, o in re.findall(r"(?i)(.+?)\bore\s+(\d{1,2}[.:]\d\d)", g.get("data", "")) for d in date_it(x, oggi)] or \
+              [(d, ora) for d in date_it(g.get("data", ""), oggi)]   # «sab 10 aprile ore 20:45 dom 11 aprile ore 18:00»: ogni sera la sua ora
+        for d, ora in sue:
+            k = (tit.lower(), d, ora)
+            if not tit or k in visti or per_le_scuole(d, ora): continue
+            visti.add(k)
+            s = serata(tit, d, ora, urllib_join(c["url"], g.get("link", "")), c.get("luogo") or "", c.get("comune") or "", g.get("cat", ""), g.get("chi", "").strip(" ."))
+            if g.get("sede"): s["sede"] = next((v for r, v in (c.get("sedi") or {}).items() if re.search(r, g["sede"], re.I)), re.sub(r"\s+[-–]\s+", ", ", g["sede"]))
+            out.append(s)
+    return out
+
+
+def urllib_join(base, link):
+    import urllib.parse
+    return urllib.parse.urljoin(base, link) if link else base
+
+
+FILE_LETTI = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "dati", "stagioni_lette.txt")
+
+
+def letti(pagine):
+    """dati/stagioni_lette.txt: «# Teatro | Comune | indirizzo della fonte | letto il», poi una riga per spettacolo
+    «2027-01-12+13 | 21:00 | Titolo | interpreti | genere» (+13 = anche il 13 dello stesso mese)."""
+    out, tea = [], None
+    for r in "\n".join(pagine).split("\n"):
+        v = [x.strip() for x in r.split("|")]
+        if r.startswith("# "): tea = [v[0][2:].strip()] + v[1:]; continue
+        if len(v) < 3 or not tea or r.startswith("//"): continue
+        mese, giorni = v[0][:8], v[0][8:].split("+")
+        for g in giorni:
+            d = datetime.date.fromisoformat(mese + g)
+            out.append(serata(v[2], d, v[1], tea[2], tea[0], tea[1], v[4] if len(v) > 4 else "", v[3] if len(v) > 3 else ""))
+    return out
+
+
+LETTORI = {"cedac": cedac, "puglia": puglia, "umbria": umbria, "ater": ater, "arteven": arteven, "claps": claps, "bolzano": bolzano, "letti": letti}
 # le pagine da aprire partendo dall'indirizzo della voce: nome del circuito → (come trovarle, si tiene anche la prima)
-SEGUE = {"puglia": (puglia_rassegne, False), "ater": (ater_stagioni, False)}
+SEGUE = {"puglia": (puglia_rassegne, False), "ater": (ater_stagioni, False), "claps": (claps_pagine, False)}
 
 
 def leggi(nome, url, prendi):
@@ -210,6 +352,7 @@ def leggi(nome, url, prendi):
     if nome == "umbria":   # il calendario mostra un mese; col suo filtro «dal … al …» dà tutta la stagione
         o = datetime.date.today()
         return umbria([prendi(url, {"from": o.isoformat(), "to": (o + datetime.timedelta(days=330)).isoformat()})])
+    if nome == "letti": return letti([open(FILE_LETTI, encoding="utf-8").read()])
     prima = prendi(url)
     if nome in SEGUE:
         trova, tieni = SEGUE[nome]

@@ -75,4 +75,41 @@ for a, b in (("VE NE DICO QUATTRO", "Ve ne Dico Quattro"), ("IL RITRATTO DI DORI
              ("Onora i padri– Una nuova Satira", "Onora i padri – Una nuova Satira"), ("Napoleon- Il fantasma", "Napoleon. Il fantasma"), ("MOLIÈRE. L’arte della beffa", "Molière. L’arte della beffa"), ("DITEGLI SEMPRE DI SÌ", "Ditegli Sempre di Sì"),
              ("Al Cavallino Bianco", "Al Cavallino Bianco"), ("Win for life", "Win for life"), ("ARIANNA E TESEO. UNA STORIA", "Arianna e Teseo. Una Storia"), ("Caravaggio – di chiaro", "Caravaggio. Di chiaro")):
     assert C.titolo(a) == b, (a, C.titolo(a))
+# 26/12/2026, regioni che mancavano. Lombardia: il comune sta nel nome del teatro
+assert [C.comune_nel_nome(x) for x in ("Teatro del Tiracollo - Lonato del Garda (BS)", "Teatro Marconi | Calcinato (BS)", "Teatro Lirico di Magenta", "Teatro Sant’Afra (BS)", "Sala senza comune")] == [
+    ("Teatro del Tiracollo", "Lonato del Garda"), ("Teatro Marconi", "Calcinato"), ("Teatro Lirico", "Magenta"), ("Teatro Sant'Afra", "Brescia"), ("Sala senza comune", "")]
+L = '<div itemprop="location"><span itemprop="name">Teatro Duse - Besozzo (VA)</span></div>{"@type": "Event","name": "PIETRE", "url": "https://c/p/", "startDate": "2027-2-13T20:45+1:00"}'
+assert prende(C.leggi("claps", "api", lambda u, d=None: '[{"link":"https://c/p/"}]' if u == "api" else L)) == [("Pietre", "2027-02-13", "20:45", "Teatro Duse, Besozzo")]
+# Alto Adige: calendario a mesi; gli incontri con gli attori non sono spettacoli
+B = ('<h2> Gennaio 2027 </h2><span class="day-number "> 11 </span><a href="/s/1"> <div class="event"> <div class="event-title"> Autoritratto </div> <div class="event-details"> 20:30 - Merano </div></div></a>'
+     '<span class="day-number "> 12 </span><a href="/s/2"> <div class="event"> <div class="event-title"> Wednesday Theater Club <br/> Lo Zar </div> <div class="event-details"> 18:30 - Bolzano </div></div></a>')
+assert prende(C.bolzano([B])) == [("Autoritratto", "2027-01-11", "20:30", "Teatro Puccini, Merano")], C.bolzano([B])
+
+# date a parole: elenco, da… a…, senza anno; il giorno della settimana smaschera l'anno sbagliato o la stagione vecchia
+O = datetime.date(2026, 12, 26)
+dd = lambda t: [x.isoformat()[2:] for x in C.date_it(t, O)]  # noqa: E731
+for t, a in (("19-20-21 Febbraio 2027", ["27-02-19", "27-02-20", "27-02-21"]), ("Martedì 16 e mercoledì 17 marzo 2027", ["27-03-16", "27-03-17"]), ("Dal 15 Gen al 17 Gen", ["27-01-15", "27-01-16", "27-01-17"]),
+             ("da venerdì 30 aprile a domenica 2 maggio", ["27-04-30", "27-05-01", "27-05-02"]), ("giovedì 25 febbraio 2026", ["27-02-25"]), ("sabato 17 e domenica 18 gennaio", []), ("26, 27 e 28 febbraio", ["27-02-26", "27-02-27", "27-02-28"])):
+    assert dd(t) == a, (t, dd(t))
+
+# lettore «a modello»: una riga dell'elenco basta per un teatro
+v = {"url": "https://t.it/s/", "luogo": "Teatro Civico", "comune": "Vercelli", "modello": r"(?m)^(?P<data>\d{1,2} \w+ 20\d\d)(?: ore (?P<ora>[\d.]+))? - (?P<tit>.+)$"}
+r = C.modello(v, "<style>x</style><p>21 gennaio 2027 - Ditegli sempre di sì</p><p>16 maggio 2027 ore 17.30 - Di Whisky e di vino</p>", O)
+assert prende(r) == [("Ditegli sempre di sì", "2027-01-21", "", "Teatro Civico, Vercelli"), ("Di Whisky e di vino", "2027-05-16", "17:30", "Teatro Civico, Vercelli")], r
+v = {"url": "https://t.it/s/", "luogo": "T", "comune": "C", "su": "html", "modello": r"(?s)<h1>(?P<tit>[^<]+)</h1>(?P<data>.*?)</p>"}
+r = C.modello(v, "<h1>CARI GENITORI</h1>SAB 10 APRILE 2027 ORE 20:45<br/>DOM 11 APRILE 2027 ORE 18:00</p><h1>La scommessa. Dramma in...</h1>5 marzo 2027</p>", O)
+assert prende(r) == [("Cari Genitori", "2027-04-10", "20:45", "T, C"), ("Cari Genitori", "2027-04-11", "18:00", "T, C"), ("La scommessa", "2027-03-05", "", "T, C")], r
+
+# stagioni lette in chat: il file è tutto leggibile, ogni testata ha teatro, comune vero, fonte e data
+r = C.letti([open(C.FILE_LETTI, encoding="utf-8").read()])
+comuni = {x.lower() for x in json.load(open(os.path.join(os.path.dirname(C.FILE_LETTI), "comuni_italia.json"), encoding="utf-8"))["comuni"]}
+assert len(r) > 200 and all(x["fonte"].startswith("https://") and x["titolo"] and x["sede"].rsplit(", ", 1)[1].lower().replace("’", "'") in comuni for x in r), [x for x in r if x["sede"].rsplit(", ", 1)[1].lower().replace("’", "'") not in comuni][:3]
+# ogni voce «a modello» ha l'espressione che si compila, con titolo e data
+import re  # noqa: E402
+for s, voci in json.load(open(os.path.join(os.path.dirname(C.FILE_LETTI), "locali_sito.json"), encoding="utf-8")).items():
+    for c in voci if isinstance(voci, list) else []:
+        if c.get("metodo") == "modello":
+            g = re.compile(c["modello"]).groupindex
+            assert "tit" in g and ("data" in g or "iso" in g) and (c.get("comune") or c.get("comune_obbligatorio")), (s, c["nome"])
+
 print("prova_circuiti: riuscita")

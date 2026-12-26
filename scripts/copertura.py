@@ -152,6 +152,19 @@ def circuiti(cat=None, legge=None):
     return out
 
 
+def modelli_caduti(oggi=None):
+    """26/12/2026: le pagine di stagione lette «a modello» (una riga di locali_sito.json per teatro) che da ottobre a marzo non danno
+    più nessuna data: la pagina è cambiata o la stagione nuova ha un altro indirizzo. E le stagioni lette in chat, se finite."""
+    oggi = oggi or datetime.date.today()
+    if not (oggi.month >= 10 or oggi.month <= 3): return []
+    conf = json.load(open(os.path.join(RADICE, "dati", "locali_sito.json"), encoding="utf-8")); out = []
+    for s, voci in conf.items():
+        if not isinstance(voci, list): continue
+        rep = (leggi_json(f"auto_{s}.json").get("fonti") or {}).get("siti dei locali") or {}
+        out += [f"{c['nome']} ({s})" for c in voci if c.get("metodo") == "modello" and not c.get("ferma") and c["nome"] in rep and not rep[c["nome"]].get("sul_sito")]
+    return out
+
+
 def leggi_json(nome):
     try: return json.load(open(os.path.join(RADICE, "dati", nome), encoding="utf-8"))
     except (OSError, ValueError): return {}   # muto: una provincia mai letta non ha ancora il suo registro
@@ -172,6 +185,9 @@ def scrivi(righe, oggi=None):
     for c in circuiti():
         s = "🔴 caduto a zero" if c["caduto"] else ("🔴 " if c["stato"] in APERTI else "🟠 " if c["stato"] == "a mano" else "🟢 ") + c["stato"]
         t.append(f"| {c['regione']} | {c['nome'] or '—'} | {s} | {'—' if c['date'] is None else c['date']} | {c['nota']} |")
+    conf = json.load(open(os.path.join(RADICE, "dati", "locali_sito.json"), encoding="utf-8"))
+    mod = sum(1 for v in conf.values() if isinstance(v, list) for c in v if c.get("metodo") == "modello")
+    t += ["", f"Teatri letti uno per uno, con la pagina della loro stagione: {mod}. Muti nell'ultimo giro: {', '.join(modelli_caduti(oggi)) or 'nessuno'}."]
     # la tabella qui sopra guarda 30 giorni: una stagione teatrale ne dura 180, e il vuoto da febbraio in poi non si vedeva
     lunga = (oggi + datetime.timedelta(days=180)).isoformat()
     poveri = sorted((conta(os.path.join(RADICE, CC.TUTTE[r["sigla"]][1]) if CC.TUTTE[r["sigla"]][1] else RADICE, "spettacoli", SEZIONI[0][2],
@@ -198,5 +214,5 @@ def scrivi(righe, oggi=None):
 
 if __name__ == "__main__":
     if "--caduti" in sys.argv:   # per l'allarme del lunedì (ripasso.yml): i circuiti che non danno più niente
-        print("; ".join(f"{c['regione']} ({c['nome']})" for c in circuiti() if c["caduto"])); sys.exit(0)
+        print("; ".join([f"{c['regione']} ({c['nome']})" for c in circuiti() if c["caduto"]] + modelli_caduti())); sys.exit(0)
     print("\n".join(scrivi(tabella())[:16]))
