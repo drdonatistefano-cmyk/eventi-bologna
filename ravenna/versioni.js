@@ -1,1 +1,1 @@
-window.ACH_VERSIONI={"eventi":"78bae6517f","eventi-presto":"faaca18619","eventi-resto":"3a75fe4091","serate":"26771a4dba","mostre":"3340d51443","cinema":"e1f651a1c2","incontri":"c2589c003d","visite":"714aa7857c"};
+window.ACH_VERSIONI={"eventi":"78bae6517f","eventi-presto":"faaca18619","eventi-resto":"3a75fe4091","serate":"26771a4dba","mostre":"3340d51443","cinema":"e6ef3a4be7","incontri":"c2589c003d","visite":"714aa7857c"};
