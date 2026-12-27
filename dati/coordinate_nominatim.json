@@ -21432,7 +21432,20 @@
 "Teatro Parrocchiale di Gargnano, Gargnano": "2026-12-26",
 "Ebbro Birreria Indipendente, Foggia": "2026-12-26",
 "P|Ebbro Birreria Indipendente, Foggia": "2026-12-26",
-"Teatro al Polo, Arezzo": "2026-12-26"
+"Teatro al Polo, Arezzo": "2026-12-26",
+"Il Sistina Chapiteau, Milano": "2026-12-27",
+"Sala Consiliare Pioltello, Pioltello": "2026-12-27",
+"Comfort Festival - Parco Villa Casati Stampa, Cinisello Balsamo": "2026-12-27",
+"P|Comfort Festival - Parco Villa Casati Stampa, Cinisello Balsamo": "2026-12-27",
+"Comfort Festival, Cinisello Balsamo": "2026-12-27",
+"P|Comfort Festival, Cinisello Balsamo": "2026-12-27",
+"Parco Villa Casati Stampa, Cinisello Balsamo": "2026-12-27",
+"Mercati Culturali Pordenone, Pordenone": "2026-12-27",
+"Delizia Estense di Benvignante, Argenta": "2026-12-27",
+"Cine Teatro la Perla, Torreglia": "2026-12-27",
+"Big Easy Music Club, Reggio di Calabria": "2026-12-27",
+"P|Big Easy Music Club, Reggio di Calabria": "2026-12-27",
+"Vicchio, provincia di Firenze": "2026-12-27"
 },
 "Vicolo Alemagna, Bologna": [
 {
@@ -169256,6 +169269,667 @@
 "nome": "Corso Roma",
 "classe": "highway",
 "comune": "Caviola"
+}
+],
+"Il Sistina Chapiteau, Milano": [],
+"P|Il Sistina Chapiteau, Milano": [
+{
+"lat": 41.9434273,
+"lon": 12.4851718,
+"tipo": "theatre",
+"nome": "Il Sistino Chapiteau",
+"classe": "amenity",
+"comune": "Roma",
+"fonte": "photon"
+}
+],
+"W|Il Sistina Chapiteau|Milano": [],
+"O|Il Sistina Chapiteau|Milano": [],
+"Sala Consiliare Pioltello, Pioltello": [],
+"P|Sala Consiliare Pioltello, Pioltello": [
+{
+"lat": 45.4970891,
+"lon": 9.3289977,
+"tipo": "events_venue",
+"nome": "Sala consigliare",
+"classe": "amenity",
+"comune": "Pioltello",
+"fonte": "photon"
+},
+{
+"lat": 43.8421794,
+"lon": 10.4821548,
+"tipo": "residential",
+"nome": "Via Saladini",
+"classe": "highway",
+"comune": "Lucca",
+"fonte": "photon"
+},
+{
+"lat": 43.8421809,
+"lon": 10.4811954,
+"tipo": "service",
+"nome": "Via Saladini",
+"classe": "highway",
+"comune": "Lucca",
+"fonte": "photon"
+}
+],
+"W|Sala Consiliare Pioltello|Pioltello": [],
+"O|Sala Consiliare Pioltello|Pioltello": [],
+"Comfort Festival - Parco Villa Casati Stampa, Cinisello Balsamo": [],
+"P|Comfort Festival - Parco Villa Casati Stampa, Cinisello Balsamo": [],
+"Comfort Festival, Cinisello Balsamo": [],
+"P|Comfort Festival, Cinisello Balsamo": [],
+"Parco Villa Casati Stampa, Cinisello Balsamo": [],
+"P|Parco Villa Casati Stampa, Cinisello Balsamo": [
+{
+"lat": 45.5543621,
+"lon": 9.2229594,
+"tipo": "yes",
+"nome": "Villa Ferrari Casnedi Casati Stampa di Soncino",
+"classe": "building",
+"comune": "Cinisello Balsamo",
+"fonte": "photon"
+}
+],
+"W|Comfort Festival - Parco Villa Casati Stampa|Cinisello Balsamo": [],
+"O|Comfort Festival - Parco Villa Casati Stampa|Cinisello Balsamo": [],
+"O|CineTempio Teatro Giordo|Tempio Pausania": [],
+"O|San Vito al Tagliamento|San Vito al Tagliamento": [],
+"O|Maniago|Maniago": [],
+"O|Casarsa della Delizia|Casarsa della Delizia": [],
+"O|Polcenigo|Polcenigo": [],
+"O|Teatro di Dardago|Budoia": [
+{
+"nome": "Dardago",
+"lat": 46.0534695,
+"lon": 12.5345156
+},
+{
+"nome": "Falesia di Dardago",
+"lat": 46.074124,
+"lon": 12.5129169
+},
+{
+"nome": "Scuola dell'Infanzia Budoia-Dardago \"Giovanni XXIII\"",
+"lat": 46.0534153,
+"lon": 12.5351101
+}
+],
+"O|Sala Eldorado|Fanna": [],
+"O|Palazzo Burovich|Sesto al Reghena": [
+{
+"nome": "Giardino all'italiana Burovich",
+"lat": 45.8475076,
+"lon": 12.8162449
+},
+{
+"nome": "Prati Burovich",
+"lat": 45.8476425,
+"lon": 12.8116464
+}
+],
+"O|Auditorium di Chions|Chions": [],
+"O|Salone Parrocchiale S. Zenone|Aviano": [],
+"Mercati Culturali Pordenone, Pordenone": [],
+"P|Mercati Culturali Pordenone, Pordenone": [
+{
+"lat": 45.9552299,
+"lon": 12.6603653,
+"tipo": "pedestrian",
+"nome": "Via del Mercato",
+"classe": "highway",
+"comune": "Pordenone",
+"fonte": "photon"
+},
+{
+"lat": 46.0501389,
+"lon": 12.8890447,
+"tipo": "park",
+"nome": "Circolo Culturale e Ricreativo di Pozzo",
+"classe": "leisure",
+"comune": "San Giorgio della Richinvelda",
+"fonte": "photon"
+},
+{
+"lat": 45.9561174,
+"lon": 12.6578103,
+"tipo": "marketplace",
+"nome": "Mercato Coldiretti",
+"classe": "amenity",
+"comune": "Pordenone",
+"fonte": "photon"
+}
+],
+"W|Mercati Culturali Pordenone|Pordenone": [],
+"O|Mercati Culturali Pordenone|Pordenone": [],
+"O|Notorious Cinemas|Fiume Veneto": [],
+"O|Uci Cinemas Fiume Veneto|Fiume Veneto": [],
+"O|Cinema all'aperto|Sacile": [],
+"O|Nuovo Mondo Lunano|Lunano": [
+{
+"nome": "Nuovo Mondo",
+"lat": 43.7287696,
+"lon": 12.428958
+}
+],
+"O|Discoteca Accademia|Sassocorvaro Auditore": [],
+"O|Maliabianca - Pesaro|Pesaro": [],
+"O|Ten Bistrot|Pesaro": [],
+"O|Locanda La Cerasa|San Costanzo": [],
+"O|L’Hospoda Praghese - Pesaro|Pesaro": [],
+"O|Circolo Mengaroni - Pesaro|Pesaro": [
+{
+"nome": "Circolo Mengaroni",
+"lat": 43.9133262,
+"lon": 12.9111645
+}
+],
+"O|Agriturismo la Grotta - Fano|Fano": [],
+"O|Rocket House Hamburger|Sassocorvaro Auditore": [],
+"O|Il Boccio - Orciano di Pesaro|Terre Roveresche": [],
+"O|Forumcaffè Fossombrone|Fossombrone": [],
+"O|La Vela - Ristorante Sunset Bar|Pesaro": [],
+"O|Villa Borghese - Vallefoglia|Vallefoglia": [],
+"O|Club 753 - Carpegna|Carpegna": [],
+"O|Mississippi Gabicce Mare|Gabicce Mare": [
+{
+"nome": "Mississippi",
+"lat": 43.9692776,
+"lon": 12.7554745
+}
+],
+"O|Gran Teatro all'aperto|Lucca": [],
+"O|Carnevale Viali a mare|Lucca": [],
+"O|Villa Bertelli|Lucca": [],
+"Villa Bertelli, Forte dei Marmi": [
+{
+"lat": 43.9688648,
+"lon": 10.1583502,
+"tipo": "building",
+"nome": "Villa Bertelli",
+"classe": "historic",
+"comune": "Forte dei Marmi"
+}
+],
+"O|Teatro Accademico Bagni di Lucca Villa|Lucca": [],
+"O|Fondazione Ragghianti e varie sedi del centro storico|Lucca": [
+{
+"nome": "Fondazione Centro Studi sull'Arte Licia e Carlo Ludovico Ragghianti",
+"lat": 43.8423924,
+"lon": 10.5107575
+},
+{
+"nome": "Biblioteca della Fondazione Centro studi sull'arte Licia e Carlo Ludovico Ragghianti",
+"lat": 43.8424481,
+"lon": 10.5107539
+}
+],
+"O|Complesso di San Francesco|Lucca": [],
+"O|Palazzo delle Esposizioni|Lucca": [],
+"O|Cinema Estivo|Capannori": [],
+"O|Scuderie Granducali|Seravezza": [],
+"O|Cinema Puccini|Barga": [
+{
+"nome": "Puccini",
+"lat": 44.045861,
+"lon": 10.4794246
+}
+],
+"O|Terme Club|Bagno di Romagna": [
+{
+"nome": "Terme Club Disco",
+"lat": 43.8371347,
+"lon": 11.9634135
+},
+{
+"nome": "Grand Hotel Terme Roseo",
+"lat": 43.8339338,
+"lon": 11.9589997
+},
+{
+"nome": "Parcheggio Ròseo Euroterme",
+"lat": 43.8305941,
+"lon": 11.9564422
+},
+{
+"nome": "Terme di S. Agnese",
+"lat": 43.8331386,
+"lon": 11.9587982
+},
+{
+"nome": "Hotel Ròseo Euroterme",
+"lat": 43.8317666,
+"lon": 11.9577874
+}
+],
+"O|Pub Paradiso - Cesenatico|Cesenatico": [
+{
+"nome": "Paradiso Sportcenter",
+"lat": 44.1767408,
+"lon": 12.4243347
+},
+{
+"nome": "Paradiso Sportcenter",
+"lat": 44.1769524,
+"lon": 12.4243669
+},
+{
+"nome": "Paradiso Sportcenter",
+"lat": 44.1768678,
+"lon": 12.4240933
+}
+],
+"O|Spazio Marte - Cesena|Cesena": [],
+"O|Teatro Civico Sinnai|Sinnai": [],
+"O|Biblioteca delle Minoranze Linguistiche e della Lingua Sarda Flumini di Quartu Sant'Elena|Cagliari": [],
+"O|Il Mulino|Cagliari": [],
+"O|CuevaRock Live|Quartucciu": [],
+"O|Montalcino|Montalcino": [],
+"O|Complesso dei Musei Civici|Siena": [],
+"O|Complesso Monumentale del Duomo di Siena|Siena": [],
+"O|Fortezza Poliziana|Siena": [],
+"O|Fortezza di Montepulciano|Siena": [],
+"O|Castelnuovo Berardenga|Castelnuovo Berardenga": [],
+"O|Asciano|Asciano": [],
+"O|Museo D’inverno|Siena": [],
+"O|Nuovo Cinema Vittoria|Foligno": [],
+"O|The Village Pub|Gubbio": [
+{
+"nome": "The Village",
+"lat": 43.3531331,
+"lon": 12.5767322
+}
+],
+"O|Rocca Albornoz|Spoleto": [
+{
+"nome": "Rocca albornoziana",
+"lat": 42.733943,
+"lon": 12.7401394
+},
+{
+"nome": "Rocca Albornoziana",
+"lat": 42.7342084,
+"lon": 12.7421949
+}
+],
+"O|Como|Como": [],
+"O|Teatro Fumagalli|Cantù": [],
+"O|Teatro Nuovo Rebbio|Como": [],
+"O|Sistema Museale Como|Como": [],
+"O|Teatro Fumagalli Cantu'|Como": [],
+"O|Como Fun|Erba": [],
+"O|Distretto Lago di Como|Como": [],
+"O|Cinelario|Menaggio": [],
+"O|Cine-Teatro della Rosa|Albavilla": [],
+"O|Uci Cinemas Montano Lucino|Montano Lucino": [],
+"O|Alcuni Teatro Sant'Anna|Treviso": [],
+"O|Conegliano|Conegliano": [],
+"O|Gigglemugs - Teatro Del Pane|Villorba": [
+{
+"nome": "Gigglemugs - Teatro Del Pane",
+"lat": 45.6960856,
+"lon": 12.2523667
+}
+],
+"O|Teatro J. Antiga Miane|Miane": [],
+"O|Sala Damiano Chiesa|Gaiarine": [],
+"O|Chiesa parrocchiale di San Giacomo Apostolo|Istrana": [],
+"O|Auditorium della Scuola Media di Zenson di Piave|Zenson di Piave": [
+{
+"nome": "Scuola Media",
+"lat": 45.6798654,
+"lon": 12.4930203
+}
+],
+"O|Valdobbiadene|Valdobbiadene": [],
+"O|B&B Marimastè|Roncade": [],
+"O|Centro Viriditas Psicologia|San Biagio di Callalta": [],
+"O|Auditorium|Vittorio Veneto": [],
+"O|Altivole|Altivole": [],
+"O|21Art|Villorba": [],
+"O|Villa Freya|Asolo": [],
+"O|Ca' Amata|Castelfranco Veneto": [
+{
+"nome": "Villa Ca' Amata",
+"lat": 45.694653,
+"lon": 11.9385481
+},
+{
+"nome": "Golf Club Ca' Amata",
+"lat": 45.6947942,
+"lon": 11.937917
+},
+{
+"nome": "Canale Cà Amata",
+"lat": 45.7020646,
+"lon": 11.9506819
+},
+{
+"nome": "Canale Cà Amata 1",
+"lat": 45.6967187,
+"lon": 11.9450454
+},
+{
+"nome": "Canale Cà Amata 1",
+"lat": 45.6815295,
+"lon": 11.9439766
+},
+{
+"nome": "Canale Cà Amata",
+"lat": 45.6852518,
+"lon": 11.9467923
+},
+{
+"nome": "Canale Cà Amata",
+"lat": 45.6843974,
+"lon": 11.946898
+},
+{
+"nome": "Canale Cà Amata 1",
+"lat": 45.6850625,
+"lon": 11.9448086
+},
+{
+"nome": "Canale Cà Amata 1",
+"lat": 45.6836429,
+"lon": 11.9451193
+},
+{
+"nome": "Canale Cà Amata",
+"lat": 45.6833898,
+"lon": 11.9470999
+},
+{
+"nome": "Canale Cà Amata",
+"lat": 45.6823702,
+"lon": 11.9480102
+},
+{
+"nome": "Canale Cà Amata",
+"lat": 45.6884857,
+"lon": 11.9473243
+},
+{
+"nome": "Canale Cà Amata",
+"lat": 45.6913562,
+"lon": 11.9501075
+},
+{
+"nome": "Canale Cà Amata",
+"lat": 45.6877525,
+"lon": 11.9472605
+},
+{
+"nome": "Canale Cà Amata",
+"lat": 45.687145,
+"lon": 11.946871
+},
+{
+"nome": "Canale Cà Amata 1",
+"lat": 45.6821718,
+"lon": 11.9447016
+},
+{
+"nome": "Canale Cà Amata 1",
+"lat": 45.6822759,
+"lon": 11.9448777
+},
+{
+"nome": "Canale Cà Amata 1",
+"lat": 45.6860343,
+"lon": 11.944666
+},
+{
+"nome": "Canale Cà Amata 1",
+"lat": 45.6869707,
+"lon": 11.9445222
+},
+{
+"nome": "Canale Cà Amata 1",
+"lat": 45.6886441,
+"lon": 11.9438947
+}
+],
+"O|Spazio Culturale \"Il Brolo\"|Mogliano Veneto": [],
+"O|Casa della Fantasia|Sarmede": [],
+"O|Cinema Multiplex Georges Melies|Conegliano": [],
+"O|Teatro Manzoni|Cassino": [
+{
+"nome": "Cinema Teatro Comunale Alessandro Manzoni",
+"lat": 41.4908214,
+"lon": 13.8289998
+}
+],
+"O|Teatro Comunale Vittoria|Frosinone": [],
+"O|Teatro Comunale Vittorio Gassman Ripi|Ripi": [
+{
+"nome": "Teatro Comunale Vittorio Gasman",
+"lat": 41.6125436,
+"lon": 13.426677
+}
+],
+"O|loc. La Forma|Serrone": [],
+"O|Bosco delle Favole|Cassino": [],
+"O|centro storico|Castro dei Volsci": [],
+"O|Centro storico|Villa Santo Stefano": [],
+"O|centro storico|Alatri": [
+{
+"nome": "Centro storico",
+"lat": 41.7251246,
+"lon": 13.3437303
+}
+],
+"O|centro storico|Ausonia": [],
+"O|Salone di Rappresentanza della Provincia di Frosinone|Frosinone": [],
+"O|Collepardo|Collepardo": [],
+"O|Isola del Liri|Isola del Liri": [],
+"O|Cinema Multisala Nestor|Frosinone": [],
+"O|Cinema Teatro|Isola del Liri": [],
+"O|Latisana|Latisana": [],
+"O|Codroipo|Codroipo": [],
+"O|Cividale del Friuli|Cividale del Friuli": [],
+"O|Gemona del Friuli|Gemona del Friuli": [],
+"O|Tavagnacco|Tavagnacco": [],
+"O|Fagagna|Fagagna": [],
+"O|Lestizza|Lestizza": [],
+"O|Precenicco|Precenicco": [],
+"O|Premariacco|Premariacco": [],
+"O|Talmassons|Talmassons": [],
+"O|Stadio Comunale G. Teghil|Lignano Sabbiadoro": [],
+"O|Castello|Udine": [
+{
+"nome": "Udine, castello",
+"lat": 46.0648681,
+"lon": 13.2367229
+},
+{
+"nome": "Colle del castello di Udine",
+"lat": 46.0649816,
+"lon": 13.2354716
+},
+{
+"nome": "Bar BirrOsteria \"La Buca del Castello\"",
+"lat": 46.0647217,
+"lon": 13.234505
+},
+{
+"nome": "Salita al Castello",
+"lat": 46.0636531,
+"lon": 13.2355945
+},
+{
+"nome": "Castello medievale",
+"lat": 46.0649191,
+"lon": 13.2365161
+},
+{
+"nome": "Il Castello di Udine",
+"lat": 46.0649135,
+"lon": 13.2365069
+},
+{
+"nome": "Castello",
+"lat": 46.0648572,
+"lon": 13.2362435
+},
+{
+"nome": "I musei del Castello",
+"lat": 46.0638872,
+"lon": 13.2358356
+},
+{
+"nome": "Arco Bollani e le salite al Castello",
+"lat": 46.06383,
+"lon": 13.2357586
+},
+{
+"nome": "Ascensore per il Castello",
+"lat": 46.0647373,
+"lon": 13.2346536
+},
+{
+"nome": "Santa Maria in Castello",
+"lat": 46.0645903,
+"lon": 13.2369411
+},
+{
+"nome": "Castello di Udine",
+"lat": 46.063814,
+"lon": 13.2356894
+},
+{
+"nome": "Castello di Udine",
+"lat": 46.0644119,
+"lon": 13.236071
+},
+{
+"nome": "Chiesa di Santa Maria di Castello",
+"lat": 46.0646833,
+"lon": 13.2366734
+},
+{
+"nome": "Al castello",
+"lat": 46.0652685,
+"lon": 13.2379125
+},
+{
+"nome": "Colle del Castello",
+"lat": 46.0648644,
+"lon": 13.236167
+},
+{
+"nome": "Linea M: Castello - Piazza Libertà",
+"lat": 46.0641665,
+"lon": 13.2359482
+}
+],
+"O|Sala Polifunzionale|Remanzacco": [],
+"O|Sala scuola materna|Bagnaria Arsa": [],
+"O|Centro civico Perini|Torreano": [
+{
+"nome": "Torreano Centro Civico Polifunzionale Sorelle Perini - Giardino Pubblico",
+"lat": 46.1302225,
+"lon": 13.4340833
+}
+],
+"O|Auditorium di Remanzacco|Remanzacco": [],
+"O|Teatro Comunale di Camino al Tagliamento|Camino al Tagliamento": [
+{
+"nome": "Teatro Comunale",
+"lat": 45.9271613,
+"lon": 12.9426682
+},
+{
+"nome": "Campo Sportivo Comunale",
+"lat": 45.934309,
+"lon": 12.9439693
+},
+{
+"nome": "Giardino pubblico comunale",
+"lat": 45.926958,
+"lon": 12.9411134
+}
+],
+"O|Sala Consiliare|Trasaghis": [],
+"O|Sappada|Sappada": [],
+"O|Make Spazio espositivo|Udine": [],
+"O|PalaCultura|Messina": [],
+"Delizia Estense di Benvignante, Argenta": [],
+"P|Delizia Estense di Benvignante, Argenta": [
+{
+"lat": 44.6832743,
+"lon": 11.7371396,
+"tipo": "attraction",
+"nome": "Delizia di Benvignante",
+"classe": "tourism",
+"comune": "Argenta",
+"fonte": "photon"
+},
+{
+"lat": 44.6819587,
+"lon": 11.7372909,
+"tipo": "place_of_worship",
+"nome": "Chiesa di Sant'Antonio da Padova",
+"classe": "amenity",
+"comune": "Argenta",
+"fonte": "photon"
+}
+],
+"Cine Teatro la Perla, Torreglia": [],
+"P|Cine Teatro la Perla, Torreglia": [
+{
+"lat": 45.3351284,
+"lon": 11.7275952,
+"tipo": "theatre",
+"nome": "Cinema Teatro La Perla",
+"classe": "amenity",
+"comune": "Torreglia",
+"fonte": "photon"
+}
+],
+"Big Easy Music Club, Reggio di Calabria": [],
+"P|Big Easy Music Club, Reggio di Calabria": [],
+"W|Big Easy Music Club|Reggio di Calabria": [],
+"Cervere, provincia di Cuneo": [
+{
+"lat": 44.6267867,
+"lon": 7.7665921,
+"tipo": "administrative",
+"nome": "Cervere",
+"classe": "boundary",
+"comune": "Cervere"
+}
+],
+"Vicchio, provincia di Firenze": [],
+"P|Vicchio, provincia di Firenze": [
+{
+"lat": 43.9332548,
+"lon": 11.4654055,
+"tipo": "village",
+"nome": "Vicchio",
+"classe": "place",
+"comune": "",
+"fonte": "photon"
+},
+{
+"lat": 43.7555546,
+"lon": 11.3452565,
+"tipo": "hamlet",
+"nome": "Vicchio di Rimaggio",
+"classe": "place",
+"comune": "Bagno a Ripoli",
+"fonte": "photon"
+},
+{
+"lat": 43.9334604,
+"lon": 11.4576782,
+"tipo": "station",
+"nome": "Vicchio",
+"classe": "railway",
+"comune": "Vicchio",
+"fonte": "photon"
 }
 ]
 }
