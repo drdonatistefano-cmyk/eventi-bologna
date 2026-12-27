@@ -67,7 +67,7 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 ## Padova
 
-13 fonti danno spettacoli su 25.
+13 fonti danno spettacoli su 26.
 
 ### Teatri e luoghi
 
@@ -84,6 +84,7 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 | Padova | [Centro Culturale Altinate/San Gaetano](https://www.taleateatro.eu/spettacoli/) | ⚪ in pausa |  | 2026-12-17 |  |
 | Padova | [Hall Padova](https://www.hallpadova.it/eventi/) | ⚪ in pausa |  | 2026-12-17 |  |
 | Padova | [Istituto di Cultura Italo Tedesco](https://www.icit.it/archivio/) | ⚪ in pausa |  | 2026-12-17 |  |
+| Padova | [Teatro Verdi](https://zedlive.com/eventi/) | 🔵 nuova |  |  |  |
 
 ### Circuiti regionali
 

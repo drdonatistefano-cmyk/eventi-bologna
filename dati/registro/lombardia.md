@@ -86,7 +86,7 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 ## Brescia
 
-15 fonti danno spettacoli su 37.
+15 fonti danno spettacoli su 38.
 
 ### Teatri e luoghi
 
@@ -104,6 +104,7 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 | Brescia | [Brixia Forum](https://brixiaforum.it/calendario/) | ⚪ in pausa |  | 2026-12-17 |  |
 | Montirone | [Teatro Sicomoro](https://teatrosicomoro.it/events/?ical=1) | ⚪ in pausa |  | 2026-12-17 |  |
 | Provaglio d'Iseo | [Teatro di Psicodramma](http://www.psicosociodramma.it/teatro/) | ⚪ in pausa |  | 2026-12-17 |  |
+| Brescia | [Teatro Clerici](https://zedlive.com/eventi/) | 🔵 nuova |  |  |  |
 | Brescia | [Teatro Sociale](https://teatrogrande.it/it) | ⛔ ferma |  | 2026-12-17 | 27/12/2026: non dava più niente; il teatro lo legge «Teatro Grande di Brescia – prossimi spettacoli» |
 | Pontevico | [Teatro Comunale](https://teatropontevico.it/) | ⛔ ferma | 2 | 2026-12-26 | 27/12/2026: non dava più niente; il teatro lo legge «Teatro di Pontevico – spettacoli» |
 
