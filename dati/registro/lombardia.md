@@ -445,7 +445,7 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 ## Milano
 
-60 fonti danno spettacoli su 97.
+61 fonti danno spettacoli su 97.
 
 ### Teatri e luoghi
 
@@ -470,7 +470,7 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 | Legnano | [Teatro Cinema Galleria di Legnano – prossimi spettacoli](https://www.teatrogalleria.it/prossimi-spettacoli/) | 🟢 dà spettacoli | 41 | 2026-12-27 |  |
 | Legnano | [Teatro Tirinnanzi di Legnano – spettacoli](https://www.teatrotirinnanzi.it/spettacoli/) | 🟢 dà spettacoli | 5 | 2026-12-27 |  |
 | Melzo | [Teatro Trivulzio di Melzo – prossimi eventi](https://www.teatrotrivulzio.it/) | 🟢 dà spettacoli | 5 | 2026-12-27 |  |
-| Milano | [Blue Note Milano – calendario](https://bluenotemilano.com/category/show/?anno=2027&mese=01) | 🟢 dà spettacoli | 43 | 2026-12-27 |  |
+| Milano | [Blue Note Milano – calendario](https://bluenotemilano.com/category/show/?anno=2027&mese=01) | 🟢 dà spettacoli | 42 | 2026-12-27 |  |
 | Milano | [CIQ](https://www.ciqmilano.it) | 🟢 dà spettacoli | 8 | 2026-12-27 |  |
 | Milano | [EcoTeatro – stagione](https://www.ecoteatro.com/stagione-26-27/) | 🟢 dà spettacoli | 13 | 2026-12-27 |  |
 | Milano | [Manifatture Teatrali Milanesi – in scena](https://www.mtmteatro.it) | 🟢 dà spettacoli | 2 | 2026-12-27 |  |
@@ -494,6 +494,7 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 | Milano | [Teatro della Memoria – calendario](https://teatrodellamemoria.it/) | 🟢 dà spettacoli | 24 | 2026-12-27 |  |
 | Milano | [Teatro della Quattordicesima – eventi](https://teatrodellaquattordicesima.it/eventi-alla-quattordicesima/) | 🟢 dà spettacoli | 18 | 2026-12-27 |  |
 | Milano | [The Club](https://www.theclubmilano.com/events) | 🟢 dà spettacoli | 14 | 2026-12-27 |  |
+| Paderno Dugnano | [Station Live Club – eventi](https://www.stationliveclub.com/eventi) | 🟢 dà spettacoli | 6 | 2026-12-27 |  |
 | Rho | [Teatro Civico Rho – stagione](https://www.teatrocivicorho.com/la-stagione-2026-27) | 🟢 dà spettacoli | 9 | 2026-12-27 |  |
 | Segrate | [Circolo Magnolia](https://www.circolomagnolia.it) | 🟢 dà spettacoli | 21 | 2026-12-27 |  |
 | Trezzo sull'Adda | [Le cave del ceppo](https://www.lecavedelceppo.it/it_it/eventi/) | 🟢 dà spettacoli | 2 | 2026-12-27 |  |
@@ -525,7 +526,6 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 | Milano | [Zelig](https://www.areazelig.it/) | ⚪ in pausa |  | 2026-12-16 |  |
 | Segrate | [Palazzo del Ghiaccio](http://www.frigoriferimilanesi.it/it/eventi/) | ⚪ in pausa |  | 2026-12-16 |  |
 | Sesto San Giovanni | [Teatro Officina](https://teatroofficina.it/eventi-spettacoli/il-comico/) | ⚪ in pausa |  | 2026-12-16 |  |
-| Paderno Dugnano | [Station Live Club – eventi](https://www.stationliveclub.com/eventi) | 🔵 nuova |  |  |  |
 | — | [Teatro Carcano](https://www.teatrocarcano.com) | ⛔ ferma | 5 | 2026-12-26 | 27/12/2026: non dava più niente; il teatro lo legge «Teatro Carcano – stagione 26-27» |
 | Assago | [Teatro Repower](https://www.teatrorepower.com) | ⛔ ferma |  | 2026-12-16 | 27/12/2026: non dava più niente; il teatro lo legge «Teatro Repower – stagione» |
 | Milano | [Blue Note](https://bluenotemilano.com/category/show/) | ⛔ ferma | 2 | 2026-12-26 | 27/12/2026: non dava più niente; il teatro lo legge «Blue Note Milano – calendario» |
