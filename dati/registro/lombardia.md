@@ -75,7 +75,7 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 ## Brescia
 
-15 fonti danno spettacoli su 26.
+14 fonti danno spettacoli su 27.
 
 ### Teatri e luoghi
 
@@ -89,11 +89,12 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 | Brescia | [Teatro Stabile di Brescia](https://www.centroteatralebresciano.it/spettacoli/produzioni-ctb) | 🟢 dà spettacoli | 1 | 2026-12-26 |  |
 | Lumezzane | [Vers e Ùs – rassegna di Lumezzane](https://www.visitvalletrompia.it/esperienze/eventi/rassegna-vers-e-us/) | 🟢 dà spettacoli | 12 | 2026-12-26 |  |
 | Montichiari | [Teatro Bonoris di Montichiari – calendario](https://www.teatrobonoris.com/calendario-completo/) | 🟢 dà spettacoli | 10 | 2026-12-26 |  |
-| Pontevico | [Teatro Comunale](https://teatropontevico.it/) | 🟢 dà spettacoli | 2 | 2026-12-26 |  |
 | Brescia | [Brixia Forum](https://brixiaforum.it/calendario/) | ⚪ in pausa |  | 2026-12-17 |  |
 | Montirone | [Teatro Sicomoro](https://teatrosicomoro.it/events/?ical=1) | ⚪ in pausa |  | 2026-12-17 |  |
 | Provaglio d'Iseo | [Teatro di Psicodramma](http://www.psicosociodramma.it/teatro/) | ⚪ in pausa |  | 2026-12-17 |  |
+| Pontevico | [Teatro di Pontevico – spettacoli](https://teatropontevico.it/) | 🔵 nuova |  |  |  |
 | Brescia | [Teatro Sociale](https://teatrogrande.it/it) | ⛔ ferma |  | 2026-12-17 | 27/12/2026: non dava più niente; il teatro lo legge «Teatro Grande di Brescia – prossimi spettacoli» |
+| Pontevico | [Teatro Comunale](https://teatropontevico.it/) | ⛔ ferma | 2 | 2026-12-26 | 27/12/2026: non dava più niente; il teatro lo legge «Teatro di Pontevico – spettacoli» |
 
 ### Circuiti regionali
 
@@ -167,7 +168,7 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 ## Como
 
-11 fonti danno spettacoli su 21.
+11 fonti danno spettacoli su 22.
 
 ### Teatri e luoghi
 
@@ -179,7 +180,8 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 | Erba | [Club Modà](https://clubmoda.it/eventi/) | 🟢 dà spettacoli | 3 | 2026-12-26 |  |
 | Como | [Joshua Blues Club](https://www.joshuabc.it/) | ⚪ in pausa |  | 2026-12-17 |  |
 | Como | [Teatro Sociale di Como](https://teatrosocialecomo.it/) | ⚪ in pausa |  | 2026-12-24 |  |
-| Cantù | [Teatro Comunale San Teodoro](https://www.teatrosanteodoro.it/stagione/teatro/) | 🔵 nuova |  |  |  |
+| Cantù | [Teatro San Teodoro di Cantù – stagione 26-27](https://www.teatrosanteodoro.it/anno/stagione-2026-27/) | 🔵 nuova |  |  |  |
+| Cantù | [Teatro Comunale San Teodoro](https://www.teatrosanteodoro.it/stagione/teatro/) | ⛔ ferma |  |  | 27/12/2026: non dava più niente; il teatro lo legge «Teatro San Teodoro di Cantù – stagione 26-27» |
 
 ### Circuiti regionali
 
@@ -375,7 +377,7 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 ## Mantova
 
-11 fonti danno spettacoli su 24.
+11 fonti danno spettacoli su 26.
 
 ### Teatri e luoghi
 
@@ -388,9 +390,11 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 | Viadana | [Teatro Vittoria di Viadana – stagione](https://comune.viadana.mn.it/eventi/3669845/teatro-vittoria-viadana-via-nuova-stagione) | 🟢 dà spettacoli | 8 | 2026-12-26 |  |
 | — | [Il Socco e la Maschera – prossime date](https://www.ilsoccoelamaschera.it/prossime-date/) | 🟡 letta, 0 spettacoli |  | 2026-12-26 |  |
 | — | [Teatro Telaio – calendario](https://www.teatrotelaio.it/calendario/) | 🟡 letta, 0 spettacoli |  | 2026-12-26 |  |
-| Mantova | [Teatro Sociale](https://www.teatrosocialemantova.it/it-it/spettacoli.aspx) | ⚪ in pausa |  | 2026-12-17 |  |
 | Mantova | [Vanità Club](https://rivieradisco.it/tickets/vanita-club/) | ⚪ in pausa |  | 2026-12-12 |  |
 | Poggio Rusco | [Priscilla Club](https://rivieradisco.it/tickets/priscilla-club-disco/) | ⚪ in pausa |  | 2026-12-12 |  |
+| Mantova | [Orchestra da Camera di Mantova – appuntamenti](https://www.oficinaocm.com) | 🔵 nuova |  |  |  |
+| Mantova | [Teatro Sociale di Mantova – spettacoli](https://www.teatrosocialemantova.it/it-it/spettacoli.aspx) | 🔵 nuova |  |  |  |
+| Mantova | [Teatro Sociale](https://www.teatrosocialemantova.it/it-it/spettacoli.aspx) | ⛔ ferma |  | 2026-12-17 | 27/12/2026: non dava più niente; il teatro lo legge «Teatro Sociale di Mantova – spettacoli» |
 
 ### Circuiti regionali
 
@@ -441,7 +445,7 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 ## Milano
 
-53 fonti danno spettacoli su 89.
+54 fonti danno spettacoli su 96.
 
 ### Teatri e luoghi
 
@@ -466,11 +470,12 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 | Legnano | [Teatro Cinema Galleria di Legnano – prossimi spettacoli](https://www.teatrogalleria.it/prossimi-spettacoli/) | 🟢 dà spettacoli | 41 | 2026-12-26 |  |
 | Legnano | [Teatro Tirinnanzi di Legnano – spettacoli](https://www.teatrotirinnanzi.it/spettacoli/) | 🟢 dà spettacoli | 5 | 2026-12-26 |  |
 | Melzo | [Teatro Trivulzio di Melzo – prossimi eventi](https://www.teatrotrivulzio.it/) | 🟢 dà spettacoli | 5 | 2026-12-26 |  |
-| Milano | [Blue Note](https://bluenotemilano.com/category/show/) | 🟢 dà spettacoli | 2 | 2026-12-26 |  |
+| Milano | [CIQ](https://www.ciqmilano.it) | 🟢 dà spettacoli | 9 | 2026-12-26 |  |
 | Milano | [EcoTeatro – stagione](https://www.ecoteatro.com/stagione-26-27/) | 🟢 dà spettacoli | 13 | 2026-12-26 |  |
 | Milano | [Marionette Colla – calendario](https://marionettecolla.org/) | 🟢 dà spettacoli | 6 | 2026-12-26 |  |
 | Milano | [Pacta Salone](https://www.pacta.org) | 🟢 dà spettacoli | 43 | 2026-12-26 |  |
 | Milano | [Rosetum](https://rosetum.it/cosa-facciamo/concerti/musica-classica-progressione-armonica/) | 🟢 dà spettacoli | 4 | 2026-12-26 |  |
+| Milano | [Società Umanitaria – concerti](https://www.umanitaria.it/milano/cultura/musica/) | 🟢 dà spettacoli | 3 | 2026-12-26 |  |
 | Milano | [Teatro Dal Verme](https://www.ipomeriggi.it/rassegna/stagione-2026-2027-prove-aperte-per-le-scuole/) | 🟢 dà spettacoli | 6 | 2026-12-26 |  |
 | Milano | [Teatro Degli Olivetani](https://www.teatrocolla.org/stagione) | 🟢 dà spettacoli | 5 | 2026-12-26 |  |
 | Milano | [Teatro Franco Parenti](https://teatrofrancoparenti.it/) | 🟢 dà spettacoli | 7 | 2026-12-26 |  |
@@ -487,7 +492,6 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 | Rho | [Teatro Civico Rho – stagione](https://www.teatrocivicorho.com/la-stagione-2026-27) | 🟢 dà spettacoli | 9 | 2026-12-26 |  |
 | Segrate | [Circolo Magnolia](https://www.circolomagnolia.it) | 🟢 dà spettacoli | 21 | 2026-12-26 |  |
 | Trezzo sull'Adda | [Le cave del ceppo](https://www.lecavedelceppo.it/it_it/eventi/) | 🟢 dà spettacoli | 2 | 2026-12-26 |  |
-| — | [Teatro Carcano](https://www.teatrocarcano.com) | 🟡 letta, 0 spettacoli |  | 2026-12-26 |  |
 | — | [Teatro Telaio – calendario](https://www.teatrotelaio.it/calendario/) | 🟡 letta, 0 spettacoli |  | 2026-12-26 |  |
 | — | [BASE Milano](https://base.milano.it) | ⚪ in pausa |  | 2026-12-26 |  |
 | — | [Teatro Out Off](https://www.teatrooutoff.it) | ⚪ in pausa |  | 2026-12-11 |  |
@@ -513,16 +517,23 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 | Milano | [The Beach Milano](https://www.thebeachmilano.it/events) | ⚪ in pausa |  | 2026-12-16 |  |
 | Milano | [Volt Club](https://www.voltclub.it/) | ⚪ in pausa |  | 2026-12-16 |  |
 | Milano | [Zelig](https://www.areazelig.it/) | ⚪ in pausa |  | 2026-12-16 |  |
-| Milano | [civico museo-studio Francesco Messina](https://www.piccoloteatro.org/it/calendar) | ⚪ in pausa |  | 2026-12-17 |  |
 | Segrate | [Palazzo del Ghiaccio](http://www.frigoriferimilanesi.it/it/eventi/) | ⚪ in pausa |  | 2026-12-16 |  |
 | Sesto San Giovanni | [Teatro Officina](https://teatroofficina.it/eventi-spettacoli/il-comico/) | ⚪ in pausa |  | 2026-12-16 |  |
-| Trezzo sull'Adda | [Live Club](https://www.liveclub.it/tutti-gli-eventi/) | ⚪ in pausa |  | 2026-12-16 |  |
-| Milano | [CIQ](https://www.ciqmilano.it) | 🔵 nuova |  |  |  |
+| Milano | [Blue Note Milano – calendario](https://bluenotemilano.com/category/show/?anno=2027&mese=01) | 🔵 nuova |  |  |  |
+| Milano | [Manifatture Teatrali Milanesi – in scena](https://www.mtmteatro.it) | 🔵 nuova |  |  |  |
+| Milano | [Piccolo Teatro di Milano – stagione](https://www.piccoloteatro.org/it/seasons/stagione-202627?sort_bef_combine=period_DESC) | 🔵 nuova |  |  |  |
+| Milano | [Teatro Carcano – stagione 26-27](https://www.teatrocarcano.com/rassegne/stagione-26-27.htm) | 🔵 nuova |  |  |  |
+| Milano | [Teatro Fontana – prosa](https://teatrofontana.it/prosa/) | 🔵 nuova |  |  |  |
+| Trezzo sull'Adda | [Live Club di Trezzo – tutti gli eventi](https://www.liveclub.it/tutti-gli-eventi/) | 🔵 nuova |  |  |  |
+| — | [Teatro Carcano](https://www.teatrocarcano.com) | ⛔ ferma | 5 | 2026-12-26 | 27/12/2026: non dava più niente; il teatro lo legge «Teatro Carcano – stagione 26-27» |
 | Assago | [Teatro Repower](https://www.teatrorepower.com) | ⛔ ferma |  | 2026-12-16 | 27/12/2026: non dava più niente; il teatro lo legge «Teatro Repower – stagione» |
+| Milano | [Blue Note](https://bluenotemilano.com/category/show/) | ⛔ ferma | 2 | 2026-12-26 | 27/12/2026: non dava più niente; il teatro lo legge «Blue Note Milano – calendario» |
 | Milano | [Teatro Nazionale](https://teatronazionale.it/rassegna-stampa/) | ⛔ ferma |  | 2026-12-16 | 26/12/2026: non dava più niente; il teatro lo legge «Teatro Nazionale – stagione» |
 | Milano | [Teatro San Babila](https://teatrosanbabilamilano.it/events/?ical=1) | ⛔ ferma |  | 2026-12-16 | 27/12/2026: non dava più niente; il teatro lo legge «Teatro San Babila – stagione 26-27» |
 | Milano | [Teatro della Memoria](https://teatrodellamemoria.it/events/?ical=1) | ⛔ ferma |  | 2026-12-16 | 26/12/2026: non dava più niente; il teatro lo legge «Teatro della Memoria – calendario» |
+| Milano | [civico museo-studio Francesco Messina](https://www.piccoloteatro.org/it/calendar) | ⛔ ferma |  | 2026-12-17 | 27/12/2026: non dava più niente; il teatro lo legge «Piccolo Teatro di Milano – stagione» |
 | San Donato Milanese | [Della Quattordicesima](https://teatrodellaquattordicesima.it/programma/) | ⛔ ferma | 1 | 2026-12-26 | 27/12/2026: non dava più niente; il teatro lo legge «Teatro della Quattordicesima – eventi» |
+| Trezzo sull'Adda | [Live Club](https://www.liveclub.it/tutti-gli-eventi/) | ⛔ ferma |  | 2026-12-16 | 27/12/2026: non dava più niente; il teatro lo legge «Live Club di Trezzo – tutti gli eventi» |
 
 ### Circuiti regionali
 

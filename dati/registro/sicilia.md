@@ -94,7 +94,7 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 ## Catania
 
-17 fonti danno spettacoli su 24.
+17 fonti danno spettacoli su 25.
 
 ### Teatri e luoghi
 
@@ -108,6 +108,7 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 | Catania | [Teatro Sangiorgi](https://www.teatromassimobellini.it/calendario/) | 🟢 dà spettacoli | 2 | 2026-12-26 |  |
 | Catania | [Teatro Stabile di Catania – cartellone](https://www.teatrostabilecatania.it/spettacoli/) | 🟢 dà spettacoli | 13 | 2026-12-26 |  |
 | Catania | [Zō Centro Culture Contemporanee](https://www.zoculture.it) | 🟢 dà spettacoli | 11 | 2026-12-26 |  |
+| Catania | [Teatro ABC di Catania – stagione](https://teatroabc.eu/) | 🟡 letta, 0 spettacoli |  | 2026-12-26 |  |
 | Catania | [Mercati Generali](https://www.mercatigenerali.org/past-events/) | ⚪ in pausa |  | 2026-12-17 |  |
 | Catania | [Piccolo Teatro della Città](http://piccoloteatrogiannisalvo.it/spettacoli/) | ⚪ in pausa |  | 2026-12-17 |  |
 

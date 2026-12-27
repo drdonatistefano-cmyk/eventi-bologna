@@ -142,7 +142,7 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 ## Napoli
 
-32 fonti danno spettacoli su 44.
+33 fonti danno spettacoli su 45.
 
 ### Teatri e luoghi
 
@@ -152,6 +152,7 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 | Napoli | [Galleria Toledo – stagione](https://www.galleriatoledo.it) | 🟢 dà spettacoli | 5 | 2026-12-26 |  |
 | Napoli | [Teatro Bellini](https://www.teatrobellini.it/kids/) | 🟢 dà spettacoli | 24 | 2026-12-26 |  |
 | Napoli | [Teatro Cilea](https://teatrocilea.it) | 🟢 dà spettacoli | 8 | 2026-12-26 |  |
+| Napoli | [Teatro Elicantropo – stagione](https://www.teatroelicantropo.com/stagione-2026-2027/) | 🟢 dà spettacoli | 6 | 2026-12-26 |  |
 | Napoli | [Teatro Nuovo](https://www.teatronuovonapoli.it/stagione/) | 🟢 dà spettacoli | 12 | 2026-12-26 |  |
 | Napoli | [Teatro Trianon Viviani – programma](https://www.teatrotrianon.org/programmazione-stagione-20262027/) | 🟢 dà spettacoli | 18 | 2026-12-26 |  |
 | Napoli | [Teatro Troisi di Napoli – spettacoli](https://www.teatrotroisinapoli.it/spettacoli/) | 🟢 dà spettacoli | 9 | 2026-12-26 |  |

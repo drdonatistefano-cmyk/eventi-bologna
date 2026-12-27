@@ -61,7 +61,7 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 ## Padova
 
-12 fonti danno spettacoli su 23.
+12 fonti danno spettacoli su 24.
 
 ### Teatri e luoghi
 
@@ -77,6 +77,7 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 | Padova | [Centro Culturale Altinate/San Gaetano](https://www.taleateatro.eu/spettacoli/) | ⚪ in pausa |  | 2026-12-17 |  |
 | Padova | [Hall Padova](https://www.hallpadova.it/eventi/) | ⚪ in pausa |  | 2026-12-17 |  |
 | Padova | [Istituto di Cultura Italo Tedesco](https://www.icit.it/archivio/) | ⚪ in pausa |  | 2026-12-17 |  |
+| Padova | [Orchestra di Padova e del Veneto – calendario](https://www.opvorchestra.it) | 🔵 nuova |  |  |  |
 
 ### Circuiti regionali
 
@@ -230,7 +231,7 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 ## Venezia
 
-12 fonti danno spettacoli su 28.
+12 fonti danno spettacoli su 29.
 
 ### Teatri e luoghi
 
@@ -247,9 +248,10 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 | Venezia | [Fortuny Showroom and Factory](https://fortuny.visitmuve.it/evento/) | ⚪ in pausa |  | 2026-12-17 |  |
 | Venezia | [Museo della Musica](https://www.museodellamusica.com/i-tours/xxxv-stagione-concertistica-interpreti-veneziani) | ⚪ in pausa |  | 2026-12-17 |  |
 | Venezia | [Teatro Corso](https://www.teatrocorso.it/) | ⚪ in pausa |  | 2026-12-10 |  |
-| Venezia | [Teatro La Fenice](https://www.teatrolafenice.it/calendario/) | ⚪ in pausa |  | 2026-12-10 |  |
 | Venezia | [Teatro Toniolo](https://www.culturavenezia.it/toniolo) | ⚪ in pausa |  | 2026-12-11 |  |
+| Venezia | [Teatro La Fenice – calendario](https://www.teatrolafenice.it/calendario/) | 🔵 nuova |  |  |  |
 | Venezia | [Teatro Goldoni](https://www.teatrostabileveneto.it/) | ⛔ ferma |  | 2026-12-10 | 27/12/2026: non dava più niente; il teatro lo legge «Teatro Stabile del Veneto – Venezia» |
+| Venezia | [Teatro La Fenice](https://www.teatrolafenice.it/calendario/) | ⛔ ferma |  | 2026-12-10 | 27/12/2026: non dava più niente; il teatro lo legge «Teatro La Fenice – calendario» |
 
 ### Circuiti regionali
 
@@ -327,7 +329,7 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 ## Verona
 
-21 fonti danno spettacoli su 31.
+20 fonti danno spettacoli su 33.
 
 ### Teatri e luoghi
 
@@ -339,7 +341,6 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 | Verona | [Dorian Gray](https://www.discotecadoriangray.it) | 🟢 dà spettacoli | 4 | 2026-12-26 |  |
 | Verona | [Modus](https://modusverona.it/spettacolo/) | 🟢 dà spettacoli | 11 | 2026-12-26 |  |
 | Verona | [Teatro Camploy](https://www.spettacoloverona.it/) | 🟢 dà spettacoli | 4 | 2026-12-26 |  |
-| Verona | [Teatro Filarmonico](https://www.arena.it/it/teatro-filarmonico) | 🟢 dà spettacoli | 4 | 2026-12-26 |  |
 | Verona | [Teatro Filarmonico](https://www.accademiafilarmonica.org/eventi) | 🟢 dà spettacoli | 4 | 2026-12-26 |  |
 | Verona | [Teatro Ristori](https://www.teatroristori.org/calendario/) | 🟢 dà spettacoli | 8 | 2026-12-26 |  |
 | Verona | [Teatro Ristori di Verona – prossimamente](https://www.teatroristori.org/) | 🟢 dà spettacoli | 3 | 2026-12-26 |  |
@@ -348,6 +349,9 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 | Verona | [Arena di Verona](https://www.arena.it/it/arena-di-verona-opera-festival) | ⚪ in pausa |  | 2026-12-11 |  |
 | Verona | [Teatro Nuovo](https://www.teatronuovoverona.it/) | ⚪ in pausa |  | 2026-12-11 |  |
 | Verona | [Teatro Santa Teresa](https://www.teatrosantateresa.org/teatro-aperto-2026.html) | ⚪ in pausa |  | 2026-12-17 |  |
+| Verona | [Fondazione Arena – Teatro Filarmonico 2027](https://www.arena.it/teatro-filarmonico-verona/biglietti/abbonamenti-e-carnet/) | 🔵 nuova |  |  |  |
+| Verona | [Fondazione Arena – concerti al Filarmonico 2027](https://www.arena.it/teatro-filarmonico-verona/biglietti/abbonamenti-e-carnet/) | 🔵 nuova |  |  |  |
+| Verona | [Teatro Filarmonico](https://www.arena.it/it/teatro-filarmonico) | ⛔ ferma | 4 | 2026-12-26 | 27/12/2026: non dava più niente; il teatro lo legge «Fondazione Arena – Teatro Filarmonico 2027» |
 
 ### Circuiti regionali
 

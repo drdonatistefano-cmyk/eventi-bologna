@@ -58,7 +58,7 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 ## Firenze
 
-26 fonti danno spettacoli su 37.
+26 fonti danno spettacoli su 38.
 
 ### Teatri e luoghi
 
@@ -82,6 +82,7 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 | Firenze | [Auditorium FLOG](webcal://www.flog.it/?post_type=tribe_events&#038;ical=1&#038;eventDisplay=list) | ⚪ in pausa |  | 2026-12-17 |  |
 | Firenze | [Teatro Niccolini](https://www.teatroniccolini.com/) | ⚪ in pausa |  | 2026-12-17 |  |
 | Firenze | [Teatro dell'Affratellamento](https://www.affratellamento.it/category/eventi/) | ⚪ in pausa |  | 2026-12-17 |  |
+| Firenze | [Teatro di Rifredi – in programma](https://www.teatrodirifredi.it/it/in-programma) | 🔵 nuova |  |  |  |
 | Figline e Incisa Valdarno | [Teatro Garibaldi](http://www.teatrogaribaldi.org/) | ⛔ ferma | 1 | 2026-12-26 | 26/12/2026: dava a ogni spettacolo la data del prossimo; la sostituiscono le due voci «Teatro Garibaldi di Figline» |
 
 ### Agende, giornali e biglietterie

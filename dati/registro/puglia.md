@@ -4,7 +4,7 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 ## Bari
 
-18 fonti danno spettacoli su 25.
+17 fonti danno spettacoli su 26.
 
 ### Teatri e luoghi
 
@@ -12,15 +12,16 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 |---|---|---|---|---|---|
 | — | [Camerata Musicale Barese – stagione](https://www.cameratamusicalebarese.it/il-programma/) | 🟢 dà spettacoli | 11 | 2026-12-26 |  |
 | Bari | [Teatro Abeliano](https://www.nuovoteatroabeliano.com/incartellone/) | 🟢 dà spettacoli | 21 | 2026-12-26 |  |
-| Bari | [Teatro Petruzzelli](https://www.fondazionepetruzzelli.it/) | 🟢 dà spettacoli | 4 | 2026-12-26 |  |
-| Bitritto | [Palatour Frecciarossa](https://palatour.it) | 🟢 dà spettacoli | 15 | 2026-12-26 |  |
+| Bitritto | [Palatour Frecciarossa](https://palatour.it) | 🟢 dà spettacoli | 14 | 2026-12-26 |  |
 | Conversano | [Casa delle Arti](https://www.casadellearti.org/eventi/) | 🟢 dà spettacoli | 9 | 2026-12-26 |  |
 | Modugno | [Demodè Club](https://demodeclub.it/eventi/) | 🟢 dà spettacoli | 19 | 2026-12-26 |  |
 | Rutigliano | [Teatro "Metamorfosi"](https://teatrometamorfosi.it/) | 🟢 dà spettacoli | 6 | 2026-12-26 |  |
+| Bari | [TeatroTeam di Bari – calendario](https://www.teatroteam.it) | 🟡 letta, 0 spettacoli |  | 2026-12-26 |  |
 | Bari | [Palazzo Starita](https://www.palazzostarita.it/concerti-al-tramonto/) | ⚪ in pausa |  | 2026-12-17 |  |
 | Bari | [Teatro Margherita](https://www.spaziomurat.it/) | ⚪ in pausa |  | 2026-12-17 |  |
 | Castellana Grotte | [Tenuta Barberio](https://www.tenutabarberio.com) | ⚪ in pausa |  | 2026-12-17 |  |
-| Bari | [TeatroTeam di Bari – calendario](https://www.teatroteam.it) | 🔵 nuova |  |  |  |
+| Bari | [Fondazione Petruzzelli – eventi](https://www.fondazionepetruzzelli.it/category/eventi/) | 🔵 nuova |  |  |  |
+| Bari | [Teatro Petruzzelli](https://www.fondazionepetruzzelli.it/) | ⛔ ferma | 4 | 2026-12-26 | 27/12/2026: non dava più niente; il teatro lo legge «Fondazione Petruzzelli – eventi» |
 
 ### Circuiti regionali
 
@@ -33,14 +34,14 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 | comune | fonte | stato | spettacoli | letta il | nota |
 |---|---|---|---|---|---|
 | — | [Giornale – baritoday.it](https://www.baritoday.it/eventi/) | 🟢 dà spettacoli | 20 | 2026-12-26 |  |
-| — | [Il Tacco di Bacco – cabaret](https://iltaccodibacco.it/bari/cabaret/) | 🟢 dà spettacoli | 12 | 2026-12-26 |  |
+| — | [Il Tacco di Bacco – cabaret](https://iltaccodibacco.it/bari/cabaret/) | 🟢 dà spettacoli | 11 | 2026-12-26 |  |
 | — | [Il Tacco di Bacco – classica-lirica-sinfonica](https://iltaccodibacco.it/bari/classica-lirica-sinfonica/) | 🟢 dà spettacoli | 7 | 2026-12-26 |  |
-| — | [Il Tacco di Bacco – concerti](https://iltaccodibacco.it/bari/concerti/) | 🟢 dà spettacoli | 51 | 2026-12-26 |  |
+| — | [Il Tacco di Bacco – concerti](https://iltaccodibacco.it/bari/concerti/) | 🟢 dà spettacoli | 52 | 2026-12-26 |  |
 | — | [Il Tacco di Bacco – danza](https://iltaccodibacco.it/bari/danza/) | 🟢 dà spettacoli | 7 | 2026-12-26 |  |
-| — | [Il Tacco di Bacco – jazz](https://iltaccodibacco.it/bari/jazz/) | 🟢 dà spettacoli | 9 | 2026-12-26 |  |
+| — | [Il Tacco di Bacco – jazz](https://iltaccodibacco.it/bari/jazz/) | 🟢 dà spettacoli | 7 | 2026-12-26 |  |
 | — | [Il Tacco di Bacco – musical](https://iltaccodibacco.it/bari/musical/) | 🟢 dà spettacoli | 15 | 2026-12-26 |  |
-| — | [Il Tacco di Bacco – nightlife](https://iltaccodibacco.it/bari/nightlife/) | 🟢 dà spettacoli | 8 | 2026-12-26 |  |
-| — | [Il Tacco di Bacco – spettacoli](https://iltaccodibacco.it/bari/spettacoli/) | 🟢 dà spettacoli | 56 | 2026-12-26 |  |
+| — | [Il Tacco di Bacco – nightlife](https://iltaccodibacco.it/bari/nightlife/) | 🟢 dà spettacoli | 7 | 2026-12-26 |  |
+| — | [Il Tacco di Bacco – spettacoli](https://iltaccodibacco.it/bari/spettacoli/) | 🟢 dà spettacoli | 55 | 2026-12-26 |  |
 | — | [Xceed – serate e club](https://xceed.me/it/bari/events) | 🟢 dà spettacoli | 18 | 2026-12-26 |  |
 | — | [Oooh.events – biglietteria](https://oooh.events/) | 🟡 letta, 0 spettacoli |  | 2026-12-26 |  |
 | Bari | [Teatro Piccinni](https://iltaccodibacco.it/bari/teatro-piccinni) | ⚪ in pausa |  | 2026-12-11 |  |

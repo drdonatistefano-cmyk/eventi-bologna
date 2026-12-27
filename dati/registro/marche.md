@@ -4,7 +4,7 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 ## Ancona
 
-13 fonti danno spettacoli su 23.
+14 fonti danno spettacoli su 26.
 
 ### Teatri e luoghi
 
@@ -12,13 +12,16 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 |---|---|---|---|---|---|
 | — | [Filarmonica Marchigiana – stagione](https://www.filarmonicamarchigiana.com/stagione) | 🟢 dà spettacoli | 9 | 2026-12-26 |  |
 | — | [Teatro Telaio – calendario](https://www.teatrotelaio.it/calendario/) | 🟢 dà spettacoli | 1 | 2026-12-26 |  |
+| Ancona | [Amici della Musica di Ancona – stagione](https://www.amicimusica.an.it/events/stagione-concertistica-2026-2027) | 🟢 dà spettacoli | 5 | 2026-12-26 |  |
 | Ancona | [MarcheTeatro – prosa e danza di Ancona](https://www.marcheteatro.it/stagione-2026-27-di-ancona-prosa-danza/) | 🟢 dà spettacoli | 14 | 2026-12-26 |  |
 | Fabriano | [Teatro San Giovanni Bosco di Fabriano – stagione](https://www.teatrosangiovannibosco.it/) | 🟢 dà spettacoli | 13 | 2026-12-26 |  |
-| Senigallia | [Teatro Nuovo Melograno](https://www.nuovomelograno.it/stagione-teatrale-2023-2024.html) | 🟢 dà spettacoli | 2 | 2026-12-26 |  |
+| Senigallia | [Mamamia – concerti](https://www.mamamia.it/eventi) | 🟢 dà spettacoli | 1 | 2026-12-26 |  |
 | Maiolati Spontini | [Teatro Gaspare Spontini](https://www.museospontini.it/eventi/mostre-ed-eventi-passati/) | ⚪ in pausa |  | 2026-12-17 |  |
 | Montemarciano | [Teatro Vittorio Alfieri](http://www.montemarcianoturismo.it/category/news/eventi/) | ⚪ in pausa |  | 2026-12-17 |  |
 | Sassoferrato | [Teatro del Sentino](https://www.sassoferratoturismo.it/events/?ical=1) | ⚪ in pausa |  | 2026-12-17 |  |
+| Senigallia | [Teatro Nuovo Melograno – stagione](https://www.nuovomelograno.it/stagione-teatrale-2026-2027.html) | 🔵 nuova |  |  |  |
 | Fabriano | [Teatro San Giovanni Bosco](https://www.teatrosangiovannibosco.it/category/spettacoli/spettacoli-interni/stagione-di-prosa/) | ⛔ ferma |  | 2026-12-17 | 26/12/2026: non dava più niente; il teatro lo legge «Teatro San Giovanni Bosco di Fabriano – stagione» |
+| Senigallia | [Teatro Nuovo Melograno](https://www.nuovomelograno.it/stagione-teatrale-2023-2024.html) | ⛔ ferma | 2 | 2026-12-26 | 27/12/2026: non dava più niente; il teatro lo legge «Teatro Nuovo Melograno – stagione» |
 
 ### Agende, giornali e biglietterie
 

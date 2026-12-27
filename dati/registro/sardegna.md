@@ -4,16 +4,16 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 ## Cagliari
 
-11 fonti danno spettacoli su 19.
+12 fonti danno spettacoli su 19.
 
 ### Teatri e luoghi
 
 | comune | fonte | stato | spettacoli | letta il | nota |
 |---|---|---|---|---|---|
 | Cagliari | [Lazzaretto di Cagliari](https://www.lazzarettodicagliari.it/events/?ical=1) | 🟢 dà spettacoli | 1 | 2026-12-26 |  |
+| Cagliari | [Teatro Lirico di Cagliari – calendario](https://www.teatroliricodicagliari.it) | 🟢 dà spettacoli | 3 | 2026-12-26 |  |
 | Cagliari | [Teatro delle Saline – prosa](https://www.thotel.it/teatro-delle-saline) | 🟢 dà spettacoli | 2 | 2026-12-26 |  |
 | Cagliari | [Teatro Lirico di Cagliari](https://www.liricocagliari.it/archivio-stagioni/) | ⚪ in pausa |  | 2026-12-17 |  |
-| Cagliari | [Teatro Lirico di Cagliari – calendario](https://www.teatroliricodicagliari.it) | 🔵 nuova |  |  |  |
 
 ### Circuiti regionali
 
@@ -30,7 +30,7 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 | — | [Il Tacco di Bacco – concerti](https://iltaccodibacco.it/cagliari/concerti/) | 🟢 dà spettacoli | 8 | 2026-12-26 |  |
 | — | [Il Tacco di Bacco – spettacoli](https://iltaccodibacco.it/cagliari/spettacoli/) | 🟢 dà spettacoli | 11 | 2026-12-26 |  |
 | — | [Mentelocale – agenda della provincia](https://www.mentelocale.it/cagliari/) | 🟢 dà spettacoli | 35 | 2026-12-26 |  |
-| — | [Songkick – concerti](https://www.songkick.com/metro-areas/30290-italy-cagliari) | 🟢 dà spettacoli | 11 | 2026-12-26 |  |
+| — | [Songkick – concerti](https://www.songkick.com/metro-areas/30290-italy-cagliari) | 🟢 dà spettacoli | 10 | 2026-12-26 |  |
 | — | [Xceed – serate e club](https://xceed.me/it/cagliari/events) | 🟢 dà spettacoli | 2 | 2026-12-26 |  |
 | Sardegna | [Sardegna Turismo – eventi](https://www.sardegnaturismo.it/it/eventi) | 🟢 dà spettacoli | 4 | 2026-12-26 |  |
 | — | [Oooh.events – biglietteria](https://oooh.events/) | 🟡 letta, 0 spettacoli |  | 2026-12-26 |  |

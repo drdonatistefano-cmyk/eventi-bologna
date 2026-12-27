@@ -9,30 +9,30 @@ Stati: 🟢 dà spettacoli · 🟡 letta, 0 spettacoli · ⚪ in pausa · 🔴 e
 | [Abruzzo](registro/abruzzo.md) | 4 | 70 | 16 | 11 | 5 | 38 | 0 | 0 |
 | [Basilicata](registro/basilicata.md) | 2 | 26 | 13 | 1 | 3 | 9 | 0 | 0 |
 | [Calabria](registro/calabria.md) | 5 | 79 | 22 | 13 | 5 | 39 | 0 | 0 |
-| [Campania](registro/campania.md) | 5 | 120 | 47 | 33 | 5 | 33 | 0 | 2 |
-| [Emilia-Romagna](registro/emilia-romagna.md) | 9 | 191 | 103 | 1 | 20 | 58 | 0 | 9 |
-| [Friuli-Venezia Giulia](registro/friuli-venezia-giulia.md) | 4 | 74 | 35 | 3 | 5 | 28 | 0 | 3 |
-| [Lazio](registro/lazio.md) | 5 | 126 | 69 | 5 | 4 | 43 | 0 | 5 |
-| [Liguria](registro/liguria.md) | 4 | 76 | 31 | 8 | 3 | 32 | 0 | 2 |
-| [Lombardia](registro/lombardia.md) | 12 | 317 | 157 | 8 | 23 | 118 | 0 | 11 |
-| [Marche](registro/marche.md) | 5 | 87 | 39 | 1 | 5 | 40 | 0 | 2 |
+| [Campania](registro/campania.md) | 5 | 121 | 48 | 33 | 5 | 33 | 0 | 2 |
+| [Emilia-Romagna](registro/emilia-romagna.md) | 9 | 196 | 106 | 1 | 20 | 60 | 0 | 9 |
+| [Friuli-Venezia Giulia](registro/friuli-venezia-giulia.md) | 4 | 76 | 36 | 3 | 6 | 28 | 0 | 3 |
+| [Lazio](registro/lazio.md) | 5 | 138 | 69 | 5 | 13 | 43 | 0 | 8 |
+| [Liguria](registro/liguria.md) | 4 | 77 | 30 | 8 | 4 | 32 | 0 | 3 |
+| [Lombardia](registro/lombardia.md) | 12 | 328 | 157 | 8 | 30 | 115 | 0 | 18 |
+| [Marche](registro/marche.md) | 5 | 90 | 40 | 1 | 6 | 40 | 0 | 3 |
 | [Molise](registro/molise.md) | 2 | 26 | 4 | 3 | 2 | 17 | 0 | 0 |
-| [Piemonte](registro/piemonte.md) | 8 | 164 | 79 | 17 | 13 | 50 | 1 | 4 |
-| [Puglia](registro/puglia.md) | 6 | 107 | 71 | 1 | 7 | 25 | 0 | 3 |
-| [Sardegna](registro/sardegna.md) | 5 | 74 | 27 | 0 | 7 | 40 | 0 | 0 |
-| [Sicilia](registro/sicilia.md) | 9 | 164 | 58 | 24 | 7 | 72 | 0 | 3 |
-| [Toscana](registro/toscana.md) | 10 | 209 | 81 | 31 | 12 | 79 | 0 | 6 |
+| [Piemonte](registro/piemonte.md) | 8 | 165 | 81 | 17 | 11 | 50 | 1 | 5 |
+| [Puglia](registro/puglia.md) | 6 | 108 | 70 | 1 | 8 | 25 | 0 | 4 |
+| [Sardegna](registro/sardegna.md) | 5 | 74 | 28 | 0 | 6 | 40 | 0 | 0 |
+| [Sicilia](registro/sicilia.md) | 9 | 165 | 58 | 24 | 8 | 72 | 0 | 3 |
+| [Toscana](registro/toscana.md) | 10 | 210 | 81 | 31 | 13 | 79 | 0 | 6 |
 | [Trentino-Alto Adige](registro/trentino-alto-adige.md) | 2 | 42 | 17 | 0 | 5 | 19 | 0 | 1 |
 | [Umbria](registro/umbria.md) | 2 | 33 | 15 | 1 | 3 | 14 | 0 | 0 |
 | [Valle d'Aosta](registro/valle-d-aosta.md) | 1 | 13 | 5 | 0 | 1 | 7 | 0 | 0 |
-| [Veneto](registro/veneto.md) | 7 | 148 | 74 | 3 | 8 | 61 | 0 | 2 |
-| **Italia** | 107 | 2146 | 963 | 164 | 143 | 822 | 1 | 53 |
+| [Veneto](registro/veneto.md) | 7 | 152 | 73 | 3 | 12 | 60 | 0 | 4 |
+| **Italia** | 107 | 2189 | 969 | 164 | 166 | 820 | 1 | 69 |
 
 ## Da guardare
 
 - 🔴 errore · Biella: [Cineteatro Erios](https://comune.vigliano.bi.it/it-it/appuntamenti) errore: 'list' object has no attribute '
 
-## Teatri e luoghi muti (198)
+## Teatri e luoghi muti (194)
 
 Il sito si legge ma non dà date: indirizzo da cambiare, stagione non uscita o luogo senza spettacoli. Si riesplorano con `scripts/esplora_teatri.py`.
 
@@ -41,6 +41,7 @@ Il sito si legge ma non dà date: indirizzo da cambiare, stagione non uscita o l
 - Ancona, Sassoferrato: [Teatro del Sentino](https://www.sassoferratoturismo.it/events/?ical=1)
 - Bari, Bari: [Palazzo Starita](https://www.palazzostarita.it/concerti-al-tramonto/)
 - Bari, Bari: [Teatro Margherita](https://www.spaziomurat.it/)
+- Bari, Bari: [TeatroTeam di Bari – calendario](https://www.teatroteam.it)
 - Bari, Castellana Grotte: [Tenuta Barberio](https://www.tenutabarberio.com)
 - Barletta-Andria-Trani, Bisceglie: [Villa Ciardi](https://villaciardi.it/eventi/)
 - Belluno, Setteville: [Centro culturale Bice Lazzari](https://centroculturalequero.it/evento/concerto-di-natale/)
@@ -62,6 +63,7 @@ Il sito si legge ma non dà date: indirizzo da cambiare, stagione non uscita o l
 - Caserta, Capodrise: [Teatro Distinto](https://www.teatrodistinto.com/)
 - Catania, Catania: [Mercati Generali](https://www.mercatigenerali.org/past-events/)
 - Catania, Catania: [Piccolo Teatro della Città](http://piccoloteatrogiannisalvo.it/spettacoli/)
+- Catania, Catania: [Teatro ABC di Catania – stagione](https://teatroabc.eu/)
 - Catanzaro, Catanzaro: [Cinema Teatro Comunale](https://www.ilcomunalecz.it/eventi/?ical=1)
 - Chieti, Chieti: [New Gilda](https://www.newgilda.it/)
 - Chieti, Tornareccio: [Invizin](https://invizin.it/calendar/)
@@ -98,13 +100,11 @@ Il sito si legge ma non dà date: indirizzo da cambiare, stagione non uscita o l
 - Mantova, —: [Il Socco e la Maschera – prossime date](https://www.ilsoccoelamaschera.it/prossime-date/)
 - Mantova, —: [Teatro Telaio – calendario](https://www.teatrotelaio.it/calendario/)
 - Mantova, Mantova: [Vanità Club](https://rivieradisco.it/tickets/vanita-club/)
-- Mantova, Mantova: [Teatro Sociale](https://www.teatrosocialemantova.it/it-it/spettacoli.aspx)
 - Mantova, Poggio Rusco: [Priscilla Club](https://rivieradisco.it/tickets/priscilla-club-disco/)
 - Massa-Carrara, —: [Teatro Ferdinando Quartieri](https://teatroquartieribagnone.wordpress.com/archivio/stagione-teatrale-2013-2014/)
 - Matera, Matera: [Conservatorio Egidio Romualdo Duni](https://www.conservatoriomatera.it/)
 - Milano, —: [Teatro Out Off](https://www.teatrooutoff.it)
 - Milano, —: [BASE Milano](https://base.milano.it)
-- Milano, —: [Teatro Carcano](https://www.teatrocarcano.com)
 - Milano, —: [Teatro Telaio – calendario](https://www.teatrotelaio.it/calendario/)
 - Milano, Cusano Milanino: [La Cripta Club](https://www.criptaclub.com/events/?ical=1)
 - Milano, Milano: [Casa Occupata Gorizia](https://puntello.org/tag/concerto)
@@ -119,7 +119,6 @@ Il sito si legge ma non dà date: indirizzo da cambiare, stagione non uscita o l
 - Milano, Milano: [Salone Margherita](https://ambrosianeum.org)
 - Milano, Milano: [Teatro PIM OFF](http://www.pimoff.it/stagione-18)
 - Milano, Milano: [Teatro della Contraddizione](https://teatrodellacontraddizione.it/programma/archivio/)
-- Milano, Milano: [civico museo-studio Francesco Messina](https://www.piccoloteatro.org/it/calendar)
 - Milano, Milano: [Zelig](https://www.areazelig.it/)
 - Milano, Milano: [Extasià](https://extasiadiscotopless.com)
 - Milano, Milano: [Pineta Milano](https://pinetamilano.com/events/capodanno-2027-moulin-rouge-2026-12-31/)
@@ -131,9 +130,7 @@ Il sito si legge ma non dà date: indirizzo da cambiare, stagione non uscita o l
 - Milano, Milano: [Teatro i](https://www.teatroi.org/stagioni/020-021/)
 - Milano, Segrate: [Palazzo del Ghiaccio](http://www.frigoriferimilanesi.it/it/eventi/)
 - Milano, Sesto San Giovanni: [Teatro Officina](https://teatroofficina.it/eventi-spettacoli/il-comico/)
-- Milano, Trezzo sull'Adda: [Live Club](https://www.liveclub.it/tutti-gli-eventi/)
 - Modena, Modena: [Museo della Società dell'Ottavo Reparto 1919](https://www.sandrone.net/evento)
-- Modena, Sassuolo: [Teatro Carani](https://www.teatrocarani.it/)
 - Monza e Brianza, —: [Il Socco e la Maschera – prossime date](https://www.ilsoccoelamaschera.it/prossime-date/)
 - Monza e Brianza, Barlassina: [Teatro Antonio Belloni](https://www.teatrobelloni.it/)
 - Monza e Brianza, Limbiate: [Teatro comunale di Limbiate](https://teatro.comune.limbiate.mb.it/stagione/)
@@ -218,7 +215,6 @@ Il sito si legge ma non dà date: indirizzo da cambiare, stagione non uscita o l
 - Varese, Uboldo: [Cine-Teatro Sala della Comunità San Pio](https://teatrosanpio.uboldo.info)
 - Varese, Vergiate: [Discoteca Picasso](https://discotecapicasso.it/)
 - Venezia, Jesolo: [King's Club](https://www.kingsclubjesolo.it/eventi/)
-- Venezia, Venezia: [Teatro La Fenice](https://www.teatrolafenice.it/calendario/)
 - Venezia, Venezia: [Teatro Corso](https://www.teatrocorso.it/)
 - Venezia, Venezia: [Teatro Toniolo](https://www.culturavenezia.it/toniolo)
 - Venezia, Venezia: [C.T.R. (centro teatrale di ricerca)](https://www.ctrteatro.it/news/)

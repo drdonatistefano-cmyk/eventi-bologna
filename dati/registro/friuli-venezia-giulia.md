@@ -57,7 +57,7 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 ## Pordenone
 
-8 fonti danno spettacoli su 18.
+8 fonti danno spettacoli su 19.
 
 ### Teatri e luoghi
 
@@ -68,6 +68,7 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 | Fontanafredda | [Astro Club](https://www.astro-club.it/eventi/) | 🟢 dà spettacoli | 12 | 2026-12-26 |  |
 | Pordenone | [Capitol](https://dice.fm/venue/capitol-d9wq) | 🟢 dà spettacoli | 28 | 2026-12-26 |  |
 | Chions | [Multi-Purpose P. A. S. (The old barn)](https://artaiafvg.wordpress.com/) | ⚪ in pausa |  | 2026-12-17 |  |
+| Pordenone | [Teatro Verdi di Pordenone – programmazione](https://teatroverdipordenone.it/programmazione-2026-2027_/) | 🔵 nuova |  |  |  |
 | Spilimbergo | [Teatro Miotto](https://ertfvg.it/calendario/) | ⛔ ferma |  | 2026-12-17 | 26/12/2026: stessa pagina letta due volte; resta «ERT FVG – calendario» |
 
 ### Circuiti regionali
@@ -159,7 +160,7 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 ## Udine
 
-11 fonti danno spettacoli su 18.
+12 fonti danno spettacoli su 19.
 
 ### Teatri e luoghi
 
@@ -169,6 +170,7 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 | — | [Teatro Telaio – calendario](https://www.teatrotelaio.it/calendario/) | 🟢 dà spettacoli | 1 | 2026-12-26 |  |
 | Artegna | [Nuovo Teatro Monsignor Lavaroni](https://www.teatroartegna.it) | 🟢 dà spettacoli | 10 | 2026-12-26 |  |
 | Cervignano del Friuli | [CSS Teatro stabile – Cervignano](https://www.cssudine.it/) | 🟢 dà spettacoli | 13 | 2026-12-26 |  |
+| Udine | [Amici della Musica di Udine – stagione](https://www.amicimusica.ud.it/it/it/node/60) | 🟢 dà spettacoli | 10 | 2026-12-26 |  |
 | Udine | [CSS Teatro stabile – Udine](https://www.cssudine.it/) | 🟢 dà spettacoli | 10 | 2026-12-26 |  |
 | Lignano Sabbiadoro | [Arena Alpe Adria](https://lignanosabbiadoro.it/it/eventi/) | ⛔ ferma | 11 | 2026-12-24 | 25/12/2026: portale turistico di Lignano: luoghi diversi |
 
