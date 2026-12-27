@@ -22,6 +22,7 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 | — | [Mentelocale – agenda della provincia](https://www.mentelocale.it/frosinone/) | 🟢 dà spettacoli | 2 | 2026-12-27 |  |
 | — | [Visit Lazio – eventi della regione](https://www.visitlazio.com/eventi/) | 🟢 dà spettacoli | 2 | 2026-12-27 |  |
 | — | [Ciociaria Turismo – eventi](http://www.ciociariaturismo.it) | 🟡 letta, 0 spettacoli |  | 2026-12-27 |  |
+| — | [Oooh.events – biglietteria](https://oooh.events/) | 🟡 letta, 0 spettacoli |  | 2026-12-27 |  |
 | — | [Xceed – serate e club](https://xceed.me/it/frosinone/events) | 🟡 letta, 0 spettacoli |  | 2026-12-27 |  |
 | — | [Il Tacco di Bacco – classica-lirica-sinfonica](https://iltaccodibacco.it/frosinone/classica-lirica-sinfonica/) | ⚪ in pausa |  | 2026-12-15 |  |
 | — | [Il Tacco di Bacco – concerti](https://iltaccodibacco.it/frosinone/concerti/) | ⚪ in pausa |  | 2026-12-15 |  |
@@ -29,7 +30,6 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 | — | [Il Tacco di Bacco – jazz](https://iltaccodibacco.it/frosinone/jazz/) | ⚪ in pausa |  | 2026-12-15 |  |
 | — | [Il Tacco di Bacco – musical](https://iltaccodibacco.it/frosinone/musical/) | ⚪ in pausa |  | 2026-12-15 |  |
 | — | [Il Tacco di Bacco – nightlife](https://iltaccodibacco.it/frosinone/nightlife/) | ⚪ in pausa |  | 2026-12-15 |  |
-| — | [Oooh.events – biglietteria](https://oooh.events/) | ⚪ in pausa |  | 2026-12-27 |  |
 | Cassino | [Comune di Cassino – agenda](https://www.comune.cassino.fr.it/it-it/vivere-il-comune/eventi/) | 🔵 nuova |  |  |  |
 | Colfelice | [Comune di Colfelice – agenda](https://comune.colfelice.fr.it/vivere-il-comune/eventi/) | 🔵 nuova |  |  |  |
 

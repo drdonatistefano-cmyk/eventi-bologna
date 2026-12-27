@@ -7,32 +7,32 @@ Stati: 🟢 dà spettacoli · 🟡 letta, 0 spettacoli · ⚪ in pausa · 🔴 e
 | Regione | Province | Fonti | Danno spettacoli | Lette in chat | Vuote | In pausa | Errori o da rileggere | Ferme |
 |---|---|---|---|---|---|---|---|---|
 | [Abruzzo](registro/abruzzo.md) | 4 | 75 | 16 | 11 | 10 | 38 | 0 | 0 |
-| [Basilicata](registro/basilicata.md) | 2 | 28 | 14 | 2 | 2 | 10 | 0 | 0 |
-| [Calabria](registro/calabria.md) | 5 | 85 | 22 | 14 | 8 | 41 | 0 | 0 |
-| [Campania](registro/campania.md) | 5 | 142 | 48 | 40 | 17 | 35 | 0 | 2 |
-| [Emilia-Romagna](registro/emilia-romagna.md) | 9 | 254 | 109 | 1 | 74 | 61 | 0 | 9 |
-| [Friuli-Venezia Giulia](registro/friuli-venezia-giulia.md) | 4 | 82 | 37 | 3 | 10 | 29 | 0 | 3 |
-| [Lazio](registro/lazio.md) | 5 | 153 | 76 | 8 | 17 | 44 | 0 | 8 |
-| [Liguria](registro/liguria.md) | 4 | 91 | 30 | 8 | 17 | 33 | 0 | 3 |
-| [Lombardia](registro/lombardia.md) | 12 | 426 | 168 | 8 | 112 | 117 | 0 | 21 |
-| [Marche](registro/marche.md) | 5 | 110 | 41 | 1 | 24 | 41 | 0 | 3 |
-| [Molise](registro/molise.md) | 2 | 27 | 4 | 4 | 1 | 18 | 0 | 0 |
-| [Piemonte](registro/piemonte.md) | 8 | 262 | 75 | 20 | 111 | 50 | 1 | 5 |
-| [Puglia](registro/puglia.md) | 6 | 116 | 71 | 2 | 13 | 26 | 0 | 4 |
-| [Sardegna](registro/sardegna.md) | 5 | 80 | 28 | 0 | 12 | 40 | 0 | 0 |
-| [Sicilia](registro/sicilia.md) | 9 | 198 | 57 | 30 | 34 | 74 | 0 | 3 |
-| [Toscana](registro/toscana.md) | 10 | 242 | 82 | 31 | 42 | 81 | 0 | 6 |
+| [Basilicata](registro/basilicata.md) | 2 | 28 | 14 | 2 | 3 | 9 | 0 | 0 |
+| [Calabria](registro/calabria.md) | 5 | 85 | 22 | 14 | 11 | 38 | 0 | 0 |
+| [Campania](registro/campania.md) | 5 | 142 | 48 | 40 | 19 | 33 | 0 | 2 |
+| [Emilia-Romagna](registro/emilia-romagna.md) | 9 | 254 | 126 | 1 | 59 | 59 | 0 | 9 |
+| [Friuli-Venezia Giulia](registro/friuli-venezia-giulia.md) | 4 | 82 | 37 | 3 | 12 | 27 | 0 | 3 |
+| [Lazio](registro/lazio.md) | 5 | 153 | 76 | 8 | 18 | 43 | 0 | 8 |
+| [Liguria](registro/liguria.md) | 4 | 91 | 30 | 8 | 18 | 32 | 0 | 3 |
+| [Lombardia](registro/lombardia.md) | 12 | 426 | 187 | 8 | 98 | 112 | 0 | 21 |
+| [Marche](registro/marche.md) | 5 | 110 | 41 | 1 | 25 | 40 | 0 | 3 |
+| [Molise](registro/molise.md) | 2 | 27 | 4 | 4 | 2 | 17 | 0 | 0 |
+| [Piemonte](registro/piemonte.md) | 8 | 262 | 82 | 20 | 103 | 51 | 1 | 5 |
+| [Puglia](registro/puglia.md) | 6 | 116 | 71 | 2 | 14 | 25 | 0 | 4 |
+| [Sardegna](registro/sardegna.md) | 5 | 80 | 29 | 0 | 11 | 40 | 0 | 0 |
+| [Sicilia](registro/sicilia.md) | 9 | 198 | 64 | 30 | 30 | 71 | 0 | 3 |
+| [Toscana](registro/toscana.md) | 10 | 242 | 82 | 31 | 45 | 78 | 0 | 6 |
 | [Trentino-Alto Adige](registro/trentino-alto-adige.md) | 2 | 43 | 17 | 0 | 6 | 19 | 0 | 1 |
-| [Umbria](registro/umbria.md) | 2 | 38 | 15 | 1 | 8 | 14 | 0 | 0 |
+| [Umbria](registro/umbria.md) | 2 | 38 | 19 | 1 | 4 | 14 | 0 | 0 |
 | [Valle d'Aosta](registro/valle-d-aosta.md) | 1 | 18 | 5 | 0 | 6 | 7 | 0 | 0 |
-| [Veneto](registro/veneto.md) | 7 | 183 | 76 | 8 | 31 | 63 | 0 | 5 |
-| **Italia** | 107 | 2653 | 991 | 192 | 555 | 841 | 1 | 73 |
+| [Veneto](registro/veneto.md) | 7 | 183 | 80 | 8 | 32 | 58 | 0 | 5 |
+| **Italia** | 107 | 2653 | 1050 | 192 | 526 | 811 | 1 | 73 |
 
 ## Da guardare
 
 - 🔴 errore · Biella: [Cineteatro Erios](https://comune.vigliano.bi.it/it-it/appuntamenti) errore: 'list' object has no attribute '
 
-## Teatri e luoghi muti (201)
+## Teatri e luoghi muti (207)
 
 Il sito si legge ma non dà date: indirizzo da cambiare, stagione non uscita o luogo senza spettacoli. Si riesplorano con `scripts/esplora_teatri.py`.
 
@@ -48,11 +48,17 @@ Il sito si legge ma non dà date: indirizzo da cambiare, stagione non uscita o l
 - Bergamo, —: [Il Socco e la Maschera – prossime date](https://www.ilsoccoelamaschera.it/prossime-date/)
 - Bergamo, Bergamo: [gres art 671](https://gresart671.org/2026/12/26/pinocchio-di-qua-e-di-la-teatro-allimprovviso/)
 - Bergamo, Curno: [Dance Project School](https://www.danceprojectschool.it/eventi/)
+- Bologna, —: [Bravo Caffè](https://www.bravocaffe.it)
+- Bologna, —: [Auditorium Manzoni](https://www.tcbo.it)
+- Bologna, —: [Auditorium Manzoni](https://www.musicainsiemebologna.it)
 - Bologna, —: [Accademia Filarmonica](https://www.accademiafilarmonica.it)
 - Bologna, Bologna: [Camere D'Aria](https://cameredaria.net/calendario/?ical=1)
 - Bologna, Bologna: [Dispositivo Arti Sperimentali](https://www.dasbologna.org/eventi/)
 - Bologna, Bologna: [Scuola di teatro Alessandra Galante Garrone](https://www.scuoladiteatrodibologna.it/eventi/)
+- Bologna, Bologna: [Fondazione MAST](https://www.mast.org/archivio-eventi/)
 - Bologna, Bologna: [Teatro Dehon](https://www.teatrodehon.it/)
+- Bologna, Imola: [Parco delle Acque Minerali](https://acquemineraliimola.it/eventi/)
+- Bologna, Imola: [Cinema Teatro Don Fiorentini – rassegna dialettale](https://www.donfiorentini.com/2026/11/07/xxvii-rassegna-teatro-dialettale-don-romano-fiorentini/)
 - Bologna, Valsamoggia: [Teatro delle Ariette](https://www.teatrodelleariette.it/index.asp)
 - Bolzano, Fiè allo Sciliar: [Stanglerhof](https://www.stanglerhof.bz.it/de/events)
 - Brescia, Brescia: [Brixia Forum](https://brixiaforum.it/calendario/)
@@ -160,13 +166,12 @@ Il sito si legge ma non dà date: indirizzo da cambiare, stagione non uscita o l
 - Potenza, Potenza: [Cineteatro Don Bosco](http://www.cineteatrodonbosco.com/?ical=1)
 - Prato, Carmignano: [Polisportiva Bacchereto](https://www.bacchereto.it/)
 - Prato, Prato: [Teatro Fabbrichino](https://www.metastasio.it/it/teatri)
-- Ragusa, Ragusa: [Teatro Duemila – stagione](https://ragusa.stagioneteatrale.com/)
-- Ragusa, Ragusa: [Teatro Perracchio – stagione](https://perracchio.stagioneteatrale.com/)
 - Ravenna, —: [Teatro Telaio – calendario](https://www.teatrotelaio.it/calendario/)
 - Ravenna, Faenza: [Sala Fellini Faenza](https://compagniadellefeste.it/category/spettacoli/)
 - Reggio Calabria, Reggio di Calabria: [Arena dello Stretto](https://turismo.reggiocal.it/eventi/cultura-musica-e-teatro)
 - Reggio Emilia, Castelnovo ne' Monti: [Teatro Bismantova](https://www.teatrobismantova.it/)
 - Reggio Emilia, Castelnovo ne' Monti: [Teatro Bismantova – stagione](https://www.teatrobismantova.it/spettacoli/stagione-teatrale-2027/)
+- Reggio Emilia, Correggio: [Teatro Asioli](https://www.teatroasioli.it/?ical=1)
 - Reggio Emilia, Correggio: [teatrino del Convitto Nazionale Rinaldo Corso](https://www.convittocorreggio.edu.it/evento/)
 - Reggio Emilia, Gualtieri: [Teatro Sociale](https://www.teatrosocialegualtieri.it/biglietteria/)
 - Reggio Emilia, Reggio nell'Emilia: [Teatro Piccolo Orologio](https://www.mamimo.it)
@@ -223,6 +228,7 @@ Il sito si legge ma non dà date: indirizzo da cambiare, stagione non uscita o l
 - Venezia, Jesolo: [Villa Giulia](https://villagiuliajesolo.com/experience-category/appuntamenti/)
 - Venezia, Jesolo: [King's Club](https://www.kingsclubjesolo.it/eventi/)
 - Venezia, Venezia: [Teatro Corso](https://www.teatrocorso.it/)
+- Venezia, Venezia: [Argo16](https://argo16.it/eventi/)
 - Venezia, Venezia: [Teatro Toniolo](https://www.culturavenezia.it/toniolo)
 - Venezia, Venezia: [C.T.R. (centro teatrale di ricerca)](https://www.ctrteatro.it/news/)
 - Venezia, Venezia: [Museo della Musica](https://www.museodellamusica.com/i-tours/xxxv-stagione-concertistica-interpreti-veneziani)

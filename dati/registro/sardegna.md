@@ -144,31 +144,31 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 ## Sassari
 
-6 fonti danno spettacoli su 14.
+7 fonti danno spettacoli su 14.
 
 ### Circuiti regionali
 
 | comune | fonte | stato | spettacoli | letta il | nota |
 |---|---|---|---|---|---|
-| — | [CeDAC – circuito della Sardegna](https://www.cedacsardegna.it/wp-json/wp/v2/posts?per_page=100&after=2026-06-15T00:00:00&_fields=link,date,title,content) | 🟢 dà spettacoli | 28 | 2026-12-26 |  |
+| — | [CeDAC – circuito della Sardegna](https://www.cedacsardegna.it/wp-json/wp/v2/posts?per_page=100&after=2026-06-15T00:00:00&_fields=link,date,title,content) | 🟢 dà spettacoli | 28 | 2026-12-27 |  |
 
 ### Agende, giornali e biglietterie
 
 | comune | fonte | stato | spettacoli | letta il | nota |
 |---|---|---|---|---|---|
-| — | [Il Tacco di Bacco – concerti](https://iltaccodibacco.it/sassari/concerti/) | 🟢 dà spettacoli | 4 | 2026-12-26 |  |
-| — | [Il Tacco di Bacco – jazz](https://iltaccodibacco.it/sassari/jazz/) | 🟢 dà spettacoli | 1 | 2026-12-26 |  |
-| — | [Il Tacco di Bacco – spettacoli](https://iltaccodibacco.it/sassari/spettacoli/) | 🟢 dà spettacoli | 9 | 2026-12-26 |  |
-| — | [Xceed – serate e club](https://xceed.me/it/sassari/events) | 🟢 dà spettacoli | 3 | 2026-12-26 |  |
-| Sardegna | [Sardegna Turismo – eventi](https://www.sardegnaturismo.it/it/eventi) | 🟢 dà spettacoli | 14 | 2026-12-26 |  |
-| — | [Oooh.events – biglietteria](https://oooh.events/) | 🟡 letta, 0 spettacoli |  | 2026-12-26 |  |
+| — | [Il Tacco di Bacco – concerti](https://iltaccodibacco.it/sassari/concerti/) | 🟢 dà spettacoli | 4 | 2026-12-27 |  |
+| — | [Il Tacco di Bacco – jazz](https://iltaccodibacco.it/sassari/jazz/) | 🟢 dà spettacoli | 1 | 2026-12-27 |  |
+| — | [Il Tacco di Bacco – spettacoli](https://iltaccodibacco.it/sassari/spettacoli/) | 🟢 dà spettacoli | 9 | 2026-12-27 |  |
+| — | [Xceed – serate e club](https://xceed.me/it/sassari/events) | 🟢 dà spettacoli | 2 | 2026-12-27 |  |
+| Alghero | [Comune di Alghero – agenda](https://algheroturismo.eu/events/) | 🟢 dà spettacoli | 16 | 2026-12-27 |  |
+| Sardegna | [Sardegna Turismo – eventi](https://www.sardegnaturismo.it/it/eventi) | 🟢 dà spettacoli | 14 | 2026-12-27 |  |
+| — | [Oooh.events – biglietteria](https://oooh.events/) | 🟡 letta, 0 spettacoli |  | 2026-12-27 |  |
 | — | [Giornale – sassaritoday.it](https://www.sassaritoday.it/eventi/) | ⚪ in pausa |  | 2026-12-26 |  |
 | — | [Il Tacco di Bacco – cabaret](https://iltaccodibacco.it/sassari/cabaret/) | ⚪ in pausa |  | 2026-12-24 |  |
 | — | [Il Tacco di Bacco – classica-lirica-sinfonica](https://iltaccodibacco.it/sassari/classica-lirica-sinfonica/) | ⚪ in pausa |  | 2026-12-12 |  |
 | — | [Il Tacco di Bacco – danza](https://iltaccodibacco.it/sassari/danza/) | ⚪ in pausa |  | 2026-12-12 |  |
 | — | [Il Tacco di Bacco – musical](https://iltaccodibacco.it/sassari/musical/) | ⚪ in pausa |  | 2026-12-12 |  |
 | — | [Il Tacco di Bacco – nightlife](https://iltaccodibacco.it/sassari/nightlife/) | ⚪ in pausa |  | 2026-12-12 |  |
-| Alghero | [Comune di Alghero – agenda](https://algheroturismo.eu/events/) | 🔵 nuova |  |  |  |
 
 ### Pagine sorvegliate (la sentinella dice se cambiano)
 

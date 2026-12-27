@@ -96,10 +96,10 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 | — | [Il Tacco di Bacco – musical](https://iltaccodibacco.it/firenze/musical/) | 🟢 dà spettacoli | 3 | 2026-12-27 |  |
 | — | [Il Tacco di Bacco – spettacoli](https://iltaccodibacco.it/firenze/spettacoli/) | 🟢 dà spettacoli | 39 | 2026-12-27 |  |
 | — | [Xceed – serate e club](https://xceed.me/it/firenze/events) | 🟢 dà spettacoli | 2 | 2026-12-27 |  |
+| — | [Oooh.events – biglietteria](https://oooh.events/) | 🟡 letta, 0 spettacoli |  | 2026-12-27 |  |
 | — | [Il Tacco di Bacco – danza](https://iltaccodibacco.it/firenze/danza/) | ⚪ in pausa |  | 2026-12-11 |  |
 | — | [Il Tacco di Bacco – jazz](https://iltaccodibacco.it/firenze/jazz/) | ⚪ in pausa |  | 2026-12-11 |  |
 | — | [Il Tacco di Bacco – nightlife](https://iltaccodibacco.it/firenze/nightlife/) | ⚪ in pausa |  | 2026-12-11 |  |
-| — | [Oooh.events – biglietteria](https://oooh.events/) | ⚪ in pausa |  | 2026-12-27 |  |
 | — | [Zero – agenda](https://zero.eu/it/firenze/eventi/) | ⚪ in pausa |  | 2026-12-15 |  |
 | Barberino Tavarnelle | [Comune di Barberino Tavarnelle – agenda](https://www.comune.barberinotavarnelle.fi.it/vivere-il-comune/eventi) | 🔵 nuova |  |  |  |
 | Cerreto Guidi | [Comune di Cerreto Guidi – agenda](https://www.comune.cerreto-guidi.fi.it/it/eventi) | 🔵 nuova |  |  |  |
@@ -319,6 +319,7 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 | comune | fonte | stato | spettacoli | letta il | nota |
 |---|---|---|---|---|---|
 | — | [Mentelocale – agenda della provincia](https://www.mentelocale.it/lucca/) | 🟢 dà spettacoli | 20 | 2026-12-27 |  |
+| — | [Oooh.events – biglietteria](https://oooh.events/) | 🟡 letta, 0 spettacoli |  | 2026-12-27 |  |
 | — | [Il Tacco di Bacco – cabaret](https://iltaccodibacco.it/lucca/cabaret/) | ⚪ in pausa |  | 2026-12-15 |  |
 | — | [Il Tacco di Bacco – classica-lirica-sinfonica](https://iltaccodibacco.it/lucca/classica-lirica-sinfonica/) | ⚪ in pausa |  | 2026-12-24 |  |
 | — | [Il Tacco di Bacco – concerti](https://iltaccodibacco.it/lucca/concerti/) | ⚪ in pausa |  | 2026-12-15 |  |
@@ -327,7 +328,6 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 | — | [Il Tacco di Bacco – musical](https://iltaccodibacco.it/lucca/musical/) | ⚪ in pausa |  | 2026-12-15 |  |
 | — | [Il Tacco di Bacco – nightlife](https://iltaccodibacco.it/lucca/nightlife/) | ⚪ in pausa |  | 2026-12-15 |  |
 | — | [Il Tacco di Bacco – spettacoli](https://iltaccodibacco.it/lucca/spettacoli/) | ⚪ in pausa |  | 2026-12-15 |  |
-| — | [Oooh.events – biglietteria](https://oooh.events/) | ⚪ in pausa |  | 2026-12-27 |  |
 | — | [Xceed – serate e club](https://xceed.me/it/lucca/events) | ⚪ in pausa |  | 2026-12-15 |  |
 | Altopascio | [Comune di Altopascio – agenda](https://www.comune.altopascio.lu.it/it/events) | 🔵 nuova |  |  |  |
 | Camaiore | [Comune di Camaiore – agenda](https://comune.camaiore.lu.it/vivere-il-comune/eventi/) | 🔵 nuova |  |  |  |
@@ -435,13 +435,13 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 | — | [Il Tacco di Bacco – spettacoli](https://iltaccodibacco.it/pisa/spettacoli/) | 🟢 dà spettacoli | 4 | 2026-12-26 |  |
 | — | [Songkick – concerti](https://www.songkick.com/metro-areas/30355-italy-pisa) | 🟢 dà spettacoli | 2 | 2026-12-26 |  |
 | — | [Xceed – serate e club](https://xceed.me/it/pisa/events) | 🟢 dà spettacoli | 13 | 2026-12-26 |  |
+| — | [Oooh.events – biglietteria](https://oooh.events/) | 🟡 letta, 0 spettacoli |  | 2026-12-26 |  |
 | — | [Il Tacco di Bacco – cabaret](https://iltaccodibacco.it/pisa/cabaret/) | ⚪ in pausa |  | 2026-12-11 |  |
 | — | [Il Tacco di Bacco – classica-lirica-sinfonica](https://iltaccodibacco.it/pisa/classica-lirica-sinfonica/) | ⚪ in pausa |  | 2026-12-11 |  |
 | — | [Il Tacco di Bacco – danza](https://iltaccodibacco.it/pisa/danza/) | ⚪ in pausa |  | 2026-12-11 |  |
 | — | [Il Tacco di Bacco – jazz](https://iltaccodibacco.it/pisa/jazz/) | ⚪ in pausa |  | 2026-12-11 |  |
 | — | [Il Tacco di Bacco – musical](https://iltaccodibacco.it/pisa/musical/) | ⚪ in pausa |  | 2026-12-11 |  |
 | — | [Il Tacco di Bacco – nightlife](https://iltaccodibacco.it/pisa/nightlife/) | ⚪ in pausa |  | 2026-12-11 |  |
-| — | [Oooh.events – biglietteria](https://oooh.events/) | ⚪ in pausa |  | 2026-12-26 |  |
 | Cascina | [Comune di Cascina – agenda](https://www.comune.cascina.pi.it/it/eventi) | 🔵 nuova |  |  |  |
 | Peccioli | [Comune di Peccioli – agenda](https://www.comune.peccioli.pi.it/eventi) | 🔵 nuova |  |  |  |
 | Pontedera | [Comune di Pontedera – agenda](https://www.comune.pontedera.pi.it/vivere-il-comune/eventi/) | 🔵 nuova |  |  |  |

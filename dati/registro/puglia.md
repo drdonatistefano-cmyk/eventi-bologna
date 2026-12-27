@@ -43,7 +43,7 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 | — | [Il Tacco di Bacco – nightlife](https://iltaccodibacco.it/bari/nightlife/) | 🟢 dà spettacoli | 7 | 2026-12-27 |  |
 | — | [Il Tacco di Bacco – spettacoli](https://iltaccodibacco.it/bari/spettacoli/) | 🟢 dà spettacoli | 55 | 2026-12-27 |  |
 | — | [Xceed – serate e club](https://xceed.me/it/bari/events) | 🟢 dà spettacoli | 18 | 2026-12-27 |  |
-| — | [Oooh.events – biglietteria](https://oooh.events/) | ⚪ in pausa |  | 2026-12-27 |  |
+| — | [Oooh.events – biglietteria](https://oooh.events/) | 🟡 letta, 0 spettacoli |  | 2026-12-27 |  |
 | Bari | [Teatro Piccinni](https://iltaccodibacco.it/bari/teatro-piccinni) | ⚪ in pausa |  | 2026-12-11 |  |
 | Bari | [Teatro Team](https://iltaccodibacco.it/bari/teatro-team) | ⚪ in pausa |  | 2026-12-11 |  |
 | Altamura | [Comune di Altamura – agenda](https://www.comune.altamura.ba.it/it/eventi) | 🔵 nuova |  |  |  |

@@ -35,10 +35,10 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 | — | [Il Tacco di Bacco – spettacoli](https://iltaccodibacco.it/ancona/spettacoli/) | 🟢 dà spettacoli | 11 | 2026-12-27 |  |
 | Ancona | [Agenda – teatrodellemuse.org](http://www.teatrodellemuse.org/?ical=1) | 🟢 dà spettacoli | 27 | 2026-12-27 |  |
 | Ancona | [Marche Teatro](https://www.marcheteatro.it) | 🟢 dà spettacoli | 27 | 2026-12-27 |  |
+| — | [Oooh.events – biglietteria](https://oooh.events/) | 🟡 letta, 0 spettacoli |  | 2026-12-27 |  |
 | — | [Il Tacco di Bacco – classica-lirica-sinfonica](https://iltaccodibacco.it/ancona/classica-lirica-sinfonica/) | ⚪ in pausa |  | 2026-12-17 |  |
 | — | [Il Tacco di Bacco – jazz](https://iltaccodibacco.it/ancona/jazz/) | ⚪ in pausa |  | 2026-12-15 |  |
 | — | [Il Tacco di Bacco – nightlife](https://iltaccodibacco.it/ancona/nightlife/) | ⚪ in pausa |  | 2026-12-15 |  |
-| — | [Oooh.events – biglietteria](https://oooh.events/) | ⚪ in pausa |  | 2026-12-27 |  |
 | — | [Xceed – serate e club](https://xceed.me/it/ancona/events) | ⚪ in pausa |  | 2026-12-15 |  |
 | Jesi | [Fondazione Pergolesi Spontini (Jesi)](http://www.fondazionepergolesispontini.com/?ical=1) | ⚪ in pausa |  | 2026-12-22 |  |
 | Fabriano | [Comune di Fabriano – agenda](https://comune.fabriano.an.it/eventi/) | 🔵 nuova |  |  |  |

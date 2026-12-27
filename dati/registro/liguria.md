@@ -34,11 +34,11 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 | — | [Il Tacco di Bacco – concerti](https://iltaccodibacco.it/genova/concerti/) | 🟢 dà spettacoli | 19 | 2026-12-27 |  |
 | — | [Il Tacco di Bacco – spettacoli](https://iltaccodibacco.it/genova/spettacoli/) | 🟢 dà spettacoli | 30 | 2026-12-27 |  |
 | — | [Xceed – serate e club](https://xceed.me/it/genova/events) | 🟢 dà spettacoli | 5 | 2026-12-27 |  |
+| — | [Oooh.events – biglietteria](https://oooh.events/) | 🟡 letta, 0 spettacoli |  | 2026-12-27 |  |
 | — | [Il Tacco di Bacco – danza](https://iltaccodibacco.it/genova/danza/) | ⚪ in pausa |  | 2026-12-11 |  |
 | — | [Il Tacco di Bacco – jazz](https://iltaccodibacco.it/genova/jazz/) | ⚪ in pausa |  | 2026-12-11 |  |
 | — | [Il Tacco di Bacco – musical](https://iltaccodibacco.it/genova/musical/) | ⚪ in pausa |  | 2026-12-26 |  |
 | — | [Il Tacco di Bacco – nightlife](https://iltaccodibacco.it/genova/nightlife/) | ⚪ in pausa |  | 2026-12-11 |  |
-| — | [Oooh.events – biglietteria](https://oooh.events/) | ⚪ in pausa |  | 2026-12-27 |  |
 | Genova | [Politeama Genovese](https://iltaccodibacco.it/genova/politeama-genovese) | ⚪ in pausa |  | 2026-12-11 |  |
 | Chiavari | [Comune di Chiavari – agenda](https://www.comune.chiavari.ge.it/it/eventi) | 🔵 nuova |  |  |  |
 | Coreglia Ligure | [Comune di Coreglia Ligure – agenda](https://www.comune.coreglialigure.ge.it/vivere-il-comune/eventi/) | 🔵 nuova |  |  |  |

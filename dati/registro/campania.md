@@ -64,12 +64,12 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 | — | [Il Tacco di Bacco – concerti](https://iltaccodibacco.it/benevento/concerti/) | 🟢 dà spettacoli | 7 | 2026-12-27 |  |
 | — | [Il Tacco di Bacco – spettacoli](https://iltaccodibacco.it/benevento/spettacoli/) | 🟢 dà spettacoli | 2 | 2026-12-27 |  |
 | — | [Mentelocale – agenda della provincia](https://www.mentelocale.it/benevento/) | 🟢 dà spettacoli | 5 | 2026-12-27 |  |
+| — | [Oooh.events – biglietteria](https://oooh.events/) | 🟡 letta, 0 spettacoli |  | 2026-12-27 |  |
 | — | [Il Tacco di Bacco – cabaret](https://iltaccodibacco.it/benevento/cabaret/) | ⚪ in pausa |  | 2026-12-14 |  |
 | — | [Il Tacco di Bacco – danza](https://iltaccodibacco.it/benevento/danza/) | ⚪ in pausa |  | 2026-12-14 |  |
 | — | [Il Tacco di Bacco – jazz](https://iltaccodibacco.it/benevento/jazz/) | ⚪ in pausa |  | 2026-12-14 |  |
 | — | [Il Tacco di Bacco – musical](https://iltaccodibacco.it/benevento/musical/) | ⚪ in pausa |  | 2026-12-14 |  |
 | — | [Il Tacco di Bacco – nightlife](https://iltaccodibacco.it/benevento/nightlife/) | ⚪ in pausa |  | 2026-12-14 |  |
-| — | [Oooh.events – biglietteria](https://oooh.events/) | ⚪ in pausa |  | 2026-12-27 |  |
 | — | [Xceed – serate e club](https://xceed.me/it/benevento/events) | ⚪ in pausa |  | 2026-12-14 |  |
 | Morcone | [Comune di Morcone – agenda](https://comune.morcone.bn.it/vivere-il-comune/eventi/) | 🔵 nuova |  |  |  |
 
@@ -187,9 +187,9 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 | — | [Il Tacco di Bacco – musical](https://iltaccodibacco.it/napoli/musical/) | 🟢 dà spettacoli | 13 | 2026-12-27 |  |
 | — | [Il Tacco di Bacco – spettacoli](https://iltaccodibacco.it/napoli/spettacoli/) | 🟢 dà spettacoli | 29 | 2026-12-27 |  |
 | — | [Xceed – serate e club](https://xceed.me/it/napoli/events) | 🟢 dà spettacoli | 28 | 2026-12-27 |  |
+| — | [Oooh.events – biglietteria](https://oooh.events/) | 🟡 letta, 0 spettacoli |  | 2026-12-27 |  |
 | — | [Il Tacco di Bacco – danza](https://iltaccodibacco.it/napoli/danza/) | ⚪ in pausa |  | 2026-12-17 |  |
 | — | [Il Tacco di Bacco – nightlife](https://iltaccodibacco.it/napoli/nightlife/) | ⚪ in pausa |  | 2026-12-11 |  |
-| — | [Oooh.events – biglietteria](https://oooh.events/) | ⚪ in pausa |  | 2026-12-27 |  |
 | — | [Zero – agenda](https://zero.eu/it/napoli/eventi/) | ⚪ in pausa |  | 2026-12-15 |  |
 | Napoli | [Teatro Augusteo](https://iltaccodibacco.it/napoli/teatro-augusteo) | ⚪ in pausa |  | 2026-12-11 |  |
 | Anacapri | [Comune di Anacapri – agenda](https://www.comune.anacapri.na.it/it/eventi) | 🔵 nuova |  |  |  |

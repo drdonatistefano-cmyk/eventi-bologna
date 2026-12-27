@@ -122,18 +122,19 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 | comune | fonte | stato | spettacoli | letta il | nota |
 |---|---|---|---|---|---|
-| — | [Il Contato del Canavese – prossimamente in scena](https://www.ilcontato.it/) | 🟢 dà spettacoli | 5 | 2026-12-26 |  |
+| — | [Il Contato del Canavese – prossimamente in scena](https://www.ilcontato.it/) | 🟢 dà spettacoli | 5 | 2026-12-27 |  |
 | Vigliano Biellese | [Cineteatro Erios](https://comune.vigliano.bi.it/it-it/appuntamenti) | 🔴 errore |  | 2026-12-17 | errore: 'list' object has no attribute ' |
 
 ### Agende, giornali e biglietterie
 
 | comune | fonte | stato | spettacoli | letta il | nota |
 |---|---|---|---|---|---|
-| — | [Il Tacco di Bacco – spettacoli](https://iltaccodibacco.it/biella/spettacoli/) | 🟢 dà spettacoli | 3 | 2026-12-26 |  |
-| — | [Mentelocale – agenda della provincia](https://www.mentelocale.it/biella/) | 🟢 dà spettacoli | 2 | 2026-12-26 |  |
-| — | [Xceed – serate e club](https://xceed.me/it/biella/events) | 🟢 dà spettacoli | 1 | 2026-12-26 |  |
-| Biella | [Comune di Biella – agenda](https://comune.biella.it/vivere-il-comune/eventi/) | 🟢 dà spettacoli | 4 | 2026-12-26 |  |
-| — | [Oooh.events – biglietteria](https://oooh.events/) | 🟡 letta, 0 spettacoli |  | 2026-12-26 |  |
+| — | [Il Tacco di Bacco – spettacoli](https://iltaccodibacco.it/biella/spettacoli/) | 🟢 dà spettacoli | 3 | 2026-12-27 |  |
+| — | [Mentelocale – agenda della provincia](https://www.mentelocale.it/biella/) | 🟢 dà spettacoli | 2 | 2026-12-27 |  |
+| Biella | [Comune di Biella – agenda](https://comune.biella.it/vivere-il-comune/eventi/) | 🟢 dà spettacoli | 4 | 2026-12-27 |  |
+| Cossato | [Comune di Cossato – agenda](https://comune.cossato.bi.it/vivere-il-comune/eventi/) | 🟢 dà spettacoli | 6 | 2026-12-27 |  |
+| — | [Oooh.events – biglietteria](https://oooh.events/) | 🟡 letta, 0 spettacoli |  | 2026-12-27 |  |
+| — | [Xceed – serate e club](https://xceed.me/it/biella/events) | 🟡 letta, 0 spettacoli |  | 2026-12-27 |  |
 | — | [Il Tacco di Bacco – cabaret](https://iltaccodibacco.it/biella/cabaret/) | ⚪ in pausa |  | 2026-12-15 |  |
 | — | [Il Tacco di Bacco – classica-lirica-sinfonica](https://iltaccodibacco.it/biella/classica-lirica-sinfonica/) | ⚪ in pausa |  | 2026-12-15 |  |
 | — | [Il Tacco di Bacco – concerti](https://iltaccodibacco.it/biella/concerti/) | ⚪ in pausa |  | 2026-12-15 |  |
@@ -141,7 +142,6 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 | — | [Il Tacco di Bacco – jazz](https://iltaccodibacco.it/biella/jazz/) | ⚪ in pausa |  | 2026-12-15 |  |
 | — | [Il Tacco di Bacco – musical](https://iltaccodibacco.it/biella/musical/) | ⚪ in pausa |  | 2026-12-15 |  |
 | — | [Il Tacco di Bacco – nightlife](https://iltaccodibacco.it/biella/nightlife/) | ⚪ in pausa |  | 2026-12-15 |  |
-| Cossato | [Comune di Cossato – agenda](https://comune.cossato.bi.it/vivere-il-comune/eventi/) | 🔵 nuova |  |  |  |
 
 ### Stagioni lette in chat
 
@@ -161,46 +161,46 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 ## Cuneo
 
-14 fonti danno spettacoli su 32.
+21 fonti danno spettacoli su 32.
 
 ### Teatri e luoghi
 
 | comune | fonte | stato | spettacoli | letta il | nota |
 |---|---|---|---|---|---|
-| — | [UILT Piemonte – compagnie in cartellone](https://www.uiltpiemonte.it/in-cartellone/) | 🟢 dà spettacoli | 4 | 2026-12-26 |  |
-| Alba | [Percorsi a Teatro di Alba – biglietti](https://ptk-ticket.it/rassegna/percorsi-a-teatro-2026-2027/) | 🟢 dà spettacoli | 14 | 2026-12-26 |  |
-| Bra | [Teatro Politeama Boglione di Bra – stagione](https://turismoinbra.it/arte-e-cultura/il-teatro-politeama/) | 🟢 dà spettacoli | 7 | 2026-12-26 |  |
-| Ceva | [Teatro Marenco di Ceva – programma](https://www.teatromarenco.it/programma/) | 🟢 dà spettacoli | 8 | 2026-12-26 |  |
-| Cherasco | [Teatro Salomone di Cherasco – stagione](https://www.teatrodelledieci.it/teatro-salomone/) | 🟢 dà spettacoli | 11 | 2026-12-26 |  |
-| Cuneo | [Teatro Toselli – programmazione](https://www.cuneocultura.it/teatri/teatro-toselli/programmazione/) | 🟢 dà spettacoli | 11 | 2026-12-26 |  |
-| Vicoforte | [Carpenterie Musicali](https://carpenteriemusicali.it/) | 🟢 dà spettacoli | 1 | 2026-12-26 |  |
-| Caraglio | [Filatoio di Caraglio](https://www.filatoiocaraglio.it/calendario/) | 🟡 letta, 0 spettacoli |  | 2026-12-26 |  |
+| — | [UILT Piemonte – compagnie in cartellone](https://www.uiltpiemonte.it/in-cartellone/) | 🟢 dà spettacoli | 4 | 2026-12-27 |  |
+| Alba | [Percorsi a Teatro di Alba – biglietti](https://ptk-ticket.it/rassegna/percorsi-a-teatro-2026-2027/) | 🟢 dà spettacoli | 14 | 2026-12-27 |  |
+| Bra | [Teatro Politeama Boglione di Bra – stagione](https://turismoinbra.it/arte-e-cultura/il-teatro-politeama/) | 🟢 dà spettacoli | 7 | 2026-12-27 |  |
+| Ceva | [Teatro Marenco di Ceva – programma](https://www.teatromarenco.it/programma/) | 🟢 dà spettacoli | 8 | 2026-12-27 |  |
+| Cherasco | [Teatro Salomone di Cherasco – stagione](https://www.teatrodelledieci.it/teatro-salomone/) | 🟢 dà spettacoli | 11 | 2026-12-27 |  |
+| Cuneo | [Teatro Toselli – programmazione](https://www.cuneocultura.it/teatri/teatro-toselli/programmazione/) | 🟢 dà spettacoli | 11 | 2026-12-27 |  |
+| Vicoforte | [Carpenterie Musicali](https://carpenteriemusicali.it/) | 🟢 dà spettacoli | 1 | 2026-12-27 |  |
+| Caraglio | [Filatoio di Caraglio](https://www.filatoiocaraglio.it/calendario/) | ⚪ in pausa |  | 2026-12-27 |  |
 | Bra | [Teatro Politeama Boglione](https://www.turismoinbra.it/eventi) | ⛔ ferma |  | 2026-12-17 | 26/12/2026: non dava più niente; il teatro lo legge «Teatro Politeama Boglione di Bra – stagione» |
 
 ### Agende, giornali e biglietterie
 
 | comune | fonte | stato | spettacoli | letta il | nota |
 |---|---|---|---|---|---|
-| — | [Il Tacco di Bacco – cabaret](https://iltaccodibacco.it/cuneo/cabaret/) | 🟢 dà spettacoli | 3 | 2026-12-26 |  |
-| — | [Il Tacco di Bacco – concerti](https://iltaccodibacco.it/cuneo/concerti/) | 🟢 dà spettacoli | 6 | 2026-12-26 |  |
-| — | [Il Tacco di Bacco – spettacoli](https://iltaccodibacco.it/cuneo/spettacoli/) | 🟢 dà spettacoli | 7 | 2026-12-26 |  |
-| — | [Xceed – serate e club](https://xceed.me/it/cuneo/events) | 🟢 dà spettacoli | 2 | 2026-12-26 |  |
-| — | [Oooh.events – biglietteria](https://oooh.events/) | 🟡 letta, 0 spettacoli |  | 2026-12-26 |  |
+| — | [Il Tacco di Bacco – cabaret](https://iltaccodibacco.it/cuneo/cabaret/) | 🟢 dà spettacoli | 3 | 2026-12-27 |  |
+| — | [Il Tacco di Bacco – concerti](https://iltaccodibacco.it/cuneo/concerti/) | 🟢 dà spettacoli | 6 | 2026-12-27 |  |
+| — | [Il Tacco di Bacco – spettacoli](https://iltaccodibacco.it/cuneo/spettacoli/) | 🟢 dà spettacoli | 7 | 2026-12-27 |  |
+| — | [Xceed – serate e club](https://xceed.me/it/cuneo/events) | 🟢 dà spettacoli | 1 | 2026-12-27 |  |
+| Bene Vagienna | [Comune di Bene Vagienna – agenda](https://comune.benevagienna.cn.it/vivere-il-comune/eventi/) | 🟢 dà spettacoli | 1 | 2026-12-27 |  |
+| Bra | [Comune di Bra – agenda](https://www.comune.bra.cn.it/it/eventi) | 🟢 dà spettacoli | 2 | 2026-12-27 |  |
+| Cuneo | [Comune di Cuneo – agenda](https://www.comune.cuneo.it/vivere-il-comune/eventi/) | 🟢 dà spettacoli | 12 | 2026-12-27 |  |
+| Dogliani | [Comune di Dogliani – agenda](https://comune.dogliani.cn.it/vivere-il-comune/eventi/) | 🟢 dà spettacoli | 6 | 2026-12-27 |  |
+| Dronero | [Comune di Dronero – agenda](https://comune.dronero.cn.it/vivere-il-comune/eventi/) | 🟢 dà spettacoli | 2 | 2026-12-27 |  |
+| Fossano | [Comune di Fossano – agenda](https://comune.fossano.cn.it/vivere-il-comune/eventi/) | 🟢 dà spettacoli | 1 | 2026-12-27 |  |
+| Peveragno | [Comune di Peveragno – agenda](https://comune.peveragno.cn.it/vivere-il-comune/eventi/) | 🟢 dà spettacoli | 1 | 2026-12-27 |  |
+| — | [Oooh.events – biglietteria](https://oooh.events/) | 🟡 letta, 0 spettacoli |  | 2026-12-27 |  |
+| Canale | [Comune di Canale – agenda](https://www.comune.canale.cn.it/it/events) | 🟡 letta, 0 spettacoli |  | 2026-12-27 |  |
+| Garessio | [Comune di Garessio – agenda](https://www.comune.garessio.cn.it/it-it/vivere-il-comune/eventi/) | 🟡 letta, 0 spettacoli |  | 2026-12-27 |  |
+| Margarita | [Comune di Margarita – agenda](https://comune.margarita.cn.it/vivere-il-comune/eventi/) | 🟡 letta, 0 spettacoli |  | 2026-12-27 |  |
 | — | [Il Tacco di Bacco – classica-lirica-sinfonica](https://iltaccodibacco.it/cuneo/classica-lirica-sinfonica/) | ⚪ in pausa |  | 2026-12-24 |  |
 | — | [Il Tacco di Bacco – danza](https://iltaccodibacco.it/cuneo/danza/) | ⚪ in pausa |  | 2026-12-15 |  |
 | — | [Il Tacco di Bacco – jazz](https://iltaccodibacco.it/cuneo/jazz/) | ⚪ in pausa |  | 2026-12-15 |  |
 | — | [Il Tacco di Bacco – musical](https://iltaccodibacco.it/cuneo/musical/) | ⚪ in pausa |  | 2026-12-15 |  |
 | — | [Il Tacco di Bacco – nightlife](https://iltaccodibacco.it/cuneo/nightlife/) | ⚪ in pausa |  | 2026-12-15 |  |
-| Bene Vagienna | [Comune di Bene Vagienna – agenda](https://comune.benevagienna.cn.it/vivere-il-comune/eventi/) | 🔵 nuova |  |  |  |
-| Bra | [Comune di Bra – agenda](https://www.comune.bra.cn.it/it/eventi) | 🔵 nuova |  |  |  |
-| Canale | [Comune di Canale – agenda](https://www.comune.canale.cn.it/it/events) | 🔵 nuova |  |  |  |
-| Cuneo | [Comune di Cuneo – agenda](https://www.comune.cuneo.it/vivere-il-comune/eventi/) | 🔵 nuova |  |  |  |
-| Dogliani | [Comune di Dogliani – agenda](https://comune.dogliani.cn.it/vivere-il-comune/eventi/) | 🔵 nuova |  |  |  |
-| Dronero | [Comune di Dronero – agenda](https://comune.dronero.cn.it/vivere-il-comune/eventi/) | 🔵 nuova |  |  |  |
-| Fossano | [Comune di Fossano – agenda](https://comune.fossano.cn.it/vivere-il-comune/eventi/) | 🔵 nuova |  |  |  |
-| Garessio | [Comune di Garessio – agenda](https://www.comune.garessio.cn.it/it-it/vivere-il-comune/eventi/) | 🔵 nuova |  |  |  |
-| Margarita | [Comune di Margarita – agenda](https://comune.margarita.cn.it/vivere-il-comune/eventi/) | 🔵 nuova |  |  |  |
-| Peveragno | [Comune di Peveragno – agenda](https://comune.peveragno.cn.it/vivere-il-comune/eventi/) | 🔵 nuova |  |  |  |
 
 ### Stagioni lette in chat
 

@@ -85,13 +85,13 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 | — | [Il Tacco di Bacco – cabaret](https://iltaccodibacco.it/pordenone/cabaret/) | 🟢 dà spettacoli | 1 | 2026-12-27 |  |
 | — | [Il Tacco di Bacco – concerti](https://iltaccodibacco.it/pordenone/concerti/) | 🟢 dà spettacoli | 6 | 2026-12-27 |  |
 | — | [Il Tacco di Bacco – spettacoli](https://iltaccodibacco.it/pordenone/spettacoli/) | 🟢 dà spettacoli | 5 | 2026-12-27 |  |
+| — | [Oooh.events – biglietteria](https://oooh.events/) | 🟡 letta, 0 spettacoli |  | 2026-12-27 |  |
 | — | [Giornale – pordenonetoday.it](https://www.pordenonetoday.it/eventi/) | ⚪ in pausa |  | 2026-12-17 |  |
 | — | [Il Tacco di Bacco – classica-lirica-sinfonica](https://iltaccodibacco.it/pordenone/classica-lirica-sinfonica/) | ⚪ in pausa |  | 2026-12-14 |  |
 | — | [Il Tacco di Bacco – danza](https://iltaccodibacco.it/pordenone/danza/) | ⚪ in pausa |  | 2026-12-14 |  |
 | — | [Il Tacco di Bacco – jazz](https://iltaccodibacco.it/pordenone/jazz/) | ⚪ in pausa |  | 2026-12-14 |  |
 | — | [Il Tacco di Bacco – musical](https://iltaccodibacco.it/pordenone/musical/) | ⚪ in pausa |  | 2026-12-14 |  |
 | — | [Il Tacco di Bacco – nightlife](https://iltaccodibacco.it/pordenone/nightlife/) | ⚪ in pausa |  | 2026-12-14 |  |
-| — | [Oooh.events – biglietteria](https://oooh.events/) | ⚪ in pausa |  | 2026-12-27 |  |
 | — | [Xceed – serate e club](https://xceed.me/it/pordenone/events) | ⚪ in pausa |  | 2026-12-14 |  |
 
 ### Pagine sorvegliate (la sentinella dice se cambiano)
@@ -191,11 +191,11 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 | — | [Il Tacco di Bacco – concerti](https://iltaccodibacco.it/udine/concerti/) | 🟢 dà spettacoli | 7 | 2026-12-26 |  |
 | — | [Il Tacco di Bacco – musical](https://iltaccodibacco.it/udine/musical/) | 🟢 dà spettacoli | 2 | 2026-12-26 |  |
 | — | [Il Tacco di Bacco – spettacoli](https://iltaccodibacco.it/udine/spettacoli/) | 🟢 dà spettacoli | 3 | 2026-12-26 |  |
+| — | [Oooh.events – biglietteria](https://oooh.events/) | 🟡 letta, 0 spettacoli |  | 2026-12-26 |  |
 | — | [Il Tacco di Bacco – classica-lirica-sinfonica](https://iltaccodibacco.it/udine/classica-lirica-sinfonica/) | ⚪ in pausa |  | 2026-12-14 |  |
 | — | [Il Tacco di Bacco – danza](https://iltaccodibacco.it/udine/danza/) | ⚪ in pausa |  | 2026-12-14 |  |
 | — | [Il Tacco di Bacco – jazz](https://iltaccodibacco.it/udine/jazz/) | ⚪ in pausa |  | 2026-12-14 |  |
 | — | [Il Tacco di Bacco – nightlife](https://iltaccodibacco.it/udine/nightlife/) | ⚪ in pausa |  | 2026-12-14 |  |
-| — | [Oooh.events – biglietteria](https://oooh.events/) | ⚪ in pausa |  | 2026-12-26 |  |
 | — | [Xceed – serate e club](https://xceed.me/it/udine/events) | ⚪ in pausa |  | 2026-12-14 |  |
 | Fiumicello Villa Vicentina | [Comune di Fiumicello Villa Vicentina – agenda](https://www.comune.fiumicellovillavicentina.ud.it/it/eventi) | 🔵 nuova |  |  |  |
 | Pagnacco | [Comune di Pagnacco – agenda](https://www.comune.pagnacco.ud.it/it/eventi) | 🔵 nuova |  |  |  |

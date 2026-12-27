@@ -4,32 +4,32 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 ## Bologna
 
-31 fonti danno spettacoli su 62.
+35 fonti danno spettacoli su 62.
 
 ### Teatri e luoghi
 
 | comune | fonte | stato | spettacoli | letta il | nota |
 |---|---|---|---|---|---|
 | — | [Arena del Sole](https://bologna.emiliaromagnateatro.com) | 🟢 dà spettacoli | 16 | 2026-12-27 |  |
-| — | [Auditorium Manzoni](https://www.tcbo.it) | 🟢 dà spettacoli | 16 | 2026-12-27 |  |
-| — | [Auditorium Manzoni](https://www.musicainsiemebologna.it) | 🟢 dà spettacoli | 16 | 2026-12-27 |  |
-| — | [Bravo Caffè](https://www.bravocaffe.it) | 🟢 dà spettacoli | 33 | 2026-12-27 |  |
 | — | [Estragon Club](https://www.estragon.it) | 🟢 dà spettacoli | 25 | 2026-12-27 |  |
 | — | [Teatro Telaio – calendario](https://www.teatrotelaio.it/calendario/) | 🟢 dà spettacoli | 1 | 2026-12-27 |  |
 | Bologna | [Circolo il Fossolo](https://www.fossolo.it/eventi-e-spettacoli/archivio-eventi/) | 🟢 dà spettacoli | 5 | 2026-12-27 |  |
-| Bologna | [Fondazione MAST](https://www.mast.org/archivio-eventi/) | 🟢 dà spettacoli | 1 | 2026-12-27 |  |
 | Bologna | [Freakout Club – biglietti](https://www.freakoutbologna.com/tickets) | 🟢 dà spettacoli | 21 | 2026-12-27 |  |
 | Calderara di Reno | [Teatro Spazio Reno – cartellone](https://www.culturara.it/la-nuova-stagione-del-teatro-spazio-reno) | 🟢 dà spettacoli | 8 | 2026-12-27 |  |
 | Casalecchio di Reno | [Teatro Comunale Laura Betti](https://www.teatrocasalecchio.it) | 🟢 dà spettacoli | 19 | 2026-12-27 |  |
 | Castenaso | [Circolo Red](https://www.redbologna.it/programma/archivio-eventi/) | 🟢 dà spettacoli | 1 | 2026-12-27 |  |
 | Castenaso | [Link](https://www.link.bo.it) | 🟢 dà spettacoli | 3 | 2026-12-27 |  |
 | Granarolo dell'Emilia | [TAG Teatro Granarolo – stagione](https://www.teatroagranarolo.it/) | 🟢 dà spettacoli | 24 | 2026-12-27 |  |
-| Imola | [Cinema Teatro Don Fiorentini – rassegna dialettale](https://www.donfiorentini.com/2026/11/07/xxvii-rassegna-teatro-dialettale-don-romano-fiorentini/) | 🟢 dà spettacoli | 10 | 2026-12-27 |  |
-| Imola | [Parco delle Acque Minerali](https://acquemineraliimola.it/eventi/) | 🟢 dà spettacoli | 3 | 2026-12-27 |  |
 | Imola | [Teatro Ebe Stignani](https://www.teatrostignani.it) | 🟢 dà spettacoli | 6 | 2026-12-27 |  |
 | Imola | [Teatro Stignani di Imola – stagione](https://www.teatrostignani.it/spettacoli&_=1&IdCatEventi=3) | 🟢 dà spettacoli | 6 | 2026-12-27 |  |
 | Minerbio | [Palazzo Minerva di Minerbio – stagione](https://www.palazzominerva.it/it-it/stagioni-eventi/avvisi/2026/stagione-2026-2027/stagione-2026-2027-401046-1-1b1f75ffe2f5e937bba6c7c11b327b12) | 🟢 dà spettacoli | 6 | 2026-12-27 |  |
 | Sant'Agata Bolognese | [Teatro Bibiena di Sant’Agata – programmazione](https://teatrobibiena.it/programmazione/) | 🟢 dà spettacoli | 5 | 2026-12-27 |  |
+| — | [Auditorium Manzoni](https://www.tcbo.it) | 🟡 letta, 0 spettacoli |  | 2026-12-27 |  |
+| — | [Auditorium Manzoni](https://www.musicainsiemebologna.it) | 🟡 letta, 0 spettacoli |  | 2026-12-27 |  |
+| — | [Bravo Caffè](https://www.bravocaffe.it) | 🟡 letta, 0 spettacoli |  | 2026-12-27 |  |
+| Bologna | [Fondazione MAST](https://www.mast.org/archivio-eventi/) | 🟡 letta, 0 spettacoli |  | 2026-12-27 |  |
+| Imola | [Cinema Teatro Don Fiorentini – rassegna dialettale](https://www.donfiorentini.com/2026/11/07/xxvii-rassegna-teatro-dialettale-don-romano-fiorentini/) | 🟡 letta, 0 spettacoli |  | 2026-12-27 |  |
+| Imola | [Parco delle Acque Minerali](https://acquemineraliimola.it/eventi/) | 🟡 letta, 0 spettacoli |  | 2026-12-27 |  |
 | — | [Accademia Filarmonica](https://www.accademiafilarmonica.it) | ⚪ in pausa |  | 2026-12-17 |  |
 | Bologna | [Camere D'Aria](https://cameredaria.net/calendario/?ical=1) | ⚪ in pausa |  | 2026-12-17 |  |
 | Bologna | [Dispositivo Arti Sperimentali](https://www.dasbologna.org/eventi/) | ⚪ in pausa |  | 2026-12-27 |  |
@@ -49,39 +49,39 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 | comune | fonte | stato | spettacoli | letta il | nota |
 |---|---|---|---|---|---|
-| — | [Giornale – bolognatoday.it](https://www.bolognatoday.it/eventi/) | 🟢 dà spettacoli | 14 | 2026-12-27 |  |
+| — | [Giornale – bolognatoday.it](https://www.bolognatoday.it/eventi/) | 🟢 dà spettacoli | 13 | 2026-12-27 |  |
 | — | [Il Tacco di Bacco – cabaret](https://iltaccodibacco.it/bologna/cabaret/) | 🟢 dà spettacoli | 9 | 2026-12-27 |  |
 | — | [Il Tacco di Bacco – concerti](https://iltaccodibacco.it/bologna/concerti/) | 🟢 dà spettacoli | 58 | 2026-12-27 |  |
 | — | [Il Tacco di Bacco – musical](https://iltaccodibacco.it/bologna/musical/) | 🟢 dà spettacoli | 1 | 2026-12-27 |  |
 | — | [Il Tacco di Bacco – nightlife](https://iltaccodibacco.it/bologna/nightlife/) | 🟢 dà spettacoli | 2 | 2026-12-27 |  |
 | — | [Il Tacco di Bacco – spettacoli](https://iltaccodibacco.it/bologna/spettacoli/) | 🟢 dà spettacoli | 36 | 2026-12-27 |  |
-| — | [ViviBO – locali](https://www.vivibo.it/event-location/studio-54/) | 🟢 dà spettacoli | 19 | 2026-12-27 |  |
-| — | [Xceed – serate e club](https://xceed.me/it/bologna/events) | 🟢 dà spettacoli | 7 | 2026-12-27 |  |
+| — | [ViviBO – locali](https://www.vivibo.it/event-location/studio-54/) | 🟢 dà spettacoli | 13 | 2026-12-27 |  |
+| — | [Xceed – serate e club](https://xceed.me/it/bologna/events) | 🟢 dà spettacoli | 6 | 2026-12-27 |  |
 | — | [Zero – agenda](https://zero.eu/it/bologna/eventi/) | 🟢 dà spettacoli | 8 | 2026-12-27 |  |
+| Argelato | [Comune di Argelato – agenda](https://www.comune.argelato.bo.it) | 🟢 dà spettacoli | 10 | 2026-12-27 |  |
+| Bologna | [Agenda – basilicadisanpetronio.org](http://www.basilicadisanpetronio.org/eventi/) | 🟢 dà spettacoli | 5 | 2026-12-27 |  |
+| Borgo Tossignano | [Comune di Borgo Tossignano – agenda](https://www.comune.borgotossignano.bo.it) | 🟢 dà spettacoli | 6 | 2026-12-27 |  |
+| Budrio | [Comune di Budrio – agenda](https://www.comune.budrio.bo.it) | 🟢 dà spettacoli | 4 | 2026-12-27 |  |
+| Castel Guelfo di Bologna | [Comune di Castel Guelfo di Bologna – agenda](https://www.comune.castelguelfo.bo.it) | 🟢 dà spettacoli | 1 | 2026-12-27 |  |
+| Castel Maggiore | [Comune di Castel Maggiore – agenda](https://www.comune.castel-maggiore.bo.it) | 🟢 dà spettacoli | 7 | 2026-12-27 |  |
+| Castel del Rio | [Comune di Castel del Rio – agenda](https://www.comune.casteldelrio.bo.it) | 🟢 dà spettacoli | 1 | 2026-12-27 |  |
+| Castello d'Argile | [Comune di Castello d'Argile – agenda](https://www.comune.castello-d-argile.bo.it) | 🟢 dà spettacoli | 1 | 2026-12-27 |  |
+| Galliera | [Comune di Galliera – agenda](https://www.comune.galliera.bo.it) | 🟢 dà spettacoli | 1 | 2026-12-27 |  |
 | Imola | [Comune di Imola – agenda](https://www.comune.imola.bo.it) | 🟢 dà spettacoli | 3 | 2026-12-27 |  |
+| Pieve di Cento | [Comune di Pieve di Cento – agenda](https://www.comune.pievedicento.bo.it) | 🟢 dà spettacoli | 2 | 2026-12-27 |  |
+| — | [Oooh.events – biglietteria](https://oooh.events/) | 🟡 letta, 0 spettacoli |  | 2026-12-27 |  |
+| Baricella | [Comune di Baricella – agenda](https://www.comune.baricella.bo.it/it-it/vivere-il-comune/eventi/) | 🟡 letta, 0 spettacoli |  | 2026-12-27 |  |
+| Bentivoglio | [Comune di Bentivoglio – agenda](https://www.comune.bentivoglio.bo.it) | 🟡 letta, 0 spettacoli |  | 2026-12-27 |  |
+| Castenaso | [Comune di Castenaso – agenda](https://www.comune.castenaso.bo.it/it-it/vivere-il-comune/eventi/) | 🟡 letta, 0 spettacoli |  | 2026-12-27 |  |
+| Granarolo dell'Emilia | [Comune di Granarolo dell'Emilia – agenda](https://www.comune.granarolo-dellemilia.bo.it/it-it/vivere-il-comune/eventi) | 🟡 letta, 0 spettacoli |  | 2026-12-27 |  |
+| Malalbergo | [Comune di Malalbergo – agenda](https://www.comune.malalbergo.bo.it/it-it/vivere-il-comune/eventi/) | 🟡 letta, 0 spettacoli |  | 2026-12-27 |  |
+| Minerbio | [Comune di Minerbio – agenda](https://www.comune.minerbio.bo.it/it-it/vivere-il-comune/eventi/) | 🟡 letta, 0 spettacoli |  | 2026-12-27 |  |
+| Molinella | [Comune di Molinella – agenda](https://www.comune.molinella.bo.it/it/eventi) | 🟡 letta, 0 spettacoli |  | 2026-12-27 |  |
+| Monghidoro | [Comune di Monghidoro – agenda](https://www.comune.monghidoro.bo.it/it-it/vivere-il-comune/eventi/) | 🟡 letta, 0 spettacoli |  | 2026-12-27 |  |
+| Pianoro | [Comune di Pianoro – agenda](https://www.comune.pianoro.bo.it/it-it/vivere-il-comune/eventi/) | 🟡 letta, 0 spettacoli |  | 2026-12-27 |  |
 | — | [Il Tacco di Bacco – classica-lirica-sinfonica](https://iltaccodibacco.it/bologna/classica-lirica-sinfonica/) | ⚪ in pausa |  | 2026-12-10 |  |
 | — | [Il Tacco di Bacco – danza](https://iltaccodibacco.it/bologna/danza/) | ⚪ in pausa |  | 2026-12-11 |  |
 | — | [Il Tacco di Bacco – jazz](https://iltaccodibacco.it/bologna/jazz/) | ⚪ in pausa |  | 2026-12-11 |  |
-| — | [Oooh.events – biglietteria](https://oooh.events/) | ⚪ in pausa |  | 2026-12-27 |  |
-| Argelato | [Comune di Argelato – agenda](https://www.comune.argelato.bo.it) | 🔵 nuova |  |  |  |
-| Baricella | [Comune di Baricella – agenda](https://www.comune.baricella.bo.it/it-it/vivere-il-comune/eventi/) | 🔵 nuova |  |  |  |
-| Bentivoglio | [Comune di Bentivoglio – agenda](https://www.comune.bentivoglio.bo.it) | 🔵 nuova |  |  |  |
-| Bologna | [Agenda – basilicadisanpetronio.org](http://www.basilicadisanpetronio.org/eventi/) | 🔵 nuova |  |  |  |
-| Borgo Tossignano | [Comune di Borgo Tossignano – agenda](https://www.comune.borgotossignano.bo.it) | 🔵 nuova |  |  |  |
-| Budrio | [Comune di Budrio – agenda](https://www.comune.budrio.bo.it) | 🔵 nuova |  |  |  |
-| Castel Guelfo di Bologna | [Comune di Castel Guelfo di Bologna – agenda](https://www.comune.castelguelfo.bo.it) | 🔵 nuova |  |  |  |
-| Castel Maggiore | [Comune di Castel Maggiore – agenda](https://www.comune.castel-maggiore.bo.it) | 🔵 nuova |  |  |  |
-| Castel del Rio | [Comune di Castel del Rio – agenda](https://www.comune.casteldelrio.bo.it) | 🔵 nuova |  |  |  |
-| Castello d'Argile | [Comune di Castello d'Argile – agenda](https://www.comune.castello-d-argile.bo.it) | 🔵 nuova |  |  |  |
-| Castenaso | [Comune di Castenaso – agenda](https://www.comune.castenaso.bo.it/it-it/vivere-il-comune/eventi/) | 🔵 nuova |  |  |  |
-| Galliera | [Comune di Galliera – agenda](https://www.comune.galliera.bo.it) | 🔵 nuova |  |  |  |
-| Granarolo dell'Emilia | [Comune di Granarolo dell'Emilia – agenda](https://www.comune.granarolo-dellemilia.bo.it/it-it/vivere-il-comune/eventi) | 🔵 nuova |  |  |  |
-| Malalbergo | [Comune di Malalbergo – agenda](https://www.comune.malalbergo.bo.it/it-it/vivere-il-comune/eventi/) | 🔵 nuova |  |  |  |
-| Minerbio | [Comune di Minerbio – agenda](https://www.comune.minerbio.bo.it/it-it/vivere-il-comune/eventi/) | 🔵 nuova |  |  |  |
-| Molinella | [Comune di Molinella – agenda](https://www.comune.molinella.bo.it/it/eventi) | 🔵 nuova |  |  |  |
-| Monghidoro | [Comune di Monghidoro – agenda](https://www.comune.monghidoro.bo.it/it-it/vivere-il-comune/eventi/) | 🔵 nuova |  |  |  |
-| Pianoro | [Comune di Pianoro – agenda](https://www.comune.pianoro.bo.it/it-it/vivere-il-comune/eventi/) | 🔵 nuova |  |  |  |
-| Pieve di Cento | [Comune di Pieve di Cento – agenda](https://www.comune.pievedicento.bo.it) | 🔵 nuova |  |  |  |
 
 ### Pagine sorvegliate (la sentinella dice se cambiano)
 
@@ -302,7 +302,7 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 ## Modena
 
-16 fonti danno spettacoli su 32.
+29 fonti danno spettacoli su 32.
 
 ### Teatri e luoghi
 
@@ -335,21 +335,21 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 | — | [Il Tacco di Bacco – musical](https://iltaccodibacco.it/modena/musical/) | 🟢 dà spettacoli | 2 | 2026-12-27 |  |
 | — | [Il Tacco di Bacco – spettacoli](https://iltaccodibacco.it/modena/spettacoli/) | 🟢 dà spettacoli | 13 | 2026-12-27 |  |
 | — | [Oooh.events – biglietteria](https://oooh.events/) | 🟢 dà spettacoli | 1 | 2026-12-27 |  |
+| Concordia sulla Secchia | [Comune di Concordia sulla Secchia – agenda](https://www.comune.concordia.mo.it) | 🟢 dà spettacoli | 5 | 2026-12-27 |  |
+| Finale Emilia | [Comune di Finale Emilia – agenda](https://www.comune.finale.mo.it) | 🟢 dà spettacoli | 3 | 2026-12-27 |  |
+| Fiorano Modenese | [Comune di Fiorano Modenese – agenda](https://www.comune.fiorano-modenese.mo.it) | 🟢 dà spettacoli | 27 | 2026-12-27 |  |
+| Formigine | [Comune di Formigine – agenda](https://www.comune.formigine.mo.it) | 🟢 dà spettacoli | 15 | 2026-12-27 |  |
+| Maranello | [Comune di Maranello – agenda](https://www.comune.maranello.mo.it) | 🟢 dà spettacoli | 4 | 2026-12-27 |  |
+| Mirandola | [Comune di Mirandola – agenda](https://www.comune.mirandola.mo.it) | 🟢 dà spettacoli | 3 | 2026-12-27 |  |
+| Modena | [Agenda – museocivicomodena.it](https://www.museocivicomodena.it/events/) | 🟢 dà spettacoli | 3 | 2026-12-27 |  |
+| Montefiorino | [Comune di Montefiorino – agenda](https://www.comune.montefiorino.mo.it) | 🟢 dà spettacoli | 1 | 2026-12-27 |  |
+| Prignano sulla Secchia | [Comune di Prignano sulla Secchia – agenda](https://www.comune.prignano.mo.it) | 🟢 dà spettacoli | 1 | 2026-12-27 |  |
+| San Cesario sul Panaro | [Comune di San Cesario sul Panaro – agenda](https://www.comune.sancesariosulpanaro.mo.it) | 🟢 dà spettacoli | 1 | 2026-12-27 |  |
+| San Felice sul Panaro | [Comune di San Felice sul Panaro – agenda](https://www.comune.sanfelice.mo.it) | 🟢 dà spettacoli | 1 | 2026-12-27 |  |
+| San Possidonio | [Comune di San Possidonio – agenda](https://www.comune.sanpossidonio.mo.it) | 🟢 dà spettacoli | 4 | 2026-12-27 |  |
+| Sassuolo | [Comune di Sassuolo – agenda](https://www.comune.sassuolo.mo.it) | 🟢 dà spettacoli | 5 | 2026-12-27 |  |
 | — | [Il Tacco di Bacco – jazz](https://iltaccodibacco.it/modena/jazz/) | ⚪ in pausa |  | 2026-12-11 |  |
 | — | [Il Tacco di Bacco – nightlife](https://iltaccodibacco.it/modena/nightlife/) | ⚪ in pausa |  | 2026-12-10 |  |
-| Concordia sulla Secchia | [Comune di Concordia sulla Secchia – agenda](https://www.comune.concordia.mo.it) | 🔵 nuova |  |  |  |
-| Finale Emilia | [Comune di Finale Emilia – agenda](https://www.comune.finale.mo.it) | 🔵 nuova |  |  |  |
-| Fiorano Modenese | [Comune di Fiorano Modenese – agenda](https://www.comune.fiorano-modenese.mo.it) | 🔵 nuova |  |  |  |
-| Formigine | [Comune di Formigine – agenda](https://www.comune.formigine.mo.it) | 🔵 nuova |  |  |  |
-| Maranello | [Comune di Maranello – agenda](https://www.comune.maranello.mo.it) | 🔵 nuova |  |  |  |
-| Mirandola | [Comune di Mirandola – agenda](https://www.comune.mirandola.mo.it) | 🔵 nuova |  |  |  |
-| Modena | [Agenda – museocivicomodena.it](https://www.museocivicomodena.it/events/) | 🔵 nuova |  |  |  |
-| Montefiorino | [Comune di Montefiorino – agenda](https://www.comune.montefiorino.mo.it) | 🔵 nuova |  |  |  |
-| Prignano sulla Secchia | [Comune di Prignano sulla Secchia – agenda](https://www.comune.prignano.mo.it) | 🔵 nuova |  |  |  |
-| San Cesario sul Panaro | [Comune di San Cesario sul Panaro – agenda](https://www.comune.sancesariosulpanaro.mo.it) | 🔵 nuova |  |  |  |
-| San Felice sul Panaro | [Comune di San Felice sul Panaro – agenda](https://www.comune.sanfelice.mo.it) | 🔵 nuova |  |  |  |
-| San Possidonio | [Comune di San Possidonio – agenda](https://www.comune.sanpossidonio.mo.it) | 🔵 nuova |  |  |  |
-| Sassuolo | [Comune di Sassuolo – agenda](https://www.comune.sassuolo.mo.it) | 🔵 nuova |  |  |  |
 
 ### Pagine sorvegliate (la sentinella dice se cambiano)
 
@@ -417,13 +417,13 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 | — | [Giornale – parmatoday.it](https://www.parmatoday.it/eventi/) | 🟢 dà spettacoli | 6 | 2026-12-27 |  |
 | — | [Il Tacco di Bacco – concerti](https://iltaccodibacco.it/parma/concerti/) | 🟢 dà spettacoli | 10 | 2026-12-27 |  |
 | — | [Il Tacco di Bacco – spettacoli](https://iltaccodibacco.it/parma/spettacoli/) | 🟢 dà spettacoli | 6 | 2026-12-27 |  |
+| — | [Oooh.events – biglietteria](https://oooh.events/) | 🟡 letta, 0 spettacoli |  | 2026-12-27 |  |
 | — | [Il Tacco di Bacco – cabaret](https://iltaccodibacco.it/parma/cabaret/) | ⚪ in pausa |  | 2026-12-11 |  |
 | — | [Il Tacco di Bacco – classica-lirica-sinfonica](https://iltaccodibacco.it/parma/classica-lirica-sinfonica/) | ⚪ in pausa |  | 2026-12-11 |  |
 | — | [Il Tacco di Bacco – danza](https://iltaccodibacco.it/parma/danza/) | ⚪ in pausa |  | 2026-12-11 |  |
 | — | [Il Tacco di Bacco – jazz](https://iltaccodibacco.it/parma/jazz/) | ⚪ in pausa |  | 2026-12-11 |  |
 | — | [Il Tacco di Bacco – musical](https://iltaccodibacco.it/parma/musical/) | ⚪ in pausa |  | 2026-12-11 |  |
 | — | [Il Tacco di Bacco – nightlife](https://iltaccodibacco.it/parma/nightlife/) | ⚪ in pausa |  | 2026-12-10 |  |
-| — | [Oooh.events – biglietteria](https://oooh.events/) | ⚪ in pausa |  | 2026-12-27 |  |
 | Parma | [Comune di Parma – agenda](https://www.comune.parma.it) | 🔵 nuova |  |  |  |
 
 ### Pagine sorvegliate (la sentinella dice se cambiano)
@@ -640,11 +640,11 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 | Rio Saliceto | [Teatro Comunale di Rio Saliceto – stagione](https://teatrocomunaleriosaliceto.it/) | 🟢 dà spettacoli | 8 | 2026-12-26 |  |
 | Castelnovo ne' Monti | [Teatro Bismantova](https://www.teatrobismantova.it/) | 🟡 letta, 0 spettacoli |  | 2026-12-26 |  |
 | Castelnovo ne' Monti | [Teatro Bismantova – stagione](https://www.teatrobismantova.it/spettacoli/stagione-teatrale-2027/) | 🟡 letta, 0 spettacoli |  | 2026-12-26 |  |
+| Correggio | [Teatro Asioli](https://www.teatroasioli.it/?ical=1) | 🟡 letta, 0 spettacoli |  | 2026-12-26 |  |
 | Reggio nell'Emilia | [Teatro Piccolo Orologio](https://www.mamimo.it) | 🟡 letta, 0 spettacoli |  | 2026-12-26 |  |
 | Rubiera | [Teatro Herberia di Rubiera – prosa](https://corteospitale.org/site/category/stagione-di-prosa/stagione-di-prosa-2026-27/) | 🟡 letta, 0 spettacoli |  | 2026-12-26 |  |
 | Correggio | [teatrino del Convitto Nazionale Rinaldo Corso](https://www.convittocorreggio.edu.it/evento/) | ⚪ in pausa |  | 2026-12-17 |  |
 | Gualtieri | [Teatro Sociale](https://www.teatrosocialegualtieri.it/biglietteria/) | ⚪ in pausa |  | 2026-12-25 |  |
-| Correggio | [Teatro Asioli](https://www.teatroasioli.it/?ical=1) | 🔵 nuova |  |  |  |
 | Canossa | [Arena Bosco dell'Impero](https://spettacolo.emiliaromagnacultura.it/it/) | ⛔ ferma | 3 | 2026-12-24 | 25/12/2026: portale della Regione: eventi in tutta l'Emilia-Romagna |
 | Reggio Emilia | [Teatro Municipale Valli](https://www.iteatri.re.it/rassegna/stagione-2026-2027/?month=all) | ⛔ ferma |  | 2026-12-26 | 27/12/2026: non dava più niente; il teatro lo legge «I Teatri di Reggio Emilia – stagione» |
 | Rubiera | [Teatro Herberia](https://corteospitale.org/site/it/il-teatro/) | ⛔ ferma |  | 2026-12-17 | 26/12/2026: non dava più niente; il teatro lo legge «Teatro Herberia di Rubiera – prosa» |
