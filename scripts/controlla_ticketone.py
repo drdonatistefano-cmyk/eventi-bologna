@@ -6,7 +6,12 @@ teatro, se è in vendita. Ogni link TicketOne della guida si confronta con quell
 - data diversa: il numero c'è ma il giorno è un altro (lo corregge ticketone_ponte.controlla_date al primo giro);
 - esaurito: la data esiste ma non è in vendita; non trovato: neanche cercandolo per nome;
 - diretto: il link porta alla pagina dell'artista e l'elenco ha la data giusta in quel comune: si propone il link di quella data.
-Scrive dati/controllo_ticketone.json. Uso: python3 scripts/controlla_ticketone.py [--git] [--senza-rete]
+Scrive dati/controllo_ticketone.json; «decisioni» le applica scripts/aggiorna.py a ogni giro (funzione applica) per 21 giorni.
+- annullato: la scheda esce, se la fonte è TicketOne o un'agenda; se la dà il sito del teatro resta senza link («non disponibile»);
+- esaurito: la scheda dice «sold out» (non se il link era di un pacchetto VIP);
+- data diversa: vale la data di chi vende, se spettacolo e teatro sono gli stessi ed è l'unica; altrimenti il link si toglie;
+- pagina di un altro artista («Allo Sbagliato» → Marco Mengoni): il link si toglie.
+Uso: python3 scripts/controlla_ticketone.py [--git] [--senza-rete]
   --git: elenchi dal ramo origin/cartelloni della copia locale; --senza-rete: non cerca per nome ciò che manca."""
 import collections, datetime, json, os, re, sys, time, urllib.parse, urllib.request
 
@@ -15,7 +20,7 @@ sys.path.insert(0, QUI)
 import citta_cfg as CC, ticketone_ponte as TP
 OGGI = datetime.date.today().isoformat()
 API = "https://public-api.eventim.com/websearch/search/api/exploration/v2/productGroups?webId=web__ticketone-it&language=it&page={}&search_term={}"
-MASSIMO = 600   # ricerche per nome in un giro
+MASSIMO = 1200   # ricerche per nome in un giro
 
 
 def prodotto(p, g):
@@ -35,7 +40,7 @@ def schede(radice=RADICE):
             for e in lst:
                 if "ticketone.it" in (e.get("biglietti") or "") and (e.get("fino") or e["data"]) >= OGGI:
                     out.append({"sigla": s, "id": e.get("id"), "data": e["data"], "fino": e.get("fino") or e["data"], "titolo": e.get("artista", ""),
-                                "luogo": e.get("luogo", ""), "citta": e.get("citta", ""), "link": e["biglietti"], "disp": e.get("disp", "")})
+                                "luogo": e.get("luogo", ""), "citta": e.get("citta", ""), "link": e["biglietti"], "disp": e.get("disp", ""), "fonte": e.get("fonte", ""), "chi": e.get("chi") or "", "descrizione": e.get("descrizione") or ""})
     return out
 
 
@@ -65,6 +70,68 @@ def giudica(e, per_id, extra=()):
     return ("diretto", p) if p else ("pagina dell'artista", None)
 
 
+DUBBI = {"22427992"}   # Capodanno all'Unipol Dome: annullato nell'elenco, ma la pagina dice solo «biglietti non disponibili»
+AGENDE = re.compile(r"ticketone\.it|iltaccodibacco|mentelocale|turismo|songkick|today\.it|virgilio|zero\.eu")
+PACCHETTO = re.compile(r"(?i)\bpackage|\bvip\b|\bpremium\b|meet ?& ?greet")
+
+
+def altro_artista(e):
+    """Il link «/artist/nome/» non ha nessuna parola del nome nel titolo, nei protagonisti o nella descrizione della scheda."""
+    m = re.search(r"/artist/([^/#?]+)", e["link"])
+    if not m: return False
+    nome = {w for w in m.group(1).split("-") if len(w) > 2} or set(m.group(1).split("-"))
+    return not nome & set(re.findall(r"[a-z0-9]+", TP_norm(" ".join((e["titolo"], e.get("chi", ""), e.get("descrizione", "").replace("Appuntamento", ""))))))
+
+
+def TP_norm(t):
+    import unicodedata
+    return "".join(c for c in unicodedata.normalize("NFD", (t or "").lower()) if not unicodedata.combining(c))
+
+
+def chiave(link, data, citta): return "|".join((link or "", data or "", citta or ""))
+
+
+def decide(e, es, p, tutti):
+    """La decisione per una scheda, o None. tutti: i prodotti conosciuti, per sapere se la data di chi vende è una sola."""
+    if es == "diretto": return {"fai": "link", "link": p["url"]}
+    if altro_artista(e) and es == "pagina dell'artista": return {"fai": "togli link", "perche": "pagina di un altro artista"}
+    if es == "esaurito":
+        if PACCHETTO.search(p["nome"]) and not PACCHETTO.search(e["titolo"]):
+            d = diretto(e, [x for x in tutti if not PACCHETTO.search(x["nome"])])
+            return {"fai": "link", "link": d["url"]} if d else None
+        if p["stato"] == "SoldOut": return {"fai": "esaurito"}
+        if p["stato"] == "Cancelled": return {"fai": "non disponibile" if p["id"] in DUBBI or not AGENDE.search(e.get("fonte", "")) else "annullato"}
+    if es == "data diversa":
+        stessi = {x["data"] for x in tutti if x["data"] >= OGGI and TP.stesso_titolo(x["nome"], p["nome"]) and TP.stesso_titolo(x["luogo"], p["luogo"]) and x["citta"] == p["citta"]}
+        if p["stato"] == "Available" and e["data"] == e["fino"] and stessi == {p["data"]} and TP.stesso_titolo(e["titolo"], p["nome"]) and TP.stesso_titolo(e["luogo"], p["luogo"]):
+            return {"fai": "data", "data": p["data"]}
+        return {"fai": "togli link", "perche": f"porta al {p['data']}"}
+    return None
+
+
+_DEC = None
+
+
+def applica(e, dec=None):
+    """Applica la decisione a una scheda. Restituisce "" (niente), "annullato" (la scheda esce) o che cosa è stato fatto."""
+    global _DEC
+    if dec is None:
+        if _DEC is None:
+            try:
+                d = json.load(open(os.path.join(RADICE, "dati", "controllo_ticketone.json"), encoding="utf-8"))
+                _DEC = d.get("decisioni", {}) if (datetime.date.today() - datetime.date.fromisoformat(d["giorno"])).days <= 21 else {}
+            except (OSError, ValueError, KeyError): _DEC = {}   # muto: senza il controllo non si decide niente
+        dec = _DEC
+    d = dec.get(chiave(e.get("biglietti"), e.get("data"), e.get("citta")))
+    if not d: return ""
+    if d["fai"] == "annullato": return "annullato"
+    if d["fai"] == "link": e["biglietti"], e["biglietti_tipo"] = d["link"], "Acquista"; return "link TicketOne alla data giusta"
+    if d["fai"] == "esaurito": e["disp"] = "sold out"; return "esaurito su TicketOne"
+    if d["fai"] == "data": prima = e["data"]; e["data"] = e["fino"] = d["data"]; return f"data di TicketOne: da {prima} a {d['data']}"
+    e["biglietti"] = e["biglietti_tipo"] = ""; e["disp"] = "non disponibile" if d["fai"] == "non disponibile" else "da verificare"
+    return "link TicketOne tolto: " + d.get("perche", "annullato o non in vendita")
+
+
 def cerca(nome, memoria={}):
     nome = " ".join(re.sub(r"[^\w\s'’&.]", " ", nome).split()[:5])
     if nome in memoria: return memoria[nome]
@@ -92,7 +159,8 @@ def main():
         if not G: senza.append(s)
         for g in G:
             for p in g.get("products", []): x = prodotto(p, g); per_id[x["id"]] = x
-    S = schede(); esiti, casi, diretti, stati = collections.Counter(), [], {}, collections.Counter(); n = 0
+    tutti, dec = dict(per_id), {}
+    S = schede(); esiti, casi, coda, stati = collections.Counter(), [], [], collections.Counter(); n = 0
     for e in S:
         es, p = giudica(e, per_id)
         if es in ("non trovato", "pagina dell'artista") and "--senza-rete" not in sys.argv:
@@ -101,16 +169,37 @@ def main():
                 if n >= MASSIMO: break
                 n += 1; tr = cerca(q)
                 if tr is None: es = "non letto"; continue
+                tutti.update({x["id"]: x for x in tr})
                 es, p = giudica(e, per_id, tr)
                 if es not in ("non trovato", "pagina dell'artista"): break
         esiti[es] += 1
         if p: stati[p["stato"]] += 1
-        if es == "diretto": diretti["|".join((e["link"], e["data"], e["citta"]))] = p["url"]
+        coda.append((e, es, p))
         if es != "giusto": casi.append({"esito": es, "scheda": f'{e["sigla"]} {e["id"]} {e["data"]} {e["titolo"][:50]} @ {e["luogo"][:35]}', "link": e["link"], "disp": e["disp"],
                                         **({"ticketone": {k: p[k] for k in ("data", "nome", "luogo", "citta", "stato", "url")}} if p else {})})
-    out = {"giorno": OGGI, "link": len(S), "date_in_elenco": len(per_id), "esiti": dict(esiti), "stati": dict(stati), "senza_elenco": senza, "errori": cerca.errori[:30], "diretti": diretti, "casi": casi}
+    for e, es, p in coda:   # alla fine, quando si conoscono tutte le date
+        d = decide(e, es, p, list(tutti.values())) if es != "giusto" else None
+        if d: dec[chiave(e["link"], e["data"], e["citta"])] = d
+    fatti = collections.Counter(d["fai"] for d in dec.values())
+    out = {"giorno": OGGI, "link": len(S), "date_in_elenco": len(per_id), "esiti": dict(esiti), "stati": dict(stati), "senza_elenco": senza, "errori": cerca.errori[:30], "fatti": dict(fatti), "decisioni": dec, "casi": casi}
     json.dump(out, open(os.path.join(RADICE, "dati", "controllo_ticketone.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
-    print(json.dumps({k: out[k] for k in ("link", "date_in_elenco", "esiti", "stati", "senza_elenco", "errori")}, ensure_ascii=False), "ricerche", n)
+    print(json.dumps({k: out[k] for k in ("link", "date_in_elenco", "esiti", "stati", "senza_elenco", "errori", "fatti")}, ensure_ascii=False), "ricerche", n)
 
 
-if __name__ == "__main__": main()
+def applica_a_tutto():
+    n = collections.Counter()
+    for s in CC.attive(RADICE):
+        for f, k in (("eventi.js", "eventi"), ("serate.js", "serate")):
+            pf = os.path.join(RADICE, CC.file_di(s, f))
+            try: t = open(pf, encoding="utf-8").read()
+            except OSError: continue   # muto: la provincia non ha quella sezione
+            i = t.index("="); d = json.loads(t[i + 1:].rstrip().rstrip(";")); tieni, cambiato = [], False
+            for e in d[k]:
+                x = applica(e)
+                if x: n[x.split(":")[0]] += 1; cambiato = True; print(" ", s, e.get("id"), e["data"], e.get("artista", "")[:45], "→", x)
+                if x != "annullato": tieni.append(e)
+            if cambiato: d[k] = tieni; open(pf, "w", encoding="utf-8").write(t[:i + 1] + json.dumps(d, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/") + ";\n")
+    print(dict(n))
+
+
+if __name__ == "__main__": applica_a_tutto() if "--applica" in sys.argv else main()
