@@ -3112,7 +3112,6 @@ Comuni ISTAT 67 · **mancano nel perimetro della guida**: Arenzano, Avegno, Barg
 - 🟠 **Teatro del Ponente** (Genova) — osm, wikidata · https://teatrodellatosse.it/teatro-del-ponente/
 - 🟠 **Teatro del Ricreatorio San Luigi Gonzaga** (Genova) — osm · http://www.ricreatorio.it/
 - 🟠 **Teatro dell'Ortica** (Genova) — osm, wikidata · https://www.teatrortica.it/
-- 🟠 **teatro dell'Arca** (Genova) — wikidata · https://www.teatronecessariogenova.org/tno-tda/teatro-dellarca/
 - 🟠 **ex monastero delle Clarisse** (Rapallo) — osm, wikidata · http://www.comune.rapallo.ge.it
 - ⚪ **Teatro del Mondo** (?) — wikidata
 - ⚪ **Teatro "Il Sipario Strappato"** (Arenzano) — osm

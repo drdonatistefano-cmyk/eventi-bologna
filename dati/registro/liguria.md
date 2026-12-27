@@ -17,7 +17,6 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 | Genova | [Teatro Carlo Felice – cartellone](https://www.carlofelice.it/) | 🟢 dà spettacoli | 17 | 2026-12-27 |  |
 | Genova | [Teatro Garage – spettacoli](https://www.teatrogarage.it/spettacoli_tg/) | 🟢 dà spettacoli | 24 | 2026-12-27 |  |
 | Genova | [Teatro della Tosse](https://teatrodellatosse.it/news/anticipazioni-spettacoli-gennaio-maggio.htm) | 🟢 dà spettacoli | 8 | 2026-12-27 |  |
-| Genova | [teatro dell'Arca](https://www.teatronecessariogenova.org/tno-tda/teatro-dellarca/) | 🟢 dà spettacoli | 5 | 2026-12-27 |  |
 | Genova | [Teatro Akropolis](https://www.teatroakropolis.com) | ⚪ in pausa |  | 2026-12-24 |  |
 | Genova | [Teatro dell'Ortica](https://www.teatrortica.it/stagione-bambini-26-27/) | ⚪ in pausa |  | 2026-12-17 |  |
 | Genova | [museo del convento di Santa Maria di Castello](https://www.santamariadicastello.it/eventi/?ical=1) | ⚪ in pausa |  | 2026-12-17 |  |
@@ -64,7 +63,6 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 | [Teatro Akropolis (Genova) – programma](https://www.teatroakropolis.com/) | teatro | spettacoli | domenica e mercoledì | dal censimento dei luoghi del 2026-12-08 (11 date nei prossimi sei mesi) |
 | [Teatro Gustavo Modena (Genova) – programma](https://www.teatronazionalegenova.it/rassegne/cartellone-2026-27.htm) | teatro | spettacoli | domenica e mercoledì | dal censimento dei luoghi del 2026-12-08 (42 date nei prossimi sei mesi) |
 | [Teatro dell'Ortica (Genova) – programma](https://www.teatrortica.it/stagione-teatrale-26-27/) | teatro | spettacoli | domenica e mercoledì | dal censimento dei luoghi del 2026-12-08 (5 date nei prossimi sei mesi) |
-| [teatro dell'Arca (Genova) – programma](https://www.teatronecessariogenova.org/tno-tda/teatro-dellarca/cartellone/) | teatro | spettacoli | domenica e mercoledì | dal censimento dei luoghi del 2026-12-08 (4 date nei prossimi sei mesi) |
 | [Cinema teatro Verdi (Genova) – eventi dal vivo](https://verditeatro.it/) | cinema | spettacoli, concerti | domenica e mercoledì | dal censimento dei luoghi del 2026-12-08 (32 date nei prossimi sei mesi) |
 | [Acquario di Genova e Biosfera (Genova) – visite guidate](https://www.tiqets.com/it/biglietti-bus-tours-genoa-l205447/) | museo | visite | domenica e mercoledì | dai luoghi di Ach's Places, 2026-12-08 (2 date nei prossimi sei mesi) |
 | [Galleria Nazionale di Palazzo Spinola (Genova) – visite guidate](https://palazzospinola.cultura.gov.it/visita/) | museo | visite | domenica e mercoledì | dai luoghi di Ach's Places, 2026-12-08 (12 date nei prossimi sei mesi) |

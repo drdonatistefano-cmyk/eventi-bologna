@@ -173,6 +173,8 @@ def mostre(src, oggi, out):
         ev = _POSTA.applica_mostre(ev, out)
     except Exception as _e:
         print(f"  avviso: mostre dalla posta non applicate ({type(_e).__name__})")
+    import non_vogliono as _NV   # 27/12/2026: come per gli eventi (sotto)
+    _nv = _NV.leggi(); ev = [m for m in ev if not (isinstance(m, dict) and _NV.escluso(m, _nv))]
     scarti, n_scartate = [], 0
     for i, m in enumerate(ev):
         if errori:   # 16/12/2026: la scheda di prima aveva errori: si scarta lei sola
@@ -259,6 +261,8 @@ def main():
         ev = _POSTA.applica(ev, out)
     except Exception as _e:
         print(f"  avviso: aggiornamenti dalla posta non applicati ({type(_e).__name__})")
+    import non_vogliono as _NV   # 27/12/2026: chi ha chiesto di non comparire non entra, da nessuna fonte
+    _nv = _NV.leggi(); ev = [e for e in ev if not (isinstance(e, dict) and _NV.escluso(e, _nv))]
     errori, avvisi = [], []
     puliti, passati, privati = [], 0, 0
     scarti, n_scartate = [], 0
