@@ -29,5 +29,5 @@ assert not _LS.altra_data("Il 15 gennaio Laura Morante porta in scena Insieme", 
 assert not _LS.altra_data("Uno spettacolo senza date", "2027-01-15")
 assert _LS.jsonld('<script type="application/ld+json">{"@type":"Event","name":"X","startDate":"2027-02-14","description":"di e con Marco Bocci<br />regia"}</script>')[0]["descrizione"] == "di e con Marco Bocci regia"
 gg = lambda sec, es: [{"data": f"2026-12-0{i}", "sul_sito": 0, "secondi": sec, "esito": es} for i in range(1, 4)]
-assert F27.in_pausa({"xx": {"Nazionale": gg(0, "ok"), "Guasta": gg(4, "errore: list"), "Lenta": gg(4, "ok")}}, mai=set()) == {"xx": ["Lenta"]}, "pausa solo a chi è vuoto e costa tempo"
+assert RF.in_pausa({"xx": {"Nazionale": gg(0, "ok"), "Guasta": gg(4, "errore: list"), "Lenta": gg(4, "ok")}}, mai=set()) == {"xx": ["Lenta"]}, "pausa solo a chi è vuoto e costa tempo"
 print("prova_resa_fonti:", "riuscita" if not D else f"{len(D)} problemi"); sys.exit(1 if D else 0)

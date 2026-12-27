@@ -150,7 +150,17 @@ def chi(e):
         if nome and nome in d: return testo
     k = CREDITI.get(e.get("fonte") or "")
     if k and k.get("chi") and (k.get("verificato") or k.get("a_mano")) and norm(k.get("titolo")) == norm(e.get("artista")): return k["chi"]   # solo dopo il controllo a mano
-    return ""
+    return di_autore(e)
+
+# 26/12/2026 (Cobra; Stefano: «non riusciamo a trovare una soluzione definitiva?»): dal 4/12 la prova dei nomi è caduta 13 volte,
+# sempre per un «di Nome Cognome» mai visto prima, corretto ogni volta con una frase in più. Ora decide il programma quando
+# il dato entra: se la descrizione dice «di X» e non si sa se X è autore, regista o interprete, il riquadro dice «di X»,
+# le stesse parole della fonte. Nessun nome si perde e nessun ruolo si inventa.
+def di_autore(e):
+    d = unicodedata.normalize("NFC", e.get("descrizione") or "")
+    nomi = [n for n in _dubbi(e) if re.search(rf"(?i)\bdi\s+{re.escape(n)}", d)]
+    nomi = list(dict.fromkeys(nomi))[:2]
+    return "di " + " e ".join(nomi) if nomi else ""
 
 def _chi_regole(e):
     d, tit = unicodedata.normalize("NFC", e.get("descrizione") or ""), e.get("artista") or ""   # 20/11: «Acuña» scritto con la tilde staccata
@@ -236,7 +246,7 @@ def mancati(e):
 # programma ha scartato senza una di queste ragioni: la prova di eventi-bologna fallisce se ce n'è anche uno non
 # messo in dati/nomi_non_protagonisti.txt. Così un nome perso blocca il lavoro invece di passare in silenzio.
 AUTORE = re.compile(r"(?i)\b(?:commedi\w*|tragedi\w*|dramm\w*|classic\w*|capolavor\w*|opera|opere|film|pellicola|romanz\w*|raccont[oi]|"
-                    r"fiab\w*|favol\w*|novell\w*|poem\w*|leggend\w*|testo|testi|canzon\w*|musiche|music\w*|brani|repertori\w*|omaggi\w*|tribut\w*|dedicat\w*|ispirat\w*|tratt[oa]|adattament\w*|"
+                    r"testo|testi|canzon\w*|musiche|music\w*|brani|repertori\w*|omaggi\w*|tribut\w*|dedicat\w*|ispirat\w*|tratt[oa]|adattament\w*|"
                     r"riscritt\w*|balletto|coreografi\w*|firma|vita|storia|figura|personagg\w*|socio|morte|conflitto|diari|poesi\w*|versi|libro|libri|"
                     r"saggio|album|programma|compositor\w*|scrittor\w*|autor\w*|regist[ai]|fondat\w*|idea|visione|celebre|onore|racconta|raccontano|parla|parlerà|parleremo|dal|dalla|dai|da|su|sul|sulla|a|ad|al|alla)\b")
 try:
@@ -248,6 +258,10 @@ STRADA = re.compile(r"\b(?:via|viale|corso|piazza|piazzale|piazzetta|largo|vicol
 
 def sospetti(e):
     if (e.get("chi") or "").strip() or chi(e): return []
+    return _dubbi(e)
+
+def _dubbi(e):
+    """I nomi di persona della descrizione che nessuna regola sa collocare (né in scena né autore o soggetto)."""
     d = unicodedata.normalize("NFC", e.get("descrizione") or ""); out = []
     for m in PERSONA.finditer(d):
         n = m.group(1).strip(); w = n.split()

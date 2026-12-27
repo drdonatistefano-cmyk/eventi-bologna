@@ -78,6 +78,9 @@ senza_prova = {"artista": carpi[5]["titolo"], "fonte": carpi[5]["fonte"], "bigli
 assert V.applica(dict(senza_prova), "mo", d) == "quarantena"
 d_ok = V.decidi(casi, carpi, VUOTA, OGGI, giusti=[carpi[5]["link"], "https://altro.it/x"])
 assert d_ok["giusti"] == [carpi[5]["link"]] and V.applica(dict(senza_prova), "mo", d_ok) == "", "link trovato giusto dal controllo: la scheda resta"
+mem27 = dict(VUOTA, giusti=[carpi[5]["link"]])
+d_nl = V.decidi(casi + [{"esito": "non letto", "link": carpi[5]["link"], "date_pagina": []}], carpi, mem27, OGGI, giusti=[])
+assert d_nl["giusti"] == [carpi[5]["link"]], "sito lento: ciò che era confermato resta (Carpi, 27/12/2026)"
 assert V.applica({"fonte": "https://teatrocarpi.it/s/sette", "data": "2027-01-01"}, "re", d) == "", "la quarantena vale per quella provincia"
 assert V.in_quarantena("https://teatrocarpi.it/", "mo", d) and V.in_quarantena(["https://www.teatrocarpi.it/stagione/"], "mo", d) and not V.in_quarantena("https://altro.it/", "mo", d)
 # quattro smentite non bastano; e nemmeno cinque su venti (meno della metà)

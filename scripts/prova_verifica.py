@@ -298,6 +298,9 @@ for desc, atteso in [
     ("Il conflitto tra Antonio Salieri, musicista stimato, e il giovane Mozart.", ""),
     # 22/12/2026 (Cobra): l'autore che presenta il suo ultimo lavoro è in scena
     ("La quarta porta, l’ultimo lavoro di Lorenzo Antonazzo, sarà presentato per la prima volta a Lecce.", "Lorenzo Antonazzo"),
+    # 26/12/2026 (Cobra): «di X» senza sapere il ruolo → le parole della fonte, mai un dubbio lasciato alla mattina dopo
+    ("In scena di Stefano Massini, al Cinema Teatro Boiardo, a Scandiano, martedì 2 febbraio alle 21:00.", "di Stefano Massini"),
+    ("Una delle fiabe più belle di Hans Christian Andersen, che ci accompagna in un mondo di ghiaccio.", "di Hans Christian Andersen"),
 ]:
     prova(f"protagonisti: «{desc[:40]}» → «{atteso}»", PR.chi({"artista": "Titolo qualsiasi", "descrizione": desc}) == atteso)
 # REGOLA 25/11/2026 (Stefano: «fai in modo che non si verifichi più»): sui dati veri di tutte le città nessuna persona
@@ -528,6 +531,10 @@ prova("regola dei nomi: «di Autore» a inizio descrizione, «sonata di», «ver
 prova("regola dei nomi: «“Titolo” di Regista» e «il rock / i successi / le canzoni di X» nominano l'autore, non chi va in scena",
       PR.sospetti({"artista": "X", "descrizione": "due film: \"Pulp Fiction” di Quentin Tarantino (ore 21:15) e “High Fidelity” di Stephen Frears (ore 23)."}) == []
       and PR.sospetti({"artista": "X", "descrizione": "Il rock di Vasco Rossi, le sonorità blues di Zucchero e i successi di Luciano Ligabue accompagneranno la serata."}) == [])
+# 27/12/2026 (Cobra): «Versioni dei dati» salva i dati di TUTTE le province con un modello, non con un elenco scritto a mano
+_vy = open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", ".github", "workflows", "versioni.yml"), encoding="utf-8").read()
+prova("Versioni dei dati: eventi.js e incontri.js di ogni provincia si salvano (modello */eventi.js)",
+      ":(glob)*/eventi.js" in _vy and ":(glob)*/incontri.js" in _vy)
 # 27/12/2026 (Cobra): «una delle fiabe più belle di Andersen» (La Regina delle Nevi, La Spezia): fiaba, favola, novella, poema nominano l'autore
 prova("regola dei nomi: «fiabe / favole / novelle di X» nominano l'autore, non chi va in scena",
       PR.sospetti({"artista": "X", "descrizione": "Una delle fiabe più belle di Hans Christian Andersen, che ci accompagna in un mondo di ghiaccio."}) == []

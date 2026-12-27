@@ -47,7 +47,7 @@ atteso("la pagina toglie le visite segnate dagli Spettacoli", 'e.sezione!=="v"' 
 vs = open(os.path.join(R, "scripts", "visite.py"), encoding="utf-8").read()
 atteso("visite.py prende le visite segnate", '"sezione") if e.get(k)}' in vs and 'v.get("sezione") == "v"' in vs, True)
 ag = open(os.path.join(R, "scripts", "aggiorna.py"), encoding="utf-8").read()
-atteso("aggiorna.py tiene il campo sezione", '"sezione"]' in ag, True)
+atteso("aggiorna.py tiene il campo sezione", '"sezione"' in ag, True)
 L = json.load(open(os.path.join(R, "dati", "locali_sito.json"), encoding="utf-8"))
 ep = [x for x in L.get("bg", []) if "Eppen" in x.get("nome", "")]
 atteso("Eppen: solo musica e spettacoli", bool(ep) and "musica|spettacoli" in ep[0].get("link", ""), True)

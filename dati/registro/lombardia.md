@@ -40,17 +40,17 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 | — | [Il Tacco di Bacco – jazz](https://iltaccodibacco.it/bergamo/jazz/) | ⚪ in pausa |  | 2026-12-14 |  |
 | — | [Il Tacco di Bacco – nightlife](https://iltaccodibacco.it/bergamo/nightlife/) | ⚪ in pausa |  | 2026-12-14 |  |
 | — | [Xceed – serate e club](https://xceed.me/it/bergamo/events) | ⚪ in pausa |  | 2026-12-14 |  |
-| Brembate di Sopra | [Agenda – latorredelsole.it](https://www.latorredelsole.it) | 🔵 nuova |  |  |  |
 | Caravaggio | [Comune di Caravaggio – agenda](https://www.comune.caravaggio.bg.it/it/eventi) | 🔵 nuova |  |  |  |
 | Cene | [Comune di Cene – agenda](https://www.comune.cene.bg.it/it/eventi) | 🔵 nuova |  |  |  |
 | Clusone | [Comune di Clusone – agenda](https://comune.clusone.bg.it/it/eventi) | 🔵 nuova |  |  |  |
-| Fara Gera d'Adda | [Agenda – anticobenessere.it](https://www.anticobenessere.it/eventi/) | 🔵 nuova |  |  |  |
 | Nembro | [Comune di Nembro – agenda](https://www.comune.nembro.bg.it/it/eventi) | 🔵 nuova |  |  |  |
 | Osio Sotto | [Comune di Osio Sotto – agenda](https://www.comune.osiosotto.bg.it/it/eventi) | 🔵 nuova |  |  |  |
 | Palazzago | [Comune di Palazzago – agenda](https://comune.palazzago.bg.it/vivere-il-comune/eventi/) | 🔵 nuova |  |  |  |
 | San Pellegrino Terme | [Comune di San Pellegrino Terme – agenda](https://www.comune.sanpellegrinoterme.bg.it/it/events) | 🔵 nuova |  |  |  |
 | Sarnico | [Comune di Sarnico – agenda](https://www.comune.sarnico.bg.it/it/eventi) | 🔵 nuova |  |  |  |
 | Seriate | [Comune di Seriate – agenda](https://comune.seriate.bg.it/vivere-il-comune/eventi/) | 🔵 nuova |  |  |  |
+| Brembate di Sopra | [Agenda – latorredelsole.it](https://www.latorredelsole.it) | ⛔ ferma |  |  | 27/12/2026: planetario e osservazioni del cielo: non sono spettacoli |
+| Fara Gera d'Adda | [Agenda – anticobenessere.it](https://www.anticobenessere.it/eventi/) | ⛔ ferma |  |  | 27/12/2026: pacchetti di soggiorno di una spa |
 
 ### Pagine sorvegliate (la sentinella dice se cambiano)
 
@@ -128,7 +128,6 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 | — | [Il Tacco di Bacco – nightlife](https://iltaccodibacco.it/brescia/nightlife/) | ⚪ in pausa |  | 2026-12-14 |  |
 | — | [Oooh.events – biglietteria](https://oooh.events/) | ⚪ in pausa |  | 2026-12-27 |  |
 | — | [Xceed – serate e club](https://xceed.me/it/brescia/events) | ⚪ in pausa |  | 2026-12-14 |  |
-| — | [Agenda – cipiesse-bs.it](https://www.cipiesse-bs.it/?ical=1) | 🔵 nuova |  |  |  |
 | — | [Agenda – sistemamuseale.cmvs.it](https://www.sistemamuseale.cmvs.it/?ical=1) | 🔵 nuova |  |  |  |
 | Brescia | [Comune di Brescia – agenda](https://www.comune.brescia.it/it/eventi) | 🔵 nuova |  |  |  |
 | Calvagese della Riviera | [Comune di Calvagese della Riviera – agenda](https://www.comune.calvagesedellariviera.bs.it/it/eventi) | 🔵 nuova |  |  |  |
@@ -138,6 +137,7 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 | Lumezzane | [Comune di Lumezzane – agenda](https://www.comune.lumezzane.bs.it/it/eventi) | 🔵 nuova |  |  |  |
 | Roccafranca | [Comune di Roccafranca – agenda](https://www.comune.roccafranca.bs.it/it/eventi) | 🔵 nuova |  |  |  |
 | Villa Carcina | [Comune di Villa Carcina – agenda](https://www.comune.villacarcina.bs.it/it/eventi) | 🔵 nuova |  |  |  |
+| — | [Agenda – cipiesse-bs.it](https://www.cipiesse-bs.it/?ical=1) | ⛔ ferma |  |  | 27/12/2026: è il programma dei cinema di Brescia (film): li legge la sezione Cinema |
 
 ### Stagioni lette in chat
 

@@ -123,8 +123,12 @@ def decidi(casi, schede, memoria, oggi, controllati=None, giusti=None):
         k = f"{sigla} {dom}"
         out["quarantena"][k] = {"dal": out["quarantena"].get(k, {}).get("dal", oggi), "visto": oggi,
                                 "perche": f"{len(el)} schede su {tutte.get((sigla, dom), 0)} smentite dalla biglietteria", "esempi": sorted(el)[:5]}
-    if giusti:
-        gs = set(giusti)
+    if giusti is not None:
+        # 27/12/2026: «non letto» (sito lento) non è una smentita: 21 spettacoli buoni di Carpi, già corretti con la data della
+        # biglietteria, stavano per uscire. Resta confermato ciò che lo era; vale anche «più date» se c'è la nostra.
+        gia = set(memoria.get("giusti", [])) | set(memoria.get("date", {}))
+        gs = set(giusti) | {c["link"] for c in casi if (c.get("esito") == "piu date" and set(c.get("date_guida") or []) & set(c.get("date_pagina") or []))} \
+            | (gia - set(out["rotti"]) - set(out["generici"]) - set(out["date"]))   # non smentito adesso
         out["giusti"] = sorted({s["link"] for s in schede if s["link"] in gs and f'{s["sigla"]} {dominio(s["fonte"])}' in out["quarantena"]})
     else:
         out["giusti"] = [x for x in memoria.get("giusti", []) if x not in controllati]
@@ -154,6 +158,8 @@ def applica(e, sigla, decisioni):
             e["biglietti"] = ""; e["biglietti_tipo"] = ""
             if (e.get("disp") or "").lower() == "disponibile": e["disp"] = "da verificare"
             return "link dei biglietti di un altro spettacolo, tolto"
+        # 27/12/2026: una scheda di più giorni non si riduce alla prima data in vendita («Al Cavallino Bianco», 7-8 maggio)
+        if (e.get("fino") or e.get("data")) > (e.get("data") or ""): return ""
         if not d["data"] <= (e.get("data") or "") <= d["fino"]:
             prima = e.get("data"); e["data"], e["fino"] = d["data"], d["fino"]
             return f"data corretta con quella della biglietteria: da {prima} a {d['data']}"

@@ -7843,7 +7843,8 @@
    "nome": "Argo16",
    "comune": "Venezia",
    "metodo": "elenco",
-   "url": "https://argo16.it/eventi/"
+   "url": "https://argo16.it/eventi/",
+   "escludi": "(?i)radio sky release"
   },
   {
    "nome": "Il Tacco di Bacco – nightlife",
@@ -21324,7 +21325,7 @@
    "metodo": "elenco",
    "url": "https://www.tcvi.it/it/eventi/stagione/",
    "max": 60,
-   "escludi": "(?i)laborator|corso di|mercatin|assemblea|stage|lezion",
+   "escludi": "(?i)laborator|corso di|mercatin|assemblea|stage|lezion|^eventi ospitati$",
    "note": "13/12/2026 (Stefano 09:09 e 10:14, finire le province; regola del cambio di metodo): teatro o locale del censimento trovato con esplora_siti; confermato con prova_lettori il 13/12",
    "dai_fatti": "Il programma è sul sito di Teatro comunale Città di Vicenza."
   },

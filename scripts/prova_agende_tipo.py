@@ -97,5 +97,5 @@ for t, a, b in (("Natale di spettacoli a teatro", "2098-12-01", "2099-01-06"), (
 assert isinstance(RA.genere_con_tipo(cc, ec("Concerto di Capodanno", d="concerto dell'orchestra"), TG, mb), tuple)
 assert isinstance(RA.genere_con_tipo(cc, ec("Finale di partita", d="Spettacolo teatrale"), TG, mb), tuple)
 import locali_sito as LS27
-assert LS27.pulisci_titolo("Rassegna Teatrale 26/27: Terzo Tempo")  == "Terzo Tempo" and LS27.pulisci_titolo("Rassegna teatrale") == "Rassegna teatrale"
+assert LS27.pulisci_titolo("Rassegna Teatrale 26/27: Terzo Tempo")[0] == "Terzo Tempo" and LS27.pulisci_titolo("Rassegna teatrale")[0] == "Rassegna teatrale"
 print("prova_agende_tipo: riuscita")

@@ -457,10 +457,10 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 | — | [Il Tacco di Bacco – nightlife](https://iltaccodibacco.it/vicenza/nightlife/) | ⚪ in pausa |  | 2026-12-15 |  |
 | — | [Oooh.events – biglietteria](https://oooh.events/) | ⚪ in pausa |  | 2026-12-27 |  |
 | — | [Xceed – serate e club](https://xceed.me/it/vicenza/events) | ⚪ in pausa |  | 2026-12-15 |  |
-| Asiago | [Agenda – museialtovicentino.it](https://www.museialtovicentino.it/?ical=1) | 🔵 nuova |  |  |  |
 | Montecchio Maggiore | [Comune di Montecchio Maggiore – agenda](https://www.comune.montecchio-maggiore.vi.it/it/eventi) | 🔵 nuova |  |  |  |
 | Mussolente | [Comune di Mussolente – agenda](https://www.comune.mussolente.vi.it/it/eventi) | 🔵 nuova |  |  |  |
 | Schio | [Agenda – fermodellistialtovicentino.it](https://fermodellistialtovicentino.it/?ical=1) | 🔵 nuova |  |  |  |
+| Asiago | [Agenda – museialtovicentino.it](https://www.museialtovicentino.it/?ical=1) | ⛔ ferma |  |  | 27/12/2026: laboratori e aperture di musei, non spettacoli |
 
 ### Stagioni lette in chat
 
