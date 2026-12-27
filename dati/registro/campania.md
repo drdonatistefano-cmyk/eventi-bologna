@@ -144,7 +144,7 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 ## Napoli
 
-36 fonti danno spettacoli su 48.
+38 fonti danno spettacoli su 50.
 
 ### Teatri e luoghi
 
@@ -175,14 +175,14 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 | comune | fonte | stato | spettacoli | letta il | nota |
 |---|---|---|---|---|---|
-| — | [Giornale – napolitoday.it](https://www.napolitoday.it/eventi/) | 🟢 dà spettacoli | 21 | 2026-12-27 |  |
+| — | [Giornale – napolitoday.it](https://www.napolitoday.it/eventi/) | 🟢 dà spettacoli | 20 | 2026-12-27 |  |
 | — | [Il Tacco di Bacco – cabaret](https://iltaccodibacco.it/napoli/cabaret/) | 🟢 dà spettacoli | 4 | 2026-12-27 |  |
 | — | [Il Tacco di Bacco – classica-lirica-sinfonica](https://iltaccodibacco.it/napoli/classica-lirica-sinfonica/) | 🟢 dà spettacoli | 18 | 2026-12-27 |  |
 | — | [Il Tacco di Bacco – concerti](https://iltaccodibacco.it/napoli/concerti/) | 🟢 dà spettacoli | 51 | 2026-12-27 |  |
 | — | [Il Tacco di Bacco – jazz](https://iltaccodibacco.it/napoli/jazz/) | 🟢 dà spettacoli | 2 | 2026-12-27 |  |
 | — | [Il Tacco di Bacco – musical](https://iltaccodibacco.it/napoli/musical/) | 🟢 dà spettacoli | 13 | 2026-12-27 |  |
 | — | [Il Tacco di Bacco – spettacoli](https://iltaccodibacco.it/napoli/spettacoli/) | 🟢 dà spettacoli | 29 | 2026-12-27 |  |
-| — | [Xceed – serate e club](https://xceed.me/it/napoli/events) | 🟢 dà spettacoli | 26 | 2026-12-27 |  |
+| — | [Xceed – serate e club](https://xceed.me/it/napoli/events) | 🟢 dà spettacoli | 28 | 2026-12-27 |  |
 | — | [Il Tacco di Bacco – danza](https://iltaccodibacco.it/napoli/danza/) | ⚪ in pausa |  | 2026-12-17 |  |
 | — | [Il Tacco di Bacco – nightlife](https://iltaccodibacco.it/napoli/nightlife/) | ⚪ in pausa |  | 2026-12-11 |  |
 | — | [Oooh.events – biglietteria](https://oooh.events/) | ⚪ in pausa |  | 2026-12-27 |  |
@@ -204,6 +204,8 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 | Napoli | [Teatro Bellini](https://boxofficenapoli.it/wp-content/uploads/2026/09/Stagione-teatrale-2026-2027.pdf) | ✍️ letta in chat | 101 | 2026-12-26 | ultima data 2027-05-30 |
 | Napoli | [Teatro Bolivar](https://boxofficenapoli.it/wp-content/uploads/2026/09/Stagione-teatrale-2026-2027.pdf) | ✍️ letta in chat | 6 | 2026-12-26 | ultima data 2027-05-16 |
 | Napoli | [Teatro Bolivar](https://www.teatrosannazaro.it/prossimi-spettacoli-2026-2027/) | ✍️ letta in chat | 1 | 2026-12-27 | ultima data 2027-02-04 |
+| Napoli | [Teatro Bracco](https://teatrobracco.it/stagione/) | ✍️ letta in chat | 9 | 2026-12-27 | ultima data 2027-04-22 |
+| Napoli | [Teatro Diana](https://teatrodiana.it/) | ✍️ letta in chat | 37 | 2026-12-27 | ultima data 2027-05-19 |
 | Napoli | [Teatro Mediterraneo](https://www.teatrosannazaro.it/prossimi-spettacoli-2026-2027/) | ✍️ letta in chat | 2 | 2026-12-27 | ultima data 2027-03-20 |
 | Napoli | [Teatro Nuovo](https://www.teatropubblicocampano.com/teatri/programma-teatro-nuovo-napoli/) | ✍️ letta in chat | 31 | 2026-12-26 | ultima data 2027-04-11 |
 | Napoli | [Teatro Totò](https://boxofficenapoli.it/wp-content/uploads/2026/09/Stagione-teatrale-2026-2027.pdf) | ✍️ letta in chat | 32 | 2026-12-26 | ultima data 2027-02-28 |

@@ -401,40 +401,50 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 ## Vicenza
 
-10 fonti danno spettacoli su 18.
+15 fonti danno spettacoli su 23.
 
 ### Teatri e luoghi
 
 | comune | fonte | stato | spettacoli | letta il | nota |
 |---|---|---|---|---|---|
-| Lonigo | [Teatro Comunale di Lonigo – stagione](https://www.teatrodilonigo.it/stagioni/stagione-2026-2027/) | 🟢 dà spettacoli | 8 | 2026-12-26 |  |
-| Schio | [Teatro Astra](https://teatrocivicoschio.net/) | 🟢 dà spettacoli | 38 | 2026-12-26 |  |
-| Vicenza | [Teatro Astra](https://www.piccionaia.org/centro-teatrale-piccionaia/calendario/) | 🟢 dà spettacoli | 38 | 2026-12-26 |  |
-| Vicenza | [Teatro comunale Città di Vicenza](https://www.tcvi.it/it/eventi/stagione/) | 🟢 dà spettacoli | 10 | 2026-12-26 |  |
-| — | [Teatro Da Ponte – in tour](https://teatrolorenzodaponte.it/in-tour-2/) | 🟡 letta, 0 spettacoli |  | 2026-12-26 |  |
+| Lonigo | [Teatro Comunale di Lonigo – stagione](https://www.teatrodilonigo.it/stagioni/stagione-2026-2027/) | 🟢 dà spettacoli | 8 | 2026-12-27 |  |
+| Schio | [Teatro Astra](https://teatrocivicoschio.net/) | 🟢 dà spettacoli | 38 | 2026-12-27 |  |
+| Vicenza | [Teatro Astra](https://www.piccionaia.org/centro-teatrale-piccionaia/calendario/) | 🟢 dà spettacoli | 38 | 2026-12-27 |  |
+| Vicenza | [Teatro comunale Città di Vicenza](https://www.tcvi.it/it/eventi/stagione/) | 🟢 dà spettacoli | 9 | 2026-12-27 |  |
+| — | [Teatro Da Ponte – in tour](https://teatrolorenzodaponte.it/in-tour-2/) | 🟡 letta, 0 spettacoli |  | 2026-12-27 |  |
 | Lonigo | [Teatro Comunale di Lonigo](https://www.teatrodilonigo.it/stagioni/stagione-2026-2027/) | ⛔ ferma |  | 2026-12-22 | 26/12/2026: stessa pagina letta due volte; resta «Teatro Comunale di Lonigo – stagione» |
 
 ### Circuiti regionali
 
 | comune | fonte | stato | spettacoli | letta il | nota |
 |---|---|---|---|---|---|
-| — | [Arteven – circuito del Veneto](https://www.myarteven.it/) | 🟢 dà spettacoli | 85 | 2026-12-26 |  |
+| — | [Arteven – circuito del Veneto](https://www.myarteven.it/) | 🟢 dà spettacoli | 84 | 2026-12-27 |  |
 
 ### Agende, giornali e biglietterie
 
 | comune | fonte | stato | spettacoli | letta il | nota |
 |---|---|---|---|---|---|
-| — | [Giornale – vicenzatoday.it](https://www.vicenzatoday.it/eventi/) | 🟢 dà spettacoli | 17 | 2026-12-26 |  |
-| — | [Il Tacco di Bacco – cabaret](https://iltaccodibacco.it/vicenza/cabaret/) | 🟢 dà spettacoli | 5 | 2026-12-26 |  |
-| — | [Il Tacco di Bacco – concerti](https://iltaccodibacco.it/vicenza/concerti/) | 🟢 dà spettacoli | 11 | 2026-12-26 |  |
-| — | [Il Tacco di Bacco – musical](https://iltaccodibacco.it/vicenza/musical/) | 🟢 dà spettacoli | 2 | 2026-12-26 |  |
-| — | [Il Tacco di Bacco – spettacoli](https://iltaccodibacco.it/vicenza/spettacoli/) | 🟢 dà spettacoli | 17 | 2026-12-26 |  |
-| — | [Oooh.events – biglietteria](https://oooh.events/) | 🟡 letta, 0 spettacoli |  | 2026-12-26 |  |
+| — | [Giornale – vicenzatoday.it](https://www.vicenzatoday.it/eventi/) | 🟢 dà spettacoli | 18 | 2026-12-27 |  |
+| — | [Il Tacco di Bacco – cabaret](https://iltaccodibacco.it/vicenza/cabaret/) | 🟢 dà spettacoli | 5 | 2026-12-27 |  |
+| — | [Il Tacco di Bacco – concerti](https://iltaccodibacco.it/vicenza/concerti/) | 🟢 dà spettacoli | 11 | 2026-12-27 |  |
+| — | [Il Tacco di Bacco – musical](https://iltaccodibacco.it/vicenza/musical/) | 🟢 dà spettacoli | 2 | 2026-12-27 |  |
+| — | [Il Tacco di Bacco – spettacoli](https://iltaccodibacco.it/vicenza/spettacoli/) | 🟢 dà spettacoli | 17 | 2026-12-27 |  |
 | — | [Il Tacco di Bacco – classica-lirica-sinfonica](https://iltaccodibacco.it/vicenza/classica-lirica-sinfonica/) | ⚪ in pausa |  | 2026-12-15 |  |
 | — | [Il Tacco di Bacco – danza](https://iltaccodibacco.it/vicenza/danza/) | ⚪ in pausa |  | 2026-12-15 |  |
 | — | [Il Tacco di Bacco – jazz](https://iltaccodibacco.it/vicenza/jazz/) | ⚪ in pausa |  | 2026-12-15 |  |
 | — | [Il Tacco di Bacco – nightlife](https://iltaccodibacco.it/vicenza/nightlife/) | ⚪ in pausa |  | 2026-12-15 |  |
+| — | [Oooh.events – biglietteria](https://oooh.events/) | ⚪ in pausa |  | 2026-12-27 |  |
 | — | [Xceed – serate e club](https://xceed.me/it/vicenza/events) | ⚪ in pausa |  | 2026-12-15 |  |
+
+### Stagioni lette in chat
+
+| comune | fonte | stato | spettacoli | letta il | nota |
+|---|---|---|---|---|---|
+| Vicenza | [Museo Diocesano](https://quartettovicenza.org/calendario/) | ✍️ letta in chat | 1 | 2026-12-27 | ultima data 2027-03-12 |
+| Vicenza | [Odeo del Teatro Olimpico](https://quartettovicenza.org/calendario/) | ✍️ letta in chat | 1 | 2026-12-27 | ultima data 2027-03-11 |
+| Vicenza | [Teatro Olimpico](https://quartettovicenza.org/) | ✍️ letta in chat | 1 | 2026-12-27 | ultima data 2027-04-29 |
+| Vicenza | [Teatro comunale Città di Vicenza](https://quartettovicenza.org/calendario/) | ✍️ letta in chat | 10 | 2026-12-27 | ultima data 2027-04-26 |
+| Vicenza | [Villa Valmarana ai Nani](https://quartettovicenza.org/calendario/) | ✍️ letta in chat | 1 | 2026-12-27 | ultima data 2027-03-13 |
 
 ### Pagine sorvegliate (la sentinella dice se cambiano)
 

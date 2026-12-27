@@ -193,31 +193,31 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 ## Messina
 
-12 fonti danno spettacoli su 20.
+13 fonti danno spettacoli su 21.
 
 ### Teatri e luoghi
 
 | comune | fonte | stato | spettacoli | letta il | nota |
 |---|---|---|---|---|---|
-| Capo d'Orlando | [Teatro di Capo d'Orlando – stagione](https://capodorlando.stagioneteatrale.com/) | 🟢 dà spettacoli | 5 | 2026-12-26 |  |
-| Messina | [Teatro Vittorio Emanuele di Messina – Sala Grande](https://www.teatrovittorioemanuele.it/stagione-vittorio-emanuele-2026-2027-sala-grande/) | 🟢 dà spettacoli | 24 | 2026-12-26 |  |
+| Capo d'Orlando | [Teatro di Capo d'Orlando – stagione](https://capodorlando.stagioneteatrale.com/) | 🟢 dà spettacoli | 5 | 2026-12-27 |  |
+| Messina | [Teatro Vittorio Emanuele di Messina – Sala Grande](https://www.teatrovittorioemanuele.it/stagione-vittorio-emanuele-2026-2027-sala-grande/) | 🟢 dà spettacoli | 23 | 2026-12-27 |  |
 | Messina | [Teatro Vittorio Emanuele II](https://www.teatrovittorioemanuele.it/stagione-vittorio-emanuele-2026-2027-sala-grande/) | ⛔ ferma | 16 | 2026-12-26 | 26/12/2026: stessa pagina letta due volte; resta «Teatro Vittorio Emanuele di Messina – Sala Grande» |
 
 ### Agende, giornali e biglietterie
 
 | comune | fonte | stato | spettacoli | letta il | nota |
 |---|---|---|---|---|---|
-| — | [Giornale – messinatoday.it](https://www.messinatoday.it/eventi/) | 🟢 dà spettacoli | 8 | 2026-12-26 |  |
-| — | [Il Tacco di Bacco – cabaret](https://iltaccodibacco.it/messina/cabaret/) | 🟢 dà spettacoli | 1 | 2026-12-26 |  |
-| — | [Il Tacco di Bacco – concerti](https://iltaccodibacco.it/messina/concerti/) | 🟢 dà spettacoli | 5 | 2026-12-26 |  |
-| — | [Il Tacco di Bacco – spettacoli](https://iltaccodibacco.it/messina/spettacoli/) | 🟢 dà spettacoli | 3 | 2026-12-26 |  |
-| — | [Mentelocale – agenda della provincia](https://www.mentelocale.it/messina/) | 🟢 dà spettacoli | 39 | 2026-12-26 |  |
-| — | [Oooh.events – biglietteria](https://oooh.events/) | 🟡 letta, 0 spettacoli |  | 2026-12-26 |  |
+| — | [Giornale – messinatoday.it](https://www.messinatoday.it/eventi/) | 🟢 dà spettacoli | 6 | 2026-12-27 |  |
+| — | [Il Tacco di Bacco – cabaret](https://iltaccodibacco.it/messina/cabaret/) | 🟢 dà spettacoli | 1 | 2026-12-27 |  |
+| — | [Il Tacco di Bacco – concerti](https://iltaccodibacco.it/messina/concerti/) | 🟢 dà spettacoli | 4 | 2026-12-27 |  |
+| — | [Il Tacco di Bacco – spettacoli](https://iltaccodibacco.it/messina/spettacoli/) | 🟢 dà spettacoli | 2 | 2026-12-27 |  |
+| — | [Mentelocale – agenda della provincia](https://www.mentelocale.it/messina/) | 🟢 dà spettacoli | 38 | 2026-12-27 |  |
 | — | [Il Tacco di Bacco – classica-lirica-sinfonica](https://iltaccodibacco.it/messina/classica-lirica-sinfonica/) | ⚪ in pausa |  | 2026-12-15 |  |
 | — | [Il Tacco di Bacco – danza](https://iltaccodibacco.it/messina/danza/) | ⚪ in pausa |  | 2026-12-15 |  |
 | — | [Il Tacco di Bacco – jazz](https://iltaccodibacco.it/messina/jazz/) | ⚪ in pausa |  | 2026-12-15 |  |
 | — | [Il Tacco di Bacco – musical](https://iltaccodibacco.it/messina/musical/) | ⚪ in pausa |  | 2026-12-15 |  |
 | — | [Il Tacco di Bacco – nightlife](https://iltaccodibacco.it/messina/nightlife/) | ⚪ in pausa |  | 2026-12-15 |  |
+| — | [Oooh.events – biglietteria](https://oooh.events/) | ⚪ in pausa |  | 2026-12-27 |  |
 | — | [Xceed – serate e club](https://xceed.me/it/messina/events) | ⚪ in pausa |  | 2026-12-15 |  |
 
 ### Stagioni lette in chat
@@ -225,6 +225,7 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 | comune | fonte | stato | spettacoli | letta il | nota |
 |---|---|---|---|---|---|
 | Barcellona Pozzo di Gotto | [Oratorio FMA](https://www.radiomilazzo.it/dinamico-teatro-sei-spettacoli-per-la-stagione-2026-2027-a-barcellona-pozzo-di-gotto/) | ✍️ letta in chat | 5 | 2026-12-26 | ultima data 2027-05-09 |
+| Barcellona Pozzo di Gotto | [Teatro Mandanici](https://mandanici.organizzatori.18tickets.it/event/208967) | ✍️ letta in chat | 1 | 2026-12-27 | ultima data 2027-01-03 |
 | Barcellona Pozzo di Gotto | [Teatro Vittorio Currò](https://siciliadaily.it/barcellona-pozzo-di-gotto-si-alza-ufficialmente-il-sipario-sulla-xxxvi-stagione-teatrale-2026-2027-del-teatro-vittorio-curro-storico-presidio-culturale/) | ✍️ letta in chat | 8 | 2026-12-26 | ultima data 2027-04-11 |
 | Messina | [Teatro Vittorio Emanuele](https://www.messinatoday.it/eventi/teatro-vittorio-emanuele-messina-stagione-2026-27-spettacoli-presentazione.html) | ✍️ letta in chat | 45 | 2026-12-26 | ultima data 2027-06-05 |
 | Milazzo | [Teatro Trifiletti](https://www.milazzoincomune.it/2026/10/23/teatro-trifiletti-luni-19-al-via-la-vendita-degli-abbonamenti-per-la-stagione-2026-2027/) | ✍️ letta in chat | 5 | 2026-12-26 | ultima data 2027-05-14 |

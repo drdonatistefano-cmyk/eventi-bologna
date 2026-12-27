@@ -92,14 +92,13 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 ## Crotone
 
-4 fonti danno spettacoli su 13.
+5 fonti danno spettacoli su 14.
 
 ### Agende, giornali e biglietterie
 
 | comune | fonte | stato | spettacoli | letta il | nota |
 |---|---|---|---|---|---|
-| — | [Il Tacco di Bacco – concerti](https://iltaccodibacco.it/crotone/concerti/) | 🟢 dà spettacoli | 1 | 2026-12-26 |  |
-| — | [Oooh.events – biglietteria](https://oooh.events/) | 🟡 letta, 0 spettacoli |  | 2026-12-26 |  |
+| — | [Il Tacco di Bacco – concerti](https://iltaccodibacco.it/crotone/concerti/) | 🟢 dà spettacoli | 1 | 2026-12-27 |  |
 | — | [Il Tacco di Bacco – cabaret](https://iltaccodibacco.it/crotone/cabaret/) | ⚪ in pausa |  | 2026-12-15 |  |
 | — | [Il Tacco di Bacco – classica-lirica-sinfonica](https://iltaccodibacco.it/crotone/classica-lirica-sinfonica/) | ⚪ in pausa |  | 2026-12-15 |  |
 | — | [Il Tacco di Bacco – danza](https://iltaccodibacco.it/crotone/danza/) | ⚪ in pausa |  | 2026-12-15 |  |
@@ -107,6 +106,7 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 | — | [Il Tacco di Bacco – musical](https://iltaccodibacco.it/crotone/musical/) | ⚪ in pausa |  | 2026-12-15 |  |
 | — | [Il Tacco di Bacco – nightlife](https://iltaccodibacco.it/crotone/nightlife/) | ⚪ in pausa |  | 2026-12-15 |  |
 | — | [Il Tacco di Bacco – spettacoli](https://iltaccodibacco.it/crotone/spettacoli/) | ⚪ in pausa |  | 2026-12-15 |  |
+| — | [Oooh.events – biglietteria](https://oooh.events/) | ⚪ in pausa |  | 2026-12-27 |  |
 | — | [Xceed – serate e club](https://xceed.me/it/crotone/events) | ⚪ in pausa |  | 2026-12-15 |  |
 
 ### Stagioni lette in chat
@@ -116,6 +116,7 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 | Cirò | [Teatro Filottete](https://www.crotoneok.it/sipario-dinverno-a-ciro-torna-il-premio-filottete) | ✍️ letta in chat | 6 | 2026-12-26 | ultima data 2027-04-04 |
 | Cirò Marina | [Teatro Alikia](https://ilcirotano.it/2026/10/11/ciro-marina-dal-15-novembre-al-via-la-stagione-teatrale-2026-2027-del-teatro-alikia/) | ✍️ letta in chat | 8 | 2026-12-26 | ultima data 2027-04-04 |
 | Cotronei | [Teatro Comunale](https://www.crotoneok.it/cotronei-torna-la-stagione-teatrale-sei-appuntamenti-nel-2027) | ✍️ letta in chat | 6 | 2026-12-26 | ultima data 2027-04-24 |
+| Crotone | [Teatro Vincenzo Scaramuzza](https://visit.crotone.it/appuntamenti-crotone/) | ✍️ letta in chat | 1 | 2026-12-27 | ultima data 2027-01-01 |
 
 ### Pagine sorvegliate (la sentinella dice se cambiano)
 
@@ -132,26 +133,26 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 | comune | fonte | stato | spettacoli | letta il | nota |
 |---|---|---|---|---|---|
-| — | [Dracma – Filadelfia e Roccella Jonica](https://www.dracma.org/stagioni/2026-2027/) | 🟢 dà spettacoli | 13 | 2026-12-26 |  |
-| Cittanova | [Teatro Gentile di Cittanova – spettacoli](https://www.associazionekalomena.it/biglietti-singoli-spettacoli/) | 🟢 dà spettacoli | 6 | 2026-12-26 |  |
-| Reggio Calabria | [Catonateatro – stagione al Teatro Cilea](https://www.catonateatro.it/edizione/2027/) | 🟢 dà spettacoli | 10 | 2026-12-26 |  |
+| — | [Dracma – Filadelfia e Roccella Jonica](https://www.dracma.org/stagioni/2026-2027/) | 🟢 dà spettacoli | 13 | 2026-12-27 |  |
+| Cittanova | [Teatro Gentile di Cittanova – spettacoli](https://www.associazionekalomena.it/biglietti-singoli-spettacoli/) | 🟢 dà spettacoli | 6 | 2026-12-27 |  |
+| Reggio Calabria | [Catonateatro – stagione al Teatro Cilea](https://www.catonateatro.it/edizione/2027/) | 🟢 dà spettacoli | 10 | 2026-12-27 |  |
 | Reggio di Calabria | [Arena dello Stretto](https://turismo.reggiocal.it/eventi/cultura-musica-e-teatro) | ⚪ in pausa |  | 2026-12-17 |  |
 
 ### Agende, giornali e biglietterie
 
 | comune | fonte | stato | spettacoli | letta il | nota |
 |---|---|---|---|---|---|
-| — | [Giornale – reggiotoday.it](https://www.reggiotoday.it/eventi/) | 🟢 dà spettacoli | 4 | 2026-12-26 |  |
-| — | [Il Tacco di Bacco – cabaret](https://iltaccodibacco.it/reggio-calabria/cabaret/) | 🟢 dà spettacoli | 3 | 2026-12-26 |  |
-| — | [Il Tacco di Bacco – concerti](https://iltaccodibacco.it/reggio-calabria/concerti/) | 🟢 dà spettacoli | 4 | 2026-12-26 |  |
-| — | [Il Tacco di Bacco – musical](https://iltaccodibacco.it/reggio-calabria/musical/) | 🟢 dà spettacoli | 2 | 2026-12-26 |  |
-| — | [Il Tacco di Bacco – spettacoli](https://iltaccodibacco.it/reggio-calabria/spettacoli/) | 🟢 dà spettacoli | 8 | 2026-12-26 |  |
-| — | [Mentelocale – agenda della provincia](https://www.mentelocale.it/reggio-calabria/) | 🟢 dà spettacoli | 22 | 2026-12-26 |  |
-| — | [Oooh.events – biglietteria](https://oooh.events/) | 🟡 letta, 0 spettacoli |  | 2026-12-26 |  |
+| — | [Giornale – reggiotoday.it](https://www.reggiotoday.it/eventi/) | 🟢 dà spettacoli | 4 | 2026-12-27 |  |
+| — | [Il Tacco di Bacco – cabaret](https://iltaccodibacco.it/reggio-calabria/cabaret/) | 🟢 dà spettacoli | 3 | 2026-12-27 |  |
+| — | [Il Tacco di Bacco – concerti](https://iltaccodibacco.it/reggio-calabria/concerti/) | 🟢 dà spettacoli | 4 | 2026-12-27 |  |
+| — | [Il Tacco di Bacco – musical](https://iltaccodibacco.it/reggio-calabria/musical/) | 🟢 dà spettacoli | 2 | 2026-12-27 |  |
+| — | [Il Tacco di Bacco – spettacoli](https://iltaccodibacco.it/reggio-calabria/spettacoli/) | 🟢 dà spettacoli | 8 | 2026-12-27 |  |
+| — | [Mentelocale – agenda della provincia](https://www.mentelocale.it/reggio-calabria/) | 🟢 dà spettacoli | 22 | 2026-12-27 |  |
 | — | [Il Tacco di Bacco – classica-lirica-sinfonica](https://iltaccodibacco.it/reggio-calabria/classica-lirica-sinfonica/) | ⚪ in pausa |  | 2026-12-25 |  |
 | — | [Il Tacco di Bacco – danza](https://iltaccodibacco.it/reggio-calabria/danza/) | ⚪ in pausa |  | 2026-12-14 |  |
 | — | [Il Tacco di Bacco – jazz](https://iltaccodibacco.it/reggio-calabria/jazz/) | ⚪ in pausa |  | 2026-12-14 |  |
 | — | [Il Tacco di Bacco – nightlife](https://iltaccodibacco.it/reggio-calabria/nightlife/) | ⚪ in pausa |  | 2026-12-14 |  |
+| — | [Oooh.events – biglietteria](https://oooh.events/) | ⚪ in pausa |  | 2026-12-27 |  |
 | — | [Xceed – serate e club](https://xceed.me/it/reggio-calabria/events) | ⚪ in pausa |  | 2026-12-14 |  |
 
 ### Stagioni lette in chat

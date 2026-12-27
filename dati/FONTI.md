@@ -7,32 +7,32 @@ Stati: 🟢 dà spettacoli · 🟡 letta, 0 spettacoli · ⚪ in pausa · 🔴 e
 | Regione | Province | Fonti | Danno spettacoli | Lette in chat | Vuote | In pausa | Errori o da rileggere | Ferme |
 |---|---|---|---|---|---|---|---|---|
 | [Abruzzo](registro/abruzzo.md) | 4 | 70 | 16 | 11 | 5 | 38 | 0 | 0 |
-| [Basilicata](registro/basilicata.md) | 2 | 26 | 13 | 1 | 3 | 9 | 0 | 0 |
-| [Calabria](registro/calabria.md) | 5 | 79 | 22 | 13 | 5 | 39 | 0 | 0 |
-| [Campania](registro/campania.md) | 5 | 126 | 48 | 38 | 3 | 35 | 0 | 2 |
+| [Basilicata](registro/basilicata.md) | 2 | 27 | 14 | 2 | 1 | 10 | 0 | 0 |
+| [Calabria](registro/calabria.md) | 5 | 80 | 22 | 14 | 3 | 41 | 0 | 0 |
+| [Campania](registro/campania.md) | 5 | 128 | 48 | 40 | 3 | 35 | 0 | 2 |
 | [Emilia-Romagna](registro/emilia-romagna.md) | 9 | 196 | 109 | 1 | 16 | 61 | 0 | 9 |
 | [Friuli-Venezia Giulia](registro/friuli-venezia-giulia.md) | 4 | 76 | 37 | 3 | 4 | 29 | 0 | 3 |
 | [Lazio](registro/lazio.md) | 5 | 140 | 76 | 8 | 4 | 44 | 0 | 8 |
-| [Liguria](registro/liguria.md) | 4 | 78 | 31 | 8 | 3 | 33 | 0 | 3 |
+| [Liguria](registro/liguria.md) | 4 | 77 | 30 | 8 | 3 | 33 | 0 | 3 |
 | [Lombardia](registro/lombardia.md) | 12 | 329 | 168 | 8 | 18 | 117 | 0 | 18 |
 | [Marche](registro/marche.md) | 5 | 90 | 41 | 1 | 4 | 41 | 0 | 3 |
 | [Molise](registro/molise.md) | 2 | 27 | 4 | 4 | 1 | 18 | 0 | 0 |
-| [Piemonte](registro/piemonte.md) | 8 | 166 | 82 | 18 | 10 | 50 | 1 | 5 |
+| [Piemonte](registro/piemonte.md) | 8 | 168 | 75 | 20 | 17 | 50 | 1 | 5 |
 | [Puglia](registro/puglia.md) | 6 | 109 | 71 | 2 | 6 | 26 | 0 | 4 |
 | [Sardegna](registro/sardegna.md) | 5 | 74 | 28 | 0 | 6 | 40 | 0 | 0 |
-| [Sicilia](registro/sicilia.md) | 9 | 170 | 57 | 29 | 8 | 73 | 0 | 3 |
+| [Sicilia](registro/sicilia.md) | 9 | 171 | 57 | 30 | 7 | 74 | 0 | 3 |
 | [Toscana](registro/toscana.md) | 10 | 210 | 82 | 31 | 10 | 81 | 0 | 6 |
 | [Trentino-Alto Adige](registro/trentino-alto-adige.md) | 2 | 42 | 17 | 0 | 5 | 19 | 0 | 1 |
 | [Umbria](registro/umbria.md) | 2 | 33 | 15 | 1 | 3 | 14 | 0 | 0 |
 | [Valle d'Aosta](registro/valle-d-aosta.md) | 1 | 13 | 5 | 0 | 1 | 7 | 0 | 0 |
-| [Veneto](registro/veneto.md) | 7 | 152 | 76 | 3 | 7 | 62 | 0 | 4 |
-| **Italia** | 107 | 2206 | 998 | 180 | 122 | 836 | 1 | 69 |
+| [Veneto](registro/veneto.md) | 7 | 157 | 76 | 8 | 6 | 63 | 0 | 4 |
+| **Italia** | 107 | 2217 | 991 | 192 | 123 | 841 | 1 | 69 |
 
 ## Da guardare
 
 - 🔴 errore · Biella: [Cineteatro Erios](https://comune.vigliano.bi.it/it-it/appuntamenti) errore: 'list' object has no attribute '
 
-## Teatri e luoghi muti (196)
+## Teatri e luoghi muti (202)
 
 Il sito si legge ma non dà date: indirizzo da cambiare, stagione non uscita o luogo senza spettacoli. Si riesplorano con `scripts/esplora_teatri.py`.
 
@@ -158,7 +158,6 @@ Il sito si legge ma non dà date: indirizzo da cambiare, stagione non uscita o l
 - Pistoia, Pescia: [Fondazione nazionale "Carlo Collodi"](https://www.pomaliberatutti.it)
 - Pordenone, Chions: [Multi-Purpose P. A. S. (The old barn)](https://artaiafvg.wordpress.com/)
 - Potenza, Potenza: [Cineteatro Don Bosco](http://www.cineteatrodonbosco.com/?ical=1)
-- Potenza, Potenza: [Cineteatro Don Bosco di Potenza – teatro](https://www.cineteatrodonbosco.com/teatro/)
 - Prato, Carmignano: [Polisportiva Bacchereto](https://www.bacchereto.it/)
 - Prato, Prato: [Teatro Fabbrichino](https://www.metastasio.it/it/teatri)
 - Ragusa, Ragusa: [Teatro Duemila – stagione](https://ragusa.stagioneteatrale.com/)
@@ -197,9 +196,16 @@ Il sito si legge ma non dà date: indirizzo da cambiare, stagione non uscita o l
 - Sud Sardegna, Genoni: [Museo del Cavallino della Giara](https://museocavallinodellagiara.it/?ical=1)
 - Taranto, Statte: [TaTà](https://www.teatrocrest.it/)
 - Terni, Calvi dell'Umbria: [Teatro degli occhi](https://teatrodegliocchi.com/spettacoli/)
+- Torino, Moncalieri: [Audiodrome Alive Club – concerti](https://audiodromealiveclub.it)
 - Torino, Sant'Ambrogio di Torino: [Lago dei Camosci](https://www.lagodeicamosci.it/eventi/)
+- Torino, Settimo Torinese: [Suoneria Settimo – stagione Garybaldi](https://www.suoneriasettimo.it/in-vendita-i-carnet-per-la-stagione-2026-2027-della-suoneria-di-settimo-torinese/)
+- Torino, Torino: [Teatro Alfieri](https://www.torinospettacoli.com/)
+- Torino, Torino: [Hiroshima Mon Amour](https://hiroshimamonamour.org/eventi/)
+- Torino, Torino: [Lingotto Musica](https://www.lingottomusica.it/)
 - Torino, Torino: [sPAZIO211](https://www.spazio211.com/)
 - Torino, Torino: [Officine Grandi Riparazioni di Torino](https://www.officinecaos.net/index.php/events/?ical=1)
+- Torino, Torino: [Teatro Cardinal Massaia – stagione](https://teatrocardinalmassaia.com/stagione/)
+- Torino, Venaria Reale: [Teatro della Concordia](https://www.teatrodellaconcordia.it/?ical=1)
 - Trapani, Mazara del Vallo: [Dance Works](https://www.danceworks.it/category/spettacoli/)
 - Trento, Borgo Valsugana: [Arte Sella](https://artesella.it/calendario/)
 - Trento, Levico Terme: [PalaLevico](https://www.palalevico.com/eventi-valsugana-trentino-2025.htm)

@@ -37,29 +37,29 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 ## Potenza
 
-8 fonti danno spettacoli su 14.
+10 fonti danno spettacoli su 15.
 
 ### Teatri e luoghi
 
 | comune | fonte | stato | spettacoli | letta il | nota |
 |---|---|---|---|---|---|
-| Potenza | [Cineteatro Don Bosco di Potenza – teatro](https://www.cineteatrodonbosco.com/teatro/) | 🟡 letta, 0 spettacoli |  | 2026-12-26 |  |
+| Potenza | [Cineteatro Don Bosco di Potenza – teatro](https://www.cineteatrodonbosco.com/teatro/) | 🟢 dà spettacoli | 3 | 2026-12-27 |  |
 | Potenza | [Cineteatro Don Bosco](http://www.cineteatrodonbosco.com/?ical=1) | ⚪ in pausa |  | 2026-12-26 |  |
 
 ### Agende, giornali e biglietterie
 
 | comune | fonte | stato | spettacoli | letta il | nota |
 |---|---|---|---|---|---|
-| — | [Il Tacco di Bacco – cabaret](https://iltaccodibacco.it/potenza/cabaret/) | 🟢 dà spettacoli | 2 | 2026-12-26 |  |
-| — | [Il Tacco di Bacco – classica-lirica-sinfonica](https://iltaccodibacco.it/potenza/classica-lirica-sinfonica/) | 🟢 dà spettacoli | 1 | 2026-12-26 |  |
-| — | [Il Tacco di Bacco – concerti](https://iltaccodibacco.it/potenza/concerti/) | 🟢 dà spettacoli | 1 | 2026-12-26 |  |
-| — | [Il Tacco di Bacco – musical](https://iltaccodibacco.it/potenza/musical/) | 🟢 dà spettacoli | 1 | 2026-12-26 |  |
-| — | [Il Tacco di Bacco – nightlife](https://iltaccodibacco.it/potenza/nightlife/) | 🟢 dà spettacoli | 1 | 2026-12-26 |  |
-| — | [Il Tacco di Bacco – spettacoli](https://iltaccodibacco.it/potenza/spettacoli/) | 🟢 dà spettacoli | 2 | 2026-12-26 |  |
-| — | [Mentelocale – agenda della provincia](https://www.mentelocale.it/potenza/) | 🟢 dà spettacoli | 1 | 2026-12-26 |  |
-| — | [Oooh.events – biglietteria](https://oooh.events/) | 🟡 letta, 0 spettacoli |  | 2026-12-26 |  |
+| — | [Il Tacco di Bacco – cabaret](https://iltaccodibacco.it/potenza/cabaret/) | 🟢 dà spettacoli | 2 | 2026-12-27 |  |
+| — | [Il Tacco di Bacco – classica-lirica-sinfonica](https://iltaccodibacco.it/potenza/classica-lirica-sinfonica/) | 🟢 dà spettacoli | 1 | 2026-12-27 |  |
+| — | [Il Tacco di Bacco – concerti](https://iltaccodibacco.it/potenza/concerti/) | 🟢 dà spettacoli | 1 | 2026-12-27 |  |
+| — | [Il Tacco di Bacco – musical](https://iltaccodibacco.it/potenza/musical/) | 🟢 dà spettacoli | 1 | 2026-12-27 |  |
+| — | [Il Tacco di Bacco – nightlife](https://iltaccodibacco.it/potenza/nightlife/) | 🟢 dà spettacoli | 1 | 2026-12-27 |  |
+| — | [Il Tacco di Bacco – spettacoli](https://iltaccodibacco.it/potenza/spettacoli/) | 🟢 dà spettacoli | 2 | 2026-12-27 |  |
+| — | [Mentelocale – agenda della provincia](https://www.mentelocale.it/potenza/) | 🟢 dà spettacoli | 1 | 2026-12-27 |  |
 | — | [Il Tacco di Bacco – danza](https://iltaccodibacco.it/potenza/danza/) | ⚪ in pausa |  | 2026-12-15 |  |
 | — | [Il Tacco di Bacco – jazz](https://iltaccodibacco.it/potenza/jazz/) | ⚪ in pausa |  | 2026-12-15 |  |
+| — | [Oooh.events – biglietteria](https://oooh.events/) | ⚪ in pausa |  | 2026-12-27 |  |
 | — | [Xceed – serate e club](https://xceed.me/it/potenza/events) | ⚪ in pausa |  | 2026-12-15 |  |
 
 ### Stagioni lette in chat
@@ -67,6 +67,7 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 | comune | fonte | stato | spettacoli | letta il | nota |
 |---|---|---|---|---|---|
 | Lavello | [Cineteatro San Mauro](https://www.ilborghista.it/events/stagione-teatrale-2026-2027-cineteatro-san-mauro-citta-di-lavello-officinaspettacolo) | ✍️ letta in chat | 8 | 2026-12-26 | ultima data 2027-04-15 |
+| Potenza | [Teatro Francesco Stabile](https://artebasilicata.it/eventi/mettimece-daccordo-e-ce-vattimme-2027-01-03/) | ✍️ letta in chat | 1 | 2026-12-27 | ultima data 2027-01-03 |
 
 ### Pagine sorvegliate (la sentinella dice se cambiano)
 

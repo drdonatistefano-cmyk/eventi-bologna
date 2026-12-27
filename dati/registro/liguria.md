@@ -4,7 +4,7 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 ## Genova
 
-14 fonti danno spettacoli su 26.
+13 fonti danno spettacoli su 25.
 
 ### Teatri e luoghi
 
