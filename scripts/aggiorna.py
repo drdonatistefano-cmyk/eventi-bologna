@@ -356,7 +356,7 @@ def main():
         # fonti smentite troppe volte fuori dalla guida finché non sono sistemate
         _fatto = _VL.applica(e, _CK, _VERIFICA)
         if _fatto == "quarantena": quarantena += 1; continue
-        _tk = _CTK.applica(e) if "ticketone.it" in (e.get("biglietti") or "") else ""   # 27/12/2026: elenco pubblico di TicketOne
+        _tk = _CTK.applica(e, sigla=_CK) if "ticketone.it" in (e.get("biglietti") or "") else ""   # 27/12/2026: elenco pubblico di TicketOne
         if _tk == "annullato": avvisi.append(f"{rif}: annullato su TicketOne, tolto"); continue
         if _tk: avvisi.append(f"{rif}: {_tk}")
         if _fatto: avvisi.append(f"{rif}: {_fatto}")

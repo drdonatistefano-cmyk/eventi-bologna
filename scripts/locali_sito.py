@@ -1170,6 +1170,9 @@ def leggi(c):
         if not e.get("data") or e["data"] > LIMITE or (e.get("fino") or e["data"]) < OGGI: continue
         if c.get("escludi") and re.search(c["escludi"], e["titolo"] + " " + e.get("categorie", ""), re.I): continue
         if c.get("solo") and not re.search(c["solo"], e["titolo"] + " " + e.get("categorie", ""), re.I): continue
+        # 27/12/2026: un organizzatore con più teatri scrive la sala nell'indirizzo della pagina (zedlive.com: «teatro-clerici-bs-…»):
+        # undici spettacoli di Brescia erano finiti al Geox di Padova
+        if c.get("solo_pagina") and not re.search(c["solo_pagina"], e.get("fonte") or "", re.I): continue
         if c.get("sede") and e.get("sede") and not re.search(c["sede"], e["sede"], re.I): continue      # evento del locale ma in un'altra sede
         if c.get("sede") and re.search(r"(?i)\b(al|a|presso)\s+(planetario|villa|casa|museo|palazzo|chiesa|basilica)\b", e["titolo"]): continue
         if c.get("citta") and fuori_regione_tacco(e.get("fonte") or "", c["citta"]): continue   # 8/12: dintorni di un'altra regione

@@ -114,10 +114,44 @@ def chiave(link, data, citta):
     return "|".join((numero(link) or link or "", data or "", citta or ""))
 
 
+def _titoli(t):
+    """Il titolo intero e, se ha un trattino, i suoi pezzi («Firenze Rocks 2027 – Placebo», «ORT – Orchestra della Toscana»)."""
+    return [t] + [x for x in re.split(r"\s+[-–|]\s+|: ", t) if TP._parole(x)]
+
+
+def proprio_lui(titolo, nome):
+    """Più severo di stesso_titolo: tutte le parole di uno dei due (o del suo primo pezzo) stanno nell'altro."""
+    n = TP._parole(nome)
+    return any(x and (x <= n or n <= x) for x in (TP._parole(t) for t in _titoli(titolo)))
+
+
+def senza_data(e, tutti):
+    """La decisione per un link che non porta alla data della scheda (pagina dell'artista, della sala, numero sparito dall'elenco).
+    27/12/2026, «sistema tutti i link»: con l'elenco intero si sa che cosa TicketOne vende quel giorno in quella sala."""
+    puliti = [x for x in tutti if x["url"] and x["data"] >= OGGI and not PARCHEGGIO.search(x["nome"]) and not PACCHETTO.search(x["nome"]) and proprio_lui(e["titolo"], x["nome"] + " " + x["gruppo_nome"])]
+    sala = [x for x in puliti if stesso_posto(e, x) and TP.stesso_titolo(x["luogo"], e["luogo"])]
+    qui = sorted((x for x in sala if e["data"] <= x["data"] <= e["fino"]), key=lambda x: (x["data"], x["id"]))
+    aperti = [x for x in qui if x["stato"] == "Available"]
+    if aperti:
+        if re.search(r"/(?:artist|eventseries)/", e["link"]) and len(aperti) > 1: return None   # più repliche: la pagina le mostra tutte
+        return {"fai": "link", "link": aperti[0]["url"]}
+    if any(x["stato"] == "SoldOut" for x in qui): return {"fai": "esaurito", "link": next(x["url"] for x in qui if x["stato"] == "SoldOut")}
+    if qui: return {"fai": "annullato" if AGENDE.search(e.get("fonte", "")) else "non disponibile"}
+    if e["data"] == e["fino"]:
+        altre = {x["data"]: x for x in sala if x["stato"] in ("Available", "SoldOut")}
+        if len(altre) == 1: return {"fai": "data", "data": next(iter(altre)), "link": next(iter(altre.values()))["url"]}
+        # stesso giorno e stessa città, ma un'altra sala (il Verdi di Firenze mette nel suo programma anche il Teatro di Fiesole)
+        fuori = {x["luogo"]: x for x in puliti if x["data"] == e["data"] and stesso_posto(e, x) and x["stato"] in ("Available", "SoldOut")}
+        if len(fuori) == 1:
+            x = next(iter(fuori.values())); return {"fai": "sala", "sala": x["luogo"], "link": x["url"], **({"esaurito": True} if x["stato"] == "SoldOut" else {})}
+    return {"fai": "togli link", "perche": "TicketOne non vende questa data"}
+
+
 def decide(e, es, p, tutti):
     """La decisione per una scheda, o None. tutti: i prodotti conosciuti, per sapere se la data di chi vende è una sola."""
     if es == "diretto": return {"fai": "link", "link": p["url"]}
     if altro_artista(e) and es == "pagina dell'artista": return {"fai": "togli link", "perche": "pagina di un altro artista"}
+    if es in ("pagina dell'artista", "non trovato") and "biglietti.html" not in e["link"]: return senza_data(e, tutti)
     if es == "pacchetto":
         d = normale(e, p, tutti)   # il normale è esaurito e resta solo il pacchetto: la scheda lo dice
         return {"fai": "link" if d["stato"] == "Available" else "esaurito", "link": d["url"]} if d else None
@@ -138,7 +172,19 @@ def decide(e, es, p, tutti):
 _DEC = None
 
 
-def applica(e, dec=None):
+def sale_note(sigla, memoria={}):
+    """{nome della sala: (luogo, citta, indirizzo)} come sono già scritti nella guida della provincia."""
+    if sigla not in memoria:
+        memoria[sigla] = {}
+        try:
+            t = open(os.path.join(RADICE, CC.file_di(sigla, "eventi.js")), encoding="utf-8").read()
+            for x in json.loads(t[t.index("=") + 1:].rstrip().rstrip(";"))["eventi"]:
+                if x.get("indirizzo"): memoria[sigla].setdefault(x.get("luogo", ""), (x["luogo"], x.get("citta", ""), x["indirizzo"]))
+        except (OSError, ValueError, KeyError, TypeError): pass   # muto: senza sale note resta la sala della scheda
+    return memoria[sigla]
+
+
+def applica(e, dec=None, sigla=""):
     """Applica la decisione a una scheda. Restituisce "" (niente), "annullato" (la scheda esce) o che cosa è stato fatto."""
     global _DEC
     if "rimborsi-ticketone.it" in (e.get("biglietti") or ""): return "annullato"   # la fonte rimanda ai rimborsi: quella data non si fa più
@@ -154,7 +200,13 @@ def applica(e, dec=None):
     if d["fai"] == "annullato": return "annullato"
     if d["fai"] == "link": e["biglietti"], e["biglietti_tipo"] = d["link"], "Acquista"; return "link TicketOne alla data giusta"
     if d["fai"] == "esaurito": e["disp"] = "sold out"; e["biglietti"] = d.get("link") or e["biglietti"]; return "esaurito su TicketOne"
-    if d["fai"] == "data": prima = e["data"]; e["data"] = e["fino"] = d["data"]; return f"data di TicketOne: da {prima} a {d['data']}"
+    if d["fai"] == "data": prima = e["data"]; e["data"] = e["fino"] = d["data"]; e["biglietti"] = d.get("link") or e["biglietti"]; return f"data di TicketOne: da {prima} a {d['data']}"
+    if d["fai"] == "sala":
+        e["biglietti"], e["biglietti_tipo"] = d["link"], "Acquista"
+        if d.get("esaurito"): e["disp"] = "sold out"
+        v = sale_note(sigla).get(d["sala"])
+        if v and v[0] != e["luogo"]: prima = e["luogo"]; e["luogo"], e["citta"], e["indirizzo"] = v; e.pop("luogo_anche", None); return f"sala di TicketOne: da {prima} a {v[0]}"
+        return "link TicketOne alla data giusta"
     e["biglietti"] = e["biglietti_tipo"] = ""; e["disp"] = "non disponibile" if d["fai"] == "non disponibile" else "da verificare"
     return "link TicketOne tolto: " + d.get("perche", "annullato o non in vendita")
 
@@ -196,16 +248,17 @@ def main():
         es, p = giudica(e, per_id)
         if es in DA_CERCARE and "--senza-rete" not in sys.argv:
             slug = re.search(r"/(?:event|artist|eventseries)/([^/#?]+)", e["link"]); slug = re.sub(r"-?\d{5,}$", "", slug.group(1)).replace("-", " ") if slug else ""
-            lordo = []; nomi = list(dict.fromkeys(x for x in (re.split(r"\s+[-–|]\s+", e["titolo"])[0], slug) if x))
+            lordo, intero = [], True; nomi = list(dict.fromkeys(x for x in (re.split(r"\s+[-–|]\s+", e["titolo"])[0], slug) if x))
             # prima il giorno della scheda (per nome, poi per sala), poi tutte le date con quel nome: dicono se è stata spostata
             for q, giorni in [(x, (e["data"], e["fino"])) for x in nomi + [e["luogo"]] if x] + [(x, ()) for x in nomi]:
-                if n >= MASSIMO: break
+                if n >= MASSIMO: intero = False; break
                 n += 1; tr = cerca(q, *giorni)
-                if tr is None: es = "non letto"; continue
+                if tr is None: intero = False; continue
                 tutti.update({x["id"]: x for x in tr}); lordo += tr
                 es, p = giudica(e, per_id, tr)
                 if es == "pacchetto" and not normale(e, p, list(per_id.values()) + tr): continue
                 if es not in ("non trovato", "pagina dell'artista"): break
+            if not intero and es in ("non trovato", "pagina dell'artista"): es = "non letto"   # una ricerca mancata non toglie niente
         esiti[es] += 1
         if p: stati[p["stato"]] += 1
         coda.append((e, es, p))
@@ -225,7 +278,7 @@ def main():
     except (OSError, ValueError): prima = {}   # muto: primo controllo
     for k, d in prima.items():
         n_, giorno = k.split("|")[0], k.split("|")[1]
-        if d["fai"] in ("annullato", "data", "link", "togli link") and giorno >= OGGI and k not in dec and (tutti.get(n_) or {}).get("stato") != ("Available" if d["fai"] == "annullato" else "-"): dec[k] = d
+        if d["fai"] in ("annullato", "data", "link", "togli link", "sala") and giorno >= OGGI and k not in dec and (tutti.get(n_) or {}).get("stato") != ("Available" if d["fai"] == "annullato" else "-"): dec[k] = d
     fatti = collections.Counter(d["fai"] for d in dec.values())
     out = {"giorno": OGGI, "link": len(S), "date_in_elenco": len(per_id), "esiti": dict(esiti), "stati": dict(stati), "senza_elenco": senza, "errori": cerca.errori[:30], "fatti": dict(fatti), "decisioni": dec, "casi": casi}
     json.dump(out, open(os.path.join(RADICE, "dati", "controllo_ticketone.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
@@ -241,7 +294,7 @@ def applica_a_tutto():
             except OSError: continue   # muto: la provincia non ha quella sezione
             i = t.index("="); d = json.loads(t[i + 1:].rstrip().rstrip(";")); tieni, cambiato = [], False
             for e in d[k]:
-                x = applica(e)
+                x = applica(e, sigla=s)
                 if x: n[x.split(":")[0]] += 1; cambiato = True; print(" ", s, e.get("id"), e["data"], e.get("artista", "")[:45], "→", x)
                 if x != "annullato": tieni.append(e)
             if cambiato: d[k] = tieni; open(pf, "w", encoding="utf-8").write(t[:i + 1] + json.dumps(d, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/") + ";\n")
