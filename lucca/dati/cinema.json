@@ -299,6 +299,7 @@
      "titolo": "Avengers: Doomsday",
      "orari": [
       "15:30",
+      "18:00",
       "21:15"
      ],
      "versione": "",
@@ -310,6 +311,7 @@
      "giorni": {
       "2026-12-27": [
        "15:30",
+       "18:00",
        "21:15"
       ]
      },
@@ -319,6 +321,7 @@
     {
      "titolo": "Bentornati al Sud",
      "orari": [
+      "15:30",
       "18:15",
       "21:15"
      ],
@@ -330,6 +333,7 @@
      "anno": 2026,
      "giorni": {
       "2026-12-27": [
+       "15:30",
        "18:15",
        "21:15"
       ]
@@ -378,61 +382,42 @@
    "mymovies": "https://www.mymovies.it/cinema/lucca/4862/",
    "film": [
     {
-     "titolo": "Salute!",
-     "orari": [
-      "19:50"
-     ],
-     "versione": "",
-     "genere": "Commedia",
-     "regia": "Riccardo Milani",
-     "interpreti": "Antonio Albanese, Virginia Raffaele, Francesco Paolantoni e Biagio Izzo",
-     "durata": 97,
-     "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Salute%21_%28film%29",
-     "giorni": {
-      "2026-12-27": [
-       "19:50"
-      ]
-     },
-     "paese": "Italia"
-    },
-    {
-     "titolo": "Jumanji - Open World",
-     "orari": [
-      "17:20"
-     ],
-     "versione": "",
-     "genere": "Azione, Avventura, Commedia",
-     "regia": "Jake Kasdan",
-     "interpreti": "Jack Black, Dwayne Johnson, Kevin Hart e Karen Gillan",
-     "durata": 126,
-     "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Jumanji%3A_Open_World",
-     "giorni": {
-      "2026-12-27": [
-       "17:20"
-      ]
-     },
-     "paese": "USA"
-    },
-    {
-     "titolo": "Dune - Parte Tre",
+     "titolo": "Dune: Parte Tre",
      "orari": [
       "21:50"
      ],
      "versione": "",
      "genere": "Azione, Drammatico, Fantascienza",
      "regia": "Denis Villeneuve",
-     "interpreti": "Timothée Chalamet, Zendaya, Jason Momoa e Florence Pugh",
+     "interpreti": "Jason Momoa, Timothée Chalamet e Anya Taylor-Joy",
      "durata": 150,
      "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre",
      "giorni": {
       "2026-12-27": [
        "21:50"
       ]
      },
-     "paese": "USA"
+     "paese": "USA",
+     "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre"
+    },
+    {
+     "titolo": "Jumanji: Open world",
+     "orari": [
+      "17:20"
+     ],
+     "versione": "",
+     "genere": "Azione, Avventura, Commedia",
+     "regia": "Jake Kasdan",
+     "interpreti": "Dwayne Johnson, Karen Gillan e Jack Black",
+     "durata": 126,
+     "anno": 2026,
+     "giorni": {
+      "2026-12-27": [
+       "17:20"
+      ]
+     },
+     "paese": "USA",
+     "scheda": "https://it.wikipedia.org/wiki/Jumanji%3A_Open_World"
     },
     {
      "titolo": "Nella gioia e nel dolore",
@@ -442,7 +427,7 @@
      "versione": "",
      "genere": "Drammatico",
      "regia": "Ferzan Ozpetek",
-     "interpreti": "Vanessa Scalera, Sabrina Ferilli, Luca Argentero e Miguel Ángel Silvestre",
+     "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero",
      "durata": 136,
      "anno": 2026,
      "giorni": {
@@ -451,6 +436,25 @@
       ]
      },
      "paese": "Italia"
+    },
+    {
+     "titolo": "Salute!",
+     "orari": [
+      "19:50"
+     ],
+     "versione": "",
+     "genere": "Commedia",
+     "regia": "Riccardo Milani",
+     "interpreti": "Antonio Albanese, Marina Confalone e Leo Gullotta",
+     "durata": 97,
+     "anno": 2026,
+     "giorni": {
+      "2026-12-27": [
+       "19:50"
+      ]
+     },
+     "paese": "Italia",
+     "scheda": "https://it.wikipedia.org/wiki/Salute%21_%28film%29"
     }
    ],
    "auto": true,
@@ -472,26 +476,6 @@
    "mymovies": "https://www.mymovies.it/cinema/lucca/4867/",
    "film": [
     {
-     "titolo": "Dune - Parte tre",
-     "orari": [
-      "10:45"
-     ],
-     "giorni": {
-      "2026-12-27": [
-       "10:45"
-      ]
-     },
-     "versione": "Versione originale",
-     "genere": "Azione, Drammatico, Fantascienza",
-     "regia": "Denis Villeneuve",
-     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/LU/5278",
-     "interpreti": "Timothée Chalamet, Zendaya, Jason Momoa e Florence Pugh",
-     "paese": "USA",
-     "durata": 150,
-     "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre"
-    },
-    {
      "titolo": "Jumanji: Open World",
      "orari": [
       "15:00",
@@ -507,49 +491,59 @@
      "genere": "Azione, Avventura, Commedia",
      "regia": "Jake Kasdan",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/LU/5278",
-     "interpreti": "Jack Black, Dwayne Johnson, Kevin Hart e Karen Gillan",
-     "paese": "USA",
+     "interpreti": "Dwayne Johnson, Karen Gillan e Jack Black",
      "durata": 126,
      "anno": 2026,
+     "paese": "USA",
      "scheda": "https://it.wikipedia.org/wiki/Jumanji%3A_Open_World"
     },
     {
      "titolo": "Nella gioia e nel dolore",
      "orari": [
-      "19:35"
+      "10:30",
+      "15:20",
+      "19:35",
+      "20:00"
      ],
      "giorni": {
       "2026-12-27": [
-       "19:35"
+       "10:30",
+       "15:20",
+       "19:35",
+       "20:00"
       ]
      },
      "versione": "",
      "genere": "Drammatico",
      "regia": "Ferzan Ozpetek",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/LU/5278",
-     "interpreti": "Vanessa Scalera, Sabrina Ferilli, Luca Argentero e Miguel Ángel Silvestre",
+     "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero",
+     "anno": 2026,
      "paese": "Italia",
-     "durata": 136,
-     "anno": 2026
+     "durata": 136
     },
     {
      "titolo": "Salute!",
      "orari": [
-      "17:35"
+      "17:35",
+      "18:00",
+      "22:30"
      ],
      "giorni": {
       "2026-12-27": [
-       "17:35"
+       "17:35",
+       "18:00",
+       "22:30"
       ]
      },
      "versione": "",
      "genere": "Commedia",
      "regia": "Riccardo Milani",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/LU/5278",
-     "interpreti": "Antonio Albanese, Virginia Raffaele, Francesco Paolantoni e Biagio Izzo",
+     "interpreti": "Antonio Albanese, Marina Confalone e Leo Gullotta",
+     "anno": 2026,
      "paese": "Italia",
      "durata": 97,
-     "anno": 2026,
      "scheda": "https://it.wikipedia.org/wiki/Salute%21_%28film%29"
     }
    ],
@@ -610,10 +604,10 @@
      "genere": "Commedia",
      "regia": "Luca Miniero",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/LU/5276",
-     "interpreti": "Claudio Bisio, Alessandro Siani, Angela Finocchiaro e Nunzia Schiano",
+     "interpreti": "Claudio Bisio, Valentina Lodovini e Alessandro Siani",
+     "anno": 2026,
      "paese": "Italia",
      "durata": 103,
-     "anno": 2026,
      "scheda": "https://it.wikipedia.org/wiki/Bentornati_al_Sud"
     }
    ],
@@ -733,10 +727,10 @@
      "genere": "Commedia",
      "regia": "Riccardo Milani",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/LU/5261",
-     "interpreti": "Antonio Albanese, Virginia Raffaele, Francesco Paolantoni e Biagio Izzo",
+     "interpreti": "Antonio Albanese, Marina Confalone e Leo Gullotta",
+     "anno": 2026,
      "paese": "Italia",
      "durata": 97,
-     "anno": 2026,
      "scheda": "https://it.wikipedia.org/wiki/Salute%21_%28film%29"
     }
    ],
@@ -799,10 +793,10 @@
      "genere": "Commedia",
      "regia": "Luca Miniero",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/LU/5230",
-     "interpreti": "Claudio Bisio, Alessandro Siani, Angela Finocchiaro e Nunzia Schiano",
+     "interpreti": "Claudio Bisio, Valentina Lodovini e Alessandro Siani",
+     "anno": 2026,
      "paese": "Italia",
      "durata": 103,
-     "anno": 2026,
      "scheda": "https://it.wikipedia.org/wiki/Bentornati_al_Sud"
     },
     {
@@ -839,10 +833,10 @@
      "genere": "Azione, Avventura, Commedia",
      "regia": "Jake Kasdan",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/LU/5230",
-     "interpreti": "Jack Black, Dwayne Johnson, Kevin Hart e Karen Gillan",
-     "paese": "USA",
+     "interpreti": "Dwayne Johnson, Karen Gillan e Jack Black",
      "durata": 126,
      "anno": 2026,
+     "paese": "USA",
      "scheda": "https://it.wikipedia.org/wiki/Jumanji%3A_Open_World"
     }
    ],
@@ -924,9 +918,9 @@
      "regia": "Ferzan Ozpetek",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/LU/5607",
      "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero",
-     "durata": 90,
      "anno": 2026,
-     "paese": "Italia"
+     "paese": "Italia",
+     "durata": 136
     },
     {
      "titolo": "Salute!",
@@ -945,9 +939,9 @@
      "regia": "Riccardo Milani",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/LU/5607",
      "interpreti": "Antonio Albanese, Marina Confalone e Leo Gullotta",
-     "durata": 97,
      "anno": 2026,
      "paese": "Italia",
+     "durata": 97,
      "scheda": "https://it.wikipedia.org/wiki/Salute%21_%28film%29"
     }
    ],

@@ -67,12 +67,12 @@
      },
      "versione": "",
      "genere": "Azione, Fantascienza",
-     "regia": "Joe Russo e Anthony Russo",
+     "regia": "Anthony Russo e Joe Russo",
      "biglietti": "https://www.multiplexteatrofasano.it/film/avengers-doomsday/",
-     "interpreti": "Chris Hemsworth",
+     "interpreti": "Robert Downey Jr., Pedro Pascal, Chris Hemsworth e Vanessa Kirby",
+     "paese": "USA",
      "durata": 150,
      "anno": 2026,
-     "paese": "USA",
      "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday"
     },
     {
@@ -92,9 +92,9 @@
      "regia": "Luca Miniero",
      "biglietti": "https://www.multiplexteatrofasano.it/film/bentornati-al-sud/",
      "interpreti": "Claudio Bisio, Valentina Lodovini e Alessandro Siani",
-     "durata": 90,
      "anno": 2026,
      "paese": "Italia",
+     "durata": 103,
      "scheda": "https://it.wikipedia.org/wiki/Bentornati_al_Sud"
     },
     {
@@ -113,8 +113,8 @@
      "genere": "Azione, Avventura, Commedia",
      "regia": "Jake Kasdan",
      "biglietti": "https://www.multiplexteatrofasano.it/film/jumanji-open-world/",
-     "interpreti": "Jack Black e Kevin Hart",
-     "durata": 121,
+     "interpreti": "Dwayne Johnson, Karen Gillan e Jack Black",
+     "durata": 126,
      "anno": 2026,
      "paese": "USA",
      "scheda": "https://it.wikipedia.org/wiki/Jumanji%3A_Open_World"
@@ -135,10 +135,10 @@
      "genere": "Drammatico",
      "regia": "Ferzan Ozpetek",
      "biglietti": "https://www.multiplexteatrofasano.it/film/nella-gioia-e-nel-dolore/",
-     "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero",
-     "durata": 90,
-     "anno": 2026,
-     "paese": "Italia"
+     "interpreti": "Vanessa Scalera, Sabrina Ferilli, Luca Argentero e Miguel Ángel Silvestre",
+     "paese": "Italia",
+     "durata": 136,
+     "anno": 2026
     },
     {
      "titolo": "Salute!",
@@ -157,9 +157,9 @@
      "regia": "Riccardo Milani",
      "biglietti": "https://www.multiplexteatrofasano.it/film/salute/",
      "interpreti": "Antonio Albanese, Marina Confalone e Leo Gullotta",
-     "durata": 97,
      "anno": 2026,
      "paese": "Italia",
+     "durata": 97,
      "scheda": "https://it.wikipedia.org/wiki/Salute%21_%28film%29"
     }
    ],
@@ -186,13 +186,21 @@
     {
      "titolo": "Bentornati al Sud",
      "orari": [
+      "16:00",
+      "18:00",
       "19:30",
-      "21:45"
+      "20:00",
+      "21:45",
+      "22:00"
      ],
      "giorni": {
       "2026-12-27": [
+       "16:00",
+       "18:00",
        "19:30",
-       "21:45"
+       "20:00",
+       "21:45",
+       "22:00"
       ]
      },
      "versione": "",
@@ -209,12 +217,18 @@
      "titolo": "Salute!",
      "orari": [
       "16:00",
-      "17:45"
+      "17:45",
+      "18:15",
+      "20:15",
+      "22:15"
      ],
      "giorni": {
       "2026-12-27": [
        "16:00",
-       "17:45"
+       "17:45",
+       "18:15",
+       "20:15",
+       "22:15"
       ]
      },
      "versione": "",
@@ -226,6 +240,71 @@
      "anno": 2026,
      "paese": "Italia",
      "scheda": "https://it.wikipedia.org/wiki/Salute%21_%28film%29"
+    },
+    {
+     "titolo": "Avengers: Doomsday",
+     "orari": [
+      "18:00",
+      "21:00"
+     ],
+     "giorni": {
+      "2026-12-27": [
+       "18:00",
+       "21:00"
+      ]
+     },
+     "versione": "",
+     "genere": "Azione, Fantascienza",
+     "regia": "Anthony Russo e Joe Russo",
+     "biglietti": "https://www.multisalamaglie.it/",
+     "interpreti": "Robert Downey Jr., Pedro Pascal e Chris Hemsworth",
+     "anno": 2026,
+     "paese": "USA",
+     "durata": 150,
+     "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday"
+    },
+    {
+     "titolo": "Jumanji: Open World",
+     "orari": [
+      "15:45"
+     ],
+     "giorni": {
+      "2026-12-27": [
+       "15:45"
+      ]
+     },
+     "versione": "",
+     "genere": "Azione, Avventura, Commedia",
+     "regia": "Jake Kasdan",
+     "biglietti": "https://www.multisalamaglie.it/",
+     "interpreti": "Dwayne Johnson, Karen Gillan e Jack Black",
+     "durata": 126,
+     "anno": 2026,
+     "paese": "USA",
+     "scheda": "https://it.wikipedia.org/wiki/Jumanji%3A_Open_World"
+    },
+    {
+     "titolo": "Nella gioia e nel dolore",
+     "orari": [
+      "16:30",
+      "19:00",
+      "21:30"
+     ],
+     "giorni": {
+      "2026-12-27": [
+       "16:30",
+       "19:00",
+       "21:30"
+      ]
+     },
+     "versione": "",
+     "genere": "Drammatico",
+     "regia": "Ferzan Ozpetek",
+     "biglietti": "https://www.multisalamaglie.it/",
+     "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero",
+     "anno": 2026,
+     "paese": "Italia",
+     "durata": 136
     }
    ],
    "auto": true,
@@ -1066,14 +1145,14 @@
        "22:20"
       ]
      },
-     "versione": "Versione originale (solo ore 10:45)",
+     "versione": "",
      "genere": "Azione, Fantascienza",
-     "regia": "Joe Russo e Anthony Russo",
-     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1001/HO00003467/58557",
-     "interpreti": "Chris Hemsworth",
-     "durata": 150,
+     "regia": "Anthony Russo e Joe Russo",
+     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1001/HO00003467/58558",
+     "interpreti": "Robert Downey Jr., Pedro Pascal e Chris Hemsworth",
      "anno": 2026,
      "paese": "USA",
+     "durata": 150,
      "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday"
     },
     {
@@ -1123,11 +1202,11 @@
      "versione": "",
      "genere": "Commedia",
      "regia": "Luca Miniero",
-     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1001/HO00003799/58581",
+     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1001/HO00003799/58604",
      "interpreti": "Claudio Bisio, Valentina Lodovini e Alessandro Siani",
-     "durata": 90,
      "anno": 2026,
      "paese": "Italia",
+     "durata": 103,
      "scheda": "https://it.wikipedia.org/wiki/Bentornati_al_Sud"
     },
     {
@@ -1151,12 +1230,97 @@
      "versione": "",
      "genere": "Azione, Drammatico, Fantascienza",
      "regia": "Denis Villeneuve",
-     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1001/HO00003598/58574",
-     "interpreti": "Timothée Chalamet e Zendaya",
+     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1001/HO00003598/58582",
+     "interpreti": "Jason Momoa, Timothée Chalamet e Anya Taylor-Joy",
      "durata": 150,
      "anno": 2026,
      "paese": "USA",
      "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre"
+    },
+    {
+     "titolo": "Jumanji: Open World",
+     "orari": [
+      "12:30",
+      "15:30",
+      "17:00",
+      "18:30",
+      "21:30"
+     ],
+     "giorni": {
+      "2026-12-27": [
+       "12:30",
+       "15:30",
+       "17:00",
+       "18:30",
+       "21:30"
+      ]
+     },
+     "versione": "",
+     "genere": "Azione, Avventura, Commedia",
+     "regia": "Jake Kasdan",
+     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1001/HO00003605/58534",
+     "interpreti": "Dwayne Johnson, Karen Gillan e Jack Black",
+     "durata": 126,
+     "anno": 2026,
+     "paese": "USA",
+     "scheda": "https://it.wikipedia.org/wiki/Jumanji%3A_Open_World"
+    },
+    {
+     "titolo": "Nella gioia e nel dolore",
+     "orari": [
+      "12:15",
+      "12:20",
+      "15:25",
+      "15:30",
+      "17:40",
+      "20:50"
+     ],
+     "giorni": {
+      "2026-12-27": [
+       "12:15",
+       "12:20",
+       "15:25",
+       "15:30",
+       "17:40",
+       "20:50"
+      ]
+     },
+     "versione": "",
+     "genere": "Drammatico",
+     "regia": "Ferzan Ozpetek",
+     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1001/HO00003592/58564",
+     "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero",
+     "anno": 2026,
+     "paese": "Italia",
+     "durata": 136
+    },
+    {
+     "titolo": "Salute!",
+     "orari": [
+      "00:15",
+      "10:00",
+      "14:30",
+      "20:00",
+      "22:30"
+     ],
+     "giorni": {
+      "2026-12-27": [
+       "00:15",
+       "10:00",
+       "14:30",
+       "20:00",
+       "22:30"
+      ]
+     },
+     "versione": "",
+     "genere": "Commedia",
+     "regia": "Riccardo Milani",
+     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1001/HO00003800/58595",
+     "interpreti": "Antonio Albanese, Marina Confalone e Leo Gullotta",
+     "anno": 2026,
+     "paese": "Italia",
+     "durata": 97,
+     "scheda": "https://it.wikipedia.org/wiki/Salute%21_%28film%29"
     },
     {
      "titolo": "Hexe - Il regno delle streghe",
@@ -1200,63 +1364,6 @@
      "paese": "Corea del sud"
     },
     {
-     "titolo": "Jumanji: Open World",
-     "orari": [
-      "12:30",
-      "15:30",
-      "17:00",
-      "18:30",
-      "21:30"
-     ],
-     "giorni": {
-      "2026-12-27": [
-       "12:30",
-       "15:30",
-       "17:00",
-       "18:30",
-       "21:30"
-      ]
-     },
-     "versione": "",
-     "genere": "Azione, Avventura, Commedia",
-     "regia": "Jake Kasdan",
-     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1001/HO00003605/58570",
-     "interpreti": "Jack Black e Kevin Hart",
-     "durata": 121,
-     "anno": 2026,
-     "paese": "USA",
-     "scheda": "https://it.wikipedia.org/wiki/Jumanji%3A_Open_World"
-    },
-    {
-     "titolo": "Nella gioia e nel dolore",
-     "orari": [
-      "12:15",
-      "12:20",
-      "15:25",
-      "15:30",
-      "17:40",
-      "20:50"
-     ],
-     "giorni": {
-      "2026-12-27": [
-       "12:15",
-       "12:20",
-       "15:25",
-       "15:30",
-       "17:40",
-       "20:50"
-      ]
-     },
-     "versione": "",
-     "genere": "Drammatico",
-     "regia": "Ferzan Ozpetek",
-     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1001/HO00003592/58563",
-     "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero",
-     "durata": 90,
-     "anno": 2026,
-     "paese": "Italia"
-    },
-    {
      "titolo": "Oceania",
      "orari": [
       "11:00"
@@ -1275,34 +1382,6 @@
      "anno": 2026,
      "scheda": "https://it.wikipedia.org/wiki/Oceania_%28film_2026%29",
      "paese": "Stati Uniti"
-    },
-    {
-     "titolo": "Salute!",
-     "orari": [
-      "00:15",
-      "10:00",
-      "14:30",
-      "20:00",
-      "22:30"
-     ],
-     "giorni": {
-      "2026-12-27": [
-       "00:15",
-       "10:00",
-       "14:30",
-       "20:00",
-       "22:30"
-      ]
-     },
-     "versione": "",
-     "genere": "Commedia",
-     "regia": "Riccardo Milani",
-     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1001/HO00003800/58569",
-     "interpreti": "Antonio Albanese, Marina Confalone e Leo Gullotta",
-     "durata": 97,
-     "anno": 2026,
-     "paese": "Italia",
-     "scheda": "https://it.wikipedia.org/wiki/Salute%21_%28film%29"
     }
    ],
    "auto": true,

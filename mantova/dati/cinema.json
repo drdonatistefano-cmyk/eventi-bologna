@@ -129,26 +129,6 @@
      "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre"
     },
     {
-     "titolo": "Hexe - Il regno delle streghe",
-     "orari": [
-      "14:35"
-     ],
-     "giorni": {
-      "2026-12-27": [
-       "14:35"
-      ]
-     },
-     "versione": "",
-     "genere": "Animazione",
-     "regia": "Jason Hand e Josie Trinidad",
-     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/MN/5251",
-     "interpreti": "Hailee Steinfeld e Rashida Jones",
-     "anno": 2026,
-     "paese": "USA",
-     "durata": 103,
-     "scheda": "https://it.wikipedia.org/wiki/Hexe_-_Il_regno_delle_streghe"
-    },
-    {
      "titolo": "Jumanji: Open World",
      "orari": [
       "16:00",
@@ -236,6 +216,26 @@
      "scheda": "https://it.wikipedia.org/wiki/Scrooge_e_gli_spiriti_del_Natale",
      "paese": "USA",
      "durata": 116
+    },
+    {
+     "titolo": "Hexe - Il regno delle streghe",
+     "orari": [
+      "14:35"
+     ],
+     "giorni": {
+      "2026-12-27": [
+       "14:35"
+      ]
+     },
+     "versione": "",
+     "genere": "Animazione",
+     "regia": "Jason Hand e Josie Trinidad",
+     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/MN/5251",
+     "interpreti": "Hailee Steinfeld e Rashida Jones",
+     "anno": 2026,
+     "paese": "USA",
+     "durata": 103,
+     "scheda": "https://it.wikipedia.org/wiki/Hexe_-_Il_regno_delle_streghe"
     }
    ],
    "auto": true,
@@ -254,7 +254,7 @@
    "indirizzo": "Via Gaetano Benzoni, 22 - Mantova",
    "tipo": "Arena",
    "sito": "https://www.cinemamignon.com/",
-   "fonte": "https://www.mymovies.it/cinema/mantova/5549/",
+   "fonte": "https://movieplayer.it/cinema/mignon-cinema-d-essai_683/",
    "mymovies": "https://www.mymovies.it/cinema/mantova/5549/",
    "film": [
     {
@@ -271,10 +271,10 @@
      "genere": "Drammatico",
      "regia": "Kirk Jones",
      "biglietti": "https://www.cinemamignon.com/",
-     "interpreti": "Robert Aramayo e Maxine Peake",
+     "interpreti": "Robert Aramayo, Maxine Peake, Shirley Henderson e Peter Mullan",
+     "paese": "Gran Bretagna",
      "durata": 120,
      "anno": 2025,
-     "paese": "Gran Bretagna",
      "scheda": "https://it.wikipedia.org/wiki/I_Swear_%28film%29"
     },
     {
@@ -293,7 +293,7 @@
      "genere": "Drammatico",
      "regia": "Nanni Moretti",
      "biglietti": "https://www.cinemamignon.com/",
-     "interpreti": "Louis Garrel, Jasmine Trinca, Hippolyte Girardot e Angela Finocchiaro",
+     "interpreti": "Louis Garrel, Jasmine Trinca e Angela Finocchiaro",
      "durata": 103,
      "anno": 2026,
      "paese": "Italia",
@@ -301,7 +301,13 @@
     }
    ],
    "auto": true,
-   "cinemap": "https://www.cinemap.it/mantova/cinema/mignon-mantova"
+   "cinemap": "https://www.cinemap.it/mantova/cinema/mignon-mantova",
+   "fonti_altre": [
+    "https://www.mymovies.it/cinema/mantova/5549/"
+   ],
+   "altri_nomi": [
+    "Cinema Mignon cinema d'essai"
+   ]
   },
   {
    "id": "c004",
@@ -522,26 +528,6 @@
    "cinemap": "https://www.cinemap.it/mantova/cinema/ariston-mantova",
    "film": [
     {
-     "titolo": "Hexe - Il regno delle streghe",
-     "orari": [
-      "11:00"
-     ],
-     "giorni": {
-      "2026-12-27": [
-       "11:00"
-      ]
-     },
-     "versione": "",
-     "genere": "Animazione",
-     "regia": "Jason Hand e Fawn Veerasunthorn",
-     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/MN/5184",
-     "interpreti": "Mariasole Pollio, Claudia Pandolfi, Isabella Ferrari e Hailee Steinfeld",
-     "paese": "USA",
-     "durata": 103,
-     "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Hexe_-_Il_regno_delle_streghe"
-    },
-    {
      "titolo": "Nella gioia e nel dolore",
      "orari": [
       "10:45",
@@ -613,6 +599,26 @@
      "durata": 106,
      "anno": 2026,
      "scheda": "https://it.wikipedia.org/wiki/Un_talento_per_il_crimine"
+    },
+    {
+     "titolo": "Hexe - Il regno delle streghe",
+     "orari": [
+      "11:00"
+     ],
+     "giorni": {
+      "2026-12-27": [
+       "11:00"
+      ]
+     },
+     "versione": "",
+     "genere": "Animazione",
+     "regia": "Jason Hand e Fawn Veerasunthorn",
+     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/MN/5184",
+     "interpreti": "Mariasole Pollio, Claudia Pandolfi, Isabella Ferrari e Hailee Steinfeld",
+     "paese": "USA",
+     "durata": 103,
+     "anno": 2026,
+     "scheda": "https://it.wikipedia.org/wiki/Hexe_-_Il_regno_delle_streghe"
     }
    ],
    "auto": true,
@@ -664,14 +670,14 @@
       ]
      },
      "versione": "",
-     "genere": "Animazione",
+     "genere": "Animazione, Avventura, Commedia, Ragazzi, Fantastico",
      "regia": "Jason Hand e Josie Trinidad",
      "biglietti": "https://cinemasancarlo.it/",
      "interpreti": "Hailee Steinfeld e Rashida Jones",
      "anno": 2026,
-     "paese": "USA",
-     "durata": 103,
-     "scheda": "https://it.wikipedia.org/wiki/Hexe_-_Il_regno_delle_streghe"
+     "scheda": "https://it.wikipedia.org/wiki/Hexe_-_Il_regno_delle_streghe",
+     "paese": "Stati Uniti",
+     "durata": 103
     }
    ],
    "auto": true,
@@ -899,14 +905,14 @@
       ]
      },
      "versione": "",
-     "genere": "Animazione",
+     "genere": "Animazione, Avventura, Commedia, Ragazzi, Fantastico",
      "regia": "Jason Hand e Josie Trinidad",
      "biglietti": "https://politeama.suzzara.18tickets.it/film/232529",
      "interpreti": "Hailee Steinfeld e Rashida Jones",
      "anno": 2026,
-     "paese": "USA",
-     "durata": 103,
-     "scheda": "https://it.wikipedia.org/wiki/Hexe_-_Il_regno_delle_streghe"
+     "scheda": "https://it.wikipedia.org/wiki/Hexe_-_Il_regno_delle_streghe",
+     "paese": "Stati Uniti",
+     "durata": 103
     },
     {
      "titolo": "Succederà questa notte",
@@ -936,39 +942,6 @@
    "altri_nomi": [
     "Cinema Politeama"
    ]
-  },
-  {
-   "id": "c017",
-   "nome": "Cinema Mignon cinema d'essai",
-   "citta": "Mantova",
-   "indirizzo": "Via Gaetano Benzoni, 22, Mantova",
-   "tipo": "D'essai",
-   "sito": "",
-   "fonte": "https://movieplayer.it/cinema/mignon-cinema-d-essai_683/",
-   "film": [
-    {
-     "titolo": "Succederà questa notte",
-     "orari": [
-      "16:30",
-      "18:30"
-     ],
-     "versione": "",
-     "genere": "Drammatico",
-     "regia": "Nanni Moretti",
-     "interpreti": "Louis Garrel, Jasmine Trinca e Angela Finocchiaro",
-     "durata": 103,
-     "anno": 2026,
-     "giorni": {
-      "2026-12-27": [
-       "16:30",
-       "18:30"
-      ]
-     },
-     "paese": "Italia",
-     "scheda": "https://it.wikipedia.org/wiki/Succeder%C3%A0_questa_notte"
-    }
-   ],
-   "auto": true
   },
   {
    "id": "c020",
