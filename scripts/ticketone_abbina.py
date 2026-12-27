@@ -8,6 +8,9 @@ cart, gfile, CAPO = sys.argv[1], sys.argv[2], sys.argv[3]
 AGG = "--aggiungi" in sys.argv
 STOP = set("e and the di il la lo i gli le de del della dei in a al live tour concerto teatro milano bologna 2026 2027 show con feat ft x".split())
 
+sys.path.insert(0, __import__("os").path.dirname(__import__("os").path.abspath(__file__)))
+from ticketone_date import FRAZIONI, CAT, NON_SPETTACOLO, nome_sala, citta_di   # 27/12/2026: un posto solo
+
 def tok(s):
     s = unicodedata.normalize("NFD", (s or "").lower())
     s = "".join(c for c in s if not unicodedata.combining(c))
@@ -27,11 +30,6 @@ gr_luogo = {g["productGroupId"]: g["products"][0]["typeAttributes"]["liveEnterta
 
 def url(x): return x["url"]["domain"] + x["url"]["path"]
 
-# 8/12/2026 (Venezia: «Verona» e «Bibione» tra le date di un gruppo): si tengono solo le date nei comuni della provincia;
-# le frazioni note diventano il loro comune. Province senza perimetro in citta_cfg: nessun filtro.
-FRAZIONI = {"Bibione": "San Michele al Tagliamento", "Mestre": "Venezia", "Lido di Venezia": "Venezia", "Marghera": "Venezia",
-            "Jesolo Lido": "Jesolo", "Sottomarina": "Chioggia", "Pompei Scavi": "Pompei", "Ostia": "Roma", "Mondello": "Palermo",
-            "Nervi": "Genova", "Sampierdarena": "Genova", "Torre a Mare": "Bari", "San Giorgio a Cremano": "San Giorgio a Cremano"}
 def comuni_cartella(c):
     try:
         import os; sys.path.insert(0, os.path.dirname(os.path.abspath(__file__))); import citta_cfg as CC
@@ -80,15 +78,6 @@ for e in ev:
 print("eventi con TicketOne:", fatti, "su", len(ev))
 
 # gruppi non abbinati → eventi nuovi
-CAT = {"Pop & Rock": ("Pop e altra musica", ""), "Night life": ("Pop e altra musica", ""), "Jazz": ("Jazz", ""), "Metal": ("Rock", ""),
-       "Festival": ("Pop e altra musica", "Festival"), "Altri eventi musicali": ("Pop e altra musica", ""),
-       "Prosa": ("Teatro", "Prosa"), "Musical e varietà": ("Teatro", "Musical"), "Cabaret": ("Teatro", "Comicità"),
-       "Stand Up Comedy": ("Teatro", "Comicità"), "Talk e Creator": ("Teatro", "Incontro"), "Balletto classico e moderno": ("Teatro", "Danza"),
-       "Concerti di musica classica": ("Classica", ""), "Teatro lirico": ("Classica", "Opera"), "Altri eventi teatrali": ("Teatro", "")}
-# 8/12/2026: Roma («Brancaccio Card - Stagione 2026-27», «Sala Umberto - Abbonamenti Stagione 26-27»): fuori i non spettacoli
-NON_SPETTACOLO = re.compile(r"(?i)\babbonament|\bcard\b|\bcarnet\b|\bgift\b|\bvoucher\b|buono regalo|\bpacchetto\b")
-def apostrofo(s):   # TicketOne toglie gli apostrofi: «Teatro dellOpera di Roma», «Stadio DallAra»
-    return re.sub(r"\b([DdNnSs][ae]ll|[Uu]n)(?=[AEIOU][a-z])", r"\1'", s)
 nuovi = []
 if AGG:
     for g in G:
@@ -123,11 +112,7 @@ if AGG:
                 continue
             le0, le1 = pp[0]["typeAttributes"]["liveEntertainment"], pp[-1]["typeAttributes"]["liveEntertainment"]
             s, f = le0["startDate"][:10], le1["startDate"][:10]
-            luogo = apostrofo(re.sub(r"^TAM - ", "", le0["location"]["name"])).replace(" - ING", "").replace(" (Arena Milano)", "")
-            luogo = {"Teatro Arcimboldi Milano": "Teatro Arcimboldi", "Allo Sbagliato - Teatro Principe": "Teatro Principe",
-                     "Ippodromo Snai - San Siro": "Ippodromo SNAI San Siro", "Kozel Carroponte": "Carroponte", "teatro oscar": "Teatro Oscar",
-                     "Blue Note": "Blue Note Milano", "Stadio DallAra": "Stadio Dall'Ara"}.get(luogo, luogo)
-            citta = {"Unipol Forum": "Assago", "Circolo Magnolia": "Segrate", "Carroponte": "Sesto San Giovanni", "Fiera Milano Live": "Rho"}.get(luogo, comune_di(pp[0]) or CAPO)
+            luogo = nome_sala(le0["location"]["name"]); citta = citta_di(luogo, comune_di(pp[0]) or CAPO)
             ora = le0["startDate"][11:16] if len(pp) == 1 else "n.d."
             if ora == "00:00": ora = "n.d."
             nuovi.append({"id": "", "data": s, "fino": f, "ora": ora, "artista": g["name"], "luogo": luogo, "citta": citta,

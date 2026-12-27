@@ -17,6 +17,7 @@ solo questi file: non apre pagine web. Le aggiunte alla guida le decide Claude, 
 (fanno eccezione i link TicketOne sugli eventi già presenti).
 Per una città nuova (Ravenna, Ferrara, ...): pagine in dati/sentinella.json e una voce in CITTA.
 """
+import ticketone_date as TD
 import datetime, hashlib, html, json, os, re, subprocess, sys, time, unicodedata, urllib.parse, urllib.request, urllib.robotparser
 
 QUI = os.path.dirname(os.path.abspath(__file__))
@@ -358,12 +359,13 @@ def ticketone(c, cart, cand):
                 for g in d.get("productGroups", []):
                     g["products"] = [x for x in g.get("products", [])
                                      if not pr or x.get("typeAttributes", {}).get("liveEntertainment", {}).get("location", {}).get("state") == pr]
-                    g["productCount"] = len(g["products"])   # dopo il filtro: le date rimaste sono tutte quelle in provincia
                     if g["products"]: gruppi[g["productGroupId"]] = g
                 if pag >= int(d.get("totalPages") or 1): break
                 time.sleep(0.5)   # API pubblica di Eventim: mezzo secondo basta
         REP["ticketone_ricerca"] = f"per nome «{CITTA[c]['cerca']}», provincia {pr}: {len(gruppi)} gruppi"
     G = list(gruppi.values())
+    # 27/12/2026: l'elenco mostra al massimo 5 date per artista; le altre si chiedono una per una (ticketone_date.py)
+    REP["ticketone_date_aggiunte"] = sum(TD.completa(g, lambda p: bool(TD.comune(p, c))) for g in G)
     json.dump(G, open(os.path.join(cart, c, "ticketone.json"), "w"), ensure_ascii=False)
     REP["ticketone"] = {"gruppi": len(G), **({"ricerca": REP.pop("ticketone_ricerca")} if "ticketone_ricerca" in REP else {})}
     if not G: return
@@ -372,13 +374,15 @@ def ticketone(c, cart, cand):
     ev = carica_guida(c)
     json.dump(ev, open(tmp + "/eventi.json", "w"), ensure_ascii=False)
     p = subprocess.run([sys.executable, os.path.join(QUI, "ticketone_abbina.py"), tmp, os.path.join(cart, c, "ticketone.json"),
-                        CITTA[c]["nome"], "--aggiungi"], capture_output=True, text=True)
+                        CITTA[c]["nome"]], capture_output=True, text=True)
     REP["ticketone"]["abbinamento"] = p.stdout.strip()[-400:]
     if p.returncode:
         REP["errori"].append("ticketone_abbina: " + p.stderr[-300:]); return
     dopo = json.load(open(tmp + "/eventi.json"))
     n0 = len(ev)
-    vecchi, nuovi = dopo[:n0], dopo[n0:]
+    vecchi = dopo[:n0]
+    nuovi, allungate = TD.nuove_schede(G, vecchi, c, OGGI)   # una scheda per serie di repliche; quelle in guida che continuano si allungano
+    REP["ticketone"]["serie_allungate"] = len(allungate)
     link = [(a, b) for a, b in zip(ev, vecchi) if a.get("id") == b.get("id") and a.get("biglietti") != b.get("biglietti")]
     REP["ticketone"]["link_nuovi"] = len(link)
     REP["ticketone"]["spettacoli_mancanti"] = len(nuovi)
@@ -386,7 +390,7 @@ def ticketone(c, cart, cand):
         cand.append({"data": x["data"], "fino": x["fino"], "ora": x["ora"], "titolo": x["artista"], "luogo": x["luogo"], "comune": x["citta"],
                      "url": x["biglietti"], "genere": f"{x['genere']}/{x['tipo']}".strip("/"), "descrizione": x["descrizione"],
                      "fonte": "TicketOne", "gia_in_guida": False, "evento_pronto": x})
-    if link:
+    if link or allungate:
         # i link si applicano subito: passano da aggiorna.py, che convalida tutto o non scrive nulla
         file_js = os.path.join(RADICE, CITTA[c]["eventi"])
         cc = ["--citta", c] if c != "bo" else []
@@ -421,7 +425,7 @@ def controllo_ticketone(c, G, cand):
     for e in ev:
         b = (e.get("biglietti") or "").split("?")[0]
         if b in u2g: per_gruppo.setdefault(u2g[b], []).append(e)
-    gia_cand = {x.get("url") for x in cand}
+    gia_cand = {x.get("url") for x in cand}; pronte = [x["evento_pronto"] for x in cand if x.get("evento_pronto")]
     R = {"date_in_vendita": 0, "coperte": 0, "date_mancanti": 0, "senza_link_ticketone": 0, "non_in_guida": 0, "mostre_senza_link": 0, "mostre_non_in_guida": 0}
     da_controllare = []
     for g in G:
@@ -439,7 +443,7 @@ def controllo_ticketone(c, G, cand):
                     R["mostre_senza_link"] += 1; da_controllare.append({"cosa": "mostra in guida senza link d'acquisto", "titolo": m.get("titolo"), "id": m.get("id"), "url": url(g)})
                 break   # una mostra conta una volta, non per ogni giorno
             R["date_in_vendita"] += 1
-            if url(g) in gia_cand or url(x) in gia_cand: continue
+            if url(g) in gia_cand or url(x) in gia_cand or any(TD.stesso(p, g["name"], TD.nome_sala(le["location"]["name"])) and p["data"] <= d <= p["fino"] for p in pronte): continue
             E = per_gruppo.get(g["productGroupId"], [])
             if any(e["data"] <= d <= (e.get("fino") or e["data"]) for e in E):
                 R["coperte"] += 1; continue

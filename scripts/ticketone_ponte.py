@@ -186,7 +186,7 @@ def pronti(sigla, eventi, da_git=False):
         if perimetro and (p.get("citta") or "").lower() not in perimetro: continue   # Verona nell'elenco di Venezia
         if _generica(p.get("descrizione")): continue   # 12/12/2026: senza una descrizione vera aspetta (regola del 2%)
         b = re.sub(r"[?#].*$", "", p.get("biglietti") or "").rstrip("/")
-        if b and b in gia_b: continue
+        if b and b in gia_b and "/event/" in b: continue   # 27/12/2026: la pagina dell'artista vale per più serie e più teatri
         if any(d0 == p["data"] and len(t0 & _parole(p.get("artista"))) * 2 >= max(1, min(len(t0), len(_parole(p.get("artista"))))) and t0
                for d0, t0 in gia_t): continue
         nuovi.append(dict(p, id=""))
