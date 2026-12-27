@@ -31,7 +31,6 @@ Stati: 🟢 dà spettacoli · 🟡 letta, 0 spettacoli · ⚪ in pausa · 🔴 e
 ## Da guardare
 
 - 🔴 errore · Biella: [Cineteatro Erios](https://comune.vigliano.bi.it/it-it/appuntamenti) errore: 'list' object has no attribute '
-- Pagina doppia · Padova: «Teatro Verdi» e «Gran Teatro GEOX di Padova» leggono la stessa pagina https://zedlive.com/eventi/
 
 ## Teatri e luoghi muti (201)
 
