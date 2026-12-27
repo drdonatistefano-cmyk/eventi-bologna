@@ -12,7 +12,8 @@ if len(pagine) < 7:
 for p in pagine:
     t = open(p, encoding="utf-8").read()
     for pezzo in ('lq=(Q.get("luogo")||"").trim()', 'if(/^[skimvcp]$/.test(mq||""))stato.sez=mq', 'cq=(Q.get("cerca")||"").trim()',
-                  'stato.vista="cerca";stato.q=cq', "completo(stato.citta).then(function(){if(ceLuogo())"):   # 3/12: se il luogo ha eventi solo più avanti, aspetta il resto dei dati (6/12: c'è anche ?apri= che aspetta allo stesso modo)
+                  'stato.vista="cerca";stato.q=cq', "completo(stato.citta).then(function(){if(ceLuogo())",
+                  "stato.luogoAperto===nome)vistaLuogo(true)"):   # 27/12: il programma del luogo si completa oltre i 14 giorni;   # 3/12: se il luogo ha eventi solo più avanti, aspetta il resto dei dati (6/12: c'è anche ?apri= che aspetta allo stesso modo)
         if t.count(pezzo) != 1:
             male.append(f"{os.path.relpath(p, R)}: «{pezzo}» c'è {t.count(pezzo)} volte")
 print("prova luogo url:", "ok" if not male else "\n".join(male))

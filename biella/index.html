@@ -1660,7 +1660,7 @@ var coda="#vicino="+q[0].toFixed(5)+","+q[1].toFixed(5)+","+v[3]+","+encodeURICo
 var a=document.getElementById(v[0]);if(!a)return;a.href=v[1]+coda;var sm=a.querySelector("small");if(sm)sm.textContent="entro "+v[3]+" km";
 a.setAttribute("aria-label",v[2]+" entro "+v[3]+" km da "+x0.luogo)})}).catch(function(){})},0);
 return h?'<div class="ldintorni"><span>Nei dintorni</span><div class="dtondi">'+h+'</div></div>':""}
-function vistaLuogo(){
+function vistaLuogo(rifatta){
 var nome=stato.luogoAperto,d=D[stato.citta]||{},tutti=[];
 SEZ.forEach(function(s){(d[s.k]||[]).forEach(function(x){if(x.luogo===nome&&x.fine>=oggi&&(x.sez!=="c"||Object.keys(x.giorni||{}).some(function(g){return g>=oggi})||(x.orariOggi||[]).length))tutti.push(x)})});
 tutti.sort(function(a,b){var da=giornoDi(a),db=giornoDi(b);return da===db?(oraDi(a)||"99").localeCompare(oraDi(b)||"99"):da.localeCompare(db)});
@@ -1691,6 +1691,7 @@ if(ev.target.closest(".invia")){condividi(x,ev.target.closest(".invia"));return}
 if(ev.target.closest(".suMappa")){mostraSuMappa(x);return}
 if(ev.target.closest("a")||ev.target.closest(".vl"))return;
 vistaScorri(ordine,+a.dataset.i)});
+if(rifatta!==true&&!COMPLETO[stato.citta]){var ct=stato.citta;completo(ct).then(function(){if(stato.citta===ct&&stato.vista==="luogo"&&stato.luogoAperto===nome)vistaLuogo(true)})}
 }
 var luoghiF={tipo:"",q:""};
 function iniziali(n){var w=String(n).replace(/[^\wÀ-ÿ' ]/g," ").split(/\s+/).filter(function(s){return s&&!/^(il|lo|la|i|gli|le|di|del|della|dei|de|e|ed|al|alla|the|of)$/i.test(s)});
