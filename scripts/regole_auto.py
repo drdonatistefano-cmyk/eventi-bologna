@@ -403,7 +403,7 @@ SI_SP = re.compile(r"(?i)\bconcert|\bspettacol|\bcommedi|\bmonolog|\bregia\b|\bd
 # servizio, giorni di chiusura (trovati in guida: «Parcheggio AC/DC Imola», «Abbonamento 6 spettacoli», «Biglietti Stagione
 # 26/27», «Documenti allegati», «Capodanno Chiuso», «Ticket Mattina»). «Fuori abbonamento» è uno spettacolo e resta.
 NON_EVENTO = re.compile(r"(?i)^\W*(?:parcheggio|official parking|navetta|shuttle|carnet|abbonament[oi]|gift card|buono regalo|biglietti stagione|"
-    r"documenti allegati|campagna abbonamenti|visite guidate)\b|\bparcheggio\b(?=.*\b(?:anfiteatro|arena|stadio|ufficiale)\b)|"
+    r"documenti allegati|campagna abbonamenti|visite guidate)\b|^\W*eventi ospitati\W*$|\bparcheggio\b(?=.*\b(?:anfiteatro|arena|stadio|ufficiale)\b)|"
     r"[-–:]\s*abbonament[oi](?:\s+20\d\d.*)?$|\b(?:morning ticket|ticket mattina)\b|^\W*(?:\w+\s+)?chiuso\W*$")
 
 
@@ -663,8 +663,10 @@ def genere_con_tipo(c, e, TIPO_G, genere_mb):
     e, se dal titolo non si riconosce, dal tipo."""
     tf = e.get("tipo_fonte") or ""
     if tf in ("altro", "incontro"): return f"{tf}, tipo scritto dalla fonte"
-    if tf in ("mostra", "visita"): return "Pop e altra musica", ""
-    if c.get("metodo") == "comune":
+    if tf in ("mostra", "visita"):
+        if c.get("metodo") == "comune" and re.search(r"(?i)casa (?:di babbo|degli elfi)|tutti gli eventi|^lago di garda lombardia$", e["titolo"]): return "non è una visita (agenda del Comune)"
+        return "Pop e altra musica", ""
+    if c.get("metodo") == "comune" or "turismo" in str(c.get("url") or ""):
         # 27/12/2026 (prova generale): nelle agende dei Comuni 23 voci su 23 lunghe 6 giorni o più erano pagine-contenitore
         # («Natale a Peschiera 2026», «Tutti gli eventi di Marsala», «Corsi teatrali»), mai uno spettacolo con la sua data
         import datetime as _dt

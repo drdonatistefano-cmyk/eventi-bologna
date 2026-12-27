@@ -216,6 +216,11 @@ def _comuni():
     return _COMUNI
 
 
+def senza_rassegna(t):
+    """27/12/2026: «Rassegna teatrale 26/27: Terzo Tempo» → «Terzo Tempo» (anche in aggiorna.py, per i titoli già in memoria)."""
+    return re.sub(r"(?i)^\s*(?:rassegna teatrale|stagione teatrale|spettacolo teatrale(?: per ragazzi)?|domeniche a teatro|teatro per bambin\w+ e bambin\w+)(?:\s+\d\d(?:\d\d)?/\d\d(?:\d\d)?)?\s*:\s*(?=\S{3})", "", t)
+
+
 def pulisci_titolo(t, sito=""):
     # 8/12/2026 (Xceed Torino: «💛𝐁𝐀𝐃𝐁𝐑𝐀𝐙𝐈𝗟💚»): lettere «decorate» riportate a normali, emoji e simboli via
     import unicodedata
@@ -237,7 +242,7 @@ def pulisci_titolo(t, sito=""):
         esaurito = True; t = re.sub(r"(?i)[\s\-–|(]*(posti esauriti|sold\s*-?\s*out|tutto esaurito)\s*\)?\s*$", "", t)
     t = re.sub(r"(?i)^\s*(sold\s*-?\s*out|annullato|rinviato|nuova data)\s*[/:|–-]+\s*", "", t).strip()
     # 27/12/2026 (agende dei Comuni): «Rassegna teatrale 26/27: Terzo Tempo» → «Terzo Tempo»
-    t = re.sub(r"(?i)^(?:rassegna teatrale|stagione teatrale|spettacolo teatrale(?: per ragazzi)?|domeniche a teatro|teatro per bambin\w+ e bambin\w+)(?:\s+\d\d(?:\d\d)?/\d\d(?:\d\d)?)?\s*:\s*(?=\S{3})", "", t)
+    t = senza_rassegna(t)
     sig = {"DJ", "MC", "CCCP", "AC/DC", "USA", "UK", "EP", "LP", "BJF", "TCBO", "ERT", "OCM"}
     parole = t.split()
     if sum(1 for w in parole if w.isupper() and len(w) > 2) >= max(1, len(parole) // 2):

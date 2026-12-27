@@ -388,6 +388,7 @@ def main():
         if e.get("luogo"): e["luogo"] = _LSe.senza_maiuscolo(e["luogo"])   # 12/12/2026: «TEATRO ZANCANARO» → «Teatro Zancanaro»
         e["luogo"] = STESSO_LUOGO.get((e.get("luogo") or "").strip(), (e.get("luogo") or "").strip())
         luogo_unico(e)
+        e["artista"] = _LSe.senza_rassegna(e.get("artista") or "")
         e["disp"] = (e.get("disp") or "da verificare").lower()
         if e["disp"] not in DISP: avvisi.append(f"{rif}: disponibilità '{e['disp']}' → da verificare"); e["disp"] = "da verificare"
         for k in ("fonte", "biglietti", "sito_luogo"):
