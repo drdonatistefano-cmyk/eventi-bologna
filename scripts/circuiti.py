@@ -385,6 +385,7 @@ def modello(c, h, oggi=None):
             if c.get("genere") == "Classica" and (s["genere_certo"] or ("",))[0] == "Pop e altra musica": s["genere_certo"] = ("Classica", "Concerto di musica classica")   # «Concerti 2026/27» della Fenice
             if d in lunghi: s["fino"] = lunghi[d].isoformat()
             if g.get("sede"): s["sede"] = next((v for r, v in (c.get("sedi") or {}).items() if re.search(r, g["sede"], re.I)), re.sub(r"\s+[-–]\s+", ", ", g["sede"]))
+            if s.get("sede") and c.get("sedi") and c.get("comune") and not c.get("luogo") and not c.get("luogo_da_evento") and s["sede"].endswith(", " + c["comune"]): s["sede"] = s["sede"][:-len(c["comune"]) - 2]   # «Teatro Litta, Milano»: il comune la voce lo dice già
             out.append(s)
     if c.get("avanti"):   # calendario che va sempre avanti: dopo il 30 giugno 2027, «18 settembre» è del 2027
         prima = ""

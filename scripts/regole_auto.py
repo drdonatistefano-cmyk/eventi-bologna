@@ -795,6 +795,8 @@ def stesso_teatro(a, b, comune):
     if (" al " in a.lower()) != (" al " in b.lower()) and nucleo_luogo(a, comune) == nucleo_luogo(b, comune): return False   # a Palermo «Teatro Al Massimo» non è il «Teatro Massimo»
     ca, cb = set(re.findall(r"\b\d+\b", a)), set(re.findall(r"\b\d+\b", b))
     if ca and cb and ca != cb: return False   # 26/12/2026: il «Teatro 7» di Roma non è il «Teatro 1» di Cinecittà World
+    dentro = r"(?i)\b(?:sale|sala|ridotto|foyer)\b.*\bd(?:i|el|ello|ella)\b.*\bteatro\b"
+    if bool(re.search(dentro, a)) != bool(re.search(dentro, b)): return False   # 27/12/2026: le «Sale Apollinee del Teatro La Fenice» non sono il «Teatro La Fenice»
     na, nb = nucleo_luogo(a, comune), nucleo_luogo(b, comune)
     if na == nb: return bool(na) or _parole_luogo(a) == _parole_luogo(b)
     return bool((na & nb) - LUOGO_COMUNI) and (na <= nb or nb <= na or (na - LUOGO_COMUNI) == (nb - LUOGO_COMUNI))

@@ -61,6 +61,7 @@ for nome, com, atteso in (("Teatro Bonifazio Asioli", "Correggio", "Teatro Asiol
                           ("Teatro Civico", "Schio", "Teatro Civico"), ("Teatro Toniolo", "Venezia", "Teatro Toniolo"), ("Teatro Garau", "Oristano", "Teatro Garau"), ("Teatro Comunale di Russi", "Russi", "Teatro Comunale di Russi")):
     assert RA.luogo_del_circuito(nome, com, G) == atteso, (nome, com, RA.luogo_del_circuito(nome, com, G))
 assert not RA.stesso_teatro("Teatro Civico", "Teatro Civico Oriana Fallaci", "Ozieri") and RA.stesso_teatro("Teatro Oriana Fallaci", "Teatro Civico Oriana Fallaci", "Ozieri")
+assert not RA.stesso_teatro("Teatro La Fenice", "Sale Apollinee Del Teatro La Fenice", "Venezia") and RA.stesso_teatro("Sala Umberto", "Teatro Sala Umberto", "Roma")   # 27/12/2026: una sala dentro un teatro
 assert not RA.stesso_teatro("Teatro Al Massimo", "Teatro Massimo", "Palermo") and RA.luogo_del_circuito("Teatro Al Massimo", "Palermo", {("Teatro Massimo", "Palermo"): 40, ("Teatro Al Massimo", "Palermo"): 3}) == "Teatro Al Massimo"
 s = lambda a, o, f, l="Teatro Lyrick": {"artista": a, "ora": o, "fonte": f, "luogo": l, "citta": "Assisi", "data": "2027-01-05"}  # noqa: E731
 assert RA.stessa_sala_e_ora(s("Titizé", "21:15", "https://www.a.it/x"), s("Compagnia Finzi Pasca", "21:15", "https://shop.b.it/y")) and RA.stessa_sala_e_ora(s("Leonardo Manera - Corto circuito", "21:00", "https://a.it"), s("Cortocircuito", "", "https://a.it"))
@@ -165,6 +166,8 @@ assert [(x["titolo"], x["data"], x["genere_certo"][0]) for x in r] == [("Quartet
 for t, attese in (("19. 21 gennaio", 3), ("22>24 gennaio", 3), ("20 / 24 gennaio", 5), ("12Gen / 13Gen", 2), ("16Gen/30Gen", 2)):   # Quirino, Fontana, Litta, Pordenone
     r = C.modello({"url": "https://t.it/", "luogo": "T", "comune": "C", "modello": r"(?m)^(?P<data>\d[^\n]+)\n(?P<tit>[^\n]+)$"}, f"<p>{t.replace('>', '&gt;')}</p><p>Carmen</p>", O)
     assert len(r) == attese, (t, r)
+r = C.modello({"url": "https://t.it/", "luogo": "", "comune": "Milano", "sedi": {"Litta": "Teatro Litta, Milano"}, "modello": r"(?m)^(?P<tit>[^\n]+)\n(?P<sede>Teatro Litta), (?P<data>[^\n]+)$"}, "<p>Otello</p><p>Teatro Litta, 12 gennaio</p>", O)
+assert r[0]["sede"] == "Teatro Litta", r   # il comune lo dice già la voce
 # 27/12/2026: due periodi con la «e» in mezzo (Teatro Troisi), le repliche di due settimane in una scheda sola (Ambra Jovinelli)
 assert [d.isoformat()[5:] for d in C.date_it("17 - 20 dicembre 2026 e 1 - 3 gennaio 2027", O)] == ["12-17", "12-18", "12-19", "12-20", "01-01", "01-02", "01-03"]
 r = C.modello({"url": "https://t.it/", "luogo": "T", "comune": "C", "periodo": True, "modello": r"(?m)^(?P<tit>[^\n]+)\n(?P<data>Dal [^\n]+)$"}, "<p>La Cosa Giusta</p><p>Dal 13 al 24 gennaio 2027</p>", O)
