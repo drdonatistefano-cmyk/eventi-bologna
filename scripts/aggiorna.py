@@ -110,6 +110,52 @@ def stesso_titolo(a, b):
     corto, lungo = sorted((x, y), key=len)
     return len(corto) >= 3 and lungo.startswith(corto)
 
+GENERICHE_TITOLO = set("""teatro teatri teatrale della dello delle degli stagione concerto concerti spettacolo spettacoli capodanno serata gran grande
+tour live show anno nuovo natale orchestra gospel danza musica musical festa compagnia nella nell sono come dalla prosa opera balletto domenica sabato
+venerdi gennaio febbraio marzo aprile maggio giugno luglio agosto settembre ottobre novembre dicembre ragazzi famiglie bambini festival rassegna appuntamento
+scena regia notte sera cinema film incontro laboratorio auditorium premium packages world ospiti ospite special jazz classica sinfonica lirica rock comico
+comica cabaret stand comedy arte storia omaggio tributo fuori abbonamento""".split())
+
+
+def _parole_titolo(t, via=()):
+    return {w for w in norm(t).split() if len(w) >= 4 and w not in GENERICHE_TITOLO and w not in via and not w.isdigit()}
+
+
+def stesso_spettacolo(a, b):
+    """27/12/2026: due fonti chiamano lo stesso spettacolo una col titolo e l'altra col protagonista («Rocco Papaleo - Perdere
+    tempo mi viene facile» e «Capodanno al Teatro D'Annunzio con Rocco Papaleo»). Vale solo nello stesso luogo, giorno e ora
+    (o se una non dà l'ora): tutte le parole proprie di un titolo devono stare nel titolo o nella descrizione dell'altra."""
+    if a.get("ora") != b.get("ora") and "n.d." not in (a.get("ora"), b.get("ora")): return False
+    if (a.get("fino") or a["data"]) != (b.get("fino") or b["data"]): return False
+    via = set(norm(a.get("luogo", "") + " " + a.get("citta", "")).split())
+    for x, y in ((a, b), (b, a)):
+        p = _parole_titolo(x["artista"], via)
+        if not p or not (len(p) >= 2 or max(map(len, p)) >= 6): continue
+        if p <= _parole_titolo(y["artista"], via) or p <= _parole_titolo(" ".join((y["artista"], y.get("chi") or "", y.get("descrizione") or "")), via): return True
+    return False
+
+
+TITOLO_POVERO = re.compile(r"(?i)^(regia di|dal romanzo|liberamente|tratto da|spettacolo|compagnia|concerto|rassegna|teatro|capodanno (al|con|a)|i (mercoled|gioved|venerd|sabat)|(luned|marted|mercoled|gioved|venerd|sabato|domenica).*\d)|premium packages")
+
+
+def titolo_unito(a, b):
+    """Il titolo della scheda che resta quando due fonti danno lo stesso spettacolo: «protagonista - titolo» se uno dei due è il
+    protagonista, altrimenti il più preciso."""
+    A, B = a["artista"], b["artista"]
+    if stesso_titolo(A, B): return A
+    pa, pb = bool(TITOLO_POVERO.search(A)), bool(TITOLO_POVERO.search(B))
+    if pa != pb: return B if pa else A
+    via = set(norm(a.get("luogo", "") + " " + a.get("citta", "")).split())
+    x, y = _parole_titolo(A, via), _parole_titolo(B, via)
+    if x and x <= y: return B
+    if y and y <= x: return A
+    testo = lambda e: " ".join((e.get("chi") or "", e.get("descrizione") or ""))
+    for chi, cosa, altro in ((A, B, b), (B, A, a)):
+        if len(chi) + len(cosa) <= 90 and " - " not in chi + cosa and (norm(chi) in norm(altro.get("chi")) or re.search(r"(?i)\b(?:con|di|da|e|scena) " + re.escape(chi) + r"\b", testo(a) + " " + testo(b))) \
+           and len(chi.split()) <= 6 and all(w[:1].isupper() for w in chi.split() if len(w) > 2): return f"{chi} - {cosa}"
+    return A if x and x <= _parole_titolo(testo(b), via) else B
+
+
 AFFILIATI = r"ticketone\.it|vivaticket\.|feverup\.com|tiqets\.com|ticketmaster\.it"
 
 def leggi(path):
@@ -383,7 +429,7 @@ def main():
         k = (e["data"], norm(e["artista"]), norm(e["luogo"]))
         if k not in visti:
             for t in stessi.get((e["data"], norm(e["luogo"])), []):
-                if stesso_titolo(t["artista"], e["artista"]) and (t["ora"] == e["ora"] or "n.d." in (t["ora"], e["ora"])):
+                if stesso_titolo(t["artista"], e["artista"]) and (t["ora"] == e["ora"] or "n.d." in (t["ora"], e["ora"])) or stesso_spettacolo(t, e):
                     k = (t["data"], norm(t["artista"]), norm(t["luogo"])); break
         if k in visti:
             t = visti[k]
@@ -392,6 +438,9 @@ def main():
             if t.get("ora") == "n.d." and e.get("ora") not in ("", "n.d."): t["ora"] = e["ora"]
             doppi += 1
             t = visti[k]
+            if not stesso_titolo(t["artista"], e["artista"]):   # 27/12/2026: titolo e protagonista erano due schede
+                t["artista"] = titolo_unito(t, e)
+                if len(e.get("descrizione") or "") > len(t.get("descrizione") or ""): t["descrizione"] = e["descrizione"]
             for f in CAMPI:
                 if not t.get(f) and e.get(f): t[f] = e[f]
             continue

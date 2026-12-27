@@ -18,6 +18,13 @@ e = {"luogo": "Teatro degli Impavidi", "citta": "La Spezia", "descrizione": ""};
 prova("corregge anche il comune", (e["luogo"], e["citta"]) == ("Teatro degli Impavidi", "Sarzana"))
 e = {"luogo": "Teatro Cilea", "citta": "Messina", "descrizione": ""}; A.luogo_unico(e, T)
 prova("in un altro comune non si tocca", e["luogo"] == "Teatro Cilea" and "luogo_anche" not in e)
+# lo stesso spettacolo dato da due fonti, una col titolo e una col protagonista
+def ev(t, d="", ora="21:00", chi=""): return {"artista": t, "descrizione": d, "ora": ora, "chi": chi, "data": "2098-02-10", "fino": "2098-02-10", "luogo": "Teatro Esempio", "citta": "Latina"}
+a, b = ev("Bancàl", ora="n.d."), ev("Virginia Raffaele", "Bancàl con Virginia Raffaele al Teatro Esempio.")
+prova("titolo e protagonista: una scheda sola", A.stesso_spettacolo(a, b) and A.titolo_unito(a, b) == "Virginia Raffaele - Bancàl")
+prova("due concerti diversi alla stessa ora restano due", not A.stesso_spettacolo(ev("Eugenio Bennato", "Concerto al Teatro Esempio."), ev("Kay McCarthy", "Concerto al Teatro Esempio.")))
+prova("stesso titolo in due orari (replica) resta due", not A.stesso_spettacolo(ev("Frozen Musical", ora="16:00"), ev("Frozen Musical", ora="21:00")))
+prova("il pacchetto premium non dà il titolo", A.titolo_unito(ev("Marracash - Premium Packages"), ev("Marracash - Palasport")) == "Marracash - Palasport")
 U = A.LUOGHI_UNITI
 prova("tabella letta", len(U) > 100)
 catene = [f"{c}: {k}" for c, t in U.items() for k, v in t.items() if v.partition("|")[0] in U.get(v.partition("|")[2] or c, {})]
