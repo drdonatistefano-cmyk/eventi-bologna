@@ -11,6 +11,9 @@ quelle della biglietteria, ancora in guida. Qui i suoi esiti diventano decisioni
   altre date o a una data passata.
 - DATE: link di UNO spettacolo (il nome nel link è quello della scheda), la biglietteria scrive una sola data futura (o
   due-tre giorni di fila) diversa dalla nostra → vale la data di chi vende: la scheda si corregge.
+- ALTRO SPETTACOLO (27/12/2026, «sistema tutti i link»): la pagina di UNO spettacolo messa anche su schede di giorni o province
+  diversi (Gran Teatro Geox: sette spettacoli sul link di un festival di Reggio Emilia del 2025) → si toglie dalle schede che
+  non hanno quel nome. E un link che ha nell'indirizzo un giorno lontano da quello della scheda non è il suo.
 - QUARANTENA: una fonte con 5 o più schede smentite dalla biglietteria (date diverse, spettacoli non più in vendita), almeno
   la metà delle sue → il lettore si ferma finché non viene sistemato e delle sue schede resta solo ciò che la biglietteria
   conferma (data corretta con quella di chi vende, o link trovato giusto); il resto esce. Meglio niente che una data
@@ -29,7 +32,7 @@ CONTROLLO = os.path.join(RADICE, "dati", "controllo_biglietti.json")
 RICORDA_GIORNI = 45      # quanto si ricorda un link rotto o generico che non è più in guida
 VALE_GIORNI = 21         # un controllo più vecchio di così non decide più niente
 QUAR_MINIMO, QUAR_QUOTA = 5, 0.5
-VUOTO = {"giorno": "", "rotti": {}, "generici": {}, "date": {}, "quarantena": {}, "giusti": []}
+VUOTO = {"giorno": "", "rotti": {}, "generici": {}, "altri": {}, "date": {}, "quarantena": {}, "giusti": []}
 
 
 def dominio(u):
@@ -48,6 +51,36 @@ def stesso_spettacolo(titolo, link, finale=""):
     if not pt: return False
     pl = parole(urlparse(link).path) | parole(urlparse(finale or "").path)
     return len(pt & pl) >= max(1, (len(pt) + 1) // 2)
+
+
+PAGINA_UNICA = re.compile(r"/(?:ticket|event|evento|biglietti|acquista-biglietti)/(?:[^/]+/)*[^/?#]*[a-z]{4}")
+
+
+def giorno_nel_link(link):
+    """Il giorno scritto nell'indirizzo («…-24-05-2025»), o ""."""
+    m = re.search(r"(?<!\d)(\d{1,2})-(\d{1,2})-(20\d\d)(?!\d)", urlparse(link or "").path)
+    try: return datetime.date(int(m[3]), int(m[2]), int(m[1])).isoformat() if m else ""
+    except ValueError: return ""   # muto: non era una data
+
+
+def lontano(link, data, fino=""):
+    """Vero se il link è di un giorno distante più di una settimana dalla scheda (un rinvio o una replica restano)."""
+    g = giorno_nel_link(link)
+    if not g or not data: return False
+    d = lambda x: datetime.date.fromisoformat(x)
+    return not d(data) - datetime.timedelta(days=7) <= d(g) <= d(fino or data) + datetime.timedelta(days=7)
+
+
+def di_altri(schede):
+    """{link: titoli che non c'entrano}: la pagina di uno spettacolo solo, usata da schede di giorni o province diversi."""
+    per, out = {}, {}
+    for s in schede:
+        if PAGINA_UNICA.search(urlparse(s["link"]).path): per.setdefault(s["link"], []).append(s)
+    for link, sue in per.items():
+        if len({(s["sigla"], s["data"]) for s in sue}) < 2 or len({" ".join(sorted(parole(s["titolo"]))) for s in sue}) < 2: continue
+        no = sorted({s["titolo"] for s in sue if parole(s["titolo"]) and not parole(s["titolo"]) & parole(urlparse(link).path)})
+        if no: out[link] = no
+    return out
 
 
 def carica(percorso=FILE):
@@ -79,12 +112,17 @@ def decidi(casi, schede, memoria, oggi, controllati=None, giusti=None):
     per_link = {}
     for s in schede: per_link.setdefault(s["link"], []).append(s)
     controllati = set(per_link) if controllati is None else set(controllati)
-    out = {"giorno": oggi, "rotti": {}, "generici": {}, "date": {}, "quarantena": dict(memoria.get("quarantena", {})),
+    out = {"giorno": oggi, "rotti": {}, "generici": {}, "altri": {}, "date": {}, "quarantena": dict(memoria.get("quarantena", {})),
            "giusti": []}   # «giusti»: link che il controllo ha trovato giusti, solo quelli delle fonti in quarantena (in fondo)
     # ciò che si ricordava: resta se il link non è stato riaperto (non è più in guida perché lo abbiamo tolto) e non è scaduto
     for k in ("rotti", "generici"):
         for link, v in memoria.get(k, {}).items():
             if link not in controllati and v.get("visto", "") >= limite: out[k][link] = v
+    # chi non c'entra si ricorda come i link rotti: la fonte lo riscrive a ogni giro
+    for link, v in memoria.get("altri", {}).items():
+        if v.get("visto", "") >= limite: out["altri"][link] = v
+    for link, no in di_altri(schede).items():
+        out["altri"][link] = {"dal": out["altri"].get(link, {}).get("dal", oggi), "visto": oggi, "titoli": sorted(set(no) | set(out["altri"].get(link, {}).get("titoli", [])))}
     smentite = {}   # (sigla, dominio della fonte) → schede smentite dalla biglietteria
     for c in casi:
         link, es = c.get("link", ""), c.get("esito", "")
@@ -152,6 +190,17 @@ def applica(e, sigla, decisioni):
             e["biglietti"] = ""; e["biglietti_tipo"] = ""
             if (e.get("disp") or "").lower() == "disponibile": e["disp"] = "da verificare"
             return f"{frase} ({decisioni[k][b].get('perche', '')})"
+    # 27/12/2026: il sito scrive «19 dicembre» senza anno e il giorno dopo il lettore lo prende per l'anno prossimo (Teatro degli
+    # Impavidi di Sarzana, cinque spettacoli del Natale 2026 messi al 2027): se il link porta l'anno prima, vale quello
+    g = giorno_nel_link(b)
+    if g and e.get("data") and 300 <= (datetime.date.fromisoformat(e["data"]) - datetime.date.fromisoformat(g)).days <= 430 and e.get("fino", e["data"]) == e["data"]:
+        prima = e["data"]
+        e["data"] = e["fino"] = f"{int(prima[:4]) - 1}{prima[4:]}" if prima[5:] != "02-29" else g
+        return f"anno corretto con quello del link: da {prima} a {e['data']}"
+    if e.get("artista", "") in decisioni.get("altri", {}).get(b, {}).get("titoli", ()) or lontano(b, e.get("data"), e.get("fino")):
+        e["biglietti"] = ""; e["biglietti_tipo"] = ""
+        if (e.get("disp") or "").lower() == "disponibile": e["disp"] = "da verificare"
+        return "link dei biglietti di un altro spettacolo, tolto"
     d = decisioni.get("date", {}).get(b)
     if d and not e.get("date"):   # le schede con più date sparse («date») non si toccano
         if not stesso_spettacolo(e.get("artista", ""), b, d.get("finale", "")):   # il link è di un altro spettacolo: via il link, la data resta

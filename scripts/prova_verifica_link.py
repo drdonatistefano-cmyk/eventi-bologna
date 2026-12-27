@@ -103,3 +103,22 @@ if "Teatro Comunale di Carpi" in tutti:
     assert len(tutti) > len(nomi(LS.config("mo"))) or True
 V.carica = vero
 print("prova_verifica_link: lettori in quarantena saltati")
+
+# 8. 27/12/2026, «sistema tutti i link»: la pagina di uno spettacolo su altri spettacoli, il giorno e l'anno scritti nel link
+EL = "https://www.ticketsms.it/event/Elrow-Town-Italy-Reggio-Emilia-Rcf-Arena-24-05-2025"
+CA = "https://www.vivaticket.com/it/ticket/casanova-grand-tour/319533"
+S8 = [{"sigla": "ve", "titolo": "Casanova Grand Tour", "data": "2027-01-08", "fonte": "", "link": CA}, {"sigla": "vi", "titolo": "Adulti", "data": "2027-01-08", "fonte": "", "link": CA}]
+D8 = V.decidi([], S8, {}, "2026-12-27", controllati=[])
+assert D8["altri"][CA]["titoli"] == ["Adulti"]
+assert V.decidi([], S8[:1], D8, "2027-01-03", controllati=[])["altri"][CA]["titoli"] == ["Adulti"], "si ricorda: la fonte lo riscrive"
+x = {"artista": "Adulti", "data": "2027-01-08", "fino": "2027-01-08", "biglietti": CA, "disp": "disponibile"}
+assert "altro spettacolo" in V.applica(x, "vi", D8) and x["biglietti"] == "" and x["disp"] == "da verificare"
+x = {"artista": "Casanova Grand Tour", "data": "2027-01-08", "fino": "2027-01-08", "biglietti": CA}
+assert V.applica(x, "ve", D8) == "" and x["biglietti"] == CA
+x = {"artista": "Il Lago dei Cigni", "data": "2027-01-06", "fino": "2027-01-06", "biglietti": EL}
+assert V.applica(x, "pd", V.carica("/non/esiste")) and x["biglietti"] == ""
+stesso = [dict(S8[0], titolo="Enrico Fermi", link=CA), dict(S8[0], titolo="Secondo Appuntamento", link=CA)]
+assert not V.di_altri(stesso), "stesso giorno e stessa provincia: è lo stesso appuntamento con due nomi"
+x = {"artista": "Schiaccianoci", "data": "2027-12-23", "fino": "2027-12-23", "biglietti": "https://www.ticketmaster.it/biglietti/schiaccianoci-sarzana-23-12-2026/event/o3kmp397cza1"}
+V.applica(x, "sp", V.carica("/non/esiste")); assert x["data"] == x["fino"] == "2026-12-23" and x["biglietti"]
+print("prova_verifica_link: link di altri spettacoli e anno del link")
