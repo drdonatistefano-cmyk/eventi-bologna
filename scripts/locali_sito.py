@@ -1300,10 +1300,28 @@ def comuni_di(sigla):
 
 
 # 8/12/2026: regione di ogni provincia, come la scrive il Tacco di Bacco nell'indirizzo dell'evento (iltaccodibacco.it/<regione>/eventi/…)
-REGIONE_TACCO = {"bo": "emiliaromagna", "ra": "emiliaromagna", "fe": "emiliaromagna", "mo": "emiliaromagna", "fc": "emiliaromagna",
-                 "rn": "emiliaromagna", "pr": "emiliaromagna", "re": "emiliaromagna", "pc": "emiliaromagna", "mi": "lombardia",
-                 "fi": "toscana", "to": "piemonte", "rm": "lazio", "vr": "veneto", "ve": "veneto", "na": "campania", "ba": "puglia",
-                 "le": "puglia", "ge": "liguria", "pa": "sicilia"}
+REGIONE_TACCO = {p: r for r, ps in {   # 27/12/2026: tutte le province (mancavano 88: due feste di Gambarie finite a Messina)
+    "emiliaromagna": "bo ra fe mo fc rn pr re pc",
+    "lombardia": "mi mn va co bs bg cr lo pv lc so mb",
+    "toscana": "fi pi li si ar pt po lu gr ms",
+    "piemonte": "to al at bi vb cn no vc",
+    "lazio": "rm vt fr lt ri",
+    "veneto": "vr ve pd tv vi ro bl",
+    "campania": "na bn av ce sa",
+    "puglia": "ba le br fg bt ta",
+    "liguria": "ge im sp sv",
+    "sicilia": "pa ag cl en ct rg sr tp me",
+    "sardegna": "ca ss nu or su",
+    "trentino": "bz tn",
+    "friuliveneziagiulia": "ts pn ud go",
+    "umbria": "pg tr",
+    "basilicata": "mt pz",
+    "molise": "cb is",
+    "calabria": "rc cs kr cz vv",
+    "abruzzo": "ch aq pe te",
+    "marche": "pu an mc ap fm",
+    "valdaosta": "ao",
+}.items() for p in ps.split()}
 
 
 def fuori_regione_tacco(url, sigla):
