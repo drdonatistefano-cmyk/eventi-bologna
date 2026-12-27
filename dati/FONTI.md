@@ -9,30 +9,30 @@ Stati: 🟢 dà spettacoli · 🟡 letta, 0 spettacoli · ⚪ in pausa · 🔴 e
 | [Abruzzo](registro/abruzzo.md) | 4 | 70 | 16 | 11 | 5 | 38 | 0 | 0 |
 | [Basilicata](registro/basilicata.md) | 2 | 26 | 13 | 1 | 3 | 9 | 0 | 0 |
 | [Calabria](registro/calabria.md) | 5 | 79 | 22 | 13 | 5 | 39 | 0 | 0 |
-| [Campania](registro/campania.md) | 5 | 126 | 48 | 38 | 4 | 34 | 0 | 2 |
+| [Campania](registro/campania.md) | 5 | 126 | 48 | 38 | 3 | 35 | 0 | 2 |
 | [Emilia-Romagna](registro/emilia-romagna.md) | 9 | 196 | 109 | 1 | 16 | 61 | 0 | 9 |
 | [Friuli-Venezia Giulia](registro/friuli-venezia-giulia.md) | 4 | 76 | 37 | 3 | 4 | 29 | 0 | 3 |
-| [Lazio](registro/lazio.md) | 5 | 140 | 77 | 8 | 4 | 43 | 0 | 8 |
+| [Lazio](registro/lazio.md) | 5 | 140 | 76 | 8 | 4 | 44 | 0 | 8 |
 | [Liguria](registro/liguria.md) | 4 | 77 | 31 | 8 | 2 | 33 | 0 | 3 |
 | [Lombardia](registro/lombardia.md) | 12 | 329 | 167 | 8 | 19 | 117 | 0 | 18 |
 | [Marche](registro/marche.md) | 5 | 90 | 41 | 1 | 4 | 41 | 0 | 3 |
-| [Molise](registro/molise.md) | 2 | 27 | 4 | 4 | 2 | 17 | 0 | 0 |
+| [Molise](registro/molise.md) | 2 | 27 | 4 | 4 | 1 | 18 | 0 | 0 |
 | [Piemonte](registro/piemonte.md) | 8 | 166 | 82 | 18 | 10 | 50 | 1 | 5 |
 | [Puglia](registro/puglia.md) | 6 | 109 | 71 | 2 | 6 | 26 | 0 | 4 |
 | [Sardegna](registro/sardegna.md) | 5 | 74 | 28 | 0 | 6 | 40 | 0 | 0 |
-| [Sicilia](registro/sicilia.md) | 9 | 170 | 59 | 29 | 6 | 73 | 0 | 3 |
+| [Sicilia](registro/sicilia.md) | 9 | 170 | 57 | 29 | 8 | 73 | 0 | 3 |
 | [Toscana](registro/toscana.md) | 10 | 210 | 82 | 31 | 10 | 81 | 0 | 6 |
 | [Trentino-Alto Adige](registro/trentino-alto-adige.md) | 2 | 42 | 17 | 0 | 5 | 19 | 0 | 1 |
 | [Umbria](registro/umbria.md) | 2 | 33 | 15 | 1 | 3 | 14 | 0 | 0 |
 | [Valle d'Aosta](registro/valle-d-aosta.md) | 1 | 13 | 5 | 0 | 1 | 7 | 0 | 0 |
 | [Veneto](registro/veneto.md) | 7 | 152 | 76 | 3 | 7 | 62 | 0 | 4 |
-| **Italia** | 107 | 2205 | 1000 | 180 | 122 | 833 | 1 | 69 |
+| **Italia** | 107 | 2205 | 997 | 180 | 122 | 836 | 1 | 69 |
 
 ## Da guardare
 
 - 🔴 errore · Biella: [Cineteatro Erios](https://comune.vigliano.bi.it/it-it/appuntamenti) errore: 'list' object has no attribute '
 
-## Teatri e luoghi muti (194)
+## Teatri e luoghi muti (196)
 
 Il sito si legge ma non dà date: indirizzo da cambiare, stagione non uscita o luogo senza spettacoli. Si riesplorano con `scripts/esplora_teatri.py`.
 
@@ -161,6 +161,8 @@ Il sito si legge ma non dà date: indirizzo da cambiare, stagione non uscita o l
 - Potenza, Potenza: [Cineteatro Don Bosco di Potenza – teatro](https://www.cineteatrodonbosco.com/teatro/)
 - Prato, Carmignano: [Polisportiva Bacchereto](https://www.bacchereto.it/)
 - Prato, Prato: [Teatro Fabbrichino](https://www.metastasio.it/it/teatri)
+- Ragusa, Ragusa: [Teatro Duemila – stagione](https://ragusa.stagioneteatrale.com/)
+- Ragusa, Ragusa: [Teatro Perracchio – stagione](https://perracchio.stagioneteatrale.com/)
 - Ravenna, —: [Teatro Telaio – calendario](https://www.teatrotelaio.it/calendario/)
 - Ravenna, Faenza: [Sala Fellini Faenza](https://compagniadellefeste.it/category/spettacoli/)
 - Reggio Calabria, Reggio di Calabria: [Arena dello Stretto](https://turismo.reggiocal.it/eventi/cultura-musica-e-teatro)

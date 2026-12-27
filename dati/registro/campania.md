@@ -52,23 +52,23 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 | comune | fonte | stato | spettacoli | letta il | nota |
 |---|---|---|---|---|---|
-| Benevento | [Città Spettacolo – Teatro Comunale di Benevento](https://www.sanniointheworld.it/benevento-citt-spettacolo-stagione-teatrale-2026/2027) | 🟢 dà spettacoli | 6 | 2026-12-26 |  |
-| Benevento | [Teatro San Marco di Benevento – stagione](https://teatrosanmarco.com/spettacoli/) | 🟢 dà spettacoli | 8 | 2026-12-26 |  |
+| Benevento | [Città Spettacolo – Teatro Comunale di Benevento](https://www.sanniointheworld.it/benevento-citt-spettacolo-stagione-teatrale-2026/2027) | 🟢 dà spettacoli | 6 | 2026-12-27 |  |
+| Benevento | [Teatro San Marco di Benevento – stagione](https://teatrosanmarco.com/spettacoli/) | 🟢 dà spettacoli | 7 | 2026-12-27 |  |
 
 ### Agende, giornali e biglietterie
 
 | comune | fonte | stato | spettacoli | letta il | nota |
 |---|---|---|---|---|---|
-| — | [Il Tacco di Bacco – classica-lirica-sinfonica](https://iltaccodibacco.it/benevento/classica-lirica-sinfonica/) | 🟢 dà spettacoli | 6 | 2026-12-26 |  |
-| — | [Il Tacco di Bacco – concerti](https://iltaccodibacco.it/benevento/concerti/) | 🟢 dà spettacoli | 7 | 2026-12-26 |  |
-| — | [Il Tacco di Bacco – spettacoli](https://iltaccodibacco.it/benevento/spettacoli/) | 🟢 dà spettacoli | 2 | 2026-12-26 |  |
-| — | [Mentelocale – agenda della provincia](https://www.mentelocale.it/benevento/) | 🟢 dà spettacoli | 5 | 2026-12-26 |  |
-| — | [Oooh.events – biglietteria](https://oooh.events/) | 🟡 letta, 0 spettacoli |  | 2026-12-26 |  |
+| — | [Il Tacco di Bacco – classica-lirica-sinfonica](https://iltaccodibacco.it/benevento/classica-lirica-sinfonica/) | 🟢 dà spettacoli | 6 | 2026-12-27 |  |
+| — | [Il Tacco di Bacco – concerti](https://iltaccodibacco.it/benevento/concerti/) | 🟢 dà spettacoli | 7 | 2026-12-27 |  |
+| — | [Il Tacco di Bacco – spettacoli](https://iltaccodibacco.it/benevento/spettacoli/) | 🟢 dà spettacoli | 2 | 2026-12-27 |  |
+| — | [Mentelocale – agenda della provincia](https://www.mentelocale.it/benevento/) | 🟢 dà spettacoli | 5 | 2026-12-27 |  |
 | — | [Il Tacco di Bacco – cabaret](https://iltaccodibacco.it/benevento/cabaret/) | ⚪ in pausa |  | 2026-12-14 |  |
 | — | [Il Tacco di Bacco – danza](https://iltaccodibacco.it/benevento/danza/) | ⚪ in pausa |  | 2026-12-14 |  |
 | — | [Il Tacco di Bacco – jazz](https://iltaccodibacco.it/benevento/jazz/) | ⚪ in pausa |  | 2026-12-14 |  |
 | — | [Il Tacco di Bacco – musical](https://iltaccodibacco.it/benevento/musical/) | ⚪ in pausa |  | 2026-12-14 |  |
 | — | [Il Tacco di Bacco – nightlife](https://iltaccodibacco.it/benevento/nightlife/) | ⚪ in pausa |  | 2026-12-14 |  |
+| — | [Oooh.events – biglietteria](https://oooh.events/) | ⚪ in pausa |  | 2026-12-27 |  |
 | — | [Xceed – serate e club](https://xceed.me/it/benevento/events) | ⚪ in pausa |  | 2026-12-14 |  |
 
 ### Stagioni lette in chat

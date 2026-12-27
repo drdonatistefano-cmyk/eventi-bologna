@@ -306,24 +306,24 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 ## Ragusa
 
-11 fonti danno spettacoli su 19.
+9 fonti danno spettacoli su 19.
 
 ### Teatri e luoghi
 
 | comune | fonte | stato | spettacoli | letta il | nota |
 |---|---|---|---|---|---|
-| Comiso | [Spazio Naselli di Comiso – stagione](https://spazionaselli.it/stagione-teatrale-2026-27/) | 🟢 dà spettacoli | 7 | 2026-12-26 |  |
-| Modica | [Teatro Garibaldi di Modica – stagione](https://www.fondazioneteatrogaribaldi.it/) | 🟢 dà spettacoli | 14 | 2026-12-26 |  |
-| Ragusa | [Teatro Duemila – stagione](https://ragusa.stagioneteatrale.com/) | 🟢 dà spettacoli | 6 | 2026-12-26 |  |
-| Ragusa | [Teatro Perracchio – stagione](https://perracchio.stagioneteatrale.com/) | 🟢 dà spettacoli | 5 | 2026-12-26 |  |
+| Comiso | [Spazio Naselli di Comiso – stagione](https://spazionaselli.it/stagione-teatrale-2026-27/) | 🟢 dà spettacoli | 7 | 2026-12-27 |  |
+| Modica | [Teatro Garibaldi di Modica – stagione](https://www.fondazioneteatrogaribaldi.it/) | 🟢 dà spettacoli | 14 | 2026-12-27 |  |
+| Ragusa | [Teatro Duemila – stagione](https://ragusa.stagioneteatrale.com/) | 🟡 letta, 0 spettacoli |  | 2026-12-27 |  |
+| Ragusa | [Teatro Perracchio – stagione](https://perracchio.stagioneteatrale.com/) | 🟡 letta, 0 spettacoli |  | 2026-12-27 |  |
 
 ### Agende, giornali e biglietterie
 
 | comune | fonte | stato | spettacoli | letta il | nota |
 |---|---|---|---|---|---|
-| — | [Il Tacco di Bacco – spettacoli](https://iltaccodibacco.it/ragusa/spettacoli/) | 🟢 dà spettacoli | 2 | 2026-12-26 |  |
-| — | [Mentelocale – agenda della provincia](https://www.mentelocale.it/ragusa/) | 🟢 dà spettacoli | 1 | 2026-12-26 |  |
-| — | [Oooh.events – biglietteria](https://oooh.events/) | 🟢 dà spettacoli | 1 | 2026-12-26 |  |
+| — | [Il Tacco di Bacco – spettacoli](https://iltaccodibacco.it/ragusa/spettacoli/) | 🟢 dà spettacoli | 2 | 2026-12-27 |  |
+| — | [Mentelocale – agenda della provincia](https://www.mentelocale.it/ragusa/) | 🟢 dà spettacoli | 1 | 2026-12-27 |  |
+| — | [Oooh.events – biglietteria](https://oooh.events/) | 🟢 dà spettacoli | 1 | 2026-12-27 |  |
 | — | [Il Tacco di Bacco – cabaret](https://iltaccodibacco.it/ragusa/cabaret/) | ⚪ in pausa |  | 2026-12-15 |  |
 | — | [Il Tacco di Bacco – classica-lirica-sinfonica](https://iltaccodibacco.it/ragusa/classica-lirica-sinfonica/) | ⚪ in pausa |  | 2026-12-15 |  |
 | — | [Il Tacco di Bacco – concerti](https://iltaccodibacco.it/ragusa/concerti/) | ⚪ in pausa |  | 2026-12-15 |  |
