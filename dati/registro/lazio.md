@@ -4,7 +4,7 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 ## Frosinone
 
-10 fonti danno spettacoli su 18.
+11 fonti danno spettacoli su 19.
 
 ### Circuiti regionali
 
@@ -36,6 +36,7 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 | comune | fonte | stato | spettacoli | letta il | nota |
 |---|---|---|---|---|---|
 | Arce | [Sala Teatro](https://visitciociaria.com/eventi/mettiti-comodo-2026-2027-stagione-teatrale-arce/) | ✍️ letta in chat | 4 | 2026-12-26 | ultima data 2027-04-09 |
+| Frosinone | [Teatro Comunale Vittoria](https://comune.frosinone.it/novita/a-frosinone-al-via-la-stagione-2026-2027-sette-spettacoli-tra-grandi-interpreti-classici-commedia-e-riflessione/) | ✍️ letta in chat | 7 | 2026-12-27 | ultima data 2027-04-03 |
 | Isola del Liri | [Cinema Teatro Mangoni](https://visitciociaria.com/eventi/stagione-teatrale-isolana-2026-2027-a-isola-del-liri/) | ✍️ letta in chat | 3 | 2026-12-26 | ultima data 2027-03-25 |
 | Veroli | [Teatro Comunale](https://visitciociaria.com/eventi/stagione-teatrale-2026-27-teatro-comunale-di-veroli/) | ✍️ letta in chat | 20 | 2026-12-26 | ultima data 2027-05-16 |
 
@@ -131,41 +132,49 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 ## Roma
 
-45 fonti danno spettacoli su 76.
+53 fonti danno spettacoli su 75.
 
 ### Teatri e luoghi
 
 | comune | fonte | stato | spettacoli | letta il | nota |
 |---|---|---|---|---|---|
-| — | [Castelli Informa – teatro e musica ai Castelli Romani](https://www.castellinforma.it/home/?st=tag&tag=Teatro) | 🟢 dà spettacoli | 74 | 2026-12-26 |  |
-| Ciampino | [Orion Live Club – calendario](https://www.orionliveclub.com/tutti-gli-eventi/) | 🟢 dà spettacoli | 5 | 2026-12-26 |  |
-| Civitavecchia | [Nuovo Sala Gassman – calendario](https://www.nuovosalagassman.com/spettacoli/calendario/grande-stagione/) | 🟢 dà spettacoli | 3 | 2026-12-26 |  |
-| Civitavecchia | [Teatro Traiano](https://www.teatrotraianocivitavecchia.it) | 🟢 dà spettacoli | 9 | 2026-12-26 |  |
-| Ladispoli | [Olimpo Club](https://www.olimpoclub.com) | 🟢 dà spettacoli | 19 | 2026-12-26 |  |
-| Monterotondo | [Teatro Ramarini di Monterotondo – stagione](https://www.icmcomune.it/icm/content/teatro-f-ramarini) | 🟢 dà spettacoli | 6 | 2026-12-26 |  |
-| Roma | [Accademia di Santa Cecilia](https://santacecilia.it/concerti/calendario-concerti/) | 🟢 dà spettacoli | 8 | 2026-12-26 |  |
-| Roma | [Auditorium Conciliazione](https://auditoriumconciliazione.it/) | 🟢 dà spettacoli | 5 | 2026-12-26 |  |
-| Roma | [Auditorium Parco della Musica](https://www.auditorium.com/it/eventi/) | 🟢 dà spettacoli | 5 | 2026-12-26 |  |
-| Roma | [Casa del Jazz](https://www.casadeljazz.com/eventi/) | 🟢 dà spettacoli | 21 | 2026-12-26 |  |
-| Roma | [Officine Fotografiche](https://roma.officinefotografiche.org/appuntamenti) | 🟢 dà spettacoli | 1 | 2026-12-26 |  |
-| Roma | [Spazio Rossellini](https://www.spaziorossellini.it) | 🟢 dà spettacoli | 9 | 2026-12-26 |  |
-| Roma | [Station Live Club – eventi](https://www.stationliveclub.com/eventi) | 🟢 dà spettacoli | 7 | 2026-12-26 |  |
-| Roma | [Teatro Ambra Jovinelli – stagione in corso](https://www.ambrajovinelli.org/category/stagione-in-corso/) | 🟢 dà spettacoli | 10 | 2026-12-26 |  |
-| Roma | [Teatro Brancaccio](https://teatrobrancaccio.it/stagione-sezione/stagione-2026-2027/) | 🟢 dà spettacoli | 7 | 2026-12-26 |  |
-| Roma | [Teatro Golden – stagione](https://www.teatrogolden.it/) | 🟢 dà spettacoli | 7 | 2026-12-26 |  |
-| Roma | [Teatro Nino Manfredi – stagione](https://www.teatroninomanfredi.it/) | 🟢 dà spettacoli | 12 | 2026-12-26 |  |
-| Roma | [Teatro Olimpico](https://www.teatroolimpico.it) | 🟢 dà spettacoli | 39 | 2026-12-26 |  |
-| Roma | [Teatro Palladium](https://teatropalladium.uniroma3.it/stagione/accordi/) | 🟢 dà spettacoli | 12 | 2026-12-26 |  |
-| Roma | [Teatro Salone Margherita](https://www.salonemargherita.com/?post_type=spettacoli) | 🟢 dà spettacoli | 1 | 2026-12-26 |  |
-| Roma | [Teatro Sette](https://www.teatro7.it/spettacoli/) | 🟢 dà spettacoli | 7 | 2026-12-26 |  |
-| Roma | [Teatro Tirso de Molina – stagione](https://www.teatrotirsodemolina.it/stagione-26-27) | 🟢 dà spettacoli | 6 | 2026-12-26 |  |
-| Roma | [Teatro Verde](https://www.teatroverde.it/famiglie-a-teatro/cartellone-famiglie/) | 🟢 dà spettacoli | 16 | 2026-12-26 |  |
-| Roma | [Teatro Vittoria – stagione](https://www.teatrovittoria.it/) | 🟢 dà spettacoli | 16 | 2026-12-26 |  |
-| Roma | [Teatro dell'Opera di Roma](https://www.operaroma.it/) | 🟢 dà spettacoli | 20 | 2026-12-26 |  |
-| Roma | [Teatro de’ Servi – stagione](https://teatroservi.it/prosa/stagione-de-servi-2026-27) | 🟢 dà spettacoli | 14 | 2026-12-26 |  |
-| Roma | [Teatro di Documenti – calendario](https://www.teatrodidocumenti.org) | 🟢 dà spettacoli | 20 | 2026-12-26 |  |
-| Roma | [Teatrosophia – stagione](https://teatrosophia.it/index.php/le-stagioni/2026-2027) | 🟢 dà spettacoli | 12 | 2026-12-26 |  |
-| Roma | [The Cotton Club](https://www.romaaccommodation.com/it/cottonclubroma/) | 🟢 dà spettacoli | 2 | 2026-12-26 |  |
+| — | [Castelli Informa – teatro e musica ai Castelli Romani](https://www.castellinforma.it/home/?st=tag&tag=Teatro) | 🟢 dà spettacoli | 74 | 2026-12-27 |  |
+| Ciampino | [Orion Live Club – calendario](https://www.orionliveclub.com/tutti-gli-eventi/) | 🟢 dà spettacoli | 5 | 2026-12-27 |  |
+| Civitavecchia | [Nuovo Sala Gassman – calendario](https://www.nuovosalagassman.com/spettacoli/calendario/grande-stagione/) | 🟢 dà spettacoli | 3 | 2026-12-27 |  |
+| Civitavecchia | [Teatro Traiano](https://www.teatrotraianocivitavecchia.it) | 🟢 dà spettacoli | 9 | 2026-12-27 |  |
+| Ladispoli | [Olimpo Club](https://www.olimpoclub.com) | 🟢 dà spettacoli | 18 | 2026-12-27 |  |
+| Monterotondo | [Teatro Ramarini di Monterotondo – stagione](https://www.icmcomune.it/icm/content/teatro-f-ramarini) | 🟢 dà spettacoli | 6 | 2026-12-27 |  |
+| Roma | [Accademia di Santa Cecilia](https://santacecilia.it/concerti/calendario-concerti/) | 🟢 dà spettacoli | 8 | 2026-12-27 |  |
+| Roma | [Auditorium Conciliazione](https://auditoriumconciliazione.it/) | 🟢 dà spettacoli | 5 | 2026-12-27 |  |
+| Roma | [Auditorium Parco della Musica](https://www.auditorium.com/it/eventi/) | 🟢 dà spettacoli | 5 | 2026-12-27 |  |
+| Roma | [Casa del Jazz](https://www.casadeljazz.com/eventi/) | 🟢 dà spettacoli | 20 | 2026-12-27 |  |
+| Roma | [Il Parioli – stagione 26-27](https://www.ilparioli.it/mec-category/stagione-teatrale-2026-27/) | 🟢 dà spettacoli | 12 | 2026-12-27 |  |
+| Roma | [Officine Fotografiche](https://roma.officinefotografiche.org/appuntamenti) | 🟢 dà spettacoli | 1 | 2026-12-27 |  |
+| Roma | [Spazio Diamante – stagione](https://www.spaziodiamante.it) | 🟢 dà spettacoli | 10 | 2026-12-27 |  |
+| Roma | [Spazio Rossellini](https://www.spaziorossellini.it) | 🟢 dà spettacoli | 9 | 2026-12-27 |  |
+| Roma | [Teatro Ambra Jovinelli – stagione in corso](https://www.ambrajovinelli.org/category/stagione-in-corso/) | 🟢 dà spettacoli | 10 | 2026-12-27 |  |
+| Roma | [Teatro Brancaccio](https://teatrobrancaccio.it/stagione-sezione/stagione-2026-2027/) | 🟢 dà spettacoli | 7 | 2026-12-27 |  |
+| Roma | [Teatro Cometa Off – stagione](https://www.cometaoff.it) | 🟢 dà spettacoli | 6 | 2026-12-27 |  |
+| Roma | [Teatro Golden – stagione](https://www.teatrogolden.it/) | 🟢 dà spettacoli | 7 | 2026-12-27 |  |
+| Roma | [Teatro Le Maschere – cartellone](https://www.teatrolemaschere.it/) | 🟢 dà spettacoli | 3 | 2026-12-27 |  |
+| Roma | [Teatro Marconi – stagione 26-27](https://www.teatromarconi.it/spettacoli/stagione-teatrale/2026-2027) | 🟢 dà spettacoli | 4 | 2026-12-27 |  |
+| Roma | [Teatro Nino Manfredi – stagione](https://www.teatroninomanfredi.it/) | 🟢 dà spettacoli | 12 | 2026-12-27 |  |
+| Roma | [Teatro Olimpico](https://www.teatroolimpico.it) | 🟢 dà spettacoli | 38 | 2026-12-27 |  |
+| Roma | [Teatro Palladium](https://teatropalladium.uniroma3.it/stagione/accordi/) | 🟢 dà spettacoli | 12 | 2026-12-27 |  |
+| Roma | [Teatro Quirino – stagione 26-27](https://www.teatroquirino.it/stagione-2026-2027/) | 🟢 dà spettacoli | 6 | 2026-12-27 |  |
+| Roma | [Teatro Salone Margherita](https://www.salonemargherita.com/?post_type=spettacoli) | 🟢 dà spettacoli | 1 | 2026-12-27 |  |
+| Roma | [Teatro Sette](https://www.teatro7.it/spettacoli/) | 🟢 dà spettacoli | 7 | 2026-12-27 |  |
+| Roma | [Teatro Tirso de Molina – stagione](https://www.teatrotirsodemolina.it/stagione-26-27) | 🟢 dà spettacoli | 6 | 2026-12-27 |  |
+| Roma | [Teatro Trastevere – la stagione](https://www.teatrotrastevere.it/la-stagione/) | 🟢 dà spettacoli | 15 | 2026-12-27 |  |
+| Roma | [Teatro Verde](https://www.teatroverde.it/famiglie-a-teatro/cartellone-famiglie/) | 🟢 dà spettacoli | 16 | 2026-12-27 |  |
+| Roma | [Teatro Vittoria – stagione](https://www.teatrovittoria.it/) | 🟢 dà spettacoli | 16 | 2026-12-27 |  |
+| Roma | [Teatro dell'Opera di Roma](https://www.operaroma.it/) | 🟢 dà spettacoli | 20 | 2026-12-27 |  |
+| Roma | [Teatro de’ Servi – stagione](https://teatroservi.it/prosa/stagione-de-servi-2026-27) | 🟢 dà spettacoli | 14 | 2026-12-27 |  |
+| Roma | [Teatro di Documenti – calendario](https://www.teatrodidocumenti.org) | 🟢 dà spettacoli | 20 | 2026-12-27 |  |
+| Roma | [Teatro di Roma – altre sale](https://www.teatrodiroma.net) | 🟢 dà spettacoli | 2 | 2026-12-27 |  |
+| Roma | [Teatro di Roma – stagione](https://www.teatrodiroma.net/spettacoli/il-teatro-e-vita-la-stagione-2026-2027-del-teatro-di-roma/teatro-argentina/) | 🟢 dà spettacoli | 5 | 2026-12-27 |  |
+| Roma | [Teatrosophia – stagione](https://teatrosophia.it/index.php/le-stagioni/2026-2027) | 🟢 dà spettacoli | 12 | 2026-12-27 |  |
+| Roma | [The Cotton Club](https://www.romaaccommodation.com/it/cottonclubroma/) | 🟢 dà spettacoli | 2 | 2026-12-27 |  |
 | Roma | [Galleria Umberto Mastroianni](https://salaumberto.com/stagione-sezione/stagione-2026-2027/) | ⚪ in pausa |  | 2026-12-17 |  |
 | Roma | [Il Mitreo - Arte contemporanea](https://www.mitreoiside.com/wp-content/uploads/2022/05/eventi-2021.pdf) | ⚪ in pausa |  | 2026-12-17 |  |
 | Roma | [Il fantastico mondo del fantastico](https://www.fantasticomondo.it/) | ⚪ in pausa |  | 2026-12-17 |  |
@@ -180,15 +189,6 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 | Roma | [Trenta Formiche](http://www.30formiche.it/events) | ⚪ in pausa |  | 2026-12-26 |  |
 | Roma | [basilica sotterranea di Porta Maggiore](https://soprintendenzaspecialeroma.it/luoghi/basilica-sotterranea-di-porta-maggiore/) | ⚪ in pausa |  | 2026-12-17 |  |
 | Valmontone | [Baia incantata](https://magicland.it/it/eventi) | ⚪ in pausa |  | 2026-12-17 |  |
-| Roma | [Il Parioli – stagione 26-27](https://www.ilparioli.it/mec-category/stagione-teatrale-2026-27/) | 🔵 nuova |  |  |  |
-| Roma | [Spazio Diamante – stagione](https://www.spaziodiamante.it) | 🔵 nuova |  |  |  |
-| Roma | [Teatro Cometa Off – stagione](https://www.cometaoff.it) | 🔵 nuova |  |  |  |
-| Roma | [Teatro Le Maschere – cartellone](https://www.teatrolemaschere.it/) | 🔵 nuova |  |  |  |
-| Roma | [Teatro Marconi – stagione 26-27](https://www.teatromarconi.it/spettacoli/stagione-teatrale/2026-2027) | 🔵 nuova |  |  |  |
-| Roma | [Teatro Quirino – stagione 26-27](https://www.teatroquirino.it/stagione-2026-2027/) | 🔵 nuova |  |  |  |
-| Roma | [Teatro Trastevere – la stagione](https://www.teatrotrastevere.it/la-stagione/) | 🔵 nuova |  |  |  |
-| Roma | [Teatro di Roma – altre sale](https://www.teatrodiroma.net) | 🔵 nuova |  |  |  |
-| Roma | [Teatro di Roma – stagione](https://www.teatrodiroma.net/spettacoli/il-teatro-e-vita-la-stagione-2026-2027-del-teatro-di-roma/teatro-argentina/) | 🔵 nuova |  |  |  |
 | Ciampino | [Orion](https://www.orionliveclub.com/storico-eventi/) | ⛔ ferma |  | 2026-12-17 | 27/12/2026: non dava più niente; il teatro lo legge «Orion Live Club – calendario» |
 | Roma | [Amici Del Teatro Di Documenti](https://www.teatrodidocumenti.org/stagione-2026-2027-2/) | ⛔ ferma |  | 2026-12-17 | 27/12/2026: non dava più niente; il teatro lo legge «Teatro di Documenti – calendario» |
 | Roma | [Teatro Ambra Jovinelli](https://www.ambrajovinelli.org/) | ⛔ ferma |  | 2026-12-17 | 27/12/2026: non dava più niente; il teatro lo legge «Teatro Ambra Jovinelli – stagione in corso» |
@@ -202,19 +202,19 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 | comune | fonte | stato | spettacoli | letta il | nota |
 |---|---|---|---|---|---|
-| — | [Giornale – romatoday.it](https://www.romatoday.it/eventi/) | 🟢 dà spettacoli | 42 | 2026-12-26 |  |
-| — | [Il Tacco di Bacco – cabaret](https://iltaccodibacco.it/roma/cabaret/) | 🟢 dà spettacoli | 9 | 2026-12-26 |  |
-| — | [Il Tacco di Bacco – classica-lirica-sinfonica](https://iltaccodibacco.it/roma/classica-lirica-sinfonica/) | 🟢 dà spettacoli | 43 | 2026-12-26 |  |
-| — | [Il Tacco di Bacco – concerti](https://iltaccodibacco.it/roma/concerti/) | 🟢 dà spettacoli | 48 | 2026-12-26 |  |
-| — | [Il Tacco di Bacco – danza](https://iltaccodibacco.it/roma/danza/) | 🟢 dà spettacoli | 1 | 2026-12-26 |  |
-| — | [Il Tacco di Bacco – jazz](https://iltaccodibacco.it/roma/jazz/) | 🟢 dà spettacoli | 3 | 2026-12-26 |  |
-| — | [Il Tacco di Bacco – musical](https://iltaccodibacco.it/roma/musical/) | 🟢 dà spettacoli | 6 | 2026-12-26 |  |
-| — | [Il Tacco di Bacco – nightlife](https://iltaccodibacco.it/roma/nightlife/) | 🟢 dà spettacoli | 2 | 2026-12-26 |  |
-| — | [Il Tacco di Bacco – spettacoli](https://iltaccodibacco.it/roma/spettacoli/) | 🟢 dà spettacoli | 53 | 2026-12-26 |  |
-| — | [Oooh.events – biglietteria](https://oooh.events/) | 🟢 dà spettacoli | 1 | 2026-12-26 |  |
-| — | [Visit Lazio – eventi della regione](https://www.visitlazio.com/eventi/) | 🟢 dà spettacoli | 1 | 2026-12-26 |  |
-| — | [Xceed – serate e club](https://xceed.me/it/roma/events) | 🟢 dà spettacoli | 32 | 2026-12-26 |  |
-| — | [Zero – agenda](https://zero.eu/it/roma/eventi/) | 🟢 dà spettacoli | 9 | 2026-12-26 |  |
+| — | [Giornale – romatoday.it](https://www.romatoday.it/eventi/) | 🟢 dà spettacoli | 39 | 2026-12-27 |  |
+| — | [Il Tacco di Bacco – cabaret](https://iltaccodibacco.it/roma/cabaret/) | 🟢 dà spettacoli | 9 | 2026-12-27 |  |
+| — | [Il Tacco di Bacco – classica-lirica-sinfonica](https://iltaccodibacco.it/roma/classica-lirica-sinfonica/) | 🟢 dà spettacoli | 43 | 2026-12-27 |  |
+| — | [Il Tacco di Bacco – concerti](https://iltaccodibacco.it/roma/concerti/) | 🟢 dà spettacoli | 48 | 2026-12-27 |  |
+| — | [Il Tacco di Bacco – danza](https://iltaccodibacco.it/roma/danza/) | 🟢 dà spettacoli | 1 | 2026-12-27 |  |
+| — | [Il Tacco di Bacco – jazz](https://iltaccodibacco.it/roma/jazz/) | 🟢 dà spettacoli | 3 | 2026-12-27 |  |
+| — | [Il Tacco di Bacco – musical](https://iltaccodibacco.it/roma/musical/) | 🟢 dà spettacoli | 6 | 2026-12-27 |  |
+| — | [Il Tacco di Bacco – nightlife](https://iltaccodibacco.it/roma/nightlife/) | 🟢 dà spettacoli | 2 | 2026-12-27 |  |
+| — | [Il Tacco di Bacco – spettacoli](https://iltaccodibacco.it/roma/spettacoli/) | 🟢 dà spettacoli | 53 | 2026-12-27 |  |
+| — | [Oooh.events – biglietteria](https://oooh.events/) | 🟢 dà spettacoli | 1 | 2026-12-27 |  |
+| — | [Visit Lazio – eventi della regione](https://www.visitlazio.com/eventi/) | 🟢 dà spettacoli | 1 | 2026-12-27 |  |
+| — | [Xceed – serate e club](https://xceed.me/it/roma/events) | 🟢 dà spettacoli | 32 | 2026-12-27 |  |
+| — | [Zero – agenda](https://zero.eu/it/roma/eventi/) | 🟢 dà spettacoli | 9 | 2026-12-27 |  |
 
 ### Stagioni lette in chat
 

@@ -57,40 +57,40 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 ## Pordenone
 
-8 fonti danno spettacoli su 19.
+9 fonti danno spettacoli su 19.
 
 ### Teatri e luoghi
 
 | comune | fonte | stato | spettacoli | letta il | nota |
 |---|---|---|---|---|---|
-| — | [Associazione Teatrale Friulana – calendario](https://associazioneteatralefriulana.com/calendario/) | 🟢 dà spettacoli | 8 | 2026-12-26 |  |
-| — | [Teatro Da Ponte – in tour](https://teatrolorenzodaponte.it/in-tour-2/) | 🟢 dà spettacoli | 2 | 2026-12-26 |  |
-| Fontanafredda | [Astro Club](https://www.astro-club.it/eventi/) | 🟢 dà spettacoli | 12 | 2026-12-26 |  |
-| Pordenone | [Capitol](https://dice.fm/venue/capitol-d9wq) | 🟢 dà spettacoli | 28 | 2026-12-26 |  |
+| — | [Associazione Teatrale Friulana – calendario](https://associazioneteatralefriulana.com/calendario/) | 🟢 dà spettacoli | 8 | 2026-12-27 |  |
+| — | [Teatro Da Ponte – in tour](https://teatrolorenzodaponte.it/in-tour-2/) | 🟢 dà spettacoli | 2 | 2026-12-27 |  |
+| Fontanafredda | [Astro Club](https://www.astro-club.it/eventi/) | 🟢 dà spettacoli | 11 | 2026-12-27 |  |
+| Pordenone | [Capitol](https://dice.fm/venue/capitol-d9wq) | 🟢 dà spettacoli | 27 | 2026-12-27 |  |
+| Pordenone | [Teatro Verdi di Pordenone – programmazione](https://teatroverdipordenone.it/programmazione-2026-2027_/) | 🟢 dà spettacoli | 29 | 2026-12-27 |  |
 | Chions | [Multi-Purpose P. A. S. (The old barn)](https://artaiafvg.wordpress.com/) | ⚪ in pausa |  | 2026-12-17 |  |
-| Pordenone | [Teatro Verdi di Pordenone – programmazione](https://teatroverdipordenone.it/programmazione-2026-2027_/) | 🔵 nuova |  |  |  |
 | Spilimbergo | [Teatro Miotto](https://ertfvg.it/calendario/) | ⛔ ferma |  | 2026-12-17 | 26/12/2026: stessa pagina letta due volte; resta «ERT FVG – calendario» |
 
 ### Circuiti regionali
 
 | comune | fonte | stato | spettacoli | letta il | nota |
 |---|---|---|---|---|---|
-| — | [ERT FVG – calendario](https://ertfvg.it/calendario/) | 🟢 dà spettacoli | 35 | 2026-12-26 |  |
+| — | [ERT FVG – calendario](https://ertfvg.it/calendario/) | 🟢 dà spettacoli | 35 | 2026-12-27 |  |
 
 ### Agende, giornali e biglietterie
 
 | comune | fonte | stato | spettacoli | letta il | nota |
 |---|---|---|---|---|---|
-| — | [Il Tacco di Bacco – cabaret](https://iltaccodibacco.it/pordenone/cabaret/) | 🟢 dà spettacoli | 1 | 2026-12-26 |  |
-| — | [Il Tacco di Bacco – concerti](https://iltaccodibacco.it/pordenone/concerti/) | 🟢 dà spettacoli | 6 | 2026-12-26 |  |
-| — | [Il Tacco di Bacco – spettacoli](https://iltaccodibacco.it/pordenone/spettacoli/) | 🟢 dà spettacoli | 5 | 2026-12-26 |  |
-| — | [Oooh.events – biglietteria](https://oooh.events/) | 🟡 letta, 0 spettacoli |  | 2026-12-26 |  |
+| — | [Il Tacco di Bacco – cabaret](https://iltaccodibacco.it/pordenone/cabaret/) | 🟢 dà spettacoli | 1 | 2026-12-27 |  |
+| — | [Il Tacco di Bacco – concerti](https://iltaccodibacco.it/pordenone/concerti/) | 🟢 dà spettacoli | 6 | 2026-12-27 |  |
+| — | [Il Tacco di Bacco – spettacoli](https://iltaccodibacco.it/pordenone/spettacoli/) | 🟢 dà spettacoli | 5 | 2026-12-27 |  |
 | — | [Giornale – pordenonetoday.it](https://www.pordenonetoday.it/eventi/) | ⚪ in pausa |  | 2026-12-17 |  |
 | — | [Il Tacco di Bacco – classica-lirica-sinfonica](https://iltaccodibacco.it/pordenone/classica-lirica-sinfonica/) | ⚪ in pausa |  | 2026-12-14 |  |
 | — | [Il Tacco di Bacco – danza](https://iltaccodibacco.it/pordenone/danza/) | ⚪ in pausa |  | 2026-12-14 |  |
 | — | [Il Tacco di Bacco – jazz](https://iltaccodibacco.it/pordenone/jazz/) | ⚪ in pausa |  | 2026-12-14 |  |
 | — | [Il Tacco di Bacco – musical](https://iltaccodibacco.it/pordenone/musical/) | ⚪ in pausa |  | 2026-12-14 |  |
 | — | [Il Tacco di Bacco – nightlife](https://iltaccodibacco.it/pordenone/nightlife/) | ⚪ in pausa |  | 2026-12-14 |  |
+| — | [Oooh.events – biglietteria](https://oooh.events/) | ⚪ in pausa |  | 2026-12-27 |  |
 | — | [Xceed – serate e club](https://xceed.me/it/pordenone/events) | ⚪ in pausa |  | 2026-12-14 |  |
 
 ### Pagine sorvegliate (la sentinella dice se cambiano)

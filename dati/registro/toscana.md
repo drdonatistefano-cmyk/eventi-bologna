@@ -58,48 +58,48 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 ## Firenze
 
-26 fonti danno spettacoli su 38.
+27 fonti danno spettacoli su 38.
 
 ### Teatri e luoghi
 
 | comune | fonte | stato | spettacoli | letta il | nota |
 |---|---|---|---|---|---|
-| — | [Nuovo Teatro Verdi di Montecatini – spettacoli](https://www.teatroverdimontecatini.it/) | 🟢 dà spettacoli | 1 | 2026-12-26 |  |
-| — | [Politeama e Teatro del Popolo – stagione della Valdelsa](https://valdelsacinema.it/stagione-teatrale) | 🟢 dà spettacoli | 4 | 2026-12-26 |  |
-| Bagno a Ripoli | [Teatro dell’Antella – stagione](https://www.archetipoac.it/) | 🟢 dà spettacoli | 11 | 2026-12-26 |  |
-| Calenzano | [Teatro Manzoni di Calenzano – teatro ragazzi](https://www.teatromanzonicalenzano.it/2026/09/16/stagione-di-teatro-ragazzi-2026-27/) | 🟢 dà spettacoli | 6 | 2026-12-26 |  |
-| Figline e Incisa Valdarno | [Teatro Garibaldi di Figline – concerti](https://www.teatrogaribaldi.org/) | 🟢 dà spettacoli | 2 | 2026-12-26 |  |
-| Figline e Incisa Valdarno | [Teatro Garibaldi di Figline – stagione](https://www.teatrogaribaldi.org/) | 🟢 dà spettacoli | 11 | 2026-12-26 |  |
-| Firenze | [Teatro Cartiere Carrara](https://www.teatrocartierecarrara.it/eventi/) | 🟢 dà spettacoli | 6 | 2026-12-26 |  |
-| Firenze | [Teatro Lumière](https://www.teatrolumiere.it/calendario) | 🟢 dà spettacoli | 5 | 2026-12-26 |  |
-| Firenze | [Teatro Verdi](https://www.teatroverdifirenze.it/programma/) | 🟢 dà spettacoli | 35 | 2026-12-26 |  |
-| Firenze | [Teatro della Pergola](https://www.teatrodellatoscana.it/it) | 🟢 dà spettacoli | 13 | 2026-12-26 |  |
-| Firenze | [Teatro di Cestello – stagione](https://www.teatrocestello.it/stagione-2026-2027/) | 🟢 dà spettacoli | 26 | 2026-12-26 |  |
-| Firenze | [Viper Theatre](https://www.viperclub.eu/prossimi-eventi/) | 🟢 dà spettacoli | 11 | 2026-12-26 |  |
-| Fucecchio | [Nuovo Teatro Pacini – stagione](https://www.nuovoteatropacini.it/) | 🟢 dà spettacoli | 4 | 2026-12-26 |  |
+| — | [Nuovo Teatro Verdi di Montecatini – spettacoli](https://www.teatroverdimontecatini.it/) | 🟢 dà spettacoli | 1 | 2026-12-27 |  |
+| — | [Politeama e Teatro del Popolo – stagione della Valdelsa](https://valdelsacinema.it/stagione-teatrale) | 🟢 dà spettacoli | 4 | 2026-12-27 |  |
+| Bagno a Ripoli | [Teatro dell’Antella – stagione](https://www.archetipoac.it/) | 🟢 dà spettacoli | 11 | 2026-12-27 |  |
+| Calenzano | [Teatro Manzoni di Calenzano – teatro ragazzi](https://www.teatromanzonicalenzano.it/2026/09/16/stagione-di-teatro-ragazzi-2026-27/) | 🟢 dà spettacoli | 6 | 2026-12-27 |  |
+| Figline e Incisa Valdarno | [Teatro Garibaldi di Figline – concerti](https://www.teatrogaribaldi.org/) | 🟢 dà spettacoli | 2 | 2026-12-27 |  |
+| Figline e Incisa Valdarno | [Teatro Garibaldi di Figline – stagione](https://www.teatrogaribaldi.org/) | 🟢 dà spettacoli | 11 | 2026-12-27 |  |
+| Firenze | [Teatro Cartiere Carrara](https://www.teatrocartierecarrara.it/eventi/) | 🟢 dà spettacoli | 6 | 2026-12-27 |  |
+| Firenze | [Teatro Lumière](https://www.teatrolumiere.it/calendario) | 🟢 dà spettacoli | 5 | 2026-12-27 |  |
+| Firenze | [Teatro Verdi](https://www.teatroverdifirenze.it/programma/) | 🟢 dà spettacoli | 34 | 2026-12-27 |  |
+| Firenze | [Teatro della Pergola](https://www.teatrodellatoscana.it/it) | 🟢 dà spettacoli | 13 | 2026-12-27 |  |
+| Firenze | [Teatro di Cestello – stagione](https://www.teatrocestello.it/stagione-2026-2027/) | 🟢 dà spettacoli | 26 | 2026-12-27 |  |
+| Firenze | [Teatro di Rifredi – in programma](https://www.teatrodirifredi.it/it/in-programma) | 🟢 dà spettacoli | 11 | 2026-12-27 |  |
+| Firenze | [Viper Theatre](https://www.viperclub.eu/prossimi-eventi/) | 🟢 dà spettacoli | 11 | 2026-12-27 |  |
+| Fucecchio | [Nuovo Teatro Pacini – stagione](https://www.nuovoteatropacini.it/) | 🟢 dà spettacoli | 4 | 2026-12-27 |  |
 | Bagno a Ripoli | [Nuovo Teatro Comunale](https://www.archetipoac.it/cartellone/) | ⚪ in pausa |  | 2026-12-21 |  |
 | Castelfiorentino | [Teatro C'art](https://teatrocart.com/) | ⚪ in pausa |  | 2026-12-17 |  |
 | Firenze | [Auditorium FLOG](webcal://www.flog.it/?post_type=tribe_events&#038;ical=1&#038;eventDisplay=list) | ⚪ in pausa |  | 2026-12-17 |  |
 | Firenze | [Teatro Niccolini](https://www.teatroniccolini.com/) | ⚪ in pausa |  | 2026-12-17 |  |
 | Firenze | [Teatro dell'Affratellamento](https://www.affratellamento.it/category/eventi/) | ⚪ in pausa |  | 2026-12-17 |  |
-| Firenze | [Teatro di Rifredi – in programma](https://www.teatrodirifredi.it/it/in-programma) | 🔵 nuova |  |  |  |
 | Figline e Incisa Valdarno | [Teatro Garibaldi](http://www.teatrogaribaldi.org/) | ⛔ ferma | 1 | 2026-12-26 | 26/12/2026: dava a ogni spettacolo la data del prossimo; la sostituiscono le due voci «Teatro Garibaldi di Figline» |
 
 ### Agende, giornali e biglietterie
 
 | comune | fonte | stato | spettacoli | letta il | nota |
 |---|---|---|---|---|---|
-| — | [Giornale – firenzetoday.it](https://www.firenzetoday.it/eventi/) | 🟢 dà spettacoli | 28 | 2026-12-26 |  |
-| — | [Il Tacco di Bacco – cabaret](https://iltaccodibacco.it/firenze/cabaret/) | 🟢 dà spettacoli | 5 | 2026-12-26 |  |
-| — | [Il Tacco di Bacco – classica-lirica-sinfonica](https://iltaccodibacco.it/firenze/classica-lirica-sinfonica/) | 🟢 dà spettacoli | 4 | 2026-12-26 |  |
-| — | [Il Tacco di Bacco – concerti](https://iltaccodibacco.it/firenze/concerti/) | 🟢 dà spettacoli | 31 | 2026-12-26 |  |
-| — | [Il Tacco di Bacco – musical](https://iltaccodibacco.it/firenze/musical/) | 🟢 dà spettacoli | 3 | 2026-12-26 |  |
-| — | [Il Tacco di Bacco – spettacoli](https://iltaccodibacco.it/firenze/spettacoli/) | 🟢 dà spettacoli | 39 | 2026-12-26 |  |
-| — | [Xceed – serate e club](https://xceed.me/it/firenze/events) | 🟢 dà spettacoli | 2 | 2026-12-26 |  |
-| — | [Oooh.events – biglietteria](https://oooh.events/) | 🟡 letta, 0 spettacoli |  | 2026-12-26 |  |
+| — | [Giornale – firenzetoday.it](https://www.firenzetoday.it/eventi/) | 🟢 dà spettacoli | 27 | 2026-12-27 |  |
+| — | [Il Tacco di Bacco – cabaret](https://iltaccodibacco.it/firenze/cabaret/) | 🟢 dà spettacoli | 5 | 2026-12-27 |  |
+| — | [Il Tacco di Bacco – classica-lirica-sinfonica](https://iltaccodibacco.it/firenze/classica-lirica-sinfonica/) | 🟢 dà spettacoli | 4 | 2026-12-27 |  |
+| — | [Il Tacco di Bacco – concerti](https://iltaccodibacco.it/firenze/concerti/) | 🟢 dà spettacoli | 31 | 2026-12-27 |  |
+| — | [Il Tacco di Bacco – musical](https://iltaccodibacco.it/firenze/musical/) | 🟢 dà spettacoli | 3 | 2026-12-27 |  |
+| — | [Il Tacco di Bacco – spettacoli](https://iltaccodibacco.it/firenze/spettacoli/) | 🟢 dà spettacoli | 39 | 2026-12-27 |  |
+| — | [Xceed – serate e club](https://xceed.me/it/firenze/events) | 🟢 dà spettacoli | 2 | 2026-12-27 |  |
 | — | [Il Tacco di Bacco – danza](https://iltaccodibacco.it/firenze/danza/) | ⚪ in pausa |  | 2026-12-11 |  |
 | — | [Il Tacco di Bacco – jazz](https://iltaccodibacco.it/firenze/jazz/) | ⚪ in pausa |  | 2026-12-11 |  |
 | — | [Il Tacco di Bacco – nightlife](https://iltaccodibacco.it/firenze/nightlife/) | ⚪ in pausa |  | 2026-12-11 |  |
+| — | [Oooh.events – biglietteria](https://oooh.events/) | ⚪ in pausa |  | 2026-12-27 |  |
 | — | [Zero – agenda](https://zero.eu/it/firenze/eventi/) | ⚪ in pausa |  | 2026-12-15 |  |
 
 ### Stagioni lette in chat
@@ -296,9 +296,9 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 | comune | fonte | stato | spettacoli | letta il | nota |
 |---|---|---|---|---|---|
-| Lucca | [Associazione Musicale Lucchese – stagione](https://www.associazionemusicalelucchese.it/stagioni/stagioni-musicali/stagione-dei-concerti/) | 🟢 dà spettacoli | 10 | 2026-12-26 |  |
-| Lucca | [Teatro del Giglio Giacomo Puccini – cartellone](https://www.teatrodelgigliogiacomopuccini.it/it/cartellone/stagione/2026-2027/) | 🟢 dà spettacoli | 17 | 2026-12-26 |  |
-| Pietrasanta | [Teatro Comunale di Pietrasanta – stagione](https://versilianafestival.it/eventi/categoria/teatro-comunale-pietrasanta/) | 🟢 dà spettacoli | 6 | 2026-12-26 |  |
+| Lucca | [Associazione Musicale Lucchese – stagione](https://www.associazionemusicalelucchese.it/stagioni/stagioni-musicali/stagione-dei-concerti/) | 🟢 dà spettacoli | 10 | 2026-12-27 |  |
+| Lucca | [Teatro del Giglio Giacomo Puccini – cartellone](https://www.teatrodelgigliogiacomopuccini.it/it/cartellone/stagione/2026-2027/) | 🟢 dà spettacoli | 17 | 2026-12-27 |  |
+| Pietrasanta | [Teatro Comunale di Pietrasanta – stagione](https://versilianafestival.it/eventi/categoria/teatro-comunale-pietrasanta/) | 🟢 dà spettacoli | 6 | 2026-12-27 |  |
 | — | [Teatro di San Girolamo](https://www.teatrodelgigliogiacomopuccini.it/it/cartellone/stagione/2023-2024/) | ⚪ in pausa |  | 2026-12-17 |  |
 | Forte dei Marmi | [Villa Bertelli](https://www.villabertelli.it/) | ⚪ in pausa |  | 2026-12-22 |  |
 
@@ -306,8 +306,7 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 | comune | fonte | stato | spettacoli | letta il | nota |
 |---|---|---|---|---|---|
-| — | [Mentelocale – agenda della provincia](https://www.mentelocale.it/lucca/) | 🟢 dà spettacoli | 20 | 2026-12-26 |  |
-| — | [Oooh.events – biglietteria](https://oooh.events/) | 🟡 letta, 0 spettacoli |  | 2026-12-26 |  |
+| — | [Mentelocale – agenda della provincia](https://www.mentelocale.it/lucca/) | 🟢 dà spettacoli | 20 | 2026-12-27 |  |
 | — | [Il Tacco di Bacco – cabaret](https://iltaccodibacco.it/lucca/cabaret/) | ⚪ in pausa |  | 2026-12-15 |  |
 | — | [Il Tacco di Bacco – classica-lirica-sinfonica](https://iltaccodibacco.it/lucca/classica-lirica-sinfonica/) | ⚪ in pausa |  | 2026-12-24 |  |
 | — | [Il Tacco di Bacco – concerti](https://iltaccodibacco.it/lucca/concerti/) | ⚪ in pausa |  | 2026-12-15 |  |
@@ -316,6 +315,7 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 | — | [Il Tacco di Bacco – musical](https://iltaccodibacco.it/lucca/musical/) | ⚪ in pausa |  | 2026-12-15 |  |
 | — | [Il Tacco di Bacco – nightlife](https://iltaccodibacco.it/lucca/nightlife/) | ⚪ in pausa |  | 2026-12-15 |  |
 | — | [Il Tacco di Bacco – spettacoli](https://iltaccodibacco.it/lucca/spettacoli/) | ⚪ in pausa |  | 2026-12-15 |  |
+| — | [Oooh.events – biglietteria](https://oooh.events/) | ⚪ in pausa |  | 2026-12-27 |  |
 | — | [Xceed – serate e club](https://xceed.me/it/lucca/events) | ⚪ in pausa |  | 2026-12-15 |  |
 
 ### Stagioni lette in chat

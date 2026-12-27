@@ -4,23 +4,23 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 ## Genova
 
-13 fonti danno spettacoli su 25.
+14 fonti danno spettacoli su 25.
 
 ### Teatri e luoghi
 
 | comune | fonte | stato | spettacoli | letta il | nota |
 |---|---|---|---|---|---|
-| — | [Teatro Nazionale di Genova – stagione](https://www.teatronazionalegenova.it/stagione-2026-2027/) | 🟢 dà spettacoli | 55 | 2026-12-26 |  |
-| Camogli | [Teatro Sociale](https://www.teatrosocialecamogli.it) | 🟢 dà spettacoli | 20 | 2026-12-26 |  |
-| Cicagna | [Teatro di Cicagna – stagione](https://www.teatrodicicagna.it/stagione-2026-2027/) | 🟢 dà spettacoli | 12 | 2026-12-26 |  |
-| Genova | [Crazy Bull](https://www.crazybullgenova.it/) | 🟢 dà spettacoli | 2 | 2026-12-26 |  |
-| Genova | [Teatro Garage – spettacoli](https://www.teatrogarage.it/spettacoli_tg/) | 🟢 dà spettacoli | 24 | 2026-12-26 |  |
-| Genova | [Teatro della Tosse](https://teatrodellatosse.it/news/anticipazioni-spettacoli-gennaio-maggio.htm) | 🟢 dà spettacoli | 8 | 2026-12-26 |  |
-| Genova | [teatro dell'Arca](https://www.teatronecessariogenova.org/tno-tda/teatro-dellarca/) | 🟢 dà spettacoli | 5 | 2026-12-26 |  |
+| — | [Teatro Nazionale di Genova – stagione](https://www.teatronazionalegenova.it/stagione-2026-2027/) | 🟢 dà spettacoli | 55 | 2026-12-27 |  |
+| Camogli | [Teatro Sociale](https://www.teatrosocialecamogli.it) | 🟢 dà spettacoli | 20 | 2026-12-27 |  |
+| Cicagna | [Teatro di Cicagna – stagione](https://www.teatrodicicagna.it/stagione-2026-2027/) | 🟢 dà spettacoli | 12 | 2026-12-27 |  |
+| Genova | [Crazy Bull](https://www.crazybullgenova.it/) | 🟢 dà spettacoli | 2 | 2026-12-27 |  |
+| Genova | [Teatro Carlo Felice – cartellone](https://www.carlofelice.it/) | 🟢 dà spettacoli | 17 | 2026-12-27 |  |
+| Genova | [Teatro Garage – spettacoli](https://www.teatrogarage.it/spettacoli_tg/) | 🟢 dà spettacoli | 24 | 2026-12-27 |  |
+| Genova | [Teatro della Tosse](https://teatrodellatosse.it/news/anticipazioni-spettacoli-gennaio-maggio.htm) | 🟢 dà spettacoli | 8 | 2026-12-27 |  |
+| Genova | [teatro dell'Arca](https://www.teatronecessariogenova.org/tno-tda/teatro-dellarca/) | 🟢 dà spettacoli | 5 | 2026-12-27 |  |
 | Genova | [Teatro Akropolis](https://www.teatroakropolis.com) | ⚪ in pausa |  | 2026-12-24 |  |
 | Genova | [Teatro dell'Ortica](https://www.teatrortica.it/stagione-bambini-26-27/) | ⚪ in pausa |  | 2026-12-17 |  |
 | Genova | [museo del convento di Santa Maria di Castello](https://www.santamariadicastello.it/eventi/?ical=1) | ⚪ in pausa |  | 2026-12-17 |  |
-| Genova | [Teatro Carlo Felice – cartellone](https://www.carlofelice.it/) | 🔵 nuova |  |  |  |
 | Genova | [Museo Contadino della Val Varenna e Archivio Storico](https://filarmonicasestrese.com/programma-eventi/) | ⛔ ferma | 2 | 2026-12-24 | 25/12/2026: sito della Filarmonica Sestrese: concerti altrove |
 | Genova | [Teatro Carlo Felice](https://www.carlofelice.it/) | ⛔ ferma | 2 | 2026-12-26 | 27/12/2026: non dava più niente; il teatro lo legge «Teatro Carlo Felice – cartellone» |
 
@@ -28,17 +28,17 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 | comune | fonte | stato | spettacoli | letta il | nota |
 |---|---|---|---|---|---|
-| — | [Giornale – genovatoday.it](https://www.genovatoday.it/eventi/) | 🟢 dà spettacoli | 9 | 2026-12-26 |  |
-| — | [Il Tacco di Bacco – cabaret](https://iltaccodibacco.it/genova/cabaret/) | 🟢 dà spettacoli | 5 | 2026-12-26 |  |
-| — | [Il Tacco di Bacco – classica-lirica-sinfonica](https://iltaccodibacco.it/genova/classica-lirica-sinfonica/) | 🟢 dà spettacoli | 4 | 2026-12-26 |  |
-| — | [Il Tacco di Bacco – concerti](https://iltaccodibacco.it/genova/concerti/) | 🟢 dà spettacoli | 19 | 2026-12-26 |  |
-| — | [Il Tacco di Bacco – spettacoli](https://iltaccodibacco.it/genova/spettacoli/) | 🟢 dà spettacoli | 30 | 2026-12-26 |  |
-| — | [Xceed – serate e club](https://xceed.me/it/genova/events) | 🟢 dà spettacoli | 5 | 2026-12-26 |  |
-| — | [Oooh.events – biglietteria](https://oooh.events/) | 🟡 letta, 0 spettacoli |  | 2026-12-26 |  |
+| — | [Giornale – genovatoday.it](https://www.genovatoday.it/eventi/) | 🟢 dà spettacoli | 6 | 2026-12-27 |  |
+| — | [Il Tacco di Bacco – cabaret](https://iltaccodibacco.it/genova/cabaret/) | 🟢 dà spettacoli | 5 | 2026-12-27 |  |
+| — | [Il Tacco di Bacco – classica-lirica-sinfonica](https://iltaccodibacco.it/genova/classica-lirica-sinfonica/) | 🟢 dà spettacoli | 4 | 2026-12-27 |  |
+| — | [Il Tacco di Bacco – concerti](https://iltaccodibacco.it/genova/concerti/) | 🟢 dà spettacoli | 19 | 2026-12-27 |  |
+| — | [Il Tacco di Bacco – spettacoli](https://iltaccodibacco.it/genova/spettacoli/) | 🟢 dà spettacoli | 30 | 2026-12-27 |  |
+| — | [Xceed – serate e club](https://xceed.me/it/genova/events) | 🟢 dà spettacoli | 5 | 2026-12-27 |  |
 | — | [Il Tacco di Bacco – danza](https://iltaccodibacco.it/genova/danza/) | ⚪ in pausa |  | 2026-12-11 |  |
 | — | [Il Tacco di Bacco – jazz](https://iltaccodibacco.it/genova/jazz/) | ⚪ in pausa |  | 2026-12-11 |  |
 | — | [Il Tacco di Bacco – musical](https://iltaccodibacco.it/genova/musical/) | ⚪ in pausa |  | 2026-12-26 |  |
 | — | [Il Tacco di Bacco – nightlife](https://iltaccodibacco.it/genova/nightlife/) | ⚪ in pausa |  | 2026-12-11 |  |
+| — | [Oooh.events – biglietteria](https://oooh.events/) | ⚪ in pausa |  | 2026-12-27 |  |
 | Genova | [Politeama Genovese](https://iltaccodibacco.it/genova/politeama-genovese) | ⚪ in pausa |  | 2026-12-11 |  |
 
 ### Pagine sorvegliate (la sentinella dice se cambiano)

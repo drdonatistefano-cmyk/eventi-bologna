@@ -94,21 +94,21 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 ## Catania
 
-17 fonti danno spettacoli su 25.
+18 fonti danno spettacoli su 25.
 
 ### Teatri e luoghi
 
 | comune | fonte | stato | spettacoli | letta il | nota |
 |---|---|---|---|---|---|
-| Aci Bonaccorsi | [Teatro Stabile di Acireale – Aci Bonaccorsi](https://www.teatrostabilediacireale.it/notizia/2026-08-11---TUTTE_LE_DATE_DELLA_STAGIONE_26-27) | 🟢 dà spettacoli | 8 | 2026-12-26 |  |
-| Acireale | [Teatro Stabile di Acireale – Acireale](https://www.teatrostabilediacireale.it/notizia/2026-08-11---TUTTE_LE_DATE_DELLA_STAGIONE_26-27) | 🟢 dà spettacoli | 7 | 2026-12-26 |  |
-| Catania | [Associazione Musikante – Liberty in Jazz](https://musikante.eu/eventi-2026-associazione-musikante/) | 🟢 dà spettacoli | 5 | 2026-12-26 |  |
-| Catania | [Catania Jazz – stagione](https://www.cataniajazz.com/concerti-jazz-a-catania/categoria/programma/stagione-43/) | 🟢 dà spettacoli | 6 | 2026-12-26 |  |
-| Catania | [Teatro Massimo Bellini – opere e balletti](https://www.teatromassimobellini.it/opere-e-balletto/) | 🟢 dà spettacoli | 6 | 2026-12-26 |  |
-| Catania | [Teatro Sangiorgi](https://www.teatromassimobellini.it/calendario/) | 🟢 dà spettacoli | 2 | 2026-12-26 |  |
-| Catania | [Teatro Stabile di Catania – cartellone](https://www.teatrostabilecatania.it/spettacoli/) | 🟢 dà spettacoli | 13 | 2026-12-26 |  |
-| Catania | [Zō Centro Culture Contemporanee](https://www.zoculture.it) | 🟢 dà spettacoli | 11 | 2026-12-26 |  |
-| Catania | [Teatro ABC di Catania – stagione](https://teatroabc.eu/ticket/) | 🟡 letta, 0 spettacoli |  | 2026-12-26 |  |
+| Aci Bonaccorsi | [Teatro Stabile di Acireale – Aci Bonaccorsi](https://www.teatrostabilediacireale.it/notizia/2026-08-11---TUTTE_LE_DATE_DELLA_STAGIONE_26-27) | 🟢 dà spettacoli | 8 | 2026-12-27 |  |
+| Acireale | [Teatro Stabile di Acireale – Acireale](https://www.teatrostabilediacireale.it/notizia/2026-08-11---TUTTE_LE_DATE_DELLA_STAGIONE_26-27) | 🟢 dà spettacoli | 7 | 2026-12-27 |  |
+| Catania | [Associazione Musikante – Liberty in Jazz](https://musikante.eu/eventi-2026-associazione-musikante/) | 🟢 dà spettacoli | 5 | 2026-12-27 |  |
+| Catania | [Catania Jazz – stagione](https://www.cataniajazz.com/concerti-jazz-a-catania/categoria/programma/stagione-43/) | 🟢 dà spettacoli | 6 | 2026-12-27 |  |
+| Catania | [Teatro ABC di Catania – stagione](https://teatroabc.eu/ticket/) | 🟢 dà spettacoli | 19 | 2026-12-27 |  |
+| Catania | [Teatro Massimo Bellini – opere e balletti](https://www.teatromassimobellini.it/opere-e-balletto/) | 🟢 dà spettacoli | 6 | 2026-12-27 |  |
+| Catania | [Teatro Sangiorgi](https://www.teatromassimobellini.it/calendario/) | 🟢 dà spettacoli | 2 | 2026-12-27 |  |
+| Catania | [Teatro Stabile di Catania – cartellone](https://www.teatrostabilecatania.it/spettacoli/) | 🟢 dà spettacoli | 13 | 2026-12-27 |  |
+| Catania | [Zō Centro Culture Contemporanee](https://www.zoculture.it) | 🟢 dà spettacoli | 11 | 2026-12-27 |  |
 | Catania | [Mercati Generali](https://www.mercatigenerali.org/past-events/) | ⚪ in pausa |  | 2026-12-17 |  |
 | Catania | [Piccolo Teatro della Città](http://piccoloteatrogiannisalvo.it/spettacoli/) | ⚪ in pausa |  | 2026-12-17 |  |
 
@@ -116,12 +116,12 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 | comune | fonte | stato | spettacoli | letta il | nota |
 |---|---|---|---|---|---|
-| — | [Giornale – cataniatoday.it](https://www.cataniatoday.it/eventi/) | 🟢 dà spettacoli | 1 | 2026-12-26 |  |
-| — | [Il Tacco di Bacco – cabaret](https://iltaccodibacco.it/catania/cabaret/) | 🟢 dà spettacoli | 2 | 2026-12-26 |  |
-| — | [Il Tacco di Bacco – classica-lirica-sinfonica](https://iltaccodibacco.it/catania/classica-lirica-sinfonica/) | 🟢 dà spettacoli | 1 | 2026-12-26 |  |
-| — | [Il Tacco di Bacco – concerti](https://iltaccodibacco.it/catania/concerti/) | 🟢 dà spettacoli | 14 | 2026-12-26 |  |
-| — | [Il Tacco di Bacco – spettacoli](https://iltaccodibacco.it/catania/spettacoli/) | 🟢 dà spettacoli | 7 | 2026-12-26 |  |
-| — | [Xceed – serate e club](https://xceed.me/it/catania/events) | 🟢 dà spettacoli | 17 | 2026-12-26 |  |
+| — | [Giornale – cataniatoday.it](https://www.cataniatoday.it/eventi/) | 🟢 dà spettacoli | 1 | 2026-12-27 |  |
+| — | [Il Tacco di Bacco – cabaret](https://iltaccodibacco.it/catania/cabaret/) | 🟢 dà spettacoli | 2 | 2026-12-27 |  |
+| — | [Il Tacco di Bacco – classica-lirica-sinfonica](https://iltaccodibacco.it/catania/classica-lirica-sinfonica/) | 🟢 dà spettacoli | 1 | 2026-12-27 |  |
+| — | [Il Tacco di Bacco – concerti](https://iltaccodibacco.it/catania/concerti/) | 🟢 dà spettacoli | 14 | 2026-12-27 |  |
+| — | [Il Tacco di Bacco – spettacoli](https://iltaccodibacco.it/catania/spettacoli/) | 🟢 dà spettacoli | 7 | 2026-12-27 |  |
+| — | [Xceed – serate e club](https://xceed.me/it/catania/events) | 🟢 dà spettacoli | 17 | 2026-12-27 |  |
 | — | [Il Tacco di Bacco – danza](https://iltaccodibacco.it/catania/danza/) | ⚪ in pausa |  | 2026-12-15 |  |
 | — | [Il Tacco di Bacco – jazz](https://iltaccodibacco.it/catania/jazz/) | ⚪ in pausa |  | 2026-12-15 |  |
 | — | [Il Tacco di Bacco – musical](https://iltaccodibacco.it/catania/musical/) | ⚪ in pausa |  | 2026-12-15 |  |
@@ -248,12 +248,12 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 | comune | fonte | stato | spettacoli | letta il | nota |
 |---|---|---|---|---|---|
-| Palermo | [Amici della Musica di Palermo – stagioni](https://www.amicidellamusicapalermo.net/stagione-serale-2026-2027/) | 🟢 dà spettacoli | 9 | 2026-12-26 |  |
-| Palermo | [Pupi di Mimmo Cuticchio – calendario](https://www.figlidartecuticchio.com/calendario) | 🟢 dà spettacoli | 7 | 2026-12-26 |  |
-| Palermo | [Teatro Al Massimo](https://www.teatroalmassimo.it/stagione/fuori-abbonamento/) | 🟢 dà spettacoli | 16 | 2026-12-26 |  |
-| Palermo | [Teatro Al Massimo – stagione](https://www.teatroalmassimo.it/stagione/2026-2027/) | 🟢 dà spettacoli | 7 | 2026-12-26 |  |
-| Palermo | [Teatro Politeama Garibaldi](https://orchestrasinfonicasiciliana.it/it/attivita/stagione) | 🟢 dà spettacoli | 22 | 2026-12-26 |  |
-| Palermo | [Teatro dei Pupi Figli d'Arte Cuticchio](https://www.figlidartecuticchio.com) | 🟢 dà spettacoli | 7 | 2026-12-26 |  |
+| Palermo | [Amici della Musica di Palermo – stagioni](https://www.amicidellamusicapalermo.net/stagione-serale-2026-2027/) | 🟢 dà spettacoli | 9 | 2026-12-27 |  |
+| Palermo | [Pupi di Mimmo Cuticchio – calendario](https://www.figlidartecuticchio.com/calendario) | 🟢 dà spettacoli | 6 | 2026-12-27 |  |
+| Palermo | [Teatro Al Massimo](https://www.teatroalmassimo.it/stagione/fuori-abbonamento/) | 🟢 dà spettacoli | 16 | 2026-12-27 |  |
+| Palermo | [Teatro Al Massimo – stagione](https://www.teatroalmassimo.it/stagione/2026-2027/) | 🟢 dà spettacoli | 7 | 2026-12-27 |  |
+| Palermo | [Teatro Politeama Garibaldi](https://orchestrasinfonicasiciliana.it/it/attivita/stagione) | 🟢 dà spettacoli | 22 | 2026-12-27 |  |
+| Palermo | [Teatro dei Pupi Figli d'Arte Cuticchio](https://www.figlidartecuticchio.com) | 🟢 dà spettacoli | 6 | 2026-12-27 |  |
 | Cefalù | [Teatro dei pupi di Angelo Sicilia](https://fondazionemandralisca.it/rassegna-stampa/) | ⚪ in pausa |  | 2026-12-17 |  |
 | Palermo | [Circ'Opificio](https://www.circopificio.it/rassegna-stampa/) | ⚪ in pausa |  | 2026-12-17 |  |
 | Palermo | [Teatro AppArte](https://www.teatroapparte.com) | ⚪ in pausa |  | 2026-12-17 |  |
@@ -262,17 +262,17 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 | comune | fonte | stato | spettacoli | letta il | nota |
 |---|---|---|---|---|---|
-| — | [Giornale – palermotoday.it](https://www.palermotoday.it/eventi/) | 🟢 dà spettacoli | 20 | 2026-12-26 |  |
-| — | [Il Tacco di Bacco – cabaret](https://iltaccodibacco.it/palermo/cabaret/) | 🟢 dà spettacoli | 3 | 2026-12-26 |  |
-| — | [Il Tacco di Bacco – concerti](https://iltaccodibacco.it/palermo/concerti/) | 🟢 dà spettacoli | 15 | 2026-12-26 |  |
-| — | [Il Tacco di Bacco – musical](https://iltaccodibacco.it/palermo/musical/) | 🟢 dà spettacoli | 2 | 2026-12-26 |  |
-| — | [Il Tacco di Bacco – spettacoli](https://iltaccodibacco.it/palermo/spettacoli/) | 🟢 dà spettacoli | 9 | 2026-12-26 |  |
-| — | [Xceed – serate e club](https://xceed.me/it/palermo/events) | 🟢 dà spettacoli | 3 | 2026-12-26 |  |
-| — | [Oooh.events – biglietteria](https://oooh.events/) | 🟡 letta, 0 spettacoli |  | 2026-12-26 |  |
+| — | [Giornale – palermotoday.it](https://www.palermotoday.it/eventi/) | 🟢 dà spettacoli | 19 | 2026-12-27 |  |
+| — | [Il Tacco di Bacco – cabaret](https://iltaccodibacco.it/palermo/cabaret/) | 🟢 dà spettacoli | 3 | 2026-12-27 |  |
+| — | [Il Tacco di Bacco – concerti](https://iltaccodibacco.it/palermo/concerti/) | 🟢 dà spettacoli | 15 | 2026-12-27 |  |
+| — | [Il Tacco di Bacco – musical](https://iltaccodibacco.it/palermo/musical/) | 🟢 dà spettacoli | 2 | 2026-12-27 |  |
+| — | [Il Tacco di Bacco – spettacoli](https://iltaccodibacco.it/palermo/spettacoli/) | 🟢 dà spettacoli | 9 | 2026-12-27 |  |
+| — | [Xceed – serate e club](https://xceed.me/it/palermo/events) | 🟢 dà spettacoli | 3 | 2026-12-27 |  |
 | — | [Il Tacco di Bacco – classica-lirica-sinfonica](https://iltaccodibacco.it/palermo/classica-lirica-sinfonica/) | ⚪ in pausa |  | 2026-12-17 |  |
 | — | [Il Tacco di Bacco – danza](https://iltaccodibacco.it/palermo/danza/) | ⚪ in pausa |  | 2026-12-11 |  |
 | — | [Il Tacco di Bacco – jazz](https://iltaccodibacco.it/palermo/jazz/) | ⚪ in pausa |  | 2026-12-24 |  |
 | — | [Il Tacco di Bacco – nightlife](https://iltaccodibacco.it/palermo/nightlife/) | ⚪ in pausa |  | 2026-12-11 |  |
+| — | [Oooh.events – biglietteria](https://oooh.events/) | ⚪ in pausa |  | 2026-12-27 |  |
 | Palermo | [Teatro Biondo](https://iltaccodibacco.it/palermo/teatro-biondo) | ⚪ in pausa |  | 2026-12-11 |  |
 | Palermo | [Teatro Massimo](https://iltaccodibacco.it/palermo/teatro-massimo) | ⚪ in pausa |  | 2026-12-11 |  |
 
@@ -306,7 +306,7 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 ## Ragusa
 
-9 fonti danno spettacoli su 17.
+11 fonti danno spettacoli su 19.
 
 ### Teatri e luoghi
 
@@ -339,6 +339,8 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 |---|---|---|---|---|---|
 | Modica | [Teatro Garibaldi](https://www.ragusaoggi.it/modica-il-garibaldi-riparte-con-biagio-izzo-venti-appuntamenti-tra-prosa-e-musica/) | ✍️ letta in chat | 19 | 2026-12-26 | ultima data 2027-05-19 |
 | Ragusa | [Teatro Duemila](https://www.quotidianodiragusa.it/2026/10/18/appuntamenti/teatro-duemila-stagione-2026-2027/) | ✍️ letta in chat | 3 | 2026-12-26 | ultima data 2027-04-13 |
+| Ragusa | [Teatro Duemila](https://ragusa.stagioneteatrale.com/) | ✍️ letta in chat | 6 | 2026-12-27 | ultima data 2027-05-16 |
+| Ragusa | [Teatro Marcello Perracchio](https://perracchio.stagioneteatrale.com/) | ✍️ letta in chat | 8 | 2026-12-27 | ultima data 2027-05-09 |
 
 ### Pagine sorvegliate (la sentinella dice se cambiano)
 

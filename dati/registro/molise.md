@@ -4,7 +4,7 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 ## Campobasso
 
-2 fonti danno spettacoli su 13.
+3 fonti danno spettacoli su 14.
 
 ### Teatri e luoghi
 
@@ -32,6 +32,7 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 | comune | fonte | stato | spettacoli | letta il | nota |
 |---|---|---|---|---|---|
+| Campobasso | [Teatro Savoia](https://www.informamolise.com/post/natale-al-teatro-savoia-belle-e-la-bestia-e-al-cavallino-bianco-23-e-28-dicembre-2026) | ✍️ letta in chat | 1 | 2026-12-27 | ultima data 2026-12-28 |
 | Larino | [Teatro Risorgimento](https://www.quotidianomolise.com/articolo/larino-presenta-la-stagione-teatrale-frentana-2027-11-spettacoli-al-teatro-risorgimento) | ✍️ letta in chat | 11 | 2026-12-26 | ultima data 2027-04-11 |
 
 ### Pagine sorvegliate (la sentinella dice se cambiano)

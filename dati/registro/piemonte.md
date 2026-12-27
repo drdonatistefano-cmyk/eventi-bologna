@@ -253,36 +253,36 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 ## Torino
 
-37 fonti danno spettacoli su 44.
+38 fonti danno spettacoli su 44.
 
 ### Teatri e luoghi
 
 | comune | fonte | stato | spettacoli | letta il | nota |
 |---|---|---|---|---|---|
-| — | [Il Contato del Canavese – prossimamente in scena](https://www.ilcontato.it/) | 🟢 dà spettacoli | 4 | 2026-12-26 |  |
-| — | [UILT Piemonte – compagnie in cartellone](https://www.uiltpiemonte.it/in-cartellone/) | 🟢 dà spettacoli | 4 | 2026-12-26 |  |
-| Collegno | [Lavanderia a Vapore](https://www.lavanderiaavapore.eu/agenda/) | 🟢 dà spettacoli | 12 | 2026-12-26 |  |
-| Ivrea | [Teatro Giacosa](https://www.ilcontato.it/teatri/ivrea) | 🟢 dà spettacoli | 16 | 2026-12-26 |  |
-| Moncalieri | [Audiodrome Alive Club – concerti](https://audiodromealiveclub.it) | 🟢 dà spettacoli | 14 | 2026-12-26 |  |
-| Pianezza | [Villa Lascaris](https://www.villalascaris.it/eventi-e-attivita/) | 🟢 dà spettacoli | 5 | 2026-12-26 |  |
-| Pinerolo | [Teatro Sociale di Pinerolo – stagione](https://www.comune.pinerolo.to.it/novita/comunicati/teatro-civile-temi-attualita-ma-anche-danza-contemporanea-accessibilita-nella) | 🟢 dà spettacoli | 12 | 2026-12-26 |  |
-| Settimo Torinese | [Suoneria Settimo – stagione Garybaldi](https://www.suoneriasettimo.it/in-vendita-i-carnet-per-la-stagione-2026-2027-della-suoneria-di-settimo-torinese/) | 🟢 dà spettacoli | 20 | 2026-12-26 |  |
-| Torino | [Blah Blah](https://www.blahblahtorino.com) | 🟢 dà spettacoli | 14 | 2026-12-26 |  |
-| Torino | [Casa Fools](https://www.casafools.it) | 🟢 dà spettacoli | 9 | 2026-12-26 |  |
-| Torino | [Hiroshima Mon Amour](https://hiroshimamonamour.org/eventi/) | 🟢 dà spettacoli | 10 | 2026-12-26 |  |
-| Torino | [Lingotto Musica](https://www.lingottomusica.it/) | 🟢 dà spettacoli | 16 | 2026-12-26 |  |
-| Torino | [Teatro Alfieri](https://www.torinospettacoli.com/) | 🟢 dà spettacoli | 9 | 2026-12-26 |  |
-| Torino | [Teatro Astra](https://www.fondazionetpe.it/stagione/) | 🟢 dà spettacoli | 20 | 2026-12-26 |  |
-| Torino | [Teatro Cardinal Massaia – stagione](https://teatrocardinalmassaia.com/stagione/) | 🟢 dà spettacoli | 18 | 2026-12-26 |  |
-| Torino | [Teatro Gioiello – stagione](https://www.teatrogioiellotorino.it/) | 🟢 dà spettacoli | 33 | 2026-12-26 |  |
-| Torino | [Teatro Piccolo Valdocco – eventi](https://teatrovaldocco.it/eventi/) | 🟢 dà spettacoli | 8 | 2026-12-26 |  |
-| Torino | [Teatro Q77 – programma](https://www.teatroq77.it/programma.html) | 🟢 dà spettacoli | 31 | 2026-12-26 |  |
-| Venaria Reale | [Teatro della Concordia](https://www.teatrodellaconcordia.it/?ical=1) | 🟢 dà spettacoli | 37 | 2026-12-26 |  |
-| Volvera | [Teatro Bossatis di Volvera – stagione](https://www.teatrobossatis.com/contatti) | 🟢 dà spettacoli | 5 | 2026-12-26 |  |
+| — | [Il Contato del Canavese – prossimamente in scena](https://www.ilcontato.it/) | 🟢 dà spettacoli | 4 | 2026-12-27 |  |
+| — | [UILT Piemonte – compagnie in cartellone](https://www.uiltpiemonte.it/in-cartellone/) | 🟢 dà spettacoli | 4 | 2026-12-27 |  |
+| Collegno | [Lavanderia a Vapore](https://www.lavanderiaavapore.eu/agenda/) | 🟢 dà spettacoli | 12 | 2026-12-27 |  |
+| Ivrea | [Teatro Giacosa](https://www.ilcontato.it/teatri/ivrea) | 🟢 dà spettacoli | 16 | 2026-12-27 |  |
+| Moncalieri | [Audiodrome Alive Club – concerti](https://audiodromealiveclub.it) | 🟢 dà spettacoli | 14 | 2026-12-27 |  |
+| Pianezza | [Villa Lascaris](https://www.villalascaris.it/eventi-e-attivita/) | 🟢 dà spettacoli | 5 | 2026-12-27 |  |
+| Pinerolo | [Teatro Sociale di Pinerolo – stagione](https://www.comune.pinerolo.to.it/novita/comunicati/teatro-civile-temi-attualita-ma-anche-danza-contemporanea-accessibilita-nella) | 🟢 dà spettacoli | 12 | 2026-12-27 |  |
+| Settimo Torinese | [Suoneria Settimo – stagione Garybaldi](https://www.suoneriasettimo.it/in-vendita-i-carnet-per-la-stagione-2026-2027-della-suoneria-di-settimo-torinese/) | 🟢 dà spettacoli | 19 | 2026-12-27 |  |
+| Torino | [Blah Blah](https://www.blahblahtorino.com) | 🟢 dà spettacoli | 13 | 2026-12-27 |  |
+| Torino | [Casa Fools](https://www.casafools.it) | 🟢 dà spettacoli | 9 | 2026-12-27 |  |
+| Torino | [Hiroshima Mon Amour](https://hiroshimamonamour.org/eventi/) | 🟢 dà spettacoli | 10 | 2026-12-27 |  |
+| Torino | [Lingotto Musica](https://www.lingottomusica.it/) | 🟢 dà spettacoli | 16 | 2026-12-27 |  |
+| Torino | [Teatro Alfieri](https://www.torinospettacoli.com/) | 🟢 dà spettacoli | 9 | 2026-12-27 |  |
+| Torino | [Teatro Astra](https://www.fondazionetpe.it/stagione/) | 🟢 dà spettacoli | 20 | 2026-12-27 |  |
+| Torino | [Teatro Cardinal Massaia – stagione](https://teatrocardinalmassaia.com/stagione/) | 🟢 dà spettacoli | 18 | 2026-12-27 |  |
+| Torino | [Teatro Gioiello – stagione](https://www.teatrogioiellotorino.it/) | 🟢 dà spettacoli | 33 | 2026-12-27 |  |
+| Torino | [Teatro Piccolo Valdocco – eventi](https://teatrovaldocco.it/eventi/) | 🟢 dà spettacoli | 8 | 2026-12-27 |  |
+| Torino | [Teatro Q77 – programma](https://www.teatroq77.it/programma.html) | 🟢 dà spettacoli | 31 | 2026-12-27 |  |
+| Torino | [Teatro Regio di Torino – in cartellone](https://www.teatroregio.torino.it/news/fatale) | 🟢 dà spettacoli | 9 | 2026-12-27 |  |
+| Venaria Reale | [Teatro della Concordia](https://www.teatrodellaconcordia.it/?ical=1) | 🟢 dà spettacoli | 37 | 2026-12-27 |  |
+| Volvera | [Teatro Bossatis di Volvera – stagione](https://www.teatrobossatis.com/contatti) | 🟢 dà spettacoli | 5 | 2026-12-27 |  |
 | Sant'Ambrogio di Torino | [Lago dei Camosci](https://www.lagodeicamosci.it/eventi/) | ⚪ in pausa |  | 2026-12-17 |  |
 | Torino | [Officine Grandi Riparazioni di Torino](https://www.officinecaos.net/index.php/events/?ical=1) | ⚪ in pausa |  | 2026-12-17 |  |
 | Torino | [sPAZIO211](https://www.spazio211.com/) | ⚪ in pausa |  | 2026-12-17 |  |
-| Torino | [Teatro Regio di Torino – in cartellone](https://www.teatroregio.torino.it/news/fatale) | 🔵 nuova |  |  |  |
 | Torino | [Teatro Piccolo Valdocco](https://teatrovaldocco.it/events/?ical=1) | ⛔ ferma |  | 2026-12-17 | 27/12/2026: non dava più niente; il teatro lo legge «Teatro Piccolo Valdocco – eventi» |
 | Torino | [Teatro Regio](https://www.teatroregio.torino.it/calendario) | ⛔ ferma | 1 | 2026-12-26 | 27/12/2026: non dava più niente; il teatro lo legge «Teatro Regio di Torino – in cartellone» |
 
@@ -290,17 +290,17 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 | comune | fonte | stato | spettacoli | letta il | nota |
 |---|---|---|---|---|---|
-| — | [Giornale – torinotoday.it](https://www.torinotoday.it/eventi/) | 🟢 dà spettacoli | 2 | 2026-12-26 |  |
-| — | [Il Tacco di Bacco – cabaret](https://iltaccodibacco.it/torino/cabaret/) | 🟢 dà spettacoli | 17 | 2026-12-26 |  |
-| — | [Il Tacco di Bacco – classica-lirica-sinfonica](https://iltaccodibacco.it/torino/classica-lirica-sinfonica/) | 🟢 dà spettacoli | 1 | 2026-12-26 |  |
-| — | [Il Tacco di Bacco – concerti](https://iltaccodibacco.it/torino/concerti/) | 🟢 dà spettacoli | 44 | 2026-12-26 |  |
-| — | [Il Tacco di Bacco – danza](https://iltaccodibacco.it/torino/danza/) | 🟢 dà spettacoli | 3 | 2026-12-26 |  |
-| — | [Il Tacco di Bacco – jazz](https://iltaccodibacco.it/torino/jazz/) | 🟢 dà spettacoli | 2 | 2026-12-26 |  |
-| — | [Il Tacco di Bacco – musical](https://iltaccodibacco.it/torino/musical/) | 🟢 dà spettacoli | 3 | 2026-12-26 |  |
-| — | [Il Tacco di Bacco – nightlife](https://iltaccodibacco.it/torino/nightlife/) | 🟢 dà spettacoli | 5 | 2026-12-26 |  |
-| — | [Il Tacco di Bacco – spettacoli](https://iltaccodibacco.it/torino/spettacoli/) | 🟢 dà spettacoli | 48 | 2026-12-26 |  |
-| — | [Oooh.events – biglietteria](https://oooh.events/) | 🟢 dà spettacoli | 1 | 2026-12-26 |  |
-| — | [Xceed – serate e club](https://xceed.me/it/torino/events) | 🟢 dà spettacoli | 37 | 2026-12-26 |  |
+| — | [Giornale – torinotoday.it](https://www.torinotoday.it/eventi/) | 🟢 dà spettacoli | 2 | 2026-12-27 |  |
+| — | [Il Tacco di Bacco – cabaret](https://iltaccodibacco.it/torino/cabaret/) | 🟢 dà spettacoli | 17 | 2026-12-27 |  |
+| — | [Il Tacco di Bacco – classica-lirica-sinfonica](https://iltaccodibacco.it/torino/classica-lirica-sinfonica/) | 🟢 dà spettacoli | 1 | 2026-12-27 |  |
+| — | [Il Tacco di Bacco – concerti](https://iltaccodibacco.it/torino/concerti/) | 🟢 dà spettacoli | 44 | 2026-12-27 |  |
+| — | [Il Tacco di Bacco – danza](https://iltaccodibacco.it/torino/danza/) | 🟢 dà spettacoli | 3 | 2026-12-27 |  |
+| — | [Il Tacco di Bacco – jazz](https://iltaccodibacco.it/torino/jazz/) | 🟢 dà spettacoli | 2 | 2026-12-27 |  |
+| — | [Il Tacco di Bacco – musical](https://iltaccodibacco.it/torino/musical/) | 🟢 dà spettacoli | 3 | 2026-12-27 |  |
+| — | [Il Tacco di Bacco – nightlife](https://iltaccodibacco.it/torino/nightlife/) | 🟢 dà spettacoli | 5 | 2026-12-27 |  |
+| — | [Il Tacco di Bacco – spettacoli](https://iltaccodibacco.it/torino/spettacoli/) | 🟢 dà spettacoli | 48 | 2026-12-27 |  |
+| — | [Oooh.events – biglietteria](https://oooh.events/) | 🟢 dà spettacoli | 1 | 2026-12-27 |  |
+| — | [Xceed – serate e club](https://xceed.me/it/torino/events) | 🟢 dà spettacoli | 37 | 2026-12-27 |  |
 | — | [Zero – agenda](https://zero.eu/it/torino/eventi/) | ⚪ in pausa |  | 2026-12-17 |  |
 
 ### Stagioni lette in chat

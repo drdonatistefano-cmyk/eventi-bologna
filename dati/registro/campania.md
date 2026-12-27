@@ -46,7 +46,7 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 ## Benevento
 
-10 fonti danno spettacoli su 17.
+12 fonti danno spettacoli su 19.
 
 ### Teatri e luoghi
 
@@ -78,6 +78,8 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 | Benevento | [Auditorium Sant’Agostino](https://www.accademiadisantasofia.it/stagione-2026-2027/) | ✍️ letta in chat | 1 | 2026-12-26 | ultima data 2027-01-16 |
 | Benevento | [Mulino Pacifico](https://www.ecodelsannio.it/2026/09/11/il-mulino-pacifico-riaccende-le-luci-la-solot-presenta-la-stagione-2026-2027/) | ✍️ letta in chat | 5 | 2026-12-26 | ultima data 2027-03-05 |
 | Benevento | [Teatro Comunale](https://www.accademiadisantasofia.it/stagione-2026-2027/) | ✍️ letta in chat | 1 | 2026-12-26 | ultima data 2027-01-30 |
+| Benevento | [Teatro Comunale di Benevento](https://beneventoturismo.it/presentato-il-programma-di-citta-spettacolo-teatro/) | ✍️ letta in chat | 7 | 2026-12-27 | ultima data 2027-04-02 |
+| Benevento | [Teatro San Marco](https://teatrosanmarco.com/spettacoli/) | ✍️ letta in chat | 5 | 2026-12-27 | ultima data 2027-03-22 |
 | Telese Terme | [Teatro Modernissimo](https://www.teatropubblicocampano.com/teatri/teatro-modernissimo-telese-terme/) | ✍️ letta in chat | 3 | 2026-12-26 | ultima data 2027-03-10 |
 
 ### Pagine sorvegliate (la sentinella dice se cambiano)
@@ -148,19 +150,19 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 | comune | fonte | stato | spettacoli | letta il | nota |
 |---|---|---|---|---|---|
-| Arzano | [Teatro Eduardo De Filippo di Arzano – stagione](https://www.teatroeduardo.it/) | 🟢 dà spettacoli | 14 | 2026-12-26 |  |
-| Napoli | [Galleria Toledo – stagione](https://www.galleriatoledo.it) | 🟢 dà spettacoli | 5 | 2026-12-26 |  |
-| Napoli | [Teatro Bellini](https://www.teatrobellini.it/kids/) | 🟢 dà spettacoli | 24 | 2026-12-26 |  |
-| Napoli | [Teatro Cilea](https://teatrocilea.it) | 🟢 dà spettacoli | 8 | 2026-12-26 |  |
-| Napoli | [Teatro Elicantropo – stagione](https://www.teatroelicantropo.com/stagione-2026-2027/) | 🟢 dà spettacoli | 6 | 2026-12-26 |  |
-| Napoli | [Teatro Nuovo](https://www.teatronuovonapoli.it/stagione/) | 🟢 dà spettacoli | 12 | 2026-12-26 |  |
-| Napoli | [Teatro Trianon Viviani – programma](https://www.teatrotrianon.org/programmazione-stagione-20262027/) | 🟢 dà spettacoli | 18 | 2026-12-26 |  |
-| Napoli | [Teatro Troisi di Napoli – spettacoli](https://www.teatrotroisinapoli.it/spettacoli/) | 🟢 dà spettacoli | 9 | 2026-12-26 |  |
-| Napoli | [Teatro di Napoli (Mercadante, San Ferdinando)](https://www.teatrodinapoli.it/la-stagione/) | 🟢 dà spettacoli | 25 | 2026-12-26 |  |
-| Napoli | [Teatro di Napoli (Mercadante, San Ferdinando) – stagione](https://www.teatrodinapoli.it/la-stagione/) | 🟢 dà spettacoli | 19 | 2026-12-26 |  |
-| Napoli | [Teatro di San Carlo](https://www.teatrosancarlo.it/) | 🟢 dà spettacoli | 6 | 2026-12-26 |  |
-| Nola | [Teatro Umberto di Nola – stagione](http://www.clubbingitalia.it/umberto/) | 🟢 dà spettacoli | 5 | 2026-12-26 |  |
-| Torre Annunziata | [Teatro Nexus di Torre Annunziata – stagione](https://teatro.nexuspompeii.it) | 🟢 dà spettacoli | 5 | 2026-12-26 |  |
+| Arzano | [Teatro Eduardo De Filippo di Arzano – stagione](https://www.teatroeduardo.it/) | 🟢 dà spettacoli | 14 | 2026-12-27 |  |
+| Napoli | [Galleria Toledo – stagione](https://www.galleriatoledo.it) | 🟢 dà spettacoli | 5 | 2026-12-27 |  |
+| Napoli | [Teatro Bellini](https://www.teatrobellini.it/kids/) | 🟢 dà spettacoli | 24 | 2026-12-27 |  |
+| Napoli | [Teatro Cilea](https://teatrocilea.it) | 🟢 dà spettacoli | 8 | 2026-12-27 |  |
+| Napoli | [Teatro Elicantropo – stagione](https://www.teatroelicantropo.com/stagione-2026-2027/) | 🟢 dà spettacoli | 6 | 2026-12-27 |  |
+| Napoli | [Teatro Nuovo](https://www.teatronuovonapoli.it/stagione/) | 🟢 dà spettacoli | 12 | 2026-12-27 |  |
+| Napoli | [Teatro Trianon Viviani – programma](https://www.teatrotrianon.org/programmazione-stagione-20262027/) | 🟢 dà spettacoli | 18 | 2026-12-27 |  |
+| Napoli | [Teatro Troisi di Napoli – spettacoli](https://www.teatrotroisinapoli.it/spettacoli/) | 🟢 dà spettacoli | 9 | 2026-12-27 |  |
+| Napoli | [Teatro di Napoli (Mercadante, San Ferdinando)](https://www.teatrodinapoli.it/la-stagione/) | 🟢 dà spettacoli | 25 | 2026-12-27 |  |
+| Napoli | [Teatro di Napoli (Mercadante, San Ferdinando) – stagione](https://www.teatrodinapoli.it/la-stagione/) | 🟢 dà spettacoli | 19 | 2026-12-27 |  |
+| Napoli | [Teatro di San Carlo](https://www.teatrosancarlo.it/) | 🟢 dà spettacoli | 6 | 2026-12-27 |  |
+| Nola | [Teatro Umberto di Nola – stagione](http://www.clubbingitalia.it/umberto/) | 🟢 dà spettacoli | 5 | 2026-12-27 |  |
+| Torre Annunziata | [Teatro Nexus di Torre Annunziata – stagione](https://teatro.nexuspompeii.it) | 🟢 dà spettacoli | 5 | 2026-12-27 |  |
 | Napoli | [Centro culturale «Domus Ars»](https://www.fondazioneilcantodivirgilio.it/spettacoli/stagione-2026) | ⚪ in pausa |  | 2026-12-24 |  |
 | Napoli | [Terraza Flegrea](https://www.arenaflegrea.com/events/?ical=1) | ⚪ in pausa |  | 2026-12-17 |  |
 | Napoli | [Villa del Vecchio Pozzo](https://www.villadelvecchiopozzo.it/eventi/) | ⚪ in pausa |  | 2026-12-17 |  |
@@ -173,17 +175,17 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 | comune | fonte | stato | spettacoli | letta il | nota |
 |---|---|---|---|---|---|
-| — | [Giornale – napolitoday.it](https://www.napolitoday.it/eventi/) | 🟢 dà spettacoli | 22 | 2026-12-26 |  |
-| — | [Il Tacco di Bacco – cabaret](https://iltaccodibacco.it/napoli/cabaret/) | 🟢 dà spettacoli | 4 | 2026-12-26 |  |
-| — | [Il Tacco di Bacco – classica-lirica-sinfonica](https://iltaccodibacco.it/napoli/classica-lirica-sinfonica/) | 🟢 dà spettacoli | 18 | 2026-12-26 |  |
-| — | [Il Tacco di Bacco – concerti](https://iltaccodibacco.it/napoli/concerti/) | 🟢 dà spettacoli | 51 | 2026-12-26 |  |
-| — | [Il Tacco di Bacco – jazz](https://iltaccodibacco.it/napoli/jazz/) | 🟢 dà spettacoli | 2 | 2026-12-26 |  |
-| — | [Il Tacco di Bacco – musical](https://iltaccodibacco.it/napoli/musical/) | 🟢 dà spettacoli | 13 | 2026-12-26 |  |
-| — | [Il Tacco di Bacco – spettacoli](https://iltaccodibacco.it/napoli/spettacoli/) | 🟢 dà spettacoli | 29 | 2026-12-26 |  |
-| — | [Xceed – serate e club](https://xceed.me/it/napoli/events) | 🟢 dà spettacoli | 26 | 2026-12-26 |  |
-| — | [Oooh.events – biglietteria](https://oooh.events/) | 🟡 letta, 0 spettacoli |  | 2026-12-26 |  |
+| — | [Giornale – napolitoday.it](https://www.napolitoday.it/eventi/) | 🟢 dà spettacoli | 21 | 2026-12-27 |  |
+| — | [Il Tacco di Bacco – cabaret](https://iltaccodibacco.it/napoli/cabaret/) | 🟢 dà spettacoli | 4 | 2026-12-27 |  |
+| — | [Il Tacco di Bacco – classica-lirica-sinfonica](https://iltaccodibacco.it/napoli/classica-lirica-sinfonica/) | 🟢 dà spettacoli | 18 | 2026-12-27 |  |
+| — | [Il Tacco di Bacco – concerti](https://iltaccodibacco.it/napoli/concerti/) | 🟢 dà spettacoli | 51 | 2026-12-27 |  |
+| — | [Il Tacco di Bacco – jazz](https://iltaccodibacco.it/napoli/jazz/) | 🟢 dà spettacoli | 2 | 2026-12-27 |  |
+| — | [Il Tacco di Bacco – musical](https://iltaccodibacco.it/napoli/musical/) | 🟢 dà spettacoli | 13 | 2026-12-27 |  |
+| — | [Il Tacco di Bacco – spettacoli](https://iltaccodibacco.it/napoli/spettacoli/) | 🟢 dà spettacoli | 29 | 2026-12-27 |  |
+| — | [Xceed – serate e club](https://xceed.me/it/napoli/events) | 🟢 dà spettacoli | 26 | 2026-12-27 |  |
 | — | [Il Tacco di Bacco – danza](https://iltaccodibacco.it/napoli/danza/) | ⚪ in pausa |  | 2026-12-17 |  |
 | — | [Il Tacco di Bacco – nightlife](https://iltaccodibacco.it/napoli/nightlife/) | ⚪ in pausa |  | 2026-12-11 |  |
+| — | [Oooh.events – biglietteria](https://oooh.events/) | ⚪ in pausa |  | 2026-12-27 |  |
 | — | [Zero – agenda](https://zero.eu/it/napoli/eventi/) | ⚪ in pausa |  | 2026-12-15 |  |
 | Napoli | [Teatro Augusteo](https://iltaccodibacco.it/napoli/teatro-augusteo) | ⚪ in pausa |  | 2026-12-11 |  |
 

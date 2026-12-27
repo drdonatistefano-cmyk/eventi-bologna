@@ -277,39 +277,39 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 ## Modena
 
-14 fonti danno spettacoli su 19.
+16 fonti danno spettacoli su 19.
 
 ### Teatri e luoghi
 
 | comune | fonte | stato | spettacoli | letta il | nota |
 |---|---|---|---|---|---|
 | Carpi | [Teatro Comunale di Carpi](https://teatrocarpi.it/) | 🟢 dà spettacoli | 36 | 2026-12-21 |  |
-| Modena | [Drama Teatro – La corsa di fuochi](https://dramateatro.it/la-corsa-di-fuochi-2027/) | 🟢 dà spettacoli | 10 | 2026-12-26 |  |
-| Modena | [Vibra Club](https://www.vibra.tv/) | 🟢 dà spettacoli | 8 | 2026-12-26 |  |
-| Sassuolo | [Teatro Carani](https://www.teatrocarani.it/) | 🟢 dà spettacoli | 31 | 2026-12-26 |  |
-| Savignano sul Panaro | [Teatro Ermanno Fabbri](https://vignola.emiliaromagnateatro.com/la-stagione-2026-2027/) | 🟢 dà spettacoli | 6 | 2026-12-26 |  |
+| Castelfranco Emilia | [ERT Castelfranco – stagione](https://castelfranco.emiliaromagnateatro.com/la-stagione-2026-2027/) | 🟢 dà spettacoli | 5 | 2026-12-27 |  |
+| Modena | [Drama Teatro – La corsa di fuochi](https://dramateatro.it/la-corsa-di-fuochi-2027/) | 🟢 dà spettacoli | 10 | 2026-12-27 |  |
+| Modena | [ERT Modena – stagione](https://modena.emiliaromagnateatro.com/la-stagione-2026-2027/) | 🟢 dà spettacoli | 20 | 2026-12-27 |  |
+| Modena | [Vibra Club](https://www.vibra.tv/) | 🟢 dà spettacoli | 8 | 2026-12-27 |  |
+| Sassuolo | [Teatro Carani](https://www.teatrocarani.it/) | 🟢 dà spettacoli | 31 | 2026-12-27 |  |
+| Savignano sul Panaro | [Teatro Ermanno Fabbri](https://vignola.emiliaromagnateatro.com/la-stagione-2026-2027/) | 🟢 dà spettacoli | 6 | 2026-12-27 |  |
 | Modena | [Museo della Società dell'Ottavo Reparto 1919](https://www.sandrone.net/evento) | ⚪ in pausa |  | 2026-12-17 |  |
-| Castelfranco Emilia | [ERT Castelfranco – stagione](https://castelfranco.emiliaromagnateatro.com/la-stagione-2026-2027/) | 🔵 nuova |  |  |  |
-| Modena | [ERT Modena – stagione](https://modena.emiliaromagnateatro.com/la-stagione-2026-2027/) | 🔵 nuova |  |  |  |
 
 ### Circuiti regionali
 
 | comune | fonte | stato | spettacoli | letta il | nota |
 |---|---|---|---|---|---|
-| — | [ATER – circuito dell’Emilia-Romagna](https://www.ater.emr.it/it) | 🟢 dà spettacoli | 62 | 2026-12-26 |  |
+| — | [ATER – circuito dell’Emilia-Romagna](https://www.ater.emr.it/it) | 🟢 dà spettacoli | 62 | 2026-12-27 |  |
 
 ### Agende, giornali e biglietterie
 
 | comune | fonte | stato | spettacoli | letta il | nota |
 |---|---|---|---|---|---|
-| — | [Giornale – modenatoday.it](https://www.modenatoday.it/eventi/) | 🟢 dà spettacoli | 3 | 2026-12-26 |  |
-| — | [Il Tacco di Bacco – cabaret](https://iltaccodibacco.it/modena/cabaret/) | 🟢 dà spettacoli | 4 | 2026-12-26 |  |
-| — | [Il Tacco di Bacco – classica-lirica-sinfonica](https://iltaccodibacco.it/modena/classica-lirica-sinfonica/) | 🟢 dà spettacoli | 8 | 2026-12-26 |  |
-| — | [Il Tacco di Bacco – concerti](https://iltaccodibacco.it/modena/concerti/) | 🟢 dà spettacoli | 16 | 2026-12-26 |  |
-| — | [Il Tacco di Bacco – danza](https://iltaccodibacco.it/modena/danza/) | 🟢 dà spettacoli | 7 | 2026-12-26 |  |
-| — | [Il Tacco di Bacco – musical](https://iltaccodibacco.it/modena/musical/) | 🟢 dà spettacoli | 2 | 2026-12-26 |  |
-| — | [Il Tacco di Bacco – spettacoli](https://iltaccodibacco.it/modena/spettacoli/) | 🟢 dà spettacoli | 13 | 2026-12-26 |  |
-| — | [Oooh.events – biglietteria](https://oooh.events/) | 🟢 dà spettacoli | 1 | 2026-12-26 |  |
+| — | [Giornale – modenatoday.it](https://www.modenatoday.it/eventi/) | 🟢 dà spettacoli | 2 | 2026-12-27 |  |
+| — | [Il Tacco di Bacco – cabaret](https://iltaccodibacco.it/modena/cabaret/) | 🟢 dà spettacoli | 4 | 2026-12-27 |  |
+| — | [Il Tacco di Bacco – classica-lirica-sinfonica](https://iltaccodibacco.it/modena/classica-lirica-sinfonica/) | 🟢 dà spettacoli | 8 | 2026-12-27 |  |
+| — | [Il Tacco di Bacco – concerti](https://iltaccodibacco.it/modena/concerti/) | 🟢 dà spettacoli | 16 | 2026-12-27 |  |
+| — | [Il Tacco di Bacco – danza](https://iltaccodibacco.it/modena/danza/) | 🟢 dà spettacoli | 7 | 2026-12-27 |  |
+| — | [Il Tacco di Bacco – musical](https://iltaccodibacco.it/modena/musical/) | 🟢 dà spettacoli | 2 | 2026-12-27 |  |
+| — | [Il Tacco di Bacco – spettacoli](https://iltaccodibacco.it/modena/spettacoli/) | 🟢 dà spettacoli | 13 | 2026-12-27 |  |
+| — | [Oooh.events – biglietteria](https://oooh.events/) | 🟢 dà spettacoli | 1 | 2026-12-27 |  |
 | — | [Il Tacco di Bacco – jazz](https://iltaccodibacco.it/modena/jazz/) | ⚪ in pausa |  | 2026-12-11 |  |
 | — | [Il Tacco di Bacco – nightlife](https://iltaccodibacco.it/modena/nightlife/) | ⚪ in pausa |  | 2026-12-10 |  |
 
@@ -350,42 +350,42 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 ## Parma
 
-11 fonti danno spettacoli su 20.
+12 fonti danno spettacoli su 20.
 
 ### Teatri e luoghi
 
 | comune | fonte | stato | spettacoli | letta il | nota |
 |---|---|---|---|---|---|
-| — | [Nuovo Teatro Verdi di Montecatini – spettacoli](https://www.teatroverdimontecatini.it/) | 🟢 dà spettacoli | 1 | 2026-12-26 |  |
-| Parma | [Auditorium Paganini](https://www.fondazionetoscanini.it/) | 🟢 dà spettacoli | 3 | 2026-12-26 |  |
-| Parma | [Campus Industry](https://campusindustry.it/) | 🟢 dà spettacoli | 3 | 2026-12-26 |  |
-| Parma | [Società dei Concerti di Parma – in programmazione](https://www.societaconcertiparma.com/in-programmazione) | 🟢 dà spettacoli | 8 | 2026-12-26 |  |
-| Parma | [Teatro Due – stagione](https://www.teatrodue.org/teatro-due-2026-2027/) | 🟢 dà spettacoli | 19 | 2026-12-26 |  |
-| Parma | [Teatro Regio](https://www.teatroregioparma.it/) | 🟢 dà spettacoli | 12 | 2026-12-26 |  |
-| Parma | [Teatro del Cerchio](https://www.teatrodelcerchio.it/) | 🟢 dà spettacoli | 2 | 2026-12-26 |  |
+| — | [Nuovo Teatro Verdi di Montecatini – spettacoli](https://www.teatroverdimontecatini.it/) | 🟢 dà spettacoli | 1 | 2026-12-27 |  |
+| Parma | [Auditorium Paganini](https://www.fondazionetoscanini.it/) | 🟢 dà spettacoli | 3 | 2026-12-27 |  |
+| Parma | [Campus Industry](https://campusindustry.it/) | 🟢 dà spettacoli | 3 | 2026-12-27 |  |
+| Parma | [Società dei Concerti di Parma – in programmazione](https://www.societaconcertiparma.com/in-programmazione) | 🟢 dà spettacoli | 8 | 2026-12-27 |  |
+| Parma | [Teatro Due – stagione](https://www.teatrodue.org/teatro-due-2026-2027/) | 🟢 dà spettacoli | 19 | 2026-12-27 |  |
+| Parma | [Teatro Regio](https://www.teatroregioparma.it/) | 🟢 dà spettacoli | 12 | 2026-12-27 |  |
+| Parma | [Teatro del Cerchio](https://www.teatrodelcerchio.it/) | 🟢 dà spettacoli | 2 | 2026-12-27 |  |
+| Parma | [Teatro del Cerchio – ragazzi](https://www.teatrodelcerchio.it/stagione-ragazzi-bozza/) | 🟢 dà spettacoli | 10 | 2026-12-27 |  |
 | Parma | [Corale G. Verdi](https://www.coraleverdiparma.it/it/) | ⚪ in pausa |  | 2026-12-17 |  |
-| Parma | [Teatro del Cerchio – ragazzi](https://www.teatrodelcerchio.it/stagione-ragazzi-bozza/) | 🔵 nuova |  |  |  |
 
 ### Circuiti regionali
 
 | comune | fonte | stato | spettacoli | letta il | nota |
 |---|---|---|---|---|---|
-| — | [ATER – circuito dell’Emilia-Romagna](https://www.ater.emr.it/it) | 🟢 dà spettacoli | 26 | 2026-12-26 |  |
+| — | [ATER – circuito dell’Emilia-Romagna](https://www.ater.emr.it/it) | 🟢 dà spettacoli | 26 | 2026-12-27 |  |
 
 ### Agende, giornali e biglietterie
 
 | comune | fonte | stato | spettacoli | letta il | nota |
 |---|---|---|---|---|---|
-| — | [Giornale – parmatoday.it](https://www.parmatoday.it/eventi/) | 🟢 dà spettacoli | 6 | 2026-12-26 |  |
-| — | [Il Tacco di Bacco – concerti](https://iltaccodibacco.it/parma/concerti/) | 🟢 dà spettacoli | 10 | 2026-12-26 |  |
-| — | [Il Tacco di Bacco – spettacoli](https://iltaccodibacco.it/parma/spettacoli/) | 🟢 dà spettacoli | 6 | 2026-12-26 |  |
-| — | [Oooh.events – biglietteria](https://oooh.events/) | 🟡 letta, 0 spettacoli |  | 2026-12-26 |  |
+| — | [Giornale – parmatoday.it](https://www.parmatoday.it/eventi/) | 🟢 dà spettacoli | 6 | 2026-12-27 |  |
+| — | [Il Tacco di Bacco – concerti](https://iltaccodibacco.it/parma/concerti/) | 🟢 dà spettacoli | 10 | 2026-12-27 |  |
+| — | [Il Tacco di Bacco – spettacoli](https://iltaccodibacco.it/parma/spettacoli/) | 🟢 dà spettacoli | 6 | 2026-12-27 |  |
 | — | [Il Tacco di Bacco – cabaret](https://iltaccodibacco.it/parma/cabaret/) | ⚪ in pausa |  | 2026-12-11 |  |
 | — | [Il Tacco di Bacco – classica-lirica-sinfonica](https://iltaccodibacco.it/parma/classica-lirica-sinfonica/) | ⚪ in pausa |  | 2026-12-11 |  |
 | — | [Il Tacco di Bacco – danza](https://iltaccodibacco.it/parma/danza/) | ⚪ in pausa |  | 2026-12-11 |  |
 | — | [Il Tacco di Bacco – jazz](https://iltaccodibacco.it/parma/jazz/) | ⚪ in pausa |  | 2026-12-11 |  |
 | — | [Il Tacco di Bacco – musical](https://iltaccodibacco.it/parma/musical/) | ⚪ in pausa |  | 2026-12-11 |  |
 | — | [Il Tacco di Bacco – nightlife](https://iltaccodibacco.it/parma/nightlife/) | ⚪ in pausa |  | 2026-12-10 |  |
+| — | [Oooh.events – biglietteria](https://oooh.events/) | ⚪ in pausa |  | 2026-12-27 |  |
 
 ### Pagine sorvegliate (la sentinella dice se cambiano)
 

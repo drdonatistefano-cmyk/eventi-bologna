@@ -61,45 +61,45 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 ## Padova
 
-12 fonti danno spettacoli su 24.
+13 fonti danno spettacoli su 24.
 
 ### Teatri e luoghi
 
 | comune | fonte | stato | spettacoli | letta il | nota |
 |---|---|---|---|---|---|
-| Albignasego | [Tecnogas Auditorium di Albignasego – eventi](https://www.auditoriumalbignasego.it/eventi/) | 🟢 dà spettacoli | 8 | 2026-12-26 |  |
-| Padova | [Big Club](https://www.big-club.com/calendario) | 🟢 dà spettacoli | 5 | 2026-12-26 |  |
-| Padova | [Gran Teatro GEOX di Padova](https://zedlive.com/eventi/) | 🟢 dà spettacoli | 31 | 2026-12-26 |  |
-| Padova | [Hall](https://rivieradisco.it/tickets/hall-disco/) | 🟢 dà spettacoli | 9 | 2026-12-26 |  |
-| Padova | [Teatro Stabile del Veneto – Padova](https://www.teatrostabileveneto.it/programma-stagione-26-27-teatro-stabile-del-veneto) | 🟢 dà spettacoli | 10 | 2026-12-26 |  |
-| — | [Teatro Da Ponte – in tour](https://teatrolorenzodaponte.it/in-tour-2/) | 🟡 letta, 0 spettacoli |  | 2026-12-26 |  |
+| Albignasego | [Tecnogas Auditorium di Albignasego – eventi](https://www.auditoriumalbignasego.it/eventi/) | 🟢 dà spettacoli | 8 | 2026-12-27 |  |
+| Padova | [Big Club](https://www.big-club.com/calendario) | 🟢 dà spettacoli | 4 | 2026-12-27 |  |
+| Padova | [Gran Teatro GEOX di Padova](https://zedlive.com/eventi/) | 🟢 dà spettacoli | 31 | 2026-12-27 |  |
+| Padova | [Hall](https://rivieradisco.it/tickets/hall-disco/) | 🟢 dà spettacoli | 9 | 2026-12-27 |  |
+| Padova | [Orchestra di Padova e del Veneto – calendario](https://www.opvorchestra.it/calendario/2027/01) | 🟢 dà spettacoli | 11 | 2026-12-27 |  |
+| Padova | [Teatro Stabile del Veneto – Padova](https://www.teatrostabileveneto.it/programma-stagione-26-27-teatro-stabile-del-veneto) | 🟢 dà spettacoli | 10 | 2026-12-27 |  |
+| — | [Teatro Da Ponte – in tour](https://teatrolorenzodaponte.it/in-tour-2/) | 🟡 letta, 0 spettacoli |  | 2026-12-27 |  |
 | Abano Terme | [CRC – Anima & Musica](https://www.animaemusica.com/events/?ical=1) | ⚪ in pausa |  | 2026-12-17 |  |
 | Padova | [Centro Culturale Altinate/San Gaetano](https://www.taleateatro.eu/spettacoli/) | ⚪ in pausa |  | 2026-12-17 |  |
 | Padova | [Hall Padova](https://www.hallpadova.it/eventi/) | ⚪ in pausa |  | 2026-12-17 |  |
 | Padova | [Istituto di Cultura Italo Tedesco](https://www.icit.it/archivio/) | ⚪ in pausa |  | 2026-12-17 |  |
-| Padova | [Orchestra di Padova e del Veneto – calendario](https://www.opvorchestra.it/calendario/2027/01) | 🔵 nuova |  |  |  |
 
 ### Circuiti regionali
 
 | comune | fonte | stato | spettacoli | letta il | nota |
 |---|---|---|---|---|---|
-| — | [Arteven – circuito del Veneto](https://www.myarteven.it/) | 🟢 dà spettacoli | 54 | 2026-12-26 |  |
+| — | [Arteven – circuito del Veneto](https://www.myarteven.it/) | 🟢 dà spettacoli | 54 | 2026-12-27 |  |
 
 ### Agende, giornali e biglietterie
 
 | comune | fonte | stato | spettacoli | letta il | nota |
 |---|---|---|---|---|---|
-| — | [Giornale – padovaoggi.it](https://www.padovaoggi.it/eventi/) | 🟢 dà spettacoli | 13 | 2026-12-26 |  |
-| — | [Il Tacco di Bacco – cabaret](https://iltaccodibacco.it/padova/cabaret/) | 🟢 dà spettacoli | 6 | 2026-12-26 |  |
-| — | [Il Tacco di Bacco – concerti](https://iltaccodibacco.it/padova/concerti/) | 🟢 dà spettacoli | 16 | 2026-12-26 |  |
-| — | [Il Tacco di Bacco – musical](https://iltaccodibacco.it/padova/musical/) | 🟢 dà spettacoli | 1 | 2026-12-26 |  |
-| — | [Il Tacco di Bacco – spettacoli](https://iltaccodibacco.it/padova/spettacoli/) | 🟢 dà spettacoli | 17 | 2026-12-26 |  |
-| — | [Songkick – concerti](https://www.songkick.com/metro-areas/57241-italy-padua) | 🟢 dà spettacoli | 47 | 2026-12-26 |  |
-| — | [Oooh.events – biglietteria](https://oooh.events/) | 🟡 letta, 0 spettacoli |  | 2026-12-26 |  |
+| — | [Giornale – padovaoggi.it](https://www.padovaoggi.it/eventi/) | 🟢 dà spettacoli | 11 | 2026-12-27 |  |
+| — | [Il Tacco di Bacco – cabaret](https://iltaccodibacco.it/padova/cabaret/) | 🟢 dà spettacoli | 6 | 2026-12-27 |  |
+| — | [Il Tacco di Bacco – concerti](https://iltaccodibacco.it/padova/concerti/) | 🟢 dà spettacoli | 16 | 2026-12-27 |  |
+| — | [Il Tacco di Bacco – musical](https://iltaccodibacco.it/padova/musical/) | 🟢 dà spettacoli | 1 | 2026-12-27 |  |
+| — | [Il Tacco di Bacco – spettacoli](https://iltaccodibacco.it/padova/spettacoli/) | 🟢 dà spettacoli | 17 | 2026-12-27 |  |
+| — | [Songkick – concerti](https://www.songkick.com/metro-areas/57241-italy-padua) | 🟢 dà spettacoli | 47 | 2026-12-27 |  |
 | — | [Il Tacco di Bacco – classica-lirica-sinfonica](https://iltaccodibacco.it/padova/classica-lirica-sinfonica/) | ⚪ in pausa |  | 2026-12-11 |  |
 | — | [Il Tacco di Bacco – danza](https://iltaccodibacco.it/padova/danza/) | ⚪ in pausa |  | 2026-12-11 |  |
 | — | [Il Tacco di Bacco – jazz](https://iltaccodibacco.it/padova/jazz/) | ⚪ in pausa |  | 2026-12-11 |  |
 | — | [Il Tacco di Bacco – nightlife](https://iltaccodibacco.it/padova/nightlife/) | ⚪ in pausa |  | 2026-12-11 |  |
+| — | [Oooh.events – biglietteria](https://oooh.events/) | ⚪ in pausa |  | 2026-12-27 |  |
 | — | [Xceed – serate e club](https://xceed.me/it/padova/events) | ⚪ in pausa |  | 2026-12-17 |  |
 
 ### Pagine sorvegliate (la sentinella dice se cambiano)
@@ -237,19 +237,19 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 | comune | fonte | stato | spettacoli | letta il | nota |
 |---|---|---|---|---|---|
-| — | [Teatro Da Ponte – in tour](https://teatrolorenzodaponte.it/in-tour-2/) | 🟢 dà spettacoli | 4 | 2026-12-26 |  |
-| Jesolo | [Capannina Beach](https://capanninabeach.it/index.php/eventi/) | 🟢 dà spettacoli | 16 | 2026-12-26 |  |
-| Jesolo | [Villa Giulia](https://villagiuliajesolo.com/experience-category/appuntamenti/) | 🟢 dà spettacoli | 1 | 2026-12-26 |  |
-| Portogruaro | [Teatro Luigi Russolo](https://www.teatrorussolo.it) | 🟢 dà spettacoli | 16 | 2026-12-26 |  |
-| Venezia | [Argo16](https://argo16.it/eventi/) | 🟢 dà spettacoli | 1 | 2026-12-26 |  |
-| Venezia | [Teatro Stabile del Veneto – Venezia](https://www.teatrostabileveneto.it/programma-stagione-26-27-teatro-stabile-del-veneto) | 🟢 dà spettacoli | 9 | 2026-12-26 |  |
+| — | [Teatro Da Ponte – in tour](https://teatrolorenzodaponte.it/in-tour-2/) | 🟢 dà spettacoli | 4 | 2026-12-27 |  |
+| Jesolo | [Capannina Beach](https://capanninabeach.it/index.php/eventi/) | 🟢 dà spettacoli | 15 | 2026-12-27 |  |
+| Portogruaro | [Teatro Luigi Russolo](https://www.teatrorussolo.it) | 🟢 dà spettacoli | 16 | 2026-12-27 |  |
+| Venezia | [Argo16](https://argo16.it/eventi/) | 🟢 dà spettacoli | 1 | 2026-12-27 |  |
+| Venezia | [Teatro La Fenice – calendario](https://www.teatrolafenice.it/calendario/) | 🟢 dà spettacoli | 40 | 2026-12-27 |  |
+| Venezia | [Teatro Stabile del Veneto – Venezia](https://www.teatrostabileveneto.it/programma-stagione-26-27-teatro-stabile-del-veneto) | 🟢 dà spettacoli | 9 | 2026-12-27 |  |
+| Jesolo | [Villa Giulia](https://villagiuliajesolo.com/experience-category/appuntamenti/) | 🟡 letta, 0 spettacoli |  | 2026-12-27 |  |
 | Jesolo | [King's Club](https://www.kingsclubjesolo.it/eventi/) | ⚪ in pausa |  | 2026-12-17 |  |
 | Venezia | [C.T.R. (centro teatrale di ricerca)](https://www.ctrteatro.it/news/) | ⚪ in pausa |  | 2026-12-17 |  |
 | Venezia | [Fortuny Showroom and Factory](https://fortuny.visitmuve.it/evento/) | ⚪ in pausa |  | 2026-12-17 |  |
 | Venezia | [Museo della Musica](https://www.museodellamusica.com/i-tours/xxxv-stagione-concertistica-interpreti-veneziani) | ⚪ in pausa |  | 2026-12-17 |  |
 | Venezia | [Teatro Corso](https://www.teatrocorso.it/) | ⚪ in pausa |  | 2026-12-10 |  |
 | Venezia | [Teatro Toniolo](https://www.culturavenezia.it/toniolo) | ⚪ in pausa |  | 2026-12-11 |  |
-| Venezia | [Teatro La Fenice – calendario](https://www.teatrolafenice.it/calendario/) | 🔵 nuova |  |  |  |
 | Venezia | [Teatro Goldoni](https://www.teatrostabileveneto.it/) | ⛔ ferma |  | 2026-12-10 | 27/12/2026: non dava più niente; il teatro lo legge «Teatro Stabile del Veneto – Venezia» |
 | Venezia | [Teatro La Fenice](https://www.teatrolafenice.it/calendario/) | ⛔ ferma |  | 2026-12-10 | 27/12/2026: non dava più niente; il teatro lo legge «Teatro La Fenice – calendario» |
 
@@ -257,17 +257,17 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 | comune | fonte | stato | spettacoli | letta il | nota |
 |---|---|---|---|---|---|
-| — | [Arteven – circuito del Veneto](https://www.myarteven.it/) | 🟢 dà spettacoli | 115 | 2026-12-26 |  |
+| — | [Arteven – circuito del Veneto](https://www.myarteven.it/) | 🟢 dà spettacoli | 115 | 2026-12-27 |  |
 
 ### Agende, giornali e biglietterie
 
 | comune | fonte | stato | spettacoli | letta il | nota |
 |---|---|---|---|---|---|
-| — | [Giornale – veneziatoday.it](https://www.veneziatoday.it/eventi/) | 🟢 dà spettacoli | 18 | 2026-12-26 |  |
-| — | [Il Tacco di Bacco – classica-lirica-sinfonica](https://iltaccodibacco.it/venezia/classica-lirica-sinfonica/) | 🟢 dà spettacoli | 2 | 2026-12-26 |  |
-| — | [Il Tacco di Bacco – concerti](https://iltaccodibacco.it/venezia/concerti/) | 🟢 dà spettacoli | 10 | 2026-12-26 |  |
-| — | [Songkick – concerti](https://www.songkick.com/metro-areas/30387-italy-venice) | 🟢 dà spettacoli | 22 | 2026-12-26 |  |
-| — | [Xceed – serate e club](https://xceed.me/it/venezia/events) | 🟢 dà spettacoli | 4 | 2026-12-26 |  |
+| — | [Giornale – veneziatoday.it](https://www.veneziatoday.it/eventi/) | 🟢 dà spettacoli | 15 | 2026-12-27 |  |
+| — | [Il Tacco di Bacco – classica-lirica-sinfonica](https://iltaccodibacco.it/venezia/classica-lirica-sinfonica/) | 🟢 dà spettacoli | 2 | 2026-12-27 |  |
+| — | [Il Tacco di Bacco – concerti](https://iltaccodibacco.it/venezia/concerti/) | 🟢 dà spettacoli | 10 | 2026-12-27 |  |
+| — | [Songkick – concerti](https://www.songkick.com/metro-areas/30387-italy-venice) | 🟢 dà spettacoli | 22 | 2026-12-27 |  |
+| — | [Xceed – serate e club](https://xceed.me/it/venezia/events) | 🟢 dà spettacoli | 4 | 2026-12-27 |  |
 | — | [Il Tacco di Bacco – cabaret](https://iltaccodibacco.it/venezia/cabaret/) | ⚪ in pausa |  | 2026-12-10 |  |
 | — | [Il Tacco di Bacco – danza](https://iltaccodibacco.it/venezia/danza/) | ⚪ in pausa |  | 2026-12-10 |  |
 | — | [Il Tacco di Bacco – jazz](https://iltaccodibacco.it/venezia/jazz/) | ⚪ in pausa |  | 2026-12-10 |  |
@@ -329,54 +329,54 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 ## Verona
 
-20 fonti danno spettacoli su 33.
+22 fonti danno spettacoli su 33.
 
 ### Teatri e luoghi
 
 | comune | fonte | stato | spettacoli | letta il | nota |
 |---|---|---|---|---|---|
-| — | [Nuovo Teatro Verdi di Montecatini – spettacoli](https://www.teatroverdimontecatini.it/) | 🟢 dà spettacoli | 1 | 2026-12-26 |  |
-| — | [Teatro Telaio – calendario](https://www.teatrotelaio.it/calendario/) | 🟢 dà spettacoli | 1 | 2026-12-26 |  |
-| Isola della Scala | [Teatro Capitan Bovo di Isola della Scala – stagione](https://capitanbovo.it/teatro) | 🟢 dà spettacoli | 6 | 2026-12-26 |  |
-| Verona | [Dorian Gray](https://www.discotecadoriangray.it) | 🟢 dà spettacoli | 4 | 2026-12-26 |  |
-| Verona | [Modus](https://modusverona.it/spettacolo/) | 🟢 dà spettacoli | 11 | 2026-12-26 |  |
-| Verona | [Teatro Camploy](https://www.spettacoloverona.it/) | 🟢 dà spettacoli | 4 | 2026-12-26 |  |
-| Verona | [Teatro Filarmonico](https://www.accademiafilarmonica.org/eventi) | 🟢 dà spettacoli | 4 | 2026-12-26 |  |
-| Verona | [Teatro Ristori](https://www.teatroristori.org/calendario/) | 🟢 dà spettacoli | 8 | 2026-12-26 |  |
-| Verona | [Teatro Ristori di Verona – prossimamente](https://www.teatroristori.org/) | 🟢 dà spettacoli | 3 | 2026-12-26 |  |
+| — | [Nuovo Teatro Verdi di Montecatini – spettacoli](https://www.teatroverdimontecatini.it/) | 🟢 dà spettacoli | 2 | 2026-12-27 |  |
+| — | [Teatro Telaio – calendario](https://www.teatrotelaio.it/calendario/) | 🟢 dà spettacoli | 1 | 2026-12-27 |  |
+| Isola della Scala | [Teatro Capitan Bovo di Isola della Scala – stagione](https://capitanbovo.it/teatro) | 🟢 dà spettacoli | 6 | 2026-12-27 |  |
+| Verona | [Dorian Gray](https://www.discotecadoriangray.it) | 🟢 dà spettacoli | 3 | 2026-12-27 |  |
+| Verona | [Fondazione Arena – Teatro Filarmonico 2027](https://www.arena.it/teatro-filarmonico-verona/biglietti/abbonamenti-e-carnet/) | 🟢 dà spettacoli | 6 | 2026-12-27 |  |
+| Verona | [Fondazione Arena – concerti al Filarmonico 2027](https://www.arena.it/teatro-filarmonico-verona/biglietti/abbonamenti-e-carnet/) | 🟢 dà spettacoli | 8 | 2026-12-27 |  |
+| Verona | [Modus](https://modusverona.it/spettacolo/) | 🟢 dà spettacoli | 11 | 2026-12-27 |  |
+| Verona | [Teatro Camploy](https://www.spettacoloverona.it/) | 🟢 dà spettacoli | 4 | 2026-12-27 |  |
+| Verona | [Teatro Filarmonico](https://www.accademiafilarmonica.org/eventi) | 🟢 dà spettacoli | 4 | 2026-12-27 |  |
+| Verona | [Teatro Ristori](https://www.teatroristori.org/calendario/) | 🟢 dà spettacoli | 8 | 2026-12-27 |  |
+| Verona | [Teatro Ristori di Verona – prossimamente](https://www.teatroristori.org/) | 🟢 dà spettacoli | 3 | 2026-12-27 |  |
 | Grezzana | [CEA - centro educazione artistica](https://prolocogrezzana.it/2026/09/07/spettacolo-pirotecnico-annullato-sagra-grezzana-2026-stasera-si-balla-con-larry-band/) | ⚪ in pausa |  | 2026-12-17 |  |
 | Grezzana | [ValART - Valpantena arts centre](https://www.valart.it/eventi-valart) | ⚪ in pausa |  | 2026-12-17 |  |
 | Verona | [Arena di Verona](https://www.arena.it/it/arena-di-verona-opera-festival) | ⚪ in pausa |  | 2026-12-11 |  |
 | Verona | [Teatro Nuovo](https://www.teatronuovoverona.it/) | ⚪ in pausa |  | 2026-12-11 |  |
 | Verona | [Teatro Santa Teresa](https://www.teatrosantateresa.org/teatro-aperto-2026.html) | ⚪ in pausa |  | 2026-12-17 |  |
-| Verona | [Fondazione Arena – Teatro Filarmonico 2027](https://www.arena.it/teatro-filarmonico-verona/biglietti/abbonamenti-e-carnet/) | 🔵 nuova |  |  |  |
-| Verona | [Fondazione Arena – concerti al Filarmonico 2027](https://www.arena.it/teatro-filarmonico-verona/biglietti/abbonamenti-e-carnet/) | 🔵 nuova |  |  |  |
-| Verona | [Teatro Filarmonico](https://www.arena.it/it/teatro-filarmonico) | ⛔ ferma | 4 | 2026-12-26 | 27/12/2026: non dava più niente; il teatro lo legge «Fondazione Arena – Teatro Filarmonico 2027» |
+| Verona | [Teatro Filarmonico](https://www.arena.it/it/teatro-filarmonico) | ⛔ ferma | 4 | 2026-12-27 | 27/12/2026: non dava più niente; il teatro lo legge «Fondazione Arena – Teatro Filarmonico 2027» |
 
 ### Circuiti regionali
 
 | comune | fonte | stato | spettacoli | letta il | nota |
 |---|---|---|---|---|---|
-| — | [Arteven – circuito del Veneto](https://www.myarteven.it/) | 🟢 dà spettacoli | 21 | 2026-12-26 |  |
+| — | [Arteven – circuito del Veneto](https://www.myarteven.it/) | 🟢 dà spettacoli | 21 | 2026-12-27 |  |
 
 ### Agende, giornali e biglietterie
 
 | comune | fonte | stato | spettacoli | letta il | nota |
 |---|---|---|---|---|---|
-| — | [Giornale – veronasera.it](https://www.veronasera.it/eventi/) | 🟢 dà spettacoli | 36 | 2026-12-26 |  |
-| — | [Il Tacco di Bacco – cabaret](https://iltaccodibacco.it/verona/cabaret/) | 🟢 dà spettacoli | 2 | 2026-12-26 |  |
-| — | [Il Tacco di Bacco – classica-lirica-sinfonica](https://iltaccodibacco.it/verona/classica-lirica-sinfonica/) | 🟢 dà spettacoli | 5 | 2026-12-26 |  |
-| — | [Il Tacco di Bacco – concerti](https://iltaccodibacco.it/verona/concerti/) | 🟢 dà spettacoli | 8 | 2026-12-26 |  |
-| — | [Il Tacco di Bacco – musical](https://iltaccodibacco.it/verona/musical/) | 🟢 dà spettacoli | 2 | 2026-12-26 |  |
-| — | [Il Tacco di Bacco – spettacoli](https://iltaccodibacco.it/verona/spettacoli/) | 🟢 dà spettacoli | 16 | 2026-12-26 |  |
-| — | [Songkick – concerti](https://www.songkick.com/metro-areas/30388-italy-verona) | 🟢 dà spettacoli | 31 | 2026-12-26 |  |
-| — | [veronaevents – concerti](https://www.veronaevents.it/eventi/concerti) | 🟢 dà spettacoli | 48 | 2026-12-26 |  |
-| — | [veronaevents – opera](https://www.veronaevents.it/eventi/opera) | 🟢 dà spettacoli | 58 | 2026-12-26 |  |
-| — | [veronaevents – teatro](https://www.veronaevents.it/eventi/teatro) | 🟢 dà spettacoli | 28 | 2026-12-26 |  |
-| — | [Oooh.events – biglietteria](https://oooh.events/) | 🟡 letta, 0 spettacoli |  | 2026-12-26 |  |
+| — | [Giornale – veronasera.it](https://www.veronasera.it/eventi/) | 🟢 dà spettacoli | 35 | 2026-12-27 |  |
+| — | [Il Tacco di Bacco – cabaret](https://iltaccodibacco.it/verona/cabaret/) | 🟢 dà spettacoli | 2 | 2026-12-27 |  |
+| — | [Il Tacco di Bacco – classica-lirica-sinfonica](https://iltaccodibacco.it/verona/classica-lirica-sinfonica/) | 🟢 dà spettacoli | 5 | 2026-12-27 |  |
+| — | [Il Tacco di Bacco – concerti](https://iltaccodibacco.it/verona/concerti/) | 🟢 dà spettacoli | 8 | 2026-12-27 |  |
+| — | [Il Tacco di Bacco – musical](https://iltaccodibacco.it/verona/musical/) | 🟢 dà spettacoli | 2 | 2026-12-27 |  |
+| — | [Il Tacco di Bacco – spettacoli](https://iltaccodibacco.it/verona/spettacoli/) | 🟢 dà spettacoli | 16 | 2026-12-27 |  |
+| — | [Songkick – concerti](https://www.songkick.com/metro-areas/30388-italy-verona) | 🟢 dà spettacoli | 31 | 2026-12-27 |  |
+| — | [veronaevents – concerti](https://www.veronaevents.it/eventi/concerti) | 🟢 dà spettacoli | 46 | 2026-12-27 |  |
+| — | [veronaevents – opera](https://www.veronaevents.it/eventi/opera) | 🟢 dà spettacoli | 58 | 2026-12-27 |  |
+| — | [veronaevents – teatro](https://www.veronaevents.it/eventi/teatro) | 🟢 dà spettacoli | 28 | 2026-12-27 |  |
 | — | [Il Tacco di Bacco – danza](https://iltaccodibacco.it/verona/danza/) | ⚪ in pausa |  | 2026-12-11 |  |
 | — | [Il Tacco di Bacco – jazz](https://iltaccodibacco.it/verona/jazz/) | ⚪ in pausa |  | 2026-12-11 |  |
 | — | [Il Tacco di Bacco – nightlife](https://iltaccodibacco.it/verona/nightlife/) | ⚪ in pausa |  | 2026-12-11 |  |
+| — | [Oooh.events – biglietteria](https://oooh.events/) | ⚪ in pausa |  | 2026-12-27 |  |
 | — | [Xceed – serate e club](https://xceed.me/it/verona/events) | ⚪ in pausa |  | 2026-12-11 |  |
 
 ### Pagine sorvegliate (la sentinella dice se cambiano)

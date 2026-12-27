@@ -4,22 +4,22 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 ## Ancona
 
-14 fonti danno spettacoli su 26.
+15 fonti danno spettacoli su 26.
 
 ### Teatri e luoghi
 
 | comune | fonte | stato | spettacoli | letta il | nota |
 |---|---|---|---|---|---|
-| — | [Filarmonica Marchigiana – stagione](https://www.filarmonicamarchigiana.com/stagione) | 🟢 dà spettacoli | 9 | 2026-12-26 |  |
-| — | [Teatro Telaio – calendario](https://www.teatrotelaio.it/calendario/) | 🟢 dà spettacoli | 1 | 2026-12-26 |  |
-| Ancona | [Amici della Musica di Ancona – stagione](https://www.amicimusica.an.it/events/stagione-concertistica-2026-2027) | 🟢 dà spettacoli | 5 | 2026-12-26 |  |
-| Ancona | [MarcheTeatro – prosa e danza di Ancona](https://www.marcheteatro.it/stagione-2026-27-di-ancona-prosa-danza/) | 🟢 dà spettacoli | 14 | 2026-12-26 |  |
-| Fabriano | [Teatro San Giovanni Bosco di Fabriano – stagione](https://www.teatrosangiovannibosco.it/) | 🟢 dà spettacoli | 13 | 2026-12-26 |  |
-| Senigallia | [Mamamia – concerti](https://www.mamamia.it/eventi) | 🟢 dà spettacoli | 1 | 2026-12-26 |  |
+| — | [Filarmonica Marchigiana – stagione](https://www.filarmonicamarchigiana.com/stagione) | 🟢 dà spettacoli | 9 | 2026-12-27 |  |
+| — | [Teatro Telaio – calendario](https://www.teatrotelaio.it/calendario/) | 🟢 dà spettacoli | 1 | 2026-12-27 |  |
+| Ancona | [Amici della Musica di Ancona – stagione](https://www.amicimusica.an.it/events/stagione-concertistica-2026-2027) | 🟢 dà spettacoli | 5 | 2026-12-27 |  |
+| Ancona | [MarcheTeatro – prosa e danza di Ancona](https://www.marcheteatro.it/stagione-2026-27-di-ancona-prosa-danza/) | 🟢 dà spettacoli | 14 | 2026-12-27 |  |
+| Fabriano | [Teatro San Giovanni Bosco di Fabriano – stagione](https://www.teatrosangiovannibosco.it/) | 🟢 dà spettacoli | 13 | 2026-12-27 |  |
+| Senigallia | [Mamamia – concerti](https://www.mamamia.it/eventi) | 🟢 dà spettacoli | 1 | 2026-12-27 |  |
+| Senigallia | [Teatro Nuovo Melograno – stagione](https://www.nuovomelograno.it/stagione-teatrale-2026-2027.html) | 🟢 dà spettacoli | 7 | 2026-12-27 |  |
 | Maiolati Spontini | [Teatro Gaspare Spontini](https://www.museospontini.it/eventi/mostre-ed-eventi-passati/) | ⚪ in pausa |  | 2026-12-17 |  |
 | Montemarciano | [Teatro Vittorio Alfieri](http://www.montemarcianoturismo.it/category/news/eventi/) | ⚪ in pausa |  | 2026-12-17 |  |
 | Sassoferrato | [Teatro del Sentino](https://www.sassoferratoturismo.it/events/?ical=1) | ⚪ in pausa |  | 2026-12-17 |  |
-| Senigallia | [Teatro Nuovo Melograno – stagione](https://www.nuovomelograno.it/stagione-teatrale-2026-2027.html) | 🔵 nuova |  |  |  |
 | Fabriano | [Teatro San Giovanni Bosco](https://www.teatrosangiovannibosco.it/category/spettacoli/spettacoli-interni/stagione-di-prosa/) | ⛔ ferma |  | 2026-12-17 | 26/12/2026: non dava più niente; il teatro lo legge «Teatro San Giovanni Bosco di Fabriano – stagione» |
 | Senigallia | [Teatro Nuovo Melograno](https://www.nuovomelograno.it/stagione-teatrale-2023-2024.html) | ⛔ ferma | 2 | 2026-12-26 | 27/12/2026: non dava più niente; il teatro lo legge «Teatro Nuovo Melograno – stagione» |
 
@@ -27,18 +27,18 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 | comune | fonte | stato | spettacoli | letta il | nota |
 |---|---|---|---|---|---|
-| — | [Giornale – anconatoday.it](https://www.anconatoday.it/eventi/) | 🟢 dà spettacoli | 3 | 2026-12-26 |  |
-| — | [Il Tacco di Bacco – cabaret](https://iltaccodibacco.it/ancona/cabaret/) | 🟢 dà spettacoli | 2 | 2026-12-26 |  |
-| — | [Il Tacco di Bacco – concerti](https://iltaccodibacco.it/ancona/concerti/) | 🟢 dà spettacoli | 8 | 2026-12-26 |  |
-| — | [Il Tacco di Bacco – danza](https://iltaccodibacco.it/ancona/danza/) | 🟢 dà spettacoli | 1 | 2026-12-26 |  |
-| — | [Il Tacco di Bacco – musical](https://iltaccodibacco.it/ancona/musical/) | 🟢 dà spettacoli | 1 | 2026-12-26 |  |
-| — | [Il Tacco di Bacco – spettacoli](https://iltaccodibacco.it/ancona/spettacoli/) | 🟢 dà spettacoli | 11 | 2026-12-26 |  |
-| Ancona | [Agenda – teatrodellemuse.org](http://www.teatrodellemuse.org/?ical=1) | 🟢 dà spettacoli | 27 | 2026-12-26 |  |
-| Ancona | [Marche Teatro](https://www.marcheteatro.it) | 🟢 dà spettacoli | 27 | 2026-12-26 |  |
-| — | [Oooh.events – biglietteria](https://oooh.events/) | 🟡 letta, 0 spettacoli |  | 2026-12-26 |  |
+| — | [Giornale – anconatoday.it](https://www.anconatoday.it/eventi/) | 🟢 dà spettacoli | 2 | 2026-12-27 |  |
+| — | [Il Tacco di Bacco – cabaret](https://iltaccodibacco.it/ancona/cabaret/) | 🟢 dà spettacoli | 2 | 2026-12-27 |  |
+| — | [Il Tacco di Bacco – concerti](https://iltaccodibacco.it/ancona/concerti/) | 🟢 dà spettacoli | 8 | 2026-12-27 |  |
+| — | [Il Tacco di Bacco – danza](https://iltaccodibacco.it/ancona/danza/) | 🟢 dà spettacoli | 1 | 2026-12-27 |  |
+| — | [Il Tacco di Bacco – musical](https://iltaccodibacco.it/ancona/musical/) | 🟢 dà spettacoli | 1 | 2026-12-27 |  |
+| — | [Il Tacco di Bacco – spettacoli](https://iltaccodibacco.it/ancona/spettacoli/) | 🟢 dà spettacoli | 11 | 2026-12-27 |  |
+| Ancona | [Agenda – teatrodellemuse.org](http://www.teatrodellemuse.org/?ical=1) | 🟢 dà spettacoli | 27 | 2026-12-27 |  |
+| Ancona | [Marche Teatro](https://www.marcheteatro.it) | 🟢 dà spettacoli | 27 | 2026-12-27 |  |
 | — | [Il Tacco di Bacco – classica-lirica-sinfonica](https://iltaccodibacco.it/ancona/classica-lirica-sinfonica/) | ⚪ in pausa |  | 2026-12-17 |  |
 | — | [Il Tacco di Bacco – jazz](https://iltaccodibacco.it/ancona/jazz/) | ⚪ in pausa |  | 2026-12-15 |  |
 | — | [Il Tacco di Bacco – nightlife](https://iltaccodibacco.it/ancona/nightlife/) | ⚪ in pausa |  | 2026-12-15 |  |
+| — | [Oooh.events – biglietteria](https://oooh.events/) | ⚪ in pausa |  | 2026-12-27 |  |
 | — | [Xceed – serate e club](https://xceed.me/it/ancona/events) | ⚪ in pausa |  | 2026-12-15 |  |
 | Jesi | [Fondazione Pergolesi Spontini (Jesi)](http://www.fondazionepergolesispontini.com/?ical=1) | ⚪ in pausa |  | 2026-12-22 |  |
 
