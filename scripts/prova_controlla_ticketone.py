@@ -29,6 +29,8 @@ assert fai(S(AR, titolo="ORT – Orchestra"), P("5555555", "2098-03-10", "ORT - 
 x = {"biglietti": AR, "data": "2098-03-10", "fino": "2098-03-10", "luogo": "Teatro Verdi", "citta": "Firenze", "indirizzo": "x", "disp": "disponibile"}
 T.sale_note = lambda s: {"Teatro di Fiesole": ("Teatro di Fiesole", "Fiesole", "Largo Piero Farulli 1")}
 T.applica(x, {T.chiave(AR, "2098-03-10", "Firenze"): {"fai": "sala", "sala": "Teatro di Fiesole", "link": "u"}}, "fi"); assert (x["luogo"], x["citta"], x["biglietti"]) == ("Teatro di Fiesole", "Fiesole", "u")
+_o = dict(P("5555555", "2098-03-12", "Il lago dei cigni"), url="https://www.ticketone.it/event/il-lago-compagnia-teatro-esempio-5555555/")
+assert fai(S(AR, titolo="Compagnia Teatro Esempio"), _o)[1] == "togli link", "il nome del teatro nell'indirizzo non è il titolo"
 assert fai(S(AR, titolo="Fs: In Viaggio"), P("5555555", "2098-03-12", "Monica Calcagni - Il mio viaggio al fianco delle donne"))[1] == "togli link"
 assert fai(S(AR, titolo="Paolo Ruffini e Compagnia Mayor Von Frinzius"), P("5555555", "2098-03-10", "Paolo Ruffini - Din Don Down"))[1] == "link"
 assert fai(S(AR, titolo="Carlo Rossi in L’esorcismo di Tonino"), P("5555555", "2098-03-10", "Carlo Rossi - L'esorcismo di Tonino"))[1] == "link"

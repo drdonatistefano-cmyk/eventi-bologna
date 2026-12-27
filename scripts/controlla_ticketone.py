@@ -131,7 +131,7 @@ def senza_data(e, tutti):
     validi = [x for x in tutti if x["url"] and x["data"] >= OGGI and stesso_posto(e, x) and not PARCHEGGIO.search(x["nome"]) and not PACCHETTO.search(x["nome"])]
     nomi = lambda x: (x["nome"], x["gruppo_nome"], re.sub(r"-?\d{5,}/?$", "", x["url"].split("/event/")[-1]).replace("-", " "))
     # per cambiare data o sala il titolo intero deve essere lo stesso («Fs: In Viaggio» non è «Il mio viaggio al fianco delle donne»)
-    T0 = TP._parole(e["titolo"]); stessi = [x for x in validi if T0 and any(T0 <= TP._parole(n) or (TP._parole(n) and TP._parole(n) <= T0) for n in nomi(x))]
+    T0 = TP._parole(e["titolo"]); stessi = [x for x in validi if T0 and any(T0 <= TP._parole(n) or (TP._parole(n) and TP._parole(n) <= T0) for n in nomi(x)[:2])]   # non l'indirizzo: contiene anche il nome del teatro
     in_sala = lambda x: TP.stesso_titolo(x["luogo"], e["luogo"]); nei_giorni = lambda x: e["data"] <= x["data"] <= e["fino"]
     sala = [x for x in stessi if in_sala(x)]
     # nella stessa sala e nello stesso giorno basta riconoscere un pezzo del titolo, o due parole («Paolo Ruffini e Compagnia Mayor»)
@@ -302,6 +302,8 @@ def applica_a_tutto():
             i = t.index("="); d = json.loads(t[i + 1:].rstrip().rstrip(";")); tieni, cambiato = [], False
             for e in d[k]:
                 x = applica(e, sigla=s)
+                # la data o la sala giusta c'era già con lo stesso biglietto: questa è un doppione
+                if x.startswith(("data di", "sala di")) and any(y is not e and y["data"] == e["data"] and numero(y.get("biglietti")) == numero(e["biglietti"]) for y in d[k]): x = "annullato"; n["doppioni della data giusta"] += 1; print("  doppione:", s, e.get("id"), e["data"], e.get("artista", "")[:45])
                 if x: n[x.split(":")[0]] += 1; cambiato = True; print(" ", s, e.get("id"), e["data"], e.get("artista", "")[:45], "→", x)
                 if x != "annullato": tieni.append(e)
             if cambiato: d[k] = tieni; open(pf, "w", encoding="utf-8").write(t[:i + 1] + json.dumps(d, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/") + ";\n")
