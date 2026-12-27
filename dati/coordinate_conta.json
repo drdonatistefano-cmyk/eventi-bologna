@@ -9,14 +9,14 @@
   "comune": 12,
   "manca": 0
  },
- "Milano": {
-  "luogo": 335,
-  "comune": 10,
-  "manca": 0
- },
  "Napoli": {
   "luogo": 181,
   "comune": 11,
+  "manca": 0
+ },
+ "Milano": {
+  "luogo": 335,
+  "comune": 10,
   "manca": 0
  },
  "Torino": {
@@ -39,11 +39,6 @@
   "comune": 8,
   "manca": 0
  },
- "Bologna": {
-  "luogo": 204,
-  "comune": 6,
-  "manca": 0
- },
  "Rimini": {
   "luogo": 141,
   "comune": 7,
@@ -59,6 +54,11 @@
   "comune": 7,
   "manca": 0
  },
+ "Bologna": {
+  "luogo": 204,
+  "comune": 6,
+  "manca": 0
+ },
  "Forlì-Cesena": {
   "luogo": 121,
   "comune": 6,
@@ -67,11 +67,6 @@
  "Cagliari": {
   "luogo": 29,
   "comune": 6,
-  "manca": 0
- },
- "Pordenone": {
-  "luogo": 36,
-  "comune": 5,
   "manca": 0
  },
  "Pesaro e Urbino": {
@@ -104,9 +99,9 @@
   "comune": 5,
   "manca": 0
  },
- "Udine": {
-  "luogo": 55,
-  "comune": 4,
+ "Pordenone": {
+  "luogo": 36,
+  "comune": 5,
   "manca": 0
  },
  "Frosinone": {
@@ -124,29 +119,14 @@
   "comune": 4,
   "manca": 0
  },
- "Arezzo": {
-  "luogo": 37,
-  "comune": 2,
-  "manca": 0
- },
- "Brescia": {
-  "luogo": 84,
-  "comune": 3,
+ "Udine": {
+  "luogo": 55,
+  "comune": 4,
   "manca": 0
  },
  "Caserta": {
   "luogo": 37,
   "comune": 4,
-  "manca": 0
- },
- "Modena": {
-  "luogo": 84,
-  "comune": 2,
-  "manca": 0
- },
- "Firenze": {
-  "luogo": 164,
-  "comune": 2,
   "manca": 0
  },
  "Verona": {
@@ -159,9 +139,9 @@
   "comune": 3,
   "manca": 0
  },
- "Padova": {
-  "luogo": 86,
-  "comune": 2,
+ "Brescia": {
+  "luogo": 84,
+  "comune": 3,
   "manca": 0
  },
  "Reggio Calabria": {
@@ -201,6 +181,26 @@
  },
  "Ferrara": {
   "luogo": 52,
+  "comune": 2,
+  "manca": 0
+ },
+ "Modena": {
+  "luogo": 84,
+  "comune": 2,
+  "manca": 0
+ },
+ "Firenze": {
+  "luogo": 164,
+  "comune": 2,
+  "manca": 0
+ },
+ "Padova": {
+  "luogo": 86,
+  "comune": 2,
+  "manca": 0
+ },
+ "Arezzo": {
+  "luogo": 37,
   "comune": 2,
   "manca": 0
  },
@@ -254,11 +254,6 @@
   "comune": 2,
   "manca": 0
  },
- "Foggia": {
-  "luogo": 35,
-  "comune": 1,
-  "manca": 0
- },
  "Potenza": {
   "luogo": 18,
   "comune": 2,
@@ -277,16 +272,6 @@
  "Monza e Brianza": {
   "luogo": 44,
   "comune": 2,
-  "manca": 0
- },
- "Parma": {
-  "luogo": 37,
-  "comune": 0,
-  "manca": 0
- },
- "Mantova": {
-  "luogo": 34,
-  "comune": 0,
   "manca": 0
  },
  "Bolzano": {
@@ -374,24 +359,9 @@
   "comune": 1,
   "manca": 0
  },
- "Ancona": {
-  "luogo": 52,
-  "comune": 0,
-  "manca": 0
- },
  "Nuoro": {
   "luogo": 26,
   "comune": 1,
-  "manca": 0
- },
- "Sud Sardegna": {
-  "luogo": 19,
-  "comune": 0,
-  "manca": 0
- },
- "Gorizia": {
-  "luogo": 20,
-  "comune": 0,
   "manca": 0
  },
  "Terni": {
@@ -411,6 +381,11 @@
  },
  "Cosenza": {
   "luogo": 33,
+  "comune": 1,
+  "manca": 0
+ },
+ "Foggia": {
+  "luogo": 35,
   "comune": 1,
   "manca": 0
  },
@@ -439,6 +414,11 @@
   "comune": 1,
   "manca": 0
  },
+ "Parma": {
+  "luogo": 37,
+  "comune": 0,
+  "manca": 0
+ },
  "Reggio Emilia": {
   "luogo": 57,
   "comune": 0,
@@ -446,6 +426,11 @@
  },
  "Piacenza": {
   "luogo": 43,
+  "comune": 0,
+  "manca": 0
+ },
+ "Mantova": {
+  "luogo": 34,
   "comune": 0,
   "manca": 0
  },
@@ -494,6 +479,11 @@
   "comune": 0,
   "manca": 0
  },
+ "Ancona": {
+  "luogo": 52,
+  "comune": 0,
+  "manca": 0
+ },
  "Macerata": {
   "luogo": 35,
   "comune": 0,
@@ -506,6 +496,16 @@
  },
  "Fermo": {
   "luogo": 18,
+  "comune": 0,
+  "manca": 0
+ },
+ "Sud Sardegna": {
+  "luogo": 19,
+  "comune": 0,
+  "manca": 0
+ },
+ "Gorizia": {
+  "luogo": 20,
   "comune": 0,
   "manca": 0
  },
