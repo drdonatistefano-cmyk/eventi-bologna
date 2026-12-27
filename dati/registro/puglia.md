@@ -4,7 +4,7 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 ## Bari
 
-17 fonti danno spettacoli su 26.
+18 fonti danno spettacoli su 27.
 
 ### Teatri e luoghi
 
@@ -46,6 +46,12 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 | — | [Oooh.events – biglietteria](https://oooh.events/) | 🟡 letta, 0 spettacoli |  | 2026-12-26 |  |
 | Bari | [Teatro Piccinni](https://iltaccodibacco.it/bari/teatro-piccinni) | ⚪ in pausa |  | 2026-12-11 |  |
 | Bari | [Teatro Team](https://iltaccodibacco.it/bari/teatro-team) | ⚪ in pausa |  | 2026-12-11 |  |
+
+### Stagioni lette in chat
+
+| comune | fonte | stato | spettacoli | letta il | nota |
+|---|---|---|---|---|---|
+| Bari | [Teatro Team](https://www.teatroteam.it) | ✍️ letta in chat | 55 | 2026-12-27 | ultima data 2028-03-25 |
 
 ### Pagine sorvegliate (la sentinella dice se cambiano)
 

@@ -142,7 +142,7 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 ## Napoli
 
-33 fonti danno spettacoli su 45.
+36 fonti danno spettacoli su 48.
 
 ### Teatri e luoghi
 
@@ -196,10 +196,13 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 | Castellammare di Stabia | [Teatro Stabile Santa Filomena](https://magazinepragma.com/citta/castellammare-di-stabia/castellammare-alza-il-sipario-il-teatro-stabile-santa-filomena-ecco-la-nuova-stagione-2026-2027/) | ✍️ letta in chat | 9 | 2026-12-26 | ultima data 2027-05-14 |
 | Melito di Napoli | [Teatro Barone](https://www.teatropubblicocampano.com/teatri/programma-teatro-barone-melito-di-napoli/) | ✍️ letta in chat | 11 | 2026-12-26 | ultima data 2027-04-18 |
 | Napoli | [Piccolo Bellini](https://boxofficenapoli.it/wp-content/uploads/2026/09/Stagione-teatrale-2026-2027.pdf) | ✍️ letta in chat | 106 | 2026-12-26 | ultima data 2027-05-30 |
+| Napoli | [Sala Assoli](https://www.teatrosannazaro.it/prossimi-spettacoli-2026-2027/) | ✍️ letta in chat | 4 | 2026-12-27 | ultima data 2027-05-25 |
 | Napoli | [Teatro Acacia](https://boxofficenapoli.it/wp-content/uploads/2026/09/Stagione-teatrale-2026-2027.pdf) | ✍️ letta in chat | 24 | 2026-12-26 | ultima data 2027-03-14 |
 | Napoli | [Teatro Augusteo](https://boxofficenapoli.it/wp-content/uploads/2026/09/Stagione-teatrale-2026-2027.pdf) | ✍️ letta in chat | 55 | 2026-12-26 | ultima data 2027-05-09 |
 | Napoli | [Teatro Bellini](https://boxofficenapoli.it/wp-content/uploads/2026/09/Stagione-teatrale-2026-2027.pdf) | ✍️ letta in chat | 101 | 2026-12-26 | ultima data 2027-05-30 |
 | Napoli | [Teatro Bolivar](https://boxofficenapoli.it/wp-content/uploads/2026/09/Stagione-teatrale-2026-2027.pdf) | ✍️ letta in chat | 6 | 2026-12-26 | ultima data 2027-05-16 |
+| Napoli | [Teatro Bolivar](https://www.teatrosannazaro.it/prossimi-spettacoli-2026-2027/) | ✍️ letta in chat | 1 | 2026-12-27 | ultima data 2027-02-04 |
+| Napoli | [Teatro Mediterraneo](https://www.teatrosannazaro.it/prossimi-spettacoli-2026-2027/) | ✍️ letta in chat | 2 | 2026-12-27 | ultima data 2027-03-20 |
 | Napoli | [Teatro Nuovo](https://www.teatropubblicocampano.com/teatri/programma-teatro-nuovo-napoli/) | ✍️ letta in chat | 31 | 2026-12-26 | ultima data 2027-04-11 |
 | Napoli | [Teatro Totò](https://boxofficenapoli.it/wp-content/uploads/2026/09/Stagione-teatrale-2026-2027.pdf) | ✍️ letta in chat | 32 | 2026-12-26 | ultima data 2027-02-28 |
 | Torre Annunziata | [Teatro Nexus](https://eventi-italiani.it/eventi/teatro/stagione-teatrale-teatro-nexus-torre-annunziata/) | ✍️ letta in chat | 4 | 2026-12-26 | ultima data 2027-04-02 |

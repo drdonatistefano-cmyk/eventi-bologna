@@ -131,7 +131,7 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 ## Roma
 
-43 fonti danno spettacoli su 74.
+45 fonti danno spettacoli su 76.
 
 ### Teatri e luoghi
 
@@ -221,6 +221,8 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 | comune | fonte | stato | spettacoli | letta il | nota |
 |---|---|---|---|---|---|
 | Colleferro | [Teatro Vittorio Veneto](https://www.cronachecittadine.it/colleferro-stagione-teatrale-vittorio-veneto-2026-27-rinnovo-abbonamenti-dal-17-ottobre-nuovi-abbonamenti-dal-3-novembre-primo-spettacolo-il-29-novembre/) | ✍️ letta in chat | 4 | 2026-12-26 | ultima data 2027-04-10 |
+| Roma | [Teatro Manzoni](https://teatromanzoniroma.it/) | ✍️ letta in chat | 56 | 2026-12-27 | ultima data 2027-02-28 |
+| Roma | [Teatro Vascello](https://www.teatrovascello.it/stagione-teatrale-2026-2027/) | ✍️ letta in chat | 133 | 2026-12-27 | ultima data 2027-05-30 |
 
 ### Pagine sorvegliate (la sentinella dice se cambiano)
 

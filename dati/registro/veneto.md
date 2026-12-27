@@ -77,7 +77,7 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 | Padova | [Centro Culturale Altinate/San Gaetano](https://www.taleateatro.eu/spettacoli/) | ⚪ in pausa |  | 2026-12-17 |  |
 | Padova | [Hall Padova](https://www.hallpadova.it/eventi/) | ⚪ in pausa |  | 2026-12-17 |  |
 | Padova | [Istituto di Cultura Italo Tedesco](https://www.icit.it/archivio/) | ⚪ in pausa |  | 2026-12-17 |  |
-| Padova | [Orchestra di Padova e del Veneto – calendario](https://www.opvorchestra.it) | 🔵 nuova |  |  |  |
+| Padova | [Orchestra di Padova e del Veneto – calendario](https://www.opvorchestra.it/calendario/2027/01) | 🔵 nuova |  |  |  |
 
 ### Circuiti regionali
 

@@ -9,24 +9,24 @@ Stati: 🟢 dà spettacoli · 🟡 letta, 0 spettacoli · ⚪ in pausa · 🔴 e
 | [Abruzzo](registro/abruzzo.md) | 4 | 70 | 16 | 11 | 5 | 38 | 0 | 0 |
 | [Basilicata](registro/basilicata.md) | 2 | 26 | 13 | 1 | 3 | 9 | 0 | 0 |
 | [Calabria](registro/calabria.md) | 5 | 79 | 22 | 13 | 5 | 39 | 0 | 0 |
-| [Campania](registro/campania.md) | 5 | 121 | 48 | 33 | 5 | 33 | 0 | 2 |
+| [Campania](registro/campania.md) | 5 | 124 | 48 | 36 | 5 | 33 | 0 | 2 |
 | [Emilia-Romagna](registro/emilia-romagna.md) | 9 | 196 | 106 | 1 | 20 | 60 | 0 | 9 |
 | [Friuli-Venezia Giulia](registro/friuli-venezia-giulia.md) | 4 | 76 | 36 | 3 | 6 | 28 | 0 | 3 |
-| [Lazio](registro/lazio.md) | 5 | 138 | 69 | 5 | 13 | 43 | 0 | 8 |
+| [Lazio](registro/lazio.md) | 5 | 140 | 69 | 7 | 13 | 43 | 0 | 8 |
 | [Liguria](registro/liguria.md) | 4 | 77 | 30 | 8 | 4 | 32 | 0 | 3 |
 | [Lombardia](registro/lombardia.md) | 12 | 328 | 157 | 8 | 30 | 115 | 0 | 18 |
 | [Marche](registro/marche.md) | 5 | 90 | 40 | 1 | 6 | 40 | 0 | 3 |
 | [Molise](registro/molise.md) | 2 | 26 | 4 | 3 | 2 | 17 | 0 | 0 |
-| [Piemonte](registro/piemonte.md) | 8 | 165 | 81 | 17 | 11 | 50 | 1 | 5 |
-| [Puglia](registro/puglia.md) | 6 | 108 | 70 | 1 | 8 | 25 | 0 | 4 |
+| [Piemonte](registro/piemonte.md) | 8 | 166 | 81 | 18 | 11 | 50 | 1 | 5 |
+| [Puglia](registro/puglia.md) | 6 | 109 | 70 | 2 | 8 | 25 | 0 | 4 |
 | [Sardegna](registro/sardegna.md) | 5 | 74 | 28 | 0 | 6 | 40 | 0 | 0 |
-| [Sicilia](registro/sicilia.md) | 9 | 165 | 58 | 24 | 8 | 72 | 0 | 3 |
+| [Sicilia](registro/sicilia.md) | 9 | 168 | 58 | 27 | 8 | 72 | 0 | 3 |
 | [Toscana](registro/toscana.md) | 10 | 210 | 81 | 31 | 13 | 79 | 0 | 6 |
 | [Trentino-Alto Adige](registro/trentino-alto-adige.md) | 2 | 42 | 17 | 0 | 5 | 19 | 0 | 1 |
 | [Umbria](registro/umbria.md) | 2 | 33 | 15 | 1 | 3 | 14 | 0 | 0 |
 | [Valle d'Aosta](registro/valle-d-aosta.md) | 1 | 13 | 5 | 0 | 1 | 7 | 0 | 0 |
 | [Veneto](registro/veneto.md) | 7 | 152 | 73 | 3 | 12 | 60 | 0 | 4 |
-| **Italia** | 107 | 2189 | 969 | 164 | 166 | 820 | 1 | 69 |
+| **Italia** | 107 | 2199 | 969 | 174 | 166 | 820 | 1 | 69 |
 
 ## Da guardare
 
@@ -63,7 +63,7 @@ Il sito si legge ma non dà date: indirizzo da cambiare, stagione non uscita o l
 - Caserta, Capodrise: [Teatro Distinto](https://www.teatrodistinto.com/)
 - Catania, Catania: [Mercati Generali](https://www.mercatigenerali.org/past-events/)
 - Catania, Catania: [Piccolo Teatro della Città](http://piccoloteatrogiannisalvo.it/spettacoli/)
-- Catania, Catania: [Teatro ABC di Catania – stagione](https://teatroabc.eu/)
+- Catania, Catania: [Teatro ABC di Catania – stagione](https://teatroabc.eu/ticket/)
 - Catanzaro, Catanzaro: [Cinema Teatro Comunale](https://www.ilcomunalecz.it/eventi/?ical=1)
 - Chieti, Chieti: [New Gilda](https://www.newgilda.it/)
 - Chieti, Tornareccio: [Invizin](https://invizin.it/calendar/)

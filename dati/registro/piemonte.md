@@ -253,7 +253,7 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 ## Torino
 
-36 fonti danno spettacoli su 43.
+37 fonti danno spettacoli su 44.
 
 ### Teatri e luoghi
 
@@ -312,6 +312,7 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 | Chivasso | [Teatro Civico Cinecittà](https://primachivasso.it/attualita/chivasso-presentata-la-nuova-stagione-teatrale-2026-2027/) | ✍️ letta in chat | 7 | 2026-12-26 | ultima data 2027-04-04 |
 | Ciriè | [CiriéAuditorium](https://www.comune.cirie.to.it/it/news/119548/cirieauditorium-presentata-la-stagione-teatrale-2026-2027-otto-spettacoli-e-una-ricca-proposta-per-bambini-e-famiglie) | ✍️ letta in chat | 7 | 2026-12-26 | ultima data 2027-05-04 |
 | Nichelino | [Teatro Superga](https://comune.nichelino.to.it/novita/teatro-superga-la-stagione-20262027/) | ✍️ letta in chat | 24 | 2026-12-26 | ultima data 2027-05-14 |
+| Torino | [Casa Teatro Ragazzi e Giovani](https://casateatroragazzi.it/programmi/oltre-i-venti-stagione-teatrale-per-le-famiglie/) | ✍️ letta in chat | 82 | 2026-12-27 | ultima data 2027-05-30 |
 
 ### Pagine sorvegliate (la sentinella dice se cambiano)
 

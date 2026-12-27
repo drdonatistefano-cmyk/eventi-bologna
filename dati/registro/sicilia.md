@@ -108,7 +108,7 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 | Catania | [Teatro Sangiorgi](https://www.teatromassimobellini.it/calendario/) | 🟢 dà spettacoli | 2 | 2026-12-26 |  |
 | Catania | [Teatro Stabile di Catania – cartellone](https://www.teatrostabilecatania.it/spettacoli/) | 🟢 dà spettacoli | 13 | 2026-12-26 |  |
 | Catania | [Zō Centro Culture Contemporanee](https://www.zoculture.it) | 🟢 dà spettacoli | 11 | 2026-12-26 |  |
-| Catania | [Teatro ABC di Catania – stagione](https://teatroabc.eu/) | 🟡 letta, 0 spettacoli |  | 2026-12-26 |  |
+| Catania | [Teatro ABC di Catania – stagione](https://teatroabc.eu/ticket/) | 🟡 letta, 0 spettacoli |  | 2026-12-26 |  |
 | Catania | [Mercati Generali](https://www.mercatigenerali.org/past-events/) | ⚪ in pausa |  | 2026-12-17 |  |
 | Catania | [Piccolo Teatro della Città](http://piccoloteatrogiannisalvo.it/spettacoli/) | ⚪ in pausa |  | 2026-12-17 |  |
 
@@ -242,7 +242,7 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 ## Palermo
 
-13 fonti danno spettacoli su 23.
+16 fonti danno spettacoli su 26.
 
 ### Teatri e luoghi
 
@@ -281,6 +281,9 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 | comune | fonte | stato | spettacoli | letta il | nota |
 |---|---|---|---|---|---|
 | Monreale | [Teatro Imperia](https://www.monrealepress.it/2026/12/17/monreale-si-rialza-il-sipario-del-teatro-imperia-debutto-gratuito-con-i-4-gusti-ecco-tutta-la-stagione/) | ✍️ letta in chat | 9 | 2026-12-26 | ultima data 2027-05-29 |
+| Palermo | [Teatro Biondo](https://teatrobiondo.it/calendario/) | ✍️ letta in chat | 131 | 2026-12-27 | ultima data 2027-05-23 |
+| Palermo | [Teatro Libero](https://teatroliberopalermo.com/stagioni/2026-2027/) | ✍️ letta in chat | 10 | 2026-12-27 | ultima data 2027-05-09 |
+| Palermo | [Teatro Montevergini](https://teatrobiondo.it/calendario/) | ✍️ letta in chat | 12 | 2026-12-27 | ultima data 2027-05-09 |
 
 ### Pagine sorvegliate (la sentinella dice se cambiano)
 
