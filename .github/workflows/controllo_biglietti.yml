@@ -37,4 +37,6 @@ jobs:
       - name: Controlla i link TicketOne sull'elenco pubblico (27/12/2026, le pagine non si lasciano aprire)
         if: ${{ !cancelled() }}
         continue-on-error: true
-        run: python3 scripts/_sonda.py
+        run: timeout 25m python3 scripts/controlla_ticketone.py
+      - name: Salva il risultato
+        run: bash scripts/salva.sh "Controllo link biglietti $(date +%F)" dati/controllo_biglietti.json dati/verifica_link.json $(ls dati/controllo_fonti.json dati/controllo_ticketone.json 2>/dev/null)

@@ -5,6 +5,7 @@ teatro, se è in vendita. Ogni link TicketOne della guida si confronta con quell
 - giusto: il numero del link è nell'elenco, con una data dentro quella della scheda;
 - data diversa: il numero c'è ma il giorno è un altro (lo corregge ticketone_ponte.controlla_date al primo giro);
 - esaurito: la data esiste ma non è in vendita; non trovato: neanche cercandolo per nome;
+- pacchetto: il link vende il pacchetto VIP o il parcheggio: si propone il biglietto normale dello stesso giorno;
 - diretto: il link porta alla pagina dell'artista e l'elenco ha la data giusta in quel comune: si propone il link di quella data.
 Scrive dati/controllo_ticketone.json; «decisioni» le applica scripts/aggiorna.py a ogni giro (funzione applica) per 21 giorni.
 - annullato: la scheda esce, se la fonte è TicketOne o un'agenda; se la dà il sito del teatro resta senza link («non disponibile»);
@@ -19,15 +20,17 @@ QUI = os.path.dirname(os.path.abspath(__file__)); RADICE = os.path.dirname(QUI)
 sys.path.insert(0, QUI)
 import citta_cfg as CC, ticketone_ponte as TP
 OGGI = datetime.date.today().isoformat()
-API = "https://public-api.eventim.com/websearch/search/api/exploration/v2/productGroups?webId=web__ticketone-it&language=it&page={}&search_term={}"
-MASSIMO = 1200   # ricerche per nome in un giro
+# v1/products e non v2/productGroups (27/12/2026, «sistema tutti i link»): i gruppi mostrano al massimo 5 date per artista, e delle
+# tournée lunghe (Pezzali, Siani, Brachetti) 72 date vere risultavano «non trovate». Qui escono tutte, e si può chiedere un giorno.
+API = "https://public-api.eventim.com/websearch/search/api/exploration/v1/products?webId=web__ticketone-it&language=it&page={}&search_term={}"
+MASSIMO = 2000   # ricerche per nome in un giro
 
 
 def prodotto(p, g):
     L = (p.get("typeAttributes") or {}).get("liveEntertainment") or {}; S = L.get("location") or {}
     u = p.get("url") or {}
     return {"id": str(p.get("productId")), "gruppo": str(g.get("productGroupId")), "data": (L.get("startDate") or "")[:10], "nome": p.get("name") or g.get("name") or "",
-            "gruppo_nome": g.get("name") or "", "luogo": S.get("name") or "", "citta": S.get("city") or "", "stato": p.get("status") or "", "url": (u.get("domain") or "") + (u.get("path") or "")}
+            "gruppo_nome": g.get("name") or "", "luogo": S.get("name") or "", "citta": S.get("city") or "", "provincia": S.get("state") or "", "stato": p.get("status") or "", "url": (u.get("domain") or "") + (u.get("path") or "")}
 
 
 def schede(radice=RADICE):
@@ -49,14 +52,24 @@ def numero(u):
     return m.group(1) if m else ""
 
 
+def stesso_posto(e, p):
+    """Stesso comune; o stessa provincia e stessa sala (l'Unipol Arena è a Casalecchio, TicketOne scrive Bologna)."""
+    return bool(TP._parole(p["citta"]) & TP._parole(e["citta"])) or (p.get("provincia", "").lower() == e["sigla"] and TP.stesso_titolo(e["luogo"], p["luogo"]))
+
+
 def diretto(e, prodotti):
     """La data giusta fra quelle dell'elenco: stesso comune, stesso giorno, titolo e teatro che si somigliano. Una sola, o niente."""
-    c = [p for p in prodotti if e["data"] <= p["data"] <= e["fino"] and TP._parole(p["citta"]) & TP._parole(e["citta"])
+    c = [p for p in prodotti if e["data"] <= p["data"] <= e["fino"] and stesso_posto(e, p)
          and TP.stesso_titolo(e["titolo"], p["nome"] + " " + p["gruppo_nome"]) and p["stato"] == "Available" and p["url"]
          and (not PACCHETTO.search(p["nome"]) or PACCHETTO.search(e["titolo"]))]
-    c = [p for p in c if TP.stesso_titolo(e["luogo"], p["luogo"])]
+    c = [p for p in c if TP.stesso_titolo(e["luogo"], p["luogo"]) and not PARCHEGGIO.search(p["nome"])]
     primi = [p for p in c if p["data"] == e["data"]] or c
     return primi[0] if len({p["id"] for p in primi}) == 1 else None
+
+
+def altro_prodotto(e, p):
+    """Il numero è giusto ma vende un'altra cosa: il pacchetto VIP o il parcheggio al posto del biglietto."""
+    return any(r.search(p["nome"]) and not r.search(e["titolo"]) for r in (PACCHETTO, PARCHEGGIO))
 
 
 def giudica(e, per_id, extra=()):
@@ -65,6 +78,7 @@ def giudica(e, per_id, extra=()):
     if n:
         p = per_id.get(n) or next((x for x in extra if x["id"] == n), None)
         if not p: return "non trovato", None
+        if altro_prodotto(e, p) and p["stato"] == "Available": return "pacchetto", p
         if not p["data"] or e["data"] <= p["data"] <= e["fino"]: return ("giusto" if p["stato"] == "Available" else "esaurito"), p
         return "data diversa", p
     p = diretto(e, list(per_id.values()) + list(extra))
@@ -73,6 +87,7 @@ def giudica(e, per_id, extra=()):
 
 DUBBI = {"22427992"}   # Capodanno all'Unipol Dome: annullato nell'elenco, ma la pagina dice solo «biglietti non disponibili»
 AGENDE = re.compile(r"ticketone\.it|iltaccodibacco|mentelocale|turismo|songkick|today\.it|virgilio|zero\.eu")
+PARCHEGGIO = re.compile(r"(?i)^\W*(?:parcheggio|parking)\b")
 PACCHETTO = re.compile(r"(?i)\bpackage|\bvip\b|\bpremium\b|meet ?& ?greet")
 
 
@@ -94,6 +109,9 @@ def decide(e, es, p, tutti):
     """La decisione per una scheda, o None. tutti: i prodotti conosciuti, per sapere se la data di chi vende è una sola."""
     if es == "diretto": return {"fai": "link", "link": p["url"]}
     if altro_artista(e) and es == "pagina dell'artista": return {"fai": "togli link", "perche": "pagina di un altro artista"}
+    if es == "pacchetto":
+        d = diretto(e, tutti)
+        return {"fai": "link", "link": d["url"]} if d else None
     if es == "esaurito":
         if PACCHETTO.search(p["nome"]) and not PACCHETTO.search(e["titolo"]):
             d = diretto(e, [x for x in tutti if not PACCHETTO.search(x["nome"])])
@@ -132,24 +150,28 @@ def applica(e, dec=None):
     return "link TicketOne tolto: " + d.get("perche", "annullato o non in vendita")
 
 
-def cerca(nome, memoria={}):
-    nome = " ".join(re.sub(r"[^\w\s'’&.]", " ", nome).split()[:5])
-    if nome in memoria: return memoria[nome]
+def cerca(nome, dal="", al="", memoria={}):
+    """Tutte le date con quel nome; con dal e al, solo quelle di quei giorni."""
+    nome = " ".join(re.sub(r"[^\w\s'’&.]", " ", nome).split()[:5]); k = (nome, dal, al)
+    if k in memoria: return memoria[k]
     out = []
     try:
-        for pag in (1, 2, 3):
-            r = urllib.request.Request(API.format(pag, urllib.parse.quote(nome)), headers={"User-Agent": "Mozilla/5.0 (compatible; AchEvents/1.0; +https://achevents.com)", "Accept": "application/json", "Accept-Language": "it-IT"})
+        for pag in range(1, 9):
+            r = urllib.request.Request(API.format(pag, urllib.parse.quote(nome)) + (f"&date_from={dal}&date_to={al}" if dal else ""), headers={"User-Agent": "Mozilla/5.0 (compatible; AchEvents/1.0; +https://achevents.com)", "Accept": "application/json", "Accept-Language": "it-IT"})
             with urllib.request.urlopen(r, timeout=40) as x: d = json.loads(x.read())
-            out += [prodotto(p, g) for g in d.get("productGroups", []) for p in g.get("products", [])]
+            out += [prodotto(p, {}) for p in d.get("products", [])]
             if pag >= int(d.get("totalPages") or 1): break
             time.sleep(.5)
     except Exception as ex:
         cerca.errori.append(f"{nome}: {type(ex).__name__} {str(ex)[:80]}"); out = None
-    time.sleep(.5); memoria[nome] = out
+    time.sleep(.5); memoria[k] = out
     return out
 
 
 cerca.errori = []
+
+
+DA_CERCARE = ("non trovato", "pagina dell'artista", "pacchetto")
 
 
 def main():
@@ -163,14 +185,17 @@ def main():
     S = schede(); esiti, casi, coda, stati = collections.Counter(), [], [], collections.Counter(); n = 0
     for e in S:
         es, p = giudica(e, per_id)
-        if es in ("non trovato", "pagina dell'artista") and "--senza-rete" not in sys.argv:
+        if es in DA_CERCARE and "--senza-rete" not in sys.argv:
             slug = re.search(r"/(?:event|artist|eventseries)/([^/#?]+)", e["link"]); slug = re.sub(r"-?\d{5,}$", "", slug.group(1)).replace("-", " ") if slug else ""
-            for q in dict.fromkeys(x for x in (re.split(r"\s+[-–|]\s+", e["titolo"])[0], slug) if x):
+            nomi = list(dict.fromkeys(x for x in (re.split(r"\s+[-–|]\s+", e["titolo"])[0], slug) if x))
+            # prima il giorno della scheda (per nome, poi per sala), poi tutte le date con quel nome: dicono se è stata spostata
+            for q, giorni in [(x, (e["data"], e["fino"])) for x in nomi + [e["luogo"]] if x] + [(x, ()) for x in nomi]:
                 if n >= MASSIMO: break
-                n += 1; tr = cerca(q)
+                n += 1; tr = cerca(q, *giorni)
                 if tr is None: es = "non letto"; continue
                 tutti.update({x["id"]: x for x in tr})
                 es, p = giudica(e, per_id, tr)
+                if es == "pacchetto" and not diretto(e, list(per_id.values()) + tr): continue
                 if es not in ("non trovato", "pagina dell'artista"): break
         esiti[es] += 1
         if p: stati[p["stato"]] += 1

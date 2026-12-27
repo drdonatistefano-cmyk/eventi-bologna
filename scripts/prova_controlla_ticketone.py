@@ -28,4 +28,11 @@ assert T.applica(dict(e), {k: {"fai": "annullato"}}) == "annullato" and T.applic
 x = dict(e); T.applica(x, {k: {"fai": "esaurito"}}); assert x["disp"] == "sold out" and x["biglietti"] == EV
 assert T.applica(dict(e, biglietti=EV + "?affiliate=UR2"), {k: {"fai": "annullato"}}) == "annullato", "stesso biglietto col codice affiliato"
 assert T.applica(dict(e, biglietti="https://www.rimborsi-ticketone.it/"), {}) == "annullato"
+# 27/12/2026, «sistema tutti i link»
+assert fai(S(EV), P("11111111", "2098-03-10", "Mario Rossi - Vip Package"), P("22222222", "2098-03-10"))[2] == {"fai": "link", "link": "https://www.ticketone.it/event/x-22222222/"}, "il link vendeva il pacchetto"
+assert fai(S(EV), P("11111111", "2098-03-10", "PARCHEGGIO Teatro Esempio - Mario Rossi"))[:2] == ("pacchetto", None)
+assert fai(S(AR), P("11111111", "2098-03-10", "PARCHEGGIO Teatro Esempio - Mario Rossi Tour"))[1] is None, "mai il parcheggio al posto del biglietto"
+c = dict(S(AR), citta="Casalecchio di Reno")
+assert T.diretto(c, [dict(P("11111111", "2098-03-10"), provincia="BO")]) and not T.diretto(c, [dict(P("11111111", "2098-03-10"), provincia="MI")]), "stessa sala, comune scritto in un altro modo"
+assert "v1/products" in T.API, "v2/productGroups mostra 5 date per artista: le altre risultavano «non trovate»"
 print("prova_controlla_ticketone: riuscita")
