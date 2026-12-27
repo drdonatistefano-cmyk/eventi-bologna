@@ -1,6 +1,6 @@
 {
- "aggiornato": "2026-12-26",
- "giorno_orari": "2026-12-26",
+ "aggiornato": "2026-12-27",
+ "giorno_orari": "2026-12-27",
  "sale": [
   {
    "id": "c001",
@@ -14,7 +14,9 @@
    "film": [
     {
      "titolo": "Bentornati al Sud",
-     "orari": [],
+     "orari": [
+      "18:00"
+     ],
      "giorni": {
       "2026-12-27": [
        "18:00"
@@ -32,7 +34,9 @@
     },
     {
      "titolo": "I Swear",
-     "orari": [],
+     "orari": [
+      "20:30"
+     ],
      "giorni": {
       "2026-12-27": [
        "20:30"
@@ -51,12 +55,9 @@
     {
      "titolo": "Salute!",
      "orari": [
-      "20:30"
+      "16:00"
      ],
      "giorni": {
-      "2026-12-26": [
-       "20:30"
-      ],
       "2026-12-27": [
        "16:00"
       ]
@@ -70,45 +71,6 @@
      "anno": 2026,
      "paese": "Italia",
      "scheda": "https://it.wikipedia.org/wiki/Salute%21_%28film%29"
-    },
-    {
-     "titolo": "Il gatto col cappello",
-     "orari": [
-      "16:00"
-     ],
-     "giorni": {
-      "2026-12-26": [
-       "16:00"
-      ]
-     },
-     "versione": "",
-     "genere": "Fantasy, Ragazzi, Commedia",
-     "regia": "Erica Rivinoja e Alessandro Carloni",
-     "biglietti": "https://nuovo.nuovocinematirreno.18tickets.it/film/235400",
-     "interpreti": "Stefano Fresi, Luigi Luciano, Bill Hader e Matt Berry",
-     "durata": 107,
-     "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Il_gatto_col_cappello_%28film%29",
-     "paese": "USA"
-    },
-    {
-     "titolo": "Nella gioia e nel dolore",
-     "orari": [
-      "18:00"
-     ],
-     "giorni": {
-      "2026-12-26": [
-       "18:00"
-      ]
-     },
-     "versione": "",
-     "genere": "Drammatico",
-     "regia": "Ferzan Ozpetek",
-     "biglietti": "https://nuovo.nuovocinematirreno.18tickets.it/film/233850",
-     "interpreti": "Vanessa Scalera, Sabrina Ferilli, Luca Argentero e Miguel Ángel Silvestre",
-     "durata": 136,
-     "anno": 2026,
-     "paese": "Italia"
     }
    ],
    "auto": true,
@@ -162,9 +124,6 @@
       "21:30"
      ],
      "giorni": {
-      "2026-12-26": [
-       "21:30"
-      ],
       "2026-12-27": [
        "21:30"
       ]
@@ -186,10 +145,6 @@
       "18:45"
      ],
      "giorni": {
-      "2026-12-26": [
-       "16:00",
-       "18:45"
-      ],
       "2026-12-27": [
        "16:00",
        "18:45"
@@ -227,14 +182,10 @@
     {
      "titolo": "Avengers: Doomsday",
      "orari": [
-      "15:30",
+      "15:25",
       "21:30"
      ],
      "giorni": {
-      "2026-12-26": [
-       "15:30",
-       "21:30"
-      ],
       "2026-12-27": [
        "15:25",
        "21:30"
@@ -253,16 +204,10 @@
     {
      "titolo": "Bentornati al Sud",
      "orari": [
-      "14:10",
-      "15:00",
-      "19:50"
+      "17:15",
+      "22:30"
      ],
      "giorni": {
-      "2026-12-26": [
-       "14:10",
-       "15:00",
-       "19:50"
-      ],
       "2026-12-27": [
        "17:15",
        "22:30"
@@ -285,10 +230,6 @@
       "22:00"
      ],
      "giorni": {
-      "2026-12-26": [
-       "19:30",
-       "22:00"
-      ],
       "2026-12-27": [
        "19:30",
        "22:00"
@@ -316,11 +257,6 @@
        "14:30",
        "17:05",
        "18:40"
-      ],
-      "2026-12-26": [
-       "14:30",
-       "17:05",
-       "18:40"
       ]
      },
      "versione": "",
@@ -336,16 +272,11 @@
     {
      "titolo": "Nella gioia e nel dolore",
      "orari": [
-      "16:20",
+      "16:25",
       "19:15",
       "22:00"
      ],
      "giorni": {
-      "2026-12-26": [
-       "16:20",
-       "19:15",
-       "22:00"
-      ],
       "2026-12-27": [
        "16:25",
        "19:15",
@@ -364,14 +295,11 @@
     {
      "titolo": "Salute!",
      "orari": [
-      "17:15",
-      "22:30"
+      "14:10",
+      "15:00",
+      "19:50"
      ],
      "giorni": {
-      "2026-12-26": [
-       "17:15",
-       "22:30"
-      ],
       "2026-12-27": [
        "14:10",
        "15:00",
@@ -422,7 +350,7 @@
      "anno": 2026,
      "scheda": "https://it.wikipedia.org/wiki/Un_talento_per_il_crimine",
      "giorni": {
-      "2026-12-26": [
+      "2026-12-27": [
        "10:00",
        "21:15"
       ]
@@ -453,25 +381,15 @@
      "titolo": "Avengers: Doomsday",
      "orari": [
       "11:00",
-      "13:00",
+      "11:30",
       "14:00",
       "15:00",
-      "16:40",
       "17:20",
-      "20:50",
-      "22:10"
+      "20:00",
+      "21:00",
+      "22:00"
      ],
      "giorni": {
-      "2026-12-26": [
-       "11:00",
-       "13:00",
-       "14:00",
-       "15:00",
-       "16:40",
-       "17:20",
-       "20:50",
-       "22:10"
-      ],
       "2026-12-27": [
        "11:00",
        "11:30",
@@ -486,7 +404,7 @@
      "versione": "Versione originale (solo ore 11:30)",
      "genere": "Azione, Fantascienza",
      "regia": "Anthony Russo e Joe Russo",
-     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1004/HO00003467/47298",
+     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1004/HO00003467/49324",
      "interpreti": "Robert Downey Jr., Pedro Pascal e Chris Hemsworth",
      "anno": 2026,
      "paese": "USA",
@@ -497,29 +415,15 @@
      "titolo": "Bentornati al Sud",
      "orari": [
       "11:00",
-      "13:50",
-      "14:20",
+      "14:30",
+      "15:10",
       "16:20",
-      "16:50",
+      "17:30",
       "19:00",
-      "19:30",
       "21:40",
-      "21:50",
-      "23:50"
+      "22:50"
      ],
      "giorni": {
-      "2026-12-26": [
-       "11:00",
-       "13:50",
-       "14:20",
-       "16:20",
-       "16:50",
-       "19:00",
-       "19:30",
-       "21:40",
-       "21:50",
-       "23:50"
-      ],
       "2026-12-27": [
        "11:00",
        "14:30",
@@ -534,7 +438,7 @@
      "versione": "",
      "genere": "Commedia",
      "regia": "Luca Miniero",
-     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1004/HO00003799/48928",
+     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1004/HO00003799/49333",
      "interpreti": "Claudio Bisio, Valentina Lodovini e Alessandro Siani",
      "anno": 2026,
      "paese": "Italia",
@@ -545,17 +449,11 @@
      "titolo": "Dune - Parte tre",
      "orari": [
       "11:30",
-      "14:20",
+      "13:50",
       "18:20",
-      "22:00"
+      "21:50"
      ],
      "giorni": {
-      "2026-12-26": [
-       "11:30",
-       "14:20",
-       "18:20",
-       "22:00"
-      ],
       "2026-12-27": [
        "11:30",
        "13:50",
@@ -566,7 +464,7 @@
      "versione": "",
      "genere": "Azione, Drammatico, Fantascienza",
      "regia": "Denis Villeneuve",
-     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1004/HO00003598/49256",
+     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1004/HO00003598/49322",
      "interpreti": "Jason Momoa, Timothée Chalamet e Anya Taylor-Joy",
      "durata": 150,
      "anno": 2026,
@@ -582,12 +480,6 @@
       "21:30"
      ],
      "giorni": {
-      "2026-12-26": [
-       "12:00",
-       "15:30",
-       "18:30",
-       "21:30"
-      ],
       "2026-12-27": [
        "12:00",
        "15:30",
@@ -598,7 +490,7 @@
      "versione": "",
      "genere": "Azione, Avventura, Commedia",
      "regia": "Jake Kasdan",
-     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1004/HO00003605/49249",
+     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1004/HO00003605/49323",
      "interpreti": "Dwayne Johnson, Karen Gillan e Jack Black",
      "durata": 126,
      "anno": 2026,
@@ -608,16 +500,10 @@
     {
      "titolo": "Nella gioia e nel dolore",
      "orari": [
-      "11:00",
-      "19:50",
-      "22:50"
+      "16:50",
+      "19:50"
      ],
      "giorni": {
-      "2026-12-26": [
-       "11:00",
-       "19:50",
-       "22:50"
-      ],
       "2026-12-27": [
        "16:50",
        "19:50"
@@ -626,7 +512,7 @@
      "versione": "",
      "genere": "Drammatico",
      "regia": "Ferzan Ozpetek",
-     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1004/HO00003592/49252",
+     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1004/HO00003592/49330",
      "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero",
      "anno": 2026,
      "paese": "Italia",
@@ -634,35 +520,32 @@
     },
     {
      "titolo": "Oceania",
-     "orari": [],
+     "orari": [
+      "11:00"
+     ],
      "giorni": {
       "2026-12-27": [
        "11:00"
       ]
      },
      "versione": "",
-     "genere": "Commedia, Musicale, Avventura",
+     "genere": "Azione, Avventura, Commedia",
      "regia": "Thomas Kail",
      "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1004/HO00003471/48940",
-     "scheda": "https://it.wikipedia.org/wiki/Oceania_%28film_2026%29",
-     "interpreti": "John Tui",
-     "paese": "Stati Uniti",
+     "interpreti": "Catherine Laga'aia, Dwayne Johnson, John Tui e Frankie Adams",
+     "paese": "USA",
      "durata": 115,
-     "anno": 2026
+     "anno": 2026,
+     "scheda": "https://it.wikipedia.org/wiki/Oceania_%28film_2026%29"
     },
     {
      "titolo": "Salute!",
      "orari": [
       "11:30",
-      "17:30",
-      "20:00"
+      "17:10",
+      "19:40"
      ],
      "giorni": {
-      "2026-12-26": [
-       "11:30",
-       "17:30",
-       "20:00"
-      ],
       "2026-12-27": [
        "11:30",
        "17:10",
@@ -672,7 +555,7 @@
      "versione": "",
      "genere": "Commedia",
      "regia": "Riccardo Milani",
-     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1004/HO00003800/49079",
+     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1004/HO00003800/49321",
      "interpreti": "Antonio Albanese, Marina Confalone e Leo Gullotta",
      "anno": 2026,
      "paese": "Italia",
@@ -753,23 +636,17 @@
     {
      "titolo": "Avengers: Doomsday",
      "orari": [
-      "16:00",
-      "18:45"
+      "16:00"
      ],
      "giorni": {
-      "2026-12-26": [
-       "16:00",
-       "18:45"
-      ],
       "2026-12-27": [
-       "16:00",
-       "18:45"
+       "16:00"
       ]
      },
      "versione": "",
      "genere": "Azione, Fantascienza",
      "regia": "Anthony Russo e Joe Russo",
-     "biglietti": "https://www.orbetellocinema.com/acquista-biglietto/?mult=5433&per=40782&pro=1751",
+     "biglietti": "https://www.orbetellocinema.com/acquista-biglietto/?mult=5433&per=40784&pro=1751",
      "interpreti": "Robert Downey Jr., Pedro Pascal e Chris Hemsworth",
      "anno": 2026,
      "paese": "USA",
@@ -781,27 +658,23 @@
      "orari": [
       "16:00",
       "17:45",
+      "18:45",
       "19:30",
-      "21:30"
+      "21:15"
      ],
      "giorni": {
-      "2026-12-26": [
-       "16:00",
-       "17:45",
-       "19:30",
-       "21:30"
-      ],
       "2026-12-27": [
        "16:00",
        "17:45",
+       "18:45",
        "19:30",
-       "21:30"
+       "21:15"
       ]
      },
      "versione": "",
      "genere": "Commedia",
      "regia": "Luca Miniero",
-     "biglietti": "https://www.orbetellocinema.com/acquista-biglietto/?mult=5433&per=40822&pro=1752",
+     "biglietti": "https://www.orbetellocinema.com/acquista-biglietto/?mult=5433&per=40824&pro=1752",
      "interpreti": "Claudio Bisio, Alessandro Siani, Angela Finocchiaro e Nunzia Schiano",
      "paese": "Italia",
      "durata": 103,
@@ -814,9 +687,6 @@
       "21:15"
      ],
      "giorni": {
-      "2026-12-26": [
-       "21:15"
-      ],
       "2026-12-27": [
        "21:15"
       ]
@@ -824,7 +694,7 @@
      "versione": "",
      "genere": "Azione, Drammatico, Fantascienza",
      "regia": "Denis Villeneuve",
-     "biglietti": "https://www.orbetellocinema.com/acquista-biglietto/?mult=5433&per=40823&pro=1750",
+     "biglietti": "https://www.orbetellocinema.com/acquista-biglietto/?mult=5433&per=40827&pro=1750",
      "interpreti": "Jason Momoa, Timothée Chalamet e Anya Taylor-Joy",
      "durata": 150,
      "anno": 2026,
@@ -839,11 +709,6 @@
       "21:00"
      ],
      "giorni": {
-      "2026-12-26": [
-       "16:00",
-       "18:20",
-       "21:00"
-      ],
       "2026-12-27": [
        "16:00",
        "18:20",
@@ -853,7 +718,7 @@
      "versione": "",
      "genere": "Drammatico",
      "regia": "Ferzan Ozpetek",
-     "biglietti": "https://www.orbetellocinema.com/acquista-biglietto/?mult=5433&per=40802&pro=1756",
+     "biglietti": "https://www.orbetellocinema.com/acquista-biglietto/?mult=5433&per=40803&pro=1756",
      "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero",
      "anno": 2026,
      "paese": "Italia",
@@ -868,12 +733,6 @@
       "21:15"
      ],
      "giorni": {
-      "2026-12-26": [
-       "16:00",
-       "17:45",
-       "19:30",
-       "21:15"
-      ],
       "2026-12-27": [
        "16:00",
        "17:45",
@@ -884,7 +743,7 @@
      "versione": "",
      "genere": "Commedia",
      "regia": "Riccardo Milani",
-     "biglietti": "https://www.orbetellocinema.com/acquista-biglietto/?mult=5433&per=40758&pro=1757",
+     "biglietti": "https://www.orbetellocinema.com/acquista-biglietto/?mult=5433&per=40760&pro=1757",
      "interpreti": "Antonio Albanese, Virginia Raffaele, Francesco Paolantoni e Biagio Izzo",
      "paese": "Italia",
      "durata": 97,

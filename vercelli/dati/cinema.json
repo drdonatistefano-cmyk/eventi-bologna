@@ -1,6 +1,6 @@
 {
- "aggiornato": "2026-12-26",
- "giorno_orari": "2026-12-26",
+ "aggiornato": "2026-12-27",
+ "giorno_orari": "2026-12-27",
  "sale": [
   {
    "id": "c001",
@@ -15,14 +15,14 @@
     {
      "titolo": "Avengers: Doomsday",
      "orari": [
+      "14:20",
+      "14:40",
+      "17:45",
+      "18:00",
       "21:00",
       "21:30"
      ],
      "giorni": {
-      "2026-12-26": [
-       "21:00",
-       "21:30"
-      ],
       "2026-12-27": [
        "14:20",
        "14:40",
@@ -45,16 +45,13 @@
     {
      "titolo": "Bentornati al Sud",
      "orari": [
+      "14:35",
+      "17:00",
+      "17:15",
       "19:45",
-      "19:46",
       "22:20"
      ],
      "giorni": {
-      "2026-12-26": [
-       "19:45",
-       "19:46",
-       "22:20"
-      ],
       "2026-12-27": [
        "14:35",
        "17:00",
@@ -76,14 +73,12 @@
     {
      "titolo": "Dune - Parte tre",
      "orari": [
+      "15:15",
+      "17:20",
       "20:40",
       "21:45"
      ],
      "giorni": {
-      "2026-12-26": [
-       "20:40",
-       "21:45"
-      ],
       "2026-12-27": [
        "15:15",
        "17:20",
@@ -103,7 +98,9 @@
     },
     {
      "titolo": "Hexe - Il regno delle streghe",
-     "orari": [],
+     "orari": [
+      "14:45"
+     ],
      "giorni": {
       "2026-12-27": [
        "14:45"
@@ -116,20 +113,19 @@
      "interpreti": "Hailee Steinfeld e Rashida Jones",
      "anno": 2026,
      "scheda": "https://it.wikipedia.org/wiki/Hexe_-_Il_regno_delle_streghe",
-     "paese": "USA",
+     "paese": "Stati Uniti",
      "durata": 103
     },
     {
      "titolo": "Jumanji: Open World",
      "orari": [
+      "14:20",
+      "17:00",
+      "18:30",
       "19:30",
       "22:10"
      ],
      "giorni": {
-      "2026-12-26": [
-       "19:30",
-       "22:10"
-      ],
       "2026-12-27": [
        "14:20",
        "17:00",
@@ -147,66 +143,6 @@
      "paese": "Stati Uniti",
      "durata": 121,
      "anno": 2026
-    },
-    {
-     "titolo": "Nella gioia e nel dolore",
-     "orari": [
-      "15:00",
-      "18:00",
-      "21:00"
-     ],
-     "giorni": {
-      "2026-12-26": [
-       "15:00",
-       "18:00",
-       "21:00"
-      ],
-      "2026-12-27": [
-       "15:00",
-       "18:00",
-       "21:00"
-      ]
-     },
-     "versione": "",
-     "genere": "Drammatico",
-     "regia": "Ferzan Ozpetek",
-     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/VC/5334",
-     "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero",
-     "durata": 90,
-     "anno": 2026,
-     "paese": "Italia"
-    },
-    {
-     "titolo": "Salute!",
-     "orari": [
-      "14:45",
-      "17:15",
-      "19:30",
-      "21:45"
-     ],
-     "giorni": {
-      "2026-12-26": [
-       "14:45",
-       "17:15",
-       "19:30",
-       "21:45"
-      ],
-      "2026-12-27": [
-       "14:45",
-       "17:15",
-       "19:30",
-       "21:45"
-      ]
-     },
-     "versione": "",
-     "genere": "Commedia",
-     "regia": "Riccardo Milani",
-     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/VC/5334",
-     "interpreti": "Antonio Albanese, Marina Confalone e Leo Gullotta",
-     "durata": 97,
-     "anno": 2026,
-     "paese": "Italia",
-     "scheda": "https://it.wikipedia.org/wiki/Salute%21_%28film%29"
     }
    ],
    "auto": true,
@@ -240,7 +176,7 @@
      "durata": 97,
      "anno": 2026,
      "giorni": {
-      "2026-12-26": [
+      "2026-12-27": [
        "21:00"
       ]
      },
@@ -266,12 +202,10 @@
     {
      "titolo": "Bentornati al Sud",
      "orari": [
+      "18:00",
       "21:00"
      ],
      "giorni": {
-      "2026-12-26": [
-       "21:00"
-      ],
       "2026-12-27": [
        "18:00",
        "21:00"
@@ -286,26 +220,6 @@
      "anno": 2026,
      "scheda": "https://it.wikipedia.org/wiki/Bentornati_al_Sud",
      "paese": "Italia"
-    },
-    {
-     "titolo": "Hexe - Il regno delle streghe",
-     "orari": [
-      "16:00"
-     ],
-     "giorni": {
-      "2026-12-26": [
-       "16:00"
-      ]
-     },
-     "versione": "",
-     "genere": "Fantasy, Commedia, Azione",
-     "regia": "Fawn Veerasunthorn e Jason Hand",
-     "biglietti": "https://www.cinemasottoriva.com/hexe-il-regno-delle-streghe/",
-     "interpreti": "Hailee Steinfeld e Rashida Jones",
-     "durata": 103,
-     "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Hexe_-_Il_regno_delle_streghe",
-     "paese": "Stati Uniti"
     }
    ],
    "auto": true,
@@ -329,11 +243,6 @@
       "21:00"
      ],
      "giorni": {
-      "2026-12-26": [
-       "15:00",
-       "18:00",
-       "21:00"
-      ],
       "2026-12-27": [
        "15:00",
        "18:00",
@@ -358,12 +267,6 @@
       "21:45"
      ],
      "giorni": {
-      "2026-12-26": [
-       "14:45",
-       "17:15",
-       "19:30",
-       "21:45"
-      ],
       "2026-12-27": [
        "14:45",
        "17:15",
@@ -407,7 +310,7 @@
      "durata": 136,
      "anno": 2026,
      "giorni": {
-      "2026-12-26": [
+      "2026-12-27": [
        "18:00",
        "21:00"
       ]
@@ -427,7 +330,7 @@
      "durata": 103,
      "anno": 2026,
      "giorni": {
-      "2026-12-26": [
+      "2026-12-27": [
        "18:30",
        "21:30"
       ]
