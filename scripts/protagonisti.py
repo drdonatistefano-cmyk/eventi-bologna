@@ -236,7 +236,7 @@ def mancati(e):
 # programma ha scartato senza una di queste ragioni: la prova di eventi-bologna fallisce se ce n'è anche uno non
 # messo in dati/nomi_non_protagonisti.txt. Così un nome perso blocca il lavoro invece di passare in silenzio.
 AUTORE = re.compile(r"(?i)\b(?:commedi\w*|tragedi\w*|dramm\w*|classic\w*|capolavor\w*|opera|opere|film|pellicola|romanz\w*|raccont[oi]|"
-                    r"testo|testi|canzon\w*|musiche|music\w*|brani|repertori\w*|omaggi\w*|tribut\w*|dedicat\w*|ispirat\w*|tratt[oa]|adattament\w*|"
+                    r"fiab\w*|favol\w*|novell\w*|poem\w*|leggend\w*|testo|testi|canzon\w*|musiche|music\w*|brani|repertori\w*|omaggi\w*|tribut\w*|dedicat\w*|ispirat\w*|tratt[oa]|adattament\w*|"
                     r"riscritt\w*|balletto|coreografi\w*|firma|vita|storia|figura|personagg\w*|socio|morte|conflitto|diari|poesi\w*|versi|libro|libri|"
                     r"saggio|album|programma|compositor\w*|scrittor\w*|autor\w*|regist[ai]|fondat\w*|idea|visione|celebre|onore|racconta|raccontano|parla|parlerà|parleremo|dal|dalla|dai|da|su|sul|sulla|a|ad|al|alla)\b")
 try:

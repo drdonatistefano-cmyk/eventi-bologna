@@ -528,6 +528,10 @@ prova("regola dei nomi: «di Autore» a inizio descrizione, «sonata di», «ver
 prova("regola dei nomi: «“Titolo” di Regista» e «il rock / i successi / le canzoni di X» nominano l'autore, non chi va in scena",
       PR.sospetti({"artista": "X", "descrizione": "due film: \"Pulp Fiction” di Quentin Tarantino (ore 21:15) e “High Fidelity” di Stephen Frears (ore 23)."}) == []
       and PR.sospetti({"artista": "X", "descrizione": "Il rock di Vasco Rossi, le sonorità blues di Zucchero e i successi di Luciano Ligabue accompagneranno la serata."}) == [])
+# 27/12/2026 (Cobra): «una delle fiabe più belle di Andersen» (La Regina delle Nevi, La Spezia): fiaba, favola, novella, poema nominano l'autore
+prova("regola dei nomi: «fiabe / favole / novelle di X» nominano l'autore, non chi va in scena",
+      PR.sospetti({"artista": "X", "descrizione": "Una delle fiabe più belle di Hans Christian Andersen, che ci accompagna in un mondo di ghiaccio."}) == []
+      and PR.sospetti({"artista": "X", "descrizione": "Una novella di Luigi Pirandello portata in scena."}) == [])
 prova("regola dei nomi: fuori da un indirizzo un nome resta un nome",
       PR.chi({"artista": "X", "descrizione": "Stand-up di Daniele Tinti."}) == "Daniele Tinti")
 
