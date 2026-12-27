@@ -287,156 +287,13 @@
    ]
   },
   {
-   "id": "c003",
-   "nome": "UCI Cinemas",
-   "citta": "Villesse",
-   "indirizzo": "Via Cividale - Villesse (Gorizia)",
-   "tipo": "Multisala",
-   "sito": "",
-   "fonte": "https://movieplayer.it/cinema/uci-cinemas_2840/",
-   "mymovies": "https://www.mymovies.it/cinema/gorizia/villesse/21574/",
-   "film": [
-    {
-     "titolo": "Avengers: Doomsday",
-     "orari": [
-      "10:30",
-      "10:50",
-      "14:10",
-      "16:15",
-      "17:40",
-      "19:45",
-      "21:20"
-     ],
-     "versione": "",
-     "genere": "Azione, Fantascienza",
-     "regia": "Anthony Russo e Joe Russo",
-     "interpreti": "Robert Downey Jr., Pedro Pascal e Chris Hemsworth",
-     "durata": 150,
-     "anno": 2026,
-     "giorni": {
-      "2026-12-27": [
-       "10:30",
-       "10:50",
-       "14:10",
-       "16:15",
-       "17:40",
-       "19:45",
-       "21:20"
-      ]
-     },
-     "paese": "USA",
-     "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday"
-    },
-    {
-     "titolo": "Bentornati al Sud",
-     "orari": [
-      "13:30",
-      "17:10",
-      "18:45",
-      "20:00",
-      "21:45",
-      "22:40"
-     ],
-     "versione": "",
-     "genere": "Commedia",
-     "regia": "Luca Miniero",
-     "interpreti": "Claudio Bisio, Valentina Lodovini e Alessandro Siani",
-     "durata": 103,
-     "anno": 2026,
-     "giorni": {
-      "2026-12-27": [
-       "13:30",
-       "17:10",
-       "18:45",
-       "20:00",
-       "21:45",
-       "22:40"
-      ]
-     },
-     "paese": "Italia",
-     "scheda": "https://it.wikipedia.org/wiki/Bentornati_al_Sud"
-    },
-    {
-     "titolo": "Dune: Parte Tre",
-     "orari": [
-      "10:40",
-      "14:20",
-      "17:40",
-      "21:00"
-     ],
-     "versione": "",
-     "genere": "Azione, Avventura, Drammatico, Fantascienza, Thriller",
-     "regia": "Denis Villeneuve",
-     "interpreti": "Jason Momoa, Timothée Chalamet e Anya Taylor-Joy",
-     "durata": 150,
-     "anno": 2026,
-     "giorni": {
-      "2026-12-27": [
-       "10:40",
-       "14:20",
-       "17:40",
-       "21:00"
-      ]
-     },
-     "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre",
-     "paese": "USA"
-    },
-    {
-     "titolo": "Hexe: Il regno delle streghe",
-     "orari": [
-      "11:00",
-      "16:00"
-     ],
-     "versione": "",
-     "genere": "Animazione, Avventura, Commedia, Ragazzi, Fantastico",
-     "regia": "Jason Hand e Josie Trinidad",
-     "interpreti": "Hailee Steinfeld e Rashida Jones",
-     "durata": 103,
-     "anno": 2026,
-     "giorni": {
-      "2026-12-27": [
-       "11:00",
-       "16:00"
-      ]
-     },
-     "scheda": "https://it.wikipedia.org/wiki/Hexe_-_Il_regno_delle_streghe",
-     "paese": "Stati Uniti"
-    },
-    {
-     "titolo": "Il Re dei Re. La più grande storia mai raccontata",
-     "orari": [
-      "10:40"
-     ],
-     "versione": "",
-     "genere": "Animazione, Ragazzi",
-     "regia": "Seong-ho Jang",
-     "interpreti": "Kenneth Branagh, Oscar Isaac e Uma Thurman",
-     "durata": 104,
-     "anno": 2025,
-     "giorni": {
-      "2026-12-27": [
-       "10:40"
-      ]
-     },
-     "paese": "Corea del sud"
-    }
-   ],
-   "auto": true,
-   "fonti_altre": [
-    "https://www.mymovies.it/cinema/gorizia/villesse/21574/"
-   ],
-   "altri_nomi": [
-    "Uci Cinemas Villesse"
-   ]
-  },
-  {
    "id": "c004",
    "nome": "UCI Cinemas Villesse",
    "citta": "Villesse",
    "indirizzo": "Villesse, Località Maranuz 2 (Tiare Shopping), Villesse",
    "tipo": "Multisala",
    "sito": "https://www.ucicinemas.it/cinema/uci-cinemas-villesse-gorizia",
-   "fonte": "https://www.cinemap.it/villesse/cinema/uci-villesse",
+   "fonte": "https://movieplayer.it/cinema/uci-cinemas_2840/",
    "cinemap": "https://www.cinemap.it/villesse/cinema/uci-villesse",
    "film": [
     {
@@ -445,8 +302,10 @@
       "10:30",
       "10:50",
       "13:30",
+      "14:10",
       "16:15",
       "17:20",
+      "17:40",
       "19:45",
       "21:20"
      ],
@@ -455,8 +314,10 @@
        "10:30",
        "10:50",
        "13:30",
+       "14:10",
        "16:15",
        "17:20",
+       "17:40",
        "19:45",
        "21:20"
       ]
@@ -644,7 +505,14 @@
      "scheda": "https://it.wikipedia.org/wiki/Salute%21_%28film%29"
     }
    ],
-   "auto": true
+   "auto": true,
+   "mymovies": "https://www.mymovies.it/cinema/gorizia/villesse/21574/",
+   "fonti_altre": [
+    "https://www.cinemap.it/villesse/cinema/uci-villesse"
+   ],
+   "altri_nomi": [
+    "UCI Cinemas"
+   ]
   }
  ],
  "fonte_aggiornamento": "automatico (GitHub)",

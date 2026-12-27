@@ -65,13 +65,37 @@ STESSO_LUOGO = {
     "Teatro Sociale di Como Como": "Teatro Sociale", "Teatro Sociale di Como": "Teatro Sociale",   # 16/12/2026: un luogo solo a Como
 }
 if _CK == "mi": STESSO_LUOGO["Teatro Nazionale"] = "Teatro Nazionale Italiana Assicurazioni"   # 26/12/2026: solo a Milano, quello di Roma è del Teatro dell'Opera
+def _uniti(file=None):
+    """27/12/2026: dati/luoghi_uniti.json, {comune: {nome scritto da una fonte: nome da tenere}}. 190 nomi dividevano in due o
+    tre il programma dello stesso teatro (Teatro Cilea, Teatro Francesco Cilea, Teatro Cilea Francesco)."""
+    try: return json.load(open(file or os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "dati", "luoghi_uniti.json"), encoding="utf-8")).get("comuni") or {}
+    except (OSError, ValueError): return {}   # muto: senza la tabella i nomi restano come li scrive la fonte
+
+
+LUOGHI_UNITI = _uniti()
+
+
+def luogo_unico(e, tab=None):
+    """Un nome solo per luogo; i nomi vecchi restano in «luogo_anche» (li leggono ?luogo= e la ricerca della pagina)."""
+    tab = LUOGHI_UNITI if tab is None else tab
+    v = (tab.get(e.get("citta")) or {}).get(e.get("luogo"))
+    if v:
+        nuovo, _, comune = v.partition("|")
+        e["descrizione"] = (e.get("descrizione") or "").replace(e["luogo"], nuovo)
+        if comune: e["descrizione"] = e["descrizione"].replace(f", a {e['citta']},", f", a {comune},"); e["citta"] = comune
+        e["luogo"] = nuovo
+    anche = sorted({k for c, t in tab.items() for k, x in t.items() if x in (e.get("luogo"), f"{e.get('luogo')}|{e.get('citta')}") and (c == e.get("citta") or "|" in x)})
+    if anche: e["luogo_anche"] = "; ".join(anche)
+    else: e.pop("luogo_anche", None)
+
+
 def unici_ok_nuova_provincia(ora, prima):
     """Un calo piccolo da pochi eventi (prima meno del doppio del minimo) non è una fonte rotta."""
     return prima < 2 * MINIMO and ora >= prima // 2
 
 
 CAMPI = ["id","data","fino","ora","artista","chi","luogo","citta","genere","tipo","rassegna","descrizione","fonte","biglietti",
-         "biglietti_tipo","disp","disp_nota","disp_verificata","sito_luogo","date","sezione"]   # «sezione» (19/12/2026): "v" = visita guidata, solo se c'è
+         "biglietti_tipo","disp","disp_nota","disp_verificata","sito_luogo","date","sezione","luogo_anche"]   # «sezione» (19/12/2026): "v" = visita guidata, solo se c'è
 DATA_RE = re.compile(r"^\d{4}-\d{2}-\d{2}$")
 
 def norm(s):
@@ -317,6 +341,7 @@ def main():
         if e.get("artista"): e["artista"] = numeri_romani(e["artista"])   # 16/12/2026
         if e.get("luogo"): e["luogo"] = _LSe.senza_maiuscolo(e["luogo"])   # 12/12/2026: «TEATRO ZANCANARO» → «Teatro Zancanaro»
         e["luogo"] = STESSO_LUOGO.get((e.get("luogo") or "").strip(), (e.get("luogo") or "").strip())
+        luogo_unico(e)
         e["disp"] = (e.get("disp") or "da verificare").lower()
         if e["disp"] not in DISP: avvisi.append(f"{rif}: disponibilità '{e['disp']}' → da verificare"); e["disp"] = "da verificare"
         for k in ("fonte", "biglietti", "sito_luogo"):
@@ -348,7 +373,7 @@ def main():
         e["chi"] = _P.chi(e)   # protagonisti (17/11/2026): scritti a mano o ricavati dalla descrizione
         for k in CAMPI: e.setdefault(k, "")
         if errori: continue   # 16/12/2026: scartata al giro dopo (sopra)
-        puliti.append({k: e[k] for k in CAMPI if k not in ("chi", "date", "sezione") or e[k]})   # «date» (4/12/2026): solo se c'è   # «chi» (protagonisti, 17/11/2026): solo se c'è
+        puliti.append({k: e[k] for k in CAMPI if k not in ("chi", "date", "sezione", "luogo_anche") or e[k]})   # «date» (4/12/2026): solo se c'è   # «chi» (protagonisti, 17/11/2026): solo se c'è
     if errori: scarti += errori; errori.clear(); n_scartate += 1
     if troppe_scartate(n_scartate, len(ev)): errori = scarti
     # doppioni: stesso inizio + stesso titolo + stesso luogo

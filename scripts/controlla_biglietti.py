@@ -254,9 +254,14 @@ def main():
     def parole(t):
         return [w for w in re.findall(r"[a-z0-9]{4,}", piatto(t)) if w not in ("film", "della", "delle", "dello", "nella", "parte", "versione", "originale")]
     film = collections.defaultdict(set)
-    for c in ("", "milano/"):
+    doppie = []   # 27/12/2026 (Stefano: «come fai ad avere il cinema Arcobaleno a Bologna?»): la stessa sala con due nomi
+    for c in CARTELLE:   # 27/12/2026: tutte le province (prima solo Bologna e Milano)
         try: sale = json.load(open(os.path.join(RADICE, c + "dati", "cinema.json"), encoding="utf-8"))["sale"]
         except Exception: sale = []
+        try:
+            import sale_cinema as SC
+            doppie += [f"{CARTELLE[c]}: {t} = {', '.join(u)}" for t, u in SC.unisci_doppioni(json.loads(json.dumps(sale)), {"Cinema Lumière", "Cinema Modernissimo", "Sala Cervi"})]
+        except Exception as ex: doppie.append(f"{CARTELLE[c]}: controllo non riuscito ({type(ex).__name__})")
         for sa in sale:
             for f in sa.get("film", []):
                 u = f.get("biglietti", "")
@@ -291,7 +296,7 @@ def main():
         list(pool.map(un_sito_c, gruppi_c.values()))
 
     out = {"giorno": oggi, "link": len(voci), "esiti": esiti, "per_sito": per_sito, "casi": casi, "giusti": sorted(giusti),
-           "sport": {"link": len(sport), "esiti": esiti_s, "casi": casi_s}, "cinema": {"link": len(film), "esiti": esiti_c, "casi": casi_c}}
+           "sport": {"link": len(sport), "esiti": esiti_s, "casi": casi_s}, "cinema": {"link": len(film), "esiti": esiti_c, "casi": casi_c, "sale_doppie": doppie}}
     json.dump(out, open(os.path.join(RADICE, "dati", "controllo_biglietti.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     try:   # 22/12/2026: gli esiti diventano decisioni (link tolti, date corrette, fonti in quarantena): scripts/verifica_link.py
         import verifica_link as VL

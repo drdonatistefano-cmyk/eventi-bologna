@@ -9,7 +9,10 @@ mappa. In tutta Italia: 2.301 schede, 1.044 senza indirizzo, circa 600 coppie do
 
 Qui:
   - stessa_sala(a, b): stesso comune e stesso nome (regole di censimento_luoghi.stesso_nome), e indirizzi che non si
-    contraddicono (via diversa = sale diverse: Arcobaleno e Modernissimo hanno nomi diversi e restano due);
+    contraddicono (via diversa = sale diverse);
+  - stessa_programmazione(a, b) (27/12/2026, Stefano: «come fai ad avere il cinema Arcobaleno a Bologna?»): MoviePlayer chiama
+    ancora «Arcobaleno», chiuso nel 2007, la sala che dal 2023 è il Modernissimo. Due schede dello stesso comune con gli stessi
+    film alle stesse ore sono la stessa sala, se l'indirizzo non dice il contrario;
   - unisci_doppioni(sale): una scheda per sala; tiene quella con più dati (CineMap, indirizzo, scheda fatta a mano), prende
     dalle altre indirizzo, sito, CineMap, MyMovies e la pagina di MoviePlayer, unisce i film e gli orari; i nomi delle altre
     restano in «altri_nomi», le loro pagine in «fonti_altre». Gira all'inizio di ogni giro del cinema (cinema_auto.py).
@@ -69,6 +72,43 @@ def stessa_sala(a, b):
                for y in [b["nome"]] + b.get("altri_nomi", []))
 
 
+# sale che hanno cambiato nome e che una fonte chiama ancora come prima: {comune: {nome vecchio: nome di oggi}}
+NOMI_VECCHI = {"bologna": {"cinema arcobaleno": "Cinema Modernissimo"}}
+
+
+def _proiezioni(s):
+    return {(chiave(f["titolo"]), g, _ora(o)) for f in s.get("film") or [] for g, oo in (f.get("giorni") or {}).items() for o in oo}
+
+
+def stessa_programmazione(a, b):
+    """Stesso comune e stesse proiezioni (almeno 7 su 10, nei giorni che hanno tutte e due) = stessa sala, se gli indirizzi
+    non si contraddicono. I circuiti che danno gli stessi film alle stesse ore in due vie diverse restano due sale."""
+    if chiave(a.get("citta")) != chiave(b.get("citta")): return False
+    va, vb = via_civico(a.get("indirizzo")), via_civico(b.get("indirizzo"))
+    qui = bool(va and vb and va[0].split()[-1] == vb[0].split()[-1])
+    civico = qui and bool(va[1]) and va[1] == vb[1]
+    pa, pb = _proiezioni(a), _proiezioni(b)
+    if civico and distintive(a["nome"], a.get("citta", "")) & distintive(b["nome"], b.get("citta", "")): return True
+    giorni = {x[1] for x in pa} & {x[1] for x in pb}
+    pa, pb = {x for x in pa if x[1] in giorni}, {x for x in pb if x[1] in giorni}
+    m = min(len(pa), len(pb))
+    if m < 2 or len(pa & pb) < .7 * m: return False
+    if qui: return True
+    n = [set(chiave(x["nome"]).split()) - {"cinema", "cinemas", "teatro"} - set(chiave(x.get("citta")).split()) for x in (a, b)]
+    if va and vb:   # due vie scritte in modo diverso: solo se anche i nomi coincidono («UCI Cinemas» e «UCI Cinemas Villesse»)
+        return m >= 6 and bool(n[0] and n[1]) and (n[0] <= n[1] or n[1] <= n[0])
+    return m >= 6 or (m >= 3 and any(len(w) >= 4 for w in n[0] & n[1]))
+
+
+def _nome_vecchio(a, b):
+    v = NOMI_VECCHI.get(chiave(a.get("citta")), {})
+    return chiave(a.get("citta")) == chiave(b.get("citta")) and (v.get(a["nome"].lower()) == b["nome"] or v.get(b["nome"].lower()) == a["nome"])
+
+
+def stessa(a, b):
+    return stessa_sala(a, b) or _nome_vecchio(a, b) or stessa_programmazione(a, b)
+
+
 def _punti(s, cineteca=()):
     return (5 if s["nome"] in cineteca else 0) + (3 if s.get("cinemap") else 0) + (2 if s.get("indirizzo") else 0) + \
         (2 if not s.get("auto") else 0) + (1 if s.get("mymovies") else 0) + min(len(s.get("film") or []), 5) / 10
@@ -98,7 +138,7 @@ def unisci_doppioni(sale, cineteca=()):
     fatti, i = [], 0
     while i < len(sale):
         a = sale[i]
-        gruppo = [j for j in range(i + 1, len(sale)) if stessa_sala(a, sale[j]) and not (a["nome"] in cineteca and sale[j]["nome"] in cineteca)]
+        gruppo = [j for j in range(i + 1, len(sale)) if stessa(a, sale[j]) and not (a["nome"] in cineteca and sale[j]["nome"] in cineteca)]
         if not gruppo:
             i += 1; continue
         tutte = [a] + [sale[j] for j in gruppo]
@@ -107,7 +147,7 @@ def unisci_doppioni(sale, cineteca=()):
         for s in altri:
             for k in CAMPI:
                 if s.get(k) and not p.get(k): p[k] = s[k]
-            if "movieplayer.it" in (s.get("fonte") or "") and "movieplayer.it" not in (p.get("fonte") or ""):
+            if "movieplayer.it" in (s.get("fonte") or "") and "movieplayer.it" not in (p.get("fonte") or "") and p["nome"] not in cineteca:
                 p.setdefault("fonti_altre", []).append(p.get("fonte")); p["fonte"] = s["fonte"]
             elif s.get("fonte") and s["fonte"] != p.get("fonte"):
                 p.setdefault("fonti_altre", []).append(s["fonte"])

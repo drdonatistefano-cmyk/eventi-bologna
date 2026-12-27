@@ -9,7 +9,7 @@
    "indirizzo": "Via Macello 53/A - Bolzano",
    "tipo": "Multisala",
    "sito": "https://www.cineplexx.bz.it",
-   "fonte": "https://www.mymovies.it/cinema/bolzano/20996/",
+   "fonte": "https://movieplayer.it/cinema/cineplex-bolzano_2893/",
    "mymovies": "https://www.mymovies.it/cinema/bolzano/20996/",
    "film": [
     {
@@ -46,14 +46,18 @@
      "titolo": "Bentornati al Sud",
      "orari": [
       "14:10",
+      "16:10",
       "16:15",
-      "19:00"
+      "19:00",
+      "19:20"
      ],
      "giorni": {
       "2026-12-27": [
        "14:10",
+       "16:10",
        "16:15",
-       "19:00"
+       "19:00",
+       "19:20"
       ]
      },
      "versione": "",
@@ -70,6 +74,7 @@
      "titolo": "Dune - Parte tre",
      "orari": [
       "17:20",
+      "18:10",
       "18:20",
       "20:10",
       "20:40"
@@ -77,6 +82,7 @@
      "giorni": {
       "2026-12-27": [
        "17:20",
+       "18:10",
        "18:20",
        "20:10",
        "20:40"
@@ -121,6 +127,7 @@
       "17:50",
       "18:10",
       "20:20",
+      "21:00",
       "21:15"
      ],
      "giorni": {
@@ -129,6 +136,7 @@
        "17:50",
        "18:10",
        "20:20",
+       "21:00",
        "21:15"
       ]
      },
@@ -146,11 +154,13 @@
      "titolo": "Salute!",
      "orari": [
       "14:00",
+      "14:10",
       "21:15"
      ],
      "giorni": {
       "2026-12-27": [
        "14:00",
+       "14:10",
        "21:15"
       ]
      },
@@ -186,7 +196,13 @@
     }
    ],
    "auto": true,
-   "cinemap": "https://www.cinemap.it/bolzano/cinema/cineplexx-bolzano"
+   "cinemap": "https://www.cinemap.it/bolzano/cinema/cineplexx-bolzano",
+   "fonti_altre": [
+    "https://www.mymovies.it/cinema/bolzano/20996/"
+   ],
+   "altri_nomi": [
+    "Cinema Cineplex Bolzano"
+   ]
   },
   {
    "id": "c002",
@@ -1076,164 +1092,6 @@
      "genere": "",
      "regia": "",
      "biglietti": "https://www.filmclub.it/it/programm/spielplan"
-    }
-   ],
-   "auto": true
-  },
-  {
-   "id": "c015",
-   "nome": "Cinema Cineplex Bolzano",
-   "citta": "Bolzano",
-   "indirizzo": "",
-   "tipo": "Sala di comunità",
-   "sito": "",
-   "fonte": "https://movieplayer.it/cinema/cineplex-bolzano_2893/",
-   "film": [
-    {
-     "titolo": "Avengers: Doomsday",
-     "orari": [
-      "14:15",
-      "14:30",
-      "17:15",
-      "17:30",
-      "20:30",
-      "20:40"
-     ],
-     "versione": "",
-     "genere": "Azione, Fantascienza",
-     "regia": "Anthony Russo e Joe Russo",
-     "interpreti": "Robert Downey Jr., Pedro Pascal e Chris Hemsworth",
-     "durata": 150,
-     "anno": 2026,
-     "giorni": {
-      "2026-12-27": [
-       "14:15",
-       "14:30",
-       "17:15",
-       "17:30",
-       "20:30",
-       "20:40"
-      ]
-     },
-     "paese": "USA",
-     "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday"
-    },
-    {
-     "titolo": "Bentornati al Sud",
-     "orari": [
-      "14:10",
-      "16:10",
-      "19:20"
-     ],
-     "versione": "",
-     "genere": "Commedia",
-     "regia": "Luca Miniero",
-     "interpreti": "Claudio Bisio, Valentina Lodovini e Alessandro Siani",
-     "durata": 103,
-     "anno": 2026,
-     "giorni": {
-      "2026-12-27": [
-       "14:10",
-       "16:10",
-       "19:20"
-      ]
-     },
-     "paese": "Italia",
-     "scheda": "https://it.wikipedia.org/wiki/Bentornati_al_Sud"
-    },
-    {
-     "titolo": "Dune: Parte Tre",
-     "orari": [
-      "17:20",
-      "18:10",
-      "20:10",
-      "20:40"
-     ],
-     "versione": "",
-     "genere": "Azione, Drammatico, Fantascienza",
-     "regia": "Denis Villeneuve",
-     "interpreti": "Jason Momoa, Timothée Chalamet e Anya Taylor-Joy",
-     "durata": 150,
-     "anno": 2026,
-     "giorni": {
-      "2026-12-27": [
-       "17:20",
-       "18:10",
-       "20:10",
-       "20:40"
-      ]
-     },
-     "paese": "USA",
-     "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre"
-    },
-    {
-     "titolo": "Hexe: Il regno delle streghe",
-     "orari": [
-      "14:30",
-      "16:00"
-     ],
-     "versione": "",
-     "genere": "Animazione",
-     "regia": "Jason Hand e Josie Trinidad",
-     "interpreti": "Hailee Steinfeld e Rashida Jones",
-     "durata": 103,
-     "anno": 2026,
-     "giorni": {
-      "2026-12-27": [
-       "14:30",
-       "16:00"
-      ]
-     },
-     "paese": "USA",
-     "scheda": "https://it.wikipedia.org/wiki/Hexe_-_Il_regno_delle_streghe"
-    },
-    {
-     "titolo": "Jumanji: Open world",
-     "orari": [
-      "15:00",
-      "17:50",
-      "18:10",
-      "20:20",
-      "21:00"
-     ],
-     "versione": "",
-     "genere": "Azione, Avventura, Commedia",
-     "regia": "Jake Kasdan",
-     "interpreti": "Dwayne Johnson, Karen Gillan e Jack Black",
-     "durata": 126,
-     "anno": 2026,
-     "giorni": {
-      "2026-12-27": [
-       "15:00",
-       "17:50",
-       "18:10",
-       "20:20",
-       "21:00"
-      ]
-     },
-     "paese": "USA",
-     "scheda": "https://it.wikipedia.org/wiki/Jumanji%3A_Open_World"
-    },
-    {
-     "titolo": "Salute!",
-     "orari": [
-      "14:10",
-      "21:15"
-     ],
-     "versione": "",
-     "genere": "Commedia",
-     "regia": "Riccardo Milani",
-     "interpreti": "Antonio Albanese, Marina Confalone e Leo Gullotta",
-     "durata": 97,
-     "anno": 2026,
-     "giorni": {
-      "2026-12-27": [
-       "14:10",
-       "21:15"
-      ]
-     },
-     "paese": "Italia",
-     "scheda": "https://it.wikipedia.org/wiki/Salute%21_%28film%29"
     }
    ],
    "auto": true

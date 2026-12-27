@@ -6870,7 +6870,7 @@
    "indirizzo": "Viale delle Provincie 41, Roma",
    "tipo": "D'essai",
    "sito": "https://www.2tickets.it/biglietto/esercizio/titoli/1021",
-   "fonte": "https://www.cinemap.it/roma/cinema/delle-provincie-roma",
+   "fonte": "https://movieplayer.it/cinema/delle-province-d-essai_1234/",
    "cinemap": "https://www.cinemap.it/roma/cinema/delle-provincie-roma",
    "film": [
     {
@@ -6933,7 +6933,13 @@
      "scheda": "https://it.wikipedia.org/wiki/Un_tranquillo_funerale_di_famiglia"
     }
    ],
-   "auto": true
+   "auto": true,
+   "fonti_altre": [
+    "https://www.cinemap.it/roma/cinema/delle-provincie-roma"
+   ],
+   "altri_nomi": [
+    "Cinema Delle Province d'Essai"
+   ]
   },
   {
    "id": "c050",
@@ -9215,13 +9221,15 @@
    "indirizzo": "Via Antonio De Curtis, Castell'Arcione, Guidonia Montecelio",
    "tipo": "Multisala",
    "sito": "https://www.thespacecinema.it/cinema/guidonia/al-cinema",
-   "fonte": "https://www.cinemap.it/guidonia-montecelio/cinema/thespace-guidonia",
+   "fonte": "https://movieplayer.it/cinema/the-space-cinema-guidonia_1201/",
    "cinemap": "https://www.cinemap.it/guidonia-montecelio/cinema/thespace-guidonia",
    "film": [
     {
      "titolo": "Avengers: Doomsday",
      "orari": [
+      "10:10",
       "10:15",
+      "10:20",
       "11:00",
       "11:50",
       "12:50",
@@ -9232,11 +9240,14 @@
       "18:50",
       "20:10",
       "21:00",
-      "22:20"
+      "22:20",
+      "23:40"
      ],
      "giorni": {
       "2026-12-27": [
+       "10:10",
        "10:15",
+       "10:20",
        "11:00",
        "11:50",
        "12:50",
@@ -9247,7 +9258,8 @@
        "18:50",
        "20:10",
        "21:00",
-       "22:20"
+       "22:20",
+       "23:40"
       ]
      },
      "versione": "Versione originale (solo ore 11:00)",
@@ -9263,7 +9275,9 @@
     {
      "titolo": "Bentornati al Sud",
      "orari": [
+      "00:20",
       "10:05",
+      "12:10",
       "13:40",
       "16:20",
       "17:10",
@@ -9275,7 +9289,9 @@
      ],
      "giorni": {
       "2026-12-27": [
+       "00:20",
        "10:05",
+       "12:10",
        "13:40",
        "16:20",
        "17:10",
@@ -9347,11 +9363,13 @@
     {
      "titolo": "Il re dei re - La più grande storia mai raccontata",
      "orari": [
-      "11:15"
+      "11:15",
+      "11:30"
      ],
      "giorni": {
       "2026-12-27": [
-       "11:15"
+       "11:15",
+       "11:30"
       ]
      },
      "versione": "",
@@ -9366,6 +9384,7 @@
     {
      "titolo": "Jumanji: Open World",
      "orari": [
+      "00:05",
       "12:20",
       "14:40",
       "15:30",
@@ -9375,6 +9394,7 @@
      ],
      "giorni": {
       "2026-12-27": [
+       "00:05",
        "12:20",
        "14:40",
        "15:30",
@@ -9396,12 +9416,14 @@
     {
      "titolo": "Nella gioia e nel dolore",
      "orari": [
+      "00:00",
       "14:00",
       "17:40",
       "20:50"
      ],
      "giorni": {
       "2026-12-27": [
+       "00:00",
        "14:00",
        "17:40",
        "20:50"
@@ -9439,6 +9461,7 @@
     {
      "titolo": "Salute!",
      "orari": [
+      "00:30",
       "12:00",
       "14:30",
       "20:00",
@@ -9446,6 +9469,7 @@
      ],
      "giorni": {
       "2026-12-27": [
+       "00:30",
        "12:00",
        "14:30",
        "20:00",
@@ -9483,7 +9507,13 @@
      "scheda": "https://it.wikipedia.org/wiki/Succeder%C3%A0_questa_notte"
     }
    ],
-   "auto": true
+   "auto": true,
+   "fonti_altre": [
+    "https://www.cinemap.it/guidonia-montecelio/cinema/thespace-guidonia"
+   ],
+   "altri_nomi": [
+    "Cinema The Space Cinema Guidonia"
+   ]
   },
   {
    "id": "c064",
@@ -9906,74 +9936,6 @@
    "auto": true
   },
   {
-   "id": "c084",
-   "nome": "Cinema Delle Province d'Essai",
-   "citta": "Roma",
-   "indirizzo": "",
-   "tipo": "D'essai",
-   "sito": "",
-   "fonte": "https://movieplayer.it/cinema/delle-province-d-essai_1234/",
-   "film": [
-    {
-     "titolo": "I racconti del giardino incantato",
-     "orari": [
-      "16:00"
-     ],
-     "versione": "",
-     "genere": "Animazione",
-     "regia": "David Súkup e Patrik Pass e Leon Vidmar e Jean-Claude Rozec",
-     "interpreti": "Mikulas Cizek, Arnost Goldflam e Zuzana Kronerová",
-     "durata": 71,
-     "anno": 2025,
-     "giorni": {
-      "2026-12-27": [
-       "16:00"
-      ]
-     },
-     "paese": "Repubblica Ceca"
-    },
-    {
-     "titolo": "Odissea",
-     "orari": [
-      "20:00"
-     ],
-     "versione": "",
-     "genere": "Avventura, Drammatico, Fantasy",
-     "regia": "Christopher Nolan",
-     "interpreti": "Anne Hathaway, Zendaya e Robert Pattinson",
-     "durata": 172,
-     "anno": 2026,
-     "giorni": {
-      "2026-12-27": [
-       "20:00"
-      ]
-     },
-     "paese": "USA",
-     "scheda": "https://it.wikipedia.org/wiki/Odissea_%28film%29"
-    },
-    {
-     "titolo": "Un tranquillo funerale di famiglia",
-     "orari": [
-      "17:30"
-     ],
-     "versione": "",
-     "genere": "Commedia",
-     "regia": "Massimiliano Bruno",
-     "interpreti": "Claudia Pandolfi, Pietro Sermonti, Diego Abatantuono e Stefania Sandrelli",
-     "durata": 98,
-     "anno": 2026,
-     "giorni": {
-      "2026-12-27": [
-       "17:30"
-      ]
-     },
-     "paese": "Italia",
-     "scheda": "https://it.wikipedia.org/wiki/Un_tranquillo_funerale_di_famiglia"
-    }
-   ],
-   "auto": true
-  },
-  {
    "id": "c090",
    "nome": "Cinema Fiamma",
    "citta": "Roma",
@@ -10069,265 +10031,6 @@
    "sito": "",
    "fonte": "https://movieplayer.it/cinema/alfellini_1200/",
    "film": [],
-   "auto": true
-  },
-  {
-   "id": "c128",
-   "nome": "Cinema The Space Cinema Guidonia",
-   "citta": "Guidonia Montecelio",
-   "indirizzo": "",
-   "tipo": "Multisala",
-   "sito": "",
-   "fonte": "https://movieplayer.it/cinema/the-space-cinema-guidonia_1201/",
-   "film": [
-    {
-     "titolo": "Avengers: Doomsday",
-     "orari": [
-      "10:10",
-      "10:20",
-      "11:50",
-      "12:50",
-      "13:50",
-      "15:20",
-      "16:30",
-      "17:20",
-      "18:50",
-      "20:10",
-      "21:00",
-      "22:20",
-      "23:40"
-     ],
-     "versione": "",
-     "genere": "Azione, Fantascienza",
-     "regia": "Anthony Russo e Joe Russo",
-     "interpreti": "Robert Downey Jr., Pedro Pascal e Chris Hemsworth",
-     "durata": 150,
-     "anno": 2026,
-     "giorni": {
-      "2026-12-27": [
-       "10:10",
-       "10:20",
-       "11:50",
-       "12:50",
-       "13:50",
-       "15:20",
-       "16:30",
-       "17:20",
-       "18:50",
-       "20:10",
-       "21:00",
-       "22:20",
-       "23:40"
-      ]
-     },
-     "paese": "USA",
-     "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday"
-    },
-    {
-     "titolo": "Bentornati al Sud",
-     "orari": [
-      "00:20",
-      "10:05",
-      "12:10",
-      "13:40",
-      "16:20",
-      "17:10",
-      "18:00",
-      "19:00",
-      "19:50",
-      "21:40",
-      "22:40"
-     ],
-     "versione": "",
-     "genere": "Commedia",
-     "regia": "Luca Miniero",
-     "interpreti": "Claudio Bisio, Valentina Lodovini e Alessandro Siani",
-     "durata": 103,
-     "anno": 2026,
-     "giorni": {
-      "2026-12-27": [
-       "00:20",
-       "10:05",
-       "12:10",
-       "13:40",
-       "16:20",
-       "17:10",
-       "18:00",
-       "19:00",
-       "19:50",
-       "21:40",
-       "22:40"
-      ]
-     },
-     "paese": "Italia",
-     "scheda": "https://it.wikipedia.org/wiki/Bentornati_al_Sud"
-    },
-    {
-     "titolo": "Dune: Parte Tre",
-     "orari": [
-      "11:40",
-      "15:10",
-      "18:40",
-      "20:40",
-      "22:00"
-     ],
-     "versione": "",
-     "genere": "Azione, Drammatico, Fantascienza",
-     "regia": "Denis Villeneuve",
-     "interpreti": "Jason Momoa, Timothée Chalamet e Anya Taylor-Joy",
-     "durata": 150,
-     "anno": 2026,
-     "giorni": {
-      "2026-12-27": [
-       "11:40",
-       "15:10",
-       "18:40",
-       "20:40",
-       "22:00"
-      ]
-     },
-     "paese": "USA",
-     "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre"
-    },
-    {
-     "titolo": "Hexe: Il regno delle streghe",
-     "orari": [
-      "11:00"
-     ],
-     "versione": "",
-     "genere": "Animazione",
-     "regia": "Jason Hand e Josie Trinidad",
-     "interpreti": "Hailee Steinfeld e Rashida Jones",
-     "durata": 103,
-     "anno": 2026,
-     "giorni": {
-      "2026-12-27": [
-       "11:00"
-      ]
-     },
-     "paese": "USA",
-     "scheda": "https://it.wikipedia.org/wiki/Hexe_-_Il_regno_delle_streghe"
-    },
-    {
-     "titolo": "Il Re dei Re. La più grande storia mai raccontata",
-     "orari": [
-      "11:30"
-     ],
-     "versione": "",
-     "genere": "Animazione",
-     "regia": "Seong-ho Jang",
-     "interpreti": "Kenneth Branagh, Oscar Isaac e Uma Thurman",
-     "durata": 104,
-     "anno": 2025,
-     "giorni": {
-      "2026-12-27": [
-       "11:30"
-      ]
-     },
-     "paese": "Corea del sud"
-    },
-    {
-     "titolo": "Jumanji: Open world",
-     "orari": [
-      "00:05",
-      "12:20",
-      "14:40",
-      "15:30",
-      "17:00",
-      "18:30",
-      "21:30"
-     ],
-     "versione": "",
-     "genere": "Azione, Avventura, Commedia",
-     "regia": "Jake Kasdan",
-     "interpreti": "Dwayne Johnson, Karen Gillan e Jack Black",
-     "durata": 126,
-     "anno": 2026,
-     "giorni": {
-      "2026-12-27": [
-       "00:05",
-       "12:20",
-       "14:40",
-       "15:30",
-       "17:00",
-       "18:30",
-       "21:30"
-      ]
-     },
-     "paese": "USA",
-     "scheda": "https://it.wikipedia.org/wiki/Jumanji%3A_Open_World"
-    },
-    {
-     "titolo": "Nella gioia e nel dolore",
-     "orari": [
-      "00:00",
-      "14:00",
-      "17:40",
-      "20:50"
-     ],
-     "versione": "",
-     "genere": "Drammatico",
-     "regia": "Ferzan Ozpetek",
-     "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero",
-     "durata": 136,
-     "anno": 2026,
-     "giorni": {
-      "2026-12-27": [
-       "00:00",
-       "14:00",
-       "17:40",
-       "20:50"
-      ]
-     },
-     "paese": "Italia"
-    },
-    {
-     "titolo": "Salute!",
-     "orari": [
-      "00:30",
-      "12:00",
-      "14:30",
-      "20:00",
-      "22:30"
-     ],
-     "versione": "",
-     "genere": "Commedia",
-     "regia": "Riccardo Milani",
-     "interpreti": "Antonio Albanese, Marina Confalone e Leo Gullotta",
-     "durata": 97,
-     "anno": 2026,
-     "giorni": {
-      "2026-12-27": [
-       "00:30",
-       "12:00",
-       "14:30",
-       "20:00",
-       "22:30"
-      ]
-     },
-     "paese": "Italia",
-     "scheda": "https://it.wikipedia.org/wiki/Salute%21_%28film%29"
-    },
-    {
-     "titolo": "Succederà questa notte",
-     "orari": [
-      "15:00"
-     ],
-     "versione": "",
-     "genere": "Drammatico",
-     "regia": "Nanni Moretti",
-     "interpreti": "Louis Garrel, Jasmine Trinca e Angela Finocchiaro",
-     "durata": 103,
-     "anno": 2026,
-     "giorni": {
-      "2026-12-27": [
-       "15:00"
-      ]
-     },
-     "paese": "Italia",
-     "scheda": "https://it.wikipedia.org/wiki/Succeder%C3%A0_questa_notte"
-    }
-   ],
    "auto": true
   },
   {

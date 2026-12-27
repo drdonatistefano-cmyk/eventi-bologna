@@ -40,6 +40,17 @@ SC.unisci_doppioni(x); atteso("vie diverse", len(x), 2)
 x = [s("UCI Cinemas", "Reggio Emilia", "Piazzale Atleti Azzurri d'Italia 1"), s("Uci Cinemas Reggio Emilia", "Reggio Emilia", "Piazzale Atleti Azzurri d'Italia 1")]
 SC.unisci_doppioni(x); atteso("stesso indirizzo, nome generico", len(x), 1)
 atteso("via", SC.via_civico("Viale Giulio Cesare, 229 - Prati - Roma"), ("giulio cesare", "229"))
+# 27/12/2026: la stessa sala con due nomi (Arcobaleno = Modernissimo) e le catene doppie; i circuiti in vie diverse restano due
+pr = lambda *oo: [{"titolo": t, "orari": [o], "giorni": {"2026-12-27": [o]}} for t, o in oo]
+Q = pr(("Notting Hill", "10:30"), ("Look Back", "20:00"), ("Rocky Horror", "22:00"), ("Il Gatto", "16:00"))
+x = [s("Cinema Arcobaleno", "Bologna", film=pr(("A", "10:00"))), s("Cinema Modernissimo", "Bologna", film=pr(("B", "11:00")))]
+SC.unisci_doppioni(x, {"Cinema Modernissimo"}); atteso("Arcobaleno = Modernissimo", [y["nome"] for y in x], ["Cinema Modernissimo"])
+x = [s("Sala Vecchia", "Imola", "Piazza Re Enzo 1", film=json.loads(json.dumps(Q))), s("Sala Bella", "Imola", "Piazza Re Enzo 1, Imola", film=json.loads(json.dumps(Q)))]
+SC.unisci_doppioni(x); atteso("stesso indirizzo e stesse proiezioni", len(x), 1)
+x = [s("The Space Cinema Surbo", "Surbo", "Via Rosanna Benzi 5", film=json.loads(json.dumps(Q))), s("Cinema The Space Cinema", "Surbo", film=json.loads(json.dumps(Q)))]
+SC.unisci_doppioni(x); atteso("catena senza indirizzo, stesse proiezioni", len(x), 1)
+x = [s("Cinema Eden", "Roma", "Piazza Cola di Rienzo, 74 - Roma", film=json.loads(json.dumps(Q))), s("Cinema Nuovo Sacher", "Roma", "Largo Ascianghi, 1 - Roma", film=json.loads(json.dumps(Q)))]
+SC.unisci_doppioni(x); atteso("stessi film in due vie: due sale", len(x), 2)
 # comune e indirizzo dall'indirizzo grezzo di MyMovies
 x = [s("Olimpia", "", "Via Alessandro Tassoni, 4 - Reggio Emilia"), s("Garden", "", "Piazzale Medaglie d'Oro, 2 - Darfo (Brescia)")]
 SC.completa_citta(x)

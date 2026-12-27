@@ -50,7 +50,7 @@
    "indirizzo": "Via Donatori Volontari di Sangue, 1 (Via Superga) - Taviano (Lecce)",
    "tipo": "Multisala",
    "sito": "https://multiplexteatrofasano.it",
-   "fonte": "https://www.mymovies.it/cinema/lecce/taviano/20722/",
+   "fonte": "https://movieplayer.it/cinema/multiplex-teatro-taviano_2064/",
    "mymovies": "https://www.mymovies.it/cinema/lecce/taviano/20722/",
    "film": [
     {
@@ -165,7 +165,13 @@
    ],
    "auto": true,
    "censimento": "2026-12-07",
-   "cinemap": "https://www.cinemap.it/taviano/cinema/multiplex-teatro-fasano-taviano"
+   "cinemap": "https://www.cinemap.it/taviano/cinema/multiplex-teatro-fasano-taviano",
+   "fonti_altre": [
+    "https://www.mymovies.it/cinema/lecce/taviano/20722/"
+   ],
+   "altri_nomi": [
+    "Cinema Multiplex Teatro Taviano"
+   ]
   },
   {
    "id": "c003",
@@ -997,7 +1003,7 @@
    "indirizzo": "Surbo, Via Rosanna Benzi 5 (Zona Commerciale), Surbo",
    "tipo": "Multisala",
    "sito": "https://www.thespacecinema.it/cinema/surbo",
-   "fonte": "https://www.cinemap.it/surbo/cinema/thespace-surbo",
+   "fonte": "https://movieplayer.it/cinema/the-space-cinema_622/",
    "cinemap": "https://www.cinemap.it/surbo/cinema/thespace-surbo",
    "film": [
     {
@@ -1005,25 +1011,31 @@
      "orari": [
       "10:25",
       "10:45",
+      "11:00",
+      "13:15",
       "13:50",
       "14:15",
       "15:20",
       "17:20",
       "18:50",
       "21:00",
-      "22:05"
+      "22:05",
+      "22:20"
      ],
      "giorni": {
       "2026-12-27": [
        "10:25",
        "10:45",
+       "11:00",
+       "13:15",
        "13:50",
        "14:15",
        "15:20",
        "17:20",
        "18:50",
        "21:00",
-       "22:05"
+       "22:05",
+       "22:20"
       ]
      },
      "versione": "Versione originale (solo ore 10:45)",
@@ -1039,31 +1051,45 @@
     {
      "titolo": "Bentornati al Sud",
      "orari": [
+      "10:35",
       "10:50",
+      "11:50",
       "13:40",
       "14:50",
+      "15:00",
       "16:20",
       "16:50",
+      "17:30",
       "17:35",
       "19:00",
       "19:30",
       "20:20",
       "21:40",
-      "22:20"
+      "22:10",
+      "22:20",
+      "23:00",
+      "23:55"
      ],
      "giorni": {
       "2026-12-27": [
+       "10:35",
        "10:50",
+       "11:50",
        "13:40",
        "14:50",
+       "15:00",
        "16:20",
        "16:50",
+       "17:30",
        "17:35",
        "19:00",
        "19:30",
        "20:20",
        "21:40",
-       "22:20"
+       "22:10",
+       "22:20",
+       "23:00",
+       "23:55"
       ]
      },
      "versione": "",
@@ -1081,6 +1107,7 @@
      "orari": [
       "12:00",
       "13:30",
+      "14:05",
       "18:40",
       "22:00"
      ],
@@ -1088,6 +1115,7 @@
       "2026-12-27": [
        "12:00",
        "13:30",
+       "14:05",
        "18:40",
        "22:00"
       ]
@@ -1105,10 +1133,12 @@
     {
      "titolo": "Hexe - Il regno delle streghe",
      "orari": [
+      "11:20",
       "12:05"
      ],
      "giorni": {
       "2026-12-27": [
+       "11:20",
        "12:05"
       ]
      },
@@ -1172,14 +1202,18 @@
     {
      "titolo": "Nella gioia e nel dolore",
      "orari": [
+      "12:15",
       "12:20",
+      "15:25",
       "15:30",
       "17:40",
       "20:50"
      ],
      "giorni": {
       "2026-12-27": [
+       "12:15",
        "12:20",
+       "15:25",
        "15:30",
        "17:40",
        "20:50"
@@ -1217,6 +1251,7 @@
     {
      "titolo": "Salute!",
      "orari": [
+      "00:15",
       "10:00",
       "14:30",
       "20:00",
@@ -1224,6 +1259,7 @@
      ],
      "giorni": {
       "2026-12-27": [
+       "00:15",
        "10:00",
        "14:30",
        "20:00",
@@ -1241,7 +1277,13 @@
      "scheda": "https://it.wikipedia.org/wiki/Salute%21_%28film%29"
     }
    ],
-   "auto": true
+   "auto": true,
+   "fonti_altre": [
+    "https://www.cinemap.it/surbo/cinema/thespace-surbo"
+   ],
+   "altri_nomi": [
+    "Cinema The Space Cinema"
+   ]
   },
   {
    "id": "c013",
@@ -1297,313 +1339,6 @@
    "sito": "",
    "fonte": "https://movieplayer.it/cinema/ariston_612/",
    "film": [],
-   "auto": true
-  },
-  {
-   "id": "c022",
-   "nome": "Cinema The Space Cinema",
-   "citta": "Surbo",
-   "indirizzo": "",
-   "tipo": "Multisala",
-   "sito": "",
-   "fonte": "https://movieplayer.it/cinema/the-space-cinema_622/",
-   "film": [
-    {
-     "titolo": "Avengers: Doomsday",
-     "orari": [
-      "10:25",
-      "11:00",
-      "13:15",
-      "13:50",
-      "15:20",
-      "17:20",
-      "18:50",
-      "21:00",
-      "22:20"
-     ],
-     "versione": "",
-     "genere": "Azione, Fantascienza",
-     "regia": "Anthony Russo e Joe Russo",
-     "interpreti": "Robert Downey Jr., Pedro Pascal e Chris Hemsworth",
-     "durata": 150,
-     "anno": 2026,
-     "giorni": {
-      "2026-12-27": [
-       "10:25",
-       "11:00",
-       "13:15",
-       "13:50",
-       "15:20",
-       "17:20",
-       "18:50",
-       "21:00",
-       "22:20"
-      ]
-     },
-     "paese": "USA",
-     "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday"
-    },
-    {
-     "titolo": "Bentornati al Sud",
-     "orari": [
-      "10:35",
-      "11:50",
-      "13:40",
-      "15:00",
-      "16:20",
-      "16:50",
-      "17:30",
-      "19:00",
-      "19:30",
-      "20:20",
-      "21:40",
-      "22:10",
-      "23:00",
-      "23:55"
-     ],
-     "versione": "",
-     "genere": "Commedia",
-     "regia": "Luca Miniero",
-     "interpreti": "Claudio Bisio, Valentina Lodovini e Alessandro Siani",
-     "durata": 103,
-     "anno": 2026,
-     "giorni": {
-      "2026-12-27": [
-       "10:35",
-       "11:50",
-       "13:40",
-       "15:00",
-       "16:20",
-       "16:50",
-       "17:30",
-       "19:00",
-       "19:30",
-       "20:20",
-       "21:40",
-       "22:10",
-       "23:00",
-       "23:55"
-      ]
-     },
-     "paese": "Italia",
-     "scheda": "https://it.wikipedia.org/wiki/Bentornati_al_Sud"
-    },
-    {
-     "titolo": "Dune: Parte Tre",
-     "orari": [
-      "12:00",
-      "14:05",
-      "18:40",
-      "22:00"
-     ],
-     "versione": "",
-     "genere": "Azione, Drammatico, Fantascienza",
-     "regia": "Denis Villeneuve",
-     "interpreti": "Jason Momoa, Timothée Chalamet e Anya Taylor-Joy",
-     "durata": 150,
-     "anno": 2026,
-     "giorni": {
-      "2026-12-27": [
-       "12:00",
-       "14:05",
-       "18:40",
-       "22:00"
-      ]
-     },
-     "paese": "USA",
-     "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre"
-    },
-    {
-     "titolo": "Hexe: Il regno delle streghe",
-     "orari": [
-      "11:20"
-     ],
-     "versione": "",
-     "genere": "Animazione, Avventura, Commedia, Ragazzi, Fantastico",
-     "regia": "Jason Hand e Josie Trinidad",
-     "interpreti": "Hailee Steinfeld e Rashida Jones",
-     "durata": 103,
-     "anno": 2026,
-     "giorni": {
-      "2026-12-27": [
-       "11:20"
-      ]
-     },
-     "scheda": "https://it.wikipedia.org/wiki/Hexe_-_Il_regno_delle_streghe",
-     "paese": "Stati Uniti"
-    },
-    {
-     "titolo": "Il Re dei Re. La più grande storia mai raccontata",
-     "orari": [
-      "11:00"
-     ],
-     "versione": "",
-     "genere": "Animazione, Ragazzi",
-     "regia": "Seong-ho Jang",
-     "interpreti": "Kenneth Branagh, Oscar Isaac e Uma Thurman",
-     "durata": 104,
-     "anno": 2025,
-     "giorni": {
-      "2026-12-27": [
-       "11:00"
-      ]
-     },
-     "paese": "Corea del sud"
-    },
-    {
-     "titolo": "Jumanji: Open world",
-     "orari": [
-      "12:30",
-      "15:30",
-      "17:00",
-      "18:30",
-      "21:30"
-     ],
-     "versione": "",
-     "genere": "Azione, Avventura, Commedia",
-     "regia": "Jake Kasdan",
-     "interpreti": "Dwayne Johnson, Karen Gillan e Jack Black",
-     "durata": 126,
-     "anno": 2026,
-     "giorni": {
-      "2026-12-27": [
-       "12:30",
-       "15:30",
-       "17:00",
-       "18:30",
-       "21:30"
-      ]
-     },
-     "paese": "USA",
-     "scheda": "https://it.wikipedia.org/wiki/Jumanji%3A_Open_World"
-    },
-    {
-     "titolo": "Nella gioia e nel dolore",
-     "orari": [
-      "12:15",
-      "15:25",
-      "17:40",
-      "20:50"
-     ],
-     "versione": "",
-     "genere": "Drammatico",
-     "regia": "Ferzan Ozpetek",
-     "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero",
-     "durata": 136,
-     "anno": 2026,
-     "giorni": {
-      "2026-12-27": [
-       "12:15",
-       "15:25",
-       "17:40",
-       "20:50"
-      ]
-     },
-     "paese": "Italia"
-    },
-    {
-     "titolo": "Salute!",
-     "orari": [
-      "00:15",
-      "10:00",
-      "14:30",
-      "20:00",
-      "22:30"
-     ],
-     "versione": "",
-     "genere": "Commedia",
-     "regia": "Riccardo Milani",
-     "interpreti": "Antonio Albanese, Marina Confalone e Leo Gullotta",
-     "durata": 97,
-     "anno": 2026,
-     "giorni": {
-      "2026-12-27": [
-       "00:15",
-       "10:00",
-       "14:30",
-       "20:00",
-       "22:30"
-      ]
-     },
-     "paese": "Italia",
-     "scheda": "https://it.wikipedia.org/wiki/Salute%21_%28film%29"
-    }
-   ],
-   "auto": true
-  },
-  {
-   "id": "c023",
-   "nome": "Cinema Multiplex Teatro Taviano",
-   "citta": "Taviano",
-   "indirizzo": "",
-   "tipo": "Multisala",
-   "sito": "",
-   "fonte": "https://movieplayer.it/cinema/multiplex-teatro-taviano_2064/",
-   "film": [
-    {
-     "titolo": "Bentornati al Sud",
-     "orari": [
-      "16:30",
-      "19:45"
-     ],
-     "versione": "",
-     "genere": "Commedia",
-     "regia": "Luca Miniero",
-     "interpreti": "Claudio Bisio, Valentina Lodovini e Alessandro Siani",
-     "durata": 103,
-     "anno": 2026,
-     "giorni": {
-      "2026-12-27": [
-       "16:30",
-       "19:45"
-      ]
-     },
-     "paese": "Italia",
-     "scheda": "https://it.wikipedia.org/wiki/Bentornati_al_Sud"
-    },
-    {
-     "titolo": "Jumanji: Open world",
-     "orari": [
-      "16:40",
-      "18:50"
-     ],
-     "versione": "",
-     "genere": "Azione, Avventura, Commedia",
-     "regia": "Jake Kasdan",
-     "interpreti": "Dwayne Johnson, Karen Gillan e Jack Black",
-     "durata": 126,
-     "anno": 2026,
-     "giorni": {
-      "2026-12-27": [
-       "16:40",
-       "18:50"
-      ]
-     },
-     "paese": "USA",
-     "scheda": "https://it.wikipedia.org/wiki/Jumanji%3A_Open_World"
-    },
-    {
-     "titolo": "Salute!",
-     "orari": [
-      "18:15",
-      "21:30"
-     ],
-     "versione": "",
-     "genere": "Commedia",
-     "regia": "Riccardo Milani",
-     "interpreti": "Antonio Albanese, Marina Confalone e Leo Gullotta",
-     "durata": 97,
-     "anno": 2026,
-     "giorni": {
-      "2026-12-27": [
-       "18:15",
-       "21:30"
-      ]
-     },
-     "paese": "Italia",
-     "scheda": "https://it.wikipedia.org/wiki/Salute%21_%28film%29"
-    }
-   ],
    "auto": true
   }
  ],

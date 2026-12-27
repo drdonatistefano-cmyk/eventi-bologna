@@ -13,94 +13,6 @@
    "film": []
   },
   {
-   "id": "c002",
-   "nome": "Cinema Arcobaleno",
-   "citta": "Bologna",
-   "indirizzo": "Piazza Re Enzo 1, 40125 Bologna",
-   "tipo": "D'essai",
-   "sito": "",
-   "fonte": "https://movieplayer.it/cinema/arcobaleno_186/",
-   "film": [
-    {
-     "titolo": "Notting Hill",
-     "orari": [
-      "10:30"
-     ],
-     "versione": "",
-     "genere": "Commedia",
-     "regia": "Roger Michell",
-     "interpreti": "Julia Roberts, Hugh Grant, Rhys Ifans e Hugh Bonneville",
-     "durata": 124,
-     "anno": 1999,
-     "scheda": "https://it.wikipedia.org/wiki/Notting_Hill_%28film%29",
-     "giorni": {
-      "2026-12-27": [
-       "10:30"
-      ]
-     },
-     "paese": "Gran Bretagna"
-    },
-    {
-     "titolo": "The Rocky Horror Picture Show",
-     "orari": [
-      "22:00"
-     ],
-     "versione": "",
-     "genere": "Musicale",
-     "regia": "Jim Sharman",
-     "interpreti": "Susan Sarandon, Tim Curry, Barry Bostwick e Richard O'Brien",
-     "durata": 95,
-     "anno": 1975,
-     "scheda": "https://it.wikipedia.org/wiki/The_Rocky_Horror_Picture_Show",
-     "giorni": {
-      "2026-12-27": [
-       "22:00"
-      ]
-     },
-     "paese": "USA"
-    },
-    {
-     "titolo": "Look Back",
-     "orari": [
-      "20:00"
-     ],
-     "versione": "",
-     "genere": "Drammatico",
-     "regia": "Kore'eda Hirokazu",
-     "interpreti": "Ryô Ikeda, Miyu Sasaki, Maho Yamada e Natsuki Deguchi",
-     "durata": 100,
-     "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Look_Back_%28film_2026%29",
-     "giorni": {
-      "2026-12-27": [
-       "20:00"
-      ]
-     },
-     "paese": "Giappone"
-    },
-    {
-     "titolo": "Il Gatto col Cappello",
-     "orari": [
-      "16:00"
-     ],
-     "versione": "",
-     "genere": "Animazione",
-     "regia": "Alessandro Carloni e Erica Rivinoja",
-     "interpreti": "Stefano Fresi, Luigi Luciano, Bill Hader e Matt Berry",
-     "durata": 107,
-     "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Il_gatto_col_cappello_%28film%29",
-     "giorni": {
-      "2026-12-27": [
-       "16:00"
-      ]
-     },
-     "paese": "USA"
-    }
-   ],
-   "mymovies": "https://www.mymovies.it/cinema/bologna/24446/"
-  },
-  {
    "id": "c003",
    "nome": "Cinema Arena Tivoli",
    "citta": "Bologna",
@@ -1991,7 +1903,14 @@
     }
    ],
    "biglietti": "https://modernissimo.cinetecabologna.18tickets.it/",
-   "cinemap": "https://www.cinemap.it/bologna/cinema/modernissimo-bologna"
+   "cinemap": "https://www.cinemap.it/bologna/cinema/modernissimo-bologna",
+   "mymovies": "https://www.mymovies.it/cinema/bologna/24446/",
+   "fonti_altre": [
+    "https://movieplayer.it/cinema/arcobaleno_186/"
+   ],
+   "altri_nomi": [
+    "Cinema Arcobaleno"
+   ]
   },
   {
    "id": "c024",
