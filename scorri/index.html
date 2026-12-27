@@ -963,6 +963,45 @@ body.compatto .pmRiga{opacity:0;pointer-events:none}
 .s2com small{font:800 10.5px/1 var(--sans);letter-spacing:.12em;opacity:.75}
 .s2top{align-items:flex-start}
 @media (min-width:700px){.s2sx{width:84px}.s2com b{font-size:13px}}
+
+/* ===== 27/12/2026 21:20 (Stefano, foto dal suo Mac: «non va assolutamente bene, tutto sovrapposto»): con la finestra bassa la
+   scheda si stringeva insieme all'altezza e titolo, comune, riquadro e tasti finivano uno sull'altro. Ora: larghezza minima sul
+   computer, tasti a destra misurati sull'altezza vera, e adattaCarte() che rimpicciolisce il testo a passi (f1…f4) finché tutto
+   ci sta (prova_schede_intere.py). ===== */
+.timbro{white-space:nowrap}#schermo .t2 h2{overflow-wrap:anywhere}
+.s2mezzo{justify-content:safe center}.s2mezzo>*{flex:none}.s2top,.s2foglio{flex:none}
+@media (min-width:700px){
+ #schermo .rotaia{--slot:calc((var(--alta,100dvh) - 56px) / 7);--g:clamp(4px,calc(var(--slot) * .14),18px);gap:var(--g);bottom:28px}
+ #schermo .rotaia .icona{width:clamp(30px,calc(var(--slot) - 21px - var(--g)),56px);height:clamp(30px,calc(var(--slot) - 21px - var(--g)),56px)}
+ #schermo .rotaia .icona svg{width:48%;height:48%}#schermo .rotaia .tasto>span:not(.icona){line-height:16px}
+}
+@media (min-width:700px) and (max-width:1099px){#schermo .testo.t2{padding-right:124px;padding-left:40px}}   /* tablet: il testo finiva sotto i tasti */
+@media (min-width:700px) and (max-height:530px){
+ #schermo .rotaia{bottom:20px}#schermo .rotaia .tasto>span:not(.icona){display:none}
+ #schermo .rotaia .icona{width:clamp(28px,calc(var(--slot) - var(--g)),48px);height:clamp(28px,calc(var(--slot) - var(--g)),48px)}
+}
+@media (min-width:1100px){#schermo{--alta:calc(100dvh - 40px)}#flusso{width:clamp(540px,calc((100dvh - 40px) * .62),640px)}}
+/* computer con la finestra bassa: la testata prendeva più di metà schermo e nel menu «Salvati» usciva sotto */
+@media (min-width:1100px) and (max-height:760px){
+ .riga1{padding:6px 24px 4px}header .pmRiga{position:absolute;top:9px;left:calc(var(--lato) + 8px);margin:0!important;padding:0!important;width:auto}
+ .sezioni{padding-top:2px!important;padding-bottom:0!important}.filtri{padding-top:3px!important;padding-bottom:3px!important}
+ nav.basso{padding:8px 12px;gap:0;overflow-y:auto;scrollbar-width:none}nav.basso button{padding:7px 14px;font-size:15px}nav.basso svg{width:22px;height:22px}nav.basso button.on svg{width:40px;height:28px}
+ .lato-piede{padding-top:6px;font-size:11.5px;line-height:1.5}
+}
+#schermo .f1 .testo.t2{padding-top:calc(72px + env(safe-area-inset-top));padding-bottom:24px}#schermo .f1 .t2 h2{font-size:31px}#schermo .f1 .s2descr{-webkit-line-clamp:2;font-size:15px;margin-top:8px}
+#schermo .f1 .durM.gr{padding:9px 12px;margin:6px 0 4px}
+#schermo .f2 .t2 h2{font-size:27px;margin-bottom:6px}#schermo .f2 .s2descr{display:none}
+#schermo .f3 .t2 h2{font-size:23px;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden;padding-bottom:2px}
+#schermo .f3 .chiS{display:none}#schermo .f3 .s2riga{padding:6px 0}
+@media (min-width:700px){#schermo .f3 .s2t b,#schermo .f3 .s2t small{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}}
+@media (max-width:379px){#schermo .s2va{display:none}#schermo .s2q{font-size:16px}#schermo .f3 .s2t b{font-size:15px}}
+.s2riga .prezzoS{align-self:flex-start}.s2t,.s2t b,.s2t small{overflow-wrap:anywhere;max-width:100%}
+#schermo .f3 .s2data{height:64px;border-radius:14px}#schermo .f3 .s2data b{font-size:29px}#schermo .f3 .s2data span{font-size:10px}
+#schermo .f3 .durM.gr .durN{display:none}
+#schermo .f4 .durM.gr .durB{display:none}#schermo .f4 .timbro{display:none}#schermo .f4 .testo.t2{padding-top:18px;padding-bottom:16px}
+#schermo .f4 .s2sx{width:auto;flex-direction:row;align-items:center}#schermo .f4 .s2data{width:64px}#schermo .f4 .s2com{min-width:64px;max-width:110px}
+#schermo .f4 .t2 h2{-webkit-line-clamp:2;font-size:21px}
+@media (max-width:1099px){#schermo .f4 .testo.t2{padding-left:74px}}
 </style>
 </head>
 <body>
@@ -1328,7 +1367,19 @@ function adattaSale(c){var S=c.querySelector(".sale.compatte");if(!S)return;var 
   R.forEach(function(r){r.hidden=false});if(B&&+((B.textContent.match(/\d+/)||[0])[0])<=R.length)B.classList.add("nascosto");
   c.classList.remove("stretta");if(S.scrollHeight>S.clientHeight+1)c.classList.add("stretta");   // prima via cast e descrizione, poi le sale
   var v=R.length;while(S.scrollHeight>S.clientHeight+1&&v>1){R[--v].hidden=true;if(B)B.classList.remove("nascosto")}}
-addEventListener("resize",function(){document.querySelectorAll("#flusso .carta.film").forEach(adattaSale)});
+/* 27/12/2026: la scheda si adatta allo spazio vero, per qualunque finestra: prima si misurano tutte, poi si cambiano (un passo per volta) */
+function cartaEntra(c){var S=c.querySelector(".sale.compatte"),m=c.querySelector(".s2mezzo"),T=c.querySelector(".testo");if(!m)return true;
+  if(T.scrollHeight>T.clientHeight+1)return false;
+  if(S)return S.scrollHeight<=S.clientHeight+1;
+  var k=[].filter.call(m.children,function(e){return e.offsetHeight});if(!k.length)return true;
+  var r=m.getBoundingClientRect();return k[0].getBoundingClientRect().top>=r.top+7&&k[k.length-1].getBoundingClientRect().bottom<=r.bottom-7}   // 7 px d'aria sopra e sotto
+function adattaCarte(l){l=[].slice.call(l);l.forEach(function(c){c.classList.remove("f1","f2","f3","f4");adattaSale(c)});
+  for(var p=1;p<5&&l.length;p++){l=l.filter(function(c){return !cartaEntra(c)});l.forEach(function(c){c.classList.add("f"+p);adattaSale(c)})}}
+var attesaAdatta=0;function riadatta(){clearTimeout(attesaAdatta);var S=document.getElementById("flusso");if(S)S.dataset.adatta="1";attesaAdatta=setTimeout(function(){
+  var F=document.getElementById("flusso");if(!F)return;
+  var h=F.clientHeight||1,qui=Math.round(F.scrollTop/h),l=[].slice.call(F.querySelectorAll(".carta")).map(function(c,i){return [Math.abs(i-qui),c]}).sort(function(a,b){return a[0]-b[0]}).map(function(z){return z[1]});
+  (function pezzo(){adattaCarte(l.splice(0,12));if(l.length)attesaAdatta=setTimeout(pezzo,0);else delete F.dataset.adatta})()},80)}   // prima la scheda che si guarda, poi le altre a gruppi
+addEventListener("resize",riadatta);if(document.fonts&&document.fonts.ready)document.fonts.ready.then(riadatta);
 /* il foglio dal basso con tutte le sale: si apre sopra la scheda, si chiude col ✕, toccando fuori o tirandolo giù */
 function apriFoglioSale(x){var V=document.getElementById("schermo"),d=giornoDi(x),a=d===oggi?oraAdesso():"",ord="ora",dove="";
   var comuni={};x.sale.forEach(function(s){comuni[s.citta||""]=(comuni[s.citta||""]||0)+1});var lc=Object.keys(comuni).sort(function(p,q){return comuni[q]-comuni[p]});
@@ -1626,9 +1677,11 @@ function barraMostra(x,grande){var m=durataMostra(x);
   return '<div class="durM'+(grande?" gr":"")+'"><div class="durT"><b>'+esc(m.da)+'</b><span class="stM '+m.cl+'">'+esc(m.st)+'</span><b>'+esc(m.a)+'</b></div>'+
     '<div class="durB"><i style="width:'+(m.frac*100).toFixed(1)+'%"></i><em style="left:'+(m.frac*100).toFixed(1)+'%"></em></div>'+
     '<div class="durN">in mostra per '+esc(m.dur)+(x.orariM?" · "+esc(x.orariM.length>60?x.orariM.slice(0,58)+"…":x.orariM):"")+"</div></div>"}
+/* 27/12/2026: alle 21:30 la scheda di un film diceva «Oggi 09:40»: per oggi si mostrano gli orari ancora da venire (dopo mezzanotte = in coda alla sera) */
+function nonPassati(l,d){if(d!==oggi)return l;var a=oraAdesso(),r=l.filter(function(h){return h>=a||(h<"05:00"&&a>="05:00")});return r.length?r:l}
 function quandoGrande(x){
   if(x.sez==="m")return {a:x.inizio<=oggi?"Aperta oggi":"Dal "+giorno(x.inizio),b:"fino al "+giorno(x.fine)};
-  if(x.sez==="c"){var d=giornoDi(x);return {a:d===oggi?"Oggi":d===domani?"Domani":giorno(d),b:"",orari:(x.giorni&&x.giorni[d])||x.orariOggi||[]}}
+  if(x.sez==="c"){var d=giornoDi(x);return {a:d===oggi?"Oggi":d===domani?"Domani":giorno(d),b:"",orari:nonPassati((x.giorni&&x.giorni[d])||x.orariOggi||[],d)}}
   var d=giornoDi(x),o=x.ora&&!/^n\.?d\.?$/i.test(x.ora.trim())?x.ora.split(/\s*\/\s*/):[];
   return {a:d===oggi?"Oggi":d===domani?"Domani":giorno(d),b:x.fine>d?"repliche fino al "+giorno(x.fine):"",orari:o};
 }
@@ -1638,13 +1691,15 @@ function dataBlocco(x,q){var d=giornoDi(x),gb=giornoBreve(d);
     '<div class="dataQ">'+esc(q.a)+"</div>"+
     (q.orari&&q.orari.length?'<div class="orariS">'+q.orari.slice(0,5).map(function(h){return "<span>"+esc(h)+"</span>"}).join("")+"</div>":'<div class="dataN">orario da confermare</div>')+
     (q.b?'<div class="dataN">'+esc(q.b)+"</div>":"")+"</div></div>"}
+/* 27/12/2026: «Milanofiori, Assago, Assago · Assago» → «Milanofiori · Assago»: il comune si scrive una volta sola */
+function indirizzoBreve(i,c){var k=pianoT(c||"").trim(),p=String(i||"").split(/\s*[,·]\s*/).filter(function(z,n,l){return z&&(!k||pianoT(z).trim()!==k)&&l.indexOf(z)===n}).join(", ");return [p,c].filter(Boolean).join(" · ")}
 function carta(x){
   var el=document.createElement("section");el.className="carta";el._x=x;
   var c=(x.sez==="c"&&colFilm(x))||col(x.genere,x.sez),sez=SEZ.find(function(s){return s.k===x.sez}),q=quandoGrande(x);
   var gen=x.sez==="c"?((x.generiFilm&&x.generiFilm[0])||"Cinema"):(x.genere||sez.nome);
   var chi=x.sez==="c"?(x.regia?"Regia di "+x.regia:""):x.sez==="p"?x.tipo:(x.rassegna||(x.tipo&&x.tipo!==x.genere?x.tipo:""));
   var con=x.sez==="c"&&x.interpreti?"Con "+x.interpreti.split(/\s*,\s*/).slice(0,3).join(", "):"";
-  var prezzo=x.gratis?"Gratis":x.disp==="Esaurito"?"Esaurito":x.disp==="Ultimi posti"?"Ultimi posti":(x.nota&&x.nota.length<28?x.nota:"");
+  var prezzo=x.gratis?"Gratis":x.disp==="Esaurito"?"Esaurito":x.disp==="Ultimi posti"?"Ultimi posti":(x.nota&&x.nota.length<28&&!/da verificare|da confermare/i.test(x.nota)?x.nota:"");
   var d0=giornoDi(x),gb=giornoBreve(x.sez==="m"?x.fine:d0);if(x.sez==="m")gb.g="fino al";
   var orari=(q.orari||[]).slice(0,5),gruppo=!!x.sale;
   if(gruppo){var pr0=x._prossima;orari=[]}
@@ -1663,7 +1718,7 @@ function carta(x){
        (chi?'<div class="chiS">'+esc(chi)+"</div>":"")+(con?'<div class="chiS">'+esc(con)+"</div>":"")+
        (x.sez==="m"?barraMostra(x,true):"")+(x.descr?'<div class="descrS s2descr">'+esc(x.descr)+"</div>":"")+"</div>"+
      (gruppo?elencoSale(x):'<div class="s2foglio">'+
-       '<button class="s2riga vaiLuogo"><span class="s2ic">'+IC.mappa+'</span><span class="s2t"><b>'+esc(x.luogo)+'</b><small>'+esc([x.indirizzo,x.citta].filter(Boolean).join(" · "))+'</small></span><span class="s2va">Entra ›</span></button>'+
+       '<button class="s2riga vaiLuogo"><span class="s2ic">'+IC.mappa+'</span><span class="s2t"><b>'+esc(x.luogo)+'</b><small>'+esc(indirizzoBreve(x.indirizzo,x.citta))+'</small></span><span class="s2va">Entra ›</span></button>'+
        (orari.length>1||(x.sez!=="m"&&!orari.length)?'<div class="s2riga"><span class="s2ic">'+IC.cal+'</span><span class="s2t">'+(orari.length?'<span class="s2orari">'+orari.map(function(h){return "<span>"+esc(h)+"</span>"}).join("")+"</span>":"<small>Orario da confermare</small>")+"</span></div>":"")+
        (prezzo?'<div class="s2riga"><span class="s2ic">'+IC.biglietti+'</span><span class="s2t"><span class="prezzoS'+(x.gratis?" verde":"")+'">'+esc(prezzo)+"</span></span></div>":"")+
      "</div>")+
@@ -1694,7 +1749,7 @@ function vistaScorri(lista,da){
     var b=document.getElementById("vuotoTutto");if(b)b.onclick=function(){stato.quando="tutto";stato.f={};tutto()};return}
   var fatti=0;
   function altri(n){var fr=document.createDocumentFragment();for(var k=0;k<n&&fatti<lista.length;k++,fatti++){var c=carta(lista[fatti]);fr.appendChild(c);osserva.observe(c)}
-    var nuove=[].slice.call(fr.querySelectorAll(".carta.film"));F.appendChild(fr);nuove.forEach(adattaSale);if(fatti>=lista.length){if(DIFF[stato.citta])serve(stato.citta,["resto"]);var f=document.createElement("div");f.className="vuoto";f.innerHTML="Hai visto tutto 🎉<br>"+lista.length+" appuntamenti";F.appendChild(f)}}
+    var nuove=[].slice.call(fr.querySelectorAll(".carta"));F.appendChild(fr);adattaCarte(nuove);if(fatti>=lista.length){if(DIFF[stato.citta])serve(stato.citta,["resto"]);var f=document.createElement("div");f.className="vuoto";f.innerHTML="Hai visto tutto 🎉<br>"+lista.length+" appuntamenti";F.appendChild(f)}}
   altri(Math.max(8,da+4));
   if(da){var cc=F.querySelectorAll(".carta")[da];if(cc)F.scrollTop=cc.offsetTop}
   F.onscroll=function(){if(fatti<lista.length&&F.scrollTop+F.clientHeight*3>F.scrollHeight)altri(8);var s=document.querySelector(".sugg");if(s)s.remove()};
