@@ -416,7 +416,7 @@
    "indirizzo": "Via IV Novembre 25, Borgomanero",
    "tipo": "Sala di comunità",
    "sito": "https://sites.google.com/view/cineborgo/home-page/programmazione",
-   "fonte": "https://www.cinemap.it/borgomanero/cinema/teatro-nuovo-borgomanero",
+   "fonte": "https://movieplayer.it/cinema/nuovo-multisala_914/",
    "cinemap": "https://www.cinemap.it/borgomanero/cinema/teatro-nuovo-borgomanero",
    "film": [
     {
@@ -428,6 +428,11 @@
      ],
      "giorni": {
       "2026-12-26": [
+       "16:15",
+       "18:15",
+       "20:15"
+      ],
+      "2026-12-27": [
        "16:15",
        "18:15",
        "20:15"
@@ -453,6 +458,10 @@
       "2026-12-26": [
        "15:00",
        "19:45"
+      ],
+      "2026-12-27": [
+       "15:00",
+       "19:45"
       ]
      },
      "versione": "",
@@ -474,6 +483,10 @@
       "2026-12-26": [
        "15:30",
        "20:15"
+      ],
+      "2026-12-27": [
+       "15:30",
+       "20:15"
       ]
      },
      "versione": "",
@@ -485,15 +498,78 @@
      "anno": 2026,
      "paese": "Italia",
      "scheda": "https://it.wikipedia.org/wiki/Salute%21_%28film%29"
+    },
+    {
+     "titolo": "Avengers: Doomsday",
+     "orari": [
+      "17:30",
+      "22:15"
+     ],
+     "versione": "",
+     "genere": "Azione, Fantascienza",
+     "regia": "Anthony Russo e Joe Russo",
+     "interpreti": "Robert Downey Jr., Pedro Pascal e Chris Hemsworth",
+     "durata": 150,
+     "anno": 2026,
+     "giorni": {
+      "2026-12-27": [
+       "17:30",
+       "22:15"
+      ]
+     },
+     "paese": "USA",
+     "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday"
+    },
+    {
+     "titolo": "Dune: Parte Tre",
+     "orari": [
+      "22:15"
+     ],
+     "versione": "",
+     "genere": "Azione, Drammatico, Fantascienza",
+     "regia": "Denis Villeneuve",
+     "interpreti": "Jason Momoa, Timothée Chalamet e Anya Taylor-Joy",
+     "durata": 150,
+     "anno": 2026,
+     "giorni": {
+      "2026-12-27": [
+       "22:15"
+      ]
+     },
+     "paese": "USA",
+     "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre"
+    },
+    {
+     "titolo": "Jumanji: Open world",
+     "orari": [
+      "17:30",
+      "22:15"
+     ],
+     "versione": "",
+     "genere": "Azione, Avventura, Commedia, Fantastico",
+     "regia": "Jake Kasdan",
+     "interpreti": "Dwayne Johnson, Karen Gillan e Jack Black",
+     "durata": 126,
+     "anno": 2026,
+     "giorni": {
+      "2026-12-27": [
+       "17:30",
+       "22:15"
+      ]
+     },
+     "scheda": "https://it.wikipedia.org/wiki/Jumanji%3A_Open_World",
+     "paese": "Stati Uniti"
     }
    ],
    "auto": true,
    "mymovies": "https://www.mymovies.it/cinema/novara/borgomanero/4979/",
    "fonti_altre": [
+    "https://www.cinemap.it/borgomanero/cinema/teatro-nuovo-borgomanero",
     "https://www.mymovies.it/cinema/novara/borgomanero/4979/"
    ],
    "altri_nomi": [
-    "Teatro Nuovo"
+    "Teatro Nuovo",
+    "Cinema Nuovo Multisala"
    ]
   },
   {
@@ -759,143 +835,6 @@
    "sito": "",
    "fonte": "https://movieplayer.it/cinema/san-carlo_2259/",
    "film": [],
-   "auto": true
-  },
-  {
-   "id": "c016",
-   "nome": "Cinema Nuovo Multisala",
-   "citta": "Borgomanero",
-   "indirizzo": "",
-   "tipo": "Multisala",
-   "sito": "",
-   "fonte": "https://movieplayer.it/cinema/nuovo-multisala_914/",
-   "film": [
-    {
-     "titolo": "Avengers: Doomsday",
-     "orari": [
-      "17:30",
-      "22:15"
-     ],
-     "versione": "",
-     "genere": "Azione, Fantascienza",
-     "regia": "Anthony Russo e Joe Russo",
-     "interpreti": "Robert Downey Jr., Pedro Pascal e Chris Hemsworth",
-     "durata": 150,
-     "anno": 2026,
-     "giorni": {
-      "2026-12-27": [
-       "17:30",
-       "22:15"
-      ]
-     },
-     "paese": "USA",
-     "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday"
-    },
-    {
-     "titolo": "Bentornati al Sud",
-     "orari": [
-      "16:15",
-      "18:15",
-      "20:15"
-     ],
-     "versione": "",
-     "genere": "Commedia",
-     "regia": "Luca Miniero",
-     "interpreti": "Claudio Bisio, Valentina Lodovini e Alessandro Siani",
-     "durata": 103,
-     "anno": 2026,
-     "giorni": {
-      "2026-12-27": [
-       "16:15",
-       "18:15",
-       "20:15"
-      ]
-     },
-     "paese": "Italia",
-     "scheda": "https://it.wikipedia.org/wiki/Bentornati_al_Sud"
-    },
-    {
-     "titolo": "Dune: Parte Tre",
-     "orari": [
-      "22:15"
-     ],
-     "versione": "",
-     "genere": "Azione, Drammatico, Fantascienza",
-     "regia": "Denis Villeneuve",
-     "interpreti": "Jason Momoa, Timothée Chalamet e Anya Taylor-Joy",
-     "durata": 150,
-     "anno": 2026,
-     "giorni": {
-      "2026-12-27": [
-       "22:15"
-      ]
-     },
-     "paese": "USA",
-     "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre"
-    },
-    {
-     "titolo": "Jumanji: Open world",
-     "orari": [
-      "17:30",
-      "22:15"
-     ],
-     "versione": "",
-     "genere": "Azione, Avventura, Commedia, Fantastico",
-     "regia": "Jake Kasdan",
-     "interpreti": "Dwayne Johnson, Karen Gillan e Jack Black",
-     "durata": 126,
-     "anno": 2026,
-     "giorni": {
-      "2026-12-27": [
-       "17:30",
-       "22:15"
-      ]
-     },
-     "scheda": "https://it.wikipedia.org/wiki/Jumanji%3A_Open_World",
-     "paese": "Stati Uniti"
-    },
-    {
-     "titolo": "Nella gioia e nel dolore",
-     "orari": [
-      "15:00",
-      "19:45"
-     ],
-     "versione": "",
-     "genere": "Drammatico",
-     "regia": "Ferzan Ozpetek",
-     "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero",
-     "durata": 136,
-     "anno": 2026,
-     "giorni": {
-      "2026-12-27": [
-       "15:00",
-       "19:45"
-      ]
-     },
-     "paese": "Italia"
-    },
-    {
-     "titolo": "Salute!",
-     "orari": [
-      "15:30",
-      "20:15"
-     ],
-     "versione": "",
-     "genere": "Commedia",
-     "regia": "Riccardo Milani",
-     "interpreti": "Antonio Albanese, Marina Confalone e Leo Gullotta",
-     "durata": 97,
-     "anno": 2026,
-     "giorni": {
-      "2026-12-27": [
-       "15:30",
-       "20:15"
-      ]
-     },
-     "paese": "Italia",
-     "scheda": "https://it.wikipedia.org/wiki/Salute%21_%28film%29"
-    }
-   ],
    "auto": true
   }
  ],

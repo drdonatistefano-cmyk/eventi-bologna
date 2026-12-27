@@ -585,6 +585,8 @@ def main():
         log.append(f"comune preso dall'indirizzo: {n}")
     for tenuta, unite in SC.unisci_doppioni(d["sale"], set(CT_SALE.values())):
         log.append(f"schede unite: {tenuta} ← {', '.join(unite)}")
+    for n in SC.indirizzi_a_mano(d["sale"]):   # 27/12/2026: dati/sale_note.json
+        log.append(f"indirizzo a mano: {n}")
     try:
         cens = json.load(open(os.path.join(RADICE, "dati", "censimento_luoghi", f"{CITTA}.json"), encoding="utf-8"))
         for n in SC.indirizzi_dal_censimento(d["sale"], cens.get("luoghi", [])):

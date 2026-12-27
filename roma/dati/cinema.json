@@ -9581,18 +9581,20 @@
    "indirizzo": "Via Giacomo Matteotti 55, Monterotondo",
    "tipo": "Sala di comunità",
    "sito": "https://www.cinemancini.it/programmazione/",
-   "fonte": "https://www.cinemap.it/monterotondo/cinema/cinemancini-monterotondo",
+   "fonte": "https://movieplayer.it/cinema/mancini_1204/",
    "cinemap": "https://www.cinemap.it/monterotondo/cinema/cinemancini-monterotondo",
    "film": [
     {
      "titolo": "Avengers: Doomsday",
      "orari": [
       "15:00",
+      "18:15",
       "21:30"
      ],
      "giorni": {
       "2026-12-27": [
        "15:00",
+       "18:15",
        "21:30"
       ]
      },
@@ -9609,11 +9611,13 @@
     {
      "titolo": "Dune - Parte tre",
      "orari": [
-      "18:15"
+      "18:15",
+      "21:30"
      ],
      "giorni": {
       "2026-12-27": [
-       "18:15"
+       "18:15",
+       "21:30"
       ]
      },
      "versione": "Versione originale",
@@ -9629,11 +9633,13 @@
     {
      "titolo": "Jumanji: Open World",
      "orari": [
-      "15:15"
+      "15:15",
+      "17:30"
      ],
      "giorni": {
       "2026-12-27": [
-       "15:15"
+       "15:15",
+       "17:30"
       ]
      },
      "versione": "",
@@ -9670,12 +9676,16 @@
      "titolo": "Nella gioia e nel dolore",
      "orari": [
       "17:30",
-      "22:00"
+      "19:45",
+      "22:00",
+      "22:15"
      ],
      "giorni": {
       "2026-12-27": [
        "17:30",
-       "22:00"
+       "19:45",
+       "22:00",
+       "22:15"
       ]
      },
      "versione": "",
@@ -9691,11 +9701,13 @@
      "titolo": "Salute!",
      "orari": [
       "10:30",
+      "15:30",
       "19:55"
      ],
      "giorni": {
       "2026-12-27": [
        "10:30",
+       "15:30",
        "19:55"
       ]
      },
@@ -9710,7 +9722,13 @@
      "scheda": "https://it.wikipedia.org/wiki/Salute%21_%28film%29"
     }
    ],
-   "auto": true
+   "auto": true,
+   "fonti_altre": [
+    "https://www.cinemap.it/monterotondo/cinema/cinemancini-monterotondo"
+   ],
+   "altri_nomi": [
+    "Cinema Mancini"
+   ]
   },
   {
    "id": "c066",
@@ -9994,7 +10012,7 @@
    "id": "c118",
    "nome": "Cinema Moderno",
    "citta": "Cerveteri",
-   "indirizzo": "",
+   "indirizzo": "Via Armando Diaz, 29, Cerveteri",
    "tipo": "Sala di comunità",
    "sito": "",
    "fonte": "https://movieplayer.it/cinema/moderno_2371/",
@@ -10031,137 +10049,6 @@
    "sito": "",
    "fonte": "https://movieplayer.it/cinema/alfellini_1200/",
    "film": [],
-   "auto": true
-  },
-  {
-   "id": "c129",
-   "nome": "Cinema Mancini",
-   "citta": "Monterotondo",
-   "indirizzo": "",
-   "tipo": "Sala di comunità",
-   "sito": "",
-   "fonte": "https://movieplayer.it/cinema/mancini_1204/",
-   "film": [
-    {
-     "titolo": "Avengers: Doomsday",
-     "orari": [
-      "15:00",
-      "18:15"
-     ],
-     "versione": "",
-     "genere": "Azione, Fantascienza",
-     "regia": "Anthony Russo e Joe Russo",
-     "interpreti": "Robert Downey Jr., Pedro Pascal e Chris Hemsworth",
-     "durata": 150,
-     "anno": 2026,
-     "giorni": {
-      "2026-12-27": [
-       "15:00",
-       "18:15"
-      ]
-     },
-     "paese": "USA",
-     "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday"
-    },
-    {
-     "titolo": "Dune: Parte Tre",
-     "orari": [
-      "21:30"
-     ],
-     "versione": "",
-     "genere": "Azione, Drammatico, Fantascienza",
-     "regia": "Denis Villeneuve",
-     "interpreti": "Jason Momoa, Timothée Chalamet e Anya Taylor-Joy",
-     "durata": 150,
-     "anno": 2026,
-     "giorni": {
-      "2026-12-27": [
-       "21:30"
-      ]
-     },
-     "paese": "USA",
-     "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre"
-    },
-    {
-     "titolo": "Jumanji: Open world",
-     "orari": [
-      "17:30"
-     ],
-     "versione": "",
-     "genere": "Azione, Avventura, Commedia",
-     "regia": "Jake Kasdan",
-     "interpreti": "Dwayne Johnson, Karen Gillan e Jack Black",
-     "durata": 126,
-     "anno": 2026,
-     "giorni": {
-      "2026-12-27": [
-       "17:30"
-      ]
-     },
-     "paese": "USA",
-     "scheda": "https://it.wikipedia.org/wiki/Jumanji%3A_Open_World"
-    },
-    {
-     "titolo": "Kiki consegne a domicilio",
-     "orari": [
-      "10:30"
-     ],
-     "versione": "",
-     "genere": "Animazione",
-     "regia": "Hayao Miyazaki",
-     "interpreti": "Minami Takayama, Mieko Nobusawa e Rei Sakuma",
-     "durata": 102,
-     "anno": 1989,
-     "giorni": {
-      "2026-12-27": [
-       "10:30"
-      ]
-     },
-     "paese": "Giappone",
-     "scheda": "https://it.wikipedia.org/wiki/Kiki_-_Consegne_a_domicilio"
-    },
-    {
-     "titolo": "Nella gioia e nel dolore",
-     "orari": [
-      "19:45",
-      "22:15"
-     ],
-     "versione": "",
-     "genere": "Drammatico",
-     "regia": "Ferzan Ozpetek",
-     "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero",
-     "durata": 136,
-     "anno": 2026,
-     "giorni": {
-      "2026-12-27": [
-       "19:45",
-       "22:15"
-      ]
-     },
-     "paese": "Italia"
-    },
-    {
-     "titolo": "Salute!",
-     "orari": [
-      "10:30",
-      "15:30"
-     ],
-     "versione": "",
-     "genere": "Commedia",
-     "regia": "Riccardo Milani",
-     "interpreti": "Antonio Albanese, Marina Confalone e Leo Gullotta",
-     "durata": 97,
-     "anno": 2026,
-     "giorni": {
-      "2026-12-27": [
-       "10:30",
-       "15:30"
-      ]
-     },
-     "paese": "Italia",
-     "scheda": "https://it.wikipedia.org/wiki/Salute%21_%28film%29"
-    }
-   ],
    "auto": true
   },
   {

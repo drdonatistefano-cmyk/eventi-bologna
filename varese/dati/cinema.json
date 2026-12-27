@@ -1115,7 +1115,7 @@
    "indirizzo": "Viale dei Mille 39, Varese",
    "tipo": "Sala di comunità",
    "sito": "https://www.filmstudio90.it/cinema-teatro-nuovo/",
-   "fonte": "https://www.cinemap.it/varese/cinema/teatro-nuovo-varese",
+   "fonte": "https://movieplayer.it/cinema/nuovo_1543/",
    "cinemap": "https://www.cinemap.it/varese/cinema/teatro-nuovo-varese",
    "film": [
     {
@@ -1141,10 +1141,12 @@
     {
      "titolo": "Il fuoco che ti porti dentro",
      "orari": [
+      "16:00",
       "18:00"
      ],
      "giorni": {
       "2026-12-27": [
+       "16:00",
        "18:00"
       ]
      },
@@ -1174,9 +1176,35 @@
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/VA/5650",
      "anno": 2026,
      "paese": "Francia"
+    },
+    {
+     "titolo": "Il caso Marie-Claire",
+     "orari": [
+      "18:30",
+      "21:00"
+     ],
+     "versione": "",
+     "genere": "Drammatico",
+     "regia": "Lauriane Escaffre e Yvo Muller",
+     "interpreti": "Charlotte Gainsbourg, Cécile De France, Grégory Gadebois e Saul Benchetrit",
+     "durata": 102,
+     "anno": 2026,
+     "giorni": {
+      "2026-12-27": [
+       "18:30",
+       "21:00"
+      ]
+     },
+     "paese": "Francia"
     }
    ],
-   "auto": true
+   "auto": true,
+   "fonti_altre": [
+    "https://www.cinemap.it/varese/cinema/teatro-nuovo-varese"
+   ],
+   "altri_nomi": [
+    "Cinema Nuovo"
+   ]
   },
   {
    "id": "c013",
@@ -1676,61 +1704,10 @@
    "auto": true
   },
   {
-   "id": "c028",
-   "nome": "Cinema Nuovo",
-   "citta": "Varese",
-   "indirizzo": "",
-   "tipo": "Sala di comunità",
-   "sito": "",
-   "fonte": "https://movieplayer.it/cinema/nuovo_1543/",
-   "film": [
-    {
-     "titolo": "Il caso Marie-Claire",
-     "orari": [
-      "18:30",
-      "21:00"
-     ],
-     "versione": "",
-     "genere": "Drammatico",
-     "regia": "Lauriane Escaffre e Yvo Muller",
-     "interpreti": "Charlotte Gainsbourg, Cécile De France, Grégory Gadebois e Saul Benchetrit",
-     "durata": 102,
-     "anno": 2026,
-     "giorni": {
-      "2026-12-27": [
-       "18:30",
-       "21:00"
-      ]
-     },
-     "paese": "Francia"
-    },
-    {
-     "titolo": "Il fuoco che ti porti dentro",
-     "orari": [
-      "16:00"
-     ],
-     "versione": "",
-     "genere": "Drammatico",
-     "regia": "Edoardo De Angelis",
-     "interpreti": "Vanessa Scalera, Lino Musella e Elena Radonicich",
-     "durata": 93,
-     "anno": 2026,
-     "giorni": {
-      "2026-12-27": [
-       "16:00"
-      ]
-     },
-     "paese": "Italia",
-     "scheda": "https://it.wikipedia.org/wiki/Il_fuoco_che_ti_porti_dentro_%28film%29"
-    }
-   ],
-   "auto": true
-  },
-  {
    "id": "c035",
    "nome": "Cinema Mignon",
    "citta": "Grantola",
-   "indirizzo": "",
+   "indirizzo": "Viale Beverina, 16, Grantola",
    "tipo": "Sala di comunità",
    "sito": "",
    "fonte": "https://movieplayer.it/cinema/mignon_1534/",

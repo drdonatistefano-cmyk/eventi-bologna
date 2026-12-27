@@ -220,19 +220,21 @@
    "indirizzo": "Piazza Maestri del Lavoro, 3 - Pordenone",
    "tipo": "D'essai",
    "sito": "",
-   "fonte": "https://www.mymovies.it/cinema/pordenone/5031/",
+   "fonte": "https://movieplayer.it/cinema/cinema-zero_2984/",
    "mymovies": "https://www.mymovies.it/cinema/pordenone/5031/",
    "film": [
     {
      "titolo": "Dune - Parte tre",
      "orari": [
       "16:00",
-      "20:45"
+      "20:45",
+      "21:00"
      ],
      "giorni": {
       "2026-12-27": [
        "16:00",
-       "20:45"
+       "20:45",
+       "21:00"
       ]
      },
      "versione": "",
@@ -294,6 +296,7 @@
       "10:30",
       "14:00",
       "16:30",
+      "18:30",
       "21:00"
      ],
      "giorni": {
@@ -301,6 +304,7 @@
        "10:30",
        "14:00",
        "16:30",
+       "18:30",
        "21:00"
       ]
      },
@@ -317,14 +321,18 @@
      "titolo": "Salute!",
      "orari": [
       "16:30",
+      "16:45",
       "19:00",
-      "21:00"
+      "21:00",
+      "21:15"
      ],
      "giorni": {
       "2026-12-27": [
        "16:30",
+       "16:45",
        "19:00",
-       "21:00"
+       "21:00",
+       "21:15"
       ]
      },
      "versione": "",
@@ -341,12 +349,16 @@
      "titolo": "Succederà questa notte",
      "orari": [
       "16:30",
-      "20:45"
+      "16:45",
+      "20:45",
+      "21:15"
      ],
      "giorni": {
       "2026-12-27": [
        "16:30",
-       "20:45"
+       "16:45",
+       "20:45",
+       "21:15"
       ]
      },
      "versione": "",
@@ -395,10 +407,56 @@
      "anno": 2026,
      "paese": "Australia",
      "scheda": "https://it.wikipedia.org/wiki/Un_talento_per_il_crimine"
+    },
+    {
+     "titolo": "Fjord",
+     "orari": [
+      "14:30",
+      "16:15"
+     ],
+     "versione": "Versione originale",
+     "genere": "Drammatico, Thriller",
+     "regia": "Cristian Mungiu",
+     "interpreti": "Sebastian Stan, Renate Reinsve e Lisa Carlehed",
+     "durata": 146,
+     "anno": 2026,
+     "giorni": {
+      "2026-12-27": [
+       "14:30",
+       "16:15"
+      ]
+     },
+     "scheda": "https://it.wikipedia.org/wiki/Fjord_%28film%29",
+     "paese": "Norvegia"
+    },
+    {
+     "titolo": "Switzerland",
+     "orari": [
+      "14:15",
+      "18:45"
+     ],
+     "versione": "",
+     "genere": "",
+     "regia": "Anton Corbijn",
+     "interpreti": "Helen Mirren, Olivia Cooke e Alden Ehrenreich",
+     "durata": null,
+     "anno": 2026,
+     "giorni": {
+      "2026-12-27": [
+       "14:15",
+       "18:45"
+      ]
+     }
     }
    ],
    "auto": true,
-   "cinemap": "https://www.cinemap.it/pordenone/cinema/cinemazero-pordenone"
+   "cinemap": "https://www.cinemap.it/pordenone/cinema/cinemazero-pordenone",
+   "fonti_altre": [
+    "https://www.mymovies.it/cinema/pordenone/5031/"
+   ],
+   "altri_nomi": [
+    "Cinema Zero"
+   ]
   },
   {
    "id": "c003",
@@ -553,145 +611,6 @@
      "anno": 2026,
      "paese": "USA",
      "scheda": "https://it.wikipedia.org/wiki/Hexe_-_Il_regno_delle_streghe"
-    }
-   ],
-   "auto": true
-  },
-  {
-   "id": "c007",
-   "nome": "Cinema Zero",
-   "citta": "Pordenone",
-   "indirizzo": "",
-   "tipo": "Sala di comunità",
-   "sito": "",
-   "fonte": "https://movieplayer.it/cinema/cinema-zero_2984/",
-   "film": [
-    {
-     "titolo": "Dune: Parte Tre",
-     "orari": [
-      "21:00"
-     ],
-     "versione": "",
-     "genere": "Azione, Drammatico, Fantascienza",
-     "regia": "Denis Villeneuve",
-     "interpreti": "Jason Momoa, Timothée Chalamet e Anya Taylor-Joy",
-     "durata": 150,
-     "anno": 2026,
-     "giorni": {
-      "2026-12-27": [
-       "21:00"
-      ]
-     },
-     "paese": "USA",
-     "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre"
-    },
-    {
-     "titolo": "Fjord",
-     "orari": [
-      "14:30",
-      "16:15"
-     ],
-     "versione": "Versione originale",
-     "genere": "Drammatico, Thriller",
-     "regia": "Cristian Mungiu",
-     "interpreti": "Sebastian Stan, Renate Reinsve e Lisa Carlehed",
-     "durata": 146,
-     "anno": 2026,
-     "giorni": {
-      "2026-12-27": [
-       "14:30",
-       "16:15"
-      ]
-     },
-     "scheda": "https://it.wikipedia.org/wiki/Fjord_%28film%29",
-     "paese": "Norvegia"
-    },
-    {
-     "titolo": "Nella gioia e nel dolore",
-     "orari": [
-      "14:00",
-      "16:30",
-      "18:30",
-      "21:00"
-     ],
-     "versione": "",
-     "genere": "Drammatico",
-     "regia": "Ferzan Ozpetek",
-     "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero",
-     "durata": 136,
-     "anno": 2026,
-     "giorni": {
-      "2026-12-27": [
-       "14:00",
-       "16:30",
-       "18:30",
-       "21:00"
-      ]
-     },
-     "paese": "Italia"
-    },
-    {
-     "titolo": "Salute!",
-     "orari": [
-      "16:45",
-      "19:00",
-      "21:15"
-     ],
-     "versione": "",
-     "genere": "Commedia",
-     "regia": "Riccardo Milani",
-     "interpreti": "Antonio Albanese, Marina Confalone e Leo Gullotta",
-     "durata": 97,
-     "anno": 2026,
-     "giorni": {
-      "2026-12-27": [
-       "16:45",
-       "19:00",
-       "21:15"
-      ]
-     },
-     "paese": "Italia",
-     "scheda": "https://it.wikipedia.org/wiki/Salute%21_%28film%29"
-    },
-    {
-     "titolo": "Succederà questa notte",
-     "orari": [
-      "16:45",
-      "21:15"
-     ],
-     "versione": "",
-     "genere": "Drammatico",
-     "regia": "Nanni Moretti",
-     "interpreti": "Louis Garrel, Jasmine Trinca e Angela Finocchiaro",
-     "durata": 103,
-     "anno": 2026,
-     "giorni": {
-      "2026-12-27": [
-       "16:45",
-       "21:15"
-      ]
-     },
-     "paese": "Italia",
-     "scheda": "https://it.wikipedia.org/wiki/Succeder%C3%A0_questa_notte"
-    },
-    {
-     "titolo": "Switzerland",
-     "orari": [
-      "14:15",
-      "18:45"
-     ],
-     "versione": "",
-     "genere": "",
-     "regia": "Anton Corbijn",
-     "interpreti": "Helen Mirren, Olivia Cooke e Alden Ehrenreich",
-     "durata": null,
-     "anno": 2026,
-     "giorni": {
-      "2026-12-27": [
-       "14:15",
-       "18:45"
-      ]
-     }
     }
    ],
    "auto": true

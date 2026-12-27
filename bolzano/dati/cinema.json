@@ -984,7 +984,7 @@
    "indirizzo": "Via delle Corse 25 (Rennweg 25), Merano",
    "tipo": "Sala di comunità",
    "sito": "https://www.filmclub.it/it/programm/spielplan",
-   "fonte": "https://www.cinemap.it/merano/cinema/ariston-merano",
+   "fonte": "https://movieplayer.it/cinema/ariston_2944/",
    "cinemap": "https://www.cinemap.it/merano/cinema/ariston-merano",
    "film": [
     {
@@ -1020,10 +1020,12 @@
     {
      "titolo": "Succederà questa notte",
      "orari": [
+      "18:00",
       "20:30"
      ],
      "giorni": {
       "2026-12-27": [
+       "18:00",
        "20:30"
       ]
      },
@@ -1036,9 +1038,33 @@
      "anno": 2026,
      "paese": "Italia",
      "scheda": "https://it.wikipedia.org/wiki/Succeder%C3%A0_questa_notte"
+    },
+    {
+     "titolo": "Il Re dei Re. La più grande storia mai raccontata",
+     "orari": [
+      "15:30"
+     ],
+     "versione": "",
+     "genere": "Animazione, Ragazzi",
+     "regia": "Seong-ho Jang",
+     "interpreti": "Kenneth Branagh, Oscar Isaac e Uma Thurman",
+     "durata": 104,
+     "anno": 2025,
+     "giorni": {
+      "2026-12-27": [
+       "15:30"
+      ]
+     },
+     "paese": "Corea del sud"
     }
    ],
-   "auto": true
+   "auto": true,
+   "fonti_altre": [
+    "https://www.cinemap.it/merano/cinema/ariston-merano"
+   ],
+   "altri_nomi": [
+    "Cinema Ariston"
+   ]
   },
   {
    "id": "c012",
@@ -1092,55 +1118,6 @@
      "genere": "",
      "regia": "",
      "biglietti": "https://www.filmclub.it/it/programm/spielplan"
-    }
-   ],
-   "auto": true
-  },
-  {
-   "id": "c018",
-   "nome": "Cinema Ariston",
-   "citta": "Merano",
-   "indirizzo": "",
-   "tipo": "Sala di comunità",
-   "sito": "",
-   "fonte": "https://movieplayer.it/cinema/ariston_2944/",
-   "film": [
-    {
-     "titolo": "Il Re dei Re. La più grande storia mai raccontata",
-     "orari": [
-      "15:30"
-     ],
-     "versione": "",
-     "genere": "Animazione, Ragazzi",
-     "regia": "Seong-ho Jang",
-     "interpreti": "Kenneth Branagh, Oscar Isaac e Uma Thurman",
-     "durata": 104,
-     "anno": 2025,
-     "giorni": {
-      "2026-12-27": [
-       "15:30"
-      ]
-     },
-     "paese": "Corea del sud"
-    },
-    {
-     "titolo": "Succederà questa notte",
-     "orari": [
-      "18:00"
-     ],
-     "versione": "",
-     "genere": "Drammatico",
-     "regia": "Nanni Moretti",
-     "interpreti": "Louis Garrel, Jasmine Trinca e Angela Finocchiaro",
-     "durata": 103,
-     "anno": 2026,
-     "giorni": {
-      "2026-12-27": [
-       "18:00"
-      ]
-     },
-     "paese": "Italia",
-     "scheda": "https://it.wikipedia.org/wiki/Succeder%C3%A0_questa_notte"
     }
    ],
    "auto": true

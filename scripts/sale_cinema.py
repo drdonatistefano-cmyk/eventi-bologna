@@ -73,7 +73,24 @@ def stessa_sala(a, b):
 
 
 # sale che hanno cambiato nome e che una fonte chiama ancora come prima: {comune: {nome vecchio: nome di oggi}}
-NOMI_VECCHI = {"bologna": {"cinema arcobaleno": "Cinema Modernissimo"}}
+def _note():
+    """dati/sale_note.json: sale guardate una per una (nomi vecchi o doppi, indirizzi che nessuna fonte dà)."""
+    import json as _j, os as _o
+    try: return _j.load(open(_o.path.join(_o.path.dirname(_o.path.dirname(_o.path.abspath(__file__))), "dati", "sale_note.json"), encoding="utf-8"))
+    except (OSError, ValueError): return {}   # muto: senza il file valgono solo le regole generali
+
+
+NOTE = _note()
+NOMI_VECCHI = {chiave(c): {k.lower(): v for k, v in t.items()} for c, t in NOTE.get("uguali", {}).items()}
+
+
+def indirizzi_a_mano(sale):
+    """L'indirizzo delle sale che nessuna fonte dà (dati/sale_note.json). Restituisce i nomi completati."""
+    fatti = []
+    for s in sale:
+        v = NOTE.get("indirizzi", {}).get(s.get("citta"), {}).get(s["nome"])
+        if v and s.get("indirizzo") != f"{v}, {s['citta']}": s["indirizzo"] = f"{v}, {s['citta']}"; fatti.append(s["nome"])   # vince su quello della fonte
+    return fatti
 
 
 def _proiezioni(s):
@@ -111,6 +128,7 @@ def stessa(a, b):
 
 def _punti(s, cineteca=()):
     return (5 if s["nome"] in cineteca else 0) + (3 if s.get("cinemap") else 0) + (2 if s.get("indirizzo") else 0) + \
+        (9 if s["nome"] in NOMI_VECCHI.get(chiave(s.get("citta")), {}).values() else 0) + \
         (2 if not s.get("auto") else 0) + (1 if s.get("mymovies") else 0) + min(len(s.get("film") or []), 5) / 10
 
 

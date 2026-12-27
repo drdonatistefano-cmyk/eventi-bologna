@@ -232,7 +232,7 @@
    "indirizzo": "Piazza Pietro Paietta Nedo, 3/5 - Vercelli",
    "tipo": "D'essai",
    "sito": "https://www.movieplanetgroup.it/mp_italia/index.php",
-   "fonte": "https://www.mymovies.it/cinema/vercelli/5216/",
+   "fonte": "https://movieplayer.it/cinema/italia_1570/",
    "mymovies": "https://www.mymovies.it/cinema/vercelli/5216/",
    "film": [
     {
@@ -283,39 +283,6 @@
      "anno": 2026,
      "paese": "Italia",
      "scheda": "https://it.wikipedia.org/wiki/Salute%21_%28film%29"
-    }
-   ],
-   "auto": true,
-   "cinemap": "https://www.cinemap.it/vercelli/cinema/movie-planet-italia-vercelli"
-  },
-  {
-   "id": "c005",
-   "nome": "Cinema Nuovo Italia",
-   "citta": "Vercelli",
-   "indirizzo": "",
-   "tipo": "Sala di comunità",
-   "sito": "",
-   "fonte": "https://movieplayer.it/cinema/italia_1570/",
-   "film": [
-    {
-     "titolo": "Nella gioia e nel dolore",
-     "orari": [
-      "18:00",
-      "21:00"
-     ],
-     "versione": "",
-     "genere": "Drammatico",
-     "regia": "Ferzan Ozpetek",
-     "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero",
-     "durata": 136,
-     "anno": 2026,
-     "giorni": {
-      "2026-12-27": [
-       "18:00",
-       "21:00"
-      ]
-     },
-     "paese": "Italia"
     },
     {
      "titolo": "Succederà questa notte",
@@ -339,7 +306,14 @@
      "paese": "Italia"
     }
    ],
-   "auto": true
+   "auto": true,
+   "cinemap": "https://www.cinemap.it/vercelli/cinema/movie-planet-italia-vercelli",
+   "fonti_altre": [
+    "https://www.mymovies.it/cinema/vercelli/5216/"
+   ],
+   "altri_nomi": [
+    "Cinema Nuovo Italia"
+   ]
   }
  ],
  "fonte_aggiornamento": "automatico (GitHub)",

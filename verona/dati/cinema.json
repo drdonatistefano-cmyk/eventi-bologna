@@ -1844,7 +1844,7 @@
    "indirizzo": "Via Ospedaletto 4, Sommacampagna",
    "tipo": "Sala di comunità",
    "sito": "https://www.virtuscinema.it/",
-   "fonte": "https://www.cinemap.it/sommacampagna/cinema/virtus-sommacampagna",
+   "fonte": "https://movieplayer.it/cinema/virtus_1580/",
    "cinemap": "https://www.cinemap.it/sommacampagna/cinema/virtus-sommacampagna",
    "film": [
     {
@@ -1870,11 +1870,13 @@
     {
      "titolo": "Nella gioia e nel dolore",
      "orari": [
-      "17:30"
+      "17:30",
+      "21:00"
      ],
      "giorni": {
       "2026-12-27": [
-       "17:30"
+       "17:30",
+       "21:00"
       ]
      },
      "versione": "",
@@ -1889,10 +1891,12 @@
     {
      "titolo": "Salute!",
      "orari": [
+      "17:30",
       "21:00"
      ],
      "giorni": {
       "2026-12-27": [
+       "17:30",
        "21:00"
       ]
      },
@@ -1907,7 +1911,13 @@
      "scheda": "https://it.wikipedia.org/wiki/Salute%21_%28film%29"
     }
    ],
-   "auto": true
+   "auto": true,
+   "fonti_altre": [
+    "https://www.cinemap.it/sommacampagna/cinema/virtus-sommacampagna"
+   ],
+   "altri_nomi": [
+    "Cinema Virtus"
+   ]
   },
   {
    "id": "c024",
@@ -2165,7 +2175,7 @@
    "id": "c034",
    "nome": "Cinema Teatro Salus",
    "citta": "Legnago",
-   "indirizzo": "",
+   "indirizzo": "Via Marsala, 7, Legnago",
    "tipo": "Sala di comunità",
    "sito": "",
    "fonte": "https://movieplayer.it/cinema/cinema-teatro-salus_2404/",
@@ -2227,7 +2237,7 @@
    "id": "c038",
    "nome": "Cinema Don E. Peroni",
    "citta": "San Martino Buon Albergo",
-   "indirizzo": "",
+   "indirizzo": "Piazza del Popolo, 23, San Martino Buon Albergo",
    "tipo": "Sala di comunità",
    "sito": "",
    "fonte": "https://movieplayer.it/cinema/don-e-peroni_2996/",
@@ -2265,74 +2275,6 @@
      "giorni": {
       "2026-12-27": [
        "21:00"
-      ]
-     },
-     "paese": "Italia",
-     "scheda": "https://it.wikipedia.org/wiki/Salute%21_%28film%29"
-    }
-   ],
-   "auto": true
-  },
-  {
-   "id": "c039",
-   "nome": "Cinema Virtus",
-   "citta": "Sommacampagna",
-   "indirizzo": "",
-   "tipo": "Sala di comunità",
-   "sito": "",
-   "fonte": "https://movieplayer.it/cinema/virtus_1580/",
-   "film": [
-    {
-     "titolo": "Jumanji: Open world",
-     "orari": [
-      "14:30"
-     ],
-     "versione": "",
-     "genere": "Azione, Avventura, Commedia",
-     "regia": "Jake Kasdan",
-     "interpreti": "Dwayne Johnson, Karen Gillan e Jack Black",
-     "durata": 126,
-     "anno": 2026,
-     "giorni": {
-      "2026-12-27": [
-       "14:30"
-      ]
-     },
-     "paese": "USA",
-     "scheda": "https://it.wikipedia.org/wiki/Jumanji%3A_Open_World"
-    },
-    {
-     "titolo": "Nella gioia e nel dolore",
-     "orari": [
-      "21:00"
-     ],
-     "versione": "",
-     "genere": "Drammatico",
-     "regia": "Ferzan Ozpetek",
-     "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero",
-     "durata": 136,
-     "anno": 2026,
-     "giorni": {
-      "2026-12-27": [
-       "21:00"
-      ]
-     },
-     "paese": "Italia"
-    },
-    {
-     "titolo": "Salute!",
-     "orari": [
-      "17:30"
-     ],
-     "versione": "",
-     "genere": "Commedia",
-     "regia": "Riccardo Milani",
-     "interpreti": "Antonio Albanese, Marina Confalone e Leo Gullotta",
-     "durata": 97,
-     "anno": 2026,
-     "giorni": {
-      "2026-12-27": [
-       "17:30"
       ]
      },
      "paese": "Italia",

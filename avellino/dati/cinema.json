@@ -27,8 +27,8 @@
    "citta": "Mercogliano",
    "indirizzo": "Via Nicola Santangelo - Mercogliano (Avellino)",
    "tipo": "Multisala",
-   "sito": "",
-   "fonte": "https://www.mymovies.it/cinema/avellino/mercogliano/5805/",
+   "sito": "https://multiplexmercogliano.it/",
+   "fonte": "https://movieplayer.it/cinema/cineplex_99/",
    "mymovies": "https://www.mymovies.it/cinema/avellino/mercogliano/5805/",
    "film": [
     {
@@ -36,6 +36,7 @@
      "orari": [
       "16:30",
       "19:00",
+      "19:30",
       "21:30"
      ],
      "versione": "",
@@ -50,9 +51,13 @@
        "16:30",
        "19:00",
        "21:30"
+      ],
+      "2026-12-27": [
+       "19:30"
       ]
      },
-     "paese": "Italia"
+     "paese": "Italia",
+     "biglietti": "https://movieplexmercogliano.multiplexmercogliano.it/film/179090"
     },
     {
      "titolo": "La notte delle fragole",
@@ -199,8 +204,11 @@
     {
      "titolo": "Scrooge e gli Spiriti del Natale",
      "orari": [
+      "11:00",
+      "16:30",
       "17:00",
       "19:50",
+      "22:35",
       "22:40"
      ],
      "versione": "",
@@ -215,9 +223,15 @@
        "17:00",
        "19:50",
        "22:40"
+      ],
+      "2026-12-27": [
+       "11:00",
+       "16:30",
+       "22:35"
       ]
      },
-     "paese": "Regno Unito, Stati Uniti"
+     "paese": "Regno Unito, Stati Uniti",
+     "biglietti": "https://movieplexmercogliano.multiplexmercogliano.it/film/179099"
     },
     {
      "titolo": "Ti presento i Fotter",
@@ -301,9 +315,271 @@
       ]
      },
      "paese": "USA"
+    },
+    {
+     "titolo": "Avengers: Doomsday",
+     "orari": [
+      "11:00",
+      "15:30",
+      "17:00",
+      "19:00",
+      "20:30",
+      "22:30"
+     ],
+     "giorni": {
+      "2026-12-27": [
+       "11:00",
+       "15:30",
+       "17:00",
+       "19:00",
+       "20:30",
+       "22:30"
+      ]
+     },
+     "versione": "",
+     "genere": "Fantascienza, Azione, Avventura",
+     "regia": "Joe Russo e Anthony Russo",
+     "biglietti": "https://movieplexmercogliano.multiplexmercogliano.it/film/147935",
+     "interpreti": "Chris Hemsworth",
+     "durata": 150,
+     "anno": 2026,
+     "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday",
+     "paese": "Stati Uniti"
+    },
+    {
+     "titolo": "Bentornati al Sud",
+     "orari": [
+      "11:00",
+      "15:15",
+      "16:00",
+      "16:10",
+      "16:15",
+      "17:45",
+      "18:00",
+      "18:40",
+      "18:45",
+      "18:55",
+      "20:30",
+      "20:45",
+      "21:05",
+      "21:30",
+      "21:40",
+      "23:30",
+      "23:40"
+     ],
+     "giorni": {
+      "2026-12-27": [
+       "11:00",
+       "15:15",
+       "16:00",
+       "16:10",
+       "16:15",
+       "17:45",
+       "18:00",
+       "18:40",
+       "18:45",
+       "18:55",
+       "20:30",
+       "20:45",
+       "21:05",
+       "21:30",
+       "21:40",
+       "23:30",
+       "23:40"
+      ]
+     },
+     "versione": "",
+     "genere": "Commedia",
+     "regia": "Luca Miniero",
+     "biglietti": "https://movieplexmercogliano.multiplexmercogliano.it/film/177602",
+     "interpreti": "Claudio Bisio, Valentina Lodovini e Alessandro Siani",
+     "durata": 90,
+     "anno": 2026,
+     "scheda": "https://it.wikipedia.org/wiki/Bentornati_al_Sud",
+     "paese": "Italia"
+    },
+    {
+     "titolo": "Dune - Parte tre",
+     "orari": [
+      "11:00",
+      "16:30",
+      "17:30",
+      "21:00",
+      "22:40"
+     ],
+     "giorni": {
+      "2026-12-27": [
+       "11:00",
+       "16:30",
+       "17:30",
+       "21:00",
+       "22:40"
+      ]
+     },
+     "versione": "",
+     "genere": "Fantascienza",
+     "regia": "Denis Villeneuve",
+     "biglietti": "https://movieplexmercogliano.multiplexmercogliano.it/film/179483",
+     "interpreti": "Timothée Chalamet e Zendaya",
+     "durata": 150,
+     "anno": 2026,
+     "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre",
+     "paese": "USA"
+    },
+    {
+     "titolo": "Frozen - Il regno di ghiaccio",
+     "orari": [
+      "11:00"
+     ],
+     "giorni": {
+      "2026-12-27": [
+       "11:00"
+      ]
+     },
+     "versione": "",
+     "genere": "Drammatico, Musicale, Commedia",
+     "regia": "Chris Buck e Jennifer Lee",
+     "biglietti": "https://movieplexmercogliano.multiplexmercogliano.it/film/179096",
+     "interpreti": "Kristen Bell, Idina Menzel e Jonathan Groff",
+     "durata": 101,
+     "anno": 2013,
+     "scheda": "https://it.wikipedia.org/wiki/Frozen_-_Il_regno_di_ghiaccio",
+     "paese": "USA"
+    },
+    {
+     "titolo": "Inside Out",
+     "orari": [
+      "11:00"
+     ],
+     "giorni": {
+      "2026-12-27": [
+       "11:00"
+      ]
+     },
+     "versione": "",
+     "genere": "Commedia, Fantasy, Avventura",
+     "regia": "Pete Docter e Ronnie del Carmen",
+     "biglietti": "https://movieplexmercogliano.multiplexmercogliano.it/film/179098",
+     "interpreti": "Amy Poehler, Bill Hader e Lewis Black",
+     "durata": 94,
+     "anno": 2015,
+     "scheda": "https://it.wikipedia.org/wiki/Inside_Out_%28film_2015%29",
+     "paese": "Stati Uniti"
+    },
+    {
+     "titolo": "Jumanji: Open World",
+     "orari": [
+      "11:00",
+      "16:15",
+      "17:30",
+      "19:15",
+      "20:30",
+      "22:15"
+     ],
+     "giorni": {
+      "2026-12-27": [
+       "11:00",
+       "16:15",
+       "17:30",
+       "19:15",
+       "20:30",
+       "22:15"
+      ]
+     },
+     "versione": "",
+     "genere": "Avventura, Commedia",
+     "regia": "Jake Kasdan",
+     "biglietti": "https://movieplexmercogliano.multiplexmercogliano.it/film/181002",
+     "interpreti": "Jack Black e Kevin Hart",
+     "durata": 121,
+     "anno": 2026,
+     "scheda": "https://it.wikipedia.org/wiki/Jumanji%3A_Open_World",
+     "paese": "USA"
+    },
+    {
+     "titolo": "Nella gioia e nel dolore",
+     "orari": [
+      "11:00",
+      "15:30",
+      "18:00",
+      "18:30",
+      "21:00",
+      "21:30"
+     ],
+     "giorni": {
+      "2026-12-27": [
+       "11:00",
+       "15:30",
+       "18:00",
+       "18:30",
+       "21:00",
+       "21:30"
+      ]
+     },
+     "versione": "",
+     "genere": "Drammatico, Commedia",
+     "regia": "Ferzan Ozpetek",
+     "biglietti": "https://movieplexmercogliano.multiplexmercogliano.it/film/179097",
+     "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero",
+     "durata": 90,
+     "anno": 2026,
+     "paese": "Italia"
+    },
+    {
+     "titolo": "Salute!",
+     "orari": [
+      "11:00",
+      "15:45",
+      "16:30",
+      "17:00",
+      "18:00",
+      "18:20",
+      "19:10",
+      "19:35",
+      "20:40",
+      "20:55",
+      "21:50",
+      "22:10",
+      "23:30"
+     ],
+     "giorni": {
+      "2026-12-27": [
+       "11:00",
+       "15:45",
+       "16:30",
+       "17:00",
+       "18:00",
+       "18:20",
+       "19:10",
+       "19:35",
+       "20:40",
+       "20:55",
+       "21:50",
+       "22:10",
+       "23:30"
+      ]
+     },
+     "versione": "",
+     "genere": "Commedia",
+     "regia": "Riccardo Milani",
+     "biglietti": "https://movieplexmercogliano.multiplexmercogliano.it/film/180968",
+     "interpreti": "Antonio Albanese, Marina Confalone e Leo Gullotta",
+     "durata": 97,
+     "anno": 2026,
+     "scheda": "https://it.wikipedia.org/wiki/Salute%21_%28film%29",
+     "paese": "Italia"
     }
    ],
-   "auto": true
+   "auto": true,
+   "cinemap": "https://www.cinemap.it/mercogliano/cinema/multiplex-mercogliano",
+   "fonti_altre": [
+    "https://www.cinemap.it/mercogliano/cinema/multiplex-mercogliano",
+    "https://www.mymovies.it/cinema/avellino/mercogliano/5805/"
+   ],
+   "altri_nomi": [
+    "Multiplex Mercogliano",
+    "Cinema Cineplex"
+   ]
   },
   {
    "id": "c004",
@@ -496,527 +772,6 @@
    "altri_nomi": [
     "Multisala CN - Cinema Nuovo"
    ]
-  },
-  {
-   "id": "c006",
-   "nome": "Multiplex Mercogliano",
-   "citta": "Mercogliano",
-   "indirizzo": "Mercogliano, Via Nicola Sant'Angelo (Parco Commerciale Movieplex), Mercogliano",
-   "tipo": "Multisala",
-   "sito": "https://multiplexmercogliano.it/",
-   "fonte": "https://www.cinemap.it/mercogliano/cinema/multiplex-mercogliano",
-   "cinemap": "https://www.cinemap.it/mercogliano/cinema/multiplex-mercogliano",
-   "film": [
-    {
-     "titolo": "Avengers: Doomsday",
-     "orari": [
-      "11:00",
-      "17:00",
-      "20:30"
-     ],
-     "giorni": {
-      "2026-12-27": [
-       "11:00",
-       "17:00",
-       "20:30"
-      ]
-     },
-     "versione": "",
-     "genere": "Fantascienza, Azione, Avventura",
-     "regia": "Joe Russo e Anthony Russo",
-     "biglietti": "https://movieplexmercogliano.multiplexmercogliano.it/film/147935",
-     "interpreti": "Chris Hemsworth",
-     "durata": 150,
-     "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday",
-     "paese": "Stati Uniti"
-    },
-    {
-     "titolo": "Bentornati al Sud",
-     "orari": [
-      "11:00",
-      "16:10",
-      "16:15",
-      "17:45",
-      "18:40",
-      "18:55",
-      "20:30",
-      "21:05",
-      "21:40"
-     ],
-     "giorni": {
-      "2026-12-27": [
-       "11:00",
-       "16:10",
-       "16:15",
-       "17:45",
-       "18:40",
-       "18:55",
-       "20:30",
-       "21:05",
-       "21:40"
-      ]
-     },
-     "versione": "",
-     "genere": "Commedia",
-     "regia": "Luca Miniero",
-     "biglietti": "https://movieplexmercogliano.multiplexmercogliano.it/film/177602",
-     "interpreti": "Claudio Bisio, Valentina Lodovini e Alessandro Siani",
-     "durata": 90,
-     "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Bentornati_al_Sud",
-     "paese": "Italia"
-    },
-    {
-     "titolo": "Dune - Parte tre",
-     "orari": [
-      "11:00",
-      "17:30",
-      "21:00"
-     ],
-     "giorni": {
-      "2026-12-27": [
-       "11:00",
-       "17:30",
-       "21:00"
-      ]
-     },
-     "versione": "",
-     "genere": "Fantascienza",
-     "regia": "Denis Villeneuve",
-     "biglietti": "https://movieplexmercogliano.multiplexmercogliano.it/film/179483",
-     "interpreti": "Timothée Chalamet e Zendaya",
-     "durata": 150,
-     "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre",
-     "paese": "USA"
-    },
-    {
-     "titolo": "Frozen - Il regno di ghiaccio",
-     "orari": [
-      "11:00"
-     ],
-     "giorni": {
-      "2026-12-27": [
-       "11:00"
-      ]
-     },
-     "versione": "",
-     "genere": "Drammatico, Musicale, Commedia",
-     "regia": "Chris Buck e Jennifer Lee",
-     "biglietti": "https://movieplexmercogliano.multiplexmercogliano.it/film/179096",
-     "interpreti": "Kristen Bell, Idina Menzel e Jonathan Groff",
-     "durata": 101,
-     "anno": 2013,
-     "scheda": "https://it.wikipedia.org/wiki/Frozen_-_Il_regno_di_ghiaccio",
-     "paese": "USA"
-    },
-    {
-     "titolo": "Inside Out",
-     "orari": [
-      "11:00"
-     ],
-     "giorni": {
-      "2026-12-27": [
-       "11:00"
-      ]
-     },
-     "versione": "",
-     "genere": "Commedia, Fantasy, Avventura",
-     "regia": "Pete Docter e Ronnie del Carmen",
-     "biglietti": "https://movieplexmercogliano.multiplexmercogliano.it/film/179098",
-     "interpreti": "Amy Poehler, Bill Hader e Lewis Black",
-     "durata": 94,
-     "anno": 2015,
-     "scheda": "https://it.wikipedia.org/wiki/Inside_Out_%28film_2015%29",
-     "paese": "Stati Uniti"
-    },
-    {
-     "titolo": "Jumanji: Open World",
-     "orari": [
-      "11:00",
-      "17:30",
-      "20:30"
-     ],
-     "giorni": {
-      "2026-12-27": [
-       "11:00",
-       "17:30",
-       "20:30"
-      ]
-     },
-     "versione": "",
-     "genere": "Avventura, Commedia",
-     "regia": "Jake Kasdan",
-     "biglietti": "https://movieplexmercogliano.multiplexmercogliano.it/film/181002",
-     "interpreti": "Jack Black e Kevin Hart",
-     "durata": 121,
-     "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Jumanji%3A_Open_World",
-     "paese": "USA"
-    },
-    {
-     "titolo": "Nella gioia e nel dolore",
-     "orari": [
-      "11:00",
-      "18:00",
-      "21:00"
-     ],
-     "giorni": {
-      "2026-12-27": [
-       "11:00",
-       "18:00",
-       "21:00"
-      ]
-     },
-     "versione": "",
-     "genere": "Drammatico, Commedia",
-     "regia": "Ferzan Ozpetek",
-     "biglietti": "https://movieplexmercogliano.multiplexmercogliano.it/film/179097",
-     "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero",
-     "durata": 90,
-     "anno": 2026,
-     "paese": "Italia"
-    },
-    {
-     "titolo": "Salute!",
-     "orari": [
-      "11:00",
-      "17:00",
-      "18:00",
-      "19:35",
-      "20:40",
-      "22:10"
-     ],
-     "giorni": {
-      "2026-12-27": [
-       "11:00",
-       "17:00",
-       "18:00",
-       "19:35",
-       "20:40",
-       "22:10"
-      ]
-     },
-     "versione": "",
-     "genere": "Commedia",
-     "regia": "Riccardo Milani",
-     "biglietti": "https://movieplexmercogliano.multiplexmercogliano.it/film/180968",
-     "interpreti": "Antonio Albanese, Marina Confalone e Leo Gullotta",
-     "durata": 97,
-     "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Salute%21_%28film%29",
-     "paese": "Italia"
-    },
-    {
-     "titolo": "Scrooge e gli spiriti del Natale",
-     "orari": [
-      "11:00",
-      "16:30",
-      "22:35"
-     ],
-     "giorni": {
-      "2026-12-27": [
-       "11:00",
-       "16:30",
-       "22:35"
-      ]
-     },
-     "versione": "",
-     "genere": "Fantasy",
-     "regia": "Ti West",
-     "biglietti": "https://movieplexmercogliano.multiplexmercogliano.it/film/179099",
-     "interpreti": "Johnny Depp, Andrea Riseborough e Tramell Tillman",
-     "durata": 116,
-     "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Scrooge_e_gli_spiriti_del_Natale",
-     "paese": "Regno Unito, Stati Uniti"
-    },
-    {
-     "titolo": "Succederà questa notte",
-     "orari": [
-      "19:30"
-     ],
-     "giorni": {
-      "2026-12-27": [
-       "19:30"
-      ]
-     },
-     "versione": "",
-     "genere": "Drammatico, Romantico",
-     "regia": "Nanni Moretti",
-     "biglietti": "https://movieplexmercogliano.multiplexmercogliano.it/film/179090",
-     "interpreti": "Louis Garrel, Jasmine Trinca e Angela Finocchiaro",
-     "durata": 103,
-     "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Succeder%C3%A0_questa_notte",
-     "paese": "Italia"
-    }
-   ],
-   "auto": true
-  },
-  {
-   "id": "c008",
-   "nome": "Cinema Cineplex",
-   "citta": "Mercogliano",
-   "indirizzo": "",
-   "tipo": "Sala di comunità",
-   "sito": "",
-   "fonte": "https://movieplayer.it/cinema/cineplex_99/",
-   "film": [
-    {
-     "titolo": "Avengers: Doomsday",
-     "orari": [
-      "11:00",
-      "15:30",
-      "19:00",
-      "22:30"
-     ],
-     "versione": "",
-     "genere": "Azione, Avventura, Fantascienza",
-     "regia": "Anthony Russo e Joe Russo",
-     "interpreti": "Robert Downey Jr., Pedro Pascal e Chris Hemsworth",
-     "durata": 150,
-     "anno": 2026,
-     "giorni": {
-      "2026-12-27": [
-       "11:00",
-       "15:30",
-       "19:00",
-       "22:30"
-      ]
-     },
-     "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday",
-     "paese": "Stati Uniti"
-    },
-    {
-     "titolo": "Bentornati al Sud",
-     "orari": [
-      "11:00",
-      "15:15",
-      "16:00",
-      "16:15",
-      "18:00",
-      "18:40",
-      "18:45",
-      "20:45",
-      "21:05",
-      "21:30",
-      "23:30",
-      "23:40"
-     ],
-     "versione": "",
-     "genere": "Commedia",
-     "regia": "Luca Miniero",
-     "interpreti": "Claudio Bisio, Valentina Lodovini e Alessandro Siani",
-     "durata": 103,
-     "anno": 2026,
-     "giorni": {
-      "2026-12-27": [
-       "11:00",
-       "15:15",
-       "16:00",
-       "16:15",
-       "18:00",
-       "18:40",
-       "18:45",
-       "20:45",
-       "21:05",
-       "21:30",
-       "23:30",
-       "23:40"
-      ]
-     },
-     "scheda": "https://it.wikipedia.org/wiki/Bentornati_al_Sud",
-     "paese": "Italia"
-    },
-    {
-     "titolo": "Dune: Parte Tre",
-     "orari": [
-      "11:00",
-      "16:30",
-      "22:40"
-     ],
-     "versione": "",
-     "genere": "Azione, Avventura, Drammatico, Fantascienza, Thriller",
-     "regia": "Denis Villeneuve",
-     "interpreti": "Jason Momoa, Timothée Chalamet e Anya Taylor-Joy",
-     "durata": 150,
-     "anno": 2026,
-     "giorni": {
-      "2026-12-27": [
-       "11:00",
-       "16:30",
-       "22:40"
-      ]
-     },
-     "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre",
-     "paese": "USA"
-    },
-    {
-     "titolo": "Frozen - Il regno di ghiaccio",
-     "orari": [
-      "11:00"
-     ],
-     "versione": "",
-     "genere": "Animazione, Musicale, Ragazzi",
-     "regia": "Chris Buck e Jennifer Lee",
-     "interpreti": "Kristen Bell, Idina Menzel e Jonathan Groff",
-     "durata": 108,
-     "anno": 2013,
-     "giorni": {
-      "2026-12-27": [
-       "11:00"
-      ]
-     },
-     "scheda": "https://it.wikipedia.org/wiki/Frozen_-_Il_regno_di_ghiaccio",
-     "paese": "USA"
-    },
-    {
-     "titolo": "Inside Out",
-     "orari": [
-      "11:00"
-     ],
-     "versione": "",
-     "genere": "Animazione, Commedia",
-     "regia": "Pete Docter e Ronaldo Del Carmen",
-     "interpreti": "Amy Poehler, Bill Hader e Lewis Black",
-     "durata": 94,
-     "anno": 2015,
-     "giorni": {
-      "2026-12-27": [
-       "11:00"
-      ]
-     },
-     "scheda": "https://it.wikipedia.org/wiki/Inside_Out_%28film_2015%29",
-     "paese": "Stati Uniti"
-    },
-    {
-     "titolo": "Jumanji: Open world",
-     "orari": [
-      "11:00",
-      "16:15",
-      "19:15",
-      "22:15"
-     ],
-     "versione": "",
-     "genere": "Azione, Avventura, Commedia, Fantastico",
-     "regia": "Jake Kasdan",
-     "interpreti": "Dwayne Johnson, Karen Gillan e Jack Black",
-     "durata": 126,
-     "anno": 2026,
-     "giorni": {
-      "2026-12-27": [
-       "11:00",
-       "16:15",
-       "19:15",
-       "22:15"
-      ]
-     },
-     "scheda": "https://it.wikipedia.org/wiki/Jumanji%3A_Open_World",
-     "paese": "USA"
-    },
-    {
-     "titolo": "Nella gioia e nel dolore",
-     "orari": [
-      "11:00",
-      "15:30",
-      "18:30",
-      "21:30"
-     ],
-     "versione": "",
-     "genere": "Drammatico, Commedia",
-     "regia": "Ferzan Ozpetek",
-     "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero",
-     "durata": 136,
-     "anno": 2026,
-     "giorni": {
-      "2026-12-27": [
-       "11:00",
-       "15:30",
-       "18:30",
-       "21:30"
-      ]
-     },
-     "paese": "Italia"
-    },
-    {
-     "titolo": "Salute!",
-     "orari": [
-      "11:00",
-      "15:45",
-      "16:30",
-      "18:20",
-      "19:10",
-      "20:55",
-      "21:50",
-      "23:30"
-     ],
-     "versione": "",
-     "genere": "Commedia",
-     "regia": "Riccardo Milani",
-     "interpreti": "Antonio Albanese, Marina Confalone e Leo Gullotta",
-     "durata": 97,
-     "anno": 2026,
-     "giorni": {
-      "2026-12-27": [
-       "11:00",
-       "15:45",
-       "16:30",
-       "18:20",
-       "19:10",
-       "20:55",
-       "21:50",
-       "23:30"
-      ]
-     },
-     "scheda": "https://it.wikipedia.org/wiki/Salute%21_%28film%29",
-     "paese": "Italia"
-    },
-    {
-     "titolo": "Scrooge e gli spiriti del Natale",
-     "orari": [
-      "11:00",
-      "16:30",
-      "22:35"
-     ],
-     "versione": "",
-     "genere": "Fantastico",
-     "regia": "Ti West",
-     "interpreti": "Johnny Depp, Sam Claflin e Daisy Ridley",
-     "durata": 116,
-     "anno": 2026,
-     "giorni": {
-      "2026-12-27": [
-       "11:00",
-       "16:30",
-       "22:35"
-      ]
-     },
-     "scheda": "https://it.wikipedia.org/wiki/Scrooge_e_gli_spiriti_del_Natale",
-     "paese": "Regno Unito, Stati Uniti"
-    },
-    {
-     "titolo": "Succederà questa notte",
-     "orari": [
-      "19:30"
-     ],
-     "versione": "",
-     "genere": "Commedia, Drammatico, Romantico",
-     "regia": "Nanni Moretti",
-     "interpreti": "Louis Garrel, Jasmine Trinca e Angela Finocchiaro",
-     "durata": 103,
-     "anno": 2026,
-     "giorni": {
-      "2026-12-27": [
-       "19:30"
-      ]
-     },
-     "scheda": "https://it.wikipedia.org/wiki/Succeder%C3%A0_questa_notte",
-     "paese": "Italia"
-    }
-   ],
-   "auto": true
   }
  ],
  "fonte_aggiornamento": "automatico (GitHub)",

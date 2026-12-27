@@ -68,7 +68,12 @@ atteso("indirizzo dal punto", x[0]["indirizzo"], "Via Appia 7, Roma")
 y = open(os.path.join(R, ".github", "workflows", "cinema.yml")).read()
 atteso("salvataggi del giro", y.count("bash scripts/salva.sh"), 3)
 c = open(os.path.join(R, "scripts", "cinema_auto.py")).read()
-for k in ("SC.unisci_doppioni", "SC.stessa_sala", "SC.completa_citta", "SC.indirizzi_dal_censimento"):
+# 27/12/2026: sale guardate una per una (dati/sale_note.json): il nome vecchio o doppio entra nella scheda giusta
+x = [{"nome": "Cinema Multisala Cinergia", "citta": "Rovigo", "fonte": "https://movieplayer.it/a", "film": []}, {"nome": "Notorious Cinemas - Rovigo", "citta": "Rovigo", "indirizzo": "Viale Porta Po, 209", "film": []}]
+SC.unisci_doppioni(x); atteso("Cinergia di Rovigo oggi è Notorious", [y["nome"] for y in x], ["Notorious Cinemas - Rovigo"])
+x = [{"nome": "Cinema Monviso", "citta": "Cuneo", "film": []}, {"nome": "Cinema Monviso", "citta": "Torino", "film": []}]
+SC.indirizzi_a_mano(x); atteso("indirizzo a mano solo nel suo comune", [y.get("indirizzo") for y in x], ["Via XX Settembre, 14, Cuneo", None])
+for k in ("SC.unisci_doppioni", "SC.stessa_sala", "SC.completa_citta", "SC.indirizzi_a_mano", "SC.indirizzi_dal_censimento"):
     if k not in c: err.append(f"cinema_auto.py non usa {k}")
 # le sale senza la pagina CineMap la cercano nel loro comune a ogni giro (21/12: UCI Meridiana aveva solo oggi, niente Dune domani)
 import datetime, cinema_auto as CA
