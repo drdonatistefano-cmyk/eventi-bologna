@@ -1,6 +1,6 @@
 {
- "aggiornato": "2026-12-26",
- "giorno_orari": "2026-12-26",
+ "aggiornato": "2026-12-27",
+ "giorno_orari": "2026-12-27",
  "sale": [
   {
    "id": "c001",
@@ -15,12 +15,10 @@
     {
      "titolo": "Avengers: Doomsday",
      "orari": [
+      "16:00",
       "21:30"
      ],
      "giorni": {
-      "2026-12-26": [
-       "21:30"
-      ],
       "2026-12-27": [
        "16:00",
        "21:30"
@@ -42,9 +40,6 @@
       "21:45"
      ],
      "giorni": {
-      "2026-12-26": [
-       "21:45"
-      ],
       "2026-12-27": [
        "21:45"
       ]
@@ -62,20 +57,12 @@
     {
      "titolo": "Jumanji: Open World",
      "orari": [
-      "15:15",
-      "17:30",
+      "17:00",
       "19:00"
      ],
      "giorni": {
-      "2026-12-26": [
-       "15:15",
-       "17:30",
-       "19:00"
-      ],
       "2026-12-27": [
-       "15:15",
        "17:00",
-       "17:30",
        "19:00"
       ]
      },
@@ -96,10 +83,6 @@
       "22:00"
      ],
      "giorni": {
-      "2026-12-26": [
-       "19:30",
-       "22:00"
-      ],
       "2026-12-27": [
        "19:30",
        "22:00"
@@ -117,12 +100,10 @@
     {
      "titolo": "Salute!",
      "orari": [
+      "16:45",
       "19:15"
      ],
      "giorni": {
-      "2026-12-26": [
-       "19:15"
-      ],
       "2026-12-27": [
        "16:45",
        "19:15"
@@ -137,29 +118,6 @@
      "paese": "Italia",
      "durata": 97,
      "scheda": "https://it.wikipedia.org/wiki/Salute%21_%28film%29"
-    },
-    {
-     "titolo": "Bentornati al Sud",
-     "orari": [
-      "21:15"
-     ],
-     "giorni": {
-      "2026-12-26": [
-       "21:15"
-      ],
-      "2026-12-27": [
-       "21:15"
-      ]
-     },
-     "versione": "",
-     "genere": "Commedia",
-     "regia": "Luca Miniero",
-     "biglietti": "https://teatroexcelsior.it/class/bentornati-al-sud/?wcs_timestamp=1798319700",
-     "interpreti": "Claudio Bisio, Valentina Lodovini e Alessandro Siani",
-     "anno": 2026,
-     "paese": "Italia",
-     "durata": 103,
-     "scheda": "https://it.wikipedia.org/wiki/Bentornati_al_Sud"
     }
    ],
    "mymovies": "https://www.mymovies.it/cinema/firenze/empoli/6575/",
@@ -189,12 +147,6 @@
       "22:00"
      ],
      "giorni": {
-      "2026-12-26": [
-       "16:00",
-       "18:00",
-       "20:00",
-       "22:00"
-      ],
       "2026-12-27": [
        "16:00",
        "18:00",
@@ -220,11 +172,6 @@
       "21:30"
      ],
      "giorni": {
-      "2026-12-26": [
-       "16:00",
-       "18:45",
-       "21:30"
-      ],
       "2026-12-27": [
        "16:00",
        "18:45",
@@ -262,17 +209,13 @@
     {
      "titolo": "I Swear",
      "orari": [
-      "16:00",
-      "18:15"
+      "17:00",
+      "21:15"
      ],
      "giorni": {
       "2026-12-27": [
        "17:00",
        "21:15"
-      ],
-      "2026-12-26": [
-       "16:00",
-       "18:15"
       ]
      },
      "versione": "Versione originale (solo ore 21:15)",
@@ -288,27 +231,27 @@
     {
      "titolo": "L’Affaire Marie-Claire",
      "orari": [
-      "20:40"
+      "13:00",
+      "19:15"
      ],
      "giorni": {
-      "2026-12-26": [
-       "20:40"
-      ],
       "2026-12-27": [
        "13:00",
        "19:15"
       ]
      },
-     "versione": "Versione originale (solo ore 13:00, 20:40)",
+     "versione": "Versione originale (solo ore 13:00)",
      "genere": "Drammatico",
      "regia": "Lauriane Escaffre, Yvo Muller",
-     "biglietti": "https://www.liveticket.it/evento.aspx?Id=722917",
+     "biglietti": "https://www.liveticket.it/evento.aspx?Id=722919&InstantBuy=1&CallingPageUrl=http%3a%2f%2fwww.liveticket.it%2fastrafirenze",
      "anno": 2026,
      "paese": "Francia"
     },
     {
      "titolo": "Lorenzo - L’incredibile avventura di Jovanotti",
-     "orari": [],
+     "orari": [
+      "15:15"
+     ],
      "giorni": {
       "2026-12-27": [
        "15:15"
@@ -321,12 +264,14 @@
      "interpreti": "Jovanotti",
      "durata": 84,
      "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Lorenzo_-_L%27incredibile_avventura_di_Jovanotti",
-     "paese": "Italia"
+     "paese": "Italia",
+     "scheda": "https://it.wikipedia.org/wiki/Lorenzo_-_L%27incredibile_avventura_di_Jovanotti"
     },
     {
      "titolo": "Se domani non torno",
-     "orari": [],
+     "orari": [
+      "11:00"
+     ],
      "giorni": {
       "2026-12-27": [
        "11:00"
@@ -339,48 +284,8 @@
      "interpreti": "Tommaso Allione, Tecla Bossi, Sabrina Martina e Filippo Timi",
      "durata": 107,
      "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Se_domani_non_torno",
-     "paese": "Italia"
-    },
-    {
-     "titolo": "Fatherland",
-     "orari": [
-      "11:30"
-     ],
-     "giorni": {
-      "2026-12-26": [
-       "11:30"
-      ]
-     },
-     "versione": "Versione originale",
-     "genere": "Drammatico",
-     "regia": "Pawel Pawlikowski",
-     "biglietti": "https://www.liveticket.it/evento.aspx?Id=722913",
-     "interpreti": "Sandra Hüller, Hanns Zischler, August Diehl e Devid Striesow",
-     "durata": 82,
-     "anno": 2026,
      "paese": "Italia",
-     "scheda": "https://it.wikipedia.org/wiki/Fatherland_%28film_2026%29"
-    },
-    {
-     "titolo": "La Gradiva",
-     "orari": [
-      "13:15"
-     ],
-     "giorni": {
-      "2026-12-26": [
-       "13:15"
-      ]
-     },
-     "versione": "Versione originale",
-     "genere": "Drammatico",
-     "regia": "Marine Atlan",
-     "biglietti": "https://www.liveticket.it/evento.aspx?Id=722914",
-     "interpreti": "Antonia Buresi",
-     "durata": 145,
-     "anno": 2026,
-     "paese": "Francia",
-     "scheda": "https://it.wikipedia.org/wiki/La_Gradiva"
+     "scheda": "https://it.wikipedia.org/wiki/Se_domani_non_torno"
     }
    ],
    "mymovies": "https://www.mymovies.it/cinema/firenze/5042/"
@@ -398,12 +303,10 @@
     {
      "titolo": "La ballata del re delle api",
      "orari": [
+      "18:00",
       "21:15"
      ],
      "giorni": {
-      "2026-12-26": [
-       "21:15"
-      ],
       "2026-12-27": [
        "18:00",
        "21:15"
@@ -418,25 +321,6 @@
      "durata": 130,
      "anno": 2025,
      "scheda": "https://it.wikipedia.org/wiki/La_ballata_del_re_delle_api"
-    },
-    {
-     "titolo": "Un burattino di nome Pinocchio",
-     "orari": [
-      "17:30"
-     ],
-     "giorni": {
-      "2026-12-26": [
-       "17:30"
-      ]
-     },
-     "versione": "",
-     "genere": "Animazione",
-     "regia": "Giuliano Cenci",
-     "biglietti": "https://www.cinemacastello.it/un-burattino-di-nome-pinocchio-sabato-26-dicembre-ore-1730-ingresso-libero/",
-     "paese": "Italia",
-     "durata": 80,
-     "anno": 1972,
-     "scheda": "https://it.wikipedia.org/wiki/Un_burattino_di_nome_Pinocchio"
     }
    ],
    "fonti_altre": [
@@ -459,14 +343,10 @@
     {
      "titolo": "Avengers: Doomsday",
      "orari": [
-      "16:00",
+      "18:30",
       "21:20"
      ],
      "giorni": {
-      "2026-12-26": [
-       "16:00",
-       "21:20"
-      ],
       "2026-12-27": [
        "18:30",
        "21:20"
@@ -485,14 +365,10 @@
     {
      "titolo": "Jumanji: Open World",
      "orari": [
-      "15:30",
+      "16:00",
       "19:00"
      ],
      "giorni": {
-      "2026-12-26": [
-       "15:30",
-       "19:00"
-      ],
       "2026-12-27": [
        "16:00",
        "19:00"
@@ -511,16 +387,10 @@
     {
      "titolo": "Salute!",
      "orari": [
-      "17:50",
-      "19:50",
-      "21:50"
+      "16:30",
+      "21:30"
      ],
      "giorni": {
-      "2026-12-26": [
-       "17:50",
-       "19:50",
-       "21:50"
-      ],
       "2026-12-27": [
        "16:30",
        "21:30"
@@ -560,9 +430,6 @@
      "giorni": {
       "2026-12-27": [
        "16:15"
-      ],
-      "2026-12-26": [
-       "16:15"
       ]
      },
      "versione": "",
@@ -584,12 +451,6 @@
       "21:30"
      ],
      "giorni": {
-      "2026-12-26": [
-       "15:30",
-       "18:00",
-       "20:30",
-       "21:30"
-      ],
       "2026-12-27": [
        "15:30",
        "18:00",
@@ -615,12 +476,6 @@
       "21:15"
      ],
      "giorni": {
-      "2026-12-26": [
-       "15:30",
-       "17:30",
-       "19:30",
-       "21:15"
-      ],
       "2026-12-27": [
        "15:30",
        "17:30",
@@ -644,9 +499,6 @@
       "19:00"
      ],
      "giorni": {
-      "2026-12-26": [
-       "19:00"
-      ],
       "2026-12-27": [
        "19:00"
       ]
@@ -685,11 +537,6 @@
       "21:00"
      ],
      "giorni": {
-      "2026-12-26": [
-       "16:30",
-       "18:45",
-       "21:00"
-      ],
       "2026-12-27": [
        "16:30",
        "18:45",
@@ -713,10 +560,6 @@
       "19:35"
      ],
      "giorni": {
-      "2026-12-26": [
-       "15:30",
-       "19:35"
-      ],
       "2026-12-27": [
        "15:30",
        "19:35"
@@ -738,12 +581,6 @@
       "21:30"
      ],
      "giorni": {
-      "2026-12-26": [
-       "15:30",
-       "17:30",
-       "19:30",
-       "21:30"
-      ],
       "2026-12-27": [
        "15:30",
        "17:30",
@@ -770,12 +607,6 @@
       "21:30"
      ],
      "giorni": {
-      "2026-12-26": [
-       "15:30",
-       "17:30",
-       "19:30",
-       "21:30"
-      ],
       "2026-12-27": [
        "15:30",
        "17:30",
@@ -800,10 +631,6 @@
       "21:30"
      ],
      "giorni": {
-      "2026-12-26": [
-       "17:25",
-       "21:30"
-      ],
       "2026-12-27": [
        "17:25",
        "21:30"
@@ -812,7 +639,7 @@
      "versione": "Versione originale (solo ore 21:30)",
      "genere": "Commedia, Drammatico",
      "regia": "Martin McDonagh",
-     "biglietti": "https://flora.ccroma.18tickets.it/film/86714",
+     "biglietti": "https://flora.ccroma.18tickets.it/film/86681",
      "interpreti": "Sam Rockwell, Parker Posey e Steve Buscemi",
      "anno": 2026,
      "paese": "Regno Unito",
@@ -836,7 +663,9 @@
    "film": [
     {
      "titolo": "Cinefilante - Crispy, Trecciolina e la Lettera a Babbo Natale",
-     "orari": [],
+     "orari": [
+      "17:00"
+     ],
      "giorni": {
       "2026-12-27": [
        "17:00"
@@ -849,21 +678,23 @@
     },
     {
      "titolo": "Il mago di Oz",
-     "orari": [],
+     "orari": [
+      "15:00"
+     ],
      "giorni": {
       "2026-12-27": [
        "15:00"
       ]
      },
      "versione": "",
-     "genere": "Fantasy, Musicale, Avventura",
+     "genere": "Musicale",
      "regia": "Victor Fleming e King Vidor",
      "biglietti": "https://cinemalacompagnia.ticka.it/prenota-nomap.php?negozio_evento_id=12221",
      "interpreti": "Judy Garland, Frank Morgan e Ray Bolger",
      "durata": 98,
      "anno": 1939,
-     "scheda": "https://it.wikipedia.org/wiki/Il_mago_di_Oz_%28film_1939%29",
-     "paese": "Stati Uniti"
+     "paese": "USA",
+     "scheda": "https://it.wikipedia.org/wiki/Il_mago_di_Oz_%28film_1939%29"
     },
     {
      "titolo": "Les Braves",
@@ -871,9 +702,6 @@
       "21:00"
      ],
      "giorni": {
-      "2026-12-26": [
-       "21:00"
-      ],
       "2026-12-27": [
        "21:00"
       ]
@@ -881,65 +709,27 @@
      "versione": "Versione originale",
      "genere": "",
      "regia": "",
-     "biglietti": "https://cinemalacompagnia.ticka.it/prenota-nomap.php?negozio_evento_id=12156"
+     "biglietti": "https://cinemalacompagnia.ticka.it/prenota-nomap.php?negozio_evento_id=12157"
     },
     {
      "titolo": "Tutti gli Uomini del Presidente",
-     "orari": [],
+     "orari": [
+      "18:30"
+     ],
      "giorni": {
       "2026-12-27": [
        "18:30"
       ]
      },
      "versione": "",
-     "genere": "Giallo, Storico, Drammatico",
+     "genere": "Drammatico",
      "regia": "Alan Pakula",
      "biglietti": "https://cinemalacompagnia.ticka.it/prenota-nomap.php?negozio_evento_id=12219",
      "interpreti": "Robert Redford, Dustin Hoffman e Jason Robards",
      "durata": 138,
      "anno": 1976,
-     "scheda": "https://it.wikipedia.org/wiki/Tutti_gli_uomini_del_presidente_%28film%29",
-     "paese": "Stati Uniti"
-    },
-    {
-     "titolo": "Chi ha paura di Virginia Woolf?",
-     "orari": [
-      "18:00"
-     ],
-     "giorni": {
-      "2026-12-26": [
-       "18:00"
-      ]
-     },
-     "versione": "",
-     "genere": "Drammatico",
-     "regia": "Mike Nichols",
-     "biglietti": "https://cinemalacompagnia.ticka.it/prenota-nomap.php?negozio_evento_id=12217",
-     "interpreti": "Elizabeth Taylor, Richard Burton e George Segal",
-     "durata": 131,
-     "anno": 1966,
      "paese": "USA",
-     "scheda": "https://it.wikipedia.org/wiki/Chi_ha_paura_di_Virginia_Woolf%3F_%28film%29"
-    },
-    {
-     "titolo": "Wildwood - I segreti del bosco proibito",
-     "orari": [
-      "15:00"
-     ],
-     "giorni": {
-      "2026-12-26": [
-       "15:00"
-      ]
-     },
-     "versione": "",
-     "genere": "Avventura, Fantasy",
-     "regia": "Travis Knight",
-     "biglietti": "https://cinemalacompagnia.ticka.it/prenota-nomap.php?negozio_evento_id=12179",
-     "interpreti": "Peyton Elizabeth Lee, Jacob Tremblay, Carey Mulligan e Mahershala Ali",
-     "durata": 132,
-     "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Wildwood_-_I_segreti_del_bosco_proibito",
-     "paese": "Stati Uniti"
+     "scheda": "https://it.wikipedia.org/wiki/Tutti_gli_uomini_del_presidente_%28film%29"
     }
    ],
    "mymovies": "https://www.mymovies.it/cinema/firenze/22449/"
@@ -963,12 +753,6 @@
       "21:45"
      ],
      "giorni": {
-      "2026-12-26": [
-       "15:00",
-       "16:15",
-       "19:00",
-       "21:45"
-      ],
       "2026-12-27": [
        "15:00",
        "16:15",
@@ -993,11 +777,6 @@
       "22:00"
      ],
      "giorni": {
-      "2026-12-26": [
-       "17:35",
-       "19:45",
-       "22:00"
-      ],
       "2026-12-27": [
        "17:35",
        "19:45",
@@ -1037,10 +816,6 @@
       "21:30"
      ],
      "giorni": {
-      "2026-12-26": [
-       "18:30",
-       "21:30"
-      ],
       "2026-12-27": [
        "18:30",
        "21:30"
@@ -1059,16 +834,10 @@
     {
      "titolo": "Bentornati al Sud",
      "orari": [
-      "17:30",
-      "20:10",
-      "22:20"
+      "15:30",
+      "19:40"
      ],
      "giorni": {
-      "2026-12-26": [
-       "17:30",
-       "20:10",
-       "22:20"
-      ],
       "2026-12-27": [
        "15:30",
        "19:40"
@@ -1090,9 +859,6 @@
       "21:45"
      ],
      "giorni": {
-      "2026-12-26": [
-       "21:45"
-      ],
       "2026-12-27": [
        "21:45"
       ]
@@ -1114,9 +880,6 @@
      ],
      "giorni": {
       "2026-12-27": [
-       "16:10"
-      ],
-      "2026-12-26": [
        "16:10"
       ]
      },
@@ -1140,10 +903,6 @@
       "2026-12-27": [
        "15:30",
        "17:50"
-      ],
-      "2026-12-26": [
-       "15:30",
-       "17:50"
       ]
      },
      "versione": "",
@@ -1159,14 +918,11 @@
     {
      "titolo": "Salute!",
      "orari": [
-      "15:30",
-      "19:40"
+      "17:40",
+      "20:10",
+      "22:10"
      ],
      "giorni": {
-      "2026-12-26": [
-       "15:30",
-       "19:40"
-      ],
       "2026-12-27": [
        "17:40",
        "20:10",
@@ -1206,10 +962,6 @@
       "20:15"
      ],
      "giorni": {
-      "2026-12-26": [
-       "18:00",
-       "20:15"
-      ],
       "2026-12-27": [
        "18:00",
        "20:15"
@@ -1233,11 +985,6 @@
       "20:45"
      ],
      "giorni": {
-      "2026-12-26": [
-       "15:30",
-       "17:45",
-       "20:45"
-      ],
       "2026-12-27": [
        "15:30",
        "17:45",
@@ -1280,11 +1027,6 @@
       "21:00"
      ],
      "giorni": {
-      "2026-12-26": [
-       "16:00",
-       "18:30",
-       "21:00"
-      ],
       "2026-12-27": [
        "16:00",
        "18:30",
@@ -1323,9 +1065,6 @@
       "19:00"
      ],
      "giorni": {
-      "2026-12-26": [
-       "19:00"
-      ],
       "2026-12-27": [
        "19:00"
       ]
@@ -1343,14 +1082,11 @@
     {
      "titolo": "Fjord",
      "orari": [
-      "14:45"
+      "21:15"
      ],
      "giorni": {
       "2026-12-27": [
        "21:15"
-      ],
-      "2026-12-26": [
-       "14:45"
       ]
      },
      "versione": "",
@@ -1365,7 +1101,9 @@
     },
     {
      "titolo": "Mary Anning - Cacciatrice di fossili",
-     "orari": [],
+     "orari": [
+      "15:00"
+     ],
      "giorni": {
       "2026-12-27": [
        "15:00"
@@ -1376,36 +1114,35 @@
      "regia": "Marcel Barelli",
      "biglietti": "https://spazio.spazioalfieri.18tickets.it/film/235235",
      "paese": "Svizzera",
-     "anno": 2025,
-     "durata": 72
+     "durata": 72,
+     "anno": 2025
     },
     {
      "titolo": "Scrooge e gli spiriti del Natale",
-     "orari": [],
+     "orari": [
+      "11:00"
+     ],
      "giorni": {
       "2026-12-27": [
        "11:00"
       ]
      },
      "versione": "",
-     "genere": "Fantasy",
+     "genere": "Drammatico, Fantasy",
      "regia": "Ti West",
      "biglietti": "https://spazio.spazioalfieri.18tickets.it/film/234181",
-     "scheda": "https://it.wikipedia.org/wiki/Scrooge_e_gli_spiriti_del_Natale",
-     "interpreti": "Johnny Depp, Andrea Riseborough e Tramell Tillman",
-     "paese": "Regno Unito, Stati Uniti",
+     "interpreti": "Johnny Depp, Ian McKellen, Sam Claflin e Arthur Conti",
+     "paese": "USA",
      "durata": 116,
-     "anno": 2026
+     "anno": 2026,
+     "scheda": "https://it.wikipedia.org/wiki/Scrooge_e_gli_spiriti_del_Natale"
     },
     {
      "titolo": "Wild Horse Nine",
      "orari": [
-      "21:15"
+      "16:45"
      ],
      "giorni": {
-      "2026-12-26": [
-       "21:15"
-      ],
       "2026-12-27": [
        "16:45"
       ]
@@ -1419,46 +1156,6 @@
      "durata": 118,
      "anno": 2026,
      "scheda": "https://it.wikipedia.org/wiki/Wild_Horse_Nine"
-    },
-    {
-     "titolo": "Il corsetto",
-     "orari": [
-      "17:15"
-     ],
-     "giorni": {
-      "2026-12-26": [
-       "17:15"
-      ]
-     },
-     "versione": "",
-     "genere": "Animazione",
-     "regia": "Louis Clichy",
-     "biglietti": "https://spazio.spazioalfieri.18tickets.it/film/237545",
-     "interpreti": "Alexandre Astier, Rod Paradot, Brune Moulin e Dimitris Golas",
-     "paese": "Francia",
-     "durata": 90,
-     "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Il_corsetto"
-    },
-    {
-     "titolo": "La Gabbianella e il Gatto",
-     "orari": [
-      "11:00"
-     ],
-     "giorni": {
-      "2026-12-26": [
-       "11:00"
-      ]
-     },
-     "versione": "",
-     "genere": "Animazione",
-     "regia": "Enzo d'Alò",
-     "biglietti": "https://spazio.spazioalfieri.18tickets.it/film/224411",
-     "interpreti": "Carlo Verdone, Antonio Albanese, Paola Tedesco e Luca Biagini",
-     "paese": "Italia",
-     "durata": 85,
-     "anno": 1998,
-     "scheda": "https://it.wikipedia.org/wiki/La_gabbianella_e_il_gatto"
     }
    ],
    "mymovies": "https://www.mymovies.it/cinema/firenze/5045/",
@@ -1484,28 +1181,15 @@
      "orari": [
       "11:30",
       "12:50",
-      "13:50",
-      "15:45",
+      "13:55",
+      "15:20",
       "16:30",
       "17:20",
       "18:20",
       "20:10",
-      "21:00",
-      "22:50"
+      "21:00"
      ],
      "giorni": {
-      "2026-12-26": [
-       "11:30",
-       "12:50",
-       "13:50",
-       "15:45",
-       "16:30",
-       "17:20",
-       "18:20",
-       "20:10",
-       "21:00",
-       "22:50"
-      ],
       "2026-12-27": [
        "11:30",
        "12:50",
@@ -1521,7 +1205,7 @@
      "versione": "Versione originale (solo ore 18:20)",
      "genere": "Azione, Fantascienza",
      "regia": "Anthony Russo e Joe Russo",
-     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1035/HO00003467/51351",
+     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1035/HO00003467/51398",
      "interpreti": "Robert Downey Jr., Pedro Pascal, Chris Hemsworth e Vanessa Kirby",
      "paese": "USA",
      "durata": 150,
@@ -1531,22 +1215,15 @@
     {
      "titolo": "Bentornati al Sud",
      "orari": [
+      "11:00",
       "13:40",
+      "14:00",
       "16:20",
       "19:00",
       "21:40",
-      "22:30",
-      "23:45"
+      "22:30"
      ],
      "giorni": {
-      "2026-12-26": [
-       "13:40",
-       "16:20",
-       "19:00",
-       "21:40",
-       "22:30",
-       "23:45"
-      ],
       "2026-12-27": [
        "11:00",
        "13:40",
@@ -1560,7 +1237,7 @@
      "versione": "",
      "genere": "Commedia",
      "regia": "Luca Miniero",
-     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1035/HO00003799/51011",
+     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1035/HO00003799/51490",
      "interpreti": "Claudio Bisio, Alessandro Siani, Angela Finocchiaro e Nunzia Schiano",
      "paese": "Italia",
      "durata": 103,
@@ -1571,19 +1248,11 @@
      "titolo": "Dune - Parte tre",
      "orari": [
       "12:00",
-      "13:30",
       "17:00",
-      "19:20",
+      "18:45",
       "22:00"
      ],
      "giorni": {
-      "2026-12-26": [
-       "12:00",
-       "13:30",
-       "17:00",
-       "19:20",
-       "22:00"
-      ],
       "2026-12-27": [
        "12:00",
        "17:00",
@@ -1594,7 +1263,7 @@
      "versione": "",
      "genere": "Azione, Drammatico, Fantascienza",
      "regia": "Denis Villeneuve",
-     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1035/HO00003598/51369",
+     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1035/HO00003598/51363",
      "interpreti": "Timothée Chalamet, Zendaya, Jason Momoa e Florence Pugh",
      "paese": "USA",
      "durata": 150,
@@ -1604,14 +1273,11 @@
     {
      "titolo": "Hexe - Il regno delle streghe",
      "orari": [
-      "11:05"
+      "11:10"
      ],
      "giorni": {
       "2026-12-27": [
        "11:10"
-      ],
-      "2026-12-26": [
-       "11:05"
       ]
      },
      "versione": "",
@@ -1627,20 +1293,14 @@
     {
      "titolo": "Jumanji: Open World",
      "orari": [
-      "11:15",
-      "14:20",
+      "11:20",
+      "12:30",
+      "14:30",
       "15:30",
       "18:30",
       "21:30"
      ],
      "giorni": {
-      "2026-12-26": [
-       "11:15",
-       "14:20",
-       "15:30",
-       "18:30",
-       "21:30"
-      ],
       "2026-12-27": [
        "11:20",
        "12:30",
@@ -1653,7 +1313,7 @@
      "versione": "",
      "genere": "Azione, Avventura, Commedia",
      "regia": "Jake Kasdan",
-     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1035/HO00003605/50889",
+     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1035/HO00003605/51492",
      "interpreti": "Jack Black, Dwayne Johnson, Kevin Hart e Karen Gillan",
      "paese": "USA",
      "durata": 126,
@@ -1663,16 +1323,11 @@
     {
      "titolo": "Nella gioia e nel dolore",
      "orari": [
-      "12:20",
       "15:10",
-      "20:30"
+      "20:30",
+      "22:10"
      ],
      "giorni": {
-      "2026-12-26": [
-       "12:20",
-       "15:10",
-       "20:30"
-      ],
       "2026-12-27": [
        "15:10",
        "20:30",
@@ -1682,7 +1337,7 @@
      "versione": "",
      "genere": "Drammatico",
      "regia": "Ferzan Ozpetek",
-     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1035/HO00003592/51352",
+     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1035/HO00003592/51354",
      "interpreti": "Vanessa Scalera, Sabrina Ferilli, Luca Argentero e Miguel Ángel Silvestre",
      "paese": "Italia",
      "durata": 136,
@@ -1690,37 +1345,31 @@
     },
     {
      "titolo": "Oceania",
-     "orari": [],
+     "orari": [
+      "11:00"
+     ],
      "giorni": {
       "2026-12-27": [
        "11:00"
       ]
      },
      "versione": "",
-     "genere": "Commedia, Musicale, Avventura",
+     "genere": "Azione, Avventura, Commedia",
      "regia": "Thomas Kail",
      "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1035/HO00003471/51034",
-     "scheda": "https://it.wikipedia.org/wiki/Oceania_%28film_2026%29",
-     "interpreti": "John Tui",
-     "paese": "Stati Uniti",
+     "interpreti": "Catherine Laga'aia, Dwayne Johnson, John Tui e Frankie Adams",
+     "paese": "USA",
      "durata": 115,
-     "anno": 2026
+     "anno": 2026,
+     "scheda": "https://it.wikipedia.org/wiki/Oceania_%28film_2026%29"
     },
     {
      "titolo": "Salute!",
      "orari": [
-      "11:00",
       "17:30",
-      "20:00",
-      "23:50"
+      "20:00"
      ],
      "giorni": {
-      "2026-12-26": [
-       "11:00",
-       "17:30",
-       "20:00",
-       "23:50"
-      ],
       "2026-12-27": [
        "17:30",
        "20:00"
@@ -1729,31 +1378,12 @@
      "versione": "",
      "genere": "Commedia",
      "regia": "Riccardo Milani",
-     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1035/HO00003800/51199",
+     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1035/HO00003800/51357",
      "interpreti": "Antonio Albanese, Virginia Raffaele, Francesco Paolantoni e Biagio Izzo",
      "paese": "Italia",
      "durata": 97,
      "anno": 2026,
      "scheda": "https://it.wikipedia.org/wiki/Salute%21_%28film%29"
-    },
-    {
-     "titolo": "Il re dei re - La più grande storia mai raccontata",
-     "orari": [
-      "11:05"
-     ],
-     "giorni": {
-      "2026-12-26": [
-       "11:05"
-      ]
-     },
-     "versione": "",
-     "genere": "Animazione",
-     "regia": "Seongho Jang",
-     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1035/HO00003845/51394",
-     "interpreti": "Pierce Brosnan, Oscar Isaac, Kenneth Branagh e Uma Thurman",
-     "paese": "Corea del sud",
-     "durata": 103,
-     "anno": 2025
     }
    ],
    "mymovies": "https://www.mymovies.it/cinema/firenze/21354/",
@@ -1779,30 +1409,19 @@
      "orari": [
       "10:00",
       "11:00",
+      "12:30",
       "13:30",
       "14:30",
+      "16:00",
       "17:20",
       "18:30",
       "19:30",
       "20:10",
       "21:20",
-      "22:20",
+      "22:21",
       "23:00"
      ],
      "giorni": {
-      "2026-12-26": [
-       "10:00",
-       "11:00",
-       "13:30",
-       "14:30",
-       "17:20",
-       "18:30",
-       "19:30",
-       "20:10",
-       "21:20",
-       "22:20",
-       "23:00"
-      ],
       "2026-12-27": [
        "10:00",
        "11:00",
@@ -1840,24 +1459,11 @@
       "19:00",
       "20:00",
       "21:45",
-      "22:40",
-      "23:20"
+      "22:30",
+      "23:10"
      ],
      "giorni": {
-      "2026-12-26": [
-       "10:30",
-       "13:45",
-       "14:45",
-       "16:30",
-       "17:30",
-       "19:00",
-       "20:00",
-       "21:45",
-       "22:40",
-       "23:20"
-      ],
       "2026-12-27": [
-       "00:30",
        "10:30",
        "13:45",
        "14:45",
@@ -1867,8 +1473,6 @@
        "20:00",
        "21:45",
        "22:30",
-       "22:40",
-       "23:00",
        "23:10"
       ]
      },
@@ -1889,18 +1493,9 @@
       "12:45",
       "14:10",
       "17:50",
-      "21:10",
-      "23:40"
+      "21:10"
      ],
      "giorni": {
-      "2026-12-26": [
-       "10:20",
-       "12:45",
-       "14:10",
-       "17:50",
-       "21:10",
-       "23:40"
-      ],
       "2026-12-27": [
        "10:20",
        "12:45",
@@ -1931,11 +1526,6 @@
        "11:15",
        "13:10",
        "17:10"
-      ],
-      "2026-12-26": [
-       "11:15",
-       "13:10",
-       "17:10"
       ]
      },
      "versione": "",
@@ -1949,6 +1539,25 @@
      "scheda": "https://it.wikipedia.org/wiki/Hexe_-_Il_regno_delle_streghe"
     },
     {
+     "titolo": "Il re dei re - La più grande storia mai raccontata",
+     "orari": [
+      "10:30"
+     ],
+     "giorni": {
+      "2026-12-27": [
+       "10:30"
+      ]
+     },
+     "versione": "",
+     "genere": "Animazione",
+     "regia": "Seong-ho Jang",
+     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/FI/5135",
+     "interpreti": "Kenneth Branagh, Oscar Isaac e Uma Thurman",
+     "durata": 104,
+     "anno": 2025,
+     "paese": "Corea del sud"
+    },
+    {
      "titolo": "Jumanji: Open World",
      "orari": [
       "10:50",
@@ -1958,19 +1567,9 @@
       "19:10",
       "20:30",
       "22:10",
-      "23:59"
+      "23:30"
      ],
      "giorni": {
-      "2026-12-26": [
-       "10:50",
-       "14:00",
-       "16:20",
-       "17:00",
-       "19:10",
-       "20:30",
-       "22:10",
-       "23:59"
-      ],
       "2026-12-27": [
        "10:50",
        "14:00",
@@ -2000,9 +1599,6 @@
      "giorni": {
       "2026-12-27": [
        "10:05"
-      ],
-      "2026-12-26": [
-       "10:05"
       ]
      },
      "versione": "Versione originale",
@@ -2023,12 +1619,6 @@
       "20:50"
      ],
      "giorni": {
-      "2026-12-26": [
-       "11:05",
-       "14:20",
-       "17:40",
-       "20:50"
-      ],
       "2026-12-27": [
        "11:05",
        "14:20",
@@ -2052,18 +1642,11 @@
       "14:15",
       "16:10",
       "19:20",
-      "22:00"
+      "22:00",
+      "23:50"
      ],
      "giorni": {
-      "2026-12-26": [
-       "10:10",
-       "14:15",
-       "16:10",
-       "19:20",
-       "22:00"
-      ],
       "2026-12-27": [
-       "00:20",
        "10:10",
        "14:15",
        "16:10",
@@ -2101,14 +1684,10 @@
     {
      "titolo": "Bentornati al Sud",
      "orari": [
-      "15:30",
-      "19:30"
+      "19:30",
+      "21:30"
      ],
      "giorni": {
-      "2026-12-26": [
-       "15:30",
-       "19:30"
-      ],
       "2026-12-27": [
        "19:30",
        "21:30"
@@ -2132,11 +1711,6 @@
       "21:15"
      ],
      "giorni": {
-      "2026-12-26": [
-       "15:45",
-       "18:15",
-       "21:15"
-      ],
       "2026-12-27": [
        "15:45",
        "18:15",
@@ -2155,14 +1729,10 @@
     {
      "titolo": "Salute!",
      "orari": [
-      "17:30",
-      "21:30"
+      "15:30",
+      "17:30"
      ],
      "giorni": {
-      "2026-12-26": [
-       "17:30",
-       "21:30"
-      ],
       "2026-12-27": [
        "15:30",
        "17:30"
@@ -2200,14 +1770,10 @@
     {
      "titolo": "Avengers: Doomsday",
      "orari": [
-      "18:15",
+      "15:15",
       "21:15"
      ],
      "giorni": {
-      "2026-12-26": [
-       "18:15",
-       "21:15"
-      ],
       "2026-12-27": [
        "15:15",
        "21:15"
@@ -2230,10 +1796,6 @@
       "19:15"
      ],
      "giorni": {
-      "2026-12-26": [
-       "15:15",
-       "19:15"
-      ],
       "2026-12-27": [
        "15:15",
        "19:15"
@@ -2252,14 +1814,10 @@
     {
      "titolo": "Dune - Parte tre",
      "orari": [
-      "15:30",
+      "18:15",
       "21:15"
      ],
      "giorni": {
-      "2026-12-26": [
-       "15:30",
-       "21:15"
-      ],
       "2026-12-27": [
        "18:15",
        "21:15"
@@ -2279,13 +1837,9 @@
      "titolo": "Jumanji: Open World",
      "orari": [
       "15:30",
-      "18:15"
+      "18:00"
      ],
      "giorni": {
-      "2026-12-26": [
-       "15:30",
-       "18:15"
-      ],
       "2026-12-27": [
        "15:30",
        "18:00"
@@ -2309,11 +1863,6 @@
       "21:15"
      ],
      "giorni": {
-      "2026-12-26": [
-       "15:45",
-       "18:30",
-       "21:15"
-      ],
       "2026-12-27": [
        "15:45",
        "18:30",
@@ -2336,10 +1885,6 @@
       "21:15"
      ],
      "giorni": {
-      "2026-12-26": [
-       "17:15",
-       "21:15"
-      ],
       "2026-12-27": [
        "17:15",
        "21:15"
@@ -2442,40 +1987,22 @@
     {
      "titolo": "Avengers: Doomsday",
      "orari": [
+      "09:40",
       "10:20",
       "11:00",
       "12:30",
       "13:30",
-      "14:10",
       "15:00",
       "16:10",
-      "17:30",
+      "17:20",
       "18:30",
       "19:40",
-      "20:30",
       "21:20",
       "22:20",
       "23:10"
      ],
      "giorni": {
-      "2026-12-26": [
-       "10:20",
-       "11:00",
-       "12:30",
-       "13:30",
-       "14:10",
-       "15:00",
-       "16:10",
-       "17:30",
-       "18:30",
-       "19:40",
-       "20:30",
-       "21:20",
-       "22:20",
-       "23:10"
-      ],
       "2026-12-27": [
-       "00:20",
        "09:40",
        "10:20",
        "11:00",
@@ -2504,42 +2031,21 @@
     {
      "titolo": "Bentornati al Sud",
      "orari": [
-      "09:40",
-      "10:30",
+      "10:15",
       "11:30",
-      "13:30",
+      "13:10",
       "14:30",
       "16:00",
       "16:30",
-      "17:40",
       "18:50",
       "20:00",
       "20:40",
       "21:30",
       "22:40",
-      "23:30",
-      "23:45"
+      "23:30"
      ],
      "giorni": {
-      "2026-12-26": [
-       "09:40",
-       "10:30",
-       "11:30",
-       "13:30",
-       "14:30",
-       "16:00",
-       "16:30",
-       "17:40",
-       "18:50",
-       "20:00",
-       "20:40",
-       "21:30",
-       "22:40",
-       "23:30",
-       "23:45"
-      ],
       "2026-12-27": [
-       "00:50",
        "10:15",
        "11:30",
        "13:10",
@@ -2579,18 +2085,6 @@
       "23:50"
      ],
      "giorni": {
-      "2026-12-26": [
-       "09:30",
-       "10:00",
-       "13:00",
-       "14:20",
-       "16:40",
-       "17:50",
-       "19:00",
-       "20:20",
-       "22:30",
-       "23:50"
-      ],
       "2026-12-27": [
        "09:30",
        "10:00",
@@ -2617,17 +2111,13 @@
     {
      "titolo": "Hexe - Il regno delle streghe",
      "orari": [
-      "10:15",
-      "13:10"
+      "10:30",
+      "13:45"
      ],
      "giorni": {
       "2026-12-27": [
        "10:30",
        "13:45"
-      ],
-      "2026-12-26": [
-       "10:15",
-       "13:10"
       ]
      },
      "versione": "",
@@ -2650,10 +2140,6 @@
       "2026-12-27": [
        "09:45",
        "13:20"
-      ],
-      "2026-12-26": [
-       "09:45",
-       "13:20"
       ]
      },
      "versione": "",
@@ -2670,29 +2156,13 @@
      "orari": [
       "10:50",
       "14:00",
-      "16:20",
       "17:00",
       "18:00",
       "19:10",
-      "21:00",
-      "22:10",
-      "23:55"
+      "22:10"
      ],
      "giorni": {
-      "2026-12-26": [
-       "10:50",
-       "14:00",
-       "16:20",
-       "17:00",
-       "18:00",
-       "19:10",
-       "21:00",
-       "22:10",
-       "23:55"
-      ],
       "2026-12-27": [
-       "00:10",
-       "00:40",
        "10:50",
        "14:00",
        "17:00",
@@ -2719,9 +2189,6 @@
      "giorni": {
       "2026-12-27": [
        "09:50"
-      ],
-      "2026-12-26": [
-       "09:50"
       ]
      },
      "versione": "Versione originale",
@@ -2738,14 +2205,9 @@
      "orari": [
       "14:50",
       "17:20",
-      "21:40"
+      "21:10"
      ],
      "giorni": {
-      "2026-12-26": [
-       "14:50",
-       "17:20",
-       "21:40"
-      ],
       "2026-12-27": [
        "14:50",
        "17:20",
@@ -2771,13 +2233,6 @@
       "22:00"
      ],
      "giorni": {
-      "2026-12-26": [
-       "10:10",
-       "13:50",
-       "16:50",
-       "19:20",
-       "22:00"
-      ],
       "2026-12-27": [
        "10:10",
        "13:50",
@@ -2819,14 +2274,10 @@
     {
      "titolo": "Salute!",
      "orari": [
-      "16:30",
+      "17:00",
       "21:15"
      ],
      "giorni": {
-      "2026-12-26": [
-       "16:30",
-       "21:15"
-      ],
       "2026-12-27": [
        "17:00",
        "21:15"
@@ -2835,7 +2286,7 @@
      "versione": "",
      "genere": "Commedia",
      "regia": "Riccardo Milani",
-     "biglietti": "https://www.liveticket.it/evento.aspx?Id=723980",
+     "biglietti": "https://www.liveticket.it/evento.aspx?Id=723981",
      "interpreti": "Antonio Albanese, Virginia Raffaele, Francesco Paolantoni e Biagio Izzo",
      "paese": "Italia",
      "durata": 97,
@@ -2845,12 +2296,9 @@
     {
      "titolo": "Succederà questa notte",
      "orari": [
-      "18:30"
+      "19:00"
      ],
      "giorni": {
-      "2026-12-26": [
-       "18:30"
-      ],
       "2026-12-27": [
        "19:00"
       ]
@@ -2858,7 +2306,7 @@
      "versione": "",
      "genere": "Drammatico",
      "regia": "Nanni Moretti",
-     "biglietti": "https://www.liveticket.it/evento.aspx?Id=723988",
+     "biglietti": "https://www.liveticket.it/evento.aspx?Id=723989",
      "interpreti": "Louis Garrel, Jasmine Trinca, Hippolyte Girardot e Angela Finocchiaro",
      "paese": "Italia",
      "durata": 103,
@@ -2888,12 +2336,10 @@
     {
      "titolo": "Salute!",
      "orari": [
+      "17:00",
       "21:30"
      ],
      "giorni": {
-      "2026-12-26": [
-       "21:30"
-      ],
       "2026-12-27": [
        "17:00",
        "21:30"
@@ -2908,26 +2354,6 @@
      "anno": 2026,
      "paese": "Italia",
      "scheda": "https://it.wikipedia.org/wiki/Salute%21_%28film%29"
-    },
-    {
-     "titolo": "Jumanji: Open World",
-     "orari": [
-      "17:00"
-     ],
-     "giorni": {
-      "2026-12-26": [
-       "17:00"
-      ]
-     },
-     "versione": "",
-     "genere": "Azione, Avventura, Commedia",
-     "regia": "Jake Kasdan",
-     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/FI/5801",
-     "interpreti": "Jack Black e Kevin Hart",
-     "durata": 121,
-     "anno": 2026,
-     "paese": "USA",
-     "scheda": "https://it.wikipedia.org/wiki/Jumanji%3A_Open_World"
     }
    ],
    "auto": true,
@@ -2950,10 +2376,6 @@
       "21:15"
      ],
      "giorni": {
-      "2026-12-26": [
-       "17:30",
-       "21:15"
-      ],
       "2026-12-27": [
        "17:30",
        "21:15"
@@ -2995,9 +2417,6 @@
       "21:15"
      ],
      "giorni": {
-      "2026-12-26": [
-       "21:15"
-      ],
       "2026-12-27": [
        "21:15"
       ]
@@ -3005,7 +2424,7 @@
      "versione": "",
      "genere": "Commedia",
      "regia": "Luca Miniero",
-     "biglietti": "https://teatroexcelsior.it/class/bentornati-al-sud/?wcs_timestamp=1798319700",
+     "biglietti": "https://teatroexcelsior.it/class/bentornati-al-sud/?wcs_timestamp=1798406100",
      "interpreti": "Claudio Bisio, Valentina Lodovini e Alessandro Siani",
      "anno": 2026,
      "paese": "Italia",
@@ -3020,10 +2439,6 @@
      ],
      "giorni": {
       "2026-12-27": [
-       "15:15",
-       "17:30"
-      ],
-      "2026-12-26": [
        "15:15",
        "17:30"
       ]
@@ -3061,14 +2476,11 @@
     {
      "titolo": "Bentornati al Sud",
      "orari": [
-      "17:30",
-      "18:30"
+      "15:00",
+      "18:30",
+      "21:45"
      ],
      "giorni": {
-      "2026-12-26": [
-       "17:30",
-       "18:30"
-      ],
       "2026-12-27": [
        "15:00",
        "18:30",
@@ -3078,7 +2490,7 @@
      "versione": "",
      "genere": "Commedia",
      "regia": "Luca Miniero",
-     "biglietti": "https://www.liveticket.it/evento.aspx?Id=720603",
+     "biglietti": "https://www.liveticket.it/evento.aspx?Id=720604",
      "interpreti": "Claudio Bisio, Valentina Lodovini e Alessandro Siani",
      "durata": 90,
      "anno": 2026,
@@ -3088,14 +2500,11 @@
     {
      "titolo": "Dune - Parte tre",
      "orari": [
-      "15:30"
+      "20:30"
      ],
      "giorni": {
       "2026-12-27": [
        "20:30"
-      ],
-      "2026-12-26": [
-       "15:30"
       ]
      },
      "versione": "",
@@ -3111,14 +2520,9 @@
     {
      "titolo": "Jumanji: Open World",
      "orari": [
-      "19:15",
-      "21:30"
+      "16:50"
      ],
      "giorni": {
-      "2026-12-26": [
-       "19:15",
-       "21:30"
-      ],
       "2026-12-27": [
        "16:50"
       ]
@@ -3126,7 +2530,7 @@
      "versione": "",
      "genere": "Azione, Avventura, Commedia",
      "regia": "Jake Kasdan",
-     "biglietti": "https://www.liveticket.it/evento.aspx?Id=720590",
+     "biglietti": "https://www.liveticket.it/evento.aspx?Id=720588",
      "interpreti": "Jack Black e Kevin Hart",
      "durata": 121,
      "anno": 2026,
@@ -3136,14 +2540,10 @@
     {
      "titolo": "Nella gioia e nel dolore",
      "orari": [
-      "15:00",
-      "21:00"
+      "16:00",
+      "19:15"
      ],
      "giorni": {
-      "2026-12-26": [
-       "15:00",
-       "21:00"
-      ],
       "2026-12-27": [
        "16:00",
        "19:15"
@@ -3152,7 +2552,7 @@
      "versione": "",
      "genere": "Drammatico",
      "regia": "Ferzan Ozpetek",
-     "biglietti": "https://www.liveticket.it/evento.aspx?Id=720595",
+     "biglietti": "https://www.liveticket.it/evento.aspx?Id=720600",
      "interpreti": "Vanessa Scalera, Sabrina Ferilli, Luca Argentero e Miguel Ángel Silvestre",
      "durata": 90,
      "anno": 2026,
@@ -3178,9 +2578,6 @@
       "21:30"
      ],
      "giorni": {
-      "2026-12-26": [
-       "21:30"
-      ],
       "2026-12-27": [
        "21:30"
       ]
@@ -3202,9 +2599,6 @@
      ],
      "giorni": {
       "2026-12-27": [
-       "17:30"
-      ],
-      "2026-12-26": [
        "17:30"
       ]
      },
@@ -3241,10 +2635,6 @@
       "21:00"
      ],
      "giorni": {
-      "2026-12-26": [
-       "18:00",
-       "21:00"
-      ],
       "2026-12-27": [
        "18:00",
        "21:00"
@@ -3268,9 +2658,6 @@
      "giorni": {
       "2026-12-27": [
        "15:30"
-      ],
-      "2026-12-26": [
-       "15:30"
       ]
      },
      "versione": "",
@@ -3280,8 +2667,8 @@
      "interpreti": "Johnny Depp, Andrea Riseborough e Tramell Tillman",
      "durata": 116,
      "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Scrooge_e_gli_spiriti_del_Natale",
-     "paese": "Regno Unito, Stati Uniti"
+     "paese": "USA",
+     "scheda": "https://it.wikipedia.org/wiki/Scrooge_e_gli_spiriti_del_Natale"
     }
    ],
    "auto": true,
@@ -3303,9 +2690,6 @@
       "21:15"
      ],
      "giorni": {
-      "2026-12-26": [
-       "21:15"
-      ],
       "2026-12-27": [
        "21:15"
       ]
@@ -3313,7 +2697,7 @@
      "versione": "",
      "genere": "Commedia",
      "regia": "Luca Miniero",
-     "biglietti": "https://www.liveticket.it/evento.aspx?Id=720165&InstantBuy=1&CallingPageUrl=http%3a%2f%2fwww.liveticket.it%2fcinemadopfirenzuola",
+     "biglietti": "https://www.liveticket.it/evento.aspx?Id=720169&InstantBuy=1&CallingPageUrl=http%3a%2f%2fwww.liveticket.it%2fcinemadopfirenzuola",
      "interpreti": "Claudio Bisio, Valentina Lodovini e Alessandro Siani",
      "durata": 90,
      "anno": 2026,
@@ -3327,9 +2711,6 @@
      ],
      "giorni": {
       "2026-12-27": [
-       "17:00"
-      ],
-      "2026-12-26": [
        "17:00"
       ]
      },
@@ -3359,14 +2740,11 @@
     {
      "titolo": "Hexe - Il regno delle streghe",
      "orari": [
-      "17:30"
+      "15:00"
      ],
      "giorni": {
       "2026-12-27": [
        "15:00"
-      ],
-      "2026-12-26": [
-       "17:30"
       ]
      },
      "versione": "",
@@ -3382,12 +2760,9 @@
     {
      "titolo": "Salute!",
      "orari": [
-      "21:30"
+      "17:30"
      ],
      "giorni": {
-      "2026-12-26": [
-       "21:30"
-      ],
       "2026-12-27": [
        "17:30"
       ]
@@ -3421,9 +2796,6 @@
       "21:30"
      ],
      "giorni": {
-      "2026-12-26": [
-       "21:30"
-      ],
       "2026-12-27": [
        "21:30"
       ]
@@ -3445,10 +2817,6 @@
       "19:45"
      ],
      "giorni": {
-      "2026-12-26": [
-       "17:45",
-       "19:45"
-      ],
       "2026-12-27": [
        "17:45",
        "19:45"
@@ -3472,9 +2840,6 @@
      "giorni": {
       "2026-12-27": [
        "15:30"
-      ],
-      "2026-12-26": [
-       "15:30"
       ]
      },
      "versione": "",
@@ -3494,10 +2859,6 @@
       "21:30"
      ],
      "giorni": {
-      "2026-12-26": [
-       "17:15",
-       "21:30"
-      ],
       "2026-12-27": [
        "17:15",
        "21:30"
@@ -3519,10 +2880,6 @@
       "19:30"
      ],
      "giorni": {
-      "2026-12-26": [
-       "15:30",
-       "19:30"
-      ],
       "2026-12-27": [
        "15:30",
        "19:30"
@@ -3560,9 +2917,6 @@
      "giorni": {
       "2026-12-27": [
        "16:00"
-      ],
-      "2026-12-26": [
-       "16:00"
       ]
      },
      "versione": "",
@@ -3582,10 +2936,6 @@
       "21:00"
      ],
      "giorni": {
-      "2026-12-26": [
-       "19:00",
-       "21:00"
-      ],
       "2026-12-27": [
        "19:00",
        "21:00"
@@ -3650,7 +3000,6 @@
      "titolo": "Nella gioia e nel dolore",
      "orari": [
       "15:00",
-      "17:30",
       "17:45",
       "21:30"
      ],
@@ -3661,9 +3010,8 @@
      "durata": 136,
      "anno": 2026,
      "giorni": {
-      "2026-12-26": [
+      "2026-12-27": [
        "15:00",
-       "17:30",
        "17:45",
        "21:30"
       ]
@@ -3697,8 +3045,7 @@
     {
      "titolo": "Avengers: Doomsday",
      "orari": [
-      "15:30",
-      "16:30"
+      "15:30"
      ],
      "versione": "",
      "genere": "Azione, Fantascienza",
@@ -3707,9 +3054,8 @@
      "durata": 150,
      "anno": 2026,
      "giorni": {
-      "2026-12-26": [
-       "15:30",
-       "16:30"
+      "2026-12-27": [
+       "15:30"
       ]
      },
      "paese": "USA",
@@ -3728,7 +3074,7 @@
      "durata": 97,
      "anno": 2026,
      "giorni": {
-      "2026-12-26": [
+      "2026-12-27": [
        "17:45",
        "21:30"
       ]
@@ -3761,7 +3107,7 @@
      "durata": 97,
      "anno": 2026,
      "giorni": {
-      "2026-12-26": [
+      "2026-12-27": [
        "17:00"
       ]
      },
