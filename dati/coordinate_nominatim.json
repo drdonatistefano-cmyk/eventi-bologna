@@ -21432,7 +21432,15 @@
 "Teatro Parrocchiale di Gargnano, Gargnano": "2026-12-26",
 "Ebbro Birreria Indipendente, Foggia": "2026-12-26",
 "P|Ebbro Birreria Indipendente, Foggia": "2026-12-26",
-"Teatro al Polo, Arezzo": "2026-12-26"
+"Teatro al Polo, Arezzo": "2026-12-26",
+"Il Sistina Chapiteau, Milano": "2026-12-27",
+"Sala Consiliare Pioltello, Pioltello": "2026-12-27",
+"Comfort Festival - Parco Villa Casati Stampa, Cinisello Balsamo": "2026-12-27",
+"P|Comfort Festival - Parco Villa Casati Stampa, Cinisello Balsamo": "2026-12-27",
+"Comfort Festival, Cinisello Balsamo": "2026-12-27",
+"P|Comfort Festival, Cinisello Balsamo": "2026-12-27",
+"Parco Villa Casati Stampa, Cinisello Balsamo": "2026-12-27",
+"Mercati Culturali Pordenone, Pordenone": "2026-12-27"
 },
 "Vicolo Alemagna, Bologna": [
 {
@@ -169257,5 +169265,181 @@
 "classe": "highway",
 "comune": "Caviola"
 }
-]
+],
+"Il Sistina Chapiteau, Milano": [],
+"P|Il Sistina Chapiteau, Milano": [
+{
+"lat": 41.9434273,
+"lon": 12.4851718,
+"tipo": "theatre",
+"nome": "Il Sistino Chapiteau",
+"classe": "amenity",
+"comune": "Roma",
+"fonte": "photon"
+}
+],
+"W|Il Sistina Chapiteau|Milano": [],
+"O|Il Sistina Chapiteau|Milano": [],
+"Sala Consiliare Pioltello, Pioltello": [],
+"P|Sala Consiliare Pioltello, Pioltello": [
+{
+"lat": 45.4970891,
+"lon": 9.3289977,
+"tipo": "events_venue",
+"nome": "Sala consigliare",
+"classe": "amenity",
+"comune": "Pioltello",
+"fonte": "photon"
+},
+{
+"lat": 43.8421794,
+"lon": 10.4821548,
+"tipo": "residential",
+"nome": "Via Saladini",
+"classe": "highway",
+"comune": "Lucca",
+"fonte": "photon"
+},
+{
+"lat": 43.8421809,
+"lon": 10.4811954,
+"tipo": "service",
+"nome": "Via Saladini",
+"classe": "highway",
+"comune": "Lucca",
+"fonte": "photon"
+}
+],
+"W|Sala Consiliare Pioltello|Pioltello": [],
+"O|Sala Consiliare Pioltello|Pioltello": [],
+"Comfort Festival - Parco Villa Casati Stampa, Cinisello Balsamo": [],
+"P|Comfort Festival - Parco Villa Casati Stampa, Cinisello Balsamo": [],
+"Comfort Festival, Cinisello Balsamo": [],
+"P|Comfort Festival, Cinisello Balsamo": [],
+"Parco Villa Casati Stampa, Cinisello Balsamo": [],
+"P|Parco Villa Casati Stampa, Cinisello Balsamo": [
+{
+"lat": 45.5543621,
+"lon": 9.2229594,
+"tipo": "yes",
+"nome": "Villa Ferrari Casnedi Casati Stampa di Soncino",
+"classe": "building",
+"comune": "Cinisello Balsamo",
+"fonte": "photon"
+}
+],
+"W|Comfort Festival - Parco Villa Casati Stampa|Cinisello Balsamo": [],
+"O|Comfort Festival - Parco Villa Casati Stampa|Cinisello Balsamo": [],
+"O|CineTempio Teatro Giordo|Tempio Pausania": [],
+"O|San Vito al Tagliamento|San Vito al Tagliamento": [],
+"O|Maniago|Maniago": [],
+"O|Casarsa della Delizia|Casarsa della Delizia": [],
+"O|Polcenigo|Polcenigo": [],
+"O|Teatro di Dardago|Budoia": [
+{
+"nome": "Dardago",
+"lat": 46.0534695,
+"lon": 12.5345156
+},
+{
+"nome": "Falesia di Dardago",
+"lat": 46.074124,
+"lon": 12.5129169
+},
+{
+"nome": "Scuola dell'Infanzia Budoia-Dardago \"Giovanni XXIII\"",
+"lat": 46.0534153,
+"lon": 12.5351101
+}
+],
+"O|Sala Eldorado|Fanna": [],
+"O|Palazzo Burovich|Sesto al Reghena": [
+{
+"nome": "Giardino all'italiana Burovich",
+"lat": 45.8475076,
+"lon": 12.8162449
+},
+{
+"nome": "Prati Burovich",
+"lat": 45.8476425,
+"lon": 12.8116464
+}
+],
+"O|Auditorium di Chions|Chions": [],
+"O|Salone Parrocchiale S. Zenone|Aviano": [],
+"Mercati Culturali Pordenone, Pordenone": [],
+"P|Mercati Culturali Pordenone, Pordenone": [
+{
+"lat": 45.9552299,
+"lon": 12.6603653,
+"tipo": "pedestrian",
+"nome": "Via del Mercato",
+"classe": "highway",
+"comune": "Pordenone",
+"fonte": "photon"
+},
+{
+"lat": 46.0501389,
+"lon": 12.8890447,
+"tipo": "park",
+"nome": "Circolo Culturale e Ricreativo di Pozzo",
+"classe": "leisure",
+"comune": "San Giorgio della Richinvelda",
+"fonte": "photon"
+},
+{
+"lat": 45.9561174,
+"lon": 12.6578103,
+"tipo": "marketplace",
+"nome": "Mercato Coldiretti",
+"classe": "amenity",
+"comune": "Pordenone",
+"fonte": "photon"
+}
+],
+"W|Mercati Culturali Pordenone|Pordenone": [],
+"O|Mercati Culturali Pordenone|Pordenone": [],
+"O|Notorious Cinemas|Fiume Veneto": [],
+"O|Uci Cinemas Fiume Veneto|Fiume Veneto": [],
+"O|Cinema all'aperto|Sacile": [],
+"O|Nuovo Mondo Lunano|Lunano": [
+{
+"nome": "Nuovo Mondo",
+"lat": 43.7287696,
+"lon": 12.428958
+}
+],
+"O|Discoteca Accademia|Sassocorvaro Auditore": [],
+"O|Ten Bistrot|Pesaro": [],
+"O|Locanda La Cerasa|San Costanzo": [],
+"O|L’Hospoda Praghese - Pesaro|Pesaro": [],
+"O|Agriturismo la Grotta - Fano|Fano": [],
+"O|Rocket House Hamburger|Sassocorvaro Auditore": [],
+"O|Il Boccio - Orciano di Pesaro|Terre Roveresche": [
+{
+"nome": "Orciano di Pesaro",
+"lat": 43.6866289,
+"lon": 12.9627757
+},
+{
+"nome": "Cimitero di Orciano di Pesaro",
+"lat": 43.691625,
+"lon": 12.9673691
+},
+{
+"nome": "Orciano di Pesaro",
+"lat": 43.7028345,
+"lon": 12.9538879
+}
+],
+"O|Forumcaffè Fossombrone|Fossombrone": [],
+"O|Club 753 - Carpegna|Carpegna": [],
+"O|Mississippi Gabicce Mare|Gabicce Mare": [
+{
+"nome": "Mississippi",
+"lat": 43.9692776,
+"lon": 12.7554745
+}
+],
+"O|Gran Teatro all'aperto|Lucca": []
 }
