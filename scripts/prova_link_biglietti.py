@@ -55,5 +55,9 @@ a = open(os.path.join(RADICE, "scripts/aggiorna.py"), encoding="utf-8").read()
 ok("_RA.tipo_link_biglietti" in a, "aggiorna.py applica la regola")
 s = open(os.path.join(RADICE, "scorri/index.html"), encoding="utf-8").read()
 ok('x.haBigl===false?"Info":x.bigliettiTipo==="Biglietteria"?"Biglietteria":"Biglietti"' in s, "pagina: Info senza link di vendita, Biglietteria per i link generici")
+# 27/12/2026: --fonti prova la pagina «Informazioni» solo di chi non ha i biglietti
+import controlla_biglietti as _CB
+ok(_CB.indirizzo({"biglietti": "https://b.it/1", "fonte": "https://f.it/1"}) == "https://b.it/1" and _CB.indirizzo({"biglietti": "https://b.it/1", "fonte": "https://f.it/1"}, True) == ""
+   and _CB.indirizzo({"biglietti": "", "fonte": "http://f.it/1"}, True) == "http://f.it/1", "controllo delle fonti: un link per scheda, senza doppioni")
 print("prova_link_biglietti: " + ("riuscita" if not errori else f"{len(errori)} errori"))
 sys.exit(1 if errori else 0)

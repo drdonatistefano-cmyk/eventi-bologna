@@ -16,6 +16,10 @@ Dal 19/11/2026:
   chiudono la porta ai programmi semplici ma si aprono a un browser. Il 19/11, riletti dall'officina, 60 link
   Vivaticket su 71 segnati «non letti» portavano allo spettacolo giusto. Stesse regole: robots.txt, una pagina al
   secondo per sito, solo pagine pubbliche. Se il browser non c'è, gli esiti restano quelli della prima lettura.
+Dal 27/12/2026 (Stefano: «assessment puntuale di tutte le fonti link biglietti siti»): con --fonti apre invece la pagina della
+fonte (bottone «Informazioni») delle schede senza biglietti, che nessuno guardava (metà della guida); scrive
+dati/controllo_fonti.json e non decide niente da solo. Il tempo per sito passa da 7 a 30 minuti: HappyTicket e Vivaticket hanno
+centinaia di link e restavano «saltati».
 Scrive dati/controllo_biglietti.json (riepilogo + elenco dei casi da correggere)."""
 import html, unicodedata, urllib.error, json, re, sys, os, time, datetime, urllib.request, urllib.robotparser, collections, concurrent.futures, threading
 from urllib.parse import urlparse
@@ -25,6 +29,8 @@ import citta_cfg as _CC  # noqa: E402  (28/11/2026: elenco unico delle città)
 RADICE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 UA = "Mozilla/5.0 (compatible; AchEventsGuide/1.0; +https://achevents.com)"
 MAX = int(sys.argv[sys.argv.index("--max") + 1]) if "--max" in sys.argv else 100000
+FONTI = "--fonti" in sys.argv
+TEMPO_SITO = 1800
 SOLO = sys.argv[sys.argv.index("--solo") + 1] if "--solo" in sys.argv else ""
 _rp, _ult = {}, collections.defaultdict(float)
 
@@ -152,6 +158,12 @@ def date_pagina(h):
     return date
 
 
+def indirizzo(e, fonti=False):
+    """Il link da provare: quello dei biglietti, oppure (con --fonti) la pagina della fonte di chi non ha biglietti."""
+    if not fonti: return e.get("biglietti") or ""
+    return "" if e.get("biglietti") else (e.get("fonte") or "")
+
+
 def main():
     oggi = datetime.date.today().isoformat()
     voci = collections.defaultdict(list)
@@ -160,8 +172,8 @@ def main():
             try: lst = carica(c + f)[k]
             except Exception: continue
             for e in lst:
-                u = e.get("biglietti", "")
-                if u.startswith("https://") and (not SOLO or SOLO in u) and (e.get("fino") or e["data"]) >= oggi:
+                u = indirizzo(e, FONTI)
+                if u.startswith("http" if FONTI else "https://") and (not SOLO or SOLO in u) and (e.get("fino") or e["data"]) >= oggi:
                     voci[u].append({"citta": CARTELLE[c], "id": e.get("id"), "data": e["data"], "fino": e.get("fino") or e["data"],
                                     "titolo": e.get("artista", ""), "luogo": e.get("luogo", "")})
     esiti, casi = collections.Counter(), []
@@ -187,7 +199,7 @@ def main():
     def un_sito(host, elenco):
         t0, errori = time.time(), 0
         for u, ev in elenco:
-            if time.time() - t0 > 420 or errori >= 5:   # sito lento o che rifiuta: si ferma e lo segnala
+            if time.time() - t0 > TEMPO_SITO or errori >= 5:   # sito lento o che rifiuta: si ferma e lo segnala
                 esito, nostre, trovate, finale = "non letto", sorted({x["data"] for x in ev}), [], "saltato: sito lento o che rifiuta"
             else:
                 esito, nostre, trovate, finale = un_link(u, ev)
@@ -212,6 +224,10 @@ def main():
     casi[:] = [c for c in casi if c["esito"] not in ("ok",)]
     esiti = +esiti
     for h in list(per_sito): per_sito[h] = +per_sito[h]
+    if FONTI:
+        out = {"giorno": oggi, "link": len(voci), "esiti": esiti, "per_sito": per_sito, "casi": [c for c in casi if c["esito"] in ("rotto", "data diversa", "non letto")]}
+        json.dump(out, open(os.path.join(RADICE, "dati", "controllo_fonti.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+        print(json.dumps({"fonti": len(voci), "esiti": esiti}, ensure_ascii=False)); return
     # ---- sport ----
     sport = collections.defaultdict(list)
     for c in CARTELLE:

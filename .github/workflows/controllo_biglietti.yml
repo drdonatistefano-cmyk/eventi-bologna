@@ -13,7 +13,7 @@ concurrency: { group: controllo-biglietti, cancel-in-progress: false }
 jobs:
   controllo:
     runs-on: ubuntu-latest
-    timeout-minutes: 60
+    timeout-minutes: 170   # 27/12/2026: prima 60; i siti con centinaia di link hanno 30 minuti ciascuno
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -23,5 +23,8 @@ jobs:
           pip install -q playwright && python3 -m playwright install --with-deps chromium >/dev/null || echo "browser non installato: resta la prima lettura"
       - name: Controlla i link
         run: python3 scripts/controlla_biglietti.py
+      - name: Controlla le pagine delle fonti (schede senza biglietti, 27/12/2026)
+        continue-on-error: true
+        run: timeout 80m python3 scripts/controlla_biglietti.py --fonti
       - name: Salva il risultato
-        run: bash scripts/salva.sh "Controllo link biglietti $(date +%F)" dati/controllo_biglietti.json dati/verifica_link.json
+        run: bash scripts/salva.sh "Controllo link biglietti $(date +%F)" dati/controllo_biglietti.json dati/verifica_link.json $([ -f dati/controllo_fonti.json ] && echo dati/controllo_fonti.json)
