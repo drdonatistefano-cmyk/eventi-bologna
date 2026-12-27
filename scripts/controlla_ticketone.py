@@ -40,7 +40,7 @@ def schede(radice=RADICE):
             for e in lst:
                 if "ticketone.it" in (e.get("biglietti") or "") and (e.get("fino") or e["data"]) >= OGGI:
                     out.append({"sigla": s, "id": e.get("id"), "data": e["data"], "fino": e.get("fino") or e["data"], "titolo": e.get("artista", ""),
-                                "luogo": e.get("luogo", ""), "citta": e.get("citta", ""), "link": e["biglietti"], "disp": e.get("disp", ""), "fonte": e.get("fonte", ""), "chi": e.get("chi") or "", "descrizione": e.get("descrizione") or ""})
+                                "luogo": e.get("luogo", ""), "citta": e.get("citta", ""), "link": e["biglietti"], "disp": e.get("disp", ""), "fonte": e.get("fonte", "")})
     return out
 
 
@@ -52,7 +52,8 @@ def numero(u):
 def diretto(e, prodotti):
     """La data giusta fra quelle dell'elenco: stesso comune, stesso giorno, titolo e teatro che si somigliano. Una sola, o niente."""
     c = [p for p in prodotti if e["data"] <= p["data"] <= e["fino"] and TP._parole(p["citta"]) & TP._parole(e["citta"])
-         and TP.stesso_titolo(e["titolo"], p["nome"] + " " + p["gruppo_nome"]) and p["stato"] == "Available" and p["url"]]
+         and TP.stesso_titolo(e["titolo"], p["nome"] + " " + p["gruppo_nome"]) and p["stato"] == "Available" and p["url"]
+         and (not PACCHETTO.search(p["nome"]) or PACCHETTO.search(e["titolo"]))]
     c = [p for p in c if TP.stesso_titolo(e["luogo"], p["luogo"])]
     primi = [p for p in c if p["data"] == e["data"]] or c
     return primi[0] if len({p["id"] for p in primi}) == 1 else None
@@ -75,20 +76,18 @@ AGENDE = re.compile(r"ticketone\.it|iltaccodibacco|mentelocale|turismo|songkick|
 PACCHETTO = re.compile(r"(?i)\bpackage|\bvip\b|\bpremium\b|meet ?& ?greet")
 
 
+# link messi dalla ricerca di TicketOne sulla pagina di un altro artista, guardati uno per uno (27/12/2026). Una regola automatica
+# sbaglierebbe: «Intanto ti calmi» sta davvero sulla pagina di Beatrice Arnera.
+ALTRO_ARTISTA = (("artist/u-d-o/", "lagwagon"), ("artist/a-christmas-carol/", "lupin"), ("artist/maradona-el-diego/", "gloria"), ("artist/marco-mengoni/", "allo sbagliato"))
+
+
 def altro_artista(e):
-    """Il link «/artist/nome/» non ha nessuna parola del nome nel titolo, nei protagonisti o nella descrizione della scheda."""
-    m = re.search(r"/artist/([^/#?]+)", e["link"])
-    if not m: return False
-    nome = {w for w in m.group(1).split("-") if len(w) > 2} or set(m.group(1).split("-"))
-    return not nome & set(re.findall(r"[a-z0-9]+", TP_norm(" ".join((e["titolo"], e.get("chi", ""), e.get("descrizione", "").replace("Appuntamento", ""))))))
+    return any(l in e["link"] and t in e["titolo"].lower() for l, t in ALTRO_ARTISTA)
 
 
-def TP_norm(t):
-    import unicodedata
-    return "".join(c for c in unicodedata.normalize("NFD", (t or "").lower()) if not unicodedata.combining(c))
-
-
-def chiave(link, data, citta): return "|".join((link or "", data or "", citta or ""))
+def chiave(link, data, citta):
+    """Il numero della data su TicketOne, se c'è (lo stesso link gira con e senza codice affiliato), altrimenti il link."""
+    return "|".join((numero(link) or link or "", data or "", citta or ""))
 
 
 def decide(e, es, p, tutti):
@@ -115,6 +114,7 @@ _DEC = None
 def applica(e, dec=None):
     """Applica la decisione a una scheda. Restituisce "" (niente), "annullato" (la scheda esce) o che cosa è stato fatto."""
     global _DEC
+    if "rimborsi-ticketone.it" in (e.get("biglietti") or ""): return "annullato"   # la fonte rimanda ai rimborsi: quella data non si fa più
     if dec is None:
         if _DEC is None:
             try:
@@ -180,6 +180,13 @@ def main():
     for e, es, p in coda:   # alla fine, quando si conoscono tutte le date
         d = decide(e, es, p, list(tutti.values())) if es != "giusto" else None
         if d: dec[chiave(e["link"], e["data"], e["citta"])] = d
+    # ciò che era annullato o con la data corretta resta deciso finché quel giorno non passa: la scheda non è più in guida (o ha già
+    # la data giusta) e il controllo non la rivede, ma la fonte che la dava sbagliata può riproporla al giro dopo
+    try: prima = json.load(open(os.path.join(RADICE, "dati", "controllo_ticketone.json"), encoding="utf-8")).get("decisioni", {})
+    except (OSError, ValueError): prima = {}   # muto: primo controllo
+    for k, d in prima.items():
+        n_, giorno = k.split("|")[0], k.split("|")[1]
+        if d["fai"] in ("annullato", "data") and giorno >= OGGI and k not in dec and (tutti.get(n_) or {}).get("stato") != ("Available" if d["fai"] == "annullato" else "-"): dec[k] = d
     fatti = collections.Counter(d["fai"] for d in dec.values())
     out = {"giorno": OGGI, "link": len(S), "date_in_elenco": len(per_id), "esiti": dict(esiti), "stati": dict(stati), "senza_elenco": senza, "errori": cerca.errori[:30], "fatti": dict(fatti), "decisioni": dec, "casi": casi}
     json.dump(out, open(os.path.join(RADICE, "dati", "controllo_ticketone.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)

@@ -806,11 +806,13 @@ def m_circuito(c, prendi=None):
     def dal_sito(u, dati=None):
         if not permesso(u): return ""
         if not dati: return get(u, 15_000_000)[1] or ""
-        try:
-            r = urllib.request.Request(u, data=urllib.parse.urlencode(dati).encode(), headers={"User-Agent": UA, "Accept-Language": "it-IT,it;q=0.9"})
-            with urllib.request.urlopen(r, timeout=40) as x: return decodifica(x.read(15_000_000), x.headers.get_content_charset())
-        except Exception as ex:
-            raise RuntimeError(f"circuito {c['circuito']}: {ex}")
+        for giro in range(3):   # 27/12/2026: l'Umbria ha risposto a Perugia e non a Terni nello stesso giro: si riprova
+            try:
+                r = urllib.request.Request(u, data=urllib.parse.urlencode(dati).encode(), headers={"User-Agent": UA, "Accept-Language": "it-IT,it;q=0.9"})
+                with urllib.request.urlopen(r, timeout=40) as x: return decodifica(x.read(15_000_000), x.headers.get_content_charset())
+            except Exception as ex:
+                if giro == 2: raise RuntimeError(f"circuito {c['circuito']}: {ex}")
+                time.sleep(20 * (giro + 1))
     if prendi: return CI.leggi(c["circuito"], c["url"], prendi)
     with _CHIAVE_CIRCUITI:
         if c["circuito"] not in _CIRCUITI: _CIRCUITI[c["circuito"]] = CI.leggi(c["circuito"], c["url"], dal_sito)

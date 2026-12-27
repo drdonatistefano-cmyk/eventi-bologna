@@ -18,6 +18,7 @@ import date_sparse as _DSP   # 4/12/2026: eventi con poche date sparse (campo «
 import regole_auto as _RA
 import verifica_link as _VL   # 22/12/2026: decisioni del controllo dei link (rotti, date, quarantena)
 _VERIFICA = _VL.carica()
+import controlla_ticketone as _CTK   # 27/12/2026
 import locali_sito as _LSe   # 12/12/2026: senza_entita per i nomi dei luoghi   # 11/12/2026: solo link di chi vende (tipo_link_biglietti)
 
 GENERI = {"Rock", "Jazz", "Pop e altra musica", "Classica", "Teatro", "Serate e club"}
@@ -355,6 +356,9 @@ def main():
         # fonti smentite troppe volte fuori dalla guida finché non sono sistemate
         _fatto = _VL.applica(e, _CK, _VERIFICA)
         if _fatto == "quarantena": quarantena += 1; continue
+        _tk = _CTK.applica(e) if "ticketone.it" in (e.get("biglietti") or "") else ""   # 27/12/2026: elenco pubblico di TicketOne
+        if _tk == "annullato": avvisi.append(f"{rif}: annullato su TicketOne, tolto"); continue
+        if _tk: avvisi.append(f"{rif}: {_tk}")
         if _fatto: avvisi.append(f"{rif}: {_fatto}")
         if e["fino"] < oggi: passati += 1; continue
         # 5/12/2026: le «Serata Privata» del Bravo Caffè (e simili) non sono aperte al pubblico: fuori dalla guida
