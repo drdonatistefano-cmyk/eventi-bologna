@@ -152,6 +152,7 @@ CASSA = re.compile(r"(?i)(la )?(biglietteria|segreteria|cassa)\b.{0,60}\b(orari|
 def pulisci_descrizione(t, titolo="", luogo=""):
     """Solo per le descrizioni sporche: toglie menu, contatti, intestazioni (titolo in maiuscolo, date, ore, sala) e taglia
     alla fine di una frase. Una descrizione pulita torna com'è; se non resta una frase vera torna ""."""
+    if re.search(r"(?i)seleziona un.opzione|poltronissima\s+gold\s+poltronissima|aggiungi al carrello", t or ""): return ""   # 27/12/2026: il menu dei biglietti (Brancaccio)
     t = _pulito(t)
     if CASSA.match(t): return ""   # 25/12/2026: 21 schede dell'Abeliano di Bari con gli orari della cassa
     if not sporca(t):
