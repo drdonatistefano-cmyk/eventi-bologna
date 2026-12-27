@@ -4,7 +4,7 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 ## Matera
 
-6 fonti danno spettacoli su 12.
+6 fonti danno spettacoli su 13.
 
 ### Teatri e luoghi
 
@@ -27,6 +27,7 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 | — | [Il Tacco di Bacco – musical](https://iltaccodibacco.it/matera/musical/) | ⚪ in pausa |  | 2026-12-12 |  |
 | — | [Il Tacco di Bacco – nightlife](https://iltaccodibacco.it/matera/nightlife/) | ⚪ in pausa |  | 2026-12-12 |  |
 | — | [Xceed – serate e club](https://xceed.me/it/matera/events) | ⚪ in pausa |  | 2026-12-12 |  |
+| Matera | [Agenda – chiesadimaterairsina.it](https://www.chiesadimaterairsina.it/eventi/) | 🔵 nuova |  |  |  |
 
 ### Pagine sorvegliate (la sentinella dice se cambiano)
 

@@ -4,7 +4,7 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 ## Avellino
 
-8 fonti danno spettacoli su 16.
+8 fonti danno spettacoli su 17.
 
 ### Teatri e luoghi
 
@@ -28,6 +28,7 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 | — | [Il Tacco di Bacco – musical](https://iltaccodibacco.it/avellino/musical/) | ⚪ in pausa |  | 2026-12-15 |  |
 | — | [Il Tacco di Bacco – nightlife](https://iltaccodibacco.it/avellino/nightlife/) | ⚪ in pausa |  | 2026-12-15 |  |
 | — | [Xceed – serate e club](https://xceed.me/it/avellino/events) | ⚪ in pausa |  | 2026-12-15 |  |
+| Montoro | [Comune di Montoro – agenda](https://comune.montoro.av.it/it/eventi) | 🔵 nuova |  |  |  |
 
 ### Stagioni lette in chat
 
@@ -46,7 +47,7 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 ## Benevento
 
-12 fonti danno spettacoli su 19.
+12 fonti danno spettacoli su 20.
 
 ### Teatri e luoghi
 
@@ -70,6 +71,7 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 | — | [Il Tacco di Bacco – nightlife](https://iltaccodibacco.it/benevento/nightlife/) | ⚪ in pausa |  | 2026-12-14 |  |
 | — | [Oooh.events – biglietteria](https://oooh.events/) | ⚪ in pausa |  | 2026-12-27 |  |
 | — | [Xceed – serate e club](https://xceed.me/it/benevento/events) | ⚪ in pausa |  | 2026-12-14 |  |
+| Morcone | [Comune di Morcone – agenda](https://comune.morcone.bn.it/vivere-il-comune/eventi/) | 🔵 nuova |  |  |  |
 
 ### Stagioni lette in chat
 
@@ -92,7 +94,7 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 ## Caserta
 
-15 fonti danno spettacoli su 20.
+15 fonti danno spettacoli su 22.
 
 ### Teatri e luoghi
 
@@ -116,6 +118,8 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 | — | [Il Tacco di Bacco – danza](https://iltaccodibacco.it/caserta/danza/) | ⚪ in pausa |  | 2026-12-15 |  |
 | — | [Il Tacco di Bacco – jazz](https://iltaccodibacco.it/caserta/jazz/) | ⚪ in pausa |  | 2026-12-15 |  |
 | — | [Il Tacco di Bacco – musical](https://iltaccodibacco.it/caserta/musical/) | ⚪ in pausa |  | 2026-12-15 |  |
+| Carinaro | [Comune di Carinaro – agenda](https://www.comune.carinaro.ce.it/it-it/vivere-il-comune/eventi/) | 🔵 nuova |  |  |  |
+| Sant'Angelo d'Alife | [Comune di Sant'Angelo d'Alife – agenda](https://www.comune.santangelodalife.ce.it/vivere-il-comune/eventi/) | 🔵 nuova |  |  |  |
 
 ### Stagioni lette in chat
 
@@ -144,7 +148,7 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 ## Napoli
 
-38 fonti danno spettacoli su 50.
+38 fonti danno spettacoli su 59.
 
 ### Teatri e luoghi
 
@@ -188,6 +192,15 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 | — | [Oooh.events – biglietteria](https://oooh.events/) | ⚪ in pausa |  | 2026-12-27 |  |
 | — | [Zero – agenda](https://zero.eu/it/napoli/eventi/) | ⚪ in pausa |  | 2026-12-15 |  |
 | Napoli | [Teatro Augusteo](https://iltaccodibacco.it/napoli/teatro-augusteo) | ⚪ in pausa |  | 2026-12-11 |  |
+| Anacapri | [Comune di Anacapri – agenda](https://www.comune.anacapri.na.it/it/eventi) | 🔵 nuova |  |  |  |
+| Castellammare di Stabia | [Comune di Castellammare di Stabia – agenda](https://comune.castellammare-di-stabia.napoli.it/vivere-il-comune/eventi/) | 🔵 nuova |  |  |  |
+| Forio | [Comune di Forio – agenda](https://www.comune.forio.na.it/it-it/vivere-il-comune/eventi/) | 🔵 nuova |  |  |  |
+| Lacco Ameno | [Comune di Lacco Ameno – agenda](https://comune.laccoameno.na.it/it/eventi) | 🔵 nuova |  |  |  |
+| Melito di Napoli | [Comune di Melito di Napoli – agenda](https://comune.melito.na.it/vivere-il-comune/eventi/) | 🔵 nuova |  |  |  |
+| Monte di Procida | [Comune di Monte di Procida – agenda](https://www.comune.montediprocida.na.it/it/eventi) | 🔵 nuova |  |  |  |
+| Quarto | [Comune di Quarto – agenda](https://comune.quarto.na.it/vivere-il-comune/eventi/) | 🔵 nuova |  |  |  |
+| Sant'Agnello | [Comune di Sant'Agnello – agenda](http://www.comune.sant-agnello.na.it/vivere-il-comune/eventi/) | 🔵 nuova |  |  |  |
+| Villaricca | [Comune di Villaricca – agenda](https://www.comune.villaricca.na.it/it-it/vivere-il-comune/eventi) | 🔵 nuova |  |  |  |
 
 ### Stagioni lette in chat
 
@@ -259,7 +272,7 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 ## Salerno
 
-15 fonti danno spettacoli su 23.
+15 fonti danno spettacoli su 24.
 
 ### Teatri e luoghi
 
@@ -286,6 +299,7 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 | — | [Il Tacco di Bacco – musical](https://iltaccodibacco.it/salerno/musical/) | ⚪ in pausa |  | 2026-12-15 |  |
 | — | [Il Tacco di Bacco – nightlife](https://iltaccodibacco.it/salerno/nightlife/) | ⚪ in pausa |  | 2026-12-15 |  |
 | — | [Xceed – serate e club](https://xceed.me/it/salerno/events) | ⚪ in pausa |  | 2026-12-24 |  |
+| Capaccio Paestum | [Comune di Capaccio Paestum – agenda](https://comune.capaccio.sa.it/vivere-il-comune/eventi/) | 🔵 nuova |  |  |  |
 
 ### Stagioni lette in chat
 

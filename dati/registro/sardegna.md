@@ -4,7 +4,7 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 ## Cagliari
 
-12 fonti danno spettacoli su 19.
+12 fonti danno spettacoli su 20.
 
 ### Teatri e luoghi
 
@@ -39,6 +39,7 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 | — | [Il Tacco di Bacco – jazz](https://iltaccodibacco.it/cagliari/jazz/) | ⚪ in pausa |  | 2026-12-11 |  |
 | — | [Il Tacco di Bacco – musical](https://iltaccodibacco.it/cagliari/musical/) | ⚪ in pausa |  | 2026-12-11 |  |
 | — | [Il Tacco di Bacco – nightlife](https://iltaccodibacco.it/cagliari/nightlife/) | ⚪ in pausa |  | 2026-12-22 |  |
+| Sestu | [Comune di Sestu – agenda](https://comune.sestu.ca.it/vivere-il-comune/eventi/) | 🔵 nuova |  |  |  |
 
 ### Pagine sorvegliate (la sentinella dice se cambiano)
 
@@ -55,7 +56,7 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 ## Nuoro
 
-3 fonti danno spettacoli su 15.
+3 fonti danno spettacoli su 16.
 
 ### Teatri e luoghi
 
@@ -86,6 +87,7 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 | — | [Il Tacco di Bacco – spettacoli](https://iltaccodibacco.it/nuoro/spettacoli/) | ⚪ in pausa |  | 2026-12-15 |  |
 | — | [Mentelocale – agenda della provincia](https://www.mentelocale.it/nuoro/) | ⚪ in pausa |  | 2026-12-17 |  |
 | — | [Xceed – serate e club](https://xceed.me/it/nuoro/events) | ⚪ in pausa |  | 2026-12-15 |  |
+| Triei | [Comune di Triei – agenda](https://www.comune.triei.nu.it/it/vivere/eventi) | 🔵 nuova |  |  |  |
 
 ### Pagine sorvegliate (la sentinella dice se cambiano)
 
@@ -103,7 +105,7 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 ## Oristano
 
-4 fonti danno spettacoli su 13.
+4 fonti danno spettacoli su 14.
 
 ### Circuiti regionali
 
@@ -127,6 +129,7 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 | — | [Il Tacco di Bacco – musical](https://iltaccodibacco.it/oristano/musical/) | ⚪ in pausa |  | 2026-12-15 |  |
 | — | [Il Tacco di Bacco – nightlife](https://iltaccodibacco.it/oristano/nightlife/) | ⚪ in pausa |  | 2026-12-15 |  |
 | — | [Il Tacco di Bacco – spettacoli](https://iltaccodibacco.it/oristano/spettacoli/) | ⚪ in pausa |  | 2026-12-15 |  |
+| Bosa | [Comune di Bosa – agenda](https://comune.bosa.or.it/vivere-il-comune/eventi/) | 🔵 nuova |  |  |  |
 
 ### Pagine sorvegliate (la sentinella dice se cambiano)
 
@@ -141,7 +144,7 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 ## Sassari
 
-6 fonti danno spettacoli su 13.
+6 fonti danno spettacoli su 14.
 
 ### Circuiti regionali
 
@@ -165,6 +168,7 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 | — | [Il Tacco di Bacco – danza](https://iltaccodibacco.it/sassari/danza/) | ⚪ in pausa |  | 2026-12-12 |  |
 | — | [Il Tacco di Bacco – musical](https://iltaccodibacco.it/sassari/musical/) | ⚪ in pausa |  | 2026-12-12 |  |
 | — | [Il Tacco di Bacco – nightlife](https://iltaccodibacco.it/sassari/nightlife/) | ⚪ in pausa |  | 2026-12-12 |  |
+| Alghero | [Comune di Alghero – agenda](https://algheroturismo.eu/events/) | 🔵 nuova |  |  |  |
 
 ### Pagine sorvegliate (la sentinella dice se cambiano)
 
@@ -178,7 +182,7 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 ## Sud Sardegna
 
-3 fonti danno spettacoli su 14.
+3 fonti danno spettacoli su 16.
 
 ### Teatri e luoghi
 
@@ -208,6 +212,8 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 | — | [Il Tacco di Bacco – nightlife](https://iltaccodibacco.it/sud-sardegna/nightlife/) | ⚪ in pausa |  | 2026-12-15 |  |
 | — | [Il Tacco di Bacco – spettacoli](https://iltaccodibacco.it/sud-sardegna/spettacoli/) | ⚪ in pausa |  | 2026-12-15 |  |
 | — | [Xceed – serate e club](https://xceed.me/it/sud-sardegna/events) | ⚪ in pausa |  | 2026-12-15 |  |
+| Carbonia | [Comune di Carbonia – agenda](https://www.comune.carbonia.su.it/eventi/) | 🔵 nuova |  |  |  |
+| Sanluri | [Comune di Sanluri – agenda](https://www.comune.sanluri.su.it/eventi/) | 🔵 nuova |  |  |  |
 
 ### Pagine sorvegliate (la sentinella dice se cambiano)
 

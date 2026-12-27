@@ -6,33 +6,33 @@ Stati: 🟢 dà spettacoli · 🟡 letta, 0 spettacoli · ⚪ in pausa · 🔴 e
 
 | Regione | Province | Fonti | Danno spettacoli | Lette in chat | Vuote | In pausa | Errori o da rileggere | Ferme |
 |---|---|---|---|---|---|---|---|---|
-| [Abruzzo](registro/abruzzo.md) | 4 | 70 | 16 | 11 | 5 | 38 | 0 | 0 |
-| [Basilicata](registro/basilicata.md) | 2 | 27 | 14 | 2 | 1 | 10 | 0 | 0 |
-| [Calabria](registro/calabria.md) | 5 | 80 | 22 | 14 | 3 | 41 | 0 | 0 |
-| [Campania](registro/campania.md) | 5 | 128 | 48 | 40 | 3 | 35 | 0 | 2 |
-| [Emilia-Romagna](registro/emilia-romagna.md) | 9 | 196 | 109 | 1 | 16 | 61 | 0 | 9 |
-| [Friuli-Venezia Giulia](registro/friuli-venezia-giulia.md) | 4 | 76 | 37 | 3 | 4 | 29 | 0 | 3 |
-| [Lazio](registro/lazio.md) | 5 | 140 | 76 | 8 | 4 | 44 | 0 | 8 |
-| [Liguria](registro/liguria.md) | 4 | 77 | 30 | 8 | 3 | 33 | 0 | 3 |
-| [Lombardia](registro/lombardia.md) | 12 | 329 | 168 | 8 | 18 | 117 | 0 | 18 |
-| [Marche](registro/marche.md) | 5 | 90 | 41 | 1 | 4 | 41 | 0 | 3 |
+| [Abruzzo](registro/abruzzo.md) | 4 | 75 | 16 | 11 | 10 | 38 | 0 | 0 |
+| [Basilicata](registro/basilicata.md) | 2 | 28 | 14 | 2 | 2 | 10 | 0 | 0 |
+| [Calabria](registro/calabria.md) | 5 | 85 | 22 | 14 | 8 | 41 | 0 | 0 |
+| [Campania](registro/campania.md) | 5 | 142 | 48 | 40 | 17 | 35 | 0 | 2 |
+| [Emilia-Romagna](registro/emilia-romagna.md) | 9 | 254 | 109 | 1 | 74 | 61 | 0 | 9 |
+| [Friuli-Venezia Giulia](registro/friuli-venezia-giulia.md) | 4 | 82 | 37 | 3 | 10 | 29 | 0 | 3 |
+| [Lazio](registro/lazio.md) | 5 | 153 | 76 | 8 | 17 | 44 | 0 | 8 |
+| [Liguria](registro/liguria.md) | 4 | 91 | 30 | 8 | 17 | 33 | 0 | 3 |
+| [Lombardia](registro/lombardia.md) | 12 | 426 | 168 | 8 | 115 | 117 | 0 | 18 |
+| [Marche](registro/marche.md) | 5 | 110 | 41 | 1 | 24 | 41 | 0 | 3 |
 | [Molise](registro/molise.md) | 2 | 27 | 4 | 4 | 1 | 18 | 0 | 0 |
-| [Piemonte](registro/piemonte.md) | 8 | 168 | 75 | 20 | 17 | 50 | 1 | 5 |
-| [Puglia](registro/puglia.md) | 6 | 109 | 71 | 2 | 6 | 26 | 0 | 4 |
-| [Sardegna](registro/sardegna.md) | 5 | 74 | 28 | 0 | 6 | 40 | 0 | 0 |
-| [Sicilia](registro/sicilia.md) | 9 | 171 | 57 | 30 | 7 | 74 | 0 | 3 |
-| [Toscana](registro/toscana.md) | 10 | 210 | 82 | 31 | 10 | 81 | 0 | 6 |
-| [Trentino-Alto Adige](registro/trentino-alto-adige.md) | 2 | 42 | 17 | 0 | 5 | 19 | 0 | 1 |
-| [Umbria](registro/umbria.md) | 2 | 33 | 15 | 1 | 3 | 14 | 0 | 0 |
-| [Valle d'Aosta](registro/valle-d-aosta.md) | 1 | 13 | 5 | 0 | 1 | 7 | 0 | 0 |
-| [Veneto](registro/veneto.md) | 7 | 157 | 76 | 8 | 6 | 63 | 0 | 4 |
-| **Italia** | 107 | 2217 | 991 | 192 | 123 | 841 | 1 | 69 |
+| [Piemonte](registro/piemonte.md) | 8 | 262 | 75 | 20 | 111 | 50 | 1 | 5 |
+| [Puglia](registro/puglia.md) | 6 | 116 | 71 | 2 | 13 | 26 | 0 | 4 |
+| [Sardegna](registro/sardegna.md) | 5 | 80 | 28 | 0 | 12 | 40 | 0 | 0 |
+| [Sicilia](registro/sicilia.md) | 9 | 198 | 57 | 30 | 34 | 74 | 0 | 3 |
+| [Toscana](registro/toscana.md) | 10 | 242 | 82 | 31 | 42 | 81 | 0 | 6 |
+| [Trentino-Alto Adige](registro/trentino-alto-adige.md) | 2 | 43 | 17 | 0 | 6 | 19 | 0 | 1 |
+| [Umbria](registro/umbria.md) | 2 | 38 | 15 | 1 | 8 | 14 | 0 | 0 |
+| [Valle d'Aosta](registro/valle-d-aosta.md) | 1 | 18 | 5 | 0 | 6 | 7 | 0 | 0 |
+| [Veneto](registro/veneto.md) | 7 | 183 | 76 | 8 | 32 | 63 | 0 | 4 |
+| **Italia** | 107 | 2653 | 991 | 192 | 559 | 841 | 1 | 69 |
 
 ## Da guardare
 
 - 🔴 errore · Biella: [Cineteatro Erios](https://comune.vigliano.bi.it/it-it/appuntamenti) errore: 'list' object has no attribute '
 
-## Teatri e luoghi muti (202)
+## Teatri e luoghi muti (201)
 
 Il sito si legge ma non dà date: indirizzo da cambiare, stagione non uscita o luogo senza spettacoli. Si riesplorano con `scripts/esplora_teatri.py`.
 
@@ -167,7 +167,6 @@ Il sito si legge ma non dà date: indirizzo da cambiare, stagione non uscita o l
 - Reggio Calabria, Reggio di Calabria: [Arena dello Stretto](https://turismo.reggiocal.it/eventi/cultura-musica-e-teatro)
 - Reggio Emilia, Castelnovo ne' Monti: [Teatro Bismantova](https://www.teatrobismantova.it/)
 - Reggio Emilia, Castelnovo ne' Monti: [Teatro Bismantova – stagione](https://www.teatrobismantova.it/spettacoli/stagione-teatrale-2027/)
-- Reggio Emilia, Correggio: [Teatro Asioli](https://www.teatroasioli.it/stagioni/stagione-26-27/)
 - Reggio Emilia, Correggio: [teatrino del Convitto Nazionale Rinaldo Corso](https://www.convittocorreggio.edu.it/evento/)
 - Reggio Emilia, Gualtieri: [Teatro Sociale](https://www.teatrosocialegualtieri.it/biglietteria/)
 - Reggio Emilia, Reggio nell'Emilia: [Teatro Piccolo Orologio](https://www.mamimo.it)

@@ -4,7 +4,7 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 ## Frosinone
 
-10 fonti danno spettacoli su 19.
+10 fonti danno spettacoli su 21.
 
 ### Circuiti regionali
 
@@ -30,6 +30,8 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 | — | [Il Tacco di Bacco – musical](https://iltaccodibacco.it/frosinone/musical/) | ⚪ in pausa |  | 2026-12-15 |  |
 | — | [Il Tacco di Bacco – nightlife](https://iltaccodibacco.it/frosinone/nightlife/) | ⚪ in pausa |  | 2026-12-15 |  |
 | — | [Oooh.events – biglietteria](https://oooh.events/) | ⚪ in pausa |  | 2026-12-27 |  |
+| Cassino | [Comune di Cassino – agenda](https://www.comune.cassino.fr.it/it-it/vivere-il-comune/eventi/) | 🔵 nuova |  |  |  |
+| Colfelice | [Comune di Colfelice – agenda](https://comune.colfelice.fr.it/vivere-il-comune/eventi/) | 🔵 nuova |  |  |  |
 
 ### Stagioni lette in chat
 
@@ -53,7 +55,7 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 ## Latina
 
-9 fonti danno spettacoli su 16.
+9 fonti danno spettacoli su 17.
 
 ### Teatri e luoghi
 
@@ -85,6 +87,7 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 | — | [Il Tacco di Bacco – musical](https://iltaccodibacco.it/latina/musical/) | ⚪ in pausa |  | 2026-12-15 |  |
 | — | [Il Tacco di Bacco – nightlife](https://iltaccodibacco.it/latina/nightlife/) | ⚪ in pausa |  | 2026-12-15 |  |
 | — | [Xceed – serate e club](https://xceed.me/it/latina/events) | ⚪ in pausa |  | 2026-12-24 |  |
+| Gaeta | [Comune di Gaeta – agenda](https://www.comune.gaeta.lt.it/it/events) | 🔵 nuova |  |  |  |
 
 ### Pagine sorvegliate (la sentinella dice se cambiano)
 
@@ -97,7 +100,7 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 ## Rieti
 
-6 fonti danno spettacoli su 13.
+6 fonti danno spettacoli su 15.
 
 ### Circuiti regionali
 
@@ -121,6 +124,8 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 | — | [Il Tacco di Bacco – musical](https://iltaccodibacco.it/rieti/musical/) | ⚪ in pausa |  | 2026-12-15 |  |
 | — | [Il Tacco di Bacco – nightlife](https://iltaccodibacco.it/rieti/nightlife/) | ⚪ in pausa |  | 2026-12-15 |  |
 | — | [Xceed – serate e club](https://xceed.me/it/rieti/events) | ⚪ in pausa |  | 2026-12-15 |  |
+| Borbona | [Comune di Borbona – agenda](https://www.comune.borbona.rieti.it/it/eventi) | 🔵 nuova |  |  |  |
+| Nespolo | [Comune di Nespolo – agenda](https://www.comune.nespolo.ri.it/it/eventi) | 🔵 nuova |  |  |  |
 
 ### Pagine sorvegliate (la sentinella dice se cambiano)
 
@@ -132,7 +137,7 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 ## Roma
 
-53 fonti danno spettacoli su 75.
+53 fonti danno spettacoli su 81.
 
 ### Teatri e luoghi
 
@@ -215,6 +220,12 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 | — | [Visit Lazio – eventi della regione](https://www.visitlazio.com/eventi/) | 🟢 dà spettacoli | 1 | 2026-12-27 |  |
 | — | [Xceed – serate e club](https://xceed.me/it/roma/events) | 🟢 dà spettacoli | 32 | 2026-12-27 |  |
 | — | [Zero – agenda](https://zero.eu/it/roma/eventi/) | 🟢 dà spettacoli | 9 | 2026-12-27 |  |
+| Albano Laziale | [Comune di Albano Laziale – agenda](https://comune.albanolaziale.rm.it/vivere-il-comune/eventi/) | 🔵 nuova |  |  |  |
+| Ciampino | [Comune di Ciampino – agenda](https://www.comune.ciampino.roma.it/it/eventi) | 🔵 nuova |  |  |  |
+| Civitavecchia | [Comune di Civitavecchia – agenda](https://www.comune.civitavecchia.rm.it/it/eventi) | 🔵 nuova |  |  |  |
+| Fonte Nuova | [Comune di Fonte Nuova – agenda](https://comune.fontenuova.rm.it/vivere-il-comune/eventi/) | 🔵 nuova |  |  |  |
+| Palestrina | [Comune di Palestrina – agenda](https://www.comune.palestrina.rm.it/it/eventi) | 🔵 nuova |  |  |  |
+| Tivoli | [Comune di Tivoli – agenda](https://www.comune.tivoli.rm.it/vivere-il-comune/eventi/) | 🔵 nuova |  |  |  |
 
 ### Stagioni lette in chat
 
@@ -341,7 +352,7 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 ## Viterbo
 
-6 fonti danno spettacoli su 17.
+6 fonti danno spettacoli su 19.
 
 ### Teatri e luoghi
 
@@ -373,6 +384,8 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 | — | [Il Tacco di Bacco – musical](https://iltaccodibacco.it/viterbo/musical/) | ⚪ in pausa |  | 2026-12-14 |  |
 | — | [Il Tacco di Bacco – nightlife](https://iltaccodibacco.it/viterbo/nightlife/) | ⚪ in pausa |  | 2026-12-14 |  |
 | — | [Il Tacco di Bacco – spettacoli](https://iltaccodibacco.it/viterbo/spettacoli/) | ⚪ in pausa |  | 2026-12-24 |  |
+| Bagnoregio | [Comune di Bagnoregio – agenda](https://www.comune.bagnoregio.vt.it/it/eventi) | 🔵 nuova |  |  |  |
+| Capranica | [Comune di Capranica – agenda](https://comune.capranica.vt.it/vivere-il-comune/eventi/) | 🔵 nuova |  |  |  |
 
 ### Stagioni lette in chat
 

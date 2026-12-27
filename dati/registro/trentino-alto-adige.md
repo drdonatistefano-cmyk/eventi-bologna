@@ -65,7 +65,7 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 ## Trento
 
-8 fonti danno spettacoli su 25.
+8 fonti danno spettacoli su 26.
 
 ### Teatri e luoghi
 
@@ -106,6 +106,7 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 | — | [Il Tacco di Bacco – musical](https://iltaccodibacco.it/trento/musical/) | ⚪ in pausa |  | 2026-12-17 |  |
 | — | [Il Tacco di Bacco – nightlife](https://iltaccodibacco.it/trento/nightlife/) | ⚪ in pausa |  | 2026-12-11 |  |
 | — | [Xceed – serate e club](https://xceed.me/it/trento/events) | ⚪ in pausa |  | 2026-12-11 |  |
+| Borgo Valsugana | [Comune di Borgo Valsugana – agenda](https://www.comune.borgo-valsugana.tn.it/it/eventi) | 🔵 nuova |  |  |  |
 
 ### Pagine sorvegliate (la sentinella dice se cambiano)
 

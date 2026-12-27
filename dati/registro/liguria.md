@@ -4,7 +4,7 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 ## Genova
 
-13 fonti danno spettacoli su 25.
+13 fonti danno spettacoli su 28.
 
 ### Teatri e luoghi
 
@@ -40,6 +40,9 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 | — | [Il Tacco di Bacco – nightlife](https://iltaccodibacco.it/genova/nightlife/) | ⚪ in pausa |  | 2026-12-11 |  |
 | — | [Oooh.events – biglietteria](https://oooh.events/) | ⚪ in pausa |  | 2026-12-27 |  |
 | Genova | [Politeama Genovese](https://iltaccodibacco.it/genova/politeama-genovese) | ⚪ in pausa |  | 2026-12-11 |  |
+| Chiavari | [Comune di Chiavari – agenda](https://www.comune.chiavari.ge.it/it/eventi) | 🔵 nuova |  |  |  |
+| Coreglia Ligure | [Comune di Coreglia Ligure – agenda](https://www.comune.coreglialigure.ge.it/vivere-il-comune/eventi/) | 🔵 nuova |  |  |  |
+| Zoagli | [Comune di Zoagli – agenda](https://www.comune.zoagli.ge.it/it/eventi) | 🔵 nuova |  |  |  |
 
 ### Pagine sorvegliate (la sentinella dice se cambiano)
 
@@ -78,7 +81,7 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 ## Imperia
 
-10 fonti danno spettacoli su 20.
+10 fonti danno spettacoli su 25.
 
 ### Teatri e luoghi
 
@@ -103,6 +106,11 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 | — | [Il Tacco di Bacco – nightlife](https://iltaccodibacco.it/imperia/nightlife/) | ⚪ in pausa |  | 2026-12-12 |  |
 | — | [Mentelocale – agenda della provincia](https://www.mentelocale.it/imperia/) | ⚪ in pausa |  | 2026-12-14 |  |
 | — | [Xceed – serate e club](https://xceed.me/it/sanremo/events) | ⚪ in pausa |  | 2026-12-12 |  |
+| Ceriana | [Comune di Ceriana – agenda](https://www.comune.ceriana.im.it/it-it/vivere-il-comune/eventi/) | 🔵 nuova |  |  |  |
+| Montegrosso Pian Latte | [Comune di Montegrosso Pian Latte – agenda](https://comune.montegrossopianlatte.im.it/vivere-il-comune/eventi/) | 🔵 nuova |  |  |  |
+| Ranzo | [Comune di Ranzo – agenda](https://www.comune.ranzo.im.it/it/eventi) | 🔵 nuova |  |  |  |
+| Sanremo | [Comune di Sanremo – agenda](https://www.comune.sanremo.im.it/it/eventi) | 🔵 nuova |  |  |  |
+| Ventimiglia | [Comune di Ventimiglia – agenda](https://www.comune.ventimiglia.im.it/it-it/vivere-il-comune/eventi/) | 🔵 nuova |  |  |  |
 
 ### Stagioni lette in chat
 
@@ -129,7 +137,7 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 ## La Spezia
 
-7 fonti danno spettacoli su 15.
+7 fonti danno spettacoli su 18.
 
 ### Teatri e luoghi
 
@@ -155,6 +163,9 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 | — | [Il Tacco di Bacco – jazz](https://iltaccodibacco.it/la-spezia/jazz/) | ⚪ in pausa |  | 2026-12-15 |  |
 | — | [Il Tacco di Bacco – nightlife](https://iltaccodibacco.it/la-spezia/nightlife/) | ⚪ in pausa |  | 2026-12-15 |  |
 | — | [Xceed – serate e club](https://xceed.me/it/la-spezia/events) | ⚪ in pausa |  | 2026-12-15 |  |
+| Bolano | [Comune di Bolano – agenda](https://www.comune.bolano.sp.it/it/eventi) | 🔵 nuova |  |  |  |
+| Castelnuovo Magra | [Comune di Castelnuovo Magra – agenda](https://comune.castelnuovomagra.sp.it/it-it/vivere-il-comune/eventi/) | 🔵 nuova |  |  |  |
+| La Spezia | [Comune di La Spezia – agenda](https://www.comune.laspezia.it) | 🔵 nuova |  |  |  |
 
 ### Pagine sorvegliate (la sentinella dice se cambiano)
 
@@ -167,7 +178,7 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 ## Savona
 
-8 fonti danno spettacoli su 17.
+8 fonti danno spettacoli su 20.
 
 ### Teatri e luoghi
 
@@ -193,6 +204,9 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 | — | [Il Tacco di Bacco – musical](https://iltaccodibacco.it/savona/musical/) | ⚪ in pausa |  | 2026-12-15 |  |
 | — | [Il Tacco di Bacco – nightlife](https://iltaccodibacco.it/savona/nightlife/) | ⚪ in pausa |  | 2026-12-15 |  |
 | — | [Il Tacco di Bacco – spettacoli](https://iltaccodibacco.it/savona/spettacoli/) | ⚪ in pausa |  | 2026-12-15 |  |
+| Borghetto Santo Spirito | [Comune di Borghetto Santo Spirito – agenda](https://comune.borghettosantospirito.sv.it/eventi/) | 🔵 nuova |  |  |  |
+| Cairo Montenotte | [Comune di Cairo Montenotte – agenda](https://www.comune.cairomontenotte.sv.it/it/eventi) | 🔵 nuova |  |  |  |
+| Spotorno | [Comune di Spotorno – agenda](https://comune.spotorno.sv.it/vivere-il-comune/eventi/) | 🔵 nuova |  |  |  |
 
 ### Stagioni lette in chat
 

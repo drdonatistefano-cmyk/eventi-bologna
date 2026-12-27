@@ -4,7 +4,7 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 ## Aosta
 
-5 fonti danno spettacoli su 13.
+5 fonti danno spettacoli su 18.
 
 ### Teatri e luoghi
 
@@ -28,6 +28,11 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 | — | [Il Tacco di Bacco – musical](https://iltaccodibacco.it/aosta/musical/) | ⚪ in pausa |  | 2026-12-15 |  |
 | — | [Il Tacco di Bacco – nightlife](https://iltaccodibacco.it/aosta/nightlife/) | ⚪ in pausa |  | 2026-12-15 |  |
 | — | [Xceed – serate e club](https://xceed.me/it/aosta/events) | ⚪ in pausa |  | 2026-12-15 |  |
+| Chamois | [Comune di Chamois – agenda](https://www.comune.chamois.ao.it/it-it/appuntamenti) | 🔵 nuova |  |  |  |
+| Châtillon | [Comune di Châtillon – agenda](https://www.comune.chatillon.ao.it/vivere-il-comune/eventi/) | 🔵 nuova |  |  |  |
+| Issogne | [Comune di Issogne – agenda](https://www.comune.issogne.ao.it/it-it/vivere-il-comune/eventi/) | 🔵 nuova |  |  |  |
+| Saint-Christophe | [Comune di Saint-Christophe – agenda](https://comune.saint-christophe.ao.it/vivere-il-comune/eventi) | 🔵 nuova |  |  |  |
+| Saint-Rhémy-en-Bosses | [Comune di Saint-Rhémy-en-Bosses – agenda](https://www.comune.saintrhemyenbosses.ao.it/it-it/vivere-il-comune/eventi/) | 🔵 nuova |  |  |  |
 
 ### Pagine sorvegliate (la sentinella dice se cambiano)
 

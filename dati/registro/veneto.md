@@ -4,7 +4,7 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 ## Belluno
 
-6 fonti danno spettacoli su 16.
+6 fonti danno spettacoli su 22.
 
 ### Teatri e luoghi
 
@@ -35,6 +35,12 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 | — | [Il Tacco di Bacco – musical](https://iltaccodibacco.it/belluno/musical/) | ⚪ in pausa |  | 2026-12-15 |  |
 | — | [Il Tacco di Bacco – nightlife](https://iltaccodibacco.it/belluno/nightlife/) | ⚪ in pausa |  | 2026-12-15 |  |
 | — | [Xceed – serate e club](https://xceed.me/it/belluno/events) | ⚪ in pausa |  | 2026-12-15 |  |
+| Alleghe | [Comune di Alleghe – agenda](https://www.comune.alleghe.bl.it/it/eventi) | 🔵 nuova |  |  |  |
+| Borgo Valbelluna | [Comune di Borgo Valbelluna – agenda](https://www.comune.borgovalbelluna.bl.it/it/eventi) | 🔵 nuova |  |  |  |
+| Feltre | [Comune di Feltre – agenda](https://comune.feltre.bl.it/vivere-il-comune/eventi/) | 🔵 nuova |  |  |  |
+| Lorenzago di Cadore | [Comune di Lorenzago di Cadore – agenda](https://www.comune.lorenzagodicadore.bl.it/it/eventi) | 🔵 nuova |  |  |  |
+| San Gregorio nelle Alpi | [Comune di San Gregorio nelle Alpi – agenda](https://comune.sangregorionellealpi.bl.it/vivere-il-comune/eventi/) | 🔵 nuova |  |  |  |
+| Sovramonte | [Comune di Sovramonte – agenda](https://comune.sovramonte.bl.it/vivere-il-comune/eventi/) | 🔵 nuova |  |  |  |
 
 ### Stagioni lette in chat
 
@@ -61,7 +67,7 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 ## Padova
 
-13 fonti danno spettacoli su 24.
+13 fonti danno spettacoli su 25.
 
 ### Teatri e luoghi
 
@@ -101,6 +107,7 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 | — | [Il Tacco di Bacco – nightlife](https://iltaccodibacco.it/padova/nightlife/) | ⚪ in pausa |  | 2026-12-11 |  |
 | — | [Oooh.events – biglietteria](https://oooh.events/) | ⚪ in pausa |  | 2026-12-27 |  |
 | — | [Xceed – serate e club](https://xceed.me/it/padova/events) | ⚪ in pausa |  | 2026-12-17 |  |
+| Piazzola sul Brenta | [Comune di Piazzola sul Brenta – agenda](https://www.comune.piazzolasulbrenta.pd.it/vivere-il-comune/eventi/) | 🔵 nuova |  |  |  |
 
 ### Pagine sorvegliate (la sentinella dice se cambiano)
 
@@ -130,7 +137,7 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 ## Rovigo
 
-5 fonti danno spettacoli su 14.
+5 fonti danno spettacoli su 15.
 
 ### Circuiti regionali
 
@@ -153,6 +160,7 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 | — | [Il Tacco di Bacco – nightlife](https://iltaccodibacco.it/rovigo/nightlife/) | ⚪ in pausa |  | 2026-12-15 |  |
 | — | [Il Tacco di Bacco – spettacoli](https://iltaccodibacco.it/rovigo/spettacoli/) | ⚪ in pausa |  | 2026-12-22 |  |
 | — | [Xceed – serate e club](https://xceed.me/it/rovigo/events) | ⚪ in pausa |  | 2026-12-15 |  |
+| Porto Viro | [Comune di Porto Viro – agenda](https://comune.portoviro.ro.it/vivere-il-comune/eventi/) | 🔵 nuova |  |  |  |
 
 ### Stagioni lette in chat
 
@@ -175,7 +183,7 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 ## Treviso
 
-11 fonti danno spettacoli su 18.
+11 fonti danno spettacoli su 23.
 
 ### Teatri e luoghi
 
@@ -187,6 +195,9 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 | Treviso | [Teatro Stabile del Veneto – Treviso](https://www.teatrostabileveneto.it/programma-stagione-26-27-teatro-stabile-del-veneto) | 🟢 dà spettacoli | 9 | 2026-12-26 |  |
 | Villorba | [Gigglemugs - Teatro Del Pane](https://www.teatrodelpane.it/spettacoli/spettacoli.aspx) | 🟢 dà spettacoli | 1 | 2026-12-26 |  |
 | Salgareda | [Casa di Cultura Goffredo Parise](https://www.goffredoparise.it/index.php?area=66&amp;menu=30) | ⚪ in pausa |  | 2026-12-17 |  |
+| Montebelluna | [Biblioteca Comunale](https://www.bibliotecamontebelluna.it/) | 🔵 nuova |  |  |  |
+| Montebelluna | [Memoriale Veneto Grande Guerra](http://www.memorialegrandeguerra.it/?ical=1) | 🔵 nuova |  |  |  |
+| Montebelluna | [Museo di Storia Naturale e Archeologia](http://www.museomontebelluna.it/?ical=1) | 🔵 nuova |  |  |  |
 
 ### Circuiti regionali
 
@@ -209,6 +220,8 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 | — | [Il Tacco di Bacco – nightlife](https://iltaccodibacco.it/treviso/nightlife/) | ⚪ in pausa |  | 2026-12-14 |  |
 | — | [Oooh.events – biglietteria](https://oooh.events/) | ⚪ in pausa |  | 2026-12-26 |  |
 | — | [Xceed – serate e club](https://xceed.me/it/treviso/events) | ⚪ in pausa |  | 2026-12-14 |  |
+| Possagno | [Agenda – museocanova.it](http://www.museocanova.it/?ical=1) | 🔵 nuova |  |  |  |
+| Roncade | [Comune di Roncade – agenda](https://www.comune.roncade.tv.it/it/eventi) | 🔵 nuova |  |  |  |
 
 ### Pagine sorvegliate (la sentinella dice se cambiano)
 
@@ -231,7 +244,7 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 ## Venezia
 
-12 fonti danno spettacoli su 29.
+12 fonti danno spettacoli su 32.
 
 ### Teatri e luoghi
 
@@ -276,6 +289,9 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 | — | [Il Tacco di Bacco – spettacoli](https://iltaccodibacco.it/venezia/spettacoli/) | ⚪ in pausa |  | 2026-12-10 |  |
 | — | [Oooh.events – biglietteria](https://oooh.events/) | ⚪ in pausa |  | 2026-12-26 |  |
 | — | [Zero – agenda](https://zero.eu/it/venezia/eventi/) | ⚪ in pausa |  | 2026-12-15 |  |
+| Mirano | [Comune di Mirano – agenda](https://www.comune.mirano.ve.it/it/eventi) | 🔵 nuova |  |  |  |
+| Portogruaro | [Comune di Portogruaro – agenda](https://www.comune.portogruaro.ve.it/it/eventi) | 🔵 nuova |  |  |  |
+| Spinea | [Comune di Spinea – agenda](https://www.comune.spinea.ve.it/it/eventi) | 🔵 nuova |  |  |  |
 
 ### Pagine sorvegliate (la sentinella dice se cambiano)
 
@@ -329,7 +345,7 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 ## Verona
 
-22 fonti danno spettacoli su 33.
+22 fonti danno spettacoli su 39.
 
 ### Teatri e luoghi
 
@@ -378,6 +394,12 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 | — | [Il Tacco di Bacco – nightlife](https://iltaccodibacco.it/verona/nightlife/) | ⚪ in pausa |  | 2026-12-11 |  |
 | — | [Oooh.events – biglietteria](https://oooh.events/) | ⚪ in pausa |  | 2026-12-27 |  |
 | — | [Xceed – serate e club](https://xceed.me/it/verona/events) | ⚪ in pausa |  | 2026-12-11 |  |
+| Bardolino | [Comune di Bardolino – agenda](https://www.comune.bardolino.vr.it/it/eventi) | 🔵 nuova |  |  |  |
+| Bussolengo | [Comune di Bussolengo – agenda](https://www.comune.bussolengo.vr.it/it/eventi) | 🔵 nuova |  |  |  |
+| Garda | [Comune di Garda – agenda](https://www.comune.garda.vr.it/it/eventi) | 🔵 nuova |  |  |  |
+| Grezzana | [Comune di Grezzana – agenda](https://www.comune.grezzana.vr.it/it/events) | 🔵 nuova |  |  |  |
+| Peschiera del Garda | [Comune di Peschiera del Garda – agenda](https://www.comune.peschieradelgarda.vr.it/it/eventi) | 🔵 nuova |  |  |  |
+| Villafranca di Verona | [Comune di Villafranca di Verona – agenda](https://www.comune.villafranca.vr.it/it/eventi) | 🔵 nuova |  |  |  |
 
 ### Pagine sorvegliate (la sentinella dice se cambiano)
 
@@ -401,7 +423,7 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 ## Vicenza
 
-15 fonti danno spettacoli su 23.
+15 fonti danno spettacoli su 27.
 
 ### Teatri e luoghi
 
@@ -435,6 +457,10 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 | — | [Il Tacco di Bacco – nightlife](https://iltaccodibacco.it/vicenza/nightlife/) | ⚪ in pausa |  | 2026-12-15 |  |
 | — | [Oooh.events – biglietteria](https://oooh.events/) | ⚪ in pausa |  | 2026-12-27 |  |
 | — | [Xceed – serate e club](https://xceed.me/it/vicenza/events) | ⚪ in pausa |  | 2026-12-15 |  |
+| Asiago | [Agenda – museialtovicentino.it](https://www.museialtovicentino.it/?ical=1) | 🔵 nuova |  |  |  |
+| Montecchio Maggiore | [Comune di Montecchio Maggiore – agenda](https://www.comune.montecchio-maggiore.vi.it/it/eventi) | 🔵 nuova |  |  |  |
+| Mussolente | [Comune di Mussolente – agenda](https://www.comune.mussolente.vi.it/it/eventi) | 🔵 nuova |  |  |  |
+| Schio | [Agenda – fermodellistialtovicentino.it](https://fermodellistialtovicentino.it/?ical=1) | 🔵 nuova |  |  |  |
 
 ### Stagioni lette in chat
 

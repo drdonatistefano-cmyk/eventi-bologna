@@ -4,7 +4,7 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 ## Perugia
 
-12 fonti danno spettacoli su 18.
+12 fonti danno spettacoli su 22.
 
 ### Teatri e luoghi
 
@@ -14,6 +14,8 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 | Foligno | [Teatro San Carlo di Foligno – stagione](https://www.teatrosancarlofoligno.it/stagioni/2026-27/stagione-teatrale-2026-27/) | 🟢 dà spettacoli | 5 | 2026-12-26 |  |
 | Monte Castello di Vibio | [Teatro della Concordia](https://www.teatropiccolo.it/concordia/spettacoli/) | 🟢 dà spettacoli | 2 | 2026-12-26 |  |
 | Perugia | [Teatro Morlacchi](https://www.teatrostabile.umbria.it/) | ⚪ in pausa |  | 2026-12-24 |  |
+| Perugia | [Fuseum](http://www.fuseum.eu/?ical=1) | 🔵 nuova |  |  |  |
+| Perugia | [Villa Taticchi](https://www.villataticchi.it/eventi/) | 🔵 nuova |  |  |  |
 
 ### Circuiti regionali
 
@@ -37,6 +39,8 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 | — | [Il Tacco di Bacco – classica-lirica-sinfonica](https://iltaccodibacco.it/perugia/classica-lirica-sinfonica/) | ⚪ in pausa |  | 2026-12-12 |  |
 | — | [Il Tacco di Bacco – jazz](https://iltaccodibacco.it/perugia/jazz/) | ⚪ in pausa |  | 2026-12-12 |  |
 | — | [Il Tacco di Bacco – nightlife](https://iltaccodibacco.it/perugia/nightlife/) | ⚪ in pausa |  | 2026-12-12 |  |
+| Marsciano | [Comune di Marsciano – agenda](https://www.comune.marsciano.pg.it/it/events) | 🔵 nuova |  |  |  |
+| Spoleto | [Comune di Spoleto – agenda](https://www.comune.spoleto.pg.it/it/eventi) | 🔵 nuova |  |  |  |
 
 ### Stagioni lette in chat
 
@@ -74,7 +78,7 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 ## Terni
 
-4 fonti danno spettacoli su 15.
+4 fonti danno spettacoli su 16.
 
 ### Teatri e luoghi
 
@@ -105,6 +109,7 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 | — | [Il Tacco di Bacco – jazz](https://iltaccodibacco.it/terni/jazz/) | ⚪ in pausa |  | 2026-12-15 |  |
 | — | [Il Tacco di Bacco – musical](https://iltaccodibacco.it/terni/musical/) | ⚪ in pausa |  | 2026-12-15 |  |
 | — | [Il Tacco di Bacco – nightlife](https://iltaccodibacco.it/terni/nightlife/) | ⚪ in pausa |  | 2026-12-15 |  |
+| Orvieto | [Comune di Orvieto – agenda](https://www.comune.orvieto.tr.it/it/eventi) | 🔵 nuova |  |  |  |
 
 ### Pagine sorvegliate (la sentinella dice se cambiano)
 

@@ -4,7 +4,7 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 ## Bari
 
-19 fonti danno spettacoli su 27.
+19 fonti danno spettacoli su 30.
 
 ### Teatri e luoghi
 
@@ -46,6 +46,9 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 | — | [Oooh.events – biglietteria](https://oooh.events/) | ⚪ in pausa |  | 2026-12-27 |  |
 | Bari | [Teatro Piccinni](https://iltaccodibacco.it/bari/teatro-piccinni) | ⚪ in pausa |  | 2026-12-11 |  |
 | Bari | [Teatro Team](https://iltaccodibacco.it/bari/teatro-team) | ⚪ in pausa |  | 2026-12-11 |  |
+| Altamura | [Comune di Altamura – agenda](https://www.comune.altamura.ba.it/it/eventi) | 🔵 nuova |  |  |  |
+| Conversano | [Comune di Conversano – agenda](https://www.comune.conversano.ba.it/vivere-il-comune/eventi/) | 🔵 nuova |  |  |  |
+| Rutigliano | [Comune di Rutigliano – agenda](https://www.comune.rutigliano.ba.it/vivere-il-comune/eventi/) | 🔵 nuova |  |  |  |
 
 ### Stagioni lette in chat
 
@@ -73,7 +76,7 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 ## Barletta-Andria-Trani
 
-8 fonti danno spettacoli su 12.
+8 fonti danno spettacoli su 14.
 
 ### Teatri e luoghi
 
@@ -101,6 +104,8 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 | — | [Oooh.events – biglietteria](https://oooh.events/) | 🟡 letta, 0 spettacoli |  | 2026-12-26 |  |
 | — | [Il Tacco di Bacco – danza](https://iltaccodibacco.it/barletta/danza/) | ⚪ in pausa |  | 2026-12-15 |  |
 | — | [Il Tacco di Bacco – musical](https://iltaccodibacco.it/barletta/musical/) | ⚪ in pausa |  | 2026-12-24 |  |
+| Bisceglie | [Comune di Bisceglie – agenda](https://www.comune.bisceglie.bt.it/vivere-il-comune/eventi/) | 🔵 nuova |  |  |  |
+| Spinazzola | [Comune di Spinazzola – agenda](https://www.comune.spinazzola.bt.it/vivere-il-comune/eventi/) | 🔵 nuova |  |  |  |
 
 ### Pagine sorvegliate (la sentinella dice se cambiano)
 
@@ -111,7 +116,7 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 ## Brindisi
 
-10 fonti danno spettacoli su 14.
+10 fonti danno spettacoli su 15.
 
 ### Teatri e luoghi
 
@@ -141,6 +146,7 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 | — | [Oooh.events – biglietteria](https://oooh.events/) | 🟡 letta, 0 spettacoli |  | 2026-12-26 |  |
 | — | [Giornale – brindisireport.it](https://www.brindisireport.it/eventi/) | ⚪ in pausa |  | 2026-12-16 |  |
 | — | [Xceed – serate e club](https://xceed.me/it/brindisi/events) | ⚪ in pausa |  | 2026-12-12 |  |
+| Villa Castelli | [Comune di Villa Castelli – agenda](https://comune.villacastelli.br.it/vivere-il-comune/eventi/) | 🔵 nuova |  |  |  |
 
 ### Pagine sorvegliate (la sentinella dice se cambiano)
 
@@ -154,7 +160,7 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 ## Foggia
 
-9 fonti danno spettacoli su 18.
+9 fonti danno spettacoli su 19.
 
 ### Teatri e luoghi
 
@@ -188,6 +194,7 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 | — | [Il Tacco di Bacco – jazz](https://iltaccodibacco.it/foggia/jazz/) | ⚪ in pausa |  | 2026-12-15 |  |
 | — | [Il Tacco di Bacco – musical](https://iltaccodibacco.it/foggia/musical/) | ⚪ in pausa |  | 2026-12-15 |  |
 | — | [Xceed – serate e club](https://xceed.me/it/foggia/events) | ⚪ in pausa |  | 2026-12-15 |  |
+| San Giovanni Rotondo | [Comune di San Giovanni Rotondo – agenda](https://comune.sangiovannirotondo.fg.it/it/eventi) | 🔵 nuova |  |  |  |
 
 ### Pagine sorvegliate (la sentinella dice se cambiano)
 

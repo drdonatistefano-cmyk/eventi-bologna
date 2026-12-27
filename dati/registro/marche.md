@@ -4,7 +4,7 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 ## Ancona
 
-15 fonti danno spettacoli su 26.
+15 fonti danno spettacoli su 30.
 
 ### Teatri e luoghi
 
@@ -41,6 +41,10 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 | — | [Oooh.events – biglietteria](https://oooh.events/) | ⚪ in pausa |  | 2026-12-27 |  |
 | — | [Xceed – serate e club](https://xceed.me/it/ancona/events) | ⚪ in pausa |  | 2026-12-15 |  |
 | Jesi | [Fondazione Pergolesi Spontini (Jesi)](http://www.fondazionepergolesispontini.com/?ical=1) | ⚪ in pausa |  | 2026-12-22 |  |
+| Fabriano | [Comune di Fabriano – agenda](https://comune.fabriano.an.it/eventi/) | 🔵 nuova |  |  |  |
+| Filottrano | [Comune di Filottrano – agenda](https://www.comune.filottrano.an.it/it/eventi) | 🔵 nuova |  |  |  |
+| Morro d'Alba | [Comune di Morro d'Alba – agenda](https://www.comune.morrodalba.an.it/it/eventi) | 🔵 nuova |  |  |  |
+| Senigallia | [Comune di Senigallia – agenda](https://www.comune.senigallia.an.it/vivere-il-comune/eventi/) | 🔵 nuova |  |  |  |
 
 ### Pagine sorvegliate (la sentinella dice se cambiano)
 
@@ -77,7 +81,7 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 ## Ascoli Piceno
 
-5 fonti danno spettacoli su 13.
+5 fonti danno spettacoli su 16.
 
 ### Teatri e luoghi
 
@@ -101,6 +105,9 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 | — | [Il Tacco di Bacco – musical](https://iltaccodibacco.it/ascoli-piceno/musical/) | ⚪ in pausa |  | 2026-12-15 |  |
 | — | [Il Tacco di Bacco – nightlife](https://iltaccodibacco.it/ascoli-piceno/nightlife/) | ⚪ in pausa |  | 2026-12-15 |  |
 | — | [Xceed – serate e club](https://xceed.me/it/ascoli-piceno/events) | ⚪ in pausa |  | 2026-12-15 |  |
+| Grottammare | [Comune di Grottammare – agenda](https://www.comune.grottammare.ap.it/vivere-il-comune/eventi/) | 🔵 nuova |  |  |  |
+| Offida | [Comune di Offida – agenda](https://www.comune.offida.ap.it/it/eventi) | 🔵 nuova |  |  |  |
+| San Benedetto del Tronto | [Comune di San Benedetto del Tronto – agenda](https://www.comune.sanbenedettodeltronto.ap.it/it/events) | 🔵 nuova |  |  |  |
 
 ### Pagine sorvegliate (la sentinella dice se cambiano)
 
@@ -161,7 +168,7 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 ## Macerata
 
-12 fonti danno spettacoli su 18.
+12 fonti danno spettacoli su 31.
 
 ### Teatri e luoghi
 
@@ -189,6 +196,19 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 | — | [Il Tacco di Bacco – jazz](https://iltaccodibacco.it/macerata/jazz/) | ⚪ in pausa |  | 2026-12-15 |  |
 | — | [Il Tacco di Bacco – nightlife](https://iltaccodibacco.it/macerata/nightlife/) | ⚪ in pausa |  | 2026-12-15 |  |
 | — | [Xceed – serate e club](https://xceed.me/it/macerata/events) | ⚪ in pausa |  | 2026-12-24 |  |
+| Camerino | [Comune di Camerino – agenda](https://www.comune.camerino.mc.it/vivere-il-comune/eventi/) | 🔵 nuova |  |  |  |
+| Corridonia | [Comune di Corridonia – agenda](https://www.comune.corridonia.mc.it/vivere-il-comune/eventi/) | 🔵 nuova |  |  |  |
+| Macerata | [Comune di Macerata – agenda](https://www.comune.macerata.it/vivere-il-comune/eventi/) | 🔵 nuova |  |  |  |
+| Montecassiano | [Comune di Montecassiano – agenda](https://www.comune.montecassiano.mc.it/vivere-il-comune/eventi/) | 🔵 nuova |  |  |  |
+| Montecosaro | [Comune di Montecosaro – agenda](https://www.comune.montecosaro.mc.it/vivere-il-comune/eventi/) | 🔵 nuova |  |  |  |
+| Morrovalle | [Comune di Morrovalle – agenda](https://www.comune.morrovalle.mc.it/vivere-il-comune/eventi/) | 🔵 nuova |  |  |  |
+| Petriolo | [Comune di Petriolo – agenda](https://www.comune.petriolo.mc.it/vivere-il-comune/eventi/) | 🔵 nuova |  |  |  |
+| Pieve Torina | [Comune di Pieve Torina – agenda](https://www.comune.pievetorina.mc.it/vivere-il-comune/eventi/) | 🔵 nuova |  |  |  |
+| Porto Recanati | [Comune di Porto Recanati – agenda](https://www.comune.porto-recanati.mc.it/vivere-il-comune/eventi/) | 🔵 nuova |  |  |  |
+| Serrapetrona | [Comune di Serrapetrona – agenda](https://www.comune.serrapetrona.mc.it/vivere-il-comune/eventi/) | 🔵 nuova |  |  |  |
+| Treia | [Comune di Treia – agenda](https://www.comune.treia.mc.it/vivere-il-comune/eventi/) | 🔵 nuova |  |  |  |
+| Ussita | [Comune di Ussita – agenda](https://www.comune.ussita.mc.it/vivere-il-comune/eventi/) | 🔵 nuova |  |  |  |
+| Valfornace | [Comune di Valfornace – agenda](https://www.comune.valfornace.mc.it/vivere-il-comune/eventi/) | 🔵 nuova |  |  |  |
 
 ### Stagioni lette in chat
 

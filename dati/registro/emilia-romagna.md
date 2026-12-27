@@ -4,7 +4,7 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 ## Bologna
 
-31 fonti danno spettacoli su 43.
+31 fonti danno spettacoli su 62.
 
 ### Teatri e luoghi
 
@@ -63,6 +63,25 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 | — | [Il Tacco di Bacco – danza](https://iltaccodibacco.it/bologna/danza/) | ⚪ in pausa |  | 2026-12-11 |  |
 | — | [Il Tacco di Bacco – jazz](https://iltaccodibacco.it/bologna/jazz/) | ⚪ in pausa |  | 2026-12-11 |  |
 | — | [Oooh.events – biglietteria](https://oooh.events/) | ⚪ in pausa |  | 2026-12-27 |  |
+| Argelato | [Comune di Argelato – agenda](https://www.comune.argelato.bo.it) | 🔵 nuova |  |  |  |
+| Baricella | [Comune di Baricella – agenda](https://www.comune.baricella.bo.it/it-it/vivere-il-comune/eventi/) | 🔵 nuova |  |  |  |
+| Bentivoglio | [Comune di Bentivoglio – agenda](https://www.comune.bentivoglio.bo.it) | 🔵 nuova |  |  |  |
+| Bologna | [Agenda – basilicadisanpetronio.org](http://www.basilicadisanpetronio.org/eventi/) | 🔵 nuova |  |  |  |
+| Borgo Tossignano | [Comune di Borgo Tossignano – agenda](https://www.comune.borgotossignano.bo.it) | 🔵 nuova |  |  |  |
+| Budrio | [Comune di Budrio – agenda](https://www.comune.budrio.bo.it) | 🔵 nuova |  |  |  |
+| Castel Guelfo di Bologna | [Comune di Castel Guelfo di Bologna – agenda](https://www.comune.castelguelfo.bo.it) | 🔵 nuova |  |  |  |
+| Castel Maggiore | [Comune di Castel Maggiore – agenda](https://www.comune.castel-maggiore.bo.it) | 🔵 nuova |  |  |  |
+| Castel del Rio | [Comune di Castel del Rio – agenda](https://www.comune.casteldelrio.bo.it) | 🔵 nuova |  |  |  |
+| Castello d'Argile | [Comune di Castello d'Argile – agenda](https://www.comune.castello-d-argile.bo.it) | 🔵 nuova |  |  |  |
+| Castenaso | [Comune di Castenaso – agenda](https://www.comune.castenaso.bo.it/it-it/vivere-il-comune/eventi/) | 🔵 nuova |  |  |  |
+| Galliera | [Comune di Galliera – agenda](https://www.comune.galliera.bo.it) | 🔵 nuova |  |  |  |
+| Granarolo dell'Emilia | [Comune di Granarolo dell'Emilia – agenda](https://www.comune.granarolo-dellemilia.bo.it/it-it/vivere-il-comune/eventi) | 🔵 nuova |  |  |  |
+| Malalbergo | [Comune di Malalbergo – agenda](https://www.comune.malalbergo.bo.it/it-it/vivere-il-comune/eventi/) | 🔵 nuova |  |  |  |
+| Minerbio | [Comune di Minerbio – agenda](https://www.comune.minerbio.bo.it/it-it/vivere-il-comune/eventi/) | 🔵 nuova |  |  |  |
+| Molinella | [Comune di Molinella – agenda](https://www.comune.molinella.bo.it/it/eventi) | 🔵 nuova |  |  |  |
+| Monghidoro | [Comune di Monghidoro – agenda](https://www.comune.monghidoro.bo.it/it-it/vivere-il-comune/eventi/) | 🔵 nuova |  |  |  |
+| Pianoro | [Comune di Pianoro – agenda](https://www.comune.pianoro.bo.it/it-it/vivere-il-comune/eventi/) | 🔵 nuova |  |  |  |
+| Pieve di Cento | [Comune di Pieve di Cento – agenda](https://www.comune.pievedicento.bo.it) | 🔵 nuova |  |  |  |
 
 ### Pagine sorvegliate (la sentinella dice se cambiano)
 
@@ -138,7 +157,7 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 ## Ferrara
 
-8 fonti danno spettacoli su 20.
+8 fonti danno spettacoli su 21.
 
 ### Teatri e luoghi
 
@@ -174,6 +193,7 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 | — | [Il Tacco di Bacco – danza](https://iltaccodibacco.it/ferrara/danza/) | ⚪ in pausa |  | 2026-12-11 |  |
 | — | [Il Tacco di Bacco – jazz](https://iltaccodibacco.it/ferrara/jazz/) | ⚪ in pausa |  | 2026-12-11 |  |
 | — | [Il Tacco di Bacco – nightlife](https://iltaccodibacco.it/ferrara/nightlife/) | ⚪ in pausa |  | 2026-12-10 |  |
+| Cento | [Comune di Cento – agenda](https://comune.cento.fe.it/it/eventi) | 🔵 nuova |  |  |  |
 
 ### Pagine sorvegliate (la sentinella dice se cambiano)
 
@@ -209,7 +229,7 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 ## Forlì-Cesena
 
-13 fonti danno spettacoli su 19.
+13 fonti danno spettacoli su 24.
 
 ### Teatri e luoghi
 
@@ -243,6 +263,11 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 | — | [Il Tacco di Bacco – danza](https://iltaccodibacco.it/cesena/danza/) | ⚪ in pausa |  | 2026-12-11 |  |
 | — | [Il Tacco di Bacco – jazz](https://iltaccodibacco.it/cesena/jazz/) | ⚪ in pausa |  | 2026-12-11 |  |
 | — | [Il Tacco di Bacco – nightlife](https://iltaccodibacco.it/cesena/nightlife/) | ⚪ in pausa |  | 2026-12-10 |  |
+| Forlì | [Comune di Forlì – agenda](https://www.comune.forli.fc.it/it/eventi) | 🔵 nuova |  |  |  |
+| Gambettola | [Comune di Gambettola – agenda](https://www.comune.gambettola.fc.it/it/eventi) | 🔵 nuova |  |  |  |
+| Gatteo | [Comune di Gatteo – agenda](https://www.comunegatteo.it/it/eventi) | 🔵 nuova |  |  |  |
+| San Mauro Pascoli | [Comune di San Mauro Pascoli – agenda](https://www.comune.sanmauropascoli.fc.it/it/eventi) | 🔵 nuova |  |  |  |
+| Savignano sul Rubicone | [Comune di Savignano sul Rubicone – agenda](https://www.comune.savignano-sul-rubicone.fc.it/it/eventi) | 🔵 nuova |  |  |  |
 
 ### Stagioni lette in chat
 
@@ -277,7 +302,7 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 ## Modena
 
-16 fonti danno spettacoli su 19.
+16 fonti danno spettacoli su 32.
 
 ### Teatri e luoghi
 
@@ -312,6 +337,19 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 | — | [Oooh.events – biglietteria](https://oooh.events/) | 🟢 dà spettacoli | 1 | 2026-12-27 |  |
 | — | [Il Tacco di Bacco – jazz](https://iltaccodibacco.it/modena/jazz/) | ⚪ in pausa |  | 2026-12-11 |  |
 | — | [Il Tacco di Bacco – nightlife](https://iltaccodibacco.it/modena/nightlife/) | ⚪ in pausa |  | 2026-12-10 |  |
+| Concordia sulla Secchia | [Comune di Concordia sulla Secchia – agenda](https://www.comune.concordia.mo.it) | 🔵 nuova |  |  |  |
+| Finale Emilia | [Comune di Finale Emilia – agenda](https://www.comune.finale.mo.it) | 🔵 nuova |  |  |  |
+| Fiorano Modenese | [Comune di Fiorano Modenese – agenda](https://www.comune.fiorano-modenese.mo.it) | 🔵 nuova |  |  |  |
+| Formigine | [Comune di Formigine – agenda](https://www.comune.formigine.mo.it) | 🔵 nuova |  |  |  |
+| Maranello | [Comune di Maranello – agenda](https://www.comune.maranello.mo.it) | 🔵 nuova |  |  |  |
+| Mirandola | [Comune di Mirandola – agenda](https://www.comune.mirandola.mo.it) | 🔵 nuova |  |  |  |
+| Modena | [Agenda – museocivicomodena.it](https://www.museocivicomodena.it/events/) | 🔵 nuova |  |  |  |
+| Montefiorino | [Comune di Montefiorino – agenda](https://www.comune.montefiorino.mo.it) | 🔵 nuova |  |  |  |
+| Prignano sulla Secchia | [Comune di Prignano sulla Secchia – agenda](https://www.comune.prignano.mo.it) | 🔵 nuova |  |  |  |
+| San Cesario sul Panaro | [Comune di San Cesario sul Panaro – agenda](https://www.comune.sancesariosulpanaro.mo.it) | 🔵 nuova |  |  |  |
+| San Felice sul Panaro | [Comune di San Felice sul Panaro – agenda](https://www.comune.sanfelice.mo.it) | 🔵 nuova |  |  |  |
+| San Possidonio | [Comune di San Possidonio – agenda](https://www.comune.sanpossidonio.mo.it) | 🔵 nuova |  |  |  |
+| Sassuolo | [Comune di Sassuolo – agenda](https://www.comune.sassuolo.mo.it) | 🔵 nuova |  |  |  |
 
 ### Pagine sorvegliate (la sentinella dice se cambiano)
 
@@ -350,7 +388,7 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 ## Parma
 
-12 fonti danno spettacoli su 20.
+12 fonti danno spettacoli su 21.
 
 ### Teatri e luoghi
 
@@ -386,6 +424,7 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 | — | [Il Tacco di Bacco – musical](https://iltaccodibacco.it/parma/musical/) | ⚪ in pausa |  | 2026-12-11 |  |
 | — | [Il Tacco di Bacco – nightlife](https://iltaccodibacco.it/parma/nightlife/) | ⚪ in pausa |  | 2026-12-10 |  |
 | — | [Oooh.events – biglietteria](https://oooh.events/) | ⚪ in pausa |  | 2026-12-27 |  |
+| Parma | [Comune di Parma – agenda](https://www.comune.parma.it) | 🔵 nuova |  |  |  |
 
 ### Pagine sorvegliate (la sentinella dice se cambiano)
 
@@ -448,7 +487,7 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 ## Piacenza
 
-8 fonti danno spettacoli su 16.
+8 fonti danno spettacoli su 20.
 
 ### Teatri e luoghi
 
@@ -480,6 +519,10 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 | — | [Il Tacco di Bacco – jazz](https://iltaccodibacco.it/piacenza/jazz/) | ⚪ in pausa |  | 2026-12-11 |  |
 | — | [Il Tacco di Bacco – musical](https://iltaccodibacco.it/piacenza/musical/) | ⚪ in pausa |  | 2026-12-24 |  |
 | — | [Il Tacco di Bacco – nightlife](https://iltaccodibacco.it/piacenza/nightlife/) | ⚪ in pausa |  | 2026-12-10 |  |
+| Fiorenzuola d'Arda | [Comune di Fiorenzuola d'Arda – agenda](https://www.comune.fiorenzuola.pc.it/it/eventi) | 🔵 nuova |  |  |  |
+| Gossolengo | [Comune di Gossolengo – agenda](https://www.comune.gossolengo.pc.it/it/events) | 🔵 nuova |  |  |  |
+| Piacenza | [Comune di Piacenza – agenda](https://www.comune.piacenza.it/it/eventi) | 🔵 nuova |  |  |  |
+| Rottofreno | [Comune di Rottofreno – agenda](https://www.comune.rottofreno.pc.it/it/eventi) | 🔵 nuova |  |  |  |
 
 ### Pagine sorvegliate (la sentinella dice se cambiano)
 
@@ -508,7 +551,7 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 ## Ravenna
 
-9 fonti danno spettacoli su 18.
+9 fonti danno spettacoli su 20.
 
 ### Teatri e luoghi
 
@@ -542,6 +585,8 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 | — | [Il Tacco di Bacco – danza](https://iltaccodibacco.it/ravenna/danza/) | ⚪ in pausa |  | 2026-12-11 |  |
 | — | [Il Tacco di Bacco – jazz](https://iltaccodibacco.it/ravenna/jazz/) | ⚪ in pausa |  | 2026-12-11 |  |
 | — | [Il Tacco di Bacco – nightlife](https://iltaccodibacco.it/ravenna/nightlife/) | ⚪ in pausa |  | 2026-12-11 |  |
+| — | [Agenda – micfaenza.org](https://www.micfaenza.org) | 🔵 nuova |  |  |  |
+| Russi | [Comune di Russi – agenda](https://www.comune.russi.ra.it) | 🔵 nuova |  |  |  |
 
 ### Pagine sorvegliate (la sentinella dice se cambiano)
 
@@ -584,7 +629,7 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 ## Reggio Emilia
 
-6 fonti danno spettacoli su 24.
+6 fonti danno spettacoli su 31.
 
 ### Teatri e luoghi
 
@@ -595,11 +640,11 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 | Rio Saliceto | [Teatro Comunale di Rio Saliceto – stagione](https://teatrocomunaleriosaliceto.it/) | 🟢 dà spettacoli | 8 | 2026-12-26 |  |
 | Castelnovo ne' Monti | [Teatro Bismantova](https://www.teatrobismantova.it/) | 🟡 letta, 0 spettacoli |  | 2026-12-26 |  |
 | Castelnovo ne' Monti | [Teatro Bismantova – stagione](https://www.teatrobismantova.it/spettacoli/stagione-teatrale-2027/) | 🟡 letta, 0 spettacoli |  | 2026-12-26 |  |
-| Correggio | [Teatro Asioli](https://www.teatroasioli.it/stagioni/stagione-26-27/) | 🟡 letta, 0 spettacoli |  | 2026-12-26 |  |
 | Reggio nell'Emilia | [Teatro Piccolo Orologio](https://www.mamimo.it) | 🟡 letta, 0 spettacoli |  | 2026-12-26 |  |
 | Rubiera | [Teatro Herberia di Rubiera – prosa](https://corteospitale.org/site/category/stagione-di-prosa/stagione-di-prosa-2026-27/) | 🟡 letta, 0 spettacoli |  | 2026-12-26 |  |
 | Correggio | [teatrino del Convitto Nazionale Rinaldo Corso](https://www.convittocorreggio.edu.it/evento/) | ⚪ in pausa |  | 2026-12-17 |  |
 | Gualtieri | [Teatro Sociale](https://www.teatrosocialegualtieri.it/biglietteria/) | ⚪ in pausa |  | 2026-12-25 |  |
+| Correggio | [Teatro Asioli](https://www.teatroasioli.it/?ical=1) | 🔵 nuova |  |  |  |
 | Canossa | [Arena Bosco dell'Impero](https://spettacolo.emiliaromagnacultura.it/it/) | ⛔ ferma | 3 | 2026-12-24 | 25/12/2026: portale della Regione: eventi in tutta l'Emilia-Romagna |
 | Reggio Emilia | [Teatro Municipale Valli](https://www.iteatri.re.it/rassegna/stagione-2026-2027/?month=all) | ⛔ ferma |  | 2026-12-26 | 27/12/2026: non dava più niente; il teatro lo legge «I Teatri di Reggio Emilia – stagione» |
 | Rubiera | [Teatro Herberia](https://corteospitale.org/site/it/il-teatro/) | ⛔ ferma |  | 2026-12-17 | 26/12/2026: non dava più niente; il teatro lo legge «Teatro Herberia di Rubiera – prosa» |
@@ -624,6 +669,13 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 | — | [Il Tacco di Bacco – danza](https://iltaccodibacco.it/reggio-emilia/danza/) | ⚪ in pausa |  | 2026-12-11 |  |
 | — | [Il Tacco di Bacco – jazz](https://iltaccodibacco.it/reggio-emilia/jazz/) | ⚪ in pausa |  | 2026-12-11 |  |
 | — | [Il Tacco di Bacco – nightlife](https://iltaccodibacco.it/reggio-emilia/nightlife/) | ⚪ in pausa |  | 2026-12-10 |  |
+| Campagnola Emilia | [Comune di Campagnola Emilia – agenda](https://www.comune.campagnola-emilia.re.it/vivere-il-comune/eventi/) | 🔵 nuova |  |  |  |
+| Castellarano | [Comune di Castellarano – agenda](https://www.comune.castellarano.re.it/it/eventi) | 🔵 nuova |  |  |  |
+| Montecchio Emilia | [Comune di Montecchio Emilia – agenda](https://www.comune.montecchio-emilia.re.it) | 🔵 nuova |  |  |  |
+| Novellara | [Comune di Novellara – agenda](https://www.comune.novellara.re.it) | 🔵 nuova |  |  |  |
+| San Polo d'Enza | [Comune di San Polo d'Enza – agenda](https://www.comune.sanpolodenza.re.it) | 🔵 nuova |  |  |  |
+| Sant'Ilario d'Enza | [Comune di Sant'Ilario d'Enza – agenda](https://www.comune.santilariodenza.re.it) | 🔵 nuova |  |  |  |
+| Viano | [Comune di Viano – agenda](https://www.comune.viano.re.it/it/eventi) | 🔵 nuova |  |  |  |
 
 ### Pagine sorvegliate (la sentinella dice se cambiano)
 
@@ -657,7 +709,7 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 ## Rimini
 
-7 fonti danno spettacoli su 17.
+7 fonti danno spettacoli su 23.
 
 ### Teatri e luoghi
 
@@ -690,6 +742,12 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 | — | [Il Tacco di Bacco – jazz](https://iltaccodibacco.it/rimini/jazz/) | ⚪ in pausa |  | 2026-12-11 |  |
 | — | [Il Tacco di Bacco – musical](https://iltaccodibacco.it/rimini/musical/) | ⚪ in pausa |  | 2026-12-11 |  |
 | — | [Il Tacco di Bacco – nightlife](https://iltaccodibacco.it/rimini/nightlife/) | ⚪ in pausa |  | 2026-12-10 |  |
+| Bellaria-Igea Marina | [Comune di Bellaria-Igea Marina – agenda](https://www.comune.bellaria-igea-marina.rn.it/it/eventi) | 🔵 nuova |  |  |  |
+| Misano Adriatico | [Comune di Misano Adriatico – agenda](https://comune.misano-adriatico.rn.it/it-it/vivere-il-comune/eventi/) | 🔵 nuova |  |  |  |
+| Poggio Torriana | [Comune di Poggio Torriana – agenda](https://comune.poggiotorriana.rn.it/vivere-il-comune/eventi/) | 🔵 nuova |  |  |  |
+| Riccione | [Comune di Riccione – agenda](https://www.comune.riccione.rn.it/it/eventi) | 🔵 nuova |  |  |  |
+| Rimini | [Comune di Rimini – agenda](https://www.comune.rimini.it/vivere-il-comune/eventi) | 🔵 nuova |  |  |  |
+| Santarcangelo di Romagna | [Comune di Santarcangelo di Romagna – agenda](https://www.comune.santarcangelo.rn.it/it/eventi) | 🔵 nuova |  |  |  |
 
 ### Pagine sorvegliate (la sentinella dice se cambiano)
 

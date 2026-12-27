@@ -4,7 +4,7 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 ## Alessandria
 
-9 fonti danno spettacoli su 16.
+9 fonti danno spettacoli su 25.
 
 ### Teatri e luoghi
 
@@ -28,6 +28,15 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 | — | [Il Tacco di Bacco – jazz](https://iltaccodibacco.it/alessandria/jazz/) | ⚪ in pausa |  | 2026-12-15 |  |
 | — | [Il Tacco di Bacco – musical](https://iltaccodibacco.it/alessandria/musical/) | ⚪ in pausa |  | 2026-12-15 |  |
 | — | [Il Tacco di Bacco – nightlife](https://iltaccodibacco.it/alessandria/nightlife/) | ⚪ in pausa |  | 2026-12-15 |  |
+| Casale Monferrato | [Comune di Casale Monferrato – agenda](https://comune.casale-monferrato.al.it/vivere-il-comune/eventi/) | 🔵 nuova |  |  |  |
+| Castellazzo Bormida | [Comune di Castellazzo Bormida – agenda](https://www.comune.castellazzobormida.al.it/it-it/vivere-il-comune/eventi/) | 🔵 nuova |  |  |  |
+| Gavi | [Comune di Gavi – agenda](https://www.comune.gavi.al.it/it-it/vivere-il-comune/eventi/) | 🔵 nuova |  |  |  |
+| Ozzano Monferrato | [Comune di Ozzano Monferrato – agenda](https://www.comune.ozzano.bo.it/it-it/vivere-il-comune/eventi/) | 🔵 nuova |  |  |  |
+| Predosa | [Comune di Predosa – agenda](https://comune.predosa.al.it/vivere-il-comune/eventi/) | 🔵 nuova |  |  |  |
+| Rosignano Monferrato | [Comune di Rosignano Monferrato – agenda](https://www.comune.rosignanomonferrato.al.it/it-it/appuntamenti) | 🔵 nuova |  |  |  |
+| Valenza | [Comune di Valenza – agenda](https://www.comune.valenza.al.it/it-it/vivere-il-comune/eventi/) | 🔵 nuova |  |  |  |
+| Volpedo | [Comune di Volpedo – agenda](https://www.comune.volpedo.al.it/it-it/appuntamenti) | 🔵 nuova |  |  |  |
+| Voltaggio | [Comune di Voltaggio – agenda](https://comune.voltaggio.al.it/vivere-il-comune/eventi/) | 🔵 nuova |  |  |  |
 
 ### Stagioni lette in chat
 
@@ -54,7 +63,7 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 ## Asti
 
-12 fonti danno spettacoli su 19.
+12 fonti danno spettacoli su 23.
 
 ### Teatri e luoghi
 
@@ -82,6 +91,10 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 | — | [Il Tacco di Bacco – musical](https://iltaccodibacco.it/asti/musical/) | ⚪ in pausa |  | 2026-12-15 |  |
 | — | [Il Tacco di Bacco – nightlife](https://iltaccodibacco.it/asti/nightlife/) | ⚪ in pausa |  | 2026-12-15 |  |
 | — | [Xceed – serate e club](https://xceed.me/it/asti/events) | ⚪ in pausa |  | 2026-12-15 |  |
+| Agliano Terme | [Comune di Agliano Terme – agenda](https://www.comune.aglianoterme.at.it/it/eventi) | 🔵 nuova |  |  |  |
+| Castagnole delle Lanze | [Comune di Castagnole delle Lanze – agenda](https://www.comune.castagnoledellelanze.at.it/it/eventi) | 🔵 nuova |  |  |  |
+| Castell'Alfero | [Comune di Castell'Alfero – agenda](https://www.comune.castellalfero.at.it/it/eventi) | 🔵 nuova |  |  |  |
+| San Damiano d'Asti | [Comune di San Damiano d'Asti – agenda](https://www.comune.sandamiano.at.it/it/eventi) | 🔵 nuova |  |  |  |
 
 ### Stagioni lette in chat
 
@@ -103,7 +116,7 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 ## Biella
 
-6 fonti danno spettacoli su 15.
+6 fonti danno spettacoli su 16.
 
 ### Teatri e luoghi
 
@@ -128,6 +141,7 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 | — | [Il Tacco di Bacco – jazz](https://iltaccodibacco.it/biella/jazz/) | ⚪ in pausa |  | 2026-12-15 |  |
 | — | [Il Tacco di Bacco – musical](https://iltaccodibacco.it/biella/musical/) | ⚪ in pausa |  | 2026-12-15 |  |
 | — | [Il Tacco di Bacco – nightlife](https://iltaccodibacco.it/biella/nightlife/) | ⚪ in pausa |  | 2026-12-15 |  |
+| Cossato | [Comune di Cossato – agenda](https://comune.cossato.bi.it/vivere-il-comune/eventi/) | 🔵 nuova |  |  |  |
 
 ### Stagioni lette in chat
 
@@ -147,7 +161,7 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 ## Cuneo
 
-14 fonti danno spettacoli su 22.
+14 fonti danno spettacoli su 32.
 
 ### Teatri e luoghi
 
@@ -177,6 +191,16 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 | — | [Il Tacco di Bacco – jazz](https://iltaccodibacco.it/cuneo/jazz/) | ⚪ in pausa |  | 2026-12-15 |  |
 | — | [Il Tacco di Bacco – musical](https://iltaccodibacco.it/cuneo/musical/) | ⚪ in pausa |  | 2026-12-15 |  |
 | — | [Il Tacco di Bacco – nightlife](https://iltaccodibacco.it/cuneo/nightlife/) | ⚪ in pausa |  | 2026-12-15 |  |
+| Bene Vagienna | [Comune di Bene Vagienna – agenda](https://comune.benevagienna.cn.it/vivere-il-comune/eventi/) | 🔵 nuova |  |  |  |
+| Bra | [Comune di Bra – agenda](https://www.comune.bra.cn.it/it/eventi) | 🔵 nuova |  |  |  |
+| Canale | [Comune di Canale – agenda](https://www.comune.canale.cn.it/it/events) | 🔵 nuova |  |  |  |
+| Cuneo | [Comune di Cuneo – agenda](https://www.comune.cuneo.it/vivere-il-comune/eventi/) | 🔵 nuova |  |  |  |
+| Dogliani | [Comune di Dogliani – agenda](https://comune.dogliani.cn.it/vivere-il-comune/eventi/) | 🔵 nuova |  |  |  |
+| Dronero | [Comune di Dronero – agenda](https://comune.dronero.cn.it/vivere-il-comune/eventi/) | 🔵 nuova |  |  |  |
+| Fossano | [Comune di Fossano – agenda](https://comune.fossano.cn.it/vivere-il-comune/eventi/) | 🔵 nuova |  |  |  |
+| Garessio | [Comune di Garessio – agenda](https://www.comune.garessio.cn.it/it-it/vivere-il-comune/eventi/) | 🔵 nuova |  |  |  |
+| Margarita | [Comune di Margarita – agenda](https://comune.margarita.cn.it/vivere-il-comune/eventi/) | 🔵 nuova |  |  |  |
+| Peveragno | [Comune di Peveragno – agenda](https://comune.peveragno.cn.it/vivere-il-comune/eventi/) | 🔵 nuova |  |  |  |
 
 ### Stagioni lette in chat
 
@@ -214,7 +238,7 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 ## Novara
 
-9 fonti danno spettacoli su 14.
+9 fonti danno spettacoli su 24.
 
 ### Teatri e luoghi
 
@@ -239,6 +263,16 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 | — | [Il Tacco di Bacco – jazz](https://iltaccodibacco.it/novara/jazz/) | ⚪ in pausa |  | 2026-12-15 |  |
 | — | [Il Tacco di Bacco – musical](https://iltaccodibacco.it/novara/musical/) | ⚪ in pausa |  | 2026-12-15 |  |
 | — | [Il Tacco di Bacco – nightlife](https://iltaccodibacco.it/novara/nightlife/) | ⚪ in pausa |  | 2026-12-15 |  |
+| Bellinzago Novarese | [Comune di Bellinzago Novarese – agenda](https://www.comune.bellinzago.no.it/it-it/vivere-il-comune/eventi/) | 🔵 nuova |  |  |  |
+| Casalino | [Comune di Casalino – agenda](https://www.comune.casalino.no.it/it-it/vivere-il-comune/eventi/) | 🔵 nuova |  |  |  |
+| Castelletto sopra Ticino | [Comune di Castelletto sopra Ticino – agenda](https://www.comune.castellettosopraticino.no.it/it-it/vivere-il-comune/eventi/) | 🔵 nuova |  |  |  |
+| Cressa | [Comune di Cressa – agenda](https://www.comune.cressa.no.it/it-it/vivere-il-comune/eventi/) | 🔵 nuova |  |  |  |
+| Cureggio | [Comune di Cureggio – agenda](https://www.comune.cureggio.no.it/it-it/vivere-il-comune/eventi) | 🔵 nuova |  |  |  |
+| Gattico-Veruno | [Comune di Gattico-Veruno – agenda](https://www.comune.gattico-veruno.no.it/it-it/vivere-il-comune/eventi/) | 🔵 nuova |  |  |  |
+| Grignasco | [Comune di Grignasco – agenda](https://www.comune.grignasco.no.it/it-it/vivere-il-comune/eventi/) | 🔵 nuova |  |  |  |
+| Romentino | [Comune di Romentino – agenda](https://www.comune.romentino.no.it/it-it/vivere-il-comune/eventi) | 🔵 nuova |  |  |  |
+| Sizzano | [Comune di Sizzano – agenda](https://www.comune.sizzano.no.it/it-it/appuntamenti) | 🔵 nuova |  |  |  |
+| Varallo Pombia | [Comune di Varallo Pombia – agenda](https://www.comune.varallopombia.no.it/it-it/vivere-il-comune/eventi/) | 🔵 nuova |  |  |  |
 
 ### Pagine sorvegliate (la sentinella dice se cambiano)
 
@@ -253,7 +287,7 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 ## Torino
 
-33 fonti danno spettacoli su 46.
+33 fonti danno spettacoli su 91.
 
 ### Teatri e luoghi
 
@@ -302,6 +336,51 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 | — | [Oooh.events – biglietteria](https://oooh.events/) | 🟢 dà spettacoli | 1 | 2026-12-27 |  |
 | — | [Xceed – serate e club](https://xceed.me/it/torino/events) | 🟢 dà spettacoli | 34 | 2026-12-27 |  |
 | — | [Zero – agenda](https://zero.eu/it/torino/eventi/) | ⚪ in pausa |  | 2026-12-17 |  |
+| Almese | [Comune di Almese – agenda](https://comune.almese.to.it/vivere-il-comune/eventi/) | 🔵 nuova |  |  |  |
+| Alpignano | [Comune di Alpignano – agenda](https://www.comune.alpignano.to.it/it-it/vivere-il-comune/eventi/) | 🔵 nuova |  |  |  |
+| Baldissero Torinese | [Comune di Baldissero Torinese – agenda](https://comune.baldisserotorinese.to.it/vivere-il-comune/eventi/) | 🔵 nuova |  |  |  |
+| Bardonecchia | [Comune di Bardonecchia – agenda](https://comune.bardonecchia.to.it/vivere-il-comune/eventi/) | 🔵 nuova |  |  |  |
+| Beinasco | [Comune di Beinasco – agenda](https://comune.beinasco.to.it/vivere-il-comune/eventi/) | 🔵 nuova |  |  |  |
+| Borgaro Torinese | [Comune di Borgaro Torinese – agenda](https://www.comune.borgaro-torinese.to.it/vivere-il-comune/eventi/) | 🔵 nuova |  |  |  |
+| Brandizzo | [Comune di Brandizzo – agenda](https://www.comune.brandizzo.to.it/it-it/vivere-il-comune/eventi/) | 🔵 nuova |  |  |  |
+| Bricherasio | [Comune di Bricherasio – agenda](https://www.comune.bricherasio.to.it/it-it/vivere-il-comune/eventi/) | 🔵 nuova |  |  |  |
+| Brozolo | [Comune di Brozolo – agenda](https://comune.brozolo.to.it/vivere-il-comune/eventi/) | 🔵 nuova |  |  |  |
+| Busano | [Comune di Busano – agenda](https://www.comune.busano.to.it/it-it/vivere-il-comune/eventi/) | 🔵 nuova |  |  |  |
+| Canischio | [Comune di Canischio – agenda](https://www.comune.canischio.to.it/it-it/vivere-il-comune/eventi/) | 🔵 nuova |  |  |  |
+| Caprie | [Comune di Caprie – agenda](https://www.comune.caprie.to.it/it-it/vivere-il-comune/eventi/) | 🔵 nuova |  |  |  |
+| Casalborgone | [Comune di Casalborgone – agenda](https://www.comune.casalborgone.to.it/it-it/appuntamenti) | 🔵 nuova |  |  |  |
+| Chieri | [Comune di Chieri – agenda](https://www.comune.chieri.to.it/it/eventi) | 🔵 nuova |  |  |  |
+| Chiusa di San Michele | [Comune di Chiusa di San Michele – agenda](https://www.comune.chiusadisanmichele.to.it/it-it/vivere-il-comune/eventi/) | 🔵 nuova |  |  |  |
+| Chivasso | [Comune di Chivasso – agenda](https://www.comune.chivasso.to.it/it/eventi) | 🔵 nuova |  |  |  |
+| Cuceglio | [Comune di Cuceglio – agenda](https://www.comune.cuceglio.to.it/it-it/vivere-il-comune/eventi/) | 🔵 nuova |  |  |  |
+| Cuorgnè | [Comune di Cuorgnè – agenda](https://www.comune.cuorgne.to.it/it-it/vivere-il-comune/eventi/) | 🔵 nuova |  |  |  |
+| Givoletto | [Comune di Givoletto – agenda](https://www.comune.givoletto.to.it/it-it/appuntamenti) | 🔵 nuova |  |  |  |
+| Gravere | [Comune di Gravere – agenda](https://www.comune.gravere.to.it/it-it/vivere-il-comune/eventi/) | 🔵 nuova |  |  |  |
+| Ingria | [Comune di Ingria – agenda](https://www.comune.ingria.to.it/it-it/vivere-il-comune/eventi/) | 🔵 nuova |  |  |  |
+| Locana | [Comune di Locana – agenda](https://www.comune.locana.to.it/it-it/vivere-il-comune/eventi/) | 🔵 nuova |  |  |  |
+| Mathi | [Comune di Mathi – agenda](https://comune.mathi.to.it/vivere-il-comune/eventi/) | 🔵 nuova |  |  |  |
+| Montaldo Torinese | [Comune di Montaldo Torinese – agenda](https://www.comune.montaldotorinese.to.it/it-it/vivere-il-comune/eventi/) | 🔵 nuova |  |  |  |
+| Montalenghe | [Comune di Montalenghe – agenda](https://www.comune.montalenghe.to.it/it-it/vivere-il-comune/eventi) | 🔵 nuova |  |  |  |
+| Montalto Dora | [Comune di Montalto Dora – agenda](https://www.comune.montalto-dora.to.it/it-it/vivere-il-comune/eventi/) | 🔵 nuova |  |  |  |
+| Nole | [Comune di Nole – agenda](https://www.comune.nole.to.it/it-it/appuntamenti) | 🔵 nuova |  |  |  |
+| Oglianico | [Comune di Oglianico – agenda](https://www.comune.oglianico.to.it/it-it/vivere-il-comune/eventi/) | 🔵 nuova |  |  |  |
+| Pianezza | [Comune di Pianezza – agenda](https://www.comune.pianezza.to.it/it-it/vivere-il-comune/eventi/) | 🔵 nuova |  |  |  |
+| Pino Torinese | [Comune di Pino Torinese – agenda](https://comune.pinotorinese.to.it/vivere-il-comune/eventi/) | 🔵 nuova |  |  |  |
+| Prascorsano | [Comune di Prascorsano – agenda](https://www.comune.prascorsano.to.it/it-it/vivere-il-comune/eventi/) | 🔵 nuova |  |  |  |
+| Reano | [Comune di Reano – agenda](https://www.comune.reano.to.it/it-it/vivere-il-comune/eventi/) | 🔵 nuova |  |  |  |
+| Rivara | [Comune di Rivara – agenda](https://www.comune.rivara.to.it/it-it/vivere-il-comune/eventi/) | 🔵 nuova |  |  |  |
+| Rivarolo Canavese | [Comune di Rivarolo Canavese – agenda](https://www.rivarolocanavese.it/it-it/vivere-il-comune/eventi/) | 🔵 nuova |  |  |  |
+| Salbertrand | [Comune di Salbertrand – agenda](https://comune.salbertrand.to.it/vivere-il-comune/eventi/) | 🔵 nuova |  |  |  |
+| San Benigno Canavese | [Comune di San Benigno Canavese – agenda](https://comune.sanbenignocanavese.to.it/vivere-il-comune/eventi/) | 🔵 nuova |  |  |  |
+| San Francesco al Campo | [Comune di San Francesco al Campo – agenda](https://www.comune.sanfrancescoalcampo.to.it/it-it/vivere-il-comune/eventi/) | 🔵 nuova |  |  |  |
+| San Giorgio Canavese | [Comune di San Giorgio Canavese – agenda](https://www.comune.sangiorgiocanavese.to.it/it-it/vivere-il-comune/eventi/) | 🔵 nuova |  |  |  |
+| Sauze d'Oulx | [Comune di Sauze d'Oulx – agenda](https://www.comune.sauzedoulx.to.it/it-it/vivere-il-comune/eventi) | 🔵 nuova |  |  |  |
+| Sparone | [Comune di Sparone – agenda](https://www.comune.sparone.to.it/it-it/vivere-il-comune/eventi/) | 🔵 nuova |  |  |  |
+| Susa | [Comune di Susa – agenda](https://www.comune.susa.to.it/it-it/vivere-il-comune/eventi/) | 🔵 nuova |  |  |  |
+| Val della Torre | [Comune di Val della Torre – agenda](https://www.comune.valdellatorre.to.it/it-it/vivere-il-comune/eventi/) | 🔵 nuova |  |  |  |
+| Venaus | [Comune di Venaus – agenda](https://www.comune.venaus.to.it/it-it/vivere-il-comune/eventi/) | 🔵 nuova |  |  |  |
+| Vinovo | [Comune di Vinovo – agenda](https://www.comune.vinovo.to.it/it-it/vivere-il-comune/eventi/) | 🔵 nuova |  |  |  |
+| Volpiano | [Comune di Volpiano – agenda](https://www.comune.volpiano.to.it/it-it/vivere-il-comune/eventi/) | 🔵 nuova |  |  |  |
 
 ### Stagioni lette in chat
 
@@ -410,7 +489,7 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 ## Verbano-Cusio-Ossola
 
-7 fonti danno spettacoli su 20.
+7 fonti danno spettacoli su 32.
 
 ### Teatri e luoghi
 
@@ -440,6 +519,18 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 | — | [Il Tacco di Bacco – spettacoli](https://iltaccodibacco.it/verbano/spettacoli/) | ⚪ in pausa |  | 2026-12-15 |  |
 | — | [Musei dell'Ossola – eventi](http://www.amossola.it/?ical=1) | ⚪ in pausa |  | 2026-12-21 |  |
 | — | [Xceed – serate e club](https://xceed.me/it/verbania/events) | ⚪ in pausa |  | 2026-12-26 |  |
+| Baveno | [Comune di Baveno – agenda](https://www.comune.baveno.vb.it/it-it/vivere-il-comune/eventi/) | 🔵 nuova |  |  |  |
+| Borgomezzavalle | [Comune di Borgomezzavalle – agenda](https://www.comune.borgomezzavalle.vb.it/it-it/appuntamenti) | 🔵 nuova |  |  |  |
+| Calasca-Castiglione | [Comune di Calasca-Castiglione – agenda](https://www.comune.calascacastiglione.vb.it/it-it/appuntamenti) | 🔵 nuova |  |  |  |
+| Craveggia | [Comune di Craveggia – agenda](https://www.comune.craveggia.vb.it/it-it/vivere-il-comune/eventi/) | 🔵 nuova |  |  |  |
+| Crevoladossola | [Comune di Crevoladossola – agenda](https://www.comune.crevoladossola.vb.it/it-it/vivere-il-comune/eventi/) | 🔵 nuova |  |  |  |
+| Gravellona Toce | [Comune di Gravellona Toce – agenda](https://www.comune.gravellonatoce.vb.it/it-it/vivere-il-comune/eventi/) | 🔵 nuova |  |  |  |
+| Macugnaga | [Comune di Macugnaga – agenda](https://www.comune.macugnaga.vb.it/it-it/vivere-il-comune/eventi/) | 🔵 nuova |  |  |  |
+| Malesco | [Comune di Malesco – agenda](https://www.comune.malesco.vb.it/it-it/vivere-il-comune/eventi/) | 🔵 nuova |  |  |  |
+| Premia | [Comune di Premia – agenda](https://www.comune.premia.vb.it/it-it/vivere-il-comune/eventi/) | 🔵 nuova |  |  |  |
+| Stresa | [Comune di Stresa – agenda](https://www.comune.stresa.vb.it/it-it/vivere-il-comune/eventi/) | 🔵 nuova |  |  |  |
+| Trarego Viggiona | [Comune di Trarego Viggiona – agenda](https://www.comune.traregoviggiona.vb.it/vivere-il-comune/eventi/) | 🔵 nuova |  |  |  |
+| Villette | [Comune di Villette – agenda](https://www.comune.villette.vb.it/it-it/vivere-il-comune/eventi/) | 🔵 nuova |  |  |  |
 
 ### Stagioni lette in chat
 
@@ -462,7 +553,7 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 ## Vercelli
 
-5 fonti danno spettacoli su 16.
+5 fonti danno spettacoli su 19.
 
 ### Teatri e luoghi
 
@@ -487,6 +578,9 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 | — | [Il Tacco di Bacco – musical](https://iltaccodibacco.it/vercelli/musical/) | ⚪ in pausa |  | 2026-12-15 |  |
 | — | [Il Tacco di Bacco – nightlife](https://iltaccodibacco.it/vercelli/nightlife/) | ⚪ in pausa |  | 2026-12-15 |  |
 | — | [Xceed – serate e club](https://xceed.me/it/vercelli/events) | ⚪ in pausa |  | 2026-12-15 |  |
+| Campertogno | [Comune di Campertogno – agenda](https://www.comune.campertogno.vc.it/it-it/vivere-il-comune/eventi/) | 🔵 nuova |  |  |  |
+| Postua | [Comune di Postua – agenda](https://www.comune.postua.vc.it/it-it/appuntamenti) | 🔵 nuova |  |  |  |
+| Rassa | [Comune di Rassa – agenda](https://www.comune.rassa.vc.it/it-it/vivere-il-comune/eventi/) | 🔵 nuova |  |  |  |
 
 ### Stagioni lette in chat
 

@@ -58,7 +58,7 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 ## L'Aquila
 
-8 fonti danno spettacoli su 19.
+8 fonti danno spettacoli su 22.
 
 ### Teatri e luoghi
 
@@ -86,6 +86,9 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 | — | [Il Tacco di Bacco – nightlife](https://iltaccodibacco.it/l-aquila/nightlife/) | ⚪ in pausa |  | 2026-12-15 |  |
 | — | [Il Tacco di Bacco – spettacoli](https://iltaccodibacco.it/l-aquila/spettacoli/) | ⚪ in pausa |  | 2026-12-15 |  |
 | — | [Xceed – serate e club](https://xceed.me/it/l-aquila/events) | ⚪ in pausa |  | 2026-12-15 |  |
+| Gioia dei Marsi | [Comune di Gioia dei Marsi – agenda](https://comune.gioiadeimarsi.aq.it/vivere-il-comune/eventi/) | 🔵 nuova |  |  |  |
+| Ovindoli | [Comune di Ovindoli – agenda](https://www.comune.ovindoli.aq.it/vivere-il-comune/eventi/) | 🔵 nuova |  |  |  |
+| Rivisondoli | [Comune di Rivisondoli – agenda](http://comune.rivisondoli.aq.it/vivere-il-comune/eventi/) | 🔵 nuova |  |  |  |
 
 ### Stagioni lette in chat
 
@@ -107,7 +110,7 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 ## Pescara
 
-7 fonti danno spettacoli su 16.
+7 fonti danno spettacoli su 18.
 
 ### Teatri e luoghi
 
@@ -131,6 +134,8 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 | — | [Il Tacco di Bacco – jazz](https://iltaccodibacco.it/pescara/jazz/) | ⚪ in pausa |  | 2026-12-15 |  |
 | — | [Il Tacco di Bacco – musical](https://iltaccodibacco.it/pescara/musical/) | ⚪ in pausa |  | 2026-12-24 |  |
 | — | [Il Tacco di Bacco – nightlife](https://iltaccodibacco.it/pescara/nightlife/) | ⚪ in pausa |  | 2026-12-15 |  |
+| Caramanico Terme | [Comune di Caramanico Terme – agenda](https://www.comune.caramanicoterme.pe.it/it/eventi) | 🔵 nuova |  |  |  |
+| Sant'Eufemia a Maiella | [Comune di Sant'Eufemia a Maiella – agenda](https://www.comune.santeufemiaamaiella.pe.it/it/eventi) | 🔵 nuova |  |  |  |
 
 ### Stagioni lette in chat
 

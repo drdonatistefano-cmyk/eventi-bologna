@@ -4,7 +4,7 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 ## Catanzaro
 
-6 fonti danno spettacoli su 16.
+6 fonti danno spettacoli su 18.
 
 ### Teatri e luoghi
 
@@ -30,6 +30,8 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 | — | [Mentelocale – agenda della provincia](https://www.mentelocale.it/catanzaro/) | ⚪ in pausa |  | 2026-12-15 |  |
 | — | [Oooh.events – biglietteria](https://oooh.events/) | ⚪ in pausa |  | 2026-12-26 |  |
 | — | [Xceed – serate e club](https://xceed.me/it/catanzaro/events) | ⚪ in pausa |  | 2026-12-15 |  |
+| Lamezia Terme | [Comune di Lamezia Terme – agenda](https://www.comune.lamezia-terme.cz.it/it/eventi) | 🔵 nuova |  |  |  |
+| Sant'Andrea Apostolo dello Ionio | [Comune di Sant'Andrea Apostolo dello Ionio – agenda](https://comune.santandrea.cz.it/vivere-il-comune/eventi/) | 🔵 nuova |  |  |  |
 
 ### Stagioni lette in chat
 
@@ -47,7 +49,7 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 ## Cosenza
 
-8 fonti danno spettacoli su 16.
+8 fonti danno spettacoli su 17.
 
 ### Teatri e luoghi
 
@@ -70,6 +72,7 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 | — | [Il Tacco di Bacco – musical](https://iltaccodibacco.it/cosenza/musical/) | ⚪ in pausa |  | 2026-12-15 |  |
 | — | [Il Tacco di Bacco – nightlife](https://iltaccodibacco.it/cosenza/nightlife/) | ⚪ in pausa |  | 2026-12-15 |  |
 | — | [Xceed – serate e club](https://xceed.me/it/cosenza/events) | ⚪ in pausa |  | 2026-12-15 |  |
+| Cassano all'Ionio | [Comune di Cassano all'Ionio – agenda](https://www.comune.cassanoalloionio.cs.it/it/eventi) | 🔵 nuova |  |  |  |
 
 ### Stagioni lette in chat
 
@@ -92,7 +95,7 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 ## Crotone
 
-5 fonti danno spettacoli su 14.
+5 fonti danno spettacoli su 15.
 
 ### Agende, giornali e biglietterie
 
@@ -108,6 +111,7 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 | — | [Il Tacco di Bacco – spettacoli](https://iltaccodibacco.it/crotone/spettacoli/) | ⚪ in pausa |  | 2026-12-15 |  |
 | — | [Oooh.events – biglietteria](https://oooh.events/) | ⚪ in pausa |  | 2026-12-27 |  |
 | — | [Xceed – serate e club](https://xceed.me/it/crotone/events) | ⚪ in pausa |  | 2026-12-15 |  |
+| Crotone | [Comune di Crotone – agenda](https://www.comune.crotone.it/vivere-il-comune/eventi/) | 🔵 nuova |  |  |  |
 
 ### Stagioni lette in chat
 
@@ -127,7 +131,7 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 ## Reggio Calabria
 
-14 fonti danno spettacoli su 21.
+14 fonti danno spettacoli su 22.
 
 ### Teatri e luoghi
 
@@ -154,6 +158,7 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 | — | [Il Tacco di Bacco – nightlife](https://iltaccodibacco.it/reggio-calabria/nightlife/) | ⚪ in pausa |  | 2026-12-14 |  |
 | — | [Oooh.events – biglietteria](https://oooh.events/) | ⚪ in pausa |  | 2026-12-27 |  |
 | — | [Xceed – serate e club](https://xceed.me/it/reggio-calabria/events) | ⚪ in pausa |  | 2026-12-14 |  |
+| Scilla | [Comune di Scilla – agenda](https://www.comune.scilla.rc.it/it/events) | 🔵 nuova |  |  |  |
 
 ### Stagioni lette in chat
 

@@ -58,7 +58,7 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 ## Firenze
 
-27 fonti danno spettacoli su 38.
+27 fonti danno spettacoli su 47.
 
 ### Teatri e luoghi
 
@@ -101,6 +101,15 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 | — | [Il Tacco di Bacco – nightlife](https://iltaccodibacco.it/firenze/nightlife/) | ⚪ in pausa |  | 2026-12-11 |  |
 | — | [Oooh.events – biglietteria](https://oooh.events/) | ⚪ in pausa |  | 2026-12-27 |  |
 | — | [Zero – agenda](https://zero.eu/it/firenze/eventi/) | ⚪ in pausa |  | 2026-12-15 |  |
+| Barberino Tavarnelle | [Comune di Barberino Tavarnelle – agenda](https://www.comune.barberinotavarnelle.fi.it/vivere-il-comune/eventi) | 🔵 nuova |  |  |  |
+| Cerreto Guidi | [Comune di Cerreto Guidi – agenda](https://www.comune.cerreto-guidi.fi.it/it/eventi) | 🔵 nuova |  |  |  |
+| Certaldo | [Comune di Certaldo – agenda](https://www.comune.certaldo.fi.it/it/eventi) | 🔵 nuova |  |  |  |
+| Figline e Incisa Valdarno | [Comune di Figline e Incisa Valdarno – agenda](https://www.comunefiv.it/vivere-il-comune/eventi/) | 🔵 nuova |  |  |  |
+| Impruneta | [Comune di Impruneta – agenda](https://www.comune.impruneta.fi.it/it/eventi) | 🔵 nuova |  |  |  |
+| Londa | [Comune di Londa – agenda](https://www.comune.londa.fi.it/vivere-il-comune/eventi) | 🔵 nuova |  |  |  |
+| Pontassieve | [Comune di Pontassieve – agenda](https://www.comune.pontassieve.fi.it/vivere-il-comune/eventi) | 🔵 nuova |  |  |  |
+| San Casciano in Val di Pesa | [Comune di San Casciano in Val di Pesa – agenda](https://www.comune.san-casciano-val-di-pesa.fi.it/vivere-il-comune/eventi) | 🔵 nuova |  |  |  |
+| Vinci | [Comune di Vinci – agenda](https://www.comune.vinci.fi.it/vivere-il-comune/eventi/) | 🔵 nuova |  |  |  |
 
 ### Stagioni lette in chat
 
@@ -191,7 +200,7 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 ## Grosseto
 
-11 fonti danno spettacoli su 16.
+11 fonti danno spettacoli su 19.
 
 ### Teatri e luoghi
 
@@ -215,6 +224,9 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 | — | [Il Tacco di Bacco – jazz](https://iltaccodibacco.it/grosseto/jazz/) | ⚪ in pausa |  | 2026-12-15 |  |
 | — | [Il Tacco di Bacco – nightlife](https://iltaccodibacco.it/grosseto/nightlife/) | ⚪ in pausa |  | 2026-12-15 |  |
 | — | [Xceed – serate e club](https://xceed.me/it/grosseto/events) | ⚪ in pausa |  | 2026-12-15 |  |
+| Gavorrano | [Comune di Gavorrano – agenda](https://www.comune.gavorrano.gr.it/eventi/) | 🔵 nuova |  |  |  |
+| Monte Argentario | [Comune di Monte Argentario – agenda](https://www.comune.monteargentario.gr.it/it-it/vivere-il-comune/eventi/) | 🔵 nuova |  |  |  |
+| Roccastrada | [Comune di Roccastrada – agenda](https://www.comune.roccastrada.gr.it/it-it/vivere-il-comune/eventi/) | 🔵 nuova |  |  |  |
 
 ### Stagioni lette in chat
 
@@ -290,7 +302,7 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 ## Lucca
 
-9 fonti danno spettacoli su 21.
+9 fonti danno spettacoli su 26.
 
 ### Teatri e luoghi
 
@@ -317,6 +329,11 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 | — | [Il Tacco di Bacco – spettacoli](https://iltaccodibacco.it/lucca/spettacoli/) | ⚪ in pausa |  | 2026-12-15 |  |
 | — | [Oooh.events – biglietteria](https://oooh.events/) | ⚪ in pausa |  | 2026-12-27 |  |
 | — | [Xceed – serate e club](https://xceed.me/it/lucca/events) | ⚪ in pausa |  | 2026-12-15 |  |
+| Altopascio | [Comune di Altopascio – agenda](https://www.comune.altopascio.lu.it/it/events) | 🔵 nuova |  |  |  |
+| Camaiore | [Comune di Camaiore – agenda](https://comune.camaiore.lu.it/vivere-il-comune/eventi/) | 🔵 nuova |  |  |  |
+| Capannori | [Comune di Capannori – agenda](https://www.comune.capannori.lu.it/vivere-il-comune/eventi/) | 🔵 nuova |  |  |  |
+| Castiglione di Garfagnana | [Comune di Castiglione di Garfagnana – agenda](https://comune.castiglionedigarfagnana.lu.it/vivere-il-comune/eventi/) | 🔵 nuova |  |  |  |
+| Porcari | [Comune di Porcari – agenda](https://comune.porcari.lu.it/vivere-il-comune/eventi/) | 🔵 nuova |  |  |  |
 
 ### Stagioni lette in chat
 
@@ -346,7 +363,7 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 ## Massa-Carrara
 
-5 fonti danno spettacoli su 16.
+5 fonti danno spettacoli su 17.
 
 ### Teatri e luoghi
 
@@ -369,6 +386,7 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 | — | [Il Tacco di Bacco – nightlife](https://iltaccodibacco.it/massa/nightlife/) | ⚪ in pausa |  | 2026-12-15 |  |
 | — | [Il Tacco di Bacco – spettacoli](https://iltaccodibacco.it/massa/spettacoli/) | ⚪ in pausa |  | 2026-12-15 |  |
 | — | [Xceed – serate e club](https://xceed.me/it/massa/events) | ⚪ in pausa |  | 2026-12-15 |  |
+| Carrara | [Comune di Carrara – agenda](https://www.comune.carrara.ms.it/it/eventi) | 🔵 nuova |  |  |  |
 
 ### Stagioni lette in chat
 
@@ -393,7 +411,7 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 ## Pisa
 
-11 fonti danno spettacoli su 22.
+11 fonti danno spettacoli su 26.
 
 ### Teatri e luoghi
 
@@ -424,6 +442,10 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 | — | [Il Tacco di Bacco – musical](https://iltaccodibacco.it/pisa/musical/) | ⚪ in pausa |  | 2026-12-11 |  |
 | — | [Il Tacco di Bacco – nightlife](https://iltaccodibacco.it/pisa/nightlife/) | ⚪ in pausa |  | 2026-12-11 |  |
 | — | [Oooh.events – biglietteria](https://oooh.events/) | ⚪ in pausa |  | 2026-12-26 |  |
+| Cascina | [Comune di Cascina – agenda](https://www.comune.cascina.pi.it/it/eventi) | 🔵 nuova |  |  |  |
+| Peccioli | [Comune di Peccioli – agenda](https://www.comune.peccioli.pi.it/eventi) | 🔵 nuova |  |  |  |
+| Pontedera | [Comune di Pontedera – agenda](https://www.comune.pontedera.pi.it/vivere-il-comune/eventi/) | 🔵 nuova |  |  |  |
+| San Miniato | [Comune di San Miniato – agenda](http://comune.san-miniato.pi.it/vivere-il-comune/eventi/) | 🔵 nuova |  |  |  |
 
 ### Stagioni lette in chat
 
@@ -461,7 +483,7 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 ## Pistoia
 
-6 fonti danno spettacoli su 17.
+6 fonti danno spettacoli su 23.
 
 ### Teatri e luoghi
 
@@ -486,6 +508,12 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 | — | [Il Tacco di Bacco – musical](https://iltaccodibacco.it/pistoia/musical/) | ⚪ in pausa |  | 2026-12-15 |  |
 | — | [Il Tacco di Bacco – nightlife](https://iltaccodibacco.it/pistoia/nightlife/) | ⚪ in pausa |  | 2026-12-15 |  |
 | — | [Xceed – serate e club](https://xceed.me/it/pistoia/events) | ⚪ in pausa |  | 2026-12-15 |  |
+| Buggiano | [Comune di Buggiano – agenda](https://www.comune.buggiano.pt.it/it-it/vivere-il-comune/eventi/) | 🔵 nuova |  |  |  |
+| Pieve a Nievole | [Comune di Pieve a Nievole – agenda](https://www.comune.pieve-a-nievole.pt.it/eventi) | 🔵 nuova |  |  |  |
+| Pistoia | [Comune di Pistoia – agenda](https://www.comune.pistoia.it/it/eventi) | 🔵 nuova |  |  |  |
+| Quarrata | [Comune di Quarrata – agenda](https://www.comune.quarrata.pt.it/vivere-il-comune/eventi/) | 🔵 nuova |  |  |  |
+| San Marcello Piteglio | [Comune di San Marcello Piteglio – agenda](https://www.comune.sanmarcellopiteglio.pt.it/it-it/vivere-il-comune/eventi/) | 🔵 nuova |  |  |  |
+| Serravalle Pistoiese | [Comune di Serravalle Pistoiese – agenda](https://www.comune.serravalle-pistoiese.pt.it/it/eventi) | 🔵 nuova |  |  |  |
 
 ### Stagioni lette in chat
 
@@ -515,7 +543,7 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 ## Prato
 
-7 fonti danno spettacoli su 16.
+7 fonti danno spettacoli su 18.
 
 ### Teatri e luoghi
 
@@ -542,6 +570,8 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 | — | [Il Tacco di Bacco – jazz](https://iltaccodibacco.it/prato/jazz/) | ⚪ in pausa |  | 2026-12-15 |  |
 | — | [Il Tacco di Bacco – nightlife](https://iltaccodibacco.it/prato/nightlife/) | ⚪ in pausa |  | 2026-12-15 |  |
 | — | [Xceed – serate e club](https://xceed.me/it/prato/events) | ⚪ in pausa |  | 2026-12-15 |  |
+| Vaiano | [Comune di Vaiano – agenda](https://www.comune.vaiano.po.it) | 🔵 nuova |  |  |  |
+| Vernio | [Comune di Vernio – agenda](https://www.comune.vernio.po.it) | 🔵 nuova |  |  |  |
 
 ### Pagine sorvegliate (la sentinella dice se cambiano)
 
@@ -564,7 +594,7 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 ## Siena
 
-10 fonti danno spettacoli su 23.
+10 fonti danno spettacoli su 25.
 
 ### Teatri e luoghi
 
@@ -596,6 +626,8 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 | — | [Il Tacco di Bacco – nightlife](https://iltaccodibacco.it/siena/nightlife/) | ⚪ in pausa |  | 2026-12-11 |  |
 | — | [Il Tacco di Bacco – spettacoli](https://iltaccodibacco.it/siena/spettacoli/) | ⚪ in pausa |  | 2026-12-11 |  |
 | — | [Xceed – serate e club](https://xceed.me/it/siena/events) | ⚪ in pausa |  | 2026-12-11 |  |
+| Montalcino | [Comune di Montalcino – agenda](https://www.comune.montalcino.si.it/it/eventi) | 🔵 nuova |  |  |  |
+| Monteriggioni | [Comune di Monteriggioni – agenda](https://www.comune.monteriggioni.si.it/it-it/vivere-il-comune/eventi/) | 🔵 nuova |  |  |  |
 
 ### Stagioni lette in chat
 
