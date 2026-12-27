@@ -957,7 +957,7 @@ CITTA = {
                           "Sinopoli", "Staiti", "Stignano", "Stilo", "Taurianova", "Terranova Sappo Minulio",
                           "Varapodio", "Villa San Giovanni"],
         },
-        "alias": {"reggio calabria (rc)": "Reggio di Calabria", "reggio calabria": "Reggio di Calabria"},
+        "alias": {"santo stefano di aspromonte": "Santo Stefano in Aspromonte", "gambarie": "Santo Stefano in Aspromonte", "reggio calabria (rc)": "Reggio di Calabria", "reggio calabria": "Reggio di Calabria"},
     },
     # preparata con scripts/nuova_provincia.py il 2026-12-12: perimetro dal censimento (OpenStreetMap)
     "al": {
