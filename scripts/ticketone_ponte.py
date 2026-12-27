@@ -77,7 +77,7 @@ _VUOTE = set("e and the di il la lo i gli le de del della dei in a al teatro liv
 
 def _parole(t):
     import unicodedata
-    t = unicodedata.normalize("NFD", (t or "").lower())
+    t = unicodedata.normalize("NFD", (t or "").lower().replace("’", "'"))   # 27/12/2026: «L’esorcismo» e «L'esorcismo»
     t = "".join(c for c in t if not unicodedata.combining(c)).replace("'", "")
     return {w for w in re.findall(r"[a-z0-9]+", t) if len(w) > 1 and w not in _VUOTE}
 

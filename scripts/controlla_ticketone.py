@@ -95,7 +95,7 @@ def giudica(e, per_id, extra=()):
 
 
 DUBBI = {"22427992"}   # Capodanno all'Unipol Dome: annullato nell'elenco, ma la pagina dice solo «biglietti non disponibili»
-AGENDE = re.compile(r"ticketone\.it|iltaccodibacco|mentelocale|turismo|songkick|today\.it|virgilio|zero\.eu")
+AGENDE = re.compile(r"ticketone\.it|iltaccodibacco|mentelocale|turismo|songkick|today\.it|virgilio|zero\.eu|bolognateatro")
 PARCHEGGIO = re.compile(r"(?i)^\W*(?:parcheggio|parking)\b")
 PACCHETTO = re.compile(r"(?i)\bpackage|\bpack\b|\bvip\b|\bpremium\b|\bupgrade\b|early entry|meet ?(?:&|and) ?greet")
 
@@ -128,9 +128,16 @@ def proprio_lui(titolo, nome):
 def senza_data(e, tutti):
     """La decisione per un link che non porta alla data della scheda (pagina dell'artista, della sala, numero sparito dall'elenco).
     27/12/2026, «sistema tutti i link»: con l'elenco intero si sa che cosa TicketOne vende quel giorno in quella sala."""
-    puliti = [x for x in tutti if x["url"] and x["data"] >= OGGI and not PARCHEGGIO.search(x["nome"]) and not PACCHETTO.search(x["nome"]) and proprio_lui(e["titolo"], x["nome"] + " " + x["gruppo_nome"])]
-    sala = [x for x in puliti if stesso_posto(e, x) and TP.stesso_titolo(x["luogo"], e["luogo"])]
-    qui = sorted((x for x in sala if e["data"] <= x["data"] <= e["fino"]), key=lambda x: (x["data"], x["id"]))
+    validi = [x for x in tutti if x["url"] and x["data"] >= OGGI and stesso_posto(e, x) and not PARCHEGGIO.search(x["nome"]) and not PACCHETTO.search(x["nome"])]
+    nomi = lambda x: (x["nome"], x["gruppo_nome"], re.sub(r"-?\d{5,}/?$", "", x["url"].split("/event/")[-1]).replace("-", " "))
+    # per cambiare data o sala il titolo intero deve essere lo stesso («Fs: In Viaggio» non è «Il mio viaggio al fianco delle donne»)
+    T0 = TP._parole(e["titolo"]); stessi = [x for x in validi if T0 and any(T0 <= TP._parole(n) or (TP._parole(n) and TP._parole(n) <= T0) for n in nomi(x))]
+    in_sala = lambda x: TP.stesso_titolo(x["luogo"], e["luogo"]); nei_giorni = lambda x: e["data"] <= x["data"] <= e["fino"]
+    sala = [x for x in stessi if in_sala(x)]
+    # nella stessa sala e nello stesso giorno basta riconoscere un pezzo del titolo, o due parole («Paolo Ruffini e Compagnia Mayor»)
+    qui = [x for x in validi if in_sala(x) and nei_giorni(x) and any(proprio_lui(e["titolo"], n) or len(T0 & TP._parole(n)) > 1 for n in nomi(x) if n)]
+    if not qui and e["fino"] > e["data"]: qui = [x for x in stessi if nei_giorni(x)]   # stadio con due nomi, più serate: la sala resta la nostra
+    qui.sort(key=lambda x: (x["data"], x["id"]))
     aperti = [x for x in qui if x["stato"] == "Available"]
     if aperti:
         if re.search(r"/(?:artist|eventseries)/", e["link"]) and len(aperti) > 1: return None   # più repliche: la pagina le mostra tutte
@@ -141,7 +148,7 @@ def senza_data(e, tutti):
         altre = {x["data"]: x for x in sala if x["stato"] in ("Available", "SoldOut")}
         if len(altre) == 1: return {"fai": "data", "data": next(iter(altre)), "link": next(iter(altre.values()))["url"]}
         # stesso giorno e stessa città, ma un'altra sala (il Verdi di Firenze mette nel suo programma anche il Teatro di Fiesole)
-        fuori = {x["luogo"]: x for x in puliti if x["data"] == e["data"] and stesso_posto(e, x) and x["stato"] in ("Available", "SoldOut")}
+        fuori = {x["luogo"]: x for x in stessi if x["data"] == e["data"] and x["stato"] in ("Available", "SoldOut")}
         if len(fuori) == 1:
             x = next(iter(fuori.values())); return {"fai": "sala", "sala": x["luogo"], "link": x["url"], **({"esaurito": True} if x["stato"] == "SoldOut" else {})}
     return {"fai": "togli link", "perche": "TicketOne non vende questa data"}

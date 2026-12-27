@@ -29,7 +29,10 @@ assert fai(S(AR, titolo="ORT – Orchestra"), P("5555555", "2098-03-10", "ORT - 
 x = {"biglietti": AR, "data": "2098-03-10", "fino": "2098-03-10", "luogo": "Teatro Verdi", "citta": "Firenze", "indirizzo": "x", "disp": "disponibile"}
 T.sale_note = lambda s: {"Teatro di Fiesole": ("Teatro di Fiesole", "Fiesole", "Largo Piero Farulli 1")}
 T.applica(x, {T.chiave(AR, "2098-03-10", "Firenze"): {"fai": "sala", "sala": "Teatro di Fiesole", "link": "u"}}, "fi"); assert (x["luogo"], x["citta"], x["biglietti"]) == ("Teatro di Fiesole", "Fiesole", "u")
-assert True
+assert fai(S(AR, titolo="Fs: In Viaggio"), P("5555555", "2098-03-12", "Monica Calcagni - Il mio viaggio al fianco delle donne"))[1] == "togli link"
+assert fai(S(AR, titolo="Paolo Ruffini e Compagnia Mayor Von Frinzius"), P("5555555", "2098-03-10", "Paolo Ruffini - Din Don Down"))[1] == "link"
+assert fai(S(AR, titolo="Carlo Rossi in L’esorcismo di Tonino"), P("5555555", "2098-03-10", "Carlo Rossi - L'esorcismo di Tonino"))[1] == "link"
+assert fai(S(AR, titolo="Ultimo", fino="2098-03-11"), P("5555555", "2098-03-11", "Ultimo", luogo="Stadio Scoglio"))[1] == "link"
 assert fai(S(EV), P("11111111", "2098-03-10", "Mario Rossi - VIP PACKAGE", stato="SoldOut"), P("22222222", "2098-03-10"))[2] == {"fai": "link", "link": "https://www.ticketone.it/event/x-22222222/"}, "esaurito il pacchetto, non il concerto"
 e = {"biglietti": EV, "data": "2098-03-10", "fino": "2098-03-10", "citta": "Bologna", "disp": "disponibile"}
 k = T.chiave(EV, "2098-03-10", "Bologna")
@@ -49,3 +52,9 @@ assert fai(S(EV, titolo="Mario Rossi (terza data)"), P("11111111", "2098-03-10",
 x = dict(e); T.applica(x, {k: {"fai": "esaurito", "link": "https://www.ticketone.it/event/x-22222222/"}}); assert x["disp"] == "sold out" and "22222222" in x["biglietti"]
 assert T.PACCHETTO.search("UPGRADE - Bianca Del Rio") and T.PACCHETTO.search("Moda' - Early Entry Package")
 print("link del pacchetto: riuscita")
+import re
+_a = open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "aggiorna.py"), encoding="utf-8").read()
+exec(_a[_a.index("def titolo_finto"):_a.index("def stesso_spettacolo")])
+assert titolo_finto({"artista": "Teatro Dal Verme", "luogo": "Teatro Dal Verme"}) and titolo_finto({"artista": "Dal 1854 nel cuore di Firenze", "luogo": "x"})
+assert not titolo_finto({"artista": "Mitiko", "luogo": "Mitiko"}) and not titolo_finto({"artista": "Al Cavallino Bianco", "luogo": "Teatro Cavallino Bianco"})
+print("titoli finti: riuscita")

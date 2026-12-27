@@ -122,6 +122,12 @@ def _parole_titolo(t, via=()):
     return {w for w in norm(t).split() if len(w) >= 4 and w not in GENERICHE_TITOLO and w not in via and not w.isdigit()}
 
 
+def titolo_finto(e):
+    """Vero se al posto del titolo c'è il nome del teatro o il suo motto."""
+    t = (e.get("artista") or "").strip().lower()
+    return bool(re.match(r"dal 1\d{3} nel cuore di", t)) or (t == (e.get("luogo") or "").strip().lower() and bool(re.match(r"(?:teatro|auditorium)\b", t)))
+
+
 def stesso_spettacolo(a, b):
     """27/12/2026: due fonti chiamano lo stesso spettacolo una col titolo e l'altra col protagonista («Rocco Papaleo - Perdere
     tempo mi viene facile» e «Capodanno al Teatro D'Annunzio con Rocco Papaleo»). Vale solo nello stesso luogo, giorno e ora
@@ -363,6 +369,9 @@ def main():
         if e["fino"] < oggi: passati += 1; continue
         # 5/12/2026: le «Serata Privata» del Bravo Caffè (e simili) non sono aperte al pubblico: fuori dalla guida
         if re.match(r"^\s*(serata|evento|festa|cena)\s+privat[ao]\s*$", e.get("artista") or "", re.I): privati += 1; continue
+        # 27/12/2026: il lettore ha preso il nome del teatro o il suo motto al posto del titolo («Teatro Dal Verme» al Teatro Dal Verme:
+        # erano le prove per le scuole; «Dal 1854 nel cuore di Firenze»: era Antonio Albanese, già in guida)
+        if titolo_finto(e): avvisi.append(f"{rif}: il titolo è il nome del teatro, tolto"); privati += 1; continue
         # 8/12/2026 21:23 (controllo di tutte le schede: «I mercatini di Curiosando a Castell'Arquato» fra gli Spettacoli):
         # un mercatino o una sagra non sono spettacoli
         if re.match(r"^\s*(?:i |il |la |le )?(?:mercatin[oi]|sagra|fiera)\b", e.get("artista") or "", re.I): privati += 1; continue
