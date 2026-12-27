@@ -1679,10 +1679,10 @@ function barraMostra(x,grande){var m=durataMostra(x);
     '<div class="durB"><i style="width:'+(m.frac*100).toFixed(1)+'%"></i><em style="left:'+(m.frac*100).toFixed(1)+'%"></em></div>'+
     '<div class="durN">in mostra per '+esc(m.dur)+(x.orariM?" · "+esc(x.orariM.length>60?x.orariM.slice(0,58)+"…":x.orariM):"")+"</div></div>"}
 /* 27/12/2026: alle 21:30 la scheda di un film diceva «Oggi 09:40»: per oggi si mostrano gli orari ancora da venire (dopo mezzanotte = in coda alla sera) */
-function nonPassati(l,d){if(d!==oggi)return l;var a=oraAdesso(),r=l.filter(function(h){return h>=a||(h<"05:00"&&a>="05:00")});return r.length?r:l}
+function nonPassati(l,d){if(d!==oggi)return l;var a=oraAdesso(),r=l.filter(function(h){return h>=a||(h<"05:00"&&a>="05:00")});return r}
 function quandoGrande(x){
   if(x.sez==="m")return {a:x.inizio<=oggi?"Aperta oggi":"Dal "+giorno(x.inizio),b:"fino al "+giorno(x.fine)};
-  if(x.sez==="c"){var d=giornoDi(x);return {a:d===oggi?"Oggi":d===domani?"Domani":giorno(d),b:"",orari:nonPassati((x.giorni&&x.giorni[d])||x.orariOggi||[],d)}}
+  if(x.sez==="c"){var d=giornoDi(x);var tt=(x.giorni&&x.giorni[d])||x.orariOggi||[],rr=nonPassati(tt,d),fin=tt.length&&!rr.length;return {a:fin?"Oggi, spettacoli finiti":d===oggi?"Oggi":d===domani?"Domani":giorno(d),b:"",orari:rr,finito:fin}}
   var d=giornoDi(x),o=x.ora&&!/^n\.?d\.?$/i.test(x.ora.trim())?x.ora.split(/\s*\/\s*/):[];
   return {a:d===oggi?"Oggi":d===domani?"Domani":giorno(d),b:x.fine>d?"repliche fino al "+giorno(x.fine):"",orari:o};
 }
@@ -1720,7 +1720,7 @@ function carta(x){
        (x.sez==="m"?barraMostra(x,true):"")+(x.descr?'<div class="descrS s2descr">'+esc(x.descr)+"</div>":"")+"</div>"+
      (gruppo?elencoSale(x):'<div class="s2foglio">'+
        '<button class="s2riga vaiLuogo"><span class="s2ic">'+IC.mappa+'</span><span class="s2t"><b>'+esc(x.luogo)+'</b><small>'+esc(indirizzoBreve(x.indirizzo,x.citta))+'</small></span><span class="s2va">Entra ›</span></button>'+
-       (orari.length>1||(x.sez!=="m"&&!orari.length)?'<div class="s2riga"><span class="s2ic">'+IC.cal+'</span><span class="s2t">'+(orari.length?'<span class="s2orari">'+orari.map(function(h){return "<span>"+esc(h)+"</span>"}).join("")+"</span>":"<small>Orario da confermare</small>")+"</span></div>":"")+
+       (orari.length>1||(x.sez!=="m"&&!orari.length&&!q.finito)?'<div class="s2riga"><span class="s2ic">'+IC.cal+'</span><span class="s2t">'+(orari.length?'<span class="s2orari">'+orari.map(function(h){return "<span>"+esc(h)+"</span>"}).join("")+"</span>":"<small>Orario da confermare</small>")+"</span></div>":"")+
        (prezzo?'<div class="s2riga"><span class="s2ic">'+IC.biglietti+'</span><span class="s2t"><span class="prezzoS'+(x.gratis?" verde":"")+'">'+esc(prezzo)+"</span></span></div>":"")+
      "</div>")+
    "</div>"+
