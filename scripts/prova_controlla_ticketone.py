@@ -36,3 +36,7 @@ c = dict(S(AR), citta="Casalecchio di Reno")
 assert T.diretto(c, [dict(P("11111111", "2098-03-10"), provincia="BO")]) and not T.diretto(c, [dict(P("11111111", "2098-03-10"), provincia="MI")]), "stessa sala, comune scritto in un altro modo"
 assert "v1/products" in T.API, "v2/productGroups mostra 5 date per artista: le altre risultavano «non trovate»"
 print("prova_controlla_ticketone: riuscita")
+assert fai(S(EV, titolo="Mario Rossi (terza data)"), P("11111111", "2098-03-10", "Mario Rossi - Vip Package"), P("22222222", "2098-03-10", "Mario Rossi", stato="SoldOut"))[2] == {"fai": "esaurito", "link": "https://www.ticketone.it/event/x-22222222/"}, "esaurito il biglietto normale: si dice"
+x = dict(e); T.applica(x, {k: {"fai": "esaurito", "link": "https://www.ticketone.it/event/x-22222222/"}}); assert x["disp"] == "sold out" and "22222222" in x["biglietti"]
+assert T.PACCHETTO.search("UPGRADE - Bianca Del Rio") and T.PACCHETTO.search("Moda' - Early Entry Package")
+print("link del pacchetto: riuscita")
