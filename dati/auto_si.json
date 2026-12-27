@@ -29,17 +29,20 @@
    "aggiunti": 0
   },
   "artribune": {
-   "schede": 9,
+   "schede": 8,
    "dalla memoria nazionale": 4,
-   "lette": 11,
+   "lette": 10,
    "aggiunti": 0
   },
   "mic": {
-   "nota": "modulo non letto o regione regione-toscana assente"
+   "regione": "regione-toscana",
+   "risultati": 10,
+   "schede della provincia": 2,
+   "aggiunti": 0
   },
   "siti dei musei": {
    "musei": 1,
-   "letti": 0,
+   "letti": 1,
    "aggiunti": 0
   },
   "visitromagna": {
@@ -60,28 +63,28 @@
     "in_guida": 2,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 4
+    "secondi": 3
    },
    "LaLut": {
     "sul_sito": 1,
     "in_guida": 1,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 9
+    "secondi": 7
    },
    "Teatro Play": {
     "sul_sito": 7,
     "in_guida": 7,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 4
+    "secondi": 3
    },
    "Mentelocale – agenda della provincia": {
     "sul_sito": 36,
     "in_guida": 0,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 5
+    "secondi": 4
    },
    "Oooh.events – biglietteria": {
     "sul_sito": 0,
@@ -95,35 +98,35 @@
     "in_guida": 0,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 2
+    "secondi": 3
    },
    "Toscana Spettacolo – biglietti (Sinalunga, Chiusi)": {
     "sul_sito": 13,
     "in_guida": 0,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 3
+    "secondi": 2
    },
    "Politeama e Teatro del Popolo – stagione della Valdelsa": {
-    "sul_sito": 17,
+    "sul_sito": 0,
     "in_guida": 0,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 6
+    "secondi": 40
    },
    "Teatri di Siena – Sipario Rosso": {
-    "sul_sito": 0,
+    "sul_sito": 6,
     "in_guida": 16,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 60
+    "secondi": 4
    },
    "Teatri di Siena – Sipario Blu ed Extra": {
-    "sul_sito": 0,
+    "sul_sito": 12,
     "in_guida": 5,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 25
+    "secondi": 5
    },
    "Teatro Mascagni di Chiusi – stagione": {
     "sul_sito": 3,
@@ -131,6 +134,20 @@
     "aggiunti": 0,
     "esito": "ok",
     "secondi": 2
+   },
+   "Comune di Montalcino – agenda": {
+    "sul_sito": 1,
+    "in_guida": 0,
+    "aggiunti": 0,
+    "esito": "ok",
+    "secondi": 3
+   },
+   "Comune di Monteriggioni – agenda": {
+    "sul_sito": 0,
+    "in_guida": 0,
+    "aggiunti": 0,
+    "esito": "ok",
+    "secondi": 3
    },
    "Mentelocale – schede degli ultimi mesi": {
     "sul_sito": 33,
@@ -141,9 +158,7 @@
    }
   }
  },
- "errori": [
-  "https://www.museocivicomontepulciano.it/?ical=1: <urlopen error timed out>"
- ],
+ "errori": [],
  "non_spettacoli": {
   "mostra": [],
   "visita": [
@@ -158,13 +173,13 @@
  },
  "memoria_pagine": {
   "rete": 0,
-  "memoria": 151,
+  "memoria": 152,
   "salvagente": 0
  },
  "link_ticketone": 1,
  "dai_cartelloni": 0,
  "scartate": [],
- "data": "2026-12-26T23:36",
+ "data": "2026-12-27T11:01",
  "eventi_totali": 77,
  "mostre_totali": 11
 }

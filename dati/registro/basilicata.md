@@ -10,24 +10,24 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 | comune | fonte | stato | spettacoli | letta il | nota |
 |---|---|---|---|---|---|
-| Ferrandina | [CineTeatro Bellocchio – Teatro Festival «A Mimì»](https://www.postoriservato.it/elenco-date.html?idSpace=705) | 🟢 dà spettacoli | 5 | 2026-12-26 |  |
+| Ferrandina | [CineTeatro Bellocchio – Teatro Festival «A Mimì»](https://www.postoriservato.it/elenco-date.html?idSpace=705) | 🟢 dà spettacoli | 5 | 2026-12-27 |  |
 | Matera | [Conservatorio Egidio Romualdo Duni](https://www.conservatoriomatera.it/) | ⚪ in pausa |  | 2026-12-17 |  |
 
 ### Agende, giornali e biglietterie
 
 | comune | fonte | stato | spettacoli | letta il | nota |
 |---|---|---|---|---|---|
-| — | [Il Tacco di Bacco – cabaret](https://iltaccodibacco.it/matera/cabaret/) | 🟢 dà spettacoli | 1 | 2026-12-26 |  |
-| — | [Il Tacco di Bacco – classica-lirica-sinfonica](https://iltaccodibacco.it/matera/classica-lirica-sinfonica/) | 🟢 dà spettacoli | 2 | 2026-12-26 |  |
-| — | [Il Tacco di Bacco – concerti](https://iltaccodibacco.it/matera/concerti/) | 🟢 dà spettacoli | 5 | 2026-12-26 |  |
-| — | [Il Tacco di Bacco – jazz](https://iltaccodibacco.it/matera/jazz/) | 🟢 dà spettacoli | 1 | 2026-12-26 |  |
-| — | [Il Tacco di Bacco – spettacoli](https://iltaccodibacco.it/matera/spettacoli/) | 🟢 dà spettacoli | 2 | 2026-12-26 |  |
-| — | [Oooh.events – biglietteria](https://oooh.events/) | 🟡 letta, 0 spettacoli |  | 2026-12-26 |  |
+| — | [Il Tacco di Bacco – cabaret](https://iltaccodibacco.it/matera/cabaret/) | 🟢 dà spettacoli | 1 | 2026-12-27 |  |
+| — | [Il Tacco di Bacco – classica-lirica-sinfonica](https://iltaccodibacco.it/matera/classica-lirica-sinfonica/) | 🟢 dà spettacoli | 2 | 2026-12-27 |  |
+| — | [Il Tacco di Bacco – concerti](https://iltaccodibacco.it/matera/concerti/) | 🟢 dà spettacoli | 4 | 2026-12-27 |  |
+| — | [Il Tacco di Bacco – jazz](https://iltaccodibacco.it/matera/jazz/) | 🟢 dà spettacoli | 1 | 2026-12-27 |  |
+| — | [Il Tacco di Bacco – spettacoli](https://iltaccodibacco.it/matera/spettacoli/) | 🟢 dà spettacoli | 2 | 2026-12-27 |  |
+| Matera | [Agenda – chiesadimaterairsina.it](https://www.chiesadimaterairsina.it/eventi/) | 🟡 letta, 0 spettacoli |  | 2026-12-27 |  |
 | — | [Il Tacco di Bacco – danza](https://iltaccodibacco.it/matera/danza/) | ⚪ in pausa |  | 2026-12-12 |  |
 | — | [Il Tacco di Bacco – musical](https://iltaccodibacco.it/matera/musical/) | ⚪ in pausa |  | 2026-12-12 |  |
 | — | [Il Tacco di Bacco – nightlife](https://iltaccodibacco.it/matera/nightlife/) | ⚪ in pausa |  | 2026-12-12 |  |
+| — | [Oooh.events – biglietteria](https://oooh.events/) | ⚪ in pausa |  | 2026-12-27 |  |
 | — | [Xceed – serate e club](https://xceed.me/it/matera/events) | ⚪ in pausa |  | 2026-12-12 |  |
-| Matera | [Agenda – chiesadimaterairsina.it](https://www.chiesadimaterairsina.it/eventi/) | 🔵 nuova |  |  |  |
 
 ### Pagine sorvegliate (la sentinella dice se cambiano)
 

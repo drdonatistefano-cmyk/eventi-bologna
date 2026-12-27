@@ -4,21 +4,24 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 ## Agrigento
 
-7 fonti danno spettacoli su 21.
+11 fonti danno spettacoli su 21.
 
 ### Teatri e luoghi
 
 | comune | fonte | stato | spettacoli | letta il | nota |
 |---|---|---|---|---|---|
-| Canicattì | [Teatro Sociale di Canicattì – stagione](https://canicatti.stagioneteatrale.com/spettacoli-singoli-2026-2027/) | 🟢 dà spettacoli | 4 | 2026-12-26 |  |
+| Canicattì | [Teatro Sociale di Canicattì – stagione](https://canicatti.stagioneteatrale.com/spettacoli-singoli-2026-2027/) | 🟢 dà spettacoli | 4 | 2026-12-27 |  |
 
 ### Agende, giornali e biglietterie
 
 | comune | fonte | stato | spettacoli | letta il | nota |
 |---|---|---|---|---|---|
-| — | [Il Tacco di Bacco – concerti](https://iltaccodibacco.it/agrigento/concerti/) | 🟢 dà spettacoli | 2 | 2026-12-26 |  |
-| — | [Mentelocale – agenda della provincia](https://www.mentelocale.it/agrigento/) | 🟢 dà spettacoli | 1 | 2026-12-26 |  |
-| — | [Oooh.events – biglietteria](https://oooh.events/) | 🟡 letta, 0 spettacoli |  | 2026-12-26 |  |
+| — | [Il Tacco di Bacco – concerti](https://iltaccodibacco.it/agrigento/concerti/) | 🟢 dà spettacoli | 2 | 2026-12-27 |  |
+| — | [Mentelocale – agenda della provincia](https://www.mentelocale.it/agrigento/) | 🟢 dà spettacoli | 1 | 2026-12-27 |  |
+| Campobello di Licata | [Comune di Campobello di Licata – agenda](https://www.comune.campobellodilicata.ag.it/it/eventi) | 🟢 dà spettacoli | 1 | 2026-12-27 |  |
+| Canicattì | [Comune di Canicattì – agenda](https://www.comune.canicatti.ag.it/it/eventi) | 🟢 dà spettacoli | 1 | 2026-12-27 |  |
+| Ravanusa | [Comune di Ravanusa – agenda](https://www.comune.ravanusa.ag.it/vivere-il-comune/eventi/) | 🟢 dà spettacoli | 1 | 2026-12-27 |  |
+| San Biagio Platani | [Comune di San Biagio Platani – agenda](https://www.comune.sanbiagioplatani.ag.it/eventi/) | 🟢 dà spettacoli | 1 | 2026-12-27 |  |
 | — | [Giornale – agrigentonotizie.it](https://www.agrigentonotizie.it/eventi/) | ⚪ in pausa |  | 2026-12-25 |  |
 | — | [Il Tacco di Bacco – cabaret](https://iltaccodibacco.it/agrigento/cabaret/) | ⚪ in pausa |  | 2026-12-15 |  |
 | — | [Il Tacco di Bacco – classica-lirica-sinfonica](https://iltaccodibacco.it/agrigento/classica-lirica-sinfonica/) | ⚪ in pausa |  | 2026-12-15 |  |
@@ -27,11 +30,8 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 | — | [Il Tacco di Bacco – musical](https://iltaccodibacco.it/agrigento/musical/) | ⚪ in pausa |  | 2026-12-15 |  |
 | — | [Il Tacco di Bacco – nightlife](https://iltaccodibacco.it/agrigento/nightlife/) | ⚪ in pausa |  | 2026-12-15 |  |
 | — | [Il Tacco di Bacco – spettacoli](https://iltaccodibacco.it/agrigento/spettacoli/) | ⚪ in pausa |  | 2026-12-15 |  |
+| — | [Oooh.events – biglietteria](https://oooh.events/) | ⚪ in pausa |  | 2026-12-27 |  |
 | — | [Xceed – serate e club](https://xceed.me/it/agrigento/events) | ⚪ in pausa |  | 2026-12-15 |  |
-| Campobello di Licata | [Comune di Campobello di Licata – agenda](https://www.comune.campobellodilicata.ag.it/it/eventi) | 🔵 nuova |  |  |  |
-| Canicattì | [Comune di Canicattì – agenda](https://www.comune.canicatti.ag.it/it/eventi) | 🔵 nuova |  |  |  |
-| Ravanusa | [Comune di Ravanusa – agenda](https://www.comune.ravanusa.ag.it/vivere-il-comune/eventi/) | 🔵 nuova |  |  |  |
-| San Biagio Platani | [Comune di San Biagio Platani – agenda](https://www.comune.sanbiagioplatani.ag.it/eventi/) | 🔵 nuova |  |  |  |
 
 ### Stagioni lette in chat
 
@@ -60,17 +60,17 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 | comune | fonte | stato | spettacoli | letta il | nota |
 |---|---|---|---|---|---|
-| Caltanissetta | [Stagione teatrale nazionale di Caltanissetta](https://comune.caltanissetta.it/it/eventi/stagione-teatrale-2026-27) | 🟢 dà spettacoli | 6 | 2026-12-26 |  |
-| Caltanissetta | [Teatro Regina Margherita – stagione](https://www.comune.caltanissetta.it/it/news/100648/teatro-regina-margherita-presentata-la-stagione-teatrale-nazionale-2026-27) | 🟢 dà spettacoli | 5 | 2026-12-26 |  |
-| Gela | [Teatro Antidoto di Gela – stagione](https://gela.stagioneteatrale.com/) | 🟢 dà spettacoli | 4 | 2026-12-26 |  |
+| Caltanissetta | [Stagione teatrale nazionale di Caltanissetta](https://comune.caltanissetta.it/it/eventi/stagione-teatrale-2026-27) | 🟢 dà spettacoli | 6 | 2026-12-27 |  |
+| Caltanissetta | [Teatro Regina Margherita – stagione](https://www.comune.caltanissetta.it/it/news/100648/teatro-regina-margherita-presentata-la-stagione-teatrale-nazionale-2026-27) | 🟢 dà spettacoli | 5 | 2026-12-27 |  |
+| Gela | [Teatro Antidoto di Gela – stagione](https://gela.stagioneteatrale.com/) | 🟢 dà spettacoli | 4 | 2026-12-27 |  |
 
 ### Agende, giornali e biglietterie
 
 | comune | fonte | stato | spettacoli | letta il | nota |
 |---|---|---|---|---|---|
-| — | [Il Tacco di Bacco – cabaret](https://iltaccodibacco.it/caltanissetta/cabaret/) | 🟢 dà spettacoli | 1 | 2026-12-26 |  |
-| — | [Il Tacco di Bacco – concerti](https://iltaccodibacco.it/caltanissetta/concerti/) | 🟢 dà spettacoli | 1 | 2026-12-26 |  |
-| — | [Oooh.events – biglietteria](https://oooh.events/) | 🟡 letta, 0 spettacoli |  | 2026-12-26 |  |
+| — | [Il Tacco di Bacco – cabaret](https://iltaccodibacco.it/caltanissetta/cabaret/) | 🟢 dà spettacoli | 1 | 2026-12-27 |  |
+| — | [Il Tacco di Bacco – concerti](https://iltaccodibacco.it/caltanissetta/concerti/) | 🟢 dà spettacoli | 1 | 2026-12-27 |  |
+| San Cataldo | [Comune di San Cataldo – agenda](https://comune.san-cataldo.cl.it/it-it/vivere-il-comune/eventi/) | 🟡 letta, 0 spettacoli |  | 2026-12-27 |  |
 | — | [Il Tacco di Bacco – classica-lirica-sinfonica](https://iltaccodibacco.it/caltanissetta/classica-lirica-sinfonica/) | ⚪ in pausa |  | 2026-12-15 |  |
 | — | [Il Tacco di Bacco – danza](https://iltaccodibacco.it/caltanissetta/danza/) | ⚪ in pausa |  | 2026-12-15 |  |
 | — | [Il Tacco di Bacco – jazz](https://iltaccodibacco.it/caltanissetta/jazz/) | ⚪ in pausa |  | 2026-12-15 |  |
@@ -78,8 +78,8 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 | — | [Il Tacco di Bacco – nightlife](https://iltaccodibacco.it/caltanissetta/nightlife/) | ⚪ in pausa |  | 2026-12-15 |  |
 | — | [Il Tacco di Bacco – spettacoli](https://iltaccodibacco.it/caltanissetta/spettacoli/) | ⚪ in pausa |  | 2026-12-15 |  |
 | — | [Mentelocale – agenda della provincia](https://www.mentelocale.it/caltanissetta/) | ⚪ in pausa |  | 2026-12-15 |  |
+| — | [Oooh.events – biglietteria](https://oooh.events/) | ⚪ in pausa |  | 2026-12-27 |  |
 | — | [Xceed – serate e club](https://xceed.me/it/caltanissetta/events) | ⚪ in pausa |  | 2026-12-15 |  |
-| San Cataldo | [Comune di San Cataldo – agenda](https://comune.san-cataldo.cl.it/it-it/vivere-il-comune/eventi/) | 🔵 nuova |  |  |  |
 
 ### Stagioni lette in chat
 
@@ -99,7 +99,7 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 ## Catania
 
-18 fonti danno spettacoli su 31.
+22 fonti danno spettacoli su 31.
 
 ### Teatri e luoghi
 
@@ -126,18 +126,18 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 | — | [Il Tacco di Bacco – classica-lirica-sinfonica](https://iltaccodibacco.it/catania/classica-lirica-sinfonica/) | 🟢 dà spettacoli | 1 | 2026-12-27 |  |
 | — | [Il Tacco di Bacco – concerti](https://iltaccodibacco.it/catania/concerti/) | 🟢 dà spettacoli | 14 | 2026-12-27 |  |
 | — | [Il Tacco di Bacco – spettacoli](https://iltaccodibacco.it/catania/spettacoli/) | 🟢 dà spettacoli | 7 | 2026-12-27 |  |
-| — | [Xceed – serate e club](https://xceed.me/it/catania/events) | 🟢 dà spettacoli | 17 | 2026-12-27 |  |
+| — | [Xceed – serate e club](https://xceed.me/it/catania/events) | 🟢 dà spettacoli | 14 | 2026-12-27 |  |
+| Aci Castello | [Comune di Aci Castello – agenda](https://www.comune.acicastello.ct.it/vivere-il-comune/eventi/) | 🟢 dà spettacoli | 1 | 2026-12-27 |  |
+| Gravina di Catania | [Comune di Gravina di Catania – agenda](https://www.comune.gravina-di-catania.ct.it/it/events) | 🟢 dà spettacoli | 1 | 2026-12-27 |  |
+| Pedara | [Comune di Pedara – agenda](https://www.comune.pedara.ct.it/it/eventi) | 🟢 dà spettacoli | 1 | 2026-12-27 |  |
+| Scordia | [Comune di Scordia – agenda](https://www.comune.scordia.ct.it/eventi/) | 🟢 dà spettacoli | 1 | 2026-12-27 |  |
+| Biancavilla | [Comune di Biancavilla – agenda](https://www.comune.biancavilla.ct.it/it/eventi) | 🟡 letta, 0 spettacoli |  | 2026-12-27 |  |
+| San Gregorio di Catania | [Comune di San Gregorio di Catania – agenda](https://www.comune.sangregoriodicatania.ct.it/it/eventi) | 🟡 letta, 0 spettacoli |  | 2026-12-27 |  |
 | — | [Il Tacco di Bacco – danza](https://iltaccodibacco.it/catania/danza/) | ⚪ in pausa |  | 2026-12-15 |  |
 | — | [Il Tacco di Bacco – jazz](https://iltaccodibacco.it/catania/jazz/) | ⚪ in pausa |  | 2026-12-15 |  |
 | — | [Il Tacco di Bacco – musical](https://iltaccodibacco.it/catania/musical/) | ⚪ in pausa |  | 2026-12-15 |  |
 | — | [Il Tacco di Bacco – nightlife](https://iltaccodibacco.it/catania/nightlife/) | ⚪ in pausa |  | 2026-12-15 |  |
 | — | [Oooh.events – biglietteria](https://oooh.events/) | ⚪ in pausa |  | 2026-12-26 |  |
-| Aci Castello | [Comune di Aci Castello – agenda](https://www.comune.acicastello.ct.it/vivere-il-comune/eventi/) | 🔵 nuova |  |  |  |
-| Biancavilla | [Comune di Biancavilla – agenda](https://www.comune.biancavilla.ct.it/it/eventi) | 🔵 nuova |  |  |  |
-| Gravina di Catania | [Comune di Gravina di Catania – agenda](https://www.comune.gravina-di-catania.ct.it/it/events) | 🔵 nuova |  |  |  |
-| Pedara | [Comune di Pedara – agenda](https://www.comune.pedara.ct.it/it/eventi) | 🔵 nuova |  |  |  |
-| San Gregorio di Catania | [Comune di San Gregorio di Catania – agenda](https://www.comune.sangregoriodicatania.ct.it/it/eventi) | 🔵 nuova |  |  |  |
-| Scordia | [Comune di Scordia – agenda](https://www.comune.scordia.ct.it/eventi/) | 🔵 nuova |  |  |  |
 
 ### Stagioni lette in chat
 
@@ -169,13 +169,12 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 | comune | fonte | stato | spettacoli | letta il | nota |
 |---|---|---|---|---|---|
-| Enna | [Teatro Neglia – La stagione più vicina alle stelle](https://ennavivi.it/ennatale-2026-e-la-stagione-piu-vicina-alle-stelle) | 🟢 dà spettacoli | 10 | 2026-12-26 |  |
+| Enna | [Teatro Neglia – La stagione più vicina alle stelle](https://ennavivi.it/ennatale-2026-e-la-stagione-piu-vicina-alle-stelle) | 🟢 dà spettacoli | 10 | 2026-12-27 |  |
 
 ### Agende, giornali e biglietterie
 
 | comune | fonte | stato | spettacoli | letta il | nota |
 |---|---|---|---|---|---|
-| — | [Oooh.events – biglietteria](https://oooh.events/) | 🟡 letta, 0 spettacoli |  | 2026-12-26 |  |
 | — | [Il Tacco di Bacco – cabaret](https://iltaccodibacco.it/enna/cabaret/) | ⚪ in pausa |  | 2026-12-15 |  |
 | — | [Il Tacco di Bacco – classica-lirica-sinfonica](https://iltaccodibacco.it/enna/classica-lirica-sinfonica/) | ⚪ in pausa |  | 2026-12-15 |  |
 | — | [Il Tacco di Bacco – concerti](https://iltaccodibacco.it/enna/concerti/) | ⚪ in pausa |  | 2026-12-15 |  |
@@ -185,6 +184,7 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 | — | [Il Tacco di Bacco – nightlife](https://iltaccodibacco.it/enna/nightlife/) | ⚪ in pausa |  | 2026-12-15 |  |
 | — | [Il Tacco di Bacco – spettacoli](https://iltaccodibacco.it/enna/spettacoli/) | ⚪ in pausa |  | 2026-12-15 |  |
 | — | [Mentelocale – agenda della provincia](https://www.mentelocale.it/enna/) | ⚪ in pausa |  | 2026-12-24 |  |
+| — | [Oooh.events – biglietteria](https://oooh.events/) | ⚪ in pausa |  | 2026-12-27 |  |
 | — | [Xceed – serate e club](https://xceed.me/it/enna/events) | ⚪ in pausa |  | 2026-12-15 |  |
 
 ### Stagioni lette in chat
@@ -204,7 +204,7 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 ## Messina
 
-13 fonti danno spettacoli su 23.
+15 fonti danno spettacoli su 23.
 
 ### Teatri e luoghi
 
@@ -223,6 +223,8 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 | — | [Il Tacco di Bacco – concerti](https://iltaccodibacco.it/messina/concerti/) | 🟢 dà spettacoli | 4 | 2026-12-27 |  |
 | — | [Il Tacco di Bacco – spettacoli](https://iltaccodibacco.it/messina/spettacoli/) | 🟢 dà spettacoli | 2 | 2026-12-27 |  |
 | — | [Mentelocale – agenda della provincia](https://www.mentelocale.it/messina/) | 🟢 dà spettacoli | 38 | 2026-12-27 |  |
+| Castell'Umberto | [Comune di Castell'Umberto – agenda](https://comune.castellumberto.me.it/vivere-il-comune/eventi/) | 🟢 dà spettacoli | 2 | 2026-12-27 |  |
+| Galati Mamertino | [Comune di Galati Mamertino – agenda](https://www.comune.galatimamertino.me.it/it/eventi) | 🟢 dà spettacoli | 1 | 2026-12-27 |  |
 | — | [Il Tacco di Bacco – classica-lirica-sinfonica](https://iltaccodibacco.it/messina/classica-lirica-sinfonica/) | ⚪ in pausa |  | 2026-12-15 |  |
 | — | [Il Tacco di Bacco – danza](https://iltaccodibacco.it/messina/danza/) | ⚪ in pausa |  | 2026-12-15 |  |
 | — | [Il Tacco di Bacco – jazz](https://iltaccodibacco.it/messina/jazz/) | ⚪ in pausa |  | 2026-12-15 |  |
@@ -230,8 +232,6 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 | — | [Il Tacco di Bacco – nightlife](https://iltaccodibacco.it/messina/nightlife/) | ⚪ in pausa |  | 2026-12-15 |  |
 | — | [Oooh.events – biglietteria](https://oooh.events/) | ⚪ in pausa |  | 2026-12-27 |  |
 | — | [Xceed – serate e club](https://xceed.me/it/messina/events) | ⚪ in pausa |  | 2026-12-15 |  |
-| Castell'Umberto | [Comune di Castell'Umberto – agenda](https://comune.castellumberto.me.it/vivere-il-comune/eventi/) | 🔵 nuova |  |  |  |
-| Galati Mamertino | [Comune di Galati Mamertino – agenda](https://www.comune.galatimamertino.me.it/it/eventi) | 🔵 nuova |  |  |  |
 
 ### Stagioni lette in chat
 
@@ -256,7 +256,7 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 ## Palermo
 
-16 fonti danno spettacoli su 32.
+22 fonti danno spettacoli su 32.
 
 ### Teatri e luoghi
 
@@ -276,12 +276,18 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 | comune | fonte | stato | spettacoli | letta il | nota |
 |---|---|---|---|---|---|
+| — | [Agenda – museoartecontemporanea.it](https://www.museoartecontemporanea.it/?ical=1) | 🟢 dà spettacoli | 1 | 2026-12-27 |  |
 | — | [Giornale – palermotoday.it](https://www.palermotoday.it/eventi/) | 🟢 dà spettacoli | 19 | 2026-12-27 |  |
 | — | [Il Tacco di Bacco – cabaret](https://iltaccodibacco.it/palermo/cabaret/) | 🟢 dà spettacoli | 3 | 2026-12-27 |  |
 | — | [Il Tacco di Bacco – concerti](https://iltaccodibacco.it/palermo/concerti/) | 🟢 dà spettacoli | 15 | 2026-12-27 |  |
 | — | [Il Tacco di Bacco – musical](https://iltaccodibacco.it/palermo/musical/) | 🟢 dà spettacoli | 2 | 2026-12-27 |  |
 | — | [Il Tacco di Bacco – spettacoli](https://iltaccodibacco.it/palermo/spettacoli/) | 🟢 dà spettacoli | 9 | 2026-12-27 |  |
 | — | [Xceed – serate e club](https://xceed.me/it/palermo/events) | 🟢 dà spettacoli | 3 | 2026-12-27 |  |
+| Bagheria | [Comune di Bagheria – agenda](https://www.comune.bagheria.pa.it/it/eventi) | 🟢 dà spettacoli | 2 | 2026-12-27 |  |
+| Bompietro | [Comune di Bompietro – agenda](https://www.comune.bompietro.pa.it/it/events) | 🟢 dà spettacoli | 1 | 2026-12-27 |  |
+| Campofelice di Roccella | [Comune di Campofelice di Roccella – agenda](https://comune.campofelicediroccella.pa.it/vivere-il-comune/eventi/) | 🟢 dà spettacoli | 1 | 2026-12-27 |  |
+| Palermo | [Comune di Palermo – agenda](https://www.comune.palermo.it/vivere-il-comune/eventi/) | 🟢 dà spettacoli | 9 | 2026-12-27 |  |
+| Villabate | [Comune di Villabate – agenda](https://comune.villabate.pa.it/vivere-il-comune/eventi/) | 🟢 dà spettacoli | 1 | 2026-12-27 |  |
 | — | [Il Tacco di Bacco – classica-lirica-sinfonica](https://iltaccodibacco.it/palermo/classica-lirica-sinfonica/) | ⚪ in pausa |  | 2026-12-17 |  |
 | — | [Il Tacco di Bacco – danza](https://iltaccodibacco.it/palermo/danza/) | ⚪ in pausa |  | 2026-12-11 |  |
 | — | [Il Tacco di Bacco – jazz](https://iltaccodibacco.it/palermo/jazz/) | ⚪ in pausa |  | 2026-12-24 |  |
@@ -289,12 +295,6 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 | — | [Oooh.events – biglietteria](https://oooh.events/) | ⚪ in pausa |  | 2026-12-27 |  |
 | Palermo | [Teatro Biondo](https://iltaccodibacco.it/palermo/teatro-biondo) | ⚪ in pausa |  | 2026-12-11 |  |
 | Palermo | [Teatro Massimo](https://iltaccodibacco.it/palermo/teatro-massimo) | ⚪ in pausa |  | 2026-12-11 |  |
-| — | [Agenda – museoartecontemporanea.it](https://www.museoartecontemporanea.it/?ical=1) | 🔵 nuova |  |  |  |
-| Bagheria | [Comune di Bagheria – agenda](https://www.comune.bagheria.pa.it/it/eventi) | 🔵 nuova |  |  |  |
-| Bompietro | [Comune di Bompietro – agenda](https://www.comune.bompietro.pa.it/it/events) | 🔵 nuova |  |  |  |
-| Campofelice di Roccella | [Comune di Campofelice di Roccella – agenda](https://comune.campofelicediroccella.pa.it/vivere-il-comune/eventi/) | 🔵 nuova |  |  |  |
-| Palermo | [Comune di Palermo – agenda](https://www.comune.palermo.it/vivere-il-comune/eventi/) | 🔵 nuova |  |  |  |
-| Villabate | [Comune di Villabate – agenda](https://comune.villabate.pa.it/vivere-il-comune/eventi/) | 🔵 nuova |  |  |  |
 
 ### Stagioni lette in chat
 
@@ -326,7 +326,7 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 ## Ragusa
 
-9 fonti danno spettacoli su 22.
+13 fonti danno spettacoli su 22.
 
 ### Teatri e luoghi
 
@@ -334,8 +334,8 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 |---|---|---|---|---|---|
 | Comiso | [Spazio Naselli di Comiso – stagione](https://spazionaselli.it/stagione-teatrale-2026-27/) | 🟢 dà spettacoli | 7 | 2026-12-27 |  |
 | Modica | [Teatro Garibaldi di Modica – stagione](https://www.fondazioneteatrogaribaldi.it/) | 🟢 dà spettacoli | 14 | 2026-12-27 |  |
-| Ragusa | [Teatro Duemila – stagione](https://ragusa.stagioneteatrale.com/) | 🟡 letta, 0 spettacoli |  | 2026-12-27 |  |
-| Ragusa | [Teatro Perracchio – stagione](https://perracchio.stagioneteatrale.com/) | 🟡 letta, 0 spettacoli |  | 2026-12-27 |  |
+| Ragusa | [Teatro Duemila – stagione](https://ragusa.stagioneteatrale.com/) | 🟢 dà spettacoli | 6 | 2026-12-27 |  |
+| Ragusa | [Teatro Perracchio – stagione](https://perracchio.stagioneteatrale.com/) | 🟢 dà spettacoli | 5 | 2026-12-27 |  |
 
 ### Agende, giornali e biglietterie
 
@@ -344,6 +344,9 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 | — | [Il Tacco di Bacco – spettacoli](https://iltaccodibacco.it/ragusa/spettacoli/) | 🟢 dà spettacoli | 2 | 2026-12-27 |  |
 | — | [Mentelocale – agenda della provincia](https://www.mentelocale.it/ragusa/) | 🟢 dà spettacoli | 1 | 2026-12-27 |  |
 | — | [Oooh.events – biglietteria](https://oooh.events/) | 🟢 dà spettacoli | 1 | 2026-12-27 |  |
+| Ragusa | [Comune di Ragusa – agenda](https://www.comune.ragusa.it/it/eventi) | 🟢 dà spettacoli | 6 | 2026-12-27 |  |
+| Santa Croce Camerina | [Comune di Santa Croce Camerina – agenda](https://comune.santa-croce-camerina.rg.it/vivere-il-comune/eventi/) | 🟢 dà spettacoli | 1 | 2026-12-27 |  |
+| Comiso | [Comune di Comiso – agenda](https://www.comune.comiso.rg.it/vivere-il-comune/eventi/) | 🟡 letta, 0 spettacoli |  | 2026-12-27 |  |
 | — | [Il Tacco di Bacco – cabaret](https://iltaccodibacco.it/ragusa/cabaret/) | ⚪ in pausa |  | 2026-12-15 |  |
 | — | [Il Tacco di Bacco – classica-lirica-sinfonica](https://iltaccodibacco.it/ragusa/classica-lirica-sinfonica/) | ⚪ in pausa |  | 2026-12-15 |  |
 | — | [Il Tacco di Bacco – concerti](https://iltaccodibacco.it/ragusa/concerti/) | ⚪ in pausa |  | 2026-12-15 |  |
@@ -352,9 +355,6 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 | — | [Il Tacco di Bacco – musical](https://iltaccodibacco.it/ragusa/musical/) | ⚪ in pausa |  | 2026-12-15 |  |
 | — | [Il Tacco di Bacco – nightlife](https://iltaccodibacco.it/ragusa/nightlife/) | ⚪ in pausa |  | 2026-12-15 |  |
 | — | [Xceed – serate e club](https://xceed.me/it/ragusa/events) | ⚪ in pausa |  | 2026-12-15 |  |
-| Comiso | [Comune di Comiso – agenda](https://www.comune.comiso.rg.it/vivere-il-comune/eventi/) | 🔵 nuova |  |  |  |
-| Ragusa | [Comune di Ragusa – agenda](https://www.comune.ragusa.it/it/eventi) | 🔵 nuova |  |  |  |
-| Santa Croce Camerina | [Comune di Santa Croce Camerina – agenda](https://comune.santa-croce-camerina.rg.it/vivere-il-comune/eventi/) | 🔵 nuova |  |  |  |
 
 ### Stagioni lette in chat
 
@@ -376,13 +376,13 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 ## Siracusa
 
-6 fonti danno spettacoli su 18.
+7 fonti danno spettacoli su 18.
 
 ### Teatri e luoghi
 
 | comune | fonte | stato | spettacoli | letta il | nota |
 |---|---|---|---|---|---|
-| Siracusa | [Teatro Massimo di Siracusa – stagione](https://www.teatromassimosiracusa.it/stagione-teatrale-2026-27/) | 🟢 dà spettacoli | 6 | 2026-12-26 |  |
+| Siracusa | [Teatro Massimo di Siracusa – stagione](https://www.teatromassimosiracusa.it/stagione-teatrale-2026-27/) | 🟢 dà spettacoli | 6 | 2026-12-27 |  |
 | Noto | [Tenuta San Marco](https://www.tenutasanmarco.com/it/location-eventi-noto-sicilia) | ⚪ in pausa |  | 2026-12-17 |  |
 | Siracusa | [Teatro Massimo Città di Siracusa – stagione](https://www.teatromassimosiracusa.it/stagione-teatrale-2026-27/) | ⛔ ferma | 6 | 2026-12-26 | 26/12/2026: stessa pagina letta due volte; resta «Teatro Massimo di Siracusa – stagione» |
 
@@ -390,19 +390,19 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 | comune | fonte | stato | spettacoli | letta il | nota |
 |---|---|---|---|---|---|
-| — | [Il Tacco di Bacco – concerti](https://iltaccodibacco.it/siracusa/concerti/) | 🟢 dà spettacoli | 3 | 2026-12-26 |  |
-| — | [Il Tacco di Bacco – spettacoli](https://iltaccodibacco.it/siracusa/spettacoli/) | 🟢 dà spettacoli | 1 | 2026-12-26 |  |
-| — | [Mentelocale – agenda della provincia](https://www.mentelocale.it/siracusa/) | 🟢 dà spettacoli | 14 | 2026-12-26 |  |
-| — | [Oooh.events – biglietteria](https://oooh.events/) | 🟡 letta, 0 spettacoli |  | 2026-12-26 |  |
+| — | [Il Tacco di Bacco – concerti](https://iltaccodibacco.it/siracusa/concerti/) | 🟢 dà spettacoli | 3 | 2026-12-27 |  |
+| — | [Il Tacco di Bacco – spettacoli](https://iltaccodibacco.it/siracusa/spettacoli/) | 🟢 dà spettacoli | 1 | 2026-12-27 |  |
+| — | [Mentelocale – agenda della provincia](https://www.mentelocale.it/siracusa/) | 🟢 dà spettacoli | 14 | 2026-12-27 |  |
+| Buccheri | [Comune di Buccheri – agenda](https://comune.buccheri.sr.it/vivere-il-comune/eventi/) | 🟢 dà spettacoli | 1 | 2026-12-27 |  |
+| Augusta | [Comune di Augusta – agenda](https://www.comune.augusta.sr.it/events/) | 🟡 letta, 0 spettacoli |  | 2026-12-27 |  |
 | — | [Il Tacco di Bacco – cabaret](https://iltaccodibacco.it/siracusa/cabaret/) | ⚪ in pausa |  | 2026-12-15 |  |
 | — | [Il Tacco di Bacco – classica-lirica-sinfonica](https://iltaccodibacco.it/siracusa/classica-lirica-sinfonica/) | ⚪ in pausa |  | 2026-12-15 |  |
 | — | [Il Tacco di Bacco – danza](https://iltaccodibacco.it/siracusa/danza/) | ⚪ in pausa |  | 2026-12-15 |  |
 | — | [Il Tacco di Bacco – jazz](https://iltaccodibacco.it/siracusa/jazz/) | ⚪ in pausa |  | 2026-12-15 |  |
 | — | [Il Tacco di Bacco – musical](https://iltaccodibacco.it/siracusa/musical/) | ⚪ in pausa |  | 2026-12-15 |  |
 | — | [Il Tacco di Bacco – nightlife](https://iltaccodibacco.it/siracusa/nightlife/) | ⚪ in pausa |  | 2026-12-15 |  |
+| — | [Oooh.events – biglietteria](https://oooh.events/) | ⚪ in pausa |  | 2026-12-27 |  |
 | — | [Xceed – serate e club](https://xceed.me/it/siracusa/events) | ⚪ in pausa |  | 2026-12-15 |  |
-| Augusta | [Comune di Augusta – agenda](https://www.comune.augusta.sr.it/events/) | 🔵 nuova |  |  |  |
-| Buccheri | [Comune di Buccheri – agenda](https://comune.buccheri.sr.it/vivere-il-comune/eventi/) | 🔵 nuova |  |  |  |
 
 ### Stagioni lette in chat
 
@@ -424,13 +424,13 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 ## Trapani
 
-7 fonti danno spettacoli su 19.
+10 fonti danno spettacoli su 19.
 
 ### Teatri e luoghi
 
 | comune | fonte | stato | spettacoli | letta il | nota |
 |---|---|---|---|---|---|
-| Trapani | [Cineteatro Ariston di Trapani – rassegna teatrale](https://www.cineteatroariston.trapani.it/rassegna-teatrale-2026-2027/) | 🟢 dà spettacoli | 5 | 2026-12-26 |  |
+| Trapani | [Cineteatro Ariston di Trapani – rassegna teatrale](https://www.cineteatroariston.trapani.it/rassegna-teatrale-2026-2027/) | 🟢 dà spettacoli | 5 | 2026-12-27 |  |
 | Mazara del Vallo | [Dance Works](https://www.danceworks.it/category/spettacoli/) | ⚪ in pausa |  | 2026-12-17 |  |
 | Trapani | [CineTeatro Ariston – rassegna teatrale](https://www.cineteatroariston.trapani.it/rassegna-teatrale-2026-2027/) | ⛔ ferma | 5 | 2026-12-26 | 26/12/2026: stessa pagina letta due volte; resta «Cineteatro Ariston di Trapani – rassegna teatrale» |
 
@@ -438,20 +438,20 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 | comune | fonte | stato | spettacoli | letta il | nota |
 |---|---|---|---|---|---|
-| — | [Il Tacco di Bacco – concerti](https://iltaccodibacco.it/trapani/concerti/) | 🟢 dà spettacoli | 1 | 2026-12-26 |  |
-| — | [Il Tacco di Bacco – musical](https://iltaccodibacco.it/trapani/musical/) | 🟢 dà spettacoli | 1 | 2026-12-26 |  |
-| — | [Il Tacco di Bacco – spettacoli](https://iltaccodibacco.it/trapani/spettacoli/) | 🟢 dà spettacoli | 2 | 2026-12-26 |  |
-| — | [Mentelocale – agenda della provincia](https://www.mentelocale.it/trapani/) | 🟢 dà spettacoli | 8 | 2026-12-26 |  |
-| — | [Oooh.events – biglietteria](https://oooh.events/) | 🟡 letta, 0 spettacoli |  | 2026-12-26 |  |
+| — | [Il Tacco di Bacco – concerti](https://iltaccodibacco.it/trapani/concerti/) | 🟢 dà spettacoli | 1 | 2026-12-27 |  |
+| — | [Il Tacco di Bacco – musical](https://iltaccodibacco.it/trapani/musical/) | 🟢 dà spettacoli | 1 | 2026-12-27 |  |
+| — | [Il Tacco di Bacco – spettacoli](https://iltaccodibacco.it/trapani/spettacoli/) | 🟢 dà spettacoli | 2 | 2026-12-27 |  |
+| — | [Mentelocale – agenda della provincia](https://www.mentelocale.it/trapani/) | 🟢 dà spettacoli | 8 | 2026-12-27 |  |
+| Marsala | [Comune di Marsala – agenda](https://www.comune.marsala.tp.it/it/events) | 🟢 dà spettacoli | 1 | 2026-12-27 |  |
+| Mazara del Vallo | [Comune di Mazara del Vallo – agenda](https://www.comune.mazaradelvallo.tp.it/it/eventi) | 🟢 dà spettacoli | 1 | 2026-12-27 |  |
+| Salemi | [Comune di Salemi – agenda](https://www.comune.salemi.trapani.it/it/eventi) | 🟢 dà spettacoli | 2 | 2026-12-27 |  |
 | — | [Il Tacco di Bacco – cabaret](https://iltaccodibacco.it/trapani/cabaret/) | ⚪ in pausa |  | 2026-12-24 |  |
 | — | [Il Tacco di Bacco – classica-lirica-sinfonica](https://iltaccodibacco.it/trapani/classica-lirica-sinfonica/) | ⚪ in pausa |  | 2026-12-15 |  |
 | — | [Il Tacco di Bacco – danza](https://iltaccodibacco.it/trapani/danza/) | ⚪ in pausa |  | 2026-12-15 |  |
 | — | [Il Tacco di Bacco – jazz](https://iltaccodibacco.it/trapani/jazz/) | ⚪ in pausa |  | 2026-12-15 |  |
 | — | [Il Tacco di Bacco – nightlife](https://iltaccodibacco.it/trapani/nightlife/) | ⚪ in pausa |  | 2026-12-15 |  |
+| — | [Oooh.events – biglietteria](https://oooh.events/) | ⚪ in pausa |  | 2026-12-27 |  |
 | — | [Xceed – serate e club](https://xceed.me/it/trapani/events) | ⚪ in pausa |  | 2026-12-15 |  |
-| Marsala | [Comune di Marsala – agenda](https://www.comune.marsala.tp.it/it/events) | 🔵 nuova |  |  |  |
-| Mazara del Vallo | [Comune di Mazara del Vallo – agenda](https://www.comune.mazaradelvallo.tp.it/it/eventi) | 🔵 nuova |  |  |  |
-| Salemi | [Comune di Salemi – agenda](https://www.comune.salemi.trapani.it/it/eventi) | 🔵 nuova |  |  |  |
 
 ### Stagioni lette in chat
 

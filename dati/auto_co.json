@@ -1,14 +1,5 @@
 {
- "aggiunti": [
-  "2027-01-31 Note da un Altro Mondo – Teatro Comunale San Teodoro (Teatro San Teodoro di Cantù – stagione 26-27)",
-  "2027-02-07 Super Iris 3000 – Teatro Comunale San Teodoro (Teatro San Teodoro di Cantù – stagione 26-27)",
-  "2027-02-20 Musica Illuminata per Alessandro Volta – Teatro Comunale San Teodoro (Teatro San Teodoro di Cantù – stagione 26-27)",
-  "2027-02-28 Clown Spaventati Panettieri – Teatro Comunale San Teodoro (Teatro San Teodoro di Cantù – stagione 26-27)",
-  "2027-03-07 Quartetti in Cerca d’Autore – Teatro Comunale San Teodoro (Teatro San Teodoro di Cantù – stagione 26-27)",
-  "2027-03-14 La Famiglia Carlucci – Teatro Comunale San Teodoro (Teatro San Teodoro di Cantù – stagione 26-27)",
-  "2027-03-20 Concerto di Pasqua – Teatro Comunale San Teodoro (Teatro San Teodoro di Cantù – stagione 26-27)",
-  "2027-04-17 Čaikovskij a Sanremo – Teatro Comunale San Teodoro (Teatro San Teodoro di Cantù – stagione 26-27)"
- ],
+ "aggiunti": [],
  "link_biglietti": 0,
  "fonti": {
   "DICE locali": {
@@ -28,7 +19,7 @@
    "pagine nazionali (tutta Italia)": 457
   },
   "Il Tacco di Bacco – mostre": {
-   "letti": 1,
+   "letti": 0,
    "aggiunti": 0,
    "esito": "ok"
   },
@@ -49,7 +40,10 @@
    "aggiunti": 0
   },
   "mic": {
-   "nota": "modulo non letto o regione regione-lombardia assente"
+   "regione": "regione-lombardia",
+   "risultati": 0,
+   "schede della provincia": 0,
+   "aggiunti": 0
   },
   "siti dei musei": {
    "musei": 0,
@@ -63,11 +57,11 @@
   },
   "siti dei locali": {
    "Il Tacco di Bacco – concerti": {
-    "sul_sito": 9,
+    "sul_sito": 8,
     "in_guida": 0,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 1
+    "secondi": 2
    },
    "Il Tacco di Bacco – spettacoli": {
     "sul_sito": 1,
@@ -88,21 +82,21 @@
     "in_guida": 0,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 6
+    "secondi": 5
    },
    "Giornale – quicomo.it": {
     "sul_sito": 3,
     "in_guida": 0,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 6
+    "secondi": 7
    },
    "Club Modà": {
-    "sul_sito": 2,
+    "sul_sito": 0,
     "in_guida": 2,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 3
+    "secondi": 2
    },
    "Mentelocale – agenda della provincia": {
     "sul_sito": 12,
@@ -116,42 +110,56 @@
     "in_guida": 0,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 138
+    "secondi": 142
    },
    "Stagioni lette in chat": {
     "sul_sito": 3,
     "in_guida": 0,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 140
+    "secondi": 144
    },
    "Accademia dei Trasformati – rassegna Gener-Azioni": {
     "sul_sito": 9,
     "in_guida": 9,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 2
+    "secondi": 3
    },
    "Teatro Fumagalli di Cantù – programma": {
     "sul_sito": 7,
     "in_guida": 8,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 8
+    "secondi": 3
    },
    "Teatro San Teodoro di Cantù – prossimi spettacoli": {
     "sul_sito": 3,
-    "in_guida": 8,
+    "in_guida": 16,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 10
+    "secondi": 5
    },
    "Teatro San Teodoro di Cantù – stagione 26-27": {
     "sul_sito": 14,
     "in_guida": 16,
-    "aggiunti": 8,
+    "aggiunti": 0,
     "esito": "ok",
-    "secondi": 5
+    "secondi": 6
+   },
+   "Comune di Cermenate – agenda": {
+    "sul_sito": 1,
+    "in_guida": 0,
+    "aggiunti": 0,
+    "esito": "ok",
+    "secondi": 7
+   },
+   "Comune di Erba – agenda": {
+    "sul_sito": 5,
+    "in_guida": 0,
+    "aggiunti": 0,
+    "esito": "ok",
+    "secondi": 13
    },
    "Mentelocale – schede degli ultimi mesi": {
     "sul_sito": 12,
@@ -165,20 +173,25 @@
  "errori": [],
  "non_spettacoli": [
   "Il Tacco di Bacco – concerti: Alla scoperta di Morricone (genere non riconoscibile)",
-  "Il Tacco di Bacco – concerti: Enrico Nigiotti (genere non riconoscibile)",
   "Giornale – quicomo.it: Capodanno al Casinò di Campione, arriva Mietta: musica, magia e cena di gala vis (non è uno spettacolo)",
   "Mentelocale – agenda della provincia: Andrea Bocelli (genere non riconoscibile)",
+  "Comune di Cermenate – agenda: Calendario eventi 2026 (genere non riconoscibile)",
+  "Comune di Erba – agenda: Santo Natale 2026 (altro, tipo scritto dalla fonte)",
+  "Comune di Erba – agenda: 17° Trofeo Gianluca Citterio (altro, tipo scritto dalla fonte)",
+  "Comune di Erba – agenda: Vette di crescita (altro, tipo scritto dalla fonte)",
+  "Comune di Erba – agenda: Festa di Sant'Antonio (altro, tipo scritto dalla fonte)",
+  "Comune di Erba – agenda: Vette di crescita (altro, tipo scritto dalla fonte)",
   "Mentelocale – schede degli ultimi mesi: Andrea Bocelli (genere non riconoscibile)"
  ],
  "memoria_pagine": {
-  "rete": 2,
-  "memoria": 131,
+  "rete": 12,
+  "memoria": 123,
   "salvagente": 0
  },
  "link_ticketone": 0,
  "dai_cartelloni": 0,
  "scartate": [],
- "data": "2026-12-27T00:19",
- "eventi_totali": 95,
+ "data": "2026-12-27T11:06",
+ "eventi_totali": 94,
  "mostre_totali": 5
 }

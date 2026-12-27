@@ -4,7 +4,7 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 ## Bari
 
-19 fonti danno spettacoli su 30.
+22 fonti danno spettacoli su 30.
 
 ### Teatri e luoghi
 
@@ -42,13 +42,13 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 | — | [Il Tacco di Bacco – musical](https://iltaccodibacco.it/bari/musical/) | 🟢 dà spettacoli | 15 | 2026-12-27 |  |
 | — | [Il Tacco di Bacco – nightlife](https://iltaccodibacco.it/bari/nightlife/) | 🟢 dà spettacoli | 7 | 2026-12-27 |  |
 | — | [Il Tacco di Bacco – spettacoli](https://iltaccodibacco.it/bari/spettacoli/) | 🟢 dà spettacoli | 55 | 2026-12-27 |  |
-| — | [Xceed – serate e club](https://xceed.me/it/bari/events) | 🟢 dà spettacoli | 18 | 2026-12-27 |  |
+| — | [Xceed – serate e club](https://xceed.me/it/bari/events) | 🟢 dà spettacoli | 17 | 2026-12-27 |  |
+| Altamura | [Comune di Altamura – agenda](https://www.comune.altamura.ba.it/it/eventi) | 🟢 dà spettacoli | 1 | 2026-12-27 |  |
+| Conversano | [Comune di Conversano – agenda](https://www.comune.conversano.ba.it/vivere-il-comune/eventi/) | 🟢 dà spettacoli | 1 | 2026-12-27 |  |
+| Rutigliano | [Comune di Rutigliano – agenda](https://www.comune.rutigliano.ba.it/vivere-il-comune/eventi/) | 🟢 dà spettacoli | 1 | 2026-12-27 |  |
 | — | [Oooh.events – biglietteria](https://oooh.events/) | ⚪ in pausa |  | 2026-12-27 |  |
 | Bari | [Teatro Piccinni](https://iltaccodibacco.it/bari/teatro-piccinni) | ⚪ in pausa |  | 2026-12-11 |  |
 | Bari | [Teatro Team](https://iltaccodibacco.it/bari/teatro-team) | ⚪ in pausa |  | 2026-12-11 |  |
-| Altamura | [Comune di Altamura – agenda](https://www.comune.altamura.ba.it/it/eventi) | 🔵 nuova |  |  |  |
-| Conversano | [Comune di Conversano – agenda](https://www.comune.conversano.ba.it/vivere-il-comune/eventi/) | 🔵 nuova |  |  |  |
-| Rutigliano | [Comune di Rutigliano – agenda](https://www.comune.rutigliano.ba.it/vivere-il-comune/eventi/) | 🔵 nuova |  |  |  |
 
 ### Stagioni lette in chat
 
@@ -76,7 +76,7 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 ## Barletta-Andria-Trani
 
-8 fonti danno spettacoli su 14.
+10 fonti danno spettacoli su 14.
 
 ### Teatri e luoghi
 
@@ -88,24 +88,24 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 | comune | fonte | stato | spettacoli | letta il | nota |
 |---|---|---|---|---|---|
-| — | [Puglia Culture – circuito della Puglia](https://www.pugliaculture.it/wp-json/wp/v2/rassegna?per_page=100&_fields=link,title,date&after=2026-06-15T00:00:00) | 🟢 dà spettacoli | 49 | 2026-12-26 |  |
+| — | [Puglia Culture – circuito della Puglia](https://www.pugliaculture.it/wp-json/wp/v2/rassegna?per_page=100&_fields=link,title,date&after=2026-06-15T00:00:00) | 🟢 dà spettacoli | 49 | 2026-12-27 |  |
 
 ### Agende, giornali e biglietterie
 
 | comune | fonte | stato | spettacoli | letta il | nota |
 |---|---|---|---|---|---|
-| — | [Il Tacco di Bacco – cabaret](https://iltaccodibacco.it/barletta/cabaret/) | 🟢 dà spettacoli | 3 | 2026-12-26 |  |
-| — | [Il Tacco di Bacco – classica-lirica-sinfonica](https://iltaccodibacco.it/barletta/classica-lirica-sinfonica/) | 🟢 dà spettacoli | 3 | 2026-12-26 |  |
-| — | [Il Tacco di Bacco – concerti](https://iltaccodibacco.it/barletta/concerti/) | 🟢 dà spettacoli | 53 | 2026-12-26 |  |
-| — | [Il Tacco di Bacco – jazz](https://iltaccodibacco.it/barletta/jazz/) | 🟢 dà spettacoli | 5 | 2026-12-26 |  |
-| — | [Il Tacco di Bacco – nightlife](https://iltaccodibacco.it/barletta/nightlife/) | 🟢 dà spettacoli | 2 | 2026-12-26 |  |
-| — | [Il Tacco di Bacco – spettacoli](https://iltaccodibacco.it/barletta/spettacoli/) | 🟢 dà spettacoli | 35 | 2026-12-26 |  |
-| — | [Xceed – serate e club](https://xceed.me/it/barletta/events) | 🟢 dà spettacoli | 4 | 2026-12-26 |  |
-| — | [Oooh.events – biglietteria](https://oooh.events/) | 🟡 letta, 0 spettacoli |  | 2026-12-26 |  |
+| — | [Il Tacco di Bacco – cabaret](https://iltaccodibacco.it/barletta/cabaret/) | 🟢 dà spettacoli | 3 | 2026-12-27 |  |
+| — | [Il Tacco di Bacco – classica-lirica-sinfonica](https://iltaccodibacco.it/barletta/classica-lirica-sinfonica/) | 🟢 dà spettacoli | 3 | 2026-12-27 |  |
+| — | [Il Tacco di Bacco – concerti](https://iltaccodibacco.it/barletta/concerti/) | 🟢 dà spettacoli | 52 | 2026-12-27 |  |
+| — | [Il Tacco di Bacco – jazz](https://iltaccodibacco.it/barletta/jazz/) | 🟢 dà spettacoli | 5 | 2026-12-27 |  |
+| — | [Il Tacco di Bacco – nightlife](https://iltaccodibacco.it/barletta/nightlife/) | 🟢 dà spettacoli | 1 | 2026-12-27 |  |
+| — | [Il Tacco di Bacco – spettacoli](https://iltaccodibacco.it/barletta/spettacoli/) | 🟢 dà spettacoli | 35 | 2026-12-27 |  |
+| — | [Xceed – serate e club](https://xceed.me/it/barletta/events) | 🟢 dà spettacoli | 3 | 2026-12-27 |  |
+| Bisceglie | [Comune di Bisceglie – agenda](https://www.comune.bisceglie.bt.it/vivere-il-comune/eventi/) | 🟢 dà spettacoli | 1 | 2026-12-27 |  |
+| Spinazzola | [Comune di Spinazzola – agenda](https://www.comune.spinazzola.bt.it/vivere-il-comune/eventi/) | 🟢 dà spettacoli | 1 | 2026-12-27 |  |
 | — | [Il Tacco di Bacco – danza](https://iltaccodibacco.it/barletta/danza/) | ⚪ in pausa |  | 2026-12-15 |  |
 | — | [Il Tacco di Bacco – musical](https://iltaccodibacco.it/barletta/musical/) | ⚪ in pausa |  | 2026-12-24 |  |
-| Bisceglie | [Comune di Bisceglie – agenda](https://www.comune.bisceglie.bt.it/vivere-il-comune/eventi/) | 🔵 nuova |  |  |  |
-| Spinazzola | [Comune di Spinazzola – agenda](https://www.comune.spinazzola.bt.it/vivere-il-comune/eventi/) | 🔵 nuova |  |  |  |
+| — | [Oooh.events – biglietteria](https://oooh.events/) | ⚪ in pausa |  | 2026-12-27 |  |
 
 ### Pagine sorvegliate (la sentinella dice se cambiano)
 
@@ -116,37 +116,37 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 ## Brindisi
 
-10 fonti danno spettacoli su 15.
+11 fonti danno spettacoli su 15.
 
 ### Teatri e luoghi
 
 | comune | fonte | stato | spettacoli | letta il | nota |
 |---|---|---|---|---|---|
-| Brindisi | [Teatro Kopó – spettacoli](https://www.brindisi.teatrokopo.it/spettacoli/) | 🟢 dà spettacoli | 4 | 2026-12-26 |  |
+| Brindisi | [Teatro Kopó – spettacoli](https://www.brindisi.teatrokopo.it/spettacoli/) | 🟢 dà spettacoli | 4 | 2026-12-27 |  |
 | Brindisi | [0831](https://www.0831space.com/eventi-in-arrivo/) | ⚪ in pausa |  | 2026-12-16 |  |
 
 ### Circuiti regionali
 
 | comune | fonte | stato | spettacoli | letta il | nota |
 |---|---|---|---|---|---|
-| — | [Puglia Culture – circuito della Puglia](https://www.pugliaculture.it/wp-json/wp/v2/rassegna?per_page=100&_fields=link,title,date&after=2026-06-15T00:00:00) | 🟢 dà spettacoli | 55 | 2026-12-26 |  |
+| — | [Puglia Culture – circuito della Puglia](https://www.pugliaculture.it/wp-json/wp/v2/rassegna?per_page=100&_fields=link,title,date&after=2026-06-15T00:00:00) | 🟢 dà spettacoli | 55 | 2026-12-27 |  |
 
 ### Agende, giornali e biglietterie
 
 | comune | fonte | stato | spettacoli | letta il | nota |
 |---|---|---|---|---|---|
-| — | [Il Tacco di Bacco – cabaret](https://iltaccodibacco.it/brindisi/cabaret/) | 🟢 dà spettacoli | 1 | 2026-12-26 |  |
-| — | [Il Tacco di Bacco – classica-lirica-sinfonica](https://iltaccodibacco.it/brindisi/classica-lirica-sinfonica/) | 🟢 dà spettacoli | 2 | 2026-12-26 |  |
-| — | [Il Tacco di Bacco – concerti](https://iltaccodibacco.it/brindisi/concerti/) | 🟢 dà spettacoli | 16 | 2026-12-26 |  |
-| — | [Il Tacco di Bacco – danza](https://iltaccodibacco.it/brindisi/danza/) | 🟢 dà spettacoli | 1 | 2026-12-26 |  |
-| — | [Il Tacco di Bacco – jazz](https://iltaccodibacco.it/brindisi/jazz/) | 🟢 dà spettacoli | 2 | 2026-12-26 |  |
-| — | [Il Tacco di Bacco – musical](https://iltaccodibacco.it/brindisi/musical/) | 🟢 dà spettacoli | 1 | 2026-12-26 |  |
-| — | [Il Tacco di Bacco – nightlife](https://iltaccodibacco.it/brindisi/nightlife/) | 🟢 dà spettacoli | 1 | 2026-12-26 |  |
-| — | [Il Tacco di Bacco – spettacoli](https://iltaccodibacco.it/brindisi/spettacoli/) | 🟢 dà spettacoli | 20 | 2026-12-26 |  |
-| — | [Oooh.events – biglietteria](https://oooh.events/) | 🟡 letta, 0 spettacoli |  | 2026-12-26 |  |
+| — | [Il Tacco di Bacco – cabaret](https://iltaccodibacco.it/brindisi/cabaret/) | 🟢 dà spettacoli | 1 | 2026-12-27 |  |
+| — | [Il Tacco di Bacco – classica-lirica-sinfonica](https://iltaccodibacco.it/brindisi/classica-lirica-sinfonica/) | 🟢 dà spettacoli | 3 | 2026-12-27 |  |
+| — | [Il Tacco di Bacco – concerti](https://iltaccodibacco.it/brindisi/concerti/) | 🟢 dà spettacoli | 16 | 2026-12-27 |  |
+| — | [Il Tacco di Bacco – danza](https://iltaccodibacco.it/brindisi/danza/) | 🟢 dà spettacoli | 1 | 2026-12-27 |  |
+| — | [Il Tacco di Bacco – jazz](https://iltaccodibacco.it/brindisi/jazz/) | 🟢 dà spettacoli | 2 | 2026-12-27 |  |
+| — | [Il Tacco di Bacco – musical](https://iltaccodibacco.it/brindisi/musical/) | 🟢 dà spettacoli | 1 | 2026-12-27 |  |
+| — | [Il Tacco di Bacco – nightlife](https://iltaccodibacco.it/brindisi/nightlife/) | 🟢 dà spettacoli | 1 | 2026-12-27 |  |
+| — | [Il Tacco di Bacco – spettacoli](https://iltaccodibacco.it/brindisi/spettacoli/) | 🟢 dà spettacoli | 19 | 2026-12-27 |  |
+| Villa Castelli | [Comune di Villa Castelli – agenda](https://comune.villacastelli.br.it/vivere-il-comune/eventi/) | 🟢 dà spettacoli | 1 | 2026-12-27 |  |
 | — | [Giornale – brindisireport.it](https://www.brindisireport.it/eventi/) | ⚪ in pausa |  | 2026-12-16 |  |
+| — | [Oooh.events – biglietteria](https://oooh.events/) | ⚪ in pausa |  | 2026-12-27 |  |
 | — | [Xceed – serate e club](https://xceed.me/it/brindisi/events) | ⚪ in pausa |  | 2026-12-12 |  |
-| Villa Castelli | [Comune di Villa Castelli – agenda](https://comune.villacastelli.br.it/vivere-il-comune/eventi/) | 🔵 nuova |  |  |  |
 
 ### Pagine sorvegliate (la sentinella dice se cambiano)
 
@@ -160,16 +160,16 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 ## Foggia
 
-9 fonti danno spettacoli su 19.
+10 fonti danno spettacoli su 19.
 
 ### Teatri e luoghi
 
 | comune | fonte | stato | spettacoli | letta il | nota |
 |---|---|---|---|---|---|
-| Cerignola | [Teatro Mercadante di Cerignola – in programma](https://www.teatromercadantecerignola.it/) | 🟢 dà spettacoli | 6 | 2026-12-26 |  |
-| Foggia | [Teatro comunale Umberto Giordano](https://www.teatrogiordano.it/) | 🟢 dà spettacoli | 23 | 2026-12-26 |  |
-| Foggia | [Teatro dei Limoni di Foggia – stagione](https://www.teatrodeilimoni.it/stagione) | 🟢 dà spettacoli | 8 | 2026-12-26 |  |
-| Manfredonia | [Bottega degli Apocrifi – stagione di Manfredonia](https://www.bottegadegliapocrifi.it/stagione-2026-27/) | 🟢 dà spettacoli | 9 | 2026-12-26 |  |
+| Cerignola | [Teatro Mercadante di Cerignola – in programma](https://www.teatromercadantecerignola.it/) | 🟢 dà spettacoli | 6 | 2026-12-27 |  |
+| Foggia | [Teatro comunale Umberto Giordano](https://www.teatrogiordano.it/) | 🟢 dà spettacoli | 23 | 2026-12-27 |  |
+| Foggia | [Teatro dei Limoni di Foggia – stagione](https://www.teatrodeilimoni.it/stagione) | 🟢 dà spettacoli | 6 | 2026-12-27 |  |
+| Manfredonia | [Bottega degli Apocrifi – stagione di Manfredonia](https://www.bottegadegliapocrifi.it/stagione-2026-27/) | 🟢 dà spettacoli | 9 | 2026-12-27 |  |
 | Manfredonia | [Teatro Comunale Lucio Dalla](https://www.bottegadegliapocrifi.it/stagione-2026-27) | ⛔ ferma | 9 | 2026-12-26 | 26/12/2026: stessa pagina letta due volte; resta «Bottega degli Apocrifi – stagione di Manfredonia» |
 | Manfredonia | [Teatro Dalla di Manfredonia – stagione](https://www.bottegadegliapocrifi.it/stagione-2026-27) | ⛔ ferma | 9 | 2026-12-26 | 26/12/2026: stessa pagina letta due volte; resta «Bottega degli Apocrifi – stagione di Manfredonia» |
 
@@ -177,24 +177,24 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 | comune | fonte | stato | spettacoli | letta il | nota |
 |---|---|---|---|---|---|
-| — | [Puglia Culture – circuito della Puglia](https://www.pugliaculture.it/wp-json/wp/v2/rassegna?per_page=100&_fields=link,title,date&after=2026-06-15T00:00:00) | 🟢 dà spettacoli | 40 | 2026-12-26 |  |
+| — | [Puglia Culture – circuito della Puglia](https://www.pugliaculture.it/wp-json/wp/v2/rassegna?per_page=100&_fields=link,title,date&after=2026-06-15T00:00:00) | 🟢 dà spettacoli | 44 | 2026-12-27 |  |
 
 ### Agende, giornali e biglietterie
 
 | comune | fonte | stato | spettacoli | letta il | nota |
 |---|---|---|---|---|---|
-| — | [Il Tacco di Bacco – concerti](https://iltaccodibacco.it/foggia/concerti/) | 🟢 dà spettacoli | 3 | 2026-12-26 |  |
-| — | [Il Tacco di Bacco – danza](https://iltaccodibacco.it/foggia/danza/) | 🟢 dà spettacoli | 14 | 2026-12-26 |  |
-| — | [Il Tacco di Bacco – nightlife](https://iltaccodibacco.it/foggia/nightlife/) | 🟢 dà spettacoli | 3 | 2026-12-26 |  |
-| — | [Il Tacco di Bacco – spettacoli](https://iltaccodibacco.it/foggia/spettacoli/) | 🟢 dà spettacoli | 44 | 2026-12-26 |  |
-| — | [Oooh.events – biglietteria](https://oooh.events/) | 🟡 letta, 0 spettacoli |  | 2026-12-26 |  |
+| — | [Il Tacco di Bacco – concerti](https://iltaccodibacco.it/foggia/concerti/) | 🟢 dà spettacoli | 3 | 2026-12-27 |  |
+| — | [Il Tacco di Bacco – danza](https://iltaccodibacco.it/foggia/danza/) | 🟢 dà spettacoli | 14 | 2026-12-27 |  |
+| — | [Il Tacco di Bacco – nightlife](https://iltaccodibacco.it/foggia/nightlife/) | 🟢 dà spettacoli | 3 | 2026-12-27 |  |
+| — | [Il Tacco di Bacco – spettacoli](https://iltaccodibacco.it/foggia/spettacoli/) | 🟢 dà spettacoli | 44 | 2026-12-27 |  |
+| San Giovanni Rotondo | [Comune di San Giovanni Rotondo – agenda](https://comune.sangiovannirotondo.fg.it/it/eventi) | 🟢 dà spettacoli | 1 | 2026-12-27 |  |
 | — | [Giornale – foggiatoday.it](https://www.foggiatoday.it/eventi/) | ⚪ in pausa |  | 2026-12-17 |  |
 | — | [Il Tacco di Bacco – cabaret](https://iltaccodibacco.it/foggia/cabaret/) | ⚪ in pausa |  | 2026-12-15 |  |
 | — | [Il Tacco di Bacco – classica-lirica-sinfonica](https://iltaccodibacco.it/foggia/classica-lirica-sinfonica/) | ⚪ in pausa |  | 2026-12-22 |  |
 | — | [Il Tacco di Bacco – jazz](https://iltaccodibacco.it/foggia/jazz/) | ⚪ in pausa |  | 2026-12-15 |  |
 | — | [Il Tacco di Bacco – musical](https://iltaccodibacco.it/foggia/musical/) | ⚪ in pausa |  | 2026-12-15 |  |
+| — | [Oooh.events – biglietteria](https://oooh.events/) | ⚪ in pausa |  | 2026-12-27 |  |
 | — | [Xceed – serate e club](https://xceed.me/it/foggia/events) | ⚪ in pausa |  | 2026-12-15 |  |
-| San Giovanni Rotondo | [Comune di San Giovanni Rotondo – agenda](https://comune.sangiovannirotondo.fg.it/it/eventi) | 🔵 nuova |  |  |  |
 
 ### Pagine sorvegliate (la sentinella dice se cambiano)
 
@@ -213,11 +213,11 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 | comune | fonte | stato | spettacoli | letta il | nota |
 |---|---|---|---|---|---|
-| — | [Camerata Musicale Salentina – stagione](https://www.cameratamusicalesalentina.com/eventi/categoria/57-stagione-concertistica/) | 🟢 dà spettacoli | 11 | 2026-12-26 |  |
-| — | [Teatro Telaio – calendario](https://www.teatrotelaio.it/calendario/) | 🟢 dà spettacoli | 1 | 2026-12-26 |  |
-| Lecce | [Cantieri Teatrali Koreja](https://www.teatrokoreja.it/) | 🟢 dà spettacoli | 8 | 2026-12-26 |  |
-| Lecce | [Officine Cantelmo](https://www.officinecantelmo.it/eventi) | 🟢 dà spettacoli | 17 | 2026-12-26 |  |
-| Lecce | [Teatro Politeama Greco – in programmazione](https://www.politeamagreco.it) | 🟢 dà spettacoli | 9 | 2026-12-26 |  |
+| — | [Camerata Musicale Salentina – stagione](https://www.cameratamusicalesalentina.com/eventi/categoria/57-stagione-concertistica/) | 🟢 dà spettacoli | 11 | 2026-12-27 |  |
+| — | [Teatro Telaio – calendario](https://www.teatrotelaio.it/calendario/) | 🟢 dà spettacoli | 1 | 2026-12-27 |  |
+| Lecce | [Cantieri Teatrali Koreja](https://www.teatrokoreja.it/) | 🟢 dà spettacoli | 8 | 2026-12-27 |  |
+| Lecce | [Officine Cantelmo](https://www.officinecantelmo.it/eventi) | 🟢 dà spettacoli | 15 | 2026-12-27 |  |
+| Lecce | [Teatro Politeama Greco – in programmazione](https://www.politeamagreco.it) | 🟢 dà spettacoli | 9 | 2026-12-27 |  |
 | Cavallino | [Cave del Duca](https://cavedelduca.it/events/?ical=1) | ⚪ in pausa |  | 2026-12-17 |  |
 | Lequile | [Tenuta Caradonna](https://www.produzione.online/tenutacaradonna/eventi.html) | ⚪ in pausa |  | 2026-12-17 |  |
 | Santa Cesarea Terme | [Malè Costa del Sud](https://malediscoteca.it/) | ⚪ in pausa |  | 2026-12-17 |  |
@@ -227,23 +227,23 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 | comune | fonte | stato | spettacoli | letta il | nota |
 |---|---|---|---|---|---|
-| — | [Puglia Culture – circuito della Puglia](https://www.pugliaculture.it/wp-json/wp/v2/rassegna?per_page=100&_fields=link,title,date&after=2026-06-15T00:00:00) | 🟢 dà spettacoli | 54 | 2026-12-26 |  |
+| — | [Puglia Culture – circuito della Puglia](https://www.pugliaculture.it/wp-json/wp/v2/rassegna?per_page=100&_fields=link,title,date&after=2026-06-15T00:00:00) | 🟢 dà spettacoli | 54 | 2026-12-27 |  |
 
 ### Agende, giornali e biglietterie
 
 | comune | fonte | stato | spettacoli | letta il | nota |
 |---|---|---|---|---|---|
-| — | [Giornale – lecceprima.it](https://www.lecceprima.it/eventi/) | 🟢 dà spettacoli | 11 | 2026-12-26 |  |
-| — | [Il Tacco di Bacco – cabaret](https://iltaccodibacco.it/lecce/cabaret/) | 🟢 dà spettacoli | 4 | 2026-12-26 |  |
-| — | [Il Tacco di Bacco – classica-lirica-sinfonica](https://iltaccodibacco.it/lecce/classica-lirica-sinfonica/) | 🟢 dà spettacoli | 7 | 2026-12-26 |  |
-| — | [Il Tacco di Bacco – concerti](https://iltaccodibacco.it/lecce/concerti/) | 🟢 dà spettacoli | 44 | 2026-12-26 |  |
-| — | [Il Tacco di Bacco – jazz](https://iltaccodibacco.it/lecce/jazz/) | 🟢 dà spettacoli | 1 | 2026-12-26 |  |
-| — | [Il Tacco di Bacco – musical](https://iltaccodibacco.it/lecce/musical/) | 🟢 dà spettacoli | 1 | 2026-12-26 |  |
-| — | [Il Tacco di Bacco – nightlife](https://iltaccodibacco.it/lecce/nightlife/) | 🟢 dà spettacoli | 8 | 2026-12-26 |  |
-| — | [Il Tacco di Bacco – spettacoli](https://iltaccodibacco.it/lecce/spettacoli/) | 🟢 dà spettacoli | 24 | 2026-12-26 |  |
-| — | [Xceed – serate e club](https://xceed.me/it/lecce/events) | 🟢 dà spettacoli | 6 | 2026-12-26 |  |
-| — | [Oooh.events – biglietteria](https://oooh.events/) | 🟡 letta, 0 spettacoli |  | 2026-12-26 |  |
+| — | [Giornale – lecceprima.it](https://www.lecceprima.it/eventi/) | 🟢 dà spettacoli | 9 | 2026-12-27 |  |
+| — | [Il Tacco di Bacco – cabaret](https://iltaccodibacco.it/lecce/cabaret/) | 🟢 dà spettacoli | 4 | 2026-12-27 |  |
+| — | [Il Tacco di Bacco – classica-lirica-sinfonica](https://iltaccodibacco.it/lecce/classica-lirica-sinfonica/) | 🟢 dà spettacoli | 7 | 2026-12-27 |  |
+| — | [Il Tacco di Bacco – concerti](https://iltaccodibacco.it/lecce/concerti/) | 🟢 dà spettacoli | 44 | 2026-12-27 |  |
+| — | [Il Tacco di Bacco – jazz](https://iltaccodibacco.it/lecce/jazz/) | 🟢 dà spettacoli | 1 | 2026-12-27 |  |
+| — | [Il Tacco di Bacco – musical](https://iltaccodibacco.it/lecce/musical/) | 🟢 dà spettacoli | 1 | 2026-12-27 |  |
+| — | [Il Tacco di Bacco – nightlife](https://iltaccodibacco.it/lecce/nightlife/) | 🟢 dà spettacoli | 8 | 2026-12-27 |  |
+| — | [Il Tacco di Bacco – spettacoli](https://iltaccodibacco.it/lecce/spettacoli/) | 🟢 dà spettacoli | 24 | 2026-12-27 |  |
+| — | [Xceed – serate e club](https://xceed.me/it/lecce/events) | 🟢 dà spettacoli | 5 | 2026-12-27 |  |
 | — | [Il Tacco di Bacco – danza](https://iltaccodibacco.it/lecce/danza/) | ⚪ in pausa |  | 2026-12-24 |  |
+| — | [Oooh.events – biglietteria](https://oooh.events/) | ⚪ in pausa |  | 2026-12-27 |  |
 | Lecce | [Teatro Apollo](https://iltaccodibacco.it/lecce/teatro-apollo/) | ⚪ in pausa |  | 2026-12-11 |  |
 
 ### Pagine sorvegliate (la sentinella dice se cambiano)
@@ -276,31 +276,31 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 | comune | fonte | stato | spettacoli | letta il | nota |
 |---|---|---|---|---|---|
-| Taranto | [Teatro Orfeo di Taranto – stagione](https://www.teatrorfeo.it/stagione-teatrale-2026-2027/) | 🟢 dà spettacoli | 25 | 2026-12-26 |  |
-| Taranto | [Teatro comunale Fusco](https://www.pugliaculture.it/circuito/taranto/) | 🟢 dà spettacoli | 31 | 2026-12-26 |  |
+| Taranto | [Teatro Orfeo di Taranto – stagione](https://www.teatrorfeo.it/stagione-teatrale-2026-2027/) | 🟢 dà spettacoli | 25 | 2026-12-27 |  |
+| Taranto | [Teatro comunale Fusco](https://www.pugliaculture.it/circuito/taranto/) | 🟢 dà spettacoli | 31 | 2026-12-27 |  |
 | Statte | [TaTà](https://www.teatrocrest.it/) | ⚪ in pausa |  | 2026-12-17 |  |
 
 ### Circuiti regionali
 
 | comune | fonte | stato | spettacoli | letta il | nota |
 |---|---|---|---|---|---|
-| — | [Puglia Culture – circuito della Puglia](https://www.pugliaculture.it/wp-json/wp/v2/rassegna?per_page=100&_fields=link,title,date&after=2026-06-15T00:00:00) | 🟢 dà spettacoli | 70 | 2026-12-26 |  |
+| — | [Puglia Culture – circuito della Puglia](https://www.pugliaculture.it/wp-json/wp/v2/rassegna?per_page=100&_fields=link,title,date&after=2026-06-15T00:00:00) | 🟢 dà spettacoli | 70 | 2026-12-27 |  |
 
 ### Agende, giornali e biglietterie
 
 | comune | fonte | stato | spettacoli | letta il | nota |
 |---|---|---|---|---|---|
-| — | [Il Tacco di Bacco – classica-lirica-sinfonica](https://iltaccodibacco.it/taranto/classica-lirica-sinfonica/) | 🟢 dà spettacoli | 22 | 2026-12-26 |  |
-| — | [Il Tacco di Bacco – concerti](https://iltaccodibacco.it/taranto/concerti/) | 🟢 dà spettacoli | 53 | 2026-12-26 |  |
-| — | [Il Tacco di Bacco – danza](https://iltaccodibacco.it/taranto/danza/) | 🟢 dà spettacoli | 3 | 2026-12-26 |  |
-| — | [Il Tacco di Bacco – jazz](https://iltaccodibacco.it/taranto/jazz/) | 🟢 dà spettacoli | 10 | 2026-12-26 |  |
-| — | [Il Tacco di Bacco – musical](https://iltaccodibacco.it/taranto/musical/) | 🟢 dà spettacoli | 6 | 2026-12-26 |  |
-| — | [Il Tacco di Bacco – nightlife](https://iltaccodibacco.it/taranto/nightlife/) | 🟢 dà spettacoli | 22 | 2026-12-26 |  |
-| — | [Il Tacco di Bacco – spettacoli](https://iltaccodibacco.it/taranto/spettacoli/) | 🟢 dà spettacoli | 56 | 2026-12-26 |  |
-| — | [Xceed – serate e club](https://xceed.me/it/taranto/events) | 🟢 dà spettacoli | 19 | 2026-12-26 |  |
-| — | [Oooh.events – biglietteria](https://oooh.events/) | 🟡 letta, 0 spettacoli |  | 2026-12-26 |  |
+| — | [Il Tacco di Bacco – classica-lirica-sinfonica](https://iltaccodibacco.it/taranto/classica-lirica-sinfonica/) | 🟢 dà spettacoli | 22 | 2026-12-27 |  |
+| — | [Il Tacco di Bacco – concerti](https://iltaccodibacco.it/taranto/concerti/) | 🟢 dà spettacoli | 53 | 2026-12-27 |  |
+| — | [Il Tacco di Bacco – danza](https://iltaccodibacco.it/taranto/danza/) | 🟢 dà spettacoli | 3 | 2026-12-27 |  |
+| — | [Il Tacco di Bacco – jazz](https://iltaccodibacco.it/taranto/jazz/) | 🟢 dà spettacoli | 11 | 2026-12-27 |  |
+| — | [Il Tacco di Bacco – musical](https://iltaccodibacco.it/taranto/musical/) | 🟢 dà spettacoli | 4 | 2026-12-27 |  |
+| — | [Il Tacco di Bacco – nightlife](https://iltaccodibacco.it/taranto/nightlife/) | 🟢 dà spettacoli | 16 | 2026-12-27 |  |
+| — | [Il Tacco di Bacco – spettacoli](https://iltaccodibacco.it/taranto/spettacoli/) | 🟢 dà spettacoli | 56 | 2026-12-27 |  |
+| — | [Xceed – serate e club](https://xceed.me/it/taranto/events) | 🟢 dà spettacoli | 15 | 2026-12-27 |  |
 | — | [Giornale – tarantotoday.it](https://www.tarantotoday.it/eventi/) | ⚪ in pausa |  | 2026-12-17 |  |
 | — | [Il Tacco di Bacco – cabaret](https://iltaccodibacco.it/taranto/cabaret/) | ⚪ in pausa |  | 2026-12-26 |  |
+| — | [Oooh.events – biglietteria](https://oooh.events/) | ⚪ in pausa |  | 2026-12-27 |  |
 
 ### Stagioni lette in chat
 

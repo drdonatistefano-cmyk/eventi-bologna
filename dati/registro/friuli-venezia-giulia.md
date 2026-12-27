@@ -4,28 +4,28 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 ## Gorizia
 
-7 fonti danno spettacoli su 18.
+5 fonti danno spettacoli su 18.
 
 ### Teatri e luoghi
 
 | comune | fonte | stato | spettacoli | letta il | nota |
 |---|---|---|---|---|---|
-| Monfalcone | [Teatro Comunale di Monfalcone](https://www.teatromonfalcone.it/spettacoli-teatro/) | 🟢 dà spettacoli | 25 | 2026-12-26 |  |
-| — | [Associazione Teatrale Friulana – calendario](https://associazioneteatralefriulana.com/calendario/) | 🟡 letta, 0 spettacoli |  | 2026-12-26 |  |
+| — | [Associazione Teatrale Friulana – calendario](https://associazioneteatralefriulana.com/calendario/) | 🟡 letta, 0 spettacoli |  | 2026-12-27 |  |
+| Monfalcone | [Teatro Comunale di Monfalcone](https://www.teatromonfalcone.it/spettacoli-teatro/) | 🟡 letta, 0 spettacoli |  | 2026-12-27 |  |
 
 ### Circuiti regionali
 
 | comune | fonte | stato | spettacoli | letta il | nota |
 |---|---|---|---|---|---|
-| — | [ERT FVG – calendario](https://ertfvg.it/calendario/) | 🟢 dà spettacoli | 13 | 2026-12-26 |  |
+| — | [ERT FVG – calendario](https://ertfvg.it/calendario/) | 🟡 letta, 0 spettacoli |  | 2026-12-27 |  |
 
 ### Agende, giornali e biglietterie
 
 | comune | fonte | stato | spettacoli | letta il | nota |
 |---|---|---|---|---|---|
-| — | [Il Tacco di Bacco – concerti](https://iltaccodibacco.it/gorizia/concerti/) | 🟢 dà spettacoli | 1 | 2026-12-26 |  |
-| — | [Mentelocale – agenda della provincia](https://www.mentelocale.it/gorizia/) | 🟢 dà spettacoli | 59 | 2026-12-26 |  |
-| — | [Oooh.events – biglietteria](https://oooh.events/) | 🟡 letta, 0 spettacoli |  | 2026-12-26 |  |
+| — | [Il Tacco di Bacco – concerti](https://iltaccodibacco.it/gorizia/concerti/) | 🟢 dà spettacoli | 1 | 2026-12-27 |  |
+| — | [Mentelocale – agenda della provincia](https://www.mentelocale.it/gorizia/) | 🟢 dà spettacoli | 59 | 2026-12-27 |  |
+| Fogliano Redipuglia | [Comune di Fogliano Redipuglia – agenda](https://www.comune.foglianoredipuglia.go.it/it/eventi) | 🟡 letta, 0 spettacoli |  | 2026-12-27 |  |
 | — | [Il Tacco di Bacco – cabaret](https://iltaccodibacco.it/gorizia/cabaret/) | ⚪ in pausa |  | 2026-12-15 |  |
 | — | [Il Tacco di Bacco – classica-lirica-sinfonica](https://iltaccodibacco.it/gorizia/classica-lirica-sinfonica/) | ⚪ in pausa |  | 2026-12-15 |  |
 | — | [Il Tacco di Bacco – danza](https://iltaccodibacco.it/gorizia/danza/) | ⚪ in pausa |  | 2026-12-15 |  |
@@ -33,8 +33,8 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 | — | [Il Tacco di Bacco – musical](https://iltaccodibacco.it/gorizia/musical/) | ⚪ in pausa |  | 2026-12-15 |  |
 | — | [Il Tacco di Bacco – nightlife](https://iltaccodibacco.it/gorizia/nightlife/) | ⚪ in pausa |  | 2026-12-15 |  |
 | — | [Il Tacco di Bacco – spettacoli](https://iltaccodibacco.it/gorizia/spettacoli/) | ⚪ in pausa |  | 2026-12-15 |  |
+| — | [Oooh.events – biglietteria](https://oooh.events/) | ⚪ in pausa |  | 2026-12-27 |  |
 | — | [Xceed – serate e club](https://xceed.me/it/gorizia/events) | ⚪ in pausa |  | 2026-12-15 |  |
-| Fogliano Redipuglia | [Comune di Fogliano Redipuglia – agenda](https://www.comune.foglianoredipuglia.go.it/it/eventi) | 🔵 nuova |  |  |  |
 
 ### Stagioni lette in chat
 
@@ -83,7 +83,7 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 | comune | fonte | stato | spettacoli | letta il | nota |
 |---|---|---|---|---|---|
 | — | [Il Tacco di Bacco – cabaret](https://iltaccodibacco.it/pordenone/cabaret/) | 🟢 dà spettacoli | 1 | 2026-12-27 |  |
-| — | [Il Tacco di Bacco – concerti](https://iltaccodibacco.it/pordenone/concerti/) | 🟢 dà spettacoli | 6 | 2026-12-27 |  |
+| — | [Il Tacco di Bacco – concerti](https://iltaccodibacco.it/pordenone/concerti/) | 🟢 dà spettacoli | 9 | 2026-12-27 |  |
 | — | [Il Tacco di Bacco – spettacoli](https://iltaccodibacco.it/pordenone/spettacoli/) | 🟢 dà spettacoli | 5 | 2026-12-27 |  |
 | — | [Giornale – pordenonetoday.it](https://www.pordenonetoday.it/eventi/) | ⚪ in pausa |  | 2026-12-17 |  |
 | — | [Il Tacco di Bacco – classica-lirica-sinfonica](https://iltaccodibacco.it/pordenone/classica-lirica-sinfonica/) | ⚪ in pausa |  | 2026-12-14 |  |
@@ -106,16 +106,16 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 ## Trieste
 
-12 fonti danno spettacoli su 22.
+13 fonti danno spettacoli su 22.
 
 ### Teatri e luoghi
 
 | comune | fonte | stato | spettacoli | letta il | nota |
 |---|---|---|---|---|---|
-| Trieste | [Hangar teatri](https://www.hangarteatri.com) | 🟢 dà spettacoli | 36 | 2026-12-26 |  |
-| Trieste | [Sala Lelio Luttazzi](https://salaluttazzi.comune.trieste.it) | 🟢 dà spettacoli | 9 | 2026-12-26 |  |
-| Trieste | [Società dei Concerti di Trieste – stagione](https://www.societadeiconcerti.it/all26) | 🟢 dà spettacoli | 9 | 2026-12-26 |  |
-| Trieste | [Teatro Lirico Verdi di Trieste – calendario](https://www.teatroverdi-trieste.com/it/calendario-spettacoli) | 🟢 dà spettacoli | 26 | 2026-12-26 |  |
+| Trieste | [Hangar teatri](https://www.hangarteatri.com) | 🟢 dà spettacoli | 36 | 2026-12-27 |  |
+| Trieste | [Sala Lelio Luttazzi](https://salaluttazzi.comune.trieste.it) | 🟢 dà spettacoli | 9 | 2026-12-27 |  |
+| Trieste | [Società dei Concerti di Trieste – stagione](https://www.societadeiconcerti.it/all26) | 🟢 dà spettacoli | 9 | 2026-12-27 |  |
+| Trieste | [Teatro Lirico Verdi di Trieste – calendario](https://www.teatroverdi-trieste.com/it/calendario-spettacoli) | 🟢 dà spettacoli | 26 | 2026-12-27 |  |
 | Trieste | [Slovensko stalno gledališče / Teatro Stabile Sloveno](https://www.teaterssg.com/) | ⚪ in pausa |  | 2026-12-17 |  |
 | Trieste | [Teatro Miela Bonawentura](https://www.icsufficiorifugiati.org/) | ⚪ in pausa |  | 2026-12-17 |  |
 | Trieste | [Teatro Rojan](https://parrocchiaroiano.it/calendario/gruppo-adolescenti-gr-ado-1) | ⚪ in pausa |  | 2026-12-17 |  |
@@ -125,25 +125,25 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 | comune | fonte | stato | spettacoli | letta il | nota |
 |---|---|---|---|---|---|
-| — | [ERT FVG – calendario](https://ertfvg.it/calendario/) | 🟢 dà spettacoli | 4 | 2026-12-26 |  |
+| — | [ERT FVG – calendario](https://ertfvg.it/calendario/) | 🟢 dà spettacoli | 4 | 2026-12-27 |  |
 
 ### Agende, giornali e biglietterie
 
 | comune | fonte | stato | spettacoli | letta il | nota |
 |---|---|---|---|---|---|
-| — | [Giornale – triesteprima.it](https://www.triesteprima.it/eventi/) | 🟢 dà spettacoli | 3 | 2026-12-26 |  |
-| — | [Il Tacco di Bacco – cabaret](https://iltaccodibacco.it/trieste/cabaret/) | 🟢 dà spettacoli | 3 | 2026-12-26 |  |
-| — | [Il Tacco di Bacco – classica-lirica-sinfonica](https://iltaccodibacco.it/trieste/classica-lirica-sinfonica/) | 🟢 dà spettacoli | 1 | 2026-12-26 |  |
-| — | [Il Tacco di Bacco – concerti](https://iltaccodibacco.it/trieste/concerti/) | 🟢 dà spettacoli | 17 | 2026-12-26 |  |
-| — | [Il Tacco di Bacco – jazz](https://iltaccodibacco.it/trieste/jazz/) | 🟢 dà spettacoli | 7 | 2026-12-26 |  |
-| — | [Il Tacco di Bacco – spettacoli](https://iltaccodibacco.it/trieste/spettacoli/) | 🟢 dà spettacoli | 9 | 2026-12-26 |  |
-| — | [Songkick – concerti](https://www.songkick.com/metro-areas/30382-italy-trieste) | 🟢 dà spettacoli | 20 | 2026-12-26 |  |
-| — | [Oooh.events – biglietteria](https://oooh.events/) | 🟡 letta, 0 spettacoli |  | 2026-12-26 |  |
-| — | [Xceed – serate e club](https://xceed.me/it/trieste/events) | 🟡 letta, 0 spettacoli |  | 2026-12-26 |  |
+| — | [Giornale – triesteprima.it](https://www.triesteprima.it/eventi/) | 🟢 dà spettacoli | 3 | 2026-12-27 |  |
+| — | [Il Tacco di Bacco – cabaret](https://iltaccodibacco.it/trieste/cabaret/) | 🟢 dà spettacoli | 3 | 2026-12-27 |  |
+| — | [Il Tacco di Bacco – classica-lirica-sinfonica](https://iltaccodibacco.it/trieste/classica-lirica-sinfonica/) | 🟢 dà spettacoli | 1 | 2026-12-27 |  |
+| — | [Il Tacco di Bacco – concerti](https://iltaccodibacco.it/trieste/concerti/) | 🟢 dà spettacoli | 17 | 2026-12-27 |  |
+| — | [Il Tacco di Bacco – jazz](https://iltaccodibacco.it/trieste/jazz/) | 🟢 dà spettacoli | 7 | 2026-12-27 |  |
+| — | [Il Tacco di Bacco – spettacoli](https://iltaccodibacco.it/trieste/spettacoli/) | 🟢 dà spettacoli | 9 | 2026-12-27 |  |
+| — | [Songkick – concerti](https://www.songkick.com/metro-areas/30382-italy-trieste) | 🟢 dà spettacoli | 20 | 2026-12-27 |  |
+| Trieste | [Agenda – knjiznica.it](https://www.knjiznica.it/) | 🟢 dà spettacoli | 2 | 2026-12-27 |  |
+| — | [Xceed – serate e club](https://xceed.me/it/trieste/events) | 🟡 letta, 0 spettacoli |  | 2026-12-27 |  |
 | — | [Il Tacco di Bacco – danza](https://iltaccodibacco.it/trieste/danza/) | ⚪ in pausa |  | 2026-12-11 |  |
 | — | [Il Tacco di Bacco – musical](https://iltaccodibacco.it/trieste/musical/) | ⚪ in pausa |  | 2026-12-26 |  |
 | — | [Il Tacco di Bacco – nightlife](https://iltaccodibacco.it/trieste/nightlife/) | ⚪ in pausa |  | 2026-12-11 |  |
-| Trieste | [Agenda – knjiznica.it](https://www.knjiznica.it/) | 🔵 nuova |  |  |  |
+| — | [Oooh.events – biglietteria](https://oooh.events/) | ⚪ in pausa |  | 2026-12-27 |  |
 
 ### Pagine sorvegliate (la sentinella dice se cambiano)
 
@@ -162,45 +162,45 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 ## Udine
 
-12 fonti danno spettacoli su 23.
+15 fonti danno spettacoli su 23.
 
 ### Teatri e luoghi
 
 | comune | fonte | stato | spettacoli | letta il | nota |
 |---|---|---|---|---|---|
-| — | [Associazione Teatrale Friulana – calendario](https://associazioneteatralefriulana.com/calendario/) | 🟢 dà spettacoli | 8 | 2026-12-26 |  |
-| — | [Teatro Telaio – calendario](https://www.teatrotelaio.it/calendario/) | 🟢 dà spettacoli | 1 | 2026-12-26 |  |
-| Artegna | [Nuovo Teatro Monsignor Lavaroni](https://www.teatroartegna.it) | 🟢 dà spettacoli | 10 | 2026-12-26 |  |
-| Cervignano del Friuli | [CSS Teatro stabile – Cervignano](https://www.cssudine.it/) | 🟢 dà spettacoli | 13 | 2026-12-26 |  |
-| Udine | [Amici della Musica di Udine – stagione](https://www.amicimusica.ud.it/it/it/node/60) | 🟢 dà spettacoli | 10 | 2026-12-26 |  |
-| Udine | [CSS Teatro stabile – Udine](https://www.cssudine.it/) | 🟢 dà spettacoli | 10 | 2026-12-26 |  |
+| — | [Associazione Teatrale Friulana – calendario](https://associazioneteatralefriulana.com/calendario/) | 🟢 dà spettacoli | 8 | 2026-12-27 |  |
+| — | [Teatro Telaio – calendario](https://www.teatrotelaio.it/calendario/) | 🟢 dà spettacoli | 1 | 2026-12-27 |  |
+| Artegna | [Nuovo Teatro Monsignor Lavaroni](https://www.teatroartegna.it) | 🟢 dà spettacoli | 10 | 2026-12-27 |  |
+| Cervignano del Friuli | [CSS Teatro stabile – Cervignano](https://www.cssudine.it/) | 🟢 dà spettacoli | 13 | 2026-12-27 |  |
+| Udine | [Amici della Musica di Udine – stagione](https://www.amicimusica.ud.it/it/it/node/60) | 🟢 dà spettacoli | 10 | 2026-12-27 |  |
+| Udine | [CSS Teatro stabile – Udine](https://www.cssudine.it/) | 🟢 dà spettacoli | 10 | 2026-12-27 |  |
 | Lignano Sabbiadoro | [Arena Alpe Adria](https://lignanosabbiadoro.it/it/eventi/) | ⛔ ferma | 11 | 2026-12-24 | 25/12/2026: portale turistico di Lignano: luoghi diversi |
 
 ### Circuiti regionali
 
 | comune | fonte | stato | spettacoli | letta il | nota |
 |---|---|---|---|---|---|
-| — | [ERT FVG – calendario](https://ertfvg.it/calendario/) | 🟢 dà spettacoli | 74 | 2026-12-26 |  |
+| — | [ERT FVG – calendario](https://ertfvg.it/calendario/) | 🟡 letta, 0 spettacoli |  | 2026-12-27 |  |
 
 ### Agende, giornali e biglietterie
 
 | comune | fonte | stato | spettacoli | letta il | nota |
 |---|---|---|---|---|---|
-| — | [Giornale – udinetoday.it](https://www.udinetoday.it/eventi/) | 🟢 dà spettacoli | 1 | 2026-12-26 |  |
-| — | [Il Tacco di Bacco – cabaret](https://iltaccodibacco.it/udine/cabaret/) | 🟢 dà spettacoli | 1 | 2026-12-26 |  |
-| — | [Il Tacco di Bacco – concerti](https://iltaccodibacco.it/udine/concerti/) | 🟢 dà spettacoli | 7 | 2026-12-26 |  |
-| — | [Il Tacco di Bacco – musical](https://iltaccodibacco.it/udine/musical/) | 🟢 dà spettacoli | 2 | 2026-12-26 |  |
-| — | [Il Tacco di Bacco – spettacoli](https://iltaccodibacco.it/udine/spettacoli/) | 🟢 dà spettacoli | 3 | 2026-12-26 |  |
+| — | [Giornale – udinetoday.it](https://www.udinetoday.it/eventi/) | 🟢 dà spettacoli | 1 | 2026-12-27 |  |
+| — | [Il Tacco di Bacco – cabaret](https://iltaccodibacco.it/udine/cabaret/) | 🟢 dà spettacoli | 1 | 2026-12-27 |  |
+| — | [Il Tacco di Bacco – concerti](https://iltaccodibacco.it/udine/concerti/) | 🟢 dà spettacoli | 7 | 2026-12-27 |  |
+| — | [Il Tacco di Bacco – musical](https://iltaccodibacco.it/udine/musical/) | 🟢 dà spettacoli | 2 | 2026-12-27 |  |
+| — | [Il Tacco di Bacco – spettacoli](https://iltaccodibacco.it/udine/spettacoli/) | 🟢 dà spettacoli | 3 | 2026-12-27 |  |
+| Fiumicello Villa Vicentina | [Comune di Fiumicello Villa Vicentina – agenda](https://www.comune.fiumicellovillavicentina.ud.it/it/eventi) | 🟢 dà spettacoli | 3 | 2026-12-27 |  |
+| Pagnacco | [Comune di Pagnacco – agenda](https://www.comune.pagnacco.ud.it/it/eventi) | 🟢 dà spettacoli | 1 | 2026-12-27 |  |
+| Tarcento | [Comune di Tarcento – agenda](https://www.comune.tarcento.ud.it/it/eventi) | 🟢 dà spettacoli | 2 | 2026-12-27 |  |
+| Visco | [Comune di Visco – agenda](https://www.comune.visco.ud.it/it/eventi) | 🟢 dà spettacoli | 1 | 2026-12-27 |  |
 | — | [Il Tacco di Bacco – classica-lirica-sinfonica](https://iltaccodibacco.it/udine/classica-lirica-sinfonica/) | ⚪ in pausa |  | 2026-12-14 |  |
 | — | [Il Tacco di Bacco – danza](https://iltaccodibacco.it/udine/danza/) | ⚪ in pausa |  | 2026-12-14 |  |
 | — | [Il Tacco di Bacco – jazz](https://iltaccodibacco.it/udine/jazz/) | ⚪ in pausa |  | 2026-12-14 |  |
 | — | [Il Tacco di Bacco – nightlife](https://iltaccodibacco.it/udine/nightlife/) | ⚪ in pausa |  | 2026-12-14 |  |
 | — | [Oooh.events – biglietteria](https://oooh.events/) | ⚪ in pausa |  | 2026-12-26 |  |
 | — | [Xceed – serate e club](https://xceed.me/it/udine/events) | ⚪ in pausa |  | 2026-12-14 |  |
-| Fiumicello Villa Vicentina | [Comune di Fiumicello Villa Vicentina – agenda](https://www.comune.fiumicellovillavicentina.ud.it/it/eventi) | 🔵 nuova |  |  |  |
-| Pagnacco | [Comune di Pagnacco – agenda](https://www.comune.pagnacco.ud.it/it/eventi) | 🔵 nuova |  |  |  |
-| Tarcento | [Comune di Tarcento – agenda](https://www.comune.tarcento.ud.it/it/eventi) | 🔵 nuova |  |  |  |
-| Visco | [Comune di Visco – agenda](https://www.comune.visco.ud.it/it/eventi) | 🔵 nuova |  |  |  |
 
 ### Pagine sorvegliate (la sentinella dice se cambiano)
 

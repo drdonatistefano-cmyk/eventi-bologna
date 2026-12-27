@@ -4,43 +4,43 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 ## Belluno
 
-6 fonti danno spettacoli su 22.
+10 fonti danno spettacoli su 22.
 
 ### Teatri e luoghi
 
 | comune | fonte | stato | spettacoli | letta il | nota |
 |---|---|---|---|---|---|
-| — | [Circolo Cultura e Stampa Bellunese – eventi](https://circoloculturaestampabellunese.it/events/) | 🟢 dà spettacoli | 12 | 2026-12-26 |  |
-| Belluno | [Teatro Dino Buzzati](https://www.fondazioneteatridolomiti.it) | 🟢 dà spettacoli | 27 | 2026-12-26 |  |
+| — | [Circolo Cultura e Stampa Bellunese – eventi](https://circoloculturaestampabellunese.it/events/) | 🟢 dà spettacoli | 12 | 2026-12-27 |  |
+| Belluno | [Teatro Dino Buzzati](https://www.fondazioneteatridolomiti.it) | 🟢 dà spettacoli | 27 | 2026-12-27 |  |
 | Setteville | [Centro culturale Bice Lazzari](https://centroculturalequero.it/evento/concerto-di-natale/) | ⚪ in pausa |  | 2026-12-17 |  |
 
 ### Circuiti regionali
 
 | comune | fonte | stato | spettacoli | letta il | nota |
 |---|---|---|---|---|---|
-| — | [Arteven – circuito del Veneto](https://www.myarteven.it/) | 🟡 letta, 0 spettacoli |  | 2026-12-26 |  |
+| — | [Arteven – circuito del Veneto](https://www.myarteven.it/) | 🟡 letta, 0 spettacoli |  | 2026-12-27 |  |
 
 ### Agende, giornali e biglietterie
 
 | comune | fonte | stato | spettacoli | letta il | nota |
 |---|---|---|---|---|---|
-| — | [Il Tacco di Bacco – concerti](https://iltaccodibacco.it/belluno/concerti/) | 🟢 dà spettacoli | 1 | 2026-12-26 |  |
-| — | [Il Tacco di Bacco – spettacoli](https://iltaccodibacco.it/belluno/spettacoli/) | 🟢 dà spettacoli | 6 | 2026-12-26 |  |
-| — | [Mentelocale – agenda della provincia](https://www.mentelocale.it/belluno/) | 🟢 dà spettacoli | 39 | 2026-12-26 |  |
-| — | [Oooh.events – biglietteria](https://oooh.events/) | 🟡 letta, 0 spettacoli |  | 2026-12-26 |  |
+| — | [Il Tacco di Bacco – concerti](https://iltaccodibacco.it/belluno/concerti/) | 🟢 dà spettacoli | 1 | 2026-12-27 |  |
+| — | [Il Tacco di Bacco – spettacoli](https://iltaccodibacco.it/belluno/spettacoli/) | 🟢 dà spettacoli | 6 | 2026-12-27 |  |
+| — | [Mentelocale – agenda della provincia](https://www.mentelocale.it/belluno/) | 🟢 dà spettacoli | 39 | 2026-12-27 |  |
+| Borgo Valbelluna | [Comune di Borgo Valbelluna – agenda](https://www.comune.borgovalbelluna.bl.it/it/eventi) | 🟢 dà spettacoli | 1 | 2026-12-27 |  |
+| Feltre | [Comune di Feltre – agenda](https://comune.feltre.bl.it/vivere-il-comune/eventi/) | 🟢 dà spettacoli | 13 | 2026-12-27 |  |
+| Lorenzago di Cadore | [Comune di Lorenzago di Cadore – agenda](https://www.comune.lorenzagodicadore.bl.it/it/eventi) | 🟢 dà spettacoli | 1 | 2026-12-27 |  |
+| San Gregorio nelle Alpi | [Comune di San Gregorio nelle Alpi – agenda](https://comune.sangregorionellealpi.bl.it/vivere-il-comune/eventi/) | 🟢 dà spettacoli | 3 | 2026-12-27 |  |
+| Alleghe | [Comune di Alleghe – agenda](https://www.comune.alleghe.bl.it/it/eventi) | 🟡 letta, 0 spettacoli |  | 2026-12-27 |  |
+| Sovramonte | [Comune di Sovramonte – agenda](https://comune.sovramonte.bl.it/vivere-il-comune/eventi/) | 🟡 letta, 0 spettacoli |  | 2026-12-27 |  |
 | — | [Il Tacco di Bacco – cabaret](https://iltaccodibacco.it/belluno/cabaret/) | ⚪ in pausa |  | 2026-12-15 |  |
 | — | [Il Tacco di Bacco – classica-lirica-sinfonica](https://iltaccodibacco.it/belluno/classica-lirica-sinfonica/) | ⚪ in pausa |  | 2026-12-15 |  |
 | — | [Il Tacco di Bacco – danza](https://iltaccodibacco.it/belluno/danza/) | ⚪ in pausa |  | 2026-12-15 |  |
 | — | [Il Tacco di Bacco – jazz](https://iltaccodibacco.it/belluno/jazz/) | ⚪ in pausa |  | 2026-12-15 |  |
 | — | [Il Tacco di Bacco – musical](https://iltaccodibacco.it/belluno/musical/) | ⚪ in pausa |  | 2026-12-15 |  |
 | — | [Il Tacco di Bacco – nightlife](https://iltaccodibacco.it/belluno/nightlife/) | ⚪ in pausa |  | 2026-12-15 |  |
+| — | [Oooh.events – biglietteria](https://oooh.events/) | ⚪ in pausa |  | 2026-12-27 |  |
 | — | [Xceed – serate e club](https://xceed.me/it/belluno/events) | ⚪ in pausa |  | 2026-12-15 |  |
-| Alleghe | [Comune di Alleghe – agenda](https://www.comune.alleghe.bl.it/it/eventi) | 🔵 nuova |  |  |  |
-| Borgo Valbelluna | [Comune di Borgo Valbelluna – agenda](https://www.comune.borgovalbelluna.bl.it/it/eventi) | 🔵 nuova |  |  |  |
-| Feltre | [Comune di Feltre – agenda](https://comune.feltre.bl.it/vivere-il-comune/eventi/) | 🔵 nuova |  |  |  |
-| Lorenzago di Cadore | [Comune di Lorenzago di Cadore – agenda](https://www.comune.lorenzagodicadore.bl.it/it/eventi) | 🔵 nuova |  |  |  |
-| San Gregorio nelle Alpi | [Comune di San Gregorio nelle Alpi – agenda](https://comune.sangregorionellealpi.bl.it/vivere-il-comune/eventi/) | 🔵 nuova |  |  |  |
-| Sovramonte | [Comune di Sovramonte – agenda](https://comune.sovramonte.bl.it/vivere-il-comune/eventi/) | 🔵 nuova |  |  |  |
 
 ### Stagioni lette in chat
 
@@ -67,19 +67,19 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 ## Padova
 
-13 fonti danno spettacoli su 25.
+12 fonti danno spettacoli su 25.
 
 ### Teatri e luoghi
 
 | comune | fonte | stato | spettacoli | letta il | nota |
 |---|---|---|---|---|---|
-| Albignasego | [Tecnogas Auditorium di Albignasego – eventi](https://www.auditoriumalbignasego.it/eventi/) | 🟢 dà spettacoli | 8 | 2026-12-27 |  |
 | Padova | [Big Club](https://www.big-club.com/calendario) | 🟢 dà spettacoli | 4 | 2026-12-27 |  |
 | Padova | [Gran Teatro GEOX di Padova](https://zedlive.com/eventi/) | 🟢 dà spettacoli | 31 | 2026-12-27 |  |
 | Padova | [Hall](https://rivieradisco.it/tickets/hall-disco/) | 🟢 dà spettacoli | 9 | 2026-12-27 |  |
 | Padova | [Orchestra di Padova e del Veneto – calendario](https://www.opvorchestra.it/calendario/2027/01) | 🟢 dà spettacoli | 11 | 2026-12-27 |  |
 | Padova | [Teatro Stabile del Veneto – Padova](https://www.teatrostabileveneto.it/programma-stagione-26-27-teatro-stabile-del-veneto) | 🟢 dà spettacoli | 10 | 2026-12-27 |  |
 | — | [Teatro Da Ponte – in tour](https://teatrolorenzodaponte.it/in-tour-2/) | 🟡 letta, 0 spettacoli |  | 2026-12-27 |  |
+| Albignasego | [Tecnogas Auditorium di Albignasego – eventi](https://www.auditoriumalbignasego.it/eventi/) | 🟡 letta, 0 spettacoli |  | 2026-12-27 |  |
 | Abano Terme | [CRC – Anima & Musica](https://www.animaemusica.com/events/?ical=1) | ⚪ in pausa |  | 2026-12-17 |  |
 | Padova | [Centro Culturale Altinate/San Gaetano](https://www.taleateatro.eu/spettacoli/) | ⚪ in pausa |  | 2026-12-17 |  |
 | Padova | [Hall Padova](https://www.hallpadova.it/eventi/) | ⚪ in pausa |  | 2026-12-17 |  |
@@ -101,13 +101,13 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 | — | [Il Tacco di Bacco – musical](https://iltaccodibacco.it/padova/musical/) | 🟢 dà spettacoli | 1 | 2026-12-27 |  |
 | — | [Il Tacco di Bacco – spettacoli](https://iltaccodibacco.it/padova/spettacoli/) | 🟢 dà spettacoli | 17 | 2026-12-27 |  |
 | — | [Songkick – concerti](https://www.songkick.com/metro-areas/57241-italy-padua) | 🟢 dà spettacoli | 47 | 2026-12-27 |  |
+| Piazzola sul Brenta | [Comune di Piazzola sul Brenta – agenda](https://www.comune.piazzolasulbrenta.pd.it/vivere-il-comune/eventi/) | 🟡 letta, 0 spettacoli |  | 2026-12-27 |  |
 | — | [Il Tacco di Bacco – classica-lirica-sinfonica](https://iltaccodibacco.it/padova/classica-lirica-sinfonica/) | ⚪ in pausa |  | 2026-12-11 |  |
 | — | [Il Tacco di Bacco – danza](https://iltaccodibacco.it/padova/danza/) | ⚪ in pausa |  | 2026-12-11 |  |
 | — | [Il Tacco di Bacco – jazz](https://iltaccodibacco.it/padova/jazz/) | ⚪ in pausa |  | 2026-12-11 |  |
 | — | [Il Tacco di Bacco – nightlife](https://iltaccodibacco.it/padova/nightlife/) | ⚪ in pausa |  | 2026-12-11 |  |
 | — | [Oooh.events – biglietteria](https://oooh.events/) | ⚪ in pausa |  | 2026-12-27 |  |
 | — | [Xceed – serate e club](https://xceed.me/it/padova/events) | ⚪ in pausa |  | 2026-12-17 |  |
-| Piazzola sul Brenta | [Comune di Piazzola sul Brenta – agenda](https://www.comune.piazzolasulbrenta.pd.it/vivere-il-comune/eventi/) | 🔵 nuova |  |  |  |
 
 ### Pagine sorvegliate (la sentinella dice se cambiano)
 
@@ -137,21 +137,21 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 ## Rovigo
 
-5 fonti danno spettacoli su 15.
+6 fonti danno spettacoli su 15.
 
 ### Circuiti regionali
 
 | comune | fonte | stato | spettacoli | letta il | nota |
 |---|---|---|---|---|---|
-| — | [Arteven – circuito del Veneto](https://www.myarteven.it/) | 🟢 dà spettacoli | 27 | 2026-12-26 |  |
+| — | [Arteven – circuito del Veneto](https://www.myarteven.it/) | 🟢 dà spettacoli | 26 | 2026-12-27 |  |
 
 ### Agende, giornali e biglietterie
 
 | comune | fonte | stato | spettacoli | letta il | nota |
 |---|---|---|---|---|---|
-| — | [Il Tacco di Bacco – concerti](https://iltaccodibacco.it/rovigo/concerti/) | 🟢 dà spettacoli | 1 | 2026-12-26 |  |
-| — | [Mentelocale – agenda della provincia](https://www.mentelocale.it/rovigo/) | 🟢 dà spettacoli | 45 | 2026-12-26 |  |
-| — | [Oooh.events – biglietteria](https://oooh.events/) | 🟡 letta, 0 spettacoli |  | 2026-12-26 |  |
+| — | [Il Tacco di Bacco – concerti](https://iltaccodibacco.it/rovigo/concerti/) | 🟢 dà spettacoli | 1 | 2026-12-27 |  |
+| — | [Mentelocale – agenda della provincia](https://www.mentelocale.it/rovigo/) | 🟢 dà spettacoli | 45 | 2026-12-27 |  |
+| Porto Viro | [Comune di Porto Viro – agenda](https://comune.portoviro.ro.it/vivere-il-comune/eventi/) | 🟢 dà spettacoli | 3 | 2026-12-27 |  |
 | — | [Il Tacco di Bacco – cabaret](https://iltaccodibacco.it/rovigo/cabaret/) | ⚪ in pausa |  | 2026-12-15 |  |
 | — | [Il Tacco di Bacco – classica-lirica-sinfonica](https://iltaccodibacco.it/rovigo/classica-lirica-sinfonica/) | ⚪ in pausa |  | 2026-12-15 |  |
 | — | [Il Tacco di Bacco – danza](https://iltaccodibacco.it/rovigo/danza/) | ⚪ in pausa |  | 2026-12-15 |  |
@@ -159,8 +159,8 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 | — | [Il Tacco di Bacco – musical](https://iltaccodibacco.it/rovigo/musical/) | ⚪ in pausa |  | 2026-12-15 |  |
 | — | [Il Tacco di Bacco – nightlife](https://iltaccodibacco.it/rovigo/nightlife/) | ⚪ in pausa |  | 2026-12-15 |  |
 | — | [Il Tacco di Bacco – spettacoli](https://iltaccodibacco.it/rovigo/spettacoli/) | ⚪ in pausa |  | 2026-12-22 |  |
+| — | [Oooh.events – biglietteria](https://oooh.events/) | ⚪ in pausa |  | 2026-12-27 |  |
 | — | [Xceed – serate e club](https://xceed.me/it/rovigo/events) | ⚪ in pausa |  | 2026-12-15 |  |
-| Porto Viro | [Comune di Porto Viro – agenda](https://comune.portoviro.ro.it/vivere-il-comune/eventi/) | 🔵 nuova |  |  |  |
 
 ### Stagioni lette in chat
 
@@ -183,45 +183,45 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 ## Treviso
 
-11 fonti danno spettacoli su 23.
+16 fonti danno spettacoli su 23.
 
 ### Teatri e luoghi
 
 | comune | fonte | stato | spettacoli | letta il | nota |
 |---|---|---|---|---|---|
-| — | [Teatro Da Ponte – in tour](https://teatrolorenzodaponte.it/in-tour-2/) | 🟢 dà spettacoli | 9 | 2026-12-26 |  |
-| Conegliano | [Teatro Accademia](https://teatroaccademia.it) | 🟢 dà spettacoli | 27 | 2026-12-26 |  |
-| Roncade | [New Age Club](https://www.newageclub.it/events/) | 🟢 dà spettacoli | 27 | 2026-12-26 |  |
-| Treviso | [Teatro Stabile del Veneto – Treviso](https://www.teatrostabileveneto.it/programma-stagione-26-27-teatro-stabile-del-veneto) | 🟢 dà spettacoli | 9 | 2026-12-26 |  |
-| Villorba | [Gigglemugs - Teatro Del Pane](https://www.teatrodelpane.it/spettacoli/spettacoli.aspx) | 🟢 dà spettacoli | 1 | 2026-12-26 |  |
+| — | [Teatro Da Ponte – in tour](https://teatrolorenzodaponte.it/in-tour-2/) | 🟢 dà spettacoli | 9 | 2026-12-27 |  |
+| Conegliano | [Teatro Accademia](https://teatroaccademia.it) | 🟢 dà spettacoli | 27 | 2026-12-27 |  |
+| Montebelluna | [Biblioteca Comunale](https://www.bibliotecamontebelluna.it/) | 🟢 dà spettacoli | 8 | 2026-12-27 |  |
+| Montebelluna | [Memoriale Veneto Grande Guerra](http://www.memorialegrandeguerra.it/?ical=1) | 🟢 dà spettacoli | 6 | 2026-12-27 |  |
+| Montebelluna | [Museo di Storia Naturale e Archeologia](http://www.museomontebelluna.it/?ical=1) | 🟢 dà spettacoli | 5 | 2026-12-27 |  |
+| Roncade | [New Age Club](https://www.newageclub.it/events/) | 🟢 dà spettacoli | 26 | 2026-12-27 |  |
+| Treviso | [Teatro Stabile del Veneto – Treviso](https://www.teatrostabileveneto.it/programma-stagione-26-27-teatro-stabile-del-veneto) | 🟢 dà spettacoli | 9 | 2026-12-27 |  |
+| Villorba | [Gigglemugs - Teatro Del Pane](https://www.teatrodelpane.it/spettacoli/spettacoli.aspx) | 🟢 dà spettacoli | 1 | 2026-12-27 |  |
 | Salgareda | [Casa di Cultura Goffredo Parise](https://www.goffredoparise.it/index.php?area=66&amp;menu=30) | ⚪ in pausa |  | 2026-12-17 |  |
-| Montebelluna | [Biblioteca Comunale](https://www.bibliotecamontebelluna.it/) | 🔵 nuova |  |  |  |
-| Montebelluna | [Memoriale Veneto Grande Guerra](http://www.memorialegrandeguerra.it/?ical=1) | 🔵 nuova |  |  |  |
-| Montebelluna | [Museo di Storia Naturale e Archeologia](http://www.museomontebelluna.it/?ical=1) | 🔵 nuova |  |  |  |
 
 ### Circuiti regionali
 
 | comune | fonte | stato | spettacoli | letta il | nota |
 |---|---|---|---|---|---|
-| — | [Arteven – circuito del Veneto](https://www.myarteven.it/) | 🟢 dà spettacoli | 14 | 2026-12-26 |  |
+| — | [Arteven – circuito del Veneto](https://www.myarteven.it/) | 🟢 dà spettacoli | 14 | 2026-12-27 |  |
 
 ### Agende, giornali e biglietterie
 
 | comune | fonte | stato | spettacoli | letta il | nota |
 |---|---|---|---|---|---|
-| — | [Giornale – trevisotoday.it](https://www.trevisotoday.it/eventi/) | 🟢 dà spettacoli | 12 | 2026-12-26 |  |
-| — | [Il Tacco di Bacco – cabaret](https://iltaccodibacco.it/treviso/cabaret/) | 🟢 dà spettacoli | 1 | 2026-12-26 |  |
-| — | [Il Tacco di Bacco – concerti](https://iltaccodibacco.it/treviso/concerti/) | 🟢 dà spettacoli | 14 | 2026-12-26 |  |
-| — | [Il Tacco di Bacco – musical](https://iltaccodibacco.it/treviso/musical/) | 🟢 dà spettacoli | 3 | 2026-12-26 |  |
-| — | [Il Tacco di Bacco – spettacoli](https://iltaccodibacco.it/treviso/spettacoli/) | 🟢 dà spettacoli | 11 | 2026-12-26 |  |
+| — | [Giornale – trevisotoday.it](https://www.trevisotoday.it/eventi/) | 🟢 dà spettacoli | 11 | 2026-12-27 |  |
+| — | [Il Tacco di Bacco – cabaret](https://iltaccodibacco.it/treviso/cabaret/) | 🟢 dà spettacoli | 1 | 2026-12-27 |  |
+| — | [Il Tacco di Bacco – concerti](https://iltaccodibacco.it/treviso/concerti/) | 🟢 dà spettacoli | 14 | 2026-12-27 |  |
+| — | [Il Tacco di Bacco – musical](https://iltaccodibacco.it/treviso/musical/) | 🟢 dà spettacoli | 3 | 2026-12-27 |  |
+| — | [Il Tacco di Bacco – spettacoli](https://iltaccodibacco.it/treviso/spettacoli/) | 🟢 dà spettacoli | 11 | 2026-12-27 |  |
+| Possagno | [Agenda – museocanova.it](http://www.museocanova.it/?ical=1) | 🟢 dà spettacoli | 1 | 2026-12-27 |  |
+| Roncade | [Comune di Roncade – agenda](https://www.comune.roncade.tv.it/it/eventi) | 🟢 dà spettacoli | 2 | 2026-12-27 |  |
 | — | [Il Tacco di Bacco – classica-lirica-sinfonica](https://iltaccodibacco.it/treviso/classica-lirica-sinfonica/) | ⚪ in pausa |  | 2026-12-14 |  |
 | — | [Il Tacco di Bacco – danza](https://iltaccodibacco.it/treviso/danza/) | ⚪ in pausa |  | 2026-12-14 |  |
 | — | [Il Tacco di Bacco – jazz](https://iltaccodibacco.it/treviso/jazz/) | ⚪ in pausa |  | 2026-12-14 |  |
 | — | [Il Tacco di Bacco – nightlife](https://iltaccodibacco.it/treviso/nightlife/) | ⚪ in pausa |  | 2026-12-14 |  |
 | — | [Oooh.events – biglietteria](https://oooh.events/) | ⚪ in pausa |  | 2026-12-26 |  |
 | — | [Xceed – serate e club](https://xceed.me/it/treviso/events) | ⚪ in pausa |  | 2026-12-14 |  |
-| Possagno | [Agenda – museocanova.it](http://www.museocanova.it/?ical=1) | 🔵 nuova |  |  |  |
-| Roncade | [Comune di Roncade – agenda](https://www.comune.roncade.tv.it/it/eventi) | 🔵 nuova |  |  |  |
 
 ### Pagine sorvegliate (la sentinella dice se cambiano)
 
@@ -244,7 +244,7 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 ## Venezia
 
-12 fonti danno spettacoli su 32.
+14 fonti danno spettacoli su 32.
 
 ### Teatri e luoghi
 
@@ -280,7 +280,10 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 | — | [Il Tacco di Bacco – classica-lirica-sinfonica](https://iltaccodibacco.it/venezia/classica-lirica-sinfonica/) | 🟢 dà spettacoli | 2 | 2026-12-27 |  |
 | — | [Il Tacco di Bacco – concerti](https://iltaccodibacco.it/venezia/concerti/) | 🟢 dà spettacoli | 10 | 2026-12-27 |  |
 | — | [Songkick – concerti](https://www.songkick.com/metro-areas/30387-italy-venice) | 🟢 dà spettacoli | 22 | 2026-12-27 |  |
-| — | [Xceed – serate e club](https://xceed.me/it/venezia/events) | 🟢 dà spettacoli | 4 | 2026-12-27 |  |
+| — | [Xceed – serate e club](https://xceed.me/it/venezia/events) | 🟢 dà spettacoli | 3 | 2026-12-27 |  |
+| Portogruaro | [Comune di Portogruaro – agenda](https://www.comune.portogruaro.ve.it/it/eventi) | 🟢 dà spettacoli | 3 | 2026-12-27 |  |
+| Spinea | [Comune di Spinea – agenda](https://www.comune.spinea.ve.it/it/eventi) | 🟢 dà spettacoli | 2 | 2026-12-27 |  |
+| Mirano | [Comune di Mirano – agenda](https://www.comune.mirano.ve.it/it/eventi) | 🟡 letta, 0 spettacoli |  | 2026-12-27 |  |
 | — | [Il Tacco di Bacco – cabaret](https://iltaccodibacco.it/venezia/cabaret/) | ⚪ in pausa |  | 2026-12-10 |  |
 | — | [Il Tacco di Bacco – danza](https://iltaccodibacco.it/venezia/danza/) | ⚪ in pausa |  | 2026-12-10 |  |
 | — | [Il Tacco di Bacco – jazz](https://iltaccodibacco.it/venezia/jazz/) | ⚪ in pausa |  | 2026-12-10 |  |
@@ -289,9 +292,6 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 | — | [Il Tacco di Bacco – spettacoli](https://iltaccodibacco.it/venezia/spettacoli/) | ⚪ in pausa |  | 2026-12-10 |  |
 | — | [Oooh.events – biglietteria](https://oooh.events/) | ⚪ in pausa |  | 2026-12-26 |  |
 | — | [Zero – agenda](https://zero.eu/it/venezia/eventi/) | ⚪ in pausa |  | 2026-12-15 |  |
-| Mirano | [Comune di Mirano – agenda](https://www.comune.mirano.ve.it/it/eventi) | 🔵 nuova |  |  |  |
-| Portogruaro | [Comune di Portogruaro – agenda](https://www.comune.portogruaro.ve.it/it/eventi) | 🔵 nuova |  |  |  |
-| Spinea | [Comune di Spinea – agenda](https://www.comune.spinea.ve.it/it/eventi) | 🔵 nuova |  |  |  |
 
 ### Pagine sorvegliate (la sentinella dice se cambiano)
 
@@ -345,7 +345,7 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 ## Verona
 
-22 fonti danno spettacoli su 39.
+26 fonti danno spettacoli su 39.
 
 ### Teatri e luoghi
 
@@ -386,20 +386,20 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 | — | [Il Tacco di Bacco – musical](https://iltaccodibacco.it/verona/musical/) | 🟢 dà spettacoli | 2 | 2026-12-27 |  |
 | — | [Il Tacco di Bacco – spettacoli](https://iltaccodibacco.it/verona/spettacoli/) | 🟢 dà spettacoli | 16 | 2026-12-27 |  |
 | — | [Songkick – concerti](https://www.songkick.com/metro-areas/30388-italy-verona) | 🟢 dà spettacoli | 31 | 2026-12-27 |  |
-| — | [veronaevents – concerti](https://www.veronaevents.it/eventi/concerti) | 🟢 dà spettacoli | 46 | 2026-12-27 |  |
+| — | [veronaevents – concerti](https://www.veronaevents.it/eventi/concerti) | 🟢 dà spettacoli | 45 | 2026-12-27 |  |
 | — | [veronaevents – opera](https://www.veronaevents.it/eventi/opera) | 🟢 dà spettacoli | 58 | 2026-12-27 |  |
 | — | [veronaevents – teatro](https://www.veronaevents.it/eventi/teatro) | 🟢 dà spettacoli | 28 | 2026-12-27 |  |
+| Bardolino | [Comune di Bardolino – agenda](https://www.comune.bardolino.vr.it/it/eventi) | 🟢 dà spettacoli | 2 | 2026-12-27 |  |
+| Garda | [Comune di Garda – agenda](https://www.comune.garda.vr.it/it/eventi) | 🟢 dà spettacoli | 2 | 2026-12-27 |  |
+| Peschiera del Garda | [Comune di Peschiera del Garda – agenda](https://www.comune.peschieradelgarda.vr.it/it/eventi) | 🟢 dà spettacoli | 2 | 2026-12-27 |  |
+| Villafranca di Verona | [Comune di Villafranca di Verona – agenda](https://www.comune.villafranca.vr.it/it/eventi) | 🟢 dà spettacoli | 7 | 2026-12-27 |  |
+| Bussolengo | [Comune di Bussolengo – agenda](https://www.comune.bussolengo.vr.it/it/eventi) | 🟡 letta, 0 spettacoli |  | 2026-12-27 |  |
+| Grezzana | [Comune di Grezzana – agenda](https://www.comune.grezzana.vr.it/it/events) | 🟡 letta, 0 spettacoli |  | 2026-12-27 |  |
 | — | [Il Tacco di Bacco – danza](https://iltaccodibacco.it/verona/danza/) | ⚪ in pausa |  | 2026-12-11 |  |
 | — | [Il Tacco di Bacco – jazz](https://iltaccodibacco.it/verona/jazz/) | ⚪ in pausa |  | 2026-12-11 |  |
 | — | [Il Tacco di Bacco – nightlife](https://iltaccodibacco.it/verona/nightlife/) | ⚪ in pausa |  | 2026-12-11 |  |
 | — | [Oooh.events – biglietteria](https://oooh.events/) | ⚪ in pausa |  | 2026-12-27 |  |
 | — | [Xceed – serate e club](https://xceed.me/it/verona/events) | ⚪ in pausa |  | 2026-12-11 |  |
-| Bardolino | [Comune di Bardolino – agenda](https://www.comune.bardolino.vr.it/it/eventi) | 🔵 nuova |  |  |  |
-| Bussolengo | [Comune di Bussolengo – agenda](https://www.comune.bussolengo.vr.it/it/eventi) | 🔵 nuova |  |  |  |
-| Garda | [Comune di Garda – agenda](https://www.comune.garda.vr.it/it/eventi) | 🔵 nuova |  |  |  |
-| Grezzana | [Comune di Grezzana – agenda](https://www.comune.grezzana.vr.it/it/events) | 🔵 nuova |  |  |  |
-| Peschiera del Garda | [Comune di Peschiera del Garda – agenda](https://www.comune.peschieradelgarda.vr.it/it/eventi) | 🔵 nuova |  |  |  |
-| Villafranca di Verona | [Comune di Villafranca di Verona – agenda](https://www.comune.villafranca.vr.it/it/eventi) | 🔵 nuova |  |  |  |
 
 ### Pagine sorvegliate (la sentinella dice se cambiano)
 
@@ -423,7 +423,7 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 ## Vicenza
 
-15 fonti danno spettacoli su 27.
+19 fonti danno spettacoli su 27.
 
 ### Teatri e luoghi
 
@@ -451,16 +451,16 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 | — | [Il Tacco di Bacco – concerti](https://iltaccodibacco.it/vicenza/concerti/) | 🟢 dà spettacoli | 11 | 2026-12-27 |  |
 | — | [Il Tacco di Bacco – musical](https://iltaccodibacco.it/vicenza/musical/) | 🟢 dà spettacoli | 2 | 2026-12-27 |  |
 | — | [Il Tacco di Bacco – spettacoli](https://iltaccodibacco.it/vicenza/spettacoli/) | 🟢 dà spettacoli | 17 | 2026-12-27 |  |
+| Asiago | [Agenda – museialtovicentino.it](https://www.museialtovicentino.it/?ical=1) | 🟢 dà spettacoli | 16 | 2026-12-27 |  |
+| Montecchio Maggiore | [Comune di Montecchio Maggiore – agenda](https://www.comune.montecchio-maggiore.vi.it/it/eventi) | 🟢 dà spettacoli | 2 | 2026-12-27 |  |
+| Mussolente | [Comune di Mussolente – agenda](https://www.comune.mussolente.vi.it/it/eventi) | 🟢 dà spettacoli | 1 | 2026-12-27 |  |
+| Schio | [Agenda – fermodellistialtovicentino.it](https://fermodellistialtovicentino.it/?ical=1) | 🟢 dà spettacoli | 21 | 2026-12-27 |  |
 | — | [Il Tacco di Bacco – classica-lirica-sinfonica](https://iltaccodibacco.it/vicenza/classica-lirica-sinfonica/) | ⚪ in pausa |  | 2026-12-15 |  |
 | — | [Il Tacco di Bacco – danza](https://iltaccodibacco.it/vicenza/danza/) | ⚪ in pausa |  | 2026-12-15 |  |
 | — | [Il Tacco di Bacco – jazz](https://iltaccodibacco.it/vicenza/jazz/) | ⚪ in pausa |  | 2026-12-15 |  |
 | — | [Il Tacco di Bacco – nightlife](https://iltaccodibacco.it/vicenza/nightlife/) | ⚪ in pausa |  | 2026-12-15 |  |
 | — | [Oooh.events – biglietteria](https://oooh.events/) | ⚪ in pausa |  | 2026-12-27 |  |
 | — | [Xceed – serate e club](https://xceed.me/it/vicenza/events) | ⚪ in pausa |  | 2026-12-15 |  |
-| Asiago | [Agenda – museialtovicentino.it](https://www.museialtovicentino.it/?ical=1) | 🔵 nuova |  |  |  |
-| Montecchio Maggiore | [Comune di Montecchio Maggiore – agenda](https://www.comune.montecchio-maggiore.vi.it/it/eventi) | 🔵 nuova |  |  |  |
-| Mussolente | [Comune di Mussolente – agenda](https://www.comune.mussolente.vi.it/it/eventi) | 🔵 nuova |  |  |  |
-| Schio | [Agenda – fermodellistialtovicentino.it](https://fermodellistialtovicentino.it/?ical=1) | 🔵 nuova |  |  |  |
 
 ### Stagioni lette in chat
 

@@ -1,25 +1,5 @@
 {
- "aggiunti": [
-  "2027-01-09 Indovina chi viene a cena? – Teatro ABC (Teatro ABC di Catania – stagione)",
-  "2027-01-15 Indovina chi viene a cena? – Teatro ABC (Teatro ABC di Catania – stagione)",
-  "2027-01-22 Indovina chi viene a cena? – Teatro ABC (Teatro ABC di Catania – stagione)",
-  "2027-01-28 Il ragazzo dai pantaloni Rosa – Teatro ABC (Teatro ABC di Catania – stagione)",
-  "2027-02-04 Il ragazzo dai pantaloni Rosa – Teatro ABC (Teatro ABC di Catania – stagione)",
-  "2027-02-11 Tootsie. Il musical – Teatro ABC (Teatro ABC di Catania – stagione)",
-  "2027-02-18 Tootsie. Il musical – Teatro ABC (Teatro ABC di Catania – stagione)",
-  "2027-03-06 Qualcosa è andato storto – Teatro ABC (Teatro ABC di Catania – stagione)",
-  "2027-03-12 Qualcosa è andato storto – Teatro ABC (Teatro ABC di Catania – stagione)",
-  "2027-03-19 Qualcosa è andato storto – Teatro ABC (Teatro ABC di Catania – stagione)",
-  "2027-04-03 Il Giuoco delle Parti – Teatro ABC (Teatro ABC di Catania – stagione)",
-  "2027-04-08 Il Giuoco delle Parti – Teatro ABC (Teatro ABC di Catania – stagione)",
-  "2027-04-15 Il Giuoco delle Parti – Teatro ABC (Teatro ABC di Catania – stagione)",
-  "2027-05-08 Molière. L’arte della Beffa – Teatro ABC (Teatro ABC di Catania – stagione)",
-  "2027-05-14 Molière. L’arte della Beffa – Teatro ABC (Teatro ABC di Catania – stagione)",
-  "2027-05-21 Molière. L’arte della Beffa – Teatro ABC (Teatro ABC di Catania – stagione)",
-  "2027-05-29 Fiat voluntas dei – Teatro ABC (Teatro ABC di Catania – stagione)",
-  "2027-06-04 Fiat voluntas dei – Teatro ABC (Teatro ABC di Catania – stagione)",
-  "2027-06-11 Fiat voluntas dei – Teatro ABC (Teatro ABC di Catania – stagione)"
- ],
+ "aggiunti": [],
  "link_biglietti": 0,
  "fonti": {
   "DICE locali": {
@@ -60,7 +40,10 @@
    "aggiunti": 0
   },
   "mic": {
-   "nota": "modulo non letto o regione regione-sicilia assente"
+   "regione": "regione-sicilia",
+   "risultati": 0,
+   "schede della provincia": 0,
+   "aggiunti": 0
   },
   "siti dei musei": {
    "musei": 0,
@@ -85,7 +68,7 @@
     "in_guida": 0,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 2
+    "secondi": 3
    },
    "Il Tacco di Bacco – classica-lirica-sinfonica": {
     "sul_sito": 1,
@@ -102,53 +85,53 @@
     "secondi": 6
    },
    "Xceed – serate e club": {
-    "sul_sito": 17,
+    "sul_sito": 14,
     "in_guida": 0,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 5
+    "secondi": 15
    },
    "Giornale – cataniatoday.it": {
     "sul_sito": 1,
     "in_guida": 0,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 8
+    "secondi": 10
    },
    "Teatro Sangiorgi": {
     "sul_sito": 2,
     "in_guida": 4,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 5
+    "secondi": 3
    },
    "Zō Centro Culture Contemporanee": {
     "sul_sito": 11,
     "in_guida": 11,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 4
+    "secondi": 5
    },
    "Teatro Massimo Bellini – opere e balletti": {
     "sul_sito": 6,
     "in_guida": 0,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 5
+    "secondi": 3
    },
    "Teatro Stabile di Acireale – Acireale": {
     "sul_sito": 7,
     "in_guida": 6,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 4
+    "secondi": 2
    },
    "Teatro Stabile di Acireale – Aci Bonaccorsi": {
     "sul_sito": 8,
     "in_guida": 8,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 5
+    "secondi": 3
    },
    "Stagioni lette in chat": {
     "sul_sito": 12,
@@ -169,7 +152,7 @@
     "in_guida": 5,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 4
+    "secondi": 5
    },
    "Teatro Stabile di Catania – cartellone": {
     "sul_sito": 13,
@@ -181,9 +164,51 @@
    "Teatro ABC di Catania – stagione": {
     "sul_sito": 19,
     "in_guida": 24,
-    "aggiunti": 19,
+    "aggiunti": 0,
+    "esito": "ok",
+    "secondi": 4
+   },
+   "Comune di Aci Castello – agenda": {
+    "sul_sito": 1,
+    "in_guida": 0,
+    "aggiunti": 0,
+    "esito": "ok",
+    "secondi": 8
+   },
+   "Comune di Biancavilla – agenda": {
+    "sul_sito": 0,
+    "in_guida": 0,
+    "aggiunti": 0,
     "esito": "ok",
     "secondi": 3
+   },
+   "Comune di Gravina di Catania – agenda": {
+    "sul_sito": 1,
+    "in_guida": 0,
+    "aggiunti": 0,
+    "esito": "ok",
+    "secondi": 4
+   },
+   "Comune di Pedara – agenda": {
+    "sul_sito": 1,
+    "in_guida": 0,
+    "aggiunti": 0,
+    "esito": "ok",
+    "secondi": 4
+   },
+   "Comune di San Gregorio di Catania – agenda": {
+    "sul_sito": 0,
+    "in_guida": 0,
+    "aggiunti": 0,
+    "esito": "ok",
+    "secondi": 4
+   },
+   "Comune di Scordia – agenda": {
+    "sul_sito": 1,
+    "in_guida": 0,
+    "aggiunti": 0,
+    "esito": "ok",
+    "secondi": 8
    }
   }
  },
@@ -197,17 +222,21 @@
   "Il Tacco di Bacco – concerti: Fabio Concato (genere non riconoscibile)",
   "Il Tacco di Bacco – concerti: Marco Masini (genere non riconoscibile)",
   "Il Tacco di Bacco – concerti: Nek (genere non riconoscibile)",
-  "Il Tacco di Bacco – concerti: Diodato (genere non riconoscibile)"
+  "Il Tacco di Bacco – concerti: Diodato (genere non riconoscibile)",
+  "Comune di Aci Castello – agenda: Aci Castello – Natale Sul Mare dei Ciclopi (genere non riconoscibile)",
+  "Comune di Gravina di Catania – agenda: Festaggiamenti in onore del Santo Patrono (altro, tipo scritto dalla fonte)",
+  "Comune di Pedara – agenda: Contro la Violenza (incontro, tipo scritto dalla fonte)",
+  "Comune di Scordia – agenda: Natale 2026 a Scordia (altro, tipo scritto dalla fonte)"
  ],
  "memoria_pagine": {
-  "rete": 2,
-  "memoria": 49,
+  "rete": 14,
+  "memoria": 44,
   "salvagente": 0
  },
  "link_ticketone": 0,
  "dai_cartelloni": 0,
  "scartate": [],
- "data": "2026-12-27T00:20",
- "eventi_totali": 178,
+ "data": "2026-12-27T11:23",
+ "eventi_totali": 177,
  "mostre_totali": 5
 }

@@ -1,20 +1,8 @@
 {
  "aggiunti": [
-  "2026-12-28 Il sarto della musica – Teatro Carlo Felice (Teatro Carlo Felice – cartellone)",
-  "2027-01-01 Gran Concerto di capodanno – Teatro Carlo Felice (Teatro Carlo Felice – cartellone)",
-  "2027-01-22 Pagliacci – Teatro Carlo Felice (Teatro Carlo Felice – cartellone)",
-  "2027-01-28 Beethoven 200_1 – Teatro Carlo Felice (Teatro Carlo Felice – cartellone)",
-  "2027-02-02 Deledda – Teatro Carlo Felice (Teatro Carlo Felice – cartellone)",
-  "2027-02-25 Beethoven 200_2 – Teatro Carlo Felice (Teatro Carlo Felice – cartellone)",
-  "2027-03-03 Beethoven 200_3 – Teatro Carlo Felice (Teatro Carlo Felice – cartellone)",
-  "2027-03-19 Turandot – Teatro Carlo Felice (Teatro Carlo Felice – cartellone)",
-  "2027-04-02 Sergio Bernal Dance Company – Teatro Carlo Felice (Teatro Carlo Felice – cartellone)",
-  "2027-04-29 Verdi Requiem – Teatro Carlo Felice (Teatro Carlo Felice – cartellone)",
-  "2027-05-21 Nabucco – Teatro Carlo Felice (Teatro Carlo Felice – cartellone)",
-  "2027-05-27 Rosso Ferrari – Teatro Carlo Felice (Teatro Carlo Felice – cartellone)",
-  "2027-06-04 Beethoven 200_4 – Teatro Carlo Felice (Teatro Carlo Felice – cartellone)",
-  "2027-06-10 Beethoven 200_5 – Teatro Carlo Felice (Teatro Carlo Felice – cartellone)",
-  "2027-06-17 The Phantom of the Opera – Teatro Carlo Felice (Teatro Carlo Felice – cartellone)"
+  "2026-12-11 \"Fuori programma\" ciclo di incontri a tema fotografico – Centro storico (Comune di Chiavari – agenda)",
+  "mostra 2026-12-13 FOTOGRAFIA E FUMETTO oltre l'obiettivo, dentro l'inchiostro. – Auditorium S. Francesco",
+  "2027-02-12 Lo spettacolo dei Sindaci per il Villaggio – Comune di Coreglia Ligure (Comune di Coreglia Ligure – agenda)"
  ],
  "link_biglietti": 0,
  "fonti": {
@@ -40,9 +28,9 @@
    "esito": "ok"
   },
   "Citynews – mostre": {
-   "letti": 22,
+   "letti": 21,
    "aggiunti": 0,
-   "esito": "22 schede, 22 con dati"
+   "esito": "22 schede, 21 con dati"
   },
   "cosedicasa": {
    "schede": 2,
@@ -56,7 +44,10 @@
    "aggiunti": 0
   },
   "mic": {
-   "nota": "modulo non letto o regione regione-liguria assente"
+   "regione": "regione-liguria",
+   "risultati": 0,
+   "schede della provincia": 0,
+   "aggiunti": 0
   },
   "siti dei musei": {
    "musei": 0,
@@ -112,18 +103,18 @@
     "secondi": 5
    },
    "Xceed – serate e club": {
-    "sul_sito": 5,
+    "sul_sito": 4,
     "in_guida": 0,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 3
+    "secondi": 4
    },
    "Giornale – genovatoday.it": {
     "sul_sito": 6,
     "in_guida": 0,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 35
+    "secondi": 43
    },
    "Teatro Sociale": {
     "sul_sito": 20,
@@ -131,13 +122,6 @@
     "aggiunti": 0,
     "esito": "ok",
     "secondi": 4
-   },
-   "Oooh.events – biglietteria": {
-    "sul_sito": 0,
-    "in_guida": 0,
-    "aggiunti": 0,
-    "esito": "ok",
-    "secondi": 0
    },
    "Teatro Garage – spettacoli": {
     "sul_sito": 24,
@@ -151,7 +135,7 @@
     "in_guida": 12,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 8
+    "secondi": 5
    },
    "Teatro Nazionale di Genova – stagione": {
     "sul_sito": 55,
@@ -161,29 +145,71 @@
     "secondi": 2
    },
    "Teatro Carlo Felice – cartellone": {
-    "sul_sito": 17,
+    "sul_sito": 8,
     "in_guida": 25,
-    "aggiunti": 15,
+    "aggiunti": 0,
     "esito": "ok",
-    "secondi": 3
+    "secondi": 5
+   },
+   "Teatro Carlo Felice – concerti": {
+    "sul_sito": 8,
+    "in_guida": 25,
+    "aggiunti": 0,
+    "esito": "ok",
+    "secondi": 6
+   },
+   "Comune di Chiavari – agenda": {
+    "sul_sito": 5,
+    "in_guida": 0,
+    "aggiunti": 2,
+    "esito": "ok",
+    "secondi": 10
+   },
+   "Comune di Coreglia Ligure – agenda": {
+    "sul_sito": 2,
+    "in_guida": 0,
+    "aggiunti": 1,
+    "esito": "ok",
+    "secondi": 12
+   },
+   "Comune di Zoagli – agenda": {
+    "sul_sito": 0,
+    "in_guida": 0,
+    "aggiunti": 0,
+    "esito": "ok",
+    "secondi": 5
    }
   }
  },
- "errori": [],
- "non_spettacoli": {
-  "mostra": [],
-  "visita": [],
-  "altro": []
- },
+ "errori": [
+  "https://www.genovatoday.it/eventi/mostra-ponte-monumentale-archivio-storico-palazzo-ducale: IncompleteRead(327680 bytes read)"
+ ],
+ "non_spettacoli": [
+  "Il Tacco di Bacco – concerti: Eugenio Finardi (genere non riconoscibile)",
+  "Il Tacco di Bacco – concerti: Fabio Concato (genere non riconoscibile)",
+  "Il Tacco di Bacco – concerti: Davide Van De Sfroos and Folkestra (genere non riconoscibile)",
+  "Il Tacco di Bacco – concerti: Francesco De Gregori (genere non riconoscibile)",
+  "Il Tacco di Bacco – concerti: Subsonica a teatro (genere non riconoscibile)",
+  "Il Tacco di Bacco – concerti: Danilo Sacco canta Guccini (genere non riconoscibile)",
+  "Il Tacco di Bacco – concerti: Daniele Silvestri (genere non riconoscibile)",
+  "Il Tacco di Bacco – concerti: ABBAdream (genere non riconoscibile)",
+  "Il Tacco di Bacco – concerti: Filippo Graziani (genere non riconoscibile)",
+  "Il Tacco di Bacco – concerti: Giordana Angi (genere non riconoscibile)",
+  "Il Tacco di Bacco – concerti: Claudio Baglioni (genere non riconoscibile)",
+  "Comune di Chiavari – agenda: Progetto \"Strade in gioco\" (genere non riconoscibile)",
+  "Comune di Chiavari – agenda: Rassegna \"Uomini e Navi\" (genere non riconoscibile)",
+  "Comune di Chiavari – agenda: \"DicembreMusica\" Chiavari 2026 (rassegna o stagione intera, non uno spettacolo con la sua data)",
+  "Comune di Coreglia Ligure – agenda: I Presepi (altro, tipo scritto dalla fonte)"
+ ],
  "memoria_pagine": {
-  "rete": 17,
-  "memoria": 150,
+  "rete": 29,
+  "memoria": 143,
   "salvagente": 0
  },
  "link_ticketone": 0,
  "dai_cartelloni": 0,
  "scartate": [],
- "data": "2026-12-27T00:18",
- "eventi_totali": 303,
- "mostre_totali": 20
+ "data": "2026-12-27T10:51",
+ "eventi_totali": 297,
+ "mostre_totali": 21
 }
