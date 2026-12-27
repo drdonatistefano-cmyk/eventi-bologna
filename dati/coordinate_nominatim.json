@@ -21440,7 +21440,12 @@
 "Comfort Festival, Cinisello Balsamo": "2026-12-27",
 "P|Comfort Festival, Cinisello Balsamo": "2026-12-27",
 "Parco Villa Casati Stampa, Cinisello Balsamo": "2026-12-27",
-"Mercati Culturali Pordenone, Pordenone": "2026-12-27"
+"Mercati Culturali Pordenone, Pordenone": "2026-12-27",
+"Delizia Estense di Benvignante, Argenta": "2026-12-27",
+"Cine Teatro la Perla, Torreglia": "2026-12-27",
+"Big Easy Music Club, Reggio di Calabria": "2026-12-27",
+"P|Big Easy Music Club, Reggio di Calabria": "2026-12-27",
+"Vicchio, provincia di Firenze": "2026-12-27"
 },
 "Vicolo Alemagna, Bologna": [
 {
@@ -169451,6 +169456,82 @@
 "nome": "Villa Bertelli",
 "classe": "historic",
 "comune": "Forte dei Marmi"
+}
+],
+"Delizia Estense di Benvignante, Argenta": [],
+"P|Delizia Estense di Benvignante, Argenta": [
+{
+"lat": 44.6832743,
+"lon": 11.7371396,
+"tipo": "attraction",
+"nome": "Delizia di Benvignante",
+"classe": "tourism",
+"comune": "Argenta",
+"fonte": "photon"
+},
+{
+"lat": 44.6819587,
+"lon": 11.7372909,
+"tipo": "place_of_worship",
+"nome": "Chiesa di Sant'Antonio da Padova",
+"classe": "amenity",
+"comune": "Argenta",
+"fonte": "photon"
+}
+],
+"Cine Teatro la Perla, Torreglia": [],
+"P|Cine Teatro la Perla, Torreglia": [
+{
+"lat": 45.3351284,
+"lon": 11.7275952,
+"tipo": "theatre",
+"nome": "Cinema Teatro La Perla",
+"classe": "amenity",
+"comune": "Torreglia",
+"fonte": "photon"
+}
+],
+"Big Easy Music Club, Reggio di Calabria": [],
+"P|Big Easy Music Club, Reggio di Calabria": [],
+"W|Big Easy Music Club|Reggio di Calabria": [],
+"Cervere, provincia di Cuneo": [
+{
+"lat": 44.6267867,
+"lon": 7.7665921,
+"tipo": "administrative",
+"nome": "Cervere",
+"classe": "boundary",
+"comune": "Cervere"
+}
+],
+"Vicchio, provincia di Firenze": [],
+"P|Vicchio, provincia di Firenze": [
+{
+"lat": 43.9332548,
+"lon": 11.4654055,
+"tipo": "village",
+"nome": "Vicchio",
+"classe": "place",
+"comune": "",
+"fonte": "photon"
+},
+{
+"lat": 43.7555546,
+"lon": 11.3452565,
+"tipo": "hamlet",
+"nome": "Vicchio di Rimaggio",
+"classe": "place",
+"comune": "Bagno a Ripoli",
+"fonte": "photon"
+},
+{
+"lat": 43.9334604,
+"lon": 11.4576782,
+"tipo": "station",
+"nome": "Vicchio",
+"classe": "railway",
+"comune": "Vicchio",
+"fonte": "photon"
 }
 ]
 }
