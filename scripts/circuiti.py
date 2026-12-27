@@ -349,6 +349,7 @@ def modello(c, h, oggi=None):
         g = {k.rstrip("2"): testo(v).rstrip(" ,;") for k, v in m.groupdict().items() if v}   # «tit2»: la seconda forma dello stesso campo
         if g.get("data"): g["data"] = re.sub(r"^(?:[A-Z][a-z]{2})?(\d\d)([A-Z][a-z]{2})$", r"\1 \2", g["data"])   # «Ven01Gen»: il riquadro attacca giorno e mese
         if g.get("data"): g["data"] = re.sub(r"(?i)^(\d\d?)(gen|feb|mar|apr|mag|giu|lug|ago|set|ott|nov|dic)(20\d\d)$", r"\1 \2 \3", g["data"])   # «6GEN2027» (visitasondrio.it)
+        if re.fullmatch(r"\d\d ?[A-Z][a-z]{2}(?: ?/ ?\d\d ?[A-Z][a-z]{2})+", g.get("data", "")): g["data"] = re.sub(r" ?/ ?", " e ", g["data"])   # «16Gen / 30Gen»: due sere, non un periodo (Pordenone)
         if g.get("data"): g["data"] = re.sub(r"(?i)^(\d\d? " + MRX + r") ([a-z]+(?:dì|di)|sabato|domenica)$", lambda m: m.group(m.lastindex) + " " + m.group(1), re.sub(r"(\d)(?=(?:Gen|Feb|Mar|Apr|Mag|Giu|Set|Ott|Nov|Dic)\b)", r"\1 ", g["data"]))   # «01 gennaio giovedì» (La Fenice), «12Gen / 13Gen» (Pordenone)
         if g.get("data"): g["data"] = re.sub(r"^(\d\d?)(?:\. | ?> ?| / )(?=\d\d? [A-Za-z])", r"\1 – ", g["data"])   # «19. 31 gennaio» (Quirino), «22>31 gennaio» (Fontana), «20 / 24 gennaio» (Litta)
         if g.get("data"): g["data"] = re.sub(r"^(?:\d\d?\.){2,}(?=\d\d? [A-Za-z])", lambda m: m.group(0).replace(".", "-"), g["data"])   # «3.4.8.9 Aprile 2027» (Teatro ABC di Catania)

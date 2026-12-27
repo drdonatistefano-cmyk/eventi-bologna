@@ -4345,7 +4345,7 @@
    "url": "https://www.teatrodirifredi.it/it/in-programma",
    "comune": "Firenze",
    "luogo": "Teatro di Rifredi",
-   "modello": "(?m)^(?:Acquista|Dettagli)\\n(?P<tit>(?!Acquista|Dettagli|LETTER)[^\\n]{3,90})\\n(?:(?!Dettagli|Acquista)[^\\n]*\\n){0,3}?(?:Nuovo Rifredi|Teatro di Rifredi)[^\\n]*\\n(?P<data>[^\\n]*20\\d\\d)\\nDettagli",
+   "modello": "(?m)^(?:Acquista|Dettagli)\\n(?P<tit>(?!Acquista|Dettagli|LETTER|femminile)[^\\n]{3,90})\\n(?:(?!Dettagli|Acquista)[^\\n]*\\n){0,3}?(?:Nuovo Rifredi|Teatro di Rifredi)[^\\n]*\\n(?P<data>[^\\n]*20\\d\\d)\\nDettagli",
    "note": "27/12/2026: sito ufficiale trovato con la ricerca web (Stefano «ritrovare tutti gli appuntamenti con relative fonti»)"
   }
  ],
@@ -5109,7 +5109,7 @@
    "url": "https://www.ilparioli.it/mec-category/stagione-teatrale-2026-27/",
    "comune": "Roma",
    "luogo": "Teatro Parioli",
-   "modello": "(?m)^(?P<data>\\d\\d?(?: (?i:gennaio|febbraio|marzo|aprile|maggio|giugno|settembre|ottobre|novembre|dicembre))?(?: - \\d\\d? (?i:gennaio|febbraio|marzo|aprile|maggio|giugno|settembre|ottobre|novembre|dicembre)| (?i:gennaio|febbraio|marzo|aprile|maggio|giugno|settembre|ottobre|novembre|dicembre)))\\n(?P<tit>[^\\n]{3,120})\\n(?:Compagnia|Autore|Regia)",
+   "modello": "(?m)^(?P<data>\\d\\d?(?: (?i:gennaio|febbraio|marzo|aprile|maggio|giugno|settembre|ottobre|novembre|dicembre))?(?: - \\d\\d? (?i:gennaio|febbraio|marzo|aprile|maggio|giugno|settembre|ottobre|novembre|dicembre)| (?i:gennaio|febbraio|marzo|aprile|maggio|giugno|settembre|ottobre|novembre|dicembre)))\\n(?P<tit>[^\\n]{3,120})\\n(?:Compagnia|Autore|Regia|Facebook)",
    "periodo": true,
    "note": "27/12/2026: sito ufficiale trovato con la ricerca web (Stefano «ritrovare tutti gli appuntamenti con relative fonti»)"
   },
@@ -7811,7 +7811,8 @@
    "comune": "Mantova",
    "luogo": "Teatro Sociale",
    "modello": "(?m)^(?P<tit>(?![^\\n]*RINVIATO)[A-Z][^\\n]{3,120}?)(?: - SPOSTAT[^\\n]*)?\\n(?:(?P<chi>[A-Z][^\\n]{3,90})\\n)?(?P<data>[a-z]{3} \\d\\d? [a-z]{3} 20\\d\\d) ?(?P<ora>\\d\\d:\\d\\d)",
-   "note": "27/12/2026: sito ufficiale trovato con la ricerca web (Stefano «ritrovare tutti gli appuntamenti con relative fonti»)"
+   "note": "27/12/2026: sito ufficiale trovato con la ricerca web (Stefano «ritrovare tutti gli appuntamenti con relative fonti»)",
+   "escludi": "Unixono"
   }
  ],
  "pd": [
@@ -8100,7 +8101,14 @@
    "genere": "Classica",
    "tipo": "Concerto",
    "nome": "Orchestra di Padova e del Veneto – calendario",
-   "url": "https://www.opvorchestra.it",
+   "url": [
+    "https://www.opvorchestra.it/calendario/2027/01",
+    "https://www.opvorchestra.it/calendario/2027/02",
+    "https://www.opvorchestra.it/calendario/2027/03",
+    "https://www.opvorchestra.it/calendario/2027/04",
+    "https://www.opvorchestra.it/calendario/2027/05",
+    "https://www.opvorchestra.it/calendario/2027/06"
+   ],
    "comune": "Padova",
    "luogo": "",
    "modello": "(?m)^(?P<data>\\d\\d? [A-Z]{3} 20\\d\\d)\\n(?:CICLO COMPLETO\\n|PARZIALE \\w+\\n)*(?P<tit>[^\\n]{3,150})\\n(?P<sede>Padova, (?:Auditorium|Teatro|Sala)[^\\n]+)",
@@ -12662,7 +12670,7 @@
    "url": "https://teatroverdipordenone.it/programmazione-2026-2027_/",
    "comune": "Pordenone",
    "luogo": "Teatro Comunale Giuseppe Verdi",
-   "modello": "(?m)^(?P<data>\\d\\d ?(?i:Gen|Feb|Mar|Apr|Mag|Giu|Set|Ott|Nov|Dic)(?: ?/ ?\\d\\d ?(?i:Gen|Feb|Mar|Apr|Mag|Giu|Set|Ott|Nov|Dic))*)\\n(?P<tit>[^\\n]{3,120})\\n?",
+   "modello": "(?m)^(?P<data>\\d\\d ?(?i:Gen|Feb|Mar|Apr|Mag|Giu|Set|Ott|Nov|Dic)(?:\\s*/\\s*\\d\\d ?(?i:Gen|Feb|Mar|Apr|Mag|Giu|Set|Ott|Nov|Dic))*)\\n(?P<tit>[^\\n]{3,120})\\n?",
    "note": "27/12/2026: sito ufficiale trovato con la ricerca web (Stefano «ritrovare tutti gli appuntamenti con relative fonti»)"
   }
  ],
@@ -22456,7 +22464,7 @@
    "genere": "Teatro",
    "tipo": "Prosa",
    "nome": "Teatro ABC di Catania – stagione",
-   "url": "https://teatroabc.eu/",
+   "url": "https://teatroabc.eu/ticket/",
    "comune": "Catania",
    "luogo": "Teatro ABC",
    "modello": "(?m)^(?P<chi>[^\\n]{3,60})\\n(?P<tit>(?!di |Scritto|regia|adattamento|prod)[^\\n]{3,120})\\n(?:(?:di |Scritto|regia|adattamento|prod)[^\\n]*\\n)*(?P<data>\\d[^\\n]*20\\d\\d)\\nAcquista",

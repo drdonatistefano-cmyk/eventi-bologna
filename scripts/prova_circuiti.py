@@ -162,7 +162,7 @@ r = C.modello({"url": "https://t.it/", "luogo": "T", "comune": "C", "modello": r
 assert [(x["titolo"], x["data"]) for x in r] == [("Tootsie il musical", "2027-04-0" + g) for g in "348"], r   # 27/12/2026: Teatro ABC di Catania
 r = C.modello({"url": "https://t.it/", "luogo": "T", "comune": "C", "genere": "Classica", "modello": r"(?m)^(?P<data>\d\d \w+ \w+)\n(?P<cat>[^\n]+)\n(?P<tit>[^\n]+)$"}, "<p>08 gennaio venerdì</p><p>Concerti 2026/27</p><p>Quartetto</p><p>08 gennaio giovedì</p><p>Concerti</p><p>Vecchio</p>", O)
 assert [(x["titolo"], x["data"], x["genere_certo"][0]) for x in r] == [("Quartetto", "2027-01-08", "Classica")], r   # La Fenice: il giorno della settimana dice l'anno
-for t, attese in (("19. 21 gennaio", 3), ("22>24 gennaio", 3), ("20 / 24 gennaio", 5), ("12Gen / 13Gen", 2)):   # Quirino, Fontana, Litta, Pordenone
+for t, attese in (("19. 21 gennaio", 3), ("22>24 gennaio", 3), ("20 / 24 gennaio", 5), ("12Gen / 13Gen", 2), ("16Gen/30Gen", 2)):   # Quirino, Fontana, Litta, Pordenone
     r = C.modello({"url": "https://t.it/", "luogo": "T", "comune": "C", "modello": r"(?m)^(?P<data>\d[^\n]+)\n(?P<tit>[^\n]+)$"}, f"<p>{t.replace('>', '&gt;')}</p><p>Carmen</p>", O)
     assert len(r) == attese, (t, r)
 # 27/12/2026: due periodi con la «e» in mezzo (Teatro Troisi), le repliche di due settimane in una scheda sola (Ambra Jovinelli)
