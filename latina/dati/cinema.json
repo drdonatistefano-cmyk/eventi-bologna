@@ -440,26 +440,6 @@
      "scheda": "https://it.wikipedia.org/wiki/Salute%21_%28film%29"
     },
     {
-     "titolo": "Succederà questa notte",
-     "orari": [
-      "16:30"
-     ],
-     "giorni": {
-      "2026-12-27": [
-       "16:30"
-      ]
-     },
-     "versione": "",
-     "genere": "Drammatico",
-     "regia": "Nanni Moretti",
-     "biglietti": "https://multisalaoxer.18tickets.it/film/144187",
-     "interpreti": "Louis Garrel, Jasmine Trinca e Angela Finocchiaro",
-     "durata": 103,
-     "anno": 2026,
-     "paese": "Italia",
-     "scheda": "https://it.wikipedia.org/wiki/Succeder%C3%A0_questa_notte"
-    },
-    {
      "titolo": "Un talento per il crimine",
      "orari": [
       "20:30"
@@ -478,6 +458,26 @@
      "durata": 106,
      "anno": 2026,
      "scheda": "https://it.wikipedia.org/wiki/Un_talento_per_il_crimine"
+    },
+    {
+     "titolo": "Succederà questa notte",
+     "orari": [
+      "16:30"
+     ],
+     "giorni": {
+      "2026-12-27": [
+       "16:30"
+      ]
+     },
+     "versione": "",
+     "genere": "Drammatico",
+     "regia": "Nanni Moretti",
+     "biglietti": "https://multisalaoxer.18tickets.it/film/144187",
+     "interpreti": "Louis Garrel, Jasmine Trinca e Angela Finocchiaro",
+     "durata": 103,
+     "anno": 2026,
+     "paese": "Italia",
+     "scheda": "https://it.wikipedia.org/wiki/Succeder%C3%A0_questa_notte"
     }
    ],
    "auto": true,
@@ -602,7 +602,7 @@
      "versione": "",
      "genere": "Drammatico",
      "regia": "Ferzan Ozpetek",
-     "biglietti": "https://sanfelicecirceo.18tickets.it/film/79091",
+     "biglietti": "https://sanfelicecirceo.cinemasanfelicecirceo.it/film/79091",
      "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero",
      "anno": 2026,
      "paese": "Italia",
@@ -623,7 +623,7 @@
      "versione": "",
      "genere": "Commedia",
      "regia": "Riccardo Milani",
-     "biglietti": "https://sanfelicecirceo.18tickets.it/film/100806",
+     "biglietti": "https://sanfelicecirceo.cinemasanfelicecirceo.it/film/100806",
      "interpreti": "Antonio Albanese, Marina Confalone e Leo Gullotta",
      "anno": 2026,
      "paese": "Italia",
@@ -769,7 +769,7 @@
      "versione": "",
      "genere": "Commedia",
      "regia": "Luca Miniero",
-     "biglietti": "https://luxaprilia.18tickets.it/film/158310",
+     "biglietti": "https://luxaprilia.luxaprilia.it/film/158310",
      "interpreti": "Claudio Bisio, Valentina Lodovini e Alessandro Siani",
      "durata": 90,
      "anno": 2026,
@@ -803,30 +803,6 @@
      "anno": 2026,
      "paese": "USA",
      "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre"
-    },
-    {
-     "titolo": "Hexe - Il regno delle streghe",
-     "orari": [
-      "10:30",
-      "13:00",
-      "15:00"
-     ],
-     "giorni": {
-      "2026-12-27": [
-       "10:30",
-       "13:00",
-       "15:00"
-      ]
-     },
-     "versione": "",
-     "genere": "Animazione",
-     "regia": "Jason Hand e Fawn Veerasunthorn",
-     "biglietti": "https://luxaprilia.18tickets.it/film/146561",
-     "interpreti": "Mariasole Pollio, Claudia Pandolfi, Isabella Ferrari e Hailee Steinfeld",
-     "durata": 103,
-     "anno": 2026,
-     "paese": "USA",
-     "scheda": "https://it.wikipedia.org/wiki/Hexe_-_Il_regno_delle_streghe"
     },
     {
      "titolo": "Jumanji: Open World",
@@ -877,7 +853,7 @@
      "versione": "",
      "genere": "Drammatico",
      "regia": "Ferzan Ozpetek",
-     "biglietti": "https://luxaprilia.18tickets.it/film/157022",
+     "biglietti": "https://luxaprilia.luxaprilia.it/film/157022",
      "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero",
      "durata": 90,
      "anno": 2026,
@@ -910,6 +886,30 @@
      "anno": 2026,
      "paese": "Italia",
      "scheda": "https://it.wikipedia.org/wiki/Salute%21_%28film%29"
+    },
+    {
+     "titolo": "Hexe - Il regno delle streghe",
+     "orari": [
+      "10:30",
+      "13:00",
+      "15:00"
+     ],
+     "giorni": {
+      "2026-12-27": [
+       "10:30",
+       "13:00",
+       "15:00"
+      ]
+     },
+     "versione": "",
+     "genere": "Animazione",
+     "regia": "Jason Hand e Fawn Veerasunthorn",
+     "biglietti": "https://luxaprilia.18tickets.it/film/146561",
+     "interpreti": "Mariasole Pollio, Claudia Pandolfi, Isabella Ferrari e Hailee Steinfeld",
+     "durata": 103,
+     "anno": 2026,
+     "paese": "USA",
+     "scheda": "https://it.wikipedia.org/wiki/Hexe_-_Il_regno_delle_streghe"
     },
     {
      "titolo": "Scrooge e gli spiriti del Natale",
@@ -1068,6 +1068,7 @@
       "16:00",
       "18:15",
       "19:00",
+      "21:30",
       "22:30"
      ],
      "giorni": {
@@ -1075,6 +1076,7 @@
        "16:00",
        "18:15",
        "19:00",
+       "21:30",
        "22:30"
       ]
      },

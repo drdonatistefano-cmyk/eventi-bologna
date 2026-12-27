@@ -74,32 +74,38 @@
    "indirizzo": "Località Gran Chemin, 1 - Saint-Christophe (Aosta)",
    "tipo": "D'essai",
    "sito": "",
-   "fonte": "https://www.mymovies.it/cinema/aosta/saintchristophe/20164/",
+   "fonte": "https://movieplayer.it/cinema/cinelandia-aosta_2991/",
    "mymovies": "https://www.mymovies.it/cinema/aosta/saintchristophe/20164/",
    "film": [
     {
      "titolo": "Avengers: Doomsday",
      "orari": [
       "14:00",
+      "15:20",
       "17:20",
-      "20:40"
+      "19:00",
+      "20:40",
+      "22:15"
      ],
      "giorni": {
       "2026-12-27": [
        "14:00",
+       "15:20",
        "17:20",
-       "20:40"
+       "19:00",
+       "20:40",
+       "22:15"
       ]
      },
      "versione": "",
-     "genere": "Fantascienza, Azione, Avventura",
-     "regia": "Joe Russo e Anthony Russo",
+     "genere": "Azione, Avventura, Fantascienza",
+     "regia": "Anthony Russo e Joe Russo",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/AO/5309",
-     "interpreti": "Chris Hemsworth",
-     "durata": 150,
+     "interpreti": "Robert Downey Jr., Pedro Pascal e Chris Hemsworth",
      "anno": 2026,
      "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday",
-     "paese": "USA"
+     "paese": "USA",
+     "durata": 150
     },
     {
      "titolo": "Bentornati al Sud",
@@ -122,30 +128,36 @@
      "regia": "Luca Miniero",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/AO/5309",
      "interpreti": "Claudio Bisio, Valentina Lodovini e Alessandro Siani",
-     "durata": 90,
      "anno": 2026,
      "scheda": "https://it.wikipedia.org/wiki/Bentornati_al_Sud",
-     "paese": "Italia"
+     "paese": "Italia",
+     "durata": 103
     },
     {
      "titolo": "Dune - Parte tre",
      "orari": [
       "14:20",
+      "15:40",
       "17:40",
-      "21:00"
+      "19:00",
+      "21:00",
+      "22:15"
      ],
      "giorni": {
       "2026-12-27": [
        "14:20",
+       "15:40",
        "17:40",
-       "21:00"
+       "19:00",
+       "21:00",
+       "22:15"
       ]
      },
      "versione": "",
-     "genere": "Fantascienza",
+     "genere": "Azione, Avventura, Drammatico, Fantascienza, Thriller",
      "regia": "Denis Villeneuve",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/AO/5309",
-     "interpreti": "Timothée Chalamet e Zendaya",
+     "interpreti": "Jason Momoa, Timothée Chalamet e Anya Taylor-Joy",
      "durata": 150,
      "anno": 2026,
      "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre",
@@ -168,11 +180,11 @@
       ]
      },
      "versione": "",
-     "genere": "Avventura, Commedia",
+     "genere": "Azione, Avventura, Commedia, Fantastico",
      "regia": "Jake Kasdan",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/AO/5309",
-     "interpreti": "Jack Black e Kevin Hart",
-     "durata": 121,
+     "interpreti": "Dwayne Johnson, Karen Gillan e Jack Black",
+     "durata": 126,
      "anno": 2026,
      "scheda": "https://it.wikipedia.org/wiki/Jumanji%3A_Open_World",
      "paese": "USA"
@@ -194,9 +206,9 @@
      "regia": "Ferzan Ozpetek",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/AO/5309",
      "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero",
-     "durata": 90,
      "anno": 2026,
-     "paese": "Italia"
+     "paese": "Italia",
+     "durata": 136
     },
     {
      "titolo": "Salute!",
@@ -215,14 +227,20 @@
      "regia": "Riccardo Milani",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/AO/5309",
      "interpreti": "Antonio Albanese, Marina Confalone e Leo Gullotta",
-     "durata": 97,
      "anno": 2026,
      "paese": "Italia",
+     "durata": 97,
      "scheda": "https://it.wikipedia.org/wiki/Salute%21_%28film%29"
     }
    ],
    "auto": true,
-   "cinemap": "https://www.cinemap.it/saint-christophe/cinema/cinelandia-aosta"
+   "cinemap": "https://www.cinemap.it/saint-christophe/cinema/cinelandia-aosta",
+   "fonti_altre": [
+    "https://www.mymovies.it/cinema/aosta/saintchristophe/20164/"
+   ],
+   "altri_nomi": [
+    "Cinema Cinelandia Aosta"
+   ]
   },
   {
    "id": "c004",
@@ -253,6 +271,26 @@
      "anno": 2026,
      "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday",
      "paese": "USA"
+    },
+    {
+     "titolo": "Salute!",
+     "orari": [
+      "20:00"
+     ],
+     "giorni": {
+      "2026-12-27": [
+       "20:00"
+      ]
+     },
+     "versione": "",
+     "genere": "Commedia",
+     "regia": "Riccardo Milani",
+     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/AO/5394",
+     "interpreti": "Antonio Albanese, Marina Confalone e Leo Gullotta",
+     "durata": 97,
+     "anno": 2026,
+     "paese": "Italia",
+     "scheda": "https://it.wikipedia.org/wiki/Salute%21_%28film%29"
     },
     {
      "titolo": "Bentornati al Sud",
@@ -293,26 +331,6 @@
      "anno": 2026,
      "scheda": "https://it.wikipedia.org/wiki/Jumanji%3A_Open_World",
      "paese": "USA"
-    },
-    {
-     "titolo": "Salute!",
-     "orari": [
-      "20:00"
-     ],
-     "giorni": {
-      "2026-12-27": [
-       "20:00"
-      ]
-     },
-     "versione": "",
-     "genere": "Commedia",
-     "regia": "Riccardo Milani",
-     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/AO/5394",
-     "interpreti": "Antonio Albanese, Marina Confalone e Leo Gullotta",
-     "durata": 97,
-     "anno": 2026,
-     "paese": "Italia",
-     "scheda": "https://it.wikipedia.org/wiki/Salute%21_%28film%29"
     }
    ],
    "auto": true,
@@ -347,6 +365,26 @@
      "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday",
      "paese": "USA",
      "durata": 150
+    },
+    {
+     "titolo": "Jumanji: Open World",
+     "orari": [
+      "21:15"
+     ],
+     "giorni": {
+      "2026-12-27": [
+       "21:15"
+      ]
+     },
+     "versione": "",
+     "genere": "Azione, Avventura, Commedia, Fantastico",
+     "regia": "Jake Kasdan",
+     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/AO/5849",
+     "interpreti": "Dwayne Johnson, Karen Gillan e Jack Black",
+     "durata": 126,
+     "anno": 2026,
+     "scheda": "https://it.wikipedia.org/wiki/Jumanji%3A_Open_World",
+     "paese": "USA"
     },
     {
      "titolo": "Bentornati al Sud",
@@ -386,26 +424,6 @@
      "durata": 150,
      "anno": 2026,
      "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre",
-     "paese": "USA"
-    },
-    {
-     "titolo": "Jumanji: Open World",
-     "orari": [
-      "21:15"
-     ],
-     "giorni": {
-      "2026-12-27": [
-       "21:15"
-      ]
-     },
-     "versione": "",
-     "genere": "Azione, Avventura, Commedia, Fantastico",
-     "regia": "Jake Kasdan",
-     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/AO/5849",
-     "interpreti": "Dwayne Johnson, Karen Gillan e Jack Black",
-     "durata": 126,
-     "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Jumanji%3A_Open_World",
      "paese": "USA"
     },
     {
@@ -468,167 +486,6 @@
    "sito": "",
    "fonte": "https://movieplayer.it/cinema/champoluc_2480/",
    "film": [],
-   "auto": true
-  },
-  {
-   "id": "c009",
-   "nome": "Cinema Cinelandia Aosta",
-   "citta": "Saint-Christophe",
-   "indirizzo": "Località Gran Chemin 1 - Saint-Christophe (Aosta), Saint-Christophe",
-   "tipo": "Sala di comunità",
-   "sito": "",
-   "fonte": "https://movieplayer.it/cinema/cinelandia-aosta_2991/",
-   "film": [
-    {
-     "titolo": "Avengers: Doomsday",
-     "orari": [
-      "14:00",
-      "15:20",
-      "17:20",
-      "19:00",
-      "20:40",
-      "22:15"
-     ],
-     "versione": "",
-     "genere": "Azione, Avventura, Fantascienza",
-     "regia": "Anthony Russo e Joe Russo",
-     "interpreti": "Robert Downey Jr., Pedro Pascal e Chris Hemsworth",
-     "durata": 150,
-     "anno": 2026,
-     "giorni": {
-      "2026-12-27": [
-       "14:00",
-       "15:20",
-       "17:20",
-       "19:00",
-       "20:40",
-       "22:15"
-      ]
-     },
-     "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday",
-     "paese": "USA"
-    },
-    {
-     "titolo": "Bentornati al Sud",
-     "orari": [
-      "15:00",
-      "17:30",
-      "20:10",
-      "22:40"
-     ],
-     "versione": "",
-     "genere": "Commedia",
-     "regia": "Luca Miniero",
-     "interpreti": "Claudio Bisio, Valentina Lodovini e Alessandro Siani",
-     "durata": 103,
-     "anno": 2026,
-     "giorni": {
-      "2026-12-27": [
-       "15:00",
-       "17:30",
-       "20:10",
-       "22:40"
-      ]
-     },
-     "scheda": "https://it.wikipedia.org/wiki/Bentornati_al_Sud",
-     "paese": "Italia"
-    },
-    {
-     "titolo": "Dune: Parte Tre",
-     "orari": [
-      "14:20",
-      "15:40",
-      "17:40",
-      "19:00",
-      "21:00",
-      "22:15"
-     ],
-     "versione": "",
-     "genere": "Azione, Avventura, Drammatico, Fantascienza, Thriller",
-     "regia": "Denis Villeneuve",
-     "interpreti": "Jason Momoa, Timothée Chalamet e Anya Taylor-Joy",
-     "durata": 150,
-     "anno": 2026,
-     "giorni": {
-      "2026-12-27": [
-       "14:20",
-       "15:40",
-       "17:40",
-       "19:00",
-       "21:00",
-       "22:15"
-      ]
-     },
-     "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre",
-     "paese": "USA"
-    },
-    {
-     "titolo": "Jumanji: Open world",
-     "orari": [
-      "14:20",
-      "17:10",
-      "20:00",
-      "22:40"
-     ],
-     "versione": "",
-     "genere": "Azione, Avventura, Commedia, Fantastico",
-     "regia": "Jake Kasdan",
-     "interpreti": "Dwayne Johnson, Karen Gillan e Jack Black",
-     "durata": 126,
-     "anno": 2026,
-     "giorni": {
-      "2026-12-27": [
-       "14:20",
-       "17:10",
-       "20:00",
-       "22:40"
-      ]
-     },
-     "scheda": "https://it.wikipedia.org/wiki/Jumanji%3A_Open_World",
-     "paese": "USA"
-    },
-    {
-     "titolo": "Nella gioia e nel dolore",
-     "orari": [
-      "16:40",
-      "22:00"
-     ],
-     "versione": "",
-     "genere": "Drammatico",
-     "regia": "Ferzan Ozpetek",
-     "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero",
-     "durata": 136,
-     "anno": 2026,
-     "giorni": {
-      "2026-12-27": [
-       "16:40",
-       "22:00"
-      ]
-     },
-     "paese": "Italia"
-    },
-    {
-     "titolo": "Salute!",
-     "orari": [
-      "14:20",
-      "19:40"
-     ],
-     "versione": "",
-     "genere": "Commedia",
-     "regia": "Riccardo Milani",
-     "interpreti": "Antonio Albanese, Marina Confalone e Leo Gullotta",
-     "durata": 97,
-     "anno": 2026,
-     "giorni": {
-      "2026-12-27": [
-       "14:20",
-       "19:40"
-      ]
-     },
-     "paese": "Italia",
-     "scheda": "https://it.wikipedia.org/wiki/Salute%21_%28film%29"
-    }
-   ],
    "auto": true
   }
  ],

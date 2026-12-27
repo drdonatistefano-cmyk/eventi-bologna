@@ -195,21 +195,6 @@
    "mymovies": "https://www.mymovies.it/cinema/trieste/5026/",
    "film": [
     {
-     "titolo": "Animazione: Mary Anning Cacciatrice di Fossili",
-     "orari": [
-      "15:00"
-     ],
-     "giorni": {
-      "2026-12-27": [
-       "15:00"
-      ]
-     },
-     "versione": "",
-     "genere": "",
-     "regia": "",
-     "biglietti": "https://www.triestecinema.it/"
-    },
-    {
      "titolo": "Avengers: Doomsday",
      "orari": [
       "15:00",
@@ -221,7 +206,7 @@
        "21:20"
       ]
      },
-     "versione": "Versione originale (solo ore 21:20)",
+     "versione": "Versione originale",
      "genere": "Azione, Fantascienza",
      "regia": "Anthony Russo e Joe Russo",
      "biglietti": "https://www.triestecinema.it/",
@@ -380,6 +365,21 @@
      "durata": 106,
      "anno": 2026,
      "scheda": "https://it.wikipedia.org/wiki/Un_talento_per_il_crimine"
+    },
+    {
+     "titolo": "Animazione: Mary Anning Cacciatrice di Fossili",
+     "orari": [
+      "15:00"
+     ],
+     "giorni": {
+      "2026-12-27": [
+       "15:00"
+      ]
+     },
+     "versione": "",
+     "genere": "",
+     "regia": "",
+     "biglietti": "https://www.triestecinema.it/"
     }
    ],
    "auto": true,
@@ -428,7 +428,7 @@
      "versione": "Versione originale (solo ore 18:20)",
      "genere": "Azione, Fantascienza",
      "regia": "Anthony Russo e Joe Russo",
-     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1011/HO00003467/44822",
+     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1011/HO00003467/44838",
      "interpreti": "Robert Downey Jr., Pedro Pascal e Chris Hemsworth",
      "anno": 2026,
      "paese": "USA",
@@ -464,7 +464,7 @@
      "versione": "",
      "genere": "Commedia",
      "regia": "Luca Miniero",
-     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1011/HO00003799/44831",
+     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1011/HO00003799/44517",
      "interpreti": "Claudio Bisio, Valentina Lodovini e Alessandro Siani",
      "anno": 2026,
      "paese": "Italia",
@@ -490,7 +490,7 @@
      "versione": "",
      "genere": "Azione, Drammatico, Fantascienza",
      "regia": "Denis Villeneuve",
-     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1011/HO00003598/44849",
+     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1011/HO00003598/44802",
      "interpreti": "Jason Momoa, Timothée Chalamet e Anya Taylor-Joy",
      "durata": 150,
      "anno": 2026,
@@ -518,33 +518,12 @@
      "versione": "",
      "genere": "Azione, Avventura, Commedia",
      "regia": "Jake Kasdan",
-     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1011/HO00003605/44862",
+     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1011/HO00003605/44799",
      "interpreti": "Dwayne Johnson, Karen Gillan e Jack Black",
      "durata": 126,
      "anno": 2026,
      "paese": "USA",
      "scheda": "https://it.wikipedia.org/wiki/Jumanji%3A_Open_World"
-    },
-    {
-     "titolo": "Nella gioia e nel dolore",
-     "orari": [
-      "13:35",
-      "20:30"
-     ],
-     "giorni": {
-      "2026-12-27": [
-       "13:35",
-       "20:30"
-      ]
-     },
-     "versione": "",
-     "genere": "Drammatico",
-     "regia": "Ferzan Ozpetek",
-     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1011/HO00003592/44845",
-     "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero",
-     "anno": 2026,
-     "paese": "Italia",
-     "durata": 136
     },
     {
      "titolo": "Salute!",
@@ -567,12 +546,33 @@
      "versione": "",
      "genere": "Commedia",
      "regia": "Riccardo Milani",
-     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1011/HO00003800/44797",
+     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1011/HO00003800/44654",
      "interpreti": "Antonio Albanese, Marina Confalone e Leo Gullotta",
      "anno": 2026,
      "paese": "Italia",
      "durata": 97,
      "scheda": "https://it.wikipedia.org/wiki/Salute%21_%28film%29"
+    },
+    {
+     "titolo": "Nella gioia e nel dolore",
+     "orari": [
+      "13:35",
+      "20:30"
+     ],
+     "giorni": {
+      "2026-12-27": [
+       "13:35",
+       "20:30"
+      ]
+     },
+     "versione": "",
+     "genere": "Drammatico",
+     "regia": "Ferzan Ozpetek",
+     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1011/HO00003592/44845",
+     "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero",
+     "anno": 2026,
+     "paese": "Italia",
+     "durata": 136
     },
     {
      "titolo": "Oceania",
@@ -635,6 +635,21 @@
      "scheda": "https://it.wikipedia.org/wiki/Club_Kid"
     },
     {
+     "titolo": "V.ita",
+     "orari": [
+      "18:45"
+     ],
+     "giorni": {
+      "2026-12-27": [
+       "18:45"
+      ]
+     },
+     "versione": "",
+     "genere": "",
+     "regia": "",
+     "biglietti": "https://www.lacappellaunderground.org/archives/archiviofilm/il-corsetto/"
+    },
+    {
      "titolo": "I Swear",
      "orari": [
       "16:30"
@@ -673,21 +688,6 @@
      "anno": 1998,
      "paese": "Italia",
      "scheda": "https://it.wikipedia.org/wiki/La_gabbianella_e_il_gatto"
-    },
-    {
-     "titolo": "V.ita",
-     "orari": [
-      "18:45"
-     ],
-     "giorni": {
-      "2026-12-27": [
-       "18:45"
-      ]
-     },
-     "versione": "",
-     "genere": "",
-     "regia": "",
-     "biglietti": "https://www.lacappellaunderground.org/archives/archiviofilm/il-corsetto/"
     },
     {
      "titolo": "Belle Speranze • High Hopes",
