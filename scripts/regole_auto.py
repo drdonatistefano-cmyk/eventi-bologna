@@ -651,6 +651,11 @@ def tipo_agenda(titolo, descr="", corpo=""):
     return ""
 
 
+COMUNE_NO = re.compile(r"(?i)\bpasseggiat|\bcamminat|\bmarcia\b|lettur[ae] animat|legge ?re\b|kamishibai|aperte le porte|\bpresepe\b|casa (?:di babbo|degli elfi)|"
+    r"in museo\b|vacanze in famiglia|^(?:il )?natale a [A-Z]|^festività 20|tutti gli eventi|meditazione|incontra l.autor|presentazione del libro|visita guidata|"
+    r"\bpremio\b|karaoke|\btombola|\bcenone\b")
+
+
 def genere_con_tipo(c, e, TIPO_G, genere_mb):
     """Come genere_evento, ma tiene conto del tipo scritto dalla fonte (campo «tipo_fonte» dell'evento). Mercatini, corsi,
     film e incontri non sono spettacoli (gli incontri li prende scripts/incontri_auto.py dalla stessa agenda); mostre e
@@ -659,6 +664,14 @@ def genere_con_tipo(c, e, TIPO_G, genere_mb):
     tf = e.get("tipo_fonte") or ""
     if tf in ("altro", "incontro"): return f"{tf}, tipo scritto dalla fonte"
     if tf in ("mostra", "visita"): return "Pop e altra musica", ""
+    if c.get("metodo") == "comune":
+        # 27/12/2026 (prova generale): nelle agende dei Comuni 23 voci su 23 lunghe 6 giorni o più erano pagine-contenitore
+        # («Natale a Peschiera 2026», «Tutti gli eventi di Marsala», «Corsi teatrali»), mai uno spettacolo con la sua data
+        import datetime as _dt
+        try: lunga = (_dt.date.fromisoformat(str(e.get("fino") or e["data"])[:10]) - _dt.date.fromisoformat(str(e["data"])[:10])).days >= 6
+        except (KeyError, ValueError): lunga = False   # muto: senza date leggibili decide il resto della catena
+        if lunga: return "pagina che raccoglie più eventi, non uno spettacolo con la sua data"
+        if COMUNE_NO.search(e["titolo"]): return "non è uno spettacolo (agenda del Comune)"
     if tf == "spettacolo":
         # una «stagione» o una rassegna di mesi (Trentino Cultura: «Teatro comunale di Pergine», da settembre a maggio) non è
         # uno spettacolo con la sua data: fuori. Uno spettacolo dura una sera o pochi giorni di repliche.

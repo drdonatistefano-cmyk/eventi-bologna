@@ -42,7 +42,10 @@ def in_pausa(resa, mai=None):
     pausa, mai = {}, circuiti() if mai is None else mai
     for s, fonti in resa.items():
         for nome, st in fonti.items():
-            if nome not in mai and len(st) >= VUOTI and all(x["sul_sito"] == 0 for x in st[-VUOTI:]):
+            # 27/12/2026: una fonte che non costa tempo (Oooh.events: una pagina per tutta Italia, letta una volta) non va in
+            # pausa: non si risparmia niente e la provincia perdeva le date nuove fino al mese dopo. Un errore non è una fonte vuota: Erios e Palazzo Minerva, il cui errore era già
+            # corretto il 26/12, restavano spenti perché in pausa
+            if nome not in mai and len(st) >= VUOTI and all(x["sul_sito"] == 0 and x["esito"].startswith("ok") for x in st[-VUOTI:]) and sum(x.get("secondi") or 0 for x in st[-VUOTI:]) > 1:
                 pausa.setdefault(s, []).append(nome)
     return {s: sorted(v) for s, v in pausa.items()}
 

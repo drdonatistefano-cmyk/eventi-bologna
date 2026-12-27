@@ -422,6 +422,13 @@ def main():
         puliti.append({k: e[k] for k in CAMPI if k not in ("chi", "date", "sezione", "luogo_anche") or e[k]})   # «date» (4/12/2026): solo se c'è   # «chi» (protagonisti, 17/11/2026): solo se c'è
     if errori: scarti += errori; errori.clear(); n_scartate += 1
     if troppe_scartate(n_scartate, len(ev)): errori = scarti
+    # 27/12/2026: «Teatro la Fenice» e «Teatro La Fenice», «Teatro "Alice Zeppilli"» e «Teatro Alice Zeppilli»: stesso comune e
+    # stesse lettere → la grafia più usata
+    _gr = collections.defaultdict(collections.Counter)
+    for e in puliti: _gr[(e["citta"], norm(e["luogo"]))][e["luogo"]] += 1
+    for e in puliti:
+        c = _gr[(e["citta"], norm(e["luogo"]))]
+        if len(c) > 1: e["luogo"] = max(c, key=lambda l: (c[l], l == e["luogo"], l))
     # doppioni: stesso inizio + stesso titolo + stesso luogo
     visti, unici, doppi = {}, [], 0
     stessi = {}   # (data, luogo) → schede già tenute, per i titoli scritti in modo diverso

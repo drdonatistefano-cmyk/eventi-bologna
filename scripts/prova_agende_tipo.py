@@ -89,4 +89,13 @@ def rete_lenta(u, n=0):
     return u, ("" if len(giri) == 1 else json.dumps(P2 if u.endswith("pagina2") else P1))
 LS.get = rete_lenta
 assert len(LS.m_opencity(dict(conf, pausa=0))) == 5 and len(giri) == 3, giri
+# 27/12/2026: agende dei Comuni: pagine-contenitore e cose che non sono spettacoli restano fuori, gli spettacoli entrano
+cc = {"nome": "Comune – agenda", "metodo": "comune", "misto": True}
+def ec(t, a="2098-01-10", b="", d=""): return {"titolo": t, "data": a, "fino": b or a, "ora": "21:00", "descrizione": d, "tipo_fonte": "", "categorie": ""}
+for t, a, b in (("Natale di spettacoli a teatro", "2098-12-01", "2099-01-06"), ("Marcia della Pace", "2098-01-01", ""), ("Karaoke Party", "2098-01-06", ""), ("Camminata di San Silvestro", "2098-12-31", "")):
+    assert isinstance(RA.genere_con_tipo(cc, ec(t, a, b, "spettacolo e musica dal vivo"), TG, mb), str), t
+assert isinstance(RA.genere_con_tipo(cc, ec("Concerto di Capodanno", d="concerto dell'orchestra"), TG, mb), tuple)
+assert isinstance(RA.genere_con_tipo(cc, ec("Finale di partita", d="Spettacolo teatrale"), TG, mb), tuple)
+import locali_sito as LS27
+assert LS27.pulisci_titolo("Rassegna Teatrale 26/27: Terzo Tempo")  == "Terzo Tempo" and LS27.pulisci_titolo("Rassegna teatrale") == "Rassegna teatrale"
 print("prova_agende_tipo: riuscita")
