@@ -4,14 +4,14 @@
  "date_in_elenco": 5658,
  "esiti": {
   "giusto": 4561,
-  "pagina dell'artista": 91,
-  "diretto": 54,
+  "pagina dell'artista": 90,
+  "diretto": 55,
   "pacchetto": 110,
   "esaurito": 20,
   "non trovato": 14
  },
  "stati": {
-  "Available": 4725,
+  "Available": 4726,
   "SoldOut": 14,
   "Cancelled": 6
  },
@@ -26,10 +26,12 @@
  ],
  "errori": [],
  "fatti": {
-  "link": 158,
-  "esaurito": 18,
-  "annullato": 21,
-  "data": 5
+  "link": 172,
+  "togli link": 54,
+  "esaurito": 22,
+  "data": 18,
+  "annullato": 22,
+  "sala": 5
  },
  "decisioni": {
   "https://www.ticketone.it/artist/michele-bravi/#calendar-start=2027-01|2027-01-15|Bologna": {
@@ -40,12 +42,32 @@
    "fai": "link",
    "link": "https://www.ticketone.it/event/tedua-palasport-2027-unipol-arena-21719005/"
   },
+  "https://www.ticketone.it/city/casalecchio-di-reno-218/venue/unipol-arena-15095/|2027-01-30|Casalecchio di Reno": {
+   "fai": "link",
+   "link": "https://www.ticketone.it/event/night-of-freestyle-casalecchio-di-reno-unipol-arena-21939599/"
+  },
   "https://www.ticketone.it/artist/orchestra-lords-sound/il-signore-degli-anelli-the-orchestra-lords-of-the-sound-4131012/#calendar-start=2027-02|2027-02-01|Bologna": {
    "fai": "link",
    "link": "https://www.ticketone.it/event/il-signore-degli-anelli-the-orchestra-lords-of-the-sound-teatro-duse-22113432/"
   },
+  "https://www.ticketone.it/city/bologna-218/venue/teatro-duse-16236/|2027-02-02|Bologna": {
+   "fai": "togli link",
+   "perche": "TicketOne non vende questa data"
+  },
+  "https://www.ticketone.it/artist/max-pezzali/max-forever-stessa-storia-stesso-posto-stesso-bar-3811356/#calendar-start=2027-02|2027-02-05|Casalecchio di Reno": {
+   "fai": "esaurito",
+   "link": "https://www.ticketone.it/event/max-forever-stessa-storia-stesso-posto-stesso-bar-unipol-arena-21928081/"
+  },
   "21880047|2027-02-06|Casalecchio di Reno": {
    "fai": "esaurito"
+  },
+  "https://www.ticketone.it/eventseries/agnese-scappini-un-amore-che-cura-4233946/#calendar-start=2027-02|2027-02-06|Bologna": {
+   "fai": "togli link",
+   "perche": "TicketOne non vende questa data"
+  },
+  "https://www.ticketone.it/eventseries/agnese-scappini-un-amore-che-cura-4233946/#calendar-start=2027-02|2027-02-19|Bologna": {
+   "fai": "togli link",
+   "perche": "TicketOne non vende questa data"
   },
   "https://www.ticketone.it/artist/lucilla/#calendar-start=2027-02|2027-02-21|Bologna": {
    "fai": "link",
@@ -54,6 +76,10 @@
   "https://www.ticketone.it/artist/centomilacarie/#calendar-start=2027-04|2027-04-07|Bologna": {
    "fai": "link",
    "link": "https://www.ticketone.it/event/centomilacarie-estragon-22111092/"
+  },
+  "https://www.ticketone.it/city/bologna-218/venue/estragon-15092/|2027-04-16|Bologna": {
+   "fai": "esaurito",
+   "link": "https://www.ticketone.it/event/fask-fast-animals-and-slow-kids-estragon-22323325/"
   },
   "22092598|2027-04-19|Bologna": {
    "fai": "esaurito"
@@ -69,6 +95,10 @@
   "21419935|2027-06-08|Bologna": {
    "fai": "link",
    "link": "https://www.ticketone.it/event/pinguini-tattici-nucleari-replay-tour-stadi-2027-stadio-dallara-21413113/"
+  },
+  "https://www.ticketone.it/artist/ultimo/#calendar-start=2027-06|2027-06-13|Bologna": {
+   "fai": "esaurito",
+   "link": "https://www.ticketone.it/event/ultimo-stadi-2027-la-favola-continua-stadio-dallara-21864103/"
   },
   "21856781|2027-06-19|Bologna": {
    "fai": "esaurito",
@@ -90,13 +120,38 @@
    "fai": "link",
    "link": "https://www.ticketone.it/event/francesca-michielin-teatro-celebrazioni-22549407/"
   },
+  "21782673|2026-12-15|Milano": {
+   "fai": "link",
+   "link": "https://www.ticketone.it/event/vincenzo-salemme-e-fuori-nevica-teatro-manzoni-ing-21782685/"
+  },
+  "21639085|2026-12-17|Milano": {
+   "fai": "togli link",
+   "perche": "TicketOne non vende questa data"
+  },
   "https://www.ticketone.it/artist/max-pezzali/max-forever-stessa-storia-stesso-posto-stesso-bar-3811356/#calendar-start=2026-12|2026-12-22|Milano": {
    "fai": "link",
    "link": "https://www.ticketone.it/event/max-pezzali-max-forever-stessa-storia-stesso-posto-stesso-bar-unipol-dome-milano-santa-giulia-21343215/"
   },
+  "https://www.ticketone.it/search/?affiliate=ITT&searchterm=I+Pomeriggi+Musicali|2027-01-14|Milano": {
+   "fai": "togli link",
+   "perche": "TicketOne non vende questa data"
+  },
   "22293566|2027-01-14|Milano": {
    "fai": "link",
    "link": "https://www.ticketone.it/event/sonohra-santeria-toscana-31-22293423/"
+  },
+  "22192076|2027-01-18|Milano": {
+   "fai": "data",
+   "data": "2027-02-22",
+   "link": "https://www.ticketone.it/event/gioia-salvatori-teatro-elfo-puccini-22482093/"
+  },
+  "22429398|2027-01-19|Milano": {
+   "fai": "togli link",
+   "perche": "TicketOne non vende questa data"
+  },
+  "https://www.ticketone.it/search/?affiliate=ITT&searchterm=I+Pomeriggi+Musicali|2027-01-21|Milano": {
+   "fai": "togli link",
+   "perche": "TicketOne non vende questa data"
   },
   "https://www.ticketone.it/artist/piccole-donne-musical/#calendar-start=2027-01|2027-01-30|Assago": {
    "fai": "link",
@@ -156,9 +211,21 @@
    "fai": "link",
    "link": "https://www.ticketone.it/event/enhypen-unipol-dome-milano-santa-giulia-21553738/"
   },
+  "https://www.ticketone.it/search/?affiliate=ITT&searchterm=I+Pomeriggi+Musicali|2027-03-04|Milano": {
+   "fai": "togli link",
+   "perche": "TicketOne non vende questa data"
+  },
+  "https://www.ticketone.it/search/?affiliate=ITT&searchterm=I+Pomeriggi+Musicali|2027-03-11|Milano": {
+   "fai": "togli link",
+   "perche": "TicketOne non vende questa data"
+  },
   "22089881|2027-03-14|Milano": {
    "fai": "link",
    "link": "https://www.ticketone.it/event/the-warning-fabrique-22089819/"
+  },
+  "22207316|2027-03-15|Milano": {
+   "fai": "link",
+   "link": "https://www.ticketone.it/event/dylan-moran-teatro-elfo-puccini-22476655/"
   },
   "22408262|2027-04-05|Milano": {
    "fai": "link",
@@ -175,6 +242,10 @@
   "https://www.ticketone.it/artist/california/#calendar-start=2027-04|2027-04-14|Milano": {
    "fai": "link",
    "link": "https://www.ticketone.it/event/california-santeria-toscana-31-22451937/"
+  },
+  "https://www.ticketone.it/search/?affiliate=ITT&searchterm=I+Pomeriggi+Musicali|2027-04-15|Milano": {
+   "fai": "togli link",
+   "perche": "TicketOne non vende questa data"
   },
   "22114953|2027-04-15|Milano": {
    "fai": "link",
@@ -204,6 +275,9 @@
    "fai": "link",
    "link": "https://www.ticketone.it/event/chance-the-rapper-fabrique-22529050/"
   },
+  "https://www.ticketone.it/artist/paolo-rossi/paolo-rossi-e-bebo-storti-lopera-del-delinquente-4167670/#calendar-start=2027-05|2027-05-04|Milano": {
+   "fai": "annullato"
+  },
   "22453804|2027-05-08|Milano": {
    "fai": "link",
    "link": "https://www.ticketone.it/event/rkomi-live-2027-fabrique-22445221/"
@@ -215,6 +289,10 @@
   "22204134|2027-05-10|Milano": {
    "fai": "link",
    "link": "https://www.ticketone.it/event/hilary-duff-unipol-dome-milano-santa-giulia-22162219/"
+  },
+  "https://www.ticketone.it/search/?affiliate=ITT&searchterm=I+Pomeriggi+Musicali|2027-05-13|Milano": {
+   "fai": "togli link",
+   "perche": "TicketOne non vende questa data"
   },
   "22296391|2027-05-13|Milano": {
    "fai": "link",
@@ -363,6 +441,14 @@
    "fai": "link",
    "link": "https://www.ticketone.it/event/il-piccolo-principe-teatro-nazionale-italiana-assicurazioni-21854647/"
   },
+  "https://www.ticketone.it/eventseries/franco-berrino-4149580/#calendar-start=2027-01|2027-01-22|Ferrara": {
+   "fai": "togli link",
+   "perche": "TicketOne non vende questa data"
+  },
+  "21780990|2027-01-28|Ferrara": {
+   "fai": "togli link",
+   "perche": "TicketOne non vende questa data"
+  },
   "https://www.ticketone.it/artist/orchestra-lords-sound/il-signore-degli-anelli-the-orchestra-lords-of-the-sound-4131012/#calendar-start=2027-04|2027-04-08|Ferrara": {
    "fai": "link",
    "link": "https://www.ticketone.it/event/il-signore-degli-anelli-the-orchestra-lords-of-the-sound-teatro-nuovo-22277631/"
@@ -371,9 +457,51 @@
    "fai": "link",
    "link": "https://www.ticketone.it/event/rkomi-live-2027-vox-club-22455405/"
   },
+  "https://www.ticketone.it/search/?affiliate=ITT&searchterm=rumors+fiesole|2027-01-09|Firenze": {
+   "fai": "sala",
+   "sala": "Teatro di Fiesole",
+   "link": "https://www.ticketone.it/event/rumors-the-kitchen-company-teatro-di-fiesole-21941470/"
+  },
+  "https://www.ticketone.it/artist/orchestra-della-toscana/ort-tutti-al-teatro-verdi-4175025/#calendar-start=2027-01|2027-01-27|Firenze": {
+   "fai": "link",
+   "link": "https://www.ticketone.it/event/orchestra-della-toscana-ort-stagione-2026-27-teatro-verdi-21753369/"
+  },
+  "https://www.ticketone.it/artist/orchestra-della-toscana/ort-tutti-al-teatro-verdi-4175025/#calendar-start=2027-02|2027-02-09|Firenze": {
+   "fai": "link",
+   "link": "https://www.ticketone.it/event/orchestra-della-toscana-ort-stagione-2026-27-teatro-verdi-21739561/"
+  },
+  "https://www.ticketone.it/artist/orchestra-della-toscana/ort-tutti-al-teatro-verdi-4175025/#calendar-start=2027-02|2027-02-18|Firenze": {
+   "fai": "link",
+   "link": "https://www.ticketone.it/event/orchestra-della-toscana-ort-stagione-2026-27-teatro-verdi-21739562/"
+  },
+  "https://www.ticketone.it/artist/orchestra-della-toscana/ort-tutti-al-teatro-verdi-4175025/#calendar-start=2027-02|2027-02-27|Firenze": {
+   "fai": "link",
+   "link": "https://www.ticketone.it/event/orchestra-della-toscana-ort-tutti-al-teatro-verdi-teatro-verdi-21774700/"
+  },
   "https://www.ticketone.it/artist/orchestra-della-toscana/ort-stagione-2026-27-4169361/#calendar-start=2027-03|2027-03-04|Firenze": {
    "fai": "link",
    "link": "https://www.ticketone.it/event/orchestra-della-toscana-ort-stagione-2026-27-teatro-verdi-21739563/"
+  },
+  "https://www.ticketone.it/eventseries/alessandro-riccio-il-tartufo-4177157/#calendar-start=2027-03|2027-03-09|Firenze": {
+   "fai": "sala",
+   "sala": "Teatro di Fiesole",
+   "link": "https://www.ticketone.it/event/alessandro-riccio-il-tartufo-teatro-di-fiesole-21852586/"
+  },
+  "https://www.ticketone.it/artist/orchestra-della-toscana/ort-stagione-2026-27-4169361/#calendar-start=2027-03|2027-03-17|Firenze": {
+   "fai": "link",
+   "link": "https://www.ticketone.it/event/orchestra-della-toscana-ort-stagione-2026-27-teatro-verdi-21739564/"
+  },
+  "https://www.ticketone.it/artist/orchestra-della-toscana/ort-stagione-2026-27-4169361/#calendar-start=2027-03|2027-03-26|Firenze": {
+   "fai": "link",
+   "link": "https://www.ticketone.it/event/orchestra-della-toscana-ort-stagione-2026-27-teatro-verdi-21739565/"
+  },
+  "https://www.ticketone.it/artist/orchestra-della-toscana/ort-stagione-2026-27-4169361/#calendar-start=2027-04|2027-04-07|Firenze": {
+   "fai": "link",
+   "link": "https://www.ticketone.it/event/orchestra-della-toscana-ort-stagione-2026-27-teatro-verdi-21739566/"
+  },
+  "https://www.ticketone.it/artist/orchestra-della-toscana/ort-stagione-2026-27-4169361/#calendar-start=2027-04|2027-04-15|Firenze": {
+   "fai": "link",
+   "link": "https://www.ticketone.it/event/orchestra-della-toscana-ort-stagione-2026-27-teatro-verdi-21739567/"
   },
   "22328874|2027-04-19|Firenze": {
    "fai": "link",
@@ -383,16 +511,33 @@
    "fai": "link",
    "link": "https://www.ticketone.it/event/firenze-rocks-ippodromo-del-visarno-22413808/"
   },
+  "https://www.ticketone.it/artist/firenze-rocks/#calendar-start=2027-06|2027-06-27|Firenze": {
+   "fai": "link",
+   "link": "https://www.ticketone.it/event/firenze-rocks-ippodromo-del-visarno-22414090/"
+  },
   "22474931|2027-10-17|Firenze": {
    "fai": "link",
    "link": "https://www.ticketone.it/event/flaco-g-viper-theatre-firenze-co-tenax-22474591/"
+  },
+  "21739548|2027-11-04|Firenze": {
+   "fai": "togli link",
+   "perche": "TicketOne non vende questa data"
   },
   "21814045|2028-03-08|Firenze": {
    "fai": "link",
    "link": "https://www.ticketone.it/event/eros-ramazzotti-una-storia-importante-world-tour-nelson-mandela-forum-21773107/"
   },
+  "https://www.ticketone.it/artist/kitchen-company/rumors-the-kitchen-company-4191187/?pnum=2#calendar-start=2027-02|2027-02-02|Firenze": {
+   "fai": "sala",
+   "sala": "Teatro di Fiesole",
+   "link": "https://www.ticketone.it/event/rumors-the-kitchen-company-teatro-di-fiesole-22530245/"
+  },
   "21905424|2027-01-09|Nichelino": {
    "fai": "annullato"
+  },
+  "https://www.ticketone.it/eventseries/marisa-merz-la-danza-delle-ore-4267588/#calendar-start=2027-01|2027-01-25|Venaria Reale": {
+   "fai": "togli link",
+   "perche": "TicketOne non vende questa data"
   },
   "21772993|2027-01-26|Torino": {
    "fai": "link",
@@ -430,6 +575,10 @@
    "fai": "link",
    "link": "https://www.ticketone.it/event/eros-ramazzotti-una-storia-importante-world-tour-inalpi-arena-21796173/"
   },
+  "https://www.ticketone.it/eventseries/una-notte-per-faber-4240014/#calendar-start=2027-04|2027-04-15|Torino": {
+   "fai": "togli link",
+   "perche": "TicketOne non vende questa data"
+  },
   "https://www.ticketone.it/artist/emanuela-grimalda/#calendar-start=2027-02|2027-02-28|Torino": {
    "fai": "link",
    "link": "https://www.ticketone.it/event/emanuela-grimalda-uno-scherzo-del-genere-teatro-gioiello-21758448/"
@@ -462,9 +611,48 @@
    "fai": "link",
    "link": "https://www.ticketone.it/event/simply-red-fiera-del-levante-22121901/"
   },
+  "https://www.ticketone.it/venue/palatour-16238/?affiliate=UR2|2027-02-27|Bitritto": {
+   "fai": "togli link",
+   "perche": "TicketOne non vende questa data"
+  },
+  "https://www.ticketone.it/eventseries/freddie-the-show-must-go-on-4229374/#calendar-start=2027-01|2027-01-26|Palermo": {
+   "fai": "data",
+   "data": "2027-01-03",
+   "link": "https://www.ticketone.it/event/freddie-the-show-must-go-on-teatro-al-massimo-22097001/"
+  },
+  "https://www.ticketone.it/artist/de-andre-storia/#calendar-start=2027-02|2027-02-05|Palermo": {
+   "fai": "data",
+   "data": "2027-02-09",
+   "link": "https://www.ticketone.it/event/de-andre-la-storia-de-andre-la-storia-anime-salve-30-tour-teatro-al-massimo-22084994/"
+  },
   "22326694|2027-04-28|Palermo": {
    "fai": "link",
    "link": "https://www.ticketone.it/event/carl-brave-unaltra-stupida-odissea-teatro-golden-22325596/"
+  },
+  "https://www.ticketone.it/artist/la-sera-dei-miracoli/#calendar-start=2027-04|2027-04-09|Palermo": {
+   "fai": "togli link",
+   "perche": "TicketOne non vende questa data"
+  },
+  "21817039|2026-12-09|Roma": {
+   "fai": "togli link",
+   "perche": "TicketOne non vende questa data"
+  },
+  "https://www.ticketone.it/artist/sergio-cammariere/#calendar-start=2026-12|2026-12-12|Roma": {
+   "fai": "togli link",
+   "perche": "TicketOne non vende questa data"
+  },
+  "https://www.ticketone.it/en/eventseries/lezione-dimostrativa-scuola-di-danza-4277156/?affiliate=FND|2026-12-17|Roma": {
+   "fai": "togli link",
+   "perche": "TicketOne non vende questa data"
+  },
+  "https://www.ticketone.it/artist/vincenzo-schettini/vincenzo-schettini-viaggio-al-centro-della-fisica-4024056/#calendar-start=2027-01|2027-01-22|Roma": {
+   "fai": "data",
+   "data": "2027-03-24",
+   "link": "https://www.ticketone.it/event/vincenzo-schettini-viaggio-al-centro-della-fisica-teatro-brancaccio-22190662/"
+  },
+  "21817788|2027-01-27|Roma": {
+   "fai": "link",
+   "link": "https://www.ticketone.it/event/maurizio-nichetti-occhi-aperti-auditorium-parco-della-musica-ennio-morricone-22528083/"
   },
   "21614620|2027-01-28|Roma": {
    "fai": "link",
@@ -476,12 +664,28 @@
   "22229933|2027-02-06|Roma": {
    "fai": "annullato"
   },
+  "https://www.ticketone.it/artist/shen-yun/#calendar-start=2027-02|2027-02-12|Roma": {
+   "fai": "togli link",
+   "perche": "TicketOne non vende questa data"
+  },
+  "22404428|2027-02-14|Roma": {
+   "fai": "togli link",
+   "perche": "TicketOne non vende questa data"
+  },
   "https://www.ticketone.it/artist/pablo-pedro/pablopedro-furto-con-scazzo-4173916/#calendar-start=2027-02|2027-02-16|Roma": {
    "fai": "link",
    "link": "https://www.ticketone.it/event/pablopedro-furto-con-scazzo-teatro-tirso-de-molina-21880214/"
   },
   "21948183|2027-03-05|Roma": {
    "fai": "esaurito"
+  },
+  "22404430|2027-03-06|Roma": {
+   "fai": "togli link",
+   "perche": "TicketOne non vende questa data"
+  },
+  "20995312|2027-03-06|Roma": {
+   "fai": "togli link",
+   "perche": "TicketOne non vende questa data"
   },
   "21972685|2027-03-08|Roma": {
    "fai": "esaurito",
@@ -491,9 +695,21 @@
    "fai": "link",
    "link": "https://www.ticketone.it/event/latrelle-silenzio-assordante-live-tour-largo-venue-22488465/"
   },
+  "https://www.ticketone.it/artist/filippo-graziani/#calendar-start=2027-03|2027-03-16|Roma": {
+   "fai": "togli link",
+   "perche": "TicketOne non vende questa data"
+  },
   "22293431|2027-03-18|Roma": {
    "fai": "link",
    "link": "https://www.ticketone.it/event/sonohra-largo-venue-22291752/"
+  },
+  "https://www.ticketone.it/artist/le-coliche/#calendar-start=2027-03|2027-03-25|Roma": {
+   "fai": "esaurito",
+   "link": "https://www.ticketone.it/event/le-coliche-10-anni-di-coliche-e-siamo-ancora-vivi-teatro-olimpico-21763158/"
+  },
+  "22404432|2027-04-03|Roma": {
+   "fai": "togli link",
+   "perche": "TicketOne non vende questa data"
   },
   "22114904|2027-04-08|Roma": {
    "fai": "esaurito",
@@ -561,9 +777,17 @@
    "fai": "link",
    "link": "https://www.ticketone.it/event/madame-live-2027-palasport-palazzo-dello-sport-22507787/"
   },
+  "https://www.ticketone.it/artist/alessandrosiani/#calendar-start=2026-12|2026-12-25|Napoli": {
+   "fai": "link",
+   "link": "https://www.ticketone.it/event/alessandro-siani-viva-voce-nuovo-spettacolo-teatro-diana-21912622/"
+  },
   "21881940|2027-01-28|Pozzuoli": {
    "fai": "link",
    "link": "https://www.ticketone.it/event/madman-mm-anthology-live-tour-duel-beat-21880117/"
+  },
+  "22501820|2027-03-04|Ercolano": {
+   "fai": "togli link",
+   "perche": "TicketOne non vende questa data"
   },
   "https://www.ticketone.it/eventseries/serena-autieri-4249219/#calendar-start=2027-03|2027-03-04|Napoli": {
    "fai": "link",
@@ -589,19 +813,136 @@
    "fai": "link",
    "link": "https://www.ticketone.it/event/antonia-duel-beat-22407827/"
   },
+  "https://www.ticketone.it/eventseries/cera-una-volta-scugnizzi-4049968/#calendar-start=2026-12|2026-12-18|Napoli": {
+   "fai": "link",
+   "link": "https://www.ticketone.it/event/cera-una-volta-scugnizzi-teatro-augusteo-22559390/"
+  },
+  "https://www.ticketone.it/eventseries/nello-daniele-daniele-racconta-daniele-4196119/#calendar-start=2027-02|2027-02-27|Lecce": {
+   "fai": "togli link",
+   "perche": "TicketOne non vende questa data"
+  },
   "22013612|2026-12-27|Cascina": {
    "fai": "esaurito"
   },
   "22013937|2026-12-29|Cascina": {
    "fai": "esaurito"
   },
+  "https://www.ticketone.it/venue/teatro-goldoni-16356/?pnum=2|2027-01-10|Livorno": {
+   "fai": "togli link",
+   "perche": "TicketOne non vende questa data"
+  },
+  "https://www.ticketone.it/venue/teatro-goldoni-16356/?pnum=2|2027-01-24|Livorno": {
+   "fai": "togli link",
+   "perche": "TicketOne non vende questa data"
+  },
+  "https://www.ticketone.it/venue/teatro-goldoni-16356/?pnum=2|2027-01-25|Livorno": {
+   "fai": "togli link",
+   "perche": "TicketOne non vende questa data"
+  },
+  "https://www.ticketone.it/venue/teatro-goldoni-16356/?pnum=2|2027-02-14|Livorno": {
+   "fai": "togli link",
+   "perche": "TicketOne non vende questa data"
+  },
+  "https://www.ticketone.it/venue/teatro-goldoni-16356/?pnum=2|2027-02-15|Livorno": {
+   "fai": "togli link",
+   "perche": "TicketOne non vende questa data"
+  },
+  "https://www.ticketone.it/venue/teatro-goldoni-16356/?pnum=2|2027-02-21|Livorno": {
+   "fai": "togli link",
+   "perche": "TicketOne non vende questa data"
+  },
+  "https://www.ticketone.it/venue/teatro-goldoni-16356/?pnum=2|2027-03-01|Livorno": {
+   "fai": "togli link",
+   "perche": "TicketOne non vende questa data"
+  },
+  "https://www.ticketone.it/venue/teatro-goldoni-16356/?pnum=2|2027-03-07|Livorno": {
+   "fai": "togli link",
+   "perche": "TicketOne non vende questa data"
+  },
+  "https://www.ticketone.it/venue/teatro-goldoni-16356/?pnum=2|2027-03-10|Livorno": {
+   "fai": "togli link",
+   "perche": "TicketOne non vende questa data"
+  },
+  "https://www.ticketone.it/venue/teatro-goldoni-16356/?pnum=2|2027-03-22|Livorno": {
+   "fai": "togli link",
+   "perche": "TicketOne non vende questa data"
+  },
+  "https://www.ticketone.it/venue/teatro-goldoni-16356/?pnum=2|2027-03-25|Livorno": {
+   "fai": "togli link",
+   "perche": "TicketOne non vende questa data"
+  },
+  "https://www.ticketone.it/venue/teatro-goldoni-16356/?pnum=2|2027-04-05|Livorno": {
+   "fai": "togli link",
+   "perche": "TicketOne non vende questa data"
+  },
+  "https://www.ticketone.it/venue/teatro-goldoni-16356/?pnum=2|2027-04-30|Livorno": {
+   "fai": "data",
+   "data": "2027-02-09",
+   "link": "https://www.ticketone.it/event/massimo-ranieri-tutti-i-sogni-ancora-in-volo-tour-teatro-goldoni-21959891/"
+  },
   "22557572|2027-03-28|Livorno": {
    "fai": "link",
    "link": "https://www.ticketone.it/event/cesare-cremonini-amatour-live-indoor-2027-modigliani-forum-22539198/"
   },
+  "https://www.ticketone.it/venue/teatro-goldoni-16356/?pnum=2|2027-04-26|Livorno": {
+   "fai": "togli link",
+   "perche": "TicketOne non vende questa data"
+  },
+  "https://www.ticketone.it/eventseries/monica-calcagni-il-mio-viaggio-al-fianco-delle-donne-tra-corpo-sesso-e-liberta-4286161/#calendar-start=2027-04|2027-04-14|Mantova": {
+   "fai": "data",
+   "data": "2027-02-08",
+   "link": "https://www.ticketone.it/event/monica-calcagni-il-mio-viaggio-al-fianco-delle-donne-tra-corpo-sesso-e-liberta-teatro-sociale-22532854/"
+  },
+  "https://www.ticketone.it/artist/roberta-bruzzone/roberta-bruzzone-lepoca-della-rabbia-allombra-di-narciso-3983352/#calendar-start=2027-03|2027-03-03|Rovereto": {
+   "fai": "togli link",
+   "perche": "TicketOne non vende questa data"
+  },
+  "https://www.ticketone.it/artist/daniele-silvestri/#calendar-start=2027-04|2027-04-17|Rovereto": {
+   "fai": "togli link",
+   "perche": "TicketOne non vende questa data"
+  },
+  "https://www.ticketone.it/artist/balletto-milano/il-lago-dei-cigni-balletto-di-milano-4158847/#calendar-start=2027-01|2027-01-08|Varese": {
+   "fai": "data",
+   "data": "2027-01-06",
+   "link": "https://www.ticketone.it/event/il-lago-dei-cigni-balletto-di-milano-teatro-intred-21774327/"
+  },
+  "https://www.ticketone.it/artist/michele-mezzanotte/#calendar-start=2027-02|2027-02-05|Gallarate": {
+   "fai": "data",
+   "data": "2027-02-04",
+   "link": "https://www.ticketone.it/event/michele-mezzanotte-tutto-ok-teatro-condominio-vittorio-gassman-22076710/"
+  },
+  "https://www.ticketone.it/eventseries/abbonamenti-teatro-sociale-busto-arsizio-4183632/#calendar-start=2027-02|2027-02-06|Busto Arsizio": {
+   "fai": "togli link",
+   "perche": "TicketOne non vende questa data"
+  },
+  "https://www.ticketone.it/artist/paolo-ruffini/paolo-ruffini-il-badante-4154054/#calendar-start=2027-02|2027-02-14|Varese": {
+   "fai": "togli link",
+   "perche": "TicketOne non vende questa data"
+  },
+  "https://www.ticketone.it/artist/uccio-de-santis/uccio-de-santis-scusi-per-hollywood-3685498/#calendar-start=2027-01|2027-01-17|Gallarate": {
+   "fai": "data",
+   "data": "2027-05-10",
+   "link": "https://www.ticketone.it/event/uccio-de-santis-scusi-per-hollywood-teatro-condominio-vittorio-gassman-21941359/"
+  },
   "21866072|2027-01-22|Padova": {
    "fai": "link",
    "link": "https://www.ticketone.it/event/michele-bravi-teatri-2026-gran-teatro-geox-21863681/"
+  },
+  "https://www.ticketone.it/artist/bryan-adams/#calendar-start=2027-01|2027-01-31|Padova": {
+   "fai": "data",
+   "data": "2027-02-05",
+   "link": "https://www.ticketone.it/event/bryan-adams-bare-bones-gran-teatro-geox-22306288/"
+  },
+  "https://www.ticketone.it/artist/michela-giraud/#calendar-start=2027-02|2027-02-12|Padova": {
+   "fai": "sala",
+   "sala": "Teatro Verdi",
+   "link": "https://www.ticketone.it/event/michela-giraud-fisicamente-mi-piacciono-tutti-teatro-verdi-22099920/",
+   "esaurito": true
+  },
+  "https://www.ticketone.it/artist/riccardo-cocciante/riccardo-cocciante-teatri-2027-4284810/#calendar-start=2027-03|2027-03-01|Padova": {
+   "fai": "data",
+   "data": "2027-03-18",
+   "link": "https://www.ticketone.it/event/riccardo-cocciante-teatri-2027-gran-teatro-geox-22517221/"
   },
   "22310399|2027-03-04|Padova": {
    "fai": "link",
@@ -666,6 +1007,10 @@
    "fai": "link",
    "link": "https://www.ticketone.it/event/il-signore-degli-anelli-the-orchestra-lords-of-the-sound-teatro-kurhaus-21528512/"
   },
+  "https://www.ticketone.it/eventseries/santa-caterina-da-siena-estasi-e-ardore-4299289/#calendar-start=2027-01|2027-01-30|Siena": {
+   "fai": "togli link",
+   "perche": "TicketOne non vende questa data"
+  },
   "22324384|2027-04-25|Como": {
    "fai": "annullato"
   },
@@ -703,6 +1048,19 @@
    "fai": "link",
    "link": "https://www.ticketone.it/event/andrea-cerrato-grande-con-voi-club-tour-2027-new-age-club-22319467/"
   },
+  "https://www.ticketone.it/artist/omaggio-morricone/#calendar-start=2027-01|2027-01-01|Conegliano": {
+   "fai": "togli link",
+   "perche": "TicketOne non vende questa data"
+  },
+  "https://www.ticketone.it/artist/ensemble-symphony-orchestra/alla-scoperta-di-morricone-ensemble-symphony-orchestra-3152591/#calendar-start=2027-04|2027-04-01|Udine": {
+   "fai": "sala",
+   "sala": "Teatro Palamostre",
+   "link": "https://www.ticketone.it/event/omaggio-a-morricone-musiche-da-oscar-teatro-palamostre-21967014/"
+  },
+  "https://www.ticketone.it/artist/frida-opera-musical/#calendar-start=2027-03|2027-03-05|Reggio di Calabria": {
+   "fai": "togli link",
+   "perche": "TicketOne non vende questa data"
+  },
   "https://www.ticketone.it/artist/barbara-durso/#calendar-start=2027-04|2027-04-01|Alessandria": {
    "fai": "link",
    "link": "https://www.ticketone.it/event/barbara-foria-basta-un-filo-di-rossetto-teatro-alessandrino-22017953/"
@@ -714,17 +1072,47 @@
    "fai": "link",
    "link": "https://www.ticketone.it/event/paolo-ruffini-din-don-down-teatro-verdi-21177541/"
   },
+  "https://www.ticketone.it/artist/shamzy/#calendar-start=2027-03|2027-03-06|Ancona": {
+   "fai": "data",
+   "data": "2027-04-17",
+   "link": "https://www.ticketone.it/event/shamzy-wasabi-teatro-sperimentale-22109517/"
+  },
   "https://www.ticketone.it/artist/orchestra-lords-sound/il-signore-degli-anelli-the-orchestra-lords-of-the-sound-4131012/#calendar-start=2027-01|2027-01-31|Pesaro": {
    "fai": "link",
    "link": "https://www.ticketone.it/event/the-music-of-hans-zimmer-the-orchestra-lords-of-the-sound-auditorium-scavolini-21544246/"
+  },
+  "https://www.ticketone.it/artist/ensemble-symphony-orchestra/alla-scoperta-di-morricone-ensemble-symphony-orchestra-3152591/#calendar-start=2027-02|2027-02-28|Pavia": {
+   "fai": "togli link",
+   "perche": "TicketOne non vende questa data"
+  },
+  "https://www.ticketone.it/artist/ensemble-symphony-orchestra/alla-scoperta-di-morricone-ensemble-symphony-orchestra-3152591/#calendar-start=2027-03|2027-03-13|Pavia": {
+   "fai": "togli link",
+   "perche": "TicketOne non vende questa data"
+  },
+  "https://www.ticketone.it/artist/ensemble-symphony-orchestra/alla-scoperta-di-morricone-ensemble-symphony-orchestra-3152591/#calendar-start=2027-04|2027-04-22|Pavia": {
+   "fai": "togli link",
+   "perche": "TicketOne non vende questa data"
   },
   "22329065|2027-04-27|Catania": {
    "fai": "link",
    "link": "https://www.ticketone.it/event/carl-brave-unaltra-stupida-odissea-teatro-metropolitan-22325490/"
   },
+  "https://www.ticketone.it/artist/ultimo/#calendar-start=2027-06|2027-06-28|Messina": {
+   "fai": "togli link",
+   "perche": "TicketOne non vende questa data"
+  },
   "21419217|2027-07-10|Messina": {
    "fai": "link",
    "link": "https://www.ticketone.it/event/achille-lauro-stadi-2027-per-sempre-noi-stadio-franco-scoglio-21398405/"
+  },
+  "https://www.ticketone.it/artist/compagnia-almatanz/il-lago-dei-cigni-compagnia-almatanz-3901820/#calendar-start=2027-02|2027-02-05|Taranto": {
+   "fai": "togli link",
+   "perche": "TicketOne non vende questa data"
+  },
+  "https://www.ticketone.it/artist/beatrice-arnera/#calendar-start=2027-02|2027-02-17|La Spezia": {
+   "fai": "data",
+   "data": "2027-02-19",
+   "link": "https://www.ticketone.it/event/beatrice-arnera-intanto-ti-calmi-teatro-civico-22285153/"
   },
   "22375062|2027-04-16|Avellino": {
    "fai": "link",
@@ -737,10 +1125,6 @@
   "22413375|2027-06-25|Firenze": {
    "fai": "link",
    "link": "https://www.ticketone.it/event/firenze-rocks-ippodromo-del-visarno-22414149/"
-  },
-  "https://www.ticketone.it/artist/firenze-rocks/#calendar-start=2027-06|2027-06-27|Firenze": {
-   "fai": "link",
-   "link": "https://www.ticketone.it/event/firenze-rocks-ippodromo-del-visarno-22430194/"
   },
   "21776425|2027-01-13|Bologna": {
    "fai": "annullato"
@@ -3518,22 +3902,18 @@
    }
   },
   {
-   "quel_giorno": [
-    "2026-12-27 Alessandro Siani - Viva Voce @ Teatro Diana, Napoli (Available) 21772999",
-    "2026-12-27 Alessandro Siani - Viva Voce @ Teatro Diana, Napoli (Available) 21912622"
-   ],
-   "altri_giorni": [
-    "2027-01-01 Alessandro Siani - Viva Voce @ Teatro Diana, Napoli (Available) 21775388",
-    "2027-01-02 Alessandro Siani - Viva Voce @ Teatro Diana, Napoli (Available) 21912629",
-    "2027-01-03 Alessandro Siani - Viva Voce @ Teatro Diana, Napoli (Available) 21772997",
-    "2027-01-03 Alessandro Siani - Viva Voce @ Teatro Diana, Napoli (Available) 21912624",
-    "2027-01-05 Alessandro Siani - Viva Voce @ Teatro Diana, Napoli (Available) 21912623",
-    "2027-01-05 Alessandro Siani - Viva Voce @ Teatro Diana, Napoli (Available) 22047344"
-   ],
-   "esito": "pagina dell'artista",
+   "esito": "diretto",
    "scheda": "na e246 2026-12-25 Alessandro Siani @ Teatro Diana",
    "link": "https://www.ticketone.it/artist/alessandrosiani/#calendar-start=2026-12",
-   "disp": "da verificare"
+   "disp": "da verificare",
+   "ticketone": {
+    "data": "2026-12-27",
+    "nome": "Alessandro Siani - Viva Voce",
+    "luogo": "Teatro Diana",
+    "citta": "Napoli",
+    "stato": "Available",
+    "url": "https://www.ticketone.it/event/alessandro-siani-viva-voce-nuovo-spettacolo-teatro-diana-21912622/"
+   }
   },
   {
    "esito": "pacchetto",
