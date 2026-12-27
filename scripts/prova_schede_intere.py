@@ -2,7 +2,7 @@
 uso: python3 scripts/prova_schede_intere.py [--tutte] [sigla ...]
 
 27/12/2026 21:20, Stefano (foto dal suo Mac, finestra bassa, Perugia, «Andrea Scanzi»): «non va assolutamente bene, tutto
-sovrapposto». Apre la pagina di ogni provincia chiesta (di regola Perugia, Bologna, Milano; --tutte = ogni provincia accesa),
+sovrapposto». Apre la pagina di ogni provincia chiesta (di regola Perugia, Bologna, Milano; --tutte = ogni provincia accesa; «italia» = Tutta Italia, le prime 400 schede di ogni sezione),
 in ogni sezione carica TUTTE le schede e, per ogni misura di finestra, controlla i rettangoli veri: data, comune, genere, quando,
 titolo, chi, descrizione, durata, riquadro del luogo o delle sale, marchio e ogni tasto a destra. Esce con 1 se trova difetti."""
 import collections, functools, http.server, json, os, sys, threading
@@ -42,7 +42,7 @@ def main(arg):
     with sync_playwright() as p:
         b = p.chromium.launch()
         for sg in sigle:
-            cart = "" if sg == "bo" else CC.TUTTE[sg][1] + "/" if sg in CC.TUTTE and CC.TUTTE[sg][1] else ""
+            cart = "?citta=bo" if sg == "bo" else "italia/" if sg == "italia" else CC.TUTTE[sg][1] + "/" if sg in CC.TUTTE and CC.TUTTE[sg][1] else ""
             x = b.new_context(service_workers="block", viewport={"width": 1280, "height": 670}); g = x.new_page()
             g.route("**/*", lambda r: r.continue_() if r.request.url.startswith(base) else r.abort())
             g.goto(base + cart, wait_until="load"); g.wait_for_function("document.querySelectorAll('.voce').length>0", timeout=30000)
@@ -52,8 +52,8 @@ def main(arg):
                 if not g.evaluate("!!document.querySelector('.avvia')"): continue
                 g.set_viewport_size({"width": 1280, "height": 670})
                 g.evaluate("document.querySelector('.avvia').click()"); g.wait_for_timeout(250)
-                g.evaluate("""async()=>{const F=document.querySelector('#flusso');F.style.scrollSnapType='none';let n=-1,f=0;
-                  while(f<3){const k=F.querySelectorAll('.carta').length;f=k===n?f+1:0;n=k;F.scrollTop=F.scrollHeight;await new Promise(r=>setTimeout(r,f?120:20))}}""")
+                g.evaluate("""async max=>{const F=document.querySelector('#flusso');F.style.scrollSnapType='none';let n=-1,f=0;
+                  while(f<3&&n<max){const k=F.querySelectorAll('.carta').length;f=k===n?f+1:0;n=k;F.scrollTop=F.scrollHeight;await new Promise(r=>setTimeout(r,f?120:20))}}""", 400 if sg == "italia" else 99999)
                 for w, h in FINESTRE:
                     g.set_viewport_size({"width": w, "height": h}); g.wait_for_timeout(130)
                     g.wait_for_function("!document.querySelector('#flusso').dataset.adatta", timeout=60000); g.wait_for_timeout(30)
