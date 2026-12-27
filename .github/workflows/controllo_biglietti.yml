@@ -7,6 +7,11 @@ on:
   schedule:
     - cron: "37 20 * * 0"
   workflow_dispatch:
+    inputs:
+      solo_ticketone:
+        description: "Solo i link TicketOne (dall'elenco pubblico, pochi minuti)"
+        type: boolean
+        default: false
 permissions:
   contents: write
 concurrency: { group: controllo-biglietti, cancel-in-progress: false }
@@ -19,12 +24,19 @@ jobs:
       - uses: actions/setup-python@v5
         with: { python-version: "3.12" }
       - name: Browser per la seconda lettura dei link non letti (19/11/2026)
+        if: ${{ !inputs.solo_ticketone }}
         run: |
           pip install -q playwright && python3 -m playwright install --with-deps chromium >/dev/null || echo "browser non installato: resta la prima lettura"
       - name: Controlla i link
+        if: ${{ !inputs.solo_ticketone }}
         run: python3 scripts/controlla_biglietti.py
       - name: Controlla le pagine delle fonti (schede senza biglietti, 27/12/2026)
+        if: ${{ !inputs.solo_ticketone }}
         continue-on-error: true
         run: timeout 80m python3 scripts/controlla_biglietti.py --fonti
+      - name: Controlla i link TicketOne sull'elenco pubblico (27/12/2026, le pagine non si lasciano aprire)
+        if: ${{ !cancelled() }}
+        continue-on-error: true
+        run: timeout 25m python3 scripts/controlla_ticketone.py
       - name: Salva il risultato
-        run: bash scripts/salva.sh "Controllo link biglietti $(date +%F)" dati/controllo_biglietti.json dati/verifica_link.json $([ -f dati/controllo_fonti.json ] && echo dati/controllo_fonti.json)
+        run: bash scripts/salva.sh "Controllo link biglietti $(date +%F)" dati/controllo_biglietti.json dati/verifica_link.json $(ls dati/controllo_fonti.json dati/controllo_ticketone.json 2>/dev/null)
