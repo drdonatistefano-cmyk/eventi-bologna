@@ -1622,6 +1622,19 @@
    "modello": "(?m)^(?P<tit>[A-ZÀ-Ù0-9][^\\na-z]{3,100})\\n(?:(?!scopri)[^\\n]*\\n){0,7}?(?P<data>(?:Dal \\d\\d? (?:(?i:gennaio|febbraio|marzo|aprile|maggio|giugno|settembre|ottobre|novembre|dicembre) )?al \\d\\d? (?i:gennaio|febbraio|marzo|aprile|maggio|giugno|settembre|ottobre|novembre|dicembre)|\\d\\d?(?: e \\d\\d?)? (?i:gennaio|febbraio|marzo|aprile|maggio|giugno|settembre|ottobre|novembre|dicembre)))\\nscopri",
    "periodo": true,
    "note": "27/12/2026: sito ufficiale trovato con la ricerca web (Stefano «ritrovare tutti gli appuntamenti con relative fonti»)"
+  },
+  {
+   "metodo": "modello",
+   "citta": "mi",
+   "max": 80,
+   "genere": "Rock",
+   "tipo": "Concerto",
+   "nome": "Station Live Club – eventi",
+   "url": "https://www.stationliveclub.com/eventi",
+   "comune": "Paderno Dugnano",
+   "luogo": "Station Live Club",
+   "modello": "(?m)^(?P<tit>[^\\n]{3,140})\\n(?P<data>(?:lun|mar|mer|gio|ven|sab|dom) \\d\\d? [a-z]{3})\\nSTATION",
+   "note": "27/12/2026: sito ufficiale trovato con la ricerca web (Stefano «ritrovare tutti gli appuntamenti con relative fonti»)"
   }
  ],
  "ra": [
@@ -5057,19 +5070,6 @@
    "comune": "Roma",
    "luogo": "Teatrosophia",
    "modello": "(?m)^(?:evento[^\\n]*\\ne )?(?P<data>dal \\d\\d?[^\\n]{0,50} (?i:gennaio|febbraio|marzo|aprile|maggio|giugno|settembre|ottobre|novembre|dicembre) 20\\d\\d)\\n(?P<tit>[^\\n]{3,120})\\n",
-   "note": "27/12/2026: sito ufficiale trovato con la ricerca web (Stefano «ritrovare tutti gli appuntamenti con relative fonti»)"
-  },
-  {
-   "metodo": "modello",
-   "citta": "rm",
-   "max": 80,
-   "genere": "Rock",
-   "tipo": "Concerto",
-   "nome": "Station Live Club – eventi",
-   "url": "https://www.stationliveclub.com/eventi",
-   "comune": "Roma",
-   "luogo": "Station Live Club",
-   "modello": "(?m)^(?P<tit>[^\\n]{3,140})\\n(?P<data>(?:lun|mar|mer|gio|ven|sab|dom) \\d\\d? [a-z]{3})\\nSTATION",
    "note": "27/12/2026: sito ufficiale trovato con la ricerca web (Stefano «ritrovare tutti gli appuntamenti con relative fonti»)"
   },
   {
