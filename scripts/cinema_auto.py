@@ -796,6 +796,11 @@ def main():
             log.append(f"biglietteria {b} non letta: {e}")
     if vecchie:
         log.append(f"proiezioni di oggi già lette e tenute: {unisci_oggi(vecchie, d['sale'], oggi)}")
+    try:   # 28/12/2026: i programmi mandati dai cinema per posta valgono più di quelli letti in rete, nei loro giorni
+        import cinema_posta
+        log.append(f"programmi dei cinema dalla posta: {cinema_posta.applica(d, 'bologna' if CART == RADICE else os.path.basename(CART), oggi)}")
+    except Exception as e:
+        log.append(f"programmi dalla posta non applicati: {e}")
     nmp = len(lette) - (1 if "Cineteca" in lette else 0)
     tot_mp = nmp + sum(1 for f in fallite if not f.startswith("Cineteca"))
     film = {f["titolo"].lower() for s in d["sale"] for f in s["film"]}
