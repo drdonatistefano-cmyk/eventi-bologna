@@ -867,6 +867,12 @@ def riconcilia(c, evs, esito):
     dalla = {}
     for e in evs: dalla.setdefault(chi(e.get("fonte")), []).append(e)
     via = {(chi(u), d) for u, d in c.get("_senza_data", [])}
+    # 28/12/2026: il riquadro «prossimo spettacolo» porta su tutte le pagine il giorno dello spettacolo più vicino, e il giro toglieva
+    # anche quello vero (Palladium, «La Canzone Romana», la mattina del concerto). La data è finta solo se in guida l'hanno almeno
+    # due schede dello stesso sito; se ce n'è una sola è la sua
+    con_data = {}
+    for k, d in {(chi(e.get("fonte")), e["data"]) for e in ev}:
+        if (k, d) in via: con_data[d] = con_data.get(d, 0) + 1
     passati = {chi(u) for u, _ in c.get("_passati", [])} - set(dalla)   # la pagina dice che è già stato (Club Modà: «04-12-26»)
     elenco = {chi(u) for u in (c["url"] if isinstance(c["url"], list) else [c["url"]])}
     tieni = []
@@ -874,7 +880,7 @@ def riconcilia(c, evs, esito):
         k = chi(e.get("fonte"))
         if not k or k in elenco or (e.get("fino") or e["data"]) < OGGI: tieni.append(e); continue
         nota = f"{e['data']} {e['artista'][:60]} – {e['luogo'][:40]} ({c['nome'][:40]})"
-        if (k, e["data"]) in via and k not in dalla: R.setdefault("tolte_data_non_sua", []).append(nota); continue
+        if (k, e["data"]) in via and k not in dalla and con_data.get(e["data"], 0) > 1: R.setdefault("tolte_data_non_sua", []).append(nota); continue
         if k in ann_u and k not in dalla and any(d == e["data"] for u, d in ann if u == k): R.setdefault("tolte_annullate", []).append(nota); continue
         if k in passati and c["metodo"] == "elenco" and sum(1 for x in ev if chi(x.get("fonte")) == k) == 1 and e["data"] >= OGGI:
             R.setdefault("tolte_gia_passate", []).append(nota); continue
