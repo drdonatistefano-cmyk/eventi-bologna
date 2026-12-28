@@ -534,7 +534,16 @@ def leggi_vecchio():
     except Exception: return []
 
 
+def tempo_finito(ora=None):
+    """28/12/2026: con i siti lenti il giro arrivava al limite del flusso e perdeva anche le province già lette (21 e 28/12).
+    Il flusso scrive in FINE_LETTURE l'ora (secondi) oltre la quale le province rimaste si saltano, così il salvataggio parte."""
+    fine = os.environ.get("FINE_LETTURE", "")
+    return fine.isdigit() and (time.time() if ora is None else ora) > int(fine)
+
+
 def main():
+    if tempo_finito():
+        print(f"{CITTA}: tempo finito, provincia saltata (restano gli incontri di prima)"); return
     nuovi = bologna() if CITTA == "bo" else (casa_cultura() + feltrinelli() + bookcity() if CITTA == "mi" else portale())
     nuovi += agende()
     nuovi += citynews()
