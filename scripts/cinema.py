@@ -36,6 +36,9 @@ for s in d.get("sale", []):
         bad = [x for x in o if not re.match(r"^\d{1,2}:\d{2}$", x)]
         if bad: ERR.append(f"{n} / {f.get('titolo')}: orari non validi {bad}")
         f["orari"] = sorted(set(x for x in o if x not in bad), key=lambda x: (int(x.split(':')[0]), x))
+        # 28/12/2026: 350 film avevano solo «orari», senza il giorno: dopo mezzanotte, fino al giro del mattino, risultavano «Oggi»
+        # con gli orari di ieri. Gli orari sono quelli di «giorno_orari»: si scrive il giorno
+        if f["orari"] and not f.get("giorni") and ISO.match(d.get("giorno_orari", "")): f["giorni"] = {d["giorno_orari"]: list(f["orari"])}
         g = f.get("giorni") or {}
         if isinstance(g, dict):   # 20/12/2026: i giorni passati non restano (a Bologna c'erano ancora proiezioni del 6/12)
             for k in [k for k in g if ISO.match(k) and k < OGGI]: del g[k]

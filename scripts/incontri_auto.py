@@ -567,6 +567,7 @@ def main():
     import regole_auto as _RA
     _mostre_nuove, _tieni = [], []
     for v in ok:
+        if _RA.anno_vecchio(v): continue   # 28/12/2026: incontri di anni passati rimessi nell'anno prossimo
         k = _RA.tipo_non_incontro(v.get("artista", ""), v.get("descrizione", ""))
         if k == "visita": v["genere"] = "Visite guidate"
         if k == "mostra": _mostre_nuove.append(_RA.come_mostra(v)); continue

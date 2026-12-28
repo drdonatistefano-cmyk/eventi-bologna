@@ -15,7 +15,7 @@ concurrency: { group: coordinate, cancel-in-progress: false }
 jobs:
   coordinate:
     runs-on: ubuntu-latest
-    timeout-minutes: 150
+    timeout-minutes: 200   # 28/12/2026: Overture (40) + domande in rete (115) + salvataggi superavano i 150
     steps:
       - uses: actions/checkout@v4
       # 9/12/2026 (Stefano: mappe vuote a Roma): tempo massimo 115 minuti per le domande in rete, e salvataggio ogni 8 minuti
@@ -36,8 +36,7 @@ jobs:
             git add dati/coordinate_*.json dati/osm_luoghi_*.json dati/overture_*.json mappa.js */mappa.js 2>/dev/null || true
             git diff --cached --quiet && { echo "nessuna modifica"; return 0; }
             git commit -q -m "Coordinate dei luoghi per la mappa: $(date +%d/%m/%Y) $1"
-            for i in 1 2 3 4 5; do git pull -q --rebase --autostash -X theirs origin "${GITHUB_REF_NAME}" && git push -q origin "HEAD:${GITHUB_REF_NAME}" && return 0; sleep 7; done
-            echo "non salvato"; return 1
+            bash scripts/spingi.sh   # 28/12/2026: prima un conflitto lasciava il rebase a metà e perdeva il giro
           }
           python3 -u scripts/coordinate_luoghi.py & P=$!
           # 11/12/2026: prima dormiva 8 minuti alla volta e il passo durava sempre 16 minuti anche se il programma finiva prima;

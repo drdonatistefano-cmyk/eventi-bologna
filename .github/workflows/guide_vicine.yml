@@ -36,5 +36,5 @@ jobs:
           git add scorri/guide_vicine.json
           if git diff --cached --quiet; then echo "niente di nuovo"; exit 0; fi
           git commit -m "Link verso Places e Dinners aggiornati (guide_vicine.py)"
-          for i in 1 2 3; do git pull --rebase -q && git push && exit 0; sleep 10; done
+          bash scripts/spingi.sh; exit $?
           exit 1

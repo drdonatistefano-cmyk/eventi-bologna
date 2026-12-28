@@ -9,6 +9,7 @@ MSG="$1"; shift
 # 30/11/2026: un giro lanciato su un ramo di prova salva sul suo ramo, MAI su main. Prima salvava su main e portava con sé
 # i commit del ramo: la scheda Club è andata online senza il «pubblica» (Stefano l'ha poi tenuta).
 RAMO="${GITHUB_REF_NAME:-main}"
+python3 scripts/titoli.py "$@" || true   # 28/12/2026: titoli tutti maiuscoli e orari impossibili (qui passano tutti i giri)
 git config user.name "github-actions[bot]"
 git config user.email "github-actions[bot]@users.noreply.github.com"
 python3 scripts/versioni.py
@@ -24,6 +25,7 @@ if [ -n "${RIUNISCI:-}" ]; then
   for i in 1 2 3 4 5; do
     git fetch -q --depth=50 origin "$RAMO" && git reset -q --hard "origin/$RAMO"
     eval "$RIUNISCI"
+    python3 scripts/titoli.py $(chiesti $(cat /tmp/file_da_salvare.txt)) || true
     python3 scripts/versioni.py
     git add $(chiesti $(cat /tmp/file_da_salvare.txt)) $(fissi)
     if git diff --cached --quiet; then echo "nessuna modifica"; exit 0; fi
@@ -36,13 +38,18 @@ fi
 git add $(chiesti "$@") $(fissi)
 if git diff --cached --quiet; then echo "nessuna modifica"; exit 0; fi
 git commit -q -m "$MSG"
-for i in 1 2 3 4 5; do
+for i in 1 2 3 4 5 6 7 8; do
   git fetch -q --depth=50 origin "$RAMO"
-  if ! git rebase -q --autostash -X theirs "origin/$RAMO"; then git rebase --abort; sleep 10; continue; fi
+  if ! git rebase -q --autostash -X theirs "origin/$RAMO"; then git rebase --abort; sleep $((${PAUSA:-5} * i)); continue; fi
+  # 28/12/2026 (cinema del 24/12): i file rifatti e non salvati, messi da parte dal rebase, tornavano in conflitto; il commit
+  # falliva in silenzio e il giro diceva «salvato» senza le impronte nuove. Vale ciò che è sul ramo, poi versioni.py li rifà
+  if [ -n "$(git ls-files -u)" ]; then
+    git ls-files -u | cut -f2 | sort -u | xargs -d '\n' git checkout -q --ours -- ; git reset -q; git stash drop -q 2>/dev/null
+  fi
   python3 scripts/versioni.py
   git add $(fissi)
-  git diff --cached --quiet || git commit -q --amend --no-edit
+  git diff --cached --quiet || git commit -q --amend --no-edit || { echo "impronte non salvate, riprovo"; git reset -q --hard HEAD; sleep 3; continue; }
   if git push -q origin "HEAD:$RAMO"; then echo "salvato al tentativo $i"; exit 0; fi
-  sleep $((5 * i))
+  sleep $((${PAUSA:-5} * i))
 done
-echo "push non riuscito dopo 5 tentativi"; exit 1
+echo "push non riuscito dopo 8 tentativi"; exit 1

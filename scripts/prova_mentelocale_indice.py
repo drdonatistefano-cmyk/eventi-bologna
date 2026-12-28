@@ -52,7 +52,7 @@ passi = " ".join(str(p.get("run", "")) for p in y["jobs"]["aperture"]["steps"])
 prova("giro degli spettacoli: indice nel passo «aperture»", "mentelocale_indice.py" in passi)
 prova("giro degli spettacoli: l'indice va alle province", "mentelocale_indice.json" in str(y["jobs"]["aperture"]["steps"]))
 y = yaml.safe_load(open(os.path.join(R, ".github", "workflows", "incontri.yml"), encoding="utf-8"))
-prova("giro degli incontri: indice prima delle province", "mentelocale_indice.py" in str(y["jobs"]["incontri"]["steps"][2].get("run")))
+prova("giro degli incontri: indice prima delle province", (lambda p: next(i for i, x in enumerate(p) if "mentelocale_indice.py" in x) < next(i for i, x in enumerate(p) if "incontri_auto.py" in x))([str(x.get("run", "")) for x in y["jobs"]["incontri"]["steps"]]))
 
 import json, re
 LOC = json.load(open(os.path.join(R, "dati", "locali_sito.json"), encoding="utf-8"))

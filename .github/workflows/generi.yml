@@ -18,4 +18,4 @@ jobs:
           git config user.email "github-actions[bot]@users.noreply.github.com"
           git add dati/generi_artisti.json
           git diff --cached --quiet || git commit -m "Generi artisti da MusicBrainz"
-          git pull --rebase && git push
+          bash scripts/spingi.sh

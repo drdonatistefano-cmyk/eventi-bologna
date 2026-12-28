@@ -1127,6 +1127,8 @@ try:
     _spostate = {"mostra": [], "visita": [], "altro": []}
     _tieni = []
     for e in ev:
+        if RA.anno_vecchio(e):   # 28/12/2026: spettacoli di stagioni finite rimessi nell'anno prossimo (Foggia, Bari, Verona)
+            R.setdefault("tolte_anno_vecchio", []).append(f"{e['data']} {e['artista'][:60]} – {e['luogo'][:40]}"); continue
         k = RA.tipo_scheda(e)
         e.update((RA.SEZIONI_VERIFICATE.get(e.get("fonte") or "") or {}).get("campi") or {})   # 26/12/2026: titolo, sede e testo controllati alla fonte
         if k == "visita": e["sezione"] = "v"

@@ -200,6 +200,8 @@ def scrivi(sigla, auto=None, oggi=None):
     else:
         json.dump(auto, open(pa, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     out, tolte = prepara(sigla, auto, oggi)
+    import regole_auto as _RA
+    out = [v for v in out if not _RA.anno_vecchio(v)]   # 28/12/2026: «sabato 28 marzo» del 2026 rimesso nel 2027 (Rocca di Vignola)
     import descrizioni_gemelle as _GM   # 8/12/2026: descrizioni scritte a mano (dati/spettacoli_a_mano.json) anche per le visite
     _GM.applica_sezione(out, "Visite guidate", "artista")
     d = {"aggiornato": oggi or datetime.date.today().isoformat(), "visite": [{k: v[k] for k in ["id"] + [x for x in v if x != "id"]} for v in out]}

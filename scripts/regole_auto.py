@@ -9,7 +9,7 @@
      riconosce dal testo della pagina (sala_da_testo) e, se non basta, un evento con lo stesso titolo,
      date che si toccano e la fonte sullo stesso sito è considerato già in guida (stesso_organizzatore).
 """
-import html, json, os, re, unicodedata, urllib.parse
+import datetime, html, json, os, re, unicodedata, urllib.parse
 
 MESI = {m: i for i, m in enumerate("gennaio febbraio marzo aprile maggio giugno luglio agosto settembre ottobre novembre dicembre".split(), 1)}
 
@@ -403,9 +403,33 @@ SI_SP = re.compile(r"(?i)\bconcert|\bspettacol|\bcommedi|\bmonolog|\bregia\b|\bd
 # 25/12/2026 (Stefano: «cerca ogni errore possibile»): voci di un sito che non sono un evento: posti auto, abbonamenti, pagine di
 # servizio, giorni di chiusura (trovati in guida: «Parcheggio AC/DC Imola», «Abbonamento 6 spettacoli», «Biglietti Stagione
 # 26/27», «Documenti allegati», «Capodanno Chiuso», «Ticket Mattina»). «Fuori abbonamento» è uno spettacolo e resta.
-NON_EVENTO = re.compile(r"(?i)^\W*(?:parcheggio|official parking|navetta|shuttle|carnet|abbonament[oi]|gift card|buono regalo|biglietti stagione|"
+NON_EVENTO = re.compile(r"(?i)^\W*(?:language switcher|cookie policy|privacy policy|parcheggio|official parking|navetta|shuttle|carnet|abbonament[oi]|gift card|buono regalo|biglietti stagione|"
     r"documenti allegati|campagna abbonamenti|visite guidate)\b|^\W*eventi ospitati\W*$|\bparcheggio\b(?=.*\b(?:anfiteatro|arena|stadio|ufficiale)\b)|"
     r"[-–:]\s*abbonament[oi](?:\s+20\d\d.*)?$|\b(?:morning ticket|ticket mattina)\b|^\W*(?:\w+\s+)?chiuso\W*$")
+
+
+_GS = {"lun": 0, "mar": 1, "mer": 2, "gio": 3, "ven": 4, "sab": 5, "dom": 6}
+_GSM = re.compile(r"(lunedi|martedi|mercoledi|giovedi|venerdi|sabato|domenica)-(\d{1,2})-(gennaio|febbraio|marzo|aprile|maggio|giugno|luglio|agosto|settembre|ottobre|novembre|dicembre)(?![a-z])")
+
+
+def anno_vecchio(e):
+    """28/12/2026: spettacoli del 2014-2018 rimessi nel 2027 (Foggia, Teatro Giordano: 23 schede da «/stagione/2016-2017/…»; Bari,
+    Verona, Roma). La pagina dà giorno e mese senza anno e il lettore prende il prossimo. Vero se l'indirizzo della pagina dice una
+    stagione o un anno già finiti, o un giorno della settimana che quell'anno non torna («sabato-28-marzo» e il 28 è domenica).
+    Un numero all'inizio del nome («/2013-r-osa», Bolzano) è un codice; se titolo o testo scrivono l'anno giusto la scheda resta."""
+    d = e.get("data") or e.get("inizio") or ""
+    p = re.sub(r"^https?://[^/]+", "", e.get("fonte") or "").split("?")[0].lower()
+    if not re.match(r"20\d\d-\d\d-\d\d", d) or not p: return False
+    m = _GSM.search(p)
+    if m and int(m.group(2)) == int(d[8:10]) and datetime.date.fromisoformat(d[:10]).weekday() != _GS[m.group(1)[:3]]: return True
+    if d[:4] in f"{e.get('artista') or e.get('titolo') or ''} {e.get('descrizione') or ''}": return False
+    s = re.findall(r"(?:^|[/_-])(20[1-4]\d)[-_/](20[1-4]\d|[1-4]\d)(?=[/._-]|$)", p)
+    if s:
+        a, b = int(s[-1][0]), int(s[-1][1][-2:]) + 2000
+        # la Scala chiude la stagione a dicembre; «/2025-2026-dioggene/» è la pagina di uno spettacolo che può tornare l'anno dopo
+        if b == a + 1: return d[:10] > (f"{b}-12-31" if "stagion" in p else f"{b + 1}-12-31")
+    y = [int(x) for x in re.findall(r"(?:[a-z][a-z0-9]*)-(20[1-4]\d)(?=[/.]|-\d+(?:[/.]|$)|$)", p)]
+    return bool(y) and max(y) < int(d[:4]) - (1 if d[5:7] <= "08" else 0)
 
 
 def tipo_non_spettacolo(titolo, descr=""):
