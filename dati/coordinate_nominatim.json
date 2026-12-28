@@ -21568,7 +21568,20 @@
 "Cine Teatro Gatto, Trebisacce": "2026-12-28",
 "P|Cine Teatro Gatto, Trebisacce": "2026-12-28",
 "Capoluogo, Vaiano": "2026-12-28",
-"P|Capoluogo, Vaiano": "2026-12-28"
+"P|Capoluogo, Vaiano": "2026-12-28",
+"Scuola primaria paritaria “Maria Ausiliatrice”, San Donato Milanese": "2026-12-28",
+"Convento Santuario Cassano delle Murge, Cassano delle Murge": "2026-12-28",
+"Kinè Cinegiocoteca, Bari": "2026-12-28",
+"P|Kinè Cinegiocoteca, Bari": "2026-12-28",
+"Biblioteca centro culturale di Funo, Argelato": "2026-12-28",
+"P|Biblioteca centro culturale di Funo, Argelato": "2026-12-28",
+"Cappella dell'Incoronazione, Palermo": "2026-12-28",
+"chiostro dell'Abbazia di San Mercuriale, Forlì": "2026-12-28",
+"Basilica di San Pellegrino, Forlì": "2026-12-28",
+"Centro Civico “F. Gandini”, Peschiera del Garda": "2026-12-28",
+"Biblioteca comunale \"Mario Franzosi\", Villafranca di Verona": "2026-12-28",
+"Palazzo Pincini Carlotti, Garda": "2026-12-28",
+"P|Palazzo Pincini Carlotti, Garda": "2026-12-28"
 },
 "Vicolo Alemagna, Bologna": [
 {
@@ -173649,6 +173662,510 @@
 "nome": "Vaiano",
 "classe": "boundary",
 "comune": "Vaiano"
+}
+],
+"Scuola primaria paritaria “Maria Ausiliatrice”, San Donato Milanese": [],
+"P|Scuola primaria paritaria “Maria Ausiliatrice”, San Donato Milanese": [
+{
+"lat": 45.4220852,
+"lon": 9.2663353,
+"tipo": "school",
+"nome": "Scuola Maria Ausiliatrice",
+"classe": "building",
+"comune": "San Donato Milanese",
+"fonte": "photon"
+}
+],
+"W|Scuola primaria paritaria “Maria Ausiliatrice”|San Donato Milanese": [],
+"O|Scuola primaria paritaria “Maria Ausiliatrice”|San Donato Milanese": [],
+"O|Sala comunale San Felice Giovinazzo|Giovinazzo": [],
+"Convento Santuario Cassano delle Murge, Cassano delle Murge": [],
+"P|Convento Santuario Cassano delle Murge, Cassano delle Murge": [
+{
+"lat": 40.8837732,
+"lon": 16.7514524,
+"tipo": "administrative",
+"nome": "Cassano delle Murge",
+"classe": "boundary",
+"comune": "",
+"fonte": "photon"
+},
+{
+"lat": 40.8910105,
+"lon": 16.7686188,
+"tipo": "town",
+"nome": "Cassano delle Murge",
+"classe": "place",
+"comune": "Cassano delle Murge",
+"fonte": "photon"
+},
+{
+"lat": 40.8955949,
+"lon": 16.7791174,
+"tipo": "cemetery",
+"nome": "Cimitero di Cassano delle Murge",
+"classe": "landuse",
+"comune": "Cassano delle Murge",
+"fonte": "photon"
+}
+],
+"W|Convento Santuario Cassano delle Murge|Cassano delle Murge": [],
+"O|Convento Santuario Cassano delle Murge|Cassano delle Murge": [],
+"Municipio 2 Bari Bari, Bari": [
+{
+"lat": 41.1176721,
+"lon": 16.8700657,
+"tipo": "station",
+"nome": "Bari Centrale",
+"classe": "railway",
+"comune": "Bari"
+},
+{
+"lat": 41.1111309,
+"lon": 16.8763707,
+"tipo": "university",
+"nome": "Accademia di Belle Arti di Bari",
+"classe": "amenity",
+"comune": "Bari"
+},
+{
+"lat": 41.1174277,
+"lon": 16.8797862,
+"tipo": "station",
+"nome": "Bari Sud-Est",
+"classe": "railway",
+"comune": "Bari"
+}
+],
+"W|Municipio 2 Bari Bari|Bari": [],
+"O|Municipio 2 Bari Bari|Bari": [
+{
+"nome": "Bar Municipio",
+"lat": 41.1256098,
+"lon": 16.8678681
+},
+{
+"nome": "Municipio 1 Sede di Madonnella",
+"lat": 41.1202195,
+"lon": 16.8842127
+},
+{
+"nome": "Municipio 4 - Carbonara, Ceglie, Loseto",
+"lat": 41.0712432,
+"lon": 16.8718006
+},
+{
+"nome": "ASL - Municipio 4 -  Sez. Vaccini",
+"lat": 41.0740447,
+"lon": 16.8641819
+},
+{
+"nome": "Fratelli d'Italia 5° Municipio Bari",
+"lat": 41.1626479,
+"lon": 16.747924
+},
+{
+"nome": "Municipio 5 - Comune di Bari",
+"lat": 41.151066,
+"lon": 16.7632736
+},
+{
+"nome": "Municipio 2 - Comune di Bari",
+"lat": 41.096976,
+"lon": 16.8621538
+},
+{
+"nome": "Comune di Bari - Municipio 2",
+"lat": 41.111288,
+"lon": 16.8724836
+},
+{
+"nome": "Municipio 1",
+"lat": 41.1103978,
+"lon": 16.9385831
+},
+{
+"nome": "Municipio 2",
+"lat": 41.1011457,
+"lon": 16.8646016
+},
+{
+"nome": "Municipio 3",
+"lat": 41.1147369,
+"lon": 16.8019305
+},
+{
+"nome": "Municipio 4",
+"lat": 41.0572844,
+"lon": 16.8574005
+},
+{
+"nome": "Municipio 5",
+"lat": 41.1448473,
+"lon": 16.7627236
+}
+],
+"Kinè Cinegiocoteca, Bari": [],
+"P|Kinè Cinegiocoteca, Bari": [],
+"W|Kinè Cinegiocoteca|Bari": [],
+"O|Kinè Cinegiocoteca|Bari": [],
+"Biblioteca centro culturale di Funo, Argelato": [],
+"P|Biblioteca centro culturale di Funo, Argelato": [],
+"W|Biblioteca centro culturale di Funo|Argelato": [],
+"O|Biblioteca centro culturale di Funo|Argelato": [],
+"Biblioteca di Borgo Tossignano, Borgo Tossignano": [
+{
+"lat": 44.277684,
+"lon": 11.5942859,
+"tipo": "library",
+"nome": "Biblioteca comunale Mario Visani",
+"classe": "amenity",
+"comune": "Tossignano"
+}
+],
+"W|Biblioteca di Borgo Tossignano|Borgo Tossignano": [],
+"O|Biblioteca di Borgo Tossignano|Borgo Tossignano": [
+{
+"nome": "Biblioteca comunale Mario Visani",
+"lat": 44.277684,
+"lon": 11.5942859
+}
+],
+"Borgo Tossignano, provincia di Bologna": [
+{
+"lat": 44.2756903,
+"lon": 11.5898435,
+"tipo": "administrative",
+"nome": "Borgo Tossignano",
+"classe": "boundary",
+"comune": "Borgo Tossignano"
+}
+],
+"Cappella dell'Incoronazione, Palermo": [],
+"P|Cappella dell'Incoronazione, Palermo": [
+{
+"lat": 45.6264833,
+"lon": 7.9782265,
+"tipo": "board",
+"nome": "Cappella dell'incoronazione di Maria in Cielo o dei Paradiso",
+"classe": "information",
+"comune": "Biella",
+"fonte": "photon"
+},
+{
+"lat": 45.9619307,
+"lon": 8.6154868,
+"tipo": "place_of_worship",
+"nome": "Cappella I - Incoronazione di Maria Vergine",
+"classe": "amenity",
+"comune": "Ghiffa",
+"fonte": "photon"
+},
+{
+"lat": 38.1145463,
+"lon": 13.3558444,
+"tipo": "residential",
+"nome": "Via dell'Incoronazione",
+"classe": "highway",
+"comune": "Palermo",
+"fonte": "photon"
+}
+],
+"W|Cappella dell'Incoronazione|Palermo": [
+[
+45.854652,
+8.794673
+],
+[
+45.09564,
+8.281217
+]
+],
+"O|Cappella dell'Incoronazione|Palermo": [],
+"Grand Hotel Piazza Borsa, Palermo": [
+{
+"lat": 38.1163387,
+"lon": 13.3651789,
+"tipo": "hotel",
+"nome": "Grand Hotel Piazza Borsa",
+"classe": "tourism",
+"comune": "Palermo"
+}
+],
+"chiostro dell'Abbazia di San Mercuriale, Forlì": [],
+"P|chiostro dell'Abbazia di San Mercuriale, Forlì": [
+{
+"lat": 44.2226726,
+"lon": 12.0423875,
+"tipo": "place_of_worship",
+"nome": "Abbazia di San Mercuriale",
+"classe": "amenity",
+"comune": "Forlì",
+"fonte": "photon"
+},
+{
+"lat": 41.1304126,
+"lon": 14.7742943,
+"tipo": "ruins",
+"nome": "Ruderi del chiostro dell'abbazia di San Modesto",
+"classe": "building",
+"comune": "Benevento",
+"fonte": "photon"
+},
+{
+"lat": 44.222566,
+"lon": 12.0401241,
+"tipo": "travel_agency",
+"nome": "Mercuriale",
+"classe": "shop",
+"comune": "Forlì",
+"fonte": "photon"
+}
+],
+"W|chiostro dell'Abbazia di San Mercuriale|Forlì": [],
+"O|chiostro dell'Abbazia di San Mercuriale|Forlì": [],
+"Basilica di San Pellegrino, Forlì": [],
+"P|Basilica di San Pellegrino, Forlì": [
+{
+"lat": 44.2197798,
+"lon": 12.0420476,
+"tipo": "place_of_worship",
+"nome": "Basilica di San Pellegrino Laziosi",
+"classe": "amenity",
+"comune": "Forlì",
+"fonte": "photon"
+}
+],
+"Museo della Memoria e dell'Accoglienza, Lecce": [
+{
+"lat": 40.1277736,
+"lon": 17.9967649,
+"tipo": "museum",
+"nome": "Museo della Memoria e dell'Accoglienza",
+"classe": "tourism",
+"comune": "Nardò"
+}
+],
+"W|Museo della Memoria e dell'Accoglienza|Lecce": [],
+"O|Museo della Memoria e dell'Accoglienza|Lecce": [],
+"O|Dim Teatro Comunale|Castelnuovo del Garda": [],
+"O|Sala Maffeiana|Verona": [],
+"O|Teatro Peroni|San Martino Buon Albergo": [],
+"O|Castello di Villafranca|Verona": [],
+"O|Chiesa di San Martino di Tours|Verona": [],
+"O|Teatro Satiro OFF|Verona": [],
+"O|Gin-Gin|Verona": [
+{
+"nome": "Ristorante La Ginestra",
+"lat": 45.4434585,
+"lon": 10.9688369
+},
+{
+"nome": "Parrocchia Beata Maria Vergine del perpetuo soccorso",
+"lat": 45.3733657,
+"lon": 10.9454676
+},
+{
+"nome": "Osteria Al Parigino",
+"lat": 45.500045,
+"lon": 11.0776409
+},
+{
+"nome": "Galleria Iginio Massari",
+"lat": 45.4439287,
+"lon": 10.9972417
+},
+{
+"nome": "Ginkgo Izakaya Verona",
+"lat": 45.4365133,
+"lon": 10.9947873
+},
+{
+"nome": "Museo del Carnevale di Verona Luigi D'Agostino “Ginetto”",
+"lat": 45.441871,
+"lon": 10.9788074
+},
+{
+"nome": "Cafè la Perugina",
+"lat": 45.4456091,
+"lon": 10.9892965
+},
+{
+"nome": "Lavanderia Regina",
+"lat": 45.4480029,
+"lon": 10.9635113
+},
+{
+"nome": "Le Reginelle",
+"lat": 45.437596,
+"lon": 10.9709829
+},
+{
+"nome": "Virgin Active",
+"lat": 45.4140056,
+"lon": 10.9708435
+},
+{
+"nome": "Studio Immagine",
+"lat": 45.440156,
+"lon": 10.9713379
+},
+{
+"nome": "La bottega della Gina",
+"lat": 45.4452123,
+"lon": 10.9987865
+},
+{
+"nome": "Verona Volunteer Fire Department Engine Co. No. 1",
+"lat": 40.8349873,
+"lon": -74.2567306
+},
+{
+"nome": "Original Marines",
+"lat": 45.4383661,
+"lon": 10.9913727
+},
+{
+"nome": "Il ginepraio",
+"lat": 45.4406705,
+"lon": 11.0042128
+},
+{
+"nome": "Creative Beginnings Preschool",
+"lat": 40.834373,
+"lon": -74.2461459
+},
+{
+"nome": "Pagina Dodici",
+"lat": 45.4435731,
+"lon": 10.9957635
+},
+{
+"nome": "Famous Original Ray’s Pizza",
+"lat": 40.8258286,
+"lon": -74.2306241
+}
+],
+"O|Mitiko|Verona": [
+{
+"nome": "Mitiko - Ristorante sportivo, Pizzeria e Burger",
+"lat": 45.4268106,
+"lon": 11.0574785
+}
+],
+"O|Circolo culturale nuovanalisi.|Verona": [],
+"O|Esoteric Pro Audio|Villafranca di Verona": [],
+"O|Sala Filarmonica|Verona": [
+{
+"nome": "Confetteria Filarmonica",
+"lat": 45.4387304,
+"lon": 10.9899665
+}
+],
+"Centro Civico “F. Gandini”, Peschiera del Garda": [],
+"P|Centro Civico “F. Gandini”, Peschiera del Garda": [
+{
+"lat": 45.4476329,
+"lon": 10.6678778,
+"tipo": "bus_stop",
+"nome": "San Benedetto - Centro",
+"classe": "highway",
+"comune": "Peschiera del Garda",
+"fonte": "photon"
+},
+{
+"lat": 45.3520845,
+"lon": 9.017461,
+"tipo": "community_centre",
+"nome": "Centro Civico Morosini",
+"classe": "amenity",
+"comune": "Rosate",
+"fonte": "photon"
+}
+],
+"W|Centro Civico “F. Gandini”|Peschiera del Garda": [],
+"O|Centro Civico “F. Gandini”|Peschiera del Garda": [],
+"Biblioteca \"Carrara-Bottagisio\" di Bardolino, Bardolino": [
+{
+"lat": 45.5494997,
+"lon": 10.71841,
+"tipo": "library",
+"nome": "Biblioteca Comunale Bardolino - Villa Carrara Bottagisio",
+"classe": "amenity",
+"comune": "Bardolino"
+}
+],
+"W|Biblioteca \"Carrara-Bottagisio\" di Bardolino|Bardolino": [],
+"O|Biblioteca \"Carrara-Bottagisio\" di Bardolino|Bardolino": [
+{
+"nome": "Biblioteca Comunale Bardolino - Villa Carrara Bottagisio",
+"lat": 45.5494997,
+"lon": 10.71841
+}
+],
+"Biblioteca comunale \"Mario Franzosi\", Villafranca di Verona": [],
+"P|Biblioteca comunale \"Mario Franzosi\", Villafranca di Verona": [
+{
+"lat": 45.3535351,
+"lon": 10.844404,
+"tipo": "library",
+"nome": "Biblioteca comunale",
+"classe": "amenity",
+"comune": "Villafranca di Verona",
+"fonte": "photon"
+}
+],
+"W|Biblioteca comunale \"Mario Franzosi\"|Villafranca di Verona": [],
+"O|Biblioteca comunale \"Mario Franzosi\"|Villafranca di Verona": [],
+"O|Fumane|Fumane": [],
+"O|Peter Frey Gallery|Verona": [],
+"O|Galleria Dello Scudo|Verona": [],
+"Palazzo Pincini Carlotti, Garda": [],
+"P|Palazzo Pincini Carlotti, Garda": [],
+"W|Palazzo Pincini Carlotti|Garda": [
+[
+45.575196,
+10.707733
+]
+],
+"O|Hotel Splendid Venice e Hotel Gabrielli|Venezia": [],
+"O|Municipio|Portogruaro": [],
+"O|Teatro Corso di Mestre|Venezia": [
+{
+"nome": "4L Mestre centro - Corso del Popolo - Venezia",
+"lat": 45.4655596,
+"lon": 12.2790137
+},
+{
+"nome": "4L Venezia - Corso del Popolo - Mestre centro",
+"lat": 45.4657766,
+"lon": 12.2790522
+}
+],
+"Municipio di Spinea, Spinea": [
+{
+"lat": 45.4916917,
+"lon": 12.1648329,
+"tipo": "townhall",
+"nome": "Comune di Spinea",
+"classe": "amenity",
+"comune": "Spinea"
+}
+],
+"W|Municipio di Spinea|Spinea": [
+[
+45.49167,
+12.16483
+]
+],
+"Biblioteca comunale, Spinea": [
+{
+"lat": 45.4926514,
+"lon": 12.1613575,
+"tipo": "library",
+"nome": "Biblioteca Comunale Città di Spinea",
+"classe": "amenity",
+"comune": "Spinea"
 }
 ]
 }
