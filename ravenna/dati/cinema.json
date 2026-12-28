@@ -1,6 +1,6 @@
 {
- "aggiornato": "2026-12-27",
- "giorno_orari": "2026-12-27",
+ "aggiornato": "2026-12-28",
+ "giorno_orari": "2026-12-28",
  "sale": [
   {
    "id": "c004",
@@ -33,6 +33,24 @@
    "fonte": "https://movieplayer.it/cinema/cinemacity-multiplex_1125/",
    "film": [
     {
+     "titolo": "Angry Birds 3 - Terremoto in famiglia",
+     "orari": [],
+     "giorni": {
+      "2026-12-31": [
+       "15:25",
+       "17:50",
+       "20:10"
+      ]
+     },
+     "versione": "",
+     "genere": "Commedia",
+     "regia": "John Rice",
+     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/RA/5172",
+     "scheda": "https://it.wikipedia.org/wiki/Angry_Birds_3_-_Terremoto_in_famiglia",
+     "paese": "Stati Uniti",
+     "anno": 2026
+    },
+    {
      "titolo": "Avengers: Doomsday",
      "orari": [
       "15:05",
@@ -40,10 +58,29 @@
       "18:15",
       "19:10",
       "20:10",
+      "20:45",
       "21:25"
      ],
      "giorni": {
-      "2026-12-27": [
+      "2026-12-28": [
+       "15:05",
+       "16:50",
+       "18:15",
+       "19:10",
+       "20:10",
+       "20:45",
+       "21:25"
+      ],
+      "2026-12-29": [
+       "15:05",
+       "16:50",
+       "18:15",
+       "19:10",
+       "20:10",
+       "20:45",
+       "21:25"
+      ],
+      "2026-12-30": [
        "15:05",
        "16:50",
        "18:15",
@@ -52,7 +89,7 @@
        "21:25"
       ]
      },
-     "versione": "",
+     "versione": "Versione originale (solo ore 20:45)",
      "genere": "Azione, Fantascienza",
      "regia": "Anthony Russo e Joe Russo",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/RA/5172",
@@ -65,15 +102,25 @@
     {
      "titolo": "Bentornati al Sud",
      "orari": [
-      "15:05",
       "15:30",
       "18:00",
       "20:05",
       "21:00"
      ],
      "giorni": {
-      "2026-12-27": [
-       "15:05",
+      "2026-12-28": [
+       "15:30",
+       "18:00",
+       "20:05",
+       "21:00"
+      ],
+      "2026-12-29": [
+       "15:30",
+       "18:00",
+       "20:05",
+       "21:00"
+      ],
+      "2026-12-30": [
        "15:30",
        "18:00",
        "20:05",
@@ -96,15 +143,25 @@
       "15:20",
       "16:25",
       "17:35",
-      "20:20",
       "20:45"
      ],
      "giorni": {
-      "2026-12-27": [
+      "2026-12-28": [
        "15:20",
        "16:25",
        "17:35",
-       "20:20",
+       "20:45"
+      ],
+      "2026-12-29": [
+       "15:20",
+       "16:25",
+       "17:35",
+       "20:45"
+      ],
+      "2026-12-30": [
+       "15:20",
+       "16:25",
+       "17:35",
        "20:45"
       ]
      },
@@ -119,28 +176,72 @@
      "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre"
     },
     {
+     "titolo": "Hexe - Il regno delle streghe",
+     "orari": [
+      "15:25"
+     ],
+     "giorni": {
+      "2026-12-28": [
+       "15:25"
+      ],
+      "2026-12-29": [
+       "15:25"
+      ],
+      "2026-12-30": [
+       "15:25"
+      ]
+     },
+     "versione": "",
+     "genere": "Animazione",
+     "regia": "Jason Hand e Josie Trinidad",
+     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/RA/5172",
+     "interpreti": "Hailee Steinfeld e Rashida Jones",
+     "anno": 2026,
+     "paese": "USA",
+     "durata": 103,
+     "scheda": "https://it.wikipedia.org/wiki/Hexe_-_Il_regno_delle_streghe"
+    },
+    {
      "titolo": "Jumanji: Open World",
      "orari": [
       "15:15",
       "16:20",
       "17:25",
       "18:10",
-      "19:10",
       "20:15",
+      "21:00",
       "21:15"
      ],
      "giorni": {
-      "2026-12-27": [
+      "2026-12-28": [
        "15:15",
        "16:20",
        "17:25",
        "18:10",
-       "19:10",
        "20:15",
+       "21:00",
+       "21:15"
+      ],
+      "2026-12-29": [
+       "15:15",
+       "16:20",
+       "17:25",
+       "18:10",
+       "20:15",
+       "21:00",
+       "21:15"
+      ],
+      "2026-12-30": [
+       "15:15",
+       "16:20",
+       "17:25",
+       "18:10",
+       "20:15",
+       "21:00",
        "21:15"
       ]
      },
-     "versione": "",
+     "versione": "Versione originale (solo ore 21:00)",
      "genere": "Azione, Avventura, Commedia",
      "regia": "Jake Kasdan",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/RA/5172",
@@ -158,7 +259,17 @@
       "20:55"
      ],
      "giorni": {
-      "2026-12-27": [
+      "2026-12-28": [
+       "15:05",
+       "18:00",
+       "20:55"
+      ],
+      "2026-12-29": [
+       "15:05",
+       "18:00",
+       "20:55"
+      ],
+      "2026-12-30": [
        "15:05",
        "18:00",
        "20:55"
@@ -174,6 +285,26 @@
      "durata": 136
     },
     {
+     "titolo": "Rocky sono io",
+     "orari": [],
+     "giorni": {
+      "2026-12-31": [
+       "15:05",
+       "17:55",
+       "20:50"
+      ]
+     },
+     "versione": "",
+     "genere": "Drammatico, Biografico",
+     "regia": "Peter Farrelly",
+     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/RA/5172",
+     "scheda": "https://it.wikipedia.org/wiki/Rocky_sono_io",
+     "interpreti": "Anthony Ippolito, Stephan James e AnnaSophia Robb",
+     "paese": "Stati Uniti",
+     "durata": 128,
+     "anno": 2026
+    },
+    {
      "titolo": "Salute!",
      "orari": [
       "15:40",
@@ -181,7 +312,17 @@
       "20:25"
      ],
      "giorni": {
-      "2026-12-27": [
+      "2026-12-28": [
+       "15:40",
+       "17:55",
+       "20:25"
+      ],
+      "2026-12-29": [
+       "15:40",
+       "17:55",
+       "20:25"
+      ],
+      "2026-12-30": [
        "15:40",
        "17:55",
        "20:25"
@@ -198,32 +339,18 @@
      "scheda": "https://it.wikipedia.org/wiki/Salute%21_%28film%29"
     },
     {
-     "titolo": "Hexe - Il regno delle streghe",
-     "orari": [
-      "15:25"
-     ],
-     "giorni": {
-      "2026-12-27": [
-       "15:25"
-      ]
-     },
-     "versione": "",
-     "genere": "Animazione",
-     "regia": "Jason Hand e Josie Trinidad",
-     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/RA/5172",
-     "interpreti": "Hailee Steinfeld e Rashida Jones",
-     "anno": 2026,
-     "paese": "USA",
-     "durata": 103,
-     "scheda": "https://it.wikipedia.org/wiki/Hexe_-_Il_regno_delle_streghe"
-    },
-    {
      "titolo": "Succederà questa notte",
      "orari": [
       "15:15"
      ],
      "giorni": {
-      "2026-12-27": [
+      "2026-12-28": [
+       "15:15"
+      ],
+      "2026-12-29": [
+       "15:15"
+      ],
+      "2026-12-30": [
        "15:15"
       ]
      },
@@ -238,12 +365,36 @@
      "scheda": "https://it.wikipedia.org/wiki/Succeder%C3%A0_questa_notte"
     },
     {
+     "titolo": "The Debut - La grande occasione",
+     "orari": [],
+     "giorni": {
+      "2026-12-30": [
+       "21:05"
+      ]
+     },
+     "versione": "",
+     "genere": "Musicale",
+     "regia": "Jesse Eisenberg",
+     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/RA/5172",
+     "scheda": "https://it.wikipedia.org/wiki/The_Debut_-_La_grande_occasione",
+     "interpreti": "Julianne Moore, Paul Giamatti e Halle Bailey",
+     "paese": "Stati Uniti",
+     "durata": 105,
+     "anno": 2026
+    },
+    {
      "titolo": "Un talento per il crimine",
      "orari": [
       "17:55"
      ],
      "giorni": {
-      "2026-12-27": [
+      "2026-12-28": [
+       "17:55"
+      ],
+      "2026-12-29": [
+       "17:55"
+      ],
+      "2026-12-30": [
        "17:55"
       ]
      },
@@ -256,6 +407,35 @@
      "durata": 106,
      "anno": 2026,
      "scheda": "https://it.wikipedia.org/wiki/Un_talento_per_il_crimine"
+    },
+    {
+     "titolo": "Werwulf",
+     "orari": [],
+     "giorni": {
+      "2027-01-01": [
+       "16:00",
+       "18:40",
+       "21:20"
+      ],
+      "2027-01-02": [
+       "16:00",
+       "18:40",
+       "21:20"
+      ],
+      "2027-01-03": [
+       "16:00",
+       "18:40",
+       "21:20"
+      ]
+     },
+     "versione": "",
+     "genere": "",
+     "regia": "Robert Eggers",
+     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/RA/5172",
+     "scheda": "https://it.wikipedia.org/wiki/Werwulf",
+     "interpreti": "Aaron Taylor-Johnson, Lily-Rose Depp e Willem Dafoe",
+     "paese": "Regno Unito, Stati Uniti",
+     "anno": 2026
     }
    ],
    "cinemap": "https://www.cinemap.it/ravenna/cinema/cinemacity-ravenna",
@@ -282,7 +462,7 @@
      "durata": 120,
      "anno": 2026,
      "giorni": {
-      "2026-12-27": [
+      "2026-12-28": [
        "18:30"
       ]
      },
@@ -302,7 +482,7 @@
      "durata": null,
      "anno": 2026,
      "giorni": {
-      "2026-12-27": [
+      "2026-12-28": [
        "16:00",
        "21:00"
       ]
@@ -321,17 +501,63 @@
    "fonte": "https://movieplayer.it/cinema/mariani-multisala_1127/",
    "film": [
     {
-     "titolo": "Salute!",
+     "titolo": "Genoeffa Cocconi - I miei figli, i fratelli Cervi",
+     "orari": [],
+     "giorni": {
+      "2026-12-29": [
+       "17:00"
+      ]
+     },
+     "versione": "",
+     "genere": "",
+     "regia": "",
+     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/RA/7546"
+    },
+    {
+     "titolo": "La venere elettrica",
      "orari": [
-      "10:30",
-      "16:00",
-      "21:00"
+      "18:00"
      ],
      "giorni": {
-      "2026-12-27": [
-       "10:30",
-       "16:00",
+      "2026-12-28": [
+       "18:00"
+      ],
+      "2026-12-29": [
        "21:00"
+      ],
+      "2026-12-30": [
+       "18:30"
+      ],
+      "2026-12-31": [
+       "18:00"
+      ]
+     },
+     "versione": "",
+     "genere": "Commedia, Romantico",
+     "regia": "Pierre Salvadori",
+     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/RA/7546",
+     "interpreti": "Pio Marmaï, Anaïs Demoustier e Gilles Lellouche",
+     "durata": 123,
+     "anno": 2026,
+     "paese": "Francia"
+    },
+    {
+     "titolo": "Salute!",
+     "orari": [
+      "20:30"
+     ],
+     "giorni": {
+      "2026-12-28": [
+       "20:30"
+      ],
+      "2026-12-29": [
+       "18:30"
+      ],
+      "2026-12-30": [
+       "21:00"
+      ],
+      "2026-12-31": [
+       "20:30"
       ]
      },
      "versione": "",
@@ -343,25 +569,6 @@
      "paese": "Italia",
      "durata": 97,
      "scheda": "https://it.wikipedia.org/wiki/Salute%21_%28film%29"
-    },
-    {
-     "titolo": "La venere elettrica",
-     "orari": [
-      "18:15"
-     ],
-     "giorni": {
-      "2026-12-27": [
-       "18:15"
-      ]
-     },
-     "versione": "",
-     "genere": "Commedia",
-     "regia": "Pierre Salvadori",
-     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/RA/7546",
-     "interpreti": "Pio Marmaï, Anaïs Demoustier e Gilles Lellouche",
-     "durata": 123,
-     "anno": 2026,
-     "paese": "Francia"
     }
    ],
    "cinemap": "https://www.cinemap.it/ravenna/cinema/mariani-ravenna",
@@ -377,14 +584,58 @@
    "fonte": "https://movieplayer.it/cinema/gulliver_1109/",
    "film": [
     {
+     "titolo": "Il gatto col cappello",
+     "orari": [],
+     "giorni": {
+      "2027-01-01": [
+       "16:00"
+      ]
+     },
+     "versione": "",
+     "genere": "Fantasy, Ragazzi, Commedia",
+     "regia": "Erica Rivinoja e Alessandro Carloni",
+     "biglietti": "https://www.comune.alfonsine.ra.it/Vivere-il-comune/Luoghi/Cineteatro-Gulliver",
+     "scheda": "https://it.wikipedia.org/wiki/Il_gatto_col_cappello_%28film%29",
+     "paese": "Stati Uniti",
+     "durata": 107,
+     "anno": 2026,
+     "interpreti": "Stefano Fresi, Luigi Luciano, Bill Hader e Matt Berry"
+    },
+    {
+     "titolo": "Salute!",
+     "orari": [],
+     "giorni": {
+      "2026-12-31": [
+       "21:00"
+      ],
+      "2027-01-01": [
+       "21:00"
+      ],
+      "2027-01-02": [
+       "21:00"
+      ],
+      "2027-01-03": [
+       "16:00",
+       "21:00"
+      ]
+     },
+     "versione": "",
+     "genere": "Commedia",
+     "regia": "Riccardo Milani",
+     "biglietti": "https://www.comune.alfonsine.ra.it/Vivere-il-comune/Luoghi/Cineteatro-Gulliver",
+     "interpreti": "Antonio Albanese, Virginia Raffaele, Francesco Paolantoni e Biagio Izzo",
+     "paese": "Italia",
+     "durata": 97,
+     "anno": 2026,
+     "scheda": "https://it.wikipedia.org/wiki/Salute%21_%28film%29"
+    },
+    {
      "titolo": "Succederà questa notte",
      "orari": [
-      "16:00",
       "21:00"
      ],
      "giorni": {
-      "2026-12-27": [
-       "16:00",
+      "2026-12-28": [
        "21:00"
       ]
      },
@@ -433,16 +684,33 @@
    "fonte": "https://movieplayer.it/cinema/sarti_1114/",
    "film": [
     {
-     "titolo": "La venere elettrica",
+     "titolo": "Elsinore",
      "orari": [
-      "16:30",
-      "18:40",
       "21:00"
      ],
      "giorni": {
-      "2026-12-27": [
-       "16:30",
-       "18:40",
+      "2026-12-28": [
+       "21:00"
+      ]
+     },
+     "versione": "Versione originale",
+     "genere": "Biografico, Drammatico",
+     "regia": "Simon Stone",
+     "biglietti": "https://www.cinemaincentro.com/programmazione-sala.php?id=2",
+     "scheda": "https://it.wikipedia.org/wiki/Elsinore_%28film%29",
+     "interpreti": "Andrew Scott, Olivia Colman e Billie Piper",
+     "paese": "Regno Unito, Stati Uniti",
+     "anno": 2026,
+     "durata": 111
+    },
+    {
+     "titolo": "La venere elettrica",
+     "orari": [],
+     "giorni": {
+      "2026-12-29": [
+       "21:00"
+      ],
+      "2026-12-30": [
        "21:00"
       ]
      },
@@ -450,10 +718,10 @@
      "genere": "Commedia",
      "regia": "Pierre Salvadori",
      "biglietti": "https://www.cinemaincentro.com/programmazione-sala.php?id=2",
-     "interpreti": "Pio Marmaï, Anaïs Demoustier, Gilles Lellouche e Vimala Pons",
      "paese": "Francia",
-     "durata": 122,
-     "anno": 2026
+     "anno": 2026,
+     "durata": 123,
+     "interpreti": "Pio Marmaï, Anaïs Demoustier e Gilles Lellouche"
     }
    ],
    "cinemap": "https://www.cinemap.it/faenza/cinema/cinema-sarti-faenza",
@@ -469,21 +737,92 @@
    "fonte": "https://movieplayer.it/cinema/cinedream-multiplex_1117/",
    "film": [
     {
+     "titolo": "Angry Birds 3 - Terremoto in famiglia",
+     "orari": [],
+     "giorni": {
+      "2026-12-31": [
+       "15:15",
+       "17:15",
+       "19:15"
+      ],
+      "2027-01-01": [
+       "15:15",
+       "17:15",
+       "19:15"
+      ],
+      "2027-01-02": [
+       "15:15",
+       "17:15",
+       "19:15"
+      ],
+      "2027-01-03": [
+       "15:15",
+       "17:15",
+       "19:15"
+      ]
+     },
+     "versione": "",
+     "genere": "Commedia",
+     "regia": "John Rice",
+     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/RA/5104",
+     "scheda": "https://it.wikipedia.org/wiki/Angry_Birds_3_-_Terremoto_in_famiglia",
+     "paese": "Stati Uniti",
+     "anno": 2026
+    },
+    {
      "titolo": "Avengers: Doomsday",
      "orari": [
       "15:00",
       "17:20",
       "18:00",
+      "20:20",
       "21:00",
       "22:35"
      ],
      "giorni": {
-      "2026-12-27": [
+      "2026-12-28": [
        "15:00",
        "17:20",
        "18:00",
+       "20:20",
        "21:00",
        "22:35"
+      ],
+      "2026-12-29": [
+       "15:00",
+       "17:20",
+       "18:00",
+       "20:20",
+       "21:00",
+       "22:35"
+      ],
+      "2026-12-30": [
+       "15:00",
+       "17:20",
+       "18:00",
+       "20:20",
+       "21:00",
+       "22:35"
+      ],
+      "2026-12-31": [
+       "15:00",
+       "18:00",
+       "20:30"
+      ],
+      "2027-01-01": [
+       "15:00",
+       "18:00",
+       "21:00"
+      ],
+      "2027-01-02": [
+       "15:00",
+       "18:00",
+       "21:00"
+      ],
+      "2027-01-03": [
+       "15:00",
+       "18:00",
+       "21:00"
       ]
      },
      "versione": "",
@@ -500,23 +839,56 @@
      "titolo": "Bentornati al Sud",
      "orari": [
       "15:30",
-      "15:40",
       "18:00",
-      "18:10",
       "20:20",
-      "20:25",
       "21:00",
       "22:40"
      ],
      "giorni": {
-      "2026-12-27": [
+      "2026-12-28": [
        "15:30",
-       "15:40",
+       "18:00",
+       "20:20",
+       "21:00",
+       "22:40"
+      ],
+      "2026-12-29": [
+       "15:30",
+       "18:00",
+       "20:20",
+       "21:00",
+       "22:40"
+      ],
+      "2026-12-30": [
+       "15:30",
+       "18:00",
+       "20:20",
+       "21:00",
+       "22:40"
+      ],
+      "2026-12-31": [
+       "15:30",
        "18:00",
        "18:10",
+       "20:45",
+       "21:10"
+      ],
+      "2027-01-01": [
+       "15:30",
+       "18:00",
        "20:20",
-       "20:25",
-       "21:00",
+       "22:40"
+      ],
+      "2027-01-02": [
+       "15:30",
+       "18:00",
+       "20:20",
+       "22:40"
+      ],
+      "2027-01-03": [
+       "15:30",
+       "18:00",
+       "20:20",
        "22:40"
       ]
      },
@@ -538,10 +910,36 @@
       "21:00"
      ],
      "giorni": {
-      "2026-12-27": [
+      "2026-12-28": [
        "15:00",
        "18:00",
        "21:00"
+      ],
+      "2026-12-29": [
+       "15:00",
+       "18:00",
+       "21:00"
+      ],
+      "2026-12-30": [
+       "15:00",
+       "18:00",
+       "21:00"
+      ],
+      "2026-12-31": [
+       "15:20",
+       "20:40"
+      ],
+      "2027-01-01": [
+       "18:10",
+       "20:40"
+      ],
+      "2027-01-02": [
+       "18:10",
+       "20:40"
+      ],
+      "2027-01-03": [
+       "18:10",
+       "20:40"
       ]
      },
      "versione": "",
@@ -555,6 +953,32 @@
      "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre"
     },
     {
+     "titolo": "Hexe - Il regno delle streghe",
+     "orari": [
+      "15:10"
+     ],
+     "giorni": {
+      "2026-12-28": [
+       "15:10"
+      ],
+      "2026-12-29": [
+       "15:10"
+      ],
+      "2026-12-30": [
+       "15:10"
+      ]
+     },
+     "versione": "",
+     "genere": "Animazione",
+     "regia": "Jason Hand e Josie Trinidad",
+     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/RA/5104",
+     "interpreti": "Hailee Steinfeld e Rashida Jones",
+     "anno": 2026,
+     "paese": "USA",
+     "durata": 103,
+     "scheda": "https://it.wikipedia.org/wiki/Hexe_-_Il_regno_delle_streghe"
+    },
+    {
      "titolo": "Jumanji: Open World",
      "orari": [
       "15:00",
@@ -563,10 +987,45 @@
       "22:45"
      ],
      "giorni": {
-      "2026-12-27": [
+      "2026-12-28": [
        "15:00",
        "17:35",
        "20:10",
+       "22:45"
+      ],
+      "2026-12-29": [
+       "15:00",
+       "17:35",
+       "20:10",
+       "22:45"
+      ],
+      "2026-12-30": [
+       "15:00",
+       "17:35",
+       "20:10",
+       "22:45"
+      ],
+      "2026-12-31": [
+       "15:15",
+       "17:45",
+       "21:00"
+      ],
+      "2027-01-01": [
+       "15:15",
+       "17:45",
+       "20:15",
+       "22:45"
+      ],
+      "2027-01-02": [
+       "15:15",
+       "17:45",
+       "20:15",
+       "22:45"
+      ],
+      "2027-01-03": [
+       "15:15",
+       "17:45",
+       "20:15",
        "22:45"
       ]
      },
@@ -588,10 +1047,37 @@
       "21:00"
      ],
      "giorni": {
-      "2026-12-27": [
+      "2026-12-28": [
        "15:30",
        "18:10",
        "21:00"
+      ],
+      "2026-12-29": [
+       "15:30",
+       "18:10",
+       "21:00"
+      ],
+      "2026-12-30": [
+       "15:30",
+       "18:10",
+       "21:00"
+      ],
+      "2026-12-31": [
+       "15:40",
+       "18:20",
+       "21:10"
+      ],
+      "2027-01-01": [
+       "15:20",
+       "21:10"
+      ],
+      "2027-01-02": [
+       "15:20",
+       "21:10"
+      ],
+      "2027-01-03": [
+       "15:20",
+       "21:10"
       ]
      },
      "versione": "",
@@ -604,19 +1090,85 @@
      "durata": 136
     },
     {
+     "titolo": "Rocky sono io",
+     "orari": [],
+     "giorni": {
+      "2026-12-31": [
+       "15:30",
+       "18:10",
+       "21:15"
+      ],
+      "2027-01-01": [
+       "15:20",
+       "18:00",
+       "21:15",
+       "22:35"
+      ],
+      "2027-01-02": [
+       "15:20",
+       "18:00",
+       "21:15",
+       "22:35"
+      ],
+      "2027-01-03": [
+       "15:20",
+       "18:00",
+       "21:15",
+       "22:35"
+      ]
+     },
+     "versione": "",
+     "genere": "Drammatico, Biografico",
+     "regia": "Peter Farrelly",
+     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/RA/5104",
+     "scheda": "https://it.wikipedia.org/wiki/Rocky_sono_io",
+     "interpreti": "Anthony Ippolito, Stephan James e AnnaSophia Robb",
+     "paese": "Stati Uniti",
+     "durata": 128,
+     "anno": 2026
+    },
+    {
      "titolo": "Salute!",
      "orari": [
       "16:00",
       "18:20",
-      "20:30",
-      "22:40"
+      "20:30"
      ],
      "giorni": {
-      "2026-12-27": [
+      "2026-12-28": [
        "16:00",
        "18:20",
-       "20:30",
-       "22:40"
+       "20:30"
+      ],
+      "2026-12-29": [
+       "16:00",
+       "18:20",
+       "20:30"
+      ],
+      "2026-12-30": [
+       "16:00",
+       "18:20",
+       "20:30"
+      ],
+      "2026-12-31": [
+       "16:00",
+       "18:20",
+       "21:00"
+      ],
+      "2027-01-01": [
+       "16:00",
+       "18:20",
+       "20:30"
+      ],
+      "2027-01-02": [
+       "16:00",
+       "18:20",
+       "20:30"
+      ],
+      "2027-01-03": [
+       "16:00",
+       "18:20",
+       "20:30"
       ]
      },
      "versione": "",
@@ -630,24 +1182,36 @@
      "scheda": "https://it.wikipedia.org/wiki/Salute%21_%28film%29"
     },
     {
-     "titolo": "Hexe - Il regno delle streghe",
-     "orari": [
-      "15:10"
-     ],
+     "titolo": "Werwulf",
+     "orari": [],
      "giorni": {
-      "2026-12-27": [
-       "15:10"
+      "2027-01-01": [
+       "15:15",
+       "17:45",
+       "20:15",
+       "22:45"
+      ],
+      "2027-01-02": [
+       "15:15",
+       "17:45",
+       "20:15",
+       "22:45"
+      ],
+      "2027-01-03": [
+       "15:15",
+       "17:45",
+       "20:15",
+       "22:45"
       ]
      },
      "versione": "",
-     "genere": "Animazione",
-     "regia": "Jason Hand e Josie Trinidad",
+     "genere": "",
+     "regia": "Robert Eggers",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/RA/5104",
-     "interpreti": "Hailee Steinfeld e Rashida Jones",
-     "anno": 2026,
-     "paese": "USA",
-     "durata": 103,
-     "scheda": "https://it.wikipedia.org/wiki/Hexe_-_Il_regno_delle_streghe"
+     "scheda": "https://it.wikipedia.org/wiki/Werwulf",
+     "interpreti": "Aaron Taylor-Johnson, Lily-Rose Depp e Willem Dafoe",
+     "paese": "Regno Unito, Stati Uniti",
+     "anno": 2026
     }
    ],
    "cinemap": "https://www.cinemap.it/faenza/cinema/cinedream-faenza",
@@ -665,7 +1229,6 @@
     {
      "titolo": "I Swear",
      "orari": [
-      "18:45",
       "19:45"
      ],
      "versione": "",
@@ -675,8 +1238,7 @@
      "durata": 120,
      "anno": 2026,
      "giorni": {
-      "2026-12-27": [
-       "18:45",
+      "2026-12-28": [
        "19:45"
       ]
      },
@@ -695,7 +1257,7 @@
      "durata": 104,
      "anno": 2025,
      "giorni": {
-      "2026-12-27": [
+      "2026-12-28": [
        "15:30"
       ]
      },
@@ -704,8 +1266,7 @@
     {
      "titolo": "Switzerland",
      "orari": [
-      "17:30",
-      "21:00"
+      "17:30"
      ],
      "versione": "",
      "genere": "",
@@ -714,9 +1275,8 @@
      "durata": null,
      "anno": 2026,
      "giorni": {
-      "2026-12-27": [
-       "17:30",
-       "21:00"
+      "2026-12-28": [
+       "17:30"
       ]
      }
     }
@@ -734,23 +1294,53 @@
    "cinemap": "https://www.cinemap.it/cervia/cinema/cinema-sarti-cervia",
    "film": [
     {
+     "titolo": "Bentornati al Sud",
+     "orari": [],
+     "giorni": {
+      "2026-12-31": [
+       "21:00"
+      ],
+      "2027-01-01": [
+       "15:00",
+       "17:30",
+       "21:00"
+      ],
+      "2027-01-02": [
+       "17:00"
+      ],
+      "2027-01-03": [
+       "15:00",
+       "17:30",
+       "21:00"
+      ]
+     },
+     "versione": "",
+     "genere": "Commedia",
+     "regia": "Luca Miniero",
+     "biglietti": "https://www.liveticket.it/evento.aspx?Id=723173",
+     "interpreti": "Claudio Bisio, Alessandro Siani, Angela Finocchiaro e Nunzia Schiano",
+     "paese": "Italia",
+     "durata": 103,
+     "anno": 2026,
+     "scheda": "https://it.wikipedia.org/wiki/Bentornati_al_Sud"
+    },
+    {
      "titolo": "Nella gioia e nel dolore",
      "orari": [
-      "14:30",
-      "17:30",
       "21:00"
      ],
      "giorni": {
-      "2026-12-27": [
-       "14:30",
-       "17:30",
+      "2026-12-28": [
+       "21:00"
+      ],
+      "2026-12-29": [
        "21:00"
       ]
      },
      "versione": "",
      "genere": "Drammatico",
      "regia": "Ferzan Ozpetek",
-     "biglietti": "https://www.liveticket.it/evento.aspx?Id=723172",
+     "biglietti": "https://www.liveticket.it/evento.aspx?Id=723174",
      "interpreti": "Vanessa Scalera, Sabrina Ferilli, Luca Argentero e Miguel Ángel Silvestre",
      "durata": 90,
      "anno": 2026,
@@ -770,26 +1360,50 @@
    "cinemap": "https://www.cinemap.it/fusignano/cinema/teatro-moderno-fusignano",
    "film": [
     {
-     "titolo": "Wild Horse Nine",
-     "orari": [
-      "17:30",
-      "20:30"
-     ],
+     "titolo": "Hexe - Il regno delle streghe",
+     "orari": [],
      "giorni": {
-      "2026-12-27": [
+      "2027-01-01": [
+       "16:30"
+      ]
+     },
+     "versione": "",
+     "genere": "Animazione",
+     "regia": "Jason Hand e Fawn Veerasunthorn",
+     "biglietti": "https://www.cinemateatrofusignano.it/ita/Hexe_il_regno_delle_streghe",
+     "interpreti": "Mariasole Pollio, Claudia Pandolfi, Isabella Ferrari e Hailee Steinfeld",
+     "paese": "USA",
+     "durata": 103,
+     "anno": 2026,
+     "scheda": "https://it.wikipedia.org/wiki/Hexe_-_Il_regno_delle_streghe"
+    },
+    {
+     "titolo": "Succederà questa notte",
+     "orari": [],
+     "giorni": {
+      "2026-12-31": [
+       "21:00"
+      ],
+      "2027-01-01": [
+       "20:30"
+      ],
+      "2027-01-02": [
+       "21:00"
+      ],
+      "2027-01-03": [
        "17:30",
        "20:30"
       ]
      },
      "versione": "",
-     "genere": "Commedia, Drammatico",
-     "regia": "Martin McDonagh",
-     "biglietti": "https://www.cinemateatrofusignano.it/ita/Wild_horse_nine",
-     "interpreti": "Sam Rockwell, John Malkovich e Steve Buscemi",
-     "durata": 117,
+     "genere": "Drammatico",
+     "regia": "Nanni Moretti",
+     "biglietti": "https://www.cinemateatrofusignano.it/ita/Succedera_questa_notte",
+     "interpreti": "Louis Garrel, Jasmine Trinca, Hippolyte Girardot e Angela Finocchiaro",
+     "paese": "Italia",
+     "durata": 103,
      "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Wild_Horse_Nine",
-     "paese": "Regno Unito"
+     "scheda": "https://it.wikipedia.org/wiki/Succeder%C3%A0_questa_notte"
     }
    ],
    "mymovies": "https://www.mymovies.it/cinema/ravenna/fusignano/21353/"
@@ -816,37 +1430,19 @@
    "cinemap": "https://www.cinemap.it/faenza/cinema/cinema-italia-faenza",
    "film": [
     {
-     "titolo": "Dune - Parte tre",
-     "orari": [
-      "20:00"
-     ],
-     "giorni": {
-      "2026-12-27": [
-       "20:00"
-      ]
-     },
-     "versione": "Versione originale",
-     "genere": "Azione, Drammatico, Fantascienza",
-     "regia": "Denis Villeneuve",
-     "biglietti": "https://www.cinemaincentro.com/programmazione-sala.php?id=1",
-     "interpreti": "Timothée Chalamet e Zendaya",
-     "durata": 150,
-     "anno": 2026,
-     "paese": "USA",
-     "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre"
-    },
-    {
      "titolo": "Salute!",
      "orari": [
-      "10:30",
-      "16:00",
-      "18:00"
+      "21:00"
      ],
      "giorni": {
-      "2026-12-27": [
-       "10:30",
-       "16:00",
-       "18:00"
+      "2026-12-28": [
+       "21:00"
+      ],
+      "2026-12-29": [
+       "21:00"
+      ],
+      "2026-12-30": [
+       "21:00"
       ]
      },
      "versione": "",
@@ -874,11 +1470,9 @@
    "film": [
     {
      "titolo": "Hexe - Il regno delle streghe",
-     "orari": [
-      "16:00"
-     ],
+     "orari": [],
      "giorni": {
-      "2026-12-26": [
+      "2027-01-03": [
        "16:00"
       ]
      },
@@ -891,6 +1485,27 @@
      "anno": 2026,
      "paese": "USA",
      "scheda": "https://it.wikipedia.org/wiki/Hexe_-_Il_regno_delle_streghe"
+    },
+    {
+     "titolo": "La notte delle fragole",
+     "orari": [],
+     "giorni": {
+      "2027-01-02": [
+       "20:30"
+      ],
+      "2027-01-03": [
+       "18:00"
+      ]
+     },
+     "versione": "",
+     "genere": "Commedia",
+     "regia": "Alessandro Genovesi",
+     "biglietti": "https://www.cinemagiardino.it/cinema/",
+     "scheda": "https://it.wikipedia.org/wiki/La_notte_delle_fragole",
+     "interpreti": "Salvatore Ficarra, Valentino Picone e Anna Foglietta",
+     "paese": "Italia",
+     "durata": 91,
+     "anno": 2026
     }
    ]
   },

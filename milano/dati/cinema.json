@@ -1,6 +1,6 @@
 {
- "aggiornato": "2026-12-27",
- "giorno_orari": "2026-12-27",
+ "aggiornato": "2026-12-28",
+ "giorno_orari": "2026-12-28",
  "sale": [
   {
    "id": "c001",
@@ -14,11 +14,16 @@
     {
      "titolo": "Bentornati al Sud",
      "orari": [
-      "17:00",
       "21:15"
      ],
      "giorni": {
-      "2026-12-27": [
+      "2026-12-28": [
+       "21:15"
+      ],
+      "2026-12-31": [
+       "21:15"
+      ],
+      "2027-01-01": [
        "17:00",
        "21:15"
       ]
@@ -47,9 +52,45 @@
    "fonte": "https://movieplayer.it/cinema/uci-cinemas-milanofiori_2401/",
    "film": [
     {
+     "titolo": "Angry Birds 3 - Terremoto in famiglia",
+     "orari": [],
+     "giorni": {
+      "2026-12-31": [
+       "11:30",
+       "14:10",
+       "16:50"
+      ],
+      "2027-01-01": [
+       "11:30",
+       "14:10",
+       "16:50",
+       "19:30"
+      ],
+      "2027-01-02": [
+       "11:30",
+       "14:10",
+       "16:50",
+       "19:30"
+      ],
+      "2027-01-03": [
+       "11:30",
+       "14:10",
+       "16:50",
+       "19:30"
+      ]
+     },
+     "versione": "",
+     "genere": "Commedia",
+     "regia": "John Rice",
+     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/MI/5037",
+     "scheda": "https://it.wikipedia.org/wiki/Angry_Birds_3_-_Terremoto_in_famiglia",
+     "paese": "Stati Uniti",
+     "anno": 2026
+    },
+    {
      "titolo": "Avengers: Doomsday",
      "orari": [
-      "09:40",
+      "10:00",
       "11:30",
       "12:30",
       "13:30",
@@ -60,8 +101,30 @@
       "23:10"
      ],
      "giorni": {
-      "2026-12-27": [
-       "09:40",
+      "2026-12-28": [
+       "10:00",
+       "11:30",
+       "12:30",
+       "13:30",
+       "16:10",
+       "17:20",
+       "19:40",
+       "21:20",
+       "23:10"
+      ],
+      "2026-12-29": [
+       "10:00",
+       "11:30",
+       "12:30",
+       "13:30",
+       "16:10",
+       "17:20",
+       "19:40",
+       "21:20",
+       "23:10"
+      ],
+      "2026-12-30": [
+       "10:00",
        "11:30",
        "12:30",
        "13:30",
@@ -87,28 +150,50 @@
      "orari": [
       "10:30",
       "13:40",
-      "15:10",
+      "15:00",
       "15:30",
       "16:30",
-      "18:00",
+      "17:40",
       "18:30",
       "20:00",
-      "20:40",
+      "20:30",
       "21:15",
-      "22:40"
+      "22:25"
      ],
      "giorni": {
-      "2026-12-27": [
+      "2026-12-28": [
        "10:30",
        "13:40",
-       "15:10",
+       "15:00",
        "15:30",
        "16:30",
-       "18:00",
+       "17:40",
        "18:30",
        "20:00",
-       "20:40",
+       "20:30",
        "21:15",
+       "22:25"
+      ],
+      "2026-12-29": [
+       "10:30",
+       "15:30",
+       "16:30",
+       "20:00",
+       "21:15",
+       "22:25"
+      ],
+      "2026-12-30": [
+       "10:30",
+       "15:30",
+       "16:30",
+       "20:00",
+       "21:15",
+       "22:25"
+      ],
+      "2026-12-31": [
+       "10:30",
+       "16:30",
+       "20:00",
        "22:40"
       ]
      },
@@ -123,24 +208,53 @@
      "scheda": "https://it.wikipedia.org/wiki/Bentornati_al_Sud"
     },
     {
+     "titolo": "Bts W.t. 'Arirang' in Jakarta:live",
+     "orari": [],
+     "giorni": {
+      "2026-12-29": [
+       "12:45"
+      ]
+     },
+     "versione": "Versione originale",
+     "genere": "",
+     "regia": "",
+     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/MI/5037"
+    },
+    {
      "titolo": "Dune - Parte tre",
      "orari": [
       "10:20",
-      "10:30",
       "14:20",
       "17:50",
+      "19:00",
       "21:30"
      ],
      "giorni": {
-      "2026-12-27": [
+      "2026-12-28": [
+       "10:20",
+       "14:20",
+       "17:50",
+       "19:00",
+       "21:30"
+      ],
+      "2026-12-29": [
        "10:20",
        "10:30",
        "14:20",
        "17:50",
+       "19:00",
+       "21:30"
+      ],
+      "2026-12-30": [
+       "10:20",
+       "10:30",
+       "14:20",
+       "17:50",
+       "19:00",
        "21:30"
       ]
      },
-     "versione": "",
+     "versione": "Versione originale (solo ore 10:30)",
      "genere": "Azione, Drammatico, Fantascienza",
      "regia": "Denis Villeneuve",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/MI/5037",
@@ -151,99 +265,15 @@
      "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre"
     },
     {
-     "titolo": "Jumanji: Open World",
-     "orari": [
-      "10:50",
-      "14:00",
-      "16:00",
-      "17:00",
-      "19:00",
-      "19:10",
-      "21:00",
-      "22:10",
-      "23:10"
-     ],
-     "giorni": {
-      "2026-12-27": [
-       "10:50",
-       "14:00",
-       "16:00",
-       "17:00",
-       "19:00",
-       "19:10",
-       "21:00",
-       "22:10",
-       "23:10"
-      ]
-     },
-     "versione": "",
-     "genere": "Azione, Avventura, Commedia",
-     "regia": "Jake Kasdan",
-     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/MI/5037",
-     "interpreti": "Dwayne Johnson, Karen Gillan e Jack Black",
-     "durata": 126,
-     "anno": 2026,
-     "paese": "USA",
-     "scheda": "https://it.wikipedia.org/wiki/Jumanji%3A_Open_World"
-    },
-    {
-     "titolo": "Nella gioia e nel dolore",
-     "orari": [
-      "14:10",
-      "17:30",
-      "21:30"
-     ],
-     "giorni": {
-      "2026-12-27": [
-       "14:10",
-       "17:30",
-       "21:30"
-      ]
-     },
-     "versione": "",
-     "genere": "Drammatico",
-     "regia": "Ferzan Ozpetek",
-     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/MI/5037",
-     "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero",
-     "anno": 2026,
-     "paese": "Italia",
-     "durata": 136
-    },
-    {
-     "titolo": "Salute!",
-     "orari": [
-      "10:25",
-      "14:05",
-      "16:45",
-      "19:20",
-      "22:00"
-     ],
-     "giorni": {
-      "2026-12-27": [
-       "10:25",
-       "14:05",
-       "16:45",
-       "19:20",
-       "22:00"
-      ]
-     },
-     "versione": "",
-     "genere": "Commedia",
-     "regia": "Riccardo Milani",
-     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/MI/5037",
-     "interpreti": "Antonio Albanese, Marina Confalone e Leo Gullotta",
-     "anno": 2026,
-     "paese": "Italia",
-     "durata": 97,
-     "scheda": "https://it.wikipedia.org/wiki/Salute%21_%28film%29"
-    },
-    {
      "titolo": "Hexe - Il regno delle streghe",
      "orari": [
       "11:10"
      ],
      "giorni": {
-      "2026-12-27": [
+      "2026-12-28": [
+       "11:10"
+      ],
+      "2026-12-30": [
        "11:10"
       ]
      },
@@ -263,7 +293,13 @@
       "13:20"
      ],
      "giorni": {
-      "2026-12-27": [
+      "2026-12-28": [
+       "13:20"
+      ],
+      "2026-12-29": [
+       "13:20"
+      ],
+      "2026-12-30": [
        "13:20"
       ]
      },
@@ -277,12 +313,73 @@
      "paese": "Corea del sud"
     },
     {
+     "titolo": "Jumanji: Open World",
+     "orari": [
+      "10:50",
+      "14:00",
+      "16:00",
+      "17:00",
+      "19:10",
+      "21:00",
+      "22:10",
+      "23:10"
+     ],
+     "giorni": {
+      "2026-12-28": [
+       "10:50",
+       "14:00",
+       "16:00",
+       "17:00",
+       "19:10",
+       "21:00",
+       "22:10",
+       "23:10"
+      ],
+      "2026-12-29": [
+       "10:50",
+       "14:00",
+       "17:00",
+       "19:10",
+       "22:10"
+      ],
+      "2026-12-30": [
+       "10:50",
+       "14:00",
+       "17:00",
+       "19:10",
+       "22:10"
+      ],
+      "2026-12-31": [
+       "10:50",
+       "14:00",
+       "17:00",
+       "19:10",
+       "22:10"
+      ]
+     },
+     "versione": "",
+     "genere": "Azione, Avventura, Commedia",
+     "regia": "Jake Kasdan",
+     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/MI/5037",
+     "interpreti": "Dwayne Johnson, Karen Gillan e Jack Black",
+     "durata": 126,
+     "anno": 2026,
+     "paese": "USA",
+     "scheda": "https://it.wikipedia.org/wiki/Jumanji%3A_Open_World"
+    },
+    {
      "titolo": "King",
      "orari": [
       "11:20"
      ],
      "giorni": {
-      "2026-12-27": [
+      "2026-12-28": [
+       "11:20"
+      ],
+      "2026-12-29": [
+       "11:20"
+      ],
+      "2026-12-30": [
        "11:20"
       ]
      },
@@ -294,6 +391,112 @@
      "paese": "India",
      "durata": 197,
      "anno": 2026
+    },
+    {
+     "titolo": "Nella gioia e nel dolore",
+     "orari": [
+      "14:10",
+      "17:30",
+      "22:30"
+     ],
+     "giorni": {
+      "2026-12-28": [
+       "14:10",
+       "17:30",
+       "22:30"
+      ],
+      "2026-12-29": [
+       "14:10",
+       "17:30",
+       "22:30"
+      ],
+      "2026-12-30": [
+       "14:10",
+       "17:30",
+       "22:30"
+      ]
+     },
+     "versione": "",
+     "genere": "Drammatico",
+     "regia": "Ferzan Ozpetek",
+     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/MI/5037",
+     "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero",
+     "anno": 2026,
+     "paese": "Italia",
+     "durata": 136
+    },
+    {
+     "titolo": "Rocky sono io",
+     "orari": [],
+     "giorni": {
+      "2026-12-31": [
+       "19:20",
+       "22:30"
+      ],
+      "2027-01-01": [
+       "19:20",
+       "22:30"
+      ],
+      "2027-01-02": [
+       "19:20",
+       "22:30"
+      ],
+      "2027-01-03": [
+       "19:20",
+       "22:30"
+      ]
+     },
+     "versione": "",
+     "genere": "Drammatico, Biografico",
+     "regia": "Peter Farrelly",
+     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/MI/5037",
+     "scheda": "https://it.wikipedia.org/wiki/Rocky_sono_io",
+     "interpreti": "Anthony Ippolito, Stephan James e AnnaSophia Robb",
+     "paese": "Stati Uniti",
+     "durata": 128,
+     "anno": 2026
+    },
+    {
+     "titolo": "Salute!",
+     "orari": [
+      "10:25",
+      "14:05",
+      "16:45",
+      "19:20",
+      "21:50"
+     ],
+     "giorni": {
+      "2026-12-28": [
+       "10:25",
+       "14:05",
+       "16:45",
+       "19:20",
+       "21:50"
+      ],
+      "2026-12-29": [
+       "10:25",
+       "14:05",
+       "16:45",
+       "19:20",
+       "21:50"
+      ],
+      "2026-12-30": [
+       "10:25",
+       "14:05",
+       "16:45",
+       "19:20",
+       "21:50"
+      ]
+     },
+     "versione": "",
+     "genere": "Commedia",
+     "regia": "Riccardo Milani",
+     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/MI/5037",
+     "interpreti": "Antonio Albanese, Marina Confalone e Leo Gullotta",
+     "anno": 2026,
+     "paese": "Italia",
+     "durata": 97,
+     "scheda": "https://it.wikipedia.org/wiki/Salute%21_%28film%29"
     }
    ],
    "cinemap": "https://www.cinemap.it/assago/cinema/uci-milano-fiori",
@@ -331,7 +534,7 @@
      "durata": 150,
      "anno": 2026,
      "giorni": {
-      "2026-12-27": [
+      "2026-12-28": [
        "16:30",
        "21:15"
       ]
@@ -354,11 +557,20 @@
     {
      "titolo": "Bentornati al Sud",
      "orari": [
-      "15:30",
       "21:00"
      ],
      "giorni": {
-      "2026-12-27": [
+      "2026-12-28": [
+       "21:00"
+      ],
+      "2027-01-01": [
+       "21:00"
+      ],
+      "2027-01-02": [
+       "15:30",
+       "21:00"
+      ],
+      "2027-01-03": [
        "15:30",
        "21:00"
       ]
@@ -387,12 +599,56 @@
    "fonte": "https://movieplayer.it/cinema/cineteatro-di-via-volta_736/",
    "film": [
     {
+     "titolo": "Angry Birds 3 - Terremoto in famiglia",
+     "orari": [],
+     "giorni": {
+      "2026-12-31": [
+       "16:45"
+      ]
+     },
+     "versione": "",
+     "genere": "Commedia",
+     "regia": "John Rice",
+     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/MI/6304",
+     "scheda": "https://it.wikipedia.org/wiki/Angry_Birds_3_-_Terremoto_in_famiglia",
+     "paese": "Stati Uniti",
+     "anno": 2026
+    },
+    {
+     "titolo": "La Gabbianella e il Gatto",
+     "orari": [],
+     "giorni": {
+      "2026-12-29": [
+       "15:15"
+      ]
+     },
+     "versione": "",
+     "genere": "Musicale",
+     "regia": "Enzo D'Alò",
+     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/MI/6304",
+     "scheda": "https://it.wikipedia.org/wiki/La_gabbianella_e_il_gatto",
+     "paese": "Italia",
+     "durata": 76,
+     "anno": 1998,
+     "interpreti": "Carlo Verdone, Antonio Albanese e Melba Ruffo"
+    },
+    {
      "titolo": "Nella gioia e nel dolore",
      "orari": [
-      "18:30"
+      "16:45"
      ],
      "giorni": {
-      "2026-12-27": [
+      "2026-12-28": [
+       "16:45"
+      ],
+      "2026-12-29": [
+       "18:30"
+      ],
+      "2026-12-30": [
+       "14:45",
+       "21:00"
+      ],
+      "2026-12-31": [
        "18:30"
       ]
      },
@@ -408,12 +664,22 @@
     {
      "titolo": "Salute!",
      "orari": [
-      "16:45",
-      "21:00"
+      "15:00",
+      "19:15"
      ],
      "giorni": {
-      "2026-12-27": [
+      "2026-12-28": [
+       "15:00",
+       "19:15"
+      ],
+      "2026-12-29": [
        "16:45",
+       "21:00"
+      ],
+      "2026-12-30": [
+       "19:15"
+      ],
+      "2026-12-31": [
        "21:00"
       ]
      },
@@ -428,24 +694,30 @@
      "scheda": "https://it.wikipedia.org/wiki/Salute%21_%28film%29"
     },
     {
-     "titolo": "La Gabbianella e il Gatto",
+     "titolo": "Succederà questa notte",
      "orari": [
-      "15:15"
+      "21:00"
      ],
      "giorni": {
-      "2026-12-27": [
-       "15:15"
+      "2026-12-28": [
+       "21:00"
+      ],
+      "2026-12-30": [
+       "17:15"
+      ],
+      "2026-12-31": [
+       "14:45"
       ]
      },
      "versione": "",
-     "genere": "Animazione",
-     "regia": "Enzo d'Alò",
+     "genere": "Drammatico",
+     "regia": "Nanni Moretti",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/MI/6304",
-     "interpreti": "Carlo Verdone, Antonio Albanese, Paola Tedesco e Luca Biagini",
+     "interpreti": "Louis Garrel, Jasmine Trinca, Hippolyte Girardot e Angela Finocchiaro",
      "paese": "Italia",
-     "durata": 85,
-     "anno": 1998,
-     "scheda": "https://it.wikipedia.org/wiki/La_gabbianella_e_il_gatto"
+     "durata": 103,
+     "anno": 2026,
+     "scheda": "https://it.wikipedia.org/wiki/Succeder%C3%A0_questa_notte"
     }
    ],
    "cinemap": "https://www.cinemap.it/cologno-monzese/cinema/via-volta-cologno",
@@ -461,35 +733,16 @@
    "fonte": "https://movieplayer.it/cinema/sala-ratti_749/",
    "film": [
     {
-     "titolo": "Succederà questa notte",
+     "titolo": "Nella gioia e nel dolore",
      "orari": [
-      "15:00",
       "21:00"
      ],
      "giorni": {
-      "2026-12-27": [
-       "15:00",
+      "2026-12-28": [
        "21:00"
-      ]
-     },
-     "versione": "",
-     "genere": "Drammatico",
-     "regia": "Nanni Moretti",
-     "biglietti": "https://www.cinemasalaratti.it/",
-     "interpreti": "Louis Garrel, Jasmine Trinca, Hippolyte Girardot e Angela Finocchiaro",
-     "paese": "Italia",
-     "durata": 103,
-     "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Succeder%C3%A0_questa_notte"
-    },
-    {
-     "titolo": "Nella gioia e nel dolore",
-     "orari": [
-      "18:00"
-     ],
-     "giorni": {
-      "2026-12-27": [
-       "18:00"
+      ],
+      "2026-12-31": [
+       "21:00"
       ]
      },
      "versione": "",
@@ -515,21 +768,59 @@
    "fonte": "https://movieplayer.it/cinema/uci-cinemas-pioltello_806/",
    "film": [
     {
+     "titolo": "Angry Birds 3 - Terremoto in famiglia",
+     "orari": [],
+     "giorni": {
+      "2026-12-31": [
+       "11:30",
+       "14:10",
+       "16:50"
+      ],
+      "2027-01-01": [
+       "14:10",
+       "16:50"
+      ],
+      "2027-01-02": [
+       "11:30",
+       "14:10",
+       "16:50"
+      ],
+      "2027-01-03": [
+       "11:30",
+       "14:10",
+       "16:50"
+      ]
+     },
+     "versione": "",
+     "genere": "Commedia",
+     "regia": "John Rice",
+     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/MI/5088",
+     "scheda": "https://it.wikipedia.org/wiki/Angry_Birds_3_-_Terremoto_in_famiglia",
+     "paese": "Stati Uniti",
+     "anno": 2026
+    },
+    {
      "titolo": "Avengers: Doomsday",
      "orari": [
-      "10:00",
-      "12:30",
-      "13:30",
       "16:20",
       "17:20",
       "19:50",
       "21:20"
      ],
      "giorni": {
-      "2026-12-27": [
-       "10:00",
-       "12:30",
-       "13:30",
+      "2026-12-28": [
+       "16:20",
+       "17:20",
+       "19:50",
+       "21:20"
+      ],
+      "2026-12-29": [
+       "16:30",
+       "17:20",
+       "20:00",
+       "21:20"
+      ],
+      "2026-12-30": [
        "16:20",
        "17:20",
        "19:50",
@@ -549,26 +840,43 @@
     {
      "titolo": "Bentornati al Sud",
      "orari": [
-      "10:50",
-      "13:40",
+      "14:40",
       "16:30",
       "16:45",
-      "19:15",
+      "19:10",
       "20:00",
       "21:00",
-      "21:30",
+      "21:35",
       "22:40"
      ],
      "giorni": {
-      "2026-12-27": [
-       "10:50",
-       "13:40",
+      "2026-12-28": [
+       "14:40",
        "16:30",
        "16:45",
-       "19:15",
+       "19:10",
        "20:00",
        "21:00",
-       "21:30",
+       "21:35",
+       "22:40"
+      ],
+      "2026-12-29": [
+       "14:40",
+       "16:30",
+       "20:00",
+       "21:00",
+       "22:40"
+      ],
+      "2026-12-30": [
+       "14:40",
+       "16:30",
+       "20:00",
+       "21:00",
+       "22:40"
+      ],
+      "2026-12-31": [
+       "16:30",
+       "20:00",
        "22:40"
       ]
      },
@@ -583,16 +891,37 @@
      "scheda": "https://it.wikipedia.org/wiki/Bentornati_al_Sud"
     },
     {
+     "titolo": "Bts W.t. 'Arirang' in Jakarta:live",
+     "orari": [],
+     "giorni": {
+      "2026-12-29": [
+       "12:45"
+      ]
+     },
+     "versione": "Versione originale",
+     "genere": "",
+     "regia": "",
+     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/MI/5088"
+    },
+    {
      "titolo": "Dune - Parte tre",
      "orari": [
-      "11:10",
       "14:30",
       "18:00",
       "21:30"
      ],
      "giorni": {
-      "2026-12-27": [
-       "11:10",
+      "2026-12-28": [
+       "14:30",
+       "18:00",
+       "21:30"
+      ],
+      "2026-12-29": [
+       "14:30",
+       "18:00",
+       "21:30"
+      ],
+      "2026-12-30": [
        "14:30",
        "18:00",
        "21:30"
@@ -611,19 +940,33 @@
     {
      "titolo": "Jumanji: Open World",
      "orari": [
-      "11:00",
       "14:00",
       "17:00",
-      "17:30",
       "19:10",
       "22:10"
      ],
      "giorni": {
-      "2026-12-27": [
-       "11:00",
+      "2026-12-28": [
        "14:00",
        "17:00",
-       "17:30",
+       "19:10",
+       "22:10"
+      ],
+      "2026-12-29": [
+       "14:00",
+       "17:00",
+       "19:10",
+       "22:10"
+      ],
+      "2026-12-30": [
+       "14:00",
+       "17:00",
+       "19:10",
+       "22:10"
+      ],
+      "2026-12-31": [
+       "14:00",
+       "17:00",
        "19:10",
        "22:10"
       ]
@@ -639,15 +982,58 @@
      "scheda": "https://it.wikipedia.org/wiki/Jumanji%3A_Open_World"
     },
     {
+     "titolo": "Nella gioia e nel dolore",
+     "orari": [
+      "14:20",
+      "17:40"
+     ],
+     "giorni": {
+      "2026-12-28": [
+       "14:20",
+       "17:40"
+      ],
+      "2026-12-29": [
+       "14:20",
+       "17:40",
+       "22:30"
+      ],
+      "2026-12-30": [
+       "14:20",
+       "17:40",
+       "22:30"
+      ]
+     },
+     "versione": "",
+     "genere": "Drammatico",
+     "regia": "Ferzan Ozpetek",
+     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/MI/5088",
+     "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero",
+     "anno": 2026,
+     "paese": "Italia",
+     "durata": 136
+    },
+    {
      "titolo": "Salute!",
      "orari": [
       "14:05",
       "16:45",
       "19:20",
-      "22:00"
+      "22:05"
      ],
      "giorni": {
-      "2026-12-27": [
+      "2026-12-28": [
+       "14:05",
+       "16:45",
+       "19:20",
+       "22:05"
+      ],
+      "2026-12-29": [
+       "14:05",
+       "16:45",
+       "19:20",
+       "22:00"
+      ],
+      "2026-12-30": [
        "14:05",
        "16:45",
        "19:20",
@@ -663,66 +1049,6 @@
      "paese": "Italia",
      "durata": 97,
      "scheda": "https://it.wikipedia.org/wiki/Salute%21_%28film%29"
-    },
-    {
-     "titolo": "Nella gioia e nel dolore",
-     "orari": [
-      "14:20"
-     ],
-     "giorni": {
-      "2026-12-27": [
-       "14:20"
-      ]
-     },
-     "versione": "",
-     "genere": "Drammatico",
-     "regia": "Ferzan Ozpetek",
-     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/MI/5088",
-     "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero",
-     "anno": 2026,
-     "paese": "Italia",
-     "durata": 136
-    },
-    {
-     "titolo": "Hexe - Il regno delle streghe",
-     "orari": [
-      "10:20"
-     ],
-     "giorni": {
-      "2026-12-27": [
-       "10:20"
-      ]
-     },
-     "versione": "",
-     "genere": "Animazione",
-     "regia": "Jason Hand e Josie Trinidad",
-     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/MI/5088",
-     "interpreti": "Hailee Steinfeld e Rashida Jones",
-     "anno": 2026,
-     "paese": "USA",
-     "durata": 103,
-     "scheda": "https://it.wikipedia.org/wiki/Hexe_-_Il_regno_delle_streghe"
-    },
-    {
-     "titolo": "Il re dei re - La più grande storia mai raccontata",
-     "orari": [
-      "10:40",
-      "13:15"
-     ],
-     "giorni": {
-      "2026-12-27": [
-       "10:40",
-       "13:15"
-      ]
-     },
-     "versione": "",
-     "genere": "Animazione",
-     "regia": "Seong-ho Jang",
-     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/MI/5088",
-     "interpreti": "Kenneth Branagh, Oscar Isaac e Uma Thurman",
-     "durata": 104,
-     "anno": 2025,
-     "paese": "Corea del sud"
     }
    ],
    "cinemap": "https://www.cinemap.it/pioltello/cinema/uci-pioltello",
@@ -738,35 +1064,60 @@
    "fonte": "https://movieplayer.it/cinema/auditorium-comunale-cin-citta_2568/",
    "film": [
     {
-     "titolo": "Salute!",
-     "orari": [
-      "16:30",
-      "21:00"
-     ],
+     "titolo": "Angry Birds 3 - Terremoto in famiglia",
+     "orari": [],
      "giorni": {
-      "2026-12-27": [
-       "16:30",
-       "21:00"
+      "2026-12-31": [
+       "16:45"
+      ],
+      "2027-01-01": [
+       "15:45"
+      ],
+      "2027-01-02": [
+       "19:15"
+      ],
+      "2027-01-03": [
+       "17:30"
       ]
      },
      "versione": "",
      "genere": "Commedia",
-     "regia": "Riccardo Milani",
-     "biglietti": "https://bandhi.it/bah/film/salute-rho/",
-     "interpreti": "Antonio Albanese, Virginia Raffaele, Francesco Paolantoni e Biagio Izzo",
+     "regia": "John Rice",
+     "biglietti": "https://bandhi.it/bah/film/angry-birds-3-rho/",
+     "scheda": "https://it.wikipedia.org/wiki/Angry_Birds_3_-_Terremoto_in_famiglia",
+     "paese": "Stati Uniti",
+     "anno": 2026
+    },
+    {
+     "titolo": "Bentornati al Sud",
+     "orari": [],
+     "giorni": {
+      "2027-01-01": [
+       "17:30"
+      ],
+      "2027-01-02": [
+       "21:00"
+      ],
+      "2027-01-03": [
+       "19:15"
+      ]
+     },
+     "versione": "",
+     "genere": "Commedia",
+     "regia": "Luca Miniero",
+     "biglietti": "https://bandhi.it/bah/film/bentornati-al-sud-rho/",
+     "interpreti": "Claudio Bisio, Alessandro Siani, Angela Finocchiaro e Nunzia Schiano",
      "paese": "Italia",
-     "durata": 97,
+     "durata": 103,
      "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Salute%21_%28film%29"
+     "scheda": "https://it.wikipedia.org/wiki/Bentornati_al_Sud"
     },
     {
      "titolo": "Mary Anning - Cacciatrice di fossili",
-     "orari": [
-      "15:00"
-     ],
+     "orari": [],
      "giorni": {
-      "2026-12-27": [
-       "15:00"
+      "2026-12-29": [
+       "15:15"
       ]
      },
      "versione": "",
@@ -780,11 +1131,32 @@
     {
      "titolo": "Nella gioia e nel dolore",
      "orari": [
-      "18:30"
+      "15:00",
+      "21:00"
      ],
      "giorni": {
-      "2026-12-27": [
+      "2026-12-28": [
+       "15:00",
+       "21:00"
+      ],
+      "2026-12-29": [
+       "16:45"
+      ],
+      "2026-12-30": [
+       "15:00",
+       "21:00"
+      ],
+      "2026-12-31": [
        "18:30"
+      ],
+      "2027-01-01": [
+       "21:00"
+      ],
+      "2027-01-02": [
+       "15:00"
+      ],
+      "2027-01-03": [
+       "21:00"
       ]
      },
      "versione": "",
@@ -795,6 +1167,49 @@
      "paese": "Italia",
      "durata": 136,
      "anno": 2026
+    },
+    {
+     "titolo": "Salute!",
+     "orari": [
+      "17:30",
+      "19:15"
+     ],
+     "giorni": {
+      "2026-12-28": [
+       "17:30",
+       "19:15"
+      ],
+      "2026-12-29": [
+       "19:15",
+       "21:00"
+      ],
+      "2026-12-30": [
+       "17:30",
+       "19:15"
+      ],
+      "2026-12-31": [
+       "15:00",
+       "21:00"
+      ],
+      "2027-01-01": [
+       "19:15"
+      ],
+      "2027-01-02": [
+       "17:30"
+      ],
+      "2027-01-03": [
+       "15:45"
+      ]
+     },
+     "versione": "",
+     "genere": "Commedia",
+     "regia": "Riccardo Milani",
+     "biglietti": "https://bandhi.it/bah/film/salute-rho/",
+     "interpreti": "Antonio Albanese, Virginia Raffaele, Francesco Paolantoni e Biagio Izzo",
+     "paese": "Italia",
+     "durata": 97,
+     "anno": 2026,
+     "scheda": "https://it.wikipedia.org/wiki/Salute%21_%28film%29"
     }
    ],
    "cinemap": "https://www.cinemap.it/rho/cinema/cincitta-rho"
@@ -809,9 +1224,33 @@
    "fonte": "https://movieplayer.it/cinema/the-space-cinema-multisala-rozzano_810/",
    "film": [
     {
+     "titolo": "Angry Birds 3 - Terremoto in famiglia",
+     "orari": [],
+     "giorni": {
+      "2026-12-31": [
+       "16:30"
+      ],
+      "2027-01-01": [
+       "17:30"
+      ],
+      "2027-01-02": [
+       "17:30"
+      ],
+      "2027-01-03": [
+       "17:30"
+      ]
+     },
+     "versione": "",
+     "genere": "Commedia",
+     "regia": "John Rice",
+     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1020/HO00003675/93783",
+     "scheda": "https://it.wikipedia.org/wiki/Angry_Birds_3_-_Terremoto_in_famiglia",
+     "paese": "Stati Uniti",
+     "anno": 2026
+    },
+    {
      "titolo": "Avengers: Doomsday",
      "orari": [
-      "10:20",
       "11:20",
       "11:40",
       "12:10",
@@ -822,19 +1261,17 @@
       "16:20",
       "16:40",
       "17:20",
-      "18:20",
+      "18:40",
       "19:20",
       "20:10",
-      "20:30",
+      "20:40",
       "21:00",
       "21:45",
       "22:30",
-      "23:30",
       "23:50"
      ],
      "giorni": {
-      "2026-12-27": [
-       "10:20",
+      "2026-12-28": [
        "11:20",
        "11:40",
        "12:10",
@@ -845,21 +1282,82 @@
        "16:20",
        "16:40",
        "17:20",
+       "18:40",
+       "19:20",
+       "20:10",
+       "20:40",
+       "21:00",
+       "21:45",
+       "22:30",
+       "23:50"
+      ],
+      "2026-12-29": [
+       "00:10",
+       "11:50",
+       "12:10",
+       "12:50",
+       "13:50",
+       "15:10",
+       "15:50",
+       "16:20",
+       "16:40",
+       "17:20",
        "18:20",
        "19:20",
        "20:10",
-       "20:30",
+       "20:40",
        "21:00",
        "21:45",
        "22:30",
        "23:30",
        "23:50"
+      ],
+      "2026-12-30": [
+       "11:40",
+       "11:50",
+       "12:10",
+       "12:50",
+       "13:50",
+       "15:10",
+       "15:50",
+       "16:20",
+       "16:40",
+       "17:20",
+       "18:20",
+       "19:20",
+       "20:10",
+       "20:40",
+       "21:00",
+       "21:45",
+       "22:30",
+       "23:30"
+      ],
+      "2026-12-31": [
+       "00:00",
+       "16:05",
+       "18:00",
+       "21:30"
+      ],
+      "2027-01-01": [
+       "15:20",
+       "18:00",
+       "21:30"
+      ],
+      "2027-01-02": [
+       "15:20",
+       "18:00",
+       "21:30"
+      ],
+      "2027-01-03": [
+       "15:20",
+       "18:00",
+       "21:30"
       ]
      },
-     "versione": "",
+     "versione": "Versione originale (solo ore 16:20)",
      "genere": "Azione, Fantascienza",
      "regia": "Anthony Russo e Joe Russo",
-     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1020/HO00003467/93870",
+     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1020/HO00003467/94155",
      "interpreti": "Robert Downey Jr., Pedro Pascal e Chris Hemsworth",
      "anno": 2026,
      "paese": "USA",
@@ -869,7 +1367,7 @@
     {
      "titolo": "Bentornati al Sud",
      "orari": [
-      "10:40",
+      "11:10",
       "13:20",
       "14:00",
       "15:10",
@@ -881,8 +1379,8 @@
       "22:20"
      ],
      "giorni": {
-      "2026-12-27": [
-       "10:40",
+      "2026-12-28": [
+       "11:10",
        "13:20",
        "14:00",
        "15:10",
@@ -892,12 +1390,65 @@
        "19:40",
        "21:30",
        "22:20"
+      ],
+      "2026-12-29": [
+       "00:00",
+       "00:30",
+       "11:10",
+       "12:00",
+       "14:00",
+       "16:10",
+       "17:40",
+       "18:00",
+       "18:50",
+       "19:40",
+       "20:50",
+       "21:30",
+       "22:20"
+      ],
+      "2026-12-30": [
+       "00:15",
+       "00:30",
+       "11:10",
+       "13:30",
+       "14:00",
+       "15:10",
+       "16:10",
+       "17:50",
+       "18:20",
+       "18:50",
+       "19:40",
+       "21:00",
+       "21:30",
+       "22:20",
+       "23:50"
+      ],
+      "2026-12-31": [
+       "00:20",
+       "16:00",
+       "18:40",
+       "21:20"
+      ],
+      "2027-01-01": [
+       "16:00",
+       "18:40",
+       "21:20"
+      ],
+      "2027-01-02": [
+       "16:00",
+       "18:40",
+       "21:20"
+      ],
+      "2027-01-03": [
+       "16:00",
+       "18:40",
+       "21:20"
       ]
      },
      "versione": "",
      "genere": "Commedia",
      "regia": "Luca Miniero",
-     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1020/HO00003799/93896",
+     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1020/HO00003799/94147",
      "interpreti": "Claudio Bisio, Valentina Lodovini e Alessandro Siani",
      "anno": 2026,
      "paese": "Italia",
@@ -905,33 +1456,94 @@
      "scheda": "https://it.wikipedia.org/wiki/Bentornati_al_Sud"
     },
     {
+     "titolo": "Bts World Tour Arirang in Jakarta: Live Viewing",
+     "orari": [],
+     "giorni": {
+      "2026-12-29": [
+       "12:45"
+      ]
+     },
+     "versione": "Versione originale",
+     "genere": "",
+     "regia": "",
+     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1020/HO00003985/91464"
+    },
+    {
+     "titolo": "Cambiare l'acqua ai fiori",
+     "orari": [],
+     "giorni": {
+      "2027-01-01": [
+       "18:30"
+      ]
+     },
+     "versione": "",
+     "genere": "",
+     "regia": "",
+     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1020/HO00003963/94200"
+    },
+    {
      "titolo": "Dune - Parte tre",
      "orari": [
-      "10:30",
       "11:30",
-      "13:30",
+      "13:40",
       "15:00",
       "17:00",
-      "18:40",
-      "20:40",
+      "18:20",
+      "20:30",
       "22:00"
      ],
      "giorni": {
-      "2026-12-27": [
-       "10:30",
+      "2026-12-28": [
        "11:30",
-       "13:30",
+       "13:40",
        "15:00",
        "17:00",
-       "18:40",
-       "20:40",
+       "18:20",
+       "20:30",
        "22:00"
+      ],
+      "2026-12-29": [
+       "00:05",
+       "11:20",
+       "13:40",
+       "14:50",
+       "17:00",
+       "18:40",
+       "20:30",
+       "22:00",
+       "23:40"
+      ],
+      "2026-12-30": [
+       "11:20",
+       "13:40",
+       "14:50",
+       "17:00",
+       "18:40",
+       "20:30",
+       "22:00",
+       "23:55"
+      ],
+      "2026-12-31": [
+       "19:00",
+       "22:20"
+      ],
+      "2027-01-01": [
+       "18:50",
+       "22:10"
+      ],
+      "2027-01-02": [
+       "18:50",
+       "22:10"
+      ],
+      "2027-01-03": [
+       "18:50",
+       "22:10"
       ]
      },
      "versione": "",
      "genere": "Azione, Drammatico, Fantascienza",
      "regia": "Denis Villeneuve",
-     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1020/HO00003598/93871",
+     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1020/HO00003598/94044",
      "interpreti": "Jason Momoa, Timothée Chalamet e Anya Taylor-Joy",
      "durata": 150,
      "anno": 2026,
@@ -939,110 +1551,25 @@
      "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre"
     },
     {
-     "titolo": "Jumanji: Open World",
-     "orari": [
-      "10:35",
-      "12:30",
-      "14:10",
-      "15:30",
-      "17:10",
-      "18:30",
-      "20:20",
-      "21:40",
-      "23:10",
-      "23:55"
-     ],
-     "giorni": {
-      "2026-12-27": [
-       "10:35",
-       "12:30",
-       "14:10",
-       "15:30",
-       "17:10",
-       "18:30",
-       "20:20",
-       "21:40",
-       "23:10",
-       "23:55"
-      ]
-     },
-     "versione": "",
-     "genere": "Azione, Avventura, Commedia",
-     "regia": "Jake Kasdan",
-     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1020/HO00003605/93409",
-     "interpreti": "Dwayne Johnson, Karen Gillan e Jack Black",
-     "durata": 126,
-     "anno": 2026,
-     "paese": "USA",
-     "scheda": "https://it.wikipedia.org/wiki/Jumanji%3A_Open_World"
-    },
-    {
-     "titolo": "Nella gioia e nel dolore",
-     "orari": [
-      "11:10",
-      "14:30",
-      "17:40",
-      "20:50"
-     ],
-     "giorni": {
-      "2026-12-27": [
-       "11:10",
-       "14:30",
-       "17:40",
-       "20:50"
-      ]
-     },
-     "versione": "",
-     "genere": "Drammatico",
-     "regia": "Ferzan Ozpetek",
-     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1020/HO00003592/93869",
-     "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero",
-     "anno": 2026,
-     "paese": "Italia",
-     "durata": 136
-    },
-    {
-     "titolo": "Salute!",
-     "orari": [
-      "12:00",
-      "14:40",
-      "17:30",
-      "20:00",
-      "22:45"
-     ],
-     "giorni": {
-      "2026-12-27": [
-       "12:00",
-       "14:40",
-       "17:30",
-       "20:00",
-       "22:45"
-      ]
-     },
-     "versione": "",
-     "genere": "Commedia",
-     "regia": "Riccardo Milani",
-     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1020/HO00003800/93587",
-     "interpreti": "Antonio Albanese, Marina Confalone e Leo Gullotta",
-     "anno": 2026,
-     "paese": "Italia",
-     "durata": 97,
-     "scheda": "https://it.wikipedia.org/wiki/Salute%21_%28film%29"
-    },
-    {
      "titolo": "Hexe - Il regno delle streghe",
      "orari": [
-      "10:10"
+      "11:15"
      ],
      "giorni": {
-      "2026-12-27": [
-       "10:10"
+      "2026-12-28": [
+       "11:15"
+      ],
+      "2026-12-29": [
+       "12:00"
+      ],
+      "2026-12-30": [
+       "11:15"
       ]
      },
      "versione": "",
      "genere": "Animazione",
      "regia": "Jason Hand e Josie Trinidad",
-     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1020/HO00003604/93973",
+     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1020/HO00003604/94094",
      "interpreti": "Hailee Steinfeld e Rashida Jones",
      "anno": 2026,
      "paese": "USA",
@@ -1052,41 +1579,283 @@
     {
      "titolo": "Il re dei re - La più grande storia mai raccontata",
      "orari": [
-      "10:00"
+      "11:00"
      ],
      "giorni": {
-      "2026-12-27": [
-       "10:00"
+      "2026-12-28": [
+       "11:00"
+      ],
+      "2026-12-29": [
+       "11:05"
+      ],
+      "2026-12-30": [
+       "11:05"
       ]
      },
      "versione": "",
      "genere": "Animazione",
      "regia": "Seong-ho Jang",
-     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1020/HO00003845/93946",
+     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1020/HO00003845/94082",
      "interpreti": "Kenneth Branagh, Oscar Isaac e Uma Thurman",
      "durata": 104,
      "anno": 2025,
      "paese": "Corea del sud"
     },
     {
-     "titolo": "Oceania",
+     "titolo": "Jumanji: Open World",
      "orari": [
-      "11:00"
+      "11:05",
+      "12:30",
+      "14:10",
+      "15:30",
+      "17:10",
+      "18:30",
+      "20:20",
+      "21:40",
+      "23:20"
      ],
      "giorni": {
-      "2026-12-27": [
+      "2026-12-28": [
+       "11:05",
+       "12:30",
+       "14:10",
+       "15:30",
+       "17:10",
+       "18:30",
+       "20:20",
+       "21:40",
+       "23:20"
+      ],
+      "2026-12-29": [
+       "00:15",
+       "11:00",
+       "12:30",
+       "14:10",
+       "15:30",
+       "17:10",
+       "18:30",
+       "20:20",
+       "21:40",
+       "23:10"
+      ],
+      "2026-12-30": [
+       "00:10",
+       "11:00",
+       "12:30",
+       "14:10",
+       "15:30",
+       "17:10",
+       "18:30",
+       "20:20",
+       "21:40",
+       "23:10"
+      ],
+      "2026-12-31": [
+       "00:10",
+       "17:45",
+       "20:40"
+      ],
+      "2027-01-01": [
+       "17:45",
+       "20:40"
+      ],
+      "2027-01-02": [
+       "17:45",
+       "20:40"
+      ],
+      "2027-01-03": [
+       "17:45",
+       "20:40"
+      ]
+     },
+     "versione": "",
+     "genere": "Azione, Avventura, Commedia",
+     "regia": "Jake Kasdan",
+     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1020/HO00003605/94057",
+     "interpreti": "Dwayne Johnson, Karen Gillan e Jack Black",
+     "durata": 126,
+     "anno": 2026,
+     "paese": "USA",
+     "scheda": "https://it.wikipedia.org/wiki/Jumanji%3A_Open_World"
+    },
+    {
+     "titolo": "Nella gioia e nel dolore",
+     "orari": [
+      "11:25",
+      "14:30",
+      "17:40",
+      "20:50"
+     ],
+     "giorni": {
+      "2026-12-28": [
+       "11:25",
+       "14:30",
+       "17:40",
+       "20:50"
+      ],
+      "2026-12-29": [
+       "11:25",
+       "14:30"
+      ],
+      "2026-12-30": [
+       "11:25",
+       "14:30"
+      ],
+      "2026-12-31": [
+       "19:20"
+      ],
+      "2027-01-01": [
+       "21:40"
+      ],
+      "2027-01-02": [
+       "21:40"
+      ],
+      "2027-01-03": [
+       "21:40"
+      ]
+     },
+     "versione": "",
+     "genere": "Drammatico",
+     "regia": "Ferzan Ozpetek",
+     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1020/HO00003592/94139",
+     "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero",
+     "anno": 2026,
+     "paese": "Italia",
+     "durata": 136
+    },
+    {
+     "titolo": "Rocky sono io",
+     "orari": [],
+     "giorni": {
+      "2026-12-31": [
+       "17:50",
+       "21:00"
+      ],
+      "2027-01-01": [
+       "17:50",
+       "21:00"
+      ],
+      "2027-01-02": [
+       "17:50",
+       "21:00"
+      ],
+      "2027-01-03": [
+       "11:10",
+       "17:50",
+       "21:00"
+      ]
+     },
+     "versione": "Versione originale (solo ore 11:10)",
+     "genere": "Drammatico, Biografico",
+     "regia": "Peter Farrelly",
+     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1020/HO00003960/94189",
+     "scheda": "https://it.wikipedia.org/wiki/Rocky_sono_io",
+     "interpreti": "Anthony Ippolito, Stephan James e AnnaSophia Robb",
+     "paese": "Stati Uniti",
+     "durata": 128,
+     "anno": 2026
+    },
+    {
+     "titolo": "Salute!",
+     "orari": [
+      "12:00",
+      "14:40",
+      "17:30",
+      "20:00",
+      "23:00"
+     ],
+     "giorni": {
+      "2026-12-28": [
+       "12:00",
+       "14:40",
+       "17:30",
+       "20:00",
+       "23:00"
+      ],
+      "2026-12-29": [
+       "11:40",
+       "14:40",
+       "17:30",
+       "20:00",
+       "22:40"
+      ],
+      "2026-12-30": [
+       "12:00",
+       "14:40",
+       "17:30",
+       "20:00",
+       "22:40"
+      ],
+      "2026-12-31": [
+       "19:30",
+       "22:00"
+      ],
+      "2027-01-01": [
+       "20:00",
+       "22:30"
+      ],
+      "2027-01-02": [
+       "20:00",
+       "22:30"
+      ],
+      "2027-01-03": [
+       "20:00",
+       "22:30"
+      ]
+     },
+     "versione": "",
+     "genere": "Commedia",
+     "regia": "Riccardo Milani",
+     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1020/HO00003800/94070",
+     "interpreti": "Antonio Albanese, Marina Confalone e Leo Gullotta",
+     "anno": 2026,
+     "paese": "Italia",
+     "durata": 97,
+     "scheda": "https://it.wikipedia.org/wiki/Salute%21_%28film%29"
+    },
+    {
+     "titolo": "Werwulf",
+     "orari": [],
+     "giorni": {
+      "2027-01-01": [
+       "19:10",
+       "22:00"
+      ],
+      "2027-01-02": [
+       "19:10",
+       "22:00"
+      ],
+      "2027-01-03": [
+       "19:10",
+       "22:00"
+      ]
+     },
+     "versione": "",
+     "genere": "",
+     "regia": "Robert Eggers",
+     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1020/HO00003674/94278",
+     "scheda": "https://it.wikipedia.org/wiki/Werwulf",
+     "interpreti": "Aaron Taylor-Johnson, Lily-Rose Depp e Willem Dafoe",
+     "paese": "Regno Unito, Stati Uniti",
+     "anno": 2026
+    },
+    {
+     "titolo": "Wildwood - I segreti del bosco proibito",
+     "orari": [],
+     "giorni": {
+      "2027-01-03": [
        "11:00"
       ]
      },
      "versione": "",
-     "genere": "Commedia, Musicale, Avventura",
-     "regia": "Thomas Kail",
-     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1020/HO00003471/93249",
-     "scheda": "https://it.wikipedia.org/wiki/Oceania_%28film_2026%29",
-     "interpreti": "John Tui",
+     "genere": "Avventura, Fantasy",
+     "regia": "Travis Knight",
+     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1020/HO00003740/92885",
+     "scheda": "https://it.wikipedia.org/wiki/Wildwood_-_I_segreti_del_bosco_proibito",
      "paese": "Stati Uniti",
-     "durata": 115,
-     "anno": 2026
+     "durata": 132,
+     "anno": 2026,
+     "interpreti": "Peyton Elizabeth Lee, Jacob Tremblay, Carey Mulligan e Mahershala Ali"
     }
    ],
    "cinemap": "https://www.cinemap.it/rozzano/cinema/thespace-rozzano",
@@ -1102,14 +1871,33 @@
    "fonte": "https://movieplayer.it/cinema/multisala-troisi_811/",
    "film": [
     {
+     "titolo": "Bentornati al Sud",
+     "orari": [],
+     "giorni": {
+      "2026-12-29": [
+       "21:00"
+      ]
+     },
+     "versione": "",
+     "genere": "Commedia",
+     "regia": "Luca Miniero",
+     "biglietti": "https://www.progettolumiere.it/",
+     "interpreti": "Claudio Bisio, Valentina Lodovini e Alessandro Siani",
+     "anno": 2026,
+     "paese": "Italia",
+     "durata": 103,
+     "scheda": "https://it.wikipedia.org/wiki/Bentornati_al_Sud"
+    },
+    {
      "titolo": "Salute!",
      "orari": [
-      "18:30",
       "21:00"
      ],
      "giorni": {
-      "2026-12-27": [
-       "18:30",
+      "2026-12-28": [
+       "21:00"
+      ],
+      "2026-12-30": [
        "21:00"
       ]
      },
@@ -1122,26 +1910,6 @@
      "paese": "Italia",
      "durata": 97,
      "scheda": "https://it.wikipedia.org/wiki/Salute%21_%28film%29"
-    },
-    {
-     "titolo": "Bentornati al Sud",
-     "orari": [
-      "16:00"
-     ],
-     "giorni": {
-      "2026-12-27": [
-       "16:00"
-      ]
-     },
-     "versione": "",
-     "genere": "Commedia",
-     "regia": "Luca Miniero",
-     "biglietti": "https://www.progettolumiere.it/",
-     "interpreti": "Claudio Bisio, Valentina Lodovini e Alessandro Siani",
-     "anno": 2026,
-     "paese": "Italia",
-     "durata": 103,
-     "scheda": "https://it.wikipedia.org/wiki/Bentornati_al_Sud"
     }
    ],
    "cinemap": "https://www.cinemap.it/san-donato-milanese/cinema/troisi-san-donato-milanese",
@@ -1159,13 +1927,19 @@
     {
      "titolo": "Avengers: Doomsday",
      "orari": [
-      "14:40",
       "18:00",
       "21:30"
      ],
      "giorni": {
-      "2026-12-27": [
-       "14:40",
+      "2026-12-28": [
+       "18:00",
+       "21:30"
+      ],
+      "2026-12-29": [
+       "18:00",
+       "21:30"
+      ],
+      "2026-12-30": [
        "18:00",
        "21:30"
       ]
@@ -1183,15 +1957,25 @@
     {
      "titolo": "Bentornati al Sud",
      "orari": [
-      "14:35",
+      "17:15",
       "19:40",
-      "22:20"
+      "22:15"
      ],
      "giorni": {
-      "2026-12-27": [
-       "14:35",
+      "2026-12-28": [
+       "17:15",
        "19:40",
-       "22:20"
+       "22:15"
+      ],
+      "2026-12-29": [
+       "17:15",
+       "19:40",
+       "22:15"
+      ],
+      "2026-12-30": [
+       "17:15",
+       "19:40",
+       "22:15"
       ]
      },
      "versione": "",
@@ -1207,14 +1991,20 @@
     {
      "titolo": "Dune - Parte tre",
      "orari": [
-      "15:15",
-      "18:30",
+      "18:20",
       "21:45"
      ],
      "giorni": {
-      "2026-12-27": [
-       "15:15",
-       "18:30",
+      "2026-12-28": [
+       "18:20",
+       "21:45"
+      ],
+      "2026-12-29": [
+       "18:20",
+       "21:45"
+      ],
+      "2026-12-30": [
+       "18:20",
        "21:45"
       ]
      },
@@ -1231,15 +2021,21 @@
     {
      "titolo": "Jumanji: Open World",
      "orari": [
-      "14:20",
-      "17:00",
-      "19:40"
+      "16:30",
+      "19:30"
      ],
      "giorni": {
-      "2026-12-27": [
-       "14:20",
-       "17:00",
-       "19:40"
+      "2026-12-28": [
+       "16:30",
+       "19:30"
+      ],
+      "2026-12-29": [
+       "16:30",
+       "19:30"
+      ],
+      "2026-12-30": [
+       "16:30",
+       "19:30"
       ]
      },
      "versione": "",
@@ -1255,14 +2051,20 @@
     {
      "titolo": "Nella gioia e nel dolore",
      "orari": [
-      "14:20",
-      "17:00",
+      "16:30",
       "22:10"
      ],
      "giorni": {
-      "2026-12-27": [
-       "14:20",
-       "17:00",
+      "2026-12-28": [
+       "16:30",
+       "22:10"
+      ],
+      "2026-12-29": [
+       "16:30",
+       "22:10"
+      ],
+      "2026-12-30": [
+       "16:30",
        "22:10"
       ]
      },
@@ -1278,14 +2080,20 @@
     {
      "titolo": "Salute!",
      "orari": [
-      "17:15",
-      "20:00",
+      "19:40",
       "22:20"
      ],
      "giorni": {
-      "2026-12-27": [
-       "17:15",
-       "20:00",
+      "2026-12-28": [
+       "19:40",
+       "22:20"
+      ],
+      "2026-12-29": [
+       "19:40",
+       "22:20"
+      ],
+      "2026-12-30": [
+       "19:40",
        "22:20"
       ]
      },
@@ -1315,6 +2123,7 @@
     {
      "titolo": "Avengers: Doomsday",
      "orari": [
+      "10:50",
       "14:40",
       "16:00",
       "18:00",
@@ -1322,7 +2131,24 @@
       "21:30"
      ],
      "giorni": {
-      "2026-12-27": [
+      "2026-12-28": [
+       "10:50",
+       "14:40",
+       "16:00",
+       "18:00",
+       "19:20",
+       "21:30"
+      ],
+      "2026-12-29": [
+       "10:50",
+       "14:40",
+       "16:00",
+       "18:00",
+       "19:20",
+       "21:30"
+      ],
+      "2026-12-30": [
+       "10:50",
        "14:40",
        "16:00",
        "18:00",
@@ -1344,10 +2170,8 @@
      "titolo": "Bentornati al Sud",
      "orari": [
       "11:10",
-      "14:30",
       "15:00",
       "16:50",
-      "17:00",
       "17:20",
       "19:20",
       "20:10",
@@ -1355,12 +2179,30 @@
       "22:40"
      ],
      "giorni": {
-      "2026-12-27": [
+      "2026-12-28": [
        "11:10",
-       "14:30",
        "15:00",
        "16:50",
-       "17:00",
+       "17:20",
+       "19:20",
+       "20:10",
+       "22:15",
+       "22:40"
+      ],
+      "2026-12-29": [
+       "11:10",
+       "15:00",
+       "16:50",
+       "17:20",
+       "19:20",
+       "20:10",
+       "22:15",
+       "22:40"
+      ],
+      "2026-12-30": [
+       "11:10",
+       "15:00",
+       "16:50",
        "17:20",
        "19:20",
        "20:10",
@@ -1389,7 +2231,23 @@
       "21:50"
      ],
      "giorni": {
-      "2026-12-27": [
+      "2026-12-28": [
+       "11:15",
+       "14:30",
+       "17:35",
+       "19:25",
+       "20:45",
+       "21:50"
+      ],
+      "2026-12-29": [
+       "11:15",
+       "14:30",
+       "17:35",
+       "19:25",
+       "20:45",
+       "21:50"
+      ],
+      "2026-12-30": [
        "11:15",
        "14:30",
        "17:35",
@@ -1409,14 +2267,52 @@
      "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre"
     },
     {
+     "titolo": "Hexe - Il regno delle streghe",
+     "orari": [
+      "14:15",
+      "16:50"
+     ],
+     "giorni": {
+      "2026-12-28": [
+       "14:15",
+       "16:50"
+      ],
+      "2026-12-29": [
+       "14:15",
+       "16:50"
+      ],
+      "2026-12-30": [
+       "14:15",
+       "16:50"
+      ]
+     },
+     "versione": "",
+     "genere": "Animazione",
+     "regia": "Jason Hand e Josie Trinidad",
+     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/MI/5446",
+     "interpreti": "Hailee Steinfeld e Rashida Jones",
+     "anno": 2026,
+     "paese": "USA",
+     "durata": 103,
+     "scheda": "https://it.wikipedia.org/wiki/Hexe_-_Il_regno_delle_streghe"
+    },
+    {
      "titolo": "Hunger Games - L'alba sulla mietitura",
      "orari": [
-      "11:10",
+      "11:00",
       "22:10"
      ],
      "giorni": {
-      "2026-12-27": [
-       "11:10",
+      "2026-12-28": [
+       "11:00",
+       "22:10"
+      ],
+      "2026-12-29": [
+       "11:00",
+       "22:10"
+      ],
+      "2026-12-30": [
+       "11:00",
        "22:10"
       ]
      },
@@ -1443,7 +2339,27 @@
       "22:35"
      ],
      "giorni": {
-      "2026-12-27": [
+      "2026-12-28": [
+       "10:40",
+       "14:15",
+       "14:55",
+       "16:55",
+       "17:30",
+       "19:35",
+       "19:55",
+       "22:35"
+      ],
+      "2026-12-29": [
+       "10:40",
+       "14:15",
+       "14:55",
+       "16:55",
+       "17:30",
+       "19:35",
+       "19:55",
+       "22:35"
+      ],
+      "2026-12-30": [
        "10:40",
        "14:15",
        "14:55",
@@ -1474,7 +2390,21 @@
       "22:45"
      ],
      "giorni": {
-      "2026-12-27": [
+      "2026-12-28": [
+       "10:30",
+       "14:00",
+       "16:55",
+       "19:50",
+       "22:45"
+      ],
+      "2026-12-29": [
+       "10:30",
+       "14:00",
+       "16:55",
+       "19:50",
+       "22:45"
+      ],
+      "2026-12-30": [
        "10:30",
        "14:00",
        "16:55",
@@ -1501,7 +2431,21 @@
       "22:35"
      ],
      "giorni": {
-      "2026-12-27": [
+      "2026-12-28": [
+       "11:15",
+       "14:50",
+       "17:35",
+       "19:50",
+       "22:35"
+      ],
+      "2026-12-29": [
+       "11:15",
+       "14:50",
+       "17:35",
+       "19:50",
+       "22:35"
+      ],
+      "2026-12-30": [
        "11:15",
        "14:50",
        "17:35",
@@ -1525,7 +2469,13 @@
       "22:30"
      ],
      "giorni": {
-      "2026-12-27": [
+      "2026-12-28": [
+       "22:30"
+      ],
+      "2026-12-29": [
+       "22:30"
+      ],
+      "2026-12-30": [
        "22:30"
       ]
      },
@@ -1540,34 +2490,18 @@
      "scheda": "https://it.wikipedia.org/wiki/Scrooge_e_gli_spiriti_del_Natale"
     },
     {
-     "titolo": "Hexe - Il regno delle streghe",
-     "orari": [
-      "14:15",
-      "16:50"
-     ],
-     "giorni": {
-      "2026-12-27": [
-       "14:15",
-       "16:50"
-      ]
-     },
-     "versione": "",
-     "genere": "Animazione",
-     "regia": "Jason Hand e Josie Trinidad",
-     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/MI/5446",
-     "interpreti": "Hailee Steinfeld e Rashida Jones",
-     "anno": 2026,
-     "paese": "USA",
-     "durata": 103,
-     "scheda": "https://it.wikipedia.org/wiki/Hexe_-_Il_regno_delle_streghe"
-    },
-    {
      "titolo": "Succederà questa notte",
      "orari": [
       "14:20"
      ],
      "giorni": {
-      "2026-12-27": [
+      "2026-12-28": [
+       "14:20"
+      ],
+      "2026-12-29": [
+       "14:20"
+      ],
+      "2026-12-30": [
        "14:20"
       ]
      },
@@ -1587,7 +2521,13 @@
       "11:25"
      ],
      "giorni": {
-      "2026-12-27": [
+      "2026-12-28": [
+       "11:25"
+      ],
+      "2026-12-29": [
+       "11:25"
+      ],
+      "2026-12-30": [
        "11:25"
       ]
      },
@@ -1617,11 +2557,11 @@
     {
      "titolo": "I Swear",
      "orari": [
-      "21:15"
+      "15:00"
      ],
      "giorni": {
-      "2026-12-27": [
-       "21:15"
+      "2026-12-28": [
+       "15:00"
       ]
      },
      "versione": "",
@@ -1635,68 +2575,24 @@
      "scheda": "https://it.wikipedia.org/wiki/I_Swear_%28film%29"
     },
     {
-     "titolo": "L’Affaire Marie-Claire",
-     "orari": [
-      "19:15"
-     ],
-     "giorni": {
-      "2026-12-27": [
-       "19:15"
-      ]
-     },
-     "versione": "",
-     "genere": "Drammatico",
-     "regia": "Lauriane Escaffre, Yvo Muller",
-     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/MI/5503",
-     "paese": "Francia",
-     "anno": 2026
-    },
-    {
-     "titolo": "Nella gioia e nel dolore",
-     "orari": [
-      "15:00"
-     ],
-     "giorni": {
-      "2026-12-27": [
-       "15:00"
-      ]
-     },
-     "versione": "",
-     "genere": "Drammatico",
-     "regia": "Ferzan Ozpetek",
-     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/MI/5503",
-     "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero",
-     "anno": 2026,
-     "paese": "Italia",
-     "durata": 136
-    },
-    {
-     "titolo": "Salute!",
-     "orari": [
-      "17:30"
-     ],
-     "giorni": {
-      "2026-12-27": [
-       "17:30"
-      ]
-     },
-     "versione": "",
-     "genere": "Commedia",
-     "regia": "Riccardo Milani",
-     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/MI/5503",
-     "interpreti": "Antonio Albanese, Marina Confalone e Leo Gullotta",
-     "anno": 2026,
-     "paese": "Italia",
-     "durata": 97,
-     "scheda": "https://it.wikipedia.org/wiki/Salute%21_%28film%29"
-    },
-    {
      "titolo": "Il corsetto",
      "orari": [
-      "11:00"
+      "19:40"
      ],
      "giorni": {
-      "2026-12-27": [
+      "2026-12-28": [
+       "19:40"
+      ],
+      "2026-12-31": [
+       "11:00"
+      ],
+      "2027-01-01": [
+       "11:00"
+      ],
+      "2027-01-02": [
+       "11:00"
+      ],
+      "2027-01-03": [
        "11:00"
       ]
      },
@@ -1711,12 +2607,171 @@
      "scheda": "https://it.wikipedia.org/wiki/Il_corsetto"
     },
     {
-     "titolo": "Un talento per il crimine",
+     "titolo": "L’Affaire Marie-Claire",
+     "orari": [],
+     "giorni": {
+      "2026-12-29": [
+       "17:15"
+      ],
+      "2027-01-01": [
+       "12:50"
+      ],
+      "2027-01-03": [
+       "12:50"
+      ]
+     },
+     "versione": "",
+     "genere": "Drammatico",
+     "regia": "Lauriane Escaffre, Yvo Muller",
+     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/MI/5503",
+     "paese": "Francia",
+     "anno": 2026
+    },
+    {
+     "titolo": "La venere elettrica",
+     "orari": [],
+     "giorni": {
+      "2026-12-29": [
+       "15:00"
+      ],
+      "2026-12-30": [
+       "21:15"
+      ],
+      "2026-12-31": [
+       "19:15"
+      ],
+      "2027-01-01": [
+       "16:45"
+      ],
+      "2027-01-02": [
+       "15:00"
+      ],
+      "2027-01-03": [
+       "21:15"
+      ]
+     },
+     "versione": "",
+     "genere": "Commedia",
+     "regia": "Pierre Salvadori",
+     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/MI/5503",
+     "paese": "Francia",
+     "anno": 2026,
+     "durata": 123,
+     "interpreti": "Pio Marmaï, Anaïs Demoustier e Gilles Lellouche"
+    },
+    {
+     "titolo": "Nella gioia e nel dolore",
      "orari": [
-      "13:00"
+      "17:15"
      ],
      "giorni": {
-      "2026-12-27": [
+      "2026-12-28": [
+       "17:15"
+      ],
+      "2026-12-29": [
+       "21:15"
+      ],
+      "2026-12-30": [
+       "15:00"
+      ],
+      "2026-12-31": [
+       "16:45"
+      ],
+      "2027-01-01": [
+       "19:00"
+      ],
+      "2027-01-02": [
+       "21:15"
+      ],
+      "2027-01-03": [
+       "14:45"
+      ]
+     },
+     "versione": "",
+     "genere": "Drammatico",
+     "regia": "Ferzan Ozpetek",
+     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/MI/5503",
+     "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero",
+     "anno": 2026,
+     "paese": "Italia",
+     "durata": 136
+    },
+    {
+     "titolo": "Salute!",
+     "orari": [
+      "21:15"
+     ],
+     "giorni": {
+      "2026-12-28": [
+       "21:15"
+      ],
+      "2026-12-29": [
+       "19:15"
+      ],
+      "2026-12-30": [
+       "17:30"
+      ],
+      "2026-12-31": [
+       "15:00"
+      ],
+      "2027-01-01": [
+       "21:30"
+      ],
+      "2027-01-02": [
+       "17:15"
+      ],
+      "2027-01-03": [
+       "19:15"
+      ]
+     },
+     "versione": "",
+     "genere": "Commedia",
+     "regia": "Riccardo Milani",
+     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/MI/5503",
+     "interpreti": "Antonio Albanese, Marina Confalone e Leo Gullotta",
+     "anno": 2026,
+     "paese": "Italia",
+     "durata": 97,
+     "scheda": "https://it.wikipedia.org/wiki/Salute%21_%28film%29"
+    },
+    {
+     "titolo": "The Debut - La grande occasione",
+     "orari": [],
+     "giorni": {
+      "2026-12-31": [
+       "21:30"
+      ],
+      "2027-01-01": [
+       "14:45"
+      ],
+      "2027-01-02": [
+       "19:00"
+      ],
+      "2027-01-03": [
+       "17:15"
+      ]
+     },
+     "versione": "",
+     "genere": "Musicale",
+     "regia": "Jesse Eisenberg",
+     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/MI/5503",
+     "scheda": "https://it.wikipedia.org/wiki/The_Debut_-_La_grande_occasione",
+     "interpreti": "Julianne Moore, Paul Giamatti e Halle Bailey",
+     "paese": "Stati Uniti",
+     "durata": 105,
+     "anno": 2026
+    },
+    {
+     "titolo": "Un talento per il crimine",
+     "orari": [],
+     "giorni": {
+      "2026-12-30": [
+       "19:15"
+      ],
+      "2026-12-31": [
+       "13:00"
+      ],
+      "2027-01-02": [
        "13:00"
       ]
      },
@@ -1757,7 +2812,7 @@
      "durata": 150,
      "anno": 2026,
      "giorni": {
-      "2026-12-27": [
+      "2026-12-28": [
        "15:00",
        "18:00",
        "21:00"
@@ -1779,7 +2834,7 @@
      "durata": 150,
      "anno": 2026,
      "giorni": {
-      "2026-12-27": [
+      "2026-12-28": [
        "17:00",
        "21:40"
       ]
@@ -1802,7 +2857,7 @@
      "durata": 136,
      "anno": 2026,
      "giorni": {
-      "2026-12-27": [
+      "2026-12-28": [
        "14:30",
        "17:00",
        "19:00",
@@ -1824,7 +2879,7 @@
      "durata": 97,
      "anno": 2026,
      "giorni": {
-      "2026-12-27": [
+      "2026-12-28": [
        "14:30",
        "19:45"
       ]
@@ -1846,52 +2901,22 @@
    "fonte": "https://movieplayer.it/cinema/ariosto-anteo-spaziocinema_2949/",
    "film": [
     {
-     "titolo": "Nella gioia e nel dolore",
-     "orari": [
-      "19:00"
-     ],
-     "giorni": {
-      "2026-12-27": [
-       "19:00"
-      ]
-     },
-     "versione": "",
-     "genere": "Drammatico",
-     "regia": "Ferzan Ozpetek",
-     "biglietti": "https://ariosto.spaziocinema.18tickets.it/film/140497",
-     "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero",
-     "anno": 2026,
-     "paese": "Italia",
-     "durata": 136
-    },
-    {
-     "titolo": "Succederà questa notte",
-     "orari": [
-      "21:35"
-     ],
-     "giorni": {
-      "2026-12-27": [
-       "21:35"
-      ]
-     },
-     "versione": "",
-     "genere": "Drammatico",
-     "regia": "Nanni Moretti",
-     "biglietti": "https://ariosto.spaziocinema.18tickets.it/film/136173",
-     "interpreti": "Louis Garrel, Jasmine Trinca e Angela Finocchiaro",
-     "durata": 103,
-     "anno": 2026,
-     "paese": "Italia",
-     "scheda": "https://it.wikipedia.org/wiki/Succeder%C3%A0_questa_notte"
-    },
-    {
      "titolo": "I Swear",
      "orari": [
-      "16:40"
+      "19:10"
      ],
      "giorni": {
-      "2026-12-27": [
-       "16:40"
+      "2026-12-28": [
+       "19:10"
+      ],
+      "2026-12-29": [
+       "14:45"
+      ],
+      "2026-12-30": [
+       "17:10"
+      ],
+      "2026-12-31": [
+       "14:45"
       ]
      },
      "versione": "",
@@ -1907,11 +2932,17 @@
     {
      "titolo": "L’Affaire Marie-Claire",
      "orari": [
-      "14:40"
+      "17:10"
      ],
      "giorni": {
-      "2026-12-27": [
-       "14:40"
+      "2026-12-28": [
+       "17:10"
+      ],
+      "2026-12-29": [
+       "17:05"
+      ],
+      "2026-12-30": [
+       "19:30"
       ]
      },
      "versione": "",
@@ -1919,6 +2950,95 @@
      "regia": "Lauriane Escaffre, Yvo Muller",
      "biglietti": "https://ariosto.spaziocinema.18tickets.it/film/140529",
      "paese": "Francia",
+     "anno": 2026
+    },
+    {
+     "titolo": "La venere elettrica",
+     "orari": [],
+     "giorni": {
+      "2026-12-29": [
+       "19:05"
+      ],
+      "2026-12-30": [
+       "21:30"
+      ],
+      "2026-12-31": [
+       "17:05"
+      ]
+     },
+     "versione": "",
+     "genere": "Commedia",
+     "regia": "Pierre Salvadori",
+     "biglietti": "https://ariosto.spaziocinema.18tickets.it/film/142147",
+     "paese": "Francia",
+     "anno": 2026,
+     "durata": 123,
+     "interpreti": "Pio Marmaï, Anaïs Demoustier e Gilles Lellouche"
+    },
+    {
+     "titolo": "Nella gioia e nel dolore",
+     "orari": [
+      "21:30"
+     ],
+     "giorni": {
+      "2026-12-28": [
+       "21:30"
+      ],
+      "2026-12-29": [
+       "21:30"
+      ],
+      "2026-12-30": [
+       "14:35"
+      ],
+      "2026-12-31": [
+       "21:40"
+      ]
+     },
+     "versione": "",
+     "genere": "Drammatico",
+     "regia": "Ferzan Ozpetek",
+     "biglietti": "https://ariosto.spaziocinema.18tickets.it/film/140497",
+     "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero",
+     "anno": 2026,
+     "paese": "Italia",
+     "durata": 136
+    },
+    {
+     "titolo": "Succederà questa notte",
+     "orari": [
+      "15:00"
+     ],
+     "giorni": {
+      "2026-12-28": [
+       "15:00"
+      ]
+     },
+     "versione": "",
+     "genere": "Drammatico",
+     "regia": "Nanni Moretti",
+     "biglietti": "https://ariosto.spaziocinema.18tickets.it/film/136173",
+     "interpreti": "Louis Garrel, Jasmine Trinca e Angela Finocchiaro",
+     "durata": 103,
+     "anno": 2026,
+     "paese": "Italia",
+     "scheda": "https://it.wikipedia.org/wiki/Succeder%C3%A0_questa_notte"
+    },
+    {
+     "titolo": "The Debut - La grande occasione",
+     "orari": [],
+     "giorni": {
+      "2026-12-31": [
+       "19:30"
+      ]
+     },
+     "versione": "",
+     "genere": "Musicale",
+     "regia": "Jesse Eisenberg",
+     "biglietti": "https://ariosto.spaziocinema.18tickets.it/film/142179",
+     "scheda": "https://it.wikipedia.org/wiki/The_Debut_-_La_grande_occasione",
+     "interpreti": "Julianne Moore, Paul Giamatti e Halle Bailey",
+     "paese": "Stati Uniti",
+     "durata": 105,
      "anno": 2026
     }
    ],
@@ -1946,15 +3066,148 @@
    "fonte": "https://movieplayer.it/cinema/arlecchino_761/",
    "film": [
     {
+     "titolo": "A Qualcuno Piace Caldo",
+     "orari": [],
+     "giorni": {
+      "2027-01-03": [
+       "11:00"
+      ]
+     },
+     "versione": "Versione originale",
+     "genere": "Commedia, Giallo, Musicale",
+     "regia": "Billy Wilder",
+     "biglietti": "https://arlecchino.cinetecadimilano.18tickets.it/film/133566",
+     "scheda": "https://it.wikipedia.org/wiki/A_qualcuno_piace_caldo",
+     "interpreti": "Marilyn Monroe, Jack Lemmon e Tony Curtis",
+     "paese": "Stati Uniti",
+     "durata": 120,
+     "anno": 1959
+    },
+    {
+     "titolo": "È difficile essere un Dio",
+     "orari": [],
+     "giorni": {
+      "2026-12-30": [
+       "17:00"
+      ]
+     },
+     "versione": "Versione originale",
+     "genere": "",
+     "regia": "",
+     "biglietti": "https://arlecchino.cinetecadimilano.18tickets.it/film/122810",
+     "scheda": "https://it.wikipedia.org/wiki/%C3%88_difficile_essere_un_dio"
+    },
+    {
+     "titolo": "Gli Spostati",
+     "orari": [],
+     "giorni": {
+      "2027-01-02": [
+       "11:00"
+      ]
+     },
+     "versione": "Versione originale",
+     "genere": "Drammatico, Romantico",
+     "regia": "John Huston",
+     "biglietti": "https://arlecchino.cinetecadimilano.18tickets.it/film/133535",
+     "scheda": "https://it.wikipedia.org/wiki/Gli_spostati",
+     "interpreti": "Clark Gable, Marilyn Monroe e Montgomery Clift",
+     "paese": "Stati Uniti",
+     "durata": 125,
+     "anno": 1961
+    },
+    {
+     "titolo": "Il Conformista",
+     "orari": [],
+     "giorni": {
+      "2027-01-02": [
+       "21:15"
+      ]
+     },
+     "versione": "",
+     "genere": "Poliziesco, Drammatico",
+     "regia": "Bernardo Bertolucci",
+     "biglietti": "https://arlecchino.cinetecadimilano.18tickets.it/film/110400",
+     "scheda": "https://it.wikipedia.org/wiki/Il_conformista_%28film%29",
+     "interpreti": "Jean-Louis Trintignant, Stefania Sandrelli e Dominique Sanda",
+     "paese": "Italia, Francia",
+     "durata": 111,
+     "anno": 1970
+    },
+    {
+     "titolo": "Il socio",
+     "orari": [],
+     "giorni": {
+      "2027-01-02": [
+       "14:30"
+      ]
+     },
+     "versione": "Versione originale",
+     "genere": "Giallo, Thriller",
+     "regia": "Sydney Pollack",
+     "biglietti": "https://arlecchino.cinetecadimilano.18tickets.it/film/107604",
+     "scheda": "https://it.wikipedia.org/wiki/Il_socio_%28film%29",
+     "interpreti": "Tom Cruise, Jeanne Tripplehorn e Gene Hackman",
+     "paese": "Stati Uniti",
+     "durata": 148,
+     "anno": 1993
+    },
+    {
+     "titolo": "Il tè nel deserto",
+     "orari": [],
+     "giorni": {
+      "2027-01-03": [
+       "16:15"
+      ]
+     },
+     "versione": "Versione originale",
+     "genere": "Drammatico",
+     "regia": "Bernardo Bertolucci",
+     "biglietti": "https://arlecchino.cinetecadimilano.18tickets.it/film/110401",
+     "scheda": "https://it.wikipedia.org/wiki/Il_t%C3%A8_nel_deserto",
+     "interpreti": "Debra Winger, John Malkovich e Campbell Scott",
+     "paese": "Regno Unito, Italia",
+     "durata": 140,
+     "anno": 1990
+    },
+    {
+     "titolo": "Innamorarsi",
+     "orari": [],
+     "giorni": {
+      "2026-12-31": [
+       "11:00"
+      ]
+     },
+     "versione": "Versione originale",
+     "genere": "Romantico, Drammatico",
+     "regia": "Ulu Grosbard",
+     "biglietti": "https://arlecchino.cinetecadimilano.18tickets.it/film/133764",
+     "scheda": "https://it.wikipedia.org/wiki/Innamorarsi",
+     "interpreti": "Robert De Niro, Meryl Streep e Harvey Keitel",
+     "paese": "Stati Uniti",
+     "durata": 107,
+     "anno": 1984
+    },
+    {
      "titolo": "Jumanji: Open World",
      "orari": [
-      "12:45",
-      "20:00"
+      "13:30",
+      "15:45"
      ],
      "giorni": {
-      "2026-12-27": [
+      "2026-12-28": [
+       "13:30",
+       "15:45"
+      ],
+      "2026-12-29": [
+       "16:30"
+      ],
+      "2026-12-30": [
+       "13:00"
+      ],
+      "2026-12-31": [
        "12:45",
-       "20:00"
+       "14:45",
+       "19:00"
       ]
      },
      "versione": "Versione originale",
@@ -1968,64 +3221,255 @@
      "scheda": "https://it.wikipedia.org/wiki/Jumanji%3A_Open_World"
     },
     {
-     "titolo": "La fiamma del peccato",
+     "titolo": "L'Albero degli Zoccoli",
      "orari": [
-      "17:45"
+      "18:00"
      ],
      "giorni": {
-      "2026-12-27": [
-       "17:45"
+      "2026-12-28": [
+       "18:00"
       ]
      },
      "versione": "Versione originale",
-     "genere": "Poliziesco",
-     "regia": "Billy Wilder",
-     "biglietti": "https://arlecchino.cinetecadimilano.18tickets.it/film/134755",
-     "interpreti": "Fred MacMurray, Barbara Stanwyck, Edward G. Robinson e Tom Powers",
-     "paese": "USA",
-     "durata": 106,
-     "anno": 1944,
-     "scheda": "https://it.wikipedia.org/wiki/La_fiamma_del_peccato"
+     "genere": "Drammatico",
+     "regia": "Ermanno Olmi",
+     "biglietti": "https://arlecchino.cinetecadimilano.18tickets.it/film/13888",
+     "interpreti": "Carlo Rota, Luigi Ornaghi, Francesca Moriggi e Omar Brignoli",
+     "paese": "Italia",
+     "durata": 175,
+     "anno": 1978,
+     "scheda": "https://it.wikipedia.org/wiki/L%27albero_degli_zoccoli"
     },
     {
-     "titolo": "Turner",
-     "orari": [
-      "15:00"
-     ],
+     "titolo": "L'incidente",
+     "orari": [],
      "giorni": {
-      "2026-12-27": [
+      "2026-12-31": [
+       "17:00"
+      ]
+     },
+     "versione": "Versione originale",
+     "genere": "Drammatico",
+     "regia": "Joseph Losey",
+     "biglietti": "https://arlecchino.cinetecadimilano.18tickets.it/film/133634",
+     "scheda": "https://it.wikipedia.org/wiki/L%27incidente_%28film_1967%29",
+     "interpreti": "Dirk Bogarde, Stanley Baker e Jacqueline Sassard",
+     "paese": "Regno Unito",
+     "durata": 106,
+     "anno": 1967
+    },
+    {
+     "titolo": "La donna del tenente francese",
+     "orari": [],
+     "giorni": {
+      "2026-12-30": [
+       "10:45"
+      ]
+     },
+     "versione": "Versione originale",
+     "genere": "Romantico, Drammatico",
+     "regia": "Karel Reisz",
+     "biglietti": "https://arlecchino.cinetecadimilano.18tickets.it/film/133567",
+     "scheda": "https://it.wikipedia.org/wiki/La_donna_del_tenente_francese_%28film%29",
+     "interpreti": "Meryl Streep, Jeremy Irons e David Warner",
+     "paese": "Regno Unito, Stati Uniti",
+     "durata": 119,
+     "anno": 1981
+    },
+    {
+     "titolo": "La fiamma del peccato",
+     "orari": [],
+     "giorni": {
+      "2027-01-01": [
        "15:00"
       ]
      },
      "versione": "Versione originale",
-     "genere": "Biografico, Drammatico",
-     "regia": "Mike Leigh",
-     "biglietti": "https://arlecchino.cinetecadimilano.18tickets.it/film/127076",
-     "interpreti": "Timothy Spall, Dorothy Atkinson, Marion Bailey e Paul Jesson",
-     "paese": "Gran Bretagna",
-     "durata": 149,
-     "anno": 2014,
-     "scheda": "https://it.wikipedia.org/wiki/Turner_%28film%29"
+     "genere": "Giallo, Poliziesco, Drammatico",
+     "regia": "Billy Wilder",
+     "biglietti": "https://arlecchino.cinetecadimilano.18tickets.it/film/134755",
+     "scheda": "https://it.wikipedia.org/wiki/La_fiamma_del_peccato",
+     "interpreti": "Fred MacMurray, Barbara Stanwyck e Edward G. Robinson",
+     "paese": "Stati Uniti",
+     "durata": 107,
+     "anno": 1944
     },
     {
-     "titolo": "Mamma Mia!",
+     "titolo": "Les Braves",
+     "orari": [],
+     "giorni": {
+      "2026-12-29": [
+       "21:00"
+      ]
+     },
+     "versione": "Versione originale",
+     "genere": "",
+     "regia": "",
+     "biglietti": "https://arlecchino.cinetecadimilano.18tickets.it/film/141552"
+    },
+    {
+     "titolo": "Lo Specchio",
      "orari": [
       "11:00"
      ],
      "giorni": {
-      "2026-12-27": [
+      "2026-12-28": [
+       "11:00"
+      ]
+     },
+     "versione": "Versione originale",
+     "genere": "Drammatico",
+     "regia": "Andrei Tarkovsky",
+     "biglietti": "https://arlecchino.cinetecadimilano.18tickets.it/film/24008",
+     "interpreti": "Anatoliy Solonitsyn, Alla Demidova, Yuriy Nazarov e Nikolaj Grinko",
+     "paese": "URSS",
+     "durata": 105,
+     "anno": 1974,
+     "scheda": "https://it.wikipedia.org/wiki/Lo_specchio_%28film_1975%29"
+    },
+    {
+     "titolo": "Messaggero d'amore",
+     "orari": [],
+     "giorni": {
+      "2026-12-30": [
+       "15:00"
+      ]
+     },
+     "versione": "Versione originale",
+     "genere": "Romantico, Drammatico",
+     "regia": "Joseph Losey",
+     "biglietti": "https://arlecchino.cinetecadimilano.18tickets.it/film/133632",
+     "scheda": "https://it.wikipedia.org/wiki/Messaggero_d%27amore",
+     "interpreti": "Julie Christie, Alan Bates e Margaret Leighton",
+     "paese": "Regno Unito",
+     "durata": 118,
+     "anno": 1971
+    },
+    {
+     "titolo": "Peterloo",
+     "orari": [],
+     "giorni": {
+      "2026-12-29": [
+       "18:30"
+      ]
+     },
+     "versione": "Versione originale",
+     "genere": "Storico, Drammatico",
+     "regia": "Mike Leigh",
+     "biglietti": "https://arlecchino.cinetecadimilano.18tickets.it/film/127077",
+     "scheda": "https://it.wikipedia.org/wiki/Peterloo_%28film%29",
+     "interpreti": "David Bamber, Alastair Mackenzie e Rory Kinnear",
+     "paese": "Regno Unito",
+     "durata": 154,
+     "anno": 2018
+    },
+    {
+     "titolo": "Plan 9 from Outer Space",
+     "orari": [],
+     "giorni": {
+      "2026-12-31": [
+       "21:30"
+      ],
+      "2027-01-01": [
+       "19:00"
+      ]
+     },
+     "versione": "Versione originale",
+     "genere": "Azione, Fantascienza, Horror",
+     "regia": "Ed Wood",
+     "biglietti": "https://arlecchino.cinetecadimilano.18tickets.it/film/134754",
+     "scheda": "https://it.wikipedia.org/wiki/Plan_9_from_Outer_Space",
+     "interpreti": "Tom Keene, Tor Johnson e Bunny Breckinridge",
+     "paese": "Stati Uniti",
+     "durata": 79,
+     "anno": 1957
+    },
+    {
+     "titolo": "Quando muore una stella",
+     "orari": [],
+     "giorni": {
+      "2026-12-29": [
+       "11:00"
+      ]
+     },
+     "versione": "Versione originale",
+     "genere": "Drammatico",
+     "regia": "Robert Aldrich",
+     "biglietti": "https://arlecchino.cinetecadimilano.18tickets.it/film/105396",
+     "scheda": "https://it.wikipedia.org/wiki/Quando_muore_una_stella",
+     "interpreti": "Peter Finch, Kim Novak e Ernest Borgnine",
+     "paese": "Stati Uniti",
+     "durata": 130,
+     "anno": 1968
+    },
+    {
+     "titolo": "Ryuichi Sakamoto: Opus",
+     "orari": [],
+     "giorni": {
+      "2026-12-29": [
+       "14:30"
+      ]
+     },
+     "versione": "Versione originale",
+     "genere": "",
+     "regia": "",
+     "biglietti": "https://arlecchino.cinetecadimilano.18tickets.it/film/55059"
+    },
+    {
+     "titolo": "The Debut - La grande occasione",
+     "orari": [],
+     "giorni": {
+      "2026-12-30": [
+       "20:45"
+      ]
+     },
+     "versione": "Versione originale",
+     "genere": "Musicale",
+     "regia": "Jesse Eisenberg",
+     "biglietti": "https://arlecchino.cinetecadimilano.18tickets.it/film/142708",
+     "scheda": "https://it.wikipedia.org/wiki/The_Debut_-_La_grande_occasione",
+     "interpreti": "Julianne Moore, Paul Giamatti e Halle Bailey",
+     "paese": "Stati Uniti",
+     "durata": 105,
+     "anno": 2026
+    },
+    {
+     "titolo": "Ultimo tango a Parigi",
+     "orari": [
+      "21:15"
+     ],
+     "giorni": {
+      "2026-12-28": [
+       "21:15"
+      ]
+     },
+     "versione": "Versione originale",
+     "genere": "Drammatico",
+     "regia": "Bernardo Bertolucci",
+     "biglietti": "https://arlecchino.cinetecadimilano.18tickets.it/film/110334",
+     "interpreti": "Marlon Brando, Maria Schneider, Maria Michi e Giovanna Galletti",
+     "paese": "Italia",
+     "durata": 132,
+     "anno": 1972,
+     "scheda": "https://it.wikipedia.org/wiki/Ultimo_tango_a_Parigi"
+    },
+    {
+     "titolo": "Venere in pigiama",
+     "orari": [],
+     "giorni": {
+      "2027-01-01": [
        "11:00"
       ]
      },
      "versione": "Versione originale",
      "genere": "Commedia",
-     "regia": "Phyllida Lloyd",
-     "biglietti": "https://arlecchino.cinetecadimilano.18tickets.it/film/30412",
-     "interpreti": "Meryl Streep, Pierce Brosnan, Colin Firth e Stellan Skarsgård",
-     "paese": "USA",
-     "durata": 108,
-     "anno": 2008,
-     "scheda": "https://it.wikipedia.org/wiki/Mamma_Mia%21_%28film%29"
+     "regia": "Michael Gordon",
+     "biglietti": "https://arlecchino.cinetecadimilano.18tickets.it/film/105395",
+     "scheda": "https://it.wikipedia.org/wiki/Venere_in_pigiama",
+     "interpreti": "Kim Novak, James Garner e Tony Randall",
+     "paese": "Stati Uniti",
+     "durata": 112,
+     "anno": 1962
     }
    ],
    "cinemap": "https://www.cinemap.it/milano/cinema/cineteca-arlecchino-milano",
@@ -2057,7 +3501,15 @@
       "20:20"
      ],
      "giorni": {
-      "2026-12-27": [
+      "2026-12-28": [
+       "14:30",
+       "20:20"
+      ],
+      "2026-12-29": [
+       "14:30",
+       "20:20"
+      ],
+      "2026-12-30": [
        "14:30",
        "20:20"
       ]
@@ -2073,35 +3525,21 @@
      "scheda": "https://it.wikipedia.org/wiki/Fjord_%28film%29"
     },
     {
-     "titolo": "Wild Horse Nine",
-     "orari": [
-      "17:30",
-      "20:30"
-     ],
-     "giorni": {
-      "2026-12-27": [
-       "17:30",
-       "20:30"
-      ]
-     },
-     "versione": "",
-     "genere": "Commedia, Drammatico",
-     "regia": "Martin McDonagh",
-     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/MI/5742",
-     "interpreti": "Sam Rockwell, Parker Posey e Steve Buscemi",
-     "anno": 2026,
-     "paese": "Regno Unito",
-     "durata": 118,
-     "scheda": "https://it.wikipedia.org/wiki/Wild_Horse_Nine"
-    },
-    {
      "titolo": "Radio Praga - Le onde della libertà",
      "orari": [
       "14:30",
       "17:30"
      ],
      "giorni": {
-      "2026-12-27": [
+      "2026-12-28": [
+       "14:30",
+       "17:30"
+      ],
+      "2026-12-29": [
+       "14:30",
+       "17:30"
+      ],
+      "2026-12-30": [
        "14:30",
        "17:30"
       ]
@@ -2115,6 +3553,36 @@
      "durata": 131,
      "anno": 2026,
      "scheda": "https://it.wikipedia.org/wiki/Radio_Praga_-_Le_onde_della_libert%C3%A0"
+    },
+    {
+     "titolo": "Wild Horse Nine",
+     "orari": [
+      "17:30",
+      "20:30"
+     ],
+     "giorni": {
+      "2026-12-28": [
+       "17:30",
+       "20:30"
+      ],
+      "2026-12-29": [
+       "17:30",
+       "20:30"
+      ],
+      "2026-12-30": [
+       "17:30",
+       "20:30"
+      ]
+     },
+     "versione": "",
+     "genere": "Commedia, Drammatico",
+     "regia": "Martin McDonagh",
+     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/MI/5742",
+     "interpreti": "Sam Rockwell, Parker Posey e Steve Buscemi",
+     "anno": 2026,
+     "paese": "Regno Unito",
+     "durata": 118,
+     "scheda": "https://it.wikipedia.org/wiki/Wild_Horse_Nine"
     }
    ],
    "cinemap": "https://www.cinemap.it/milano/cinema/centrale-milano",
@@ -2137,13 +3605,23 @@
       "21:30"
      ],
      "giorni": {
-      "2026-12-27": [
+      "2026-12-28": [
+       "14:30",
+       "18:00",
+       "21:30"
+      ],
+      "2026-12-29": [
+       "14:30",
+       "18:00",
+       "21:30"
+      ],
+      "2026-12-30": [
        "14:30",
        "18:00",
        "21:30"
       ]
      },
-     "versione": "Versione originale",
+     "versione": "Versione originale (solo ore 21:30)",
      "genere": "Azione, Fantascienza",
      "regia": "Anthony Russo e Joe Russo",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/MI/5062",
@@ -2158,14 +3636,26 @@
      "orari": [
       "14:40",
       "17:00",
-      "19:10",
+      "19:00",
       "21:40"
      ],
      "giorni": {
-      "2026-12-27": [
+      "2026-12-28": [
        "14:40",
        "17:00",
-       "19:10",
+       "19:00",
+       "21:40"
+      ],
+      "2026-12-29": [
+       "14:40",
+       "17:00",
+       "19:00",
+       "21:40"
+      ],
+      "2026-12-30": [
+       "14:40",
+       "17:00",
+       "19:00",
        "21:40"
       ]
      },
@@ -2184,16 +3674,26 @@
      "orari": [
       "15:00",
       "16:35",
-      "21:15"
+      "21:00"
      ],
      "giorni": {
-      "2026-12-27": [
+      "2026-12-28": [
        "15:00",
        "16:35",
-       "21:15"
+       "21:00"
+      ],
+      "2026-12-29": [
+       "15:00",
+       "16:35",
+       "21:00"
+      ],
+      "2026-12-30": [
+       "15:00",
+       "16:35",
+       "21:00"
       ]
      },
-     "versione": "Versione originale",
+     "versione": "Versione originale (solo ore 21:00)",
      "genere": "Azione, Drammatico, Fantascienza",
      "regia": "Denis Villeneuve",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/MI/5062",
@@ -2212,8 +3712,20 @@
       "21:30"
      ],
      "giorni": {
-      "2026-12-27": [
+      "2026-12-28": [
        "14:40",
+       "17:20",
+       "19:25",
+       "21:30"
+      ],
+      "2026-12-29": [
+       "14:30",
+       "17:20",
+       "19:25",
+       "21:30"
+      ],
+      "2026-12-30": [
+       "14:30",
        "17:20",
        "19:25",
        "21:30"
@@ -2238,7 +3750,19 @@
       "21:40"
      ],
      "giorni": {
-      "2026-12-27": [
+      "2026-12-28": [
+       "14:40",
+       "16:40",
+       "19:10",
+       "21:40"
+      ],
+      "2026-12-29": [
+       "14:40",
+       "16:40",
+       "19:10",
+       "21:40"
+      ],
+      "2026-12-30": [
        "14:40",
        "16:40",
        "19:10",
@@ -2263,7 +3787,19 @@
       "21:40"
      ],
      "giorni": {
-      "2026-12-27": [
+      "2026-12-28": [
+       "14:40",
+       "17:10",
+       "19:35",
+       "21:40"
+      ],
+      "2026-12-29": [
+       "14:40",
+       "17:10",
+       "19:35",
+       "21:40"
+      ],
+      "2026-12-30": [
        "14:40",
        "17:10",
        "19:35",
@@ -2308,7 +3844,7 @@
      "durata": 150,
      "anno": 2026,
      "giorni": {
-      "2026-12-27": [
+      "2026-12-28": [
        "11:30",
        "15:00",
        "18:00",
@@ -2322,9 +3858,7 @@
      "titolo": "Bentornati al Sud",
      "orari": [
       "11:30",
-      "13:00",
       "13:30",
-      "14:30",
       "15:20",
       "17:15",
       "19:30",
@@ -2337,11 +3871,9 @@
      "durata": 103,
      "anno": 2026,
      "giorni": {
-      "2026-12-27": [
+      "2026-12-28": [
        "11:30",
-       "13:00",
        "13:30",
-       "14:30",
        "15:20",
        "17:15",
        "19:30",
@@ -2365,7 +3897,7 @@
      "durata": 150,
      "anno": 2026,
      "giorni": {
-      "2026-12-27": [
+      "2026-12-28": [
        "11:30",
        "14:30",
        "17:10"
@@ -2390,7 +3922,7 @@
      "durata": 136,
      "anno": 2026,
      "giorni": {
-      "2026-12-27": [
+      "2026-12-28": [
        "11:30",
        "14:45",
        "16:30",
@@ -2413,32 +3945,13 @@
      "durata": 97,
      "anno": 2026,
      "giorni": {
-      "2026-12-27": [
+      "2026-12-28": [
        "19:45",
        "21:40"
       ]
      },
      "paese": "Italia",
      "scheda": "https://it.wikipedia.org/wiki/Salute%21_%28film%29"
-    },
-    {
-     "titolo": "Shrek",
-     "orari": [
-      "11:30"
-     ],
-     "versione": "",
-     "genere": "Animazione, Ragazzi",
-     "regia": "Andrew Adamson , Vicky Jenson e Scott Marshall",
-     "interpreti": "Mike Myers, Eddie Murphy e Cameron Diaz",
-     "durata": 90,
-     "anno": 2001,
-     "giorni": {
-      "2026-12-27": [
-       "11:30"
-      ]
-     },
-     "scheda": "https://it.wikipedia.org/wiki/Shrek_%28film%29",
-     "paese": "USA"
     }
    ],
    "cinemap": "https://www.cinemap.it/milano/cinema/ducale-milano",
@@ -2460,7 +3973,15 @@
       "21:30"
      ],
      "giorni": {
-      "2026-12-27": [
+      "2026-12-28": [
+       "14:40",
+       "21:30"
+      ],
+      "2026-12-29": [
+       "14:40",
+       "21:30"
+      ],
+      "2026-12-30": [
        "14:40",
        "21:30"
       ]
@@ -2476,12 +3997,31 @@
      "scheda": "https://it.wikipedia.org/wiki/Bentornati_al_Sud"
     },
     {
+     "titolo": "Cambiare l'acqua ai fiori",
+     "orari": [],
+     "giorni": {
+      "2026-12-31": [
+       "21:30"
+      ]
+     },
+     "versione": "",
+     "genere": "",
+     "regia": "",
+     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/MI/5064"
+    },
+    {
      "titolo": "Dune - Parte tre",
      "orari": [
       "21:00"
      ],
      "giorni": {
-      "2026-12-27": [
+      "2026-12-28": [
+       "21:00"
+      ],
+      "2026-12-29": [
+       "21:00"
+      ],
+      "2026-12-30": [
        "21:00"
       ]
      },
@@ -2496,13 +4036,39 @@
      "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre"
     },
     {
+     "titolo": "Elsinore",
+     "orari": [],
+     "giorni": {
+      "2026-12-31": [
+       "21:30"
+      ]
+     },
+     "versione": "Versione originale",
+     "genere": "Biografico, Drammatico",
+     "regia": "Simon Stone",
+     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/MI/5064",
+     "scheda": "https://it.wikipedia.org/wiki/Elsinore_%28film%29",
+     "interpreti": "Andrew Scott, Olivia Colman e Billie Piper",
+     "paese": "Regno Unito, Stati Uniti",
+     "anno": 2026,
+     "durata": 111
+    },
+    {
      "titolo": "I Swear",
      "orari": [
       "14:45",
       "21:30"
      ],
      "giorni": {
-      "2026-12-27": [
+      "2026-12-28": [
+       "14:45",
+       "21:30"
+      ],
+      "2026-12-29": [
+       "14:45",
+       "21:30"
+      ],
+      "2026-12-30": [
        "14:45",
        "21:30"
       ]
@@ -2518,19 +4084,45 @@
      "scheda": "https://it.wikipedia.org/wiki/I_Swear_%28film%29"
     },
     {
+     "titolo": "La bola negra",
+     "orari": [],
+     "giorni": {
+      "2026-12-31": [
+       "21:00"
+      ]
+     },
+     "versione": "Versione originale",
+     "genere": "Drammatico, Storico, Romantico",
+     "regia": "Javier Calvo e Javier Ambrossi",
+     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/MI/5064",
+     "scheda": "https://it.wikipedia.org/wiki/La_bola_negra",
+     "interpreti": "Guitarricadelafuente, Miguel Bernardeau e Carlos González",
+     "paese": "Spagna, Francia",
+     "durata": 159,
+     "anno": 2026
+    },
+    {
      "titolo": "La venere elettrica",
      "orari": [
       "17:00",
       "19:10"
      ],
      "giorni": {
-      "2026-12-27": [
+      "2026-12-28": [
+       "17:00",
+       "19:10"
+      ],
+      "2026-12-29": [
+       "17:00",
+       "19:10"
+      ],
+      "2026-12-30": [
        "17:00",
        "19:10"
       ]
      },
      "versione": "",
-     "genere": "Commedia",
+     "genere": "Commedia, Romantico",
      "regia": "Pierre Salvadori",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/MI/5064",
      "interpreti": "Pio Marmaï, Anaïs Demoustier e Gilles Lellouche",
@@ -2547,10 +4139,25 @@
       "21:30"
      ],
      "giorni": {
-      "2026-12-27": [
+      "2026-12-28": [
        "14:40",
        "16:45",
        "19:15",
+       "21:30"
+      ],
+      "2026-12-29": [
+       "14:40",
+       "16:45",
+       "19:15",
+       "21:30"
+      ],
+      "2026-12-30": [
+       "14:40",
+       "16:45",
+       "19:15",
+       "21:30"
+      ],
+      "2026-12-31": [
        "21:30"
       ]
      },
@@ -2571,7 +4178,17 @@
       "19:00"
      ],
      "giorni": {
-      "2026-12-27": [
+      "2026-12-28": [
+       "14:50",
+       "16:55",
+       "19:00"
+      ],
+      "2026-12-29": [
+       "14:50",
+       "16:55",
+       "19:00"
+      ],
+      "2026-12-30": [
        "14:50",
        "16:55",
        "19:00"
@@ -2595,7 +4212,17 @@
       "19:25"
      ],
      "giorni": {
-      "2026-12-27": [
+      "2026-12-28": [
+       "14:50",
+       "17:05",
+       "19:25"
+      ],
+      "2026-12-29": [
+       "14:50",
+       "17:05",
+       "19:25"
+      ],
+      "2026-12-30": [
        "14:50",
        "17:05",
        "19:25"
@@ -2612,6 +4239,24 @@
      "scheda": "https://it.wikipedia.org/wiki/Succeder%C3%A0_questa_notte"
     },
     {
+     "titolo": "The Debut - La grande occasione",
+     "orari": [],
+     "giorni": {
+      "2026-12-31": [
+       "21:30"
+      ]
+     },
+     "versione": "",
+     "genere": "Musicale",
+     "regia": "Jesse Eisenberg",
+     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/MI/5064",
+     "scheda": "https://it.wikipedia.org/wiki/The_Debut_-_La_grande_occasione",
+     "interpreti": "Julianne Moore, Paul Giamatti e Halle Bailey",
+     "paese": "Stati Uniti",
+     "durata": 105,
+     "anno": 2026
+    },
+    {
      "titolo": "Un talento per il crimine",
      "orari": [
       "17:15",
@@ -2619,7 +4264,17 @@
       "21:40"
      ],
      "giorni": {
-      "2026-12-27": [
+      "2026-12-28": [
+       "17:15",
+       "19:25",
+       "21:40"
+      ],
+      "2026-12-29": [
+       "17:15",
+       "19:25",
+       "21:40"
+      ],
+      "2026-12-30": [
        "17:15",
        "19:25",
        "21:40"
@@ -2651,17 +4306,21 @@
     {
      "titolo": "La venere elettrica",
      "orari": [
-      "17:15",
-      "21:30"
+      "16:00"
      ],
      "giorni": {
-      "2026-12-27": [
-       "17:15",
-       "21:30"
+      "2026-12-28": [
+       "16:00"
+      ],
+      "2026-12-29": [
+       "16:00"
+      ],
+      "2026-12-30": [
+       "16:00"
       ]
      },
-     "versione": "",
-     "genere": "Commedia",
+     "versione": "Versione originale",
+     "genere": "Commedia, Romantico",
      "regia": "Pierre Salvadori",
      "biglietti": "https://www.progettolumiere.it/mexico/",
      "interpreti": "Pio Marmaï, Anaïs Demoustier e Gilles Lellouche",
@@ -2670,33 +4329,26 @@
      "paese": "Francia"
     },
     {
-     "titolo": "Un talento per il crimine",
-     "orari": [
-      "19:40"
-     ],
+     "titolo": "Les Braves",
+     "orari": [],
      "giorni": {
-      "2026-12-27": [
-       "19:40"
+      "2026-12-29": [
+       "21:00"
       ]
      },
-     "versione": "",
-     "genere": "Drammatico",
-     "regia": "Anton Corbijn",
-     "biglietti": "https://www.progettolumiere.it/mexico/",
-     "interpreti": "Helen Mirren, Olivia Cooke, Alden Ehrenreich e Juliet Stevenson",
-     "paese": "Australia",
-     "durata": 106,
-     "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Un_talento_per_il_crimine"
+     "versione": "Versione originale",
+     "genere": "",
+     "regia": "",
+     "biglietti": "https://www.progettolumiere.it/mexico/"
     },
     {
      "titolo": "Nella gioia e nel dolore",
      "orari": [
-      "14:45"
+      "18:30"
      ],
      "giorni": {
-      "2026-12-27": [
-       "14:45"
+      "2026-12-28": [
+       "18:30"
       ]
      },
      "versione": "",
@@ -2707,6 +4359,47 @@
      "anno": 2026,
      "paese": "Italia",
      "durata": 136
+    },
+    {
+     "titolo": "The Debut - La grande occasione",
+     "orari": [],
+     "giorni": {
+      "2026-12-30": [
+       "18:30"
+      ]
+     },
+     "versione": "",
+     "genere": "Musicale",
+     "regia": "Jesse Eisenberg",
+     "biglietti": "https://www.progettolumiere.it/mexico/",
+     "scheda": "https://it.wikipedia.org/wiki/The_Debut_-_La_grande_occasione",
+     "interpreti": "Julianne Moore, Paul Giamatti e Halle Bailey",
+     "paese": "Stati Uniti",
+     "durata": 105,
+     "anno": 2026
+    },
+    {
+     "titolo": "Un talento per il crimine",
+     "orari": [
+      "21:00"
+     ],
+     "giorni": {
+      "2026-12-28": [
+       "21:00"
+      ],
+      "2026-12-30": [
+       "21:00"
+      ]
+     },
+     "versione": "Versione originale",
+     "genere": "Drammatico",
+     "regia": "Anton Corbijn",
+     "biglietti": "https://www.progettolumiere.it/mexico/",
+     "interpreti": "Helen Mirren, Olivia Cooke, Alden Ehrenreich e Juliet Stevenson",
+     "paese": "Australia",
+     "durata": 106,
+     "anno": 2026,
+     "scheda": "https://it.wikipedia.org/wiki/Un_talento_per_il_crimine"
     }
    ],
    "cinemap": "https://www.cinemap.it/milano/cinema/mexico-milano",
@@ -2734,14 +4427,22 @@
     {
      "titolo": "Bentornati al Sud",
      "orari": [
-      "11:10",
       "16:10",
       "20:35",
       "22:50"
      ],
      "giorni": {
-      "2026-12-27": [
-       "11:10",
+      "2026-12-28": [
+       "16:10",
+       "20:35",
+       "22:50"
+      ],
+      "2026-12-29": [
+       "16:10",
+       "20:35",
+       "22:50"
+      ],
+      "2026-12-30": [
        "16:10",
        "20:35",
        "22:50"
@@ -2765,7 +4466,17 @@
       "19:35"
      ],
      "giorni": {
-      "2026-12-27": [
+      "2026-12-28": [
+       "14:15",
+       "16:55",
+       "19:35"
+      ],
+      "2026-12-29": [
+       "14:15",
+       "16:55",
+       "19:35"
+      ],
+      "2026-12-30": [
        "14:15",
        "16:55",
        "19:35"
@@ -2783,14 +4494,22 @@
     {
      "titolo": "Salute!",
      "orari": [
-      "11:30",
       "14:00",
       "18:25",
       "22:20"
      ],
      "giorni": {
-      "2026-12-27": [
-       "11:30",
+      "2026-12-28": [
+       "14:00",
+       "18:25",
+       "22:20"
+      ],
+      "2026-12-29": [
+       "14:00",
+       "18:25",
+       "22:20"
+      ],
+      "2026-12-30": [
        "14:00",
        "18:25",
        "22:20"
@@ -2833,13 +4552,28 @@
       "21:30"
      ],
      "giorni": {
-      "2026-12-27": [
+      "2026-12-28": [
        "15:10",
        "18:20",
        "21:30"
+      ],
+      "2026-12-29": [
+       "15:10",
+       "18:20",
+       "21:30"
+      ],
+      "2026-12-30": [
+       "15:10",
+       "18:20",
+       "21:30"
+      ],
+      "2026-12-31": [
+       "14:30",
+       "17:30",
+       "20:30"
       ]
      },
-     "versione": "",
+     "versione": "Versione originale (solo ore 21:30)",
      "genere": "Azione, Fantascienza",
      "regia": "Anthony Russo e Joe Russo",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/MI/5351",
@@ -2857,13 +4591,28 @@
       "21:30"
      ],
      "giorni": {
-      "2026-12-27": [
+      "2026-12-28": [
        "15:30",
        "18:30",
        "21:30"
+      ],
+      "2026-12-29": [
+       "15:30",
+       "18:30",
+       "21:30"
+      ],
+      "2026-12-30": [
+       "15:30",
+       "18:30",
+       "21:30"
+      ],
+      "2026-12-31": [
+       "14:30",
+       "17:30",
+       "20:30"
       ]
      },
-     "versione": "",
+     "versione": "Versione originale (solo ore 21:30)",
      "genere": "Azione, Drammatico, Fantascienza",
      "regia": "Denis Villeneuve",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/MI/5351",
@@ -2881,10 +4630,24 @@
       "21:30"
      ],
      "giorni": {
-      "2026-12-27": [
+      "2026-12-28": [
        "16:00",
        "18:45",
        "21:30"
+      ],
+      "2026-12-29": [
+       "16:00",
+       "18:45"
+      ],
+      "2026-12-30": [
+       "16:00",
+       "18:45",
+       "21:30"
+      ],
+      "2026-12-31": [
+       "15:00",
+       "17:45",
+       "20:30"
       ]
      },
      "versione": "",
@@ -2922,12 +4685,16 @@
     {
      "titolo": "Nella gioia e nel dolore",
      "orari": [
-      "14:45",
-      "21:00"
+      "18:30"
      ],
      "giorni": {
-      "2026-12-27": [
-       "14:45",
+      "2026-12-28": [
+       "18:30"
+      ],
+      "2026-12-29": [
+       "14:45"
+      ],
+      "2026-12-30": [
        "21:00"
       ]
      },
@@ -2943,13 +4710,21 @@
     {
      "titolo": "Salute!",
      "orari": [
-      "17:15",
-      "19:10"
+      "16:30",
+      "21:00"
      ],
      "giorni": {
-      "2026-12-27": [
+      "2026-12-28": [
+       "16:30",
+       "21:00"
+      ],
+      "2026-12-29": [
        "17:15",
        "19:10"
+      ],
+      "2026-12-30": [
+       "15:00",
+       "19:00"
       ]
      },
      "versione": "",
@@ -2961,6 +4736,24 @@
      "paese": "Italia",
      "durata": 97,
      "scheda": "https://it.wikipedia.org/wiki/Salute%21_%28film%29"
+    },
+    {
+     "titolo": "The Debut - La grande occasione",
+     "orari": [],
+     "giorni": {
+      "2026-12-30": [
+       "17:00"
+      ]
+     },
+     "versione": "",
+     "genere": "Musicale",
+     "regia": "Jesse Eisenberg",
+     "biglietti": "https://www.progettolumiere.it/palestrina/",
+     "scheda": "https://it.wikipedia.org/wiki/The_Debut_-_La_grande_occasione",
+     "interpreti": "Julianne Moore, Paul Giamatti e Halle Bailey",
+     "paese": "Stati Uniti",
+     "durata": 105,
+     "anno": 2026
     }
    ],
    "cinemap": "https://www.cinemap.it/milano/cinema/palestrina-milano",
@@ -2983,8 +4776,18 @@
       "21:30"
      ],
      "giorni": {
-      "2026-12-27": [
+      "2026-12-28": [
        "15:30",
+       "18:30",
+       "21:30"
+      ],
+      "2026-12-29": [
+       "15:30",
+       "18:30",
+       "21:30"
+      ],
+      "2026-12-30": [
+       "15:31",
        "18:30",
        "21:30"
       ]
@@ -3008,7 +4811,19 @@
       "21:00"
      ],
      "giorni": {
-      "2026-12-27": [
+      "2026-12-28": [
+       "14:20",
+       "16:50",
+       "19:10",
+       "21:00"
+      ],
+      "2026-12-29": [
+       "14:20",
+       "16:50",
+       "19:10",
+       "21:00"
+      ],
+      "2026-12-30": [
        "14:20",
        "16:50",
        "19:10",
@@ -3033,8 +4848,18 @@
       "21:30"
      ],
      "giorni": {
-      "2026-12-27": [
+      "2026-12-28": [
        "15:00",
+       "18:00",
+       "21:30"
+      ],
+      "2026-12-29": [
+       "15:00",
+       "18:00",
+       "21:30"
+      ],
+      "2026-12-30": [
+       "15:01",
        "18:00",
        "21:30"
       ]
@@ -3072,13 +4897,46 @@
    "fonte": "https://movieplayer.it/cinema/uci-cinemas-bicocca_773/",
    "film": [
     {
+     "titolo": "Angry Birds 3 - Terremoto in famiglia",
+     "orari": [],
+     "giorni": {
+      "2026-12-31": [
+       "11:30",
+       "14:10",
+       "16:50"
+      ],
+      "2027-01-01": [
+       "14:10",
+       "16:50",
+       "19:30"
+      ],
+      "2027-01-02": [
+       "11:30",
+       "14:10",
+       "16:50",
+       "19:30"
+      ],
+      "2027-01-03": [
+       "11:30",
+       "14:10",
+       "16:50",
+       "19:30"
+      ]
+     },
+     "versione": "",
+     "genere": "Commedia",
+     "regia": "John Rice",
+     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/MI/5068",
+     "scheda": "https://it.wikipedia.org/wiki/Angry_Birds_3_-_Terremoto_in_famiglia",
+     "paese": "Stati Uniti",
+     "anno": 2026
+    },
+    {
      "titolo": "Avengers: Doomsday",
      "orari": [
-      "09:40",
       "11:20",
       "12:10",
       "12:40",
-      "13:00",
       "13:30",
       "14:10",
       "15:10",
@@ -3086,20 +4944,17 @@
       "17:20",
       "17:40",
       "18:40",
-      "20:10",
-      "20:20",
+      "19:50",
       "20:30",
       "21:20",
       "22:20",
       "23:20"
      ],
      "giorni": {
-      "2026-12-27": [
-       "09:40",
+      "2026-12-28": [
        "11:20",
        "12:10",
        "12:40",
-       "13:00",
        "13:30",
        "14:10",
        "15:10",
@@ -3107,15 +4962,47 @@
        "17:20",
        "17:40",
        "18:40",
+       "19:50",
+       "20:30",
+       "21:20",
+       "22:20",
+       "23:20"
+      ],
+      "2026-12-29": [
+       "11:20",
+       "11:30",
+       "12:40",
+       "13:30",
+       "14:10",
+       "15:10",
+       "16:40",
+       "17:20",
+       "17:40",
+       "18:40",
        "20:10",
-       "20:20",
+       "20:30",
+       "21:20",
+       "22:20"
+      ],
+      "2026-12-30": [
+       "11:20",
+       "12:10",
+       "12:40",
+       "13:30",
+       "14:10",
+       "15:10",
+       "16:10",
+       "17:20",
+       "17:40",
+       "18:40",
+       "19:50",
        "20:30",
        "21:20",
        "22:20",
        "23:20"
       ]
      },
-     "versione": "Versione originale (solo ore 20:30)",
+     "versione": "Versione originale (solo ore 11:20, 12:10, 15:10, 17:40, 20:30)",
      "genere": "Azione, Fantascienza",
      "regia": "Anthony Russo e Joe Russo",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/MI/5068",
@@ -3130,10 +5017,9 @@
      "orari": [
       "10:30",
       "11:40",
-      "13:40",
+      "14:00",
       "15:00",
       "16:30",
-      "17:30",
       "18:30",
       "19:30",
       "20:00",
@@ -3143,13 +5029,12 @@
       "23:10"
      ],
      "giorni": {
-      "2026-12-27": [
+      "2026-12-28": [
        "10:30",
        "11:40",
-       "13:40",
+       "14:00",
        "15:00",
        "16:30",
-       "17:30",
        "18:30",
        "19:30",
        "20:00",
@@ -3157,6 +5042,40 @@
        "22:15",
        "22:40",
        "23:10"
+      ],
+      "2026-12-29": [
+       "10:30",
+       "11:40",
+       "14:00",
+       "15:00",
+       "16:30",
+       "18:30",
+       "19:30",
+       "20:00",
+       "21:30",
+       "22:15",
+       "22:40",
+       "23:50"
+      ],
+      "2026-12-30": [
+       "10:30",
+       "11:40",
+       "14:00",
+       "15:00",
+       "16:30",
+       "18:30",
+       "19:30",
+       "20:00",
+       "21:30",
+       "22:15",
+       "22:40",
+       "23:50"
+      ],
+      "2026-12-31": [
+       "10:30",
+       "16:30",
+       "20:00",
+       "22:40"
       ]
      },
      "versione": "",
@@ -3170,9 +5089,22 @@
      "scheda": "https://it.wikipedia.org/wiki/Bentornati_al_Sud"
     },
     {
+     "titolo": "Bts W.t. 'Arirang' in Jakarta:live",
+     "orari": [],
+     "giorni": {
+      "2026-12-29": [
+       "12:45"
+      ]
+     },
+     "versione": "Versione originale",
+     "genere": "",
+     "regia": "",
+     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/MI/5068"
+    },
+    {
      "titolo": "Dune - Parte tre",
      "orari": [
-      "10:00",
+      "11:00",
       "11:30",
       "12:45",
       "14:40",
@@ -3185,8 +5117,8 @@
       "22:30"
      ],
      "giorni": {
-      "2026-12-27": [
-       "10:00",
+      "2026-12-28": [
+       "11:00",
        "11:30",
        "12:45",
        "14:40",
@@ -3197,9 +5129,32 @@
        "21:10",
        "21:40",
        "22:30"
+      ],
+      "2026-12-29": [
+       "10:00",
+       "12:45",
+       "14:40",
+       "15:20",
+       "16:15",
+       "18:10",
+       "20:20",
+       "21:10",
+       "21:40"
+      ],
+      "2026-12-30": [
+       "11:00",
+       "11:30",
+       "12:45",
+       "14:40",
+       "15:20",
+       "16:15",
+       "18:10",
+       "20:20",
+       "21:10",
+       "21:40"
       ]
      },
-     "versione": "Versione originale (solo ore 21:10)",
+     "versione": "Versione originale (solo ore 11:00, 11:30, 12:45, 15:20, 21:10)",
      "genere": "Azione, Drammatico, Fantascienza",
      "regia": "Denis Villeneuve",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/MI/5068",
@@ -3210,142 +5165,23 @@
      "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre"
     },
     {
-     "titolo": "Jumanji: Open World",
-     "orari": [
-      "10:20",
-      "10:50",
-      "11:35",
-      "12:30",
-      "13:45",
-      "14:00",
-      "15:30",
-      "16:20",
-      "16:40",
-      "17:00",
-      "17:40",
-      "18:00",
-      "19:10",
-      "19:40",
-      "20:10",
-      "21:00",
-      "22:10",
-      "22:50"
-     ],
-     "giorni": {
-      "2026-12-27": [
-       "10:20",
-       "10:50",
-       "11:35",
-       "12:30",
-       "13:45",
-       "14:00",
-       "15:30",
-       "16:20",
-       "16:40",
-       "17:00",
-       "17:40",
-       "18:00",
-       "19:10",
-       "19:40",
-       "20:10",
-       "21:00",
-       "22:10",
-       "22:50"
-      ]
-     },
-     "versione": "Versione originale (solo ore 19:40)",
-     "genere": "Azione, Avventura, Commedia",
-     "regia": "Jake Kasdan",
-     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/MI/5068",
-     "interpreti": "Dwayne Johnson, Karen Gillan e Jack Black",
-     "durata": 126,
-     "anno": 2026,
-     "paese": "USA",
-     "scheda": "https://it.wikipedia.org/wiki/Jumanji%3A_Open_World"
-    },
-    {
-     "titolo": "Nella gioia e nel dolore",
-     "orari": [
-      "10:55",
-      "14:30",
-      "17:50",
-      "21:15"
-     ],
-     "giorni": {
-      "2026-12-27": [
-       "10:55",
-       "14:30",
-       "17:50",
-       "21:15"
-      ]
-     },
-     "versione": "",
-     "genere": "Drammatico",
-     "regia": "Ferzan Ozpetek",
-     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/MI/5068",
-     "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero",
-     "anno": 2026,
-     "paese": "Italia",
-     "durata": 136
-    },
-    {
-     "titolo": "Salute!",
-     "orari": [
-      "14:05",
-      "16:50",
-      "19:20",
-      "22:00"
-     ],
-     "giorni": {
-      "2026-12-27": [
-       "14:05",
-       "16:50",
-       "19:20",
-       "22:00"
-      ]
-     },
-     "versione": "",
-     "genere": "Commedia",
-     "regia": "Riccardo Milani",
-     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/MI/5068",
-     "interpreti": "Antonio Albanese, Marina Confalone e Leo Gullotta",
-     "anno": 2026,
-     "paese": "Italia",
-     "durata": 97,
-     "scheda": "https://it.wikipedia.org/wiki/Salute%21_%28film%29"
-    },
-    {
-     "titolo": "Scrooge e gli spiriti del Natale",
-     "orari": [
-      "11:45",
-      "17:20",
-      "20:20"
-     ],
-     "giorni": {
-      "2026-12-27": [
-       "11:45",
-       "17:20",
-       "20:20"
-      ]
-     },
-     "versione": "",
-     "genere": "Drammatico, Fantasy",
-     "regia": "Ti West",
-     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/MI/5068",
-     "interpreti": "Johnny Depp, Sam Claflin e Daisy Ridley",
-     "anno": 2026,
-     "paese": "USA",
-     "durata": 116,
-     "scheda": "https://it.wikipedia.org/wiki/Scrooge_e_gli_spiriti_del_Natale"
-    },
-    {
      "titolo": "Hexe - Il regno delle streghe",
      "orari": [
       "10:45",
-      "14:50"
+      "14:50",
+      "17:45"
      ],
      "giorni": {
-      "2026-12-27": [
+      "2026-12-28": [
+       "10:45",
+       "14:50",
+       "17:45"
+      ],
+      "2026-12-29": [
+       "10:45",
+       "14:50"
+      ],
+      "2026-12-30": [
        "10:45",
        "14:50"
       ]
@@ -3366,7 +5202,13 @@
       "13:50"
      ],
      "giorni": {
-      "2026-12-27": [
+      "2026-12-28": [
+       "13:50"
+      ],
+      "2026-12-29": [
+       "13:50"
+      ],
+      "2026-12-30": [
        "13:50"
       ]
      },
@@ -3383,11 +5225,17 @@
     {
      "titolo": "Il re dei re - La più grande storia mai raccontata",
      "orari": [
-      "09:50"
+      "10:20"
      ],
      "giorni": {
-      "2026-12-27": [
-       "09:50"
+      "2026-12-28": [
+       "10:20"
+      ],
+      "2026-12-29": [
+       "10:05"
+      ],
+      "2026-12-30": [
+       "10:20"
       ]
      },
      "versione": "",
@@ -3400,12 +5248,117 @@
      "paese": "Corea del sud"
     },
     {
+     "titolo": "Jumanji: Open World",
+     "orari": [
+      "10:20",
+      "10:50",
+      "11:35",
+      "12:30",
+      "13:45",
+      "14:00",
+      "15:30",
+      "16:20",
+      "16:40",
+      "17:00",
+      "18:00",
+      "19:10",
+      "19:40",
+      "20:10",
+      "21:00",
+      "22:10",
+      "22:50"
+     ],
+     "giorni": {
+      "2026-12-28": [
+       "10:20",
+       "10:50",
+       "11:35",
+       "12:30",
+       "13:45",
+       "14:00",
+       "15:30",
+       "16:20",
+       "16:40",
+       "17:00",
+       "18:00",
+       "19:10",
+       "19:40",
+       "20:10",
+       "21:00",
+       "22:10",
+       "22:50"
+      ],
+      "2026-12-29": [
+       "10:20",
+       "10:50",
+       "11:35",
+       "12:30",
+       "13:45",
+       "14:00",
+       "15:30",
+       "16:20",
+       "16:40",
+       "17:00",
+       "17:40",
+       "18:00",
+       "19:10",
+       "19:40",
+       "20:10",
+       "21:00",
+       "22:10",
+       "22:50"
+      ],
+      "2026-12-30": [
+       "10:20",
+       "10:50",
+       "11:35",
+       "12:30",
+       "13:45",
+       "14:00",
+       "15:30",
+       "16:20",
+       "16:40",
+       "17:00",
+       "17:40",
+       "18:00",
+       "19:10",
+       "19:40",
+       "20:10",
+       "21:00",
+       "22:10",
+       "22:50"
+      ],
+      "2026-12-31": [
+       "10:50",
+       "14:00",
+       "17:00",
+       "19:10",
+       "22:11"
+      ]
+     },
+     "versione": "Versione originale (solo ore 10:20, 13:45, 16:40, 19:40)",
+     "genere": "Azione, Avventura, Commedia",
+     "regia": "Jake Kasdan",
+     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/MI/5068",
+     "interpreti": "Dwayne Johnson, Karen Gillan e Jack Black",
+     "durata": 126,
+     "anno": 2026,
+     "paese": "USA",
+     "scheda": "https://it.wikipedia.org/wiki/Jumanji%3A_Open_World"
+    },
+    {
      "titolo": "King",
      "orari": [
       "11:00"
      ],
      "giorni": {
-      "2026-12-27": [
+      "2026-12-28": [
+       "11:00"
+      ],
+      "2026-12-29": [
+       "11:00"
+      ],
+      "2026-12-30": [
        "11:00"
       ]
      },
@@ -3416,6 +5369,190 @@
      "interpreti": "Shah Rukh Khan, Deepika Padukone e Abhishek Bachchan",
      "paese": "India",
      "durata": 197,
+     "anno": 2026
+    },
+    {
+     "titolo": "Nella gioia e nel dolore",
+     "orari": [
+      "10:55",
+      "14:30",
+      "17:50",
+      "21:15"
+     ],
+     "giorni": {
+      "2026-12-28": [
+       "10:55",
+       "14:30",
+       "17:50",
+       "21:15"
+      ],
+      "2026-12-29": [
+       "10:55",
+       "14:30",
+       "17:50",
+       "21:15"
+      ],
+      "2026-12-30": [
+       "10:55",
+       "14:30",
+       "17:50",
+       "21:15"
+      ]
+     },
+     "versione": "",
+     "genere": "Drammatico",
+     "regia": "Ferzan Ozpetek",
+     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/MI/5068",
+     "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero",
+     "anno": 2026,
+     "paese": "Italia",
+     "durata": 136
+    },
+    {
+     "titolo": "Rocky sono io",
+     "orari": [],
+     "giorni": {
+      "2026-12-31": [
+       "19:20",
+       "22:30"
+      ],
+      "2027-01-01": [
+       "19:20",
+       "22:30"
+      ],
+      "2027-01-02": [
+       "19:20",
+       "22:30"
+      ],
+      "2027-01-03": [
+       "19:20",
+       "22:30"
+      ]
+     },
+     "versione": "",
+     "genere": "Drammatico, Biografico",
+     "regia": "Peter Farrelly",
+     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/MI/5068",
+     "scheda": "https://it.wikipedia.org/wiki/Rocky_sono_io",
+     "interpreti": "Anthony Ippolito, Stephan James e AnnaSophia Robb",
+     "paese": "Stati Uniti",
+     "durata": 128,
+     "anno": 2026
+    },
+    {
+     "titolo": "Salute!",
+     "orari": [
+      "14:05",
+      "16:50",
+      "19:20",
+      "22:00"
+     ],
+     "giorni": {
+      "2026-12-28": [
+       "14:05",
+       "16:50",
+       "19:20",
+       "22:00"
+      ],
+      "2026-12-29": [
+       "14:05",
+       "16:50",
+       "19:20",
+       "22:00"
+      ],
+      "2026-12-30": [
+       "14:05",
+       "16:50",
+       "19:20",
+       "22:00"
+      ]
+     },
+     "versione": "",
+     "genere": "Commedia",
+     "regia": "Riccardo Milani",
+     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/MI/5068",
+     "interpreti": "Antonio Albanese, Marina Confalone e Leo Gullotta",
+     "anno": 2026,
+     "paese": "Italia",
+     "durata": 97,
+     "scheda": "https://it.wikipedia.org/wiki/Salute%21_%28film%29"
+    },
+    {
+     "titolo": "Scrooge e gli spiriti del Natale",
+     "orari": [
+      "11:45",
+      "17:30",
+      "20:20"
+     ],
+     "giorni": {
+      "2026-12-28": [
+       "11:45",
+       "17:30",
+       "20:20"
+      ],
+      "2026-12-29": [
+       "11:45",
+       "17:30",
+       "21:45"
+      ],
+      "2026-12-30": [
+       "11:45",
+       "17:30",
+       "21:45"
+      ]
+     },
+     "versione": "",
+     "genere": "Drammatico, Fantasy",
+     "regia": "Ti West",
+     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/MI/5068",
+     "interpreti": "Johnny Depp, Sam Claflin e Daisy Ridley",
+     "anno": 2026,
+     "paese": "USA",
+     "durata": 116,
+     "scheda": "https://it.wikipedia.org/wiki/Scrooge_e_gli_spiriti_del_Natale"
+    },
+    {
+     "titolo": "The Debut - La grande occasione",
+     "orari": [],
+     "giorni": {
+      "2026-12-29": [
+       "19:00"
+      ],
+      "2026-12-30": [
+       "19:00"
+      ]
+     },
+     "versione": "",
+     "genere": "Musicale",
+     "regia": "Jesse Eisenberg",
+     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/MI/5068",
+     "scheda": "https://it.wikipedia.org/wiki/The_Debut_-_La_grande_occasione",
+     "interpreti": "Julianne Moore, Paul Giamatti e Halle Bailey",
+     "paese": "Stati Uniti",
+     "durata": 105,
+     "anno": 2026
+    },
+    {
+     "titolo": "Werwulf",
+     "orari": [],
+     "giorni": {
+      "2027-01-01": [
+       "22:40"
+      ],
+      "2027-01-02": [
+       "22:40"
+      ],
+      "2027-01-03": [
+       "22:40"
+      ]
+     },
+     "versione": "",
+     "genere": "",
+     "regia": "Robert Eggers",
+     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/MI/5068",
+     "scheda": "https://it.wikipedia.org/wiki/Werwulf",
+     "interpreti": "Aaron Taylor-Johnson, Lily-Rose Depp e Willem Dafoe",
+     "paese": "Regno Unito, Stati Uniti",
      "anno": 2026
     }
    ],
@@ -3432,6 +5569,22 @@
    "fonte": "https://movieplayer.it/cinema/uci-cinemas-certosa_1658/",
    "film": [
     {
+     "titolo": "Angry Birds 3 - Terremoto in famiglia",
+     "orari": [],
+     "giorni": {
+      "2026-12-31": [
+       "15:00"
+      ]
+     },
+     "versione": "",
+     "genere": "Commedia",
+     "regia": "John Rice",
+     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/MI/5868",
+     "scheda": "https://it.wikipedia.org/wiki/Angry_Birds_3_-_Terremoto_in_famiglia",
+     "paese": "Stati Uniti",
+     "anno": 2026
+    },
+    {
      "titolo": "Avengers: Doomsday",
      "orari": [
       "12:00",
@@ -3443,8 +5596,34 @@
       "22:15"
      ],
      "giorni": {
-      "2026-12-27": [
+      "2026-12-28": [
        "12:00",
+       "14:00",
+       "15:20",
+       "17:20",
+       "19:00",
+       "20:40",
+       "22:15"
+      ],
+      "2026-12-29": [
+       "12:00",
+       "14:00",
+       "15:20",
+       "17:20",
+       "19:00",
+       "20:40",
+       "22:15"
+      ],
+      "2026-12-30": [
+       "12:00",
+       "14:00",
+       "15:20",
+       "17:20",
+       "19:00",
+       "20:40",
+       "22:15"
+      ],
+      "2026-12-31": [
        "14:00",
        "15:20",
        "17:20",
@@ -3475,8 +5654,34 @@
       "22:40"
      ],
      "giorni": {
-      "2026-12-27": [
+      "2026-12-28": [
        "12:30",
+       "15:00",
+       "16:30",
+       "17:40",
+       "19:00",
+       "20:10",
+       "22:40"
+      ],
+      "2026-12-29": [
+       "12:30",
+       "15:00",
+       "16:30",
+       "17:40",
+       "19:00",
+       "20:10",
+       "22:40"
+      ],
+      "2026-12-30": [
+       "12:30",
+       "15:00",
+       "16:30",
+       "17:40",
+       "19:00",
+       "20:10",
+       "22:40"
+      ],
+      "2026-12-31": [
        "15:00",
        "16:30",
        "17:40",
@@ -3505,15 +5710,34 @@
       "22:15"
      ],
      "giorni": {
-      "2026-12-27": [
+      "2026-12-28": [
        "12:00",
        "15:20",
        "19:00",
        "21:30",
        "22:15"
+      ],
+      "2026-12-29": [
+       "12:00",
+       "15:20",
+       "19:00",
+       "21:30",
+       "22:15"
+      ],
+      "2026-12-30": [
+       "12:00",
+       "15:20",
+       "19:00",
+       "21:30",
+       "22:15"
+      ],
+      "2026-12-31": [
+       "15:20",
+       "19:00",
+       "22:15"
       ]
      },
-     "versione": "",
+     "versione": "Versione originale (solo ore 21:30)",
      "genere": "Azione, Drammatico, Fantascienza",
      "regia": "Denis Villeneuve",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/MI/5868",
@@ -3524,6 +5748,35 @@
      "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre"
     },
     {
+     "titolo": "Hexe - Il regno delle streghe",
+     "orari": [
+      "14:00"
+     ],
+     "giorni": {
+      "2026-12-28": [
+       "14:00"
+      ],
+      "2026-12-29": [
+       "14:00"
+      ],
+      "2026-12-30": [
+       "14:00"
+      ],
+      "2026-12-31": [
+       "14:00"
+      ]
+     },
+     "versione": "",
+     "genere": "Animazione",
+     "regia": "Jason Hand e Fawn Veerasunthorn",
+     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/MI/5868",
+     "interpreti": "Mariasole Pollio, Claudia Pandolfi, Isabella Ferrari e Hailee Steinfeld",
+     "paese": "USA",
+     "durata": 103,
+     "anno": 2026,
+     "scheda": "https://it.wikipedia.org/wiki/Hexe_-_Il_regno_delle_streghe"
+    },
+    {
      "titolo": "Jumanji: Open World",
      "orari": [
       "14:10",
@@ -3532,7 +5785,25 @@
       "22:45"
      ],
      "giorni": {
-      "2026-12-27": [
+      "2026-12-28": [
+       "14:10",
+       "17:00",
+       "20:00",
+       "22:45"
+      ],
+      "2026-12-29": [
+       "14:10",
+       "17:00",
+       "20:00",
+       "22:45"
+      ],
+      "2026-12-30": [
+       "14:10",
+       "17:00",
+       "20:00",
+       "22:45"
+      ],
+      "2026-12-31": [
        "14:10",
        "17:00",
        "20:00",
@@ -3557,10 +5828,24 @@
       "22:10"
      ],
      "giorni": {
-      "2026-12-27": [
+      "2026-12-28": [
        "16:00",
        "19:10",
        "22:10"
+      ],
+      "2026-12-29": [
+       "16:00",
+       "19:10",
+       "22:10"
+      ],
+      "2026-12-30": [
+       "16:00",
+       "19:10",
+       "22:10"
+      ],
+      "2026-12-31": [
+       "17:30",
+       "20:30"
       ]
      },
      "versione": "",
@@ -3573,6 +5858,24 @@
      "anno": 2026
     },
     {
+     "titolo": "Rocky sono io",
+     "orari": [],
+     "giorni": {
+      "2026-12-31": [
+       "21:30"
+      ]
+     },
+     "versione": "",
+     "genere": "Drammatico, Biografico",
+     "regia": "Peter Farrelly",
+     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/MI/5868",
+     "scheda": "https://it.wikipedia.org/wiki/Rocky_sono_io",
+     "interpreti": "Anthony Ippolito, Stephan James e AnnaSophia Robb",
+     "paese": "Stati Uniti",
+     "durata": 128,
+     "anno": 2026
+    },
+    {
      "titolo": "Salute!",
      "orari": [
       "12:45",
@@ -3582,8 +5885,28 @@
       "22:30"
      ],
      "giorni": {
-      "2026-12-27": [
+      "2026-12-28": [
        "12:45",
+       "15:10",
+       "17:30",
+       "20:00",
+       "22:30"
+      ],
+      "2026-12-29": [
+       "12:45",
+       "15:10",
+       "17:30",
+       "20:00",
+       "22:30"
+      ],
+      "2026-12-30": [
+       "12:45",
+       "15:10",
+       "17:30",
+       "20:00",
+       "22:30"
+      ],
+      "2026-12-31": [
        "15:10",
        "17:30",
        "20:00",
@@ -3601,32 +5924,18 @@
      "scheda": "https://it.wikipedia.org/wiki/Salute%21_%28film%29"
     },
     {
-     "titolo": "Hexe - Il regno delle streghe",
-     "orari": [
-      "14:00"
-     ],
-     "giorni": {
-      "2026-12-27": [
-       "14:00"
-      ]
-     },
-     "versione": "",
-     "genere": "Animazione",
-     "regia": "Jason Hand e Fawn Veerasunthorn",
-     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/MI/5868",
-     "interpreti": "Mariasole Pollio, Claudia Pandolfi, Isabella Ferrari e Hailee Steinfeld",
-     "paese": "USA",
-     "durata": 103,
-     "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Hexe_-_Il_regno_delle_streghe"
-    },
-    {
      "titolo": "Scrooge e gli spiriti del Natale",
      "orari": [
       "13:00"
      ],
      "giorni": {
-      "2026-12-27": [
+      "2026-12-28": [
+       "13:00"
+      ],
+      "2026-12-29": [
+       "13:00"
+      ],
+      "2026-12-30": [
        "13:00"
       ]
      },
@@ -3661,13 +5970,35 @@
    "cinemap": "https://www.cinemap.it/milano/cinema/beltrade-milano",
    "film": [
     {
+     "titolo": "Brindisi di Capodanno",
+     "orari": [],
+     "giorni": {
+      "2026-12-31": [
+       "23:59"
+      ],
+      "2027-01-01": [
+       "00:01"
+      ]
+     },
+     "versione": "",
+     "genere": "",
+     "regia": "",
+     "biglietti": "https://bandhi.it/bah/beltrade/"
+    },
+    {
      "titolo": "Club Kid",
      "orari": [
-      "21:40"
+      "11:00"
      ],
      "giorni": {
-      "2026-12-27": [
-       "21:40"
+      "2026-12-28": [
+       "11:00"
+      ],
+      "2026-12-29": [
+       "15:00"
+      ],
+      "2026-12-30": [
+       "19:30"
       ]
      },
      "versione": "Versione originale",
@@ -3682,12 +6013,10 @@
     },
     {
      "titolo": "Fjord",
-     "orari": [
-      "19:00"
-     ],
+     "orari": [],
      "giorni": {
-      "2026-12-27": [
-       "19:00"
+      "2026-12-29": [
+       "10:40"
       ]
      },
      "versione": "Versione originale",
@@ -3703,11 +6032,17 @@
     {
      "titolo": "I Swear",
      "orari": [
-      "16:50"
+      "21:30"
      ],
      "giorni": {
-      "2026-12-27": [
-       "16:50"
+      "2026-12-28": [
+       "21:30"
+      ],
+      "2026-12-29": [
+       "17:10"
+      ],
+      "2026-12-30": [
+       "12:40"
       ]
      },
      "versione": "Versione originale",
@@ -3721,33 +6056,11 @@
      "scheda": "https://it.wikipedia.org/wiki/I_Swear_%28film%29"
     },
     {
-     "titolo": "La Gabbianella e il Gatto",
-     "orari": [
-      "15:20"
-     ],
-     "giorni": {
-      "2026-12-27": [
-       "15:20"
-      ]
-     },
-     "versione": "",
-     "genere": "Animazione",
-     "regia": "Enzo D'Alò",
-     "biglietti": "https://bandhi.it/bah/beltrade/",
-     "interpreti": "Carlo Verdone, Antonio Albanese e Melba Ruffo",
-     "durata": 76,
-     "anno": 1998,
-     "paese": "Italia",
-     "scheda": "https://it.wikipedia.org/wiki/La_gabbianella_e_il_gatto"
-    },
-    {
      "titolo": "Il corsetto",
-     "orari": [
-      "10:40"
-     ],
+     "orari": [],
      "giorni": {
-      "2026-12-27": [
-       "10:40"
+      "2026-12-29": [
+       "13:20"
       ]
      },
      "versione": "Versione originale",
@@ -3761,13 +6074,131 @@
      "scheda": "https://it.wikipedia.org/wiki/Il_corsetto"
     },
     {
-     "titolo": "Succederà questa notte",
+     "titolo": "Il gatto col cappello",
      "orari": [
-      "13:30"
+      "15:50"
      ],
      "giorni": {
-      "2026-12-27": [
-       "13:30"
+      "2026-12-28": [
+       "15:50"
+      ],
+      "2026-12-30": [
+       "14:50"
+      ]
+     },
+     "versione": "Versione originale",
+     "genere": "Animazione",
+     "regia": "Alessandro Carloni e Erica Rivinoja",
+     "biglietti": "https://bandhi.it/bah/beltrade/",
+     "interpreti": "Stefano Fresi, Luigi Luciano, Bill Hader e Matt Berry",
+     "paese": "USA",
+     "durata": 107,
+     "anno": 2026,
+     "scheda": "https://it.wikipedia.org/wiki/Il_gatto_col_cappello_%28film%29"
+    },
+    {
+     "titolo": "L’Affaire Marie-Claire",
+     "orari": [
+      "19:40"
+     ],
+     "giorni": {
+      "2026-12-28": [
+       "19:40"
+      ]
+     },
+     "versione": "Versione originale",
+     "genere": "Drammatico",
+     "regia": "Lauriane Escaffre, Yvo Muller",
+     "biglietti": "https://bandhi.it/bah/beltrade/",
+     "paese": "Francia",
+     "anno": 2026
+    },
+    {
+     "titolo": "La bola negra",
+     "orari": [],
+     "giorni": {
+      "2027-01-01": [
+       "00:10"
+      ]
+     },
+     "versione": "Versione originale",
+     "genere": "Drammatico, Storico, Romantico",
+     "regia": "Javier Calvo e Javier Ambrossi",
+     "biglietti": "https://bandhi.it/bah/beltrade/",
+     "scheda": "https://it.wikipedia.org/wiki/La_bola_negra",
+     "interpreti": "Guitarricadelafuente, Miguel Bernardeau e Carlos González",
+     "paese": "Spagna, Francia",
+     "durata": 159,
+     "anno": 2026
+    },
+    {
+     "titolo": "La Gradiva",
+     "orari": [
+      "13:10"
+     ],
+     "giorni": {
+      "2026-12-28": [
+       "13:10"
+      ],
+      "2026-12-30": [
+       "16:50"
+      ]
+     },
+     "versione": "Versione originale",
+     "genere": "Drammatico",
+     "regia": "Marine Atlan",
+     "biglietti": "https://bandhi.it/bah/beltrade/",
+     "interpreti": "Colas Quignard, Suzanne Gerin, Mitia Capellier e Antonia Buresi",
+     "paese": "Francia",
+     "durata": 145,
+     "anno": 2026,
+     "scheda": "https://it.wikipedia.org/wiki/La_Gradiva"
+    },
+    {
+     "titolo": "Les Braves",
+     "orari": [],
+     "giorni": {
+      "2026-12-29": [
+       "21:40"
+      ]
+     },
+     "versione": "Versione originale",
+     "genere": "",
+     "regia": "",
+     "biglietti": "https://bandhi.it/bah/beltrade/"
+    },
+    {
+     "titolo": "Quando la Moglie È in Vacanza",
+     "orari": [],
+     "giorni": {
+      "2026-12-31": [
+       "21:50"
+      ]
+     },
+     "versione": "Versione originale",
+     "genere": "Commedia",
+     "regia": "Billy Wilder",
+     "biglietti": "https://bandhi.it/bah/beltrade/",
+     "scheda": "https://it.wikipedia.org/wiki/Quando_la_moglie_%C3%A8_in_vacanza",
+     "interpreti": "Marilyn Monroe, Tom Ewell e Evelyn Keyes",
+     "paese": "Stati Uniti",
+     "durata": 101,
+     "anno": 1955
+    },
+    {
+     "titolo": "Succederà questa notte",
+     "orari": [
+      "17:50"
+     ],
+     "giorni": {
+      "2026-12-28": [
+       "17:50"
+      ],
+      "2026-12-29": [
+       "19:20"
+      ],
+      "2026-12-30": [
+       "10:50"
       ]
      },
      "versione": "",
@@ -3781,23 +6212,40 @@
      "scheda": "https://it.wikipedia.org/wiki/Succeder%C3%A0_questa_notte"
     },
     {
-     "titolo": "Un giorno senza donne",
-     "orari": [
-      "12:10"
-     ],
+     "titolo": "The Debut - La grande occasione",
+     "orari": [],
      "giorni": {
-      "2026-12-27": [
-       "12:10"
+      "2026-12-31": [
+       "19:50"
       ]
      },
      "versione": "Versione originale",
-     "genere": "Documentario",
-     "regia": "Pamela Hogan",
+     "genere": "Musicale",
+     "regia": "Jesse Eisenberg",
      "biglietti": "https://bandhi.it/bah/beltrade/",
-     "interpreti": "Vigdís Finnbogadóttir",
-     "durata": 70,
-     "anno": 2024,
-     "paese": "Islanda"
+     "scheda": "https://it.wikipedia.org/wiki/The_Debut_-_La_grande_occasione",
+     "interpreti": "Julianne Moore, Paul Giamatti e Halle Bailey",
+     "paese": "Stati Uniti",
+     "durata": 105,
+     "anno": 2026
+    },
+    {
+     "titolo": "Wild Horse Nine",
+     "orari": [],
+     "giorni": {
+      "2026-12-30": [
+       "21:40"
+      ]
+     },
+     "versione": "Versione originale",
+     "genere": "Commedia, Drammatico",
+     "regia": "Martin McDonagh",
+     "biglietti": "https://bandhi.it/bah/beltrade/",
+     "interpreti": "John Malkovich, Sam Rockwell, Steve Buscemi e Bastián Bodenhöfer",
+     "paese": "Regno Unito",
+     "durata": 118,
+     "anno": 2026,
+     "scheda": "https://it.wikipedia.org/wiki/Wild_Horse_Nine"
     }
    ],
    "mymovies": "https://www.mymovies.it/cinema/milano/6528/"
@@ -3813,52 +6261,106 @@
    "cinemap": "https://www.cinemap.it/milano/cinema/godard-milano",
    "film": [
     {
-     "titolo": "Se mi lasci ti cancello",
+     "titolo": "A New Dawn",
+     "orari": [
+      "18:45"
+     ],
+     "giorni": {
+      "2026-12-28": [
+       "18:45"
+      ]
+     },
+     "versione": "Versione originale",
+     "genere": "Animazione",
+     "regia": "Yoshitoshi Shinomiya",
+     "biglietti": "https://ticketing.fondazioneprada.org/ticketing/UIPublic/CinemaHome.aspx",
+     "interpreti": "Riku Hagiwara, Kotone Furukawa, Miyu Irino e Takashi Okabe",
+     "paese": "Giappone",
+     "durata": 76,
+     "anno": 2026
+    },
+    {
+     "titolo": "Camp Miasma - Adolescenza, sesso e morte",
+     "orari": [],
+     "giorni": {
+      "2027-01-01": [
+       "18:00"
+      ]
+     },
+     "versione": "Versione originale",
+     "genere": "Horror, Romantico, Drammatico",
+     "regia": "Jane Schoenbrun",
+     "biglietti": "https://ticketing.fondazioneprada.org/ticketing/UIPublic/CinemaHome.aspx",
+     "scheda": "https://it.wikipedia.org/wiki/Camp_Miasma_-_Adolescenza%2C_sesso_e_morte",
+     "interpreti": "Gillian Anderson, Hannah Einbinder e Amanda Fix",
+     "paese": "Stati Uniti",
+     "durata": 112,
+     "anno": 2026
+    },
+    {
+     "titolo": "Digger",
      "orari": [
       "20:30"
      ],
      "giorni": {
-      "2026-12-27": [
+      "2026-12-28": [
        "20:30"
       ]
      },
      "versione": "Versione originale",
-     "genere": "Fantastico",
-     "regia": "Michel Gondry",
+     "genere": "Drammatico, Commedia",
+     "regia": "Alejandro G. Iñárritu",
      "biglietti": "https://ticketing.fondazioneprada.org/ticketing/UIPublic/CinemaHome.aspx",
-     "interpreti": "Jim Carrey, Kate Winslet e Kirsten Dunst",
-     "durata": 104,
-     "anno": 2004,
+     "interpreti": "Tom Cruise, Riz Ahmed, John Goodman e Sandra Hüller",
      "paese": "USA",
-     "scheda": "https://it.wikipedia.org/wiki/Se_mi_lasci_ti_cancello"
+     "durata": 129,
+     "anno": 2026,
+     "scheda": "https://it.wikipedia.org/wiki/Digger_%28film_2026%29"
     },
     {
-     "titolo": "I diavoli",
-     "orari": [
-      "18:00"
-     ],
+     "titolo": "Fatherland",
+     "orari": [],
      "giorni": {
-      "2026-12-27": [
+      "2027-01-01": [
+       "16:00"
+      ]
+     },
+     "versione": "Versione originale",
+     "genere": "Biografico, Drammatico",
+     "regia": "Paweł Pawlikowski",
+     "biglietti": "https://ticketing.fondazioneprada.org/ticketing/UIPublic/CinemaHome.aspx",
+     "scheda": "https://it.wikipedia.org/wiki/Fatherland_%28film_2026%29",
+     "interpreti": "Hanns Zischler, Sandra Hüller e August Diehl",
+     "paese": "Polonia, Germania",
+     "anno": 2026,
+     "durata": 82
+    },
+    {
+     "titolo": "Fjord",
+     "orari": [],
+     "giorni": {
+      "2027-01-03": [
        "18:00"
       ]
      },
      "versione": "Versione originale",
      "genere": "Drammatico",
-     "regia": "Ken Russell",
+     "regia": "Cristian Mungiu",
      "biglietti": "https://ticketing.fondazioneprada.org/ticketing/UIPublic/CinemaHome.aspx",
-     "interpreti": "Oliver Reed, Vanessa Redgrave e Gemma Jones",
-     "durata": 111,
-     "anno": 1971,
-     "paese": "Gran Bretagna",
-     "scheda": "https://it.wikipedia.org/wiki/I_diavoli"
+     "interpreti": "Sebastian Stan, Renate Reinsve, Lisa Carlehed e Lisa Loven Kongsli",
+     "paese": "Norvegia",
+     "durata": 146,
+     "anno": 2026,
+     "scheda": "https://it.wikipedia.org/wiki/Fjord_%28film%29"
     },
     {
      "titolo": "Il corsetto",
-     "orari": [
-      "16:00"
-     ],
+     "orari": [],
      "giorni": {
-      "2026-12-27": [
+      "2027-01-02": [
+       "16:00"
+      ],
+      "2027-01-03": [
        "16:00"
       ]
      },
@@ -3871,6 +6373,107 @@
      "anno": 2026,
      "paese": "Francia",
      "scheda": "https://it.wikipedia.org/wiki/Il_corsetto"
+    },
+    {
+     "titolo": "Josephine",
+     "orari": [],
+     "giorni": {
+      "2026-12-30": [
+       "18:15"
+      ]
+     },
+     "versione": "",
+     "genere": "Musicale",
+     "regia": "Jacques Demy",
+     "biglietti": "https://ticketing.fondazioneprada.org/ticketing/UIPublic/CinemaHome.aspx",
+     "scheda": "https://it.wikipedia.org/wiki/Josephine_%28film_1967%29",
+     "interpreti": "Catherine Deneuve, Françoise Dorléac e George Chakiris",
+     "paese": "Francia",
+     "durata": 122,
+     "anno": 1967
+    },
+    {
+     "titolo": "L'estranea",
+     "orari": [],
+     "giorni": {
+      "2026-12-30": [
+       "16:00"
+      ]
+     },
+     "versione": "",
+     "genere": "Thriller",
+     "regia": "Paolo Strippoli",
+     "biglietti": "https://ticketing.fondazioneprada.org/ticketing/UIPublic/CinemaHome.aspx",
+     "scheda": "https://it.wikipedia.org/wiki/L%27estranea_%28film_2026%29",
+     "interpreti": "Jasmine Trinca, Adriano Giannini e Romana Maggiora Vergano",
+     "paese": "Italia, Francia",
+     "durata": 115,
+     "anno": 2026
+    },
+    {
+     "titolo": "Minotaur",
+     "orari": [
+      "16:00"
+     ],
+     "giorni": {
+      "2026-12-28": [
+       "16:00"
+      ]
+     },
+     "versione": "Versione originale",
+     "genere": "Drammatico, Thriller",
+     "regia": "Andrey Zvyagintsev",
+     "biglietti": "https://ticketing.fondazioneprada.org/ticketing/UIPublic/CinemaHome.aspx",
+     "interpreti": "Dmitriy Mazurov, Iris Lebedeva, Boris Kudrin e Yuriy Zavalnyouk",
+     "paese": "Francia",
+     "durata": 135,
+     "anno": 2026,
+     "scheda": "https://it.wikipedia.org/wiki/Minotaur"
+    },
+    {
+     "titolo": "The Debut - La grande occasione",
+     "orari": [],
+     "giorni": {
+      "2026-12-30": [
+       "20:30"
+      ],
+      "2027-01-01": [
+       "20:30"
+      ],
+      "2027-01-02": [
+       "20:30"
+      ],
+      "2027-01-03": [
+       "20:45"
+      ]
+     },
+     "versione": "Versione originale",
+     "genere": "Musicale",
+     "regia": "Jesse Eisenberg",
+     "biglietti": "https://ticketing.fondazioneprada.org/ticketing/UIPublic/CinemaHome.aspx",
+     "scheda": "https://it.wikipedia.org/wiki/The_Debut_-_La_grande_occasione",
+     "interpreti": "Julianne Moore, Paul Giamatti e Halle Bailey",
+     "paese": "Stati Uniti",
+     "durata": 105,
+     "anno": 2026
+    },
+    {
+     "titolo": "Wild Horse Nine",
+     "orari": [],
+     "giorni": {
+      "2027-01-02": [
+       "18:00"
+      ]
+     },
+     "versione": "Versione originale",
+     "genere": "Commedia, Drammatico",
+     "regia": "Martin McDonagh",
+     "biglietti": "https://ticketing.fondazioneprada.org/ticketing/UIPublic/CinemaHome.aspx",
+     "interpreti": "John Malkovich, Sam Rockwell, Steve Buscemi e Bastián Bodenhöfer",
+     "paese": "Regno Unito",
+     "durata": 118,
+     "anno": 2026,
+     "scheda": "https://it.wikipedia.org/wiki/Wild_Horse_Nine"
     }
    ]
   },
@@ -3886,12 +6489,48 @@
    "biglietti": "https://ilcinemino.ilcinemino.18tickets.it/",
    "film": [
     {
-     "titolo": "Fjord",
+     "titolo": "Behemoth! - Una vita. Da ricomporre.",
+     "orari": [],
+     "giorni": {
+      "2026-12-30": [
+       "16:30"
+      ]
+     },
+     "versione": "Versione originale",
+     "genere": "Drammatico",
+     "regia": "Tony Gilroy",
+     "biglietti": "https://ilcinemino.ilcinemino.18tickets.it/film/178526",
+     "scheda": "https://it.wikipedia.org/wiki/Behemoth%21_Una_vita._Da_ricomporre.",
+     "interpreti": "Will Arnett e Eva Victor",
+     "paese": "Stati Uniti",
+     "anno": 2026,
+     "durata": 124
+    },
+    {
+     "titolo": "Club Kid",
      "orari": [
-      "21:00"
+      "19:00"
      ],
      "giorni": {
-      "2026-12-27": [
+      "2026-12-28": [
+       "19:00"
+      ]
+     },
+     "versione": "Versione originale",
+     "genere": "Drammatico",
+     "regia": "Jordan Firstman",
+     "biglietti": "https://ilcinemino.ilcinemino.18tickets.it/film/178559",
+     "interpreti": "Colleen Camp, Jordan Firstman, Cara Delevingne e Diego Calva",
+     "durata": 121,
+     "anno": 2026,
+     "paese": "USA",
+     "scheda": "https://it.wikipedia.org/wiki/Club_Kid"
+    },
+    {
+     "titolo": "Fjord",
+     "orari": [],
+     "giorni": {
+      "2026-12-30": [
        "21:00"
       ]
      },
@@ -3906,50 +6545,13 @@
      "scheda": "https://it.wikipedia.org/wiki/Fjord_%28film%29"
     },
     {
-     "titolo": "L’Affaire Marie-Claire",
-     "orari": [
-      "19:00"
-     ],
-     "giorni": {
-      "2026-12-27": [
-       "19:00"
-      ]
-     },
-     "versione": "Versione originale",
-     "genere": "Drammatico",
-     "regia": "Lauriane Escaffre, Yvo Muller",
-     "biglietti": "https://ilcinemino.ilcinemino.18tickets.it/film/181694",
-     "anno": 2026,
-     "paese": "Francia"
-    },
-    {
-     "titolo": "Club Kid",
+     "titolo": "I Swear",
      "orari": [
       "14:30"
      ],
      "giorni": {
-      "2026-12-27": [
+      "2026-12-28": [
        "14:30"
-      ]
-     },
-     "versione": "Versione originale",
-     "genere": "Drammatico",
-     "regia": "Jordan Firstman",
-     "biglietti": "https://ilcinemino.ilcinemino.18tickets.it/film/178559",
-     "interpreti": "Colleen Camp, Jordan Firstman, Cara Delevingne e Diego Calva",
-     "durata": 121,
-     "anno": 2026,
-     "paese": "USA",
-     "scheda": "https://it.wikipedia.org/wiki/Club_Kid"
-    },
-    {
-     "titolo": "I Swear",
-     "orari": [
-      "16:30"
-     ],
-     "giorni": {
-      "2026-12-27": [
-       "16:30"
       ]
      },
      "versione": "Versione originale",
@@ -3961,6 +6563,43 @@
      "anno": 2025,
      "paese": "Gran Bretagna",
      "scheda": "https://it.wikipedia.org/wiki/I_Swear_%28film%29"
+    },
+    {
+     "titolo": "L’Affaire Marie-Claire",
+     "orari": [
+      "17:00"
+     ],
+     "giorni": {
+      "2026-12-28": [
+       "17:00"
+      ]
+     },
+     "versione": "Versione originale",
+     "genere": "Drammatico",
+     "regia": "Lauriane Escaffre, Yvo Muller",
+     "biglietti": "https://ilcinemino.ilcinemino.18tickets.it/film/181694",
+     "anno": 2026,
+     "paese": "Francia"
+    },
+    {
+     "titolo": "Storie parallele",
+     "orari": [
+      "21:00"
+     ],
+     "giorni": {
+      "2026-12-28": [
+       "21:00"
+      ]
+     },
+     "versione": "Versione originale",
+     "genere": "Drammatico, Thriller",
+     "regia": "Asghar Farhadi",
+     "biglietti": "https://ilcinemino.ilcinemino.18tickets.it/film/181727",
+     "interpreti": "Isabelle Huppert, Virginie Efira, Vincent Cassel e Pierre Niney",
+     "paese": "Francia",
+     "durata": 139,
+     "anno": 2026,
+     "scheda": "https://it.wikipedia.org/wiki/Storie_parallele"
     }
    ],
    "mymovies": "https://www.mymovies.it/cinema/milano/23220/",
@@ -3994,7 +6633,25 @@
       "21:20"
      ],
      "giorni": {
-      "2026-12-27": [
+      "2026-12-28": [
+       "10:30",
+       "14:40",
+       "18:00",
+       "18:25",
+       "18:55",
+       "19:15",
+       "21:20"
+      ],
+      "2026-12-29": [
+       "10:40",
+       "14:40",
+       "18:00",
+       "18:25",
+       "18:55",
+       "19:15",
+       "21:20"
+      ],
+      "2026-12-30": [
        "10:30",
        "14:40",
        "18:00",
@@ -4019,20 +6676,36 @@
      "orari": [
       "11:10",
       "14:05",
-      "14:15",
       "14:30",
-      "18:00",
+      "17:00",
       "20:15",
       "22:25",
       "22:45"
      ],
      "giorni": {
-      "2026-12-27": [
+      "2026-12-28": [
        "11:10",
        "14:05",
-       "14:15",
        "14:30",
-       "18:00",
+       "17:00",
+       "20:15",
+       "22:25",
+       "22:45"
+      ],
+      "2026-12-29": [
+       "11:10",
+       "14:05",
+       "14:30",
+       "17:00",
+       "20:15",
+       "22:25",
+       "22:45"
+      ],
+      "2026-12-30": [
+       "11:10",
+       "14:05",
+       "14:30",
+       "17:00",
        "20:15",
        "22:25",
        "22:45"
@@ -4059,7 +6732,23 @@
       "22:15"
      ],
      "giorni": {
-      "2026-12-27": [
+      "2026-12-28": [
+       "11:20",
+       "14:25",
+       "17:35",
+       "19:45",
+       "20:40",
+       "22:15"
+      ],
+      "2026-12-29": [
+       "11:20",
+       "14:25",
+       "17:35",
+       "19:45",
+       "20:40",
+       "22:15"
+      ],
+      "2026-12-30": [
        "11:20",
        "14:25",
        "17:35",
@@ -4079,12 +6768,48 @@
      "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre"
     },
     {
+     "titolo": "Hexe - Il regno delle streghe",
+     "orari": [
+      "15:30",
+      "16:25"
+     ],
+     "giorni": {
+      "2026-12-28": [
+       "15:30",
+       "16:25"
+      ],
+      "2026-12-29": [
+       "15:30",
+       "16:25"
+      ],
+      "2026-12-30": [
+       "15:30",
+       "16:25"
+      ]
+     },
+     "versione": "",
+     "genere": "Animazione",
+     "regia": "Jason Hand e Fawn Veerasunthorn",
+     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/MI/5779",
+     "interpreti": "Mariasole Pollio, Claudia Pandolfi, Isabella Ferrari e Hailee Steinfeld",
+     "durata": 103,
+     "anno": 2026,
+     "paese": "USA",
+     "scheda": "https://it.wikipedia.org/wiki/Hexe_-_Il_regno_delle_streghe"
+    },
+    {
      "titolo": "Hunger Games - L'alba sulla mietitura",
      "orari": [
       "22:20"
      ],
      "giorni": {
-      "2026-12-27": [
+      "2026-12-28": [
+       "22:20"
+      ],
+      "2026-12-29": [
+       "22:20"
+      ],
+      "2026-12-30": [
        "22:20"
       ]
      },
@@ -4105,17 +6830,35 @@
       "14:50",
       "16:35",
       "17:35",
-      "20:10",
+      "19:40",
       "21:45",
       "22:50"
      ],
      "giorni": {
-      "2026-12-27": [
+      "2026-12-28": [
        "10:40",
        "14:50",
        "16:35",
        "17:35",
-       "20:10",
+       "19:40",
+       "21:45",
+       "22:50"
+      ],
+      "2026-12-29": [
+       "10:40",
+       "14:50",
+       "16:35",
+       "17:35",
+       "19:40",
+       "21:45",
+       "22:50"
+      ],
+      "2026-12-30": [
+       "10:40",
+       "14:50",
+       "16:35",
+       "17:35",
+       "19:40",
        "21:45",
        "22:50"
       ]
@@ -4139,7 +6882,19 @@
       "22:40"
      ],
      "giorni": {
-      "2026-12-27": [
+      "2026-12-28": [
+       "14:00",
+       "16:55",
+       "19:50",
+       "22:40"
+      ],
+      "2026-12-29": [
+       "14:00",
+       "16:55",
+       "19:50",
+       "22:40"
+      ],
+      "2026-12-30": [
        "14:00",
        "16:55",
        "19:50",
@@ -4165,7 +6920,21 @@
       "22:35"
      ],
      "giorni": {
-      "2026-12-27": [
+      "2026-12-28": [
+       "11:00",
+       "15:20",
+       "17:40",
+       "20:00",
+       "22:35"
+      ],
+      "2026-12-29": [
+       "11:00",
+       "15:20",
+       "17:40",
+       "20:00",
+       "22:35"
+      ],
+      "2026-12-30": [
        "11:00",
        "15:20",
        "17:40",
@@ -4184,35 +6953,21 @@
      "scheda": "https://it.wikipedia.org/wiki/Salute%21_%28film%29"
     },
     {
-     "titolo": "Hexe - Il regno delle streghe",
-     "orari": [
-      "15:30",
-      "16:25"
-     ],
-     "giorni": {
-      "2026-12-27": [
-       "15:30",
-       "16:25"
-      ]
-     },
-     "versione": "",
-     "genere": "Animazione",
-     "regia": "Jason Hand e Fawn Veerasunthorn",
-     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/MI/5779",
-     "interpreti": "Mariasole Pollio, Claudia Pandolfi, Isabella Ferrari e Hailee Steinfeld",
-     "durata": 103,
-     "anno": 2026,
-     "paese": "USA",
-     "scheda": "https://it.wikipedia.org/wiki/Hexe_-_Il_regno_delle_streghe"
-    },
-    {
      "titolo": "Scrooge e gli spiriti del Natale",
      "orari": [
       "14:20",
       "17:05"
      ],
      "giorni": {
-      "2026-12-27": [
+      "2026-12-28": [
+       "14:20",
+       "17:05"
+      ],
+      "2026-12-29": [
+       "14:20",
+       "17:05"
+      ],
+      "2026-12-30": [
        "14:20",
        "17:05"
       ]
@@ -4230,11 +6985,17 @@
     {
      "titolo": "Succederà questa notte",
      "orari": [
-      "11:20"
+      "14:00"
      ],
      "giorni": {
-      "2026-12-27": [
-       "11:20"
+      "2026-12-28": [
+       "14:00"
+      ],
+      "2026-12-29": [
+       "14:00"
+      ],
+      "2026-12-30": [
+       "14:00"
       ]
      },
      "versione": "",
@@ -4253,7 +7014,13 @@
       "10:50"
      ],
      "giorni": {
-      "2026-12-27": [
+      "2026-12-28": [
+       "10:50"
+      ],
+      "2026-12-29": [
+       "10:50"
+      ],
+      "2026-12-30": [
        "10:50"
       ]
      },
@@ -4314,13 +7081,183 @@
    "cinemap": "https://www.cinemap.it/milano/cinema/cineteca-mic-milano",
    "film": [
     {
-     "titolo": "Wild Horse Nine",
+     "titolo": "47 morto che parla",
+     "orari": [],
+     "giorni": {
+      "2026-12-29": [
+       "15:00"
+      ]
+     },
+     "versione": "",
+     "genere": "Commedia",
+     "regia": "Carlo Ludovico Bragaglia",
+     "biglietti": "https://mic.cinetecadimilano.18tickets.it/film/114855",
+     "scheda": "https://it.wikipedia.org/wiki/47_morto_che_parla",
+     "interpreti": "Totò, Silvana Pampanini e Carlo Croccolo",
+     "paese": "Italia",
+     "durata": 89,
+     "anno": 1950
+    },
+    {
+     "titolo": "Il mago di Oz",
+     "orari": [],
+     "giorni": {
+      "2027-01-01": [
+       "20:00"
+      ],
+      "2027-01-03": [
+       "17:00"
+      ]
+     },
+     "versione": "Versione originale",
+     "genere": "Fantasy, Musicale, Avventura",
+     "regia": "Victor Fleming e King Vidor",
+     "biglietti": "https://mic.cinetecadimilano.18tickets.it/film/114856",
+     "scheda": "https://it.wikipedia.org/wiki/Il_mago_di_Oz_%28film_1939%29",
+     "interpreti": "Judy Garland, Frank Morgan e Ray Bolger",
+     "paese": "Stati Uniti",
+     "durata": 98,
+     "anno": 1939
+    },
+    {
+     "titolo": "L'essere amato",
+     "orari": [],
+     "giorni": {
+      "2026-12-30": [
+       "17:00"
+      ]
+     },
+     "versione": "",
+     "genere": "Drammatico",
+     "regia": "Rodrigo Sorogoyen",
+     "biglietti": "https://mic.cinetecadimilano.18tickets.it/film/140133",
+     "interpreti": "Javier Bardem, Vicky Luengo, Melina Matthews e Marina Foïs",
+     "paese": "Spagna",
+     "durata": 135,
+     "anno": 2026,
+     "scheda": "https://it.wikipedia.org/wiki/L%27essere_amato"
+    },
+    {
+     "titolo": "Look Back",
      "orari": [
       "20:00"
      ],
      "giorni": {
-      "2026-12-27": [
+      "2026-12-28": [
        "20:00"
+      ]
+     },
+     "versione": "",
+     "genere": "Drammatico",
+     "regia": "Kore'eda Hirokazu",
+     "biglietti": "https://mic.cinetecadimilano.18tickets.it/film/141453",
+     "interpreti": "Ryô Ikeda, Miyu Sasaki, Maho Yamada e Natsuki Deguchi",
+     "paese": "Giappone",
+     "durata": 100,
+     "anno": 2026,
+     "scheda": "https://it.wikipedia.org/wiki/Look_Back_%28film_2026%29"
+    },
+    {
+     "titolo": "Nina e il segreto del riccio",
+     "orari": [],
+     "giorni": {
+      "2027-01-03": [
+       "15:00"
+      ]
+     },
+     "versione": "",
+     "genere": "",
+     "regia": "",
+     "biglietti": "https://mic.cinetecadimilano.18tickets.it/film/34734"
+    },
+    {
+     "titolo": "Questa è la vita",
+     "orari": [
+      "15:00"
+     ],
+     "giorni": {
+      "2026-12-28": [
+       "15:00"
+      ]
+     },
+     "versione": "",
+     "genere": "Commedia",
+     "regia": "Aldo Fabrizi e Giorgio Pàstina",
+     "biglietti": "https://mic.cinetecadimilano.18tickets.it/film/114823",
+     "scheda": "https://it.wikipedia.org/wiki/Questa_%C3%A8_la_vita_%28film_1954%29",
+     "interpreti": "Turi Pandolfini, Totò e Myriam Bru",
+     "paese": "Italia",
+     "durata": 96,
+     "anno": 1954
+    },
+    {
+     "titolo": "Radio Praga - Le onde della libertà",
+     "orari": [
+      "17:00"
+     ],
+     "giorni": {
+      "2026-12-28": [
+       "17:00"
+      ],
+      "2026-12-30": [
+       "20:00"
+      ]
+     },
+     "versione": "",
+     "genere": "Drammatico",
+     "regia": "Jirí Mádl",
+     "biglietti": "https://mic.cinetecadimilano.18tickets.it/film/141420",
+     "interpreti": "Tatiana Pauhofová, Stanislav Majer, Vojtech Kotek e Marika Soposká",
+     "paese": "Repubblica Ceca",
+     "durata": 131,
+     "anno": 2026,
+     "scheda": "https://it.wikipedia.org/wiki/Radio_Praga_-_Le_onde_della_libert%C3%A0"
+    },
+    {
+     "titolo": "Rocky",
+     "orari": [],
+     "giorni": {
+      "2026-12-31": [
+       "20:00"
+      ]
+     },
+     "versione": "Versione originale",
+     "genere": "Drammatico, Azione",
+     "regia": "John G. Avildsen",
+     "biglietti": "https://mic.cinetecadimilano.18tickets.it/film/141486",
+     "scheda": "https://it.wikipedia.org/wiki/Rocky",
+     "interpreti": "Talia Shire, Carl Weathers e Burt Young",
+     "paese": "Stati Uniti",
+     "durata": 119,
+     "anno": 1976
+    },
+    {
+     "titolo": "Uccellacci e uccellini",
+     "orari": [],
+     "giorni": {
+      "2026-12-31": [
+       "15:00"
+      ]
+     },
+     "versione": "",
+     "genere": "Drammatico, Fantasy, Commedia",
+     "regia": "Pier Paolo Pasolini",
+     "biglietti": "https://mic.cinetecadimilano.18tickets.it/film/27306",
+     "scheda": "https://it.wikipedia.org/wiki/Uccellacci_e_uccellini",
+     "interpreti": "Totò, Ninetto Davoli e Femi Benussi",
+     "paese": "Italia",
+     "durata": 88,
+     "anno": 1966
+    },
+    {
+     "titolo": "Wild Horse Nine",
+     "orari": [],
+     "giorni": {
+      "2026-12-29": [
+       "17:00"
+      ],
+      "2026-12-31": [
+       "17:00"
       ]
      },
      "versione": "",
@@ -4332,45 +7269,6 @@
      "anno": 2026,
      "paese": "Regno Unito",
      "scheda": "https://it.wikipedia.org/wiki/Wild_Horse_Nine"
-    },
-    {
-     "titolo": "Fjord",
-     "orari": [
-      "17:00"
-     ],
-     "giorni": {
-      "2026-12-27": [
-       "17:00"
-      ]
-     },
-     "versione": "",
-     "genere": "Drammatico",
-     "regia": "Cristian Mungiu",
-     "biglietti": "https://mic.cinetecadimilano.18tickets.it/film/141388",
-     "interpreti": "Sebastian Stan, Renate Reinsve, Lisa Carlehed e Lisa Loven Kongsli",
-     "durata": 146,
-     "anno": 2026,
-     "paese": "Norvegia",
-     "scheda": "https://it.wikipedia.org/wiki/Fjord_%28film%29"
-    },
-    {
-     "titolo": "Un Topolino Sotto L’albero",
-     "orari": [
-      "15:00"
-     ],
-     "giorni": {
-      "2026-12-27": [
-       "15:00"
-      ]
-     },
-     "versione": "",
-     "genere": "Animazione, Commedia, Family",
-     "regia": "Henrik Martin Dahlsbakken",
-     "biglietti": "https://mic.cinetecadimilano.18tickets.it/film/35623",
-     "durata": 80,
-     "anno": 2025,
-     "paese": "Norvegia",
-     "scheda": "https://it.wikipedia.org/wiki/Un_topolino_sotto_l%27albero"
     }
    ]
   },
@@ -4385,32 +7283,34 @@
    "cinemap": "https://www.cinemap.it/milano/cinema/martinitt-milano",
    "film": [
     {
-     "titolo": "La notte delle fragole",
-     "orari": [
-      "21:00"
-     ],
+     "titolo": "È andata così",
+     "orari": [],
      "giorni": {
-      "2026-12-27": [
+      "2027-01-01": [
+       "17:30"
+      ],
+      "2027-01-02": [
+       "17:30"
+      ],
+      "2027-01-03": [
        "21:00"
       ]
      },
      "versione": "",
      "genere": "Commedia",
-     "regia": "Alessandro Genovesi",
-     "biglietti": "https://www.teatromartinitt.it/cinema/cinema-2025-26/la-notte-delle-fragole",
-     "interpreti": "Valentino Picone, Salvo Ficarra, Anna Foglietta e Vittoria Puccini",
-     "durata": 92,
-     "anno": 2026,
+     "regia": "Gianni Zanasi",
+     "biglietti": "https://www.teatromartinitt.it/cinema/cinema-2025-26/e-andata-cosi",
+     "scheda": "https://it.wikipedia.org/wiki/%C3%88_andata_cos%C3%AC_%28film%29",
      "paese": "Italia",
-     "scheda": "https://it.wikipedia.org/wiki/La_notte_delle_fragole"
+     "anno": 2026,
+     "durata": 120,
+     "interpreti": "Michele Riondino, Valerio Mastandrea, Valentina Lodovini e Leonardo Lidi"
     },
     {
      "titolo": "Hexe - Il regno delle streghe",
-     "orari": [
-      "15:00"
-     ],
+     "orari": [],
      "giorni": {
-      "2026-12-27": [
+      "2027-01-01": [
        "15:00"
       ]
      },
@@ -4423,6 +7323,95 @@
      "anno": 2026,
      "paese": "USA",
      "scheda": "https://it.wikipedia.org/wiki/Hexe_-_Il_regno_delle_streghe"
+    },
+    {
+     "titolo": "Il canto della foresta",
+     "orari": [],
+     "giorni": {
+      "2026-12-29": [
+       "15:00"
+      ],
+      "2027-01-02": [
+       "15:00"
+      ]
+     },
+     "versione": "",
+     "genere": "Documentario",
+     "regia": "Vincent Munier",
+     "biglietti": "https://www.teatromartinitt.it/cinema/cinema-2025-26/il-canto-della-foresta",
+     "interpreti": "Vincent Munier, Michel Munier e Simon Munier",
+     "paese": "Francia",
+     "durata": 95,
+     "anno": 2025
+    },
+    {
+     "titolo": "L'assurda storia della Gialappa's Band",
+     "orari": [
+      "15:00"
+     ],
+     "giorni": {
+      "2026-12-28": [
+       "15:00"
+      ],
+      "2026-12-30": [
+       "15:00"
+      ]
+     },
+     "versione": "",
+     "genere": "Documentario",
+     "regia": "Walter Veltroni",
+     "biglietti": "https://www.teatromartinitt.it/cinema/cinema-2025-26/l-assurda-storia-della-gialappa-s-band",
+     "interpreti": "Giacomo Poretti e Giovanni Storti",
+     "paese": "Italia",
+     "durata": 105,
+     "anno": 2026,
+     "scheda": "https://it.wikipedia.org/wiki/L%27assurda_storia_della_Gialappa%27s_Band"
+    },
+    {
+     "titolo": "La ballata del re delle api",
+     "orari": [
+      "21:00"
+     ],
+     "giorni": {
+      "2026-12-28": [
+       "21:00"
+      ],
+      "2026-12-30": [
+       "17:30"
+      ]
+     },
+     "versione": "",
+     "genere": "Drammatico, Thriller",
+     "regia": "Andrew Patterson (II)",
+     "biglietti": "https://www.teatromartinitt.it/cinema/cinema-2025-26/la-ballata-del-re-delle-api",
+     "interpreti": "Matthew McConaughey, Angelina LookingGlass, Jake Horowitz e Owen Teague",
+     "paese": "USA",
+     "durata": 130,
+     "anno": 2025,
+     "scheda": "https://it.wikipedia.org/wiki/La_ballata_del_re_delle_api"
+    },
+    {
+     "titolo": "La notte delle fragole",
+     "orari": [
+      "17:30"
+     ],
+     "giorni": {
+      "2026-12-28": [
+       "17:30"
+      ],
+      "2026-12-29": [
+       "17:30"
+      ]
+     },
+     "versione": "",
+     "genere": "Commedia",
+     "regia": "Alessandro Genovesi",
+     "biglietti": "https://www.teatromartinitt.it/cinema/cinema-2025-26/la-notte-delle-fragole",
+     "interpreti": "Valentino Picone, Salvo Ficarra, Anna Foglietta e Vittoria Puccini",
+     "durata": 92,
+     "anno": 2026,
+     "paese": "Italia",
+     "scheda": "https://it.wikipedia.org/wiki/La_notte_delle_fragole"
     }
    ],
    "mymovies": "https://www.mymovies.it/cinema/milano/21860/"
@@ -4504,26 +7493,27 @@
    "cinemap": "https://www.cinemap.it/milano/cinema/stella-milano",
    "film": [
     {
-     "titolo": "Scrooge e gli spiriti del Natale",
-     "orari": [
-      "15:30",
-      "21:00"
-     ],
+     "titolo": "Wild Horse Nine",
+     "orari": [],
      "giorni": {
-      "2026-12-27": [
+      "2027-01-02": [
+       "15:30",
+       "21:00"
+      ],
+      "2027-01-03": [
        "15:30",
        "21:00"
       ]
      },
      "versione": "",
-     "genere": "Drammatico, Fantasy",
-     "regia": "Ti West",
-     "biglietti": "https://ticket.cinebot.it/cineteatrostella/evento/2143_scrooge-e-gli-spirit",
-     "interpreti": "Johnny Depp, Ian McKellen, Sam Claflin e Arthur Conti",
-     "durata": 116,
+     "genere": "Commedia, Drammatico",
+     "regia": "Martin McDonagh",
+     "biglietti": "https://ticket.cinebot.it/cineteatrostella/titolo/733_wild-horse-nine",
+     "interpreti": "John Malkovich, Sam Rockwell, Steve Buscemi e Bastián Bodenhöfer",
+     "paese": "Regno Unito",
+     "durata": 118,
      "anno": 2026,
-     "paese": "USA",
-     "scheda": "https://it.wikipedia.org/wiki/Scrooge_e_gli_spiriti_del_Natale"
+     "scheda": "https://it.wikipedia.org/wiki/Wild_Horse_Nine"
     }
    ],
    "mymovies": "https://www.mymovies.it/cinema/milano/21854/"
@@ -4604,26 +7594,25 @@
    "cinemap": "https://www.cinemap.it/segrate/cinema/sanfelicinema-segrate",
    "film": [
     {
-     "titolo": "Il rumore delle cose nuove",
-     "orari": [
-      "16:00",
-      "21:15"
-     ],
+     "titolo": "La ballata del re delle api",
+     "orari": [],
      "giorni": {
-      "2026-12-20": [
-       "16:00",
-       "21:15"
+      "2026-12-31": [
+       "21:30"
+      ],
+      "2027-01-03": [
+       "16:00"
       ]
      },
      "versione": "",
-     "genere": "Commedia",
-     "regia": "Paolo Genovese",
+     "genere": "Drammatico, Thriller",
+     "regia": "Andrew Patterson (II)",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/MI/5697",
-     "interpreti": "Emanuela Fanelli e Claudia Pandolfi",
-     "durata": 113,
-     "anno": 2026,
-     "paese": "Italia",
-     "scheda": "https://it.wikipedia.org/wiki/Il_rumore_delle_cose_nuove"
+     "interpreti": "Matthew McConaughey, Angelina LookingGlass, Jake Horowitz e Owen Teague",
+     "paese": "USA",
+     "durata": 130,
+     "anno": 2025,
+     "scheda": "https://it.wikipedia.org/wiki/La_ballata_del_re_delle_api"
     }
    ],
    "mymovies": "https://www.mymovies.it/cinema/milano/segrate/6260/"
@@ -4757,7 +7746,27 @@
       "22:05"
      ],
      "giorni": {
-      "2026-12-27": [
+      "2026-12-28": [
+       "14:00",
+       "15:00",
+       "17:15",
+       "18:15",
+       "20:30",
+       "21:05",
+       "21:30",
+       "22:05"
+      ],
+      "2026-12-29": [
+       "14:00",
+       "15:00",
+       "17:15",
+       "18:15",
+       "20:30",
+       "21:05",
+       "21:30",
+       "22:05"
+      ],
+      "2026-12-30": [
        "14:00",
        "15:00",
        "17:15",
@@ -4790,7 +7799,6 @@
       "17:25",
       "17:55",
       "18:20",
-      "18:45",
       "19:35",
       "20:05",
       "20:30",
@@ -4800,7 +7808,7 @@
       "22:40"
      ],
      "giorni": {
-      "2026-12-27": [
+      "2026-12-28": [
        "14:00",
        "14:30",
        "15:15",
@@ -4810,7 +7818,6 @@
        "17:25",
        "17:55",
        "18:20",
-       "18:45",
        "19:35",
        "20:05",
        "20:30",
@@ -4818,6 +7825,48 @@
        "21:45",
        "22:15",
        "22:40"
+      ],
+      "2026-12-29": [
+       "14:00",
+       "14:30",
+       "15:15",
+       "15:45",
+       "16:10",
+       "16:40",
+       "17:25",
+       "17:55",
+       "18:20",
+       "19:35",
+       "20:05",
+       "20:30",
+       "21:15",
+       "21:45",
+       "22:15",
+       "22:40"
+      ],
+      "2026-12-30": [
+       "14:00",
+       "14:30",
+       "15:15",
+       "15:45",
+       "16:10",
+       "16:40",
+       "17:25",
+       "17:55",
+       "18:20",
+       "19:35",
+       "20:05",
+       "20:30",
+       "21:15",
+       "21:45",
+       "22:15",
+       "22:40"
+      ],
+      "2026-12-31": [
+       "15:00",
+       "17:10",
+       "19:20",
+       "21:30"
       ]
      },
      "versione": "",
@@ -4838,7 +7887,17 @@
       "21:15"
      ],
      "giorni": {
-      "2026-12-27": [
+      "2026-12-28": [
+       "15:30",
+       "18:20",
+       "21:15"
+      ],
+      "2026-12-29": [
+       "15:30",
+       "18:20",
+       "21:15"
+      ],
+      "2026-12-30": [
        "15:30",
        "18:20",
        "21:15"
@@ -4861,7 +7920,15 @@
       "18:50"
      ],
      "giorni": {
-      "2026-12-27": [
+      "2026-12-28": [
+       "14:30",
+       "18:50"
+      ],
+      "2026-12-29": [
+       "14:30",
+       "18:50"
+      ],
+      "2026-12-30": [
        "14:30",
        "18:50"
       ]
@@ -4892,7 +7959,33 @@
       "22:45"
      ],
      "giorni": {
-      "2026-12-27": [
+      "2026-12-28": [
+       "14:25",
+       "15:30",
+       "16:05",
+       "16:50",
+       "17:55",
+       "18:35",
+       "19:15",
+       "19:40",
+       "20:20",
+       "21:40",
+       "22:45"
+      ],
+      "2026-12-29": [
+       "14:25",
+       "15:30",
+       "16:05",
+       "16:50",
+       "17:55",
+       "18:35",
+       "19:15",
+       "19:40",
+       "20:20",
+       "21:40",
+       "22:45"
+      ],
+      "2026-12-30": [
        "14:25",
        "15:30",
        "16:05",
@@ -4920,11 +8013,23 @@
      "titolo": "Nella gioia e nel dolore",
      "orari": [
       "15:30",
+      "18:15",
       "21:10"
      ],
      "giorni": {
-      "2026-12-27": [
+      "2026-12-28": [
        "15:30",
+       "18:15",
+       "21:10"
+      ],
+      "2026-12-29": [
+       "15:30",
+       "18:15",
+       "21:10"
+      ],
+      "2026-12-30": [
+       "15:30",
+       "18:15",
        "21:10"
       ]
      },
@@ -4938,6 +8043,26 @@
      "paese": "Italia"
     },
     {
+     "titolo": "Rocky sono io",
+     "orari": [],
+     "giorni": {
+      "2026-12-31": [
+       "16:25",
+       "19:00",
+       "21:35"
+      ]
+     },
+     "versione": "",
+     "genere": "Drammatico, Biografico",
+     "regia": "Peter Farrelly",
+     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/MI/5070",
+     "scheda": "https://it.wikipedia.org/wiki/Rocky_sono_io",
+     "interpreti": "Anthony Ippolito, Stephan James e AnnaSophia Robb",
+     "paese": "Stati Uniti",
+     "durata": 128,
+     "anno": 2026
+    },
+    {
      "titolo": "Salute!",
      "orari": [
       "14:10",
@@ -4948,7 +8073,23 @@
       "22:30"
      ],
      "giorni": {
-      "2026-12-27": [
+      "2026-12-28": [
+       "14:10",
+       "16:15",
+       "17:30",
+       "18:20",
+       "20:25",
+       "22:30"
+      ],
+      "2026-12-29": [
+       "14:10",
+       "16:15",
+       "17:30",
+       "18:20",
+       "20:25",
+       "22:30"
+      ],
+      "2026-12-30": [
        "14:10",
        "16:15",
        "17:30",
@@ -5073,9 +8214,26 @@
    "cinemap": "https://www.cinemap.it/milano/cinema/anteo-citylife-milano",
    "film": [
     {
+     "titolo": "Angry Birds 3 - Terremoto in famiglia",
+     "orari": [],
+     "giorni": {
+      "2026-12-31": [
+       "17:30"
+      ]
+     },
+     "versione": "",
+     "genere": "Commedia",
+     "regia": "John Rice",
+     "biglietti": "https://citylife.spaziocinema.18tickets.it/film/142946",
+     "scheda": "https://it.wikipedia.org/wiki/Angry_Birds_3_-_Terremoto_in_famiglia",
+     "paese": "Stati Uniti",
+     "anno": 2026
+    },
+    {
      "titolo": "Avengers: Doomsday",
      "orari": [
       "10:00",
+      "12:15",
       "15:15",
       "16:50",
       "18:15",
@@ -5083,19 +8241,46 @@
       "21:40"
      ],
      "giorni": {
-      "2026-12-27": [
+      "2026-12-28": [
        "10:00",
+       "12:15",
        "15:15",
        "16:50",
        "18:15",
        "21:15",
        "21:40"
+      ],
+      "2026-12-29": [
+       "10:00",
+       "12:15",
+       "15:15",
+       "16:50",
+       "18:15",
+       "21:15",
+       "21:40"
+      ],
+      "2026-12-30": [
+       "10:00",
+       "12:15",
+       "15:15",
+       "16:50",
+       "18:15",
+       "21:15",
+       "21:40"
+      ],
+      "2026-12-31": [
+       "10:00",
+       "12:00",
+       "15:00",
+       "18:00",
+       "21:00",
+       "21:30"
       ]
      },
-     "versione": "Versione originale (solo ore 21:40)",
+     "versione": "Versione originale (solo ore 12:00, 12:15, 16:50, 21:30, 21:40)",
      "genere": "Azione, Fantascienza",
      "regia": "Anthony Russo e Joe Russo",
-     "biglietti": "https://citylife.spaziocinema.18tickets.it/film/117132",
+     "biglietti": "https://citylife.spaziocinema.18tickets.it/film/139473",
      "interpreti": "Robert Downey Jr., Pedro Pascal, Chris Hemsworth e Vanessa Kirby",
      "durata": 150,
      "anno": 2026,
@@ -5108,16 +8293,40 @@
       "10:20",
       "12:30",
       "14:40",
-      "17:20",
+      "17:35",
       "19:40",
       "21:50"
      ],
      "giorni": {
-      "2026-12-27": [
+      "2026-12-28": [
        "10:20",
        "12:30",
        "14:40",
-       "17:20",
+       "17:35",
+       "19:40",
+       "21:50"
+      ],
+      "2026-12-29": [
+       "10:20",
+       "12:30",
+       "14:40",
+       "17:35",
+       "19:40",
+       "21:50"
+      ],
+      "2026-12-30": [
+       "10:20",
+       "12:30",
+       "14:40",
+       "17:35",
+       "19:40",
+       "21:50"
+      ],
+      "2026-12-31": [
+       "10:20",
+       "12:30",
+       "15:15",
+       "17:35",
        "19:40",
        "21:50"
       ]
@@ -5133,6 +8342,19 @@
      "scheda": "https://it.wikipedia.org/wiki/Bentornati_al_Sud"
     },
     {
+     "titolo": "Cambiare l'acqua ai fiori",
+     "orari": [],
+     "giorni": {
+      "2026-12-31": [
+       "17:00"
+      ]
+     },
+     "versione": "",
+     "genere": "",
+     "regia": "",
+     "biglietti": "https://citylife.spaziocinema.18tickets.it/film/142971"
+    },
+    {
      "titolo": "Dune - Parte tre",
      "orari": [
       "10:00",
@@ -5143,16 +8365,38 @@
       "21:40"
      ],
      "giorni": {
-      "2026-12-27": [
+      "2026-12-28": [
        "10:00",
        "12:15",
        "15:15",
        "18:15",
        "21:15",
        "21:40"
+      ],
+      "2026-12-29": [
+       "10:00",
+       "12:15",
+       "15:15",
+       "18:15",
+       "21:15",
+       "21:40"
+      ],
+      "2026-12-30": [
+       "10:00",
+       "12:15",
+       "15:15",
+       "18:15",
+       "21:15",
+       "21:40"
+      ],
+      "2026-12-31": [
+       "12:15",
+       "15:15",
+       "18:15",
+       "21:15"
       ]
      },
-     "versione": "Versione originale (solo ore 21:40)",
+     "versione": "Versione originale (solo ore 12:15, 21:40)",
      "genere": "Azione, Drammatico, Fantascienza",
      "regia": "Denis Villeneuve",
      "biglietti": "https://citylife.spaziocinema.18tickets.it/film/109707",
@@ -5163,113 +8407,18 @@
      "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre"
     },
     {
-     "titolo": "Jumanji: Open World",
-     "orari": [
-      "10:00",
-      "14:40",
-      "17:00",
-      "19:20",
-      "21:30"
-     ],
-     "giorni": {
-      "2026-12-27": [
-       "10:00",
-       "14:40",
-       "17:00",
-       "19:20",
-       "21:30"
-      ]
-     },
-     "versione": "",
-     "genere": "Azione, Avventura, Commedia",
-     "regia": "Jake Kasdan",
-     "biglietti": "https://citylife.spaziocinema.18tickets.it/film/142806",
-     "interpreti": "Jack Black e Kevin Hart",
-     "durata": 121,
-     "anno": 2026,
-     "paese": "USA",
-     "scheda": "https://it.wikipedia.org/wiki/Jumanji%3A_Open_World"
-    },
-    {
-     "titolo": "Nella gioia e nel dolore",
-     "orari": [
-      "11:50",
-      "14:45",
-      "16:20",
-      "19:00",
-      "21:40"
-     ],
-     "giorni": {
-      "2026-12-27": [
-       "11:50",
-       "14:45",
-       "16:20",
-       "19:00",
-       "21:40"
-      ]
-     },
-     "versione": "",
-     "genere": "Drammatico",
-     "regia": "Ferzan Ozpetek",
-     "biglietti": "https://citylife.spaziocinema.18tickets.it/film/140331",
-     "interpreti": "Vanessa Scalera, Sabrina Ferilli, Luca Argentero e Miguel Ángel Silvestre",
-     "durata": 136,
-     "anno": 2026,
-     "paese": "Italia"
-    },
-    {
-     "titolo": "Salute!",
-     "orari": [
-      "10:00",
-      "14:30",
-      "17:20",
-      "19:45"
-     ],
-     "giorni": {
-      "2026-12-27": [
-       "10:00",
-       "14:30",
-       "17:20",
-       "19:45"
-      ]
-     },
-     "versione": "",
-     "genere": "Commedia",
-     "regia": "Riccardo Milani",
-     "biglietti": "https://citylife.spaziocinema.18tickets.it/film/142841",
-     "interpreti": "Antonio Albanese, Marina Confalone e Leo Gullotta",
-     "durata": 97,
-     "anno": 2026,
-     "paese": "Italia",
-     "scheda": "https://it.wikipedia.org/wiki/Salute%21_%28film%29"
-    },
-    {
-     "titolo": "Succederà questa notte",
-     "orari": [
-      "19:20"
-     ],
-     "giorni": {
-      "2026-12-27": [
-       "19:20"
-      ]
-     },
-     "versione": "",
-     "genere": "Drammatico",
-     "regia": "Nanni Moretti",
-     "biglietti": "https://citylife.spaziocinema.18tickets.it/film/136173",
-     "interpreti": "Louis Garrel, Jasmine Trinca, Hippolyte Girardot e Angela Finocchiaro",
-     "durata": 103,
-     "anno": 2026,
-     "paese": "Italia",
-     "scheda": "https://it.wikipedia.org/wiki/Succeder%C3%A0_questa_notte"
-    },
-    {
      "titolo": "Hexe - Il regno delle streghe",
      "orari": [
       "15:00"
      ],
      "giorni": {
-      "2026-12-27": [
+      "2026-12-28": [
+       "15:00"
+      ],
+      "2026-12-29": [
+       "15:00"
+      ],
+      "2026-12-30": [
        "15:00"
       ]
      },
@@ -5289,7 +8438,16 @@
       "10:00"
      ],
      "giorni": {
-      "2026-12-27": [
+      "2026-12-28": [
+       "10:00"
+      ],
+      "2026-12-29": [
+       "10:00"
+      ],
+      "2026-12-30": [
+       "10:00"
+      ],
+      "2026-12-31": [
        "10:00"
       ]
      },
@@ -5306,11 +8464,20 @@
     {
      "titolo": "Il canto della foresta",
      "orari": [
-      "12:55"
+      "13:00"
      ],
      "giorni": {
-      "2026-12-27": [
-       "12:55"
+      "2026-12-28": [
+       "13:00"
+      ],
+      "2026-12-29": [
+       "13:00"
+      ],
+      "2026-12-30": [
+       "13:00"
+      ],
+      "2026-12-31": [
+       "13:00"
       ]
      },
      "versione": "",
@@ -5328,8 +8495,17 @@
       "13:00"
      ],
      "giorni": {
-      "2026-12-27": [
+      "2026-12-28": [
        "13:00"
+      ],
+      "2026-12-29": [
+       "13:00"
+      ],
+      "2026-12-30": [
+       "13:00"
+      ],
+      "2026-12-31": [
+       "12:30"
       ]
      },
      "versione": "",
@@ -5343,12 +8519,69 @@
      "scheda": "https://it.wikipedia.org/wiki/Il_corsetto"
     },
     {
+     "titolo": "Jumanji: Open World",
+     "orari": [
+      "10:00",
+      "14:40",
+      "17:00",
+      "19:20",
+      "21:30"
+     ],
+     "giorni": {
+      "2026-12-28": [
+       "10:00",
+       "14:40",
+       "17:00",
+       "19:20",
+       "21:30"
+      ],
+      "2026-12-29": [
+       "10:00",
+       "14:40",
+       "17:00",
+       "19:20",
+       "21:30"
+      ],
+      "2026-12-30": [
+       "10:00",
+       "14:40",
+       "17:00",
+       "19:20",
+       "21:30"
+      ],
+      "2026-12-31": [
+       "10:00",
+       "14:40",
+       "17:00",
+       "19:20"
+      ]
+     },
+     "versione": "Versione originale (solo ore 10:00)",
+     "genere": "Azione, Avventura, Commedia",
+     "regia": "Jake Kasdan",
+     "biglietti": "https://citylife.spaziocinema.18tickets.it/film/142872",
+     "interpreti": "Jack Black e Kevin Hart",
+     "durata": 121,
+     "anno": 2026,
+     "paese": "USA",
+     "scheda": "https://it.wikipedia.org/wiki/Jumanji%3A_Open_World"
+    },
+    {
      "titolo": "Mary Anning - Cacciatrice di fossili",
      "orari": [
       "10:00"
      ],
      "giorni": {
-      "2026-12-27": [
+      "2026-12-28": [
+       "10:00"
+      ],
+      "2026-12-29": [
+       "10:00"
+      ],
+      "2026-12-30": [
+       "10:00"
+      ],
+      "2026-12-31": [
        "10:00"
       ]
      },
@@ -5361,12 +8594,134 @@
      "paese": "Svizzera"
     },
     {
+     "titolo": "Nella gioia e nel dolore",
+     "orari": [
+      "11:50",
+      "15:00",
+      "16:20",
+      "19:00",
+      "21:40"
+     ],
+     "giorni": {
+      "2026-12-28": [
+       "11:50",
+       "15:00",
+       "16:20",
+       "19:00",
+       "21:40"
+      ],
+      "2026-12-29": [
+       "11:50",
+       "15:00",
+       "16:20",
+       "19:00",
+       "21:40"
+      ],
+      "2026-12-30": [
+       "11:50",
+       "15:00",
+       "16:20",
+       "19:00",
+       "21:40"
+      ],
+      "2026-12-31": [
+       "11:50",
+       "15:00",
+       "19:10",
+       "21:50"
+      ]
+     },
+     "versione": "",
+     "genere": "Drammatico",
+     "regia": "Ferzan Ozpetek",
+     "biglietti": "https://citylife.spaziocinema.18tickets.it/film/140331",
+     "interpreti": "Vanessa Scalera, Sabrina Ferilli, Luca Argentero e Miguel Ángel Silvestre",
+     "durata": 136,
+     "anno": 2026,
+     "paese": "Italia"
+    },
+    {
+     "titolo": "Rocky sono io",
+     "orari": [],
+     "giorni": {
+      "2026-12-31": [
+       "10:00",
+       "14:30",
+       "16:40",
+       "19:35",
+       "21:40"
+      ]
+     },
+     "versione": "Versione originale (solo ore 19:35)",
+     "genere": "Drammatico, Biografico",
+     "regia": "Peter Farrelly",
+     "biglietti": "https://citylife.spaziocinema.18tickets.it/film/142873",
+     "scheda": "https://it.wikipedia.org/wiki/Rocky_sono_io",
+     "interpreti": "Anthony Ippolito, Stephan James e AnnaSophia Robb",
+     "paese": "Stati Uniti",
+     "durata": 128,
+     "anno": 2026
+    },
+    {
+     "titolo": "Salute!",
+     "orari": [
+      "10:00",
+      "14:30",
+      "17:20",
+      "19:45"
+     ],
+     "giorni": {
+      "2026-12-28": [
+       "10:00",
+       "14:30",
+       "17:20",
+       "19:45"
+      ],
+      "2026-12-29": [
+       "10:00",
+       "14:30",
+       "17:20",
+       "19:45"
+      ],
+      "2026-12-30": [
+       "10:00",
+       "14:30",
+       "17:20",
+       "19:45"
+      ],
+      "2026-12-31": [
+       "10:00",
+       "14:40",
+       "19:30",
+       "22:00"
+      ]
+     },
+     "versione": "",
+     "genere": "Commedia",
+     "regia": "Riccardo Milani",
+     "biglietti": "https://citylife.spaziocinema.18tickets.it/film/142841",
+     "interpreti": "Antonio Albanese, Marina Confalone e Leo Gullotta",
+     "durata": 97,
+     "anno": 2026,
+     "paese": "Italia",
+     "scheda": "https://it.wikipedia.org/wiki/Salute%21_%28film%29"
+    },
+    {
      "titolo": "Scrooge e gli spiriti del Natale",
      "orari": [
       "12:20"
      ],
      "giorni": {
-      "2026-12-27": [
+      "2026-12-28": [
+       "12:20"
+      ],
+      "2026-12-29": [
+       "12:20"
+      ],
+      "2026-12-30": [
+       "12:20"
+      ],
+      "2026-12-31": [
        "12:20"
       ]
      },
@@ -5379,6 +8734,32 @@
      "anno": 2026,
      "paese": "USA",
      "scheda": "https://it.wikipedia.org/wiki/Scrooge_e_gli_spiriti_del_Natale"
+    },
+    {
+     "titolo": "Succederà questa notte",
+     "orari": [
+      "19:20"
+     ],
+     "giorni": {
+      "2026-12-28": [
+       "19:20"
+      ],
+      "2026-12-29": [
+       "19:20"
+      ],
+      "2026-12-30": [
+       "19:20"
+      ]
+     },
+     "versione": "",
+     "genere": "Drammatico",
+     "regia": "Nanni Moretti",
+     "biglietti": "https://citylife.spaziocinema.18tickets.it/film/136173",
+     "interpreti": "Louis Garrel, Jasmine Trinca, Hippolyte Girardot e Angela Finocchiaro",
+     "durata": 103,
+     "anno": 2026,
+     "paese": "Italia",
+     "scheda": "https://it.wikipedia.org/wiki/Succeder%C3%A0_questa_notte"
     }
    ],
    "auto": true
