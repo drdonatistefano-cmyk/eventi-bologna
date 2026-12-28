@@ -21596,7 +21596,28 @@
 "Expò Pedara, Pedara": "2026-12-28",
 "Foyer Alfredo Cohen, Lanciano": "2026-12-28",
 "P|Foyer Alfredo Cohen, Lanciano": "2026-12-28",
-"Biblioteca Comunale \"Ilaria Alpi\", Robbiate": "2026-12-28"
+"Biblioteca Comunale \"Ilaria Alpi\", Robbiate": "2026-12-28",
+"Baretto Ultima Spiaggia, Bellaria-Igea Marina": "2026-12-28",
+"Museo storico archeologico di Nola e area archeologica di San Paolo Belsito, Nola": "2026-12-28",
+"P|Museo storico archeologico di Nola e area archeologica di San Paolo Belsito, Nola": "2026-12-28",
+"Museo archeologico regionale \"Antonino Salinas\", Palermo": "2026-12-28",
+"Vari luoghi della Sicilia, Palermo": "2026-12-28",
+"Comune di Salbertrand, Salbertrand": "2026-12-28",
+"On Line, Castel Maggiore": "2026-12-28",
+"Steamboat Willie - Cesenatico, Cesenatico": "2026-12-28",
+"P|Steamboat Willie - Cesenatico, Cesenatico": "2026-12-28",
+"Steamboat Willie, Cesenatico": "2026-12-28",
+"P|Steamboat Willie, Cesenatico": "2026-12-28",
+"Chiesa Maria Santissima del Rosario, Taranto": "2026-12-28",
+"Piattaforma Galleggiante Villa Olmo, Como": "2026-12-28",
+"P|Piattaforma Galleggiante Villa Olmo, Como": "2026-12-28",
+"Sala consiliare, Faedis": "2026-12-28",
+"Faedis, provincia di Udine": "2026-12-28",
+"Faedis, città metropolitana di Udine": "2026-12-28",
+"MakeitModena – Palestra digitale del Comune, Modena": "2026-12-28",
+"P|MakeitModena – Palestra digitale del Comune, Modena": "2026-12-28",
+"Palestra digitale del Comune, Modena": "2026-12-28",
+"Casa delle arti Vittorio Guastalla, Fiorano Modenese": "2026-12-28"
 },
 "Vicolo Alemagna, Bologna": [
 {
@@ -174529,5 +174550,619 @@
 "classe": "boundary",
 "comune": "Robbiate"
 }
+],
+"Albano Laziale, Albano Laziale": [
+{
+"lat": 41.7264619,
+"lon": 12.6579712,
+"tipo": "station",
+"nome": "Albano Laziale",
+"classe": "railway",
+"comune": "Cecchina"
+},
+{
+"lat": 41.7253772,
+"lon": 12.6608203,
+"tipo": "residential",
+"nome": "Albano Laziale",
+"classe": "landuse",
+"comune": "Cecchina"
+}
+],
+"W|Albano Laziale|Albano Laziale": [
+[
+41.733333,
+12.666667
+],
+[
+41.72748,
+12.659
 ]
+],
+"O|Albano Laziale|Albano Laziale": [],
+"Museo della Citta', Rimini": [
+{
+"lat": 44.0624889,
+"lon": 12.5670344,
+"tipo": "museum",
+"nome": "Museo della città di Rimini Luigi Tonini",
+"classe": "tourism",
+"comune": "Rimini"
+}
+],
+"W|Museo della Citta'|Rimini": [
+[
+50.846961,
+4.35277
+],
+[
+57.706389,
+11.963333
+],
+[
+46.047,
+14.5041
+],
+[
+44.062614,
+12.566979
+],
+[
+44.072712,
+12.562302
+]
+],
+"O|Museo della Citta'|Rimini": [
+{
+"nome": "Cittadella della sicurezza",
+"lat": 44.0500987,
+"lon": 12.5800314
+}
+],
+"Baretto Ultima Spiaggia, Bellaria-Igea Marina": [],
+"P|Baretto Ultima Spiaggia, Bellaria-Igea Marina": [
+{
+"lat": 44.1600487,
+"lon": 12.4524078,
+"tipo": "restaurant",
+"nome": "Ultima Spiaggia",
+"classe": "amenity",
+"comune": "Bellaria-Igea Marina",
+"fonte": "photon"
+}
+],
+"Museo storico archeologico di Nola e area archeologica di San Paolo Belsito, Nola": [],
+"P|Museo storico archeologico di Nola e area archeologica di San Paolo Belsito, Nola": [],
+"W|Museo storico archeologico di Nola e area archeologica di San Paolo Belsito|Nola": [],
+"O|Museo storico archeologico di Nola e area archeologica di San Paolo Belsito|Nola": [],
+"EX OPG, Napoli": [
+{
+"lat": 40.8536505,
+"lon": 14.2445683,
+"tipo": "social_centre",
+"nome": "Ex OPG Occupato - Je so' pazzo",
+"classe": "amenity",
+"comune": "Napoli"
+}
+],
+"W|EX OPG|Napoli": [],
+"O|EX OPG|Napoli": [
+{
+"nome": "Ex OPG Occupato - Je so' pazzo",
+"lat": 40.8536505,
+"lon": 14.2445683
+}
+],
+"Museo archeologico regionale \"Antonino Salinas\", Palermo": [],
+"P|Museo archeologico regionale \"Antonino Salinas\", Palermo": [
+{
+"lat": 38.1209051,
+"lon": 13.3611457,
+"tipo": "museum",
+"nome": "Museo Archeologico Regionale Antonio Salinas",
+"classe": "tourism",
+"comune": "Palermo",
+"fonte": "photon"
+}
+],
+"W|Museo archeologico regionale \"Antonino Salinas\"|Palermo": [],
+"O|Museo archeologico regionale \"Antonino Salinas\"|Palermo": [
+{
+"nome": "Museo Archeologico Regionale Antonio Salinas",
+"lat": 38.1208995,
+"lon": 13.360791
+}
+],
+"Vari luoghi della Sicilia, Palermo": [],
+"P|Vari luoghi della Sicilia, Palermo": [
+{
+"lat": 37.8479887,
+"lon": 13.7631686,
+"tipo": "tertiary",
+"nome": "Corso della Vara",
+"classe": "highway",
+"comune": "Montemaggiore Belsito",
+"fonte": "photon"
+}
+],
+"W|Vari luoghi della Sicilia|Palermo": [],
+"O|Vari luoghi della Sicilia|Palermo": [],
+"Comune di Salbertrand, Salbertrand": [],
+"P|Comune di Salbertrand, Salbertrand": [
+{
+"lat": 45.0571058,
+"lon": 6.9122503,
+"tipo": "nature_reserve",
+"nome": "Parco Naturale del Gran Bosco di Salbertrand",
+"classe": "leisure",
+"comune": "Salbertrand",
+"fonte": "photon"
+},
+{
+"lat": 45.0719789,
+"lon": 6.8854111,
+"tipo": "cemetery",
+"nome": "Cimitero di Salbertrand",
+"classe": "landuse",
+"comune": "Salbertrand",
+"fonte": "photon"
+},
+{
+"lat": 45.0634334,
+"lon": 6.8863145,
+"tipo": "board",
+"nome": "Parco Naturale del Gran Bosco di Salbertrand",
+"classe": "information",
+"comune": "Salbertrand",
+"fonte": "photon"
+}
+],
+"W|Comune di Salbertrand|Salbertrand": [],
+"O|Comune di Salbertrand|Salbertrand": [],
+"Salbertrand, provincia di Torino": [
+{
+"lat": 45.07204,
+"lon": 6.883205,
+"tipo": "administrative",
+"nome": "Salbertrand",
+"classe": "boundary",
+"comune": "Salbertrand"
+}
+],
+"On Line, Castel Maggiore": [],
+"P|On Line, Castel Maggiore": [
+{
+"lat": 44.5640758,
+"lon": 11.3775939,
+"tipo": "company",
+"nome": "Italia On Site - IOS srl",
+"classe": "office",
+"comune": "Castel Maggiore",
+"fonte": "photon"
+},
+{
+"lat": 44.5687411,
+"lon": 11.3582765,
+"tipo": "window_construction",
+"nome": "Linea Ferro Infissi",
+"classe": "craft",
+"comune": "Castel Maggiore",
+"fonte": "photon"
+},
+{
+"lat": 39.486307,
+"lon": 9.1052949,
+"tipo": "narrow_gauge",
+"nome": "Linea Monserrato - Mandas - Isili",
+"classe": "railway",
+"comune": "Barrali",
+"fonte": "photon"
+}
+],
+"W|On Line|Castel Maggiore": [],
+"O|On Line|Castel Maggiore": [
+{
+"nome": "Linea Ferro Infissi",
+"lat": 44.5687411,
+"lon": 11.3582765
+},
+{
+"nome": "Linea di Cintura",
+"lat": 44.5654902,
+"lon": 11.3610308
+},
+{
+"nome": "Linea 260 Ostiglia - Colunga",
+"lat": 44.7928777,
+"lon": 11.1969163
+},
+{
+"nome": "Linea di Cintura",
+"lat": 44.5811245,
+"lon": 11.3684818
+},
+{
+"nome": "Linea di Cintura",
+"lat": 44.5526857,
+"lon": 11.3542181
+}
+],
+"Piazza Verdi, Bologna": [
+{
+"lat": 44.4962112,
+"lon": 11.3507627,
+"tipo": "pedestrian",
+"nome": "Piazza Giuseppe Verdi",
+"classe": "highway",
+"comune": "Bologna"
+},
+{
+"lat": 44.5908972,
+"lon": 11.3640579,
+"tipo": "construction",
+"nome": "Piazza G. Verdi",
+"classe": "landuse",
+"comune": "Funo di Argelato"
+},
+{
+"lat": 44.4960805,
+"lon": 11.3504864,
+"tipo": "living_street",
+"nome": "Piazza Giuseppe Verdi",
+"classe": "highway",
+"comune": "Bologna"
+}
+],
+"W|Piazza Verdi|Bologna": [
+[
+38.120183,
+13.357314
+],
+[
+44.496286,
+11.350638
+],
+[
+41.919729,
+12.494611
+],
+[
+44.10624,
+9.82596
+]
+],
+"O|sedi varie|Forlì": [],
+"Steamboat Willie - Cesenatico, Cesenatico": [],
+"P|Steamboat Willie - Cesenatico, Cesenatico": [],
+"Steamboat Willie, Cesenatico": [],
+"P|Steamboat Willie, Cesenatico": [],
+"W|Steamboat Willie - Cesenatico|Cesenatico": [],
+"O|Steamboat Willie - Cesenatico|Cesenatico": [],
+"Chiesa Maria Santissima del Rosario, Taranto": [],
+"P|Chiesa Maria Santissima del Rosario, Taranto": [
+{
+"lat": 40.4717058,
+"lon": 17.2396368,
+"tipo": "place_of_worship",
+"nome": "Chiesa Maria di Santissima del Monte",
+"classe": "amenity",
+"comune": "Taranto",
+"fonte": "photon"
+},
+{
+"lat": 38.3614534,
+"lon": 15.8515964,
+"tipo": "place_of_worship",
+"nome": "Chiesa di Maria Santissima del Rosario",
+"classe": "amenity",
+"comune": "Palmi",
+"fonte": "photon"
+},
+{
+"lat": 38.4046762,
+"lon": 16.0803032,
+"tipo": "place_of_worship",
+"nome": "Chiesa di Maria Santissima del Rosario",
+"classe": "amenity",
+"comune": "Polistena",
+"fonte": "photon"
+}
+],
+"W|Chiesa Maria Santissima del Rosario|Taranto": [
+[
+40.7919,
+17.45957
+],
+[
+37.746722,
+13.598417
+]
+],
+"O|Chiesa Maria Santissima del Rosario|Taranto": [],
+"O|Ai Calici in Veronetta|Verona": [],
+"O|Innuendo|Verona": [],
+"Bar Jungle, Verona": [
+{
+"lat": 45.4575979,
+"lon": 10.7134797,
+"tipo": "fast_food",
+"nome": "Bar Jungle Rapids",
+"classe": "amenity",
+"comune": "Castelnuovo del Garda"
+}
+],
+"W|Bar Jungle|Verona": [],
+"O|Bar Jungle|Verona": [
+{
+"nome": "The jungle",
+"lat": 45.4440623,
+"lon": 10.9455378
+},
+{
+"nome": "Jungle Gym Verona Nord",
+"lat": 45.4413512,
+"lon": 10.9576631
+}
+],
+"Cattedrale di Santa Maria Assunta, Spoleto": [
+{
+"lat": 42.7352992,
+"lon": 12.7403936,
+"tipo": "place_of_worship",
+"nome": "Cattedrale di Santa Maria Assunta",
+"classe": "amenity",
+"comune": "Spoleto"
+}
+],
+"Piattaforma Galleggiante Villa Olmo, Como": [],
+"P|Piattaforma Galleggiante Villa Olmo, Como": [],
+"W|Piattaforma Galleggiante Villa Olmo|Como": [],
+"O|Piattaforma Galleggiante Villa Olmo|Como": [],
+"Auditorium Tondat, Cordovado": [
+{
+"lat": 45.8431323,
+"lon": 12.8789884,
+"tipo": "arts_centre",
+"nome": "Auditorium \"Marco Tondat\"",
+"classe": "amenity",
+"comune": "Suzzolins"
+}
+],
+"W|Auditorium Tondat|Cordovado": [],
+"O|Auditorium Tondat|Cordovado": [
+{
+"nome": "Auditorium \"Marco Tondat\"",
+"lat": 45.8431279,
+"lon": 12.8789814
+}
+],
+"Cordovado, provincia di Pordenone": [
+{
+"lat": 45.8457769,
+"lon": 12.8806648,
+"tipo": "administrative",
+"nome": "Cordovado",
+"classe": "boundary",
+"comune": "Cordovado"
+}
+],
+"O|Latisana|Latisana": [],
+"O|Codroipo|Codroipo": [],
+"O|Cividale del Friuli|Cividale del Friuli": [],
+"O|Gemona del Friuli|Gemona del Friuli": [],
+"O|Tavagnacco|Tavagnacco": [],
+"O|Fagagna|Fagagna": [],
+"O|Lestizza|Lestizza": [],
+"O|Precenicco|Precenicco": [],
+"O|Premariacco|Premariacco": [],
+"O|Talmassons|Talmassons": [],
+"O|Stadio Comunale G. Teghil|Lignano Sabbiadoro": [],
+"O|Sala scuola materna|Bagnaria Arsa": [],
+"O|Centro civico Perini|Torreano": [
+{
+"nome": "Torreano Centro Civico Polifunzionale Sorelle Perini - Giardino Pubblico",
+"lat": 46.1302225,
+"lon": 13.4340833
+}
+],
+"O|Auditorium di Remanzacco|Remanzacco": [],
+"O|Teatro Comunale di Camino al Tagliamento|Camino al Tagliamento": [
+{
+"nome": "Teatro Comunale",
+"lat": 45.9271613,
+"lon": 12.9426682
+},
+{
+"nome": "Campo Sportivo Comunale",
+"lat": 45.934309,
+"lon": 12.9439693
+},
+{
+"nome": "Giardino pubblico comunale",
+"lat": 45.926958,
+"lon": 12.9411134
+}
+],
+"O|Sala Consiliare|Trasaghis": [],
+"Sala consiliare, Faedis": [],
+"P|Sala consiliare, Faedis": [
+{
+"lat": 45.4911063,
+"lon": 10.2157417,
+"tipo": "community_centre",
+"nome": "Sala Consiliare",
+"classe": "amenity",
+"comune": "San Zeno Naviglio",
+"fonte": "photon"
+},
+{
+"lat": 45.4980884,
+"lon": 9.4244429,
+"tipo": "events_venue",
+"nome": "Sala consiliare",
+"classe": "amenity",
+"comune": "Melzo",
+"fonte": "photon"
+},
+{
+"lat": 45.4416868,
+"lon": 11.9645714,
+"tipo": "public_building",
+"nome": "Sala Consiliare",
+"classe": "amenity",
+"comune": "Vigonza",
+"fonte": "photon"
+}
+],
+"W|Sala consiliare|Faedis": [
+[
+44.713486,
+11.30721
+]
+],
+"Faedis, provincia di Udine": [],
+"P|Faedis, provincia di Udine": [
+{
+"lat": 46.1190105,
+"lon": 13.360137,
+"tipo": "tertiary",
+"nome": "Strada Provinciale di Campeglio",
+"classe": "highway",
+"comune": "Faedis",
+"fonte": "photon"
+}
+],
+"Faedis, città metropolitana di Udine": [],
+"P|Faedis, città metropolitana di Udine": [
+{
+"lat": 46.1374969,
+"lon": 13.3626913,
+"tipo": "unclassified",
+"nome": "Via Città di Nave",
+"classe": "highway",
+"comune": "Faedis",
+"fonte": "photon"
+}
+],
+"Faedis, Udine": [
+{
+"lat": 46.150325,
+"lon": 13.346429,
+"tipo": "administrative",
+"nome": "Faedis",
+"classe": "boundary",
+"comune": "Faedis"
+}
+],
+"O|Sala consiliare|Faedis": [],
+"O|Sappada|Sappada": [],
+"O|Make Spazio espositivo|Udine": [],
+"O|Biblioteca di Villa Vicentina|Fiumicello Villa Vicentina": [
+{
+"nome": "Biblioteca comunale",
+"lat": 45.7933632,
+"lon": 13.4083919
+},
+{
+"nome": "Biblioteca comunale",
+"lat": 45.817434,
+"lon": 13.3961519
+}
+],
+"O|Ufficio informazione e accoglienza turistica (i.a.t.) Tarcento turismo|Tarcento": [],
+"Palaghiaccio di Fanano, Fanano": [
+{
+"lat": 44.2090039,
+"lon": 10.7925857,
+"tipo": "ice_rink",
+"nome": "Palaghiaccio",
+"classe": "leisure",
+"comune": "Serrazzone"
+}
+],
+"W|Palaghiaccio di Fanano|Fanano": [],
+"O|Palaghiaccio di Fanano|Fanano": [
+{
+"nome": "Palaghiaccio",
+"lat": 44.2090309,
+"lon": 10.7925857
+}
+],
+"Fanano, provincia di Modena": [
+{
+"lat": 44.2077372,
+"lon": 10.7938365,
+"tipo": "administrative",
+"nome": "Fanano",
+"classe": "boundary",
+"comune": "Fanano"
+}
+],
+"MakeitModena – Palestra digitale del Comune, Modena": [],
+"P|MakeitModena – Palestra digitale del Comune, Modena": [],
+"Palestra digitale del Comune, Modena": [],
+"P|Palestra digitale del Comune, Modena": [
+{
+"lat": 44.6028052,
+"lon": 10.9722731,
+"tipo": "sports_centre",
+"nome": "Palestra Comunale San Damaso",
+"classe": "leisure",
+"comune": "Modena",
+"fonte": "photon"
+},
+{
+"lat": 44.4232034,
+"lon": 10.7856024,
+"tipo": "sports_centre",
+"nome": "Palestra comunale",
+"classe": "leisure",
+"comune": "Serramazzoni",
+"fonte": "photon"
+},
+{
+"lat": 44.5969336,
+"lon": 11.0531947,
+"tipo": "sports_hall",
+"nome": "Palestra Comunale \"Elisabetta Pedroni\"",
+"classe": "leisure",
+"comune": "Castelfranco Emilia",
+"fonte": "photon"
+}
+],
+"W|MakeitModena – Palestra digitale del Comune|Modena": [],
+"O|MakeitModena – Palestra digitale del Comune|Modena": [],
+"O|Musei di Palazzo dei Pio|Modena": [],
+"Casa delle arti Vittorio Guastalla, Fiorano Modenese": [],
+"P|Casa delle arti Vittorio Guastalla, Fiorano Modenese": [
+{
+"lat": 44.5381115,
+"lon": 10.8154968,
+"tipo": "detached",
+"nome": "Casa delle Arti",
+"classe": "building",
+"comune": "Fiorano Modenese",
+"fonte": "photon"
+}
+],
+"W|Casa delle arti Vittorio Guastalla|Fiorano Modenese": [],
+"O|Casa delle arti Vittorio Guastalla|Fiorano Modenese": [],
+"O|Teatro Sociale|Busto Arsizio": [
+{
+"nome": "Sostenibile Società Cooperativa Sociale",
+"lat": 45.6102757,
+"lon": 8.8586753
+},
+{
+"nome": "Teatro Sociale Delia Cajelli",
+"lat": 45.6072037,
+"lon": 8.8498736
+},
+{
+"nome": "Cooperativa Sociale Piccolo Principe",
+"lat": 45.6068672,
+"lon": 8.8471114
+}
+],
+"O|Idea Village Olgiate Olona|Olgiate Olona": []
 }
