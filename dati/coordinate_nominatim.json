@@ -21584,7 +21584,18 @@
 "P|Palazzo Pincini Carlotti, Garda": "2026-12-28",
 "Biblioteca comunale M. Ruini di San Polo d'Enza, San Polo d'Enza": "2026-12-28",
 "Biblioteca comunale \"Alma ed Emma Chiavelli\", Castellarano": "2026-12-28",
-"P|Biblioteca comunale \"Alma ed Emma Chiavelli\", Castellarano": "2026-12-28"
+"P|Biblioteca comunale \"Alma ed Emma Chiavelli\", Castellarano": "2026-12-28",
+"Auditorium scuola media \"Santini\", Noventa Padovana": "2026-12-28",
+"EduLab Saronno, Gerenzano": "2026-12-28",
+"P|EduLab Saronno, Gerenzano": "2026-12-28",
+"Sala Convegni Pink House Cafè, Aversa": "2026-12-28",
+"P|Sala Convegni Pink House Cafè, Aversa": "2026-12-28",
+"Zoosafari / Fasanolandia, Fasano": "2026-12-28",
+"Chalet delle Associazioni, Mesagne": "2026-12-28",
+"P|Chalet delle Associazioni, Mesagne": "2026-12-28",
+"Expò Pedara, Pedara": "2026-12-28",
+"Foyer Alfredo Cohen, Lanciano": "2026-12-28",
+"P|Foyer Alfredo Cohen, Lanciano": "2026-12-28"
 },
 "Vicolo Alemagna, Bologna": [
 {
@@ -174280,5 +174291,218 @@
 "O|Cinelario|Menaggio": [],
 "O|Cine-Teatro della Rosa|Albavilla": [],
 "O|Cinema Cinelandia Multisala Cantù 2000|Cantù": [],
-"O|Uci Cinemas Montano Lucino|Montano Lucino": []
+"O|Uci Cinemas Montano Lucino|Montano Lucino": [],
+"O|Alcuni Teatro Sant'Anna|Treviso": [],
+"O|Gigglemugs - Teatro Del Pane|Villorba": [
+{
+"nome": "Gigglemugs - Teatro Del Pane",
+"lat": 45.6960856,
+"lon": 12.2523667
+}
+],
+"O|Teatro J. Antiga Miane|Miane": [],
+"O|Sala Damiano Chiesa|Gaiarine": [],
+"O|Chiesa parrocchiale di San Giacomo Apostolo|Istrana": [],
+"O|Auditorium della Scuola Media di Zenson di Piave|Zenson di Piave": [
+{
+"nome": "Scuola Media",
+"lat": 45.6798654,
+"lon": 12.4930203
+}
+],
+"O|Valdobbiadene|Valdobbiadene": [],
+"O|Centro Viriditas Psicologia|San Biagio di Callalta": [],
+"O|Auditorium|Vittorio Veneto": [],
+"O|Altivole|Altivole": [],
+"O|21Art|Villorba": [],
+"O|Villa Freya|Asolo": [],
+"O|Casa della Fantasia|Sarmede": [],
+"Auditorium scuola media \"Santini\", Noventa Padovana": [],
+"P|Auditorium scuola media \"Santini\", Noventa Padovana": [
+{
+"lat": 45.4173079,
+"lon": 11.9506512,
+"tipo": "school",
+"nome": "Scuola Media Santini",
+"classe": "amenity",
+"comune": "Noventa Padovana",
+"fonte": "photon"
+}
+],
+"Noventa Padovana, provincia di Padova": [
+{
+"lat": 45.4142322,
+"lon": 11.9507999,
+"tipo": "administrative",
+"nome": "Noventa Padovana",
+"classe": "boundary",
+"comune": "Noventa Padovana"
+}
+],
+"EduLab Saronno, Gerenzano": [],
+"P|EduLab Saronno, Gerenzano": [],
+"W|EduLab Saronno|Gerenzano": [],
+"Gerenzano, provincia di Varese": [
+{
+"lat": 45.638723,
+"lon": 9.0003063,
+"tipo": "administrative",
+"nome": "Gerenzano",
+"classe": "boundary",
+"comune": "Gerenzano"
+}
+],
+"Concesio, provincia di Brescia": [
+{
+"lat": 45.6113014,
+"lon": 10.2102655,
+"tipo": "administrative",
+"nome": "Concesio",
+"classe": "boundary",
+"comune": "Concesio"
+},
+{
+"lat": 45.605184,
+"lon": 10.216967,
+"tipo": "town",
+"nome": "Concesio",
+"classe": "place",
+"comune": "Concesio"
+}
+],
+"Sala Convegni Pink House Cafè, Aversa": [],
+"P|Sala Convegni Pink House Cafè, Aversa": [],
+"W|Sala Convegni Pink House Cafè|Aversa": [],
+"Zoosafari / Fasanolandia, Fasano": [],
+"P|Zoosafari / Fasanolandia, Fasano": [
+{
+"lat": 40.832003,
+"lon": 17.3396487,
+"tipo": "theme_park",
+"nome": "Fasanolandia",
+"classe": "tourism",
+"comune": "Fasano",
+"fonte": "photon"
+},
+{
+"lat": 40.8337788,
+"lon": 17.3372579,
+"tipo": "zoo",
+"nome": "Zoosafari di Fasano",
+"classe": "tourism",
+"comune": "Fasano",
+"fonte": "photon"
+}
+],
+"W|Zoosafari / Fasanolandia|Fasano": [],
+"Chalet delle Associazioni, Mesagne": [],
+"P|Chalet delle Associazioni, Mesagne": [],
+"W|Chalet delle Associazioni|Mesagne": [],
+"Montecassiano, Montecassiano": [
+{
+"lat": 43.3617784,
+"lon": 13.4516705,
+"tipo": "secondary",
+"nome": "Strada Provinciale 77 bis Montecassiano - Sambucheto",
+"classe": "highway",
+"comune": "Sant'Egidio"
+},
+{
+"lat": 43.3591948,
+"lon": 13.4594835,
+"tipo": "secondary",
+"nome": "Strada Provinciale 77 bis Montecassiano - Sambucheto",
+"classe": "highway",
+"comune": "Sant'Egidio"
+},
+{
+"lat": 43.3636595,
+"lon": 13.4359384,
+"tipo": "townhall",
+"nome": "Comune di Montecassiano",
+"classe": "amenity",
+"comune": "Sant'Egidio"
+}
+],
+"W|Montecassiano|Montecassiano": [
+[
+43.3637,
+13.43585
+],
+[
+43.36518,
+13.4395
+]
+],
+"Montecassiano, provincia di Macerata": [
+{
+"lat": 43.3638315,
+"lon": 13.4357088,
+"tipo": "administrative",
+"nome": "Montecassiano",
+"classe": "boundary",
+"comune": "Montecassiano"
+}
+],
+"Expò Pedara, Pedara": [],
+"P|Expò Pedara, Pedara": [
+{
+"lat": 37.6168095,
+"lon": 15.0602114,
+"tipo": "town",
+"nome": "Pedara",
+"classe": "place",
+"comune": "",
+"fonte": "photon"
+},
+{
+"lat": 42.8665359,
+"lon": 13.4250465,
+"tipo": "hamlet",
+"nome": "Pedara",
+"classe": "place",
+"comune": "Roccafluvione",
+"fonte": "photon"
+},
+{
+"lat": 37.6239996,
+"lon": 15.0575468,
+"tipo": "cemetery",
+"nome": "Cimitero di Pedara",
+"classe": "landuse",
+"comune": "Pedara",
+"fonte": "photon"
+}
+],
+"W|Expò Pedara|Pedara": [],
+"Pedara, provincia di Catania": [
+{
+"lat": 37.6168095,
+"lon": 15.0602114,
+"tipo": "administrative",
+"nome": "Pedara",
+"classe": "boundary",
+"comune": "Pedara"
+}
+],
+"Corso Marrucino n.23, Chieti": [
+{
+"lat": 42.3491065,
+"lon": 14.1665625,
+"tipo": "pedestrian",
+"nome": "Corso Marrucino",
+"classe": "highway",
+"comune": "Chieti"
+},
+{
+"lat": 42.3503766,
+"lon": 14.1674848,
+"tipo": "residential",
+"nome": "Corso Marrucino",
+"classe": "highway",
+"comune": "Chieti"
+}
+],
+"Foyer Alfredo Cohen, Lanciano": [],
+"P|Foyer Alfredo Cohen, Lanciano": []
 }
