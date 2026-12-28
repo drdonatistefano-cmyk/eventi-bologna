@@ -1,6 +1,6 @@
 {
- "aggiornato": "2026-12-27",
- "giorno_orari": "2026-12-27",
+ "aggiornato": "2026-12-28",
+ "giorno_orari": "2026-12-28",
  "sale": [
   {
    "id": "c001",
@@ -15,13 +15,19 @@
     {
      "titolo": "Avengers: Doomsday",
      "orari": [
-      "16:00",
       "19:00",
       "22:00"
      ],
      "giorni": {
-      "2026-12-27": [
-       "16:00",
+      "2026-12-28": [
+       "19:00",
+       "22:00"
+      ],
+      "2026-12-29": [
+       "19:00",
+       "22:00"
+      ],
+      "2026-12-30": [
        "19:00",
        "22:00"
       ]
@@ -35,6 +41,32 @@
      "paese": "USA",
      "durata": 150,
      "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday"
+    },
+    {
+     "titolo": "Jumanji: Open World",
+     "orari": [
+      "16:30"
+     ],
+     "giorni": {
+      "2026-12-28": [
+       "16:30"
+      ],
+      "2026-12-29": [
+       "16:30"
+      ],
+      "2026-12-30": [
+       "16:30"
+      ]
+     },
+     "versione": "",
+     "genere": "Avventura, Commedia",
+     "regia": "Jake Kasdan",
+     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/AG/5823",
+     "scheda": "https://it.wikipedia.org/wiki/Jumanji%3A_Open_World",
+     "interpreti": "Jack Black e Kevin Hart",
+     "paese": "Stati Uniti",
+     "durata": 121,
+     "anno": 2026
     }
    ],
    "auto": true,
@@ -56,16 +88,22 @@
     {
      "titolo": "Bentornati al Sud",
      "orari": [
-      "16:35",
+      "16:30",
       "18:30",
-      "20:35",
+      "20:30",
       "22:30"
      ],
      "giorni": {
-      "2026-12-27": [
-       "16:35",
+      "2026-12-28": [
+       "16:30",
        "18:30",
-       "20:35",
+       "20:30",
+       "22:30"
+      ],
+      "2026-12-29": [
+       "16:30",
+       "18:30",
+       "20:30",
        "22:30"
       ]
      },
@@ -80,13 +118,41 @@
      "scheda": "https://it.wikipedia.org/wiki/Bentornati_al_Sud"
     },
     {
+     "titolo": "Nella gioia e nel dolore",
+     "orari": [
+      "18:15",
+      "22:30"
+     ],
+     "giorni": {
+      "2026-12-28": [
+       "18:15",
+       "22:30"
+      ],
+      "2026-12-29": [
+       "18:15"
+      ]
+     },
+     "versione": "",
+     "genere": "Drammatico",
+     "regia": "Ferzan Ozpetek",
+     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/AG/5822",
+     "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero",
+     "anno": 2026,
+     "paese": "Italia",
+     "durata": 136
+    },
+    {
      "titolo": "Salute!",
      "orari": [
       "16:30",
       "20:30"
      ],
      "giorni": {
-      "2026-12-27": [
+      "2026-12-28": [
+       "16:30",
+       "20:30"
+      ],
+      "2026-12-29": [
        "16:30",
        "20:30"
       ]
@@ -100,25 +166,6 @@
      "paese": "Italia",
      "durata": 97,
      "scheda": "https://it.wikipedia.org/wiki/Salute%21_%28film%29"
-    },
-    {
-     "titolo": "Nella gioia e nel dolore",
-     "orari": [
-      "18:15"
-     ],
-     "giorni": {
-      "2026-12-27": [
-       "18:15"
-      ]
-     },
-     "versione": "",
-     "genere": "Drammatico",
-     "regia": "Ferzan Ozpetek",
-     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/AG/5822",
-     "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero",
-     "anno": 2026,
-     "paese": "Italia",
-     "durata": 136
     }
    ],
    "auto": true,
@@ -147,9 +194,20 @@
       "21:15"
      ],
      "giorni": {
-      "2026-12-27": [
+      "2026-12-28": [
        "18:00",
        "21:15"
+      ],
+      "2026-12-29": [
+       "18:00",
+       "21:15"
+      ],
+      "2026-12-30": [
+       "18:00",
+       "21:15"
+      ],
+      "2026-12-31": [
+       "17:30"
       ]
      },
      "versione": "",
@@ -172,12 +230,29 @@
       "21:45"
      ],
      "giorni": {
-      "2026-12-27": [
+      "2026-12-28": [
        "17:00",
        "19:30",
        "21:15",
        "21:30",
        "21:45"
+      ],
+      "2026-12-29": [
+       "17:00",
+       "19:30",
+       "21:16",
+       "21:30",
+       "21:45"
+      ],
+      "2026-12-30": [
+       "17:00",
+       "19:30",
+       "21:15",
+       "21:30",
+       "21:45"
+      ],
+      "2026-12-31": [
+       "18:15"
       ]
      },
      "versione": "",
@@ -191,15 +266,55 @@
      "scheda": "https://it.wikipedia.org/wiki/Bentornati_al_Sud"
     },
     {
+     "titolo": "Dune - Parte tre",
+     "orari": [
+      "18:15"
+     ],
+     "giorni": {
+      "2026-12-28": [
+       "18:15"
+      ],
+      "2026-12-29": [
+       "18:15"
+      ],
+      "2026-12-30": [
+       "18:15"
+      ],
+      "2026-12-31": [
+       "17:15"
+      ]
+     },
+     "versione": "",
+     "genere": "Azione, Drammatico, Fantascienza",
+     "regia": "Denis Villeneuve",
+     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/AG/5640",
+     "interpreti": "Timothée Chalamet, Zendaya, Jason Momoa e Florence Pugh",
+     "paese": "USA",
+     "durata": 150,
+     "anno": 2026,
+     "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre"
+    },
+    {
      "titolo": "Jumanji: Open World",
      "orari": [
       "16:30",
       "19:00"
      ],
      "giorni": {
-      "2026-12-27": [
+      "2026-12-28": [
        "16:30",
        "19:00"
+      ],
+      "2026-12-29": [
+       "16:30",
+       "19:00"
+      ],
+      "2026-12-30": [
+       "16:30",
+       "19:00"
+      ],
+      "2026-12-31": [
+       "17:00"
       ]
      },
      "versione": "",
@@ -220,10 +335,23 @@
       "21:30"
      ],
      "giorni": {
-      "2026-12-27": [
+      "2026-12-28": [
        "17:30",
        "19:30",
        "21:30"
+      ],
+      "2026-12-29": [
+       "17:30",
+       "19:30",
+       "21:30"
+      ],
+      "2026-12-30": [
+       "17:30",
+       "19:30",
+       "21:30"
+      ],
+      "2026-12-31": [
+       "18:00"
       ]
      },
      "versione": "",
@@ -243,9 +371,20 @@
       "21:00"
      ],
      "giorni": {
-      "2026-12-27": [
+      "2026-12-28": [
        "18:00",
        "21:00"
+      ],
+      "2026-12-29": [
+       "18:00",
+       "21:00"
+      ],
+      "2026-12-30": [
+       "18:00",
+       "21:00"
+      ],
+      "2026-12-31": [
+       "17:30"
       ]
      },
      "versione": "",
@@ -265,10 +404,23 @@
       "21:45"
      ],
      "giorni": {
-      "2026-12-27": [
+      "2026-12-28": [
        "17:15",
        "19:30",
        "21:45"
+      ],
+      "2026-12-29": [
+       "17:15",
+       "19:30",
+       "21:45"
+      ],
+      "2026-12-30": [
+       "17:15",
+       "19:30",
+       "21:45"
+      ],
+      "2026-12-31": [
+       "18:00"
       ]
      },
      "versione": "",
@@ -280,26 +432,6 @@
      "durata": 97,
      "anno": 2026,
      "scheda": "https://it.wikipedia.org/wiki/Salute%21_%28film%29"
-    },
-    {
-     "titolo": "Dune - Parte tre",
-     "orari": [
-      "18:15"
-     ],
-     "giorni": {
-      "2026-12-27": [
-       "18:15"
-      ]
-     },
-     "versione": "",
-     "genere": "Azione, Drammatico, Fantascienza",
-     "regia": "Denis Villeneuve",
-     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/AG/5640",
-     "interpreti": "Timothée Chalamet, Zendaya, Jason Momoa e Florence Pugh",
-     "paese": "USA",
-     "durata": 150,
-     "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre"
     }
    ],
    "auto": true,
@@ -322,37 +454,27 @@
    "mymovies": "https://www.mymovies.it/cinema/agrigento/ribera/6276/",
    "film": [
     {
-     "titolo": "Avengers: Doomsday",
-     "orari": [
-      "16:00",
-      "22:00"
-     ],
-     "giorni": {
-      "2026-12-27": [
-       "16:00",
-       "22:00"
-      ]
-     },
-     "versione": "",
-     "genere": "Azione, Fantascienza",
-     "regia": "Joe Russo e Anthony Russo",
-     "biglietti": "https://cinemaribera.it/",
-     "interpreti": "Chris Hemsworth",
-     "durata": 150,
-     "anno": 2026,
-     "paese": "USA",
-     "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday"
-    },
-    {
      "titolo": "Bentornati al Sud",
      "orari": [
       "18:30",
-      "20:15"
+      "20:30",
+      "22:30"
      ],
      "giorni": {
-      "2026-12-27": [
+      "2026-12-28": [
        "18:30",
-       "20:15"
+       "20:30",
+       "22:30"
+      ],
+      "2026-12-29": [
+       "18:30",
+       "20:30",
+       "22:30"
+      ],
+      "2026-12-30": [
+       "18:30",
+       "20:30",
+       "22:30"
       ]
      },
      "versione": "",
@@ -393,7 +515,7 @@
      "durata": 150,
      "anno": 2026,
      "giorni": {
-      "2026-12-27": [
+      "2026-12-28": [
        "16:30",
        "19:00",
        "21:30"
@@ -424,17 +546,20 @@
     {
      "titolo": "Bentornati al Sud",
      "orari": [
-      "19:30"
+      "17:00"
      ],
      "giorni": {
-      "2026-12-27": [
-       "19:30"
+      "2026-12-28": [
+       "17:00"
+      ],
+      "2026-12-30": [
+       "17:05"
       ]
      },
      "versione": "",
      "genere": "Commedia",
      "regia": "Luca Miniero",
-     "biglietti": "https://www.liveticket.it/evento.aspx?Id=720948",
+     "biglietti": "https://www.liveticket.it/evento.aspx?Id=720949",
      "interpreti": "Claudio Bisio, Valentina Lodovini e Alessandro Siani",
      "durata": 90,
      "anno": 2026,
@@ -444,24 +569,41 @@
     {
      "titolo": "Jumanji: Open World",
      "orari": [
-      "17:00",
+      "19:30",
       "22:00"
      ],
      "giorni": {
-      "2026-12-27": [
-       "17:00",
+      "2026-12-28": [
+       "19:30",
+       "22:00"
+      ],
+      "2026-12-30": [
+       "19:30",
        "22:00"
       ]
      },
      "versione": "",
      "genere": "Avventura, Commedia",
      "regia": "Jake Kasdan",
-     "biglietti": "https://www.liveticket.it/evento.aspx?Id=720920",
+     "biglietti": "https://www.liveticket.it/evento.aspx?Id=720921",
      "interpreti": "Jack Black e Kevin Hart",
      "durata": 121,
      "anno": 2026,
      "scheda": "https://it.wikipedia.org/wiki/Jumanji%3A_Open_World",
      "paese": "Stati Uniti"
+    },
+    {
+     "titolo": "Karima in Lifetime",
+     "orari": [],
+     "giorni": {
+      "2026-12-29": [
+       "20:35"
+      ]
+     },
+     "versione": "",
+     "genere": "",
+     "regia": "",
+     "biglietti": "https://www.liveticket.it/evento.aspx?Id=719568&InstantBuy=1&CallingPageUrl=http%3a%2f%2fwww.liveticket.it%2fodeoncinemateatro"
     }
    ],
    "auto": true
@@ -484,7 +626,17 @@
       "21:30"
      ],
      "giorni": {
-      "2026-12-27": [
+      "2026-12-28": [
+       "10:30",
+       "17:00",
+       "21:30"
+      ],
+      "2026-12-29": [
+       "10:30",
+       "17:00",
+       "21:30"
+      ],
+      "2026-12-30": [
        "10:30",
        "17:00",
        "21:30"
@@ -506,7 +658,13 @@
       "19:45"
      ],
      "giorni": {
-      "2026-12-27": [
+      "2026-12-28": [
+       "19:45"
+      ],
+      "2026-12-29": [
+       "19:45"
+      ],
+      "2026-12-30": [
        "19:45"
       ]
      },
@@ -544,7 +702,14 @@
       "21:30"
      ],
      "giorni": {
-      "2026-12-27": [
+      "2026-12-28": [
+       "19:00",
+       "21:30"
+      ],
+      "2026-12-29": [
+       "21:30"
+      ],
+      "2026-12-30": [
        "19:00",
        "21:30"
       ]
@@ -566,7 +731,15 @@
       "19:00"
      ],
      "giorni": {
-      "2026-12-27": [
+      "2026-12-28": [
+       "17:00",
+       "19:00"
+      ],
+      "2026-12-29": [
+       "17:00",
+       "19:00"
+      ],
+      "2026-12-30": [
        "17:00",
        "19:00"
       ]
@@ -582,34 +755,15 @@
      "scheda": "https://it.wikipedia.org/wiki/Bentornati_al_Sud"
     },
     {
-     "titolo": "Salute!",
-     "orari": [
-      "16:30",
-      "20:30"
-     ],
-     "giorni": {
-      "2026-12-27": [
-       "16:30",
-       "20:30"
-      ]
-     },
-     "versione": "",
-     "genere": "Commedia",
-     "regia": "Riccardo Milani",
-     "biglietti": "https://www.2tickets.it/biglietto/Acquisto/Checkout/23139/1569?settore=C",
-     "interpreti": "Antonio Albanese, Virginia Raffaele, Francesco Paolantoni e Biagio Izzo",
-     "paese": "Italia",
-     "durata": 97,
-     "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Salute%21_%28film%29"
-    },
-    {
      "titolo": "Jumanji: Open World",
      "orari": [
       "17:00"
      ],
      "giorni": {
-      "2026-12-27": [
+      "2026-12-28": [
+       "17:00"
+      ],
+      "2026-12-30": [
        "17:00"
       ]
      },
@@ -629,7 +783,13 @@
       "18:15"
      ],
      "giorni": {
-      "2026-12-27": [
+      "2026-12-28": [
+       "18:15"
+      ],
+      "2026-12-29": [
+       "18:15"
+      ],
+      "2026-12-30": [
        "18:15"
       ]
      },
@@ -641,6 +801,36 @@
      "paese": "Italia",
      "durata": 136,
      "anno": 2026
+    },
+    {
+     "titolo": "Salute!",
+     "orari": [
+      "16:30",
+      "20:30"
+     ],
+     "giorni": {
+      "2026-12-28": [
+       "16:30",
+       "20:30"
+      ],
+      "2026-12-29": [
+       "16:30",
+       "20:30"
+      ],
+      "2026-12-30": [
+       "16:30",
+       "20:30"
+      ]
+     },
+     "versione": "",
+     "genere": "Commedia",
+     "regia": "Riccardo Milani",
+     "biglietti": "https://www.2tickets.it/biglietto/Acquisto/Checkout/23139/1569?settore=C",
+     "interpreti": "Antonio Albanese, Virginia Raffaele, Francesco Paolantoni e Biagio Izzo",
+     "paese": "Italia",
+     "durata": 97,
+     "anno": 2026,
+     "scheda": "https://it.wikipedia.org/wiki/Salute%21_%28film%29"
     }
    ],
    "auto": true,

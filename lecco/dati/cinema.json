@@ -1,6 +1,6 @@
 {
- "aggiornato": "2026-12-27",
- "giorno_orari": "2026-12-27",
+ "aggiornato": "2026-12-28",
+ "giorno_orari": "2026-12-28",
  "sale": [
   {
    "id": "c001",
@@ -14,12 +14,19 @@
    "film": [
     {
      "titolo": "Bentornati al Sud",
-     "orari": [
-      "16:00",
-      "21:00"
-     ],
+     "orari": [],
      "giorni": {
-      "2026-12-27": [
+      "2026-12-31": [
+       "21:00"
+      ],
+      "2027-01-01": [
+       "16:00",
+       "21:00"
+      ],
+      "2027-01-02": [
+       "21:00"
+      ],
+      "2027-01-03": [
        "16:00",
        "21:00"
       ]
@@ -57,13 +64,21 @@
     {
      "titolo": "Bentornati al Sud",
      "orari": [
-      "15:00",
       "21:00"
      ],
      "giorni": {
-      "2026-12-27": [
-       "15:00",
+      "2026-12-28": [
        "21:00"
+      ],
+      "2026-12-29": [
+       "21:00"
+      ],
+      "2026-12-30": [
+       "17:00"
+      ],
+      "2026-12-31": [
+       "21:00",
+       "23:00"
       ]
      },
      "versione": "",
@@ -79,13 +94,20 @@
     {
      "titolo": "Salute!",
      "orari": [
-      "17:00",
-      "19:00"
+      "18:00"
      ],
      "giorni": {
-      "2026-12-27": [
-       "17:00",
-       "19:00"
+      "2026-12-28": [
+       "18:00"
+      ],
+      "2026-12-29": [
+       "15:00"
+      ],
+      "2026-12-30": [
+       "21:00"
+      ],
+      "2026-12-31": [
+       "18:00"
       ]
      },
      "versione": "",
@@ -120,13 +142,12 @@
    "film": [
     {
      "titolo": "Nella gioia e nel dolore",
-     "orari": [
-      "18:01",
-      "21:00"
-     ],
+     "orari": [],
      "giorni": {
-      "2026-12-27": [
-       "18:01",
+      "2026-12-29": [
+       "21:00"
+      ],
+      "2026-12-30": [
        "21:00"
       ]
      },
@@ -142,11 +163,11 @@
     {
      "titolo": "Salute!",
      "orari": [
-      "16:00"
+      "21:00"
      ],
      "giorni": {
-      "2026-12-27": [
-       "16:00"
+      "2026-12-28": [
+       "21:00"
       ]
      },
      "versione": "",
@@ -176,11 +197,17 @@
     {
      "titolo": "Avengers: Doomsday",
      "orari": [
-      "21:00"
+      "17:00"
      ],
      "giorni": {
-      "2026-12-27": [
-       "21:00"
+      "2026-12-28": [
+       "17:00"
+      ],
+      "2026-12-29": [
+       "17:00"
+      ],
+      "2026-12-30": [
+       "17:00"
       ]
      },
      "versione": "",
@@ -196,11 +223,16 @@
     {
      "titolo": "Bentornati al Sud",
      "orari": [
-      "16:00",
-      "18:30"
+      "21:00"
      ],
      "giorni": {
-      "2026-12-27": [
+      "2026-12-28": [
+       "21:00"
+      ],
+      "2026-12-29": [
+       "21:00"
+      ],
+      "2027-01-01": [
        "16:00",
        "18:30"
       ]
@@ -214,6 +246,33 @@
      "paese": "Italia",
      "durata": 103,
      "scheda": "https://it.wikipedia.org/wiki/Bentornati_al_Sud"
+    },
+    {
+     "titolo": "Dune - Parte tre",
+     "orari": [],
+     "giorni": {
+      "2026-12-30": [
+       "20:30"
+      ],
+      "2027-01-01": [
+       "21:00"
+      ],
+      "2027-01-02": [
+       "21:00"
+      ],
+      "2027-01-03": [
+       "20:30"
+      ]
+     },
+     "versione": "",
+     "genere": "Fantascienza",
+     "regia": "Denis Villeneuve",
+     "biglietti": "https://ticket.cinemapalladium.com/titolo/427_dune-parte-tre",
+     "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre",
+     "interpreti": "Timothée Chalamet e Zendaya",
+     "paese": "Stati Uniti, Canada",
+     "durata": 150,
+     "anno": 2026
     }
    ],
    "auto": true,
@@ -238,11 +297,25 @@
     {
      "titolo": "Salute!",
      "orari": [
-      "18:00",
       "21:00"
      ],
      "giorni": {
-      "2026-12-27": [
+      "2026-12-28": [
+       "21:00"
+      ],
+      "2026-12-29": [
+       "21:00"
+      ],
+      "2026-12-30": [
+       "21:00"
+      ],
+      "2027-01-01": [
+       "18:00"
+      ],
+      "2027-01-02": [
+       "21:00"
+      ],
+      "2027-01-03": [
        "18:00",
        "21:00"
       ]
@@ -280,12 +353,28 @@
     {
      "titolo": "Salute!",
      "orari": [
-      "15:30",
       "18:00",
       "20:45"
      ],
      "giorni": {
-      "2026-12-27": [
+      "2026-12-28": [
+       "18:00",
+       "20:45"
+      ],
+      "2026-12-29": [
+       "18:00",
+       "21:00"
+      ],
+      "2027-01-01": [
+       "18:00",
+       "21:00"
+      ],
+      "2027-01-02": [
+       "15:30",
+       "18:00",
+       "21:00"
+      ],
+      "2027-01-03": [
        "15:30",
        "18:00",
        "20:45"
@@ -300,6 +389,23 @@
      "anno": 2026,
      "paese": "Italia",
      "scheda": "https://it.wikipedia.org/wiki/Salute%21_%28film%29"
+    },
+    {
+     "titolo": "Salute! - Cinecapodanno al Jolly",
+     "orari": [],
+     "giorni": {
+      "2026-12-31": [
+       "21:30"
+      ]
+     },
+     "versione": "",
+     "genere": "Commedia",
+     "regia": "Riccardo Milani",
+     "biglietti": "https://www.cinemateatrojolly.it/",
+     "interpreti": "Antonio Albanese, Virginia Raffaele, Francesco Paolantoni e Biagio Izzo",
+     "paese": "Italia",
+     "durata": 97,
+     "anno": 2026
     }
    ],
    "auto": true,
@@ -316,33 +422,10 @@
    "mymovies": "https://www.mymovies.it/cinema/lecco/osnago/6228/",
    "film": [
     {
-     "titolo": "Nella gioia e nel dolore",
-     "orari": [
-      "18:15",
-      "21:00"
-     ],
-     "giorni": {
-      "2026-12-27": [
-       "18:15",
-       "21:00"
-      ]
-     },
-     "versione": "",
-     "genere": "Drammatico",
-     "regia": "Ferzan Ozpetek",
-     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/LC/5616",
-     "interpreti": "Vanessa Scalera, Sabrina Ferilli, Luca Argentero e Miguel Ángel Silvestre",
-     "durata": 90,
-     "anno": 2026,
-     "paese": "Italia"
-    },
-    {
      "titolo": "Il re dei re - La più grande storia mai raccontata",
-     "orari": [
-      "16:00"
-     ],
+     "orari": [],
      "giorni": {
-      "2026-12-27": [
+      "2027-01-03": [
        "16:00"
       ]
      },
@@ -354,6 +437,28 @@
      "durata": 103,
      "anno": 2025,
      "paese": "Corea del sud"
+    },
+    {
+     "titolo": "Nella gioia e nel dolore",
+     "orari": [
+      "21:00"
+     ],
+     "giorni": {
+      "2026-12-28": [
+       "21:00"
+      ],
+      "2026-12-30": [
+       "21:00"
+      ]
+     },
+     "versione": "",
+     "genere": "Drammatico",
+     "regia": "Ferzan Ozpetek",
+     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/LC/5616",
+     "interpreti": "Vanessa Scalera, Sabrina Ferilli, Luca Argentero e Miguel Ángel Silvestre",
+     "durata": 90,
+     "anno": 2026,
+     "paese": "Italia"
     }
    ],
    "auto": true,
@@ -472,12 +577,10 @@
     {
      "titolo": "Bentornati al Sud",
      "orari": [
-      "16:30",
       "21:00"
      ],
      "giorni": {
-      "2026-12-27": [
-       "16:30",
+      "2026-12-28": [
        "21:00"
       ]
      },
