@@ -1,6 +1,6 @@
 {
- "aggiornato": "2026-12-27",
- "giorno_orari": "2026-12-27",
+ "aggiornato": "2026-12-28",
+ "giorno_orari": "2026-12-28",
  "sale": [
   {
    "id": "c001",
@@ -20,7 +20,17 @@
       "20:45"
      ],
      "giorni": {
-      "2026-12-27": [
+      "2026-12-28": [
+       "15:50",
+       "17:30",
+       "20:45"
+      ],
+      "2026-12-29": [
+       "15:50",
+       "17:30",
+       "20:45"
+      ],
+      "2026-12-30": [
        "15:50",
        "17:30",
        "20:45"
@@ -41,13 +51,27 @@
      "orari": [
       "16:00",
       "18:00",
-      "20:40"
+      "20:40",
+      "22:50"
      ],
      "giorni": {
-      "2026-12-27": [
+      "2026-12-28": [
        "16:00",
        "18:00",
-       "20:40"
+       "20:40",
+       "22:50"
+      ],
+      "2026-12-29": [
+       "16:00",
+       "18:00",
+       "20:40",
+       "22:50"
+      ],
+      "2026-12-30": [
+       "16:00",
+       "18:00",
+       "20:40",
+       "22:50"
       ]
      },
      "versione": "",
@@ -67,7 +91,15 @@
       "21:00"
      ],
      "giorni": {
-      "2026-12-27": [
+      "2026-12-28": [
+       "18:00",
+       "21:00"
+      ],
+      "2026-12-29": [
+       "18:00",
+       "21:00"
+      ],
+      "2026-12-30": [
        "18:00",
        "21:00"
       ]
@@ -83,6 +115,32 @@
      "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre"
     },
     {
+     "titolo": "Hexe - Il regno delle streghe",
+     "orari": [
+      "16:00"
+     ],
+     "giorni": {
+      "2026-12-28": [
+       "16:00"
+      ],
+      "2026-12-29": [
+       "16:00"
+      ],
+      "2026-12-30": [
+       "16:00"
+      ]
+     },
+     "versione": "",
+     "genere": "Animazione",
+     "regia": "Jason Hand e Josie Trinidad",
+     "biglietti": "https://maestosocb.18tickets.it/film/105048",
+     "interpreti": "Hailee Steinfeld e Rashida Jones",
+     "anno": 2026,
+     "paese": "USA",
+     "durata": 103,
+     "scheda": "https://it.wikipedia.org/wiki/Hexe_-_Il_regno_delle_streghe"
+    },
+    {
      "titolo": "Jumanji: Open World",
      "orari": [
       "15:50",
@@ -90,7 +148,17 @@
       "21:00"
      ],
      "giorni": {
-      "2026-12-27": [
+      "2026-12-28": [
+       "15:50",
+       "18:20",
+       "21:00"
+      ],
+      "2026-12-29": [
+       "15:50",
+       "18:20",
+       "21:00"
+      ],
+      "2026-12-30": [
        "15:50",
        "18:20",
        "21:00"
@@ -114,7 +182,17 @@
       "20:50"
      ],
      "giorni": {
-      "2026-12-27": [
+      "2026-12-28": [
+       "15:50",
+       "18:15",
+       "20:50"
+      ],
+      "2026-12-29": [
+       "15:50",
+       "18:15",
+       "20:50"
+      ],
+      "2026-12-30": [
        "15:50",
        "18:15",
        "20:50"
@@ -133,25 +211,29 @@
      "titolo": "Salute!",
      "orari": [
       "16:15",
-      "16:45",
       "18:15",
       "18:45",
-      "19:00",
       "20:50",
-      "21:15",
-      "21:30",
       "22:50"
      ],
      "giorni": {
-      "2026-12-27": [
+      "2026-12-28": [
        "16:15",
-       "16:45",
        "18:15",
        "18:45",
-       "19:00",
        "20:50",
-       "21:15",
-       "21:30",
+       "22:50"
+      ],
+      "2026-12-29": [
+       "16:15",
+       "18:15",
+       "20:50",
+       "22:50"
+      ],
+      "2026-12-30": [
+       "16:15",
+       "18:15",
+       "20:50",
        "22:50"
       ]
      },
@@ -164,26 +246,6 @@
      "paese": "Italia",
      "durata": 97,
      "scheda": "https://it.wikipedia.org/wiki/Salute%21_%28film%29"
-    },
-    {
-     "titolo": "Hexe - Il regno delle streghe",
-     "orari": [
-      "16:00"
-     ],
-     "giorni": {
-      "2026-12-27": [
-       "16:00"
-      ]
-     },
-     "versione": "",
-     "genere": "Animazione",
-     "regia": "Jason Hand e Josie Trinidad",
-     "biglietti": "https://maestosocb.18tickets.it/film/105048",
-     "interpreti": "Hailee Steinfeld e Rashida Jones",
-     "anno": 2026,
-     "paese": "USA",
-     "durata": 103,
-     "scheda": "https://it.wikipedia.org/wiki/Hexe_-_Il_regno_delle_streghe"
     }
    ],
    "auto": true,
@@ -212,7 +274,15 @@
       "21:00"
      ],
      "giorni": {
-      "2026-12-27": [
+      "2026-12-28": [
+       "19:00",
+       "21:00"
+      ],
+      "2026-12-29": [
+       "19:00",
+       "21:00"
+      ],
+      "2026-12-30": [
        "19:00",
        "21:00"
       ]
@@ -221,26 +291,6 @@
      "genere": "",
      "regia": "",
      "biglietti": "https://www.santimoteotermoli.it/wp/cinema-oddo/"
-    },
-    {
-     "titolo": "Jumanji: Open World",
-     "orari": [
-      "16:00"
-     ],
-     "giorni": {
-      "2026-12-27": [
-       "16:00"
-      ]
-     },
-     "versione": "",
-     "genere": "Azione, Avventura, Commedia",
-     "regia": "Jake Kasdan",
-     "biglietti": "https://www.santimoteotermoli.it/wp/cinema-oddo/",
-     "interpreti": "Dwayne Johnson, Karen Gillan e Jack Black",
-     "durata": 126,
-     "anno": 2026,
-     "paese": "USA",
-     "scheda": "https://it.wikipedia.org/wiki/Jumanji%3A_Open_World"
     }
    ],
    "auto": true,

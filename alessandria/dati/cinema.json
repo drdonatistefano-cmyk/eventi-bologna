@@ -1,6 +1,6 @@
 {
- "aggiornato": "2026-12-27",
- "giorno_orari": "2026-12-27",
+ "aggiornato": "2026-12-28",
+ "giorno_orari": "2026-12-28",
  "sale": [
   {
    "id": "c001",
@@ -19,8 +19,12 @@
       "21:00"
      ],
      "giorni": {
-      "2026-12-27": [
+      "2026-12-28": [
        "18:00",
+       "21:00"
+      ],
+      "2026-12-29": [
+       "15:25",
        "21:00"
       ]
      },
@@ -40,8 +44,11 @@
       "15:30"
      ],
      "giorni": {
-      "2026-12-27": [
+      "2026-12-28": [
        "15:30"
+      ],
+      "2026-12-29": [
+       "18:15"
       ]
      },
      "versione": "",
@@ -72,10 +79,14 @@
      "titolo": "Bentornati al Sud",
      "orari": [
       "16:00",
-      "21:15"
+      "18:15"
      ],
      "giorni": {
-      "2026-12-27": [
+      "2026-12-28": [
+       "16:00",
+       "18:15"
+      ],
+      "2026-12-29": [
        "16:00",
        "21:15"
       ]
@@ -93,11 +104,14 @@
     {
      "titolo": "Dune - Parte tre",
      "orari": [
-      "20:45"
+      "18:00"
      ],
      "giorni": {
-      "2026-12-27": [
-       "20:45"
+      "2026-12-28": [
+       "18:00"
+      ],
+      "2026-12-29": [
+       "18:00"
       ]
      },
      "versione": "",
@@ -113,10 +127,13 @@
     {
      "titolo": "Nella gioia e nel dolore",
      "orari": [
-      "18:15"
+      "21:00"
      ],
      "giorni": {
-      "2026-12-27": [
+      "2026-12-28": [
+       "21:00"
+      ],
+      "2026-12-29": [
        "18:15"
       ]
      },
@@ -133,12 +150,16 @@
      "titolo": "Salute!",
      "orari": [
       "15:45",
-      "18:00"
+      "21:15"
      ],
      "giorni": {
-      "2026-12-27": [
+      "2026-12-28": [
        "15:45",
-       "18:00"
+       "21:15"
+      ],
+      "2026-12-29": [
+       "15:45",
+       "21:15"
       ]
      },
      "versione": "",
@@ -174,15 +195,21 @@
     {
      "titolo": "Nella gioia e nel dolore",
      "orari": [
-      "15:30",
       "18:00",
-      "20:30"
+      "21:00"
      ],
      "giorni": {
-      "2026-12-27": [
-       "15:30",
+      "2026-12-28": [
        "18:00",
-       "20:30"
+       "21:00"
+      ],
+      "2026-12-29": [
+       "18:00",
+       "21:00"
+      ],
+      "2026-12-30": [
+       "18:00",
+       "21:00"
       ]
      },
      "versione": "",
@@ -197,15 +224,25 @@
     {
      "titolo": "Salute!",
      "orari": [
-      "16:00",
-      "18:15",
-      "20:15"
+      "18:00",
+      "19:45",
+      "21:30"
      ],
      "giorni": {
-      "2026-12-27": [
-       "16:00",
-       "18:15",
-       "20:15"
+      "2026-12-28": [
+       "18:00",
+       "19:45",
+       "21:30"
+      ],
+      "2026-12-29": [
+       "18:00",
+       "19:45",
+       "21:30"
+      ],
+      "2026-12-30": [
+       "18:00",
+       "19:45",
+       "21:30"
       ]
      },
      "versione": "",
@@ -239,6 +276,23 @@
    "mymovies": "https://www.mymovies.it/cinema/alessandria/casalemonferrato/6067/",
    "film": [
     {
+     "titolo": "Angry Birds 3 - Terremoto in famiglia",
+     "orari": [],
+     "giorni": {
+      "2026-12-31": [
+       "15:00",
+       "17:30"
+      ]
+     },
+     "versione": "",
+     "genere": "Commedia",
+     "regia": "John Rice",
+     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/AL/5296",
+     "scheda": "https://it.wikipedia.org/wiki/Angry_Birds_3_-_Terremoto_in_famiglia",
+     "paese": "Stati Uniti",
+     "anno": 2026
+    },
+    {
      "titolo": "Avengers: Doomsday",
      "orari": [
       "14:00",
@@ -249,13 +303,35 @@
       "22:15"
      ],
      "giorni": {
-      "2026-12-27": [
+      "2026-12-28": [
        "14:00",
        "15:20",
        "17:20",
        "19:00",
        "20:40",
        "22:15"
+      ],
+      "2026-12-29": [
+       "14:00",
+       "15:20",
+       "17:20",
+       "19:00",
+       "20:40",
+       "22:15"
+      ],
+      "2026-12-30": [
+       "14:00",
+       "15:20",
+       "17:20",
+       "19:00",
+       "20:40",
+       "22:15"
+      ],
+      "2026-12-31": [
+       "15:20",
+       "17:10",
+       "19:00",
+       "20:30"
       ]
      },
      "versione": "",
@@ -277,11 +353,28 @@
       "22:40"
      ],
      "giorni": {
-      "2026-12-27": [
+      "2026-12-28": [
        "15:00",
        "17:30",
        "20:10",
        "22:40"
+      ],
+      "2026-12-29": [
+       "15:00",
+       "17:30",
+       "20:10",
+       "22:40"
+      ],
+      "2026-12-30": [
+       "15:00",
+       "17:30",
+       "20:10",
+       "22:40"
+      ],
+      "2026-12-31": [
+       "15:00",
+       "17:30",
+       "20:40"
       ]
      },
      "versione": "",
@@ -299,16 +392,32 @@
      "orari": [
       "15:40",
       "19:00",
+      "20:30",
       "22:15"
      ],
      "giorni": {
-      "2026-12-27": [
+      "2026-12-28": [
+       "15:40",
+       "19:00",
+       "20:30",
+       "22:15"
+      ],
+      "2026-12-29": [
        "15:40",
        "19:00",
        "22:15"
+      ],
+      "2026-12-30": [
+       "15:40",
+       "19:00",
+       "22:15"
+      ],
+      "2026-12-31": [
+       "16:30",
+       "20:20"
       ]
      },
-     "versione": "",
+     "versione": "Versione originale (solo ore 20:30)",
      "genere": "Azione, Avventura, Drammatico, Fantascienza, Thriller",
      "regia": "Denis Villeneuve",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/AL/5296",
@@ -319,6 +428,36 @@
      "paese": "USA"
     },
     {
+     "titolo": "Hexe - Il regno delle streghe",
+     "orari": [
+      "15:00",
+      "17:30"
+     ],
+     "giorni": {
+      "2026-12-28": [
+       "15:00",
+       "17:30"
+      ],
+      "2026-12-29": [
+       "15:00",
+       "17:30"
+      ],
+      "2026-12-30": [
+       "15:00",
+       "17:30"
+      ]
+     },
+     "versione": "",
+     "genere": "Animazione, Avventura, Commedia, Ragazzi, Fantastico",
+     "regia": "Jason Hand e Josie Trinidad",
+     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/AL/5296",
+     "interpreti": "Hailee Steinfeld e Rashida Jones",
+     "anno": 2026,
+     "scheda": "https://it.wikipedia.org/wiki/Hexe_-_Il_regno_delle_streghe",
+     "paese": "USA",
+     "durata": 103
+    },
+    {
      "titolo": "Jumanji: Open World",
      "orari": [
       "14:20",
@@ -327,11 +466,28 @@
       "22:40"
      ],
      "giorni": {
-      "2026-12-27": [
+      "2026-12-28": [
        "14:20",
        "17:10",
        "20:00",
        "22:40"
+      ],
+      "2026-12-29": [
+       "14:20",
+       "17:10",
+       "20:00",
+       "22:40"
+      ],
+      "2026-12-30": [
+       "14:20",
+       "17:10",
+       "20:00",
+       "22:40"
+      ],
+      "2026-12-31": [
+       "14:20",
+       "17:10",
+       "20:15"
       ]
      },
      "versione": "",
@@ -352,7 +508,22 @@
       "21:00"
      ],
      "giorni": {
-      "2026-12-27": [
+      "2026-12-28": [
+       "15:00",
+       "18:00",
+       "21:00"
+      ],
+      "2026-12-29": [
+       "15:00",
+       "18:00",
+       "21:00"
+      ],
+      "2026-12-30": [
+       "15:00",
+       "18:00",
+       "21:00"
+      ],
+      "2026-12-31": [
        "15:00",
        "18:00",
        "21:00"
@@ -368,6 +539,24 @@
      "durata": 136
     },
     {
+     "titolo": "Rocky sono io",
+     "orari": [],
+     "giorni": {
+      "2026-12-31": [
+       "20:30"
+      ]
+     },
+     "versione": "",
+     "genere": "Drammatico, Biografico",
+     "regia": "Peter Farrelly",
+     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/AL/5296",
+     "scheda": "https://it.wikipedia.org/wiki/Rocky_sono_io",
+     "interpreti": "Anthony Ippolito, Stephan James e AnnaSophia Robb",
+     "paese": "Stati Uniti",
+     "durata": 128,
+     "anno": 2026
+    },
+    {
      "titolo": "Salute!",
      "orari": [
       "14:50",
@@ -376,11 +565,28 @@
       "22:30"
      ],
      "giorni": {
-      "2026-12-27": [
+      "2026-12-28": [
        "14:50",
        "17:20",
        "20:00",
        "22:30"
+      ],
+      "2026-12-29": [
+       "14:50",
+       "17:20",
+       "20:00",
+       "22:30"
+      ],
+      "2026-12-30": [
+       "14:50",
+       "17:20",
+       "20:00",
+       "22:30"
+      ],
+      "2026-12-31": [
+       "14:50",
+       "17:20",
+       "21:00"
       ]
      },
      "versione": "",
@@ -395,12 +601,13 @@
     },
     {
      "titolo": "Scrooge e gli spiriti del Natale",
-     "orari": [
-      "20:00",
-      "22:40"
-     ],
+     "orari": [],
      "giorni": {
-      "2026-12-27": [
+      "2026-12-29": [
+       "20:00",
+       "22:40"
+      ],
+      "2026-12-30": [
        "20:00",
        "22:40"
       ]
@@ -414,28 +621,6 @@
      "scheda": "https://it.wikipedia.org/wiki/Scrooge_e_gli_spiriti_del_Natale",
      "paese": "USA",
      "durata": 116
-    },
-    {
-     "titolo": "Hexe - Il regno delle streghe",
-     "orari": [
-      "15:00",
-      "17:30"
-     ],
-     "giorni": {
-      "2026-12-27": [
-       "15:00",
-       "17:30"
-      ]
-     },
-     "versione": "",
-     "genere": "Animazione, Avventura, Commedia, Ragazzi, Fantastico",
-     "regia": "Jason Hand e Josie Trinidad",
-     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/AL/5296",
-     "interpreti": "Hailee Steinfeld e Rashida Jones",
-     "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Hexe_-_Il_regno_delle_streghe",
-     "paese": "USA",
-     "durata": 103
     }
    ],
    "auto": true,
@@ -1033,7 +1218,7 @@
       "21:15"
      ],
      "giorni": {
-      "2026-12-27": [
+      "2026-12-28": [
        "15:30",
        "21:15"
       ]
@@ -1057,7 +1242,7 @@
       "21:30"
      ],
      "giorni": {
-      "2026-12-27": [
+      "2026-12-28": [
        "15:40",
        "17:50",
        "18:45",
@@ -1080,7 +1265,7 @@
       "21:00"
      ],
      "giorni": {
-      "2026-12-27": [
+      "2026-12-28": [
        "21:00"
       ]
      },
@@ -1101,7 +1286,7 @@
       "18:15"
      ],
      "giorni": {
-      "2026-12-27": [
+      "2026-12-28": [
        "15:45",
        "18:15"
       ]
@@ -1137,17 +1322,70 @@
    "mymovies": "https://www.mymovies.it/cinema/alessandria/tortona/5219/",
    "film": [
     {
+     "titolo": "Angry Birds 3 - Terremoto in famiglia",
+     "orari": [],
+     "giorni": {
+      "2026-12-31": [
+       "17:30",
+       "19:10"
+      ],
+      "2027-01-01": [
+       "15:00",
+       "17:50",
+       "19:40"
+      ],
+      "2027-01-02": [
+       "15:00",
+       "17:50",
+       "19:40"
+      ],
+      "2027-01-03": [
+       "15:00",
+       "17:50",
+       "19:40"
+      ]
+     },
+     "versione": "",
+     "genere": "Commedia",
+     "regia": "John Rice",
+     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/AL/5158",
+     "scheda": "https://it.wikipedia.org/wiki/Angry_Birds_3_-_Terremoto_in_famiglia",
+     "paese": "Stati Uniti",
+     "anno": 2026
+    },
+    {
      "titolo": "Avengers: Doomsday",
      "orari": [
-      "15:10",
-      "18:10",
+      "17:30",
       "21:10"
      ],
      "giorni": {
-      "2026-12-27": [
-       "15:10",
-       "18:10",
+      "2026-12-28": [
+       "17:30",
        "21:10"
+      ],
+      "2026-12-29": [
+       "17:30",
+       "21:10"
+      ],
+      "2026-12-30": [
+       "17:30",
+       "21:10"
+      ],
+      "2026-12-31": [
+       "20:20"
+      ],
+      "2027-01-01": [
+       "15:00",
+       "21:30"
+      ],
+      "2027-01-02": [
+       "15:00",
+       "21:30"
+      ],
+      "2027-01-03": [
+       "15:00",
+       "21:30"
       ]
      },
      "versione": "",
@@ -1163,16 +1401,43 @@
     {
      "titolo": "Bentornati al Sud",
      "orari": [
-      "15:00",
       "17:10",
       "19:20",
       "21:30"
      ],
      "giorni": {
-      "2026-12-27": [
-       "15:00",
+      "2026-12-28": [
        "17:10",
        "19:20",
+       "21:30"
+      ],
+      "2026-12-29": [
+       "17:10",
+       "19:20",
+       "21:30"
+      ],
+      "2026-12-30": [
+       "17:10",
+       "19:20",
+       "21:30"
+      ],
+      "2026-12-31": [
+       "17:40",
+       "20:50"
+      ],
+      "2027-01-01": [
+       "17:30",
+       "19:30",
+       "21:30"
+      ],
+      "2027-01-02": [
+       "17:30",
+       "19:30",
+       "21:30"
+      ],
+      "2027-01-03": [
+       "17:30",
+       "19:30",
        "21:30"
       ]
      },
@@ -1187,15 +1452,48 @@
      "durata": 90
     },
     {
+     "titolo": "Cambiare l'acqua ai fiori",
+     "orari": [],
+     "giorni": {
+      "2027-01-01": [
+       "15:00"
+      ]
+     },
+     "versione": "",
+     "genere": "",
+     "regia": "",
+     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/AL/5158"
+    },
+    {
      "titolo": "Dune - Parte tre",
      "orari": [
       "17:30",
-      "20:40"
+      "21:00"
      ],
      "giorni": {
-      "2026-12-27": [
+      "2026-12-28": [
        "17:30",
-       "20:40"
+       "21:00"
+      ],
+      "2026-12-29": [
+       "17:30",
+       "21:00"
+      ],
+      "2026-12-30": [
+       "17:30",
+       "21:00"
+      ],
+      "2026-12-31": [
+       "17:20"
+      ],
+      "2027-01-01": [
+       "15:00"
+      ],
+      "2027-01-02": [
+       "15:00"
+      ],
+      "2027-01-03": [
+       "15:00"
       ]
      },
      "versione": "",
@@ -1211,15 +1509,37 @@
     {
      "titolo": "Jumanji: Open World",
      "orari": [
-      "17:00",
       "19:20",
       "21:40"
      ],
      "giorni": {
-      "2026-12-27": [
-       "17:00",
+      "2026-12-28": [
        "19:20",
        "21:40"
+      ],
+      "2026-12-29": [
+       "19:20",
+       "21:40"
+      ],
+      "2026-12-30": [
+       "19:20",
+       "21:40"
+      ],
+      "2026-12-31": [
+       "17:30",
+       "20:30"
+      ],
+      "2027-01-01": [
+       "17:00",
+       "19:20"
+      ],
+      "2027-01-02": [
+       "17:00",
+       "19:20"
+      ],
+      "2027-01-03": [
+       "17:00",
+       "19:20"
       ]
      },
      "versione": "",
@@ -1235,15 +1555,35 @@
     {
      "titolo": "Nella gioia e nel dolore",
      "orari": [
-      "15:00",
       "17:40",
       "21:00"
      ],
      "giorni": {
-      "2026-12-27": [
-       "15:00",
+      "2026-12-28": [
        "17:40",
        "21:00"
+      ],
+      "2026-12-29": [
+       "17:40",
+       "21:00"
+      ],
+      "2026-12-30": [
+       "17:40",
+       "21:00"
+      ],
+      "2026-12-31": [
+       "20:30"
+      ],
+      "2027-01-01": [
+       "21:30"
+      ],
+      "2027-01-02": [
+       "15:00",
+       "21:30"
+      ],
+      "2027-01-03": [
+       "15:00",
+       "21:30"
       ]
      },
      "versione": "",
@@ -1256,18 +1596,79 @@
      "durata": 136
     },
     {
+     "titolo": "Rocky sono io",
+     "orari": [],
+     "giorni": {
+      "2026-12-31": [
+       "17:30",
+       "20:30"
+      ],
+      "2027-01-01": [
+       "15:00",
+       "17:30",
+       "20:30"
+      ],
+      "2027-01-02": [
+       "15:00",
+       "17:30",
+       "20:30"
+      ],
+      "2027-01-03": [
+       "15:00",
+       "17:30",
+       "20:30"
+      ]
+     },
+     "versione": "",
+     "genere": "Drammatico, Biografico",
+     "regia": "Peter Farrelly",
+     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/AL/5158",
+     "scheda": "https://it.wikipedia.org/wiki/Rocky_sono_io",
+     "interpreti": "Anthony Ippolito, Stephan James e AnnaSophia Robb",
+     "paese": "Stati Uniti",
+     "durata": 128,
+     "anno": 2026
+    },
+    {
      "titolo": "Salute!",
      "orari": [
-      "15:20",
       "17:20",
       "19:30",
       "21:30"
      ],
      "giorni": {
-      "2026-12-27": [
-       "15:20",
+      "2026-12-28": [
        "17:20",
        "19:30",
+       "21:30"
+      ],
+      "2026-12-29": [
+       "17:20",
+       "19:30",
+       "21:30"
+      ],
+      "2026-12-30": [
+       "17:20",
+       "19:30",
+       "21:30"
+      ],
+      "2026-12-31": [
+       "17:20",
+       "21:10"
+      ],
+      "2027-01-01": [
+       "15:10",
+       "17:10",
+       "21:30"
+      ],
+      "2027-01-02": [
+       "15:10",
+       "17:10",
+       "21:30"
+      ],
+      "2027-01-03": [
+       "15:10",
+       "17:10",
        "21:30"
       ]
      },
@@ -1282,33 +1683,46 @@
      "scheda": "https://it.wikipedia.org/wiki/Salute%21_%28film%29"
     },
     {
-     "titolo": "Scrooge e gli spiriti del Natale",
-     "orari": [
-      "15:00"
-     ],
+     "titolo": "The Debut - La grande occasione",
+     "orari": [],
      "giorni": {
-      "2026-12-27": [
-       "15:00"
+      "2027-01-01": [
+       "17:40",
+       "19:30"
+      ],
+      "2027-01-02": [
+       "17:40",
+       "19:30"
+      ],
+      "2027-01-03": [
+       "17:40",
+       "19:30"
       ]
      },
      "versione": "",
-     "genere": "Fantasy",
-     "regia": "Ti West",
+     "genere": "Musicale",
+     "regia": "Jesse Eisenberg",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/AL/5158",
-     "scheda": "https://it.wikipedia.org/wiki/Scrooge_e_gli_spiriti_del_Natale",
-     "interpreti": "Johnny Depp, Andrea Riseborough e Tramell Tillman",
-     "paese": "Regno Unito, Stati Uniti",
-     "durata": 116,
+     "scheda": "https://it.wikipedia.org/wiki/The_Debut_-_La_grande_occasione",
+     "interpreti": "Julianne Moore, Paul Giamatti e Halle Bailey",
+     "paese": "Stati Uniti",
+     "durata": 105,
      "anno": 2026
     },
     {
      "titolo": "Un talento per il crimine",
      "orari": [
-      "15:00"
+      "17:10"
      ],
      "giorni": {
-      "2026-12-27": [
-       "15:00"
+      "2026-12-28": [
+       "17:10"
+      ],
+      "2026-12-29": [
+       "17:10"
+      ],
+      "2026-12-30": [
+       "17:10"
       ]
      },
      "versione": "",
@@ -1319,6 +1733,32 @@
      "interpreti": "Helen Mirren, Alden Ehrenreich e Olivia Cooke",
      "paese": "Regno Unito, Italia",
      "durata": 106,
+     "anno": 2026
+    },
+    {
+     "titolo": "Werwulf",
+     "orari": [],
+     "giorni": {
+      "2027-01-01": [
+       "19:10",
+       "21:40"
+      ],
+      "2027-01-02": [
+       "19:10",
+       "21:40"
+      ],
+      "2027-01-03": [
+       "19:10",
+       "21:40"
+      ]
+     },
+     "versione": "",
+     "genere": "",
+     "regia": "Robert Eggers",
+     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/AL/5158",
+     "scheda": "https://it.wikipedia.org/wiki/Werwulf",
+     "interpreti": "Aaron Taylor-Johnson, Lily-Rose Depp e Willem Dafoe",
+     "paese": "Regno Unito, Stati Uniti",
      "anno": 2026
     }
    ],
@@ -1354,7 +1794,27 @@
       "22:05"
      ],
      "giorni": {
-      "2026-12-27": [
+      "2026-12-28": [
+       "15:00",
+       "15:40",
+       "17:20",
+       "18:15",
+       "19:00",
+       "20:30",
+       "21:30",
+       "22:05"
+      ],
+      "2026-12-29": [
+       "15:00",
+       "15:40",
+       "17:20",
+       "18:15",
+       "19:00",
+       "20:30",
+       "21:30",
+       "22:05"
+      ],
+      "2026-12-30": [
        "15:00",
        "15:40",
        "17:20",
@@ -1365,7 +1825,7 @@
        "22:05"
       ]
      },
-     "versione": "",
+     "versione": "Versione originale (solo ore 19:00)",
      "genere": "Fantascienza, Azione, Avventura",
      "regia": "Joe Russo e Anthony Russo",
      "biglietti": "https://al.cineplexmoderno.cineplexmoderno.it/film/147671",
@@ -1387,7 +1847,25 @@
       "22:30"
      ],
      "giorni": {
-      "2026-12-27": [
+      "2026-12-28": [
+       "15:05",
+       "16:15",
+       "17:45",
+       "18:45",
+       "20:10",
+       "21:05",
+       "22:30"
+      ],
+      "2026-12-29": [
+       "15:05",
+       "16:15",
+       "17:45",
+       "18:45",
+       "20:10",
+       "21:05",
+       "22:30"
+      ],
+      "2026-12-30": [
        "15:05",
        "16:15",
        "17:45",
@@ -1415,13 +1893,23 @@
       "21:15"
      ],
      "giorni": {
-      "2026-12-27": [
+      "2026-12-28": [
+       "15:00",
+       "18:10",
+       "21:15"
+      ],
+      "2026-12-29": [
+       "15:00",
+       "18:10",
+       "21:15"
+      ],
+      "2026-12-30": [
        "15:00",
        "18:10",
        "21:15"
       ]
      },
-     "versione": "",
+     "versione": "Versione originale (solo ore 18:10)",
      "genere": "Fantascienza",
      "regia": "Denis Villeneuve",
      "biglietti": "https://al.cineplexmoderno.cineplexmoderno.it/film/136254",
@@ -1429,6 +1917,32 @@
      "durata": 150,
      "anno": 2026,
      "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre",
+     "paese": "USA"
+    },
+    {
+     "titolo": "Hexe - Il regno delle streghe",
+     "orari": [
+      "15:15"
+     ],
+     "giorni": {
+      "2026-12-28": [
+       "15:15"
+      ],
+      "2026-12-29": [
+       "15:15"
+      ],
+      "2026-12-30": [
+       "15:15"
+      ]
+     },
+     "versione": "",
+     "genere": "Fantasy, Commedia, Azione",
+     "regia": "Fawn Veerasunthorn e Jason Hand",
+     "biglietti": "https://al.cineplexmoderno.cineplexmoderno.it/film/164501",
+     "interpreti": "Mariasole Pollio, Claudia Pandolfi, Isabella Ferrari e Hailee Steinfeld",
+     "durata": 103,
+     "anno": 2026,
+     "scheda": "https://it.wikipedia.org/wiki/Hexe_-_Il_regno_delle_streghe",
      "paese": "USA"
     },
     {
@@ -1440,7 +1954,19 @@
       "22:35"
      ],
      "giorni": {
-      "2026-12-27": [
+      "2026-12-28": [
+       "15:10",
+       "17:35",
+       "20:00",
+       "22:35"
+      ],
+      "2026-12-29": [
+       "15:10",
+       "17:35",
+       "20:00",
+       "22:35"
+      ],
+      "2026-12-30": [
        "15:10",
        "17:35",
        "20:00",
@@ -1456,26 +1982,6 @@
      "anno": 2026,
      "scheda": "https://it.wikipedia.org/wiki/Jumanji%3A_Open_World",
      "paese": "Stati Uniti"
-    },
-    {
-     "titolo": "Hexe - Il regno delle streghe",
-     "orari": [
-      "15:15"
-     ],
-     "giorni": {
-      "2026-12-27": [
-       "15:15"
-      ]
-     },
-     "versione": "",
-     "genere": "Fantasy, Commedia, Azione",
-     "regia": "Fawn Veerasunthorn e Jason Hand",
-     "biglietti": "https://al.cineplexmoderno.cineplexmoderno.it/film/164501",
-     "interpreti": "Mariasole Pollio, Claudia Pandolfi, Isabella Ferrari e Hailee Steinfeld",
-     "durata": 103,
-     "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Hexe_-_Il_regno_delle_streghe",
-     "paese": "USA"
     }
    ],
    "auto": true
@@ -1491,31 +1997,13 @@
    "cinemap": "https://www.cinemap.it/ovada/cinema/splendor-ovada",
    "film": [
     {
-     "titolo": "Nella gioia e nel dolore",
-     "orari": [
-      "21:00"
-     ],
-     "giorni": {
-      "2026-12-27": [
-       "21:00"
-      ]
-     },
-     "versione": "",
-     "genere": "Drammatico",
-     "regia": "Ferzan Ozpetek",
-     "biglietti": "https://ovada.ccgenova.18tickets.it/film/110360",
-     "interpreti": "Vanessa Scalera, Sabrina Ferilli, Luca Argentero e Miguel Ángel Silvestre",
-     "paese": "Italia",
-     "durata": 136,
-     "anno": 2026
-    },
-    {
      "titolo": "Bentornati al Sud",
-     "orari": [
-      "18:00"
-     ],
+     "orari": [],
      "giorni": {
-      "2026-12-27": [
+      "2026-12-30": [
+       "21:00"
+      ],
+      "2026-12-31": [
        "18:00"
       ]
      },
@@ -1531,11 +2019,12 @@
     },
     {
      "titolo": "Jumanji: Open World",
-     "orari": [
-      "15:30"
-     ],
+     "orari": [],
      "giorni": {
-      "2026-12-27": [
+      "2026-12-30": [
+       "17:30"
+      ],
+      "2026-12-31": [
        "15:30"
       ]
      },

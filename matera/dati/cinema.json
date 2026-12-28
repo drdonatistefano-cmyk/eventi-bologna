@@ -1,6 +1,6 @@
 {
- "aggiornato": "2026-12-27",
- "giorno_orari": "2026-12-27",
+ "aggiornato": "2026-12-28",
+ "giorno_orari": "2026-12-28",
  "sale": [
   {
    "id": "c002",
@@ -15,11 +15,17 @@
     {
      "titolo": "Bentornati al Sud",
      "orari": [
-      "17:30",
       "21:30"
      ],
      "giorni": {
-      "2026-12-27": [
+      "2026-12-28": [
+       "21:30"
+      ],
+      "2026-12-29": [
+       "17:30",
+       "21:30"
+      ],
+      "2026-12-30": [
        "17:30",
        "21:30"
       ]
@@ -37,10 +43,16 @@
     {
      "titolo": "L’Affaire Marie-Claire",
      "orari": [
-      "19:30"
+      "17:20"
      ],
      "giorni": {
-      "2026-12-27": [
+      "2026-12-28": [
+       "17:20"
+      ],
+      "2026-12-29": [
+       "19:30"
+      ],
+      "2026-12-30": [
        "19:30"
       ]
      },
@@ -50,6 +62,21 @@
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/MT/5493",
      "paese": "Francia",
      "anno": 2026
+    },
+    {
+     "titolo": "Uno Si Distrae Al Bivio",
+     "orari": [
+      "19:00"
+     ],
+     "giorni": {
+      "2026-12-28": [
+       "19:00"
+      ]
+     },
+     "versione": "",
+     "genere": "",
+     "regia": "",
+     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/MT/5493"
     }
    ],
    "auto": true,
@@ -74,13 +101,19 @@
     {
      "titolo": "Nella gioia e nel dolore",
      "orari": [
-      "16:30",
       "19:00"
      ],
      "giorni": {
-      "2026-12-27": [
-       "16:30",
+      "2026-12-28": [
        "19:00"
+      ],
+      "2026-12-29": [
+       "19:00",
+       "21:30"
+      ],
+      "2026-12-30": [
+       "19:00",
+       "21:30"
       ]
      },
      "versione": "",
@@ -95,13 +128,21 @@
     {
      "titolo": "Salute!",
      "orari": [
-      "11:00",
+      "17:00",
       "21:30"
      ],
      "giorni": {
-      "2026-12-27": [
-       "11:00",
+      "2026-12-28": [
+       "17:00",
        "21:30"
+      ],
+      "2026-12-29": [
+       "11:00",
+       "17:00"
+      ],
+      "2026-12-30": [
+       "11:00",
+       "17:00"
       ]
      },
      "versione": "",
@@ -150,7 +191,7 @@
      "anno": 2026,
      "scheda": "https://it.wikipedia.org/wiki/Salute%21_%28film%29",
      "giorni": {
-      "2026-12-27": [
+      "2026-12-28": [
        "15:35",
        "17:40",
        "19:45",
@@ -164,9 +205,8 @@
      "orari": [
       "15:40",
       "17:50",
+      "18:55",
       "20:00",
-      "20:10",
-      "21:40",
       "22:10"
      ],
      "versione": "",
@@ -177,12 +217,11 @@
      "anno": 2026,
      "scheda": "https://it.wikipedia.org/wiki/Bentornati_al_Sud",
      "giorni": {
-      "2026-12-27": [
+      "2026-12-28": [
        "15:40",
        "17:50",
+       "18:55",
        "20:00",
-       "20:10",
-       "21:40",
        "22:10"
       ]
      },
@@ -203,7 +242,7 @@
      "anno": 2026,
      "scheda": "https://it.wikipedia.org/wiki/Jumanji%3A_Open_World",
      "giorni": {
-      "2026-12-27": [
+      "2026-12-28": [
        "16:40",
        "19:10",
        "22:20"
@@ -214,7 +253,7 @@
     {
      "titolo": "Dune - Parte Tre",
      "orari": [
-      "15:30",
+      "15:55",
       "21:10"
      ],
      "versione": "",
@@ -225,8 +264,8 @@
      "anno": 2026,
      "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre",
      "giorni": {
-      "2026-12-27": [
-       "15:30",
+      "2026-12-28": [
+       "15:55",
        "21:10"
       ]
      },
@@ -249,7 +288,7 @@
      "anno": 2026,
      "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday",
      "giorni": {
-      "2026-12-27": [
+      "2026-12-28": [
        "16:00",
        "17:30",
        "19:00",
@@ -263,8 +302,8 @@
      "titolo": "Nella gioia e nel dolore",
      "orari": [
       "17:00",
-      "18:30",
-      "19:40"
+      "19:40",
+      "21:40"
      ],
      "versione": "",
      "genere": "Drammatico",
@@ -273,10 +312,10 @@
      "durata": 136,
      "anno": 2026,
      "giorni": {
-      "2026-12-27": [
+      "2026-12-28": [
        "17:00",
-       "18:30",
-       "19:40"
+       "19:40",
+       "21:40"
       ]
      },
      "paese": "Italia"
@@ -294,7 +333,7 @@
      "anno": 2026,
      "scheda": "https://it.wikipedia.org/wiki/Succeder%C3%A0_questa_notte",
      "giorni": {
-      "2026-12-27": [
+      "2026-12-28": [
        "15:45"
       ]
      },
@@ -303,7 +342,8 @@
     {
      "titolo": "La notte delle fragole",
      "orari": [
-      "18:00"
+      "18:00",
+      "20:10"
      ],
      "versione": "",
      "genere": "Commedia",
@@ -313,8 +353,9 @@
      "anno": 2026,
      "scheda": "https://it.wikipedia.org/wiki/La_notte_delle_fragole",
      "giorni": {
-      "2026-12-27": [
-       "18:00"
+      "2026-12-28": [
+       "18:00",
+       "20:10"
       ]
      },
      "paese": "Italia"
@@ -332,7 +373,7 @@
      "anno": 2026,
      "scheda": "https://it.wikipedia.org/wiki/Hexe_-_Il_regno_delle_streghe",
      "giorni": {
-      "2026-12-27": [
+      "2026-12-28": [
        "15:20"
       ]
      },
@@ -341,7 +382,7 @@
     {
      "titolo": "Scrooge e gli Spiriti del Natale",
      "orari": [
-      "22:25"
+      "22:15"
      ],
      "versione": "",
      "genere": "Drammatico, Fantasy",
@@ -351,8 +392,8 @@
      "anno": 2026,
      "scheda": "https://it.wikipedia.org/wiki/Scrooge_e_gli_spiriti_del_Natale",
      "giorni": {
-      "2026-12-27": [
-       "22:25"
+      "2026-12-28": [
+       "22:15"
       ]
      },
      "paese": "USA"
@@ -380,7 +421,6 @@
     {
      "titolo": "Avengers: Doomsday",
      "orari": [
-      "17:00",
       "19:00"
      ],
      "versione": "",
@@ -390,8 +430,7 @@
      "durata": 150,
      "anno": 2026,
      "giorni": {
-      "2026-12-27": [
-       "17:00",
+      "2026-12-28": [
        "19:00"
       ]
      },
@@ -402,7 +441,6 @@
      "titolo": "Bentornati al Sud",
      "orari": [
       "17:00",
-      "19:30",
       "21:45"
      ],
      "versione": "",
@@ -412,9 +450,8 @@
      "durata": 103,
      "anno": 2026,
      "giorni": {
-      "2026-12-27": [
+      "2026-12-28": [
        "17:00",
-       "19:30",
        "21:45"
       ]
      },
@@ -475,14 +512,45 @@
    "mymovies": "https://www.mymovies.it/cinema/matera/policoro/6301/",
    "film": [
     {
-     "titolo": "Ben Tornati al Sud",
+     "titolo": "Avengers: Doomsday",
      "orari": [
-      "19:30",
-      "21:30"
+      "21:15"
      ],
      "giorni": {
-      "2026-12-27": [
-       "19:30",
+      "2026-12-28": [
+       "21:15"
+      ],
+      "2026-12-29": [
+       "21:15"
+      ]
+     },
+     "versione": "",
+     "genere": "Azione, Fantascienza",
+     "regia": "Anthony Russo e Joe Russo",
+     "biglietti": "https://cinemahollywoodpoli2.wixsite.com/cinemapolicoro/page2",
+     "interpreti": "Robert Downey Jr., Pedro Pascal, Chris Hemsworth e Vanessa Kirby",
+     "paese": "USA",
+     "durata": 150,
+     "anno": 2026,
+     "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday"
+    },
+    {
+     "titolo": "Ben Tornati al Sud",
+     "orari": [
+      "17:00",
+      "19:15"
+     ],
+     "giorni": {
+      "2026-12-28": [
+       "17:00",
+       "19:15"
+      ],
+      "2026-12-29": [
+       "17:00",
+       "19:15"
+      ],
+      "2026-12-30": [
+       "19:15",
        "21:30"
       ]
      },
@@ -497,24 +565,22 @@
      "scheda": "https://it.wikipedia.org/wiki/Bentornati_al_Sud"
     },
     {
-     "titolo": "Avengers: Doomsday",
-     "orari": [
-      "16:30"
-     ],
+     "titolo": "Jumanji",
+     "orari": [],
      "giorni": {
-      "2026-12-27": [
-       "16:30"
+      "2026-12-30": [
+       "17:00"
       ]
      },
      "versione": "",
-     "genere": "Azione, Fantascienza",
-     "regia": "Anthony Russo e Joe Russo",
+     "genere": "Azione, Avventura, Commedia",
+     "regia": "Jake Kasdan",
      "biglietti": "https://cinemahollywoodpoli2.wixsite.com/cinemapolicoro/page2",
-     "interpreti": "Robert Downey Jr., Pedro Pascal, Chris Hemsworth e Vanessa Kirby",
+     "interpreti": "Jack Black, Dwayne Johnson, Kevin Hart e Karen Gillan",
      "paese": "USA",
-     "durata": 150,
+     "durata": 126,
      "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday"
+     "scheda": "https://it.wikipedia.org/wiki/Jumanji_%28film%29"
     }
    ],
    "auto": true,
@@ -536,11 +602,14 @@
     {
      "titolo": "Avengers: Doomsday",
      "orari": [
-      "21:30"
+      "14:50"
      ],
      "giorni": {
-      "2026-12-27": [
-       "21:30"
+      "2026-12-28": [
+       "14:50"
+      ],
+      "2026-12-30": [
+       "14:50"
       ]
      },
      "versione": "",
@@ -556,11 +625,20 @@
     {
      "titolo": "Bentornati al Sud",
      "orari": [
-      "19:30"
+      "17:30",
+      "21:30"
      ],
      "giorni": {
-      "2026-12-27": [
-       "19:30"
+      "2026-12-28": [
+       "17:30",
+       "21:30"
+      ],
+      "2026-12-29": [
+       "21:30"
+      ],
+      "2026-12-30": [
+       "17:30",
+       "21:30"
       ]
      },
      "versione": "",
@@ -576,11 +654,17 @@
     {
      "titolo": "Salute!",
      "orari": [
-      "17:30"
+      "19:30"
      ],
      "giorni": {
-      "2026-12-27": [
-       "17:30"
+      "2026-12-28": [
+       "19:30"
+      ],
+      "2026-12-29": [
+       "19:30"
+      ],
+      "2026-12-30": [
+       "19:30"
       ]
      },
      "versione": "",

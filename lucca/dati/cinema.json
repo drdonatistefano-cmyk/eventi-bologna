@@ -1,6 +1,6 @@
 {
- "aggiornato": "2026-12-27",
- "giorno_orari": "2026-12-27",
+ "aggiornato": "2026-12-28",
+ "giorno_orari": "2026-12-28",
  "sale": [
   {
    "id": "c001",
@@ -13,15 +13,38 @@
    "mymovies": "https://www.mymovies.it/cinema/lucca/altopascio/21321/",
    "film": [
     {
-     "titolo": "Bentornati al Sud",
-     "orari": [
-      "19:00",
-      "21:00"
-     ],
+     "titolo": "Avengers: Doomsday",
+     "orari": [],
      "giorni": {
-      "2026-12-27": [
-       "19:00",
+      "2026-12-29": [
+       "17:30"
+      ],
+      "2026-12-30": [
+       "17:30"
+      ]
+     },
+     "versione": "",
+     "genere": "Azione, Fantascienza",
+     "regia": "Anthony Russo e Joe Russo",
+     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/LU/5869",
+     "interpreti": "Robert Downey Jr., Pedro Pascal e Chris Hemsworth",
+     "anno": 2026,
+     "paese": "USA",
+     "durata": 150,
+     "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday"
+    },
+    {
+     "titolo": "Bentornati al Sud",
+     "orari": [],
+     "giorni": {
+      "2026-12-29": [
        "21:00"
+      ],
+      "2026-12-30": [
+       "21:00"
+      ],
+      "2027-01-01": [
+       "16:00"
       ]
      },
      "versione": "",
@@ -35,24 +58,51 @@
      "scheda": "https://it.wikipedia.org/wiki/Bentornati_al_Sud"
     },
     {
-     "titolo": "Avengers: Doomsday",
-     "orari": [
-      "16:00"
-     ],
+     "titolo": "Jumanji: Open World",
+     "orari": [],
      "giorni": {
-      "2026-12-27": [
+      "2027-01-02": [
+       "16:00"
+      ],
+      "2027-01-03": [
        "16:00"
       ]
      },
      "versione": "",
-     "genere": "Azione, Fantascienza",
-     "regia": "Anthony Russo e Joe Russo",
+     "genere": "Azione, Avventura, Commedia",
+     "regia": "Jake Kasdan",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/LU/5869",
-     "interpreti": "Robert Downey Jr., Pedro Pascal e Chris Hemsworth",
-     "anno": 2026,
+     "interpreti": "Jack Black, Dwayne Johnson, Kevin Hart e Karen Gillan",
      "paese": "USA",
-     "durata": 150,
-     "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday"
+     "durata": 126,
+     "anno": 2026,
+     "scheda": "https://it.wikipedia.org/wiki/Jumanji%3A_Open_World"
+    },
+    {
+     "titolo": "Nella gioia e nel dolore",
+     "orari": [],
+     "giorni": {
+      "2027-01-01": [
+       "18:00",
+       "21:00"
+      ],
+      "2027-01-02": [
+       "18:30",
+       "21:00"
+      ],
+      "2027-01-03": [
+       "18:30",
+       "21:00"
+      ]
+     },
+     "versione": "",
+     "genere": "Drammatico",
+     "regia": "Ferzan Ozpetek",
+     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/LU/5869",
+     "interpreti": "Vanessa Scalera, Sabrina Ferilli, Luca Argentero e Miguel Ángel Silvestre",
+     "paese": "Italia",
+     "durata": 136,
+     "anno": 2026
     }
    ],
    "auto": true,
@@ -75,34 +125,65 @@
    "mymovies": "https://www.mymovies.it/cinema/lucca/barga/6360/",
    "film": [
     {
-     "titolo": "Nella gioia e nel dolore",
+     "titolo": "Bentornati al Sud",
      "orari": [
-      "15:15",
       "21:15"
      ],
      "giorni": {
-      "2026-12-27": [
+      "2026-12-28": [
+       "21:15"
+      ],
+      "2026-12-29": [
+       "21:15"
+      ],
+      "2026-12-30": [
+       "21:15"
+      ],
+      "2027-01-01": [
+       "17:15",
+       "21:15"
+      ],
+      "2027-01-02": [
+       "21:15"
+      ],
+      "2027-01-03": [
        "15:15",
        "21:15"
       ]
      },
      "versione": "",
-     "genere": "Drammatico",
-     "regia": "Ferzan Ozpetek",
+     "genere": "Commedia",
+     "regia": "Luca Miniero",
      "biglietti": "https://www.cinemaroma.net/",
-     "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero",
-     "durata": 90,
+     "interpreti": "Claudio Bisio, Alessandro Siani, Angela Finocchiaro e Nunzia Schiano",
+     "paese": "Italia",
+     "durata": 103,
      "anno": 2026,
-     "paese": "Italia"
+     "scheda": "https://it.wikipedia.org/wiki/Bentornati_al_Sud"
     },
     {
-     "titolo": "Salute ! Prossimamente Cinema Puccini . Fornaci di Barga Film Avengers-Doomsday",
+     "titolo": "Vietato ai Minorati Prossimamente Cinema Puccini ( Fornaci di Barga) Film Jumanji-Open World",
      "orari": [
-      "15:15",
       "21:15"
      ],
      "giorni": {
-      "2026-12-27": [
+      "2026-12-28": [
+       "21:15"
+      ],
+      "2026-12-29": [
+       "21:15"
+      ],
+      "2026-12-30": [
+       "21:15"
+      ],
+      "2027-01-01": [
+       "17:15",
+       "21:15"
+      ],
+      "2027-01-02": [
+       "21:15"
+      ],
+      "2027-01-03": [
        "15:15",
        "21:15"
       ]
@@ -127,33 +208,19 @@
    "mymovies": "https://www.mymovies.it/cinema/lucca/camaiore/22957/",
    "film": [
     {
-     "titolo": "Dune - Parte tre",
+     "titolo": "Avengers: Doomsday",
      "orari": [
       "21:15"
      ],
      "giorni": {
-      "2026-12-27": [
+      "2026-12-28": [
        "21:15"
-      ]
-     },
-     "versione": "",
-     "genere": "Azione, Drammatico, Fantascienza",
-     "regia": "Denis Villeneuve",
-     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/LU/5819",
-     "interpreti": "Jason Momoa, Timothée Chalamet e Anya Taylor-Joy",
-     "durata": 150,
-     "anno": 2026,
-     "paese": "USA",
-     "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre"
-    },
-    {
-     "titolo": "Avengers: Doomsday",
-     "orari": [
-      "15:00"
-     ],
-     "giorni": {
-      "2026-12-27": [
-       "15:00"
+      ],
+      "2026-12-29": [
+       "18:00"
+      ],
+      "2026-12-30": [
+       "21:15"
       ]
      },
      "versione": "",
@@ -167,12 +234,44 @@
      "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday"
     },
     {
+     "titolo": "Dune - Parte tre",
+     "orari": [
+      "15:00"
+     ],
+     "giorni": {
+      "2026-12-28": [
+       "15:00"
+      ],
+      "2026-12-29": [
+       "15:00"
+      ],
+      "2026-12-30": [
+       "15:00"
+      ]
+     },
+     "versione": "",
+     "genere": "Azione, Drammatico, Fantascienza",
+     "regia": "Denis Villeneuve",
+     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/LU/5819",
+     "interpreti": "Jason Momoa, Timothée Chalamet e Anya Taylor-Joy",
+     "durata": 150,
+     "anno": 2026,
+     "paese": "USA",
+     "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre"
+    },
+    {
      "titolo": "Jumanji: Open World",
      "orari": [
       "18:00"
      ],
      "giorni": {
-      "2026-12-27": [
+      "2026-12-28": [
+       "18:00"
+      ],
+      "2026-12-29": [
+       "21:15"
+      ],
+      "2026-12-30": [
        "18:00"
       ]
      },
@@ -251,7 +350,7 @@
      "anno": 2026,
      "scheda": "https://it.wikipedia.org/wiki/Bentornati_al_Sud",
      "giorni": {
-      "2026-12-27": [
+      "2026-12-28": [
        "21:00"
       ]
      },
@@ -270,7 +369,7 @@
      "anno": 2026,
      "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday",
      "giorni": {
-      "2026-12-27": [
+      "2026-12-28": [
        "17:00"
       ]
      },
@@ -298,7 +397,6 @@
     {
      "titolo": "Avengers: Doomsday",
      "orari": [
-      "15:30",
       "18:00",
       "21:15"
      ],
@@ -309,8 +407,7 @@
      "durata": 150,
      "anno": 2026,
      "giorni": {
-      "2026-12-27": [
-       "15:30",
+      "2026-12-28": [
        "18:00",
        "21:15"
       ]
@@ -322,7 +419,6 @@
      "titolo": "Bentornati al Sud",
      "orari": [
       "15:30",
-      "18:15",
       "21:15"
      ],
      "versione": "",
@@ -332,9 +428,8 @@
      "durata": 103,
      "anno": 2026,
      "giorni": {
-      "2026-12-27": [
+      "2026-12-28": [
        "15:30",
-       "18:15",
        "21:15"
       ]
      },
@@ -354,7 +449,7 @@
      "durata": 136,
      "anno": 2026,
      "giorni": {
-      "2026-12-27": [
+      "2026-12-28": [
        "15:30",
        "18:00"
       ]
@@ -393,7 +488,7 @@
      "durata": 150,
      "anno": 2026,
      "giorni": {
-      "2026-12-27": [
+      "2026-12-28": [
        "21:50"
       ]
      },
@@ -412,7 +507,7 @@
      "durata": 126,
      "anno": 2026,
      "giorni": {
-      "2026-12-27": [
+      "2026-12-28": [
        "17:20"
       ]
      },
@@ -431,7 +526,7 @@
      "durata": 136,
      "anno": 2026,
      "giorni": {
-      "2026-12-27": [
+      "2026-12-28": [
        "14:45"
       ]
      },
@@ -449,7 +544,7 @@
      "durata": 97,
      "anno": 2026,
      "giorni": {
-      "2026-12-27": [
+      "2026-12-28": [
        "19:50"
       ]
      },
@@ -476,39 +571,40 @@
    "mymovies": "https://www.mymovies.it/cinema/lucca/4867/",
    "film": [
     {
-     "titolo": "Jumanji: Open World",
-     "orari": [
-      "22:10"
-     ],
+     "titolo": "Dune - Parte tre",
+     "orari": [],
      "giorni": {
-      "2026-12-27": [
-       "22:10"
+      "2026-12-29": [
+       "21:45"
       ]
      },
      "versione": "",
-     "genere": "Azione, Avventura, Commedia",
-     "regia": "Jake Kasdan",
+     "genere": "Azione, Drammatico, Fantascienza",
+     "regia": "Denis Villeneuve",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/LU/5278",
-     "interpreti": "Dwayne Johnson, Karen Gillan e Jack Black",
-     "durata": 126,
+     "interpreti": "Jason Momoa, Timothée Chalamet e Anya Taylor-Joy",
+     "durata": 150,
      "anno": 2026,
      "paese": "USA",
-     "scheda": "https://it.wikipedia.org/wiki/Jumanji%3A_Open_World"
+     "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre"
     },
     {
      "titolo": "Nella gioia e nel dolore",
      "orari": [
-      "10:30",
-      "15:20",
-      "19:35",
-      "20:00"
+      "17:10",
+      "21:50"
      ],
      "giorni": {
-      "2026-12-27": [
-       "10:30",
-       "15:20",
-       "19:35",
-       "20:00"
+      "2026-12-28": [
+       "17:10",
+       "21:50"
+      ],
+      "2026-12-29": [
+       "15:10"
+      ],
+      "2026-12-30": [
+       "17:15",
+       "19:40"
       ]
      },
      "versione": "",
@@ -523,19 +619,27 @@
     {
      "titolo": "Salute!",
      "orari": [
-      "18:00",
-      "22:30"
+      "15:10",
+      "19:45"
      ],
      "giorni": {
-      "2026-12-27": [
-       "18:00",
-       "22:30"
+      "2026-12-28": [
+       "15:10",
+       "19:45"
+      ],
+      "2026-12-29": [
+       "17:45",
+       "19:50"
+      ],
+      "2026-12-30": [
+       "15:10",
+       "22:10"
       ]
      },
      "versione": "",
      "genere": "Commedia",
      "regia": "Riccardo Milani",
-     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/LU/5261",
+     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/LU/5278",
      "interpreti": "Antonio Albanese, Marina Confalone e Leo Gullotta",
      "anno": 2026,
      "paese": "Italia",
@@ -565,13 +669,20 @@
     {
      "titolo": "Avengers: Doomsday",
      "orari": [
-      "16:30",
-      "22:00"
+      "16:10",
+      "21:40"
      ],
      "giorni": {
-      "2026-12-27": [
-       "16:30",
-       "22:00"
+      "2026-12-28": [
+       "16:10",
+       "21:40"
+      ],
+      "2026-12-29": [
+       "21:15"
+      ],
+      "2026-12-30": [
+       "16:10",
+       "21:40"
       ]
      },
      "versione": "",
@@ -587,13 +698,18 @@
     {
      "titolo": "Bentornati al Sud",
      "orari": [
-      "14:20",
-      "19:40"
+      "19:20"
      ],
      "giorni": {
-      "2026-12-27": [
-       "14:20",
-       "19:40"
+      "2026-12-28": [
+       "19:20"
+      ],
+      "2026-12-29": [
+       "16:50",
+       "19:00"
+      ],
+      "2026-12-30": [
+       "19:20"
       ]
      },
      "versione": "",
@@ -627,15 +743,48 @@
    "mymovies": "https://www.mymovies.it/cinema/lucca/seravezza/22454/",
    "film": [
     {
+     "titolo": "Angry Birds 3 - Terremoto in famiglia",
+     "orari": [],
+     "giorni": {
+      "2027-01-01": [
+       "16:00"
+      ],
+      "2027-01-02": [
+       "16:00"
+      ],
+      "2027-01-03": [
+       "16:00"
+      ]
+     },
+     "versione": "",
+     "genere": "Commedia",
+     "regia": "John Rice",
+     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/LU/5820",
+     "scheda": "https://it.wikipedia.org/wiki/Angry_Birds_3_-_Terremoto_in_famiglia",
+     "paese": "Stati Uniti",
+     "anno": 2026
+    },
+    {
      "titolo": "Bentornati al Sud",
      "orari": [
-      "15:00",
-      "19:00"
+      "17:00",
+      "21:15"
      ],
      "giorni": {
-      "2026-12-27": [
-       "15:00",
-       "19:00"
+      "2026-12-28": [
+       "17:00",
+       "21:15"
+      ],
+      "2026-12-29": [
+       "17:00",
+       "21:15"
+      ],
+      "2026-12-30": [
+       "17:00",
+       "21:15"
+      ],
+      "2027-01-01": [
+       "21:15"
       ]
      },
      "versione": "",
@@ -649,15 +798,48 @@
      "scheda": "https://it.wikipedia.org/wiki/Bentornati_al_Sud"
     },
     {
+     "titolo": "Nella gioia e nel dolore",
+     "orari": [],
+     "giorni": {
+      "2027-01-02": [
+       "18:00",
+       "21:15"
+      ],
+      "2027-01-03": [
+       "18:00",
+       "21:15"
+      ]
+     },
+     "versione": "",
+     "genere": "Drammatico",
+     "regia": "Ferzan Ozpetek",
+     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/LU/5820",
+     "interpreti": "Vanessa Scalera, Sabrina Ferilli, Luca Argentero e Miguel Ángel Silvestre",
+     "paese": "Italia",
+     "durata": 136,
+     "anno": 2026
+    },
+    {
      "titolo": "Salute!",
      "orari": [
-      "17:00",
-      "21:15"
+      "15:00",
+      "19:00"
      ],
      "giorni": {
-      "2026-12-27": [
-       "17:00",
-       "21:15"
+      "2026-12-28": [
+       "15:00",
+       "19:00"
+      ],
+      "2026-12-29": [
+       "15:00",
+       "19:00"
+      ],
+      "2026-12-30": [
+       "15:00",
+       "19:00"
+      ],
+      "2027-01-01": [
+       "18:00"
       ]
      },
      "versione": "",
@@ -685,17 +867,41 @@
    "mymovies": "https://www.mymovies.it/cinema/lucca/viareggio/5792/",
    "film": [
     {
+     "titolo": "I Swear",
+     "orari": [],
+     "giorni": {
+      "2027-01-03": [
+       "10:30"
+      ]
+     },
+     "versione": "",
+     "genere": "Biografico, Drammatico",
+     "regia": "Kirk Jones",
+     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/LU/5261",
+     "scheda": "https://it.wikipedia.org/wiki/I_Swear_%28film%29",
+     "interpreti": "Robert Aramayo e Maxine Peake",
+     "paese": "Regno Unito",
+     "durata": 120,
+     "anno": 2025
+    },
+    {
      "titolo": "Nella gioia e nel dolore",
      "orari": [
-      "10:30",
-      "15:20",
-      "20:00"
+      "17:30",
+      "22:10"
      ],
      "giorni": {
-      "2026-12-27": [
-       "10:30",
+      "2026-12-28": [
+       "17:30",
+       "22:10"
+      ],
+      "2026-12-29": [
        "15:20",
        "20:00"
+      ],
+      "2026-12-30": [
+       "17:30",
+       "22:10"
       ]
      },
      "versione": "",
@@ -710,13 +916,21 @@
     {
      "titolo": "Salute!",
      "orari": [
-      "18:00",
-      "22:30"
+      "15:30",
+      "20:10"
      ],
      "giorni": {
-      "2026-12-27": [
+      "2026-12-28": [
+       "15:30",
+       "20:10"
+      ],
+      "2026-12-29": [
        "18:00",
        "22:30"
+      ],
+      "2026-12-30": [
+       "15:30",
+       "20:10"
       ]
      },
      "versione": "",
@@ -752,13 +966,17 @@
     {
      "titolo": "Avengers: Doomsday",
      "orari": [
-      "15:30",
-      "21:30"
+      "18:00"
      ],
      "giorni": {
-      "2026-12-27": [
-       "15:30",
-       "21:30"
+      "2026-12-28": [
+       "18:00"
+      ],
+      "2026-12-29": [
+       "18:00"
+      ],
+      "2026-12-30": [
+       "18:00"
       ]
      },
      "versione": "",
@@ -775,14 +993,24 @@
      "titolo": "Bentornati al Sud",
      "orari": [
       "15:30",
-      "18:31",
-      "22:30"
+      "17:30",
+      "22:00"
      ],
      "giorni": {
-      "2026-12-27": [
+      "2026-12-28": [
        "15:30",
-       "18:31",
-       "22:30"
+       "17:30",
+       "22:00"
+      ],
+      "2026-12-29": [
+       "15:30",
+       "17:30",
+       "22:00"
+      ],
+      "2026-12-30": [
+       "15:30",
+       "17:30",
+       "22:00"
       ]
      },
      "versione": "",
@@ -798,11 +1026,17 @@
     {
      "titolo": "Dune - Parte tre",
      "orari": [
-      "19:45"
+      "21:00"
      ],
      "giorni": {
-      "2026-12-27": [
-       "19:45"
+      "2026-12-28": [
+       "21:00"
+      ],
+      "2026-12-29": [
+       "21:00"
+      ],
+      "2026-12-30": [
+       "21:00"
       ]
      },
      "versione": "",
@@ -818,11 +1052,21 @@
     {
      "titolo": "Jumanji: Open World",
      "orari": [
-      "17:30"
+      "15:30",
+      "19:30"
      ],
      "giorni": {
-      "2026-12-27": [
-       "17:30"
+      "2026-12-28": [
+       "15:30",
+       "19:30"
+      ],
+      "2026-12-29": [
+       "15:30",
+       "19:30"
+      ],
+      "2026-12-30": [
+       "15:30",
+       "19:30"
       ]
      },
      "versione": "",
@@ -898,15 +1142,44 @@
    "cinemap": "https://www.cinemap.it/pietrasanta/cinema/comunale-pietrasanta",
    "film": [
     {
+     "titolo": "Angry Birds 3 - Terremoto in famiglia",
+     "orari": [],
+     "giorni": {
+      "2027-01-01": [
+       "16:00",
+       "18:00"
+      ],
+      "2027-01-02": [
+       "16:00",
+       "18:00"
+      ],
+      "2027-01-03": [
+       "16:00",
+       "18:00"
+      ]
+     },
+     "versione": "",
+     "genere": "Commedia",
+     "regia": "John Rice",
+     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/LU/5607",
+     "scheda": "https://it.wikipedia.org/wiki/Angry_Birds_3_-_Terremoto_in_famiglia",
+     "paese": "Stati Uniti",
+     "anno": 2026
+    },
+    {
      "titolo": "Nella gioia e nel dolore",
      "orari": [
-      "17:00",
-      "21:15"
+      "16:00"
      ],
      "giorni": {
-      "2026-12-27": [
-       "17:00",
-       "21:15"
+      "2026-12-28": [
+       "16:00"
+      ],
+      "2026-12-29": [
+       "16:00"
+      ],
+      "2026-12-30": [
+       "16:00"
       ]
      },
      "versione": "",
@@ -921,13 +1194,30 @@
     {
      "titolo": "Salute!",
      "orari": [
-      "15:00",
-      "19:30"
+      "18:30",
+      "21:15"
      ],
      "giorni": {
-      "2026-12-27": [
-       "15:00",
-       "19:30"
+      "2026-12-28": [
+       "18:30",
+       "21:15"
+      ],
+      "2026-12-29": [
+       "18:30",
+       "21:15"
+      ],
+      "2026-12-30": [
+       "18:30",
+       "21:15"
+      ],
+      "2027-01-01": [
+       "21:15"
+      ],
+      "2027-01-02": [
+       "21:15"
+      ],
+      "2027-01-03": [
+       "21:15"
       ]
      },
      "versione": "",
