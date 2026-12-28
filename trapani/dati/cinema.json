@@ -36,10 +36,10 @@
      "genere": "Azione, Fantascienza",
      "regia": "Anthony Russo e Joe Russo",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/TP/5479",
-     "interpreti": "Robert Downey Jr., Pedro Pascal, Chris Hemsworth e Vanessa Kirby",
+     "interpreti": "Robert Downey Jr., Pedro Pascal e Chris Hemsworth",
+     "anno": 2026,
      "paese": "USA",
      "durata": 150,
-     "anno": 2026,
      "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday"
     },
     {
@@ -70,10 +70,10 @@
      "genere": "Commedia",
      "regia": "Luca Miniero",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/TP/5479",
-     "interpreti": "Claudio Bisio, Alessandro Siani, Angela Finocchiaro e Nunzia Schiano",
+     "interpreti": "Claudio Bisio, Valentina Lodovini e Alessandro Siani",
+     "anno": 2026,
      "paese": "Italia",
      "durata": 103,
-     "anno": 2026,
      "scheda": "https://it.wikipedia.org/wiki/Bentornati_al_Sud"
     },
     {
@@ -96,10 +96,10 @@
      "genere": "Azione, Drammatico, Fantascienza",
      "regia": "Denis Villeneuve",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/TP/5479",
-     "interpreti": "Timothée Chalamet, Zendaya, Jason Momoa e Florence Pugh",
-     "paese": "USA",
+     "interpreti": "Jason Momoa, Timothée Chalamet e Anya Taylor-Joy",
      "durata": 150,
      "anno": 2026,
+     "paese": "USA",
      "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre"
     },
     {
@@ -126,10 +126,10 @@
      "genere": "Azione, Avventura, Commedia",
      "regia": "Jake Kasdan",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/TP/5479",
-     "interpreti": "Jack Black, Dwayne Johnson, Kevin Hart e Karen Gillan",
-     "paese": "USA",
+     "interpreti": "Dwayne Johnson, Karen Gillan e Jack Black",
      "durata": 126,
      "anno": 2026,
+     "paese": "USA",
      "scheda": "https://it.wikipedia.org/wiki/Jumanji%3A_Open_World"
     },
     {
@@ -156,10 +156,10 @@
      "genere": "Drammatico",
      "regia": "Ferzan Ozpetek",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/TP/5479",
-     "interpreti": "Vanessa Scalera, Sabrina Ferilli, Luca Argentero e Miguel Ángel Silvestre",
+     "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero",
+     "anno": 2026,
      "paese": "Italia",
-     "durata": 136,
-     "anno": 2026
+     "durata": 136
     },
     {
      "titolo": "Salute!",
@@ -185,10 +185,10 @@
      "genere": "Commedia",
      "regia": "Riccardo Milani",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/TP/5479",
-     "interpreti": "Antonio Albanese, Virginia Raffaele, Francesco Paolantoni e Biagio Izzo",
+     "interpreti": "Antonio Albanese, Marina Confalone e Leo Gullotta",
+     "anno": 2026,
      "paese": "Italia",
      "durata": 97,
-     "anno": 2026,
      "scheda": "https://it.wikipedia.org/wiki/Salute%21_%28film%29"
     }
    ],
@@ -321,6 +321,9 @@
       "2026-12-29": [
        "21:45"
       ],
+      "2026-12-30": [
+       "21:45"
+      ],
       "2026-12-31": [
        "16:00"
       ]
@@ -341,15 +344,16 @@
       "16:00"
      ],
      "giorni": {
-      "2026-12-28": [
-       "16:00"
-      ],
       "2026-12-29": [
        "11:00",
        "16:00"
       ],
       "2026-12-30": [
-       "11:00"
+       "11:00",
+       "16:00"
+      ],
+      "2026-12-28": [
+       "16:00"
       ]
      },
      "versione": "",
@@ -370,6 +374,14 @@
      ],
      "giorni": {
       "2026-12-28": [
+       "18:00",
+       "20:00"
+      ],
+      "2026-12-29": [
+       "18:00",
+       "20:00"
+      ],
+      "2026-12-30": [
        "18:00",
        "20:00"
       ]
@@ -683,6 +695,18 @@
       "2026-12-27": [
        "18:30",
        "20:20"
+      ],
+      "2026-12-28": [
+       "18:30",
+       "20:20"
+      ],
+      "2026-12-29": [
+       "18:30",
+       "20:20"
+      ],
+      "2026-12-30": [
+       "18:30",
+       "20:20"
       ]
      },
      "paese": "Italia"
@@ -931,6 +955,24 @@
        "18:30",
        "21:30",
        "22:20"
+      ],
+      "2026-12-28": [
+       "16:00",
+       "18:30",
+       "21:30",
+       "22:20"
+      ],
+      "2026-12-29": [
+       "16:00",
+       "18:30",
+       "21:30",
+       "22:20"
+      ],
+      "2026-12-30": [
+       "16:00",
+       "18:30",
+       "21:30",
+       "22:20"
       ]
      },
      "versione": "",
@@ -975,6 +1017,18 @@
        "22:00"
       ],
       "2026-12-27": [
+       "16:00",
+       "22:00"
+      ],
+      "2026-12-28": [
+       "16:00",
+       "22:00"
+      ],
+      "2026-12-29": [
+       "16:00",
+       "22:00"
+      ],
+      "2026-12-30": [
        "16:00",
        "22:00"
       ]
@@ -1064,6 +1118,33 @@
        "16:30",
        "19:00",
        "21:30"
+      ],
+      "2026-12-28": [
+       "16:30",
+       "19:00",
+       "21:30"
+      ],
+      "2026-12-29": [
+       "16:30",
+       "19:00",
+       "21:30"
+      ],
+      "2026-12-30": [
+       "16:30",
+       "19:00",
+       "21:30"
+      ],
+      "2027-01-01": [
+       "16:00",
+       "20:10"
+      ],
+      "2027-01-02": [
+       "16:00",
+       "20:10"
+      ],
+      "2027-01-03": [
+       "16:00",
+       "20:10"
       ]
      },
      "versione": "",
@@ -1099,6 +1180,42 @@
       "2026-12-27": [
        "16:10",
        "18:20",
+       "20:30",
+       "22:40"
+      ],
+      "2026-12-28": [
+       "16:10",
+       "18:20",
+       "20:30",
+       "22:40"
+      ],
+      "2026-12-29": [
+       "16:10",
+       "18:20",
+       "20:30",
+       "22:40"
+      ],
+      "2026-12-30": [
+       "16:10",
+       "18:20",
+       "20:30",
+       "22:40"
+      ],
+      "2027-01-01": [
+       "16:00",
+       "18:10",
+       "20:30",
+       "22:40"
+      ],
+      "2027-01-02": [
+       "16:00",
+       "18:10",
+       "20:30",
+       "22:40"
+      ],
+      "2027-01-03": [
+       "16:00",
+       "18:10",
        "20:30",
        "22:40"
       ]
@@ -1139,6 +1256,42 @@
        "18:00",
        "20:30",
        "22:40"
+      ],
+      "2026-12-28": [
+       "16:00",
+       "18:00",
+       "20:30",
+       "22:40"
+      ],
+      "2026-12-29": [
+       "16:00",
+       "18:00",
+       "20:30",
+       "22:40"
+      ],
+      "2026-12-30": [
+       "16:00",
+       "18:00",
+       "20:30",
+       "22:40"
+      ],
+      "2027-01-01": [
+       "16:00",
+       "18:00",
+       "20:20",
+       "22:40"
+      ],
+      "2027-01-02": [
+       "16:00",
+       "18:00",
+       "20:20",
+       "22:40"
+      ],
+      "2027-01-03": [
+       "16:00",
+       "18:00",
+       "20:20",
+       "22:40"
       ]
      },
      "versione": "",
@@ -1173,6 +1326,33 @@
        "16:00",
        "18:45",
        "20:30"
+      ],
+      "2026-12-28": [
+       "16:00",
+       "18:45",
+       "20:30"
+      ],
+      "2026-12-29": [
+       "16:00",
+       "18:45",
+       "20:30"
+      ],
+      "2026-12-30": [
+       "16:00",
+       "18:45",
+       "20:30"
+      ],
+      "2027-01-01": [
+       "16:00",
+       "18:20"
+      ],
+      "2027-01-02": [
+       "16:00",
+       "18:20"
+      ],
+      "2027-01-03": [
+       "16:00",
+       "18:20"
       ]
      },
      "versione": "",
@@ -1184,6 +1364,81 @@
      "anno": 2026,
      "interpreti": "Antonio Albanese, Marina Confalone e Leo Gullotta",
      "durata": 97
+    },
+    {
+     "titolo": "Angry Birds 3 - Terremoto in famiglia",
+     "orari": [],
+     "giorni": {
+      "2027-01-01": [
+       "16:00"
+      ],
+      "2027-01-02": [
+       "16:00"
+      ],
+      "2027-01-03": [
+       "16:00"
+      ]
+     },
+     "versione": "",
+     "genere": "Commedia",
+     "regia": "John Rice",
+     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/TP/5778",
+     "scheda": "https://it.wikipedia.org/wiki/Angry_Birds_3_-_Terremoto_in_famiglia",
+     "paese": "Stati Uniti",
+     "anno": 2026
+    },
+    {
+     "titolo": "Rocky sono io",
+     "orari": [],
+     "giorni": {
+      "2027-01-01": [
+       "17:45",
+       "20:15",
+       "22:40"
+      ],
+      "2027-01-02": [
+       "17:45",
+       "20:15",
+       "22:40"
+      ],
+      "2027-01-03": [
+       "17:45",
+       "20:15",
+       "22:40"
+      ]
+     },
+     "versione": "",
+     "genere": "Drammatico, Biografico",
+     "regia": "Peter Farrelly",
+     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/TP/5778",
+     "scheda": "https://it.wikipedia.org/wiki/Rocky_sono_io",
+     "interpreti": "Anthony Ippolito, Stephan James e AnnaSophia Robb",
+     "paese": "Stati Uniti",
+     "durata": 128,
+     "anno": 2026
+    },
+    {
+     "titolo": "Werwulf",
+     "orari": [],
+     "giorni": {
+      "2027-01-01": [
+       "22:40"
+      ],
+      "2027-01-02": [
+       "22:40"
+      ],
+      "2027-01-03": [
+       "22:40"
+      ]
+     },
+     "versione": "",
+     "genere": "",
+     "regia": "Robert Eggers",
+     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/TP/5778",
+     "scheda": "https://it.wikipedia.org/wiki/Werwulf",
+     "interpreti": "Aaron Taylor-Johnson, Lily-Rose Depp e Willem Dafoe",
+     "paese": "Regno Unito, Stati Uniti",
+     "anno": 2026
     }
    ],
    "auto": true
@@ -1221,7 +1476,7 @@
      "versione": "",
      "genere": "Azione, Fantascienza",
      "regia": "Anthony Russo e Joe Russo",
-     "biglietti": "https://www.liveticket.it/evento.aspx?Id=723911",
+     "biglietti": "https://www.liveticket.it/evento.aspx?Id=723912",
      "interpreti": "Robert Downey Jr., Pedro Pascal, Chris Hemsworth e Vanessa Kirby",
      "paese": "USA",
      "durata": 150,
@@ -1275,7 +1530,7 @@
      "versione": "",
      "genere": "Commedia",
      "regia": "Luca Miniero",
-     "biglietti": "https://www.liveticket.it/evento.aspx?Id=723901",
+     "biglietti": "https://www.liveticket.it/evento.aspx?Id=723902",
      "interpreti": "Claudio Bisio, Valentina Lodovini e Alessandro Siani",
      "anno": 2026,
      "paese": "Italia",
@@ -1288,20 +1543,20 @@
       "16:30"
      ],
      "giorni": {
-      "2026-12-28": [
-       "16:30"
-      ],
       "2026-12-29": [
        "16:30"
       ],
       "2026-12-30": [
+       "16:30"
+      ],
+      "2026-12-28": [
        "16:30"
       ]
      },
      "versione": "",
      "genere": "Azione, Avventura, Commedia",
      "regia": "Jake Kasdan",
-     "biglietti": "https://www.liveticket.it/evento.aspx?Id=723852",
+     "biglietti": "https://www.liveticket.it/evento.aspx?Id=723853",
      "interpreti": "Dwayne Johnson, Karen Gillan e Jack Black",
      "durata": 126,
      "anno": 2026,
@@ -1403,7 +1658,7 @@
      "versione": "",
      "genere": "Commedia",
      "regia": "Riccardo Milani",
-     "biglietti": "https://www.liveticket.it/evento.aspx?Id=723875",
+     "biglietti": "https://www.liveticket.it/evento.aspx?Id=723876",
      "interpreti": "Antonio Albanese, Marina Confalone e Leo Gullotta",
      "anno": 2026,
      "paese": "Italia",
@@ -1448,9 +1703,9 @@
      "genere": "Commedia",
      "regia": "John Rice",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/TP/5778",
+     "anno": 2026,
      "scheda": "https://it.wikipedia.org/wiki/Angry_Birds_3_-_Terremoto_in_famiglia",
-     "paese": "Stati Uniti",
-     "anno": 2026
+     "paese": "Stati Uniti"
     },
     {
      "titolo": "Avengers: Doomsday",
@@ -1731,11 +1986,11 @@
      "genere": "Drammatico, Biografico",
      "regia": "Peter Farrelly",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/TP/5778",
-     "scheda": "https://it.wikipedia.org/wiki/Rocky_sono_io",
      "interpreti": "Anthony Ippolito, Stephan James e AnnaSophia Robb",
-     "paese": "Stati Uniti",
      "durata": 128,
-     "anno": 2026
+     "anno": 2026,
+     "scheda": "https://it.wikipedia.org/wiki/Rocky_sono_io",
+     "paese": "Stati Uniti"
     },
     {
      "titolo": "Salute!",
@@ -1801,10 +2056,11 @@
      "genere": "",
      "regia": "Robert Eggers",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/TP/5778",
-     "scheda": "https://it.wikipedia.org/wiki/Werwulf",
      "interpreti": "Aaron Taylor-Johnson, Lily-Rose Depp e Willem Dafoe",
+     "anno": 2026,
+     "scheda": "https://it.wikipedia.org/wiki/Werwulf",
      "paese": "Regno Unito, Stati Uniti",
-     "anno": 2026
+     "durata": 120
     }
    ],
    "auto": true
@@ -1880,27 +2136,6 @@
    "fonte": "https://movieplayer.it/cinema/rivoli_1472/",
    "film": [
     {
-     "titolo": "Fjord",
-     "orari": [
-      "18:30",
-      "21:00"
-     ],
-     "versione": "",
-     "genere": "Drammatico, Thriller",
-     "regia": "Cristian Mungiu",
-     "interpreti": "Sebastian Stan, Renate Reinsve e Lisa Carlehed",
-     "durata": 146,
-     "anno": 2026,
-     "giorni": {
-      "2026-12-28": [
-       "18:30",
-       "21:00"
-      ]
-     },
-     "scheda": "https://it.wikipedia.org/wiki/Fjord_%28film%29",
-     "paese": "Norvegia"
-    },
-    {
      "titolo": "La notte delle fragole",
      "orari": [
       "18:30",
@@ -1922,6 +2157,27 @@
      },
      "scheda": "https://it.wikipedia.org/wiki/La_notte_delle_fragole",
      "paese": "Italia"
+    },
+    {
+     "titolo": "Fjord",
+     "orari": [
+      "18:30",
+      "21:00"
+     ],
+     "versione": "",
+     "genere": "Drammatico, Thriller",
+     "regia": "Cristian Mungiu",
+     "interpreti": "Sebastian Stan, Renate Reinsve e Lisa Carlehed",
+     "durata": 146,
+     "anno": 2026,
+     "giorni": {
+      "2026-12-28": [
+       "18:30",
+       "21:00"
+      ]
+     },
+     "scheda": "https://it.wikipedia.org/wiki/Fjord_%28film%29",
+     "paese": "Norvegia"
     }
    ],
    "auto": true

@@ -13,37 +13,35 @@
    "mymovies": "https://www.mymovies.it/cinema/siracusa/avola/6404/",
    "film": [
     {
-     "titolo": "Avengers: Doomsday",
+     "titolo": "Bentornati al Sud",
      "orari": [
-      "16:30",
-      "18:30",
-      "21:15"
+      "19:45",
+      "21:30"
      ],
      "giorni": {
       "2026-12-28": [
-       "16:30",
-       "18:30",
-       "21:15"
+       "19:45",
+       "21:30"
       ],
       "2026-12-29": [
-       "16:30",
-       "18:30",
-       "21:15"
+       "18:00",
+       "19:45",
+       "21:30"
       ],
       "2026-12-30": [
-       "16:30",
-       "18:30",
-       "21:15"
+       "18:00",
+       "19:45",
+       "21:30"
       ]
      },
      "versione": "",
-     "genere": "Azione, Fantascienza",
-     "regia": "Anthony Russo e Joe Russo",
-     "interpreti": "Robert Downey Jr., Pedro Pascal, Chris Hemsworth e Vanessa Kirby",
-     "paese": "USA",
-     "durata": 150,
+     "genere": "Commedia",
+     "regia": "Luca Miniero",
+     "interpreti": "Claudio Bisio, Alessandro Siani, Angela Finocchiaro e Nunzia Schiano",
+     "paese": "Italia",
+     "durata": 103,
      "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday"
+     "scheda": "https://it.wikipedia.org/wiki/Bentornati_al_Sud"
     },
     {
      "titolo": "Jumanji: Open World",
@@ -51,13 +49,15 @@
       "16:30"
      ],
      "giorni": {
-      "2026-12-28": [
-       "16:30"
-      ],
       "2026-12-29": [
-       "16:30"
+       "16:30",
+       "17:00"
       ],
       "2026-12-30": [
+       "16:30",
+       "17:00"
+      ],
+      "2026-12-28": [
        "16:30"
       ]
      },
@@ -97,6 +97,39 @@
      "paese": "Italia",
      "durata": 136,
      "anno": 2026
+    },
+    {
+     "titolo": "Avengers: Doomsday",
+     "orari": [
+      "16:30",
+      "18:30",
+      "21:15"
+     ],
+     "giorni": {
+      "2026-12-28": [
+       "16:30",
+       "18:30",
+       "21:15"
+      ],
+      "2026-12-29": [
+       "16:30",
+       "18:30",
+       "21:15"
+      ],
+      "2026-12-30": [
+       "16:30",
+       "18:30",
+       "21:15"
+      ]
+     },
+     "versione": "",
+     "genere": "Azione, Fantascienza",
+     "regia": "Anthony Russo e Joe Russo",
+     "interpreti": "Robert Downey Jr., Pedro Pascal, Chris Hemsworth e Vanessa Kirby",
+     "paese": "USA",
+     "durata": 150,
+     "anno": 2026,
+     "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday"
     }
    ],
    "auto": true,
@@ -126,6 +159,12 @@
      "giorni": {
       "2026-12-29": [
        "16:45"
+      ],
+      "2026-12-30": [
+       "21:30"
+      ],
+      "2026-12-31": [
+       "16:00"
       ]
      },
      "versione": "",
@@ -139,11 +178,42 @@
      "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday"
     },
     {
+     "titolo": "Bentornati al Sud",
+     "orari": [],
+     "giorni": {
+      "2026-12-29": [
+       "17:00",
+       "19:00",
+       "21:00"
+      ],
+      "2026-12-30": [
+       "17:00",
+       "19:00",
+       "21:00"
+      ]
+     },
+     "versione": "",
+     "genere": "Commedia",
+     "regia": "Luca Miniero",
+     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/SR/5485",
+     "interpreti": "Claudio Bisio, Alessandro Siani, Angela Finocchiaro e Nunzia Schiano",
+     "paese": "Italia",
+     "durata": 103,
+     "anno": 2026,
+     "scheda": "https://it.wikipedia.org/wiki/Bentornati_al_Sud"
+    },
+    {
      "titolo": "Jumanji: Open World",
      "orari": [],
      "giorni": {
       "2026-12-29": [
        "16:45"
+      ],
+      "2026-12-30": [
+       "16:45"
+      ],
+      "2026-12-31": [
+       "16:15"
       ]
      },
      "versione": "",
@@ -166,6 +236,7 @@
       ],
       "2026-12-30": [
        "19:00",
+       "21:00",
        "21:30"
       ]
      },
@@ -177,6 +248,32 @@
      "anno": 2026,
      "paese": "Italia",
      "durata": 136
+    },
+    {
+     "titolo": "Salute!",
+     "orari": [],
+     "giorni": {
+      "2026-12-29": [
+       "19:30",
+       "21:15"
+      ],
+      "2026-12-30": [
+       "17:00",
+       "19:00"
+      ],
+      "2026-12-31": [
+       "16:15"
+      ]
+     },
+     "versione": "",
+     "genere": "Commedia",
+     "regia": "Riccardo Milani",
+     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/SR/5485",
+     "interpreti": "Antonio Albanese, Virginia Raffaele, Francesco Paolantoni e Biagio Izzo",
+     "paese": "Italia",
+     "durata": 97,
+     "anno": 2026,
+     "scheda": "https://it.wikipedia.org/wiki/Salute%21_%28film%29"
     }
    ],
    "auto": true,
@@ -204,13 +301,13 @@
       "16:45"
      ],
      "giorni": {
-      "2026-12-28": [
-       "16:45"
-      ],
       "2026-12-29": [
        "16:45"
       ],
       "2026-12-30": [
+       "16:45"
+      ],
+      "2026-12-28": [
        "16:45"
       ]
      },
@@ -274,10 +371,10 @@
       "18:30"
      ],
      "giorni": {
-      "2026-12-28": [
+      "2026-12-29": [
        "18:30"
       ],
-      "2026-12-29": [
+      "2026-12-28": [
        "18:30"
       ]
      },
@@ -290,6 +387,28 @@
      "anno": 2026,
      "paese": "Italia",
      "scheda": "https://it.wikipedia.org/wiki/Bentornati_al_Sud"
+    },
+    {
+     "titolo": "Nella gioia e nel dolore",
+     "orari": [
+      "16:00"
+     ],
+     "giorni": {
+      "2026-12-29": [
+       "16:00"
+      ],
+      "2026-12-28": [
+       "16:00"
+      ]
+     },
+     "versione": "",
+     "genere": "Drammatico",
+     "regia": "Ferzan Ozpetek",
+     "biglietti": "https://cineteatroking.it/",
+     "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero",
+     "durata": 90,
+     "anno": 2026,
+     "paese": "Italia"
     },
     {
      "titolo": "La Gabbianella e il Gatto",
@@ -309,28 +428,6 @@
      "durata": 76,
      "anno": 1998,
      "scheda": "https://it.wikipedia.org/wiki/La_gabbianella_e_il_gatto",
-     "paese": "Italia"
-    },
-    {
-     "titolo": "Nella gioia e nel dolore",
-     "orari": [
-      "16:00"
-     ],
-     "giorni": {
-      "2026-12-28": [
-       "16:00"
-      ],
-      "2026-12-29": [
-       "16:00"
-      ]
-     },
-     "versione": "",
-     "genere": "Drammatico",
-     "regia": "Ferzan Ozpetek",
-     "biglietti": "https://cineteatroking.it/",
-     "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero",
-     "durata": 90,
-     "anno": 2026,
      "paese": "Italia"
     }
    ],
@@ -659,10 +756,6 @@
       "18:00"
      ],
      "giorni": {
-      "2026-12-28": [
-       "16:00",
-       "18:00"
-      ],
       "2026-12-29": [
        "16:00",
        "18:00"
@@ -673,6 +766,10 @@
       ],
       "2026-12-31": [
        "17:15"
+      ],
+      "2026-12-28": [
+       "16:00",
+       "18:00"
       ]
      },
      "versione": "",
@@ -691,13 +788,13 @@
       "16:30"
      ],
      "giorni": {
-      "2026-12-28": [
-       "16:30"
-      ],
       "2026-12-29": [
        "16:30"
       ],
       "2026-12-30": [
+       "16:30"
+      ],
+      "2026-12-28": [
        "16:30"
       ]
      },
