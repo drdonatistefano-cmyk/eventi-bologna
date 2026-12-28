@@ -1,0 +1,73 @@
+{
+ "citta": "Ragusa",
+ "quando": "2026-12-28 03:01 UTC",
+ "pagine": [
+  {
+   "nome": "Museo d'Arte Contemporanea del Carmine - MACC (Scicli) – mostre",
+   "url": "https://maccscicli.it/2026/06/lattore-cesare-bocci-al-macc-alla-mostra-di-de-chirico/",
+   "file": "pagine/museo-d-arte-contemporanea-del-carmine-macc-scicli-mostre.txt",
+   "esito": "ok",
+   "caratteri": 4177,
+   "cambiata": false,
+   "eventi_strutturati": 0
+  },
+  {
+   "nome": "Biblioteca Fulvio Stanganelli (Comiso) – incontri",
+   "url": "https://www.comune.comiso.rg.it/vivere-il-comune/eventi/",
+   "file": "pagine/biblioteca-fulvio-stanganelli-comiso-incontri.txt",
+   "esito": "non letta: pagina quasi vuota",
+   "cambiata": false,
+   "testo": "quello della lettura precedente"
+  },
+  {
+   "nome": "Museo civico di storia naturale di Comiso (Comiso) – mostre",
+   "url": "https://museostorianaturalecomiso.it/",
+   "file": "pagine/museo-civico-di-storia-naturale-di-comiso-comiso-mostre.txt",
+   "esito": "non letta: pagina quasi vuota",
+   "cambiata": false,
+   "testo": "quello della lettura precedente"
+  },
+  {
+   "nome": "Ministero della Cultura – eventi",
+   "url": "https://cultura.gov.it/eventi/cerca-evento",
+   "file": "pagine/ministero-della-cultura-eventi.txt",
+   "esito": "non letta: Error: Page.goto: net::ERR_CONNECTION_TIMED_OUT at https://cultura.gov.it/eventi/cerca-evento",
+   "cambiata": false,
+   "testo": "nessuno"
+  }
+ ],
+ "ticketone": {
+  "gruppi": 11,
+  "ricerca": "per nome «['Ragusa', 'Modica', 'Vittoria', 'Scicli', 'Pozzallo', 'Comiso']», provincia RG: 11 gruppi",
+  "abbinamento": "eventi con TicketOne: 11 su 52",
+  "serie_allungate": 0,
+  "link_nuovi": 0,
+  "spettacoli_mancanti": 0
+ },
+ "songkick": {},
+ "errori": [],
+ "ticketone_date_aggiunte": 0,
+ "controllo_ticketone": {
+  "date_in_vendita": 5,
+  "coperte": 5,
+  "date_mancanti": 0,
+  "senza_link_ticketone": 0,
+  "non_in_guida": 0,
+  "mostre_senza_link": 0,
+  "mostre_non_in_guida": 1,
+  "da_controllare": [
+   {
+    "cosa": "mostra in vendita su TicketOne, non in guida",
+    "titolo": "Museo Civico di Storia Naturale di Comiso",
+    "luogo": "Museo Civico di Storia Naturale di Comiso",
+    "url": "https://www.ticketone.it/artist/museo-civico-storia-naturale-comiso/"
+   }
+  ]
+ },
+ "schede_povere": {
+  "scelte": 6,
+  "lette": 5
+ },
+ "tolti_non_spettacoli": 0,
+ "candidati": []
+}

@@ -1,0 +1,95 @@
+{
+ "citta": "Imperia",
+ "quando": "2026-12-28 02:23 UTC",
+ "pagine": [
+  {
+   "nome": "Teatro Ariston (Sanremo) – eventi dal vivo",
+   "url": "https://aristonsanremo.com/",
+   "file": "pagine/teatro-ariston-sanremo-eventi-dal-vivo.txt",
+   "esito": "ok",
+   "caratteri": 962,
+   "cambiata": true,
+   "eventi_strutturati": 0
+  },
+  {
+   "nome": "Biblioteca Civica Aprosiana (Ventimiglia) – incontri",
+   "url": "https://www.comune.ventimiglia.im.it/it-it/vivere-il-comune/eventi",
+   "file": "pagine/biblioteca-civica-aprosiana-ventimiglia-incontri.txt",
+   "esito": "ok",
+   "caratteri": 3960,
+   "cambiata": false,
+   "eventi_strutturati": 5
+  },
+  {
+   "nome": "Cinema Multisala Zeni (Bordighera) – eventi dal vivo",
+   "url": "https://www.visitbordighera.it/eventi/capodanno-2027-a-bordighera",
+   "file": "pagine/cinema-multisala-zeni-bordighera-eventi-dal-vivo.txt",
+   "esito": "ok",
+   "caratteri": 1843,
+   "cambiata": true,
+   "eventi_strutturati": 0
+  },
+  {
+   "nome": "Museo della Resistenza (Montalto Carpasio) – mostre",
+   "url": "https://www.anpi.it/eventi",
+   "file": "pagine/museo-della-resistenza-montalto-carpasio-mostre.txt",
+   "esito": "ok",
+   "caratteri": 5485,
+   "cambiata": true,
+   "eventi_strutturati": 0
+  },
+  {
+   "nome": "Museo diocesano di arte sacra \"Alta Valle Arroscia\" (Pieve di Teco) – mostre",
+   "url": "https://www.formaelucis.com/museo-diocesano/onde-barocche-biglietti-orari-albenga-pieve-di-tec",
+   "file": "pagine/museo-diocesano-di-arte-sacra-alta-valle-arroscia-pieve-di-t.txt",
+   "esito": "ok",
+   "caratteri": 2989,
+   "cambiata": false,
+   "eventi_strutturati": 0
+  },
+  {
+   "nome": "Museo Preistorico Nazionale dei Balzi Rossi - Museo vecchio (Ventimiglia) – mostre",
+   "url": "https://cultura.gov.it/eventi/cerca-evento",
+   "file": "pagine/museo-preistorico-nazionale-dei-balzi-rossi-museo-vecchio-ve.txt",
+   "esito": "non letta: Error: Page.goto: net::ERR_CONNECTION_TIMED_OUT at https://cultura.gov.it/eventi/cerca-evento",
+   "cambiata": false,
+   "testo": "quello della lettura precedente"
+  },
+  {
+   "nome": "Ridotto Teatro Cavour (Imperia) – programma",
+   "url": "https://www.teatrocavour.it/rassegne",
+   "file": "pagine/ridotto-teatro-cavour-imperia-programma.txt",
+   "esito": "ok",
+   "caratteri": 10617,
+   "cambiata": false,
+   "eventi_strutturati": 0
+  }
+ ],
+ "ticketone": {
+  "gruppi": 9,
+  "ricerca": "per nome «['Imperia', 'Sanremo', 'Ventimiglia', 'Bordighera', 'Diano Marina', 'Dolceacqua']», provincia IM: 9 gruppi",
+  "abbinamento": "eventi con TicketOne: 9 su 60",
+  "serie_allungate": 0,
+  "link_nuovi": 0,
+  "spettacoli_mancanti": 0
+ },
+ "songkick": {},
+ "errori": [],
+ "ticketone_date_aggiunte": 0,
+ "controllo_ticketone": {
+  "date_in_vendita": 1,
+  "coperte": 1,
+  "date_mancanti": 0,
+  "senza_link_ticketone": 0,
+  "non_in_guida": 0,
+  "mostre_senza_link": 0,
+  "mostre_non_in_guida": 0,
+  "da_controllare": []
+ },
+ "schede_povere": {
+  "scelte": 5,
+  "lette": 2
+ },
+ "tolti_non_spettacoli": 0,
+ "candidati": []
+}

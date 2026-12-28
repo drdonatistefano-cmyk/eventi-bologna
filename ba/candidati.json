@@ -1,0 +1,414 @@
+{
+ "citta": "Bari",
+ "quando": "2026-12-28 02:17 UTC",
+ "pagine": [
+  {
+   "nome": "Teatro Petruzzelli (Bari) – stagione",
+   "url": "https://www.fondazionepetruzzelli.it/",
+   "file": "pagine/teatro-petruzzelli-bari-stagione.txt",
+   "esito": "robots.txt vieta"
+  },
+  {
+   "nome": "Area archeologica di San Pietro (Bari) – visite guidate",
+   "url": "https://www.italia.it/en/puglia/bari",
+   "file": "pagine/area-archeologica-di-san-pietro-bari-visite-guidate.txt",
+   "esito": "ok",
+   "caratteri": 6398,
+   "cambiata": false,
+   "eventi_strutturati": 0
+  },
+  {
+   "nome": "Galleria Nazionale della Puglia «Girolamo e Rosaria Devanna» (Bitonto) – visite guidate",
+   "url": "https://cultura.gov.it/luogo/galleria-nazionale-della-puglia-girolamo-e-rosaria-devanna",
+   "file": "pagine/galleria-nazionale-della-puglia-girolamo-e-rosaria-devanna-b.txt",
+   "esito": "non letta: Error: Page.goto: net::ERR_CONNECTION_TIMED_OUT at https://cultura.gov.it/luogo/galleria-nazionale-della-pu",
+   "cambiata": false,
+   "testo": "quello della lettura precedente"
+  },
+  {
+   "nome": "Castello normanno-svevo e Museo archeologico nazionale (Gioia del Colle) – visite guidate",
+   "url": "https://cultura.gov.it/luogo/museo-archeologico-nazionale-e-castello",
+   "file": "pagine/castello-normanno-svevo-e-museo-archeologico-nazionale-gioia.txt",
+   "esito": "non letta: Error: Page.goto: net::ERR_CONNECTION_TIMED_OUT at https://cultura.gov.it/luogo/museo-archeologico-nazional",
+   "cambiata": false,
+   "testo": "quello della lettura precedente"
+  },
+  {
+   "nome": "Fondazione Museo Pino Pascali (Polignano a Mare) – visite guidate",
+   "url": "https://www.fondazionepascali.it/it",
+   "file": "pagine/fondazione-museo-pino-pascali-polignano-a-mare-visite-guidat.txt",
+   "esito": "robots.txt vieta"
+  },
+  {
+   "nome": "Chiesa della Maddalena (Sammichele di Bari) – visite guidate",
+   "url": "https://borghipiubelliditalia.it/en/borgo/sammichele-di-bari/",
+   "file": "pagine/chiesa-della-maddalena-sammichele-di-bari-visite-guidate.txt",
+   "esito": "ok",
+   "caratteri": 6692,
+   "cambiata": false,
+   "eventi_strutturati": 0
+  },
+  {
+   "nome": "Mentelocale Bari – itinerari",
+   "url": "https://www.mentelocale.it/bari/itinerari/",
+   "file": "pagine/mentelocale-bari-itinerari.txt",
+   "esito": "ok",
+   "caratteri": 1164,
+   "cambiata": false,
+   "eventi_strutturati": 0
+  },
+  {
+   "nome": "Mentelocale Bari – itinerari",
+   "url": "https://www.mentelocale.it/bari/argomenti/itinerari/",
+   "file": "pagine/mentelocale-bari-itinerari.txt",
+   "esito": "ok",
+   "caratteri": 10156,
+   "cambiata": true,
+   "eventi_strutturati": 0
+  },
+  {
+   "nome": "Ministero della Cultura – eventi",
+   "url": "https://cultura.gov.it/eventi/cerca-evento",
+   "file": "pagine/ministero-della-cultura-eventi.txt",
+   "esito": "non letta: TimeoutError: Page.goto: Timeout 60000ms exceeded.",
+   "cambiata": false,
+   "testo": "quello della lettura precedente"
+  },
+  {
+   "nome": "Mentelocale Bari – agenda (visite anche fra le mostre)",
+   "url": "https://www.mentelocale.it/bari/",
+   "file": "pagine/mentelocale-bari-agenda-visite-anche-fra-le-mostre.txt",
+   "esito": "ok",
+   "caratteri": 9847,
+   "cambiata": true,
+   "eventi_strutturati": 0
+  },
+  {
+   "nome": "Mentelocale Bari – agenda (visite anche fra le mostre)",
+   "url": "https://www.mentelocale.it/bari/eventi/oggi/",
+   "file": "pagine/mentelocale-bari-agenda-visite-anche-fra-le-mostre.txt",
+   "esito": "ok",
+   "caratteri": 10156,
+   "cambiata": true,
+   "eventi_strutturati": 0
+  },
+  {
+   "nome": "Mentelocale Bari – agenda (visite anche fra le mostre)",
+   "url": "https://www.mentelocale.it/bari/eventi/weekend/",
+   "file": "pagine/mentelocale-bari-agenda-visite-anche-fra-le-mostre.txt",
+   "esito": "ok",
+   "caratteri": 10141,
+   "cambiata": true,
+   "eventi_strutturati": 0
+  },
+  {
+   "nome": "Mentelocale Bari – agenda (visite anche fra le mostre)",
+   "url": "https://www.mentelocale.it/bari/mostre/",
+   "file": "pagine/mentelocale-bari-agenda-visite-anche-fra-le-mostre.txt",
+   "esito": "ok",
+   "caratteri": 1164,
+   "cambiata": false,
+   "eventi_strutturati": 0
+  }
+ ],
+ "ticketone": {
+  "gruppi": 89,
+  "ricerca": "per nome «['Bari']», provincia BA: 89 gruppi",
+  "abbinamento": "eventi con TicketOne: 108 su 484",
+  "serie_allungate": 0,
+  "link_nuovi": 0,
+  "spettacoli_mancanti": 7
+ },
+ "songkick": {},
+ "errori": [],
+ "ticketone_date_aggiunte": 1,
+ "controllo_ticketone": {
+  "date_in_vendita": 73,
+  "coperte": 66,
+  "date_mancanti": 0,
+  "senza_link_ticketone": 0,
+  "non_in_guida": 1,
+  "mostre_senza_link": 1,
+  "mostre_non_in_guida": 4,
+  "da_controllare": [
+   {
+    "cosa": "in vendita su TicketOne, non in guida e non fra i candidati (spesso pacchetti, prove TV, laboratori)",
+    "titolo": "Abbonamento Annuale ICO - Stagione 2027",
+    "data": "2027-01-28",
+    "luogo": "Auditorium Nino Rota",
+    "categorie": [
+     "Concerti di musica classica"
+    ],
+    "url": "https://www.ticketone.it/event/abbonamento-annuale-ico-stagione-2027-auditorium-nino-rota-22571370/"
+   },
+   {
+    "cosa": "mostra in guida senza link d'acquisto",
+    "titolo": "Picasso. Lo sguardo rivoluzionario",
+    "id": "m004",
+    "url": "https://www.ticketone.it/artist/picasso-sguardo-rivoluzionario/"
+   },
+   {
+    "cosa": "mostra in vendita su TicketOne, non in guida",
+    "titolo": "Grotte di Castellana - Visita Completa - INGLESE",
+    "luogo": "Grotte di Castellana",
+    "url": "https://www.ticketone.it/artist/grotte-castellana/grotte-di-castellana-visita-completa-inglese-4072593/"
+   },
+   {
+    "cosa": "mostra in vendita su TicketOne, non in guida",
+    "titolo": "Grotte di Castellana - Visita Completa - ITALIANO",
+    "luogo": "Grotte di Castellana",
+    "url": "https://www.ticketone.it/artist/grotte-castellana/grotte-di-castellana-visita-completa-italiano-4072592/"
+   },
+   {
+    "cosa": "mostra in vendita su TicketOne, non in guida",
+    "titolo": "Grotte di Castellana - Visita Parziale - INGLESE",
+    "luogo": "Grotte di Castellana",
+    "url": "https://www.ticketone.it/artist/grotte-castellana/grotte-di-castellana-visita-parziale-inglese-4075605/"
+   },
+   {
+    "cosa": "mostra in vendita su TicketOne, non in guida",
+    "titolo": "Museo del Territorio \"CASA PEZZOLLA\"",
+    "luogo": "Museo del Territorio",
+    "url": "https://www.ticketone.it/eventseries/museo-del-territorio-casa-pezzolla-3574523/"
+   }
+  ]
+ },
+ "schede_povere": {
+  "scelte": 40,
+  "lette": 34
+ },
+ "tolti_non_spettacoli": 0,
+ "candidati": [
+  {
+   "data": "2027-01-28",
+   "fino": "2027-01-28",
+   "ora": "20:00",
+   "titolo": "CONCERTO INAUGURALE: IX SINFONIA",
+   "luogo": "Auditorium Nino Rota",
+   "comune": "Bari",
+   "url": "https://www.ticketone.it/event/orchestra-sinfonica-citta-metropolitana-di-bari-concerto-inaugurale-ix-sinfonia-auditorium-nino-rota-22564418/",
+   "genere": "Classica",
+   "descrizione": "«CONCERTO INAUGURALE: IX SINFONIA» all'Auditorium Nino Rota (Bari), giovedì 28 gennaio alle 20.",
+   "fonte": "TicketOne",
+   "gia_in_guida": false,
+   "evento_pronto": {
+    "id": "",
+    "data": "2027-01-28",
+    "fino": "2027-01-28",
+    "ora": "20:00",
+    "artista": "CONCERTO INAUGURALE: IX SINFONIA",
+    "luogo": "Auditorium Nino Rota",
+    "citta": "Bari",
+    "genere": "Classica",
+    "tipo": "",
+    "rassegna": "",
+    "descrizione": "«CONCERTO INAUGURALE: IX SINFONIA» all'Auditorium Nino Rota (Bari), giovedì 28 gennaio alle 20.",
+    "fonte": "https://www.ticketone.it/artist/orchestra-sinfonica-bari/concerto-inaugurale-ix-sinfonia-4319807/",
+    "biglietti": "https://www.ticketone.it/event/orchestra-sinfonica-citta-metropolitana-di-bari-concerto-inaugurale-ix-sinfonia-auditorium-nino-rota-22564418/",
+    "biglietti_tipo": "Acquista",
+    "disp": "disponibile",
+    "disp_nota": "",
+    "disp_verificata": "2026-12-28",
+    "sito_luogo": ""
+   }
+  },
+  {
+   "data": "2027-02-04",
+   "fino": "2027-02-04",
+   "ora": "20:00",
+   "titolo": "L'ALBA DEL GENIO",
+   "luogo": "Auditorium Nino Rota",
+   "comune": "Bari",
+   "url": "https://www.ticketone.it/event/orchestra-sinfonica-citta-metropolitana-di-bari-lalba-del-genio-auditorium-nino-rota-22564417/",
+   "genere": "Classica",
+   "descrizione": "«L'ALBA DEL GENIO» all'Auditorium Nino Rota (Bari), giovedì 4 febbraio alle 20.",
+   "fonte": "TicketOne",
+   "gia_in_guida": false,
+   "evento_pronto": {
+    "id": "",
+    "data": "2027-02-04",
+    "fino": "2027-02-04",
+    "ora": "20:00",
+    "artista": "L'ALBA DEL GENIO",
+    "luogo": "Auditorium Nino Rota",
+    "citta": "Bari",
+    "genere": "Classica",
+    "tipo": "",
+    "rassegna": "",
+    "descrizione": "«L'ALBA DEL GENIO» all'Auditorium Nino Rota (Bari), giovedì 4 febbraio alle 20.",
+    "fonte": "https://www.ticketone.it/artist/orchestra-sinfonica-bari/lalba-del-genio-4319806/",
+    "biglietti": "https://www.ticketone.it/event/orchestra-sinfonica-citta-metropolitana-di-bari-lalba-del-genio-auditorium-nino-rota-22564417/",
+    "biglietti_tipo": "Acquista",
+    "disp": "disponibile",
+    "disp_nota": "",
+    "disp_verificata": "2026-12-28",
+    "sito_luogo": ""
+   }
+  },
+  {
+   "data": "2027-02-11",
+   "fino": "2027-02-11",
+   "ora": "20:00",
+   "titolo": "MONDI LONTANI",
+   "luogo": "Auditorium Nino Rota",
+   "comune": "Bari",
+   "url": "https://www.ticketone.it/event/orchestra-sinfonica-citta-metropolitana-di-bari-mondi-lontani-auditorium-nino-rota-22564440/",
+   "genere": "Classica",
+   "descrizione": "«MONDI LONTANI» all'Auditorium Nino Rota (Bari), giovedì 11 febbraio alle 20.",
+   "fonte": "TicketOne",
+   "gia_in_guida": false,
+   "evento_pronto": {
+    "id": "",
+    "data": "2027-02-11",
+    "fino": "2027-02-11",
+    "ora": "20:00",
+    "artista": "MONDI LONTANI",
+    "luogo": "Auditorium Nino Rota",
+    "citta": "Bari",
+    "genere": "Classica",
+    "tipo": "",
+    "rassegna": "",
+    "descrizione": "«MONDI LONTANI» all'Auditorium Nino Rota (Bari), giovedì 11 febbraio alle 20.",
+    "fonte": "https://www.ticketone.it/artist/orchestra-sinfonica-bari/mondi-lontani-4319808/",
+    "biglietti": "https://www.ticketone.it/event/orchestra-sinfonica-citta-metropolitana-di-bari-mondi-lontani-auditorium-nino-rota-22564440/",
+    "biglietti_tipo": "Acquista",
+    "disp": "disponibile",
+    "disp_nota": "",
+    "disp_verificata": "2026-12-28",
+    "sito_luogo": ""
+   }
+  },
+  {
+   "data": "2027-02-18",
+   "fino": "2027-02-18",
+   "ora": "20:00",
+   "titolo": "EROICA",
+   "luogo": "Auditorium Nino Rota",
+   "comune": "Bari",
+   "url": "https://www.ticketone.it/event/orchestra-sinfonica-citta-metropolitana-di-bari-eroica-auditorium-nino-rota-22564500/",
+   "genere": "Classica",
+   "descrizione": "«EROICA» all'Auditorium Nino Rota (Bari), giovedì 18 febbraio alle 20.",
+   "fonte": "TicketOne",
+   "gia_in_guida": false,
+   "evento_pronto": {
+    "id": "",
+    "data": "2027-02-18",
+    "fino": "2027-02-18",
+    "ora": "20:00",
+    "artista": "EROICA",
+    "luogo": "Auditorium Nino Rota",
+    "citta": "Bari",
+    "genere": "Classica",
+    "tipo": "",
+    "rassegna": "",
+    "descrizione": "«EROICA» all'Auditorium Nino Rota (Bari), giovedì 18 febbraio alle 20.",
+    "fonte": "https://www.ticketone.it/artist/orchestra-sinfonica-bari/eroica-4319849/",
+    "biglietti": "https://www.ticketone.it/event/orchestra-sinfonica-citta-metropolitana-di-bari-eroica-auditorium-nino-rota-22564500/",
+    "biglietti_tipo": "Acquista",
+    "disp": "disponibile",
+    "disp_nota": "",
+    "disp_verificata": "2026-12-28",
+    "sito_luogo": ""
+   }
+  },
+  {
+   "data": "2027-02-25",
+   "fino": "2027-02-25",
+   "ora": "20:00",
+   "titolo": "RISVEGLI",
+   "luogo": "Auditorium Nino Rota",
+   "comune": "Bari",
+   "url": "https://www.ticketone.it/event/orchestra-sinfonica-citta-metropolitana-di-bari-risvegli-auditorium-nino-rota-22564501/",
+   "genere": "Classica",
+   "descrizione": "«RISVEGLI» all'Auditorium Nino Rota (Bari), giovedì 25 febbraio alle 20.",
+   "fonte": "TicketOne",
+   "gia_in_guida": false,
+   "evento_pronto": {
+    "id": "",
+    "data": "2027-02-25",
+    "fino": "2027-02-25",
+    "ora": "20:00",
+    "artista": "RISVEGLI",
+    "luogo": "Auditorium Nino Rota",
+    "citta": "Bari",
+    "genere": "Classica",
+    "tipo": "",
+    "rassegna": "",
+    "descrizione": "«RISVEGLI» all'Auditorium Nino Rota (Bari), giovedì 25 febbraio alle 20.",
+    "fonte": "https://www.ticketone.it/artist/orchestra-sinfonica-bari/risvegli-4319845/",
+    "biglietti": "https://www.ticketone.it/event/orchestra-sinfonica-citta-metropolitana-di-bari-risvegli-auditorium-nino-rota-22564501/",
+    "biglietti_tipo": "Acquista",
+    "disp": "disponibile",
+    "disp_nota": "",
+    "disp_verificata": "2026-12-28",
+    "sito_luogo": ""
+   }
+  },
+  {
+   "data": "2027-03-04",
+   "fino": "2027-03-04",
+   "ora": "20:00",
+   "titolo": "V SINFONIA: LA CONSACRAZIONE",
+   "luogo": "Auditorium Nino Rota",
+   "comune": "Bari",
+   "url": "https://www.ticketone.it/event/orchestra-sinfonica-citta-metropolitana-di-bari-v-sinfonia-la-consacrazione-auditorium-nino-rota-22564504/",
+   "genere": "Classica",
+   "descrizione": "«V SINFONIA: LA CONSACRAZIONE» all'Auditorium Nino Rota (Bari), giovedì 4 marzo alle 20.",
+   "fonte": "TicketOne",
+   "gia_in_guida": false,
+   "evento_pronto": {
+    "id": "",
+    "data": "2027-03-04",
+    "fino": "2027-03-04",
+    "ora": "20:00",
+    "artista": "V SINFONIA: LA CONSACRAZIONE",
+    "luogo": "Auditorium Nino Rota",
+    "citta": "Bari",
+    "genere": "Classica",
+    "tipo": "",
+    "rassegna": "",
+    "descrizione": "«V SINFONIA: LA CONSACRAZIONE» all'Auditorium Nino Rota (Bari), giovedì 4 marzo alle 20.",
+    "fonte": "https://www.ticketone.it/artist/orchestra-sinfonica-bari/v-sinfonia-la-consacrazione-4319846/",
+    "biglietti": "https://www.ticketone.it/event/orchestra-sinfonica-citta-metropolitana-di-bari-v-sinfonia-la-consacrazione-auditorium-nino-rota-22564504/",
+    "biglietti_tipo": "Acquista",
+    "disp": "disponibile",
+    "disp_nota": "",
+    "disp_verificata": "2026-12-28",
+    "sito_luogo": ""
+   }
+  },
+  {
+   "data": "2027-10-28",
+   "fino": "2027-10-28",
+   "ora": "20:00",
+   "titolo": "The Greatest Show",
+   "luogo": "Auditorium Nino Rota",
+   "comune": "Bari",
+   "url": "https://www.ticketone.it/event/the-greatest-show-auditorium-nino-rota-22566558/",
+   "genere": "Classica",
+   "descrizione": "Un grande musical tratto dal celebre film “The Greatest Showman”.",
+   "fonte": "TicketOne",
+   "gia_in_guida": false,
+   "evento_pronto": {
+    "id": "",
+    "data": "2027-10-28",
+    "fino": "2027-10-28",
+    "ora": "20:00",
+    "artista": "The Greatest Show",
+    "luogo": "Auditorium Nino Rota",
+    "citta": "Bari",
+    "genere": "Classica",
+    "tipo": "",
+    "rassegna": "",
+    "descrizione": "Un grande musical tratto dal celebre film “The Greatest Showman”.",
+    "fonte": "https://www.ticketone.it/eventseries/the-greatest-show-4177530/",
+    "biglietti": "https://www.ticketone.it/event/the-greatest-show-auditorium-nino-rota-22566558/",
+    "biglietti_tipo": "Acquista",
+    "disp": "disponibile",
+    "disp_nota": "",
+    "disp_verificata": "2026-12-28",
+    "sito_luogo": ""
+   }
+  }
+ ]
+}

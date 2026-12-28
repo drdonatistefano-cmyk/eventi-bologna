@@ -1,0 +1,68 @@
+{
+ "citta": "La Spezia",
+ "quando": "2026-12-28 03:13 UTC",
+ "pagine": [
+  {
+   "nome": "Museo civico archeologico Ubaldo Formentini (La Spezia) – mostre",
+   "url": "https://museilaspezia.it/mostra-permanente-agostino-fossati/",
+   "file": "pagine/museo-civico-archeologico-ubaldo-formentini-la-spezia-mostre.txt",
+   "esito": "ok",
+   "caratteri": 8903,
+   "cambiata": false,
+   "eventi_strutturati": 0
+  },
+  {
+   "nome": "Oratorio della Misericordia (Sarzana) – mostre",
+   "url": "https://www.museodiocesanolaspeziasarzanabrugnato.com/category/mostre/",
+   "file": "pagine/oratorio-della-misericordia-sarzana-mostre.txt",
+   "esito": "ok",
+   "caratteri": 2572,
+   "cambiata": true,
+   "eventi_strutturati": 0
+  },
+  {
+   "nome": "Teatro degli Impavidi (Sarzana) – programma",
+   "url": "https://www.teatroimpavidisarzana.it/",
+   "file": "pagine/teatro-degli-impavidi-sarzana-programma.txt",
+   "esito": "ok",
+   "caratteri": 2699,
+   "cambiata": true,
+   "eventi_strutturati": 0
+  },
+  {
+   "nome": "Ministero della Cultura – eventi",
+   "url": "https://cultura.gov.it/eventi/cerca-evento",
+   "file": "pagine/ministero-della-cultura-eventi.txt",
+   "esito": "non letta: Error: Page.goto: net::ERR_CONNECTION_TIMED_OUT at https://cultura.gov.it/eventi/cerca-evento",
+   "cambiata": false,
+   "testo": "nessuno"
+  }
+ ],
+ "ticketone": {
+  "gruppi": 16,
+  "ricerca": "per nome «['La Spezia', 'Sarzana', 'Calice al Cornoviglio', 'Lerici', 'Levanto', 'Bonassola']», provincia SP: 16 gruppi",
+  "abbinamento": "eventi con TicketOne: 16 su 67",
+  "serie_allungate": 0,
+  "link_nuovi": 0,
+  "spettacoli_mancanti": 0
+ },
+ "songkick": {},
+ "errori": [],
+ "ticketone_date_aggiunte": 0,
+ "controllo_ticketone": {
+  "date_in_vendita": 12,
+  "coperte": 12,
+  "date_mancanti": 0,
+  "senza_link_ticketone": 0,
+  "non_in_guida": 0,
+  "mostre_senza_link": 0,
+  "mostre_non_in_guida": 0,
+  "da_controllare": []
+ },
+ "schede_povere": {
+  "scelte": 9,
+  "lette": 9
+ },
+ "tolti_non_spettacoli": 0,
+ "candidati": []
+}

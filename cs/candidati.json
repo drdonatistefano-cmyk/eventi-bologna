@@ -1,0 +1,121 @@
+{
+ "citta": "Cosenza",
+ "quando": "2026-12-28 02:53 UTC",
+ "pagine": [
+  {
+   "nome": "Museo \"Franco Azzinari\" (Altomonte) – mostre",
+   "url": "https://www.francoazzinari.it/",
+   "file": "pagine/museo-franco-azzinari-altomonte-mostre.txt",
+   "esito": "ok",
+   "caratteri": 5728,
+   "cambiata": false,
+   "eventi_strutturati": 0
+  },
+  {
+   "nome": "Museo del Mare della Riserva naturale Foce del fiume Crati (Cassano all'Ionio) – mostre",
+   "url": "https://www.riservetarsiacrati.it/",
+   "file": "pagine/museo-del-mare-della-riserva-naturale-foce-del-fiume-crati-c.txt",
+   "esito": "ok",
+   "caratteri": 22900,
+   "cambiata": false,
+   "eventi_strutturati": 0
+  },
+  {
+   "nome": "Museo delle Arti e dei Mestieri (Cosenza) – mostre",
+   "url": "https://www.museofumetto.it/",
+   "file": "pagine/museo-delle-arti-e-dei-mestieri-cosenza-mostre.txt",
+   "esito": "non letta: Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at https://www.museofumetto.it/",
+   "cambiata": false,
+   "testo": "nessuno"
+  },
+  {
+   "nome": "Museo del Cedro di Santa Maria del Cedro (Santa Maria del Cedro) – mostre",
+   "url": "https://www.cedrodicalabria.it/eventi.html",
+   "file": "pagine/museo-del-cedro-di-santa-maria-del-cedro-santa-maria-del-ced.txt",
+   "esito": "non letta: errore del sito",
+   "cambiata": false,
+   "testo": "quello della lettura precedente"
+  },
+  {
+   "nome": "Ministero della Cultura – eventi",
+   "url": "https://cultura.gov.it/eventi/cerca-evento",
+   "file": "pagine/ministero-della-cultura-eventi.txt",
+   "esito": "non letta: Error: Page.goto: net::ERR_CONNECTION_TIMED_OUT at https://cultura.gov.it/eventi/cerca-evento",
+   "cambiata": false,
+   "testo": "nessuno"
+  }
+ ],
+ "ticketone": {
+  "gruppi": 44,
+  "ricerca": "per nome «['Cosenza', 'Rende', 'Corigliano-Rossano', 'Castrovillari', \"Cassano all'Ionio\", 'Acri']», provincia CS: 44 gruppi",
+  "abbinamento": "eventi con TicketOne: 57 su 68",
+  "serie_allungate": 0,
+  "link_nuovi": 1,
+  "spettacoli_mancanti": 1,
+  "link_scritti": true
+ },
+ "songkick": {},
+ "errori": [],
+ "ticketone_date_aggiunte": 11,
+ "controllo_ticketone": {
+  "date_in_vendita": 46,
+  "coperte": 44,
+  "date_mancanti": 0,
+  "senza_link_ticketone": 0,
+  "non_in_guida": 1,
+  "mostre_senza_link": 0,
+  "mostre_non_in_guida": 0,
+  "da_controllare": [
+   {
+    "cosa": "in vendita su TicketOne, non in guida e non fra i candidati (spesso pacchetti, prove TV, laboratori)",
+    "titolo": "Stagione Teatrale Teatro Gatto 2027",
+    "data": "2027-01-30",
+    "luogo": "Cine Teatro Gatto",
+    "categorie": [
+     "Prosa"
+    ],
+    "url": "https://www.ticketone.it/event/stagione-teatrale-teatro-gatto-2027-cine-teatro-gatto-22580974/"
+   }
+  ]
+ },
+ "schede_povere": {
+  "scelte": 4,
+  "lette": 1
+ },
+ "tolti_non_spettacoli": 0,
+ "candidati": [
+  {
+   "data": "2027-01-30",
+   "fino": "2027-01-30",
+   "ora": "21:00",
+   "titolo": "Peppe Barra - Buonasera a tutti",
+   "luogo": "Cine Teatro Gatto",
+   "comune": "Trebisacce",
+   "url": "https://www.ticketone.it/event/stagione-teatrale-teatro-gatto-2027-cine-teatro-gatto-22580919/",
+   "genere": "Teatro/Prosa",
+   "descrizione": "Spettacolo di prosa.",
+   "fonte": "TicketOne",
+   "gia_in_guida": false,
+   "evento_pronto": {
+    "id": "",
+    "data": "2027-01-30",
+    "fino": "2027-01-30",
+    "ora": "21:00",
+    "artista": "Peppe Barra - Buonasera a tutti",
+    "luogo": "Cine Teatro Gatto",
+    "citta": "Trebisacce",
+    "genere": "Teatro",
+    "tipo": "Prosa",
+    "rassegna": "",
+    "descrizione": "Spettacolo di prosa.",
+    "fonte": "https://www.ticketone.it/eventseries/stagione-teatrale-teatro-gatto-2027-4320758/",
+    "biglietti": "https://www.ticketone.it/event/stagione-teatrale-teatro-gatto-2027-cine-teatro-gatto-22580919/",
+    "biglietti_tipo": "Acquista",
+    "disp": "disponibile",
+    "disp_nota": "",
+    "disp_verificata": "2026-12-28",
+    "sito_luogo": ""
+   }
+  }
+ ]
+}

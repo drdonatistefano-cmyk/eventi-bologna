@@ -1,0 +1,95 @@
+{
+ "citta": "Reggio Calabria",
+ "quando": "2026-12-28 02:25 UTC",
+ "pagine": [
+  {
+   "nome": "Museo e parco archeologico Archeoderi (Bova Marina) – mostre",
+   "url": "https://cultura.gov.it/eventi/cerca-evento",
+   "file": "pagine/museo-e-parco-archeologico-archeoderi-bova-marina-mostre.txt",
+   "esito": "non letta: Error: Page.goto: net::ERR_CONNECTION_TIMED_OUT at https://cultura.gov.it/eventi/cerca-evento",
+   "cambiata": false,
+   "testo": "quello della lettura precedente"
+  },
+  {
+   "nome": "parco museo Santa Barbara (Mammola) – mostre",
+   "url": "https://www.musaba.org/",
+   "file": "pagine/parco-museo-santa-barbara-mammola-mostre.txt",
+   "esito": "ok",
+   "caratteri": 3250,
+   "cambiata": false,
+   "eventi_strutturati": 0
+  },
+  {
+   "nome": "Museo didattico della civiltà contadina e artigiana (Oppido Mamertina) – mostre",
+   "url": "https://www.museooppidopalmi.it",
+   "file": "pagine/museo-didattico-della-civilta-contadina-e-artigiana-oppido-m.txt",
+   "esito": "ok",
+   "caratteri": 8335,
+   "cambiata": true,
+   "eventi_strutturati": 0
+  },
+  {
+   "nome": "Biblioteca Comunale Domenico Topa (Palmi) – mostre",
+   "url": "https://www.comune.palmi.rc.it/",
+   "file": "pagine/biblioteca-comunale-domenico-topa-palmi-mostre.txt",
+   "esito": "ok",
+   "caratteri": 5059,
+   "cambiata": true,
+   "eventi_strutturati": 0
+  },
+  {
+   "nome": "Museo Archeologico Nazionale di Reggio Calabria (Reggio di Calabria) – mostre",
+   "url": "https://museoarcheologicoreggiocalabria.cultura.gov.it/",
+   "file": "pagine/museo-archeologico-nazionale-di-reggio-calabria-reggio-di-ca.txt",
+   "esito": "non letta: Error: Page.goto: net::ERR_CONNECTION_TIMED_OUT at https://museoarcheologicoreggiocalabria.cultura.gov.it/",
+   "cambiata": false,
+   "testo": "quello della lettura precedente"
+  },
+  {
+   "nome": "Museo diocesano monsignor Aurelio Sorrentino (Reggio di Calabria) – mostre",
+   "url": "https://www.museodiocesanoreggiocalabria.it/",
+   "file": "pagine/museo-diocesano-monsignor-aurelio-sorrentino-reggio-di-calab.txt",
+   "esito": "ok",
+   "caratteri": 4552,
+   "cambiata": false,
+   "eventi_strutturati": 0
+  },
+  {
+   "nome": "Cinema Teatro Nuovo (Siderno) – programma",
+   "url": "https://cinemateatronuovosiderno.com/",
+   "file": "pagine/cinema-teatro-nuovo-siderno-programma.txt",
+   "esito": "ok",
+   "caratteri": 5690,
+   "cambiata": true,
+   "eventi_strutturati": 0
+  }
+ ],
+ "ticketone": {
+  "gruppi": 22,
+  "ricerca": "per nome «['Reggio Calabria', 'Reggio di Calabria', 'Palmi', 'Locri', 'Cittanova', 'Melito di Porto Salvo', 'Polistena']», provincia RC: 22 gruppi",
+  "abbinamento": "eventi con TicketOne: 27 su 91",
+  "serie_allungate": 0,
+  "link_nuovi": 1,
+  "spettacoli_mancanti": 0,
+  "link_scritti": true
+ },
+ "songkick": {},
+ "errori": [],
+ "ticketone_date_aggiunte": 1,
+ "controllo_ticketone": {
+  "date_in_vendita": 16,
+  "coperte": 16,
+  "date_mancanti": 0,
+  "senza_link_ticketone": 0,
+  "non_in_guida": 0,
+  "mostre_senza_link": 0,
+  "mostre_non_in_guida": 0,
+  "da_controllare": []
+ },
+ "schede_povere": {
+  "scelte": 12,
+  "lette": 12
+ },
+ "tolti_non_spettacoli": 0,
+ "candidati": []
+}

@@ -1,0 +1,76 @@
+{
+ "citta": "Potenza",
+ "quando": "2026-12-28 02:52 UTC",
+ "pagine": [
+  {
+   "nome": "Cineteatro Don Bosco (Potenza) – eventi dal vivo",
+   "url": "https://www.cineteatrodonbosco.com/concerti-ed-eventi/",
+   "file": "pagine/cineteatro-don-bosco-potenza-eventi-dal-vivo.txt",
+   "esito": "ok",
+   "caratteri": 1622,
+   "cambiata": true,
+   "eventi_strutturati": 0
+  },
+  {
+   "nome": "Biblioteca centralizzata CNR dell'Area della ricerca di Potenza (Tito) – incontri",
+   "url": "https://www.biblioteca.pz.cnr.it/index.php/cde-cnr/eventi",
+   "file": "pagine/biblioteca-centralizzata-cnr-dell-area-della-ricerca-di-pote.txt",
+   "esito": "ok",
+   "caratteri": 1457,
+   "cambiata": false,
+   "eventi_strutturati": 0
+  },
+  {
+   "nome": "Museo archeologico nazionale del melfese (Melfi) – mostre",
+   "url": "https://melfivenosa.cultura.gov.it/eventi/",
+   "file": "pagine/museo-archeologico-nazionale-del-melfese-melfi-mostre.txt",
+   "esito": "non letta: Error: Page.goto: net::ERR_CONNECTION_TIMED_OUT at https://melfivenosa.cultura.gov.it/eventi/",
+   "cambiata": false,
+   "testo": "quello della lettura precedente"
+  },
+  {
+   "nome": "Casa delle Muse di Sinisgalli - Fondazione Leonardo Sinisgalli (Montemurro) – mostre",
+   "url": "https://www.fondazionesinisgalli.eu",
+   "file": "pagine/casa-delle-muse-di-sinisgalli-fondazione-leonardo-sinisgalli.txt",
+   "esito": "ok",
+   "caratteri": 7265,
+   "cambiata": true,
+   "eventi_strutturati": 0
+  },
+  {
+   "nome": "Ministero della Cultura – eventi",
+   "url": "https://cultura.gov.it/eventi/cerca-evento",
+   "file": "pagine/ministero-della-cultura-eventi.txt",
+   "esito": "non letta: Error: Page.goto: net::ERR_CONNECTION_TIMED_OUT at https://cultura.gov.it/eventi/cerca-evento",
+   "cambiata": false,
+   "testo": "nessuno"
+  }
+ ],
+ "ticketone": {
+  "gruppi": 5,
+  "ricerca": "per nome «['Potenza', 'Moliterno', 'Melfi', 'San Severino Lucano', 'Tito', 'Latronico']», provincia PZ: 5 gruppi",
+  "abbinamento": "eventi con TicketOne: 10 su 34",
+  "serie_allungate": 0,
+  "link_nuovi": 0,
+  "spettacoli_mancanti": 0
+ },
+ "songkick": {},
+ "errori": [],
+ "ticketone_date_aggiunte": 6,
+ "controllo_ticketone": {
+  "date_in_vendita": 7,
+  "coperte": 7,
+  "date_mancanti": 0,
+  "senza_link_ticketone": 0,
+  "non_in_guida": 0,
+  "mostre_senza_link": 0,
+  "mostre_non_in_guida": 0,
+  "da_controllare": []
+ },
+ "schede_povere": {
+  "scelte": 4,
+  "lette": 2
+ },
+ "tolti_non_spettacoli": 0,
+ "candidati": []
+}

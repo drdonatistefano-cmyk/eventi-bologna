@@ -1,0 +1,250 @@
+{
+ "citta": "Latina",
+ "quando": "2026-12-28 02:56 UTC",
+ "pagine": [
+  {
+   "nome": "Biblioteca Mario Costa del Centro di ricerca e servizi per lo sviluppo tecnologico sostenibile (Latina) – incontri",
+   "url": "https://opac.uniroma1.it/SebinaOpacRMS/library/RMSEL",
+   "file": "pagine/biblioteca-mario-costa-del-centro-di-ricerca-e-servizi-per-l.txt",
+   "esito": "ok",
+   "caratteri": 1654,
+   "cambiata": false,
+   "eventi_strutturati": 0
+  },
+  {
+   "nome": "Parco archeologico di Minturnae e Ponte Real Ferdinando (Minturno) – mostre",
+   "url": "https://direzioneregionalemuseilazio.cultura.gov.it/luoghi/comprensorio-archeologico-e-antiquarium-di-minturnae-e-ponte-real-ferdinando/",
+   "file": "pagine/parco-archeologico-di-minturnae-e-ponte-real-ferdinando-mint.txt",
+   "esito": "non letta: Error: Page.goto: net::ERR_CONNECTION_TIMED_OUT at https://direzioneregionalemuseilazio.cultura.gov.it/luog",
+   "cambiata": false,
+   "testo": "nessuno"
+  },
+  {
+   "nome": "Teatro Città di Fondi \"Nino Canale\" (Fondi) – programma",
+   "url": "https://teatrocittadifondininocanale.it/",
+   "file": "pagine/teatro-citta-di-fondi-nino-canale-fondi-programma.txt",
+   "esito": "ok",
+   "caratteri": 2668,
+   "cambiata": false,
+   "eventi_strutturati": 0
+  },
+  {
+   "nome": "Ministero della Cultura – eventi",
+   "url": "https://cultura.gov.it/eventi/cerca-evento",
+   "file": "pagine/ministero-della-cultura-eventi.txt",
+   "esito": "non letta: Error: Page.goto: net::ERR_CONNECTION_TIMED_OUT at https://cultura.gov.it/eventi/cerca-evento",
+   "cambiata": false,
+   "testo": "nessuno"
+  }
+ ],
+ "ticketone": {
+  "gruppi": 48,
+  "ricerca": "per nome «['Latina', 'Fondi', 'Gaeta', 'Aprilia', 'Terracina', 'Formia']», provincia LT: 48 gruppi",
+  "abbinamento": "eventi con TicketOne: 57 su 107",
+  "serie_allungate": 0,
+  "link_nuovi": 2,
+  "spettacoli_mancanti": 0,
+  "link_scritti": true
+ },
+ "songkick": {},
+ "errori": [],
+ "ticketone_date_aggiunte": 18,
+ "controllo_ticketone": {
+  "date_in_vendita": 67,
+  "coperte": 52,
+  "date_mancanti": 3,
+  "senza_link_ticketone": 10,
+  "non_in_guida": 0,
+  "mostre_senza_link": 0,
+  "mostre_non_in_guida": 0,
+  "da_controllare": [
+   {
+    "cosa": "forse lo stesso spettacolo, in guida senza TicketOne: controllare e, se è lui, mettere il link",
+    "id": "e002",
+    "in_guida": "Nomadi",
+    "su_ticketone": "Nomadi",
+    "data": "2027-01-28",
+    "url": "https://www.ticketone.it/event/nomadi-teatro-dannunzio-21305759/"
+   },
+   {
+    "cosa": "forse lo stesso spettacolo, in guida senza TicketOne: controllare e, se è lui, mettere il link",
+    "id": "e071",
+    "in_guida": "Napoli – Scuola Danza Tersicore",
+    "su_ticketone": "NAPOLI",
+    "data": "2027-03-12",
+    "url": "https://www.ticketone.it/event/napoli-teatro-dannunzio-21854768/"
+   },
+   {
+    "cosa": "forse lo stesso spettacolo, in guida senza TicketOne: controllare e, se è lui, mettere il link",
+    "id": "e068",
+    "in_guida": "BAROCCO METROPOLITANO Musica di corte, Anime di strada",
+    "su_ticketone": "BAROCCO METROPOLITANO",
+    "data": "2027-02-05",
+    "url": "https://www.ticketone.it/event/barocco-metropolitano-teatro-dannunzio-21850447/"
+   },
+   {
+    "cosa": "forse lo stesso spettacolo, in guida senza TicketOne: controllare e, se è lui, mettere il link",
+    "id": "e070",
+    "in_guida": "L’anima Dell’orchestra",
+    "su_ticketone": "L’ANIMA DELL’ORCHESTRA",
+    "data": "2027-02-21",
+    "url": "https://www.ticketone.it/event/lanima-dellorchestra-teatro-dannunzio-21850442/"
+   },
+   {
+    "cosa": "forse lo stesso spettacolo, in guida senza TicketOne: controllare e, se è lui, mettere il link",
+    "id": "e011",
+    "in_guida": "Biagio Izzo",
+    "su_ticketone": "Biagio Izzo - Finché giudice non ci separi",
+    "data": "2027-03-04",
+    "url": "https://www.ticketone.it/event/biagio-izzo-finche-giudice-non-ci-separi-teatro-dannunzio-21862681/"
+   },
+   {
+    "cosa": "forse lo stesso spettacolo, in guida senza TicketOne: controllare e, se è lui, mettere il link",
+    "id": "e018",
+    "in_guida": "Eleazaro Rossi",
+    "su_ticketone": "Eleazaro Rossi - KAMIKAZE",
+    "data": "2027-03-17",
+    "url": "https://www.ticketone.it/event/eleazaro-rossi-kamikaze-teatro-dannunzio-21843912/"
+   },
+   {
+    "cosa": "forse lo stesso spettacolo, in guida senza TicketOne: controllare e, se è lui, mettere il link",
+    "id": "e018",
+    "in_guida": "Eleazaro Rossi",
+    "su_ticketone": "Eleazaro Rossi - KAMIKAZE",
+    "data": "2027-03-17",
+    "url": "https://www.ticketone.it/event/eleazaro-rossi-kamikaze-teatro-dannunzio-21843912/"
+   },
+   {
+    "cosa": "forse lo stesso spettacolo, in guida senza TicketOne: controllare e, se è lui, mettere il link",
+    "id": "e018",
+    "in_guida": "Eleazaro Rossi",
+    "su_ticketone": "Eleazaro Rossi - KAMIKAZE",
+    "data": "2027-03-17",
+    "url": "https://www.ticketone.it/event/eleazaro-rossi-kamikaze-teatro-dannunzio-21843912/"
+   },
+   {
+    "cosa": "forse lo stesso spettacolo, in guida senza TicketOne: controllare e, se è lui, mettere il link",
+    "id": "e012",
+    "in_guida": "Sigfrido Ranucci",
+    "su_ticketone": "Sigfrido Ranucci - Diario di un Trapezista",
+    "data": "2027-03-20",
+    "url": "https://www.ticketone.it/event/sigfrido-ranucci-diario-di-un-trapezista-teatro-dannunzio-21638019/"
+   },
+   {
+    "cosa": "forse lo stesso spettacolo, in guida senza TicketOne: controllare e, se è lui, mettere il link",
+    "id": "e072",
+    "in_guida": "Fuoco e Passione Virtuosismi tra Due Mondi",
+    "su_ticketone": "FUOCO E PASSIONE – VIRTUOSISMI TRA DUE MONDI",
+    "data": "2027-03-21",
+    "url": "https://www.ticketone.it/event/fuoco-e-passione-virtuosismi-tra-due-mondi-teatro-dannunzio-21850443/"
+   }
+  ]
+ },
+ "schede_povere": {
+  "scelte": 11,
+  "lette": 6
+ },
+ "tolti_non_spettacoli": 0,
+ "candidati": [
+  {
+   "data": "2027-02-10",
+   "fino": "2027-02-10",
+   "ora": "21:00",
+   "titolo": "Carlo Buccirosso - L'esorcismo di Don Tonino",
+   "luogo": "Teatro di Fondi",
+   "comune": "Fondi",
+   "url": "https://www.ticketone.it/event/carlo-buccirosso-lesorcismo-di-don-tonino-teatro-dannunzio-21862475/",
+   "genere": "Teatro/Prosa",
+   "descrizione": "Carlo Buccirosso in una nuova esilarante commedia.",
+   "fonte": "TicketOne (data in più di uno spettacolo già in guida)",
+   "gia_in_guida": false,
+   "evento_pronto": {
+    "id": "",
+    "data": "2027-02-10",
+    "fino": "2027-02-10",
+    "ora": "21:00",
+    "artista": "Carlo Buccirosso - L'esorcismo di Don Tonino",
+    "luogo": "Teatro di Fondi",
+    "citta": "Fondi",
+    "genere": "Teatro",
+    "tipo": "Prosa",
+    "rassegna": "",
+    "descrizione": "Carlo Buccirosso in una nuova esilarante commedia.",
+    "fonte": "https://www.ticketone.it/artist/carlo-buccirosso/",
+    "biglietti": "https://www.ticketone.it/event/carlo-buccirosso-lesorcismo-di-don-tonino-teatro-dannunzio-21862475/",
+    "biglietti_tipo": "Acquista",
+    "disp": "disponibile",
+    "disp_nota": "",
+    "disp_verificata": "2026-12-28",
+    "sito_luogo": ""
+   }
+  },
+  {
+   "data": "2027-02-13",
+   "fino": "2027-02-13",
+   "ora": "21:00",
+   "titolo": "THE WALL_DANCE TRIBUTE",
+   "luogo": "Teatro di Fondi",
+   "comune": "Fondi",
+   "url": "https://www.ticketone.it/event/the-wall-dance-tribute-teatro-dannunzio-21854765/",
+   "genere": "Teatro/Danza",
+   "descrizione": "Spettacolo di danza.",
+   "fonte": "TicketOne (data in più di uno spettacolo già in guida)",
+   "gia_in_guida": false,
+   "evento_pronto": {
+    "id": "",
+    "data": "2027-02-13",
+    "fino": "2027-02-13",
+    "ora": "21:00",
+    "artista": "THE WALL_DANCE TRIBUTE",
+    "luogo": "Teatro di Fondi",
+    "citta": "Fondi",
+    "genere": "Teatro",
+    "tipo": "Danza",
+    "rassegna": "",
+    "descrizione": "Spettacolo di danza.",
+    "fonte": "https://www.ticketone.it/eventseries/the-wall-dance-tribute-4183942/",
+    "biglietti": "https://www.ticketone.it/event/the-wall-dance-tribute-teatro-dannunzio-21854765/",
+    "biglietti_tipo": "Acquista",
+    "disp": "disponibile",
+    "disp_nota": "",
+    "disp_verificata": "2026-12-28",
+    "sito_luogo": ""
+   }
+  },
+  {
+   "data": "2027-02-19",
+   "fino": "2027-02-19",
+   "ora": "21:00",
+   "titolo": "Giuseppe Ninno Citofonare Casa Imbarazzi",
+   "luogo": "Teatro Europa",
+   "comune": "Aprilia",
+   "url": "https://www.ticketone.it/event/giuseppe-ninno-citofonare-casa-imbarazzi-teatro-dannunzio-21410331/",
+   "genere": "Teatro/Comicità",
+   "descrizione": "\"Mandrake\" ci regala uno spettacolo magico, intriso di divertimento ed umorismo intelligente, ricco di correlazioni e riflessioni tra passato e presente!",
+   "fonte": "TicketOne (data in più di uno spettacolo già in guida)",
+   "gia_in_guida": false,
+   "evento_pronto": {
+    "id": "",
+    "data": "2027-02-19",
+    "fino": "2027-02-19",
+    "ora": "21:00",
+    "artista": "Giuseppe Ninno Citofonare Casa Imbarazzi",
+    "luogo": "Teatro Europa",
+    "citta": "Aprilia",
+    "genere": "Teatro",
+    "tipo": "Comicità",
+    "rassegna": "",
+    "descrizione": "\"Mandrake\" ci regala uno spettacolo magico, intriso di divertimento ed umorismo intelligente, ricco di correlazioni e riflessioni tra passato e presente!",
+    "fonte": "https://iltaccodibacco.it/lazio/eventi/331709.html",
+    "biglietti": "https://www.ticketone.it/event/giuseppe-ninno-citofonare-casa-imbarazzi-teatro-dannunzio-21410331/",
+    "biglietti_tipo": "Acquista",
+    "disp": "da verificare",
+    "disp_nota": "",
+    "disp_verificata": "2026-12-28",
+    "sito_luogo": "",
+    "luogo_anche": "Teatro Europa Aprilia"
+   }
+  }
+ ]
+}

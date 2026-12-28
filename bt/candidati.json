@@ -1,0 +1,84 @@
+{
+ "citta": "Barletta-Andria-Trani",
+ "quando": "2026-12-28 03:05 UTC",
+ "pagine": [
+  {
+   "nome": "Pinacoteca Giuseppe De Nittis (Barletta) – mostre",
+   "url": "https://barlettamusei.it//denittis.html",
+   "file": "pagine/pinacoteca-giuseppe-de-nittis-barletta-mostre.txt",
+   "esito": "ok",
+   "caratteri": 2284,
+   "cambiata": false,
+   "eventi_strutturati": 0
+  },
+  {
+   "nome": "Ministero della Cultura – eventi",
+   "url": "https://cultura.gov.it/eventi/cerca-evento",
+   "file": "pagine/ministero-della-cultura-eventi.txt",
+   "esito": "non letta: Error: Page.goto: net::ERR_CONNECTION_TIMED_OUT at https://cultura.gov.it/eventi/cerca-evento",
+   "cambiata": false,
+   "testo": "nessuno"
+  }
+ ],
+ "ticketone": {
+  "gruppi": 5,
+  "ricerca": "per nome «['Barletta-Andria-Trani', 'Barletta', 'Bisceglie', 'Trani', 'Canosa di Puglia', 'Andria', 'Spinazzola']», provincia BT: 5 gruppi",
+  "abbinamento": "eventi con TicketOne: 6 su 84",
+  "serie_allungate": 0,
+  "link_nuovi": 0,
+  "spettacoli_mancanti": 1
+ },
+ "songkick": {},
+ "errori": [],
+ "ticketone_date_aggiunte": 0,
+ "controllo_ticketone": {
+  "date_in_vendita": 3,
+  "coperte": 2,
+  "date_mancanti": 0,
+  "senza_link_ticketone": 0,
+  "non_in_guida": 0,
+  "mostre_senza_link": 0,
+  "mostre_non_in_guida": 0,
+  "da_controllare": []
+ },
+ "schede_povere": {
+  "scelte": 18,
+  "lette": 18
+ },
+ "tolti_non_spettacoli": 0,
+ "candidati": [
+  {
+   "data": "2027-02-06",
+   "fino": "2027-02-06",
+   "ora": "21:00",
+   "titolo": "Sebastiano Somma - Lucio incontra Lucio",
+   "luogo": "Spazio Duende",
+   "comune": "Andria",
+   "url": "https://www.ticketone.it/event/sebastiano-somma-lucio-incontra-lucio-spazio-duende-22566327/",
+   "genere": "Teatro/Musical",
+   "descrizione": "«Sebastiano Somma - Lucio incontra Lucio» al Spazio Duende (Andria), sabato 6 febbraio alle 21.",
+   "fonte": "TicketOne",
+   "gia_in_guida": false,
+   "evento_pronto": {
+    "id": "",
+    "data": "2027-02-06",
+    "fino": "2027-02-06",
+    "ora": "21:00",
+    "artista": "Sebastiano Somma - Lucio incontra Lucio",
+    "luogo": "Spazio Duende",
+    "citta": "Andria",
+    "genere": "Teatro",
+    "tipo": "Musical",
+    "rassegna": "",
+    "descrizione": "«Sebastiano Somma - Lucio incontra Lucio» al Spazio Duende (Andria), sabato 6 febbraio alle 21.",
+    "fonte": "https://www.ticketone.it/artist/sebastiano-somma/",
+    "biglietti": "https://www.ticketone.it/event/sebastiano-somma-lucio-incontra-lucio-spazio-duende-22566327/",
+    "biglietti_tipo": "Acquista",
+    "disp": "disponibile",
+    "disp_nota": "",
+    "disp_verificata": "2026-12-28",
+    "sito_luogo": ""
+   }
+  }
+ ]
+}

@@ -1,0 +1,45 @@
+{
+ "citta": "Aosta",
+ "quando": "2026-12-28 02:52 UTC",
+ "pagine": [
+  {
+   "nome": "Lovevda – eventi",
+   "url": "https://www.lovevda.it/it/eventi",
+   "file": "pagine/lovevda-eventi.txt",
+   "esito": "ok",
+   "caratteri": 3353,
+   "cambiata": true,
+   "eventi_strutturati": 0
+  },
+  {
+   "nome": "Saison Culturelle – teatro",
+   "url": "https://saisonculturellevda.it/spettacoli/teatro",
+   "file": "pagine/saison-culturelle-teatro.txt",
+   "esito": "ok",
+   "caratteri": 1479,
+   "cambiata": true,
+   "eventi_strutturati": 0
+  },
+  {
+   "nome": "Ministero della Cultura – eventi",
+   "url": "https://cultura.gov.it/eventi/cerca-evento",
+   "file": "pagine/ministero-della-cultura-eventi.txt",
+   "esito": "non letta: Error: Page.goto: net::ERR_CONNECTION_TIMED_OUT at https://cultura.gov.it/eventi/cerca-evento",
+   "cambiata": false,
+   "testo": "nessuno"
+  }
+ ],
+ "ticketone": {
+  "gruppi": 0,
+  "ricerca": "per nome «['Aosta', 'Courmayeur', 'Saint-Christophe', 'Saint-Vincent']», provincia AO: 0 gruppi"
+ },
+ "songkick": {},
+ "errori": [],
+ "ticketone_date_aggiunte": 0,
+ "schede_povere": {
+  "scelte": 2,
+  "lette": 2
+ },
+ "tolti_non_spettacoli": 0,
+ "candidati": []
+}

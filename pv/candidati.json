@@ -1,0 +1,95 @@
+{
+ "citta": "Pavia",
+ "quando": "2026-12-28 03:06 UTC",
+ "pagine": [
+  {
+   "nome": "Biblioteca comunale \"Gianni Rodari\" (Bressana Bottarone) – incontri",
+   "url": "https://www.sboltrepo.it/category/eventi/",
+   "file": "pagine/biblioteca-comunale-gianni-rodari-bressana-bottarone-incontr.txt",
+   "esito": "ok",
+   "caratteri": 5932,
+   "cambiata": false,
+   "eventi_strutturati": 0
+  },
+  {
+   "nome": "Civico museo archeologico di Casteggio e Oltrepò pavese (Casteggio) – mostre",
+   "url": "https://www.museocasteggio.it/eventi/",
+   "file": "pagine/civico-museo-archeologico-di-casteggio-e-oltrepo-pavese-cast.txt",
+   "esito": "ok",
+   "caratteri": 9827,
+   "cambiata": true,
+   "eventi_strutturati": 0
+  },
+  {
+   "nome": "Museo della Certosa di Pavia (Certosa di Pavia) – mostre",
+   "url": "https://museilombardia.cultura.gov.it/musei/museo-della-certosa-di-pavia/",
+   "file": "pagine/museo-della-certosa-di-pavia-certosa-di-pavia-mostre.txt",
+   "esito": "non letta: Error: Page.goto: net::ERR_CONNECTION_TIMED_OUT at https://museilombardia.cultura.gov.it/musei/museo-della-",
+   "cambiata": false,
+   "testo": "quello della lettura precedente"
+  },
+  {
+   "nome": "Teatro Fraschini (Pavia) – programma",
+   "url": "https://www.teatrofraschini.it/",
+   "file": "pagine/teatro-fraschini-pavia-programma.txt",
+   "esito": "ok",
+   "caratteri": 4819,
+   "cambiata": true,
+   "eventi_strutturati": 2
+  },
+  {
+   "nome": "Teatro Sociale di Stradella (Stradella) – programma",
+   "url": "https://www.teatrosocialestradella.it/",
+   "file": "pagine/teatro-sociale-di-stradella-stradella-programma.txt",
+   "esito": "ok",
+   "caratteri": 8507,
+   "cambiata": true,
+   "eventi_strutturati": 0
+  },
+  {
+   "nome": "Ridotto del Teatro Valentino Garavani (Voghera) – programma",
+   "url": "https://www.teatrovalentinogaravani.it/eventi/",
+   "file": "pagine/ridotto-del-teatro-valentino-garavani-voghera-programma.txt",
+   "esito": "ok",
+   "caratteri": 4801,
+   "cambiata": true,
+   "eventi_strutturati": 9
+  },
+  {
+   "nome": "Ministero della Cultura – eventi",
+   "url": "https://cultura.gov.it/eventi/cerca-evento",
+   "file": "pagine/ministero-della-cultura-eventi.txt",
+   "esito": "non letta: Error: Page.goto: net::ERR_CONNECTION_TIMED_OUT at https://cultura.gov.it/eventi/cerca-evento",
+   "cambiata": false,
+   "testo": "nessuno"
+  }
+ ],
+ "ticketone": {
+  "gruppi": 27,
+  "ricerca": "per nome «['Pavia', 'Voghera', 'Vigevano', 'Casteggio', 'Godiasco Salice Terme', 'Zavattarello']», provincia PV: 27 gruppi",
+  "abbinamento": "eventi con TicketOne: 29 su 129",
+  "serie_allungate": 0,
+  "link_nuovi": 1,
+  "spettacoli_mancanti": 0,
+  "link_scritti": true
+ },
+ "songkick": {},
+ "errori": [],
+ "ticketone_date_aggiunte": 1,
+ "controllo_ticketone": {
+  "date_in_vendita": 28,
+  "coperte": 28,
+  "date_mancanti": 0,
+  "senza_link_ticketone": 0,
+  "non_in_guida": 0,
+  "mostre_senza_link": 0,
+  "mostre_non_in_guida": 0,
+  "da_controllare": []
+ },
+ "schede_povere": {
+  "scelte": 10,
+  "lette": 8
+ },
+ "tolti_non_spettacoli": 0,
+ "candidati": []
+}

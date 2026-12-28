@@ -1,0 +1,111 @@
+{
+ "citta": "Messina",
+ "quando": "2026-12-28 03:10 UTC",
+ "pagine": [
+  {
+   "nome": "Parco Letterario Salvatore Quasimodo (Roccalumera) – mostre",
+   "url": "https://www.parcoquasimodo.it/",
+   "file": "pagine/parco-letterario-salvatore-quasimodo-roccalumera-mostre.txt",
+   "esito": "ok",
+   "caratteri": 60828,
+   "cambiata": true,
+   "eventi_strutturati": 0
+  },
+  {
+   "nome": "Museo storico artistico castello comunale \"Rufo Ruffo\" (Scaletta Zanclea) – mostre",
+   "url": "https://comune.scalettazanclea.me.it/tipi_notizia/notizie/modifica-al-calendario-raccolta-differenziata-dal-7-al-12-dicembre-2026/",
+   "file": "pagine/museo-storico-artistico-castello-comunale-rufo-ruffo-scalett.txt",
+   "esito": "ok",
+   "caratteri": 2831,
+   "cambiata": false,
+   "eventi_strutturati": 0
+  },
+  {
+   "nome": "Teatro Vittorio Emanuele II (Messina) – programma",
+   "url": "https://www.teatrovittorioemanuele.it/stagione-vittorio-emanuele-2026-2027-rassegna-jazz-sala-laudamo/",
+   "file": "pagine/teatro-vittorio-emanuele-ii-messina-programma.txt",
+   "esito": "ok",
+   "caratteri": 6104,
+   "cambiata": false,
+   "eventi_strutturati": 0
+  },
+  {
+   "nome": "area archeologica di Tindari (Patti) – programma",
+   "url": "https://www.regione.sicilia.it/",
+   "file": "pagine/area-archeologica-di-tindari-patti-programma.txt",
+   "esito": "ok",
+   "caratteri": 6049,
+   "cambiata": true,
+   "eventi_strutturati": 0
+  },
+  {
+   "nome": "Ministero della Cultura – eventi",
+   "url": "https://cultura.gov.it/eventi/cerca-evento",
+   "file": "pagine/ministero-della-cultura-eventi.txt",
+   "esito": "non letta: Error: Page.goto: net::ERR_CONNECTION_TIMED_OUT at https://cultura.gov.it/eventi/cerca-evento",
+   "cambiata": false,
+   "testo": "nessuno"
+  }
+ ],
+ "ticketone": {
+  "gruppi": 20,
+  "ricerca": "per nome «['Messina', 'Milazzo', 'Taormina', 'Barcellona Pozzo di Gotto', \"Capo d'Orlando\", 'Patti']», provincia ME: 20 gruppi",
+  "abbinamento": "eventi con TicketOne: 21 su 99",
+  "serie_allungate": 0,
+  "link_nuovi": 0,
+  "spettacoli_mancanti": 1
+ },
+ "songkick": {},
+ "errori": [],
+ "ticketone_date_aggiunte": 0,
+ "controllo_ticketone": {
+  "date_in_vendita": 8,
+  "coperte": 7,
+  "date_mancanti": 0,
+  "senza_link_ticketone": 0,
+  "non_in_guida": 0,
+  "mostre_senza_link": 0,
+  "mostre_non_in_guida": 0,
+  "da_controllare": []
+ },
+ "schede_povere": {
+  "scelte": 10,
+  "lette": 7
+ },
+ "tolti_non_spettacoli": 0,
+ "candidati": [
+  {
+   "data": "2027-01-29",
+   "fino": "2027-01-29",
+   "ora": "20:30",
+   "titolo": "Il Poeta di Lepanto",
+   "luogo": "PalaCultura",
+   "comune": "Messina",
+   "url": "https://www.ticketone.it/event/il-poeta-di-lepanto-palacultura-22567585/",
+   "genere": "Teatro/Musical",
+   "descrizione": "Opera Musicale ambientata a Messina tra luglio e settembre del 1571.",
+   "fonte": "TicketOne",
+   "gia_in_guida": false,
+   "evento_pronto": {
+    "id": "",
+    "data": "2027-01-29",
+    "fino": "2027-01-29",
+    "ora": "20:30",
+    "artista": "Il Poeta di Lepanto",
+    "luogo": "PalaCultura",
+    "citta": "Messina",
+    "genere": "Teatro",
+    "tipo": "Musical",
+    "rassegna": "",
+    "descrizione": "Opera Musicale ambientata a Messina tra luglio e settembre del 1571.",
+    "fonte": "https://www.ticketone.it/eventseries/il-poeta-di-lepanto-4320462/",
+    "biglietti": "https://www.ticketone.it/event/il-poeta-di-lepanto-palacultura-22567585/",
+    "biglietti_tipo": "Acquista",
+    "disp": "disponibile",
+    "disp_nota": "",
+    "disp_verificata": "2026-12-28",
+    "sito_luogo": ""
+   }
+  }
+ ]
+}

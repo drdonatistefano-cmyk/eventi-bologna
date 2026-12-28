@@ -1,0 +1,163 @@
+{
+ "citta": "Trieste",
+ "quando": "2026-12-28 02:33 UTC",
+ "pagine": [
+  {
+   "nome": "Mediateca La Cappella Underground (Trieste) – incontri",
+   "url": "https://www.lacappellaunderground.org/",
+   "file": "pagine/mediateca-la-cappella-underground-trieste-incontri.txt",
+   "esito": "ok",
+   "caratteri": 2151,
+   "cambiata": true,
+   "eventi_strutturati": 0
+  },
+  {
+   "nome": "Civico Museo d'Antichità J. J. Winckelmann (Trieste) – mostre",
+   "url": "https://museoantichitawinckelmann.it/",
+   "file": "pagine/civico-museo-d-antichita-j-j-winckelmann-trieste-mostre.txt",
+   "esito": "ok",
+   "caratteri": 3555,
+   "cambiata": true,
+   "eventi_strutturati": 0
+  },
+  {
+   "nome": "Museo Petrarchesco Piccolomineo (Trieste) – mostre",
+   "url": "https://museopetrarchesco.it/category/eventi/",
+   "file": "pagine/museo-petrarchesco-piccolomineo-trieste-mostre.txt",
+   "esito": "ok",
+   "caratteri": 5618,
+   "cambiata": false,
+   "eventi_strutturati": 0
+  },
+  {
+   "nome": "Ribiški muzej tržaškega primorja / Museo della Pesca del Litorale Triestino (Trieste) – mostre",
+   "url": "https://museodelmaretrieste.it/category/mostre/",
+   "file": "pagine/ribiski-muzej-trzaskega-primorja-museo-della-pesca-del-litor.txt",
+   "esito": "ok",
+   "caratteri": 4166,
+   "cambiata": false,
+   "eventi_strutturati": 0
+  },
+  {
+   "nome": "Hangar teatri (Trieste) – programma",
+   "url": "https://www.hangarteatri.com/eventi/mese/",
+   "file": "pagine/hangar-teatri-trieste-programma.txt",
+   "esito": "ok",
+   "caratteri": 2252,
+   "cambiata": false,
+   "eventi_strutturati": 0
+  },
+  {
+   "nome": "Stazione Ernesto Nathan Rogers (Trieste) – programma",
+   "url": "https://www.stazionerogers.org/attivita/archivio-eventi.html",
+   "file": "pagine/stazione-ernesto-nathan-rogers-trieste-programma.txt",
+   "esito": "ok",
+   "caratteri": 3775,
+   "cambiata": false,
+   "eventi_strutturati": 0
+  },
+  {
+   "nome": "Teatro Lirico Giuseppe Verdi (Trieste) – programma",
+   "url": "https://www.teatroverdi-trieste.com/it/calendario-spettacoli/",
+   "file": "pagine/teatro-lirico-giuseppe-verdi-trieste-programma.txt",
+   "esito": "ok",
+   "caratteri": 3527,
+   "cambiata": true,
+   "eventi_strutturati": 0
+  },
+  {
+   "nome": "Teatro Miela Bonawentura (Trieste) – programma",
+   "url": "https://www.miela.it/calendario/",
+   "file": "pagine/teatro-miela-bonawentura-trieste-programma.txt",
+   "esito": "ok",
+   "caratteri": 1864,
+   "cambiata": false,
+   "eventi_strutturati": 0
+  },
+  {
+   "nome": "Teatro Rojan (Trieste) – programma",
+   "url": "https://www.parrocchiaroiano.it/calendario/gruppo-adolescenti-gr-ado-1",
+   "file": "pagine/teatro-rojan-trieste-programma.txt",
+   "esito": "ok",
+   "caratteri": 2668,
+   "cambiata": true,
+   "eventi_strutturati": 0
+  },
+  {
+   "nome": "Ministero della Cultura – eventi",
+   "url": "https://cultura.gov.it/eventi/cerca-evento",
+   "file": "pagine/ministero-della-cultura-eventi.txt",
+   "esito": "non letta: Error: Page.goto: net::ERR_CONNECTION_TIMED_OUT at https://cultura.gov.it/eventi/cerca-evento",
+   "cambiata": false,
+   "testo": "nessuno"
+  }
+ ],
+ "ticketone": {
+  "gruppi": 12,
+  "ricerca": "per nome «['Trieste', 'Duino Aurisina', 'San Dorligo della Valle', 'Muggia', 'Monrupino', 'Sgonico']», provincia TS: 12 gruppi",
+  "abbinamento": "eventi con TicketOne: 24 su 144",
+  "serie_allungate": 0,
+  "link_nuovi": 0,
+  "spettacoli_mancanti": 1
+ },
+ "songkick": {},
+ "errori": [],
+ "ticketone_date_aggiunte": 0,
+ "controllo_ticketone": {
+  "date_in_vendita": 9,
+  "coperte": 8,
+  "date_mancanti": 0,
+  "senza_link_ticketone": 0,
+  "non_in_guida": 0,
+  "mostre_senza_link": 1,
+  "mostre_non_in_guida": 0,
+  "da_controllare": [
+   {
+    "cosa": "mostra in guida senza link d'acquisto",
+    "titolo": "Jack Vettriano",
+    "id": "m002",
+    "url": "https://www.ticketone.it/artist/jack-vettriano/jack-vettriano-trieste-4262832/"
+   }
+  ]
+ },
+ "schede_povere": {
+  "scelte": 15,
+  "lette": 14
+ },
+ "tolti_non_spettacoli": 0,
+ "candidati": [
+  {
+   "data": "2026-12-31",
+   "fino": "2026-12-31",
+   "ora": "21:30",
+   "titolo": "Tre sedie ovvero la scenografia",
+   "luogo": "Teatro Stabile - Bobbio",
+   "comune": "Trieste",
+   "url": "https://www.ticketone.it/event/tre-sedie-ovvero-la-scenografia-teatro-stabile-bobbio-22581973/",
+   "genere": "Teatro/Prosa",
+   "descrizione": "Spettacolo di prosa.",
+   "fonte": "TicketOne",
+   "gia_in_guida": false,
+   "evento_pronto": {
+    "id": "",
+    "data": "2026-12-31",
+    "fino": "2026-12-31",
+    "ora": "21:30",
+    "artista": "Tre sedie ovvero la scenografia",
+    "luogo": "Teatro Stabile - Bobbio",
+    "citta": "Trieste",
+    "genere": "Teatro",
+    "tipo": "Prosa",
+    "rassegna": "",
+    "descrizione": "Spettacolo di prosa.",
+    "fonte": "https://www.ticketone.it/eventseries/tre-sedie-ovvero-la-scenografia-4321334/",
+    "biglietti": "https://www.ticketone.it/event/tre-sedie-ovvero-la-scenografia-teatro-stabile-bobbio-22581973/",
+    "biglietti_tipo": "Acquista",
+    "disp": "disponibile",
+    "disp_nota": "",
+    "disp_verificata": "2026-12-28",
+    "sito_luogo": ""
+   }
+  }
+ ]
+}

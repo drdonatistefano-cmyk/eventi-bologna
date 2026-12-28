@@ -1,0 +1,106 @@
+{
+ "citta": "Rovigo",
+ "quando": "2026-12-28 02:47 UTC",
+ "pagine": [
+  {
+   "nome": "Pinacoteca dell'Accademia dei Concordi e del Seminario Vescovile a Roverella (Rovigo) – incontri",
+   "url": "https://www.concordi.it/",
+   "file": "pagine/pinacoteca-dell-accademia-dei-concordi-e-del-seminario-vesco.txt",
+   "esito": "ok",
+   "caratteri": 1829,
+   "cambiata": false,
+   "eventi_strutturati": 0
+  },
+  {
+   "nome": "Museo etnografico della civiltà e del lavoro in Polesine (Fratta Polesine) – mostre",
+   "url": "https://www.casamuseogiacomomatteotti.it/eventi/",
+   "file": "pagine/museo-etnografico-della-civilta-e-del-lavoro-in-polesine-fra.txt",
+   "esito": "ok",
+   "caratteri": 3076,
+   "cambiata": false,
+   "eventi_strutturati": 0
+  },
+  {
+   "nome": "Palazzo Roverella (Rovigo) – mostre",
+   "url": "https://www.palazzoroverella.com/",
+   "file": "pagine/palazzo-roverella-rovigo-mostre.txt",
+   "esito": "ok",
+   "caratteri": 16616,
+   "cambiata": false,
+   "eventi_strutturati": 0
+  },
+  {
+   "nome": "Teatro Sociale (Rovigo) – programma",
+   "url": "https://www.comune.rovigo.it/teatro",
+   "file": "pagine/teatro-sociale-rovigo-programma.txt",
+   "esito": "ok",
+   "caratteri": 7327,
+   "cambiata": true,
+   "eventi_strutturati": 0
+  },
+  {
+   "nome": "Polesine – eventi",
+   "url": "https://www.polesine.it/",
+   "file": "pagine/polesine-eventi.txt",
+   "esito": "non letta: pagina quasi vuota",
+   "cambiata": false,
+   "testo": "nessuno"
+  },
+  {
+   "nome": "Teatro Sociale Rovigo – stagione",
+   "url": "https://www.rovigoinfocitta.it/il-teatro-sociale-di-rovigo-presenta-la-nuova-stagione-2026-27",
+   "file": "pagine/teatro-sociale-rovigo-stagione.txt",
+   "esito": "ok",
+   "caratteri": 25996,
+   "cambiata": false,
+   "eventi_strutturati": 0
+  },
+  {
+   "nome": "Ministero della Cultura – eventi",
+   "url": "https://cultura.gov.it/eventi/cerca-evento",
+   "file": "pagine/ministero-della-cultura-eventi.txt",
+   "esito": "non letta: Error: Page.goto: net::ERR_CONNECTION_TIMED_OUT at https://cultura.gov.it/eventi/cerca-evento",
+   "cambiata": false,
+   "testo": "nessuno"
+  }
+ ],
+ "ticketone": {
+  "gruppi": 13,
+  "ricerca": "per nome «['Rovigo', 'Adria', 'Porto Viro', 'Badia Polesine', 'Rosolina', 'Ariano nel Polesine']», provincia RO: 13 gruppi",
+  "abbinamento": "eventi con TicketOne: 15 su 59",
+  "serie_allungate": 0,
+  "link_nuovi": 2,
+  "spettacoli_mancanti": 0,
+  "link_scritti": true
+ },
+ "songkick": {},
+ "errori": [],
+ "ticketone_date_aggiunte": 0,
+ "controllo_ticketone": {
+  "date_in_vendita": 11,
+  "coperte": 10,
+  "date_mancanti": 0,
+  "senza_link_ticketone": 0,
+  "non_in_guida": 1,
+  "mostre_senza_link": 0,
+  "mostre_non_in_guida": 0,
+  "da_controllare": [
+   {
+    "cosa": "in vendita su TicketOne, non in guida e non fra i candidati (spesso pacchetti, prove TV, laboratori)",
+    "titolo": "Fulminata - Annagaia Marchioro",
+    "data": "2027-02-27",
+    "luogo": "Teatro Ballarin",
+    "categorie": [
+     "Prosa"
+    ],
+    "url": "https://www.ticketone.it/event/fulminata-annagaia-marchioro-teatro-ballarin-22159432/"
+   }
+  ]
+ },
+ "schede_povere": {
+  "scelte": 6,
+  "lette": 6
+ },
+ "tolti_non_spettacoli": 0,
+ "candidati": []
+}

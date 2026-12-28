@@ -1,0 +1,93 @@
+{
+ "citta": "Novara",
+ "quando": "2026-12-28 02:00 UTC",
+ "pagine": [
+  {
+   "nome": "Biblioteca N.H Giovanni Gemelli (Orta San Giulio) – incontri",
+   "url": "https://www.comune.ortasangiulio.no.it/Eventi",
+   "file": "pagine/biblioteca-n-h-giovanni-gemelli-orta-san-giulio-incontri.txt",
+   "esito": "ok",
+   "caratteri": 9645,
+   "cambiata": true,
+   "eventi_strutturati": 0
+  },
+  {
+   "nome": "Museo Tornielli (Ameno) – mostre",
+   "url": "https://www.museotornielli.it/it_IT/home/esposizioni/temporanee",
+   "file": "pagine/museo-tornielli-ameno-mostre.txt",
+   "esito": "ok",
+   "caratteri": 24185,
+   "cambiata": false,
+   "eventi_strutturati": 0
+  },
+  {
+   "nome": "Museo manzoniano (Lesa) – mostre",
+   "url": "https://www.comune.lesa.no.it/vivere-il-comune/",
+   "file": "pagine/museo-manzoniano-lesa-mostre.txt",
+   "esito": "ok",
+   "caratteri": 3288,
+   "cambiata": false,
+   "eventi_strutturati": 0
+  },
+  {
+   "nome": "Galleria d'Arte Moderna Paolo ed Adele Giannoni (Novara) – mostre",
+   "url": "https://www.galleriagiannoni.it/it/98/eventi",
+   "file": "pagine/galleria-d-arte-moderna-paolo-ed-adele-giannoni-novara-mostr.txt",
+   "esito": "ok",
+   "caratteri": 1197,
+   "cambiata": true,
+   "eventi_strutturati": 0
+  },
+  {
+   "nome": "Museo Ferroviario di Suno (Suno) – mostre",
+   "url": "https://www.museoferroviariosuno.it/mostrafermodellismonovara2022",
+   "file": "pagine/museo-ferroviario-di-suno-suno-mostre.txt",
+   "esito": "robots.txt vieta"
+  },
+  {
+   "nome": "Ministero della Cultura – eventi",
+   "url": "https://cultura.gov.it/eventi/cerca-evento",
+   "file": "pagine/ministero-della-cultura-eventi.txt",
+   "esito": "non letta: Error: Page.goto: net::ERR_CONNECTION_TIMED_OUT at https://cultura.gov.it/eventi/cerca-evento",
+   "cambiata": false,
+   "testo": "nessuno"
+  }
+ ],
+ "ticketone": {
+  "gruppi": 25,
+  "ricerca": "per nome «['Novara', 'Arona', 'Borgomanero', 'Castelletto sopra Ticino', 'Cameri', 'Orta San Giulio']», provincia NO: 25 gruppi",
+  "abbinamento": "eventi con TicketOne: 25 su 93",
+  "serie_allungate": 0,
+  "link_nuovi": 1,
+  "spettacoli_mancanti": 0,
+  "link_scritti": true
+ },
+ "songkick": {},
+ "errori": [],
+ "ticketone_date_aggiunte": 1,
+ "controllo_ticketone": {
+  "date_in_vendita": 14,
+  "coperte": 13,
+  "date_mancanti": 0,
+  "senza_link_ticketone": 1,
+  "non_in_guida": 0,
+  "mostre_senza_link": 0,
+  "mostre_non_in_guida": 0,
+  "da_controllare": [
+   {
+    "cosa": "forse lo stesso spettacolo, in guida senza TicketOne: controllare e, se è lui, mettere il link",
+    "id": "e025",
+    "in_guida": "Roberta Bruzzone",
+    "su_ticketone": "Roberta Bruzzone - L'epoca della rabbia - All'ombra di Narciso",
+    "data": "2027-03-18",
+    "url": "https://www.ticketone.it/event/roberta-bruzzone-lepoca-della-rabbia-allombra-di-narciso-teatro-coccia-21702447/"
+   }
+  ]
+ },
+ "schede_povere": {
+  "scelte": 5,
+  "lette": 5
+ },
+ "tolti_non_spettacoli": 0,
+ "candidati": []
+}

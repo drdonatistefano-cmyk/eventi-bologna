@@ -1,0 +1,50 @@
+{
+ "citta": "Crotone",
+ "quando": "2026-12-28 03:10 UTC",
+ "pagine": [
+  {
+   "nome": "Comune di Crotone – stagione teatrale",
+   "url": "https://www.comune.crotone.it/novita/stagione-teatrale-del-teatro-comunale-vincenzo-scaramuzza/",
+   "file": "pagine/comune-di-crotone-stagione-teatrale.txt",
+   "esito": "ok",
+   "caratteri": 3092,
+   "cambiata": false,
+   "eventi_strutturati": 0
+  },
+  {
+   "nome": "Ministero della Cultura – eventi",
+   "url": "https://cultura.gov.it/eventi/cerca-evento",
+   "file": "pagine/ministero-della-cultura-eventi.txt",
+   "esito": "non letta: Error: Page.goto: net::ERR_CONNECTION_TIMED_OUT at https://cultura.gov.it/eventi/cerca-evento",
+   "cambiata": false,
+   "testo": "nessuno"
+  }
+ ],
+ "ticketone": {
+  "gruppi": 2,
+  "ricerca": "per nome «['Crotone', 'Isola di Capo Rizzuto', 'Cirò', 'Cotronei', 'Santa Severina', 'Castelsilano']», provincia KR: 2 gruppi",
+  "abbinamento": "eventi con TicketOne: 2 su 22",
+  "serie_allungate": 0,
+  "link_nuovi": 0,
+  "spettacoli_mancanti": 0
+ },
+ "songkick": {},
+ "errori": [],
+ "ticketone_date_aggiunte": 0,
+ "controllo_ticketone": {
+  "date_in_vendita": 1,
+  "coperte": 1,
+  "date_mancanti": 0,
+  "senza_link_ticketone": 0,
+  "non_in_guida": 0,
+  "mostre_senza_link": 0,
+  "mostre_non_in_guida": 0,
+  "da_controllare": []
+ },
+ "schede_povere": {
+  "scelte": 4,
+  "lette": 3
+ },
+ "tolti_non_spettacoli": 0,
+ "candidati": []
+}

@@ -1,0 +1,76 @@
+{
+ "citta": "Rieti",
+ "quando": "2026-12-28 03:14 UTC",
+ "pagine": [
+  {
+   "nome": "Museo della citta' Lin Delija e Carlo Cesidi Antrodoco (Antrodoco) – mostre",
+   "url": "https://www.museoantrodoco.it/news-ed-eventi/",
+   "file": "pagine/museo-della-citta-lin-delija-e-carlo-cesidi-antrodoco-antrod.txt",
+   "esito": "ok",
+   "caratteri": 27059,
+   "cambiata": false,
+   "eventi_strutturati": 0
+  },
+  {
+   "nome": "Museo Internazionale del Presepe (Greccio) – mostre",
+   "url": "https://www.comune.greccio.ri.it/",
+   "file": "pagine/museo-internazionale-del-presepe-greccio-mostre.txt",
+   "esito": "ok",
+   "caratteri": 11007,
+   "cambiata": true,
+   "eventi_strutturati": 0
+  },
+  {
+   "nome": "Ministero della Cultura – eventi",
+   "url": "https://cultura.gov.it/eventi/cerca-evento",
+   "file": "pagine/ministero-della-cultura-eventi.txt",
+   "esito": "non letta: Error: Page.goto: net::ERR_CONNECTION_TIMED_OUT at https://cultura.gov.it/eventi/cerca-evento",
+   "cambiata": false,
+   "testo": "nessuno"
+  }
+ ],
+ "ticketone": {
+  "gruppi": 15,
+  "ricerca": "per nome «['Rieti', 'Amatrice', 'Fara in Sabina', 'Leonessa', 'Poggio Mirteto', 'Antrodoco']», provincia RI: 15 gruppi",
+  "abbinamento": "eventi con TicketOne: 14 su 28",
+  "serie_allungate": 0,
+  "link_nuovi": 0,
+  "spettacoli_mancanti": 0
+ },
+ "songkick": {},
+ "errori": [],
+ "ticketone_date_aggiunte": 0,
+ "controllo_ticketone": {
+  "date_in_vendita": 13,
+  "coperte": 11,
+  "date_mancanti": 0,
+  "senza_link_ticketone": 2,
+  "non_in_guida": 0,
+  "mostre_senza_link": 0,
+  "mostre_non_in_guida": 0,
+  "da_controllare": [
+   {
+    "cosa": "forse lo stesso spettacolo, in guida senza TicketOne: controllare e, se è lui, mettere il link",
+    "id": "e006",
+    "in_guida": "Filippo Caccamo",
+    "su_ticketone": "Filippo Caccamo - Fuori di Tela",
+    "data": "2027-02-05",
+    "url": "https://www.ticketone.it/event/filippo-caccamo-fuori-di-tela-cinema-teatro-moderno-21857878/"
+   },
+   {
+    "cosa": "forse lo stesso spettacolo, in guida senza TicketOne: controllare e, se è lui, mettere il link",
+    "id": "e006",
+    "in_guida": "Filippo Caccamo",
+    "su_ticketone": "Filippo Caccamo - Fuori di Tela",
+    "data": "2027-02-05",
+    "url": "https://www.ticketone.it/event/filippo-caccamo-fuori-di-tela-cinema-teatro-moderno-21857878/"
+   }
+  ]
+ },
+ "schede_povere": {
+  "scelte": 5,
+  "lette": 3
+ },
+ "tolti_non_spettacoli": 0,
+ "candidati": []
+}

@@ -1,0 +1,77 @@
+{
+ "citta": "Biella",
+ "quando": "2026-12-28 03:01 UTC",
+ "pagine": [
+  {
+   "nome": "Biblioteca Civica - sez. ragazzi Rosalia Aglietta Anderi (Biella) – incontri",
+   "url": "https://comune.biella.it/vivere-il-comune/eventi/",
+   "file": "pagine/biblioteca-civica-sez-ragazzi-rosalia-aglietta-anderi-biella.txt",
+   "esito": "ok",
+   "caratteri": 3695,
+   "cambiata": true,
+   "eventi_strutturati": 0
+  },
+  {
+   "nome": "Casa Zegna (Valdilana) – mostre",
+   "url": "https://www.fondazionezegna.org/mostre-temporanee/luccicanza/",
+   "file": "pagine/casa-zegna-valdilana-mostre.txt",
+   "esito": "ok",
+   "caratteri": 7677,
+   "cambiata": false,
+   "eventi_strutturati": 0
+  },
+  {
+   "nome": "Teatro Sociale Villani (Biella) – programma",
+   "url": "https://www.ilcontato.it/calendario-spettacoli",
+   "file": "pagine/teatro-sociale-villani-biella-programma.txt",
+   "esito": "ok",
+   "caratteri": 24870,
+   "cambiata": true,
+   "eventi_strutturati": 0
+  },
+  {
+   "nome": "Cineteatro Erios (Vigliano Biellese) – programma",
+   "url": "https://comune.vigliano.bi.it/it-it/avvisi/2026/cultura-eventi-e-manifestazioni",
+   "file": "pagine/cineteatro-erios-vigliano-biellese-programma.txt",
+   "esito": "ok",
+   "caratteri": 8650,
+   "cambiata": true,
+   "eventi_strutturati": 0
+  },
+  {
+   "nome": "Ministero della Cultura – eventi",
+   "url": "https://cultura.gov.it/eventi/cerca-evento",
+   "file": "pagine/ministero-della-cultura-eventi.txt",
+   "esito": "non letta: Error: Page.goto: net::ERR_CONNECTION_TIMED_OUT at https://cultura.gov.it/eventi/cerca-evento",
+   "cambiata": false,
+   "testo": "nessuno"
+  }
+ ],
+ "ticketone": {
+  "gruppi": 15,
+  "ricerca": "per nome «['Biella', 'Valdilana', 'Cossato', 'Candelo', 'Pray', 'Sordevolo']», provincia BI: 15 gruppi",
+  "abbinamento": "eventi con TicketOne: 24 su 34",
+  "serie_allungate": 0,
+  "link_nuovi": 0,
+  "spettacoli_mancanti": 0
+ },
+ "songkick": {},
+ "errori": [],
+ "ticketone_date_aggiunte": 28,
+ "controllo_ticketone": {
+  "date_in_vendita": 10,
+  "coperte": 10,
+  "date_mancanti": 0,
+  "senza_link_ticketone": 0,
+  "non_in_guida": 0,
+  "mostre_senza_link": 0,
+  "mostre_non_in_guida": 0,
+  "da_controllare": []
+ },
+ "schede_povere": {
+  "scelte": 4,
+  "lette": 2
+ },
+ "tolti_non_spettacoli": 0,
+ "candidati": []
+}

@@ -1,0 +1,110 @@
+{
+ "citta": "Sassari",
+ "quando": "2026-12-28 02:28 UTC",
+ "pagine": [
+  {
+   "nome": "Biblioteca del monastero di Santa Maria di Betlem (Muros) – incontri",
+   "url": "https://www.santamariadibetlemsassari.it/index.php/bblioteca/eventi-e-news.html",
+   "file": "pagine/biblioteca-del-monastero-di-santa-maria-di-betlem-muros-inco.txt",
+   "esito": "ok",
+   "caratteri": 62933,
+   "cambiata": false,
+   "eventi_strutturati": 0
+  },
+  {
+   "nome": "Ecomuseo Egea (Alghero) – mostre",
+   "url": "https://ecomuseoegea.org/museo/",
+   "file": "pagine/ecomuseo-egea-alghero-mostre.txt",
+   "esito": "ok",
+   "caratteri": 5729,
+   "cambiata": false,
+   "eventi_strutturati": 0
+  },
+  {
+   "nome": "MASE -  Museo Antoine de Saint-Exupéry (Alghero) – mostre",
+   "url": "https://www.algheroparks.it",
+   "file": "pagine/mase-museo-antoine-de-saint-exupery-alghero-mostre.txt",
+   "esito": "non letta: TimeoutError: Page.goto: Timeout 60000ms exceeded.",
+   "cambiata": false,
+   "testo": "quello della lettura precedente"
+  },
+  {
+   "nome": "Museo della Tonnara (Stintino) – mostre",
+   "url": "https://www.mutstintino.com/mostre/",
+   "file": "pagine/museo-della-tonnara-stintino-mostre.txt",
+   "esito": "ok",
+   "caratteri": 853,
+   "cambiata": true,
+   "eventi_strutturati": 0
+  },
+  {
+   "nome": "Ministero della Cultura – eventi",
+   "url": "https://cultura.gov.it/eventi/cerca-evento",
+   "file": "pagine/ministero-della-cultura-eventi.txt",
+   "esito": "non letta: Error: Page.goto: net::ERR_CONNECTION_TIMED_OUT at https://cultura.gov.it/eventi/cerca-evento",
+   "cambiata": false,
+   "testo": "nessuno"
+  }
+ ],
+ "ticketone": {
+  "gruppi": 26,
+  "ricerca": "per nome «['Sassari', 'Olbia', 'Alghero', 'Arzachena', 'Porto Torres', 'Tempio Pausania']», provincia SS: 26 gruppi",
+  "abbinamento": "eventi con TicketOne: 32 su 77",
+  "serie_allungate": 0,
+  "link_nuovi": 0,
+  "spettacoli_mancanti": 1
+ },
+ "songkick": {},
+ "errori": [],
+ "ticketone_date_aggiunte": 1,
+ "controllo_ticketone": {
+  "date_in_vendita": 16,
+  "coperte": 16,
+  "date_mancanti": 0,
+  "senza_link_ticketone": 0,
+  "non_in_guida": 0,
+  "mostre_senza_link": 0,
+  "mostre_non_in_guida": 0,
+  "da_controllare": []
+ },
+ "schede_povere": {
+  "scelte": 9,
+  "lette": 7
+ },
+ "tolti_non_spettacoli": 0,
+ "candidati": [
+  {
+   "data": "2027-07-31",
+   "fino": "2027-07-31",
+   "ora": "21:30",
+   "titolo": "Modà - Altalena Tour - Estate 2027",
+   "luogo": "Anfiteatro Maria Pia",
+   "comune": "Alghero",
+   "url": "https://www.ticketone.it/event/moda-altalena-tour-estate-2027-anfiteatro-maria-pia-22558068/",
+   "genere": "Pop e altra musica",
+   "descrizione": "«Modà - Altalena Tour - Estate 2027» all'Anfiteatro Maria Pia (Alghero), sabato 31 luglio alle 21.30.",
+   "fonte": "TicketOne",
+   "gia_in_guida": false,
+   "evento_pronto": {
+    "id": "",
+    "data": "2027-07-31",
+    "fino": "2027-07-31",
+    "ora": "21:30",
+    "artista": "Modà - Altalena Tour - Estate 2027",
+    "luogo": "Anfiteatro Maria Pia",
+    "citta": "Alghero",
+    "genere": "Pop e altra musica",
+    "tipo": "",
+    "rassegna": "",
+    "descrizione": "«Modà - Altalena Tour - Estate 2027» all'Anfiteatro Maria Pia (Alghero), sabato 31 luglio alle 21.30.",
+    "fonte": "https://www.ticketone.it/artist/moda/moda-altalena-tour-estate-2027-4319200/",
+    "biglietti": "https://www.ticketone.it/event/moda-altalena-tour-estate-2027-anfiteatro-maria-pia-22558068/",
+    "biglietti_tipo": "Acquista",
+    "disp": "disponibile",
+    "disp_nota": "",
+    "disp_verificata": "2026-12-28",
+    "sito_luogo": ""
+   }
+  }
+ ]
+}

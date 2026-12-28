@@ -1,0 +1,246 @@
+{
+ "citta": "Pistoia",
+ "quando": "2026-12-28 02:48 UTC",
+ "pagine": [
+  {
+   "nome": "Biblioteca della Camera di Commercio, Industria Artigianato e Agricoltura di Pistoia (Pistoia) – incontri",
+   "url": "https://www.ptpo.camcom.it/",
+   "file": "pagine/biblioteca-della-camera-di-commercio-industria-artigianato-e.txt",
+   "esito": "non letta: Error: Page.goto: net::ERR_CONNECTION_TIMED_OUT at https://www.ptpo.camcom.it/",
+   "cambiata": false,
+   "testo": "quello della lettura precedente"
+  },
+  {
+   "nome": "Ecomuseo della Montagna Pistoiese - Polo Didattico Naturalistico di Fontana Vaccaia (Abetone Cutigliano) – mostre",
+   "url": "https://provincia.pistoia.it/",
+   "file": "pagine/ecomuseo-della-montagna-pistoiese-polo-didattico-naturalisti.txt",
+   "esito": "ok",
+   "caratteri": 12850,
+   "cambiata": true,
+   "eventi_strutturati": 0
+  },
+  {
+   "nome": "Casa-Studio Fernando Melani (Pistoia) – mostre",
+   "url": "https://musei.comune.pistoia.it/eventi-e-mostre-musei-civici-pistoia/",
+   "file": "pagine/casa-studio-fernando-melani-pistoia-mostre.txt",
+   "esito": "ok",
+   "caratteri": 1401,
+   "cambiata": false,
+   "eventi_strutturati": 0
+  },
+  {
+   "nome": "Palazzo e Collezione De' Rossi e Palazzo Buontalenti (Pistoia) – mostre",
+   "url": "https://www.pistoiamusei.it/",
+   "file": "pagine/palazzo-e-collezione-de-rossi-e-palazzo-buontalenti-pistoia-.txt",
+   "esito": "ok",
+   "caratteri": 3095,
+   "cambiata": true,
+   "eventi_strutturati": 0
+  },
+  {
+   "nome": "Ecomuseo della Montagna Pistoiese - Museo Diocesano d'Arte Sacra e Polo Didattico della Religiosità Popolare di Popiglio (San Marcello Piteglio) – mostre",
+   "url": "https://www.ecomuseopt.it/mostra-disinnescat%c9%99-inaugurazione-sabato-19-dicembre-2026/",
+   "file": "pagine/ecomuseo-della-montagna-pistoiese-museo-diocesano-d-arte-sac.txt",
+   "esito": "ok",
+   "caratteri": 4321,
+   "cambiata": false,
+   "eventi_strutturati": 0
+  },
+  {
+   "nome": "Fondazione nazionale \"Carlo Collodi\" (Pescia) – programma",
+   "url": "https://www.pomaliberatutti.it",
+   "file": "pagine/fondazione-nazionale-carlo-collodi-pescia-programma.txt",
+   "esito": "ok",
+   "caratteri": 2313,
+   "cambiata": false,
+   "eventi_strutturati": 0
+  },
+  {
+   "nome": "Piccolo Teatro Mauro Bolognini (Pistoia) – programma",
+   "url": "https://www.teatridipistoia.it/luoghi/teatro-bolognini/",
+   "file": "pagine/piccolo-teatro-mauro-bolognini-pistoia-programma.txt",
+   "esito": "non letta: Error: Page.goto: net::ERR_EMPTY_RESPONSE at https://www.teatridipistoia.it/luoghi/teatro-bolognini/",
+   "cambiata": false,
+   "testo": "nessuno"
+  },
+  {
+   "nome": "Teatro Nazionale (Quarrata) – programma",
+   "url": "https://www.comune.quarrata.pt.it/",
+   "file": "pagine/teatro-nazionale-quarrata-programma.txt",
+   "esito": "ok",
+   "caratteri": 10171,
+   "cambiata": true,
+   "eventi_strutturati": 0
+  },
+  {
+   "nome": "Tenuta di Groppoli (Pistoia) – programma",
+   "url": "https://www.groppoli.com",
+   "file": "pagine/tenuta-di-groppoli-pistoia-programma.txt",
+   "esito": "non letta: Error: Page.goto: net::ERR_CERT_COMMON_NAME_INVALID at https://www.groppoli.com/",
+   "cambiata": false,
+   "testo": "nessuno"
+  },
+  {
+   "nome": "Teatrino Gatteschi (Pistoia) – programma",
+   "url": "https://www.puccinigatteschi.it/eventi-al-puccini-gatteschi/",
+   "file": "pagine/teatrino-gatteschi-pistoia-programma.txt",
+   "esito": "ok",
+   "caratteri": 1576,
+   "cambiata": false,
+   "eventi_strutturati": 0
+  },
+  {
+   "nome": "Teatro Verdi (Montecatini Terme) – programma",
+   "url": "https://www.teatroverdimontecatini.it/programma.aspx",
+   "file": "pagine/teatro-verdi-montecatini-terme-programma.txt",
+   "esito": "ok",
+   "caratteri": 7646,
+   "cambiata": true,
+   "eventi_strutturati": 0
+  },
+  {
+   "nome": "Visit Tuscany – calendario",
+   "url": "https://www.visittuscany.com/it/eventi/",
+   "file": "pagine/visit-tuscany-calendario.txt",
+   "esito": "ok",
+   "caratteri": 10660,
+   "cambiata": true,
+   "eventi_strutturati": 0
+  },
+  {
+   "nome": "Ministero della Cultura – eventi",
+   "url": "https://cultura.gov.it/eventi/cerca-evento",
+   "file": "pagine/ministero-della-cultura-eventi.txt",
+   "esito": "non letta: Error: Page.goto: net::ERR_CONNECTION_TIMED_OUT at https://cultura.gov.it/eventi/cerca-evento",
+   "cambiata": false,
+   "testo": "nessuno"
+  }
+ ],
+ "ticketone": {
+  "gruppi": 48,
+  "ricerca": "per nome «['Pistoia', 'Montecatini Terme', 'Pescia', 'San Marcello Piteglio', 'Monsummano Terme', 'Quarrata']», provincia PT: 48 gruppi",
+  "abbinamento": "eventi con TicketOne: 49 su 88",
+  "serie_allungate": 0,
+  "link_nuovi": 0,
+  "spettacoli_mancanti": 3
+ },
+ "songkick": {},
+ "errori": [],
+ "ticketone_date_aggiunte": 1,
+ "controllo_ticketone": {
+  "date_in_vendita": 43,
+  "coperte": 42,
+  "date_mancanti": 0,
+  "senza_link_ticketone": 0,
+  "non_in_guida": 0,
+  "mostre_senza_link": 0,
+  "mostre_non_in_guida": 0,
+  "da_controllare": []
+ },
+ "schede_povere": {
+  "scelte": 6,
+  "lette": 3
+ },
+ "tolti_non_spettacoli": 0,
+ "candidati": [
+  {
+   "data": "2027-05-07",
+   "fino": "2027-05-07",
+   "ora": "21:00",
+   "titolo": "ABBAdream",
+   "luogo": "Teatro Verdi",
+   "comune": "Montecatini-Terme",
+   "url": "https://www.ticketone.it/event/abbadream-teatro-verdi-21925079/",
+   "genere": "Pop e altra musica",
+   "descrizione": "ABBAdream torna protagonista nei teatri italiani con “Thank You for the Music, 50 Anniversary”, un tour speciale dedicato agli ABBA.",
+   "fonte": "TicketOne",
+   "gia_in_guida": false,
+   "evento_pronto": {
+    "id": "",
+    "data": "2027-05-07",
+    "fino": "2027-05-07",
+    "ora": "21:00",
+    "artista": "ABBAdream",
+    "luogo": "Teatro Verdi",
+    "citta": "Montecatini-Terme",
+    "genere": "Pop e altra musica",
+    "tipo": "",
+    "rassegna": "",
+    "descrizione": "ABBAdream torna protagonista nei teatri italiani con “Thank You for the Music, 50 Anniversary”, un tour speciale dedicato agli ABBA.",
+    "fonte": "https://www.ticketone.it/artist/abba-dream/",
+    "biglietti": "https://www.ticketone.it/event/abbadream-teatro-verdi-21925079/",
+    "biglietti_tipo": "Acquista",
+    "disp": "disponibile",
+    "disp_nota": "",
+    "disp_verificata": "2026-12-28",
+    "sito_luogo": ""
+   }
+  },
+  {
+   "data": "2027-09-25",
+   "fino": "2027-09-25",
+   "ora": "21:00",
+   "titolo": "\"MARADONA EL DIEGO\" OPERA MUSICAL CON LORENZO SALVETTI - Prima della leggenda il sogno di un bambino",
+   "luogo": "Teatro Verdi",
+   "comune": "Montecatini-Terme",
+   "url": "https://www.ticketone.it/event/maradona-el-diego-opera-musical-con-lorenzo-salvetti-prima-della-leggenda-il-sogno-di-un-bambino-teatro-verdi-21359096/",
+   "genere": "Teatro/Musical",
+   "descrizione": "Opera Musical emozionale e visionaria che racconta il viaggio straordinario di Diego Armando Maradona.",
+   "fonte": "TicketOne",
+   "gia_in_guida": false,
+   "evento_pronto": {
+    "id": "",
+    "data": "2027-09-25",
+    "fino": "2027-09-25",
+    "ora": "21:00",
+    "artista": "\"MARADONA EL DIEGO\" OPERA MUSICAL CON LORENZO SALVETTI - Prima della leggenda il sogno di un bambino",
+    "luogo": "Teatro Verdi",
+    "citta": "Montecatini-Terme",
+    "genere": "Teatro",
+    "tipo": "Musical",
+    "rassegna": "",
+    "descrizione": "Opera Musical emozionale e visionaria che racconta il viaggio straordinario di Diego Armando Maradona.",
+    "fonte": "https://www.ticketone.it/artist/maradona-el-diego/",
+    "biglietti": "https://www.ticketone.it/event/maradona-el-diego-opera-musical-con-lorenzo-salvetti-prima-della-leggenda-il-sogno-di-un-bambino-teatro-verdi-21359096/",
+    "biglietti_tipo": "Acquista",
+    "disp": "disponibile",
+    "disp_nota": "",
+    "disp_verificata": "2026-12-28",
+    "sito_luogo": ""
+   }
+  },
+  {
+   "data": "2027-12-27",
+   "fino": "2027-12-27",
+   "ora": "21:00",
+   "titolo": "Nomadi",
+   "luogo": "Teatro Verdi",
+   "comune": "Montecatini-Terme",
+   "url": "https://www.ticketone.it/event/nomadi-teatro-verdi-22585862/",
+   "genere": "Pop e altra musica",
+   "descrizione": "«Nomadi» al Teatro Verdi (Montecatini-Terme), lunedì 27 dicembre alle 21.",
+   "fonte": "TicketOne",
+   "gia_in_guida": false,
+   "evento_pronto": {
+    "id": "",
+    "data": "2027-12-27",
+    "fino": "2027-12-27",
+    "ora": "21:00",
+    "artista": "Nomadi",
+    "luogo": "Teatro Verdi",
+    "citta": "Montecatini-Terme",
+    "genere": "Pop e altra musica",
+    "tipo": "",
+    "rassegna": "",
+    "descrizione": "«Nomadi» al Teatro Verdi (Montecatini-Terme), lunedì 27 dicembre alle 21.",
+    "fonte": "https://www.ticketone.it/artist/nomadi/nomadi-2912435/",
+    "biglietti": "https://www.ticketone.it/event/nomadi-teatro-verdi-22585862/",
+    "biglietti_tipo": "Acquista",
+    "disp": "disponibile",
+    "disp_nota": "",
+    "disp_verificata": "2026-12-28",
+    "sito_luogo": ""
+   }
+  }
+ ]
+}

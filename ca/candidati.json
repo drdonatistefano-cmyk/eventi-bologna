@@ -1,0 +1,103 @@
+{
+ "citta": "Cagliari",
+ "quando": "2026-12-28 02:12 UTC",
+ "pagine": [
+  {
+   "nome": "Biblioteca del Distretto biomedico-scientifico - Sezione Beniamino Orrù (Monserrato) – incontri",
+   "url": "https://www.sardegnabiblioteche.it/agenda/notizie/",
+   "file": "pagine/biblioteca-del-distretto-biomedico-scientifico-sezione-benia.txt",
+   "esito": "ok",
+   "caratteri": 4727,
+   "cambiata": true,
+   "eventi_strutturati": 0
+  },
+  {
+   "nome": "Biblioteca Comunale di Settimo San Pietro (Settimo San Pietro) – incontri",
+   "url": "https://www.muasinnai.com/events/",
+   "file": "pagine/biblioteca-comunale-di-settimo-san-pietro-settimo-san-pietro.txt",
+   "esito": "ok",
+   "caratteri": 1669,
+   "cambiata": true,
+   "eventi_strutturati": 0
+  },
+  {
+   "nome": "Museo del Duomo di Cagliari (Cagliari) – mostre",
+   "url": "https://sistemamuseale.museicivicicagliari.it/palazzo-di-citta/",
+   "file": "pagine/museo-del-duomo-di-cagliari-cagliari-mostre.txt",
+   "esito": "ok",
+   "caratteri": 7026,
+   "cambiata": false,
+   "eventi_strutturati": 0
+  },
+  {
+   "nome": "Saline Conti Vecchi (Elmas) – mostre",
+   "url": "https://fondoambiente.it/news/vacanze-di-natale-le-esposizioni-darte-e-i-presepi-nei-beni-fai",
+   "file": "pagine/saline-conti-vecchi-elmas-mostre.txt",
+   "esito": "ok",
+   "caratteri": 6452,
+   "cambiata": true,
+   "eventi_strutturati": 0
+  },
+  {
+   "nome": "Teatro delle Saline () – programma",
+   "url": "https://www.teatrodellesaline.it/stagione-del-teatro-contemporaneo-2/",
+   "file": "pagine/teatro-delle-saline-programma.txt",
+   "esito": "non letta: Error: Page.goto: net::ERR_EMPTY_RESPONSE at https://www.teatrodellesaline.it/stagione-del-teatro-contempor",
+   "cambiata": false,
+   "testo": "nessuno"
+  },
+  {
+   "nome": "Teatro Lirico di Cagliari (Cagliari) – programma",
+   "url": "https://www.liricocagliari.it/",
+   "file": "pagine/teatro-lirico-di-cagliari-cagliari-programma.txt",
+   "esito": "ok",
+   "caratteri": 3194,
+   "cambiata": true,
+   "eventi_strutturati": 0
+  },
+  {
+   "nome": "Teatro Massimo (Cagliari) – programma",
+   "url": "https://teatromassimocagliari.it/programma/",
+   "file": "pagine/teatro-massimo-cagliari-programma.txt",
+   "esito": "non letta: Error: Page.goto: net::ERR_EMPTY_RESPONSE at https://teatromassimocagliari.it/programma/",
+   "cambiata": false,
+   "testo": "nessuno"
+  },
+  {
+   "nome": "Ministero della Cultura – eventi",
+   "url": "https://cultura.gov.it/eventi/cerca-evento",
+   "file": "pagine/ministero-della-cultura-eventi.txt",
+   "esito": "non letta: Error: Page.goto: net::ERR_CONNECTION_TIMED_OUT at https://cultura.gov.it/eventi/cerca-evento",
+   "cambiata": false,
+   "testo": "nessuno"
+  }
+ ],
+ "ticketone": {
+  "gruppi": 12,
+  "ricerca": "per nome «['Cagliari', 'Casteddu/Cagliari', 'Monserrato', 'Pula', 'Mandas', 'Sestu']», provincia CA: 12 gruppi",
+  "abbinamento": "eventi con TicketOne: 19 su 82",
+  "serie_allungate": 0,
+  "link_nuovi": 1,
+  "spettacoli_mancanti": 0,
+  "link_scritti": true
+ },
+ "songkick": {},
+ "errori": [],
+ "ticketone_date_aggiunte": 3,
+ "controllo_ticketone": {
+  "date_in_vendita": 8,
+  "coperte": 8,
+  "date_mancanti": 0,
+  "senza_link_ticketone": 0,
+  "non_in_guida": 0,
+  "mostre_senza_link": 0,
+  "mostre_non_in_guida": 0,
+  "da_controllare": []
+ },
+ "schede_povere": {
+  "scelte": 10,
+  "lette": 10
+ },
+ "tolti_non_spettacoli": 0,
+ "candidati": []
+}

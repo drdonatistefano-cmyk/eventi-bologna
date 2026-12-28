@@ -1,0 +1,236 @@
+{
+ "citta": "Arezzo",
+ "quando": "2026-12-28 02:36 UTC",
+ "pagine": [
+  {
+   "nome": "Munacs - Museo Nazionale del Collezionismo Storico (Arezzo) – mostre",
+   "url": "https://www.comune.arezzo.it/eventi-al-mumec-museo-dei-mezzi-di-comunicazione",
+   "file": "pagine/munacs-museo-nazionale-del-collezionismo-storico-arezzo-most.txt",
+   "esito": "ok",
+   "caratteri": 38651,
+   "cambiata": true,
+   "eventi_strutturati": 0
+  },
+  {
+   "nome": "Museo diocesano d'arte sacra (Arezzo) (Arezzo) – mostre",
+   "url": "https://diocesi.arezzo.it/category/mostre-ed-eventi/",
+   "file": "pagine/museo-diocesano-d-arte-sacra-arezzo-arezzo-mostre.txt",
+   "esito": "ok",
+   "caratteri": 5819,
+   "cambiata": true,
+   "eventi_strutturati": 0
+  },
+  {
+   "nome": "Ecomuseo del Casentino - Raccolta Rurale Casa Rossi (Bibbiena) – mostre",
+   "url": "https://arcamuseocasentino.it/eventi/",
+   "file": "pagine/ecomuseo-del-casentino-raccolta-rurale-casa-rossi-bibbiena-m.txt",
+   "esito": "ok",
+   "caratteri": 3433,
+   "cambiata": false,
+   "eventi_strutturati": 0
+  },
+  {
+   "nome": "MAEC - Museo dell'Accademia Etrusca e della Città di Cortona (Cortona) – mostre",
+   "url": "https://cortonamaec.org/eventi/",
+   "file": "pagine/maec-museo-dell-accademia-etrusca-e-della-citta-di-cortona-c.txt",
+   "esito": "ok",
+   "caratteri": 18093,
+   "cambiata": false,
+   "eventi_strutturati": 0
+  },
+  {
+   "nome": "Museo diocesano di Cortona (Cortona) – mostre",
+   "url": "https://www.cortonamia.com/en/museum-diocesano-cortona/",
+   "file": "pagine/museo-diocesano-di-cortona-cortona-mostre.txt",
+   "esito": "ok",
+   "caratteri": 4670,
+   "cambiata": false,
+   "eventi_strutturati": 0
+  },
+  {
+   "nome": "Oratorio della Misericordia e Mostra Religiosa della Carità (Lucignano) – mostre",
+   "url": "https://comune.lucignano.ar.it/eventi/3691536/mostra-250-anni-nascita-giovanni-rosini-1776-2026",
+   "file": "pagine/oratorio-della-misericordia-e-mostra-religiosa-della-carita-.txt",
+   "esito": "ok",
+   "caratteri": 2695,
+   "cambiata": false,
+   "eventi_strutturati": 0
+  },
+  {
+   "nome": "Museo dell'Arte della Lana (Pratovecchio Stia) – mostre",
+   "url": "https://www.museodellalana.it/mostre-al-museo",
+   "file": "pagine/museo-dell-arte-della-lana-pratovecchio-stia-mostre.txt",
+   "esito": "ok",
+   "caratteri": 5189,
+   "cambiata": false,
+   "eventi_strutturati": 0
+  },
+  {
+   "nome": "Teatro Dante (Sansepolcro) – programma",
+   "url": "https://www.cinemateatrodante.net/",
+   "file": "pagine/teatro-dante-sansepolcro-programma.txt",
+   "esito": "ok",
+   "caratteri": 1939,
+   "cambiata": true,
+   "eventi_strutturati": 1
+  },
+  {
+   "nome": "Ministero della Cultura – eventi",
+   "url": "https://cultura.gov.it/eventi/cerca-evento",
+   "file": "pagine/ministero-della-cultura-eventi.txt",
+   "esito": "non letta: Error: Page.goto: net::ERR_CONNECTION_TIMED_OUT at https://cultura.gov.it/eventi/cerca-evento",
+   "cambiata": false,
+   "testo": "nessuno"
+  }
+ ],
+ "ticketone": {
+  "gruppi": 31,
+  "ricerca": "per nome «['Arezzo', 'Sansepolcro', 'Castiglion Fiorentino', 'Cortona', 'Pratovecchio Stia', 'Poppi']», provincia AR: 31 gruppi",
+  "abbinamento": "eventi con TicketOne: 39 su 66",
+  "serie_allungate": 0,
+  "link_nuovi": 0,
+  "spettacoli_mancanti": 2
+ },
+ "songkick": {},
+ "errori": [],
+ "ticketone_date_aggiunte": 2,
+ "controllo_ticketone": {
+  "date_in_vendita": 43,
+  "coperte": 40,
+  "date_mancanti": 1,
+  "senza_link_ticketone": 0,
+  "non_in_guida": 1,
+  "mostre_senza_link": 1,
+  "mostre_non_in_guida": 1,
+  "da_controllare": [
+   {
+    "cosa": "mostra in guida senza link d'acquisto",
+    "titolo": "L’immagine di Francesco - Dal Medioevo al Novecento",
+    "id": "m001",
+    "url": "https://www.ticketone.it/artist/immagine-francesco-medioevo-novecento/"
+   },
+   {
+    "cosa": "mostra in vendita su TicketOne, non in guida",
+    "titolo": "Natale a Cortona 2026/27",
+    "luogo": "Centro Convegni SantAgostino",
+    "url": "https://www.ticketone.it/eventseries/natale-a-cortona-202627-4294305/"
+   },
+   {
+    "cosa": "in vendita su TicketOne, non in guida e non fra i candidati (spesso pacchetti, prove TV, laboratori)",
+    "titolo": "LO SPOGLIATOIO - storie vincenti di chi non ce la fa",
+    "data": "2027-01-24",
+    "luogo": "Teatro Comunale Giuseppe Garibaldi",
+    "categorie": [
+     "Prosa"
+    ],
+    "url": "https://www.ticketone.it/event/lo-spogliatoio-storie-vincenti-di-chi-non-ce-la-fa-teatro-comunale-giuseppe-garibaldi-22559406/"
+   }
+  ]
+ },
+ "schede_povere": {
+  "scelte": 4,
+  "lette": 3
+ },
+ "tolti_non_spettacoli": 0,
+ "candidati": [
+  {
+   "data": "2027-01-01",
+   "fino": "2027-01-01",
+   "ora": "17:30",
+   "titolo": "Keynotes Gospel Choir",
+   "luogo": "Collegiata dei Santi Martino e Leonardo",
+   "comune": "Foiano della Chiana",
+   "url": "https://www.ticketone.it/event/deborah-moncrief-and-the-new-millenium-gospel-singers-toscana-gospel-festival-teatro-comunale-mario-spina-22370316/",
+   "genere": "Pop e altra musica",
+   "descrizione": "«Keynotes Gospel Choir» al Collegiata dei Santi Martino e Leonardo (Foiano della Chiana), lunedì 28 dicembre alle 21.15.",
+   "fonte": "TicketOne (data in più di uno spettacolo già in guida)",
+   "gia_in_guida": false,
+   "evento_pronto": {
+    "id": "",
+    "data": "2027-01-01",
+    "fino": "2027-01-01",
+    "ora": "17:30",
+    "artista": "Keynotes Gospel Choir",
+    "luogo": "Collegiata dei Santi Martino e Leonardo",
+    "citta": "Foiano della Chiana",
+    "genere": "Pop e altra musica",
+    "tipo": "",
+    "rassegna": "",
+    "descrizione": "«Keynotes Gospel Choir» al Collegiata dei Santi Martino e Leonardo (Foiano della Chiana), lunedì 28 dicembre alle 21.15.",
+    "fonte": "https://www.ticketone.it/eventseries/toscana-gospel-festival-4305306/",
+    "biglietti": "https://www.ticketone.it/event/deborah-moncrief-and-the-new-millenium-gospel-singers-toscana-gospel-festival-teatro-comunale-mario-spina-22370316/",
+    "biglietti_tipo": "Acquista",
+    "disp": "disponibile",
+    "disp_nota": "",
+    "disp_verificata": "2026-12-28",
+    "sito_luogo": ""
+   }
+  },
+  {
+   "data": "2027-02-21",
+   "fino": "2027-02-21",
+   "ora": "21:00",
+   "titolo": "GEORGEANNE KALWEIT - TINY SPACE",
+   "luogo": "Teatro Comunale Giuseppe Garibaldi",
+   "comune": "Foiano della Chiana",
+   "url": "https://www.ticketone.it/event/georgeanne-kalweit-tiny-space-teatro-comunale-giuseppe-garibaldi-22559401/",
+   "genere": "Pop e altra musica",
+   "descrizione": "«GEORGEANNE KALWEIT - TINY SPACE» al Teatro Comunale Giuseppe Garibaldi (Foiano della Chiana), domenica 21 febbraio alle 21.",
+   "fonte": "TicketOne",
+   "gia_in_guida": false,
+   "evento_pronto": {
+    "id": "",
+    "data": "2027-02-21",
+    "fino": "2027-02-21",
+    "ora": "21:00",
+    "artista": "GEORGEANNE KALWEIT - TINY SPACE",
+    "luogo": "Teatro Comunale Giuseppe Garibaldi",
+    "citta": "Foiano della Chiana",
+    "genere": "Pop e altra musica",
+    "tipo": "",
+    "rassegna": "",
+    "descrizione": "«GEORGEANNE KALWEIT - TINY SPACE» al Teatro Comunale Giuseppe Garibaldi (Foiano della Chiana), domenica 21 febbraio alle 21.",
+    "fonte": "https://www.ticketone.it/eventseries/georgeanne-kalweit-tiny-space-4318535/",
+    "biglietti": "https://www.ticketone.it/event/georgeanne-kalweit-tiny-space-teatro-comunale-giuseppe-garibaldi-22559401/",
+    "biglietti_tipo": "Acquista",
+    "disp": "disponibile",
+    "disp_nota": "",
+    "disp_verificata": "2026-12-28",
+    "sito_luogo": ""
+   }
+  },
+  {
+   "data": "2027-04-17",
+   "fino": "2027-04-17",
+   "ora": "21:00",
+   "titolo": "PER ORA RIMANDO IL SUICIDIO - Omaggio a Fo, Jannacci, Gaber",
+   "luogo": "Teatro Comunale Giuseppe Garibaldi",
+   "comune": "Foiano della Chiana",
+   "url": "https://www.ticketone.it/event/per-ora-rimando-il-suicidio-omaggio-a-fo-jannacci-gaber-teatro-comunale-giuseppe-garibaldi-22559405/",
+   "genere": "Pop e altra musica",
+   "descrizione": "«PER ORA RIMANDO IL SUICIDIO - Omaggio a Fo, Jannacci, Gaber» al Teatro Comunale Giuseppe Garibaldi (Foiano della Chiana), sabato 17 aprile alle 21.",
+   "fonte": "TicketOne",
+   "gia_in_guida": false,
+   "evento_pronto": {
+    "id": "",
+    "data": "2027-04-17",
+    "fino": "2027-04-17",
+    "ora": "21:00",
+    "artista": "PER ORA RIMANDO IL SUICIDIO - Omaggio a Fo, Jannacci, Gaber",
+    "luogo": "Teatro Comunale Giuseppe Garibaldi",
+    "citta": "Foiano della Chiana",
+    "genere": "Pop e altra musica",
+    "tipo": "",
+    "rassegna": "",
+    "descrizione": "«PER ORA RIMANDO IL SUICIDIO - Omaggio a Fo, Jannacci, Gaber» al Teatro Comunale Giuseppe Garibaldi (Foiano della Chiana), sabato 17 aprile alle 21.",
+    "fonte": "https://www.ticketone.it/eventseries/per-ora-rimando-il-suicidio-omaggio-a-fo-jannacci-gaber-4318537/",
+    "biglietti": "https://www.ticketone.it/event/per-ora-rimando-il-suicidio-omaggio-a-fo-jannacci-gaber-teatro-comunale-giuseppe-garibaldi-22559405/",
+    "biglietti_tipo": "Acquista",
+    "disp": "disponibile",
+    "disp_nota": "",
+    "disp_verificata": "2026-12-28",
+    "sito_luogo": ""
+   }
+  }
+ ]
+}

@@ -1,0 +1,85 @@
+{
+ "citta": "Frosinone",
+ "quando": "2026-12-28 03:11 UTC",
+ "pagine": [
+  {
+   "nome": "Museo arte della lana di Arpino (Arpino) – mostre",
+   "url": "https://www.fondazionemastroianni.it/mostre-temporanee/",
+   "file": "pagine/museo-arte-della-lana-di-arpino-arpino-mostre.txt",
+   "esito": "ok",
+   "caratteri": 8687,
+   "cambiata": false,
+   "eventi_strutturati": 0
+  },
+  {
+   "nome": "Museo Abbaziale di Montecassino (Cassino) – mostre",
+   "url": "https://abbaziamontecassino.it/",
+   "file": "pagine/museo-abbaziale-di-montecassino-cassino-mostre.txt",
+   "esito": "ok",
+   "caratteri": 4027,
+   "cambiata": true,
+   "eventi_strutturati": 0
+  },
+  {
+   "nome": "Museo d'arte contemporanea di Cassino (Cassino) – mostre",
+   "url": "https://www.camusac.com/mostre-MOSTRE/2_2/ita/",
+   "file": "pagine/museo-d-arte-contemporanea-di-cassino-cassino-mostre.txt",
+   "esito": "ok",
+   "caratteri": 1553,
+   "cambiata": false,
+   "eventi_strutturati": 0
+  },
+  {
+   "nome": "Esposizione permanente di costumi teatrali (Serrone) – mostre",
+   "url": "https://www.ciociariaturismo.it/eventi/",
+   "file": "pagine/esposizione-permanente-di-costumi-teatrali-serrone-mostre.txt",
+   "esito": "non letta: TimeoutError: Page.goto: Timeout 60000ms exceeded.",
+   "cambiata": false,
+   "testo": "quello della lettura precedente"
+  },
+  {
+   "nome": "Associazione Oltre L'Occidente Srl (Frosinone) – programma",
+   "url": "https://oltreloccidente.org/",
+   "file": "pagine/associazione-oltre-l-occidente-srl-frosinone-programma.txt",
+   "esito": "ok",
+   "caratteri": 7525,
+   "cambiata": true,
+   "eventi_strutturati": 0
+  },
+  {
+   "nome": "Ministero della Cultura – eventi",
+   "url": "https://cultura.gov.it/eventi/cerca-evento",
+   "file": "pagine/ministero-della-cultura-eventi.txt",
+   "esito": "non letta: Error: Page.goto: net::ERR_CONNECTION_TIMED_OUT at https://cultura.gov.it/eventi/cerca-evento",
+   "cambiata": false,
+   "testo": "nessuno"
+  }
+ ],
+ "ticketone": {
+  "gruppi": 4,
+  "ricerca": "per nome «['Frosinone', 'Cassino', 'Alatri', 'Anagni', 'Ceprano', 'Aquino']», provincia FR: 4 gruppi",
+  "abbinamento": "eventi con TicketOne: 4 su 58",
+  "serie_allungate": 0,
+  "link_nuovi": 0,
+  "spettacoli_mancanti": 0
+ },
+ "songkick": {},
+ "errori": [],
+ "ticketone_date_aggiunte": 0,
+ "controllo_ticketone": {
+  "date_in_vendita": 5,
+  "coperte": 5,
+  "date_mancanti": 0,
+  "senza_link_ticketone": 0,
+  "non_in_guida": 0,
+  "mostre_senza_link": 0,
+  "mostre_non_in_guida": 0,
+  "da_controllare": []
+ },
+ "schede_povere": {
+  "scelte": 6,
+  "lette": 6
+ },
+ "tolti_non_spettacoli": 0,
+ "candidati": []
+}
