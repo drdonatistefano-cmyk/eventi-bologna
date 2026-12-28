@@ -65,7 +65,7 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 | — | [Il Tacco di Bacco – spettacoli](https://iltaccodibacco.it/benevento/spettacoli/) | 🟢 dà spettacoli | 1 | 2026-12-28 |  |
 | — | [Mentelocale – agenda della provincia](https://www.mentelocale.it/benevento/) | 🟢 dà spettacoli | 5 | 2026-12-28 |  |
 | Morcone | [Comune di Morcone – agenda](https://comune.morcone.bn.it/vivere-il-comune/eventi/) | 🟢 dà spettacoli | 1 | 2026-12-28 |  |
-| — | [Oooh.events – biglietteria](https://oooh.events/) | 🟡 letta, 0 spettacoli |  | 2026-12-27 |  |
+| — | [Oooh.events – biglietteria](https://oooh.events/) | 🟡 letta, 0 spettacoli |  | 2026-12-28 |  |
 | — | [Il Tacco di Bacco – cabaret](https://iltaccodibacco.it/benevento/cabaret/) | ⚪ in pausa |  | 2026-12-14 |  |
 | — | [Il Tacco di Bacco – danza](https://iltaccodibacco.it/benevento/danza/) | ⚪ in pausa |  | 2026-12-14 |  |
 | — | [Il Tacco di Bacco – jazz](https://iltaccodibacco.it/benevento/jazz/) | ⚪ in pausa |  | 2026-12-14 |  |
@@ -191,7 +191,7 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 | Castellammare di Stabia | [Comune di Castellammare di Stabia – agenda](https://comune.castellammare-di-stabia.napoli.it/vivere-il-comune/eventi/) | 🟢 dà spettacoli | 1 | 2026-12-28 |  |
 | Lacco Ameno | [Comune di Lacco Ameno – agenda](https://comune.laccoameno.na.it/it/eventi) | 🟢 dà spettacoli | 3 | 2026-12-28 |  |
 | Quarto | [Comune di Quarto – agenda](https://comune.quarto.na.it/vivere-il-comune/eventi/) | 🟢 dà spettacoli | 2 | 2026-12-28 |  |
-| — | [Oooh.events – biglietteria](https://oooh.events/) | 🟡 letta, 0 spettacoli |  | 2026-12-27 |  |
+| — | [Oooh.events – biglietteria](https://oooh.events/) | 🟡 letta, 0 spettacoli |  | 2026-12-28 |  |
 | Forio | [Comune di Forio – agenda](https://www.comune.forio.na.it/it-it/vivere-il-comune/eventi/) | 🟡 letta, 0 spettacoli |  | 2026-12-28 |  |
 | Melito di Napoli | [Comune di Melito di Napoli – agenda](https://comune.melito.na.it/vivere-il-comune/eventi/) | 🟡 letta, 0 spettacoli |  | 2026-12-28 |  |
 | Monte di Procida | [Comune di Monte di Procida – agenda](https://www.comune.montediprocida.na.it/it/eventi) | 🟡 letta, 0 spettacoli |  | 2026-12-28 |  |

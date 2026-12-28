@@ -92,9 +92,9 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 | — | [Giornale – firenzetoday.it](https://www.firenzetoday.it/eventi/) | 🟢 dà spettacoli | 29 | 2026-12-28 |  |
 | — | [Il Tacco di Bacco – cabaret](https://iltaccodibacco.it/firenze/cabaret/) | 🟢 dà spettacoli | 5 | 2026-12-28 |  |
 | — | [Il Tacco di Bacco – classica-lirica-sinfonica](https://iltaccodibacco.it/firenze/classica-lirica-sinfonica/) | 🟢 dà spettacoli | 4 | 2026-12-28 |  |
-| — | [Il Tacco di Bacco – concerti](https://iltaccodibacco.it/firenze/concerti/) | 🟢 dà spettacoli | 30 | 2026-12-28 |  |
+| — | [Il Tacco di Bacco – concerti](https://iltaccodibacco.it/firenze/concerti/) | 🟢 dà spettacoli | 32 | 2026-12-28 |  |
 | — | [Il Tacco di Bacco – musical](https://iltaccodibacco.it/firenze/musical/) | 🟢 dà spettacoli | 3 | 2026-12-28 |  |
-| — | [Il Tacco di Bacco – spettacoli](https://iltaccodibacco.it/firenze/spettacoli/) | 🟢 dà spettacoli | 37 | 2026-12-28 |  |
+| — | [Il Tacco di Bacco – spettacoli](https://iltaccodibacco.it/firenze/spettacoli/) | 🟢 dà spettacoli | 38 | 2026-12-28 |  |
 | — | [Xceed – serate e club](https://xceed.me/it/firenze/events) | 🟢 dà spettacoli | 2 | 2026-12-28 |  |
 | Barberino Tavarnelle | [Comune di Barberino Tavarnelle – agenda](https://www.comune.barberinotavarnelle.fi.it/vivere-il-comune/eventi) | 🟢 dà spettacoli | 1 | 2026-12-28 |  |
 | Cerreto Guidi | [Comune di Cerreto Guidi – agenda](https://www.comune.cerreto-guidi.fi.it/it/eventi) | 🟢 dà spettacoli | 1 | 2026-12-28 |  |
@@ -102,7 +102,7 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 | Figline e Incisa Valdarno | [Comune di Figline e Incisa Valdarno – agenda](https://www.comunefiv.it/vivere-il-comune/eventi/) | 🟢 dà spettacoli | 2 | 2026-12-28 |  |
 | Pontassieve | [Comune di Pontassieve – agenda](https://www.comune.pontassieve.fi.it/vivere-il-comune/eventi) | 🟢 dà spettacoli | 11 | 2026-12-28 |  |
 | Vinci | [Comune di Vinci – agenda](https://www.comune.vinci.fi.it/vivere-il-comune/eventi/) | 🟢 dà spettacoli | 3 | 2026-12-28 |  |
-| — | [Oooh.events – biglietteria](https://oooh.events/) | 🟡 letta, 0 spettacoli |  | 2026-12-27 |  |
+| — | [Oooh.events – biglietteria](https://oooh.events/) | 🟡 letta, 0 spettacoli |  | 2026-12-28 |  |
 | Impruneta | [Comune di Impruneta – agenda](https://www.comune.impruneta.fi.it/it/eventi) | 🟡 letta, 0 spettacoli |  | 2026-12-28 |  |
 | Londa | [Comune di Londa – agenda](https://www.comune.londa.fi.it/vivere-il-comune/eventi) | 🟡 letta, 0 spettacoli |  | 2026-12-28 |  |
 | San Casciano in Val di Pesa | [Comune di San Casciano in Val di Pesa – agenda](https://www.comune.san-casciano-val-di-pesa.fi.it/vivere-il-comune/eventi) | 🟡 letta, 0 spettacoli |  | 2026-12-28 |  |
@@ -200,14 +200,14 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 ## Grosseto
 
-12 fonti danno spettacoli su 19.
+10 fonti danno spettacoli su 19.
 
 ### Teatri e luoghi
 
 | comune | fonte | stato | spettacoli | letta il | nota |
 |---|---|---|---|---|---|
 | — | [Teatro Moderno](https://www.teatromodernogrosseto.it/) | 🟢 dà spettacoli | 27 | 2026-12-28 |  |
-| Grosseto | [Teatri di Grosseto – prossimi spettacoli](https://www.teatroindustri.it) | 🟢 dà spettacoli | 10 | 2026-12-28 |  |
+| Grosseto | [Teatri di Grosseto – prossimi spettacoli](https://www.teatroindustri.it) | 🟡 letta, 0 spettacoli |  | 2026-12-28 |  |
 
 ### Agende, giornali e biglietterie
 
@@ -219,7 +219,7 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 | — | [Il Tacco di Bacco – spettacoli](https://iltaccodibacco.it/grosseto/spettacoli/) | 🟢 dà spettacoli | 3 | 2026-12-28 |  |
 | — | [Mentelocale – agenda della provincia](https://www.mentelocale.it/grosseto/) | 🟢 dà spettacoli | 19 | 2026-12-28 |  |
 | — | [Oooh.events – biglietteria](https://oooh.events/) | 🟢 dà spettacoli | 1 | 2026-12-28 |  |
-| Gavorrano | [Comune di Gavorrano – agenda](https://www.comune.gavorrano.gr.it/eventi/) | 🟢 dà spettacoli | 3 | 2026-12-28 |  |
+| Gavorrano | [Comune di Gavorrano – agenda](https://www.comune.gavorrano.gr.it/eventi/) | 🟡 letta, 0 spettacoli |  | 2026-12-28 |  |
 | Monte Argentario | [Comune di Monte Argentario – agenda](https://www.comune.monteargentario.gr.it/it-it/vivere-il-comune/eventi/) | 🟡 letta, 0 spettacoli |  | 2026-12-28 |  |
 | Roccastrada | [Comune di Roccastrada – agenda](https://www.comune.roccastrada.gr.it/it-it/vivere-il-comune/eventi/) | 🟡 letta, 0 spettacoli |  | 2026-12-28 |  |
 | — | [Il Tacco di Bacco – classica-lirica-sinfonica](https://iltaccodibacco.it/grosseto/classica-lirica-sinfonica/) | ⚪ in pausa |  | 2026-12-15 |  |
@@ -310,7 +310,7 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 |---|---|---|---|---|---|
 | Lucca | [Associazione Musicale Lucchese – stagione](https://www.associazionemusicalelucchese.it/stagioni/stagioni-musicali/stagione-dei-concerti/) | 🟢 dà spettacoli | 10 | 2026-12-28 |  |
 | Lucca | [Teatro del Giglio Giacomo Puccini – cartellone](https://www.teatrodelgigliogiacomopuccini.it/it/cartellone/stagione/2026-2027/) | 🟢 dà spettacoli | 17 | 2026-12-28 |  |
-| Pietrasanta | [Teatro Comunale di Pietrasanta – stagione](https://versilianafestival.it/eventi/categoria/teatro-comunale-pietrasanta/) | 🟢 dà spettacoli | 6 | 2026-12-28 |  |
+| Pietrasanta | [Teatro Comunale di Pietrasanta – stagione](https://versilianafestival.it/eventi/categoria/teatro-comunale-pietrasanta/) | 🟢 dà spettacoli | 9 | 2026-12-28 |  |
 | — | [Teatro di San Girolamo](https://www.teatrodelgigliogiacomopuccini.it/it/cartellone/stagione/2023-2024/) | ⚪ in pausa |  | 2026-12-17 |  |
 | Forte dei Marmi | [Villa Bertelli](https://www.villabertelli.it/) | ⚪ in pausa |  | 2026-12-22 |  |
 
@@ -324,7 +324,7 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 | Capannori | [Comune di Capannori – agenda](https://www.comune.capannori.lu.it/vivere-il-comune/eventi/) | 🟢 dà spettacoli | 1 | 2026-12-28 |  |
 | Castiglione di Garfagnana | [Comune di Castiglione di Garfagnana – agenda](https://comune.castiglionedigarfagnana.lu.it/vivere-il-comune/eventi/) | 🟢 dà spettacoli | 2 | 2026-12-28 |  |
 | Porcari | [Comune di Porcari – agenda](https://comune.porcari.lu.it/vivere-il-comune/eventi/) | 🟢 dà spettacoli | 5 | 2026-12-28 |  |
-| — | [Oooh.events – biglietteria](https://oooh.events/) | 🟡 letta, 0 spettacoli |  | 2026-12-27 |  |
+| — | [Oooh.events – biglietteria](https://oooh.events/) | 🟡 letta, 0 spettacoli |  | 2026-12-28 |  |
 | — | [Il Tacco di Bacco – cabaret](https://iltaccodibacco.it/lucca/cabaret/) | ⚪ in pausa |  | 2026-12-15 |  |
 | — | [Il Tacco di Bacco – classica-lirica-sinfonica](https://iltaccodibacco.it/lucca/classica-lirica-sinfonica/) | ⚪ in pausa |  | 2026-12-24 |  |
 | — | [Il Tacco di Bacco – concerti](https://iltaccodibacco.it/lucca/concerti/) | ⚪ in pausa |  | 2026-12-15 |  |
@@ -437,9 +437,9 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 | — | [Xceed – serate e club](https://xceed.me/it/pisa/events) | 🟢 dà spettacoli | 12 | 2026-12-28 |  |
 | Cascina | [Comune di Cascina – agenda](https://www.comune.cascina.pi.it/it/eventi) | 🟢 dà spettacoli | 1 | 2026-12-28 |  |
 | Peccioli | [Comune di Peccioli – agenda](https://www.comune.peccioli.pi.it/eventi) | 🟢 dà spettacoli | 2 | 2026-12-28 |  |
-| Pontedera | [Comune di Pontedera – agenda](https://www.comune.pontedera.pi.it/vivere-il-comune/eventi/) | 🟢 dà spettacoli | 2 | 2026-12-28 |  |
+| Pontedera | [Comune di Pontedera – agenda](https://www.comune.pontedera.pi.it/vivere-il-comune/eventi/) | 🟢 dà spettacoli | 4 | 2026-12-28 |  |
 | San Miniato | [Comune di San Miniato – agenda](http://comune.san-miniato.pi.it/vivere-il-comune/eventi/) | 🟢 dà spettacoli | 1 | 2026-12-28 |  |
-| — | [Oooh.events – biglietteria](https://oooh.events/) | 🟡 letta, 0 spettacoli |  | 2026-12-26 |  |
+| — | [Oooh.events – biglietteria](https://oooh.events/) | 🟡 letta, 0 spettacoli |  | 2026-12-28 |  |
 | — | [Il Tacco di Bacco – cabaret](https://iltaccodibacco.it/pisa/cabaret/) | ⚪ in pausa |  | 2026-12-11 |  |
 | — | [Il Tacco di Bacco – classica-lirica-sinfonica](https://iltaccodibacco.it/pisa/classica-lirica-sinfonica/) | ⚪ in pausa |  | 2026-12-11 |  |
 | — | [Il Tacco di Bacco – danza](https://iltaccodibacco.it/pisa/danza/) | ⚪ in pausa |  | 2026-12-11 |  |

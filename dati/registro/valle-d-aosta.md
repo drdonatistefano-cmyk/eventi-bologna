@@ -4,14 +4,14 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 ## Aosta
 
-5 fonti danno spettacoli su 18.
+7 fonti danno spettacoli su 18.
 
 ### Teatri e luoghi
 
 | comune | fonte | stato | spettacoli | letta il | nota |
 |---|---|---|---|---|---|
 | — | [Il Contato del Canavese – prossimamente in scena](https://www.ilcontato.it/) | 🟢 dà spettacoli | 1 | 2026-12-28 |  |
-| Aosta | [Saison Culturelle](https://www.saisonculturellevda.it/spettacoli/) | 🟡 letta, 0 spettacoli |  | 2026-12-28 |  |
+| Aosta | [Saison Culturelle](https://www.saisonculturellevda.it/spettacoli/) | 🟢 dà spettacoli | 21 | 2026-12-28 |  |
 
 ### Agende, giornali e biglietterie
 
@@ -21,10 +21,10 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 | — | [Il Tacco di Bacco – spettacoli](https://iltaccodibacco.it/aosta/spettacoli/) | 🟢 dà spettacoli | 3 | 2026-12-28 |  |
 | — | [Mentelocale – agenda della provincia](https://www.mentelocale.it/aosta/) | 🟢 dà spettacoli | 1 | 2026-12-28 |  |
 | Châtillon | [Comune di Châtillon – agenda](https://www.comune.chatillon.ao.it/vivere-il-comune/eventi/) | 🟢 dà spettacoli | 1 | 2026-12-28 |  |
+| Saint-Christophe | [Comune di Saint-Christophe – agenda](https://comune.saint-christophe.ao.it/vivere-il-comune/eventi) | 🟢 dà spettacoli | 2 | 2026-12-28 |  |
 | — | [Oooh.events – biglietteria](https://oooh.events/) | 🟡 letta, 0 spettacoli |  | 2026-12-28 |  |
 | Chamois | [Comune di Chamois – agenda](https://www.comune.chamois.ao.it/it-it/appuntamenti) | 🟡 letta, 0 spettacoli |  | 2026-12-28 |  |
 | Issogne | [Comune di Issogne – agenda](https://www.comune.issogne.ao.it/it-it/vivere-il-comune/eventi/) | 🟡 letta, 0 spettacoli |  | 2026-12-28 |  |
-| Saint-Christophe | [Comune di Saint-Christophe – agenda](https://comune.saint-christophe.ao.it/vivere-il-comune/eventi) | 🟡 letta, 0 spettacoli |  | 2026-12-28 |  |
 | Saint-Rhémy-en-Bosses | [Comune di Saint-Rhémy-en-Bosses – agenda](https://www.comune.saintrhemyenbosses.ao.it/it-it/vivere-il-comune/eventi/) | 🟡 letta, 0 spettacoli |  | 2026-12-28 |  |
 | — | [Il Tacco di Bacco – cabaret](https://iltaccodibacco.it/aosta/cabaret/) | ⚪ in pausa |  | 2026-12-15 |  |
 | — | [Il Tacco di Bacco – classica-lirica-sinfonica](https://iltaccodibacco.it/aosta/classica-lirica-sinfonica/) | ⚪ in pausa |  | 2026-12-15 |  |

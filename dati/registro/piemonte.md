@@ -63,18 +63,18 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 ## Asti
 
-16 fonti danno spettacoli su 23.
+14 fonti danno spettacoli su 23.
 
 ### Teatri e luoghi
 
 | comune | fonte | stato | spettacoli | letta il | nota |
 |---|---|---|---|---|---|
-| Asti | [Teatro Alfieri di Asti – calendario](https://www.teatroalfieriasti.it/events/) | 🟢 dà spettacoli | 10 | 2026-12-28 |  |
 | Asti | [Teatro Alfieri di Asti – stagione](https://www.comune.asti.it/novita/comunicati/stagione-teatrale-20262027-teatro-alfieri) | 🟢 dà spettacoli | 11 | 2026-12-28 |  |
-| Asti | [Teatro Vittorio Alfieri](https://www.teatroalfieriasti.it) | 🟢 dà spettacoli | 16 | 2026-12-28 |  |
 | Canelli | [Canelli in Teatro – stagione](https://www.canellieventi.it/eventi/cultura-e-teatro/) | 🟢 dà spettacoli | 11 | 2026-12-28 |  |
 | Moncalvo | [Teatro Civico di Moncalvo – stagione](https://www.comune.moncalvo.at.it/it/news/124990/stagione-teatrale-2026-2027-teatro-civico-di-moncalvo) | 🟢 dà spettacoli | 9 | 2026-12-28 |  |
 | San Damiano d'Asti | [Foro Boario di San Damiano d'Asti – stagione](https://www.visitlmr.it/it/eventi/calendario-eventi/monferrato/dicembre/stagione-teatrale-2026-2027-san-damiano-d-asti) | 🟢 dà spettacoli | 4 | 2026-12-28 |  |
+| Asti | [Teatro Alfieri di Asti – calendario](https://www.teatroalfieriasti.it/events/) | 🟡 letta, 0 spettacoli |  | 2026-12-28 |  |
+| Asti | [Teatro Vittorio Alfieri](https://www.teatroalfieriasti.it) | 🟡 letta, 0 spettacoli |  | 2026-12-28 |  |
 
 ### Agende, giornali e biglietterie
 
@@ -116,14 +116,14 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 ## Biella
 
-6 fonti danno spettacoli su 16.
+7 fonti danno spettacoli su 16.
 
 ### Teatri e luoghi
 
 | comune | fonte | stato | spettacoli | letta il | nota |
 |---|---|---|---|---|---|
 | — | [Il Contato del Canavese – prossimamente in scena](https://www.ilcontato.it/) | 🟢 dà spettacoli | 5 | 2026-12-28 |  |
-| Vigliano Biellese | [Cineteatro Erios](https://comune.vigliano.bi.it/it-it/appuntamenti) | 🔴 errore |  | 2026-12-17 | errore: 'list' object has no attribute ' |
+| Vigliano Biellese | [Cineteatro Erios](https://comune.vigliano.bi.it/it-it/appuntamenti) | 🟢 dà spettacoli | 4 | 2026-12-28 |  |
 
 ### Agende, giornali e biglietterie
 
@@ -287,7 +287,7 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 ## Torino
 
-48 fonti danno spettacoli su 91.
+49 fonti danno spettacoli su 91.
 
 ### Teatri e luoghi
 
@@ -332,8 +332,8 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 | — | [Il Tacco di Bacco – jazz](https://iltaccodibacco.it/torino/jazz/) | 🟢 dà spettacoli | 2 | 2026-12-28 |  |
 | — | [Il Tacco di Bacco – musical](https://iltaccodibacco.it/torino/musical/) | 🟢 dà spettacoli | 3 | 2026-12-28 |  |
 | — | [Il Tacco di Bacco – nightlife](https://iltaccodibacco.it/torino/nightlife/) | 🟢 dà spettacoli | 4 | 2026-12-28 |  |
-| — | [Il Tacco di Bacco – spettacoli](https://iltaccodibacco.it/torino/spettacoli/) | 🟢 dà spettacoli | 48 | 2026-12-28 |  |
-| — | [Oooh.events – biglietteria](https://oooh.events/) | 🟢 dà spettacoli | 1 | 2026-12-28 |  |
+| — | [Il Tacco di Bacco – spettacoli](https://iltaccodibacco.it/torino/spettacoli/) | 🟢 dà spettacoli | 49 | 2026-12-28 |  |
+| — | [Oooh.events – biglietteria](https://oooh.events/) | 🟢 dà spettacoli | 2 | 2026-12-28 |  |
 | — | [Xceed – serate e club](https://xceed.me/it/torino/events) | 🟢 dà spettacoli | 33 | 2026-12-28 |  |
 | Almese | [Comune di Almese – agenda](https://comune.almese.to.it/vivere-il-comune/eventi/) | 🟢 dà spettacoli | 2 | 2026-12-28 |  |
 | Bardonecchia | [Comune di Bardonecchia – agenda](https://comune.bardonecchia.to.it/vivere-il-comune/eventi/) | 🟢 dà spettacoli | 1 | 2026-12-28 |  |
@@ -342,6 +342,7 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 | Chivasso | [Comune di Chivasso – agenda](https://www.comune.chivasso.to.it/it/eventi) | 🟢 dà spettacoli | 1 | 2026-12-28 |  |
 | Mathi | [Comune di Mathi – agenda](https://comune.mathi.to.it/vivere-il-comune/eventi/) | 🟢 dà spettacoli | 1 | 2026-12-28 |  |
 | Pino Torinese | [Comune di Pino Torinese – agenda](https://comune.pinotorinese.to.it/vivere-il-comune/eventi/) | 🟢 dà spettacoli | 5 | 2026-12-28 |  |
+| Salbertrand | [Comune di Salbertrand – agenda](https://comune.salbertrand.to.it/vivere-il-comune/eventi/) | 🟢 dà spettacoli | 1 | 2026-12-28 |  |
 | San Benigno Canavese | [Comune di San Benigno Canavese – agenda](https://comune.sanbenignocanavese.to.it/vivere-il-comune/eventi/) | 🟢 dà spettacoli | 2 | 2026-12-28 |  |
 | Alpignano | [Comune di Alpignano – agenda](https://www.comune.alpignano.to.it/it-it/vivere-il-comune/eventi/) | 🟡 letta, 0 spettacoli |  | 2026-12-28 |  |
 | Baldissero Torinese | [Comune di Baldissero Torinese – agenda](https://comune.baldisserotorinese.to.it/vivere-il-comune/eventi/) | 🟡 letta, 0 spettacoli |  | 2026-12-28 |  |
@@ -370,7 +371,6 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 | Reano | [Comune di Reano – agenda](https://www.comune.reano.to.it/it-it/vivere-il-comune/eventi/) | 🟡 letta, 0 spettacoli |  | 2026-12-28 |  |
 | Rivara | [Comune di Rivara – agenda](https://www.comune.rivara.to.it/it-it/vivere-il-comune/eventi/) | 🟡 letta, 0 spettacoli |  | 2026-12-28 |  |
 | Rivarolo Canavese | [Comune di Rivarolo Canavese – agenda](https://www.rivarolocanavese.it/it-it/vivere-il-comune/eventi/) | 🟡 letta, 0 spettacoli |  | 2026-12-28 |  |
-| Salbertrand | [Comune di Salbertrand – agenda](https://comune.salbertrand.to.it/vivere-il-comune/eventi/) | 🟡 letta, 0 spettacoli |  | 2026-12-28 |  |
 | San Francesco al Campo | [Comune di San Francesco al Campo – agenda](https://www.comune.sanfrancescoalcampo.to.it/it-it/vivere-il-comune/eventi/) | 🟡 letta, 0 spettacoli |  | 2026-12-28 |  |
 | San Giorgio Canavese | [Comune di San Giorgio Canavese – agenda](https://www.comune.sangiorgiocanavese.to.it/it-it/vivere-il-comune/eventi/) | 🟡 letta, 0 spettacoli |  | 2026-12-28 |  |
 | Sauze d'Oulx | [Comune di Sauze d'Oulx – agenda](https://www.comune.sauzedoulx.to.it/it-it/vivere-il-comune/eventi) | 🟡 letta, 0 spettacoli |  | 2026-12-28 |  |

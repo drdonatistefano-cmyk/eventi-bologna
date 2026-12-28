@@ -35,7 +35,7 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 | — | [Ticket Italia – biglietti](https://shop.ticketitalia.com/) | 🟢 dà spettacoli | 46 | 2026-12-28 |  |
 | — | [Xceed – serate e club](https://xceed.me/it/perugia/events) | 🟢 dà spettacoli | 2 | 2026-12-28 |  |
 | Marsciano | [Comune di Marsciano – agenda](https://www.comune.marsciano.pg.it/it/events) | 🟢 dà spettacoli | 1 | 2026-12-28 |  |
-| Spoleto | [Comune di Spoleto – agenda](https://www.comune.spoleto.pg.it/it/eventi) | 🟢 dà spettacoli | 2 | 2026-12-28 |  |
+| Spoleto | [Comune di Spoleto – agenda](https://www.comune.spoleto.pg.it/it/eventi) | 🟢 dà spettacoli | 3 | 2026-12-28 |  |
 | — | [Oooh.events – biglietteria](https://oooh.events/) | 🟡 letta, 0 spettacoli |  | 2026-12-28 |  |
 | — | [Giornale – perugiatoday.it](https://www.perugiatoday.it/eventi/) | ⚪ in pausa |  | 2026-12-25 |  |
 | — | [Il Tacco di Bacco – classica-lirica-sinfonica](https://iltaccodibacco.it/perugia/classica-lirica-sinfonica/) | ⚪ in pausa |  | 2026-12-12 |  |

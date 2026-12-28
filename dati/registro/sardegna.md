@@ -27,7 +27,7 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 |---|---|---|---|---|---|
 | — | [Giornale – cagliaritoday.it](https://www.cagliaritoday.it/eventi/) | 🟢 dà spettacoli | 2 | 2026-12-28 |  |
 | — | [Il Tacco di Bacco – cabaret](https://iltaccodibacco.it/cagliari/cabaret/) | 🟢 dà spettacoli | 3 | 2026-12-28 |  |
-| — | [Il Tacco di Bacco – concerti](https://iltaccodibacco.it/cagliari/concerti/) | 🟢 dà spettacoli | 8 | 2026-12-28 |  |
+| — | [Il Tacco di Bacco – concerti](https://iltaccodibacco.it/cagliari/concerti/) | 🟢 dà spettacoli | 9 | 2026-12-28 |  |
 | — | [Il Tacco di Bacco – spettacoli](https://iltaccodibacco.it/cagliari/spettacoli/) | 🟢 dà spettacoli | 11 | 2026-12-28 |  |
 | — | [Mentelocale – agenda della provincia](https://www.mentelocale.it/cagliari/) | 🟢 dà spettacoli | 35 | 2026-12-28 |  |
 | — | [Songkick – concerti](https://www.songkick.com/metro-areas/30290-italy-cagliari) | 🟢 dà spettacoli | 10 | 2026-12-28 |  |
@@ -56,7 +56,7 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 ## Nuoro
 
-4 fonti danno spettacoli su 16.
+3 fonti danno spettacoli su 16.
 
 ### Teatri e luoghi
 
@@ -69,7 +69,7 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 | comune | fonte | stato | spettacoli | letta il | nota |
 |---|---|---|---|---|---|
-| — | [CeDAC – circuito della Sardegna](https://www.cedacsardegna.it/wp-json/wp/v2/posts?per_page=100&after=2026-06-15T00:00:00&_fields=link,date,title,content) | 🟢 dà spettacoli | 36 | 2026-12-28 |  |
+| — | [CeDAC – circuito della Sardegna](https://www.cedacsardegna.it/wp-json/wp/v2/posts?per_page=100&after=2026-06-15T00:00:00&_fields=link,date,title,content) | 🟡 letta, 0 spettacoli |  | 2026-12-28 |  |
 
 ### Agende, giornali e biglietterie
 

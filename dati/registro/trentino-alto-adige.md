@@ -4,16 +4,16 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 ## Bolzano
 
-9 fonti danno spettacoli su 17.
+7 fonti danno spettacoli su 17.
 
 ### Teatri e luoghi
 
 | comune | fonte | stato | spettacoli | letta il | nota |
 |---|---|---|---|---|---|
-| Dobbiaco | [Centro culturale Euregio Dobbiaco – concerti](https://www.kulturzentrum-toblach.eu/it/programma-culturale/festival-dolomites-1245.html) | 🟢 dà spettacoli | 6 | 2026-12-28 |  |
 | Laives | [Teatro delle Muse di Laives – rassegna](https://www.teatrodellemusepineta.it/date/127/27%5E_RASSEGNA_TEATRALE_-_TATRO_IN_PIMETA_2026-27.html) | 🟢 dà spettacoli | 4 | 2026-12-28 |  |
-| Marlengo | [Nörder's Musikantenstadl](https://musikantenstadl.it) | 🟢 dà spettacoli | 2 | 2026-12-28 |  |
 | Senales | [archeoParc val Senales](https://www.archeoparc.it/?ical=1) | 🟢 dà spettacoli | 30 | 2026-12-28 |  |
+| Dobbiaco | [Centro culturale Euregio Dobbiaco – concerti](https://www.kulturzentrum-toblach.eu/it/programma-culturale/festival-dolomites-1245.html) | 🟡 letta, 0 spettacoli |  | 2026-12-28 |  |
+| Marlengo | [Nörder's Musikantenstadl](https://musikantenstadl.it) | 🟡 letta, 0 spettacoli |  | 2026-12-28 |  |
 | Fiè allo Sciliar | [Stanglerhof](https://www.stanglerhof.bz.it/de/events) | ⚪ in pausa |  | 2026-12-17 |  |
 
 ### Circuiti regionali
@@ -93,7 +93,7 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 | comune | fonte | stato | spettacoli | letta il | nota |
 |---|---|---|---|---|---|
 | — | [Il Tacco di Bacco – cabaret](https://iltaccodibacco.it/trento/cabaret/) | 🟢 dà spettacoli | 1 | 2026-12-28 |  |
-| — | [Il Tacco di Bacco – concerti](https://iltaccodibacco.it/trento/concerti/) | 🟢 dà spettacoli | 8 | 2026-12-28 |  |
+| — | [Il Tacco di Bacco – concerti](https://iltaccodibacco.it/trento/concerti/) | 🟢 dà spettacoli | 9 | 2026-12-28 |  |
 | — | [Il Tacco di Bacco – spettacoli](https://iltaccodibacco.it/trento/spettacoli/) | 🟢 dà spettacoli | 17 | 2026-12-28 |  |
 | — | [Oooh.events – biglietteria](https://oooh.events/) | 🟢 dà spettacoli | 2 | 2026-12-28 |  |
 | — | [Songkick – concerti](https://www.songkick.com/metro-areas/30380-italy-trento) | 🟢 dà spettacoli | 19 | 2026-12-28 |  |

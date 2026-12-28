@@ -23,7 +23,7 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 | — | [Mentelocale – agenda della provincia](https://www.mentelocale.it/frosinone/) | 🟢 dà spettacoli | 2 | 2026-12-28 |  |
 | — | [Visit Lazio – eventi della regione](https://www.visitlazio.com/eventi/) | 🟢 dà spettacoli | 2 | 2026-12-28 |  |
 | Colfelice | [Comune di Colfelice – agenda](https://comune.colfelice.fr.it/vivere-il-comune/eventi/) | 🟢 dà spettacoli | 1 | 2026-12-28 |  |
-| — | [Oooh.events – biglietteria](https://oooh.events/) | 🟡 letta, 0 spettacoli |  | 2026-12-27 |  |
+| — | [Oooh.events – biglietteria](https://oooh.events/) | 🟡 letta, 0 spettacoli |  | 2026-12-28 |  |
 | Cassino | [Comune di Cassino – agenda](https://www.comune.cassino.fr.it/it-it/vivere-il-comune/eventi/) | 🟡 letta, 0 spettacoli |  | 2026-12-28 |  |
 | — | [Il Tacco di Bacco – classica-lirica-sinfonica](https://iltaccodibacco.it/frosinone/classica-lirica-sinfonica/) | ⚪ in pausa |  | 2026-12-15 |  |
 | — | [Il Tacco di Bacco – concerti](https://iltaccodibacco.it/frosinone/concerti/) | ⚪ in pausa |  | 2026-12-15 |  |
@@ -100,7 +100,7 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 ## Rieti
 
-8 fonti danno spettacoli su 15.
+9 fonti danno spettacoli su 15.
 
 ### Circuiti regionali
 
@@ -116,10 +116,10 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 | — | [Il Tacco di Bacco – concerti](https://iltaccodibacco.it/rieti/concerti/) | 🟢 dà spettacoli | 2 | 2026-12-28 |  |
 | — | [Il Tacco di Bacco – spettacoli](https://iltaccodibacco.it/rieti/spettacoli/) | 🟢 dà spettacoli | 3 | 2026-12-28 |  |
 | — | [Mentelocale – agenda della provincia](https://www.mentelocale.it/rieti/) | 🟢 dà spettacoli | 1 | 2026-12-28 |  |
+| — | [Oooh.events – biglietteria](https://oooh.events/) | 🟢 dà spettacoli | 1 | 2026-12-28 |  |
 | — | [Visit Lazio – eventi della regione](https://www.visitlazio.com/eventi/) | 🟢 dà spettacoli | 13 | 2026-12-28 |  |
 | Borbona | [Comune di Borbona – agenda](https://www.comune.borbona.rieti.it/it/eventi) | 🟢 dà spettacoli | 2 | 2026-12-28 |  |
 | Nespolo | [Comune di Nespolo – agenda](https://www.comune.nespolo.ri.it/it/eventi) | 🟢 dà spettacoli | 1 | 2026-12-28 |  |
-| — | [Oooh.events – biglietteria](https://oooh.events/) | 🟡 letta, 0 spettacoli |  | 2026-12-28 |  |
 | — | [Il Tacco di Bacco – classica-lirica-sinfonica](https://iltaccodibacco.it/rieti/classica-lirica-sinfonica/) | ⚪ in pausa |  | 2026-12-15 |  |
 | — | [Il Tacco di Bacco – danza](https://iltaccodibacco.it/rieti/danza/) | ⚪ in pausa |  | 2026-12-16 |  |
 | — | [Il Tacco di Bacco – jazz](https://iltaccodibacco.it/rieti/jazz/) | ⚪ in pausa |  | 2026-12-15 |  |
@@ -158,7 +158,7 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 | Roma | [Spazio Diamante – stagione](https://www.spaziodiamante.it) | 🟢 dà spettacoli | 8 | 2026-12-28 |  |
 | Roma | [Spazio Rossellini](https://www.spaziorossellini.it) | 🟢 dà spettacoli | 9 | 2026-12-28 |  |
 | Roma | [Teatro Ambra Jovinelli – stagione in corso](https://www.ambrajovinelli.org/category/stagione-in-corso/) | 🟢 dà spettacoli | 10 | 2026-12-28 |  |
-| Roma | [Teatro Brancaccio](https://teatrobrancaccio.it/stagione-sezione/stagione-2026-2027/) | 🟢 dà spettacoli | 7 | 2026-12-28 |  |
+| Roma | [Teatro Brancaccio](https://teatrobrancaccio.it/stagione-sezione/stagione-2026-2027/) | 🟢 dà spettacoli | 8 | 2026-12-28 |  |
 | Roma | [Teatro Cometa Off – stagione](https://www.cometaoff.it) | 🟢 dà spettacoli | 6 | 2026-12-28 |  |
 | Roma | [Teatro Golden – stagione](https://www.teatrogolden.it/) | 🟢 dà spettacoli | 7 | 2026-12-28 |  |
 | Roma | [Teatro Le Maschere – cartellone](https://www.teatrolemaschere.it/) | 🟢 dà spettacoli | 3 | 2026-12-28 |  |
@@ -176,7 +176,7 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 | Roma | [Teatro dell'Opera di Roma](https://www.operaroma.it/) | 🟢 dà spettacoli | 20 | 2026-12-28 |  |
 | Roma | [Teatro de’ Servi – stagione](https://teatroservi.it/prosa/stagione-de-servi-2026-27) | 🟢 dà spettacoli | 14 | 2026-12-28 |  |
 | Roma | [Teatro di Documenti – calendario](https://www.teatrodidocumenti.org) | 🟢 dà spettacoli | 20 | 2026-12-28 |  |
-| Roma | [Teatro di Roma – altre sale](https://www.teatrodiroma.net) | 🟢 dà spettacoli | 2 | 2026-12-28 |  |
+| Roma | [Teatro di Roma – altre sale](https://www.teatrodiroma.net) | 🟢 dà spettacoli | 3 | 2026-12-28 |  |
 | Roma | [Teatro di Roma – stagione](https://www.teatrodiroma.net/spettacoli/il-teatro-e-vita-la-stagione-2026-2027-del-teatro-di-roma/teatro-argentina/) | 🟢 dà spettacoli | 5 | 2026-12-28 |  |
 | Roma | [Teatrosophia – stagione](https://teatrosophia.it/index.php/le-stagioni/2026-2027) | 🟢 dà spettacoli | 12 | 2026-12-28 |  |
 | Roma | [The Cotton Club](https://www.romaaccommodation.com/it/cottonclubroma/) | 🟢 dà spettacoli | 2 | 2026-12-28 |  |
@@ -216,11 +216,11 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 | — | [Il Tacco di Bacco – musical](https://iltaccodibacco.it/roma/musical/) | 🟢 dà spettacoli | 6 | 2026-12-28 |  |
 | — | [Il Tacco di Bacco – nightlife](https://iltaccodibacco.it/roma/nightlife/) | 🟢 dà spettacoli | 2 | 2026-12-28 |  |
 | — | [Il Tacco di Bacco – spettacoli](https://iltaccodibacco.it/roma/spettacoli/) | 🟢 dà spettacoli | 55 | 2026-12-28 |  |
-| — | [Oooh.events – biglietteria](https://oooh.events/) | 🟢 dà spettacoli | 2 | 2026-12-28 |  |
-| — | [Visit Lazio – eventi della regione](https://www.visitlazio.com/eventi/) | 🟢 dà spettacoli | 1 | 2026-12-28 |  |
+| — | [Oooh.events – biglietteria](https://oooh.events/) | 🟢 dà spettacoli | 1 | 2026-12-28 |  |
+| — | [Visit Lazio – eventi della regione](https://www.visitlazio.com/eventi/) | 🟢 dà spettacoli | 2 | 2026-12-28 |  |
 | — | [Xceed – serate e club](https://xceed.me/it/roma/events) | 🟢 dà spettacoli | 31 | 2026-12-28 |  |
 | — | [Zero – agenda](https://zero.eu/it/roma/eventi/) | 🟢 dà spettacoli | 9 | 2026-12-28 |  |
-| Albano Laziale | [Comune di Albano Laziale – agenda](https://comune.albanolaziale.rm.it/vivere-il-comune/eventi/) | 🟢 dà spettacoli | 10 | 2026-12-28 |  |
+| Albano Laziale | [Comune di Albano Laziale – agenda](https://comune.albanolaziale.rm.it/vivere-il-comune/eventi/) | 🟢 dà spettacoli | 11 | 2026-12-28 |  |
 | Ciampino | [Comune di Ciampino – agenda](https://www.comune.ciampino.roma.it/it/eventi) | 🟢 dà spettacoli | 2 | 2026-12-28 |  |
 | Fonte Nuova | [Comune di Fonte Nuova – agenda](https://comune.fontenuova.rm.it/vivere-il-comune/eventi/) | 🟢 dà spettacoli | 1 | 2026-12-28 |  |
 | Palestrina | [Comune di Palestrina – agenda](https://www.comune.palestrina.rm.it/it/eventi) | 🟢 dà spettacoli | 1 | 2026-12-28 |  |
@@ -373,7 +373,7 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 | comune | fonte | stato | spettacoli | letta il | nota |
 |---|---|---|---|---|---|
 | — | [Il Tacco di Bacco – cabaret](https://iltaccodibacco.it/viterbo/cabaret/) | 🟢 dà spettacoli | 1 | 2026-12-28 |  |
-| — | [Visit Lazio – eventi della regione](https://www.visitlazio.com/eventi/) | 🟢 dà spettacoli | 26 | 2026-12-28 |  |
+| — | [Visit Lazio – eventi della regione](https://www.visitlazio.com/eventi/) | 🟢 dà spettacoli | 27 | 2026-12-28 |  |
 | — | [Xceed – serate e club](https://xceed.me/it/viterbo/events) | 🟢 dà spettacoli | 3 | 2026-12-28 |  |
 | Bagnoregio | [Comune di Bagnoregio – agenda](https://www.comune.bagnoregio.vt.it/it/eventi) | 🟢 dà spettacoli | 1 | 2026-12-28 |  |
 | Capranica | [Comune di Capranica – agenda](https://comune.capranica.vt.it/vivere-il-comune/eventi/) | 🟢 dà spettacoli | 1 | 2026-12-28 |  |

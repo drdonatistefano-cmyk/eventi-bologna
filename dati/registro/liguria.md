@@ -11,7 +11,7 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 | comune | fonte | stato | spettacoli | letta il | nota |
 |---|---|---|---|---|---|
 | — | [Teatro Nazionale di Genova – stagione](https://www.teatronazionalegenova.it/stagione-2026-2027/) | 🟢 dà spettacoli | 55 | 2026-12-28 |  |
-| Camogli | [Teatro Sociale](https://www.teatrosocialecamogli.it) | 🟢 dà spettacoli | 19 | 2026-12-28 |  |
+| Camogli | [Teatro Sociale](https://www.teatrosocialecamogli.it) | 🟢 dà spettacoli | 21 | 2026-12-28 |  |
 | Cicagna | [Teatro di Cicagna – stagione](https://www.teatrodicicagna.it/stagione-2026-2027/) | 🟢 dà spettacoli | 12 | 2026-12-28 |  |
 | Genova | [Crazy Bull](https://www.crazybullgenova.it/) | 🟢 dà spettacoli | 2 | 2026-12-28 |  |
 | Genova | [Teatro Carlo Felice – cartellone](https://www.carlofelice.it/) | 🟢 dà spettacoli | 8 | 2026-12-28 |  |
@@ -31,12 +31,12 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 | — | [Giornale – genovatoday.it](https://www.genovatoday.it/eventi/) | 🟢 dà spettacoli | 4 | 2026-12-28 |  |
 | — | [Il Tacco di Bacco – cabaret](https://iltaccodibacco.it/genova/cabaret/) | 🟢 dà spettacoli | 5 | 2026-12-28 |  |
 | — | [Il Tacco di Bacco – classica-lirica-sinfonica](https://iltaccodibacco.it/genova/classica-lirica-sinfonica/) | 🟢 dà spettacoli | 2 | 2026-12-28 |  |
-| — | [Il Tacco di Bacco – concerti](https://iltaccodibacco.it/genova/concerti/) | 🟢 dà spettacoli | 18 | 2026-12-28 |  |
+| — | [Il Tacco di Bacco – concerti](https://iltaccodibacco.it/genova/concerti/) | 🟢 dà spettacoli | 19 | 2026-12-28 |  |
 | — | [Il Tacco di Bacco – spettacoli](https://iltaccodibacco.it/genova/spettacoli/) | 🟢 dà spettacoli | 30 | 2026-12-28 |  |
-| — | [Xceed – serate e club](https://xceed.me/it/genova/events) | 🟢 dà spettacoli | 3 | 2026-12-28 |  |
+| — | [Xceed – serate e club](https://xceed.me/it/genova/events) | 🟢 dà spettacoli | 4 | 2026-12-28 |  |
 | Chiavari | [Comune di Chiavari – agenda](https://www.comune.chiavari.ge.it/it/eventi) | 🟢 dà spettacoli | 5 | 2026-12-28 |  |
 | Coreglia Ligure | [Comune di Coreglia Ligure – agenda](https://www.comune.coreglialigure.ge.it/vivere-il-comune/eventi/) | 🟢 dà spettacoli | 2 | 2026-12-28 |  |
-| — | [Oooh.events – biglietteria](https://oooh.events/) | 🟡 letta, 0 spettacoli |  | 2026-12-27 |  |
+| — | [Oooh.events – biglietteria](https://oooh.events/) | 🟡 letta, 0 spettacoli |  | 2026-12-28 |  |
 | Zoagli | [Comune di Zoagli – agenda](https://www.comune.zoagli.ge.it/it/eventi) | 🟡 letta, 0 spettacoli |  | 2026-12-28 |  |
 | — | [Il Tacco di Bacco – danza](https://iltaccodibacco.it/genova/danza/) | ⚪ in pausa |  | 2026-12-11 |  |
 | — | [Il Tacco di Bacco – jazz](https://iltaccodibacco.it/genova/jazz/) | ⚪ in pausa |  | 2026-12-11 |  |

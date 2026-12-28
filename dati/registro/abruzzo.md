@@ -4,15 +4,15 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 ## Chieti
 
-10 fonti danno spettacoli su 22.
+8 fonti danno spettacoli su 22.
 
 ### Teatri e luoghi
 
 | comune | fonte | stato | spettacoli | letta il | nota |
 |---|---|---|---|---|---|
-| Chieti | [Teatro Marrucino](https://www.teatromarrucino.eu) | 🟢 dà spettacoli | 22 | 2026-12-28 |  |
-| Chieti | [Teatro Marrucino – prosa](https://www.teatromarrucino.eu/stagione-di-prosa/) | 🟢 dà spettacoli | 9 | 2026-12-28 |  |
 | Vasto | [Teatro Rossetti di Vasto – cartellone](https://teatrorossetti.it/cartellone-eventi/) | 🟢 dà spettacoli | 15 | 2026-12-28 |  |
+| Chieti | [Teatro Marrucino](https://www.teatromarrucino.eu) | 🟡 letta, 0 spettacoli |  | 2026-12-28 |  |
+| Chieti | [Teatro Marrucino – prosa](https://www.teatromarrucino.eu/stagione-di-prosa/) | 🟡 letta, 0 spettacoli |  | 2026-12-28 |  |
 | Chieti | [New Gilda](https://www.newgilda.it/) | ⚪ in pausa |  | 2026-12-17 |  |
 | Tornareccio | [Invizin](https://invizin.it/calendar/) | ⚪ in pausa |  | 2026-12-17 |  |
 
@@ -58,7 +58,7 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 ## L'Aquila
 
-10 fonti danno spettacoli su 22.
+6 fonti danno spettacoli su 22.
 
 ### Teatri e luoghi
 
@@ -67,8 +67,8 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 | — | [Società dei Concerti Barattelli – prossimi eventi](https://barattelli.it/ente/) | 🟢 dà spettacoli | 9 | 2026-12-28 |  |
 | Aielli | [Planetario Torre delle Stelle](https://www.torredellestelleaielli.it/?ical=1) | 🟢 dà spettacoli | 5 | 2026-12-28 |  |
 | Avezzano | [Teatro Off Limits di Avezzano – stagione](https://www.i-ticket.it/teatro-off-limits-avezzano-eventi-prosa-biglietteria) | 🟢 dà spettacoli | 8 | 2026-12-28 |  |
-| Avezzano | [Teatro dei Marsi](https://www.harmonianovissima.it) | 🟢 dà spettacoli | 7 | 2026-12-28 |  |
-| L'Aquila | [Solisti Aquilani – Musica per la città](https://www.solistiaquilani.it/mxc-musica-per-la-citta/) | 🟢 dà spettacoli | 11 | 2026-12-28 |  |
+| Avezzano | [Teatro dei Marsi](https://www.harmonianovissima.it) | 🟡 letta, 0 spettacoli |  | 2026-12-28 |  |
+| L'Aquila | [Solisti Aquilani – Musica per la città](https://www.solistiaquilani.it/mxc-musica-per-la-citta/) | 🟡 letta, 0 spettacoli |  | 2026-12-28 |  |
 | San Demetrio ne' Vestini | [Spazio Nobelperlapace](https://www.artiespettacolo.org/chi-siamo/) | ⚪ in pausa |  | 2026-12-17 |  |
 
 ### Agende, giornali e biglietterie
@@ -76,9 +76,9 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 | comune | fonte | stato | spettacoli | letta il | nota |
 |---|---|---|---|---|---|
 | — | [Mentelocale – agenda della provincia](https://www.mentelocale.it/laquila/) | 🟢 dà spettacoli | 1 | 2026-12-28 |  |
-| Gioia dei Marsi | [Comune di Gioia dei Marsi – agenda](https://comune.gioiadeimarsi.aq.it/vivere-il-comune/eventi/) | 🟢 dà spettacoli | 2 | 2026-12-28 |  |
-| Ovindoli | [Comune di Ovindoli – agenda](https://www.comune.ovindoli.aq.it/vivere-il-comune/eventi/) | 🟢 dà spettacoli | 6 | 2026-12-28 |  |
 | — | [Oooh.events – biglietteria](https://oooh.events/) | 🟡 letta, 0 spettacoli |  | 2026-12-28 |  |
+| Gioia dei Marsi | [Comune di Gioia dei Marsi – agenda](https://comune.gioiadeimarsi.aq.it/vivere-il-comune/eventi/) | 🟡 letta, 0 spettacoli |  | 2026-12-28 |  |
+| Ovindoli | [Comune di Ovindoli – agenda](https://www.comune.ovindoli.aq.it/vivere-il-comune/eventi/) | 🟡 letta, 0 spettacoli |  | 2026-12-28 |  |
 | Rivisondoli | [Comune di Rivisondoli – agenda](http://comune.rivisondoli.aq.it/vivere-il-comune/eventi/) | 🟡 letta, 0 spettacoli |  | 2026-12-28 |  |
 | — | [Il Tacco di Bacco – cabaret](https://iltaccodibacco.it/l-aquila/cabaret/) | ⚪ in pausa |  | 2026-12-15 |  |
 | — | [Il Tacco di Bacco – classica-lirica-sinfonica](https://iltaccodibacco.it/l-aquila/classica-lirica-sinfonica/) | ⚪ in pausa |  | 2026-12-15 |  |

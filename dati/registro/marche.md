@@ -39,7 +39,7 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 | Filottrano | [Comune di Filottrano – agenda](https://www.comune.filottrano.an.it/it/eventi) | 🟢 dà spettacoli | 1 | 2026-12-28 |  |
 | Morro d'Alba | [Comune di Morro d'Alba – agenda](https://www.comune.morrodalba.an.it/it/eventi) | 🟢 dà spettacoli | 4 | 2026-12-28 |  |
 | Senigallia | [Comune di Senigallia – agenda](https://www.comune.senigallia.an.it/vivere-il-comune/eventi/) | 🟢 dà spettacoli | 3 | 2026-12-28 |  |
-| — | [Oooh.events – biglietteria](https://oooh.events/) | 🟡 letta, 0 spettacoli |  | 2026-12-27 |  |
+| — | [Oooh.events – biglietteria](https://oooh.events/) | 🟡 letta, 0 spettacoli |  | 2026-12-28 |  |
 | — | [Il Tacco di Bacco – classica-lirica-sinfonica](https://iltaccodibacco.it/ancona/classica-lirica-sinfonica/) | ⚪ in pausa |  | 2026-12-17 |  |
 | — | [Il Tacco di Bacco – jazz](https://iltaccodibacco.it/ancona/jazz/) | ⚪ in pausa |  | 2026-12-15 |  |
 | — | [Il Tacco di Bacco – nightlife](https://iltaccodibacco.it/ancona/nightlife/) | ⚪ in pausa |  | 2026-12-15 |  |
@@ -168,18 +168,18 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 ## Macerata
 
-24 fonti danno spettacoli su 31.
+9 fonti danno spettacoli su 31.
 
 ### Teatri e luoghi
 
 | comune | fonte | stato | spettacoli | letta il | nota |
 |---|---|---|---|---|---|
 | — | [Filarmonica Marchigiana – stagione](https://www.filarmonicamarchigiana.com/stagione) | 🟢 dà spettacoli | 4 | 2026-12-28 |  |
-| Civitanova Marche | [Teatri di Civitanova – prosa](https://tdic.it/2026/10/02/stagione-di-prosa-2026-2027/) | 🟢 dà spettacoli | 6 | 2026-12-28 |  |
 | Macerata | [Ecomuseo delle Case di Terra Villa Ficana](https://www.ecomuseoficana.it/?ical=1) | 🟢 dà spettacoli | 1 | 2026-12-28 |  |
-| Montelupone | [Teatro Nicola Degli Angeli di Montelupone – stagione](https://www.comune.montelupone.mc.it/novita/al-via-la-nuova-stagione-teatrale-2026-2027-di-montelupone-cinque-appuntamenti-dal-15-gennaio-al-3-aprile/) | 🟢 dà spettacoli | 5 | 2026-12-28 |  |
-| Tolentino | [Teatro Vaccaj](https://www.teatrovaccaj.it/la-stagione2026-27) | 🟢 dà spettacoli | 6 | 2026-12-28 |  |
 | Treia | [Teatro Comunale di Treia – stagione](https://www.treiamusei.it/eventi/) | 🟢 dà spettacoli | 7 | 2026-12-28 |  |
+| Civitanova Marche | [Teatri di Civitanova – prosa](https://tdic.it/2026/10/02/stagione-di-prosa-2026-2027/) | 🟡 letta, 0 spettacoli |  | 2026-12-28 |  |
+| Montelupone | [Teatro Nicola Degli Angeli di Montelupone – stagione](https://www.comune.montelupone.mc.it/novita/al-via-la-nuova-stagione-teatrale-2026-2027-di-montelupone-cinque-appuntamenti-dal-15-gennaio-al-3-aprile/) | 🟡 letta, 0 spettacoli |  | 2026-12-28 |  |
+| Tolentino | [Teatro Vaccaj](https://www.teatrovaccaj.it/la-stagione2026-27) | 🟡 letta, 0 spettacoli |  | 2026-12-28 |  |
 
 ### Agende, giornali e biglietterie
 
@@ -190,20 +190,20 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 | — | [Il Tacco di Bacco – musical](https://iltaccodibacco.it/macerata/musical/) | 🟢 dà spettacoli | 1 | 2026-12-28 |  |
 | — | [Il Tacco di Bacco – spettacoli](https://iltaccodibacco.it/macerata/spettacoli/) | 🟢 dà spettacoli | 2 | 2026-12-28 |  |
 | — | [Mentelocale – agenda della provincia](https://www.mentelocale.it/macerata/) | 🟢 dà spettacoli | 76 | 2026-12-28 |  |
-| Camerino | [Comune di Camerino – agenda](https://www.comune.camerino.mc.it/vivere-il-comune/eventi/) | 🟢 dà spettacoli | 5 | 2026-12-28 |  |
-| Corridonia | [Comune di Corridonia – agenda](https://www.comune.corridonia.mc.it/vivere-il-comune/eventi/) | 🟢 dà spettacoli | 1 | 2026-12-28 |  |
-| Macerata | [Comune di Macerata – agenda](https://www.comune.macerata.it/vivere-il-comune/eventi/) | 🟢 dà spettacoli | 6 | 2026-12-28 |  |
-| Montecassiano | [Comune di Montecassiano – agenda](https://www.comune.montecassiano.mc.it/vivere-il-comune/eventi/) | 🟢 dà spettacoli | 1 | 2026-12-28 |  |
-| Montecosaro | [Comune di Montecosaro – agenda](https://www.comune.montecosaro.mc.it/vivere-il-comune/eventi/) | 🟢 dà spettacoli | 2 | 2026-12-28 |  |
-| Morrovalle | [Comune di Morrovalle – agenda](https://www.comune.morrovalle.mc.it/vivere-il-comune/eventi/) | 🟢 dà spettacoli | 1 | 2026-12-28 |  |
-| Petriolo | [Comune di Petriolo – agenda](https://www.comune.petriolo.mc.it/vivere-il-comune/eventi/) | 🟢 dà spettacoli | 1 | 2026-12-28 |  |
-| Pieve Torina | [Comune di Pieve Torina – agenda](https://www.comune.pievetorina.mc.it/vivere-il-comune/eventi/) | 🟢 dà spettacoli | 6 | 2026-12-28 |  |
-| Porto Recanati | [Comune di Porto Recanati – agenda](https://www.comune.porto-recanati.mc.it/vivere-il-comune/eventi/) | 🟢 dà spettacoli | 4 | 2026-12-28 |  |
-| Treia | [Comune di Treia – agenda](https://www.comune.treia.mc.it/vivere-il-comune/eventi/) | 🟢 dà spettacoli | 1 | 2026-12-28 |  |
-| Ussita | [Comune di Ussita – agenda](https://www.comune.ussita.mc.it/vivere-il-comune/eventi/) | 🟢 dà spettacoli | 1 | 2026-12-28 |  |
-| Valfornace | [Comune di Valfornace – agenda](https://www.comune.valfornace.mc.it/vivere-il-comune/eventi/) | 🟢 dà spettacoli | 1 | 2026-12-28 |  |
 | — | [Oooh.events – biglietteria](https://oooh.events/) | 🟡 letta, 0 spettacoli |  | 2026-12-28 |  |
+| Camerino | [Comune di Camerino – agenda](https://www.comune.camerino.mc.it/vivere-il-comune/eventi/) | 🟡 letta, 0 spettacoli |  | 2026-12-28 |  |
+| Corridonia | [Comune di Corridonia – agenda](https://www.comune.corridonia.mc.it/vivere-il-comune/eventi/) | 🟡 letta, 0 spettacoli |  | 2026-12-28 |  |
+| Macerata | [Comune di Macerata – agenda](https://www.comune.macerata.it/vivere-il-comune/eventi/) | 🟡 letta, 0 spettacoli |  | 2026-12-28 |  |
+| Montecassiano | [Comune di Montecassiano – agenda](https://www.comune.montecassiano.mc.it/vivere-il-comune/eventi/) | 🟡 letta, 0 spettacoli |  | 2026-12-28 |  |
+| Montecosaro | [Comune di Montecosaro – agenda](https://www.comune.montecosaro.mc.it/vivere-il-comune/eventi/) | 🟡 letta, 0 spettacoli |  | 2026-12-28 |  |
+| Morrovalle | [Comune di Morrovalle – agenda](https://www.comune.morrovalle.mc.it/vivere-il-comune/eventi/) | 🟡 letta, 0 spettacoli |  | 2026-12-28 |  |
+| Petriolo | [Comune di Petriolo – agenda](https://www.comune.petriolo.mc.it/vivere-il-comune/eventi/) | 🟡 letta, 0 spettacoli |  | 2026-12-28 |  |
+| Pieve Torina | [Comune di Pieve Torina – agenda](https://www.comune.pievetorina.mc.it/vivere-il-comune/eventi/) | 🟡 letta, 0 spettacoli |  | 2026-12-28 |  |
+| Porto Recanati | [Comune di Porto Recanati – agenda](https://www.comune.porto-recanati.mc.it/vivere-il-comune/eventi/) | 🟡 letta, 0 spettacoli |  | 2026-12-28 |  |
 | Serrapetrona | [Comune di Serrapetrona – agenda](https://www.comune.serrapetrona.mc.it/vivere-il-comune/eventi/) | 🟡 letta, 0 spettacoli |  | 2026-12-28 |  |
+| Treia | [Comune di Treia – agenda](https://www.comune.treia.mc.it/vivere-il-comune/eventi/) | 🟡 letta, 0 spettacoli |  | 2026-12-28 |  |
+| Ussita | [Comune di Ussita – agenda](https://www.comune.ussita.mc.it/vivere-il-comune/eventi/) | 🟡 letta, 0 spettacoli |  | 2026-12-28 |  |
+| Valfornace | [Comune di Valfornace – agenda](https://www.comune.valfornace.mc.it/vivere-il-comune/eventi/) | 🟡 letta, 0 spettacoli |  | 2026-12-28 |  |
 | — | [Il Tacco di Bacco – classica-lirica-sinfonica](https://iltaccodibacco.it/macerata/classica-lirica-sinfonica/) | ⚪ in pausa |  | 2026-12-15 |  |
 | — | [Il Tacco di Bacco – danza](https://iltaccodibacco.it/macerata/danza/) | ⚪ in pausa |  | 2026-12-15 |  |
 | — | [Il Tacco di Bacco – jazz](https://iltaccodibacco.it/macerata/jazz/) | ⚪ in pausa |  | 2026-12-15 |  |
@@ -257,7 +257,7 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 | — | [Filarmonica Marchigiana – stagione](https://www.filarmonicamarchigiana.com/stagione) | 🟢 dà spettacoli | 2 | 2026-12-28 |  |
 | Fano | [Teatro della Fortuna](https://www.teatrodellafortuna.it/calendario/) | 🟢 dà spettacoli | 13 | 2026-12-28 |  |
 | Macerata Feltria | [Teatro Battelli di Macerata Feltria – stagione](https://www.teatrobattelli.it) | 🟢 dà spettacoli | 3 | 2026-12-28 |  |
-| Pesaro | [Auditorium Scavolini – prossimi eventi](https://www.auditoriumscavolini.it/prossimi-eventi/) | 🟢 dà spettacoli | 7 | 2026-12-28 |  |
+| Pesaro | [Auditorium Scavolini – prossimi eventi](https://www.auditoriumscavolini.it/prossimi-eventi/) | 🟢 dà spettacoli | 8 | 2026-12-28 |  |
 | Urbino | [Teatro Sanzio](https://www.teatrosanzio.it/events/) | 🟢 dà spettacoli | 11 | 2026-12-28 |  |
 | Gabicce Mare | [Baia Imperiale](https://baiaimperiale.net/) | ⚪ in pausa |  | 2026-12-17 |  |
 | Pesaro | [Museo Nazionale Rossini](https://www.comune.pesaro.pu.it/cultura/) | ⛔ ferma | 2 | 2026-12-24 | 25/12/2026: sito del Comune di Pesaro, non del museo |
