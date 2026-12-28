@@ -541,6 +541,24 @@ def date_del_modello(scelte, minimo=3, quota=0.2):
     return {x for x, k in n.items() if k >= minimo and k >= quota * len(scelte)} | {k for (k, _), v in ore.items() if v >= 4}
 
 
+def padrone_della_data(pagine):
+    """28/12/2026: il riquadro «prossimo spettacolo» porta su tutte le pagine del sito il giorno dello spettacolo più vicino, e
+    il giro toglieva anche lo spettacolo vero («La Canzone Romana» al Palladium, tolto la mattina stessa del concerto). Nella
+    pagina sua quel giorno è scritto una volta in più che nelle altre: `pagine` {indirizzo: ((inizio, fine), testo)} → gli
+    indirizzi, al massimo uno per data, che sono i padroni della data."""
+    gruppi = {}
+    for u, (d, t) in pagine.items():
+        mm, gg = int(d[0][5:7]), int(d[0][8:10])
+        mesi = "|".join(k for k, v in MESI.items() if v == mm)
+        n = len(re.findall(r"(?i)\b0?%d(?!\d)\s*(?:°|º)?\s*(?:[-–/]|al)?\s*(?:\d{1,2}\s+)?(?:%s)\b|\b0?%d[/.]0?%d(?:[/.](?:20)?\d\d)?\b" % (gg, mesi, gg, mm), t or ""))
+        gruppi.setdefault(d, []).append((n, u))
+    out = set()
+    for v in gruppi.values():
+        v.sort(reverse=True)
+        if len(v) > 1 and v[0][0] > v[1][0]: out.add(v[0][1])
+    return out
+
+
 def giorni_scritti(t):
     """I giorni (mese, giorno) scritti in un testo: serve a sapere se la pagina parla ancora del giorno che è in guida."""
     out = set()
@@ -601,7 +619,9 @@ def m_elenco(c):
     modello = date_del_modello([x[:3] for x in prime.values()])
     if modello:   # seconda lettura per chi aveva la data del modello; anche questa vale solo se è di una pagina sola
         seconde = {u: scelta(h, t, modello) if prime[u][:2] in modello else prime[u] for u, h, t in senza_ld}
+        sua = padrone_della_data({u: (prime[u][:2], t) for u, h, t in senza_ld if prime[u][:2] in modello})
         for u in prime:
+            if u in sua and not seconde[u][0]: seconde[u] = prime[u]; continue
             if prime[u][:2] in modello:
                 x = seconde[u]
                 if not x[0] or sum(1 for y in seconde.values() if y[:2] == x[:2]) > 1: seconde[u] = ("", "", "", False)

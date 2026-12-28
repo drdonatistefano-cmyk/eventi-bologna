@@ -26,6 +26,14 @@ try:
     d = g(12); u = f"{base}spettacolo/festa-{d:%d-%m-%y}/"
     P[base] += f'<a href="{u}">f</a>'; P[u] = f"<h1>Festa grande</h1>{riq}"
     assert [e["data"] for e in LS.m_elenco(c) if e["fonte"] == u] == [d.isoformat()]
+    # 28/12/2026: il giorno del riquadro è quello vero di UNO spettacolo (Palladium): la sua pagina lo scrive una volta in più → resta
+    uno = f"<div>Prossimo spettacolo: Gala {it(g(B))}</div>"
+    P.clear(); P[base] = "".join(f'<a href="/spettacolo/r{i}/">s</a>' for i in range(5))
+    for i in range(4): P[f"{base}spettacolo/r{i}/"] = f"<h1>Commedia {'abcd'[i]*4}</h1>{uno}<p>Date da annunciare</p>"
+    P[base + "spettacolo/r4/"] = f"<h1>Gala</h1>{uno}<p>Il {it(g(B))} ore 17:00</p>"
+    ev = LS.m_elenco(c)
+    assert [(e["fonte"], e["data"]) for e in ev] == [(base + "spettacolo/r4/", g(B).isoformat())], ev
+    assert len(c["_senza_data"]) == 4 and base + "spettacolo/r4/" not in {u for u, _ in c["_senza_data"]}, c["_senza_data"]
 finally: LS.get, LS.permesso, LS.RICORDO = veri
 assert LS.date_del_modello([("2027-05-03", "2027-05-03")] * 2 + [("2027-05-04", "2027-05-04")]) == set(), "due pagine non bastano"
 assert LS.date_del_modello([("2027-01-14", "2027-01-14", "10:30")] * 4 + [(f"2027-02-{i:02d}",) * 2 + ("21:00",) for i in range(1, 29)]) == {("2027-01-14", "2027-01-14")}
