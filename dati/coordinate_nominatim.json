@@ -21581,7 +21581,10 @@
 "Centro Civico “F. Gandini”, Peschiera del Garda": "2026-12-28",
 "Biblioteca comunale \"Mario Franzosi\", Villafranca di Verona": "2026-12-28",
 "Palazzo Pincini Carlotti, Garda": "2026-12-28",
-"P|Palazzo Pincini Carlotti, Garda": "2026-12-28"
+"P|Palazzo Pincini Carlotti, Garda": "2026-12-28",
+"Biblioteca comunale M. Ruini di San Polo d'Enza, San Polo d'Enza": "2026-12-28",
+"Biblioteca comunale \"Alma ed Emma Chiavelli\", Castellarano": "2026-12-28",
+"P|Biblioteca comunale \"Alma ed Emma Chiavelli\", Castellarano": "2026-12-28"
 },
 "Vicolo Alemagna, Bologna": [
 {
@@ -174167,5 +174170,92 @@
 "classe": "amenity",
 "comune": "Spinea"
 }
+],
+"O|Nuovo Cinema Vittoria|Foligno": [],
+"O|The Village Pub|Gubbio": [
+{
+"nome": "The Village",
+"lat": 43.3531331,
+"lon": 12.5767322
+}
+],
+"Palazzo Mauri, Spoleto": [
+{
+"lat": 42.7327424,
+"lon": 12.7366118,
+"tipo": "civic",
+"nome": "Palazzo Mauri",
+"classe": "building",
+"comune": "Spoleto"
+}
+],
+"O|Rocca Albornoz|Spoleto": [
+{
+"nome": "Rocca albornoziana",
+"lat": 42.733943,
+"lon": 12.7401394
+},
+{
+"nome": "Rocca Albornoziana",
+"lat": 42.7342084,
+"lon": 12.7421949
+}
+],
+"O|Maliabianca - Pesaro|Pesaro": [],
+"O|Circolo Mengaroni - Pesaro|Pesaro": [
+{
+"nome": "Circolo Mengaroni",
+"lat": 43.9133262,
+"lon": 12.9111645
+}
+],
+"O|La Vela - Ristorante Sunset Bar|Pesaro": [],
+"O|Villa Borghese - Vallefoglia|Vallefoglia": [],
+"O|Teatro Comunale Ruggeri|Guastalla": [],
+"O|Tenuta di Roncolo Venturini Baldini|Quattro Castella": [],
+"O|Teatro Tenda - Area Verde|Novellara": [],
+"O|Reggio Emilia Welcome|Reggio nell'Emilia": [],
+"O|Associazione Archeosofica|Reggio nell'Emilia": [],
+"O|Sala polivalente Pontenovo \"Ida Ragni Ghielmi\"|San Polo d'Enza": [],
+"Biblioteca comunale M. Ruini di San Polo d'Enza, San Polo d'Enza": [],
+"P|Biblioteca comunale M. Ruini di San Polo d'Enza, San Polo d'Enza": [
+{
+"lat": 44.6263089,
+"lon": 10.420777,
+"tipo": "library",
+"nome": "Biblioteca comunale Meuccio Ruini",
+"classe": "amenity",
+"comune": "San Polo d'Enza",
+"fonte": "photon"
+}
+],
+"Biblioteca comunale \"Alma ed Emma Chiavelli\", Castellarano": [],
+"P|Biblioteca comunale \"Alma ed Emma Chiavelli\", Castellarano": [],
+"W|Biblioteca comunale \"Alma ed Emma Chiavelli\"|Castellarano": [
+[
+44.508183,
+10.727203
 ]
+],
+"O|Brescello|Brescello": [],
+"O|Spazioc21|Reggio nell'Emilia": [],
+"O|La Rocchetta e Piazzale Cairoli|Castellarano": [],
+"O|Torre Civica|San Polo d'Enza": [],
+"O|Il Castello|Montecchio Emilia": [
+{
+"nome": "Castello di Montecchio",
+"lat": 44.7002345,
+"lon": 10.4458981
+}
+],
+"O|Cinecentrum Gualtieri|Gualtieri": [],
+"O|Centro Culturale Polivalente|Gattatico": [
+{
+"nome": "Centro Culturale Polivalente",
+"lat": 44.8067276,
+"lon": 10.4746396
+}
+],
+"O|Cine Club Claudio Zambelli|Boretto": [],
+"O|Cinema CineClub Claudio Zambelli|Boretto": []
 }
