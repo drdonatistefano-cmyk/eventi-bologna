@@ -1,6 +1,6 @@
 {
- "aggiornato": "2026-12-28",
- "giorno_orari": "2026-12-28",
+ "aggiornato": "2026-12-29",
+ "giorno_orari": "2026-12-29",
  "sale": [
   {
    "id": "c001",
@@ -126,12 +126,12 @@
      "durata": 97,
      "anno": 2026,
      "giorni": {
-      "2026-12-28": [
+      "2026-12-29": [
        "21:00"
       ]
      },
-     "paese": "Italia",
-     "scheda": "https://it.wikipedia.org/wiki/Salute%21_%28film%29"
+     "scheda": "https://it.wikipedia.org/wiki/Salute%21_%28film%29",
+     "paese": "Italia"
     }
    ],
    "auto": true,
@@ -176,9 +176,6 @@
       "16:00"
      ],
      "giorni": {
-      "2026-12-28": [
-       "16:00"
-      ],
       "2026-12-29": [
        "16:00"
       ],
@@ -203,10 +200,6 @@
       "21:00"
      ],
      "giorni": {
-      "2026-12-28": [
-       "18:30",
-       "21:00"
-      ],
       "2026-12-29": [
        "18:30",
        "21:00"
@@ -221,9 +214,9 @@
      "biglietti": "https://ticket.cinebot.it/astra3/titolo/423_salute",
      "interpreti": "Antonio Albanese, Marina Confalone e Leo Gullotta",
      "anno": 2026,
+     "scheda": "https://it.wikipedia.org/wiki/Salute%21_%28film%29",
      "paese": "Italia",
-     "durata": 97,
-     "scheda": "https://it.wikipedia.org/wiki/Salute%21_%28film%29"
+     "durata": 97
     }
    ],
    "auto": true,
@@ -252,10 +245,6 @@
       "21:00"
      ],
      "giorni": {
-      "2026-12-28": [
-       "18:15",
-       "21:00"
-      ],
       "2026-12-29": [
        "18:15",
        "21:00"
@@ -295,10 +284,11 @@
       ],
       "2027-01-03": [
        "16:00",
-       "18:30"
+       "18:30",
+       "21:00"
       ]
      },
-     "versione": "",
+     "versione": "Versione originale (solo ore 21:00)",
      "genere": "Musicale",
      "regia": "Jesse Eisenberg",
      "biglietti": "https://ticket.cinebot.it/dazeglio/titolo/371_the-debut-la-grande",
@@ -314,9 +304,6 @@
       "16:00"
      ],
      "giorni": {
-      "2026-12-28": [
-       "16:00"
-      ],
       "2026-12-29": [
        "16:00"
       ],
@@ -328,14 +315,14 @@
       ]
      },
      "versione": "",
-     "genere": "Drammatico",
+     "genere": "Thriller, Drammatico",
      "regia": "Anton Corbijn",
      "biglietti": "https://ticket.cinebot.it/dazeglio/titolo/367_un-talento-per-il-cr",
-     "interpreti": "Helen Mirren, Olivia Cooke, Alden Ehrenreich e Juliet Stevenson",
-     "paese": "Australia",
+     "scheda": "https://it.wikipedia.org/wiki/Un_talento_per_il_crimine",
+     "interpreti": "Helen Mirren, Alden Ehrenreich e Olivia Cooke",
+     "paese": "Regno Unito, Italia",
      "durata": 106,
-     "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Un_talento_per_il_crimine"
+     "anno": 2026
     }
    ],
    "auto": true,
@@ -386,35 +373,18 @@
      "titolo": "Avengers: Doomsday",
      "orari": [
       "11:00",
-      "11:30",
-      "12:00",
-      "14:00",
-      "15:00",
-      "15:30",
+      "11:20",
+      "13:55",
+      "14:50",
       "17:20",
       "18:15",
-      "18:30",
-      "19:15",
+      "18:40",
+      "19:10",
       "21:00",
       "21:30",
-      "22:25"
+      "22:10"
      ],
      "giorni": {
-      "2026-12-28": [
-       "11:00",
-       "11:30",
-       "12:00",
-       "14:00",
-       "15:00",
-       "15:30",
-       "17:20",
-       "18:15",
-       "18:30",
-       "19:15",
-       "21:00",
-       "21:30",
-       "22:25"
-      ],
       "2026-12-29": [
        "11:00",
        "11:20",
@@ -448,7 +418,9 @@
        "21:30"
       ],
       "2027-01-01": [
-       "18:00"
+       "14:30",
+       "18:00",
+       "21:30"
       ],
       "2027-01-02": [
        "14:30",
@@ -460,48 +432,32 @@
       ]
      },
      "versione": "Versione originale (solo ore 11:00)",
-     "genere": "Azione, Fantascienza",
+     "genere": "Azione, Avventura, Fantascienza",
      "regia": "Anthony Russo e Joe Russo",
-     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1013/HO00003467/83140",
+     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1013/HO00003467/83144",
      "interpreti": "Robert Downey Jr., Pedro Pascal e Chris Hemsworth",
      "anno": 2026,
+     "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday",
      "paese": "USA",
-     "durata": 150,
-     "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday"
+     "durata": 150
     },
     {
      "titolo": "Bentornati al Sud",
      "orari": [
       "11:30",
-      "12:35",
       "14:10",
       "14:40",
-      "15:10",
       "16:20",
       "17:20",
-      "18:45",
+      "18:40",
       "19:00",
       "20:00",
       "21:20",
       "21:40",
-      "22:30"
+      "22:20",
+      "22:40"
      ],
      "giorni": {
-      "2026-12-28": [
-       "11:30",
-       "12:35",
-       "14:10",
-       "14:40",
-       "15:10",
-       "16:20",
-       "17:20",
-       "18:45",
-       "19:00",
-       "20:00",
-       "21:20",
-       "21:40",
-       "22:30"
-      ],
       "2026-12-29": [
        "11:30",
        "14:10",
@@ -555,16 +511,18 @@
      "versione": "",
      "genere": "Commedia",
      "regia": "Luca Miniero",
-     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1013/HO00003799/83079",
+     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1013/HO00003799/83076",
      "interpreti": "Claudio Bisio, Valentina Lodovini e Alessandro Siani",
      "anno": 2026,
+     "scheda": "https://it.wikipedia.org/wiki/Bentornati_al_Sud",
      "paese": "Italia",
-     "durata": 103,
-     "scheda": "https://it.wikipedia.org/wiki/Bentornati_al_Sud"
+     "durata": 103
     },
     {
      "titolo": "Bts World Tour Arirang in Jakarta: Live Viewing",
-     "orari": [],
+     "orari": [
+      "12:45"
+     ],
      "giorni": {
       "2026-12-29": [
        "12:45"
@@ -591,20 +549,13 @@
     {
      "titolo": "Dune - Parte tre",
      "orari": [
-      "11:40",
-      "15:00",
+      "11:15",
+      "15:10",
       "18:15",
-      "20:45",
+      "20:50",
       "22:00"
      ],
      "giorni": {
-      "2026-12-28": [
-       "11:40",
-       "15:00",
-       "18:15",
-       "20:45",
-       "22:00"
-      ],
       "2026-12-29": [
        "11:15",
        "15:10",
@@ -637,24 +588,21 @@
       ]
      },
      "versione": "",
-     "genere": "Azione, Drammatico, Fantascienza",
+     "genere": "Azione, Avventura, Drammatico, Fantascienza, Thriller",
      "regia": "Denis Villeneuve",
-     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1013/HO00003598/83118",
+     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1013/HO00003598/83146",
      "interpreti": "Jason Momoa, Timothée Chalamet e Anya Taylor-Joy",
      "durata": 150,
      "anno": 2026,
-     "paese": "USA",
-     "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre"
+     "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre",
+     "paese": "USA"
     },
     {
      "titolo": "Hexe - Il regno delle streghe",
      "orari": [
-      "11:20"
+      "11:05"
      ],
      "giorni": {
-      "2026-12-28": [
-       "11:20"
-      ],
       "2026-12-29": [
        "11:05"
       ],
@@ -663,14 +611,14 @@
       ]
      },
      "versione": "",
-     "genere": "Animazione",
+     "genere": "Animazione, Avventura, Commedia, Ragazzi, Fantastico",
      "regia": "Jason Hand e Josie Trinidad",
-     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1013/HO00003604/83045",
+     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1013/HO00003604/83043",
      "interpreti": "Hailee Steinfeld e Rashida Jones",
      "anno": 2026,
-     "paese": "USA",
-     "durata": 103,
-     "scheda": "https://it.wikipedia.org/wiki/Hexe_-_Il_regno_delle_streghe"
+     "scheda": "https://it.wikipedia.org/wiki/Hexe_-_Il_regno_delle_streghe",
+     "paese": "Stati Uniti",
+     "durata": 103
     },
     {
      "titolo": "Il re dei re - La più grande storia mai raccontata",
@@ -678,9 +626,6 @@
       "11:15"
      ],
      "giorni": {
-      "2026-12-28": [
-       "11:15"
-      ],
       "2026-12-29": [
        "11:15"
       ],
@@ -690,38 +635,27 @@
      },
      "versione": "",
      "genere": "Animazione",
-     "regia": "Seongho Jang",
-     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1013/HO00003845/83103",
-     "interpreti": "Pierce Brosnan, Oscar Isaac, Kenneth Branagh e Uma Thurman",
+     "regia": "Seong-ho Jang",
+     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1013/HO00003845/83145",
+     "anno": 2025,
      "paese": "Corea del sud",
-     "durata": 103,
-     "anno": 2025
+     "durata": 104,
+     "interpreti": "Kenneth Branagh, Oscar Isaac e Uma Thurman"
     },
     {
      "titolo": "Jumanji: Open World",
      "orari": [
-      "11:15",
+      "11:40",
       "12:30",
       "14:10",
       "15:30",
+      "16:35",
       "17:10",
-      "17:50",
       "18:30",
-      "21:40",
-      "22:35"
+      "21:20",
+      "22:25"
      ],
      "giorni": {
-      "2026-12-28": [
-       "11:15",
-       "12:30",
-       "14:10",
-       "15:30",
-       "17:10",
-       "17:50",
-       "18:30",
-       "21:40",
-       "22:35"
-      ],
       "2026-12-29": [
        "11:40",
        "12:30",
@@ -767,32 +701,25 @@
       ]
      },
      "versione": "",
-     "genere": "Azione, Avventura, Commedia",
+     "genere": "Azione, Avventura, Commedia, Fantastico",
      "regia": "Jake Kasdan",
-     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1013/HO00003605/83091",
+     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1013/HO00003605/83089",
      "interpreti": "Dwayne Johnson, Karen Gillan e Jack Black",
      "durata": 126,
      "anno": 2026,
-     "paese": "USA",
-     "scheda": "https://it.wikipedia.org/wiki/Jumanji%3A_Open_World"
+     "scheda": "https://it.wikipedia.org/wiki/Jumanji%3A_Open_World",
+     "paese": "USA"
     },
     {
      "titolo": "Nella gioia e nel dolore",
      "orari": [
-      "13:15",
+      "11:00",
+      "13:30",
       "14:30",
       "17:40",
-      "20:55",
-      "21:35"
+      "21:55"
      ],
      "giorni": {
-      "2026-12-28": [
-       "13:15",
-       "14:30",
-       "17:40",
-       "20:55",
-       "21:35"
-      ],
       "2026-12-29": [
        "11:00",
        "13:30",
@@ -820,9 +747,9 @@
       ]
      },
      "versione": "",
-     "genere": "Drammatico",
+     "genere": "Drammatico, Commedia",
      "regia": "Ferzan Ozpetek",
-     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1013/HO00003592/83180",
+     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1013/HO00003592/83186",
      "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero",
      "anno": 2026,
      "paese": "Italia",
@@ -858,20 +785,14 @@
     {
      "titolo": "Salute!",
      "orari": [
-      "11:05",
-      "13:25",
+      "11:00",
+      "13:10",
+      "14:00",
       "15:45",
       "16:45",
       "20:00"
      ],
      "giorni": {
-      "2026-12-28": [
-       "11:05",
-       "13:25",
-       "15:45",
-       "16:45",
-       "20:00"
-      ],
       "2026-12-29": [
        "11:00",
        "13:10",
@@ -907,16 +828,18 @@
      "versione": "",
      "genere": "Commedia",
      "regia": "Riccardo Milani",
-     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1013/HO00003800/83181",
+     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1013/HO00003800/83161",
      "interpreti": "Antonio Albanese, Marina Confalone e Leo Gullotta",
      "anno": 2026,
+     "scheda": "https://it.wikipedia.org/wiki/Salute%21_%28film%29",
      "paese": "Italia",
-     "durata": 97,
-     "scheda": "https://it.wikipedia.org/wiki/Salute%21_%28film%29"
+     "durata": 97
     },
     {
      "titolo": "The Debut - La grande occasione",
-     "orari": [],
+     "orari": [
+      "19:25"
+     ],
      "giorni": {
       "2026-12-29": [
        "19:25"
@@ -962,7 +885,8 @@
      "scheda": "https://it.wikipedia.org/wiki/Werwulf",
      "interpreti": "Aaron Taylor-Johnson, Lily-Rose Depp e Willem Dafoe",
      "paese": "Regno Unito, Stati Uniti",
-     "anno": 2026
+     "anno": 2026,
+     "durata": 120
     },
     {
      "titolo": "Wildwood - I segreti del bosco proibito",
@@ -1007,40 +931,19 @@
    "mymovies": "https://www.mymovies.it/cinema/parma/salsomaggioreterme/6026/",
    "film": [
     {
-     "titolo": "Salute!",
-     "orari": [
-      "16:00",
-      "18:00"
-     ],
-     "versione": "",
-     "genere": "Commedia",
-     "regia": "Riccardo Milani",
-     "interpreti": "Antonio Albanese, Virginia Raffaele, Francesco Paolantoni e Biagio Izzo",
-     "durata": 97,
-     "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Salute%21_%28film%29",
-     "giorni": {
-      "2026-12-28": [
-       "16:00",
-       "18:00"
-      ]
-     },
-     "paese": "Italia"
-    },
-    {
-     "titolo": "Avengers - Doomsday",
+     "titolo": "Dune - Parte Tre",
      "orari": [
       "21:15"
      ],
      "versione": "",
-     "genere": "Azione, Fantascienza",
-     "regia": "Anthony Russo e Joe Russo",
-     "interpreti": "Robert Downey Jr., Pedro Pascal, Chris Hemsworth e Vanessa Kirby",
+     "genere": "Azione, Drammatico, Fantascienza",
+     "regia": "Denis Villeneuve",
+     "interpreti": "Timothée Chalamet, Zendaya, Jason Momoa e Florence Pugh",
      "durata": 150,
      "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday",
+     "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre",
      "giorni": {
-      "2026-12-28": [
+      "2026-12-29": [
        "21:15"
       ]
      },
@@ -1068,8 +971,14 @@
       "21:00"
      ],
      "giorni": {
-      "2026-12-28": [
+      "2026-12-29": [
        "21:00"
+      ],
+      "2026-12-30": [
+       "21:00"
+      ],
+      "2026-12-31": [
+       "21:15"
       ]
      },
      "versione": "",
@@ -1078,9 +987,9 @@
      "biglietti": "https://www.cinemagranditalia.it/",
      "interpreti": "Antonio Albanese, Marina Confalone e Leo Gullotta",
      "anno": 2026,
+     "scheda": "https://it.wikipedia.org/wiki/Salute%21_%28film%29",
      "paese": "Italia",
-     "durata": 97,
-     "scheda": "https://it.wikipedia.org/wiki/Salute%21_%28film%29"
+     "durata": 97
     }
    ],
    "auto": true,
@@ -1114,29 +1023,21 @@
      "genere": "Commedia",
      "regia": "John Rice",
      "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1031/HO00003675/42901",
+     "anno": 2026,
      "scheda": "https://it.wikipedia.org/wiki/Angry_Birds_3_-_Terremoto_in_famiglia",
-     "paese": "Stati Uniti",
-     "anno": 2026
+     "paese": "Stati Uniti"
     },
     {
      "titolo": "Avengers: Doomsday",
      "orari": [
-      "11:30",
-      "13:00",
-      "14:45",
-      "17:20",
-      "18:10",
+      "11:05",
+      "12:30",
+      "13:50",
+      "15:00",
+      "17:30",
       "21:00"
      ],
      "giorni": {
-      "2026-12-28": [
-       "11:30",
-       "13:00",
-       "14:45",
-       "17:20",
-       "18:10",
-       "21:00"
-      ],
       "2026-12-29": [
        "11:05",
        "12:30",
@@ -1158,53 +1059,35 @@
        "21:30"
       ],
       "2027-01-01": [
-       "18:00",
        "21:30"
       ],
       "2027-01-02": [
-       "18:00",
-       "21:30"
-      ],
-      "2027-01-03": [
-       "18:00",
        "21:30"
       ]
      },
-     "versione": "Versione originale (solo ore 12:30, 14:50, 18:10)",
+     "versione": "Versione originale (solo ore 12:30, 14:50)",
      "genere": "Azione, Fantascienza",
      "regia": "Joe Russo e Anthony Russo",
-     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1031/HO00003467/43031",
+     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1031/HO00003467/43050",
      "interpreti": "Chris Hemsworth",
      "durata": 150,
      "anno": 2026,
-     "paese": "USA",
-     "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday"
+     "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday",
+     "paese": "USA"
     },
     {
      "titolo": "Bentornati al Sud",
      "orari": [
       "11:20",
-      "14:40",
-      "15:00",
-      "16:35",
-      "17:50",
+      "14:15",
+      "16:20",
+      "17:10",
       "19:00",
-      "20:40",
+      "20:00",
       "21:40",
-      "22:20"
+      "22:30"
      ],
      "giorni": {
-      "2026-12-28": [
-       "11:20",
-       "14:40",
-       "15:00",
-       "16:35",
-       "17:50",
-       "19:00",
-       "20:40",
-       "21:40",
-       "22:20"
-      ],
       "2026-12-29": [
        "11:20",
        "14:15",
@@ -1248,16 +1131,18 @@
      "versione": "",
      "genere": "Commedia",
      "regia": "Luca Miniero",
-     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1031/HO00003799/43139",
+     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1031/HO00003799/43073",
      "interpreti": "Claudio Bisio, Valentina Lodovini e Alessandro Siani",
      "durata": 90,
      "anno": 2026,
-     "paese": "Italia",
-     "scheda": "https://it.wikipedia.org/wiki/Bentornati_al_Sud"
+     "scheda": "https://it.wikipedia.org/wiki/Bentornati_al_Sud",
+     "paese": "Italia"
     },
     {
      "titolo": "Bts World Tour Arirang in Jakarta: Live Viewing",
-     "orari": [],
+     "orari": [
+      "12:45"
+     ],
      "giorni": {
       "2026-12-29": [
        "12:45"
@@ -1284,18 +1169,11 @@
     {
      "titolo": "Dune - Parte tre",
      "orari": [
-      "11:15",
-      "14:05",
-      "18:15",
-      "21:35"
+      "14:30",
+      "18:20",
+      "21:45"
      ],
      "giorni": {
-      "2026-12-28": [
-       "11:15",
-       "14:05",
-       "18:15",
-       "21:35"
-      ],
       "2026-12-29": [
        "14:30",
        "18:20",
@@ -1310,22 +1188,19 @@
      "versione": "",
      "genere": "Azione, Drammatico, Fantascienza",
      "regia": "Denis Villeneuve",
-     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1031/HO00003598/43054",
+     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1031/HO00003598/43074",
      "interpreti": "Timothée Chalamet, Zendaya, Rebecca Ferguson e Josh Brolin",
      "durata": 166,
      "anno": 2024,
-     "paese": "USA",
-     "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre"
+     "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre",
+     "paese": "USA"
     },
     {
      "titolo": "Hexe - Il regno delle streghe",
      "orari": [
-      "11:10"
+      "11:05"
      ],
      "giorni": {
-      "2026-12-28": [
-       "11:10"
-      ],
       "2026-12-29": [
        "11:05"
       ],
@@ -1336,28 +1211,22 @@
      "versione": "",
      "genere": "Animazione",
      "regia": "Jason Hand e Fawn Veerasunthorn",
-     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1031/HO00003604/43087",
+     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1031/HO00003604/43083",
      "interpreti": "Mariasole Pollio, Claudia Pandolfi, Isabella Ferrari e Hailee Steinfeld",
      "durata": 103,
      "anno": 2026,
-     "paese": "USA",
-     "scheda": "https://it.wikipedia.org/wiki/Hexe_-_Il_regno_delle_streghe"
+     "scheda": "https://it.wikipedia.org/wiki/Hexe_-_Il_regno_delle_streghe",
+     "paese": "Stati Uniti"
     },
     {
      "titolo": "Jumanji: Open World",
      "orari": [
-      "12:20",
-      "15:20",
-      "18:20",
-      "21:15"
+      "11:00",
+      "17:00",
+      "18:30",
+      "21:30"
      ],
      "giorni": {
-      "2026-12-28": [
-       "12:20",
-       "15:20",
-       "18:20",
-       "21:15"
-      ],
       "2026-12-29": [
        "11:00",
        "17:00",
@@ -1372,38 +1241,26 @@
       ],
       "2026-12-31": [
        "17:00"
-      ],
-      "2027-01-01": [
-       "16:00"
-      ],
-      "2027-01-02": [
-       "16:00"
-      ],
-      "2027-01-03": [
-       "16:00"
       ]
      },
      "versione": "",
      "genere": "Azione, Avventura, Commedia",
      "regia": "Jake Kasdan",
-     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1031/HO00003605/43042",
+     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1031/HO00003605/43062",
      "interpreti": "Jack Black e Kevin Hart",
      "durata": 121,
      "anno": 2026,
-     "paese": "USA",
-     "scheda": "https://it.wikipedia.org/wiki/Jumanji%3A_Open_World"
+     "scheda": "https://it.wikipedia.org/wiki/Jumanji%3A_Open_World",
+     "paese": "USA"
     },
     {
      "titolo": "Nella gioia e nel dolore",
      "orari": [
+      "11:45",
       "15:10",
-      "21:45"
+      "20:50"
      ],
      "giorni": {
-      "2026-12-28": [
-       "15:10",
-       "21:45"
-      ],
       "2026-12-29": [
        "11:45",
        "15:10",
@@ -1430,7 +1287,7 @@
      "versione": "",
      "genere": "Drammatico",
      "regia": "Ferzan Ozpetek",
-     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1031/HO00003592/43078",
+     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1031/HO00003592/43027",
      "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero",
      "durata": 90,
      "anno": 2026,
@@ -1450,31 +1307,26 @@
        "21:00"
       ],
       "2027-01-03": [
-       "11:10",
        "21:00"
       ]
      },
-     "versione": "Versione originale (solo ore 11:10)",
+     "versione": "",
      "genere": "Drammatico, Biografico",
      "regia": "Peter Farrelly",
      "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1031/HO00003960/42744",
-     "scheda": "https://it.wikipedia.org/wiki/Rocky_sono_io",
      "interpreti": "Anthony Ippolito, Stephan James e AnnaSophia Robb",
-     "paese": "Stati Uniti",
      "durata": 128,
-     "anno": 2026
+     "anno": 2026,
+     "scheda": "https://it.wikipedia.org/wiki/Rocky_sono_io",
+     "paese": "Stati Uniti"
     },
     {
      "titolo": "Salute!",
      "orari": [
-      "17:30",
-      "20:00"
+      "20:00",
+      "22:30"
      ],
      "giorni": {
-      "2026-12-28": [
-       "17:30",
-       "20:00"
-      ],
       "2026-12-29": [
        "20:00",
        "22:30"
@@ -1487,36 +1339,18 @@
      "versione": "",
      "genere": "Commedia",
      "regia": "Riccardo Milani",
-     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1031/HO00003800/43068",
+     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1031/HO00003800/42771",
      "interpreti": "Antonio Albanese, Marina Confalone e Leo Gullotta",
      "durata": 97,
      "anno": 2026,
-     "paese": "Italia",
-     "scheda": "https://it.wikipedia.org/wiki/Salute%21_%28film%29"
-    },
-    {
-     "titolo": "Succederà questa notte",
-     "orari": [
-      "11:25"
-     ],
-     "giorni": {
-      "2026-12-28": [
-       "11:25"
-      ]
-     },
-     "versione": "",
-     "genere": "Drammatico",
-     "regia": "Nanni Moretti",
-     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1031/HO00003495/43066",
-     "interpreti": "Louis Garrel, Jasmine Trinca, Hippolyte Girardot e Angela Finocchiaro",
-     "durata": 103,
-     "anno": 2026,
-     "paese": "Italia",
-     "scheda": "https://it.wikipedia.org/wiki/Succeder%C3%A0_questa_notte"
+     "scheda": "https://it.wikipedia.org/wiki/Salute%21_%28film%29",
+     "paese": "Italia"
     },
     {
      "titolo": "The Debut - La grande occasione",
-     "orari": [],
+     "orari": [
+      "18:00"
+     ],
      "giorni": {
       "2026-12-29": [
        "18:00"
@@ -1532,11 +1366,11 @@
      "genere": "Musicale",
      "regia": "Jesse Eisenberg",
      "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1031/HO00003962/43075",
-     "scheda": "https://it.wikipedia.org/wiki/The_Debut_-_La_grande_occasione",
      "interpreti": "Julianne Moore, Paul Giamatti e Halle Bailey",
-     "paese": "Stati Uniti",
      "durata": 105,
-     "anno": 2026
+     "anno": 2026,
+     "scheda": "https://it.wikipedia.org/wiki/The_Debut_-_La_grande_occasione",
+     "paese": "Stati Uniti"
     },
     {
      "titolo": "Werwulf",
@@ -1556,10 +1390,11 @@
      "genere": "",
      "regia": "Robert Eggers",
      "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1031/HO00003674/43110",
-     "scheda": "https://it.wikipedia.org/wiki/Werwulf",
      "interpreti": "Aaron Taylor-Johnson, Lily-Rose Depp e Willem Dafoe",
+     "anno": 2026,
+     "scheda": "https://it.wikipedia.org/wiki/Werwulf",
      "paese": "Regno Unito, Stati Uniti",
-     "anno": 2026
+     "durata": 120
     },
     {
      "titolo": "Wildwood - I segreti del bosco proibito",
@@ -1573,11 +1408,11 @@
      "genere": "Avventura, Fantasy",
      "regia": "Travis Knight",
      "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1031/HO00003740/42482",
-     "scheda": "https://it.wikipedia.org/wiki/Wildwood_-_I_segreti_del_bosco_proibito",
-     "paese": "Stati Uniti",
+     "interpreti": "Peyton Elizabeth Lee, Jacob Tremblay, Carey Mulligan e Mahershala Ali",
      "durata": 132,
      "anno": 2026,
-     "interpreti": "Peyton Elizabeth Lee, Jacob Tremblay, Carey Mulligan e Mahershala Ali"
+     "scheda": "https://it.wikipedia.org/wiki/Wildwood_-_I_segreti_del_bosco_proibito",
+     "paese": "Stati Uniti"
     }
    ],
    "auto": true

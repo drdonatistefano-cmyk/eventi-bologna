@@ -120,9 +120,6 @@
       "14:40"
      ],
      "giorni": {
-      "2026-12-28": [
-       "14:40"
-      ],
       "2026-12-29": [
        "14:40"
       ],
@@ -130,6 +127,9 @@
        "14:40"
       ],
       "2026-12-31": [
+       "14:40"
+      ],
+      "2026-12-28": [
        "14:40"
       ]
      },
@@ -183,10 +183,6 @@
       "17:00"
      ],
      "giorni": {
-      "2026-12-28": [
-       "14:40",
-       "17:00"
-      ],
       "2026-12-29": [
        "14:40",
        "17:00"
@@ -196,6 +192,10 @@
        "17:00"
       ],
       "2026-12-31": [
+       "14:40",
+       "17:00"
+      ],
+      "2026-12-28": [
        "14:40",
        "17:00"
       ]
@@ -235,14 +235,14 @@
       "18:30"
      ],
      "giorni": {
-      "2026-12-28": [
-       "18:30"
-      ],
       "2026-12-29": [
        "15:30"
       ],
       "2026-12-30": [
        "21:00"
+      ],
+      "2026-12-28": [
+       "18:30"
       ]
      },
      "versione": "",
@@ -290,11 +290,11 @@
       "15:30"
      ],
      "giorni": {
-      "2026-12-28": [
-       "15:30"
-      ],
       "2026-12-29": [
        "17:50"
+      ],
+      "2026-12-28": [
+       "15:30"
       ]
      },
      "versione": "",
@@ -313,14 +313,14 @@
       "17:50"
      ],
      "giorni": {
-      "2026-12-28": [
-       "17:50"
-      ],
       "2026-12-29": [
        "21:15"
       ],
       "2026-12-30": [
        "18:15"
+      ],
+      "2026-12-28": [
+       "17:50"
       ]
      },
      "versione": "",
@@ -415,7 +415,35 @@
    "sito": "https://cinemasocialeomegna.it/",
    "fonte": "https://movieplayer.it/cinema/sociale_2311/",
    "cinemap": "https://www.cinemap.it/omegna/cinema/cinema-teatro-sociale-omegna",
-   "film": [],
+   "film": [
+    {
+     "titolo": "Salute!",
+     "orari": [],
+     "giorni": {
+      "2026-12-31": [
+       "21:00"
+      ],
+      "2027-01-01": [
+       "21:00"
+      ],
+      "2027-01-02": [
+       "21:00"
+      ],
+      "2027-01-03": [
+       "21:00"
+      ]
+     },
+     "versione": "",
+     "genere": "Commedia",
+     "regia": "Riccardo Milani",
+     "biglietti": "https://cinemasocialeomegna.it/cinema/salute/",
+     "interpreti": "Antonio Albanese, Virginia Raffaele, Francesco Paolantoni e Biagio Izzo",
+     "paese": "Italia",
+     "durata": 97,
+     "anno": 2026,
+     "scheda": "https://it.wikipedia.org/wiki/Salute%21_%28film%29"
+    }
+   ],
    "auto": true,
    "fonti_altre": [
     "https://www.cinemap.it/omegna/cinema/cinema-teatro-sociale-omegna"

@@ -191,13 +191,13 @@
       "16:00"
      ],
      "giorni": {
-      "2026-12-28": [
-       "16:00"
-      ],
       "2026-12-29": [
        "16:00"
       ],
       "2026-12-30": [
+       "16:00"
+      ],
+      "2026-12-28": [
        "16:00"
       ]
      },
@@ -358,13 +358,13 @@
       "15:00"
      ],
      "giorni": {
-      "2026-12-28": [
-       "15:00"
-      ],
       "2026-12-29": [
        "15:00"
       ],
       "2026-12-30": [
+       "15:00"
+      ],
+      "2026-12-28": [
        "15:00"
       ]
      },
@@ -406,9 +406,15 @@
      "giorni": {
       "2026-12-28": [
        "21:00"
+      ],
+      "2026-12-29": [
+       "18:30"
+      ],
+      "2026-12-30": [
+       "21:00"
       ]
      },
-     "versione": "",
+     "versione": "Versione originale (solo ore 21:00)",
      "genere": "Azione, Fantascienza",
      "regia": "Anthony Russo e Joe Russo",
      "biglietti": "https://manzoni.18tickets.it/film/86120",
@@ -419,11 +425,54 @@
      "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday"
     },
     {
+     "titolo": "Bentornati al Sud",
+     "orari": [],
+     "giorni": {
+      "2026-12-31": [
+       "17:30"
+      ],
+      "2027-01-01": [
+       "16:00",
+       "18:30"
+      ],
+      "2027-01-02": [
+       "16:00",
+       "21:00"
+      ]
+     },
+     "versione": "",
+     "genere": "Commedia",
+     "regia": "Luca Miniero",
+     "biglietti": "https://manzoni.18tickets.it/film/103148",
+     "interpreti": "Claudio Bisio, Alessandro Siani, Angela Finocchiaro e Nunzia Schiano",
+     "paese": "Italia",
+     "durata": 103,
+     "anno": 2026,
+     "scheda": "https://it.wikipedia.org/wiki/Bentornati_al_Sud"
+    },
+    {
      "titolo": "Salute!",
      "orari": [
       "18:30"
      ],
      "giorni": {
+      "2026-12-29": [
+       "16:00",
+       "21:30"
+      ],
+      "2026-12-30": [
+       "16:00",
+       "18:30"
+      ],
+      "2026-12-31": [
+       "15:00"
+      ],
+      "2027-01-01": [
+       "21:00"
+      ],
+      "2027-01-02": [
+       "18:30"
+      ],
       "2026-12-28": [
        "18:30"
       ]
@@ -457,32 +506,6 @@
    "fonte": "https://movieplayer.it/cinema/multisala-mangoni_1667/",
    "cinemap": "https://www.cinemap.it/isola-del-liri/cinema/mangoni-isola-del-liri",
    "film": [
-    {
-     "titolo": "Avengers: Doomsday",
-     "orari": [
-      "22:00"
-     ],
-     "giorni": {
-      "2026-12-28": [
-       "22:00"
-      ],
-      "2026-12-29": [
-       "22:00"
-      ],
-      "2026-12-30": [
-       "22:00"
-      ]
-     },
-     "versione": "",
-     "genere": "Azione, Fantascienza",
-     "regia": "Anthony Russo e Joe Russo",
-     "biglietti": "https://www.cinemaisola.com/spettacolo/avengers-doomsday/",
-     "interpreti": "Robert Downey Jr., Pedro Pascal, Chris Hemsworth e Vanessa Kirby",
-     "paese": "USA",
-     "durata": 150,
-     "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday"
-    },
     {
      "titolo": "Bentornati al Sud",
      "orari": [
@@ -528,15 +551,15 @@
       "18:30"
      ],
      "giorni": {
-      "2026-12-28": [
-       "16:00",
-       "18:30"
-      ],
       "2026-12-29": [
        "16:00",
        "18:30"
       ],
       "2026-12-30": [
+       "16:00",
+       "18:30"
+      ],
+      "2026-12-28": [
        "16:00",
        "18:30"
       ]
@@ -609,6 +632,32 @@
      "durata": 97,
      "anno": 2026,
      "scheda": "https://it.wikipedia.org/wiki/Salute%21_%28film%29"
+    },
+    {
+     "titolo": "Avengers: Doomsday",
+     "orari": [
+      "22:00"
+     ],
+     "giorni": {
+      "2026-12-28": [
+       "22:00"
+      ],
+      "2026-12-29": [
+       "22:00"
+      ],
+      "2026-12-30": [
+       "22:00"
+      ]
+     },
+     "versione": "",
+     "genere": "Azione, Fantascienza",
+     "regia": "Anthony Russo e Joe Russo",
+     "biglietti": "https://www.cinemaisola.com/spettacolo/avengers-doomsday/",
+     "interpreti": "Robert Downey Jr., Pedro Pascal, Chris Hemsworth e Vanessa Kirby",
+     "paese": "USA",
+     "durata": 150,
+     "anno": 2026,
+     "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday"
     }
    ],
    "auto": true,
@@ -626,7 +675,7 @@
    "id": "c009",
    "nome": "Cinema Multisala Nestor",
    "citta": "Frosinone",
-   "indirizzo": "",
+   "indirizzo": "Piazza 6 Dicembre, Frosinone",
    "tipo": "Multisala",
    "sito": "",
    "fonte": "https://movieplayer.it/cinema/multisala-nestor_516/",
@@ -637,7 +686,7 @@
    "id": "c010",
    "nome": "Cinema Multisala Sisto",
    "citta": "Frosinone",
-   "indirizzo": "",
+   "indirizzo": "Via Giovanni Jacobucci, Frosinone",
    "tipo": "Multisala",
    "sito": "",
    "fonte": "https://movieplayer.it/cinema/multisala-sisto_2539/",
@@ -648,7 +697,7 @@
    "id": "c012",
    "nome": "Cinema Teatro",
    "citta": "Isola del Liri",
-   "indirizzo": "",
+   "indirizzo": "Corso Roma, Isola del Liri",
    "tipo": "Sala di comunità",
    "sito": "",
    "fonte": "https://movieplayer.it/cinema/cinema-teatro_2021/",

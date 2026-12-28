@@ -498,6 +498,24 @@
       ],
       "2026-12-31": [
        "16:00"
+      ],
+      "2027-01-01": [
+       "16:00",
+       "18:00",
+       "20:00",
+       "22:00"
+      ],
+      "2027-01-02": [
+       "16:00",
+       "18:00",
+       "20:00",
+       "22:00"
+      ],
+      "2027-01-03": [
+       "16:00",
+       "18:00",
+       "20:00",
+       "22:00"
       ]
      },
      "versione": "",
@@ -509,6 +527,59 @@
      "durata": 103,
      "anno": 2026,
      "scheda": "https://it.wikipedia.org/wiki/Bentornati_al_Sud"
+    },
+    {
+     "titolo": "Jumanji: Open World",
+     "orari": [],
+     "giorni": {
+      "2027-01-01": [
+       "16:00",
+       "22:30"
+      ],
+      "2027-01-02": [
+       "16:00",
+       "22:30"
+      ],
+      "2027-01-03": [
+       "16:00",
+       "22:30"
+      ]
+     },
+     "versione": "",
+     "genere": "Azione, Avventura, Commedia",
+     "regia": "Jake Kasdan",
+     "biglietti": "https://ticket.cinebot.it/vittoria3/titolo/1293_jumanji-open-world",
+     "interpreti": "Jack Black, Dwayne Johnson, Kevin Hart e Karen Gillan",
+     "paese": "USA",
+     "durata": 126,
+     "anno": 2026,
+     "scheda": "https://it.wikipedia.org/wiki/Jumanji%3A_Open_World"
+    },
+    {
+     "titolo": "Nella gioia e nel dolore",
+     "orari": [],
+     "giorni": {
+      "2027-01-01": [
+       "18:00",
+       "20:15"
+      ],
+      "2027-01-02": [
+       "18:00",
+       "20:15"
+      ],
+      "2027-01-03": [
+       "18:00",
+       "20:15"
+      ]
+     },
+     "versione": "",
+     "genere": "Drammatico",
+     "regia": "Ferzan Ozpetek",
+     "biglietti": "https://ticket.cinebot.it/vittoria3/titolo/1294_nella-gioia-e-nel-do",
+     "interpreti": "Vanessa Scalera, Sabrina Ferilli, Luca Argentero e Miguel Ángel Silvestre",
+     "paese": "Italia",
+     "durata": 136,
+     "anno": 2026
     }
    ],
    "auto": true,
@@ -820,7 +891,7 @@
    "id": "c010",
    "nome": "Cinema Aurora",
    "citta": "Reggio di Calabria",
-   "indirizzo": "",
+   "indirizzo": "Via Quattro Novembre, Reggio di Calabria",
    "tipo": "Sala di comunità",
    "sito": "",
    "fonte": "https://movieplayer.it/cinema/aurora_1133/",
@@ -831,11 +902,92 @@
    "id": "c016",
    "nome": "Cinema Garibaldi",
    "citta": "Polistena",
-   "indirizzo": "",
+   "indirizzo": "Via Immacolata, Polistena",
    "tipo": "Sala di comunità",
    "sito": "",
    "fonte": "https://movieplayer.it/cinema/garibaldi_1132/",
    "film": [],
+   "auto": true
+  },
+  {
+   "id": "c017",
+   "nome": "Cinema Teatro Nuovo",
+   "citta": "Siderno",
+   "indirizzo": "Corso della Repubblica 140, Siderno",
+   "tipo": "Sala di comunità",
+   "sito": "https://cinemateatronuovosiderno.com/",
+   "fonte": "https://www.cinemap.it/siderno/cinema/nuovo-siderno",
+   "cinemap": "https://www.cinemap.it/siderno/cinema/nuovo-siderno",
+   "film": [
+    {
+     "titolo": "Avengers: Doomsday",
+     "orari": [
+      "22:00"
+     ],
+     "giorni": {
+      "2026-12-28": [
+       "22:00"
+      ],
+      "2026-12-29": [
+       "22:00"
+      ],
+      "2026-12-30": [
+       "22:00"
+      ]
+     },
+     "versione": "",
+     "genere": "Azione, Fantascienza",
+     "regia": "Anthony Russo e Joe Russo",
+     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/RC/7586",
+     "interpreti": "Robert Downey Jr., Pedro Pascal, Chris Hemsworth e Vanessa Kirby",
+     "paese": "USA",
+     "durata": 150,
+     "anno": 2026,
+     "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday"
+    },
+    {
+     "titolo": "Bentornati al Sud",
+     "orari": [
+      "20:00"
+     ],
+     "giorni": {
+      "2026-12-28": [
+       "20:00"
+      ],
+      "2026-12-29": [
+       "16:00",
+       "18:00",
+       "20:00"
+      ],
+      "2026-12-30": [
+       "16:00",
+       "18:00",
+       "20:00"
+      ],
+      "2027-01-01": [
+       "18:00",
+       "20:00"
+      ],
+      "2027-01-02": [
+       "18:00",
+       "20:00"
+      ],
+      "2027-01-03": [
+       "18:00",
+       "20:00"
+      ]
+     },
+     "versione": "",
+     "genere": "Commedia",
+     "regia": "Luca Miniero",
+     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/RC/7586",
+     "interpreti": "Claudio Bisio, Alessandro Siani, Angela Finocchiaro e Nunzia Schiano",
+     "paese": "Italia",
+     "durata": 103,
+     "anno": 2026,
+     "scheda": "https://it.wikipedia.org/wiki/Bentornati_al_Sud"
+    }
+   ],
    "auto": true
   }
  ],

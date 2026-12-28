@@ -75,9 +75,9 @@
      "genere": "Commedia",
      "regia": "John Rice",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/BG/5363",
+     "anno": 2026,
      "scheda": "https://it.wikipedia.org/wiki/Angry_Birds_3_-_Terremoto_in_famiglia",
-     "paese": "Stati Uniti",
-     "anno": 2026
+     "paese": "Stati Uniti"
     },
     {
      "titolo": "Avengers: Doomsday",
@@ -156,7 +156,7 @@
      "durata": 150,
      "anno": 2026,
      "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday",
-     "paese": "Stati Uniti"
+     "paese": "USA"
     },
     {
      "titolo": "Bentornati al Sud",
@@ -192,6 +192,7 @@
        "13:40",
        "15:30",
        "16:30",
+       "18:30",
        "20:00",
        "21:30",
        "22:40"
@@ -203,6 +204,7 @@
        "13:40",
        "15:30",
        "16:30",
+       "18:30",
        "20:00",
        "21:30",
        "22:40"
@@ -211,7 +213,8 @@
        "00:15",
        "16:30",
        "20:00",
-       "22:40"
+       "22:40",
+       "23:10"
       ]
      },
      "versione": "",
@@ -330,15 +333,19 @@
       "14:50"
      ],
      "giorni": {
-      "2026-12-28": [
-       "10:20",
-       "14:50"
-      ],
       "2026-12-29": [
        "09:50",
-       "14:50"
+       "14:50",
+       "16:00",
+       "17:40"
       ],
       "2026-12-30": [
+       "10:20",
+       "14:50",
+       "16:20",
+       "17:40"
+      ],
+      "2026-12-28": [
        "10:20",
        "14:50"
       ]
@@ -350,8 +357,8 @@
      "interpreti": "Mariasole Pollio, Claudia Pandolfi, Isabella Ferrari e Hailee Steinfeld",
      "durata": 103,
      "anno": 2026,
-     "paese": "USA",
-     "scheda": "https://it.wikipedia.org/wiki/Hexe_-_Il_regno_delle_streghe"
+     "scheda": "https://it.wikipedia.org/wiki/Hexe_-_Il_regno_delle_streghe",
+     "paese": "USA"
     },
     {
      "titolo": "Jumanji: Open World",
@@ -397,7 +404,10 @@
        "09:20",
        "10:50",
        "12:00",
+       "13:30",
        "15:10",
+       "16:00",
+       "17:00",
        "18:10",
        "19:10",
        "19:40",
@@ -412,6 +422,7 @@
        "12:00",
        "14:00",
        "15:10",
+       "16:00",
        "17:00",
        "18:10",
        "19:10",
@@ -428,7 +439,7 @@
        "22:10"
       ]
      },
-     "versione": "Versione originale (solo ore 13:00, 19:40)",
+     "versione": "Versione originale (solo ore 19:40)",
      "genere": "Azione, Avventura, Commedia",
      "regia": "Jake Kasdan",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/BG/5363",
@@ -444,13 +455,13 @@
       "11:50"
      ],
      "giorni": {
-      "2026-12-28": [
-       "11:50"
-      ],
       "2026-12-29": [
        "11:50"
       ],
       "2026-12-30": [
+       "11:50"
+      ],
+      "2026-12-28": [
        "11:50"
       ]
      },
@@ -521,11 +532,11 @@
      "genere": "Drammatico, Biografico",
      "regia": "Peter Farrelly",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/BG/5363",
-     "scheda": "https://it.wikipedia.org/wiki/Rocky_sono_io",
      "interpreti": "Anthony Ippolito, Stephan James e AnnaSophia Robb",
-     "paese": "Stati Uniti",
      "durata": 128,
-     "anno": 2026
+     "anno": 2026,
+     "scheda": "https://it.wikipedia.org/wiki/Rocky_sono_io",
+     "paese": "Stati Uniti"
     },
     {
      "titolo": "Salute!",
@@ -557,6 +568,11 @@
        "16:45",
        "19:20",
        "22:00"
+      ],
+      "2026-12-31": [
+       "20:50",
+       "22:00",
+       "23:30"
       ]
      },
      "versione": "",
@@ -610,11 +626,11 @@
      "genere": "Musicale",
      "regia": "Jesse Eisenberg",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/BG/5363",
-     "scheda": "https://it.wikipedia.org/wiki/The_Debut_-_La_grande_occasione",
      "interpreti": "Julianne Moore, Paul Giamatti e Halle Bailey",
-     "paese": "Stati Uniti",
      "durata": 105,
-     "anno": 2026
+     "anno": 2026,
+     "scheda": "https://it.wikipedia.org/wiki/The_Debut_-_La_grande_occasione",
+     "paese": "Stati Uniti"
     },
     {
      "titolo": "Werwulf",
@@ -634,10 +650,11 @@
      "genere": "",
      "regia": "Robert Eggers",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/BG/5363",
-     "scheda": "https://it.wikipedia.org/wiki/Werwulf",
      "interpreti": "Aaron Taylor-Johnson, Lily-Rose Depp e Willem Dafoe",
+     "anno": 2026,
+     "scheda": "https://it.wikipedia.org/wiki/Werwulf",
      "paese": "Regno Unito, Stati Uniti",
-     "anno": 2026
+     "durata": 120
     }
    ],
    "auto": true,
@@ -682,6 +699,26 @@
        "18:30",
        "20:30",
        "22:30"
+      ],
+      "2027-01-01": [
+       "14:30",
+       "16:30",
+       "18:30",
+       "20:30",
+       "22:30"
+      ],
+      "2027-01-02": [
+       "14:30",
+       "16:30",
+       "18:30",
+       "20:30",
+       "22:30"
+      ],
+      "2027-01-03": [
+       "14:30",
+       "16:30",
+       "18:30",
+       "20:30"
       ]
      },
      "versione": "",
@@ -722,6 +759,23 @@
        "17:15",
        "20:00",
        "22:30"
+      ],
+      "2027-01-01": [
+       "14:30",
+       "17:15",
+       "20:00",
+       "22:30"
+      ],
+      "2027-01-02": [
+       "14:30",
+       "17:15",
+       "20:00",
+       "22:30"
+      ],
+      "2027-01-03": [
+       "14:30",
+       "17:15",
+       "20:00"
       ]
      },
      "versione": "",
@@ -732,6 +786,44 @@
      "anno": 2026,
      "paese": "Italia",
      "durata": 136
+    },
+    {
+     "titolo": "Rocky sono io",
+     "orari": [],
+     "giorni": {
+      "2026-12-31": [
+       "15:00",
+       "17:30",
+       "20:00",
+       "22:30"
+      ],
+      "2027-01-01": [
+       "15:00",
+       "17:30",
+       "20:00",
+       "22:30"
+      ],
+      "2027-01-02": [
+       "15:00",
+       "17:30",
+       "20:00",
+       "22:30"
+      ],
+      "2027-01-03": [
+       "15:00",
+       "17:30",
+       "20:00"
+      ]
+     },
+     "versione": "",
+     "genere": "Drammatico, Biografico",
+     "regia": "Peter Farrelly",
+     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/BG/5410",
+     "scheda": "https://it.wikipedia.org/wiki/Rocky_sono_io",
+     "interpreti": "Anthony Ippolito, Stephan James e AnnaSophia Robb",
+     "paese": "Stati Uniti",
+     "durata": 128,
+     "anno": 2026
     },
     {
      "titolo": "Se domani non torno",
@@ -818,10 +910,10 @@
      "genere": "Drammatico",
      "regia": "Giovanni Veronesi",
      "biglietti": "https://borgopalazzo.sas.18tickets.it/film/212927",
-     "anno": 2026,
      "scheda": "https://it.wikipedia.org/wiki/Dio_ride",
      "interpreti": "Pierfrancesco Favino, Silvio Orlando e Francesco Gheghi",
      "paese": "Italia",
+     "anno": 2026,
      "durata": 114
     },
     {
@@ -892,7 +984,7 @@
      "versione": "",
      "genere": "",
      "regia": "",
-     "biglietti": "https://concaverde.sas.bg.it/film/237479"
+     "biglietti": "https://concaverde.sas.18tickets.it/film/237479"
     },
     {
      "titolo": "Elsinore",
@@ -905,14 +997,14 @@
       ]
      },
      "versione": "Versione originale",
-     "genere": "Biografico, Drammatico",
+     "genere": "Drammatico",
      "regia": "Simon Stone",
-     "biglietti": "https://concaverde.sas.bg.it/film/235697",
-     "scheda": "https://it.wikipedia.org/wiki/Elsinore_%28film%29",
-     "interpreti": "Andrew Scott, Olivia Colman e Billie Piper",
-     "paese": "Regno Unito, Stati Uniti",
+     "biglietti": "https://concaverde.sas.18tickets.it/film/235697",
+     "interpreti": "Andrew Scott e Olivia Colman",
      "anno": 2026,
-     "durata": 111
+     "paese": "Gran Bretagna",
+     "durata": 111,
+     "scheda": "https://it.wikipedia.org/wiki/Elsinore_%28film%29"
     },
     {
      "titolo": "Kiki - Consegne a domicilio",
@@ -926,14 +1018,14 @@
       ]
      },
      "versione": "",
-     "genere": "Animazione, Ragazzi",
+     "genere": "Fantasy, Ragazzi, Azione",
      "regia": "Hayao Miyazaki",
-     "biglietti": "https://concaverde.sas.bg.it/film/225401",
-     "interpreti": "Minami Takayama, Mieko Nobusawa e Rei Sakuma",
-     "durata": 102,
-     "anno": 1989,
+     "biglietti": "https://concaverde.sas.18tickets.it/film/225401",
      "scheda": "https://it.wikipedia.org/wiki/Kiki_-_Consegne_a_domicilio",
-     "paese": "Giappone"
+     "paese": "Giappone",
+     "durata": 103,
+     "anno": 1989,
+     "interpreti": "Minami Takayama, Kappei Yamaguchi, Rei Sakuma e Akio Ôtsuka"
     },
     {
      "titolo": "La bola negra",
@@ -947,7 +1039,7 @@
      "versione": "Versione originale",
      "genere": "Drammatico, Storico, Romantico",
      "regia": "Javier Calvo e Javier Ambrossi",
-     "biglietti": "https://concaverde.sas.bg.it/film/237908",
+     "biglietti": "https://concaverde.sas.18tickets.it/film/237908",
      "scheda": "https://it.wikipedia.org/wiki/La_bola_negra",
      "interpreti": "Guitarricadelafuente, Miguel Bernardeau e Carlos González",
      "paese": "Spagna, Francia",
@@ -986,7 +1078,7 @@
      "versione": "",
      "genere": "Commedia",
      "regia": "Riccardo Milani",
-     "biglietti": "https://concaverde.sas.bg.it/film/237083",
+     "biglietti": "https://concaverde.sas.18tickets.it/film/237083",
      "interpreti": "Antonio Albanese, Marina Confalone e Leo Gullotta",
      "anno": 2026,
      "paese": "Italia",
@@ -1015,7 +1107,7 @@
      "versione": "",
      "genere": "Drammatico",
      "regia": "Anton Corbijn",
-     "biglietti": "https://concaverde.sas.bg.it/film/233260",
+     "biglietti": "https://concaverde.sas.18tickets.it/film/233260",
      "interpreti": "Helen Mirren, Olivia Cooke, Alden Ehrenreich e Juliet Stevenson",
      "paese": "Australia",
      "durata": 106,
@@ -1061,7 +1153,7 @@
       ]
      },
      "versione": "Versione originale (solo ore 21:00)",
-     "genere": "Commedia, Romantico",
+     "genere": "Commedia",
      "regia": "Pierre Salvadori",
      "biglietti": "https://schermo.lab80.18tickets.it/film/238337",
      "interpreti": "Pio Marmaï, Anaïs Demoustier e Gilles Lellouche",
@@ -1131,6 +1223,18 @@
       "2026-12-30": [
        "16:00",
        "20:45"
+      ],
+      "2026-12-31": [
+       "16:00"
+      ],
+      "2027-01-01": [
+       "16:00"
+      ],
+      "2027-01-02": [
+       "16:00"
+      ],
+      "2027-01-03": [
+       "16:00"
       ]
      },
      "versione": "",
@@ -1168,6 +1272,37 @@
      "anno": 2026,
      "paese": "Italia",
      "scheda": "https://it.wikipedia.org/wiki/La_notte_delle_fragole"
+    },
+    {
+     "titolo": "Salute!",
+     "orari": [],
+     "giorni": {
+      "2026-12-31": [
+       "18:30",
+       "20:45"
+      ],
+      "2027-01-01": [
+       "18:30",
+       "20:45"
+      ],
+      "2027-01-02": [
+       "18:30",
+       "20:45"
+      ],
+      "2027-01-03": [
+       "18:30",
+       "20:45"
+      ]
+     },
+     "versione": "",
+     "genere": "Commedia",
+     "regia": "Riccardo Milani",
+     "biglietti": "https://cineteatrolottagono.18tickets.it/film/240053",
+     "interpreti": "Antonio Albanese, Virginia Raffaele, Francesco Paolantoni e Biagio Izzo",
+     "paese": "Italia",
+     "durata": 97,
+     "anno": 2026,
+     "scheda": "https://it.wikipedia.org/wiki/Salute%21_%28film%29"
     }
    ],
    "auto": true,
@@ -1201,9 +1336,9 @@
      "regia": "Jake Kasdan",
      "biglietti": "https://bolgare.18tickets.it/film/223520",
      "interpreti": "Jack Black, Dwayne Johnson, Kevin Hart e Karen Gillan",
-     "paese": "USA",
      "durata": 126,
      "anno": 2026,
+     "paese": "USA",
      "scheda": "https://it.wikipedia.org/wiki/Jumanji%3A_Open_World"
     }
    ],
@@ -1251,9 +1386,9 @@
      "genere": "Commedia",
      "regia": "John Rice",
      "biglietti": "https://clusone.cinemaclusone.it/film/232067",
+     "anno": 2026,
      "scheda": "https://it.wikipedia.org/wiki/Angry_Birds_3_-_Terremoto_in_famiglia",
-     "paese": "Stati Uniti",
-     "anno": 2026
+     "paese": "Stati Uniti"
     },
     {
      "titolo": "Avengers: Doomsday",
@@ -1270,11 +1405,11 @@
      "genere": "Fantascienza, Azione, Avventura",
      "regia": "Joe Russo e Anthony Russo",
      "biglietti": "https://clusone.cinemaclusone.it/film/231968",
-     "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday",
      "interpreti": "Chris Hemsworth",
-     "paese": "Stati Uniti",
      "durata": 150,
-     "anno": 2026
+     "anno": 2026,
+     "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday",
+     "paese": "USA"
     },
     {
      "titolo": "Bentornati al Sud",
@@ -1342,10 +1477,10 @@
       "15:00"
      ],
      "giorni": {
-      "2026-12-28": [
+      "2026-12-31": [
        "15:00"
       ],
-      "2026-12-31": [
+      "2026-12-28": [
        "15:00"
       ]
      },
@@ -1354,10 +1489,10 @@
      "regia": "Jason Hand e Fawn Veerasunthorn",
      "biglietti": "https://clusone.cinemaclusone.it/film/221178",
      "interpreti": "Mariasole Pollio, Claudia Pandolfi, Isabella Ferrari e Hailee Steinfeld",
-     "paese": "USA",
      "durata": 103,
      "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Hexe_-_Il_regno_delle_streghe"
+     "scheda": "https://it.wikipedia.org/wiki/Hexe_-_Il_regno_delle_streghe",
+     "paese": "USA"
     },
     {
      "titolo": "I Swear",
@@ -1372,9 +1507,9 @@
      "regia": "Kirk Jones",
      "biglietti": "https://clusone.cinemaclusone.it/film/225236",
      "interpreti": "Robert Aramayo, Maxine Peake, Shirley Henderson e Peter Mullan",
-     "paese": "Gran Bretagna",
      "durata": 120,
      "anno": 2025,
+     "paese": "Gran Bretagna",
      "scheda": "https://it.wikipedia.org/wiki/I_Swear_%28film%29"
     },
     {
@@ -1401,9 +1536,6 @@
       "17:00"
      ],
      "giorni": {
-      "2026-12-28": [
-       "17:00"
-      ],
       "2026-12-29": [
        "15:00"
       ],
@@ -1415,6 +1547,9 @@
       ],
       "2027-01-03": [
        "17:00"
+      ],
+      "2026-12-28": [
+       "17:00"
       ]
      },
      "versione": "",
@@ -1422,9 +1557,9 @@
      "regia": "Jake Kasdan",
      "biglietti": "https://clusone.cinemaclusone.it/film/232038",
      "interpreti": "Jack Black, Dwayne Johnson, Kevin Hart e Karen Gillan",
-     "paese": "USA",
      "durata": 126,
      "anno": 2026,
+     "paese": "USA",
      "scheda": "https://it.wikipedia.org/wiki/Jumanji%3A_Open_World"
     },
     {
@@ -1440,9 +1575,9 @@
      "regia": "Alessandro Genovesi",
      "biglietti": "https://clusone.cinemaclusone.it/film/221177",
      "interpreti": "Valentino Picone, Salvo Ficarra, Anna Foglietta e Vittoria Puccini",
-     "paese": "Italia",
      "durata": 92,
      "anno": 2026,
+     "paese": "Italia",
      "scheda": "https://it.wikipedia.org/wiki/La_notte_delle_fragole"
     },
     {
@@ -1483,11 +1618,11 @@
      "genere": "Drammatico, Biografico",
      "regia": "Peter Farrelly",
      "biglietti": "https://clusone.cinemaclusone.it/film/232068",
-     "scheda": "https://it.wikipedia.org/wiki/Rocky_sono_io",
      "interpreti": "Anthony Ippolito, Stephan James e AnnaSophia Robb",
-     "paese": "Stati Uniti",
      "durata": 128,
-     "anno": 2026
+     "anno": 2026,
+     "scheda": "https://it.wikipedia.org/wiki/Rocky_sono_io",
+     "paese": "Stati Uniti"
     },
     {
      "titolo": "Salute!",
@@ -1507,9 +1642,9 @@
      "regia": "Riccardo Milani",
      "biglietti": "https://clusone.cinemaclusone.it/film/232034",
      "interpreti": "Antonio Albanese, Virginia Raffaele, Francesco Paolantoni e Biagio Izzo",
-     "paese": "Italia",
      "durata": 97,
      "anno": 2026,
+     "paese": "Italia",
      "scheda": "https://it.wikipedia.org/wiki/Salute%21_%28film%29"
     }
    ],
@@ -1532,6 +1667,15 @@
      "giorni": {
       "2026-12-31": [
        "18:00"
+      ],
+      "2027-01-01": [
+       "16:00"
+      ],
+      "2027-01-02": [
+       "16:00"
+      ],
+      "2027-01-03": [
+       "16:00"
       ]
      },
      "versione": "",
@@ -1548,9 +1692,6 @@
       "18:00"
      ],
      "giorni": {
-      "2026-12-28": [
-       "18:00"
-      ],
       "2026-12-29": [
        "18:00"
       ],
@@ -1558,6 +1699,18 @@
        "18:00"
       ],
       "2026-12-31": [
+       "18:00"
+      ],
+      "2027-01-01": [
+       "16:00"
+      ],
+      "2027-01-02": [
+       "16:00"
+      ],
+      "2027-01-03": [
+       "16:00"
+      ],
+      "2026-12-28": [
        "18:00"
       ]
      },
@@ -1620,6 +1773,18 @@
       ],
       "2026-12-31": [
        "20:30"
+      ],
+      "2027-01-01": [
+       "18:30",
+       "20:30"
+      ],
+      "2027-01-02": [
+       "18:30",
+       "20:30"
+      ],
+      "2027-01-03": [
+       "18:30",
+       "20:30"
       ]
      },
      "versione": "",
@@ -1631,6 +1796,33 @@
      "paese": "Italia",
      "durata": 97,
      "scheda": "https://it.wikipedia.org/wiki/Salute%21_%28film%29"
+    },
+    {
+     "titolo": "The Debut - La grande occasione",
+     "orari": [],
+     "giorni": {
+      "2027-01-01": [
+       "18:00",
+       "20:30"
+      ],
+      "2027-01-02": [
+       "18:00",
+       "20:30"
+      ],
+      "2027-01-03": [
+       "18:00",
+       "20:30"
+      ]
+     },
+     "versione": "",
+     "genere": "Musicale",
+     "regia": "Jesse Eisenberg",
+     "biglietti": "https://multisalegardeniride.it/",
+     "scheda": "https://it.wikipedia.org/wiki/The_Debut_-_La_grande_occasione",
+     "interpreti": "Julianne Moore, Paul Giamatti e Halle Bailey",
+     "paese": "Stati Uniti",
+     "durata": 105,
+     "anno": 2026
     }
    ],
    "auto": true,
@@ -1700,7 +1892,7 @@
      "durata": 150,
      "anno": 2026,
      "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday",
-     "paese": "Stati Uniti"
+     "paese": "USA"
     },
     {
      "titolo": "Bentornati al Sud",
@@ -1709,7 +1901,8 @@
       "14:40",
       "17:10",
       "19:40",
-      "22:10"
+      "22:10",
+      "22:45"
      ],
      "giorni": {
       "2026-12-28": [
@@ -1717,21 +1910,25 @@
        "14:40",
        "17:10",
        "19:40",
-       "22:10"
+       "22:10",
+       "22:45"
       ],
       "2026-12-29": [
        "11:10",
        "14:40",
        "17:10",
        "19:21",
+       "19:30",
        "19:40",
-       "22:10"
+       "22:10",
+       "22:30"
       ],
       "2026-12-30": [
        "11:10",
        "14:35",
        "17:11",
        "19:21",
+       "19:30",
        "19:40",
        "22:10"
       ]
@@ -1800,13 +1997,13 @@
       "14:50"
      ],
      "giorni": {
-      "2026-12-28": [
-       "14:50"
-      ],
       "2026-12-29": [
        "14:50"
       ],
       "2026-12-30": [
+       "14:50"
+      ],
+      "2026-12-28": [
        "14:50"
       ]
      },
@@ -1815,10 +2012,10 @@
      "regia": "Jason Hand e Fawn Veerasunthorn",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/BG/6122",
      "interpreti": "Mariasole Pollio, Claudia Pandolfi, Isabella Ferrari e Hailee Steinfeld",
-     "paese": "USA",
      "durata": 103,
      "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Hexe_-_Il_regno_delle_streghe"
+     "scheda": "https://it.wikipedia.org/wiki/Hexe_-_Il_regno_delle_streghe",
+     "paese": "USA"
     },
     {
      "titolo": "Hunger Games - L'alba sulla mietitura",
@@ -1975,16 +2172,17 @@
       "10:40"
      ],
      "giorni": {
-      "2026-12-28": [
-       "10:40"
-      ],
       "2026-12-29": [
        "10:40",
-       "14:10"
+       "14:10",
+       "14:30"
       ],
       "2026-12-30": [
        "10:40",
        "14:10"
+      ],
+      "2026-12-28": [
+       "10:40"
       ]
      },
      "versione": "",
@@ -2086,9 +2284,9 @@
      "regia": "Jake Kasdan",
      "biglietti": "https://grumello.18tickets.it/film/229857",
      "interpreti": "Jack Black, Dwayne Johnson, Kevin Hart e Karen Gillan",
-     "paese": "USA",
      "durata": 126,
      "anno": 2026,
+     "paese": "USA",
      "scheda": "https://it.wikipedia.org/wiki/Jumanji%3A_Open_World"
     }
    ],
@@ -2133,7 +2331,7 @@
      "durata": 150,
      "anno": 2026,
      "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday",
-     "paese": "Stati Uniti"
+     "paese": "USA"
     },
     {
      "titolo": "Bentornati al Sud",
@@ -2201,13 +2399,13 @@
       "16:00"
      ],
      "giorni": {
-      "2026-12-28": [
-       "16:00"
-      ],
       "2026-12-29": [
        "16:00"
       ],
       "2026-12-30": [
+       "16:00"
+      ],
+      "2026-12-28": [
        "16:00"
       ]
      },
@@ -2218,8 +2416,8 @@
      "interpreti": "Hailee Steinfeld e Rashida Jones",
      "durata": 103,
      "anno": 2026,
-     "paese": "USA",
-     "scheda": "https://it.wikipedia.org/wiki/Hexe_-_Il_regno_delle_streghe"
+     "scheda": "https://it.wikipedia.org/wiki/Hexe_-_Il_regno_delle_streghe",
+     "paese": "USA"
     },
     {
      "titolo": "Jumanji: Open World",
@@ -2348,9 +2546,9 @@
      "regia": "Kirk Jones",
      "biglietti": "https://petosino.18tickets.it/film/232694",
      "interpreti": "Robert Aramayo, Maxine Peake, Shirley Henderson e Peter Mullan",
-     "paese": "Gran Bretagna",
      "durata": 120,
      "anno": 2025,
+     "paese": "Gran Bretagna",
      "scheda": "https://it.wikipedia.org/wiki/I_Swear_%28film%29"
     },
     {
@@ -2401,9 +2599,9 @@
      "genere": "Commedia",
      "regia": "John Rice",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/BG/5611",
+     "anno": 2026,
      "scheda": "https://it.wikipedia.org/wiki/Angry_Birds_3_-_Terremoto_in_famiglia",
-     "paese": "Stati Uniti",
-     "anno": 2026
+     "paese": "Stati Uniti"
     },
     {
      "titolo": "Avengers: Doomsday",
@@ -2454,7 +2652,7 @@
      "durata": 150,
      "anno": 2026,
      "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday",
-     "paese": "Stati Uniti"
+     "paese": "USA"
     },
     {
      "titolo": "Bentornati al Sud",
@@ -2633,11 +2831,11 @@
      "genere": "Drammatico, Biografico",
      "regia": "Peter Farrelly",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/BG/5611",
-     "scheda": "https://it.wikipedia.org/wiki/Rocky_sono_io",
      "interpreti": "Anthony Ippolito, Stephan James e AnnaSophia Robb",
-     "paese": "Stati Uniti",
      "durata": 128,
-     "anno": 2026
+     "anno": 2026,
+     "scheda": "https://it.wikipedia.org/wiki/Rocky_sono_io",
+     "paese": "Stati Uniti"
     },
     {
      "titolo": "Salute!",
@@ -2703,6 +2901,18 @@
      "giorni": {
       "2026-12-31": [
        "17:30"
+      ],
+      "2027-01-01": [
+       "15:30",
+       "17:00"
+      ],
+      "2027-01-02": [
+       "15:30",
+       "17:00"
+      ],
+      "2027-01-03": [
+       "15:30",
+       "17:00"
       ]
      },
      "versione": "",
@@ -2744,6 +2954,21 @@
        "15:15",
        "18:15",
        "21:15"
+      ],
+      "2027-01-01": [
+       "15:00",
+       "19:00",
+       "21:50"
+      ],
+      "2027-01-02": [
+       "15:00",
+       "19:00",
+       "21:50"
+      ],
+      "2027-01-03": [
+       "15:00",
+       "19:00",
+       "21:50"
       ]
      },
      "versione": "",
@@ -2753,7 +2978,7 @@
      "interpreti": "Robert Downey Jr., Pedro Pascal e Chris Hemsworth",
      "anno": 2026,
      "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday",
-     "paese": "Stati Uniti",
+     "paese": "USA",
      "durata": 150
     },
     {
@@ -2787,6 +3012,24 @@
        "15:30",
        "17:50",
        "20:15",
+       "22:30"
+      ],
+      "2027-01-01": [
+       "15:30",
+       "17:50",
+       "20:10",
+       "22:30"
+      ],
+      "2027-01-02": [
+       "15:30",
+       "17:50",
+       "20:10",
+       "22:30"
+      ],
+      "2027-01-03": [
+       "15:30",
+       "17:50",
+       "20:10",
        "22:30"
       ]
      },
@@ -2830,6 +3073,15 @@
       "2026-12-31": [
        "14:30",
        "19:30"
+      ],
+      "2027-01-01": [
+       "21:40"
+      ],
+      "2027-01-02": [
+       "21:40"
+      ],
+      "2027-01-03": [
+       "21:40"
       ]
      },
      "versione": "",
@@ -2848,6 +3100,15 @@
       "17:30"
      ],
      "giorni": {
+      "2027-01-01": [
+       "15:00"
+      ],
+      "2027-01-02": [
+       "15:00"
+      ],
+      "2027-01-03": [
+       "15:00"
+      ],
       "2026-12-28": [
        "17:30"
       ]
@@ -2893,6 +3154,21 @@
        "15:00",
        "17:30",
        "20:00"
+      ],
+      "2027-01-01": [
+       "15:00",
+       "17:30",
+       "20:00"
+      ],
+      "2027-01-02": [
+       "15:00",
+       "17:30",
+       "20:00"
+      ],
+      "2027-01-03": [
+       "15:00",
+       "17:30",
+       "20:00"
       ]
      },
      "versione": "",
@@ -2921,16 +3197,25 @@
       ],
       "2026-12-31": [
        "17:30"
+      ],
+      "2027-01-01": [
+       "22:30"
+      ],
+      "2027-01-02": [
+       "22:30"
+      ],
+      "2027-01-03": [
+       "22:30"
       ]
      },
      "versione": "",
-     "genere": "Commedia, Romantico",
+     "genere": "Commedia",
      "regia": "Pierre Salvadori",
      "biglietti": "https://treviglio.spaziocinema.18tickets.it/film/142147",
+     "interpreti": "Pio Marmaï, Anaïs Demoustier, Gilles Lellouche e Vimala Pons",
      "paese": "Francia",
-     "anno": 2026,
-     "durata": 123,
-     "interpreti": "Pio Marmaï, Anaïs Demoustier e Gilles Lellouche"
+     "durata": 122,
+     "anno": 2026
     },
     {
      "titolo": "Nella gioia e nel dolore",
@@ -2963,6 +3248,18 @@
        "14:50",
        "19:00",
        "22:30"
+      ],
+      "2027-01-01": [
+       "15:00",
+       "19:50"
+      ],
+      "2027-01-02": [
+       "15:00",
+       "19:50"
+      ],
+      "2027-01-03": [
+       "15:00",
+       "19:50"
       ]
      },
      "versione": "",
@@ -2980,6 +3277,21 @@
      "giorni": {
       "2026-12-31": [
        "15:00",
+       "17:30",
+       "20:00",
+       "22:30"
+      ],
+      "2027-01-01": [
+       "17:30",
+       "20:00",
+       "22:30"
+      ],
+      "2027-01-02": [
+       "17:30",
+       "20:00",
+       "22:30"
+      ],
+      "2027-01-03": [
        "17:30",
        "20:00",
        "22:30"
@@ -3027,6 +3339,21 @@
        "17:00",
        "20:15",
        "22:30"
+      ],
+      "2027-01-01": [
+       "15:00",
+       "17:40",
+       "19:40"
+      ],
+      "2027-01-02": [
+       "15:00",
+       "17:40",
+       "19:40"
+      ],
+      "2027-01-03": [
+       "15:00",
+       "17:40",
+       "19:40"
       ]
      },
      "versione": "",
@@ -3040,30 +3367,25 @@
      "scheda": "https://it.wikipedia.org/wiki/Salute%21_%28film%29"
     },
     {
-     "titolo": "Succederà questa notte",
-     "orari": [
-      "15:00"
-     ],
-     "giorni": {
-      "2026-12-28": [
-       "15:00"
-      ]
-     },
-     "versione": "",
-     "genere": "Drammatico",
-     "regia": "Nanni Moretti",
-     "biglietti": "https://treviglio.spaziocinema.18tickets.it/film/136932",
-     "interpreti": "Louis Garrel, Jasmine Trinca, Hippolyte Girardot e Angela Finocchiaro",
-     "paese": "Italia",
-     "durata": 103,
-     "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Succeder%C3%A0_questa_notte"
-    },
-    {
      "titolo": "The Debut - La grande occasione",
      "orari": [],
      "giorni": {
       "2026-12-31": [
+       "22:30"
+      ],
+      "2027-01-01": [
+       "18:00",
+       "20:15",
+       "22:30"
+      ],
+      "2027-01-02": [
+       "18:00",
+       "20:15",
+       "22:30"
+      ],
+      "2027-01-03": [
+       "18:00",
+       "20:15",
        "22:30"
       ]
      },
@@ -3096,6 +3418,53 @@
      "durata": 106,
      "anno": 2026,
      "scheda": "https://it.wikipedia.org/wiki/Un_talento_per_il_crimine"
+    },
+    {
+     "titolo": "Werwulf",
+     "orari": [],
+     "giorni": {
+      "2027-01-01": [
+       "17:20",
+       "22:30"
+      ],
+      "2027-01-02": [
+       "17:20",
+       "22:30"
+      ],
+      "2027-01-03": [
+       "17:20",
+       "22:30"
+      ]
+     },
+     "versione": "",
+     "genere": "",
+     "regia": "Robert Eggers",
+     "biglietti": "https://treviglio.spaziocinema.18tickets.it/film/144357",
+     "scheda": "https://it.wikipedia.org/wiki/Werwulf",
+     "interpreti": "Aaron Taylor-Johnson, Lily-Rose Depp e Willem Dafoe",
+     "paese": "Regno Unito, Stati Uniti",
+     "anno": 2026,
+     "durata": 120
+    },
+    {
+     "titolo": "Succederà questa notte",
+     "orari": [
+      "15:00"
+     ],
+     "giorni": {
+      "2026-12-28": [
+       "15:00"
+      ]
+     },
+     "versione": "",
+     "genere": "Drammatico",
+     "regia": "Nanni Moretti",
+     "biglietti": "https://treviglio.spaziocinema.18tickets.it/film/136932",
+     "interpreti": "Louis Garrel, Jasmine Trinca, Hippolyte Girardot e Angela Finocchiaro",
+     "paese": "Italia",
+     "durata": 103,
+     "anno": 2026,
+     "scheda": "https://it.wikipedia.org/wiki/Succeder%C3%A0_questa_notte"
     }
    ],
    "auto": true,
@@ -3181,9 +3550,9 @@
      "regia": "Béla Tarr",
      "biglietti": "https://auditorium.lab80.18tickets.it/film/230384",
      "interpreti": "Tilda Swinton, Kati Lázár, István Lénárt e János Derzsi",
-     "paese": "Francia",
      "durata": 139,
      "anno": 2007,
+     "paese": "Francia",
      "scheda": "https://it.wikipedia.org/wiki/L%27uomo_di_Londra_%28film_2007%29"
     },
     {
@@ -3214,13 +3583,13 @@
       ]
      },
      "versione": "",
-     "genere": "Commedia, Romantico",
+     "genere": "Commedia",
      "regia": "Pierre Salvadori",
      "biglietti": "https://auditorium.lab80.18tickets.it/film/238304",
-     "paese": "Francia",
-     "anno": 2026,
+     "interpreti": "Pio Marmaï, Anaïs Demoustier e Gilles Lellouche",
      "durata": 123,
-     "interpreti": "Pio Marmaï, Anaïs Demoustier e Gilles Lellouche"
+     "anno": 2026,
+     "paese": "Francia"
     }
    ],
    "auto": true
@@ -3344,9 +3713,9 @@
      "regia": "Alessandro Genovesi",
      "biglietti": "https://alme.18tickets.it/film/219729",
      "interpreti": "Valentino Picone, Salvo Ficarra, Anna Foglietta e Vittoria Puccini",
-     "paese": "Italia",
      "durata": 92,
      "anno": 2026,
+     "paese": "Italia",
      "scheda": "https://it.wikipedia.org/wiki/La_notte_delle_fragole"
     }
    ],
@@ -3377,11 +3746,11 @@
      "genere": "Fantasy",
      "regia": "Ti West",
      "biglietti": "https://ardesio.18tickets.it/film/216427",
-     "scheda": "https://it.wikipedia.org/wiki/Scrooge_e_gli_spiriti_del_Natale",
      "interpreti": "Johnny Depp, Andrea Riseborough e Tramell Tillman",
-     "paese": "Regno Unito, Stati Uniti",
      "durata": 116,
-     "anno": 2026
+     "anno": 2026,
+     "scheda": "https://it.wikipedia.org/wiki/Scrooge_e_gli_spiriti_del_Natale",
+     "paese": "USA"
     }
    ],
    "auto": true
@@ -3411,9 +3780,9 @@
      "genere": "Commedia",
      "regia": "John Rice",
      "biglietti": "https://branzi.18tickets.it/film/226622",
+     "anno": 2026,
      "scheda": "https://it.wikipedia.org/wiki/Angry_Birds_3_-_Terremoto_in_famiglia",
-     "paese": "Stati Uniti",
-     "anno": 2026
+     "paese": "Stati Uniti"
     },
     {
      "titolo": "Avengers: Doomsday",
@@ -3431,7 +3800,7 @@
      "durata": 150,
      "anno": 2026,
      "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday",
-     "paese": "Stati Uniti"
+     "paese": "USA"
     },
     {
      "titolo": "Bentornati al Sud",
@@ -3451,9 +3820,9 @@
      "regia": "Luca Miniero",
      "biglietti": "https://branzi.18tickets.it/film/218471",
      "interpreti": "Claudio Bisio, Alessandro Siani, Angela Finocchiaro e Nunzia Schiano",
-     "paese": "Italia",
      "durata": 103,
      "anno": 2026,
+     "paese": "Italia",
      "scheda": "https://it.wikipedia.org/wiki/Bentornati_al_Sud"
     },
     {
@@ -3469,10 +3838,10 @@
      "regia": "Jason Hand e Fawn Veerasunthorn",
      "biglietti": "https://branzi.18tickets.it/film/210882",
      "interpreti": "Mariasole Pollio, Claudia Pandolfi, Isabella Ferrari e Hailee Steinfeld",
-     "paese": "USA",
      "durata": 103,
      "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Hexe_-_Il_regno_delle_streghe"
+     "scheda": "https://it.wikipedia.org/wiki/Hexe_-_Il_regno_delle_streghe",
+     "paese": "USA"
     },
     {
      "titolo": "Jumanji: Open World",
@@ -3480,10 +3849,10 @@
       "17:00"
      ],
      "giorni": {
-      "2026-12-28": [
+      "2026-12-29": [
        "17:00"
       ],
-      "2026-12-29": [
+      "2026-12-28": [
        "17:00"
       ]
      },
@@ -3492,9 +3861,9 @@
      "regia": "Jake Kasdan",
      "biglietti": "https://branzi.18tickets.it/film/226589",
      "interpreti": "Jack Black, Dwayne Johnson, Kevin Hart e Karen Gillan",
-     "paese": "USA",
      "durata": 126,
      "anno": 2026,
+     "paese": "USA",
      "scheda": "https://it.wikipedia.org/wiki/Jumanji%3A_Open_World"
     },
     {
@@ -3513,9 +3882,9 @@
      "regia": "Ferzan Ozpetek",
      "biglietti": "https://branzi.18tickets.it/film/210914",
      "interpreti": "Vanessa Scalera, Sabrina Ferilli, Luca Argentero e Miguel Ángel Silvestre",
-     "paese": "Italia",
      "durata": 136,
-     "anno": 2026
+     "anno": 2026,
+     "paese": "Italia"
     },
     {
      "titolo": "Rocky sono io",
@@ -3535,11 +3904,11 @@
      "genere": "Drammatico, Biografico",
      "regia": "Peter Farrelly",
      "biglietti": "https://branzi.18tickets.it/film/226590",
-     "scheda": "https://it.wikipedia.org/wiki/Rocky_sono_io",
      "interpreti": "Anthony Ippolito, Stephan James e AnnaSophia Robb",
-     "paese": "Stati Uniti",
      "durata": 128,
-     "anno": 2026
+     "anno": 2026,
+     "scheda": "https://it.wikipedia.org/wiki/Rocky_sono_io",
+     "paese": "Stati Uniti"
     },
     {
      "titolo": "Salute!",
@@ -3602,9 +3971,6 @@
      "giorni": {
       "2027-01-02": [
        "21:00"
-      ],
-      "2027-01-03": [
-       "16:00"
       ]
      },
      "versione": "",
@@ -3614,8 +3980,29 @@
      "interpreti": "Hailee Steinfeld e Rashida Jones",
      "durata": 103,
      "anno": 2026,
-     "paese": "USA",
-     "scheda": "https://it.wikipedia.org/wiki/Hexe_-_Il_regno_delle_streghe"
+     "scheda": "https://it.wikipedia.org/wiki/Hexe_-_Il_regno_delle_streghe",
+     "paese": "USA"
+    },
+    {
+     "titolo": "Scrooge e gli spiriti del Natale",
+     "orari": [],
+     "giorni": {
+      "2027-01-01": [
+       "20:45"
+      ],
+      "2027-01-02": [
+       "20:45"
+      ]
+     },
+     "versione": "Versione originale",
+     "genere": "Fantasy",
+     "regia": "Ti West",
+     "biglietti": "https://brembilla.18tickets.it/film/231605",
+     "scheda": "https://it.wikipedia.org/wiki/Scrooge_e_gli_spiriti_del_Natale",
+     "interpreti": "Johnny Depp, Andrea Riseborough e Tramell Tillman",
+     "paese": "Regno Unito, Stati Uniti",
+     "durata": 116,
+     "anno": 2026
     }
    ],
    "auto": true
@@ -3649,10 +4036,31 @@
      "genere": "Fantascienza, Azione, Avventura",
      "regia": "Joe Russo e Anthony Russo",
      "biglietti": "https://casazza.18tickets.it/film/215536",
-     "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday",
      "interpreti": "Chris Hemsworth",
-     "paese": "Stati Uniti",
      "durata": 150,
+     "anno": 2026,
+     "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday",
+     "paese": "USA"
+    },
+    {
+     "titolo": "Scrooge e gli spiriti del Natale",
+     "orari": [],
+     "giorni": {
+      "2027-01-01": [
+       "20:45"
+      ],
+      "2027-01-02": [
+       "20:45"
+      ]
+     },
+     "versione": "Versione originale",
+     "genere": "Fantasy",
+     "regia": "Ti West",
+     "biglietti": "https://brembilla.18tickets.it/film/231605",
+     "scheda": "https://it.wikipedia.org/wiki/Scrooge_e_gli_spiriti_del_Natale",
+     "interpreti": "Johnny Depp, Andrea Riseborough e Tramell Tillman",
+     "paese": "Regno Unito, Stati Uniti",
+     "durata": 116,
      "anno": 2026
     }
    ],
@@ -3686,9 +4094,9 @@
      "genere": "Commedia",
      "regia": "John Rice",
      "biglietti": "https://chiuduno.18tickets.it/film/235203",
+     "anno": 2026,
      "scheda": "https://it.wikipedia.org/wiki/Angry_Birds_3_-_Terremoto_in_famiglia",
-     "paese": "Stati Uniti",
-     "anno": 2026
+     "paese": "Stati Uniti"
     },
     {
      "titolo": "Rocky sono io",
@@ -3708,11 +4116,29 @@
      "genere": "Drammatico, Biografico",
      "regia": "Peter Farrelly",
      "biglietti": "https://chiuduno.18tickets.it/film/235204",
-     "scheda": "https://it.wikipedia.org/wiki/Rocky_sono_io",
      "interpreti": "Anthony Ippolito, Stephan James e AnnaSophia Robb",
-     "paese": "Stati Uniti",
      "durata": 128,
-     "anno": 2026
+     "anno": 2026,
+     "scheda": "https://it.wikipedia.org/wiki/Rocky_sono_io",
+     "paese": "Stati Uniti"
+    },
+    {
+     "titolo": "Dio ride",
+     "orari": [],
+     "giorni": {
+      "2026-12-29": [
+       "21:00"
+      ]
+     },
+     "versione": "",
+     "genere": "Drammatico",
+     "regia": "Giovanni Veronesi",
+     "biglietti": "https://trescore.18tickets.it/film/217549",
+     "scheda": "https://it.wikipedia.org/wiki/Dio_ride",
+     "interpreti": "Pierfrancesco Favino, Silvio Orlando e Francesco Gheghi",
+     "paese": "Italia",
+     "anno": 2026,
+     "durata": 114
     }
    ],
    "auto": true
@@ -3772,9 +4198,9 @@
      "genere": "Commedia",
      "regia": "John Rice",
      "biglietti": "https://gorle.18tickets.it/film/239162",
+     "anno": 2026,
      "scheda": "https://it.wikipedia.org/wiki/Angry_Birds_3_-_Terremoto_in_famiglia",
-     "paese": "Stati Uniti",
-     "anno": 2026
+     "paese": "Stati Uniti"
     },
     {
      "titolo": "Bentornati al Sud",
@@ -3788,6 +4214,7 @@
       ],
       "2026-12-31": [
        "16:00",
+       "18:00",
        "20:45"
       ],
       "2027-01-01": [
@@ -3824,39 +4251,47 @@
    "cinemap": "https://www.cinemap.it/leffe/cinema/centrale-leffe",
    "film": [
     {
-     "titolo": "Avengers: Doomsday",
-     "orari": [
-      "21:00"
-     ],
+     "titolo": "Bentornati al Sud",
+     "orari": [],
      "giorni": {
-      "2026-12-27": [
+      "2027-01-01": [
+       "21:00"
+      ],
+      "2027-01-02": [
+       "21:00"
+      ],
+      "2027-01-03": [
        "21:00"
       ]
      },
      "versione": "",
-     "genere": "Azione, Fantascienza",
-     "regia": "Joe Russo e Anthony Russo",
-     "biglietti": "https://ticket.cinebot.it/centrale/evento/1371_avengers-doomsday",
-     "interpreti": "Chris Hemsworth",
-     "durata": 150,
+     "genere": "Commedia",
+     "regia": "Luca Miniero",
+     "biglietti": "https://ticket.cinebot.it/centrale/titolo/260_bentornati-al-sud",
+     "interpreti": "Claudio Bisio, Alessandro Siani, Angela Finocchiaro e Nunzia Schiano",
+     "paese": "Italia",
+     "durata": 103,
      "anno": 2026,
-     "paese": "USA",
-     "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday"
+     "scheda": "https://it.wikipedia.org/wiki/Bentornati_al_Sud"
     },
     {
      "titolo": "Jumanji: Open World",
-     "orari": [
-      "16:00"
-     ],
+     "orari": [],
      "giorni": {
-      "2026-12-27": [
+      "2027-01-01": [
+       "16:00"
+      ],
+      "2027-01-02": [
+       "16:00"
+      ],
+      "2027-01-03": [
        "16:00"
       ]
      },
      "versione": "",
      "genere": "Azione, Avventura, Commedia",
      "regia": "Jake Kasdan",
-     "biglietti": "https://ticket.cinebot.it/centrale/evento/1368_jumanji-open-world",
+     "biglietti": "https://ticket.cinebot.it/centrale/titolo/259_jumanji-open-world",
      "interpreti": "Jack Black e Kevin Hart",
      "durata": 121,
      "anno": 2026,
@@ -3889,10 +4324,10 @@
      "regia": "Jason Hand e Fawn Veerasunthorn",
      "biglietti": "https://mozzo.18tickets.it/film/229924",
      "interpreti": "Mariasole Pollio, Claudia Pandolfi, Isabella Ferrari e Hailee Steinfeld",
-     "paese": "USA",
      "durata": 103,
      "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Hexe_-_Il_regno_delle_streghe"
+     "scheda": "https://it.wikipedia.org/wiki/Hexe_-_Il_regno_delle_streghe",
+     "paese": "USA"
     },
     {
      "titolo": "La notte delle fragole",
@@ -3913,9 +4348,9 @@
      "regia": "Alessandro Genovesi",
      "biglietti": "https://mozzo.18tickets.it/film/229923",
      "interpreti": "Valentino Picone, Salvo Ficarra, Anna Foglietta e Vittoria Puccini",
-     "paese": "Italia",
      "durata": 92,
      "anno": 2026,
+     "paese": "Italia",
      "scheda": "https://it.wikipedia.org/wiki/La_notte_delle_fragole"
     }
    ],
@@ -3990,9 +4425,9 @@
      "regia": "Luca Miniero",
      "biglietti": "https://osiosopra.18tickets.it/film/218747",
      "interpreti": "Claudio Bisio, Alessandro Siani, Angela Finocchiaro e Nunzia Schiano",
-     "paese": "Italia",
      "durata": 103,
      "anno": 2026,
+     "paese": "Italia",
      "scheda": "https://it.wikipedia.org/wiki/Bentornati_al_Sud"
     }
    ],
@@ -4020,10 +4455,10 @@
      "genere": "Drammatico",
      "regia": "Nicola Sorcinelli",
      "biglietti": "https://rivellini.romanodilombardia.18tickets.it/film/220520",
-     "scheda": "https://it.wikipedia.org/wiki/Balcanica_%28film%29",
      "interpreti": "Matilda De Angelis, Babak Karimi e Giovanni Toscano",
-     "paese": "Italia, Serbia",
-     "anno": 2026
+     "anno": 2026,
+     "scheda": "https://it.wikipedia.org/wiki/Balcanica_%28film%29",
+     "paese": "Italia, Serbia, Croazia"
     }
    ],
    "auto": true
@@ -4066,9 +4501,6 @@
       "17:45"
      ],
      "giorni": {
-      "2026-12-28": [
-       "17:45"
-      ],
       "2026-12-29": [
        "21:00"
       ],
@@ -4083,6 +4515,9 @@
       ],
       "2027-01-03": [
        "21:00"
+      ],
+      "2026-12-28": [
+       "17:45"
       ]
      },
      "versione": "",
@@ -4101,9 +4536,6 @@
       "15:00"
      ],
      "giorni": {
-      "2026-12-28": [
-       "15:00"
-      ],
       "2026-12-29": [
        "15:00"
       ],
@@ -4112,17 +4544,20 @@
       ],
       "2026-12-31": [
        "15:00"
+      ],
+      "2026-12-28": [
+       "15:00"
       ]
      },
      "versione": "",
-     "genere": "Animazione",
+     "genere": "Animazione, Avventura, Commedia, Ragazzi, Fantastico",
      "regia": "Jason Hand e Josie Trinidad",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/BG/5409",
      "interpreti": "Hailee Steinfeld e Rashida Jones",
      "anno": 2026,
+     "scheda": "https://it.wikipedia.org/wiki/Hexe_-_Il_regno_delle_streghe",
      "paese": "USA",
-     "durata": 103,
-     "scheda": "https://it.wikipedia.org/wiki/Hexe_-_Il_regno_delle_streghe"
+     "durata": 103
     },
     {
      "titolo": "Nella gioia e nel dolore",
@@ -4208,9 +4643,9 @@
      "regia": "Luca Miniero",
      "biglietti": "https://stezzano.18tickets.it/film/236885",
      "interpreti": "Claudio Bisio, Alessandro Siani, Angela Finocchiaro e Nunzia Schiano",
-     "paese": "Italia",
      "durata": 103,
      "anno": 2026,
+     "paese": "Italia",
      "scheda": "https://it.wikipedia.org/wiki/Bentornati_al_Sud"
     }
    ],
@@ -4238,11 +4673,11 @@
      "genere": "Drammatico",
      "regia": "Giovanni Veronesi",
      "biglietti": "https://trescore.18tickets.it/film/217549",
-     "scheda": "https://it.wikipedia.org/wiki/Dio_ride",
      "interpreti": "Pierfrancesco Favino, Silvio Orlando e Francesco Gheghi",
-     "paese": "Italia",
+     "durata": 114,
      "anno": 2026,
-     "durata": 114
+     "scheda": "https://it.wikipedia.org/wiki/Dio_ride",
+     "paese": "Italia"
     }
    ],
    "auto": true
@@ -4275,11 +4710,11 @@
      "genere": "Fantascienza, Azione, Avventura",
      "regia": "Joe Russo e Anthony Russo",
      "biglietti": "https://urgnano.18tickets.it/film/219560",
-     "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday",
      "interpreti": "Chris Hemsworth",
-     "paese": "Stati Uniti",
      "durata": 150,
-     "anno": 2026
+     "anno": 2026,
+     "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday",
+     "paese": "USA"
     }
    ],
    "auto": true
@@ -4309,11 +4744,11 @@
      "genere": "Fantasy",
      "regia": "Ti West",
      "biglietti": "https://brembilla.18tickets.it/film/231605",
-     "scheda": "https://it.wikipedia.org/wiki/Scrooge_e_gli_spiriti_del_Natale",
      "interpreti": "Johnny Depp, Andrea Riseborough e Tramell Tillman",
-     "paese": "Regno Unito, Stati Uniti",
      "durata": 116,
-     "anno": 2026
+     "anno": 2026,
+     "scheda": "https://it.wikipedia.org/wiki/Scrooge_e_gli_spiriti_del_Natale",
+     "paese": "USA"
     }
    ],
    "auto": true
@@ -4340,11 +4775,11 @@
      "genere": "Fantascienza, Azione, Avventura",
      "regia": "Joe Russo e Anthony Russo",
      "biglietti": "https://zogno.18tickets.it/film/236159",
-     "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday",
      "interpreti": "Chris Hemsworth",
-     "paese": "Stati Uniti",
      "durata": 150,
-     "anno": 2026
+     "anno": 2026,
+     "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday",
+     "paese": "USA"
     },
     {
      "titolo": "Bentornati al Sud",
@@ -4371,7 +4806,7 @@
    "id": "c048",
    "nome": "UCI Cinemas",
    "citta": "Curno",
-   "indirizzo": "",
+   "indirizzo": "Via Lega Lombarda, Curno",
    "tipo": "Multisala",
    "sito": "",
    "fonte": "https://movieplayer.it/cinema/uci-cinemas_169/",
@@ -4382,7 +4817,7 @@
    "id": "c049",
    "nome": "Cinema Multisala Il Borgo",
    "citta": "Romano di Lombardia",
-   "indirizzo": "",
+   "indirizzo": "Strada Statale Soncinese, Romano di Lombardia",
    "tipo": "Multisala",
    "sito": "",
    "fonte": "https://movieplayer.it/cinema/multisala-il-borgo_171/",

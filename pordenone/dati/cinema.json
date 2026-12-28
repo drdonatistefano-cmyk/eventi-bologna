@@ -20,6 +20,7 @@
       "16:00",
       "18:00",
       "19:10",
+      "20:30",
       "21:30",
       "22:00"
      ],
@@ -30,6 +31,7 @@
        "16:00",
        "18:00",
        "19:10",
+       "20:30",
        "21:30",
        "22:00"
       ],
@@ -88,7 +90,8 @@
        "14:35",
        "15:20",
        "17:05",
-       "19:35"
+       "19:35",
+       "21:50"
       ],
       "2026-12-30": [
        "11:10",
@@ -237,11 +240,8 @@
       "19:45"
      ],
      "giorni": {
-      "2026-12-28": [
-       "16:55",
-       "19:45"
-      ],
       "2026-12-29": [
+       "11:20",
        "22:05"
       ],
       "2026-12-30": [
@@ -249,6 +249,10 @@
        "16:55",
        "19:45",
        "22:05"
+      ],
+      "2026-12-28": [
+       "16:55",
+       "19:45"
       ]
      },
      "versione": "",
@@ -270,14 +274,8 @@
       "22:20"
      ],
      "giorni": {
-      "2026-12-28": [
-       "11:20",
-       "15:30",
-       "17:45",
-       "20:05",
-       "22:20"
-      ],
       "2026-12-29": [
+       "11:10",
        "11:20",
        "15:30",
        "17:45",
@@ -285,6 +283,13 @@
        "22:20"
       ],
       "2026-12-30": [
+       "11:20",
+       "15:30",
+       "17:45",
+       "20:05",
+       "22:20"
+      ],
+      "2026-12-28": [
        "11:20",
        "15:30",
        "17:45",
@@ -366,13 +371,13 @@
       "18:45"
      ],
      "giorni": {
-      "2026-12-28": [
-       "18:45"
-      ],
       "2026-12-29": [
        "18:45"
       ],
       "2026-12-30": [
+       "18:45"
+      ],
+      "2026-12-28": [
        "18:45"
       ]
      },
@@ -405,9 +410,9 @@
       ]
      },
      "versione": "Versione originale (solo ore 21:15)",
-     "genere": "Commedia, Romantico",
+     "genere": "Commedia",
      "regia": "Pierre Salvadori",
-     "biglietti": "https://multisala.cinemazero.18tickets.it/film/158936",
+     "biglietti": "https://multisala.cinemazero.18tickets.it/film/158969",
      "paese": "Francia",
      "anno": 2026,
      "durata": 123,
@@ -486,14 +491,14 @@
       "17:00"
      ],
      "giorni": {
-      "2026-12-28": [
-       "17:00"
-      ],
       "2026-12-29": [
        "18:45"
       ],
       "2026-12-30": [
        "16:30"
+      ],
+      "2026-12-28": [
+       "17:00"
       ]
      },
      "versione": "",
@@ -530,13 +535,13 @@
       "16:45"
      ],
      "giorni": {
-      "2026-12-28": [
-       "16:45"
-      ],
       "2026-12-29": [
        "16:45"
       ],
       "2026-12-30": [
+       "16:45"
+      ],
+      "2026-12-28": [
        "16:45"
       ]
      },
@@ -571,24 +576,38 @@
    "mymovies": "https://www.mymovies.it/cinema/pordenone/sanvitoaltagliamento/21414/",
    "film": [
     {
-     "titolo": "Hexe - Il regno delle streghe",
-     "orari": [
-      "16:00"
-     ],
+     "titolo": "Il mio nemico immaginario",
+     "orari": [],
      "giorni": {
-      "2026-12-27": [
+      "2027-01-03": [
        "16:00"
       ]
      },
      "versione": "",
-     "genere": "Animazione",
-     "regia": "Fawn Veerasunthorn e Jason Hand",
-     "biglietti": "https://www.vivaticket.com/it/ticket/hexe-il-regno-delle-streghe/326710",
-     "interpreti": "Hailee Steinfeld e Rashida Jones",
-     "durata": 103,
+     "genere": "Commedia",
+     "regia": "Antonia Liskova",
+     "biglietti": "https://www.vivaticket.com/it/ticket/il-mio-nemico-immaginario/329615",
+     "paese": "Italia",
      "anno": 2026,
-     "paese": "USA",
-     "scheda": "https://it.wikipedia.org/wiki/Hexe_-_Il_regno_delle_streghe"
+     "durata": 97,
+     "interpreti": "Giulia Bevilacqua, Loretta Goggi e Fabio Volo"
+    },
+    {
+     "titolo": "Persepolis",
+     "orari": [],
+     "giorni": {
+      "2027-01-02": [
+       "17:00"
+      ]
+     },
+     "versione": "",
+     "genere": "Biografico, Drammatico, Azione",
+     "regia": "Marjane Satrapi e Vincent Paronnaud",
+     "biglietti": "https://www.cinemasanvito.it/persepolis-",
+     "scheda": "https://it.wikipedia.org/wiki/Persepolis_%28film%29",
+     "paese": "Francia, Stati Uniti",
+     "durata": 95,
+     "anno": 2007
     }
    ],
    "auto": true,
@@ -622,9 +641,9 @@
      "genere": "Commedia",
      "regia": "John Rice",
      "biglietti": "https://donbosco.cinemazero.18tickets.it/film/150456",
+     "anno": 2026,
      "scheda": "https://it.wikipedia.org/wiki/Angry_Birds_3_-_Terremoto_in_famiglia",
-     "paese": "Stati Uniti",
-     "anno": 2026
+     "paese": "Stati Uniti"
     }
    ],
    "auto": true
@@ -689,9 +708,9 @@
      "genere": "Commedia",
      "regia": "John Rice",
      "biglietti": "https://www.teatrozancanaro.it/evento/angry-birds-3-terremoto-in-famiglia/",
+     "anno": 2026,
      "scheda": "https://it.wikipedia.org/wiki/Angry_Birds_3_-_Terremoto_in_famiglia",
-     "paese": "Stati Uniti",
-     "anno": 2026
+     "paese": "Stati Uniti"
     },
     {
      "titolo": "Bentornati al Sud",
@@ -724,9 +743,9 @@
      "regia": "Ferzan Ozpetek",
      "biglietti": "https://www.teatrozancanaro.it/evento/nella-gioia-e-nel-dolore-2/",
      "interpreti": "Vanessa Scalera, Sabrina Ferilli, Luca Argentero e Miguel Ángel Silvestre",
-     "paese": "Italia",
      "durata": 136,
-     "anno": 2026
+     "anno": 2026,
+     "paese": "Italia"
     },
     {
      "titolo": "Salute!",
@@ -744,9 +763,9 @@
      "regia": "Riccardo Milani",
      "biglietti": "https://www.teatrozancanaro.it/evento/salute/",
      "interpreti": "Antonio Albanese, Virginia Raffaele, Francesco Paolantoni e Biagio Izzo",
-     "paese": "Italia",
      "durata": 97,
      "anno": 2026,
+     "paese": "Italia",
      "scheda": "https://it.wikipedia.org/wiki/Salute%21_%28film%29"
     },
     {
@@ -762,9 +781,9 @@
      "regia": "Nanni Moretti",
      "biglietti": "https://www.teatrozancanaro.it/evento/succedera-questa-notte/",
      "interpreti": "Louis Garrel, Jasmine Trinca, Hippolyte Girardot e Angela Finocchiaro",
-     "paese": "Italia",
      "durata": 103,
      "anno": 2026,
+     "paese": "Italia",
      "scheda": "https://it.wikipedia.org/wiki/Succeder%C3%A0_questa_notte"
     }
    ],
@@ -774,7 +793,7 @@
    "id": "c008",
    "nome": "Uci Cinemas Fiume Veneto",
    "citta": "Fiume Veneto",
-   "indirizzo": "",
+   "indirizzo": "Via Maestri del Lavoro 51, Fiume Veneto",
    "tipo": "Multisala",
    "sito": "",
    "fonte": "https://movieplayer.it/cinema/uci-cinestar_1080/",
@@ -785,7 +804,7 @@
    "id": "c010",
    "nome": "Cinema all'aperto",
    "citta": "Sacile",
-   "indirizzo": "",
+   "indirizzo": "Ponte dei Mori, Sacile",
    "tipo": "Sala di comunità",
    "sito": "",
    "fonte": "https://movieplayer.it/cinema/cinema-all-aperto_2452/",
@@ -796,7 +815,7 @@
    "id": "c011",
    "nome": "Cinema Miotto",
    "citta": "Spilimbergo",
-   "indirizzo": "",
+   "indirizzo": "Viale Barbacane 15, Spilimbergo",
    "tipo": "Sala di comunità",
    "sito": "",
    "fonte": "https://movieplayer.it/cinema/miotto_2683/",

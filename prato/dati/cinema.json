@@ -409,15 +409,15 @@
       "17:20"
      ],
      "giorni": {
-      "2026-12-28": [
-       "14:20",
-       "17:20"
-      ],
       "2026-12-29": [
        "14:20",
        "17:20"
       ],
       "2026-12-30": [
+       "14:20",
+       "17:20"
+      ],
+      "2026-12-28": [
        "14:20",
        "17:20"
       ]
@@ -575,15 +575,15 @@
       "16:20"
      ],
      "giorni": {
-      "2026-12-28": [
-       "14:15",
-       "16:20"
-      ],
       "2026-12-29": [
        "14:15",
        "16:20"
       ],
       "2026-12-30": [
+       "14:15",
+       "16:20"
+      ],
+      "2026-12-28": [
        "14:15",
        "16:20"
       ]
@@ -605,15 +605,15 @@
       "18:40"
      ],
      "giorni": {
-      "2026-12-28": [
-       "16:40",
-       "18:40"
-      ],
       "2026-12-29": [
        "16:40",
        "18:40"
       ],
       "2026-12-30": [
+       "16:40",
+       "18:40"
+      ],
+      "2026-12-28": [
        "16:40",
        "18:40"
       ]
@@ -702,10 +702,10 @@
      "genere": "Fantascienza, Fantasy",
      "regia": "Ugo Bienvenu",
      "biglietti": "https://centropecci.18tickets.it/film/101663",
-     "scheda": "https://it.wikipedia.org/wiki/Arco_-_Un%27amicizia_per_salvare_il_futuro",
-     "paese": "Francia, Stati Uniti",
      "durata": 88,
-     "anno": 2025
+     "anno": 2025,
+     "scheda": "https://it.wikipedia.org/wiki/Arco_-_Un%27amicizia_per_salvare_il_futuro",
+     "paese": "Francia, Stati Uniti"
     },
     {
      "titolo": "La storia infinita",
@@ -722,8 +722,8 @@
      "interpreti": "Noah Hathaway, Barret Oliver e Tami Stronach",
      "durata": 94,
      "anno": 1984,
-     "paese": "Germania",
-     "scheda": "https://it.wikipedia.org/wiki/La_storia_infinita_%28film%29"
+     "scheda": "https://it.wikipedia.org/wiki/La_storia_infinita_%28film%29",
+     "paese": "Germania"
     },
     {
      "titolo": "Les Braves",
@@ -763,11 +763,11 @@
      "versione": "Versione originale (solo ore 18:30, 21:00)",
      "genere": "Drammatico, Azione",
      "regia": "John G. Avildsen",
-     "scheda": "https://it.wikipedia.org/wiki/Rocky",
      "interpreti": "Talia Shire, Carl Weathers e Burt Young",
-     "paese": "Stati Uniti",
      "durata": 119,
-     "anno": 1976
+     "anno": 1976,
+     "scheda": "https://it.wikipedia.org/wiki/Rocky",
+     "paese": "Stati Uniti"
     },
     {
      "titolo": "Succederà questa notte",
@@ -800,6 +800,19 @@
    "fonte": "https://movieplayer.it/cinema/terminale-cinema_2987/",
    "cinemap": "https://www.cinemap.it/prato/cinema/terminale-prato",
    "film": [
+    {
+     "titolo": "Gli Smei e gli Smufi",
+     "orari": [],
+     "giorni": {
+      "2027-01-03": [
+       "10:30"
+      ]
+     },
+     "versione": "",
+     "genere": "",
+     "regia": "",
+     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/PO/7517"
+    },
     {
      "titolo": "La bola negra",
      "orari": [],
@@ -886,7 +899,7 @@
    "id": "c008",
    "nome": "Cinema Castello dell'Imperatore",
    "citta": "Prato",
-   "indirizzo": "",
+   "indirizzo": "Via della Fortezza, Prato",
    "tipo": "Sala di comunità",
    "sito": "",
    "fonte": "https://movieplayer.it/cinema/castello-dell-imperatore_1749/",
