@@ -1,5 +1,8 @@
 {
- "aggiunti": [],
+ "aggiunti": [
+  "mostra 2026-10-17 Mostra – Museo Civico di Crema e del Cremasco",
+  "mostra 2026-12-12 Raw Data – Museo della stampa"
+ ],
  "link_biglietti": 0,
  "fonti": {
   "DICE locali": {
@@ -10,13 +13,13 @@
   },
   "Ticketmaster": "manca la chiave TICKETMASTER_KEY",
   "arte.it": {
-   "letti": 457,
+   "letti": 460,
    "aggiunti": 0,
    "scartate": {
     "già in guida": 1,
-    "fuori perimetro": 456
+    "fuori perimetro": 459
    },
-   "pagine nazionali (tutta Italia)": 457
+   "pagine nazionali (tutta Italia)": 460
   },
   "Il Tacco di Bacco – mostre": {
    "letti": 2,
@@ -41,7 +44,7 @@
   },
   "mic": {
    "regione": "regione-lombardia",
-   "risultati": 5,
+   "risultati": 0,
    "schede della provincia": 0,
    "aggiunti": 0
   },
@@ -53,7 +56,7 @@
   "visitromagna": {
    "letti": 0,
    "aggiunti": 0,
-   "schede nuove lette": 3
+   "schede nuove lette": 0
   },
   "siti dei locali": {
    "Il Tacco di Bacco – concerti": {
@@ -85,7 +88,7 @@
     "secondi": 5
    },
    "Mentelocale – agenda della provincia": {
-    "sul_sito": 53,
+    "sul_sito": 52,
     "in_guida": 0,
     "aggiunti": 0,
     "esito": "ok",
@@ -103,7 +106,7 @@
     "in_guida": 0,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 142
+    "secondi": 141
    },
    "Teatro San Domenico di Crema – stagione": {
     "sul_sito": 6,
@@ -117,7 +120,7 @@
     "in_guida": 0,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 5
+    "secondi": 4
    },
    "Teatro Comunale di Casalmaggiore – calendario": {
     "sul_sito": 7,
@@ -127,14 +130,56 @@
     "secondi": 3
    },
    "Teatro Ponchielli di Cremona – calendario": {
-    "sul_sito": 40,
+    "sul_sito": 39,
     "in_guida": 0,
     "aggiunti": 0,
     "esito": "ok",
     "secondi": 3
    },
+   "Agenda – museodelviolino.org": {
+    "sul_sito": 9,
+    "in_guida": 0,
+    "aggiunti": 0,
+    "esito": "ok",
+    "secondi": 8
+   },
+   "Comune di Calvatone – agenda": {
+    "sul_sito": 1,
+    "in_guida": 0,
+    "aggiunti": 0,
+    "esito": "ok",
+    "secondi": 18
+   },
+   "Comune di Crema – agenda": {
+    "sul_sito": 1,
+    "in_guida": 0,
+    "aggiunti": 1,
+    "esito": "ok",
+    "secondi": 16
+   },
+   "Comune di Grontardo – agenda": {
+    "sul_sito": 1,
+    "in_guida": 0,
+    "aggiunti": 0,
+    "esito": "ok",
+    "secondi": 4
+   },
+   "Comune di Rivolta d'Adda – agenda": {
+    "sul_sito": 1,
+    "in_guida": 0,
+    "aggiunti": 0,
+    "esito": "ok",
+    "secondi": 8
+   },
+   "Comune di Soncino – agenda": {
+    "sul_sito": 1,
+    "in_guida": 0,
+    "aggiunti": 1,
+    "esito": "ok",
+    "secondi": 5
+   },
    "Mentelocale – schede degli ultimi mesi": {
-    "sul_sito": 53,
+    "sul_sito": 52,
     "in_guida": 0,
     "aggiunti": 0,
     "esito": "ok",
@@ -142,7 +187,9 @@
    }
   }
  },
- "errori": [],
+ "errori": [
+  "https://www.visitromagna.it/sitemap-eventi.xml: <urlopen error timed out>"
+ ],
  "non_spettacoli": [
   "Il Tacco di Bacco – concerti: Nomadi (genere non riconoscibile)",
   "Il Tacco di Bacco – concerti: Francesco De Gregori (genere non riconoscibile)",
@@ -151,7 +198,6 @@
   "Il Tacco di Bacco – concerti: Canto Libero: Omaggio a Battisti e Mogol (genere non riconoscibile)",
   "Il Tacco di Bacco – concerti: Monteverdi Festival IN LOVE / anteprima programma (genere non riconoscibile)",
   "Il Tacco di Bacco – concerti: Nek (genere non riconoscibile)",
-  "Mentelocale – agenda della provincia: Il pipistrello, operetta di Johann Strauss con la Compagnia Corrado Abbati (genere non riconoscibile)",
   "Mentelocale – agenda della provincia: Pollicino Show (genere non riconoscibile)",
   "Mentelocale – agenda della provincia: Talk: \"Omero. Istruzioni per l'Uso\" (genere non riconoscibile)",
   "Mentelocale – agenda della provincia: Nessuno: le avventure di Ulisse (genere non riconoscibile)",
@@ -174,7 +220,18 @@
   "Mentelocale – agenda della provincia: Ottetto D'Archi Berliner Philharmoniker (genere non riconoscibile)",
   "Mentelocale – agenda della provincia: Umbo' (genere non riconoscibile)",
   "Mentelocale – agenda della provincia: Le Quattro Stagioni (genere non riconoscibile)",
-  "Mentelocale – schede degli ultimi mesi: Il pipistrello, operetta di Johann Strauss con la Compagnia Corrado Abbati (genere non riconoscibile)",
+  "Agenda – museodelviolino.org: Stefan Stancic (genere non riconoscibile)",
+  "Agenda – museodelviolino.org: Aurelia Macovei (genere non riconoscibile)",
+  "Agenda – museodelviolino.org: Annika Starc (genere non riconoscibile)",
+  "Agenda – museodelviolino.org: Silvia Borghese (genere non riconoscibile)",
+  "Agenda – museodelviolino.org: Emma Bertozzi (genere non riconoscibile)",
+  "Agenda – museodelviolino.org: Stefan Stancic (genere non riconoscibile)",
+  "Agenda – museodelviolino.org: Lena Yokoyama (genere non riconoscibile)",
+  "Agenda – museodelviolino.org: Silvia Borghese (genere non riconoscibile)",
+  "Agenda – museodelviolino.org: Lena Yokoyama (genere non riconoscibile)",
+  "Comune di Calvatone – agenda: Festa Patronale . (genere non riconoscibile)",
+  "Comune di Grontardo – agenda: Seguici su (pagina che raccoglie più eventi, non uno spettacolo con la sua data)",
+  "Comune di Rivolta d'Adda – agenda: Champions dei quartieri 2°edizione (genere non riconoscibile)",
   "Mentelocale – schede degli ultimi mesi: Pollicino Show (genere non riconoscibile)",
   "Mentelocale – schede degli ultimi mesi: Talk: \"Omero. Istruzioni per l'Uso\" (genere non riconoscibile)",
   "Mentelocale – schede degli ultimi mesi: Nessuno: le avventure di Ulisse (genere non riconoscibile)",
@@ -199,14 +256,14 @@
   "Mentelocale – schede degli ultimi mesi: Le Quattro Stagioni (genere non riconoscibile)"
  ],
  "memoria_pagine": {
-  "rete": 0,
-  "memoria": 147,
+  "rete": 27,
+  "memoria": 145,
   "salvagente": 0
  },
  "link_ticketone": 0,
  "dai_cartelloni": 0,
  "scartate": [],
- "data": "2026-12-26T18:38",
- "eventi_totali": 114,
- "mostre_totali": 6
+ "data": "2026-12-28T08:15",
+ "eventi_totali": 116,
+ "mostre_totali": 8
 }

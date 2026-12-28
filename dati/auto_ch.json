@@ -1,34 +1,5 @@
 {
- "aggiunti": [
-  "2027-01-08 Mi dimetto da uomo – Teatro Antonio Di Jorio (Stagioni lette in chat)",
-  "2027-01-09 Anna Cappelli – Teatro Studio (Stagioni lette in chat)",
-  "2027-01-15 Lu sangue nin è acque – Teatro Antonio Di Jorio (Stagioni lette in chat)",
-  "2027-01-22 Chi tante ne fà... une n’aspette! – Teatro Antonio Di Jorio (Stagioni lette in chat)",
-  "2027-01-24 La magia degli anni Sessanta – Teatro Comunale di Fara San Martino (Stagioni lette in chat)",
-  "2027-02-05 Don Chisciotte 2.0: Sono tornato – Teatro Antonio Di Jorio (Stagioni lette in chat)",
-  "2027-02-07 Il mitico e leggendario Ercole – Teatro Antonio Di Jorio (Stagioni lette in chat)",
-  "2027-02-11 O Bu’! Osteria del canale – Teatro Comunale di Fara San Martino (Stagioni lette in chat)",
-  "2027-02-19 Orphans – Teatro Studio (Stagioni lette in chat)",
-  "2027-02-26 Ma ij mo duva li mette què? – Teatro Antonio Di Jorio (Stagioni lette in chat)",
-  "2027-03-05 Gli anni addosso – Teatro Antonio Di Jorio (Stagioni lette in chat)",
-  "2027-03-12 Stu matrimonie n’zà da fò! – Teatro Antonio Di Jorio (Stagioni lette in chat)",
-  "2027-04-09 Misantropo – Teatro Antonio Di Jorio (Stagioni lette in chat)",
-  "2027-01-10 Nel mondo di P.I. Cajkovskij – Teatro Rossetti (Teatro Rossetti di Vasto – cartellone)",
-  "2027-01-23 Le Volpi – Teatro Rossetti (Teatro Rossetti di Vasto – cartellone)",
-  "2027-01-24 Sulle sei corde – Teatro Rossetti (Teatro Rossetti di Vasto – cartellone)",
-  "2027-01-31 La musica miracolosa – Teatro Rossetti (Teatro Rossetti di Vasto – cartellone)",
-  "2027-02-07 Sound Archives – Teatro Rossetti (Teatro Rossetti di Vasto – cartellone)",
-  "2027-02-14 4! Numero perfetto – Teatro Rossetti (Teatro Rossetti di Vasto – cartellone)",
-  "2027-02-20 Tutte le donne della mia vita – Teatro Rossetti (Teatro Rossetti di Vasto – cartellone)",
-  "2027-02-28 La musica armena del Novecento – Teatro Rossetti (Teatro Rossetti di Vasto – cartellone)",
-  "2027-03-06 Il Generale – Teatro Rossetti (Teatro Rossetti di Vasto – cartellone)",
-  "2027-03-14 Music for Voice, Winds and Strings – Teatro Rossetti (Teatro Rossetti di Vasto – cartellone)",
-  "2027-04-04 Il grande jazz – Teatro Rossetti (Teatro Rossetti di Vasto – cartellone)",
-  "2027-04-10 Operaccia Satirica – Teatro Rossetti (Teatro Rossetti di Vasto – cartellone)",
-  "2027-04-11 Beethoven: il titano della musica – Teatro Rossetti (Teatro Rossetti di Vasto – cartellone)",
-  "2027-04-24 L’alienazione del bene – Teatro Rossetti (Teatro Rossetti di Vasto – cartellone)",
-  "2027-05-15 L’ostaggio – Teatro Rossetti (Teatro Rossetti di Vasto – cartellone)"
- ],
+ "aggiunti": [],
  "link_biglietti": 0,
  "fonti": {
   "DICE locali": {
@@ -39,12 +10,12 @@
   },
   "Ticketmaster": "manca la chiave TICKETMASTER_KEY",
   "arte.it": {
-   "letti": 457,
+   "letti": 460,
    "aggiunti": 0,
    "scartate": {
-    "fuori perimetro": 457
+    "fuori perimetro": 460
    },
-   "pagine nazionali (tutta Italia)": 457
+   "pagine nazionali (tutta Italia)": 460
   },
   "Il Tacco di Bacco – mostre": {
    "letti": 0,
@@ -81,7 +52,7 @@
   "visitromagna": {
    "letti": 0,
    "aggiunti": 0,
-   "schede nuove lette": 3
+   "schede nuove lette": 0
   },
   "siti dei locali": {
    "Il Tacco di Bacco – concerti": {
@@ -96,21 +67,21 @@
     "in_guida": 0,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 2
+    "secondi": 3
    },
    "Giornale – chietitoday.it": {
     "sul_sito": 0,
     "in_guida": 0,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 7
+    "secondi": 10
    },
    "Teatro Marrucino": {
     "sul_sito": 22,
     "in_guida": 22,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 7
+    "secondi": 5
    },
    "Oooh.events – biglietteria": {
     "sul_sito": 0,
@@ -122,21 +93,21 @@
    "Stagioni lette in chat": {
     "sul_sito": 32,
     "in_guida": 0,
-    "aggiunti": 13,
+    "aggiunti": 0,
     "esito": "ok",
-    "secondi": 2
+    "secondi": 3
    },
    "Teatro Marrucino – prosa": {
     "sul_sito": 9,
     "in_guida": 22,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 8
+    "secondi": 7
    },
    "Teatro Rossetti di Vasto – cartellone": {
     "sul_sito": 15,
     "in_guida": 15,
-    "aggiunti": 15,
+    "aggiunti": 0,
     "esito": "ok",
     "secondi": 3
    },
@@ -149,19 +120,21 @@
    }
   }
  },
- "errori": [],
+ "errori": [
+  "https://www.visitromagna.it/sitemap-eventi.xml: <urlopen error timed out>"
+ ],
  "non_spettacoli": [
   "Il Tacco di Bacco – concerti: Claudio Baglioni (genere non riconoscibile)"
  ],
  "memoria_pagine": {
-  "rete": 0,
-  "memoria": 18,
+  "rete": 3,
+  "memoria": 17,
   "salvagente": 0
  },
  "link_ticketone": 0,
  "dai_cartelloni": 0,
  "scartate": [],
- "data": "2026-12-26T14:00",
+ "data": "2026-12-28T08:08",
  "eventi_totali": 72,
  "mostre_totali": 0
 }

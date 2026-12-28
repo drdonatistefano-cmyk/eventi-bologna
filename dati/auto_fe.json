@@ -1,8 +1,6 @@
 {
  "aggiunti": [
-  "2027-01-10 Ilaria Borraccetti pianoforte – Teatro Comunale Claudio Abbado (Ferrara Musica)",
-  "2027-01-24 Rachele Amore voce Paola Tagliani pianoforte Ambra Bianchi flauto Roberto Manuzzi saxofono Anna Manuzzi letture – Teatro Comunale Claudio Abbado (Ferrara Musica)",
-  "2027-03-21 Mdi Ensemble – Teatro Comunale Claudio Abbado (Ferrara Musica)"
+  "mostra 2026-12-31 “Quello che conta”: a Casumaro la mostra fotografica di Daniele “Zippo – Biblioteca Ileana Ardizzoni di Casumaro"
  ],
  "link_biglietti": 0,
  "fonti": {
@@ -18,13 +16,13 @@
    "aggiunti": 0
   },
   "arte.it": {
-   "letti": 457,
+   "letti": 460,
    "aggiunti": 0,
    "scartate": {
     "già in guida": 4,
-    "fuori perimetro": 453
+    "fuori perimetro": 456
    },
-   "pagine nazionali (tutta Italia)": 457
+   "pagine nazionali (tutta Italia)": 460
   },
   "Il Tacco di Bacco – mostre": {
    "letti": 1,
@@ -48,7 +46,10 @@
    "aggiunti": 0
   },
   "mic": {
-   "nota": "modulo non letto o regione regione-emilia-romagna assente"
+   "regione": "regione-emilia-romagna",
+   "risultati": 0,
+   "schede della provincia": 0,
+   "aggiunti": 0
   },
   "siti dei musei": {
    "musei": 0,
@@ -56,24 +57,17 @@
    "aggiunti": 0
   },
   "visitromagna": {
-   "letti": 2,
+   "letti": 0,
    "aggiunti": 0,
-   "schede nuove lette": 52
+   "schede nuove lette": 0
   },
   "siti dei locali": {
-   "Ferrara Musica": {
-    "sul_sito": 20,
-    "in_guida": 72,
-    "aggiunti": 3,
-    "esito": "ok",
-    "secondi": 3
-   },
    "Auditorium Pandurera": {
     "sul_sito": 11,
     "in_guida": 12,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 2
+    "secondi": 3
    },
    "Teatro De Micheli": {
     "sul_sito": 10,
@@ -111,7 +105,7 @@
     "secondi": 6
    },
    "Giornale – ferraratoday.it": {
-    "sul_sito": 4,
+    "sul_sito": 3,
     "in_guida": 0,
     "aggiunti": 0,
     "esito": "ok",
@@ -133,29 +127,38 @@
    },
    "Teatro Comunale di Ferrara – calendario": {
     "sul_sito": 26,
-    "in_guida": 72,
+    "in_guida": 69,
     "aggiunti": 0,
+    "esito": "ok",
+    "secondi": 3
+   },
+   "Comune di Cento – agenda": {
+    "sul_sito": 5,
+    "in_guida": 0,
+    "aggiunti": 1,
     "esito": "ok",
     "secondi": 3
    }
   }
  },
- "errori": [],
+ "errori": [
+  "https://www.visitromagna.it/sitemap-eventi.xml: <urlopen error timed out>"
+ ],
  "non_spettacoli": [
-  "Ferrara Musica: Accademia Corale Vittore Veneziani Teresa Auletta direttore Francesco Bighi maes (non è uno spettacolo)",
   "Il Tacco di Bacco – concerti: Canto Libero: Omaggio a Battisti e Mogol (genere non riconoscibile)",
   "Il Tacco di Bacco – concerti: Fabio Concato (genere non riconoscibile)",
-  "Il Tacco di Bacco – concerti: The Exploited (genere non riconoscibile)"
+  "Il Tacco di Bacco – concerti: The Exploited (genere non riconoscibile)",
+  "Comune di Cento – agenda: Presepio artistico di Casumaro (pagina che raccoglie più eventi, non uno spettacolo con la sua data)"
  ],
  "memoria_pagine": {
-  "rete": 0,
-  "memoria": 33,
+  "rete": 1,
+  "memoria": 34,
   "salvagente": 0
  },
  "link_ticketone": 0,
  "dai_cartelloni": 0,
  "scartate": [],
- "data": "2026-12-26T19:42",
- "eventi_totali": 153,
- "mostre_totali": 19
+ "data": "2026-12-28T07:32",
+ "eventi_totali": 157,
+ "mostre_totali": 20
 }

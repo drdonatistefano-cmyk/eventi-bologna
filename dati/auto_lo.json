@@ -12,12 +12,12 @@
   },
   "Ticketmaster": "manca la chiave TICKETMASTER_KEY",
   "arte.it": {
-   "letti": 458,
+   "letti": 460,
    "aggiunti": 0,
    "scartate": {
-    "fuori perimetro": 458
+    "fuori perimetro": 460
    },
-   "pagine nazionali (tutta Italia)": 457
+   "pagine nazionali (tutta Italia)": 460
   },
   "Il Tacco di Bacco – mostre": {
    "letti": 1,
@@ -54,7 +54,7 @@
   "visitromagna": {
    "letti": 0,
    "aggiunti": 0,
-   "schede nuove lette": 3
+   "schede nuove lette": 0
   },
   "siti dei locali": {
    "Il Tacco di Bacco – concerti": {
@@ -69,14 +69,14 @@
     "in_guida": 0,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 2
+    "secondi": 3
    },
    "Mentelocale – agenda della provincia": {
     "sul_sito": 23,
     "in_guida": 0,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 6
+    "secondi": 7
    },
    "Oooh.events – biglietteria": {
     "sul_sito": 0,
@@ -90,28 +90,49 @@
     "in_guida": 0,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 138
+    "secondi": 139
    },
    "Teatro Carlo Rossi di Casalpusterlengo – stagione": {
     "sul_sito": 9,
     "in_guida": 9,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 2
-   },
-   "Teatro alle Vigne – stagione": {
-    "sul_sito": 20,
-    "in_guida": 21,
-    "aggiunti": 0,
-    "esito": "ok",
-    "secondi": 4
+    "secondi": 20
    },
    "Teatro alle Vigne di Lodi – tutta la stagione": {
     "sul_sito": 20,
-    "in_guida": 21,
+    "in_guida": 22,
+    "aggiunti": 0,
+    "esito": "ok",
+    "secondi": 3
+   },
+   "Comune di Casalmaiocco – agenda": {
+    "sul_sito": 0,
+    "in_guida": 0,
     "aggiunti": 0,
     "esito": "ok",
     "secondi": 6
+   },
+   "Comune di Codogno – agenda": {
+    "sul_sito": 3,
+    "in_guida": 0,
+    "aggiunti": 0,
+    "esito": "ok",
+    "secondi": 82
+   },
+   "Comune di Galgagnano – agenda": {
+    "sul_sito": 1,
+    "in_guida": 0,
+    "aggiunti": 0,
+    "esito": "ok",
+    "secondi": 7
+   },
+   "Comune di Sordio – agenda": {
+    "sul_sito": 3,
+    "in_guida": 0,
+    "aggiunti": 0,
+    "esito": "ok",
+    "secondi": 48
    },
    "Mentelocale – schede degli ultimi mesi": {
     "sul_sito": 23,
@@ -122,7 +143,9 @@
    }
   }
  },
- "errori": [],
+ "errori": [
+  "https://www.visitromagna.it/sitemap-eventi.xml: <urlopen error timed out>"
+ ],
  "non_spettacoli": [
   "Il Tacco di Bacco – concerti: AbbaDream (genere non riconoscibile)",
   "Mentelocale – agenda della provincia: Bentornati al Sud (genere non riconoscibile)",
@@ -140,6 +163,13 @@
   "Mentelocale – agenda della provincia: Fahrenheit 451 (genere non riconoscibile)",
   "Mentelocale – agenda della provincia: Zustissia (genere non riconoscibile)",
   "Mentelocale – agenda della provincia: Faber Experience (genere non riconoscibile)",
+  "Comune di Codogno – agenda: Natale a Codogno 2026 (pagina che raccoglie più eventi, non uno spettacolo con la sua data)",
+  "Comune di Codogno – agenda: 2^ Befana treffen (genere non riconoscibile)",
+  "Comune di Codogno – agenda: Spazio ricreativo anziani (pagina che raccoglie più eventi, non uno spettacolo con la sua data)",
+  "Comune di Galgagnano – agenda: Illuminiamo il Natale: Lla sfida delle luminarie! (pagina che raccoglie più eventi, non uno spettacolo con la sua data)",
+  "Comune di Sordio – agenda: Consiglio Comunale (genere non riconoscibile)",
+  "Comune di Sordio – agenda: Pranzo sociale anziani (genere non riconoscibile)",
+  "Comune di Sordio – agenda: Giovedì 31 dicembre 2026 uffici aperti mezza giornata (genere non riconoscibile)",
   "Mentelocale – schede degli ultimi mesi: Bentornati al Sud (genere non riconoscibile)",
   "Mentelocale – schede degli ultimi mesi: Sheep in the Box (genere non riconoscibile)",
   "Mentelocale – schede degli ultimi mesi: Tony (genere non riconoscibile)",
@@ -157,8 +187,8 @@
   "Mentelocale – schede degli ultimi mesi: Faber Experience (genere non riconoscibile)"
  ],
  "memoria_pagine": {
-  "rete": 0,
-  "memoria": 103,
+  "rete": 64,
+  "memoria": 101,
   "salvagente": 0
  },
  "link_ticketone": 0,
@@ -167,7 +197,7 @@
   "2027-01-16 Workshop di Litografia"
  ],
  "scartate": [],
- "data": "2026-12-26T16:52",
+ "data": "2026-12-28T08:11",
  "eventi_totali": 36,
  "mostre_totali": 1
 }

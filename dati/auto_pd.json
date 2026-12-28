@@ -1,18 +1,12 @@
 {
  "aggiunti": [
-  "2027-01-01 Padova, Stagione Lirica 2026 – Teatro Verdi (Orchestra di Padova e del Veneto – calendario)",
-  "2027-01-14 Parziale Blu – Auditorium Cesare Pollini, Padova (Orchestra di Padova e del Veneto – calendario)",
-  "2027-01-17 Il baule di Mozart – Teatro Verdi (Orchestra di Padova e del Veneto – calendario)",
-  "2027-01-28 Parziale Verde – Auditorium Cesare Pollini, Padova (Orchestra di Padova e del Veneto – calendario)",
-  "2027-02-11 Parziale Blu – Auditorium Cesare Pollini, Padova (Orchestra di Padova e del Veneto – calendario)",
-  "2027-02-25 Parziale Verde – Auditorium Cesare Pollini, Padova (Orchestra di Padova e del Veneto – calendario)",
-  "2027-03-11 Parziale Blu – Auditorium Cesare Pollini, Padova (Orchestra di Padova e del Veneto – calendario)",
-  "2027-03-24 Parziale Verde – Teatro Verdi (Orchestra di Padova e del Veneto – calendario)",
-  "2027-04-08 Parziale Blu – Auditorium Cesare Pollini, Padova (Orchestra di Padova e del Veneto – calendario)",
-  "2027-04-22 Parziale Verde – Auditorium Cesare Pollini, Padova (Orchestra di Padova e del Veneto – calendario)",
-  "2027-05-06 Parziale Verde – Auditorium Cesare Pollini, Padova (Orchestra di Padova e del Veneto – calendario)"
+  "2027-02-26 P.F.M. – Gran Teatro Geox (Songkick – concerti)",
+  "2026-12-31 Giovedì 31 Dicembre – Big Club (Big Club)",
+  "2027-01-02 Archivi blog – Big Club (Big Club)",
+  "2026-12-31 Capodanno a Padova con \"Bésame\", ritmi latini all'Extra Extra – Extra Extra (Giornale – padovaoggi.it)",
+  "spettacolo 2028-02-26 Pasión de Buena Vista – Gran Teatro Geox (cartelloni, TicketOne)"
  ],
- "link_biglietti": 5,
+ "link_biglietti": 8,
  "fonti": {
   "DICE locali": {
    "locali": 1,
@@ -22,13 +16,13 @@
   },
   "Ticketmaster": "manca la chiave TICKETMASTER_KEY",
   "arte.it": {
-   "letti": 457,
+   "letti": 460,
    "aggiunti": 0,
    "scartate": {
     "già in guida": 5,
-    "fuori perimetro": 452
+    "fuori perimetro": 455
    },
-   "pagine nazionali (tutta Italia)": 457
+   "pagine nazionali (tutta Italia)": 460
   },
   "Il Tacco di Bacco – mostre": {
    "letti": 1,
@@ -36,9 +30,9 @@
    "esito": "ok"
   },
   "Citynews – mostre": {
-   "letti": 20,
+   "letti": 21,
    "aggiunti": 0,
-   "esito": "20 schede, 20 con dati"
+   "esito": "21 schede, 21 con dati"
   },
   "cosedicasa": {
    "schede": 12,
@@ -52,7 +46,10 @@
    "aggiunti": 0
   },
   "mic": {
-   "nota": "modulo non letto o regione regione-veneto assente"
+   "regione": "regione-veneto",
+   "risultati": 0,
+   "schede della provincia": 0,
+   "aggiunti": 0
   },
   "siti dei musei": {
    "musei": 0,
@@ -62,7 +59,7 @@
   "visitromagna": {
    "letti": 0,
    "aggiunti": 0,
-   "schede nuove lette": 3
+   "schede nuove lette": 0
   },
   "siti dei locali": {
    "Il Tacco di Bacco – concerti": {
@@ -70,14 +67,14 @@
     "in_guida": 0,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 1
+    "secondi": 2
    },
    "Il Tacco di Bacco – spettacoli": {
-    "sul_sito": 17,
+    "sul_sito": 15,
     "in_guida": 0,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 2
+    "secondi": 3
    },
    "Il Tacco di Bacco – cabaret": {
     "sul_sito": 6,
@@ -91,12 +88,12 @@
     "in_guida": 0,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 5
+    "secondi": 6
    },
    "Songkick – concerti": {
     "sul_sito": 47,
     "in_guida": 0,
-    "aggiunti": 0,
+    "aggiunti": 1,
     "esito": "ok",
     "secondi": 2
    },
@@ -108,39 +105,39 @@
     "secondi": 2
    },
    "Big Club": {
-    "sul_sito": 4,
-    "in_guida": 5,
-    "aggiunti": 0,
+    "sul_sito": 5,
+    "in_guida": 6,
+    "aggiunti": 2,
     "esito": "ok",
-    "secondi": 2
+    "secondi": 5
    },
    "Giornale – padovaoggi.it": {
-    "sul_sito": 11,
+    "sul_sito": 9,
     "in_guida": 0,
-    "aggiunti": 0,
+    "aggiunti": 1,
     "esito": "ok",
-    "secondi": 20
+    "secondi": 39
    },
    "Gran Teatro GEOX di Padova": {
-    "sul_sito": 31,
-    "in_guida": 14,
-    "aggiunti": 0,
-    "esito": "ok",
-    "secondi": 9
-   },
-   "Oooh.events – biglietteria": {
-    "sul_sito": 0,
+    "sul_sito": 20,
     "in_guida": 0,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 0
+    "secondi": 11
+   },
+   "Teatro Verdi": {
+    "sul_sito": 1,
+    "in_guida": 18,
+    "aggiunti": 0,
+    "esito": "ok",
+    "secondi": 12
    },
    "Arteven – circuito del Veneto": {
     "sul_sito": 54,
     "in_guida": 0,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 6
+    "secondi": 7
    },
    "Teatro Da Ponte – in tour": {
     "sul_sito": 0,
@@ -154,11 +151,11 @@
     "in_guida": 8,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 3
+    "secondi": 4
    },
    "Teatro Stabile del Veneto – Padova": {
     "sul_sito": 10,
-    "in_guida": 14,
+    "in_guida": 18,
     "aggiunti": 0,
     "esito": "ok",
     "secondi": 2
@@ -166,13 +163,22 @@
    "Orchestra di Padova e del Veneto – calendario": {
     "sul_sito": 11,
     "in_guida": 0,
-    "aggiunti": 11,
+    "aggiunti": 0,
     "esito": "ok",
-    "secondi": 16
+    "secondi": 21
+   },
+   "Comune di Piazzola sul Brenta – agenda": {
+    "sul_sito": 0,
+    "in_guida": 0,
+    "aggiunti": 0,
+    "esito": "ok",
+    "secondi": 4
    }
   }
  },
- "errori": [],
+ "errori": [
+  "https://www.visitromagna.it/sitemap-eventi.xml: <urlopen error timed out>"
+ ],
  "non_spettacoli": [
   "Il Tacco di Bacco – concerti: Omaggio a Morricone (genere non riconoscibile)",
   "Il Tacco di Bacco – concerti: Francesco De Gregori (genere non riconoscibile)",
@@ -187,15 +193,16 @@
   "Il Tacco di Bacco – concerti: Diodato (genere non riconoscibile)",
   "Hall: MACELLO w/ BackTo2016 e Messa Urbana (non è uno spettacolo)"
  ],
+ "descrizioni_migliorate": 1,
  "memoria_pagine": {
-  "rete": 4,
-  "memoria": 202,
+  "rete": 19,
+  "memoria": 234,
   "salvagente": 0
  },
  "link_ticketone": 0,
- "dai_cartelloni": 0,
+ "dai_cartelloni": 1,
  "scartate": [],
- "data": "2026-12-27T00:17",
- "eventi_totali": 238,
+ "data": "2026-12-28T07:34",
+ "eventi_totali": 230,
  "mostre_totali": 28
 }

@@ -1,25 +1,6 @@
 {
  "aggiunti": [
-  "2026-12-31 IL Ripetente / Mezzanotte D’autore – Teatro Curci (Puglia Culture – circuito della Puglia)",
-  "2027-01-03 La Favola dello Schiaccianoci – Teatro Raffaele Lembo (Puglia Culture – circuito della Puglia)",
-  "2027-01-10 Marilyn – Politeama Italia (Puglia Culture – circuito della Puglia)",
-  "2027-01-12 IL Ritratto di Dorian Gray – Teatro Raffaele Lembo (Puglia Culture – circuito della Puglia)",
-  "2027-01-13 Lisistrata – Teatro Comunale Garibaldi (Puglia Culture – circuito della Puglia)",
-  "2027-01-22 Al Cavallino Bianco – Politeama Italia (Puglia Culture – circuito della Puglia)",
-  "2027-01-22 Infernoitalia – Teatro Raffaele Lembo (Puglia Culture – circuito della Puglia)",
-  "2027-02-10 Terzo Tempo – Teatro Comunale Garibaldi (Puglia Culture – circuito della Puglia)",
-  "2027-02-11 Terzo Tempo – Teatro Raffaele Lembo (Puglia Culture – circuito della Puglia)",
-  "2027-02-14 Buongiorno Ministro – Politeama Italia (Puglia Culture – circuito della Puglia)",
-  "2027-02-24 La Mandragola – Teatro Raffaele Lembo (Puglia Culture – circuito della Puglia)",
-  "2027-02-26 La Mandragola – Teatro Comunale Garibaldi (Puglia Culture – circuito della Puglia)",
-  "2027-03-06 Sconcerto – Teatro Raffaele Lembo (Puglia Culture – circuito della Puglia)",
-  "2027-03-07 IL Commissario Montalbano – Teatro Comunale Garibaldi (Puglia Culture – circuito della Puglia)",
-  "2027-03-13 I Figli della Frettolosa – Teatro Raffaele Lembo (Puglia Culture – circuito della Puglia)",
-  "2027-03-18 È Meglio che Faccia da Solo – Politeama Italia (Puglia Culture – circuito della Puglia)",
-  "2027-04-01 Modugno Prima di Volare – Teatro Comunale Garibaldi (Puglia Culture – circuito della Puglia)",
-  "2027-04-03 Mimì – Teatro Raffaele Lembo (Puglia Culture – circuito della Puglia)",
-  "2027-04-09 Le Quattro Stagioni – Teatro Comunale Garibaldi (Puglia Culture – circuito della Puglia)",
-  "2027-04-20 Lucio Incontra Lucio – Teatro Comunale Garibaldi (Puglia Culture – circuito della Puglia)"
+  "spettacolo 2027-02-06 Sebastiano Somma - Lucio incontra Lucio – Spazio Duende (cartelloni, TicketOne)"
  ],
  "link_biglietti": 0,
  "fonti": {
@@ -31,12 +12,12 @@
   },
   "Ticketmaster": "manca la chiave TICKETMASTER_KEY",
   "arte.it": {
-   "letti": 457,
+   "letti": 460,
    "aggiunti": 0,
    "scartate": {
-    "fuori perimetro": 457
+    "fuori perimetro": 460
    },
-   "pagine nazionali (tutta Italia)": 457
+   "pagine nazionali (tutta Italia)": 460
   },
   "Il Tacco di Bacco – mostre": {
    "letti": 1,
@@ -73,18 +54,18 @@
   "visitromagna": {
    "letti": 0,
    "aggiunti": 0,
-   "schede nuove lette": 3
+   "schede nuove lette": 0
   },
   "siti dei locali": {
    "Il Tacco di Bacco – concerti": {
-    "sul_sito": 53,
+    "sul_sito": 50,
     "in_guida": 0,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 4
+    "secondi": 13
    },
    "Il Tacco di Bacco – spettacoli": {
-    "sul_sito": 35,
+    "sul_sito": 34,
     "in_guida": 0,
     "aggiunti": 0,
     "esito": "ok",
@@ -98,7 +79,7 @@
     "secondi": 4
    },
    "Il Tacco di Bacco – nightlife": {
-    "sul_sito": 2,
+    "sul_sito": 1,
     "in_guida": 0,
     "aggiunti": 0,
     "esito": "ok",
@@ -112,14 +93,14 @@
     "secondi": 7
    },
    "Il Tacco di Bacco – cabaret": {
-    "sul_sito": 3,
+    "sul_sito": 2,
     "in_guida": 0,
     "aggiunti": 0,
     "esito": "ok",
     "secondi": 8
    },
    "Xceed – serate e club": {
-    "sul_sito": 4,
+    "sul_sito": 3,
     "in_guida": 0,
     "aggiunti": 0,
     "esito": "ok",
@@ -133,18 +114,33 @@
     "secondi": 0
    },
    "Puglia Culture – circuito della Puglia": {
-    "sul_sito": 49,
+    "sul_sito": 0,
     "in_guida": 0,
-    "aggiunti": 20,
+    "aggiunti": 0,
     "esito": "ok",
-    "secondi": 159
+    "secondi": 127
+   },
+   "Comune di Bisceglie – agenda": {
+    "sul_sito": 1,
+    "in_guida": 0,
+    "aggiunti": 0,
+    "esito": "ok",
+    "secondi": 14
+   },
+   "Comune di Spinazzola – agenda": {
+    "sul_sito": 1,
+    "in_guida": 0,
+    "aggiunti": 0,
+    "esito": "ok",
+    "secondi": 7
    }
   }
  },
- "errori": [],
+ "errori": [
+  "https://www.visitromagna.it/sitemap-eventi.xml: <urlopen error timed out>"
+ ],
  "non_spettacoli": [
   "Il Tacco di Bacco – concerti: Sere d’Incanto XII edizione (genere non riconoscibile)",
-  "Il Tacco di Bacco – concerti: Tra corde e anima (genere non riconoscibile)",
   "Il Tacco di Bacco – concerti: Gran Galà Lirico (genere non riconoscibile)",
   "Il Tacco di Bacco – concerti: So this is Christmas (genere non riconoscibile)",
   "Il Tacco di Bacco – concerti: Quintessenza Project (genere non riconoscibile)",
@@ -171,17 +167,19 @@
   "Il Tacco di Bacco – concerti: Pieranunzi plays Morricone (genere non riconoscibile)",
   "Il Tacco di Bacco – concerti: Danilo Rossi & The New Gipsy Project (genere non riconoscibile)",
   "Il Tacco di Bacco – concerti: Preludi di Danza (genere non riconoscibile)",
-  "Il Tacco di Bacco – concerti: Claudio Baglioni (genere non riconoscibile)"
+  "Il Tacco di Bacco – concerti: Claudio Baglioni (genere non riconoscibile)",
+  "Comune di Bisceglie – agenda: Natale a Colori 2026 (pagina che raccoglie più eventi, non uno spettacolo con la sua data)",
+  "Comune di Spinazzola – agenda: Accendiamo il Natale: Eventi invernali 2026/2027 (pagina che raccoglie più eventi, non uno spettacolo con la sua data)"
  ],
  "memoria_pagine": {
-  "rete": 1,
-  "memoria": 4,
+  "rete": 9,
+  "memoria": 2,
   "salvagente": 0
  },
  "link_ticketone": 0,
- "dai_cartelloni": 0,
+ "dai_cartelloni": 1,
  "scartate": [],
- "data": "2026-12-26T09:41",
- "eventi_totali": 86,
+ "data": "2026-12-28T08:10",
+ "eventi_totali": 85,
  "mostre_totali": 2
 }

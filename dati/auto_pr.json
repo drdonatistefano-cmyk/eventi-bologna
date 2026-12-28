@@ -1,15 +1,12 @@
 {
  "aggiunti": [
-  "2027-01-10 Il cuoco con la gamba di legno – Teatro del Cerchio (Teatro del Cerchio – ragazzi)",
-  "2027-01-17 Asino a chi? – Teatro del Cerchio (Teatro del Cerchio – ragazzi)",
-  "2027-01-24 Sfavola. La non favola di non supereroi – Teatro del Cerchio (Teatro del Cerchio – ragazzi)",
-  "2027-01-31 Il grande e potente Oz (il Mago) – Teatro del Cerchio (Teatro del Cerchio – ragazzi)",
-  "2027-02-07 Hansel & Gretel – Teatro del Cerchio (Teatro del Cerchio – ragazzi)",
-  "2027-02-14 Pinocchio Fellini – Teatro del Cerchio (Teatro del Cerchio – ragazzi)",
-  "2027-02-21 La bella addormentata la racconto io! – Teatro del Cerchio (Teatro del Cerchio – ragazzi)",
-  "2027-02-28 I vestiti nuovi dell’imperatore – Teatro del Cerchio (Teatro del Cerchio – ragazzi)"
+  "mostra 2026-12-10 “Waiting room”, Vaste Programme – Spina OFFSpace",
+  "mostra 2026-12-17 Mostra di Sofia Mori – Il Punto",
+  "2026-12-29 LeggeRe Mi Fa Sognare – Biblioteca di Alice (Comune di Parma – agenda)",
+  "2026-12-30 Auguri in Coro – Chiesa di Santa Maria del Quartiere (Comune di Parma – agenda)",
+  "spettacolo 2027-01-09 Todos - La Casita – Campus Industry (cartelloni, TicketOne)"
  ],
- "link_biglietti": 0,
+ "link_biglietti": 3,
  "fonti": {
   "DICE locali": {
    "locali": 0,
@@ -19,13 +16,13 @@
   },
   "Ticketmaster": "manca la chiave TICKETMASTER_KEY",
   "arte.it": {
-   "letti": 457,
+   "letti": 460,
    "aggiunti": 0,
    "scartate": {
     "già in guida": 7,
-    "fuori perimetro": 450
+    "fuori perimetro": 453
    },
-   "pagine nazionali (tutta Italia)": 457
+   "pagine nazionali (tutta Italia)": 460
   },
   "Il Tacco di Bacco – mostre": {
    "letti": 2,
@@ -49,7 +46,10 @@
    "aggiunti": 0
   },
   "mic": {
-   "nota": "modulo non letto o regione regione-emilia-romagna assente"
+   "regione": "regione-emilia-romagna",
+   "risultati": 0,
+   "schede della provincia": 0,
+   "aggiunti": 0
   },
   "siti dei musei": {
    "musei": 0,
@@ -59,32 +59,32 @@
   "visitromagna": {
    "letti": 0,
    "aggiunti": 0,
-   "schede nuove lette": 3
+   "schede nuove lette": 0
   },
   "siti dei locali": {
    "Teatro Regio": {
-    "sul_sito": 12,
-    "in_guida": 24,
+    "sul_sito": 10,
+    "in_guida": 23,
     "aggiunti": 0,
     "esito": "ok",
     "secondi": 4
    },
    "Auditorium Paganini": {
     "sul_sito": 3,
-    "in_guida": 29,
+    "in_guida": 26,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 2
+    "secondi": 3
    },
    "Teatro del Cerchio": {
-    "sul_sito": 2,
-    "in_guida": 2,
+    "sul_sito": 1,
+    "in_guida": 9,
     "aggiunti": 0,
     "esito": "ok",
     "secondi": 2
    },
    "Il Tacco di Bacco – concerti": {
-    "sul_sito": 10,
+    "sul_sito": 9,
     "in_guida": 0,
     "aggiunti": 0,
     "esito": "ok",
@@ -102,21 +102,14 @@
     "in_guida": 1,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 3
+    "secondi": 7
    },
    "Giornale – parmatoday.it": {
     "sul_sito": 6,
     "in_guida": 0,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 46
-   },
-   "Oooh.events – biglietteria": {
-    "sul_sito": 0,
-    "in_guida": 0,
-    "aggiunti": 0,
-    "esito": "ok",
-    "secondi": 0
+    "secondi": 7
    },
    "ATER – circuito dell’Emilia-Romagna": {
     "sul_sito": 26,
@@ -133,7 +126,7 @@
     "secondi": 5
    },
    "Nuovo Teatro Verdi di Montecatini – spettacoli": {
-    "sul_sito": 1,
+    "sul_sito": 0,
     "in_guida": 0,
     "aggiunti": 0,
     "esito": "ok",
@@ -147,17 +140,25 @@
     "secondi": 6
    },
    "Teatro del Cerchio – ragazzi": {
-    "sul_sito": 10,
-    "in_guida": 10,
-    "aggiunti": 8,
+    "sul_sito": 9,
+    "in_guida": 9,
+    "aggiunti": 0,
     "esito": "ok",
-    "secondi": 1
+    "secondi": 0
+   },
+   "Comune di Parma – agenda": {
+    "sul_sito": 17,
+    "in_guida": 0,
+    "aggiunti": 4,
+    "esito": "ok",
+    "secondi": 17
    }
   }
  },
- "errori": [],
+ "errori": [
+  "https://www.visitromagna.it/sitemap-eventi.xml: <urlopen error timed out>"
+ ],
  "non_spettacoli": [
-  "Il Tacco di Bacco – concerti: Omaggio a Morricone (genere non riconoscibile)",
   "Il Tacco di Bacco – concerti: Una Notte Per Faber (genere non riconoscibile)",
   "Il Tacco di Bacco – concerti: Davide Van De Sfroos and Folkestra (genere non riconoscibile)",
   "Il Tacco di Bacco – concerti: Francesco De Gregori (genere non riconoscibile)",
@@ -166,19 +167,29 @@
   "Il Tacco di Bacco – concerti: Claudio Baglioni (genere non riconoscibile)",
   "Il Tacco di Bacco – concerti: Nek (genere non riconoscibile)",
   "Il Tacco di Bacco – concerti: Diodato (genere non riconoscibile)",
-  "Campus Industry: Vinicio Capossela (genere non riconoscibile)",
   "Campus Industry: Rata Capodanno 2027 (genere non riconoscibile)",
-  "Campus Industry: Rata (genere non riconoscibile)"
+  "Campus Industry: Rata (genere non riconoscibile)",
+  "Campus Industry: Rata (genere non riconoscibile)",
+  "Comune di Parma – agenda: Aperitivi della conoscenza per Parma Capitale Europea dei Giovani 2027 (altro, tipo scritto dalla fonte)",
+  "Comune di Parma – agenda: Odissee contemporanee (incontro, tipo scritto dalla fonte)",
+  "Comune di Parma – agenda: Sfumature vol. II (rassegna o stagione intera, non uno spettacolo con la sua data)",
+  "Comune di Parma – agenda: Tutti Matti Sotto Zero (rassegna o stagione intera, non uno spettacolo con la sua data)",
+  "Comune di Parma – agenda: Una storia freddolina (genere non riconoscibile)",
+  "Comune di Parma – agenda: Il Natale dei piccoli (genere non riconoscibile)",
+  "Comune di Parma – agenda: Leo e la cantina dei mistreri (genere non riconoscibile)",
+  "Comune di Parma – agenda: Vostra Befana (genere non riconoscibile)",
+  "Comune di Parma – agenda: Winter Wonder-library: Snowy tales in English (genere non riconoscibile)",
+  "Comune di Parma – agenda: Un sentiero di storie (genere non riconoscibile)"
  ],
  "memoria_pagine": {
-  "rete": 0,
-  "memoria": 72,
+  "rete": 4,
+  "memoria": 66,
   "salvagente": 0
  },
  "link_ticketone": 0,
- "dai_cartelloni": 0,
+ "dai_cartelloni": 1,
  "scartate": [],
- "data": "2026-12-27T00:17",
+ "data": "2026-12-28T07:40",
  "eventi_totali": 117,
- "mostre_totali": 13
+ "mostre_totali": 15
 }

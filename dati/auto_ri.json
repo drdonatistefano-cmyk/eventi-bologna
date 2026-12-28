@@ -1,5 +1,7 @@
 {
- "aggiunti": [],
+ "aggiunti": [
+  "mostra 2026-11-10 A Nespolo i \"PRESEPI RIONALI \" – Municipio"
+ ],
  "link_biglietti": 0,
  "fonti": {
   "DICE locali": {
@@ -10,12 +12,12 @@
   },
   "Ticketmaster": "manca la chiave TICKETMASTER_KEY",
   "arte.it": {
-   "letti": 455,
+   "letti": 460,
    "aggiunti": 0,
    "scartate": {
-    "fuori perimetro": 455
+    "fuori perimetro": 460
    },
-   "pagine nazionali (tutta Italia)": 455
+   "pagine nazionali (tutta Italia)": 460
   },
   "Il Tacco di Bacco – mostre": {
    "letti": 0,
@@ -40,7 +42,7 @@
   },
   "mic": {
    "regione": "regione-lazio",
-   "risultati": 15,
+   "risultati": 0,
    "schede della provincia": 0,
    "aggiunti": 0
   },
@@ -52,11 +54,11 @@
   "visitromagna": {
    "letti": 0,
    "aggiunti": 0,
-   "schede nuove lette": 3
+   "schede nuove lette": 0
   },
   "siti dei locali": {
    "Il Tacco di Bacco – concerti": {
-    "sul_sito": 3,
+    "sul_sito": 2,
     "in_guida": 0,
     "aggiunti": 0,
     "esito": "ok",
@@ -67,7 +69,7 @@
     "in_guida": 0,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 2
+    "secondi": 3
    },
    "Il Tacco di Bacco – cabaret": {
     "sul_sito": 3,
@@ -81,21 +83,21 @@
     "in_guida": 0,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 68
+    "secondi": 40
    },
    "Mentelocale – agenda della provincia": {
     "sul_sito": 1,
     "in_guida": 0,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 6
+    "secondi": 5
    },
    "Visit Lazio – eventi della regione": {
-    "sul_sito": 19,
+    "sul_sito": 13,
     "in_guida": 0,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 11
+    "secondi": 18
    },
    "Oooh.events – biglietteria": {
     "sul_sito": 0,
@@ -104,42 +106,55 @@
     "esito": "ok",
     "secondi": 0
    },
+   "Comune di Borbona – agenda": {
+    "sul_sito": 2,
+    "in_guida": 0,
+    "aggiunti": 0,
+    "esito": "ok",
+    "secondi": 7
+   },
+   "Comune di Nespolo – agenda": {
+    "sul_sito": 1,
+    "in_guida": 0,
+    "aggiunti": 1,
+    "esito": "ok",
+    "secondi": 4
+   },
    "Mentelocale – schede degli ultimi mesi": {
     "sul_sito": 1,
     "in_guida": 0,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 2
+    "secondi": 0
    }
   }
  },
- "errori": [],
+ "errori": [
+  "https://www.visitromagna.it/sitemap-eventi.xml: <urlopen error timed out>"
+ ],
  "non_spettacoli": [
   "Il Tacco di Bacco – concerti: Suoni di Comunità (genere non riconoscibile)",
   "Il Tacco di Bacco – concerti: Filippo Graziani (genere non riconoscibile)",
-  "Il Tacco di Bacco – concerti: Claudio Baglioni (genere non riconoscibile)",
-  "Visit Lazio – eventi della regione: Un Natale con i tuoi a Montenero Sabino (genere non riconoscibile)",
-  "Visit Lazio – eventi della regione: Natale a Magliano Sabina (genere non riconoscibile)",
-  "Visit Lazio – eventi della regione: Magia delle feste a Montopoli di Sabina (genere non riconoscibile)",
-  "Visit Lazio – eventi della regione: Natale tra la Gente a Casaprota (genere non riconoscibile)",
-  "Visit Lazio – eventi della regione: Un Natale di gusto e tradizioni tra Rieti e Viterbo (genere non riconoscibile)",
-  "Visit Lazio – eventi della regione: La Magia del Natale a Monte San Giovanni in Sabina (genere non riconoscibile)",
   "Visit Lazio – eventi della regione: Poggio Moiano: magia, tradizioni e sapori del Natale (genere non riconoscibile)",
+  "Visit Lazio – eventi della regione: Magia delle feste a Montopoli di Sabina (genere non riconoscibile)",
+  "Visit Lazio – eventi della regione: Natale a Magliano Sabina (genere non riconoscibile)",
   "Visit Lazio – eventi della regione: Indossare la Storia, la mostra a Rieti (genere non riconoscibile)",
   "Visit Lazio – eventi della regione: Un Natale di gusto e tradizioni tra Rieti e Viterbo (genere non riconoscibile)",
   "Visit Lazio – eventi della regione: La Magia del Natale a Monte San Giovanni in Sabina (genere non riconoscibile)",
   "Visit Lazio – eventi della regione: Natale a Torri in Sabina: con le tradizioni francescane (genere non riconoscibile)",
-  "Visit Lazio – eventi della regione: Un Natale con i tuoi a Montenero Sabino (genere non riconoscibile)"
+  "Visit Lazio – eventi della regione: Un Natale con i tuoi a Montenero Sabino (genere non riconoscibile)",
+  "Comune di Borbona – agenda: Natale a Borbona (pagina che raccoglie più eventi, non uno spettacolo con la sua data)",
+  "Comune di Borbona – agenda: Natale in Musica (pagina che raccoglie più eventi, non uno spettacolo con la sua data)"
  ],
  "memoria_pagine": {
-  "rete": 0,
+  "rete": 4,
   "memoria": 14,
   "salvagente": 0
  },
  "link_ticketone": 0,
  "dai_cartelloni": 0,
  "scartate": [],
- "data": "2026-12-25T16:21",
- "eventi_totali": 27,
- "mostre_totali": 0
+ "data": "2026-12-28T08:01",
+ "eventi_totali": 28,
+ "mostre_totali": 1
 }

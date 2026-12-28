@@ -1,6 +1,6 @@
 {
  "aggiunti": [
-  "2027-03-14 Il menù di re Artù – Auditorium Comunale di Filadelfia (Dracma – Filadelfia e Roccella Jonica)"
+  "2027-01-17 Les Virtuoses – Teatro Comunale di Vibo Valentia (AMA Calabria – stagione di Vibo Valentia)"
  ],
  "link_biglietti": 0,
  "fonti": {
@@ -12,12 +12,12 @@
   },
   "Ticketmaster": "manca la chiave TICKETMASTER_KEY",
   "arte.it": {
-   "letti": 457,
+   "letti": 460,
    "aggiunti": 0,
    "scartate": {
-    "fuori perimetro": 457
+    "fuori perimetro": 460
    },
-   "pagine nazionali (tutta Italia)": 457
+   "pagine nazionali (tutta Italia)": 460
   },
   "Citynews – mostre": {
    "letti": 0,
@@ -49,13 +49,13 @@
   "visitromagna": {
    "letti": 0,
    "aggiunti": 0,
-   "schede nuove lette": 4
+   "schede nuove lette": 0
   },
   "siti dei locali": {
    "AMA Calabria – stagione di Vibo Valentia": {
     "sul_sito": 1,
     "in_guida": 0,
-    "aggiunti": 0,
+    "aggiunti": 1,
     "esito": "ok",
     "secondi": 3
    },
@@ -76,7 +76,7 @@
    "Dracma – Filadelfia e Roccella Jonica": {
     "sul_sito": 12,
     "in_guida": 0,
-    "aggiunti": 1,
+    "aggiunti": 0,
     "esito": "ok",
     "secondi": 3
    },
@@ -91,7 +91,8 @@
  },
  "errori": [
   "https://www.cosedicasa.com/mostre/regione/calabria: HTTP Error 404: Not Found",
-  "https://www.cosedicasa.com/mostre/regione/calabria: HTTP Error 404: Not Found"
+  "https://www.cosedicasa.com/mostre/regione/calabria: HTTP Error 404: Not Found",
+  "https://www.visitromagna.it/sitemap-eventi.xml: <urlopen error timed out>"
  ],
  "non_spettacoli": [
   "Mentelocale – agenda della provincia: Ridi, Piangi, Ti Ecciti (genere non riconoscibile)",
@@ -109,28 +110,6 @@
   "Mentelocale – schede degli ultimi mesi: Anna dei Miracoli (genere non riconoscibile)",
   "Mentelocale – schede degli ultimi mesi: Come il Brutto Anatroccolo (genere non riconoscibile)"
  ],
- "generi_corretti": [
-  "2027-01-08 Ridi, Piangi, Ti Ecciti: Rock → Teatro",
-  "2027-01-17 Ida e la Bambina Nuova: Jazz → Teatro",
-  "2027-02-26 Goodbye Horses: Pop e altra musica → Teatro",
-  "2027-03-05 Life Is a Flower: Pop e altra musica → Teatro",
-  "2027-03-19 La Firma: Pop e altra musica → Teatro",
-  "2027-04-02 Anna dei Miracoli: Pop e altra musica → Teatro",
-  "2027-04-11 Come il Brutto Anatroccolo: Pop e altra musica → Teatro"
- ],
- "comuni_corretti": [
-  "2027-01-08 Ridi, Piangi, Ti Ecciti – Auditorium Comunale di Filadelfia, Filadelfia",
-  "2027-01-17 Ida e la Bambina Nuova – Auditorium Comunale di Filadelfia, Filadelfia",
-  "2027-01-22 Donne da Buttare – Auditorium Comunale di Filadelfia, Filadelfia",
-  "2027-02-05 Prove Aperte – Auditorium Comunale di Filadelfia, Filadelfia",
-  "2027-02-14 Gedeone, Cuor di Fifone – Auditorium Comunale di Filadelfia, Filadelfia",
-  "2027-02-26 Goodbye Horses – Auditorium Comunale di Filadelfia, Filadelfia",
-  "2027-03-05 Life Is a Flower – Auditorium Comunale di Filadelfia, Filadelfia",
-  "2027-03-19 La Firma – Auditorium Comunale di Filadelfia, Filadelfia",
-  "2027-04-02 Anna dei Miracoli – Auditorium Comunale di Filadelfia, Filadelfia",
-  "2027-04-11 Come il Brutto Anatroccolo – Auditorium Comunale di Filadelfia, Filadelfia",
-  "2027-04-23 Smanie per la Villeggiatura – Auditorium Comunale di Filadelfia, Filadelfia"
- ],
  "memoria_pagine": {
   "rete": 0,
   "memoria": 36,
@@ -139,7 +118,7 @@
  "link_ticketone": 0,
  "dai_cartelloni": 0,
  "scartate": [],
- "data": "2026-12-26T11:23",
- "eventi_totali": 13,
+ "data": "2026-12-28T08:13",
+ "eventi_totali": 14,
  "mostre_totali": 0
 }

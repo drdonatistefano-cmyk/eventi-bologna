@@ -1,8 +1,12 @@
 {
  "aggiunti": [
-  "2027-01-19 La Locandiera – Ex Chiesa Anglicana (Alassio a teatro)",
-  "2027-02-05 Volevo Solo Fare Amleto – Ex Chiesa Anglicana (Alassio a teatro)",
-  "2027-02-26 Unga', Trincee della Vita e del Cuore – Ex Chiesa Anglicana (Alassio a teatro)"
+  "mostra 2026-11-29 Presepe di Adelasia – Abbazia di Ferrania",
+  "mostra 2026-12-05 Presepi Artistici – Biblioteca Civica “F.C.Rossi”",
+  "mostra 2026-12-05 Mostra artistica di San Francesco – Spazio Artistico Culturale Angelo Siri",
+  "2026-12-28 Concerto Gospel – Chiesa Santissima Annanziata di Spotorno (Comune di Spotorno – agenda)",
+  "mostra 2026-12-28 La Natività nell’Arte: IX Mostra e VIII Concorso dei Presepi di Natale – Borghetto Santo Spirito",
+  "2026-12-28 Ugo Dighero in “Lu Santo Jullare Francesco” – Borghetto Santo Spirito (Comune di Borghetto Santo Spirito – agenda)",
+  "2026-12-29 Live Music Max Fly con Franco Fasano special guest – Borghetto Santo Spirito (Comune di Borghetto Santo Spirito – agenda)"
  ],
  "link_biglietti": 0,
  "fonti": {
@@ -14,12 +18,12 @@
   },
   "Ticketmaster": "manca la chiave TICKETMASTER_KEY",
   "arte.it": {
-   "letti": 457,
+   "letti": 460,
    "aggiunti": 0,
    "scartate": {
-    "fuori perimetro": 457
+    "fuori perimetro": 460
    },
-   "pagine nazionali (tutta Italia)": 457
+   "pagine nazionali (tutta Italia)": 460
   },
   "Citynews – mostre": {
    "letti": 0,
@@ -51,43 +55,43 @@
   "visitromagna": {
    "letti": 0,
    "aggiunti": 0,
-   "schede nuove lette": 3
+   "schede nuove lette": 0
   },
   "siti dei locali": {
    "Xceed – serate e club": {
-    "sul_sito": 1,
+    "sul_sito": 0,
     "in_guida": 0,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 3
+    "secondi": 2
    },
    "Teatro Chiabrera": {
     "sul_sito": 19,
-    "in_guida": 21,
+    "in_guida": 20,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 8
+    "secondi": 6
    },
    "Teatro Guido Moretti": {
     "sul_sito": 6,
     "in_guida": 6,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 11
+    "secondi": 9
    },
    "Mentelocale – agenda della provincia": {
     "sul_sito": 21,
     "in_guida": 0,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 7
+    "secondi": 13
    },
    "Comune di Savona – agenda": {
     "sul_sito": 2,
     "in_guida": 0,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 3
+    "secondi": 4
    },
    "Oooh.events – biglietteria": {
     "sul_sito": 0,
@@ -101,25 +105,48 @@
     "in_guida": 0,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 2
+    "secondi": 3
    },
    "Alassio a teatro": {
     "sul_sito": 3,
     "in_guida": 3,
+    "aggiunti": 0,
+    "esito": "ok",
+    "secondi": 2
+   },
+   "Comune di Cairo Montenotte – agenda": {
+    "sul_sito": 4,
+    "in_guida": 0,
     "aggiunti": 3,
     "esito": "ok",
-    "secondi": 4
+    "secondi": 11
+   },
+   "Comune di Spotorno – agenda": {
+    "sul_sito": 2,
+    "in_guida": 0,
+    "aggiunti": 1,
+    "esito": "ok",
+    "secondi": 9
+   },
+   "Comune di Borghetto Santo Spirito – agenda": {
+    "sul_sito": 6,
+    "in_guida": 0,
+    "aggiunti": 3,
+    "esito": "ok",
+    "secondi": 23
    },
    "Mentelocale – schede degli ultimi mesi": {
     "sul_sito": 21,
     "in_guida": 0,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 2
+    "secondi": 11
    }
   }
  },
- "errori": [],
+ "errori": [
+  "https://www.visitromagna.it/sitemap-eventi.xml: <urlopen error timed out>"
+ ],
  "non_spettacoli": [
   "Mentelocale – agenda della provincia: Dopo la prova, di e con Gabriele Lavia dal testo di Ingmar Bergman (genere non riconoscibile)",
   "Mentelocale – agenda della provincia: Il bar sotto il mare (genere non riconoscibile)",
@@ -128,8 +155,13 @@
   "Mentelocale – agenda della provincia: Eric Lu (genere non riconoscibile)",
   "Mentelocale – agenda della provincia: Dr. Nest (genere non riconoscibile)",
   "Mentelocale – agenda della provincia: Dances (genere non riconoscibile)",
-  "Comune di Savona – agenda: Polo Musicale Savonese: stagione 2026 (rassegna o stagione intera, non uno spettacolo con la sua data)",
-  "Comune di Savona – agenda: I pomeriggi della Mozart nei quartieri (rassegna o stagione intera, non uno spettacolo con la sua data)",
+  "Comune di Savona – agenda: Polo Musicale Savonese: stagione 2026 (pagina che raccoglie più eventi, non uno spettacolo con la sua data)",
+  "Comune di Savona – agenda: I pomeriggi della Mozart nei quartieri (pagina che raccoglie più eventi, non uno spettacolo con la sua data)",
+  "Comune di Cairo Montenotte – agenda: Weekend al Cinema “Chebello” (altro, tipo scritto dalla fonte)",
+  "Comune di Spotorno – agenda: “In dulci jubilo” (genere non riconoscibile)",
+  "Comune di Borghetto Santo Spirito – agenda: Strenne di Natale: Giuseppe Culicchia presenta “La mia Germania” (genere non riconoscibile)",
+  "Comune di Borghetto Santo Spirito – agenda: La voce del mare: alla scoperta dell’ecosistema marino e del Santuario Pelagos (genere non riconoscibile)",
+  "Comune di Borghetto Santo Spirito – agenda: Strenne di Natale: Bruno Morchio presenta “Un velo sul cuore” (genere non riconoscibile)",
   "Mentelocale – schede degli ultimi mesi: Dopo la prova, di e con Gabriele Lavia dal testo di Ingmar Bergman (genere non riconoscibile)",
   "Mentelocale – schede degli ultimi mesi: Il bar sotto il mare (genere non riconoscibile)",
   "Mentelocale – schede degli ultimi mesi: La Sonata a Kreutzer (genere non riconoscibile)",
@@ -139,14 +171,15 @@
   "Mentelocale – schede degli ultimi mesi: Dances (genere non riconoscibile)"
  ],
  "memoria_pagine": {
-  "rete": 0,
-  "memoria": 145,
+  "rete": 24,
+  "memoria": 134,
   "salvagente": 0
  },
  "link_ticketone": 0,
  "dai_cartelloni": 0,
+ "ore_dal_testo": 2,
  "scartate": [],
- "data": "2026-12-26T17:45",
- "eventi_totali": 48,
- "mostre_totali": 2
+ "data": "2026-12-28T08:05",
+ "eventi_totali": 50,
+ "mostre_totali": 6
 }

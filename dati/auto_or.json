@@ -10,12 +10,12 @@
   },
   "Ticketmaster": "manca la chiave TICKETMASTER_KEY",
   "arte.it": {
-   "letti": 457,
+   "letti": 460,
    "aggiunti": 0,
    "scartate": {
-    "fuori perimetro": 457
+    "fuori perimetro": 460
    },
-   "pagine nazionali (tutta Italia)": 457
+   "pagine nazionali (tutta Italia)": 460
   },
   "Il Tacco di Bacco – mostre": {
    "letti": 0,
@@ -52,7 +52,7 @@
   "visitromagna": {
    "letti": 0,
    "aggiunti": 0,
-   "schede nuove lette": 3
+   "schede nuove lette": 0
   },
   "siti dei locali": {
    "Il Tacco di Bacco – cabaret": {
@@ -81,7 +81,7 @@
     "in_guida": 0,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 6
+    "secondi": 7
    },
    "Oooh.events – biglietteria": {
     "sul_sito": 0,
@@ -97,6 +97,13 @@
     "esito": "ok",
     "secondi": 4
    },
+   "Comune di Bosa – agenda": {
+    "sul_sito": 0,
+    "in_guida": 0,
+    "aggiunti": 0,
+    "esito": "ok",
+    "secondi": 8
+   },
    "Mentelocale – schede degli ultimi mesi": {
     "sul_sito": 7,
     "in_guida": 0,
@@ -106,8 +113,12 @@
    }
   }
  },
- "errori": [],
+ "errori": [
+  "https://www.visitromagna.it/sitemap-eventi.xml: <urlopen error timed out>"
+ ],
  "non_spettacoli": [
+  "Sardegna Turismo – eventi: Natale a Oristano (pagina che raccoglie più eventi, non uno spettacolo con la sua data)",
+  "Sardegna Turismo – eventi: Natale e Capodanno a Bosa (pagina che raccoglie più eventi, non uno spettacolo con la sua data)",
   "Mentelocale – agenda della provincia: Geografie Mistiche (genere non riconoscibile)",
   "Mentelocale – agenda della provincia: Napoleon (genere non riconoscibile)",
   "Mentelocale – agenda della provincia: La Magnifica Imperfezione- Giro nel Mondo di una Palla in Volo (genere non riconoscibile)",
@@ -124,14 +135,14 @@
   "Mentelocale – schede degli ultimi mesi: Ti Ho Sposato per Allegria (genere non riconoscibile)"
  ],
  "memoria_pagine": {
-  "rete": 0,
+  "rete": 3,
   "memoria": 24,
   "salvagente": 0
  },
  "link_ticketone": 0,
  "dai_cartelloni": 0,
  "scartate": [],
- "data": "2026-12-26T09:38",
+ "data": "2026-12-28T07:57",
  "eventi_totali": 11,
  "mostre_totali": 0
 }

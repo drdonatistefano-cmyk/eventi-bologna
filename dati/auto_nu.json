@@ -1,8 +1,5 @@
 {
- "aggiunti": [
-  "2026-10-17 Legarti – Ulassai (Sardegna Turismo – eventi)",
-  "2026-11-07 Edina Altara – Nuoro (Sardegna Turismo – eventi)"
- ],
+ "aggiunti": [],
  "link_biglietti": 0,
  "fonti": {
   "DICE locali": {
@@ -13,13 +10,13 @@
   },
   "Ticketmaster": "manca la chiave TICKETMASTER_KEY",
   "arte.it": {
-   "letti": 457,
+   "letti": 460,
    "aggiunti": 0,
    "scartate": {
     "già in guida": 2,
-    "fuori perimetro": 455
+    "fuori perimetro": 458
    },
-   "pagine nazionali (tutta Italia)": 457
+   "pagine nazionali (tutta Italia)": 460
   },
   "Citynews – mostre": {
    "letti": 0,
@@ -39,7 +36,7 @@
   },
   "mic": {
    "regione": "regione-sardegna",
-   "risultati": 0,
+   "risultati": 1,
    "schede della provincia": 0,
    "aggiunti": 0
   },
@@ -51,13 +48,13 @@
   "visitromagna": {
    "letti": 0,
    "aggiunti": 0,
-   "schede nuove lette": 3
+   "schede nuove lette": 0
   },
   "siti dei locali": {
    "Sardegna Turismo – eventi": {
     "sul_sito": 8,
     "in_guida": 0,
-    "aggiunti": 2,
+    "aggiunti": 0,
     "esito": "ok",
     "secondi": 8
    },
@@ -80,7 +77,14 @@
     "in_guida": 0,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 4
+    "secondi": 3
+   },
+   "Comune di Triei – agenda": {
+    "sul_sito": 1,
+    "in_guida": 0,
+    "aggiunti": 0,
+    "esito": "ok",
+    "secondi": 5
    },
    "Mentelocale – schede degli ultimi mesi": {
     "sul_sito": 0,
@@ -91,24 +95,32 @@
    }
   }
  },
- "errori": [],
- "non_spettacoli": {
-  "mostra": [
-   "2026-10-17 Legarti – CaMuC – Casa Museo Cannas",
-   "2026-11-07 Edina Altara. Una fantasia moderna – Spazio Ilisso"
-  ],
-  "visita": [],
-  "altro": []
- },
+ "errori": [
+  "https://www.visitromagna.it/sitemap-eventi.xml: <urlopen error timed out>"
+ ],
+ "non_spettacoli": [
+  "Sardegna Turismo – eventi: Legarti (pagina che raccoglie più eventi, non uno spettacolo con la sua data)",
+  "Sardegna Turismo – eventi: Edina Altara (pagina che raccoglie più eventi, non uno spettacolo con la sua data)",
+  "Sardegna Turismo – eventi: Natale a Tortolì (pagina che raccoglie più eventi, non uno spettacolo con la sua data)",
+  "Sardegna Turismo – eventi: Natale e Capodanno a Dorgali (pagina che raccoglie più eventi, non uno spettacolo con la sua data)",
+  "Sardegna Turismo – eventi: Natale a Oliena (pagina che raccoglie più eventi, non uno spettacolo con la sua data)",
+  "Sardegna Turismo – eventi: Natale e Capodanno a Nuoro (pagina che raccoglie più eventi, non uno spettacolo con la sua data)",
+  "Sardegna Turismo – eventi: Natale Bariese (pagina che raccoglie più eventi, non uno spettacolo con la sua data)",
+  "Museo d'arte della provincia di Nuoro: Luigi Mazzarelli. Il Libro Bianco (genere non riconoscibile)",
+  "Museo d'arte della provincia di Nuoro: Paolo Cavinato. Hall of Mirrors (genere non riconoscibile)",
+  "Museo d'arte della provincia di Nuoro: Il museo segreto. Opere dalla collezione del MAN con un omaggio a Zaza Calzia (genere non riconoscibile)",
+  "Museo d'arte della provincia di Nuoro: Ugo La Pietra. Domus, Domo (genere non riconoscibile)",
+  "Comune di Triei – agenda: Primavera nel cuore della Sardegna & Monumenti Aperti 2024 (genere non riconoscibile)"
+ ],
  "memoria_pagine": {
-  "rete": 0,
+  "rete": 2,
   "memoria": 17,
   "salvagente": 0
  },
  "link_ticketone": 0,
  "dai_cartelloni": 0,
  "scartate": [],
- "data": "2026-12-26T09:41",
+ "data": "2026-12-28T07:43",
  "eventi_totali": 43,
  "mostre_totali": 10
 }

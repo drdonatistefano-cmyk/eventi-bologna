@@ -1,6 +1,6 @@
 {
  "aggiunti": [
-  "2027-04-02 Cesare Cremonini – Vitrifrigo Arena (Mentelocale – schede degli ultimi mesi)"
+  "2027-04-04 Form, David Crescenzi Direttore, Coro Regionale Arcom – Teatro G. Rossini (Mentelocale – schede degli ultimi mesi)"
  ],
  "link_biglietti": 0,
  "fonti": {
@@ -12,13 +12,13 @@
   },
   "Ticketmaster": "manca la chiave TICKETMASTER_KEY",
   "arte.it": {
-   "letti": 457,
+   "letti": 460,
    "aggiunti": 0,
    "scartate": {
     "già in guida": 2,
-    "fuori perimetro": 455
+    "fuori perimetro": 458
    },
-   "pagine nazionali (tutta Italia)": 457
+   "pagine nazionali (tutta Italia)": 460
   },
   "Citynews – mostre": {
    "letti": 0,
@@ -37,7 +37,10 @@
    "aggiunti": 0
   },
   "mic": {
-   "nota": "modulo non letto o regione regione-marche assente"
+   "regione": "regione-marche",
+   "risultati": 0,
+   "schede della provincia": 0,
+   "aggiunti": 0
   },
   "siti dei musei": {
    "musei": 0,
@@ -47,7 +50,7 @@
   "visitromagna": {
    "letti": 0,
    "aggiunti": 0,
-   "schede nuove lette": 3
+   "schede nuove lette": 0
   },
   "siti dei locali": {
    "Teatro della Fortuna": {
@@ -55,21 +58,21 @@
     "in_guida": 13,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 4
+    "secondi": 3
    },
    "Mentelocale – agenda della provincia": {
     "sul_sito": 77,
     "in_guida": 0,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 9
+    "secondi": 8
    },
    "Teatro Sanzio": {
     "sul_sito": 11,
     "in_guida": 17,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 5
+    "secondi": 3
    },
    "Oooh.events – biglietteria": {
     "sul_sito": 0,
@@ -83,11 +86,11 @@
     "in_guida": 0,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 3
+    "secondi": 2
    },
    "Teatro Battelli di Macerata Feltria – stagione": {
-    "sul_sito": 4,
-    "in_guida": 4,
+    "sul_sito": 3,
+    "in_guida": 3,
     "aggiunti": 0,
     "esito": "ok",
     "secondi": 3
@@ -108,9 +111,10 @@
    }
   }
  },
- "errori": [],
+ "errori": [
+  "https://www.visitromagna.it/sitemap-eventi.xml: <urlopen error timed out>"
+ ],
  "non_spettacoli": [
-  "Mentelocale – agenda della provincia: Oh No! È Natale! (genere non riconoscibile)",
   "Mentelocale – agenda della provincia: Il lago dei cigni al Teatro G. Rossini di Pesaro (genere non riconoscibile)",
   "Mentelocale – agenda della provincia: L'inferiorità mentale della donna con Veronica Pivetti (genere non riconoscibile)",
   "Mentelocale – agenda della provincia: Romeo e Giulietta. L'Amore e' Saltimbanco (genere non riconoscibile)",
@@ -165,6 +169,7 @@
   "Mentelocale – agenda della provincia: Season (genere non riconoscibile)",
   "Mentelocale – agenda della provincia: Teresa la Notte (genere non riconoscibile)",
   "Mentelocale – agenda della provincia: Lucia di Lammermoor (genere non riconoscibile)",
+  "Mentelocale – agenda della provincia: Biancaneve (genere non riconoscibile)",
   "Mentelocale – agenda della provincia: Sulla Vita Sfortunata dei Vermi (genere non riconoscibile)",
   "Mentelocale – schede degli ultimi mesi: Romeo e Giulietta. L'Amore e' Saltimbanco (genere non riconoscibile)",
   "Mentelocale – schede degli ultimi mesi: Woodstock 1969 (genere non riconoscibile)",
@@ -205,7 +210,6 @@
   "Mentelocale – schede degli ultimi mesi: S-Enz (genere non riconoscibile)",
   "Mentelocale – schede degli ultimi mesi: Tosca e le Altre Due (genere non riconoscibile)",
   "Mentelocale – schede degli ultimi mesi: Cappuccetto, una Fiaba a Colori (genere non riconoscibile)",
-  "Mentelocale – schede degli ultimi mesi: Form, David Crescenzi Direttore, Coro Regionale Arcom (genere non riconoscibile)",
   "Mentelocale – schede degli ultimi mesi: Glaam \"Love, Hate, Love\" (genere non riconoscibile)",
   "Mentelocale – schede degli ultimi mesi: Coppia Aperta Quasi Spalancata (genere non riconoscibile)",
   "Mentelocale – schede degli ultimi mesi: Bagatella (genere non riconoscibile)",
@@ -221,19 +225,18 @@
   "Mentelocale – schede degli ultimi mesi: Cantiere Aperto per 'Amnesiac' (genere non riconoscibile)",
   "Mentelocale – schede degli ultimi mesi: Asteroide (genere non riconoscibile)"
  ],
- "descrizioni_migliorate": 1,
  "memoria_pagine": {
-  "rete": 2,
-  "memoria": 216,
+  "rete": 1,
+  "memoria": 217,
   "salvagente": 0
  },
- "link_ticketone": 1,
+ "link_ticketone": 0,
  "dai_cartelloni": 0,
- "senza_comune": [
-  "2027-04-02 Cesare Cremonini – Vitrifrigo Arena"
+ "comune_trovato": [
+  "Teatro G. Rossini → Pesaro"
  ],
  "scartate": [],
- "data": "2026-12-26T23:01",
- "eventi_totali": 119,
+ "data": "2026-12-28T07:55",
+ "eventi_totali": 123,
  "mostre_totali": 6
 }

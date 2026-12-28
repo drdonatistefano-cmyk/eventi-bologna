@@ -1,5 +1,14 @@
 {
- "aggiunti": [],
+ "aggiunti": [
+  "mostra 2026-12-22 I colori del Tempo – Camaiore",
+  "2027-01-15 Le Voci dei Cantautori – Auditorium Vincenzo da Massa Carrara (Comune di Porcari – agenda)",
+  "2027-01-30 La Famiglia Campione – Auditorium Vincenzo da Massa Carrara (Comune di Porcari – agenda)",
+  "2027-02-13 Cari Genitori – Porcari (Comune di Porcari – agenda)",
+  "2027-03-05 IL Labirinto delle Emozioni – Auditorium Vincenzo da Massa Carrara (Comune di Porcari – agenda)",
+  "2027-03-19 IL Misantropo – Porcari (Comune di Porcari – agenda)",
+  "spettacolo 2027-02-14 Otello – Teatro Alfieri (cartelloni, TicketOne)",
+  "spettacolo 2027-04-09 Francesco Fanucchi - Tutto Sbagliato – Teatro del Giglio (cartelloni, TicketOne)"
+ ],
  "link_biglietti": 0,
  "fonti": {
   "DICE locali": {
@@ -10,13 +19,13 @@
   },
   "Ticketmaster": "manca la chiave TICKETMASTER_KEY",
   "arte.it": {
-   "letti": 457,
+   "letti": 460,
    "aggiunti": 0,
    "scartate": {
     "già in guida": 4,
-    "fuori perimetro": 453
+    "fuori perimetro": 456
    },
-   "pagine nazionali (tutta Italia)": 457
+   "pagine nazionali (tutta Italia)": 460
   },
   "Citynews – mostre": {
    "letti": 0,
@@ -35,7 +44,10 @@
    "aggiunti": 0
   },
   "mic": {
-   "nota": "modulo non letto o regione regione-toscana assente"
+   "regione": "regione-toscana",
+   "risultati": 0,
+   "schede della provincia": 0,
+   "aggiunti": 0
   },
   "siti dei musei": {
    "musei": 0,
@@ -45,7 +57,7 @@
   "visitromagna": {
    "letti": 0,
    "aggiunti": 0,
-   "schede nuove lette": 3
+   "schede nuove lette": 0
   },
   "siti dei locali": {
    "Mentelocale – agenda della provincia": {
@@ -53,53 +65,83 @@
     "in_guida": 0,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 6
-   },
-   "Oooh.events – biglietteria": {
-    "sul_sito": 0,
-    "in_guida": 0,
-    "aggiunti": 0,
-    "esito": "ok",
-    "secondi": 0
+    "secondi": 4
    },
    "Stagioni lette in chat": {
     "sul_sito": 14,
     "in_guida": 0,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 2
+    "secondi": 3
    },
    "Associazione Musicale Lucchese – stagione": {
     "sul_sito": 10,
     "in_guida": 10,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 4
+    "secondi": 3
    },
    "Teatro del Giglio Giacomo Puccini – cartellone": {
     "sul_sito": 17,
-    "in_guida": 23,
+    "in_guida": 29,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 4
+    "secondi": 3
    },
    "Teatro Comunale di Pietrasanta – stagione": {
     "sul_sito": 6,
     "in_guida": 0,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 9
+    "secondi": 6
+   },
+   "Comune di Altopascio – agenda": {
+    "sul_sito": 1,
+    "in_guida": 0,
+    "aggiunti": 0,
+    "esito": "ok",
+    "secondi": 4
+   },
+   "Comune di Camaiore – agenda": {
+    "sul_sito": 3,
+    "in_guida": 0,
+    "aggiunti": 1,
+    "esito": "ok",
+    "secondi": 8
+   },
+   "Comune di Capannori – agenda": {
+    "sul_sito": 1,
+    "in_guida": 0,
+    "aggiunti": 0,
+    "esito": "ok",
+    "secondi": 26
+   },
+   "Comune di Castiglione di Garfagnana – agenda": {
+    "sul_sito": 2,
+    "in_guida": 0,
+    "aggiunti": 0,
+    "esito": "ok",
+    "secondi": 6
+   },
+   "Comune di Porcari – agenda": {
+    "sul_sito": 5,
+    "in_guida": 0,
+    "aggiunti": 5,
+    "esito": "ok",
+    "secondi": 23
    },
    "Mentelocale – schede degli ultimi mesi": {
     "sul_sito": 15,
     "in_guida": 0,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 2
+    "secondi": 0
    }
   }
  },
- "errori": [],
+ "errori": [
+  "https://www.visitromagna.it/sitemap-eventi.xml: <urlopen error timed out>"
+ ],
  "non_spettacoli": [
   "Mentelocale – agenda della provincia: 1 Corso Mascherato Carnevale di Viareggio 2027 (non è uno spettacolo)",
   "Mentelocale – agenda della provincia: 2 Corso Mascherato Carnevale di Viareggio 2027 (non è uno spettacolo)",
@@ -116,6 +158,12 @@
   "Mentelocale – agenda della provincia: Note da Oscar: Da Cinecittà a Hollywood (genere non riconoscibile)",
   "Mentelocale – agenda della provincia: La Rondine (genere non riconoscibile)",
   "Mentelocale – agenda della provincia: In Love With Puccini (genere non riconoscibile)",
+  "Comune di Altopascio – agenda: Altopascio è Natale (pagina che raccoglie più eventi, non uno spettacolo con la sua data)",
+  "Comune di Camaiore – agenda: Vacanze invernali al Museo: tornano i Campi Natalizi del CMAC! (pagina che raccoglie più eventi, non uno spettacolo con la sua data)",
+  "Comune di Camaiore – agenda: In occasione della prima domenica del mese l’ingresso al Museo sarà gratuito per (genere non riconoscibile)",
+  "Comune di Capannori – agenda: Proiezione film ‘Succederà questa notte’ (genere non riconoscibile)",
+  "Comune di Castiglione di Garfagnana – agenda: Festa del Regalo (altro, tipo scritto dalla fonte)",
+  "Comune di Castiglione di Garfagnana – agenda: Processione dei Crocioni (altro, tipo scritto dalla fonte)",
   "Mentelocale – schede degli ultimi mesi: La Rondine (genere non riconoscibile)",
   "Mentelocale – schede degli ultimi mesi: Turandot (genere non riconoscibile)",
   "Mentelocale – schede degli ultimi mesi: Omaggio alla Lirica Italiana (genere non riconoscibile)",
@@ -128,14 +176,14 @@
   "Mentelocale – schede degli ultimi mesi: In Love With Puccini (genere non riconoscibile)"
  ],
  "memoria_pagine": {
-  "rete": 0,
+  "rete": 21,
   "memoria": 69,
   "salvagente": 0
  },
  "link_ticketone": 0,
- "dai_cartelloni": 0,
+ "dai_cartelloni": 2,
  "scartate": [],
- "data": "2026-12-27T00:20",
- "eventi_totali": 69,
- "mostre_totali": 8
+ "data": "2026-12-28T07:54",
+ "eventi_totali": 94,
+ "mostre_totali": 9
 }

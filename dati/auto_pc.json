@@ -1,16 +1,11 @@
 {
  "aggiunti": [
-  "2027-01-09 A.S.M.A (Agenzia Segreta Matrimoni e Affini) – Teatro President (Rassegna dialettale Corrado Sforza Fogliani)",
-  "2027-01-16 Al Pariva tant un bräv ragazz – Teatro President (Rassegna dialettale Corrado Sforza Fogliani)",
-  "2027-01-22 Al Negar, al Rośa e ‘l Giäd – Teatro President (Rassegna dialettale Corrado Sforza Fogliani)",
-  "2027-01-30 La speranza è l’ultima a morire – Teatro President (Rassegna dialettale Corrado Sforza Fogliani)",
-  "2027-02-06 I puggiô in strä dritta – Teatro President (Rassegna dialettale Corrado Sforza Fogliani)",
-  "2027-02-13 Al muruz – Teatro President (Rassegna dialettale Corrado Sforza Fogliani)",
-  "2027-02-27 La veduva – Teatro President (Rassegna dialettale Corrado Sforza Fogliani)",
-  "2027-03-05 L’usél dal mälaugüri – Teatro President (Rassegna dialettale Corrado Sforza Fogliani)",
-  "2027-03-20 Tutta colpa del ballo in maschera – Teatro President (Rassegna dialettale Corrado Sforza Fogliani)",
-  "2027-04-03 Occiô Ada... Äda Ida – Teatro President (Rassegna dialettale Corrado Sforza Fogliani)",
-  "2027-04-17 Gnan da mort ‘m lassan stä – Teatro President (Rassegna dialettale Corrado Sforza Fogliani)"
+  "mostra 2026-12-08 I presepi delle campagne – Fiorenzuola d'Arda",
+  "mostra 2026-12-19 Letterine di Natale – Fiorenzuola d'Arda",
+  "mostra 2026-12-12 Buon Compleanno Biblioteca!! – Biblioteca \"Paolo Boiardi\"",
+  "2026-12-06 Natale ad arte – Duomo (Comune di Piacenza – agenda)",
+  "mostra 2026-12-08 Presepio meccanico-elettronico di Roncaglia – Parrocchia di Roncaglia",
+  "mostra 2026-12-12 Sguardi sul Paesaggio – Palazzo Farnese"
  ],
  "link_biglietti": 0,
  "fonti": {
@@ -22,13 +17,13 @@
   },
   "Ticketmaster": "manca la chiave TICKETMASTER_KEY",
   "arte.it": {
-   "letti": 457,
+   "letti": 460,
    "aggiunti": 0,
    "scartate": {
     "già in guida": 1,
-    "fuori perimetro": 456
+    "fuori perimetro": 459
    },
-   "pagine nazionali (tutta Italia)": 457
+   "pagine nazionali (tutta Italia)": 460
   },
   "Il Tacco di Bacco – mostre": {
    "letti": 0,
@@ -65,7 +60,7 @@
   "visitromagna": {
    "letti": 0,
    "aggiunti": 0,
-   "schede nuove lette": 3
+   "schede nuove lette": 0
   },
   "siti dei locali": {
    "Teatro Municipale": {
@@ -76,7 +71,7 @@
     "secondi": 3
    },
    "vivipiacenza – musica": {
-    "sul_sito": 16,
+    "sul_sito": 15,
     "in_guida": 0,
     "aggiunti": 0,
     "esito": "ok",
@@ -87,7 +82,7 @@
     "in_guida": 0,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 91
+    "secondi": 89
    },
    "Il Tacco di Bacco – concerti": {
     "sul_sito": 6,
@@ -111,11 +106,11 @@
     "secondi": 4
    },
    "Giornale – ilpiacenza.it": {
-    "sul_sito": 5,
+    "sul_sito": 4,
     "in_guida": 0,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 7
+    "secondi": 60
    },
    "Oooh.events – biglietteria": {
     "sul_sito": 0,
@@ -132,39 +127,61 @@
     "secondi": 32
    },
    "Rassegna dialettale Corrado Sforza Fogliani": {
-    "sul_sito": 12,
+    "sul_sito": 11,
     "in_guida": 14,
-    "aggiunti": 11,
+    "aggiunti": 0,
     "esito": "ok",
-    "secondi": 2
+    "secondi": 3
+   },
+   "Comune di Fiorenzuola d'Arda – agenda": {
+    "sul_sito": 4,
+    "in_guida": 0,
+    "aggiunti": 2,
+    "esito": "ok",
+    "secondi": 13
+   },
+   "Comune di Gossolengo – agenda": {
+    "sul_sito": 1,
+    "in_guida": 0,
+    "aggiunti": 1,
+    "esito": "ok",
+    "secondi": 4
+   },
+   "Comune di Piacenza – agenda": {
+    "sul_sito": 11,
+    "in_guida": 0,
+    "aggiunti": 3,
+    "esito": "ok",
+    "secondi": 25
+   },
+   "Comune di Rottofreno – agenda": {
+    "sul_sito": 1,
+    "in_guida": 0,
+    "aggiunti": 0,
+    "esito": "ok",
+    "secondi": 5
    }
   }
  },
- "errori": [],
- "non_spettacoli": [
-  "vivipiacenza – musica: Christmas Hangover (genere non riconoscibile)",
-  "vivipiacenza – musica: Michael (genere non riconoscibile)",
-  "vivipiacenza – musica: L'anno che verrà, opera su Lucio Dalla (genere non riconoscibile)",
-  "vivipiacenza – musica: Le grandi colonne sonore di Ennio Morricone (genere non riconoscibile)",
-  "vivipiacenza – musica: De André e Guccini (genere non riconoscibile)",
-  "vivipiacenza – musica: La clemenza di Tito, AperiOpera al Teatro Municipale (genere non riconoscibile)",
-  "vivipiacenza – musica: La clemenza di Tito (genere non riconoscibile)",
-  "vivipiacenza – musica: La clemenza di Tito, replica pomeridiana (genere non riconoscibile)",
-  "vivipiacenza – musica: La canzone d'autore italiana, con la Banda Faber (genere non riconoscibile)",
-  "Il Tacco di Bacco – concerti: Franco Ricciardi (genere non riconoscibile)",
-  "Il Tacco di Bacco – concerti: Subsonica a teatro (genere non riconoscibile)",
-  "Il Tacco di Bacco – concerti: Omaggio a Morricone (genere non riconoscibile)",
-  "Il Tacco di Bacco – concerti: Nek (genere non riconoscibile)"
+ "errori": [
+  "https://www.visitromagna.it/sitemap-eventi.xml: <urlopen error timed out>"
  ],
+ "non_spettacoli": {
+  "mostra": [],
+  "visita": [
+   "2026-12-06 Natale ad arte – Duomo"
+  ],
+  "altro": []
+ },
  "memoria_pagine": {
-  "rete": 0,
-  "memoria": 112,
+  "rete": 31,
+  "memoria": 96,
   "salvagente": 0
  },
  "link_ticketone": 0,
  "dai_cartelloni": 0,
  "scartate": [],
- "data": "2026-12-26T14:59",
- "eventi_totali": 95,
- "mostre_totali": 10
+ "data": "2026-12-28T07:36",
+ "eventi_totali": 96,
+ "mostre_totali": 15
 }

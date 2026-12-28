@@ -1,7 +1,7 @@
 {
  "aggiunti": [
-  "2027-02-04 Totalmente incompatibili – Teatro Moderno (Teatri di Grosseto – prossimi spettacoli)",
-  "2027-03-21 Sonata per tubi – Teatro degli Industri (Teatri di Grosseto – prossimi spettacoli)"
+  "2027-02-07 Wasabi – Teatro Moderno Grosseto (Il Tacco di Bacco – spettacoli)",
+  "2027-04-03 Concerto Jazz – Teatro Moderno (Mentelocale – agenda della provincia)"
  ],
  "link_biglietti": 0,
  "fonti": {
@@ -13,12 +13,12 @@
   },
   "Ticketmaster": "manca la chiave TICKETMASTER_KEY",
   "arte.it": {
-   "letti": 457,
+   "letti": 460,
    "aggiunti": 0,
    "scartate": {
-    "fuori perimetro": 457
+    "fuori perimetro": 460
    },
-   "pagine nazionali (tutta Italia)": 457
+   "pagine nazionali (tutta Italia)": 460
   },
   "Il Tacco di Bacco – mostre": {
    "letti": 0,
@@ -42,7 +42,10 @@
    "aggiunti": 0
   },
   "mic": {
-   "nota": "modulo non letto o regione regione-toscana assente"
+   "regione": "regione-toscana",
+   "risultati": 0,
+   "schede della provincia": 0,
+   "aggiunti": 0
   },
   "siti dei musei": {
    "musei": 0,
@@ -52,7 +55,7 @@
   "visitromagna": {
    "letti": 0,
    "aggiunti": 0,
-   "schede nuove lette": 3
+   "schede nuove lette": 0
   },
   "siti dei locali": {
    "Il Tacco di Bacco – concerti": {
@@ -60,12 +63,12 @@
     "in_guida": 0,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 1
+    "secondi": 2
    },
    "Il Tacco di Bacco – spettacoli": {
     "sul_sito": 3,
     "in_guida": 0,
-    "aggiunti": 0,
+    "aggiunti": 1,
     "esito": "ok",
     "secondi": 3
    },
@@ -84,18 +87,18 @@
     "secondi": 6
    },
    "Teatro Moderno": {
-    "sul_sito": 28,
-    "in_guida": 24,
+    "sul_sito": 27,
+    "in_guida": 30,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 6
+    "secondi": 5
    },
    "Mentelocale – agenda della provincia": {
     "sul_sito": 19,
     "in_guida": 0,
-    "aggiunti": 0,
+    "aggiunti": 1,
     "esito": "ok",
-    "secondi": 4
+    "secondi": 5
    },
    "Oooh.events – biglietteria": {
     "sul_sito": 1,
@@ -114,20 +117,43 @@
    "Teatri di Grosseto – prossimi spettacoli": {
     "sul_sito": 10,
     "in_guida": 0,
-    "aggiunti": 2,
+    "aggiunti": 0,
     "esito": "ok",
-    "secondi": 3
+    "secondi": 4
+   },
+   "Comune di Gavorrano – agenda": {
+    "sul_sito": 3,
+    "in_guida": 0,
+    "aggiunti": 0,
+    "esito": "ok",
+    "secondi": 19
+   },
+   "Comune di Monte Argentario – agenda": {
+    "sul_sito": 0,
+    "in_guida": 0,
+    "aggiunti": 0,
+    "esito": "ok",
+    "secondi": 4
+   },
+   "Comune di Roccastrada – agenda": {
+    "sul_sito": 0,
+    "in_guida": 0,
+    "aggiunti": 0,
+    "esito": "ok",
+    "secondi": 5
    },
    "Mentelocale – schede degli ultimi mesi": {
     "sul_sito": 19,
     "in_guida": 0,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 2
+    "secondi": 0
    }
   }
  },
- "errori": [],
+ "errori": [
+  "https://www.visitromagna.it/sitemap-eventi.xml: <urlopen error timed out>"
+ ],
  "non_spettacoli": [
   "Il Tacco di Bacco – concerti: Una Notte Per Faber (genere non riconoscibile)",
   "Il Tacco di Bacco – concerti: Grupo Compay Segundo (genere non riconoscibile)",
@@ -135,18 +161,21 @@
   "Mentelocale – agenda della provincia: Mi Separo (genere non riconoscibile)",
   "Mentelocale – agenda della provincia: Duettango in Tre (genere non riconoscibile)",
   "Oooh.events – biglietteria: Capodanno Follonica (genere non riconoscibile)",
+  "Comune di Gavorrano – agenda: Festa dei Musei (genere non riconoscibile)",
+  "Comune di Gavorrano – agenda: Cinque in punto (genere non riconoscibile)",
+  "Comune di Gavorrano – agenda: Cinque in punto (genere non riconoscibile)",
   "Mentelocale – schede degli ultimi mesi: Mi Separo (genere non riconoscibile)",
   "Mentelocale – schede degli ultimi mesi: Duettango in Tre (genere non riconoscibile)"
  ],
  "memoria_pagine": {
-  "rete": 2,
-  "memoria": 83,
+  "rete": 7,
+  "memoria": 84,
   "salvagente": 0
  },
- "link_ticketone": 0,
+ "link_ticketone": 1,
  "dai_cartelloni": 0,
  "scartate": [],
- "data": "2026-12-26T23:02",
+ "data": "2026-12-28T07:51",
  "eventi_totali": 59,
  "mostre_totali": 1
 }

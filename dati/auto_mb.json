@@ -1,10 +1,19 @@
 {
  "aggiunti": [
-  "2027-01-23 L'Amico Ritrovato – Teatro Comunale (Teatro Binario Nova – stagione)",
-  "2027-02-06 Aspettando i 100: La Leggenda di Ennio Morricone – Teatro Comunale (Teatro Binario Nova – stagione)",
-  "2027-02-14 Nascondini – Teatro Comunale (Teatro Binario Nova – stagione)",
-  "2027-03-20 Il Giudice e il Bambino – Teatro Comunale (Teatro Binario Nova – stagione)",
-  "2027-04-16 Fahrenheit 451 – Teatro Comunale (Teatro Binario Nova – stagione)"
+  "2027-02-10 I Mercoledì della Poesia (In Musica) – Teatro Binario 7 (Teatro Binario 7 – stagione)",
+  "2027-01-04 Concerto per l'Epifania – Agrate Brianza (Comune di Agrate Brianza – agenda)",
+  "mostra 2026-12-21 Cultura – Galleria di Palazzo Solera Mantegazza",
+  "2026-12-12 Un presepe di speranza e di pace – Desio (Comune di Desio – agenda)",
+  "mostra 2026-12-29 Mostra \"Animali misteriosi. Tra Scienza e leggenda\". – Lentate sul Seveso",
+  "2027-01-06 Concerto Musicale dell'Epifania – Lentate sul Seveso (Comune di Lentate sul Seveso – agenda)",
+  "mostra 2027-01-08 Mostra tematica dedicata al \"Cigno di Busseto\" 100^ Anniversario di fondazione del Corpo Musicale Giuseppe Verdi di Camnago. – Lentate sul Seveso",
+  "mostra 2026-10-09 Fantastiche Matite 2026 – Biblioteca Civica Ettore Pozzoli",
+  "mostra 2026-11-14 Gioco in mostra – Biblioteca Civica Ettore Pozzoli",
+  "mostra 2026-12-12 Speranza e presagio. Luca Antonio Busati in mostra – Sala Crippa",
+  "mostra 2026-12-19 Premio biennale di scultura, grafica, incisione Città di Seregno – Galleria Civica Ezio Mariani",
+  "2026-12-31 Capodanno 2027: party 90 – PalaSport Enrico Somaschini (Comune di Seregno – agenda)",
+  "mostra 2026-12-20 Mostra dei Presepi “luigi Magni” 2026 . – Sala Consiliare",
+  "mostra 2026-12-12 Milano Ingresso Libero – Biblioteca Civica"
  ],
  "link_biglietti": 0,
  "fonti": {
@@ -16,13 +25,13 @@
   },
   "Ticketmaster": "manca la chiave TICKETMASTER_KEY",
   "arte.it": {
-   "letti": 457,
+   "letti": 460,
    "aggiunti": 0,
    "scartate": {
-    "fuori perimetro": 455,
+    "fuori perimetro": 458,
     "già in guida": 2
    },
-   "pagine nazionali (tutta Italia)": 457
+   "pagine nazionali (tutta Italia)": 460
   },
   "Citynews – mostre": {
    "letti": 1,
@@ -41,7 +50,10 @@
    "aggiunti": 0
   },
   "mic": {
-   "nota": "modulo non letto o regione regione-lombardia assente"
+   "regione": "regione-lombardia",
+   "risultati": 0,
+   "schede della provincia": 0,
+   "aggiunti": 0
   },
   "siti dei musei": {
    "musei": 0,
@@ -51,22 +63,22 @@
   "visitromagna": {
    "letti": 0,
    "aggiunti": 0,
-   "schede nuove lette": 3
+   "schede nuove lette": 0
   },
   "siti dei locali": {
    "Giornale – monzatoday.it": {
-    "sul_sito": 3,
+    "sul_sito": 1,
     "in_guida": 0,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 27
+    "secondi": 6
    },
    "Mentelocale – agenda della provincia": {
     "sul_sito": 67,
     "in_guida": 0,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 10
+    "secondi": 9
    },
    "Comune di Monza – agenda": {
     "sul_sito": 10,
@@ -87,12 +99,12 @@
     "in_guida": 0,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 138
+    "secondi": 139
    },
    "Teatro Binario 7 – stagione": {
     "sul_sito": 27,
     "in_guida": 29,
-    "aggiunti": 0,
+    "aggiunti": 1,
     "esito": "ok",
     "secondi": 2
    },
@@ -105,10 +117,10 @@
    },
    "Teatro Comunale di Limbiate – stagione": {
     "sul_sito": 4,
-    "in_guida": 3,
+    "in_guida": 8,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 3
+    "secondi": 4
    },
    "Il Socco e la Maschera – prossime date": {
     "sul_sito": 0,
@@ -122,25 +134,132 @@
     "in_guida": 0,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 3
+    "secondi": 2
    },
    "Teatro Binario Nova – stagione": {
     "sul_sito": 9,
     "in_guida": 8,
-    "aggiunti": 5,
+    "aggiunti": 0,
     "esito": "ok",
     "secondi": 2
+   },
+   "Comune di Agrate Brianza – agenda": {
+    "sul_sito": 3,
+    "in_guida": 0,
+    "aggiunti": 1,
+    "esito": "ok",
+    "secondi": 8
+   },
+   "Comune di Bernareggio – agenda": {
+    "sul_sito": 1,
+    "in_guida": 0,
+    "aggiunti": 1,
+    "esito": "ok",
+    "secondi": 4
+   },
+   "Comune di Besana in Brianza – agenda": {
+    "sul_sito": 1,
+    "in_guida": 0,
+    "aggiunti": 0,
+    "esito": "ok",
+    "secondi": 4
+   },
+   "Comune di Brugherio – agenda": {
+    "sul_sito": 0,
+    "in_guida": 0,
+    "aggiunti": 0,
+    "esito": "ok",
+    "secondi": 25
+   },
+   "Comune di Carnate – agenda": {
+    "sul_sito": 0,
+    "in_guida": 0,
+    "aggiunti": 0,
+    "esito": "ok",
+    "secondi": 3
+   },
+   "Comune di Concorezzo – agenda": {
+    "sul_sito": 0,
+    "in_guida": 0,
+    "aggiunti": 0,
+    "esito": "ok",
+    "secondi": 4
+   },
+   "Comune di Desio – agenda": {
+    "sul_sito": 1,
+    "in_guida": 0,
+    "aggiunti": 1,
+    "esito": "ok",
+    "secondi": 10
+   },
+   "Comune di Giussano – agenda": {
+    "sul_sito": 1,
+    "in_guida": 0,
+    "aggiunti": 0,
+    "esito": "ok",
+    "secondi": 17
+   },
+   "Comune di Lentate sul Seveso – agenda": {
+    "sul_sito": 4,
+    "in_guida": 0,
+    "aggiunti": 3,
+    "esito": "ok",
+    "secondi": 12
+   },
+   "Comune di Muggiò – agenda": {
+    "sul_sito": 2,
+    "in_guida": 0,
+    "aggiunti": 0,
+    "esito": "ok",
+    "secondi": 10
+   },
+   "Comune di Seregno – agenda": {
+    "sul_sito": 5,
+    "in_guida": 0,
+    "aggiunti": 5,
+    "esito": "ok",
+    "secondi": 18
+   },
+   "Comune di Triuggio – agenda": {
+    "sul_sito": 2,
+    "in_guida": 0,
+    "aggiunti": 0,
+    "esito": "ok",
+    "secondi": 32
+   },
+   "Comune di Vedano al Lambro – agenda": {
+    "sul_sito": 2,
+    "in_guida": 0,
+    "aggiunti": 1,
+    "esito": "ok",
+    "secondi": 20
+   },
+   "Comune di Villasanta – agenda": {
+    "sul_sito": 1,
+    "in_guida": 0,
+    "aggiunti": 0,
+    "esito": "ok",
+    "secondi": 10
+   },
+   "Comune di Vimercate – agenda": {
+    "sul_sito": 3,
+    "in_guida": 0,
+    "aggiunti": 1,
+    "esito": "ok",
+    "secondi": 11
    },
    "Mentelocale – schede degli ultimi mesi": {
     "sul_sito": 36,
     "in_guida": 0,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 6
+    "secondi": 0
    }
   }
  },
- "errori": [],
+ "errori": [
+  "https://www.visitromagna.it/sitemap-eventi.xml: <urlopen error timed out>"
+ ],
  "non_spettacoli": [
   "Mentelocale – agenda della provincia: Nella Gioia e nel Dolore (genere non riconoscibile)",
   "Mentelocale – agenda della provincia: Bentornati al Sud (genere non riconoscibile)",
@@ -183,11 +302,23 @@
   "Mentelocale – agenda della provincia: Gran Premio d'Italia 2027 di Formula 1 (genere non riconoscibile)",
   "Comune di Monza – agenda: Al cinema con tè (altro, tipo scritto dalla fonte)",
   "Comune di Monza – agenda: Rassegna cinema Triante (altro, tipo scritto dalla fonte)",
-  "Comune di Monza – agenda: 25 novembre (genere non riconoscibile)",
-  "Comune di Monza – agenda: Insieme a Natale 2026 (genere non riconoscibile)",
-  "Comune di Monza – agenda: Musei civici Casa degli Umiliati (genere non riconoscibile)",
+  "Comune di Monza – agenda: 25 novembre (pagina che raccoglie più eventi, non uno spettacolo con la sua data)",
+  "Comune di Monza – agenda: Insieme a Natale 2026 (pagina che raccoglie più eventi, non uno spettacolo con la sua data)",
+  "Comune di Monza – agenda: Musei civici Casa degli Umiliati (pagina che raccoglie più eventi, non uno spettacolo con la sua data)",
   "Oooh.events – biglietteria: Le le Bahia (genere non riconoscibile)",
   "Oooh.events – biglietteria: Moonlight Capodanno 2027 (genere non riconoscibile)",
+  "Comune di Agrate Brianza – agenda: Natale 2026 (genere non riconoscibile)",
+  "Comune di Agrate Brianza – agenda: Festa di Sant'Antonio (genere non riconoscibile)",
+  "Comune di Besana in Brianza – agenda: Scuola Formazione Civica in stile Militare Studenti con le Stellette (pagina che raccoglie più eventi, non uno spettacolo con la sua data)",
+  "Comune di Giussano – agenda: Villaggio di Natale Parco urbano 2026 (altro, tipo scritto dalla fonte)",
+  "Comune di Lentate sul Seveso – agenda: Chiusure Museo di Via Aureggi 25 (genere non riconoscibile)",
+  "Comune di Muggiò – agenda: Camp di Natale (altro, tipo scritto dalla fonte)",
+  "Comune di Muggiò – agenda: Camp di Natale (altro, tipo scritto dalla fonte)",
+  "Comune di Triuggio – agenda: Rassegna di film d'animazione per bambini in inglese (genere non riconoscibile)",
+  "Comune di Triuggio – agenda: Filosofia a colazione (genere non riconoscibile)",
+  "Comune di Vedano al Lambro – agenda: Demich una man . (genere non riconoscibile)",
+  "Comune di Vimercate – agenda: Pista di pattinaggio sul ghiaccio (pagina che raccoglie più eventi, non uno spettacolo con la sua data)",
+  "Comune di Vimercate – agenda: Auguri in Luce (pagina che raccoglie più eventi, non uno spettacolo con la sua data)",
   "Mentelocale – schede degli ultimi mesi: Nella Gioia e nel Dolore (genere non riconoscibile)",
   "Mentelocale – schede degli ultimi mesi: Bentornati al Sud (genere non riconoscibile)",
   "Mentelocale – schede degli ultimi mesi: Christmatch: non dovevamo essere soli? (genere non riconoscibile)",
@@ -212,14 +343,14 @@
   "Mentelocale – schede degli ultimi mesi: Gran Premio d'Italia 2027 di Formula 1 (genere non riconoscibile)"
  ],
  "memoria_pagine": {
-  "rete": 6,
-  "memoria": 215,
+  "rete": 90,
+  "memoria": 208,
   "salvagente": 0
  },
  "link_ticketone": 0,
  "dai_cartelloni": 0,
  "scartate": [],
- "data": "2026-12-26T23:36",
- "eventi_totali": 99,
- "mostre_totali": 8
+ "data": "2026-12-28T08:10",
+ "eventi_totali": 113,
+ "mostre_totali": 17
 }

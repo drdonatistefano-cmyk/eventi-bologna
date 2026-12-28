@@ -1,11 +1,5 @@
 {
- "aggiunti": [
-  "2027-03-05 Totalmente incompatibili – Teatro Pro Loco (Stagioni lette in chat)",
-  "2027-03-13 Terapia D’Urso – Teatro Pro Loco (Stagioni lette in chat)",
-  "2027-03-21 Casa Morandi – Teatro Pro Loco (Stagioni lette in chat)",
-  "2027-04-19 Le nostre donne – Teatro Pro Loco (Stagioni lette in chat)",
-  "2027-05-05 Contrazioni pericolose – Teatro Pro Loco (Stagioni lette in chat)"
- ],
+ "aggiunti": [],
  "link_biglietti": 0,
  "fonti": {
   "DICE locali": {
@@ -16,13 +10,13 @@
   },
   "Ticketmaster": "manca la chiave TICKETMASTER_KEY",
   "arte.it": {
-   "letti": 457,
+   "letti": 460,
    "aggiunti": 0,
    "scartate": {
     "già in guida": 2,
-    "fuori perimetro": 455
+    "fuori perimetro": 458
    },
-   "pagine nazionali (tutta Italia)": 457
+   "pagine nazionali (tutta Italia)": 460
   },
   "Il Tacco di Bacco – mostre": {
    "letti": 0,
@@ -46,7 +40,10 @@
    "aggiunti": 0
   },
   "mic": {
-   "nota": "modulo non letto o regione regione-piemonte assente"
+   "regione": "regione-piemonte",
+   "risultati": 0,
+   "schede della provincia": 0,
+   "aggiunti": 0
   },
   "siti dei musei": {
    "musei": 0,
@@ -56,7 +53,7 @@
   "visitromagna": {
    "letti": 0,
    "aggiunti": 0,
-   "schede nuove lette": 3
+   "schede nuove lette": 0
   },
   "siti dei locali": {
    "Il Tacco di Bacco – spettacoli": {
@@ -64,14 +61,14 @@
     "in_guida": 0,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 1
+    "secondi": 2
    },
    "Mentelocale – agenda della provincia": {
     "sul_sito": 17,
     "in_guida": 0,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 6
+    "secondi": 5
    },
    "Oooh.events – biglietteria": {
     "sul_sito": 0,
@@ -90,11 +87,32 @@
    "Stagioni lette in chat": {
     "sul_sito": 10,
     "in_guida": 0,
-    "aggiunti": 5,
+    "aggiunti": 0,
     "esito": "ok",
-    "secondi": 2
+    "secondi": 4
    },
    "Il Contato del Canavese – prossimamente in scena": {
+    "sul_sito": 0,
+    "in_guida": 0,
+    "aggiunti": 0,
+    "esito": "ok",
+    "secondi": 3
+   },
+   "Comune di Campertogno – agenda": {
+    "sul_sito": 0,
+    "in_guida": 0,
+    "aggiunti": 0,
+    "esito": "ok",
+    "secondi": 3
+   },
+   "Comune di Postua – agenda": {
+    "sul_sito": 0,
+    "in_guida": 0,
+    "aggiunti": 0,
+    "esito": "ok",
+    "secondi": 3
+   },
+   "Comune di Rassa – agenda": {
     "sul_sito": 0,
     "in_guida": 0,
     "aggiunti": 0,
@@ -110,7 +128,9 @@
    }
   }
  },
- "errori": [],
+ "errori": [
+  "https://www.visitromagna.it/sitemap-eventi.xml: <urlopen error timed out>"
+ ],
  "non_spettacoli": [
   "Mentelocale – agenda della provincia: Ditegli Sempre di SI' (genere non riconoscibile)",
   "Mentelocale – agenda della provincia: L'Amico Ritrovato (genere non riconoscibile)",
@@ -147,7 +167,7 @@
  "link_ticketone": 0,
  "dai_cartelloni": 0,
  "scartate": [],
- "data": "2026-12-26T19:10",
+ "data": "2026-12-28T07:59",
  "eventi_totali": 32,
  "mostre_totali": 2
 }

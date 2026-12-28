@@ -1,21 +1,6 @@
 {
  "aggiunti": [
-  "2027-01-12 Geografie mistiche– Queste cose non avverranno mai, ma sono sempre miti, magie e miracoli, parole e musica. Sull’origine fisica dei miti, delle magie e dei miracoli – Teatro Akinu Congia (CeDAC – circuito della Sardegna)",
-  "2027-01-12 Onora i padri e paga la psicologa– Una nuova Operaccia Satirica – Teatro Centrale (CeDAC – circuito della Sardegna)",
-  "2027-01-30 Le maschere – Teatro Centrale (CeDAC – circuito della Sardegna)",
-  "2027-02-14 Tre variazioni della vita – Teatro Centrale (CeDAC – circuito della Sardegna)",
-  "2027-02-15 La magnifica imperfezione- Giro del mondo su una palla in volo – Teatro Akinu Congia (CeDAC – circuito della Sardegna)",
-  "2027-02-25 Troilo e Cressida – Teatro Centrale (CeDAC – circuito della Sardegna)",
-  "2027-02-26 Troilo e Cressida – Teatro Akinu Congia (CeDAC – circuito della Sardegna)",
-  "2027-03-07 Ditegli sempre di sì – Teatro Centrale (CeDAC – circuito della Sardegna)",
-  "2027-03-14 CONTRATTO, dialogo per un rapporto di coppia – Teatro Akinu Congia (CeDAC – circuito della Sardegna)",
-  "2027-03-20 Resounding – Teatro Akinu Congia (CeDAC – circuito della Sardegna)",
-  "2027-03-25 Bandiera – Teatro Centrale (CeDAC – circuito della Sardegna)",
-  "2027-03-26 Bandiera – Teatro Akinu Congia (CeDAC – circuito della Sardegna)",
-  "2027-04-18 Alice non canta De Andrè – Teatro Akinu Congia (CeDAC – circuito della Sardegna)",
-  "2027-04-22 Niente sesso siamo inglesi – Teatro Centrale (CeDAC – circuito della Sardegna)",
-  "2027-05-08 Mario Venuti e Tony Canto – Teatro Comunale di S. Gavino Monreale (CeDAC – circuito della Sardegna)",
-  "2027-05-10 Pirandello Pulp – Teatro Centrale (CeDAC – circuito della Sardegna)"
+  "2027-05-08 Mario Venuti e Tony Canto – Teatro Comunale (CeDAC – circuito della Sardegna)"
  ],
  "link_biglietti": 0,
  "fonti": {
@@ -27,12 +12,12 @@
   },
   "Ticketmaster": "manca la chiave TICKETMASTER_KEY",
   "arte.it": {
-   "letti": 457,
+   "letti": 460,
    "aggiunti": 0,
    "scartate": {
-    "fuori perimetro": 457
+    "fuori perimetro": 460
    },
-   "pagine nazionali (tutta Italia)": 457
+   "pagine nazionali (tutta Italia)": 460
   },
   "Citynews – mostre": {
    "letti": 0,
@@ -52,7 +37,7 @@
   },
   "mic": {
    "regione": "regione-sardegna",
-   "risultati": 0,
+   "risultati": 1,
    "schede della provincia": 0,
    "aggiunti": 0
   },
@@ -64,7 +49,7 @@
   "visitromagna": {
    "letti": 0,
    "aggiunti": 0,
-   "schede nuove lette": 3
+   "schede nuove lette": 0
   },
   "siti dei locali": {
    "Sardegna Turismo – eventi": {
@@ -72,7 +57,7 @@
     "in_guida": 0,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 10
+    "secondi": 8
    },
    "Mentelocale – agenda della provincia": {
     "sul_sito": 17,
@@ -91,9 +76,23 @@
    "CeDAC – circuito della Sardegna": {
     "sul_sito": 23,
     "in_guida": 0,
-    "aggiunti": 16,
+    "aggiunti": 1,
     "esito": "ok",
     "secondi": 4
+   },
+   "Comune di Sanluri – agenda": {
+    "sul_sito": 1,
+    "in_guida": 0,
+    "aggiunti": 0,
+    "esito": "ok",
+    "secondi": 12
+   },
+   "Comune di Carbonia – agenda": {
+    "sul_sito": 0,
+    "in_guida": 0,
+    "aggiunti": 0,
+    "esito": "ok",
+    "secondi": 9
    },
    "Mentelocale – schede degli ultimi mesi": {
     "sul_sito": 17,
@@ -104,8 +103,15 @@
    }
   }
  },
- "errori": [],
+ "errori": [
+  "https://www.visitromagna.it/sitemap-eventi.xml: <urlopen error timed out>"
+ ],
  "non_spettacoli": [
+  "Sardegna Turismo – eventi: Natale muraverese (pagina che raccoglie più eventi, non uno spettacolo con la sua data)",
+  "Sardegna Turismo – eventi: Natale in Grotta (pagina che raccoglie più eventi, non uno spettacolo con la sua data)",
+  "Sardegna Turismo – eventi: IlluminiAmo Villaputzu (pagina che raccoglie più eventi, non uno spettacolo con la sua data)",
+  "Sardegna Turismo – eventi: Natale a Carbonia (pagina che raccoglie più eventi, non uno spettacolo con la sua data)",
+  "Sardegna Turismo – eventi: Natale e Capodanno a Sant'Antioco (pagina che raccoglie più eventi, non uno spettacolo con la sua data)",
   "Mentelocale – agenda della provincia: Geografie Mistiche (genere non riconoscibile)",
   "Mentelocale – agenda della provincia: Onora i Padri e Paga la Psicologa- una Nuova Operaccia Satirica (genere non riconoscibile)",
   "Mentelocale – agenda della provincia: Sos Sinnos (genere non riconoscibile)",
@@ -120,6 +126,7 @@
   "Mentelocale – agenda della provincia: Pupo (genere non riconoscibile)",
   "Mentelocale – agenda della provincia: Alice Non Canta De Andrè (genere non riconoscibile)",
   "Mentelocale – agenda della provincia: Mai Come Ieri (genere non riconoscibile)",
+  "Comune di Sanluri – agenda: Natale a Sanluri 2026: 6 gennaio 2027 (altro, tipo scritto dalla fonte)",
   "Mentelocale – schede degli ultimi mesi: Geografie Mistiche (genere non riconoscibile)",
   "Mentelocale – schede degli ultimi mesi: Onora i Padri e Paga la Psicologa- una Nuova Operaccia Satirica (genere non riconoscibile)",
   "Mentelocale – schede degli ultimi mesi: Sos Sinnos (genere non riconoscibile)",
@@ -136,14 +143,14 @@
   "Mentelocale – schede degli ultimi mesi: Mai Come Ieri (genere non riconoscibile)"
  ],
  "memoria_pagine": {
-  "rete": 0,
+  "rete": 10,
   "memoria": 41,
   "salvagente": 0
  },
  "link_ticketone": 0,
  "dai_cartelloni": 0,
  "scartate": [],
- "data": "2026-12-26T09:38",
+ "data": "2026-12-28T07:42",
  "eventi_totali": 32,
  "mostre_totali": 0
 }

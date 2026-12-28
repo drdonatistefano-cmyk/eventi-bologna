@@ -1,12 +1,9 @@
 {
  "aggiunti": [
-  "2026-12-27 ’O Scarfalietto – Teatro Lina Wertmüller (Stagioni lette in chat)",
-  "2027-01-03 Chiamalo pure amore – Teatro Lina Wertmüller (Stagioni lette in chat)",
-  "2027-02-13 Li tre putiente – Teatro Lina Wertmüller (Stagioni lette in chat)",
-  "2027-04-04 Tre sull’altalena – Teatro Lina Wertmüller (Stagioni lette in chat)",
-  "2027-04-24 Agenzia Sciacquapapera – Teatro Lina Wertmüller (Stagioni lette in chat)",
-  "2027-05-16 Variazioni enigmatiche – Teatro Lina Wertmüller (Stagioni lette in chat)",
-  "2027-04-17 ArTeatro – Arteatro (Arteatro di Solofra – cartellone)"
+  "spettacolo 2027-01-09 E' Tutta Scena - Faccio a pezzi il teatro 2.0 – Ex Cinema Eliseo (cartelloni, TicketOne)",
+  "spettacolo 2027-01-23 Antonio Juliano - Underdog – Ex Cinema Eliseo (cartelloni, TicketOne)",
+  "spettacolo 2027-02-27 Antonio Juliano - Underdog – Ex Cinema Eliseo (cartelloni, TicketOne)",
+  "spettacolo 2027-03-27 Rassegna Teatrale Seconda Serata 2026/2027 – Ex Cinema Eliseo (cartelloni, TicketOne)"
  ],
  "link_biglietti": 0,
  "fonti": {
@@ -18,12 +15,12 @@
   },
   "Ticketmaster": "manca la chiave TICKETMASTER_KEY",
   "arte.it": {
-   "letti": 458,
+   "letti": 460,
    "aggiunti": 0,
    "scartate": {
-    "fuori perimetro": 458
+    "fuori perimetro": 460
    },
-   "pagine nazionali (tutta Italia)": 457
+   "pagine nazionali (tutta Italia)": 460
   },
   "Il Tacco di Bacco – mostre": {
    "letti": 0,
@@ -47,7 +44,10 @@
    "aggiunti": 0
   },
   "mic": {
-   "nota": "modulo non letto o regione regione-campania assente"
+   "regione": "regione-campania",
+   "risultati": 0,
+   "schede della provincia": 0,
+   "aggiunti": 0
   },
   "siti dei musei": {
    "musei": 0,
@@ -57,7 +57,7 @@
   "visitromagna": {
    "letti": 0,
    "aggiunti": 0,
-   "schede nuove lette": 3
+   "schede nuove lette": 0
   },
   "siti dei locali": {
    "Il Tacco di Bacco – concerti": {
@@ -65,7 +65,7 @@
     "in_guida": 0,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 1
+    "secondi": 2
    },
    "Il Tacco di Bacco – spettacoli": {
     "sul_sito": 1,
@@ -86,7 +86,7 @@
     "in_guida": 0,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 5
+    "secondi": 6
    },
    "Oooh.events – biglietteria": {
     "sul_sito": 0,
@@ -96,18 +96,25 @@
     "secondi": 0
    },
    "Stagioni lette in chat": {
-    "sul_sito": 15,
+    "sul_sito": 14,
     "in_guida": 0,
-    "aggiunti": 6,
-    "esito": "ok",
-    "secondi": 1
-   },
-   "Arteatro di Solofra – cartellone": {
-    "sul_sito": 7,
-    "in_guida": 7,
-    "aggiunti": 1,
+    "aggiunti": 0,
     "esito": "ok",
     "secondi": 3
+   },
+   "Arteatro di Solofra – cartellone": {
+    "sul_sito": 6,
+    "in_guida": 6,
+    "aggiunti": 0,
+    "esito": "ok",
+    "secondi": 4
+   },
+   "Comune di Montoro – agenda": {
+    "sul_sito": 1,
+    "in_guida": 0,
+    "aggiunti": 0,
+    "esito": "ok",
+    "secondi": 4
    },
    "Mentelocale – schede degli ultimi mesi": {
     "sul_sito": 1,
@@ -118,23 +125,26 @@
    }
   }
  },
- "errori": [],
+ "errori": [
+  "https://www.visitromagna.it/sitemap-eventi.xml: <urlopen error timed out>"
+ ],
  "non_spettacoli": [
   "Il Tacco di Bacco – concerti: Franco Ricciardi (genere non riconoscibile)",
   "Il Tacco di Bacco – concerti: Subsonica a teatro (genere non riconoscibile)",
   "Il Tacco di Bacco – concerti: Francesco De Gregori (genere non riconoscibile)",
   "Il Tacco di Bacco – concerti: Opera Time: workshop sulla vocalità e il repertorio liederistico (genere non riconoscibile)",
-  "Il Tacco di Bacco – concerti: Opera Time: «Ein Liederabend mit Frau Klarinette und...» (genere non riconoscibile)"
+  "Il Tacco di Bacco – concerti: Opera Time: «Ein Liederabend mit Frau Klarinette und...» (genere non riconoscibile)",
+  "Comune di Montoro – agenda: Stimmung (pagina che raccoglie più eventi, non uno spettacolo con la sua data)"
  ],
  "memoria_pagine": {
-  "rete": 0,
+  "rete": 1,
   "memoria": 12,
   "salvagente": 0
  },
  "link_ticketone": 0,
- "dai_cartelloni": 0,
+ "dai_cartelloni": 4,
  "scartate": [],
- "data": "2026-12-26T19:10",
- "eventi_totali": 38,
+ "data": "2026-12-28T08:04",
+ "eventi_totali": 44,
  "mostre_totali": 0
 }

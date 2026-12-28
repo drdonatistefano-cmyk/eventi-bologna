@@ -1,15 +1,7 @@
 {
  "aggiunti": [
-  "2027-02-07 Prigionieri liberi – Foro Boario (Foro Boario di San Damiano d'Asti – stagione)",
-  "2027-02-21 Don Lorens anti' pastis – Foro Boario (Foro Boario di San Damiano d'Asti – stagione)",
-  "2027-03-07 Storia della Commedia musicale – Foro Boario (Foro Boario di San Damiano d'Asti – stagione)",
-  "2027-04-15 Storie di Davis azzurre – Foro Boario (Foro Boario di San Damiano d'Asti – stagione)",
-  "2027-01-17 Ape regina – Teatro Civico di Moncalvo (Teatro Civico di Moncalvo – stagione)",
-  "2027-01-31 Cari genitori – Teatro Civico di Moncalvo (Teatro Civico di Moncalvo – stagione)",
-  "2027-03-14 Dad or alive – Teatro Civico di Moncalvo (Teatro Civico di Moncalvo – stagione)",
-  "2027-03-21 Backstage – Teatro Civico di Moncalvo (Teatro Civico di Moncalvo – stagione)",
-  "2027-04-02 Doppie punte – Teatro Civico di Moncalvo (Teatro Civico di Moncalvo – stagione)",
-  "2027-04-18 I love you, Schubert! / Play. Bach divertissement – Teatro Civico di Moncalvo (Teatro Civico di Moncalvo – stagione)"
+  "mostra 2026-11-27 Agliano Terme FANTASMINE di Angelo Barile – BAart",
+  "mostra 2026-10-02 Andy in Lanze – Chiesa di San Giovanni (o della Confraternita dei Battuti Bianchi)"
  ],
  "link_biglietti": 0,
  "fonti": {
@@ -21,13 +13,13 @@
   },
   "Ticketmaster": "manca la chiave TICKETMASTER_KEY",
   "arte.it": {
-   "letti": 457,
+   "letti": 460,
    "aggiunti": 0,
    "scartate": {
     "già in guida": 2,
-    "fuori perimetro": 455
+    "fuori perimetro": 458
    },
-   "pagine nazionali (tutta Italia)": 457
+   "pagine nazionali (tutta Italia)": 460
   },
   "Il Tacco di Bacco – mostre": {
    "letti": 0,
@@ -64,7 +56,7 @@
   "visitromagna": {
    "letti": 0,
    "aggiunti": 0,
-   "schede nuove lette": 3
+   "schede nuove lette": 0
   },
   "siti dei locali": {
    "Il Tacco di Bacco – concerti": {
@@ -100,7 +92,7 @@
     "in_guida": 0,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 5
+    "secondi": 4
    },
    "Oooh.events – biglietteria": {
     "sul_sito": 0,
@@ -111,45 +103,73 @@
    },
    "Teatro Alfieri di Asti – stagione": {
     "sul_sito": 11,
-    "in_guida": 11,
+    "in_guida": 12,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 4
+    "secondi": 3
    },
    "Stagioni lette in chat": {
     "sul_sito": 7,
     "in_guida": 0,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 2
+    "secondi": 3
    },
    "Canelli in Teatro – stagione": {
     "sul_sito": 11,
     "in_guida": 11,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 4
+    "secondi": 3
    },
    "Teatro Alfieri di Asti – calendario": {
     "sul_sito": 10,
-    "in_guida": 11,
+    "in_guida": 12,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 6
+    "secondi": 5
    },
    "Foro Boario di San Damiano d'Asti – stagione": {
     "sul_sito": 4,
     "in_guida": 4,
-    "aggiunti": 4,
+    "aggiunti": 0,
     "esito": "ok",
-    "secondi": 3
+    "secondi": 5
    },
    "Teatro Civico di Moncalvo – stagione": {
     "sul_sito": 9,
     "in_guida": 9,
-    "aggiunti": 6,
+    "aggiunti": 0,
     "esito": "ok",
     "secondi": 3
+   },
+   "Comune di Agliano Terme – agenda": {
+    "sul_sito": 1,
+    "in_guida": 0,
+    "aggiunti": 1,
+    "esito": "ok",
+    "secondi": 4
+   },
+   "Comune di Castagnole delle Lanze – agenda": {
+    "sul_sito": 1,
+    "in_guida": 0,
+    "aggiunti": 1,
+    "esito": "ok",
+    "secondi": 7
+   },
+   "Comune di Castell'Alfero – agenda": {
+    "sul_sito": 1,
+    "in_guida": 0,
+    "aggiunti": 0,
+    "esito": "ok",
+    "secondi": 12
+   },
+   "Comune di San Damiano d'Asti – agenda": {
+    "sul_sito": 1,
+    "in_guida": 0,
+    "aggiunti": 0,
+    "esito": "ok",
+    "secondi": 4
    },
    "Mentelocale – schede degli ultimi mesi": {
     "sul_sito": 4,
@@ -160,22 +180,26 @@
    }
   }
  },
- "errori": [],
+ "errori": [
+  "https://www.visitromagna.it/sitemap-eventi.xml: <urlopen error timed out>"
+ ],
  "non_spettacoli": [
   "Il Tacco di Bacco – concerti: Omaggio a Morricone (genere non riconoscibile)",
   "Il Tacco di Bacco – concerti: Davide Van de Sfroos Folkestra 2026 (genere non riconoscibile)",
   "Il Tacco di Bacco – concerti: Eugenio Finardi (genere non riconoscibile)",
-  "Il Tacco di Bacco – concerti: Filippo Graziani (genere non riconoscibile)"
+  "Il Tacco di Bacco – concerti: Filippo Graziani (genere non riconoscibile)",
+  "Comune di Castell'Alfero – agenda: Seguici su (pagina che raccoglie più eventi, non uno spettacolo con la sua data)",
+  "Comune di San Damiano d'Asti – agenda: Eventi natalizi 2026 (pagina che raccoglie più eventi, non uno spettacolo con la sua data)"
  ],
  "memoria_pagine": {
-  "rete": 0,
-  "memoria": 29,
+  "rete": 12,
+  "memoria": 28,
   "salvagente": 0
  },
  "link_ticketone": 0,
  "dai_cartelloni": 0,
  "scartate": [],
- "data": "2026-12-26T17:13",
+ "data": "2026-12-28T08:03",
  "eventi_totali": 68,
- "mostre_totali": 3
+ "mostre_totali": 5
 }

@@ -1,6 +1,7 @@
 {
  "aggiunti": [
-  "2027-01-03 Cherries – Teatro Comunale Alessandro Farnese (Teatro Farnese di Gradoli – stagione)"
+  "2027-01-05 Mar 05 Gen – Twist Theatro (Xceed – serate e club)",
+  "2027-01-05 Epiphany – Thierra Theatro (Xceed – serate e club)"
  ],
  "link_biglietti": 0,
  "fonti": {
@@ -12,12 +13,12 @@
   },
   "Ticketmaster": "manca la chiave TICKETMASTER_KEY",
   "arte.it": {
-   "letti": 458,
+   "letti": 460,
    "aggiunti": 0,
    "scartate": {
-    "fuori perimetro": 458
+    "fuori perimetro": 460
    },
-   "pagine nazionali (tutta Italia)": 457
+   "pagine nazionali (tutta Italia)": 460
   },
   "Il Tacco di Bacco – mostre": {
    "letti": 0,
@@ -41,7 +42,10 @@
    "aggiunti": 0
   },
   "mic": {
-   "nota": "modulo non letto o regione regione-lazio assente"
+   "regione": "regione-lazio",
+   "risultati": 0,
+   "schede della provincia": 0,
+   "aggiunti": 0
   },
   "siti dei musei": {
    "musei": 0,
@@ -51,7 +55,7 @@
   "visitromagna": {
    "letti": 0,
    "aggiunti": 0,
-   "schede nuove lette": 3
+   "schede nuove lette": 0
   },
   "siti dei locali": {
    "Il Tacco di Bacco – cabaret": {
@@ -59,28 +63,28 @@
     "in_guida": 0,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 1
+    "secondi": 2
    },
    "Xceed – serate e club": {
-    "sul_sito": 4,
+    "sul_sito": 3,
     "in_guida": 0,
-    "aggiunti": 0,
+    "aggiunti": 2,
     "esito": "ok",
-    "secondi": 7
+    "secondi": 31
    },
    "ATCL – stagione del Lazio": {
     "sul_sito": 37,
     "in_guida": 0,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 45
+    "secondi": 84
    },
    "Visit Lazio – eventi della regione": {
-    "sul_sito": 46,
+    "sul_sito": 26,
     "in_guida": 0,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 12
+    "secondi": 11
    },
    "Oooh.events – biglietteria": {
     "sul_sito": 0,
@@ -90,7 +94,7 @@
     "secondi": 0
    },
    "Stagioni lette in chat": {
-    "sul_sito": 6,
+    "sul_sito": 5,
     "in_guida": 0,
     "aggiunti": 0,
     "esito": "ok",
@@ -99,41 +103,38 @@
    "Teatro Farnese di Gradoli – stagione": {
     "sul_sito": 8,
     "in_guida": 8,
-    "aggiunti": 1,
+    "aggiunti": 0,
     "esito": "ok",
     "secondi": 2
+   },
+   "Comune di Bagnoregio – agenda": {
+    "sul_sito": 1,
+    "in_guida": 0,
+    "aggiunti": 0,
+    "esito": "ok",
+    "secondi": 4
+   },
+   "Comune di Capranica – agenda": {
+    "sul_sito": 1,
+    "in_guida": 0,
+    "aggiunti": 0,
+    "esito": "ok",
+    "secondi": 10
    }
   }
  },
- "errori": [],
+ "errori": [
+  "https://www.visitromagna.it/sitemap-eventi.xml: <urlopen error timed out>"
+ ],
+ "descrizioni_migliorate": 4,
  "non_spettacoli": [
-  "Visit Lazio – eventi della regione: È Natale a Grotte di Castro (genere non riconoscibile)",
-  "Visit Lazio – eventi della regione: Natale a Orte (genere non riconoscibile)",
   "Visit Lazio – eventi della regione: San Lorenzo Nuovo si accende per il Natale (genere non riconoscibile)",
-  "Visit Lazio – eventi della regione: Farnese’s Christmas 2026 (genere non riconoscibile)",
-  "Visit Lazio – eventi della regione: Una Cometa sul Lago di Bolsena (genere non riconoscibile)",
   "Visit Lazio – eventi della regione: Viterbo Christmas Experience (genere non riconoscibile)",
-  "Visit Lazio – eventi della regione: A Viterbo un mese di Magia (genere non riconoscibile)",
-  "Visit Lazio – eventi della regione: Arlena Christmas Village 2026 (genere non riconoscibile)",
-  "Visit Lazio – eventi della regione: A Barbarano Romano la magia del Natale (genere non riconoscibile)",
-  "Visit Lazio – eventi della regione: Aspettando il Natale a Bagnoregio (genere non riconoscibile)",
-  "Visit Lazio – eventi della regione: Ed è di nuovo Natale a Grotte S. Stefano (genere non riconoscibile)",
-  "Visit Lazio – eventi della regione: Il Natale 2026 a Onano (genere non riconoscibile)",
-  "Visit Lazio – eventi della regione: Il Natale di Sutri: Tradizione e Atmosfere senza Tempo (genere non riconoscibile)",
-  "Visit Lazio – eventi della regione: La magia del Natale a Caprarola (genere non riconoscibile)",
-  "Visit Lazio – eventi della regione: La Magia del Natale a Fabrica di Roma (genere non riconoscibile)",
-  "Visit Lazio – eventi della regione: La Magia del Natale a Proceno (genere non riconoscibile)",
-  "Visit Lazio – eventi della regione: Natale nel borgo di Civitella d’Agliano (genere non riconoscibile)",
-  "Visit Lazio – eventi della regione: Natale nel borgo di Montefiascone (genere non riconoscibile)",
-  "Visit Lazio – eventi della regione: Natale nel Borgo di Ronciglione (genere non riconoscibile)",
-  "Visit Lazio – eventi della regione: Natale Vetrallase 2026 (genere non riconoscibile)",
-  "Visit Lazio – eventi della regione: Accendiamo il Natale a Celleno (genere non riconoscibile)",
-  "Visit Lazio – eventi della regione: Canepina: le iniziative delle festività natalizie (genere non riconoscibile)",
-  "Visit Lazio – eventi della regione: Magia del Natale a Tuscania (genere non riconoscibile)",
   "Visit Lazio – eventi della regione: Natale 2026 ad Acquapendente (genere non riconoscibile)",
-  "Visit Lazio – eventi della regione: Natale nel borgo di Latera (genere non riconoscibile)",
-  "Visit Lazio – eventi della regione: Tarquinia da vivere a Natale (genere non riconoscibile)",
   "Visit Lazio – eventi della regione: Incanto di Natale a Montalto di Castro (genere non riconoscibile)",
+  "Visit Lazio – eventi della regione: Farnese’s Christmas 2026 (genere non riconoscibile)",
+  "Visit Lazio – eventi della regione: Il Natale di Sutri: Tradizione e Atmosfere senza Tempo (genere non riconoscibile)",
+  "Visit Lazio – eventi della regione: Tarquinia da vivere a Natale (genere non riconoscibile)",
   "Visit Lazio – eventi della regione: A Barbarano Romano la magia del Natale (genere non riconoscibile)",
   "Visit Lazio – eventi della regione: Canepina: le iniziative delle festività natalizie (genere non riconoscibile)",
   "Visit Lazio – eventi della regione: Il Natale 2026 a Onano (genere non riconoscibile)",
@@ -151,17 +152,19 @@
   "Visit Lazio – eventi della regione: La Magia del Natale a Proceno (genere non riconoscibile)",
   "Visit Lazio – eventi della regione: Le luci del Natale a Vasanello (genere non riconoscibile)",
   "Visit Lazio – eventi della regione: Magia del Natale a Tuscania (genere non riconoscibile)",
-  "Visit Lazio – eventi della regione: Natale Vetrallase 2026 (genere non riconoscibile)"
+  "Visit Lazio – eventi della regione: Natale Vetrallase 2026 (genere non riconoscibile)",
+  "Comune di Bagnoregio – agenda: Presepe Vivente di Civita di Bagnoregio 2026-2027 (altro, tipo scritto dalla fonte)",
+  "Comune di Capranica – agenda: Natale di emozioni 2026 (pagina che raccoglie più eventi, non uno spettacolo con la sua data)"
  ],
  "memoria_pagine": {
-  "rete": 3,
-  "memoria": 1,
+  "rete": 7,
+  "memoria": 0,
   "salvagente": 0
  },
  "link_ticketone": 0,
  "dai_cartelloni": 0,
  "scartate": [],
- "data": "2026-12-26T23:03",
- "eventi_totali": 56,
+ "data": "2026-12-28T07:58",
+ "eventi_totali": 57,
  "mostre_totali": 1
 }

@@ -1,15 +1,6 @@
 {
  "aggiunti": [
-  "2027-01-10 La Befana vien di notte – Auditorium Flaiano Pescara (Stagioni lette in chat)",
-  "2027-01-28 Parloquindimento – Teatro Immediato (Stagioni lette in chat)",
-  "2027-01-31 Soit gentil et tiens courage – Florian Espace (Stagioni lette in chat)",
-  "2027-02-21 La bella addormentata – Auditorium Flaiano Pescara (Stagioni lette in chat)",
-  "2027-02-28 Papà ombra – Teatro Immediato (Stagioni lette in chat)",
-  "2027-03-14 La favola dell’amicizia – Auditorium Flaiano Pescara (Stagioni lette in chat)",
-  "2027-03-19 KR70M16. Naufrago senza nome – Teatro Immediato (Stagioni lette in chat)",
-  "2027-04-01 Il palazzo – Teatro Immediato (Stagioni lette in chat)",
-  "2027-04-18 L’ultimo boulevard – Teatro Immediato (Stagioni lette in chat)",
-  "2027-05-07 Santo Pertini – Teatro Immediato (Stagioni lette in chat)"
+  "spettacolo 2027-03-26 Romanza - il concerto – Teatro Circus (cartelloni, TicketOne)"
  ],
  "link_biglietti": 0,
  "fonti": {
@@ -21,13 +12,13 @@
   },
   "Ticketmaster": "manca la chiave TICKETMASTER_KEY",
   "arte.it": {
-   "letti": 457,
+   "letti": 460,
    "aggiunti": 0,
    "scartate": {
     "già in guida": 1,
-    "fuori perimetro": 456
+    "fuori perimetro": 459
    },
-   "pagine nazionali (tutta Italia)": 457
+   "pagine nazionali (tutta Italia)": 460
   },
   "Il Tacco di Bacco – mostre": {
    "letti": 1,
@@ -64,7 +55,7 @@
   "visitromagna": {
    "letti": 0,
    "aggiunti": 0,
-   "schede nuove lette": 3
+   "schede nuove lette": 0
   },
   "siti dei locali": {
    "Il Tacco di Bacco – concerti": {
@@ -72,7 +63,7 @@
     "in_guida": 0,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 3
+    "secondi": 2
    },
    "Il Tacco di Bacco – spettacoli": {
     "sul_sito": 17,
@@ -93,7 +84,7 @@
     "in_guida": 0,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 3
+    "secondi": 4
    },
    "Oooh.events – biglietteria": {
     "sul_sito": 0,
@@ -105,13 +96,29 @@
    "Stagioni lette in chat": {
     "sul_sito": 10,
     "in_guida": 0,
-    "aggiunti": 10,
+    "aggiunti": 0,
     "esito": "ok",
-    "secondi": 2
+    "secondi": 3
+   },
+   "Comune di Caramanico Terme – agenda": {
+    "sul_sito": 1,
+    "in_guida": 0,
+    "aggiunti": 0,
+    "esito": "ok",
+    "secondi": 5
+   },
+   "Comune di Sant'Eufemia a Maiella – agenda": {
+    "sul_sito": 2,
+    "in_guida": 0,
+    "aggiunti": 0,
+    "esito": "ok",
+    "secondi": 6
    }
   }
  },
- "errori": [],
+ "errori": [
+  "https://www.visitromagna.it/sitemap-eventi.xml: <urlopen error timed out>"
+ ],
  "non_spettacoli": [
   "Il Tacco di Bacco – concerti: Una Notte Per Faber (genere non riconoscibile)",
   "Il Tacco di Bacco – concerti: Canto Libero Omaggio a Battisti e Mogol (genere non riconoscibile)",
@@ -120,17 +127,20 @@
   "Il Tacco di Bacco – concerti: Nello Daniele (genere non riconoscibile)",
   "Il Tacco di Bacco – concerti: Daniele Silvestri (genere non riconoscibile)",
   "Il Tacco di Bacco – concerti: La Sera dei Miracoli (genere non riconoscibile)",
-  "Il Tacco di Bacco – concerti: Diodato (genere non riconoscibile)"
+  "Il Tacco di Bacco – concerti: Diodato (genere non riconoscibile)",
+  "Comune di Caramanico Terme – agenda: Villaggio di Natale (altro, tipo scritto dalla fonte)",
+  "Comune di Sant'Eufemia a Maiella – agenda: Natale a SantaFemì (altro, tipo scritto dalla fonte)",
+  "Comune di Sant'Eufemia a Maiella – agenda: Natale a Sant'Eufemia a Maiella 2026/2027 (pagina che raccoglie più eventi, non uno spettacolo con la sua data)"
  ],
  "memoria_pagine": {
-  "rete": 0,
-  "memoria": 2,
+  "rete": 4,
+  "memoria": 1,
   "salvagente": 0
  },
  "link_ticketone": 0,
- "dai_cartelloni": 0,
+ "dai_cartelloni": 1,
  "scartate": [],
- "data": "2026-12-26T14:14",
- "eventi_totali": 73,
+ "data": "2026-12-28T08:05",
+ "eventi_totali": 76,
  "mostre_totali": 5
 }

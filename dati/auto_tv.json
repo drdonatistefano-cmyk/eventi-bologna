@@ -1,16 +1,12 @@
 {
  "aggiunti": [
-  "2027-01-14 Non ti Pago – Teatro Comunale Mario Del Monaco (Teatro Stabile del Veneto – Treviso)",
-  "2027-01-21 Madre Courage e i Suoi Figli – Teatro Comunale Mario Del Monaco (Teatro Stabile del Veneto – Treviso)",
-  "2027-01-28 People, Places & Things – Teatro Comunale Mario Del Monaco (Teatro Stabile del Veneto – Treviso)",
-  "2027-02-11 Riccardo III – Teatro Comunale Mario Del Monaco (Teatro Stabile del Veneto – Treviso)",
-  "2027-02-18 Le Dieu du Carnage – Teatro Comunale Mario Del Monaco (Teatro Stabile del Veneto – Treviso)",
-  "2027-03-11 Malinconico – Teatro Comunale Mario Del Monaco (Teatro Stabile del Veneto – Treviso)",
-  "2027-03-18 L'Ultima Domenica di Agosto – Teatro Comunale Mario Del Monaco (Teatro Stabile del Veneto – Treviso)",
-  "2027-04-08 La Rigenerazione – Teatro Comunale Mario Del Monaco (Teatro Stabile del Veneto – Treviso)",
-  "2027-04-15 La Reginetta di Leenane – Teatro Comunale Mario Del Monaco (Teatro Stabile del Veneto – Treviso)"
+  "2026-12-29 No spoiler – Biblio (Giornale – trevisotoday.it)",
+  "2026-12-30 Sideways al Biblio – Biblio (Giornale – trevisotoday.it)",
+  "2027-01-06 Jam jazz – Biblio (Giornale – trevisotoday.it)",
+  "mostra 2026-11-30 Mostra di disegni \"Calendario dell'Avvento\" – Biblioteca comunale",
+  "mostra 2026-12-06 Mostra d'arte presepiale \"La Grotta della Cometa\" – Chiesa Antica di San Cipriano"
  ],
- "link_biglietti": 0,
+ "link_biglietti": 1,
  "fonti": {
   "DICE locali": {
    "locali": 0,
@@ -20,14 +16,14 @@
   },
   "Ticketmaster": "manca la chiave TICKETMASTER_KEY",
   "arte.it": {
-   "letti": 457,
+   "letti": 460,
    "aggiunti": 0,
    "scartate": {
     "già in guida": 3,
     "permanente o di anni": 1,
-    "fuori perimetro": 453
+    "fuori perimetro": 456
    },
-   "pagine nazionali (tutta Italia)": 457
+   "pagine nazionali (tutta Italia)": 460
   },
   "Il Tacco di Bacco – mostre": {
    "letti": 5,
@@ -35,9 +31,9 @@
    "esito": "ok"
   },
   "Citynews – mostre": {
-   "letti": 21,
+   "letti": 23,
    "aggiunti": 0,
-   "esito": "22 schede, 21 con dati"
+   "esito": "24 schede, 23 con dati"
   },
   "cosedicasa": {
    "schede": 2,
@@ -51,7 +47,10 @@
    "aggiunti": 0
   },
   "mic": {
-   "nota": "modulo non letto o regione regione-veneto assente"
+   "regione": "regione-veneto",
+   "risultati": 7,
+   "schede della provincia": 4,
+   "aggiunti": 0
   },
   "siti dei musei": {
    "musei": 0,
@@ -61,7 +60,7 @@
   "visitromagna": {
    "letti": 0,
    "aggiunti": 0,
-   "schede nuove lette": 3
+   "schede nuove lette": 0
   },
   "siti dei locali": {
    "Il Tacco di Bacco – concerti": {
@@ -93,22 +92,22 @@
     "secondi": 5
    },
    "New Age Club": {
-    "sul_sito": 27,
-    "in_guida": 28,
+    "sul_sito": 26,
+    "in_guida": 27,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 3
+    "secondi": 4
    },
    "Giornale – trevisotoday.it": {
-    "sul_sito": 12,
+    "sul_sito": 13,
     "in_guida": 0,
-    "aggiunti": 0,
+    "aggiunti": 3,
     "esito": "ok",
-    "secondi": 9
+    "secondi": 48
    },
    "Teatro Accademia": {
-    "sul_sito": 27,
-    "in_guida": 40,
+    "sul_sito": 26,
+    "in_guida": 38,
     "aggiunti": 0,
     "esito": "ok",
     "secondi": 3
@@ -118,10 +117,10 @@
     "in_guida": 1,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 2
+    "secondi": 5
    },
    "Arteven – circuito del Veneto": {
-    "sul_sito": 14,
+    "sul_sito": 13,
     "in_guida": 0,
     "aggiunti": 0,
     "esito": "ok",
@@ -132,18 +131,55 @@
     "in_guida": 0,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 5
+    "secondi": 3
    },
    "Teatro Stabile del Veneto – Treviso": {
     "sul_sito": 9,
     "in_guida": 10,
-    "aggiunti": 9,
+    "aggiunti": 0,
+    "esito": "ok",
+    "secondi": 2
+   },
+   "Memoriale Veneto Grande Guerra": {
+    "sul_sito": 6,
+    "in_guida": 0,
+    "aggiunti": 0,
     "esito": "ok",
     "secondi": 3
+   },
+   "Museo di Storia Naturale e Archeologia": {
+    "sul_sito": 4,
+    "in_guida": 0,
+    "aggiunti": 0,
+    "esito": "ok",
+    "secondi": 4
+   },
+   "Agenda – museocanova.it": {
+    "sul_sito": 1,
+    "in_guida": 0,
+    "aggiunti": 0,
+    "esito": "ok",
+    "secondi": 4
+   },
+   "Biblioteca Comunale": {
+    "sul_sito": 8,
+    "in_guida": 0,
+    "aggiunti": 0,
+    "esito": "ok",
+    "secondi": 3
+   },
+   "Comune di Roncade – agenda": {
+    "sul_sito": 2,
+    "in_guida": 0,
+    "aggiunti": 2,
+    "esito": "ok",
+    "secondi": 16
    }
   }
  },
- "errori": [],
+ "errori": [
+  "https://www.visitromagna.it/sitemap-eventi.xml: <urlopen error timed out>"
+ ],
  "permanenti": [
   {
    "titolo": "UNA CASA PER ELEONORA",
@@ -165,17 +201,36 @@
   "Il Tacco di Bacco – concerti: La Sera dei Miracoli (genere non riconoscibile)",
   "Il Tacco di Bacco – concerti: Una Notte Per Faber (genere non riconoscibile)",
   "Il Tacco di Bacco – concerti: Davide Van De Sfroos and Folkestra (genere non riconoscibile)",
-  "Il Tacco di Bacco – concerti: Nomadi (genere non riconoscibile)"
+  "Il Tacco di Bacco – concerti: Nomadi (genere non riconoscibile)",
+  "Memoriale Veneto Grande Guerra: Visite Guidate Agli Affreschi di Villa Correr Pisani (non è uno spettacolo)",
+  "Memoriale Veneto Grande Guerra: Escape Room: Solstizio 1918 (genere non riconoscibile)",
+  "Memoriale Veneto Grande Guerra: Viaggio nel Tempo con i 5 Sensi! (genere non riconoscibile)",
+  "Memoriale Veneto Grande Guerra: IL Milite Ignoto e IL Cimitero degli Eroi di Aquileia (genere non riconoscibile)",
+  "Memoriale Veneto Grande Guerra: Visite Guidate alla Mostra \"comunicare in Guerra. Segnali Codici Propaganda\" (non è uno spettacolo)",
+  "Memoriale Veneto Grande Guerra: Visite Guidate al Memoriale (non è uno spettacolo)",
+  "Museo di Storia Naturale e Archeologia: Vacanze di Natale al Museo Civico e al Memoriale (genere non riconoscibile)",
+  "Museo di Storia Naturale e Archeologia: Zodiaco al Museo: Animali e Storie (genere non riconoscibile)",
+  "Museo di Storia Naturale e Archeologia: IL Dinosauro Come FA? (genere non riconoscibile)",
+  "Museo di Storia Naturale e Archeologia: IL Sacco dei Desideri. la Befana E' Passata al Museo (genere non riconoscibile)",
+  "Agenda – museocanova.it: Visita guidata: Canova neoclassico (non è uno spettacolo)",
+  "Biblioteca Comunale: Parlalibro (genere non riconoscibile)",
+  "Biblioteca Comunale: Game ON! Colori in Gioco (genere non riconoscibile)",
+  "Biblioteca Comunale: Incontro del Gruppo di Lettura (genere non riconoscibile)",
+  "Biblioteca Comunale: Incontri Neogenitori (genere non riconoscibile)",
+  "Biblioteca Comunale: Dal Libro al Film. “look Back” (genere non riconoscibile)",
+  "Biblioteca Comunale: Letture dai 3 anni (genere non riconoscibile)",
+  "Biblioteca Comunale: Echi di Fiabe (genere non riconoscibile)",
+  "Biblioteca Comunale: Game ON! Pomeriggi di gioco (genere non riconoscibile)"
  ],
  "memoria_pagine": {
-  "rete": 0,
-  "memoria": 188,
+  "rete": 21,
+  "memoria": 175,
   "salvagente": 0
  },
  "link_ticketone": 0,
  "dai_cartelloni": 0,
  "scartate": [],
- "data": "2026-12-26T23:32",
- "eventi_totali": 125,
- "mostre_totali": 19
+ "data": "2026-12-28T07:43",
+ "eventi_totali": 123,
+ "mostre_totali": 20
 }

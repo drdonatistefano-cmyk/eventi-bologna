@@ -1,7 +1,5 @@
 {
- "aggiunti": [
-  "2027-04-27 Din Don Down – CVAdome (Il Contato del Canavese – prossimamente in scena)"
- ],
+ "aggiunti": [],
  "link_biglietti": 0,
  "fonti": {
   "DICE locali": {
@@ -12,13 +10,13 @@
   },
   "Ticketmaster": "manca la chiave TICKETMASTER_KEY",
   "arte.it": {
-   "letti": 457,
+   "letti": 460,
    "aggiunti": 0,
    "scartate": {
     "già in guida": 4,
-    "fuori perimetro": 453
+    "fuori perimetro": 456
    },
-   "pagine nazionali (tutta Italia)": 457
+   "pagine nazionali (tutta Italia)": 460
   },
   "Il Tacco di Bacco – mostre": {
    "letti": 1,
@@ -52,7 +50,7 @@
   "visitromagna": {
    "letti": 0,
    "aggiunti": 0,
-   "schede nuove lette": 3
+   "schede nuove lette": 0
   },
   "siti dei locali": {
    "Il Tacco di Bacco – concerti": {
@@ -74,7 +72,7 @@
     "in_guida": 0,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 5
+    "secondi": 4
    },
    "Oooh.events – biglietteria": {
     "sul_sito": 0,
@@ -84,41 +82,79 @@
     "secondi": 0
    },
    "Saison Culturelle": {
-    "sul_sito": 21,
+    "sul_sito": 0,
     "in_guida": 19,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 15
+    "secondi": 14
    },
    "Il Contato del Canavese – prossimamente in scena": {
     "sul_sito": 1,
     "in_guida": 0,
-    "aggiunti": 1,
+    "aggiunti": 0,
     "esito": "ok",
     "secondi": 3
+   },
+   "Comune di Châtillon – agenda": {
+    "sul_sito": 1,
+    "in_guida": 0,
+    "aggiunti": 0,
+    "esito": "ok",
+    "secondi": 40
+   },
+   "Comune di Saint-Christophe – agenda": {
+    "sul_sito": 0,
+    "in_guida": 0,
+    "aggiunti": 0,
+    "esito": "ok",
+    "secondi": 40
+   },
+   "Comune di Chamois – agenda": {
+    "sul_sito": 0,
+    "in_guida": 0,
+    "aggiunti": 0,
+    "esito": "ok",
+    "secondi": 2
+   },
+   "Comune di Issogne – agenda": {
+    "sul_sito": 0,
+    "in_guida": 0,
+    "aggiunti": 0,
+    "esito": "ok",
+    "secondi": 2
+   },
+   "Comune di Saint-Rhémy-en-Bosses – agenda": {
+    "sul_sito": 0,
+    "in_guida": 0,
+    "aggiunti": 0,
+    "esito": "ok",
+    "secondi": 2
    },
    "Mentelocale – schede degli ultimi mesi": {
     "sul_sito": 1,
     "in_guida": 0,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 2
+    "secondi": 0
    }
   }
  },
- "errori": [],
+ "errori": [
+  "https://www.visitromagna.it/sitemap-eventi.xml: <urlopen error timed out>"
+ ],
  "non_spettacoli": [
-  "Il Tacco di Bacco – concerti: Dire Straits (genere non riconoscibile)"
+  "Il Tacco di Bacco – concerti: Dire Straits (genere non riconoscibile)",
+  "Comune di Châtillon – agenda: 4 eventi “Natale a Châtillon” il 19, 20, 27 e 28 dicembre 2026 (pagina che raccoglie più eventi, non uno spettacolo con la sua data)"
  ],
  "memoria_pagine": {
-  "rete": 0,
+  "rete": 25,
   "memoria": 6,
   "salvagente": 0
  },
  "link_ticketone": 0,
  "dai_cartelloni": 0,
  "scartate": [],
- "data": "2026-12-26T16:48",
- "eventi_totali": 28,
+ "data": "2026-12-28T08:01",
+ "eventi_totali": 36,
  "mostre_totali": 7
 }

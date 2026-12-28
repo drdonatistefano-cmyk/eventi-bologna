@@ -1,11 +1,5 @@
 {
- "aggiunti": [
-  "2027-01-29 Venerdì 13 – Teatro Regina Margherita (Stagione teatrale nazionale di Caltanissetta)",
-  "2027-01-19 Il commissario Montalbano – Teatro Antidoto (Teatro Antidoto di Gela – stagione)",
-  "2027-02-06 La tripla vita di Michele Sparacino – Teatro Antidoto (Teatro Antidoto di Gela – stagione)",
-  "2027-02-24 Gli innamorati – Teatro Antidoto (Teatro Antidoto di Gela – stagione)",
-  "2027-05-09 Fiat voluntas dei – Teatro Antidoto (Teatro Antidoto di Gela – stagione)"
- ],
+ "aggiunti": [],
  "link_biglietti": 0,
  "fonti": {
   "DICE locali": {
@@ -16,12 +10,12 @@
   },
   "Ticketmaster": "manca la chiave TICKETMASTER_KEY",
   "arte.it": {
-   "letti": 457,
+   "letti": 460,
    "aggiunti": 0,
    "scartate": {
-    "fuori perimetro": 457
+    "fuori perimetro": 460
    },
-   "pagine nazionali (tutta Italia)": 457
+   "pagine nazionali (tutta Italia)": 460
   },
   "Il Tacco di Bacco – mostre": {
    "letti": 0,
@@ -58,7 +52,7 @@
   "visitromagna": {
    "letti": 0,
    "aggiunti": 0,
-   "schede nuove lette": 3
+   "schede nuove lette": 0
   },
   "siti dei locali": {
    "Il Tacco di Bacco – concerti": {
@@ -84,7 +78,7 @@
    },
    "Teatro Regina Margherita – stagione": {
     "sul_sito": 5,
-    "in_guida": 15,
+    "in_guida": 16,
     "aggiunti": 0,
     "esito": "ok",
     "secondi": 3
@@ -94,19 +88,26 @@
     "in_guida": 0,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 2
+    "secondi": 3
    },
    "Stagione teatrale nazionale di Caltanissetta": {
     "sul_sito": 6,
     "in_guida": 16,
-    "aggiunti": 1,
+    "aggiunti": 0,
     "esito": "ok",
     "secondi": 3
    },
    "Teatro Antidoto di Gela – stagione": {
     "sul_sito": 4,
     "in_guida": 4,
-    "aggiunti": 4,
+    "aggiunti": 0,
+    "esito": "ok",
+    "secondi": 4
+   },
+   "Comune di San Cataldo – agenda": {
+    "sul_sito": 0,
+    "in_guida": 0,
+    "aggiunti": 0,
     "esito": "ok",
     "secondi": 3
    },
@@ -119,7 +120,9 @@
    }
   }
  },
- "errori": [],
+ "errori": [
+  "https://www.visitromagna.it/sitemap-eventi.xml: <urlopen error timed out>"
+ ],
  "non_spettacoli": [
   "Il Tacco di Bacco – concerti: De Andrè la Storia (genere non riconoscibile)"
  ],
@@ -131,7 +134,7 @@
  "link_ticketone": 0,
  "dai_cartelloni": 0,
  "scartate": [],
- "data": "2026-12-26T16:54",
- "eventi_totali": 31,
+ "data": "2026-12-28T07:57",
+ "eventi_totali": 33,
  "mostre_totali": 0
 }

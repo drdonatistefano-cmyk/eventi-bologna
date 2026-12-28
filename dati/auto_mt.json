@@ -1,11 +1,5 @@
 {
- "aggiunti": [
-  "2027-01-10 Rosella – CineTeatro Bellocchio (CineTeatro Bellocchio – Teatro Festival «A Mimì»)",
-  "2027-01-17 Insieme – CineTeatro Bellocchio (CineTeatro Bellocchio – Teatro Festival «A Mimì»)",
-  "2027-01-20 Adolescenti Esplosivi – CineTeatro Bellocchio (CineTeatro Bellocchio – Teatro Festival «A Mimì»)",
-  "2027-01-24 La Traviata – CineTeatro Bellocchio (CineTeatro Bellocchio – Teatro Festival «A Mimì»)",
-  "2027-01-31 Pazza – CineTeatro Bellocchio (CineTeatro Bellocchio – Teatro Festival «A Mimì»)"
- ],
+ "aggiunti": [],
  "link_biglietti": 0,
  "fonti": {
   "DICE locali": {
@@ -16,13 +10,13 @@
   },
   "Ticketmaster": "manca la chiave TICKETMASTER_KEY",
   "arte.it": {
-   "letti": 457,
+   "letti": 460,
    "aggiunti": 0,
    "scartate": {
     "già in guida": 1,
-    "fuori perimetro": 456
+    "fuori perimetro": 459
    },
-   "pagine nazionali (tutta Italia)": 457
+   "pagine nazionali (tutta Italia)": 460
   },
   "Il Tacco di Bacco – mostre": {
    "letti": 0,
@@ -59,11 +53,11 @@
   "visitromagna": {
    "letti": 0,
    "aggiunti": 0,
-   "schede nuove lette": 3
+   "schede nuove lette": 0
   },
   "siti dei locali": {
    "Il Tacco di Bacco – concerti": {
-    "sul_sito": 5,
+    "sul_sito": 3,
     "in_guida": 0,
     "aggiunti": 0,
     "esito": "ok",
@@ -74,7 +68,7 @@
     "in_guida": 0,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 2
+    "secondi": 3
    },
    "Il Tacco di Bacco – classica-lirica-sinfonica": {
     "sul_sito": 2,
@@ -88,7 +82,7 @@
     "in_guida": 0,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 5
+    "secondi": 6
    },
    "Il Tacco di Bacco – cabaret": {
     "sul_sito": 1,
@@ -107,19 +101,25 @@
    "CineTeatro Bellocchio – Teatro Festival «A Mimì»": {
     "sul_sito": 5,
     "in_guida": 5,
-    "aggiunti": 5,
+    "aggiunti": 0,
     "esito": "ok",
     "secondi": 2
+   },
+   "Agenda – chiesadimaterairsina.it": {
+    "sul_sito": 0,
+    "in_guida": 0,
+    "aggiunti": 0,
+    "esito": "ok",
+    "secondi": 6
    }
   }
  },
  "errori": [
   "https://www.cosedicasa.com/mostre/regione/basilicata: HTTP Error 404: Not Found",
-  "https://www.cosedicasa.com/mostre/regione/basilicata: HTTP Error 404: Not Found"
+  "https://www.cosedicasa.com/mostre/regione/basilicata: HTTP Error 404: Not Found",
+  "https://www.visitromagna.it/sitemap-eventi.xml: <urlopen error timed out>"
  ],
  "non_spettacoli": [
-  "Il Tacco di Bacco – concerti: Demdike Stare, Nothus, Rodja e Nothus & Visiomorfosi (genere non riconoscibile)",
-  "Il Tacco di Bacco – concerti: Adrian Sherwood, Atoloi e Stefania Vos b2b Strada b2b Atra Bilis (genere non riconoscibile)",
   "Il Tacco di Bacco – concerti: Dramma, amore e libertà: Verdi a 125 anni dalla morte (genere non riconoscibile)"
  ],
  "memoria_pagine": {
@@ -130,7 +130,7 @@
  "link_ticketone": 0,
  "dai_cartelloni": 0,
  "scartate": [],
- "data": "2026-12-26T11:23",
- "eventi_totali": 15,
+ "data": "2026-12-28T07:57",
+ "eventi_totali": 13,
  "mostre_totali": 4
 }

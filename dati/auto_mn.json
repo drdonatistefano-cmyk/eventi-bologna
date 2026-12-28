@@ -1,7 +1,11 @@
 {
  "aggiunti": [
-  "2027-01-17 Mozart & Salieri Got Talent. Prima la musica, poi... il resto – Teatro Bibiena, Mantova (Orchestra da Camera di Mantova – appuntamenti)",
-  "2027-01-23 Lo Schiaccianoci – Teatro Sociale (Teatro Sociale di Mantova – spettacoli)"
+  "2026-12-31 Aspettando il 2027 – Il Castello di Castel d'Ario (Comune di Castel d'Ario – agenda)",
+  "mostra 2026-12-11 Redivivus Archimedes – Biblioteca Teresiana",
+  "mostra 2027-01-10 Mincio Art 2027 – Luogo non specificato :",
+  "mostra 2026-10-03 TraVolti nel colore – Ex Refettorio Monastico",
+  "mostra 2026-10-17 Mostra documentaria \"Storia di Romeo Romei\" – Museo Civico Polironiano",
+  "mostra 2027-01-29 “Chiamati due volte”: la testimonianza dei martiri d'Algeria – Museo Civico Polironiano"
  ],
  "link_biglietti": 0,
  "fonti": {
@@ -13,13 +17,13 @@
   },
   "Ticketmaster": "manca la chiave TICKETMASTER_KEY",
   "arte.it": {
-   "letti": 457,
+   "letti": 460,
    "aggiunti": 0,
    "scartate": {
     "già in guida": 3,
-    "fuori perimetro": 454
+    "fuori perimetro": 457
    },
-   "pagine nazionali (tutta Italia)": 457
+   "pagine nazionali (tutta Italia)": 460
   },
   "Il Tacco di Bacco – mostre": {
    "letti": 1,
@@ -43,7 +47,10 @@
    "aggiunti": 0
   },
   "mic": {
-   "nota": "modulo non letto o regione regione-lombardia assente"
+   "regione": "regione-lombardia",
+   "risultati": 0,
+   "schede della provincia": 0,
+   "aggiunti": 0
   },
   "siti dei musei": {
    "musei": 0,
@@ -53,7 +60,7 @@
   "visitromagna": {
    "letti": 0,
    "aggiunti": 0,
-   "schede nuove lette": 3
+   "schede nuove lette": 0
   },
   "siti dei locali": {
    "Il Tacco di Bacco – concerti": {
@@ -75,7 +82,7 @@
     "in_guida": 0,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 4
+    "secondi": 5
    },
    "Songkick – concerti": {
     "sul_sito": 8,
@@ -84,26 +91,19 @@
     "esito": "ok",
     "secondi": 2
    },
-   "Oooh.events – biglietteria": {
-    "sul_sito": 0,
-    "in_guida": 0,
-    "aggiunti": 0,
-    "esito": "ok",
-    "secondi": 0
-   },
    "CLAPS – circuito lombardo": {
     "sul_sito": 0,
     "in_guida": 0,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 138
+    "secondi": 172
    },
    "Teatro Sociale di Asola – stagione": {
     "sul_sito": 6,
     "in_guida": 6,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 3
+    "secondi": 5
    },
    "Teatro Vittoria di Viadana – stagione": {
     "sul_sito": 8,
@@ -113,29 +113,29 @@
     "secondi": 4
    },
    "Stagioni lette in chat": {
-    "sul_sito": 14,
+    "sul_sito": 13,
     "in_guida": 0,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 141
+    "secondi": 174
    },
    "Il Socco e la Maschera – prossime date": {
     "sul_sito": 0,
     "in_guida": 0,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 5
+    "secondi": 8
    },
    "Gonzaga – eventi di teatro del Comune": {
     "sul_sito": 6,
     "in_guida": 0,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 2
+    "secondi": 3
    },
    "Teatro Sociale di Mantova – stagione": {
     "sul_sito": 20,
-    "in_guida": 26,
+    "in_guida": 27,
     "aggiunti": 0,
     "esito": "ok",
     "secondi": 3
@@ -145,46 +145,96 @@
     "in_guida": 0,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 24
+    "secondi": 5
    },
    "Teatro Sociale di Castiglione delle Stiviere – eventi": {
     "sul_sito": 2,
     "in_guida": 9,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 3
+    "secondi": 4
    },
    "Orchestra da Camera di Mantova – appuntamenti": {
     "sul_sito": 2,
     "in_guida": 0,
-    "aggiunti": 1,
+    "aggiunti": 0,
     "esito": "ok",
-    "secondi": 5
+    "secondi": 6
    },
    "Teatro Sociale di Mantova – spettacoli": {
     "sul_sito": 6,
     "in_guida": 27,
+    "aggiunti": 0,
+    "esito": "ok",
+    "secondi": 3
+   },
+   "Comune di Canneto sull'Oglio – agenda": {
+    "sul_sito": 1,
+    "in_guida": 0,
+    "aggiunti": 0,
+    "esito": "ok",
+    "secondi": 31
+   },
+   "Comune di Castel d'Ario – agenda": {
+    "sul_sito": 2,
+    "in_guida": 0,
     "aggiunti": 1,
     "esito": "ok",
-    "secondi": 2
+    "secondi": 7
+   },
+   "Comune di Goito – agenda": {
+    "sul_sito": 0,
+    "in_guida": 0,
+    "aggiunti": 0,
+    "esito": "ok",
+    "secondi": 3
+   },
+   "Comune di Mantova – agenda": {
+    "sul_sito": 1,
+    "in_guida": 0,
+    "aggiunti": 1,
+    "esito": "ok",
+    "secondi": 25
+   },
+   "Comune di Rodigo – agenda": {
+    "sul_sito": 2,
+    "in_guida": 0,
+    "aggiunti": 1,
+    "esito": "ok",
+    "secondi": 25
+   },
+   "Comune di San Benedetto Po – agenda": {
+    "sul_sito": 6,
+    "in_guida": 0,
+    "aggiunti": 3,
+    "esito": "ok",
+    "secondi": 13
    }
   }
  },
- "errori": [],
+ "errori": [
+  "https://www.visitromagna.it/sitemap-eventi.xml: <urlopen error timed out>"
+ ],
  "non_spettacoli": [
   "Il Tacco di Bacco – concerti: Abba Dream (genere non riconoscibile)",
   "Il Tacco di Bacco – concerti: Francesco De Gregori (genere non riconoscibile)",
-  "Il Tacco di Bacco – concerti: Canto Libero (genere non riconoscibile)"
+  "Il Tacco di Bacco – concerti: Canto Libero (genere non riconoscibile)",
+  "Comune di Canneto sull'Oglio – agenda: Natale 2026 a Canneto Sull’oglio! (pagina che raccoglie più eventi, non uno spettacolo con la sua data)",
+  "Comune di Castel d'Ario – agenda: Natale in Pista 2026 (altro, tipo scritto dalla fonte)",
+  "Comune di Rodigo – agenda: Eventi Natalizi 2026 . (pagina che raccoglie più eventi, non uno spettacolo con la sua data)",
+  "Comune di San Benedetto Po – agenda: Gruppo di cammino San Benedetto Po (altro, tipo scritto dalla fonte)",
+  "Comune di San Benedetto Po – agenda: Pedagogia dei genitori (incontro, tipo scritto dalla fonte)",
+  "Comune di San Benedetto Po – agenda: Calendario gruppo di lettura adulti \"Gli Sfoglialibri\" 2026-2027 (incontro, tipo scritto dalla fonte)"
  ],
  "memoria_pagine": {
-  "rete": 0,
+  "rete": 51,
   "memoria": 0,
   "salvagente": 0
  },
  "link_ticketone": 1,
  "dai_cartelloni": 0,
  "scartate": [],
- "data": "2026-12-27T00:20",
- "eventi_totali": 79,
- "mostre_totali": 5
+ "data": "2026-12-28T07:37",
+ "eventi_totali": 90,
+ "mostre_totali": 10
 }

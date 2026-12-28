@@ -1,10 +1,8 @@
 {
  "aggiunti": [
-  "2027-01-22 Lungs/Polmoni – Artesfera (Artesfera di Valmadrera – teatro)",
-  "2027-01-29 Io ricordo. Ispirato alla vita di Liliana Segre – Artesfera (Artesfera di Valmadrera – teatro)",
-  "2027-02-20 Piccoli miracoli – Artesfera (Artesfera di Valmadrera – teatro)",
-  "2027-03-12 Magnificat – Artesfera (Artesfera di Valmadrera – teatro)",
-  "2027-04-09 Le disubbidienti del San Zaccaria – Artesfera (Artesfera di Valmadrera – teatro)"
+  "2026-12-28 Orrido Ice Christmas – Orrido (Il Tacco di Bacco – concerti)",
+  "2026-12-30 Super Tombola di Fine Anno – Palasole Bellano (Il Tacco di Bacco – concerti)",
+  "2027-01-02 Concerto di Capodanno con Lake Como Philharmonic Orchestra – Palasole Bellano (Il Tacco di Bacco – concerti)"
  ],
  "link_biglietti": 0,
  "fonti": {
@@ -16,15 +14,15 @@
   },
   "Ticketmaster": "manca la chiave TICKETMASTER_KEY",
   "arte.it": {
-   "letti": 457,
+   "letti": 460,
    "aggiunti": 0,
    "scartate": {
-    "fuori perimetro": 457
+    "fuori perimetro": 460
    },
-   "pagine nazionali (tutta Italia)": 457
+   "pagine nazionali (tutta Italia)": 460
   },
   "Il Tacco di Bacco – mostre": {
-   "letti": 1,
+   "letti": 0,
    "aggiunti": 0,
    "esito": "ok"
   },
@@ -58,22 +56,22 @@
   "visitromagna": {
    "letti": 0,
    "aggiunti": 0,
-   "schede nuove lette": 3
+   "schede nuove lette": 0
   },
   "siti dei locali": {
    "Il Tacco di Bacco – concerti": {
-    "sul_sito": 4,
+    "sul_sito": 11,
     "in_guida": 0,
-    "aggiunti": 0,
+    "aggiunti": 3,
     "esito": "ok",
-    "secondi": 1
+    "secondi": 28
    },
    "Il Tacco di Bacco – spettacoli": {
     "sul_sito": 2,
     "in_guida": 0,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 2
+    "secondi": 3
    },
    "Mentelocale – agenda della provincia": {
     "sul_sito": 25,
@@ -94,7 +92,7 @@
     "in_guida": 13,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 5
+    "secondi": 6
    },
    "Auditorium di Casatenovo – stagione": {
     "sul_sito": 4,
@@ -108,14 +106,49 @@
     "in_guida": 0,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 2
+    "secondi": 3
    },
    "Artesfera di Valmadrera – teatro": {
     "sul_sito": 5,
     "in_guida": 5,
-    "aggiunti": 5,
+    "aggiunti": 0,
+    "esito": "ok",
+    "secondi": 4
+   },
+   "Comune di Calco – agenda": {
+    "sul_sito": 1,
+    "in_guida": 0,
+    "aggiunti": 0,
+    "esito": "ok",
+    "secondi": 64
+   },
+   "Comune di Dervio – agenda": {
+    "sul_sito": 1,
+    "in_guida": 0,
+    "aggiunti": 0,
+    "esito": "ok",
+    "secondi": 6
+   },
+   "Comune di Galbiate – agenda": {
+    "sul_sito": 0,
+    "in_guida": 0,
+    "aggiunti": 0,
     "esito": "ok",
     "secondi": 3
+   },
+   "Comune di Paderno d'Adda – agenda": {
+    "sul_sito": 2,
+    "in_guida": 0,
+    "aggiunti": 0,
+    "esito": "ok",
+    "secondi": 82
+   },
+   "Comune di Robbiate – agenda": {
+    "sul_sito": 4,
+    "in_guida": 0,
+    "aggiunti": 0,
+    "esito": "ok",
+    "secondi": 18
    },
    "Mentelocale – schede degli ultimi mesi": {
     "sul_sito": 25,
@@ -126,8 +159,14 @@
    }
   }
  },
- "errori": [],
+ "errori": [
+  "https://www.visitromagna.it/sitemap-eventi.xml: <urlopen error timed out>"
+ ],
  "non_spettacoli": [
+  "Il Tacco di Bacco – concerti: Francesco d’Assisi inventore del presepe? Incontro con Frate Renato (non è uno spettacolo)",
+  "Il Tacco di Bacco – concerti: Nella gioia e nel dolore (genere non riconoscibile)",
+  "Il Tacco di Bacco – concerti: Campane in Festa (genere non riconoscibile)",
+  "Il Tacco di Bacco – concerti: Jumanji (genere non riconoscibile)",
   "Il Tacco di Bacco – concerti: La sera dei Miracoli (genere non riconoscibile)",
   "Il Tacco di Bacco – concerti: Davide Van De Sfroos and Folkestra (genere non riconoscibile)",
   "Il Tacco di Bacco – concerti: Alla scoperta di Morricone (genere non riconoscibile)",
@@ -138,6 +177,14 @@
   "Mentelocale – agenda della provincia: Il paese nelle mani: cronaca d’Italia in sette stragi (genere non riconoscibile)",
   "Mentelocale – agenda della provincia: Io Marte, Tu Mercole R-Evolution (genere non riconoscibile)",
   "Mentelocale – agenda della provincia: Il Rossetto e la Bomba (genere non riconoscibile)",
+  "Comune di Calco – agenda: Cri Days (genere non riconoscibile)",
+  "Comune di Dervio – agenda: Capodanno a Dervio (genere non riconoscibile)",
+  "Comune di Paderno d'Adda – agenda: Chiusura biblioteca per Festività Natalizie (pagina che raccoglie più eventi, non uno spettacolo con la sua data)",
+  "Comune di Paderno d'Adda – agenda: Chiusura Uffici Comunali (genere non riconoscibile)",
+  "Comune di Robbiate – agenda: Cinescambio Kids (genere non riconoscibile)",
+  "Comune di Robbiate – agenda: L’amore non si butta (incontro, tipo scritto dalla fonte)",
+  "Comune di Robbiate – agenda: L’amore non si butta (incontro, tipo scritto dalla fonte)",
+  "Comune di Robbiate – agenda: L’amore non si butta (incontro, tipo scritto dalla fonte)",
   "Mentelocale – schede degli ultimi mesi: Umani: questo volevo che capiste (genere non riconoscibile)",
   "Mentelocale – schede degli ultimi mesi: Lecco suona Paoli/Vanoni (genere non riconoscibile)",
   "Mentelocale – schede degli ultimi mesi: Senza filtro (genere non riconoscibile)",
@@ -147,14 +194,14 @@
   "Mentelocale – schede degli ultimi mesi: Il Rossetto e la Bomba (genere non riconoscibile)"
  ],
  "memoria_pagine": {
-  "rete": 0,
-  "memoria": 90,
+  "rete": 67,
+  "memoria": 89,
   "salvagente": 0
  },
  "link_ticketone": 0,
  "dai_cartelloni": 0,
  "scartate": [],
- "data": "2026-12-26T17:02",
- "eventi_totali": 42,
- "mostre_totali": 2
+ "data": "2026-12-28T08:07",
+ "eventi_totali": 47,
+ "mostre_totali": 1
 }

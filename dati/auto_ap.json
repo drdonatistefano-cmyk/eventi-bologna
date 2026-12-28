@@ -1,6 +1,6 @@
 {
  "aggiunti": [
-  "2027-04-15 Dardust e la Form – Cinema Teatro Concordia (Filarmonica Marchigiana – stagione)"
+  "2027-01-03 NATALE DA FAVOLA A GROTTAMMARE-Natale a teatro-La gabbianella e il gatto – Teatro delle Energie (Comune di Grottammare – agenda)"
  ],
  "link_biglietti": 0,
  "fonti": {
@@ -12,12 +12,12 @@
   },
   "Ticketmaster": "manca la chiave TICKETMASTER_KEY",
   "arte.it": {
-   "letti": 457,
+   "letti": 460,
    "aggiunti": 0,
    "scartate": {
-    "fuori perimetro": 457
+    "fuori perimetro": 460
    },
-   "pagine nazionali (tutta Italia)": 457
+   "pagine nazionali (tutta Italia)": 460
   },
   "Il Tacco di Bacco – mostre": {
    "letti": 0,
@@ -54,7 +54,7 @@
   "visitromagna": {
    "letti": 0,
    "aggiunti": 0,
-   "schede nuove lette": 3
+   "schede nuove lette": 0
   },
   "siti dei locali": {
    "Il Tacco di Bacco – concerti": {
@@ -69,14 +69,14 @@
     "in_guida": 0,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 2
+    "secondi": 3
    },
    "Mentelocale – agenda della provincia": {
     "sul_sito": 55,
     "in_guida": 0,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 6
+    "secondi": 5
    },
    "Oooh.events – biglietteria": {
     "sul_sito": 0,
@@ -88,27 +88,50 @@
    "Filarmonica Marchigiana – stagione": {
     "sul_sito": 1,
     "in_guida": 0,
-    "aggiunti": 1,
+    "aggiunti": 0,
     "esito": "ok",
     "secondi": 3
    },
    "Teatro Telaio – calendario": {
-    "sul_sito": 1,
+    "sul_sito": 0,
     "in_guida": 0,
     "aggiunti": 0,
     "esito": "ok",
     "secondi": 5
+   },
+   "Comune di Grottammare – agenda": {
+    "sul_sito": 9,
+    "in_guida": 0,
+    "aggiunti": 1,
+    "esito": "ok",
+    "secondi": 30
+   },
+   "Comune di Offida – agenda": {
+    "sul_sito": 0,
+    "in_guida": 0,
+    "aggiunti": 0,
+    "esito": "ok",
+    "secondi": 5
+   },
+   "Comune di San Benedetto del Tronto – agenda": {
+    "sul_sito": 1,
+    "in_guida": 0,
+    "aggiunti": 0,
+    "esito": "ok",
+    "secondi": 4
    },
    "Mentelocale – schede degli ultimi mesi": {
     "sul_sito": 48,
     "in_guida": 0,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 2
+    "secondi": 0
    }
   }
  },
- "errori": [],
+ "errori": [
+  "https://www.visitromagna.it/sitemap-eventi.xml: <urlopen error timed out>"
+ ],
  "non_spettacoli": [
   "Mentelocale – agenda della provincia: Peppe Iodice 'Ho Visto Maradona' (genere non riconoscibile)",
   "Mentelocale – agenda della provincia: Falstaff. L'arte di Farla Franca (genere non riconoscibile)",
@@ -127,7 +150,6 @@
   "Mentelocale – agenda della provincia: Naturale Sconosciuto (genere non riconoscibile)",
   "Mentelocale – agenda della provincia: Arianna Porcelli Safonov 'Odiario' (genere non riconoscibile)",
   "Mentelocale – agenda della provincia: Platonov al Teatro Ventidio Basso di Ascoli Piceno (genere non riconoscibile)",
-  "Mentelocale – agenda della provincia: Stefano dall'Anna Quartet (genere non riconoscibile)",
   "Mentelocale – agenda della provincia: The Doors Legend (genere non riconoscibile)",
   "Mentelocale – agenda della provincia: Simone Cristicchi in Franciscus. Il folle che parlava agli uccelli (genere non riconoscibile)",
   "Mentelocale – agenda della provincia: L'Adolescenza È una Nostalgia (genere non riconoscibile)",
@@ -141,8 +163,14 @@
   "Mentelocale – agenda della provincia: Ablazione (genere non riconoscibile)",
   "Mentelocale – agenda della provincia: Io Sono Verticale (genere non riconoscibile)",
   "Mentelocale – agenda della provincia: Il Padrone (genere non riconoscibile)",
-  "Mentelocale – agenda della provincia: Or Bareket Quartet (genere non riconoscibile)",
   "Mentelocale – agenda della provincia: Il teorema di Ines (genere non riconoscibile)",
+  "Comune di Grottammare – agenda: Natale da Favola a Grottammare-xx Presepe Vivente (non è uno spettacolo (agenda del Comune))",
+  "Comune di Grottammare – agenda: Camminata dei Musei (non è uno spettacolo (agenda del Comune))",
+  "Comune di Grottammare – agenda: Natale da Favola a GROTTAMMARE-Tomboriskio (genere non riconoscibile)",
+  "Comune di Grottammare – agenda: Natale da Favola a Grottammare-xx Presepe Vivente (non è uno spettacolo (agenda del Comune))",
+  "Comune di Grottammare – agenda: NATALE DA FAVOLA A GROTTAMMARE-Giochi in Grotta (genere non riconoscibile)",
+  "Comune di Grottammare – agenda: Una Rotonda sul MARE-Premio Grottammarese dell’Anno 2026 (non è uno spettacolo (agenda del Comune))",
+  "Comune di San Benedetto del Tronto – agenda: Sbt Tourism (pagina che raccoglie più eventi, non uno spettacolo con la sua data)",
   "Mentelocale – schede degli ultimi mesi: Peppe Iodice 'Ho Visto Maradona' (genere non riconoscibile)",
   "Mentelocale – schede degli ultimi mesi: Falstaff. L'arte di Farla Franca (genere non riconoscibile)",
   "Mentelocale – schede degli ultimi mesi: Shakespeare a Palla (genere non riconoscibile)",
@@ -157,7 +185,6 @@
   "Mentelocale – schede degli ultimi mesi: Lucia di Lammermoor (genere non riconoscibile)",
   "Mentelocale – schede degli ultimi mesi: Naturale Sconosciuto (genere non riconoscibile)",
   "Mentelocale – schede degli ultimi mesi: Arianna Porcelli Safonov 'Odiario' (genere non riconoscibile)",
-  "Mentelocale – schede degli ultimi mesi: Stefano dall'Anna Quartet (genere non riconoscibile)",
   "Mentelocale – schede degli ultimi mesi: The Doors Legend (genere non riconoscibile)",
   "Mentelocale – schede degli ultimi mesi: Simone Cristicchi in Franciscus. Il folle che parlava agli uccelli (genere non riconoscibile)",
   "Mentelocale – schede degli ultimi mesi: L'Adolescenza È una Nostalgia (genere non riconoscibile)",
@@ -171,18 +198,17 @@
   "Mentelocale – schede degli ultimi mesi: Ablazione (genere non riconoscibile)",
   "Mentelocale – schede degli ultimi mesi: Io Sono Verticale (genere non riconoscibile)",
   "Mentelocale – schede degli ultimi mesi: Il Padrone (genere non riconoscibile)",
-  "Mentelocale – schede degli ultimi mesi: Or Bareket Quartet (genere non riconoscibile)",
   "Mentelocale – schede degli ultimi mesi: Il teorema di Ines (genere non riconoscibile)"
  ],
  "memoria_pagine": {
-  "rete": 0,
+  "rete": 14,
   "memoria": 158,
   "salvagente": 0
  },
  "link_ticketone": 0,
  "dai_cartelloni": 0,
  "scartate": [],
- "data": "2026-12-26T17:11",
- "eventi_totali": 65,
+ "data": "2026-12-28T07:46",
+ "eventi_totali": 81,
  "mostre_totali": 2
 }

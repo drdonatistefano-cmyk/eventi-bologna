@@ -1,9 +1,14 @@
 {
  "aggiunti": [
-  "2026-12-31 Capodanno all'Opera – Teatro Civico (Teatro Civico della Spezia – fuori abbonamento)",
+  "2027-12-19 Le fiabe dei fratelli Grimm – Teatro degli Impavidi (Teatro degli Impavidi)",
+  "2027-12-19 Natale agli Impavidi Archivi – Teatro degli Impavidi (Teatro degli Impavidi)",
+  "2027-12-23 Schiaccianoci – Teatro degli Impavidi (Teatro degli Impavidi)",
+  "2027-12-24 Canto di Natale – Teatro degli Impavidi (Teatro degli Impavidi)",
+  "2027-12-27 La Regina delle Nevi – Teatro degli Impavidi (Teatro degli Impavidi)",
   "2027-01-30 Nata con la Guepière – Teatro Civico (Teatro Civico della Spezia – fuori abbonamento)",
   "2027-02-17 Intanto ti Calmi – Teatro Civico (Teatro Civico della Spezia – fuori abbonamento)",
-  "2027-05-04 No Vabbè, mi Adoro – Teatro Civico (Teatro Civico della Spezia – fuori abbonamento)"
+  "2027-05-04 No Vabbè, mi Adoro – Teatro Civico (Teatro Civico della Spezia – fuori abbonamento)",
+  "mostra 2026-07-03 Ozmo X Lia 30 – Museo \"Amedeo Lia\""
  ],
  "link_biglietti": 0,
  "fonti": {
@@ -15,13 +20,13 @@
   },
   "Ticketmaster": "manca la chiave TICKETMASTER_KEY",
   "arte.it": {
-   "letti": 457,
+   "letti": 460,
    "aggiunti": 0,
    "scartate": {
     "già in guida": 1,
-    "fuori perimetro": 456
+    "fuori perimetro": 459
    },
-   "pagine nazionali (tutta Italia)": 457
+   "pagine nazionali (tutta Italia)": 460
   },
   "Il Tacco di Bacco – mostre": {
    "letti": 0,
@@ -58,7 +63,7 @@
   "visitromagna": {
    "letti": 0,
    "aggiunti": 0,
-   "schede nuove lette": 3
+   "schede nuove lette": 0
   },
   "siti dei locali": {
    "Il Tacco di Bacco – spettacoli": {
@@ -66,7 +71,7 @@
     "in_guida": 0,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 1
+    "secondi": 2
    },
    "Il Tacco di Bacco – musical": {
     "sul_sito": 1,
@@ -77,17 +82,17 @@
    },
    "Teatro degli Impavidi": {
     "sul_sito": 17,
-    "in_guida": 23,
-    "aggiunti": 0,
+    "in_guida": 25,
+    "aggiunti": 5,
     "esito": "ok",
-    "secondi": 6
+    "secondi": 7
    },
    "Mentelocale – agenda della provincia": {
-    "sul_sito": 50,
+    "sul_sito": 49,
     "in_guida": 0,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 7
+    "secondi": 9
    },
    "Oooh.events – biglietteria": {
     "sul_sito": 1,
@@ -98,7 +103,7 @@
    },
    "Teatro Civico della Spezia – prosa": {
     "sul_sito": 9,
-    "in_guida": 24,
+    "in_guida": 25,
     "aggiunti": 0,
     "esito": "ok",
     "secondi": 5
@@ -106,20 +111,43 @@
    "Teatro Civico della Spezia – fuori abbonamento": {
     "sul_sito": 6,
     "in_guida": 28,
-    "aggiunti": 4,
+    "aggiunti": 3,
     "esito": "ok",
     "secondi": 8
    },
-   "Mentelocale – schede degli ultimi mesi": {
-    "sul_sito": 48,
+   "Comune di Bolano – agenda": {
+    "sul_sito": 1,
     "in_guida": 0,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 6
+    "secondi": 4
+   },
+   "Comune di Castelnuovo Magra – agenda": {
+    "sul_sito": 0,
+    "in_guida": 0,
+    "aggiunti": 0,
+    "esito": "ok",
+    "secondi": 3
+   },
+   "Comune di La Spezia – agenda": {
+    "sul_sito": 2,
+    "in_guida": 0,
+    "aggiunti": 1,
+    "esito": "ok",
+    "secondi": 3
+   },
+   "Mentelocale – schede degli ultimi mesi": {
+    "sul_sito": 47,
+    "in_guida": 0,
+    "aggiunti": 0,
+    "esito": "ok",
+    "secondi": 5
    }
   }
  },
- "errori": [],
+ "errori": [
+  "https://www.visitromagna.it/sitemap-eventi.xml: <urlopen error timed out>"
+ ],
  "non_spettacoli": [
   "Mentelocale – agenda della provincia: Trac Festival alla Spezia 2026: la rassegna di teatro e circo contemporaneo nel  (genere non riconoscibile)",
   "Mentelocale – agenda della provincia: Super Ginger (genere non riconoscibile)",
@@ -146,6 +174,7 @@
   "Mentelocale – agenda della provincia: Gran Gala' della Danza (genere non riconoscibile)",
   "Mentelocale – agenda della provincia: Camaleonti: Trilogia (genere non riconoscibile)",
   "Oooh.events – biglietteria: Il Capodanno Frizzante del Pin! (genere non riconoscibile)",
+  "Comune di Bolano – agenda: Calendario Eventi 2026 (altro, tipo scritto dalla fonte)",
   "Mentelocale – schede degli ultimi mesi: Trac Festival alla Spezia 2026: la rassegna di teatro e circo contemporaneo nel  (genere non riconoscibile)",
   "Mentelocale – schede degli ultimi mesi: Super Ginger (genere non riconoscibile)",
   "Mentelocale – schede degli ultimi mesi: Robert n'a pas de paillettes (genere non riconoscibile)",
@@ -172,14 +201,14 @@
   "Mentelocale – schede degli ultimi mesi: Camaleonti: Trilogia (genere non riconoscibile)"
  ],
  "memoria_pagine": {
-  "rete": 1,
-  "memoria": 200,
+  "rete": 4,
+  "memoria": 197,
   "salvagente": 0
  },
  "link_ticketone": 3,
  "dai_cartelloni": 0,
  "scartate": [],
- "data": "2026-12-26T16:56",
- "eventi_totali": 74,
- "mostre_totali": 2
+ "data": "2026-12-28T08:01",
+ "eventi_totali": 75,
+ "mostre_totali": 3
 }

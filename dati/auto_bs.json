@@ -1,14 +1,10 @@
 {
  "aggiunti": [
   "2026-12-28 Evento Privato – Der Mast (Der Mast)",
-  "2027-01-23 Tre Sedie ovvero la scenografia – Teatro Comunale (Teatro di Pontevico – spettacoli)",
-  "2027-01-31 Alice nel Paese delle Meraviglie – Teatro Comunale (Teatro di Pontevico – spettacoli)",
-  "2027-02-03 Billie, Nina e Aretha – Teatro Comunale (Teatro di Pontevico – spettacoli)",
-  "2027-02-21 I meravigliosi viaggi di Gulliver – Teatro Comunale (Teatro di Pontevico – spettacoli)",
-  "2027-03-03 Da Mozart a Schumann – Teatro Comunale (Teatro di Pontevico – spettacoli)",
-  "2027-03-06 Ma che razza di Otello? – Teatro Comunale (Teatro di Pontevico – spettacoli)",
-  "2027-04-03 Per Futili Motivi – Teatro Comunale (Teatro di Pontevico – spettacoli)",
-  "2027-04-07 Ori proibiti – Teatro Comunale (Teatro di Pontevico – spettacoli)"
+  "mostra 2026-12-28 Siamo testimoni – Palazzo Martinengo delle Palle",
+  "mostra 2026-12-29 Tesori. Mostra a Santa Giulia – Museo di Santa Giulia",
+  "mostra 2026-12-30 Fondazione Dolci. Domenico Lusetti – Quartiere San Polo Parco",
+  "spettacolo 2028-02-25 Pasión de Buena Vista – Teatro Clerici (cartelloni, TicketOne)"
  ],
  "link_biglietti": 0,
  "fonti": {
@@ -20,14 +16,14 @@
   },
   "Ticketmaster": "manca la chiave TICKETMASTER_KEY",
   "arte.it": {
-   "letti": 457,
+   "letti": 460,
    "aggiunti": 0,
    "scartate": {
     "già in guida": 5,
     "permanente o di anni": 1,
-    "fuori perimetro": 451
+    "fuori perimetro": 454
    },
-   "pagine nazionali (tutta Italia)": 457
+   "pagine nazionali (tutta Italia)": 460
   },
   "Il Tacco di Bacco – mostre": {
    "letti": 6,
@@ -51,7 +47,10 @@
    "aggiunti": 0
   },
   "mic": {
-   "nota": "modulo non letto o regione regione-lombardia assente"
+   "regione": "regione-lombardia",
+   "risultati": 0,
+   "schede della provincia": 0,
+   "aggiunti": 0
   },
   "siti dei musei": {
    "musei": 0,
@@ -61,7 +60,7 @@
   "visitromagna": {
    "letti": 0,
    "aggiunti": 0,
-   "schede nuove lette": 3
+   "schede nuove lette": 0
   },
   "siti dei locali": {
    "Il Tacco di Bacco – concerti": {
@@ -90,21 +89,21 @@
     "in_guida": 0,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 5
+    "secondi": 6
    },
    "Cieli Vibranti": {
     "sul_sito": 2,
     "in_guida": 2,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 8
+    "secondi": 6
    },
    "Der Mast": {
     "sul_sito": 19,
     "in_guida": 20,
     "aggiunti": 1,
     "esito": "ok",
-    "secondi": 2
+    "secondi": 8
    },
    "Teatro Stabile di Brescia": {
     "sul_sito": 1,
@@ -113,30 +112,23 @@
     "esito": "ok",
     "secondi": 3
    },
-   "Oooh.events – biglietteria": {
-    "sul_sito": 0,
-    "in_guida": 0,
-    "aggiunti": 0,
-    "esito": "ok",
-    "secondi": 0
-   },
    "CLAPS – circuito lombardo": {
     "sul_sito": 28,
     "in_guida": 0,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 143
+    "secondi": 138
    },
    "Teatro Bonoris di Montichiari – calendario": {
     "sul_sito": 10,
     "in_guida": 10,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 4
+    "secondi": 7
    },
    "Teatro Santa Giulia di Brescia – cartellone": {
     "sul_sito": 6,
-    "in_guida": 14,
+    "in_guida": 27,
     "aggiunti": 0,
     "esito": "ok",
     "secondi": 2
@@ -146,21 +138,21 @@
     "in_guida": 0,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 143
+    "secondi": 137
    },
    "Vers e Ùs – rassegna di Lumezzane": {
     "sul_sito": 12,
     "in_guida": 19,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 6
+    "secondi": 8
    },
    "Teatro Telaio – calendario": {
     "sul_sito": 3,
     "in_guida": 0,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 14
+    "secondi": 5
    },
    "Teatro Grande di Brescia – prossimi spettacoli": {
     "sul_sito": 9,
@@ -172,13 +164,85 @@
    "Teatro di Pontevico – spettacoli": {
     "sul_sito": 8,
     "in_guida": 10,
-    "aggiunti": 8,
+    "aggiunti": 0,
     "esito": "ok",
-    "secondi": 4
+    "secondi": 5
+   },
+   "Agenda – sistemamuseale.cmvs.it": {
+    "sul_sito": 1,
+    "in_guida": 0,
+    "aggiunti": 0,
+    "esito": "ok",
+    "secondi": 7
+   },
+   "Agenda – morcellirepossi.it": {
+    "sul_sito": 0,
+    "in_guida": 0,
+    "aggiunti": 0,
+    "esito": "ok",
+    "secondi": 3
+   },
+   "Comune di Brescia – agenda": {
+    "sul_sito": 6,
+    "in_guida": 0,
+    "aggiunti": 3,
+    "esito": "ok",
+    "secondi": 26
+   },
+   "Comune di Calvagese della Riviera – agenda": {
+    "sul_sito": 2,
+    "in_guida": 0,
+    "aggiunti": 0,
+    "esito": "ok",
+    "secondi": 5
+   },
+   "Comune di Concesio – agenda": {
+    "sul_sito": 1,
+    "in_guida": 0,
+    "aggiunti": 0,
+    "esito": "ok",
+    "secondi": 11
+   },
+   "Comune di Leno – agenda": {
+    "sul_sito": 0,
+    "in_guida": 0,
+    "aggiunti": 0,
+    "esito": "ok",
+    "secondi": 10
+   },
+   "Comune di Lumezzane – agenda": {
+    "sul_sito": 2,
+    "in_guida": 0,
+    "aggiunti": 0,
+    "esito": "ok",
+    "secondi": 25
+   },
+   "Comune di Roccafranca – agenda": {
+    "sul_sito": 2,
+    "in_guida": 0,
+    "aggiunti": 0,
+    "esito": "ok",
+    "secondi": 5
+   },
+   "Comune di Villa Carcina – agenda": {
+    "sul_sito": 1,
+    "in_guida": 0,
+    "aggiunti": 0,
+    "esito": "ok",
+    "secondi": 11
+   },
+   "Teatro Clerici": {
+    "sul_sito": 16,
+    "in_guida": 50,
+    "aggiunti": 0,
+    "esito": "ok",
+    "secondi": 64
    }
   }
  },
- "errori": [],
+ "errori": [
+  "https://www.visitromagna.it/sitemap-eventi.xml: <urlopen error timed out>"
+ ],
  "permanenti": [
   {
    "titolo": "Collezione Paolo VI - arte contemporanea",
@@ -200,17 +264,25 @@
   "Il Tacco di Bacco – concerti: Marco Masini (genere non riconoscibile)",
   "Il Tacco di Bacco – concerti: Danilo Sacco canta Guccini (genere non riconoscibile)",
   "Il Tacco di Bacco – concerti: Modà (genere non riconoscibile)",
-  "Il Tacco di Bacco – concerti: Nek (genere non riconoscibile)"
+  "Il Tacco di Bacco – concerti: Nek (genere non riconoscibile)",
+  "Agenda – sistemamuseale.cmvs.it: Festival Giallo Garda. Presepi in mostra (non è uno spettacolo)",
+  "Comune di Calvagese della Riviera – agenda: Lago di Garda Lombardia (non è una visita (agenda del Comune))",
+  "Comune di Calvagese della Riviera – agenda: Natale in festa 2026 (altro, tipo scritto dalla fonte)",
+  "Comune di Concesio – agenda: Natale in Biblioteca: Babbo Natale e caccia agli elfi! (incontro, tipo scritto dalla fonte)",
+  "Comune di Lumezzane – agenda: I Presepi nella Pieve (pagina che raccoglie più eventi, non uno spettacolo con la sua data)",
+  "Comune di Roccafranca – agenda: lo spazio creativo (pagina che raccoglie più eventi, non uno spettacolo con la sua data)",
+  "Comune di Roccafranca – agenda: dicembre è magia in Piazza Europa (altro, tipo scritto dalla fonte)",
+  "Comune di Villa Carcina – agenda: Festa di S.Antonio abate (altro, tipo scritto dalla fonte)"
  ],
  "memoria_pagine": {
-  "rete": 1,
-  "memoria": 112,
+  "rete": 96,
+  "memoria": 108,
   "salvagente": 0
  },
  "link_ticketone": 0,
- "dai_cartelloni": 0,
+ "dai_cartelloni": 1,
  "scartate": [],
- "data": "2026-12-27T00:19",
- "eventi_totali": 198,
- "mostre_totali": 17
+ "data": "2026-12-28T07:52",
+ "eventi_totali": 221,
+ "mostre_totali": 20
 }

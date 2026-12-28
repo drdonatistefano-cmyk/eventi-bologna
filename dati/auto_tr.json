@@ -1,28 +1,6 @@
 {
  "aggiunti": [
-  "2027-01-09 Matteo Alieno – Teatro Sociale di Amelia (Ticket Italia – biglietti)",
-  "2027-01-10 Lo Schiaccianoci – Teatro Mancinelli (Ticket Italia – biglietti)",
-  "2027-01-11 Closer – Teatro Comunale Giuseppe Manini (Ticket Italia – biglietti)",
-  "2027-01-16 Omaggio al Maestro Franco Battiato – Teatro Mancinelli (Ticket Italia – biglietti)",
-  "2027-01-21 Io, Charles – Teatro Mancinelli (Ticket Italia – biglietti)",
-  "2027-01-23 In un Bacio saprai – Teatro Mancinelli (Ticket Italia – biglietti)",
-  "2027-01-30 Danza Mediterranea – Teatro Mancinelli (Ticket Italia – biglietti)",
-  "2027-01-31 Terzo Tempo – Teatro Mancinelli (Ticket Italia – biglietti)",
-  "2027-02-05 L'ultimo respiro di Giulietta – Teatro Mancinelli (Ticket Italia – biglietti)",
-  "2027-02-07 Hospitality suite – Teatro Comunale Giuseppe Manini (Ticket Italia – biglietti)",
-  "2027-02-13 Marcinelle, Storie di Minatori – Teatro Mancinelli (Ticket Italia – biglietti)",
-  "2027-02-21 Elettra 1944 – Teatro Mancinelli (Ticket Italia – biglietti)",
-  "2027-02-23 23 ore e mezza – Teatro Comunale Giuseppe Manini (Ticket Italia – biglietti)",
-  "2027-02-27 Lettera di una sconosciuta – Teatro Comunale Giuseppe Manini (Ticket Italia – biglietti)",
-  "2027-03-05 Omaggio a Guccini – Teatro Mancinelli (Ticket Italia – biglietti)",
-  "2027-03-12 La Vita è bella? No è un tipo – Teatro Mancinelli (Ticket Italia – biglietti)",
-  "2027-03-14 Tiziano La Bella – Teatro Mancinelli (Ticket Italia – biglietti)",
-  "2027-03-20 Coppia Aperta, quasi spalancata – Teatro Comunale Giuseppe Manini (Ticket Italia – biglietti)",
-  "2027-03-20 L' Avaro Immaginario – Teatro Mancinelli (Ticket Italia – biglietti)",
-  "2027-03-25 Misurare il salto delle rane – Teatro Comunale Giuseppe Manini (Ticket Italia – biglietti)",
-  "2027-04-11 Contrazioni pericolose – Teatro Mancinelli (Ticket Italia – biglietti)",
-  "2027-04-17 Il Brutto Anatroccolo – Teatro Mancinelli (Ticket Italia – biglietti)",
-  "2027-04-23 Animals50 – Teatro Mancinelli (Ticket Italia – biglietti)"
+  "spettacolo 2027-05-08 Notre Dame de Paris – Pala Terni (cartelloni, TicketOne)"
  ],
  "link_biglietti": 0,
  "fonti": {
@@ -34,12 +12,12 @@
   },
   "Ticketmaster": "manca la chiave TICKETMASTER_KEY",
   "arte.it": {
-   "letti": 457,
+   "letti": 460,
    "aggiunti": 0,
    "scartate": {
-    "fuori perimetro": 457
+    "fuori perimetro": 460
    },
-   "pagine nazionali (tutta Italia)": 457
+   "pagine nazionali (tutta Italia)": 460
   },
   "Il Tacco di Bacco – mostre": {
    "letti": 1,
@@ -76,7 +54,7 @@
   "visitromagna": {
    "letti": 0,
    "aggiunti": 0,
-   "schede nuove lette": 3
+   "schede nuove lette": 0
   },
   "siti dei locali": {
    "Il Tacco di Bacco – spettacoli": {
@@ -94,11 +72,11 @@
     "secondi": 2
    },
    "Mentelocale – agenda della provincia": {
-    "sul_sito": 32,
+    "sul_sito": 31,
     "in_guida": 0,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 5
+    "secondi": 7
    },
    "Oooh.events – biglietteria": {
     "sul_sito": 0,
@@ -117,21 +95,29 @@
    "Ticket Italia – biglietti": {
     "sul_sito": 23,
     "in_guida": 0,
-    "aggiunti": 23,
+    "aggiunti": 0,
     "esito": "ok",
     "secondi": 5
    },
-   "Mentelocale – schede degli ultimi mesi": {
-    "sul_sito": 30,
+   "Comune di Orvieto – agenda": {
+    "sul_sito": 0,
     "in_guida": 0,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 2
+    "secondi": 4
+   },
+   "Mentelocale – schede degli ultimi mesi": {
+    "sul_sito": 29,
+    "in_guida": 0,
+    "aggiunti": 0,
+    "esito": "ok",
+    "secondi": 5
    }
   }
  },
  "errori": [
-  "https://www.cosedicasa.com/mostre/regione/umbria: HTTP Error 404: Not Found"
+  "https://www.cosedicasa.com/mostre/regione/umbria: HTTP Error 404: Not Found",
+  "https://www.visitromagna.it/sitemap-eventi.xml: <urlopen error timed out>"
  ],
  "non_spettacoli": [
   "Mentelocale – agenda della provincia: Grande Pianismo per l’Anno Nuovo (genere non riconoscibile)",
@@ -160,14 +146,14 @@
   "Mentelocale – schede degli ultimi mesi: Notre Dame de Paris (genere non riconoscibile)"
  ],
  "memoria_pagine": {
-  "rete": 0,
-  "memoria": 102,
+  "rete": 2,
+  "memoria": 100,
   "salvagente": 0
  },
  "link_ticketone": 0,
- "dai_cartelloni": 0,
+ "dai_cartelloni": 1,
  "scartate": [],
- "data": "2026-12-26T14:55",
- "eventi_totali": 68,
+ "data": "2026-12-28T07:58",
+ "eventi_totali": 70,
  "mostre_totali": 4
 }

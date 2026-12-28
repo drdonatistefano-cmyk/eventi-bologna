@@ -1,12 +1,6 @@
 {
  "aggiunti": [
-  "2027-01-08 Marilyn. Violante Placido – Teatro Politeama Greco (Teatro Politeama Greco – in programmazione)",
-  "2027-01-10 Lo Schiaccianoci – Teatro Politeama Greco (Teatro Politeama Greco – in programmazione)",
-  "2027-01-19 L'Attrice. Cristiana Capotondi – Teatro Politeama Greco (Teatro Politeama Greco – in programmazione)",
-  "2027-01-24 Belle e la Bestia – Teatro Politeama Greco (Teatro Politeama Greco – in programmazione)",
-  "2027-01-28 Fratello Sole, Sorella Luna – Teatro Politeama Greco (Teatro Politeama Greco – in programmazione)",
-  "2027-02-06 CapitolHO. Ale & Franz – Teatro Politeama Greco (Teatro Politeama Greco – in programmazione)",
-  "2027-02-07 Il Lago dei Cigni – Teatro Politeama Greco (Teatro Politeama Greco – in programmazione)"
+  "2027-02-15 L'Esorcismo di Don Tonino – Teatro Politeama Greco (Teatro Politeama Greco – in programmazione)"
  ],
  "link_biglietti": 0,
  "fonti": {
@@ -18,13 +12,13 @@
   },
   "Ticketmaster": "manca la chiave TICKETMASTER_KEY",
   "arte.it": {
-   "letti": 457,
+   "letti": 460,
    "aggiunti": 0,
    "scartate": {
     "già in guida": 3,
-    "fuori perimetro": 454
+    "fuori perimetro": 457
    },
-   "pagine nazionali (tutta Italia)": 457
+   "pagine nazionali (tutta Italia)": 460
   },
   "Il Tacco di Bacco – mostre": {
    "letti": 7,
@@ -48,7 +42,10 @@
    "aggiunti": 0
   },
   "mic": {
-   "nota": "modulo non letto o regione regione-puglia assente"
+   "regione": "regione-puglia",
+   "risultati": 0,
+   "schede della provincia": 0,
+   "aggiunti": 0
   },
   "siti dei musei": {
    "musei": 0,
@@ -58,7 +55,7 @@
   "visitromagna": {
    "letti": 0,
    "aggiunti": 0,
-   "schede nuove lette": 3
+   "schede nuove lette": 0
   },
   "siti dei locali": {
    "Il Tacco di Bacco – classica-lirica-sinfonica": {
@@ -69,39 +66,39 @@
     "secondi": 1
    },
    "Il Tacco di Bacco – spettacoli": {
-    "sul_sito": 24,
+    "sul_sito": 22,
     "in_guida": 0,
     "aggiunti": 0,
     "esito": "ok",
     "secondi": 3
    },
    "Il Tacco di Bacco – concerti": {
-    "sul_sito": 44,
+    "sul_sito": 40,
     "in_guida": 0,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 6
+    "secondi": 4
    },
    "Cantieri Teatrali Koreja": {
     "sul_sito": 8,
     "in_guida": 8,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 4
+    "secondi": 3
    },
    "Officine Cantelmo": {
-    "sul_sito": 17,
+    "sul_sito": 14,
     "in_guida": 15,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 26
+    "secondi": 2
    },
    "Il Tacco di Bacco – nightlife": {
-    "sul_sito": 8,
+    "sul_sito": 7,
     "in_guida": 0,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 6
+    "secondi": 5
    },
    "Il Tacco di Bacco – jazz": {
     "sul_sito": 1,
@@ -115,7 +112,7 @@
     "in_guida": 0,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 9
+    "secondi": 8
    },
    "Il Tacco di Bacco – musical": {
     "sul_sito": 1,
@@ -125,18 +122,18 @@
     "secondi": 9
    },
    "Xceed – serate e club": {
-    "sul_sito": 6,
+    "sul_sito": 3,
     "in_guida": 0,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 10
+    "secondi": 3
    },
    "Giornale – lecceprima.it": {
-    "sul_sito": 11,
+    "sul_sito": 7,
     "in_guida": 0,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 20
+    "secondi": 11
    },
    "Oooh.events – biglietteria": {
     "sul_sito": 0,
@@ -146,11 +143,11 @@
     "secondi": 0
    },
    "Puglia Culture – circuito della Puglia": {
-    "sul_sito": 54,
+    "sul_sito": 0,
     "in_guida": 0,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 153
+    "secondi": 131
    },
    "Camerata Musicale Salentina – stagione": {
     "sul_sito": 11,
@@ -164,22 +161,22 @@
     "in_guida": 0,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 6
+    "secondi": 4
    },
    "Teatro Politeama Greco – in programmazione": {
     "sul_sito": 9,
     "in_guida": 21,
-    "aggiunti": 7,
+    "aggiunti": 1,
     "esito": "ok",
     "secondi": 2
    }
   }
  },
- "errori": [],
+ "errori": [
+  "https://www.visitromagna.it/sitemap-eventi.xml: <urlopen error timed out>"
+ ],
  "non_spettacoli": [
-  "Il Tacco di Bacco – concerti: Emanuela Gabrieli & Chora-Trad (genere non riconoscibile)",
   "Il Tacco di Bacco – concerti: Il Cammino Celeste (genere non riconoscibile)",
-  "Il Tacco di Bacco – concerti: Maria Mazzotta (genere non riconoscibile)",
   "Il Tacco di Bacco – concerti: Brancaleone Project (genere non riconoscibile)",
   "Il Tacco di Bacco – concerti: Pallida Cavtat, Mayakovskij e Agit (genere non riconoscibile)",
   "Il Tacco di Bacco – concerti: Francesco D’Orazio (genere non riconoscibile)",
@@ -201,14 +198,14 @@
   "Camerata Musicale Salentina – stagione: Messa da Requiem di G. Verdi (non è uno spettacolo)"
  ],
  "memoria_pagine": {
-  "rete": 27,
-  "memoria": 98,
+  "rete": 4,
+  "memoria": 108,
   "salvagente": 0
  },
  "link_ticketone": 1,
  "dai_cartelloni": 0,
  "scartate": [],
- "data": "2026-12-26T23:37",
- "eventi_totali": 175,
+ "data": "2026-12-28T07:34",
+ "eventi_totali": 164,
  "mostre_totali": 12
 }

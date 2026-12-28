@@ -1,11 +1,6 @@
 {
  "aggiunti": [
-  "2027-01-29 Sarto per signora – Teatro della Rosa (Stagioni lette in chat)",
-  "2027-02-15 Il sindaco pescatore – Teatro della Rosa (Stagioni lette in chat)",
-  "2027-03-07 Basta un filo di rossetto – Teatro della Rosa (Stagioni lette in chat)",
-  "2027-03-20 Good luck – Teatro della Rosa (Stagioni lette in chat)",
-  "2027-04-03 Marilyn: oltre il sorriso – Teatro della Rosa (Stagioni lette in chat)",
-  "2027-04-11 Ti ho sposato per allegria – Teatro della Rosa (Stagioni lette in chat)"
+  "mostra 2026-09-07 (Yours) in the undoing. – mudaC"
  ],
  "link_biglietti": 0,
  "fonti": {
@@ -17,12 +12,12 @@
   },
   "Ticketmaster": "manca la chiave TICKETMASTER_KEY",
   "arte.it": {
-   "letti": 457,
+   "letti": 460,
    "aggiunti": 0,
    "scartate": {
-    "fuori perimetro": 457
+    "fuori perimetro": 460
    },
-   "pagine nazionali (tutta Italia)": 457
+   "pagine nazionali (tutta Italia)": 460
   },
   "Citynews – mostre": {
    "letti": 0,
@@ -41,7 +36,10 @@
    "aggiunti": 0
   },
   "mic": {
-   "nota": "modulo non letto o regione regione-toscana assente"
+   "regione": "regione-toscana",
+   "risultati": 0,
+   "schede della provincia": 0,
+   "aggiunti": 0
   },
   "siti dei musei": {
    "musei": 1,
@@ -51,11 +49,11 @@
   "visitromagna": {
    "letti": 0,
    "aggiunti": 0,
-   "schede nuove lette": 4
+   "schede nuove lette": 0
   },
   "siti dei locali": {
    "Mentelocale – agenda della provincia": {
-    "sul_sito": 28,
+    "sul_sito": 27,
     "in_guida": 0,
     "aggiunti": 0,
     "esito": "ok",
@@ -69,24 +67,32 @@
     "secondi": 0
    },
    "Stagioni lette in chat": {
-    "sul_sito": 31,
-    "in_guida": 0,
-    "aggiunti": 6,
-    "esito": "ok",
-    "secondi": 2
-   },
-   "Mentelocale – schede degli ultimi mesi": {
-    "sul_sito": 28,
+    "sul_sito": 30,
     "in_guida": 0,
     "aggiunti": 0,
     "esito": "ok",
+    "secondi": 3
+   },
+   "Comune di Carrara – agenda": {
+    "sul_sito": 1,
+    "in_guida": 0,
+    "aggiunti": 1,
+    "esito": "ok",
     "secondi": 5
+   },
+   "Mentelocale – schede degli ultimi mesi": {
+    "sul_sito": 27,
+    "in_guida": 0,
+    "aggiunti": 0,
+    "esito": "ok",
+    "secondi": 3
    }
   }
  },
- "errori": [],
+ "errori": [
+  "https://www.visitromagna.it/sitemap-eventi.xml: <urlopen error timed out>"
+ ],
  "non_spettacoli": [
-  "Mentelocale – agenda della provincia: Charm City Singers International (genere non riconoscibile)",
   "Mentelocale – agenda della provincia: Nord-Ost (genere non riconoscibile)",
   "Mentelocale – agenda della provincia: Dopo la prova, di e con Gabriele Lavia dal testo di Ingmar Bergman (genere non riconoscibile)",
   "Mentelocale – agenda della provincia: Ruoli Secondari (genere non riconoscibile)",
@@ -101,7 +107,6 @@
   "Mentelocale – agenda della provincia: L'uomo, la bestia e la virtù (genere non riconoscibile)",
   "Mentelocale – agenda della provincia: Iliade Open Mic (genere non riconoscibile)",
   "Mentelocale – agenda della provincia: Capitol'ho (genere non riconoscibile)",
-  "Mentelocale – schede degli ultimi mesi: Charm City Singers International (genere non riconoscibile)",
   "Mentelocale – schede degli ultimi mesi: Nord-Ost (genere non riconoscibile)",
   "Mentelocale – schede degli ultimi mesi: Dopo la prova, di e con Gabriele Lavia dal testo di Ingmar Bergman (genere non riconoscibile)",
   "Mentelocale – schede degli ultimi mesi: Ruoli Secondari (genere non riconoscibile)",
@@ -118,14 +123,14 @@
   "Mentelocale – schede degli ultimi mesi: Capitol'ho (genere non riconoscibile)"
  ],
  "memoria_pagine": {
-  "rete": 1,
+  "rete": 2,
   "memoria": 79,
   "salvagente": 0
  },
  "link_ticketone": 0,
  "dai_cartelloni": 0,
  "scartate": [],
- "data": "2026-12-26T19:11",
- "eventi_totali": 41,
- "mostre_totali": 2
+ "data": "2026-12-28T08:07",
+ "eventi_totali": 42,
+ "mostre_totali": 3
 }
