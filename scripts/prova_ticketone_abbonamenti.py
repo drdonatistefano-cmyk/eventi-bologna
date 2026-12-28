@@ -1,8 +1,9 @@
 """Prova (8/12/2026) di scripts/ticketone_abbina.py: abbonamenti, card e carnet non entrano come spettacoli; gli apostrofi
 tolti da TicketOne nei luoghi tornano («Teatro dellOpera di Roma» → «Teatro dell'Opera di Roma»)."""
 import os, re, sys
-src = open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "ticketone_abbina.py"), encoding="utf-8").read()
-ns = {"re": re}; exec(src[src.index("NON_SPETTACOLO = "):src.index("nuovi = []")], ns)
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import ticketone_date as TD   # 27/12/2026: la regola sta qui
+ns = {"NON_SPETTACOLO": TD.NON_SPETTACOLO, "apostrofo": getattr(TD, "apostrofo", None) or TD.nome_sala}
 D = []
 for t in ["Brancaccio Card - Stagione 2026-27", "Sala Umberto - Abbonamenti Stagione 26-27", "Abbonamenti e Card Teatro Ghione", "Carnet 5 spettacoli"]:
     if not ns["NON_SPETTACOLO"].search(t): D.append(f"non escluso: {t}")

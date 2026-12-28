@@ -17,10 +17,10 @@ testo = [str(p.get("run", "")) for p in passi]
 i_punto = next(i for i, t in enumerate(testo) if "indirizzi_dal_punto.py" in t)
 i_prov = next(i for i, t in enumerate(testo) if "indirizzi_luoghi.py" in t)
 assert i_punto < i_prov, "l'indirizzo dal punto deve venire prima di Overpass"
-assert any("git push" in testo[j] for j in range(i_punto + 1, i_prov)), "si salva subito dopo l'indirizzo dal punto"
-assert all(p.get("if") == "always()" for p in passi if "git push" in str(p.get("run", ""))), "i salvataggi valgono anche se un passo si ferma"
+assert any("spingi.sh" in testo[j] for j in range(i_punto + 1, i_prov)), "si salva subito dopo l'indirizzo dal punto"
+assert all(p.get("if") == "always()" for p in passi if "spingi.sh" in str(p.get("run", ""))), "i salvataggi valgono anche se un passo si ferma"
 assert passi[i_punto].get("timeout-minutes") and passi[i_prov].get("timeout-minutes"), "ogni passo lungo ha un tempo massimo"
 # 18/12/2026: «Salva 2» del 17/12 non ha salvato («cannot pull with rebase: You have unstaged changes»): file di Overpass
 # cambiati ma non aggiunti; il pull deve mettere da parte e riprendere le modifiche non salvate
-assert all("--autostash" in str(p.get("run", "")) for p in passi if "git push" in str(p.get("run", ""))), "il pull dei salvataggi usa --autostash"
+assert "--autostash" in open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "spingi.sh"), encoding="utf-8").read(), "il pull dei salvataggi usa --autostash"
 print("prova_indirizzi_dal_punto: riuscita")

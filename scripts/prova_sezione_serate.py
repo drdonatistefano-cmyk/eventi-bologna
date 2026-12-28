@@ -48,12 +48,14 @@ try:
               return {z:z.length,doppie:z.filter(i=>altri.has(i)).length,titoli:(d.z||[]).map(x=>x.titolo+' @ '+x.luogo),
                 tab:[...document.querySelectorAll('[role=tab]')].some(b=>/Serate/.test(b.textContent))}}""", nome)
         r = apri("taranto", "Taranto")
-        prova(f"Taranto: tasto «Serate» con la cena con delitto ({r['titoli']})", r["tab"] and any("Quattroventi" in t for t in r["titoli"]))
+        viva = r["z"] > 0   # 28/12/2026: la cena con delitto è passata: senza serate future il tasto non deve esserci
+        if not viva: prova("Taranto: senza serate future il tasto «Serate» non c'è", not r["tab"])
+        else: prova(f"Taranto: tasto «Serate» con la cena con delitto ({r['titoli']})", r["tab"] and any("Quattroventi" in t for t in r["titoli"]))
         prova("Taranto: la serata non compare anche fra spettacoli o club", r["doppie"] == 0)
         err = []; pg.on("pageerror", lambda e: err.append(str(e)))
-        pg.evaluate("""()=>{const b=[...document.querySelectorAll('[role=tab]')].find(b=>/Serate/.test(b.textContent));b.click()}""")
+        pg.evaluate("""()=>{const b=[...document.querySelectorAll('[role=tab]')].find(b=>/Serate/.test(b.textContent));if(b)b.click()}""")
         pg.wait_for_timeout(1500)
-        prova(f"Taranto: aprendo «Serate» si vedono la scheda e i filtri, senza errori ({err[:1]})",
+        if viva: prova(f"Taranto: aprendo «Serate» si vedono la scheda e i filtri, senza errori ({err[:1]})",
               pg.locator(".voce h4").count() > 0 and not err and "Tipo di serata" in pg.evaluate("()=>document.body.innerHTML"))
         r = apri("rimini", "Rimini")
         prova(f"Rimini: il karaoke dei club resta nei Club, niente tasto «Serate» ({r['z']} serate)", r["z"] == 0 and not r["tab"])
