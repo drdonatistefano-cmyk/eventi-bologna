@@ -54,7 +54,7 @@ ok(ev[3]["biglietti"].endswith("y-999/"), "prodotto che l'elenco non ha: non si 
 a = open(os.path.join(RADICE, "scripts/aggiorna.py"), encoding="utf-8").read()
 ok("_RA.tipo_link_biglietti" in a, "aggiorna.py applica la regola")
 s = open(os.path.join(RADICE, "scorri/index.html"), encoding="utf-8").read()
-ok(__import__("re").search(r'x\.haBigl===false\?"Info":x\.bigliettiTipo==="Biglietteria"\?.{0,30}Biglietteria.{0,8}:"Biglietti"', s), "pagina: Info senza link di vendita, Biglietteria per i link generici")
+ok(__import__("re").search(r'x\.haBigl===false\?"Informazioni":x\.bigliettiTipo==="Biglietteria"\?.{0,30}Biglietteria.{0,8}:"Biglietti"', s), "pagina: Info senza link di vendita, Biglietteria per i link generici")
 # 27/12/2026: --fonti prova la pagina «Informazioni» solo di chi non ha i biglietti
 import controlla_biglietti as _CB
 ok(_CB.indirizzo({"biglietti": "https://b.it/1", "fonte": "https://f.it/1"}) == "https://b.it/1" and _CB.indirizzo({"biglietti": "https://b.it/1", "fonte": "https://f.it/1"}, True) == ""
