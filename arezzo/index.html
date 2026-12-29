@@ -139,6 +139,7 @@ body.compatto #vista:has(>.pagina:not(.luogo-pag))>.avvia{transform:none}
 .nota{display:inline-block;font-size:12px;font-weight:700;margin-top:8px;background:rgba(255,255,255,.18);padding:3px 8px;border-radius:6px}
 .orari{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
 .orari span{font-size:13px;font-weight:700;background:#fff;color:var(--ink);padding:3px 8px;border-radius:6px}
+@media (max-width:700px){.rotaia .lunga{font-style:normal;font-size:.87em;letter-spacing:-.03em}}.rotaia .lunga{font-style:normal}
 .rotaia{position:absolute;right:8px;bottom:24px;z-index:3;display:flex;flex-direction:column;gap:14px;align-items:center}
 .tasto{display:flex;flex-direction:column;align-items:center;gap:3px;color:#fff;font-size:11.5px;font-weight:650;text-decoration:none}
 .tasto .icona{width:48px;height:48px;border-radius:50%;background:rgba(255,255,255,.16);backdrop-filter:blur(8px);display:flex;align-items:center;justify-content:center;transition:transform .15s}
@@ -1310,6 +1311,7 @@ var GI=[[/tutti/i,'M4 4h6v6H4zM14 4h6v6h-6zM4 14h6v6H4zM14 14h6v6h-6z'],
 [/^hip ?hop|^rap|urban/i,'M5 12a7 7 0 0 1 14 0v1.500H5zM19 13.500l3 1.500M12 5V3.500M5 13.500c4 2 10 2 14 0'],
 [/^revival|anni /i,'M3 6h18v12H3zM8 10.500a1.500 1.500 0 1 0 0 3 1.500 1.500 0 0 0 0-3zM16 10.500a1.500 1.500 0 1 0 0 3 1.500 1.500 0 0 0 0-3zM8 18l1.500-2.500h5L16 18'],
 [/^capodanno/i,'M12 3v4M12 13v8M5 6l2.500 2.500M19 6l-2.500 2.500M3.500 12H7M17 12h3.500M7.500 15.500 6 17M16.500 15.500 18 17M12 10h.01'],
+[/^live/i,'M9.500 13.500 4 20M14.500 3a5.500 5.500 0 0 0-5 7.800l3.700 3.700A5.500 5.500 0 1 0 14.500 3zM10 9l5.500 5.500M19 19h.01M16.500 21h5'],
 [/^queer/i,'M12 20s-7-4.400-7-9.500A4 4 0 0 1 12 8a4 4 0 0 1 7 2.500C19 15.600 12 20 12 20z'],
 [/^balli$/i,'M10 5a2 2 0 1 0 0-4 2 2 0 0 0 0 4zM10 7v6l-4 8M10 13l5 3 1 5M10 9l5 1 4-3M10 9 6 12'],
 [/^day party/i,'M12 8a4 4 0 1 0 0 8 4 4 0 0 0 0-8zM12 2.500v2M12 19.500v2M2.500 12h2M19.500 12h2M5.300 5.300l1.400 1.400M17.300 17.300l1.400 1.400M18.700 5.300l-1.400 1.400M6.700 17.300l-1.400 1.400'],
@@ -1545,7 +1547,7 @@ el.innerHTML='<div class="sfondo" style="background:'+sfondo(c)+'"></div>'+ARCHI
 '<button class="tasto suMappa" aria-label="Sulla mappa"><span class="icona">'+IC.mappa+'</span><span>Mappa</span></button>'+
 (x.scheda?'<a class="tasto" href="'+esc(x.scheda)+'" target="_blank" rel="noopener"><span class="icona ii">i</span><span>Scheda</span></a>':"")+
 '<button class="tasto calendario" aria-label="Nel calendario"><span class="icona">'+IC.cal+'</span><span>Agenda</span></button>'+
-(x.link&&!gruppo?'<a class="tasto" href="'+esc(x.link)+'" target="_blank" rel="noopener"><span class="icona">'+IC.biglietti+'</span><span>'+(x.haBigl===false?"Info":x.bigliettiTipo==="Biglietteria"?"Biglietteria":"Biglietti")+'</span></a>':"")+
+(x.link&&!gruppo?'<a class="tasto" href="'+esc(x.link)+'" target="_blank" rel="noopener"><span class="icona">'+IC.biglietti+'</span><span>'+(x.haBigl===false?"Info":x.bigliettiTipo==="Biglietteria"?'<i class="lunga">Biglietteria</i>':"Biglietti")+'</span></a>':"")+
 '</div><div class="barra"><i></i></div>';
 return el;
 }

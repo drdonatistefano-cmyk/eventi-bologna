@@ -6,6 +6,7 @@ import subprocess
 import sys
 import tempfile
 
+os.environ.pop("GITHUB_REF_NAME", None)   # 29/12/2026: su GitHub, da un ramo di prova, salva.sh salverebbe sul nome di quel ramo
 QUI = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
 
