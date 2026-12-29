@@ -71,6 +71,8 @@ def dito(b, nome, w, h, tocco):
     g.locator(".achPo button").first.click(); g.wait_for_timeout(150); misura("dove"); g.locator(".achR button", has_text="Vicino a me").click(); g.wait_for_selector(".achG button", timeout=40000)
     ok("Vicino a te" in g.inner_text(".achPo"), f"{nome}: la zona non cambia"); g.click(".achG [data-k=musica]"); g.wait_for_selector(".achY", timeout=40000); misura("proposte")
     ok(" km" in g.inner_text(".achB"), f"{nome}: manca la distanza")
+    ok(g.evaluate("()=>[...document.querySelectorAll('.achZ button,.achZ label')].every(b=>b.querySelector('svg path')&&b.querySelector('svg path').getAttribute('d').length>25)"), f"{nome}: una scelta è senza la sua icona")
+    if w >= 760: ok(g.evaluate("()=>{const p=document.querySelector('.achP').getBoundingClientRect();return [...document.querySelectorAll('.achZ>*')].every(b=>{const r=b.getBoundingClientRect();return r.left>=p.left&&r.right<=p.right})}"), f"{nome}: sul computer una scelta è tagliata a lato")
     g.locator(".achZ [data-f=qsempre]").click(); g.wait_for_timeout(300); n0 = int(g.inner_text(".achZ [data-f=qsempre] small")); j = g.locator(".achZ [data-f=sjazz]"); nj = int(j.locator("small").inner_text()); j.click(); g.wait_for_timeout(300)
     ok(int(g.inner_text(".achZ [data-f=qsempre] small")) == nj < n0, f"{nome}: il numero del genere non torna"); misura("genere")
     ok(g.evaluate("document.activeElement.dataset.f") == "sjazz", f"{nome}: dopo il tocco si perde il segno"); g.locator(".achZ [data-f=s]").click(); g.wait_for_timeout(300)
@@ -114,6 +116,12 @@ def main():
                 r = g.evaluate(GIRO, [nome]); MISURE[0] += r["n"]; DIFETTI.extend(r["out"])
                 if r["n"] == 0: DIFETTI.append(f"{nome}: nessuna proposta")
                 if "--tutte" in sys.argv: print(nome, r["n"], flush=True)
+            # i generi (anche i club) hanno un disegno, non il pallino di riserva
+            apri(g, "milano/"); senza = []
+            for k in ("musica", "teatro", "ballare", "arte", "cinema"):
+                g.click(f".achG [data-k={k}]"); g.wait_for_selector(".achZ [data-f=qsempre]"); g.click(".achZ [data-f=qsempre]"); g.wait_for_timeout(200)
+                senza += g.evaluate("()=>[...document.querySelectorAll('.achZ [data-f^=s]')].filter(b=>/^M12 8a4 4 0 1 0 0 8/.test(b.querySelector('path').getAttribute('d'))&&b.querySelector('path').getAttribute('d').length<45).map(b=>b.textContent)"); g.click(".achI button"); g.wait_for_selector(".achG button")
+            ok(not senza, f"generi senza icona: {senza}")
             apri(g, "isernia/"); frase(g, "Picasso"); ok(g.locator(".achY").count() > 0 and "Tutta Italia" in g.inner_text(".achPo"), "Picasso da Isernia non si cerca in tutta Italia")
             apri(g, "isernia/"); frase(g, "zzqwx inesistente"); ok("Non ho trovato niente" in g.inner_text(".achB"), "una parola inesistente dovrebbe dirlo")
             apri(g, "isernia/"); frase(g, "ridere domani a Isernia"); t = g.inner_text(".achB"); ok("Ho " in t or "Ce ne sono" in t or "C'è questo" in t, "quando c'è poco non spiega come ha allargato")

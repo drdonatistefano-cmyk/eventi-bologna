@@ -1489,6 +1489,18 @@ function disegnaSezioni(){
 
 var FILTRI_PAR=(new URLSearchParams(location.search).get("filtri")||"").toLowerCase(),MODO_FILTRI=FILTRI_PAR||"airbnb";
 var GI=[[/tutti/i,'M4 4h6v6H4zM14 4h6v6h-6zM4 14h6v6H4zM14 14h6v6h-6z'],
+ /* 29/12/2026 (Stefano: «voglio delle icone stilose»): anche i generi dei club, che avevano solo un pallino */
+ [/^techno/i,'M3 12h2l2-6 3 13 3-16 3 14 2-5h3'],
+ [/^house/i,'M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18zM12 9.500a2.500 2.500 0 1 0 0 5 2.500 2.500 0 0 0 0-5zM6.500 12A5.500 5.500 0 0 1 12 6.500'],
+ [/^bass$|drum/i,'M6 3h12v18H6zM12 11a4 4 0 1 0 0 8 4 4 0 0 0 0-8zM12 6.500h.01M12 15h.01'],
+ [/^hip ?hop|^rap|urban/i,'M5 12a7 7 0 0 1 14 0v1.500H5zM19 13.500l3 1.500M12 5V3.500M5 13.500c4 2 10 2 14 0'],
+ [/^revival|anni /i,'M3 6h18v12H3zM8 10.500a1.500 1.500 0 1 0 0 3 1.500 1.500 0 0 0 0-3zM16 10.500a1.500 1.500 0 1 0 0 3 1.500 1.500 0 0 0 0-3zM8 18l1.500-2.500h5L16 18'],
+ [/^capodanno/i,'M12 3v4M12 13v8M5 6l2.500 2.500M19 6l-2.500 2.500M3.500 12H7M17 12h3.500M7.500 15.500 6 17M16.500 15.500 18 17M12 10h.01'],
+ [/^queer/i,'M12 20s-7-4.400-7-9.500A4 4 0 0 1 12 8a4 4 0 0 1 7 2.500C19 15.600 12 20 12 20z'],
+ [/^balli$/i,'M10 5a2 2 0 1 0 0-4 2 2 0 0 0 0 4zM10 7v6l-4 8M10 13l5 3 1 5M10 9l5 1 4-3M10 9 6 12'],
+ [/^day party/i,'M12 8a4 4 0 1 0 0 8 4 4 0 0 0 0-8zM12 2.500v2M12 19.500v2M2.500 12h2M19.500 12h2M5.300 5.300l1.400 1.400M17.300 17.300l1.400 1.400M18.700 5.300l-1.400 1.400M6.700 17.300l-1.400 1.400'],
+ [/^elettronica/i,'M5 21v-7M5 10V3M12 21v-9M12 8V3M19 21v-5M19 12V3M2.500 14h5M9.500 8h5M16.500 16h5'],
+ [/^indie/i,'M20 3l-7 7M18 3h3v3M13.500 10.500a4 4 0 0 0-5 .5c-1 1-2.500.500-3.700 1.700a4.500 4.500 0 0 0 6.400 6.400c1.200-1.200.700-2.700 1.700-3.700a4 4 0 0 0 .6-4.900zM9.500 14.500h.01'],
  [/drammatic/i,'M4 5h16v6a8 8 0 0 1-16 0zM9 15c1.5-1.5 4.5-1.5 6 0M9 9h.01M15 9h.01'],
  [/\bfamily\b|famigli/i,'M8 8a2.5 2.5 0 1 0 0-5 2.5 2.5 0 0 0 0 5zM16 9a2 2 0 1 0 0-4 2 2 0 0 0 0 4zM3 21v-5a5 5 0 0 1 10 0v5M12 21v-3.5a4 4 0 0 1 8 0V21'],   // 14/12/2026: i film «Family» (Salerno)
  [/animazion|cartoon/i,'M12 3l2.6 5.6 6 .7-4.5 4.1 1.2 6L12 16.5 6.7 19.4l1.2-6L3.4 9.3l6-.7z'],
@@ -1892,9 +1904,10 @@ function achVia(){if(window.ACH_CHIEDI)ACH_CHIEDI.chiudi()}
 function achApi(){return {esc:esc,piu:piu,oggi:oggi,spostaG:spostaG,weekend:function(){return [venerdi<oggi?oggi:venerdi,domenica]},adesso:oraAdesso,
   giorniFra:function(a,b){return Math.round((gD(b)-gD(a))/864e5)},oraDi:oraDi,cercaIn:corrispondeQ,D:function(){return D},SEZ:SEZ,CITTA:CITTA,SIGLA:SIGLA,stato:stato,
   prepara:prepara,completo:completo,serve:serve,coord:function(){return COORD},coordinate:coordinate,provDi:function(x){return window.PM_PROVDI?PM_PROVDI(x):null},
-  capo:function(c){return capo(c).split("-")[0]},colore:function(x){return (x.sez==="c"&&colFilm(x))||col(x.genere,x.sez)},eSalvato:eSalvato,alterna:alterna,contaSalvati:contaSalvati,track:track,
+  iconaF:iconaFiltro,coloreF:coloreFiltro,capo:function(c){return capo(c).split("-")[0]},colore:function(x){return (x.sez==="c"&&colFilm(x))||col(x.genere,x.sez)},eSalvato:eSalvato,alterna:alterna,contaSalvati:contaSalvati,track:track,
   sigillo:document.querySelector(".marchio .sig").outerHTML,chiuso:function(){stato.periodoAch=null},
-  apriSchede:function(prov,lista,i,periodo){stato.periodoAch=periodo;if(stato.citta!==prov||stato.vista!=="elenco"){if(stato.citta!==prov)stato.f={};stato.citta=prov;stato.vista="elenco";stato.q="";tutto()}vistaScorri(lista,i)}}}
+  apriSchede:function(prov,lista,i,periodo){stato.periodoAch=periodo;if(stato.citta!==prov||stato.vista!=="elenco"){if(stato.citta!==prov)stato.f={};stato.citta=prov;if(PAG&&SU_WEB)try{history.replaceState(null,"",urlCitta(prov))}catch(e){/* muto: resta l'indirizzo di prima */}   /* 29/12/2026: l'indirizzo diceva «napoli» con la guida su Bologna */
+    stato.vista="elenco";stato.q="";tutto()}vistaScorri(lista,i)}}}
 function apriAch(){var b=document.getElementById("chiediAch");
   if(window.ACH_CHIEDI)return ACH_CHIEDI.apri(achApi());
   if(b)b.setAttribute("aria-busy","true");

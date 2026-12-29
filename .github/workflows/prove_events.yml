@@ -1,0 +1,68 @@
+name: Prove di Events
+# 29/12/2026 (Stefano: «risolvi e tieni monitorato che tutto sia perfetto»): ogni giorno, sul sito com'è adesso, tutte le prove
+# (scripts/prova_*.py): dati, cinema, filtri, schede, «Chiedi ad Ach», telefono e computer. Prima ne giravano 3 su 176.
+# Repository pubblico: gratis. Non cambia nulla; se una prova cade due volte di fila scrive un allarme (scripts/allarme.sh), che
+# le chat leggono all'avvio. Parte anche quando si cambiano pagina o programmi, su qualunque ramo (lì senza allarme).
+on:
+  schedule:
+    - cron: "11 6 * * *"     # dopo il cinema della mattina
+    - cron: "41 17 * * *"    # dopo i giri del pomeriggio
+  workflow_dispatch:
+  push:
+    paths: ["scorri/**", "scripts/**", ".github/workflows/prove_events.yml"]
+permissions:
+  contents: write
+concurrency:
+  group: prove-events-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  prove:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    strategy:
+      fail-fast: false
+      matrix:
+        gruppo: [1, 2, 3, 4, 5, 6]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - uses: actions/setup-node@v4
+        with: { node-version: "22" }
+      - run: pip install -q requests pyyaml pillow beautifulsoup4 lxml playwright && python3 -m playwright install --with-deps chromium >/dev/null
+      - name: Prove
+        env:
+          TZ: Europe/Rome
+          GH_TOKEN: ${{ github.token }}
+        run: python3 scripts/prove_tutte.py --gruppo ${{ matrix.gruppo }}/6 --esito esito-${{ matrix.gruppo }}.json
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: esito-${{ matrix.gruppo }}
+          path: esito-${{ matrix.gruppo }}.json
+          if-no-files-found: ignore
+  allarme:
+    needs: prove
+    if: always() && github.ref == 'refs/heads/main' && needs.prove.result != 'cancelled'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with: { sparse-checkout: scripts }
+      - uses: actions/download-artifact@v4
+        with: { path: esiti, merge-multiple: true }
+      - name: Allarme se qualcosa cade
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          python3 - > /tmp/testo.txt <<'P'
+          import glob, json
+          f = sorted(glob.glob("esiti/esito-*.json")); d = [json.load(open(x)) for x in f]; c = [z for x in d for z in x["cadute"]]
+          p = []
+          if len(f) < 6: p.append(f"{6 - len(f)} gruppi di prove su 6 non sono finiti")
+          if c: p.append(f"{len(c)} prove cadute: " + "; ".join(f"{z['prova']} ({z['dice'][:160]})" for z in c[:8]))
+          print(". ".join(p).replace("\n", " "))
+          P
+          cat /tmp/testo.txt
+          [ -s /tmp/testo.txt ] && [ -n "$(tr -d '[:space:]' < /tmp/testo.txt)" ] || { echo "tutte le prove riuscite"; exit 0; }
+          bash scripts/allarme.sh "Events: prove cadute sul sito" "$(cat /tmp/testo.txt)"

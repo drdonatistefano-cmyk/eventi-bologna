@@ -27,6 +27,20 @@ with tempfile.TemporaryDirectory() as t:
     json.dump(d, open(a, "w")); subprocess.run([sys.executable, os.path.join(R, "scripts", "cinema.py"), a, b], capture_output=True)
     o = open(b).read()
     if ieri in o: err.append("cinema.py ha lasciato un giorno passato")
+# 2 ter (29/12/2026): orari rimasti da un giorno passato (sala non riletta) non diventano «Oggi»; quelli senza data prendono il giorno del file
+d["sale"][0]["film"] = [{"titolo": "Vecchio", "orari": ["15:40"], "giorni": {ieri: ["15:40"]}}, {"titolo": "Senza data", "orari": ["21:00"]}]
+with tempfile.TemporaryDirectory() as t:
+    a, b = os.path.join(t, "c.json"), os.path.join(t, "c.js")
+    json.dump(d, open(a, "w")); subprocess.run([sys.executable, os.path.join(R, "scripts", "cinema.py"), a, b], capture_output=True)
+    o = open(b).read()
+    if "Vecchio" in o: err.append("cinema.py pubblica un film con gli orari di giorni fa")
+    if f'"{oggi_v}":["21:00"]' not in o: err.append("cinema.py non scrive il giorno agli orari senza data")
+# nei file pubblicati ogni orario ha la sua data, in tutte le province
+import glob
+for p in [os.path.join(R, "cinema.js")] + glob.glob(os.path.join(R, "*", "cinema.js")):
+    x = open(p, encoding="utf-8").read(); x = json.JSONDecoder().raw_decode(x[x.index("{"):])[0]
+    nudi = [m["titolo"] for s in x.get("sale", []) for m in s.get("film") or [] if m.get("orari") and not m.get("giorni")]
+    if nudi: err.append(f"{os.path.relpath(p, R)}: {len(nudi)} film con orari senza giorno: {nudi[:3]}")
 # 2 bis (24/12/2026). una fonte della settimana che non risponde non svuota le sue sale, e si riprova prima di arrendersi
 ten = C.tieni_futuri([{"titolo": "Vecchio", "orari": ["18:00"], "giorni": {"2026-12-19": ["18:00"]}},
                       {"titolo": "Domani", "orari": [], "giorni": {"2026-12-19": ["18:00"], "2026-12-21": ["20:30"]}},

@@ -36,6 +36,10 @@ for s in d.get("sale", []):
         bad = [x for x in o if not re.match(r"^\d{1,2}:\d{2}$", x)]
         if bad: ERR.append(f"{n} / {f.get('titolo')}: orari non validi {bad}")
         f["orari"] = sorted(set(x for x in o if x not in bad), key=lambda x: (int(x.split(':')[0]), x))
+        # 29/12/2026: 324 film di sale non rilette da giorni avevano «giorni» solo passati (Oceania 2 a Castiglione dei Pepoli: 6/12) e
+        # «orari» di quell'ultimo giorno: tolto il giorno passato restavano gli orari soli e la guida li dava per «Oggi». Se i
+        # giorni ci sono ma nessuno arriva al giorno degli orari, quegli orari sono vecchi
+        if isinstance(f.get("giorni"), dict) and f["giorni"] and max(f["giorni"]) < max(OGGI, d.get("giorno_orari", "")): f["orari"] = []; f["giorni"] = {}
         # 28/12/2026: 350 film avevano solo «orari», senza il giorno: dopo mezzanotte, fino al giro del mattino, risultavano «Oggi»
         # con gli orari di ieri. Gli orari sono quelli di «giorno_orari»: si scrive il giorno
         if f["orari"] and not f.get("giorni") and ISO.match(d.get("giorno_orari", "")): f["giorni"] = {d["giorno_orari"]: list(f["orari"])}
@@ -52,6 +56,8 @@ try:
     g = datetime.date.fromisoformat(d.get("giorno_orari", ""))
     if (datetime.date.today() - g).days > 7: AVV.append(f"orari vecchi di {(datetime.date.today()-g).days} giorni")
 except ValueError: pass
+# un film senza nemmeno un orario non si pubblica (resta in dati/cinema.json, il giro dopo lo rilegge)
+for s in d.get("sale", []): s["film"] = [f for f in s.get("film") or [] if f.get("orari") or f.get("giorni") or not isinstance(f.get("giorni"), dict)]
 con = [s for s in d.get("sale", []) if s.get("film")]
 print(f"{len(d.get('sale', []))} sale, {len(con)} con film, "
       f"{len({f['titolo'].lower() for s in con for f in s['film']})} film distinti")
