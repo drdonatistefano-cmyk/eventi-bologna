@@ -97,7 +97,7 @@
       ]
      },
      "versione": "",
-     "genere": "Drammatico",
+     "genere": "Drammatico, Commedia",
      "regia": "Ferzan Ozpetek",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/LE/6282",
      "paese": "Italia",
@@ -266,7 +266,7 @@
       ]
      },
      "versione": "",
-     "genere": "Drammatico",
+     "genere": "Drammatico, Commedia",
      "regia": "Ferzan Ozpetek",
      "biglietti": "https://www.multiplexteatrofasano.it/film/nella-gioia-e-nel-dolore/",
      "paese": "Italia",
@@ -389,17 +389,29 @@
     {
      "titolo": "Bentornati al Sud",
      "orari": [
+      "16:00",
+      "18:00",
       "19:30",
-      "21:45"
+      "20:00",
+      "21:45",
+      "22:00"
      ],
      "giorni": {
       "2026-12-29": [
+       "16:00",
+       "18:00",
        "19:30",
-       "21:45"
+       "20:00",
+       "21:45",
+       "22:00"
       ],
       "2026-12-30": [
+       "16:00",
+       "18:00",
        "19:30",
-       "21:45"
+       "20:00",
+       "21:45",
+       "22:00"
       ],
       "2026-12-31": [
        "19:30",
@@ -420,16 +432,25 @@
      "titolo": "Salute!",
      "orari": [
       "16:00",
-      "17:45"
+      "17:45",
+      "18:15",
+      "20:15",
+      "22:15"
      ],
      "giorni": {
       "2026-12-29": [
        "16:00",
-       "17:45"
+       "17:45",
+       "18:15",
+       "20:15",
+       "22:15"
       ],
       "2026-12-30": [
        "16:00",
-       "17:45"
+       "17:45",
+       "18:15",
+       "20:15",
+       "22:15"
       ],
       "2026-12-31": [
        "16:00",
@@ -445,6 +466,83 @@
      "anno": 2026,
      "scheda": "https://it.wikipedia.org/wiki/Salute%21_%28film%29",
      "paese": "Italia"
+    },
+    {
+     "titolo": "Avengers: Doomsday",
+     "orari": [
+      "18:00",
+      "21:00"
+     ],
+     "giorni": {
+      "2026-12-29": [
+       "18:00",
+       "21:00"
+      ],
+      "2026-12-30": [
+       "18:00",
+       "21:00"
+      ]
+     },
+     "versione": "",
+     "genere": "Azione, Avventura, Fantascienza",
+     "regia": "Anthony Russo e Joe Russo",
+     "biglietti": "https://www.multisalamaglie.it/",
+     "interpreti": "Robert Downey Jr., Pedro Pascal e Chris Hemsworth",
+     "anno": 2026,
+     "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday",
+     "paese": "Stati Uniti",
+     "durata": 150
+    },
+    {
+     "titolo": "Jumanji: Open World",
+     "orari": [
+      "15:45"
+     ],
+     "giorni": {
+      "2026-12-29": [
+       "15:45"
+      ],
+      "2026-12-30": [
+       "15:45"
+      ]
+     },
+     "versione": "",
+     "genere": "Azione, Avventura, Commedia, Fantastico",
+     "regia": "Jake Kasdan",
+     "biglietti": "https://www.multisalamaglie.it/",
+     "interpreti": "Dwayne Johnson, Karen Gillan e Jack Black",
+     "durata": 126,
+     "anno": 2026,
+     "scheda": "https://it.wikipedia.org/wiki/Jumanji%3A_Open_World",
+     "paese": "Stati Uniti"
+    },
+    {
+     "titolo": "Nella gioia e nel dolore",
+     "orari": [
+      "16:30",
+      "19:00",
+      "21:30"
+     ],
+     "giorni": {
+      "2026-12-29": [
+       "16:30",
+       "19:00",
+       "21:30"
+      ],
+      "2026-12-30": [
+       "16:30",
+       "19:00",
+       "21:30"
+      ]
+     },
+     "versione": "",
+     "genere": "Drammatico, Commedia",
+     "regia": "Ferzan Ozpetek",
+     "biglietti": "https://www.multisalamaglie.it/",
+     "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero",
+     "anno": 2026,
+     "paese": "Italia",
+     "durata": 136
     }
    ],
    "auto": true,
@@ -652,14 +750,16 @@
     {
      "titolo": "Avengers: Doomsday",
      "orari": [
-      "18:30"
+      "18:30",
+      "21:15"
      ],
      "giorni": {
       "2026-12-29": [
-       "18:30"
+       "18:30",
+       "21:15"
       ]
      },
-     "versione": "Versione originale",
+     "versione": "Versione originale (solo ore 18:30)",
      "genere": "Azione, Avventura, Fantascienza",
      "regia": "Anthony Russo e Joe Russo",
      "biglietti": "https://multisalamassimo.18tickets.it/film/179252",
@@ -668,6 +768,36 @@
      "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday",
      "paese": "Stati Uniti",
      "durata": 150
+    },
+    {
+     "titolo": "Bentornati al Sud",
+     "orari": [
+      "16:00",
+      "18:00",
+      "19:00",
+      "20:00",
+      "21:00",
+      "22:00"
+     ],
+     "giorni": {
+      "2026-12-29": [
+       "16:00",
+       "18:00",
+       "19:00",
+       "20:00",
+       "21:00",
+       "22:00"
+      ]
+     },
+     "versione": "",
+     "genere": "Commedia",
+     "regia": "Luca Miniero",
+     "biglietti": "https://multisalamassimo.18tickets.it/film/180671",
+     "interpreti": "Claudio Bisio, Valentina Lodovini e Alessandro Siani",
+     "anno": 2026,
+     "scheda": "https://it.wikipedia.org/wiki/Bentornati_al_Sud",
+     "paese": "Italia",
+     "durata": 103
     },
     {
      "titolo": "Jumanji: Open World",
@@ -688,6 +818,74 @@
      "anno": 2026,
      "scheda": "https://it.wikipedia.org/wiki/Jumanji%3A_Open_World",
      "paese": "Stati Uniti"
+    },
+    {
+     "titolo": "Nella gioia e nel dolore",
+     "orari": [
+      "16:30",
+      "19:00",
+      "21:30"
+     ],
+     "giorni": {
+      "2026-12-29": [
+       "16:30",
+       "19:00",
+       "21:30"
+      ]
+     },
+     "versione": "",
+     "genere": "Drammatico, Commedia",
+     "regia": "Ferzan Ozpetek",
+     "biglietti": "https://multisalamassimo.18tickets.it/film/174533",
+     "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero",
+     "anno": 2026,
+     "paese": "Italia",
+     "durata": 136
+    },
+    {
+     "titolo": "Rocky sono io",
+     "orari": [],
+     "giorni": {
+      "2026-12-31": [
+       "16:30",
+       "18:45"
+      ]
+     },
+     "versione": "",
+     "genere": "Drammatico, Biografico",
+     "regia": "Peter Farrelly",
+     "biglietti": "https://multisalamassimo.18tickets.it/film/182948",
+     "scheda": "https://it.wikipedia.org/wiki/Rocky_sono_io",
+     "interpreti": "Anthony Ippolito, Stephan James e AnnaSophia Robb",
+     "paese": "Stati Uniti",
+     "durata": 128,
+     "anno": 2026
+    },
+    {
+     "titolo": "Salute!",
+     "orari": [
+      "16:40",
+      "18:30",
+      "20:20",
+      "22:00"
+     ],
+     "giorni": {
+      "2026-12-29": [
+       "16:40",
+       "18:30",
+       "20:20",
+       "22:00"
+      ]
+     },
+     "versione": "",
+     "genere": "Commedia",
+     "regia": "Riccardo Milani",
+     "biglietti": "https://multisalamassimo.18tickets.it/film/180704",
+     "interpreti": "Antonio Albanese, Marina Confalone e Leo Gullotta",
+     "anno": 2026,
+     "scheda": "https://it.wikipedia.org/wiki/Salute%21_%28film%29",
+     "paese": "Italia",
+     "durata": 97
     },
     {
      "titolo": "Succederà questa notte",
@@ -970,6 +1168,28 @@
    "fonte": "https://movieplayer.it/cinema/moderno_620/",
    "cinemap": "https://www.cinemap.it/maglie/cinema/moderno-maglie",
    "film": [
+    {
+     "titolo": "Angry Birds 3 - Terremoto in famiglia",
+     "orari": [],
+     "giorni": {
+      "2027-01-01": [
+       "16:45"
+      ],
+      "2027-01-02": [
+       "16:45"
+      ],
+      "2027-01-03": [
+       "16:45"
+      ]
+     },
+     "versione": "",
+     "genere": "Commedia",
+     "regia": "John Rice",
+     "biglietti": "https://www.multisalamaglie.it/",
+     "scheda": "https://it.wikipedia.org/wiki/Angry_Birds_3_-_Terremoto_in_famiglia",
+     "paese": "Stati Uniti",
+     "anno": 2026
+    },
     {
      "titolo": "Avengers: Doomsday",
      "orari": [
@@ -1790,8 +2010,8 @@
      "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1001/HO00003845/58691",
      "anno": 2025,
      "paese": "Corea del sud",
-     "durata": 104,
-     "interpreti": "Kenneth Branagh, Oscar Isaac e Uma Thurman"
+     "durata": 103,
+     "interpreti": "Pierce Brosnan, Oscar Isaac, Kenneth Branagh e Uma Thurman"
     },
     {
      "titolo": "Jumanji: Open World",
@@ -1879,7 +2099,7 @@
       ]
      },
      "versione": "",
-     "genere": "Drammatico",
+     "genere": "Drammatico, Commedia",
      "regia": "Ferzan Ozpetek",
      "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1001/HO00003592/58637",
      "paese": "Italia",

@@ -1,6 +1,6 @@
 {
- "aggiornato": "2026-12-28",
- "giorno_orari": "2026-12-28",
+ "aggiornato": "2026-12-29",
+ "giorno_orari": "2026-12-29",
  "sale": [
   {
    "id": "c001",
@@ -18,9 +18,6 @@
       "21:00"
      ],
      "giorni": {
-      "2026-12-28": [
-       "21:00"
-      ],
       "2026-12-29": [
        "21:00"
       ]
@@ -42,10 +39,6 @@
       "21:00"
      ],
      "giorni": {
-      "2026-12-28": [
-       "17:00",
-       "21:00"
-      ],
       "2026-12-29": [
        "17:00",
        "21:00"
@@ -69,9 +62,6 @@
      "giorni": {
       "2026-12-29": [
        "17:00"
-      ],
-      "2026-12-28": [
-       "17:00"
       ]
      },
      "versione": "",
@@ -89,9 +79,6 @@
       "21:00"
      ],
      "giorni": {
-      "2026-12-28": [
-       "21:00"
-      ],
       "2026-12-29": [
        "21:00"
       ]
@@ -130,7 +117,6 @@
      "titolo": "Bentornati al Sud",
      "orari": [
       "16:10",
-      "18:30",
       "21:40"
      ],
      "versione": "",
@@ -140,9 +126,8 @@
      "durata": 103,
      "anno": 2026,
      "giorni": {
-      "2026-12-28": [
+      "2026-12-29": [
        "16:10",
-       "18:30",
        "21:40"
       ]
      },
@@ -153,7 +138,6 @@
      "titolo": "Salute!",
      "orari": [
       "16:00",
-      "18:00",
       "21:30"
      ],
      "versione": "",
@@ -163,50 +147,12 @@
      "durata": 97,
      "anno": 2026,
      "giorni": {
-      "2026-12-28": [
+      "2026-12-29": [
        "16:00",
-       "18:00",
        "21:30"
       ]
      },
      "scheda": "https://it.wikipedia.org/wiki/Salute%21_%28film%29",
-     "paese": "Italia"
-    },
-    {
-     "titolo": "Avengers: Doomsday",
-     "orari": [
-      "20:30"
-     ],
-     "versione": "",
-     "genere": "Azione, Avventura, Fantascienza",
-     "regia": "Anthony Russo e Joe Russo",
-     "interpreti": "Robert Downey Jr., Pedro Pascal e Chris Hemsworth",
-     "durata": 150,
-     "anno": 2026,
-     "giorni": {
-      "2026-12-28": [
-       "20:30"
-      ]
-     },
-     "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday",
-     "paese": "USA"
-    },
-    {
-     "titolo": "Nella gioia e nel dolore",
-     "orari": [
-      "16:00"
-     ],
-     "versione": "",
-     "genere": "Drammatico, Commedia",
-     "regia": "Ferzan Ozpetek",
-     "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero",
-     "durata": 136,
-     "anno": 2026,
-     "giorni": {
-      "2026-12-28": [
-       "16:00"
-      ]
-     },
      "paese": "Italia"
     }
    ],
@@ -229,16 +175,37 @@
    "mymovies": "https://www.mymovies.it/cinema/viterbo/montefiascone/5883/",
    "film": [
     {
+     "titolo": "Angry Birds 3 - Terremoto in famiglia",
+     "orari": [],
+     "giorni": {
+      "2027-01-01": [
+       "16:30",
+       "18:30"
+      ],
+      "2027-01-02": [
+       "16:00",
+       "18:00"
+      ],
+      "2027-01-03": [
+       "16:00",
+       "18:00"
+      ]
+     },
+     "versione": "",
+     "genere": "Commedia",
+     "regia": "John Rice",
+     "biglietti": "https://www.multisalagallery.it/",
+     "scheda": "https://it.wikipedia.org/wiki/Angry_Birds_3_-_Terremoto_in_famiglia",
+     "paese": "Stati Uniti",
+     "anno": 2026
+    },
+    {
      "titolo": "Avengers: Doomsday",
      "orari": [
       "17:00",
       "21:00"
      ],
      "giorni": {
-      "2026-12-28": [
-       "17:00",
-       "21:00"
-      ],
       "2026-12-29": [
        "17:00",
        "21:00"
@@ -246,6 +213,15 @@
       "2026-12-30": [
        "17:00",
        "21:00"
+      ],
+      "2027-01-01": [
+       "21:00"
+      ],
+      "2027-01-02": [
+       "21:00"
+      ],
+      "2027-01-03": [
+       "20:30"
       ]
      },
      "versione": "",
@@ -259,16 +235,39 @@
      "durata": 150
     },
     {
+     "titolo": "Bentornati al Sud",
+     "orari": [],
+     "giorni": {
+      "2027-01-01": [
+       "18:00",
+       "21:30"
+      ],
+      "2027-01-02": [
+       "16:00",
+       "22:00"
+      ],
+      "2027-01-03": [
+       "16:00",
+       "21:30"
+      ]
+     },
+     "versione": "",
+     "genere": "Commedia",
+     "regia": "Luca Miniero",
+     "biglietti": "https://www.multisalagallery.it/",
+     "scheda": "https://it.wikipedia.org/wiki/Bentornati_al_Sud",
+     "paese": "Italia",
+     "durata": 90,
+     "anno": 2026,
+     "interpreti": "Claudio Bisio, Valentina Lodovini e Alessandro Siani"
+    },
+    {
      "titolo": "Salute!",
      "orari": [
       "17:00",
       "21:00"
      ],
      "giorni": {
-      "2026-12-28": [
-       "17:00",
-       "21:00"
-      ],
       "2026-12-29": [
        "17:00",
        "21:00"
@@ -276,6 +275,18 @@
       "2026-12-30": [
        "17:00",
        "21:00"
+      ],
+      "2027-01-01": [
+       "16:00",
+       "19:50"
+      ],
+      "2027-01-02": [
+       "18:00",
+       "20:00"
+      ],
+      "2027-01-03": [
+       "18:00",
+       "20:00"
       ]
      },
      "versione": "",
@@ -315,10 +326,6 @@
       "21:10"
      ],
      "giorni": {
-      "2026-12-28": [
-       "17:45",
-       "21:10"
-      ],
       "2026-12-29": [
        "17:45",
        "21:10"
@@ -347,12 +354,6 @@
       "21:45"
      ],
      "giorni": {
-      "2026-12-28": [
-       "16:30",
-       "18:15",
-       "20:00",
-       "21:45"
-      ],
       "2026-12-29": [
        "16:30",
        "18:15",
@@ -382,9 +383,6 @@
       "21:15"
      ],
      "giorni": {
-      "2026-12-28": [
-       "21:15"
-      ],
       "2026-12-29": [
        "21:15"
       ],
@@ -409,10 +407,6 @@
       "21:30"
      ],
      "giorni": {
-      "2026-12-28": [
-       "16:00",
-       "21:30"
-      ],
       "2026-12-29": [
        "16:00",
        "21:30"
@@ -446,10 +440,6 @@
       "2026-12-30": [
        "16:15",
        "18:30"
-      ],
-      "2026-12-28": [
-       "16:15",
-       "18:30"
       ]
      },
      "versione": "",
@@ -469,11 +459,6 @@
       "19:45"
      ],
      "giorni": {
-      "2026-12-28": [
-       "16:10",
-       "18:10",
-       "19:45"
-      ],
       "2026-12-29": [
        "16:10",
        "18:10",
@@ -554,7 +539,12 @@
       "21:30"
      ],
      "giorni": {
-      "2026-12-28": [
+      "2026-12-29": [
+       "15:30",
+       "18:30",
+       "21:30"
+      ],
+      "2026-12-30": [
        "15:30",
        "18:30",
        "21:30"
@@ -574,15 +564,30 @@
      "titolo": "Bentornati al Sud",
      "orari": [
       "15:30",
+      "16:30",
       "17:30",
+      "18:30",
       "19:30",
+      "20:30",
       "21:30"
      ],
      "giorni": {
-      "2026-12-28": [
+      "2026-12-29": [
        "15:30",
+       "16:30",
        "17:30",
+       "18:30",
        "19:30",
+       "20:30",
+       "21:30"
+      ],
+      "2026-12-30": [
+       "15:30",
+       "16:30",
+       "17:30",
+       "18:30",
+       "19:30",
+       "20:30",
        "21:30"
       ]
      },
@@ -604,7 +609,12 @@
       "21:30"
      ],
      "giorni": {
-      "2026-12-28": [
+      "2026-12-29": [
+       "15:30",
+       "18:30",
+       "21:30"
+      ],
+      "2026-12-30": [
        "15:30",
        "18:30",
        "21:30"
@@ -621,6 +631,32 @@
      "paese": "USA"
     },
     {
+     "titolo": "Hexe - Il regno delle streghe",
+     "orari": [
+      "15:30",
+      "17:30"
+     ],
+     "giorni": {
+      "2026-12-29": [
+       "15:30",
+       "17:30"
+      ],
+      "2026-12-30": [
+       "15:30",
+       "17:30"
+      ]
+     },
+     "versione": "",
+     "genere": "Animazione, Avventura, Commedia, Ragazzi, Fantastico",
+     "regia": "Jason Hand e Josie Trinidad",
+     "biglietti": "https://tuscia.ferretti.18tickets.it/film/221936",
+     "interpreti": "Hailee Steinfeld e Rashida Jones",
+     "anno": 2026,
+     "scheda": "https://it.wikipedia.org/wiki/Hexe_-_Il_regno_delle_streghe",
+     "paese": "Stati Uniti",
+     "durata": 103
+    },
+    {
      "titolo": "Jumanji: Open World",
      "orari": [
       "16:30",
@@ -628,7 +664,12 @@
       "21:30"
      ],
      "giorni": {
-      "2026-12-28": [
+      "2026-12-29": [
+       "16:30",
+       "19:00",
+       "21:30"
+      ],
+      "2026-12-30": [
        "16:30",
        "19:00",
        "21:30"
@@ -652,7 +693,12 @@
       "21:30"
      ],
      "giorni": {
-      "2026-12-28": [
+      "2026-12-29": [
+       "16:30",
+       "19:00",
+       "21:30"
+      ],
+      "2026-12-30": [
        "16:30",
        "19:00",
        "21:30"
@@ -676,7 +722,13 @@
       "21:30"
      ],
      "giorni": {
-      "2026-12-28": [
+      "2026-12-29": [
+       "15:30",
+       "17:30",
+       "19:30",
+       "21:30"
+      ],
+      "2026-12-30": [
        "15:30",
        "17:30",
        "19:30",
@@ -694,13 +746,40 @@
      "durata": 97
     },
     {
+     "titolo": "Scrooge e gli spiriti del Natale",
+     "orari": [
+      "16:30"
+     ],
+     "giorni": {
+      "2026-12-29": [
+       "16:30"
+      ],
+      "2026-12-30": [
+       "16:30"
+      ]
+     },
+     "versione": "",
+     "genere": "Fantastico",
+     "regia": "Ti West",
+     "biglietti": "https://tuscia.ferretti.18tickets.it/film/213521",
+     "interpreti": "Johnny Depp, Sam Claflin e Daisy Ridley",
+     "anno": 2026,
+     "scheda": "https://it.wikipedia.org/wiki/Scrooge_e_gli_spiriti_del_Natale",
+     "paese": "USA",
+     "durata": 116
+    },
+    {
      "titolo": "Succederà questa notte",
      "orari": [
       "19:15",
       "21:30"
      ],
      "giorni": {
-      "2026-12-28": [
+      "2026-12-29": [
+       "19:15",
+       "21:30"
+      ],
+      "2026-12-30": [
        "19:15",
        "21:30"
       ]
@@ -722,8 +801,12 @@
       "21:30"
      ],
      "giorni": {
-      "2026-12-28": [
+      "2026-12-29": [
        "19:30",
+       "21:30"
+      ],
+      "2026-12-30": [
+       "19:15",
        "21:30"
       ]
      },
@@ -736,48 +819,6 @@
      "paese": "Regno Unito, Italia",
      "durata": 106,
      "anno": 2026
-    },
-    {
-     "titolo": "Hexe - Il regno delle streghe",
-     "orari": [
-      "15:30",
-      "17:30"
-     ],
-     "giorni": {
-      "2026-12-28": [
-       "15:30",
-       "17:30"
-      ]
-     },
-     "versione": "",
-     "genere": "Animazione, Avventura, Commedia, Ragazzi, Fantastico",
-     "regia": "Jason Hand e Josie Trinidad",
-     "biglietti": "https://tuscia.ferretti.18tickets.it/film/221936",
-     "interpreti": "Hailee Steinfeld e Rashida Jones",
-     "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Hexe_-_Il_regno_delle_streghe",
-     "paese": "Stati Uniti",
-     "durata": 103
-    },
-    {
-     "titolo": "Scrooge e gli spiriti del Natale",
-     "orari": [
-      "16:30"
-     ],
-     "giorni": {
-      "2026-12-28": [
-       "16:30"
-      ]
-     },
-     "versione": "",
-     "genere": "Fantastico",
-     "regia": "Ti West",
-     "biglietti": "https://tuscia.ferretti.18tickets.it/film/213521",
-     "interpreti": "Johnny Depp, Sam Claflin e Daisy Ridley",
-     "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Scrooge_e_gli_spiriti_del_Natale",
-     "paese": "USA",
-     "durata": 116
     }
    ],
    "auto": true,
@@ -820,64 +861,7 @@
    "tipo": "Sala di comunità",
    "sito": "",
    "fonte": "https://movieplayer.it/cinema/excelsior_1624/",
-   "film": [
-    {
-     "titolo": "Avengers: Doomsday",
-     "orari": [
-      "19:30"
-     ],
-     "versione": "",
-     "genere": "Azione, Avventura, Fantascienza",
-     "regia": "Anthony Russo e Joe Russo",
-     "interpreti": "Robert Downey Jr., Pedro Pascal e Chris Hemsworth",
-     "durata": 150,
-     "anno": 2026,
-     "giorni": {
-      "2026-12-28": [
-       "19:30"
-      ]
-     },
-     "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday",
-     "paese": "USA"
-    },
-    {
-     "titolo": "Bentornati al Sud",
-     "orari": [
-      "18:00"
-     ],
-     "versione": "",
-     "genere": "Commedia",
-     "regia": "Luca Miniero",
-     "interpreti": "Claudio Bisio, Valentina Lodovini e Alessandro Siani",
-     "durata": 103,
-     "anno": 2026,
-     "giorni": {
-      "2026-12-28": [
-       "18:00"
-      ]
-     },
-     "scheda": "https://it.wikipedia.org/wiki/Bentornati_al_Sud",
-     "paese": "Italia"
-    },
-    {
-     "titolo": "Nella gioia e nel dolore",
-     "orari": [
-      "15:30"
-     ],
-     "versione": "",
-     "genere": "Drammatico, Commedia",
-     "regia": "Ferzan Ozpetek",
-     "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero",
-     "durata": 136,
-     "anno": 2026,
-     "giorni": {
-      "2026-12-28": [
-       "15:30"
-      ]
-     },
-     "paese": "Italia"
-    }
-   ],
+   "film": [],
    "auto": true
   }
  ],
