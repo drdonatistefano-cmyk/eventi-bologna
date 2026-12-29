@@ -1,6 +1,6 @@
 {
- "aggiornato": "2026-12-29",
- "giorno_orari": "2026-12-29",
+ "aggiornato": "2026-12-30",
+ "giorno_orari": "2026-12-30",
  "sale": [
   {
    "id": "c001",
@@ -35,11 +35,11 @@
      "genere": "Commedia",
      "regia": "Luca Miniero",
      "biglietti": "https://www.auditoriumcasatenovo.com/film-2026-2027/bentornati.htm",
-     "interpreti": "Claudio Bisio, Alessandro Siani, Angela Finocchiaro e Nunzia Schiano",
+     "scheda": "https://it.wikipedia.org/wiki/Bentornati_al_Sud",
+     "interpreti": "Alessandro Siani, Claudio Bisio e Angela Finocchiaro",
      "paese": "Italia",
-     "durata": 103,
-     "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Bentornati_al_Sud"
+     "durata": 90,
+     "anno": 2026
     }
    ],
    "auto": true,
@@ -64,12 +64,9 @@
     {
      "titolo": "Bentornati al Sud",
      "orari": [
-      "21:00"
+      "17:00"
      ],
      "giorni": {
-      "2026-12-29": [
-       "21:00"
-      ],
       "2026-12-30": [
        "17:00"
       ],
@@ -96,19 +93,16 @@
      "biglietti": "https://ticket.cinebot.it/ferrari/titolo/990_bentornati-al-sud",
      "interpreti": "Claudio Bisio, Valentina Lodovini e Alessandro Siani",
      "anno": 2026,
+     "scheda": "https://it.wikipedia.org/wiki/Bentornati_al_Sud",
      "paese": "Italia",
-     "durata": 103,
-     "scheda": "https://it.wikipedia.org/wiki/Bentornati_al_Sud"
+     "durata": 90
     },
     {
      "titolo": "Salute!",
      "orari": [
-      "15:00"
+      "21:00"
      ],
      "giorni": {
-      "2026-12-29": [
-       "15:00"
-      ],
       "2026-12-30": [
        "21:00"
       ],
@@ -163,9 +157,6 @@
       "21:00"
      ],
      "giorni": {
-      "2026-12-29": [
-       "21:00"
-      ],
       "2026-12-30": [
        "21:00"
       ],
@@ -204,11 +195,11 @@
      "genere": "Commedia",
      "regia": "Riccardo Milani",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/LC/5601",
-     "scheda": "https://it.wikipedia.org/wiki/Salute%21_%28film%29",
      "interpreti": "Antonio Albanese, Marina Confalone e Leo Gullotta",
-     "paese": "Italia",
      "durata": 97,
-     "anno": 2026
+     "anno": 2026,
+     "scheda": "https://it.wikipedia.org/wiki/Salute%21_%28film%29",
+     "paese": "Italia"
     }
    ],
    "auto": true,
@@ -230,32 +221,24 @@
       "17:00"
      ],
      "giorni": {
-      "2026-12-29": [
-       "17:00"
-      ],
       "2026-12-30": [
        "17:00"
       ]
      },
      "versione": "",
-     "genere": "Azione, Fantascienza",
+     "genere": "Azione, Avventura, Fantascienza",
      "regia": "Anthony Russo e Joe Russo",
-     "biglietti": "https://ticket.cinemapalladium.com/titolo/425_avengers-doomsday",
+     "biglietti": "https://ticket.cinemapalladium.com/evento/2148_avengers-doomsday",
      "interpreti": "Robert Downey Jr., Pedro Pascal e Chris Hemsworth",
      "anno": 2026,
+     "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday",
      "paese": "USA",
-     "durata": 150,
-     "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday"
+     "durata": 150
     },
     {
      "titolo": "Bentornati al Sud",
-     "orari": [
-      "21:00"
-     ],
+     "orari": [],
      "giorni": {
-      "2026-12-29": [
-       "21:00"
-      ],
       "2027-01-01": [
        "16:00",
        "18:30"
@@ -267,13 +250,15 @@
      "biglietti": "https://ticket.cinemapalladium.com/titolo/426_bentornati-al-sud",
      "interpreti": "Claudio Bisio, Valentina Lodovini e Alessandro Siani",
      "anno": 2026,
+     "scheda": "https://it.wikipedia.org/wiki/Bentornati_al_Sud",
      "paese": "Italia",
-     "durata": 103,
-     "scheda": "https://it.wikipedia.org/wiki/Bentornati_al_Sud"
+     "durata": 90
     },
     {
      "titolo": "Dune - Parte tre",
-     "orari": [],
+     "orari": [
+      "20:30"
+     ],
      "giorni": {
       "2026-12-30": [
        "20:30"
@@ -324,9 +309,6 @@
       "21:00"
      ],
      "giorni": {
-      "2026-12-29": [
-       "21:00"
-      ],
       "2026-12-30": [
        "21:00"
       ],
@@ -373,15 +355,8 @@
    "film": [
     {
      "titolo": "Salute!",
-     "orari": [
-      "18:00",
-      "21:00"
-     ],
+     "orari": [],
      "giorni": {
-      "2026-12-29": [
-       "18:00",
-       "21:00"
-      ],
       "2027-01-01": [
        "18:00",
        "21:00"
@@ -457,7 +432,9 @@
     },
     {
      "titolo": "Nella gioia e nel dolore",
-     "orari": [],
+     "orari": [
+      "21:00"
+     ],
      "giorni": {
       "2026-12-30": [
        "21:00"
@@ -585,28 +562,7 @@
    "sito": "https://calolziocorte.18tickets.it/",
    "fonte": "https://movieplayer.it/cinema/auditorium_2497/",
    "cinemap": "https://www.cinemap.it/calolziocorte/cinema/auditorium-calolziocorte",
-   "film": [
-    {
-     "titolo": "Bentornati al Sud",
-     "orari": [
-      "21:00"
-     ],
-     "giorni": {
-      "2026-12-29": [
-       "21:00"
-      ]
-     },
-     "versione": "",
-     "genere": "Commedia",
-     "regia": "Luca Miniero",
-     "biglietti": "https://calolziocorte.18tickets.it/film/232101",
-     "interpreti": "Claudio Bisio, Alessandro Siani, Angela Finocchiaro e Nunzia Schiano",
-     "paese": "Italia",
-     "durata": 103,
-     "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Bentornati_al_Sud"
-    }
-   ],
+   "film": [],
    "auto": true,
    "fonti_altre": [
     "https://www.cinemap.it/calolziocorte/cinema/auditorium-calolziocorte"

@@ -1,6 +1,6 @@
 {
- "aggiornato": "2026-12-29",
- "giorno_orari": "2026-12-29",
+ "aggiornato": "2026-12-30",
+ "giorno_orari": "2026-12-30",
  "sale": [
   {
    "id": "c001",
@@ -47,42 +47,42 @@
    "mymovies": "https://www.mymovies.it/cinema/lodi/5492/",
    "film": [
     {
-     "titolo": "Dune - Parte tre",
+     "titolo": "Dune: Parte Tre",
      "orari": [
-      "20:30"
+      "21:00"
      ],
-     "giorni": {
-      "2026-12-29": [
-       "20:30"
-      ]
-     },
      "versione": "",
-     "genere": "Azione, Drammatico, Fantascienza",
+     "genere": "Azione, Avventura, Drammatico, Fantascienza, Thriller",
      "regia": "Denis Villeneuve",
      "interpreti": "Jason Momoa, Timothée Chalamet e Anya Taylor-Joy",
      "durata": 150,
      "anno": 2026,
-     "paese": "USA",
-     "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre"
+     "giorni": {
+      "2026-12-30": [
+       "21:00"
+      ]
+     },
+     "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre",
+     "paese": "USA"
     },
     {
      "titolo": "Salute!",
      "orari": [
       "21:00"
      ],
-     "giorni": {
-      "2026-12-29": [
-       "21:00"
-      ]
-     },
      "versione": "",
      "genere": "Commedia",
      "regia": "Riccardo Milani",
      "interpreti": "Antonio Albanese, Marina Confalone e Leo Gullotta",
-     "anno": 2026,
-     "paese": "Italia",
      "durata": 97,
-     "scheda": "https://it.wikipedia.org/wiki/Salute%21_%28film%29"
+     "anno": 2026,
+     "giorni": {
+      "2026-12-30": [
+       "21:00"
+      ]
+     },
+     "scheda": "https://it.wikipedia.org/wiki/Salute%21_%28film%29",
+     "paese": "Italia"
     }
    ],
    "auto": true,
@@ -110,9 +110,6 @@
       "21:15"
      ],
      "giorni": {
-      "2026-12-29": [
-       "21:15"
-      ],
       "2026-12-30": [
        "21:15"
       ],
@@ -143,9 +140,9 @@
      "regia": "Luca Miniero",
      "interpreti": "Claudio Bisio, Valentina Lodovini e Alessandro Siani",
      "anno": 2026,
+     "scheda": "https://it.wikipedia.org/wiki/Bentornati_al_Sud",
      "paese": "Italia",
-     "durata": 103,
-     "scheda": "https://it.wikipedia.org/wiki/Bentornati_al_Sud"
+     "durata": 103
     }
    ],
    "auto": true,
@@ -168,6 +165,31 @@
    "cinemap": "https://www.cinemap.it/pieve-fissiraga/cinema/cinelandia-pieve",
    "film": [
     {
+     "titolo": "Angry Birds 3 - Terremoto in famiglia",
+     "orari": [],
+     "giorni": {
+      "2027-01-01": [
+       "14:45",
+       "17:15"
+      ],
+      "2027-01-02": [
+       "14:45",
+       "17:15"
+      ],
+      "2027-01-03": [
+       "14:45",
+       "17:15"
+      ]
+     },
+     "versione": "",
+     "genere": "Commedia",
+     "regia": "John Rice",
+     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/LO/5302",
+     "scheda": "https://it.wikipedia.org/wiki/Angry_Birds_3_-_Terremoto_in_famiglia",
+     "paese": "Stati Uniti",
+     "anno": 2026
+    },
+    {
      "titolo": "Avengers: Doomsday",
      "orari": [
       "15:40",
@@ -176,12 +198,6 @@
       "22:15"
      ],
      "giorni": {
-      "2026-12-29": [
-       "15:40",
-       "19:00",
-       "21:10",
-       "22:15"
-      ],
       "2026-12-30": [
        "15:40",
        "19:00",
@@ -189,6 +205,21 @@
        "22:15"
       ],
       "2026-12-31": [
+       "14:00",
+       "17:20",
+       "20:40"
+      ],
+      "2027-01-01": [
+       "15:40",
+       "19:00",
+       "22:15"
+      ],
+      "2027-01-02": [
+       "15:40",
+       "19:00",
+       "22:15"
+      ],
+      "2027-01-03": [
        "14:00",
        "17:20",
        "20:40"
@@ -213,12 +244,6 @@
       "22:40"
      ],
      "giorni": {
-      "2026-12-29": [
-       "15:00",
-       "17:40",
-       "20:10",
-       "22:40"
-      ],
       "2026-12-30": [
        "15:00",
        "17:40",
@@ -226,6 +251,24 @@
        "22:40"
       ],
       "2026-12-31": [
+       "15:00",
+       "17:40",
+       "20:10",
+       "22:40"
+      ],
+      "2027-01-01": [
+       "15:00",
+       "17:40",
+       "20:10",
+       "22:40"
+      ],
+      "2027-01-02": [
+       "15:00",
+       "17:40",
+       "20:10",
+       "22:40"
+      ],
+      "2027-01-03": [
        "15:00",
        "17:40",
        "20:10",
@@ -238,9 +281,9 @@
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/LO/5302",
      "interpreti": "Claudio Bisio, Valentina Lodovini e Alessandro Siani",
      "anno": 2026,
+     "scheda": "https://it.wikipedia.org/wiki/Bentornati_al_Sud",
      "paese": "Italia",
-     "durata": 103,
-     "scheda": "https://it.wikipedia.org/wiki/Bentornati_al_Sud"
+     "durata": 103
     },
     {
      "titolo": "Dune - Parte tre",
@@ -249,10 +292,6 @@
       "21:30"
      ],
      "giorni": {
-      "2026-12-29": [
-       "17:45",
-       "21:30"
-      ],
       "2026-12-30": [
        "17:45",
        "21:30"
@@ -263,14 +302,14 @@
       ]
      },
      "versione": "",
-     "genere": "Azione, Drammatico, Fantascienza",
+     "genere": "Azione, Avventura, Drammatico, Fantascienza, Thriller",
      "regia": "Denis Villeneuve",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/LO/5302",
      "interpreti": "Jason Momoa, Timothée Chalamet e Anya Taylor-Joy",
      "durata": 150,
      "anno": 2026,
-     "paese": "USA",
-     "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre"
+     "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre",
+     "paese": "USA"
     },
     {
      "titolo": "Jumanji: Open World",
@@ -281,12 +320,6 @@
       "22:40"
      ],
      "giorni": {
-      "2026-12-29": [
-       "14:20",
-       "17:10",
-       "20:00",
-       "22:40"
-      ],
       "2026-12-30": [
        "14:20",
        "17:10",
@@ -294,6 +327,24 @@
        "22:40"
       ],
       "2026-12-31": [
+       "14:20",
+       "17:10",
+       "20:00",
+       "22:40"
+      ],
+      "2027-01-01": [
+       "14:20",
+       "17:10",
+       "20:00",
+       "22:40"
+      ],
+      "2027-01-02": [
+       "14:20",
+       "17:10",
+       "20:00",
+       "22:40"
+      ],
+      "2027-01-03": [
        "14:20",
        "17:10",
        "20:00",
@@ -318,11 +369,6 @@
       "22:00"
      ],
      "giorni": {
-      "2026-12-29": [
-       "16:00",
-       "19:00",
-       "22:00"
-      ],
       "2026-12-30": [
        "16:00",
        "19:00",
@@ -331,6 +377,15 @@
       "2026-12-31": [
        "15:00",
        "18:00"
+      ],
+      "2027-01-01": [
+       "14:15"
+      ],
+      "2027-01-02": [
+       "14:15"
+      ],
+      "2027-01-03": [
+       "14:15"
       ]
      },
      "versione": "",
@@ -340,7 +395,34 @@
      "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero",
      "anno": 2026,
      "paese": "Italia",
-     "durata": 136
+     "durata": 90
+    },
+    {
+     "titolo": "Rocky sono io",
+     "orari": [],
+     "giorni": {
+      "2027-01-01": [
+       "19:50",
+       "22:40"
+      ],
+      "2027-01-02": [
+       "19:50",
+       "22:40"
+      ],
+      "2027-01-03": [
+       "19:50",
+       "22:40"
+      ]
+     },
+     "versione": "",
+     "genere": "Drammatico, Biografico",
+     "regia": "Peter Farrelly",
+     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/LO/5302",
+     "scheda": "https://it.wikipedia.org/wiki/Rocky_sono_io",
+     "interpreti": "Anthony Ippolito, Stephan James e AnnaSophia Robb",
+     "paese": "Stati Uniti",
+     "durata": 128,
+     "anno": 2026
     },
     {
      "titolo": "Salute!",
@@ -350,11 +432,6 @@
       "19:10"
      ],
      "giorni": {
-      "2026-12-29": [
-       "14:30",
-       "16:50",
-       "19:10"
-      ],
       "2026-12-30": [
        "14:30",
        "16:50",
@@ -372,9 +449,9 @@
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/LO/5302",
      "interpreti": "Antonio Albanese, Marina Confalone e Leo Gullotta",
      "anno": 2026,
+     "scheda": "https://it.wikipedia.org/wiki/Salute%21_%28film%29",
      "paese": "Italia",
-     "durata": 97,
-     "scheda": "https://it.wikipedia.org/wiki/Salute%21_%28film%29"
+     "durata": 97
     },
     {
      "titolo": "Scrooge e gli spiriti del Natale",
@@ -382,9 +459,6 @@
       "15:00"
      ],
      "giorni": {
-      "2026-12-29": [
-       "15:00"
-      ],
       "2026-12-30": [
        "15:00"
       ],
@@ -399,8 +473,38 @@
      "interpreti": "Johnny Depp, Sam Claflin e Daisy Ridley",
      "anno": 2026,
      "scheda": "https://it.wikipedia.org/wiki/Scrooge_e_gli_spiriti_del_Natale",
-     "paese": "USA",
+     "paese": "Regno Unito, Stati Uniti",
      "durata": 116
+    },
+    {
+     "titolo": "Werwulf",
+     "orari": [],
+     "giorni": {
+      "2027-01-01": [
+       "17:10",
+       "20:00",
+       "22:45"
+      ],
+      "2027-01-02": [
+       "17:10",
+       "20:00",
+       "22:45"
+      ],
+      "2027-01-03": [
+       "17:10",
+       "20:00",
+       "22:45"
+      ]
+     },
+     "versione": "",
+     "genere": "",
+     "regia": "Robert Eggers",
+     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/LO/5302",
+     "scheda": "https://it.wikipedia.org/wiki/Werwulf",
+     "interpreti": "Aaron Taylor-Johnson, Lily-Rose Depp e Willem Dafoe",
+     "paese": "Regno Unito, Stati Uniti",
+     "anno": 2026,
+     "durata": 120
     }
    ],
    "auto": true,
