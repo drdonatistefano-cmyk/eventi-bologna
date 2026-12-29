@@ -1670,7 +1670,7 @@ function achVia(){if(window.ACH_CHIEDI)ACH_CHIEDI.chiudi()}
 function achApi(){return {esc:esc,piu:piu,oggi:oggi,spostaG:spostaG,weekend:function(){return [venerdi<oggi?oggi:venerdi,domenica]},adesso:oraAdesso,
 giorniFra:function(a,b){return Math.round((gD(b)-gD(a))/864e5)},oraDi:oraDi,cercaIn:corrispondeQ,D:function(){return D},SEZ:SEZ,CITTA:CITTA,SIGLA:SIGLA,stato:stato,
 prepara:prepara,completo:completo,serve:serve,coord:function(){return COORD},coordinate:coordinate,provDi:function(x){return window.PM_PROVDI?PM_PROVDI(x):null},
-capo:function(c){return capo(c).split("-")[0]},colore:function(x){return (x.sez==="c"&&colFilm(x))||col(x.genere,x.sez)},eSalvato:eSalvato,alterna:alterna,contaSalvati:contaSalvati,track:track,
+capo:function(c){return capo(c).split("-")[0]},sfondo:sfondo,colore:function(x){return (x.sez==="c"&&colFilm(x))||col(x.genere,x.sez)},eSalvato:eSalvato,alterna:alterna,contaSalvati:contaSalvati,track:track,
 sigillo:document.querySelector(".marchio .sig").outerHTML,chiuso:function(){stato.periodoAch=null},
 apriSchede:function(prov,lista,i,periodo){stato.periodoAch=periodo;if(stato.citta!==prov||stato.vista!=="elenco"){if(stato.citta!==prov)stato.f={};stato.citta=prov;stato.vista="elenco";stato.q="";tutto()}vistaScorri(lista,i)}}}
 function apriAch(){var b=document.getElementById("chiediAch");

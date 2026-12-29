@@ -41,17 +41,17 @@ var ICO={ridere:'<circle cx="12" cy="12" r="9"/><path d="M7.5 13.500a4.600 4.600
  tutto:'<path d="M4 8h3c5 0 5 8 10 8h3M4 16h3c2 0 3.200-1.300 4.200-2.800M13.800 10C14.700 8.700 15.700 8 17 8h3M18 5.500 20.500 8 18 10.500M18 13.500l2.500 2.500-2.500 2.500"/>'};
 var G=[
  {k:"ridere",nome:"Ridere",s:"comici e cabaret",sez:"s",f:comico},
- {k:"musica",nome:"Musica dal vivo",s:"concerti di ogni genere",sez:"s",f:musica,dom:"Che musica?",dopo:function(){return [sub("rock","Rock",gen("Rock")),sub("pop","Pop e italiana",gen("Pop")),sub("jazz","Jazz e blues",function(x){return x.genere==="Jazz"||/\bjazz\b|\bblues\b|swing/.test(testo(x))}),
+ {k:"musica",nome:"Musica",s:"concerti di ogni genere",sez:"s",f:musica,dom:"Che musica?",dopo:function(){return [sub("rock","Rock",gen("Rock")),sub("pop","Pop e italiana",gen("Pop")),sub("jazz","Jazz e blues",function(x){return x.genere==="Jazz"||/\bjazz\b|\bblues\b|swing/.test(testo(x))}),
   sub("classica","Classica",gen("Classica")),sub("tributo","Tributi e omaggi",ha("tributo")),sub("cantautori","Cantautori",ha("cantautori")),sub("candele","A lume di candela",ha("candele"))]}},
- {k:"teatro",nome:"Teatro e danza",s:"prosa, musical, opera",sez:"s",f:teatro,dom:"Che spettacolo?",dopo:function(){return [sub("prosa","Prosa",tip(/^Prosa|Dialettale/)),sub("musical","Musical",tip(/^Musical/)),sub("danza","Danza e balletto",function(x){return /^Danza/.test(x.tipo||"")||/\bballetto\b/.test(testo(x))}),
+ {k:"teatro",nome:"Teatro",s:"prosa, musical, opera",sez:"s",f:teatro,dom:"Che spettacolo?",dopo:function(){return [sub("prosa","Prosa",tip(/^Prosa|Dialettale/)),sub("musical","Musical",tip(/^Musical/)),sub("danza","Danza e balletto",function(x){return /^Danza/.test(x.tipo||"")||/\bballetto\b/.test(testo(x))}),
   sub("opera","Opera lirica",tip(/^Opera/)),sub("classici","Grandi classici",ha("classici")),sub("pensare","Che fa pensare",ha("pensare")),sub("brillante","Commedie",function(x){return /\bcommedia\b/.test(testo(x))})]}},
  {k:"ballare",nome:"Ballare",s:"club, dj e feste",sez:"k",f:function(x){return x.sez==="k"},dom:"Che serata?",dopo:"genere"},
- {k:"arte",nome:"Arte e mostre",s:"musei e gallerie",sez:"m",f:function(x){return x.sez==="m"},dom:"Che mostre?",dopo:"genere"},
+ {k:"arte",nome:"Mostre",s:"musei e gallerie",sez:"m",f:function(x){return x.sez==="m"},dom:"Che mostre?",dopo:"genere"},
  {k:"cinema",nome:"Cinema",s:"i film in sala",sez:"c",f:function(x){return x.sez==="c"},dom:"Che film?",dopo:"generiFilm"},
- {k:"bimbi",nome:"Con i bambini",s:"spettacoli e film per loro",sez:"scmivz",f:bimbi},
- {k:"visite",nome:"Scoprire il posto",s:"visite guidate",sez:"v",f:function(x){return x.sez==="v"}},
- {k:"incontri",nome:"Libri e incontri",s:"autori e conferenze",sez:"i",f:function(x){return x.sez==="i"}},
- {k:"insolito",nome:"Qualcosa di insolito",s:"magia, circo, immersivi",sez:"smivz",f:function(x){return x.sez==="z"||(x.sez!=="k"&&R.insolito.test(testo(x)))}},
+ {k:"bimbi",nome:"Bambini",s:"spettacoli e film per loro",sez:"scmivz",f:bimbi},
+ {k:"visite",nome:"Visite",s:"visite guidate",sez:"v",f:function(x){return x.sez==="v"}},
+ {k:"incontri",nome:"Incontri",s:"autori e conferenze",sez:"i",f:function(x){return x.sez==="i"}},
+ {k:"insolito",nome:"Insolito",s:"magia, circo, immersivi",sez:"smivz",f:function(x){return x.sez==="z"||(x.sez!=="k"&&R.insolito.test(testo(x)))}},
  {k:"tutto",nome:"Sorprendimi",s:"scelgo io, un po' di tutto",sez:"skzmciv",f:function(){return true}}];
 function gu(k){return G.filter(function(g){return g.k===k})[0]}
 function subDi(g){if(typeof g.dopo==="function")return g.dopo();if(!g.dopo)return [];
@@ -149,7 +149,7 @@ function trova(C){   // C = criteri {gusti, subs, quando, dove, ex, q}
 function ordina(l){l.sort(function(a,b){return b.v-a.v});var pool=l.slice(0,160),r=[],L={},T={},Q={};
   while(pool.length&&r.length<60){var bi=0,bv=-1e9;for(var i=0;i<pool.length;i++){var o=pool[i],t=n(o.x.titolo).slice(0,18),w=o.v-(L[o.x.luogo]||0)*3-(T[t]||0)*5-(Q[o.x.sez+o.x.genere+(o.x.tipo||"")]||0)*(S.gusti.length===1?.5:1.1);if(w>bv){bv=w;bi=i}}
     var s=pool.splice(bi,1)[0];r.push(s);L[s.x.luogo]=(L[s.x.luogo]||0)+1;var ti=n(s.x.titolo).slice(0,18);T[ti]=(T[ti]||0)+1;var qq=s.x.sez+s.x.genere+(s.x.tipo||"");Q[qq]=(Q[qq]||0)+1}
-  r.totale=l.length;return r}
+  r.scelte=r.length;var gia_={};r.forEach(function(o){gia_[o.x._ap+o.x.id+o.d]=1});l.forEach(function(o){if(!gia_[o.x._ap+o.x.id+o.d])r.push(o)});r.totale=l.length;r.tutte=l;return r}
 function criteri(){return {gusti:S.gusti.slice(),subs:S.subs,quando:S.quando||quando("sempre"),dove:S.dove,ex:S.ex,q:S.q}}
 /* quando c'è poco: si allarga una cosa sola alla volta e si dice quale; «con i bambini» e «gratis» non si tolgono mai da soli */
 function allarga(C,visti){
@@ -231,21 +231,24 @@ var CSS=".achA{position:fixed;inset:0;z-index:28;background:rgba(35,29,24,.45);d
 ".achO{font-size:14px;font-weight:750;color:var(--mute);margin:6px 2px 10px}"+
 ".achR{display:flex;flex-direction:column;gap:8px}.achR button{display:flex;align-items:center;gap:12px;text-align:left;background:var(--paper);border:1px solid var(--line);border-radius:16px;padding:12px 14px;min-height:56px;width:100%}"+
 ".achR button svg{width:24px;height:24px;flex:none;fill:none;stroke:var(--terra);stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}.achR span{flex:1;min-width:0}.achR span b{display:block;font-size:16px;font-weight:750}.achR span small{display:block;font-size:13.5px;color:var(--mute);margin-top:1px}.achR button:disabled{cursor:default;color:var(--mute);background:none}.achR em{font-style:normal;font-size:13px;color:var(--mute);font-weight:700}"+
-".achG{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}@media(min-width:560px){.achG{grid-template-columns:repeat(3,minmax(0,1fr))}}"+
-".achG button{position:relative;display:flex;flex-direction:column;align-items:flex-start;gap:3px;text-align:left;background:var(--paper);border:1.5px solid var(--line);border-radius:18px;padding:13px 13px 12px;min-height:104px}.achG svg{width:27px;height:27px;fill:none;stroke:var(--terra);stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round;margin-bottom:3px}"+
-".achG b{font-size:15.5px;line-height:1.2;font-weight:750;overflow-wrap:anywhere}.achG small{font-size:13px;color:var(--mute);line-height:1.3}.achG i{position:absolute;top:12px;right:13px;font-style:normal;font-size:12.5px;font-weight:750;color:var(--mute)}"+
+".achG{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}"+
+".achG button{position:relative;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:5px;background:var(--paper);border:1.5px solid var(--line);border-radius:18px;padding:12px 4px 10px;min-height:92px}.achG button:hover{border-color:var(--terra)}.achG svg{width:30px;height:30px;fill:none;stroke:var(--g,var(--terra));stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}"+
+".achG b{font-size:14.5px;line-height:1.2;font-weight:750}.achG small{font-size:12.5px;color:var(--mute);font-weight:700}.achG .largo{grid-column:span 2;flex-direction:row;gap:12px;background:var(--terra);border-color:var(--terra);color:#fff}.achG .largo svg{stroke:#fff}.achG .largo span{text-align:left}.achG .largo b{display:block;font-size:16px}.achG .largo small{color:#fff}"+
+".achI{display:flex;align-items:center;gap:4px;margin:-6px 0 4px -10px}.achI button{width:44px;height:44px;flex:none;display:grid;place-items:center;border-radius:50%}.achI svg{width:26px;height:26px;fill:none;stroke:var(--terra-ink);stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}.achI .achQ{margin:0;min-width:0;overflow-wrap:anywhere}.achPo{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:14px}.achPo button{display:inline-flex;align-items:center;gap:7px;min-height:44px;border-radius:999px;padding:0 15px 0 12px;background:var(--paper);border:1.5px solid var(--line);font-size:15px;font-weight:750;color:var(--terra-ink);max-width:100%}.achPo svg{width:19px;height:19px;flex:none;fill:none;stroke:currentColor;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}.achPo button::after{content:'▾';font-size:12px}"+
 ".achA [aria-pressed=true]{background:var(--terra-soft)!important;border-color:var(--terra)!important;color:var(--terra-ink)}"+
 ".achC{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:8px}.achC button,.achC label{display:inline-flex;align-items:center;gap:6px;background:var(--paper);border:1.5px solid var(--line);border-radius:999px;padding:0 15px;min-height:44px;font-size:15px;font-weight:650;cursor:pointer}.achC small{color:var(--mute);font-size:12.5px;font-weight:700}.achC label{position:relative}.achC label input{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:pointer;font-size:16px}.achC label:focus-within{outline:2px solid var(--terra);outline-offset:2px}"+
 ".achV{border-top:1px solid var(--line);padding:10px 16px calc(12px + env(safe-area-inset-bottom));display:flex;gap:10px}.achV[hidden]{display:none}.achV button{min-height:50px;border-radius:999px;font-weight:750;font-size:16px;padding:0 20px}.achV .via{flex:1;background:var(--terra);color:#fff}.achV .ind{border:1.5px solid var(--line);background:var(--paper)}"+
-".achZ{display:flex;gap:7px;overflow-x:auto;scrollbar-width:none;margin:0 -16px 14px;padding:2px 16px}.achZ::-webkit-scrollbar{display:none}.achZ button{flex:none;display:inline-flex;align-items:center;gap:6px;background:var(--terra-soft);color:var(--terra-ink);border-radius:999px;min-height:40px;padding:0 13px;font-size:14px;font-weight:700}.achZ button::after{content:'✎';font-size:13px;opacity:.75}"+
-".achX{background:var(--paper);border:1px solid var(--line);border-radius:20px;padding:14px;margin-bottom:12px;display:grid;grid-template-columns:62px minmax(0,1fr);gap:4px 13px}"+
-".achD{grid-row:1/3;border-radius:14px;color:#fff;text-align:center;padding:8px 2px 9px;align-self:start;line-height:1.1}.achD small{display:block;font-size:12px;font-weight:700}.achD b{display:block;font-size:27px;font-family:var(--serif)}.achD u{display:block;text-decoration:none;font-size:13px;font-weight:800;margin-top:4px}"+
-".achX h3{font-family:var(--serif);font-size:19px;line-height:1.22;overflow-wrap:anywhere}.achX .q{font-size:14px;font-weight:700;color:var(--terra)}.achX .l{font-size:14px;color:var(--ink);margin-top:3px;line-height:1.4}.achX .p{font-size:14px;line-height:1.45;color:var(--mute);margin-top:6px;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}"+
+".achZ{display:flex;gap:7px;overflow-x:auto;scrollbar-width:none;margin:0 -16px 14px;padding:2px 16px}.achZ::-webkit-scrollbar{display:none}.achZ{margin-bottom:4px}.achZ button,.achZ label{position:relative;flex:none;display:inline-flex;align-items:center;gap:6px;background:var(--paper);border:1.5px solid var(--line);border-radius:999px;min-height:42px;padding:0 13px;font-size:14.5px;font-weight:700;cursor:pointer}.achZ small{font-size:12.5px;color:var(--mute);font-weight:700}.achZ [aria-pressed=true]{background:var(--terra)!important;color:#fff!important}.achZ [aria-pressed=true] small{color:#fff}.achZ button:disabled{color:var(--mute);background:none;cursor:default}.achZ input{position:absolute;inset:0;width:100%;height:100%;opacity:0;font-size:16px}.achZ label:focus-within{outline:2px solid var(--terra);outline-offset:2px}"+
+".achM{position:relative;border-radius:22px;color:#fff;padding:18px 18px 16px;margin:12px 0 8px;cursor:pointer}.achM .eti{font-size:14px;font-weight:750}.achM h3{font-family:var(--serif);font-size:27px;line-height:1.13;margin:7px 0 9px;overflow-wrap:anywhere}.achM .q{font-size:17px;font-weight:800}.achM .l{font-size:15px;line-height:1.4;margin-top:3px}.achM .p{font-size:15px;line-height:1.45;margin-top:10px;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}.achM .pe{font-size:14px;line-height:1.4;font-weight:650;margin-top:11px;padding-top:10px;border-top:1px solid rgba(255,255,255,.35)}"+
+".achM .achN{margin-top:14px}.achM .achN>*{border-color:rgba(255,255,255,.65);color:#fff}.achM .achN .via{background:#fff;color:#1d1a17;border-color:#fff}.achM .achN .salvato{background:rgba(255,255,255,.25)}"+
+".achAl{display:flex;align-items:center;justify-content:center;gap:8px;width:100%;min-height:48px;border-radius:999px;border:1.5px solid var(--terra);color:var(--terra-ink);font-weight:750;font-size:15.5px;margin-bottom:20px}.achAl svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}"+
+".achY{display:grid;grid-template-columns:minmax(0,1fr) 48px;align-items:center;border-bottom:1px solid var(--line)}.achY .apri{display:grid;grid-template-columns:52px minmax(0,1fr);gap:12px;align-items:center;text-align:left;padding:11px 0;min-height:76px}.achY .gi{border-radius:12px;color:#fff;text-align:center;padding:6px 0 7px;line-height:1.1;font-size:12px;font-weight:750}.achY .gi b{display:block;font-family:var(--serif);font-size:22px}.achY .te b{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;font-family:var(--serif);font-size:17px;line-height:1.22;overflow-wrap:anywhere}.achY .te small{display:block;font-size:13.5px;line-height:1.35;color:var(--mute);margin-top:2px}.achY .te em{font-style:normal;font-weight:700;color:var(--terra-ink)}"+
+".achY .cu{width:48px;height:48px;border-radius:50%;display:grid;place-items:center}.achY .cu svg{width:23px;height:23px;fill:none;stroke:var(--mute);stroke-width:1.8}.achY .cu.salvato svg{fill:var(--terra);stroke:var(--terra)}"+
 ".achW{grid-column:1/-1;font-size:14px;line-height:1.4;background:var(--terra-soft);color:var(--terra-ink);border-radius:12px;padding:8px 11px;margin-top:8px}.achN{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:8px;margin-top:9px}.achN button,.achN a{display:inline-flex;align-items:center;justify-content:center;min-height:44px;border-radius:999px;padding:0 16px;font-size:14.5px;font-weight:750;border:1.5px solid var(--line);color:var(--terra-ink);text-decoration:none;background:none}.achN .via{background:var(--terra);color:#fff;border-color:var(--terra)}.achN .salvato{background:var(--terra-soft);border-color:var(--terra)}"+
 ".achH{font-size:15px;line-height:1.45;font-weight:700;color:var(--terra-ink);margin:18px 2px 10px}.achK{width:100%;min-height:50px;border:1.5px solid var(--terra);color:var(--terra-ink);border-radius:999px;font-weight:750;font-size:15.5px;margin:2px 0 14px}"+
 ".achL{display:flex;flex-direction:column;align-items:center;gap:14px;padding:70px 20px;color:var(--mute);font-size:16px;text-align:center}.achL i{width:38px;height:38px;border-radius:50%;border:3.5px solid var(--line);border-top-color:var(--terra);animation:achg .8s linear infinite}@keyframes achg{to{transform:rotate(360deg)}}@media(prefers-reduced-motion:reduce){.achL i{animation:none}}"+
 ".achA button:focus-visible,.achA a:focus-visible{outline:2px solid var(--terra);outline-offset:2px}"+
-"@media(max-width:350px){.achQ{font-size:23px}.achX{grid-template-columns:54px minmax(0,1fr);padding:12px}.achG button{padding:11px 10px}}";
+"@media(max-width:350px){.achQ{font-size:23px}.achG{gap:6px}.achG b{font-size:13.5px}.achM{padding:15px 14px}.achM h3{font-size:23px}.achM .achN>*{padding:0 12px}}";
 var IP='<path d="M12 21s6.500-5.800 6.500-11.200a6.500 6.500 0 0 0-13 0C5.500 15.200 12 21 12 21z"/><circle cx="12" cy="9.600" r="2.300"/>',IL='<circle cx="11" cy="11" r="7"/><path d="m20 20-3.500-3.500"/>',IT='<circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18"/>',IR='<path d="M9 4 3 6v14l6-2 6 2 6-2V4l-6 2-6-2zM9 4v14M15 6v14"/>',IS='<path d="M4 12a8 8 0 1 0 2.500-5.800M4 4v4h4"/>';
 function svg(p){return '<svg viewBox="0 0 24 24" aria-hidden="true">'+p+"</svg>"}
 function el(id){return B.querySelector(id)}
@@ -254,29 +257,14 @@ function piede(via,indietro){var V=el(".achV");V.innerHTML="";V.hidden=!via&&!in
   if(indietro){var i=document.createElement("button");i.className="ind";i.textContent="Indietro";i.onclick=indietro;V.appendChild(i)}
   if(via){var v=document.createElement("button");v.className="via";v.textContent=via[0];v.onclick=via[1];V.appendChild(v)}}
 function aspetta(t){corpo('<div class="achL" role="status"><i></i>'+e(t)+"</div>");piede()}
-function guasto(riprova){corpo('<h2 class="achQ">Non riesco a leggere gli eventi</h2><p class="achS">Forse la connessione è debole.</p>');piede(["Riprova",riprova],passoDove)}
+function guasto(riprova){corpo('<h2 class="achQ">Non riesco a leggere gli eventi</h2><p class="achS">Forse la connessione è debole.</p>');piede(["Riprova",riprova])}
 function campo(ph,fa,bott){var f=document.createElement("form");f.className="achF";f.innerHTML='<input type="search" enterkeyhint="search" autocomplete="off" aria-label="'+e(ph)+'" placeholder="'+e(ph)+'"><button>'+(bott||"Trova")+"</button>";
   f.onsubmit=function(ev){ev.preventDefault();var v=f.firstChild.value.trim();if(v)fa(v,f)};return f}
 function riga(ico,tit,sot,fa,num){var b=document.createElement("button");b.innerHTML=svg(ico)+"<span><b></b><small></small></span>"+(num?"<em></em>":"");b.querySelector("b").textContent=tit;b.querySelector("small").textContent=sot||"";if(num)b.querySelector("em").textContent=num;b.onclick=function(){fa(b)};return b}
 function gusti0(){try{var g=JSON.parse(localStorage.getItem("ach-gusti")||"null");return g&&g.gusti&&g.gusti.length&&g.gusti.every(gu)?g:null}catch(x){return null}}   // resta nel telefono
 function salvaGusti(){try{if(S.gusti.length&&S.gusti[0]!=="tutto")localStorage.setItem("ach-gusti",JSON.stringify({gusti:S.gusti,subs:S.subs}))}catch(x){}}
-function nuovo(){S={passo:"dove",dove:null,gusti:[],subs:{},quando:null,ex:{},q:"",pr:[],giro:Math.floor(Math.random()*1e6),casa:casa0,quanti:3}}
+function nuovo(){S={passo:"dove",dove:null,gusti:[],subs:{},quando:null,ex:{},q:"",pr:[],giro:Math.floor(Math.random()*1e6),casa:casa0,quanti:6,scelta:0}}
 
-/* 1. dove */
-function passoDove(){
-  var C=corpo('<h2 class="achQ">Dove vuoi uscire?</h2><p class="achS">Poche domande e ti propongo gli appuntamenti giusti. Oppure scrivimi tutto in una frase.</p>');
-  C.appendChild(campo("Che cosa cerchi?",chiediFrase));
-  var es=document.createElement("p");es.className="achEs";es.textContent="Per esempio: «jazz sabato a "+(S.casa?A.capo(S.casa):"Faenza")+"», «bambini domenica vicino a me», «ridere a gennaio».";C.appendChild(es);
-  var o=document.createElement("p");o.className="achO";o.textContent="Oppure scegli";C.appendChild(o);
-  var w=document.createElement("div");w.className="achR";C.appendChild(w);
-  w.appendChild(riga(IP,"Vicino a me","entro 25 km da dove sei",function(b){vicinoAMe(25,function(){vai(passoCosa)},b.querySelector("small"))}));
-  if(S.casa){w.appendChild(riga(IR,"A "+S.casa+" e provincia","la provincia che stai guardando",function(){S.dove={k:"prov",n:S.casa};vai(passoCosa)}));
-    var r=(A.CITTA.filter(function(c){return c[0]===S.casa})[0]||[])[2];if(r)w.appendChild(riga(IR,"Ovunque in "+r,"tutte le sue province",function(){S.dove={k:"reg",n:r};vai(passoCosa)}))}
-  w.appendChild(riga(IL,"In un altro posto","scrivi il comune, la provincia o la regione",passoComune));
-  w.appendChild(riga(IT,"In tutta Italia","se per l'evento giusto viaggi",function(){S.dove={k:"ita"};S.pr=[];passoCosa()}));
-  var g=gusti0();if(g){var l=riga(IS,"Come l'altra volta",g.gusti.map(function(k){return gu(k).nome}).join(", ")+", vicino a "+(S.casa||"me"),function(b){S.gusti=g.gusti;S.subs=g.subs||{};S.quando=quando("mese");
-    if(S.casa){S.dove={k:"prov",n:S.casa};vai(mostra)}else vicinoAMe(25,function(){vai(mostra)},b.querySelector("small"))});w.appendChild(l)}
-  piede()}
 function vicinoAMe(k,poi,dove){function dico(t){if(dove)dove.textContent=t}
   if(!navigator.geolocation)return dico("Questo telefono non dà la posizione: scrivi il comune");
   dico("Cerco dove sei…");navigator.geolocation.getCurrentPosition(function(p){S.dove=zonaKm([p.coords.latitude,p.coords.longitude],k,"te");poi()},
@@ -288,67 +276,43 @@ function passoComune(){
     var rv={};A.CITTA.forEach(function(c){if(c[2]&&c[0]!=="Italia"&&!rv[c[2]]&&n(c[2]).indexOf(q)===0){rv[c[2]]=1;l.push([IR,c[2],"tutta la regione",{k:"reg",n:c[2]}])}});
     COM.l.filter(function(c){return c.prov&&(n(c.n).indexOf(q)===0||(q.length>3&&n(c.n).indexOf(" "+q)>0))}).sort(function(a,b){return (n(a.n)===q?0:1)-(n(b.n)===q?0:1)||(a.prov===S.casa?0:1)-(b.prov===S.casa?0:1)||a.n.length-b.n.length}).slice(0,8).forEach(function(c){l.push([IP,c.n,"e dintorni, entro 25 km · "+c.prov,zonaKm(c.p,25,c.n)])});
     if(!l.length){w.innerHTML='<p class="achS">Non conosco questo posto. Prova con il comune più vicino.</p>';return}
-    l.slice(0,10).forEach(function(z){w.appendChild(riga(z[0],z[1],z[2],function(){S.dove=z[3];vai(S.modifica?mostra:passoCosa)}))})}
+    l.slice(0,10).forEach(function(z){w.appendChild(riga(z[0],z[1],z[2],function(){S.dove=z[3];dopoDove()}))})}
   I.oninput=cerca;I.focus();comuni().then(cerca,function(){w.innerHTML='<p class="achS">L\'elenco dei comuni non è arrivato: controlla la connessione.</p>'});
-  piede(null,S.modifica?mostra:passoDove)}
+  piede(null,S.gusti.length||S.q?mostra:passoCosa)}
 /* carica i dati della zona e va avanti */
 function vai(poi){var t=turno+1;aspetta("Guardo che cosa c'è…");
   Promise.all([comuni().catch(function(){}),A.coordinate()]).then(function(){return porta(S.dove,S.quando,S.gusti)}).then(function(pr){if(turno!==t||!B||B.hidden)return;S.pr=pr;poi()},function(x){if(window.console)console.warn("ach",x);if(turno===t)guasto(function(){vai(poi)})})}
-function chiediFrase(v){aspetta("Vediamo…");comuni().catch(function(){}).then(function(){var r=leggi(v);S.frase=v;S.gusti=r.gusti;S.subs=r.subs;S.ex=r.ex;S.quando=r.quando;S.q=r.q;S.cercatoItalia=false;
+function chiediFrase(v){aspetta("Vediamo…");comuni().catch(function(){}).then(function(){var r=leggi(v);S.frase=v;S.scelta=0;S.gusti=r.gusti;S.subs=r.subs;S.ex=r.ex;S.quando=r.quando;S.q=r.q;S.quanti=6;S.cercatoItalia=false;
     function poi(){if(S.q&&!S.quando&&!S.gusti.length)S.quando=quando("sempre");vai(mostra)}
     if(r.dove&&r.dove.k==="qui")return vicinoAMe(r.dove.km,poi,null);
     if(r.dove){S.dove=r.dove;return poi()}
     if(S.casa){S.dove={k:"prov",n:S.casa};return poi()}
     if(S.q){S.dove={k:"ita"};return poi()}
-    S.modifica=true;passoComune()})}
+    S.dove={k:"ita"};poi()})}
 
-/* 2. che cosa */
+/* 1. che cosa (Stefano 29/12: «dovresti partire con la seconda videata»): si parte dai gusti, il posto è quello che si sta guardando
+   e si cambia da una pillola; un tocco e ci sono le proposte */
+function dopoDove(){vai(S.gusti.length||S.q?mostra:passoCosa)}
 function pronti(){return S.pr.length&&S.pr[0]!=="Italia"}
-function numeri(){var c={};if(!pronti())return null;var q=S.quando||quando("sempre"),l=dati().filter(function(x){return x.fine>=A.oggi&&(!S.dove||S.dove.k!=="km"||(puntoX(x)&&km(S.dove.p,puntoX(x))<=S.dove.km))&&quandoX(x,q)});
-  G.forEach(function(g){var v={};l.forEach(function(x){if(g.sez.indexOf(x.sez)>=0&&g.f(x))v[x.sez==="c"?n(x.titolo):x._ap+x.id]=1});c[g.k]=Object.keys(v).length});c._l=l;return c}
-function passoCosa(){S.passo="cosa";
-  var N=numeri(),C=corpo('<h2 class="achQ">Che cosa ti va?</h2><p class="achS">'+e(doveNome(S.dove))+". Puoi sceglierne più di uno.</p>"),w=document.createElement("div");w.className="achG";C.appendChild(w);
-  G.forEach(function(g){if(N&&!N[g.k])return;var b=document.createElement("button"),on=S.gusti.indexOf(g.k)>=0;b.setAttribute("aria-pressed",on);b.dataset.k=g.k;
-    b.innerHTML=svg(ICO[g.k])+"<b>"+e(g.nome)+"</b><small>"+e(g.s)+"</small>"+(N?"<i>"+N[g.k]+"</i>":"");
-    b.onclick=function(){var i=S.gusti.indexOf(g.k);if(i>=0){S.gusti.splice(i,1);delete S.subs[g.k]}else{if(g.k==="tutto"){S.gusti=[];S.subs={}}else S.gusti=S.gusti.filter(function(k){return k!=="tutto"});S.gusti.push(g.k)}
-      w.querySelectorAll("button").forEach(function(z){z.setAttribute("aria-pressed",S.gusti.indexOf(z.dataset.k)>=0)});avanti()};w.appendChild(b)});
-  if(!w.children.length){C.innerHTML='<h2 class="achQ">Qui per ora non c\'è niente</h2><p class="achS">Prova ad allargare la zona.</p>'}
-  function avanti(){piede(S.gusti.length?["Avanti",function(){S.q="";passoDettaglio()}]:null,S.modifica?mostra:function(){nuovo();passoDove()})}avanti()}
-/* 3. il dettaglio, solo se c'è da scegliere */
-function passoDettaglio(){
-  var N=numeri(),gr=S.gusti.map(gu).filter(function(g){return g.dopo}).map(function(g){var s=subDi(g);if(N)s=s.map(function(z){z.n=N._l.filter(function(x){return g.sez.indexOf(x.sez)>=0&&g.f(x)&&z.f(x)}).length;return z}).filter(function(z){return z.n});return {g:g,s:s}}).filter(function(z){return z.s.length>1});
-  if(!gr.length)return S.modifica?vai(mostra):passoQuando();
-  var C=corpo('<h2 class="achQ">'+e(gr.length===1?gr[0].g.dom:"Più di preciso?")+'</h2><p class="achS">Se va bene tutto, vai avanti così.</p>');
-  gr.forEach(function(z){if(gr.length>1){var h=document.createElement("p");h.className="achO";h.textContent=z.g.nome;C.appendChild(h)}
-    var w=document.createElement("div");w.className="achC";C.appendChild(w);
-    z.s.forEach(function(q){var b=document.createElement("button"),l=S.subs[z.g.k]||[];b.innerHTML="<span></span>"+(q.n?"<small>"+q.n+"</small>":"");b.firstChild.textContent=q.nome;b.setAttribute("aria-pressed",l.indexOf(q.k)>=0);
-      b.onclick=function(){var l=S.subs[z.g.k]=S.subs[z.g.k]||[],i=l.indexOf(q.k);if(i>=0)l.splice(i,1);else l.push(q.k);b.setAttribute("aria-pressed",i<0)};w.appendChild(b)})});
-  piede(["Avanti",function(){if(S.modifica)vai(mostra);else passoQuando()}],passoCosa)}
-/* 4. quando */
-function passoQuando(){S.passo="quando";
-  var C=corpo('<h2 class="achQ">Quando?</h2><p class="achS">'+(S.dove.k==="ita"?"In tutta Italia un periodo breve si carica prima.":"Conto solo quello che fa per te.")+"</p>"),w=document.createElement("div");w.className="achR";C.appendChild(w);
-  var K=["oggi","domani","weekend","weekend2","sette","mese","sempre"];
-  K.forEach(function(k){var q=quando(k);if((k==="weekend"&&q.b<=A.oggi&&q.a<A.oggi))return;var num="";
-    if(pronti()){var c=criteri();c.quando=q;num=trova(c).totale;if(!num){var no=riga(IS,q.nome,"niente che fa per te");no.disabled=true;no.firstChild.style.opacity=.35;w.appendChild(no);return}}
-    var sot=k==="sempre"?"prendo i migliori, in qualsiasi data":q.a===q.b?dataN(q.a,true):"dal "+dataN(q.a)+" al "+dataN(q.b);
-    w.appendChild(riga('<rect x="3.500" y="5" width="17" height="15" rx="3"/><path d="M3.500 10h17M8 3v4M16 3v4"/>',q.nome,sot,function(){S.quando=q;S.modifica?vai(mostra):passoExtra()},num||""))});
-  var d=document.createElement("div");d.className="achC";d.style.marginTop="12px";d.innerHTML='<label>Scelgo il giorno<input type="date" aria-label="Scelgo il giorno" min="'+A.oggi+'"></label>';C.appendChild(d);
-  var I=d.querySelector("input");I.onclick=function(){try{I.showPicker()}catch(x){}};I.onchange=function(){if(I.value>=A.oggi){S.quando=quando(I.value);S.modifica?vai(mostra):passoExtra()}};
-  piede(null,S.modifica?mostra:passoCosa)}
-/* 5. gli ultimi dettagli */
-var EX=[["bimbi","Vengono i bambini"],["gratis","Solo gratis"],["sera","Di sera"],["giorno","Di giorno"]];
-function passoExtra(){
-  var E=EX.filter(function(x){if(x[0]==="bimbi"&&S.gusti.indexOf("bimbi")>=0)return false;if(S.ex[x[0]])return true;if(!pronti())return true;var c=criteri();c.ex={};c.ex[x[0]]=true;var pr=S.ex;S.ex=c.ex;var t=trova(c).totale;S.ex=pr;x[2]=t;return t>0});
-  if(!E.length)return vai(mostra);
-  var C=corpo('<h2 class="achQ">Ultima cosa</h2><p class="achS">Se conta qualcosa di questi, toccalo. Altrimenti andiamo.</p>'),w=document.createElement("div");w.className="achC";C.appendChild(w);
-  E.forEach(function(x){var b=document.createElement("button");b.innerHTML="<span></span>"+(x[2]?"<small>"+x[2]+"</small>":"");b.firstChild.textContent=x[1];b.dataset.k=x[0];b.setAttribute("aria-pressed",!!S.ex[x[0]]);
-    b.onclick=function(){S.ex[x[0]]=!S.ex[x[0]];if(x[0]==="sera")S.ex.giorno=false;if(x[0]==="giorno")S.ex.sera=false;w.querySelectorAll("button").forEach(function(z){z.setAttribute("aria-pressed",!!S.ex[z.dataset.k])})};w.appendChild(b)});
-  piede(["Fammi vedere",function(){vai(mostra)}],S.modifica?mostra:passoQuando)}
+function numeri(){if(!pronti())return null;var c={},q=quando("sempre"),l=dati().filter(function(x){return x.fine>=A.oggi&&x.id!=="sv"&&x.disp!=="Esaurito"&&(S.dove.k!=="km"||(puntoX(x)&&km(S.dove.p,puntoX(x))<=S.dove.km))&&quandoX(x,q)});
+  G.forEach(function(g){var v={};l.forEach(function(x){if(g.sez.indexOf(x.sez)>=0&&g.f(x))v[x.sez==="c"?n(x.titolo):x._ap+x.id]=1});c[g.k]=Object.keys(v).length});return c}
+function pillolaDove(C){var w=document.createElement("div"),b=document.createElement("button");w.className="achPo";b.innerHTML=svg(IP)+"<span></span>";b.lastChild.textContent=doveNome(S.dove);b.setAttribute("aria-label","Dove: "+doveNome(S.dove)+". Cambia");b.onclick=passoDoveCambia;w.appendChild(b);C.appendChild(w);return w}
+var COLG={ridere:"#8a6512",musica:"#7d4f9a",teatro:"#3f7a4c",ballare:"#a8466e",arte:"#9a6a2e",cinema:"#4c5a6b",bimbi:"#b0602a",visite:"#2f7a60",incontri:"#4a6f96",insolito:"#2a7f7a"};
+function passoCosa(){S.ex={};S.subs={};S.gusti=[];S.quando=null;S.q="";S.scelta=0;
+  var N=numeri(),C=corpo('<h2 class="achQ">Che cosa ti va?</h2>');pillolaDove(C);var w=document.createElement("div");w.className="achG";C.appendChild(w);
+  G.forEach(function(g){if(N&&!N[g.k])return;var b=document.createElement("button"),u=N?N[g.k]:"";b.dataset.k=g.k;if(COLG[g.k])b.style.setProperty("--g",COLG[g.k]);
+    if(g.k==="tutto"){b.className="largo";b.innerHTML=svg(ICO.tutto)+"<span><b>Sorprendimi</b><small>scelgo io per te</small></span>"}else b.innerHTML=svg(ICO[g.k])+"<b>"+e(g.nome)+"</b>"+(u?"<small>"+u+"</small>":"");
+    b.setAttribute("aria-label",g.nome+", "+g.s+(u?", "+u+" appuntamenti":""));b.onclick=function(){S.gusti=[g.k];vai(mostra)};w.appendChild(b)});
+  if(!w.children.length){var v=document.createElement("p");v.className="achS";v.textContent="Qui per ora non c'è niente in programma. Cambia posto qui sopra.";C.appendChild(v)}
+  var gu0=gusti0();if(gu0&&w.children.length){var s=(gu0.subs[gu0.gusti[0]]||[]).map(function(k){return subNome(gu(gu0.gusti[0]),k)}).join(", ");if(s){var l=document.createElement("button");l.className="achAl";l.style.margin="12px 0 0";l.innerHTML=svg(IS)+"<span></span>";l.lastChild.textContent="Come l'altra volta: "+s;l.onclick=function(){S.gusti=gu0.gusti.slice();S.subs=JSON.parse(JSON.stringify(gu0.subs));vai(mostra)};C.appendChild(l)}}
+  var o=document.createElement("p");o.className="achO";o.style.marginTop="20px";o.textContent="Oppure scrivilo";C.appendChild(o);C.appendChild(campo("Che cosa cerchi?",chiediFrase));
+  var es=document.createElement("p");es.className="achEs";es.textContent="Per esempio: «jazz sabato a "+(S.casa?A.capo(S.casa):"Faenza")+"», oppure il nome di un artista.";C.appendChild(es);piede()}
 
 /* ---------- le proposte ---------- */
+function mostraDi(x){var g=x.genere;return /^(Pittura|Fotografia|Scultura|Grafica|Design)$/.test(g)?"Mostra di "+g.toLowerCase():g==="Contemporanea"?"Arte contemporanea":g==="Immersive"?"Esperienza immersiva":"Mostra"}
 function perche(o){var x=o.x,p=[];
-  o.g.forEach(function(m){var g=gu(m.g);if(g.k==="tutto")return;m.s.length?m.s.forEach(function(s){p.push(subNome(g,s))}):p.push(g.k==="ridere"?"Per ridere":g.k==="bimbi"?"Adatto ai bambini":g.nome)});
-  if(!p.length&&!S.q)p.push(x.sez==="c"?(x.generiFilm||["Film"])[0]:x.sez==="m"?"Mostra, "+String(x.genere||"").toLowerCase():x.sez==="v"?"Visita guidata":x.tipo||x.genere||"Da vedere");
+  o.g.forEach(function(m){var g=gu(m.g);if(g.k==="tutto")return;m.s.length?m.s.forEach(function(s){p.push(subNome(g,s))}):p.push(g.k==="ridere"?"Per ridere":g.k==="bimbi"?"Adatto ai bambini":g.k==="cinema"?(x.generiFilm||[])[0]||"Film":g.k==="arte"?mostraDi(x):g.k==="visite"?"Visita guidata":g.k==="insolito"?"Fuori dal solito":(g.k==="teatro"||x.genere==="Pop")&&x.tipo?x.tipo:x.genere||g.nome)});
+  if(!p.length&&!S.q)p.push(x.sez==="c"?(x.generiFilm||["Film"])[0]:x.sez==="m"?mostraDi(x):x.sez==="v"?"Visita guidata":x.tipo||x.genere||"Da vedere");
   /* che cosa ha di particolare, dalla descrizione della fonte: al massimo due tratti che non sono già detti */
   var tr=[[bimbi(x),"Adatto ai bambini"],[x.sez==="s"&&!musica(x)&&R.classici.test(testo(x)),"Un grande classico"],[R.candele.test(testo(x)),"A lume di candela"],[musica(x)&&R.tributo.test(testo(x)),"Tributo"],[x.sez==="s"&&R.pensare.test(testo(x)),"Fa pensare"],[comico(x),"Si ride"],[R.insolito.test(testo(x))&&x.sez!=="c","Fuori dal solito"],[R.feste.test(testo(x)),"Clima di feste"],[x.sez!=="c"&&x.tipo&&!/^(Concerto|Serata|Spettacolo|Prosa)$/.test(x.tipo),x.tipo]],k=0;
   tr.forEach(function(z){if(z[0]&&k<2&&!p.some(function(y){return n(y).indexOf(n(z[1]).slice(0,6))>=0||(z[1]==="Si ride"&&y==="Per ridere")||(z[1]==="Fuori dal solito"&&/insolito/.test(y))||(z[1]==="Tributo"&&/Tribut/.test(y))})){p.push(z[1]);k++}});
@@ -357,16 +321,25 @@ function perche(o){var x=o.x,p=[];
   if(x.gratis)p.push("ingresso gratuito");if(x.sez==="m"&&A.giorniFra(A.oggi,x.fine)<=14)p.push("sta per chiudere");
   if(o.date>1)p.push("altre "+(o.date-1)+(o.date===2?" data":" date"));
   return p.filter(function(z,i){return p.indexOf(z)===i}).map(function(z,i){return i?z.charAt(0).toLowerCase()+z.slice(1):z}).join(" · ")}
-function scheda(o,i){var x=o.x,p=dataT(o.d),c=A.colore(x),g=p.toLocaleDateString("it-IT",{weekday:"short"}).replace(".",""),me=p.toLocaleDateString("it-IT",{month:"short"}).replace(".","");
-  var mostra_=x.sez==="m",q=mostra_?(x.inizio<=A.oggi?"Aperta, fino al "+dataN(x.fine):"Dal "+dataN(x.inizio)+" al "+dataN(x.fine)):(o.d===A.oggi?"Oggi":o.d===gg(1)?"Domani":dataN(o.d,true).replace(/^./,function(z){return z.toUpperCase()}))+(o.h?(" alle "+o.h):x.sez==="v"?"":" · orario da verificare")+(o.tutti&&o.tutti.length>1?" (e altri "+(o.tutti.length-1)+")":"")+(x.sez!=="c"&&x.fine>o.d?" · fino al "+dataN(x.fine):"");
-  return '<article class="achX" data-i="'+i+'"><div class="achD" style="background:'+c+'"><small>'+e(g)+"</small><b>"+p.getDate()+"</b><small>"+e(me)+"</small>"+(o.h?"<u>"+e(o.h)+"</u>":"")+'</div><div><h3>'+e(x.titolo)+'</h3></div><div><div class="q">'+e(q)+'</div><div class="l">📍 '+e(x.luogo)+(x.citta&&n(x.luogo).indexOf(n(x.citta))<0?", "+e(x.citta):"")+(o.altre?" · anche in "+(o.altre===1?"un'altra sala":"altre "+o.altre+" sale"):"")+"</div>"+
-    (x.descr?'<p class="p">'+e(x.descr)+"</p>":"")+'</div><div class="achW">'+e(perche(o))+'</div><div class="achN"><button class="via" data-a="vedi">Vedi</button><button data-a="salva" class="'+(salvata(x)?"salvato":"")+'">'+(salvata(x)?"Salvato":"Salva")+"</button>"+(puntoVero(x)?'<a target="_blank" rel="noopener" href="'+e(dinners(x))+'">Dove mangiare</a>':"")+"</div></article>"}
+function quandoT(o,corto){var x=o.x;if(x.sez==="m")return x.inizio<=A.oggi?"Aperta fino al "+dataN(x.fine):"Dal "+dataN(x.inizio)+" al "+dataN(x.fine);
+  return (o.d===A.oggi?"Oggi":o.d===gg(1)?"Domani":dataN(o.d,!corto).replace(/^./,function(z){return z.toUpperCase()}))+(o.h?" alle "+o.h:x.sez==="v"||corto?"":" · orario da verificare")+(!corto&&o.tutti&&o.tutti.length>1?" (e altri "+(o.tutti.length-1)+")":"")+(!corto&&x.sez!=="c"&&x.fine>o.d?" · fino al "+dataN(x.fine):"")}
+function luogoT(o){var x=o.x;return x.luogo+(x.citta&&n(x.luogo).indexOf(n(x.citta))<0?", "+x.citta:"")+(o.altre?" · anche in "+(o.altre===1?"un'altra sala":"altre "+o.altre+" sale"):"")}
+/* il consiglio, in grande */
+function grande(o,i,eti){var x=o.x;return '<article class="achM" data-i="'+i+'" style="background:'+A.sfondo(A.colore(x))+'"><div class="eti">'+eti+'</div><h3>'+e(x.titolo)+'</h3><div class="q">'+e(quandoT(o))+'</div><div class="l">'+e(luogoT(o))+"</div>"+(ricca(x)>2?'<p class="p">'+e(x.descr)+"</p>":"")+'<div class="pe">'+e(perche(o))+'</div>'+
+  '<div class="achN"><button class="via" data-a="vedi">Vedi</button><button data-a="salva" class="'+(salvata(x)?"salvato":"")+'">'+(salvata(x)?"Salvato":"Salva")+"</button>"+(puntoVero(x)?'<a target="_blank" rel="noopener" href="'+e(dinners(x))+'">Dove mangiare</a>':"")+"</div></article>"}
+/* le altre, una riga ciascuna: tutta la riga apre la scheda, il cuore salva */
+function rigaE(o,i){var x=o.x,p=dataT(o.d),g=p.toLocaleDateString("it-IT",{weekday:"short"}).replace(".",""),me=p.toLocaleDateString("it-IT",{month:"short"}).replace(".",""),s=salvata(x);
+  return '<div class="achY" data-i="'+i+'"><button class="apri" data-a="vedi"><span class="gi" style="background:'+A.colore(x)+'">'+e(g)+"<b>"+p.getDate()+"</b>"+e(me)+'</span><span class="te"><b>'+e(x.titolo)+"</b><small><em>"+e(quandoT(o,true))+"</em> · "+e(luogoT(o))+(o.km!=null&&o.km>=1.5?" · "+Math.round(o.km)+" km":"")+(x.gratis?" · gratis":"")+'</small></span></button><button class="cu'+(s?" salvato":"")+'" data-a="cuore" aria-pressed="'+s+'" aria-label="Salva '+e(x.titolo)+'">'+svg('<path d="M12 20s-7-4.400-9.300-8.800C1.200 8 3 4.500 6.400 4.500c2.300 0 3.900 1.300 5.600 3.500 1.700-2.200 3.300-3.500 5.600-3.500 3.400 0 5.200 3.500 3.700 6.700C19 15.600 12 20 12 20z"/>')+"</button></div>"}
 function puntoVero(x){var C=A.coord(),v=C&&C[x.luogo+"|"+x.citta];return x._lat&&x._lon?[x._lat,x._lon]:v&&v[0]&&v[2]!=="comune"?v:null}
 function dinners(x){var p=puntoVero(x);return "https://achdinners.com/#vicino="+(+p[0]).toFixed(5)+","+(+p[1]).toFixed(5)+",2,"+encodeURIComponent(x.luogo)}
 function conCitta(x,f){var c=A.stato.citta;A.stato.citta=x._ap;var r=f();A.stato.citta=c;return r}
 function salvata(x){return conCitta(x,function(){return A.eSalvato(x)})}
-function mostra(){
-  S.modifica=true;S.quanti=3;if(!S.quando)S.quando=quando(S.gusti.length?"mese":"sempre");salvaGusti();
+/* il periodo da cui partire, se non è stato detto: il più vicino che ha abbastanza scelta */
+function periodoAuto(){var K=["sette","mese","sempre"];if(S.q)return quando("sempre");for(var i=0;i<K.length;i++){var c=criteri();c.quando=quando(K[i]);if(trova(c).totale>=4)return c.quando}return quando("sempre")}
+var PERIODI=[["oggi","Oggi"],["domani","Domani"],["weekend","Weekend"],["sette","7 giorni"],["mese","30 giorni"],["sempre","Tutte le date"]];
+function rifai(fuoco){S.scelta=0;S.quanti=6;if(pronti())mostra(fuoco);else vai(function(){mostra(fuoco)})}
+function mostra(fuoco){fuoco=typeof fuoco==="string"?fuoco:"";
+  if(!S.gusti.length&&!S.q)S.gusti=["tutto"];if(!S.quando)S.quando=periodoAuto();S.quanti=S.quanti||6;S.scelta=S.scelta||0;salvaGusti();
   var C=criteri(),l=trova(C),nota=S.nota||"";S.nota="";
   if(!l.length&&S.q){
     /* un nome che qui non c'è si cerca in tutta Italia: «Brunori» da Bologna trova dove suona */
@@ -374,39 +347,52 @@ function mostra(){
       return porta({k:"ita"},C.quando,S.gusti.length?S.gusti:["tutto"]).then(function(pr){if(turno!==t1||B.hidden)return;var prima=S.pr;S.dove={k:"ita"};S.pr=pr;var z=trova(criteri());if(!z.length){S.dove=qui;S.pr=prima}else S.nota="«"+S.q+"» non è in programma "+(qui.k==="km"?"vicino a "+(qui.nome==="te"?"te":qui.nome):qui.k==="reg"?"in "+qui.n:"a "+qui.n+" e provincia")+": ecco dove.";mostra()},function(){guasto(mostra)})}
     // una parola che non si trova non deve nascondere il resto della richiesta
     if(S.gusti.length||S.ex.bimbi||S.ex.gratis){nota="Non ho trovato «"+S.q+"»: ti propongo quello che gli somiglia.";S.q="";C=criteri();l=trova(C)}}
-  if(S.gusti.length===0&&!S.q)S.gusti=["tutto"];
   function disegna(al){
     var tutte=l.concat(al?al.l:[]);ultimiX=tutte;
-    var t=l.length?(l.totale===1?"Ho trovato questo":l.totale<=3?"Ecco che cosa c'è":"Ti propongo questi"):al?"Proprio così non c'è, però…":"Non ho trovato niente";
-    var h='<h2 class="achQ">'+t+"</h2>"+(nota?'<p class="achS">'+e(nota)+"</p>":'<p class="achS">'+(l.length?(l.totale>3?"Scelti fra "+l.totale+" che vanno bene per te.":"Tocca una voce qui sotto per cambiarla."):al?"Tocca una voce per cambiare la richiesta.":"Cambia una di queste voci e riprovo.")+"</p>");
-    var K=corpo(h),z=document.createElement("div");z.className="achZ";K.appendChild(z);
-    function voceZ(t,fa){var b=document.createElement("button");b.textContent=t;b.onclick=fa;z.appendChild(b)}
-    voceZ(doveNome(S.dove),passoDoveCambia);voceZ(S.q?"«"+S.q+"»":S.gusti.map(function(k){return gu(k).nome+((S.subs[k]||[]).length?": "+S.subs[k].map(function(s){return subNome(gu(k),s)}).join(", "):"")}).join(" + "),function(){S.q="";passoCosa()});
-    voceZ(S.quando.nome,passoQuando);var ex=EX.filter(function(x){return S.ex[x[0]]}).map(function(x){return x[1]});voceZ(ex.length?ex.join(", "):"Altri dettagli",passoExtra);
-    var L=document.createElement("div");K.appendChild(L);
-    function elenco(){var h="";l.slice(0,S.quanti).forEach(function(o,i){h+=scheda(o,i)});
-      if(l.length>S.quanti)h+='<button class="achK" data-a="altre">Altre proposte</button>';
-      if(al&&l.length<=S.quanti){h+='<p class="achH">'+e(al.dico)+":</p>";al.l.slice(0,l.length?3:4).forEach(function(o,i){h+=scheda(o,l.length+i)})}
+    var chi=S.q?"«"+S.q+"»":S.gusti.map(function(k){return gu(k).nome}).join(" e "),K=corpo('<div class="achI"><button aria-label="Torna a «Che cosa ti va?»">'+svg('<path d="m15 5-7 7 7 7"/>')+'</button><h2 class="achQ">'+e(chi)+"</h2></div>");K.querySelector(".achI button").onclick=function(){vai(passoCosa)};pillolaDove(K);
+    /* le domande sono qui sopra le risposte: si tocca e l'elenco cambia subito */
+    function fila(nome,id){var z=document.createElement("div");z.className="achZ";z.setAttribute("role","group");z.setAttribute("aria-label",nome);K.appendChild(z);
+      return function(k,t,num,on,fa,no){var b=document.createElement("button");b.innerHTML="<span></span>"+(num?"<small>"+num+"</small>":"");b.firstChild.textContent=t;b.setAttribute("aria-pressed",!!on);b.dataset.f=id+k;b.disabled=!!no;b.onclick=function(){fa();rifai(id+k)};z.appendChild(b);return z}}
+    var conta=pronti(),f1=fila("Quando","q"),zq;
+    if(!PERIODI.some(function(x){return x[0]===S.quando.k})&&S.quando.k!=="x")zq=f1("altro",S.quando.nome,conta?l.totale:"",true,function(){});
+    PERIODI.forEach(function(x){var q=quando(x[0]),m="",c;if(conta){c=criteri();c.quando=q;m=trova(c).totale}zq=f1(x[0],x[1],m,S.quando.k===x[0],function(){S.quando=q},conta&&!m&&S.quando.k!==x[0])});
+    var lab=document.createElement("label");lab.innerHTML='Un giorno<input type="date" aria-label="Scegli un giorno" min="'+A.oggi+'">';zq.appendChild(lab);var I=lab.lastChild;I.onclick=function(){try{I.showPicker()}catch(x){/* muto: dove manca il telefono apre da solo il suo calendario */}};I.onchange=function(){if(I.value>=A.oggi){S.quando=quando(I.value);rifai("qaltro")}};
+    var g=S.gusti.length===1&&!S.q?gu(S.gusti[0]):null,base=criteri();base.subs={};var tb=g?trova(base).tutte:[];
+    if(g&&g.dopo){var sb=subDi(g).map(function(z){z.n=tb.filter(function(o){return z.f(o.x)}).length;return z}).filter(function(z){return z.n||(S.subs[g.k]||[]).indexOf(z.k)>=0});
+      if(sb.length>1){var f2=fila("Genere","s"),ora_=S.subs[g.k]||[];f2("","Tutti","",!ora_.length,function(){delete S.subs[g.k]});sb.forEach(function(z){f2(z.k,z.nome,z.n,ora_.indexOf(z.k)>=0,function(){S.subs[g.k]=ora_.indexOf(z.k)>=0?ora_.filter(function(v){return v!==z.k}):ora_.concat(z.k)})})}}
+    var E=[["gratis","Gratis",function(o){return o.x.gratis}],["bimbi","Per bambini",function(o){return bimbi(o.x)}],["sera","Di sera",function(o){return o.h&&(o.h>="18:00"||o.h<"05:00")}],["giorno","Di giorno",function(o){return o.h&&o.h>="05:00"&&o.h<"18:00"}]].filter(function(x){if(S.ex[x[0]])return true;if(x[0]==="bimbi"&&S.gusti[0]==="bimbi")return false;var c=(l.tutte||[]).filter(x[2]).length;return c>0&&c<l.totale});
+    if(E.length){var f3=fila("Altro","e");E.forEach(function(x){f3(x[0],x[1],"",S.ex[x[0]],function(){S.ex[x[0]]=!S.ex[x[0]];if(x[0]==="sera")S.ex.giorno=false;if(x[0]==="giorno")S.ex.sera=false})})}
+    if(nota){var np=document.createElement("p");np.className="achS";np.style.margin="12px 2px 0";np.textContent=nota;K.appendChild(np)}
+    var L=document.createElement("div");L.setAttribute("aria-live","polite");K.appendChild(L);
+    function elenco(){var h="",su=l.length?S.scelta%l.scelte:0,m=l.length;
+      if(m){h+=grande(l[su],su,m===1?"Ho trovato questo":"Il mio consiglio");if(m>1)h+='<button class="achAl" data-a="altra">'+svg(ICO.tutto)+"Un'altra idea</button>";
+        var resto=l.map(function(o,i){return i}).filter(function(i){return i!==su}).sort(function(a,b){var p=l[a],q=l[b];return p.d<q.d?-1:p.d>q.d?1:(p.h||"99")<(q.h||"99")?-1:(p.h||"99")>(q.h||"99")?1:a-b});if(resto.length)h+='<p class="achH">'+(l.totale-1===1?"C'è anche":"Le altre "+(l.totale-1)+", in ordine di data")+"</p>"+resto.slice(0,S.quanti).map(function(i){return rigaE(l[i],i)}).join("");
+        if(resto.length>S.quanti)h+='<button class="achK" data-a="altre" style="margin-top:14px">Mostra altre</button>'}
+      if(al){h+='<p class="achH">'+(m?"":"Proprio così non c'è. ")+e(al.dico)+":</p>";if(!m)h+=grande(al.l[0],0,"La più vicina a quello che cerchi");h+=al.l.slice(m?0:1,m?4:7).map(function(o,i){return rigaE(o,m+i+(m?0:1))}).join("")}
+      if(!m&&!al)h='<p class="achH">Non ho trovato niente.</p><p class="achS">Prova un altro periodo o un altro posto qui sopra.</p>';
       L.innerHTML=h}
     elenco();
-    L.onclick=function(ev){var b=ev.target.closest("[data-a]");if(!b){var a=ev.target.closest(".achX");if(a&&!ev.target.closest("a"))apri(+a.dataset.i);return}
-      if(b.dataset.a==="altre"){var y=S.quanti;S.quanti+=4;elenco();var pr=L.querySelectorAll(".achX")[y];if(pr){var bb=pr.querySelector("button");if(bb)bb.focus({preventScroll:true})}return}
-      var i=+b.closest(".achX").dataset.i,x=tutte[i].x;
-      if(b.dataset.a==="salva"){var on=conCitta(x,function(){return A.alterna(x)});b.className=on?"salvato":"";b.textContent=on?"Salvato":"Salva";A.contaSalvati();return}
-      apri(i)};
-    piede(["Nuova domanda",function(){nuovo();passoDove()}])}
-  A.track("ach/proposte","Chiedi ad Ach: proposte");
+    if(fuoco){var fb=K.querySelector('[data-f="'+fuoco.replace(/"/g,"")+'"]');if(fb)fb.focus({preventScroll:true})}
+    K.querySelectorAll(".achZ").forEach(function(z){var on=z.querySelector("[aria-pressed=true]");if(on)z.scrollLeft=Math.max(0,on.offsetLeft-z.offsetLeft-60)});
+    L.onclick=function(ev){var b=ev.target.closest("[data-a]"),w=ev.target.closest("[data-i]");if(ev.target.closest("a"))return;if(!b){if(w)apri(+w.dataset.i);return}
+      var a=b.dataset.a;if(a==="altra"){S.scelta=(S.scelta||0)+1;elenco();var nb=L.querySelector("[data-a=altra]");if(nb)nb.focus({preventScroll:true});return}
+      if(a==="altre"){var y=S.quanti;S.quanti+=10;elenco();var pr=L.querySelectorAll(".achY .apri")[y];if(pr)pr.focus({preventScroll:true});return}
+      var x=tutte[+w.dataset.i].x;
+      if(a==="salva"||a==="cuore"){var on=conCitta(x,function(){return A.alterna(x)});b.classList.toggle("salvato",on);if(a==="salva")b.textContent=on?"Salvato":"Salva";else b.setAttribute("aria-pressed",on);A.contaSalvati();return}
+      apri(+w.dataset.i)};
+    piede()}
+  if(!fuoco)A.track("ach/proposte","Chiedi ad Ach: proposte");
   if(l.length>=3)return disegna(null);
   var visti={};l.forEach(function(o){visti[o.x.id+"|"+o.x.titolo]=1});var t0=turno;
   allarga(C,visti).then(function(al){if(turno===t0&&B&&!B.hidden)disegna(al)},function(){if(turno===t0)disegna(null)})}
 function passoDoveCambia(){
-  var C=corpo('<h2 class="achQ">Dove cerco?</h2><p class="achS">Ora: '+e(doveNome(S.dove))+".</p>"),w=document.createElement("div");w.className="achC";
-  if(S.dove.k==="km"){C.appendChild(w);[10,25,50,80].forEach(function(k){var b=document.createElement("button");b.textContent="entro "+k+" km";b.setAttribute("aria-pressed",S.dove.km===k);b.onclick=function(){S.dove=zonaKm(S.dove.p,k,S.dove.nome);vai(mostra)};w.appendChild(b)})}
+  var C=corpo('<h2 class="achQ">Dove?</h2><p class="achS">Ora: '+e(doveNome(S.dove))+".</p>"),w=document.createElement("div");w.className="achC";
+  if(S.dove.k==="km"){C.appendChild(w);[10,25,50,80].forEach(function(k){var b=document.createElement("button");b.textContent="entro "+k+" km";b.setAttribute("aria-pressed",S.dove.km===k);b.onclick=function(){S.dove=zonaKm(S.dove.p,k,S.dove.nome);dopoDove()};w.appendChild(b)})}
   var r=document.createElement("div");r.className="achR";C.appendChild(r);
-  r.appendChild(riga(IP,"Vicino a me","entro 25 km da dove sei",function(b){vicinoAMe(25,function(){vai(mostra)},b.querySelector("small"))}));
-  if(S.casa&&!(S.dove.k==="prov"&&S.dove.n===S.casa))r.appendChild(riga(IR,"A "+S.casa+" e provincia","",function(){S.dove={k:"prov",n:S.casa};vai(mostra)}));
-  var rg=S.dove.k==="prov"?(A.CITTA.filter(function(c){return c[0]===S.dove.n})[0]||[])[2]:"";if(rg)r.appendChild(riga(IR,"Ovunque in "+rg,"tutte le sue province",function(){S.dove={k:"reg",n:rg};vai(mostra)}));
-  r.appendChild(riga(IL,"In un altro posto","scrivi il comune, la provincia o la regione",passoComune));r.appendChild(riga(IT,"In tutta Italia","",function(){S.dove={k:"ita"};vai(mostra)}));piede(null,mostra)}
+  r.appendChild(riga(IP,"Vicino a me","entro 25 km da dove sei",function(b){vicinoAMe(25,function(){dopoDove()},b.querySelector("small"))}));
+  if(S.casa&&!(S.dove.k==="prov"&&S.dove.n===S.casa))r.appendChild(riga(IR,"A "+S.casa+" e provincia","",function(){S.dove={k:"prov",n:S.casa};dopoDove()}));
+  var rg=S.dove.k==="prov"?(A.CITTA.filter(function(c){return c[0]===S.dove.n})[0]||[])[2]:"";if(rg)r.appendChild(riga(IR,"Ovunque in "+rg,"tutte le sue province",function(){S.dove={k:"reg",n:rg};dopoDove()}));
+  r.appendChild(riga(IL,"In un altro posto","scrivi il comune, la provincia o la regione",passoComune));r.appendChild(riga(IT,"In tutta Italia","",function(){S.dove={k:"ita"};dopoDove()}));piede(null,S.gusti.length||S.q?mostra:passoCosa)}
 /* la scheda grande è quella di sempre (vistaScorri); chiudendola si torna alle proposte */
 function apri(i){var o=ultimiX[i];if(!o)return;var x=o.x,l=ultimiX.filter(function(z){return z.x._ap===x._ap});
   A.apriSchede(x._ap,l.map(function(z){return z.x}),l.indexOf(o),S.quando.b<"9999"?[o.d,S.quando.b>o.d?S.quando.b:o.d]:[o.d,"9999-12-31"])}
@@ -420,7 +406,7 @@ function apriTutto(api){A=api;
       if(ev.key==="Escape"){ev.stopPropagation();chiudi();return}
       if(ev.key==="Tab"){var f=[].slice.call(B.querySelectorAll("button,a[href],input")).filter(function(z){return z.offsetParent});if(!f.length)return;var a=document.activeElement;
         if(ev.shiftKey&&(a===f[0]||!B.contains(a))){ev.preventDefault();f[f.length-1].focus()}else if(!ev.shiftKey&&(a===f[f.length-1]||!B.contains(a))){ev.preventDefault();f[0].focus()}}},true)}
-  chiudi.da=document.activeElement;B.hidden=false;casa0=A.stato.citta==="Italia"?null:A.stato.citta;nuovo();A.track("ach/apri","Chiedi ad Ach: aperto");passoDove();comuni().catch(function(){})}
+  chiudi.da=document.activeElement;B.hidden=false;casa0=A.stato.citta==="Italia"?null:A.stato.citta;nuovo();S.dove=casa0?{k:"prov",n:casa0}:{k:"ita"};A.track("ach/apri","Chiedi ad Ach: aperto");if(casa0)vai(passoCosa);else{S.pr=[];passoCosa();comuni().catch(function(){})}}
 window.ACH_CHIEDI={apri:apriTutto,chiudi:chiudi,aperto:function(){return !!B&&!B.hidden},
   prova:{get S(){return S},set S(v){S=v},leggi:leggi,trova:trova,criteri:criteri,quando:quando,porta:porta,comuni:comuni,G:G,bimbi:bimbi,comico:comico,musica:musica,ultimi:function(){return ultimiX},km:km,punto:puntoX}};   // per scripts/prova_chiedi_ach.py
 })();

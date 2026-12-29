@@ -41,7 +41,7 @@ GIRO = """async([citta])=>{const P=ACH_CHIEDI.prova,out=[],oggi=new Date();oggi.
       if(ex.gratis&&!x.gratis)out.push(w+': non è gratis');if(ex.bimbi&&!P.bimbi(x))out.push(w+': non è per bambini');if(ex.sera&&!(o.h>='18:00'||o.h<'05:00'))out.push(w+': non è di sera '+o.h);
       const c=x.sez+'|'+x.titolo.toLowerCase()+'|'+(x.sez==='c'?'':x.luogo.toLowerCase());if(v[c])out.push(w+': proposto due volte');v[c]=1}}
   return {n:n,out:out.slice(0,12)}}"""
-ESCE = """()=>{const W=innerWidth,r=[];document.querySelectorAll('.achP *').forEach(e=>{if(e.closest('.achZ')||e.closest('svg'))return;const b=e.getBoundingClientRect();if(b.width&&(b.right>W+1||b.left<-1))r.push('esce '+e.className+' '+(e.textContent||'').slice(0,30))});
+ESCE = """()=>{const W=innerWidth,r=[];document.querySelectorAll('.achP *').forEach(e=>{if(e.closest('.achZ')||e.closest('.achY .te')||e.closest('svg'))return;const b=e.getBoundingClientRect();if(b.width&&(b.right>W+1||b.left<-1))r.push('esce '+e.className+' '+(e.textContent||'').slice(0,30))});
   document.querySelectorAll('.achP button,.achP a').forEach(e=>{const b=e.getBoundingClientRect();if(b.width&&(b.height<40||b.width<40))r.push('tasto piccolo '+(e.textContent||'').slice(0,20)+' '+Math.round(b.width)+'x'+Math.round(b.height))});
   document.querySelectorAll('.achP button b,.achP h2,.achP h3,.achN>*').forEach(e=>{if(e.scrollWidth>e.clientWidth+2&&getComputedStyle(e).display!=='inline')r.push('tagliato '+e.textContent.slice(0,30))});return r.slice(0,6)}"""
 
@@ -53,42 +53,43 @@ def ok(c, t):
 
 def apri(g, url=""):
     g.goto(BASE + url, wait_until="load"); g.wait_for_selector("#chiediAch", timeout=30000)
-    g.evaluate("document.getElementById('chiediAch').click()"); g.wait_for_selector(".achR button", timeout=20000)
+    g.evaluate("document.getElementById('chiediAch').click()"); g.wait_for_selector(".achG button", timeout=60000)
     g.evaluate("ACH_CHIEDI.prova.comuni()")
 
 
 def frase(g, t):
-    g.fill(".achF input", t); g.click(".achF button"); g.wait_for_selector(".achV .via", timeout=60000); g.wait_for_timeout(250)
+    g.fill(".achF input", t); g.click(".achF button"); g.wait_for_selector(".achI", timeout=60000); g.wait_for_timeout(300)
 
 
 def dito(b, nome, w, h, tocco):
+    """29/12/2026 (Stefano: «dovresti partire con la seconda videata, musica, divertirti … più fruibile la selezione dei risultati»):
+    si parte dai gusti, un tocco e ci sono un consiglio in grande e le altre in una riga; giorno e genere si cambiano lì sopra"""
     c = b.new_context(viewport={"width": w, "height": h}, is_mobile=tocco, has_touch=tocco, geolocation={"latitude": 44.286, "longitude": 11.883}, permissions=["geolocation"])
     g = c.new_page(); err = []; g.on("pageerror", lambda e: err.append(str(e)[:200])); apri(g, "ravenna/")
     def misura(dove): r = g.evaluate(ESCE); ok(not r, f"{nome}, {dove}: {r}")
-    misura("dove")
-    g.locator(".achR button", has_text="Vicino a me").click(); g.wait_for_selector(".achG button", timeout=40000); misura("che cosa")
-    n1 = int(g.inner_text(".achG [data-k=teatro] i")); ok(n1 > 0, f"{nome}: nessuno spettacolo vicino a Solarolo")
-    g.click(".achG [data-k=teatro]"); g.click(".achG [data-k=musica]"); g.click(".achV .via"); g.wait_for_timeout(200); misura("dettaglio")
-    g.click(".achV .via"); g.wait_for_timeout(300); misura("quando"); g.locator(".achR button", has_text="prossimo mese").click(); g.wait_for_timeout(300)
-    if g.locator(".achX").count() == 0: misura("ultima cosa"); g.locator(".achV .via").click()
-    g.wait_for_selector(".achX", timeout=40000); misura("proposte")
-    ok(g.locator(".achX").count() == 3, f"{nome}: non tre proposte"); per = g.locator(".achW").all_inner_texts()
-    ok(all("km da te" in p or "due passi" in p for p in per), f"{nome}: manca la distanza nel perché {per}")
-    g.click("[data-a=altre]"); ok(g.locator(".achX").count() > 3, f"{nome}: «Altre proposte» non aggiunge")
-    for i in range(3):
-        a = g.locator(".achX").nth(i); tit = a.locator("h3").inner_text(); gio = a.locator(".achD b").inner_text(); ora = a.locator(".achD u").inner_text() if a.locator(".achD u").count() else ""
-        a.locator("[data-a=vedi]").click(); g.wait_for_selector("#flusso .carta", timeout=20000); g.wait_for_timeout(500)
-        v = g.evaluate("()=>{const F=document.getElementById('flusso'),c=[...F.querySelectorAll('.carta')].find(c=>{const a=c.getBoundingClientRect(),b=F.getBoundingClientRect();return Math.abs(a.top-b.top)<30});return c?c.innerText:''}")
-        ok(tit.lower()[:25] in v.lower(), f"{nome}: «Vedi» di {tit} apre {v[:60]!r}"); ok(gio in v and ora in v, f"{nome}: {tit}: il giorno {gio} {ora} non è nella scheda")
+    ok(g.inner_text(".achQ") == "Che cosa ti va?" and "Ravenna" in g.inner_text(".achPo"), f"{nome}: non si parte dai gusti"); misura("che cosa")
+    g.locator(".achPo button").first.click(); g.wait_for_timeout(150); misura("dove"); g.locator(".achR button", has_text="Vicino a me").click(); g.wait_for_selector(".achG button", timeout=40000)
+    ok("Vicino a te" in g.inner_text(".achPo"), f"{nome}: la zona non cambia"); g.click(".achG [data-k=musica]"); g.wait_for_selector(".achM", timeout=40000); misura("proposte")
+    ok("km da te" in g.inner_text(".achM .pe") or "due passi" in g.inner_text(".achM .pe"), f"{nome}: manca la distanza nel perché")
+    t1 = g.inner_text(".achM h3"); g.click("[data-a=altra]"); ok(g.inner_text(".achM h3") != t1, f"{nome}: «Un'altra idea» non cambia")
+    g.locator(".achZ [data-f=qsempre]").click(); g.wait_for_timeout(300); n0 = int(g.inner_text(".achZ [data-f=qsempre] small")); j = g.locator(".achZ [data-f=sjazz]"); nj = int(j.locator("small").inner_text()); j.click(); g.wait_for_timeout(300)
+    ok(int(g.inner_text(".achZ [data-f=qsempre] small")) == nj < n0, f"{nome}: il numero del genere non torna"); misura("genere")
+    ok(g.evaluate("document.activeElement.dataset.f") == "sjazz", f"{nome}: dopo il tocco si perde il segno"); g.locator(".achZ [data-f=s]").click(); g.wait_for_timeout(300)
+    d = [x for x in g.evaluate("()=>[...document.querySelectorAll('.achY')].map(e=>ACH_CHIEDI.prova.ultimi()[+e.dataset.i].d)")]; ok(d == sorted(d) and len(d) == 6, f"{nome}: le altre non sono in ordine di data {d}")
+    g.click("[data-a=altre]"); ok(g.locator(".achY").count() == 16, f"{nome}: «Mostra altre» non aggiunge")
+    for sel in (".achM [data-a=vedi]", ".achY:nth-of-type(1) .apri", ".achY >> nth=3 >> .apri"):
+        a = g.locator(sel).first; k = a.evaluate("e=>{const o=ACH_CHIEDI.prova.ultimi()[+e.closest('[data-i]').dataset.i];return [o.x.titolo,String(+o.d.slice(8)),o.h||'']}")
+        a.click(); g.wait_for_selector("#flusso .carta", timeout=20000); g.wait_for_timeout(500)
+        v = g.evaluate("()=>{const F=document.getElementById('flusso'),c=[...F.querySelectorAll('.carta')].find(c=>Math.abs(c.getBoundingClientRect().top-F.getBoundingClientRect().top)<30);return c?c.innerText:''}")
+        ok(k[0].lower()[:25] in v.lower(), f"{nome}: «{k[0]}» apre {v[:60]!r}"); ok(k[1] in v and k[2] in v, f"{nome}: {k}: il giorno non è nella scheda")
         g.keyboard.press("Escape"); g.wait_for_timeout(200); ok(g.evaluate("ACH_CHIEDI.aperto()&&document.getElementById('schermo').hidden"), f"{nome}: chiusa la scheda non si torna alle proposte")
-    s = g.locator(".achX").first.locator("[data-a=salva]"); s.click(); ok(s.inner_text() == "Salvato", f"{nome}: Salva non salva")
-    ok(g.evaluate("JSON.parse(localStorage.getItem('ach-salvati')||'[]').length") == 1, f"{nome}: il salvato non è nei Salvati")
-    d = g.locator(".achN a").first
-    if d.count(): ok("achdinners.com/#vicino=" in d.get_attribute("href"), f"{nome}: «Dove mangiare» non porta a Dinners")
-    g.locator(".achZ button").first.click(); g.wait_for_timeout(200); misura("cambia zona"); g.locator(".achC button", has_text="50 km").click(); g.wait_for_selector(".achX", timeout=60000)
-    ok("50 km" in g.inner_text(".achZ"), f"{nome}: la zona non cambia")
-    g.locator(".achV .via").click(); g.wait_for_timeout(200); ok("A Ravenna e provincia" in g.inner_text(".achB"), f"{nome}: dopo una scheda di un'altra provincia Ach dimentica da dove si è partiti")
-    g.keyboard.press("Escape"); g.wait_for_timeout(150); ok(not g.evaluate("ACH_CHIEDI.aperto()"), f"{nome}: Esc non chiude")
+    s = g.locator(".achM [data-a=salva]"); s.click(); ok(s.inner_text() == "Salvato", f"{nome}: Salva non salva"); g.locator(".achY .cu").first.click()
+    ok(g.evaluate("JSON.parse(localStorage.getItem('ach-salvati')||'[]').length") == 2, f"{nome}: i salvati non sono nei Salvati")
+    a = g.locator(".achM .achN a")
+    if a.count(): ok("achdinners.com/#vicino=" in a.first.get_attribute("href"), f"{nome}: «Dove mangiare» non porta a Dinners")
+    g.locator(".achPo button").first.click(); g.wait_for_timeout(200); misura("cambia zona"); g.locator(".achC button", has_text="50 km").click(); g.wait_for_selector(".achM", timeout=60000)
+    ok("50 km" in g.inner_text(".achPo") and g.inner_text(".achQ") == "Musica", f"{nome}: cambiando zona si perde il gusto")
+    g.locator(".achI button").click(); g.wait_for_selector(".achG"); ok("A Ravenna" not in g.inner_text(".achQ"), nome); g.keyboard.press("Escape"); g.wait_for_timeout(150); ok(not g.evaluate("ACH_CHIEDI.aperto()"), f"{nome}: Esc non chiude")
     ok(not err, f"{nome}: errori {err}"); c.close()
 
 
@@ -115,9 +116,9 @@ def main():
                 r = g.evaluate(GIRO, [nome]); MISURE[0] += r["n"]; DIFETTI.extend(r["out"])
                 if r["n"] == 0: DIFETTI.append(f"{nome}: nessuna proposta")
                 if "--tutte" in sys.argv: print(nome, r["n"], flush=True)
-            apri(g, "isernia/"); frase(g, "Picasso"); ok(g.locator(".achX").count() > 0 and "Tutta Italia" in g.inner_text(".achZ"), "Picasso da Isernia non si cerca in tutta Italia")
-            apri(g, "isernia/"); frase(g, "zzqwx inesistente"); ok("Non ho trovato niente" in g.inner_text(".achQ"), "una parola inesistente dovrebbe dirlo")
-            apri(g, "isernia/"); frase(g, "ridere domani a Isernia"); t = g.inner_text(".achB"); ok("Ho " in t or "Ti propongo" in t or "Ecco" in t, "quando c'è poco non spiega come ha allargato")
+            apri(g, "isernia/"); frase(g, "Picasso"); ok(g.locator(".achM").count() > 0 and "Tutta Italia" in g.inner_text(".achPo"), "Picasso da Isernia non si cerca in tutta Italia")
+            apri(g, "isernia/"); frase(g, "zzqwx inesistente"); ok("Non ho trovato niente" in g.inner_text(".achB"), "una parola inesistente dovrebbe dirlo")
+            apri(g, "isernia/"); frase(g, "ridere domani a Isernia"); t = g.inner_text(".achB"); ok("Ho " in t or "Il mio consiglio" in t, "quando c'è poco non spiega come ha allargato")
             ok(not err, f"errori della pagina: {err[:4]}")
             for nome, w, h, to in (("telefono piccolo", 320, 568, True), ("telefono", 390, 844, True), ("tablet", 820, 1180, True), ("PC", 1440, 900, False)): dito(b, nome, w, h, to)
             b.close()
