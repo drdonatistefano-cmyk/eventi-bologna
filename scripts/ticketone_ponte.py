@@ -89,6 +89,29 @@ def stesso_titolo(a, b):
     return bool(x and y) and len(x & y) * 2 >= min(len(x), len(y))
 
 
+def stessa_sala(a, b):
+    """29/12/2026: più severa di stesso_titolo, che dava «Unipol Forum» uguale a «Unipol Dome» (una parola su due): il nome di uno
+    sta tutto nell'altro, o hanno almeno due parole in comune («Centro Servizi Culturali Santa Chiara», «Auditorium Santa Chiara»)."""
+    nudo = lambda t: re.sub(r"\b([dns]ell|dall)(?=[aeiou])", "", (t or "").lower().replace("’", "'").replace("ell'", "ell ").replace("all'", "all "))   # TicketOne: «Stadio DallAra»
+    x, y = _parole(nudo(a)), _parole(nudo(b))
+    return bool(x and y) and (x <= y or y <= x or len(x & y) > 1)
+
+
+def posto_sbagliato(p, sale):
+    """La scheda pronta dice un posto e il suo biglietto ne vende un altro? `sale`: numero del biglietto → sala vera."""
+    m = re.search(r"/event/[^?#]*-(\d+)/?$", re.sub(r"[?#].*$", "", p.get("biglietti") or "")); vera = sale.get(m.group(1)) if m else None
+    return bool(vera) and not any(stessa_sala(x, vera) for x in (p.get("luogo"), p.get("luogo_anche")) if x)
+
+
+def sale_vere(G):
+    out = {}
+    for g in G or []:
+        for x in g.get("products") or []:
+            n = re.search(r"-(\d+)/?$", ((x.get("url") or {}).get("path") or "")); s = (((x.get("typeAttributes") or {}).get("liveEntertainment") or {}).get("location") or {}).get("name")
+            if n and s: out[n.group(1)] = s
+    return out
+
+
 def applica(eventi, sigla, nome, G=None, da_git=False):
     """Mette il link TicketOne agli spettacoli in vendita che non l'hanno. Cambia `eventi` sul posto; restituisce quanti."""
     G = gruppi(sigla, da_git) if G is None else G
@@ -179,11 +202,12 @@ def pronti(sigla, eventi, da_git=False):
         if sigla in _CC.CITTA:
             perimetro = {x.lower() for x in _CC.comuni(sigla)} | {k.lower() for k in _CC.CITTA[sigla].get("alias", {})}
     except Exception as e: print(f"ticketone_ponte {sigla}: perimetro non letto ({type(e).__name__})")
-    nuovi = []
+    nuovi, sale = [], sale_vere(gruppi(sigla, da_git))
     for c in d.get("candidati", []) if isinstance(d, dict) else []:
         p = c.get("evento_pronto") if isinstance(c, dict) else None
         if not p or not p.get("data") or (p.get("fino") or p["data"]) < OGGI: continue
         if perimetro and (p.get("citta") or "").lower() not in perimetro: continue   # Verona nell'elenco di Venezia
+        if posto_sbagliato(p, sale): print(f"ticketone_ponte {sigla}: {p['data']} {p.get('artista')}: il biglietto non è per {p.get('luogo')}, non entra"); continue
         if _generica(p.get("descrizione")): continue   # 12/12/2026: senza una descrizione vera aspetta (regola del 2%)
         b = re.sub(r"[?#].*$", "", p.get("biglietti") or "").rstrip("/")
         if b and b in gia_b and "/event/" in b: continue   # 27/12/2026: la pagina dell'artista vale per più serie e più teatri

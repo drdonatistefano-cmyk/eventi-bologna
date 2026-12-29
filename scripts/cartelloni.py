@@ -18,6 +18,7 @@ solo questi file: non apre pagine web. Le aggiunte alla guida le decide Claude, 
 Per una città nuova (Ravenna, Ferrara, ...): pagine in dati/sentinella.json e una voce in CITTA.
 """
 import ticketone_date as TD
+import ticketone_ponte as TP
 import datetime, hashlib, html, json, os, re, subprocess, sys, time, unicodedata, urllib.parse, urllib.request, urllib.robotparser
 
 QUI = os.path.dirname(os.path.abspath(__file__))
@@ -447,10 +448,18 @@ def controllo_ticketone(c, G, cand):
             E = per_gruppo.get(g["productGroupId"], [])
             if any(e["data"] <= d <= (e.get("fino") or e["data"]) for e in E):
                 R["coperte"] += 1; continue
-            if E:   # lo spettacolo c'è, questa data no: candidato pronto, copiato dalla scheda già in guida
+            # 29/12/2026: la data in più si copia solo da una scheda nella stessa sala. Prima copiava anche il luogo: sei concerti di Max Pezzali
+            # all'Unipol Dome di Milano erano in guida al Forum di Assago, dieci date di Shen Yun al Teatro dell'Opera invece che alla Conciliazione
+            E1 = [e for e in E if any(TP.stessa_sala(s, le["location"]["name"]) for s in (e.get("luogo"), e.get("luogo_anche")) if s)]
+            if E and not E1:
+                R["altra_sala"] = R.get("altra_sala", 0) + 1
+                da_controllare.append({"cosa": "data in un'altra sala di uno spettacolo già in guida", "titolo": g["name"], "data": d, "luogo": le["location"]["name"], "url": url(x)}); continue
+            E = E1
+            if E:   # lo spettacolo c'è, in quella sala, questa data no: candidato pronto, copiato dalla scheda già in guida
                 base = min(E, key=lambda e: abs((datetime.date.fromisoformat(e["data"]) - datetime.date.fromisoformat(d)).days))
                 nuovo = {**base, "id": "", "data": d, "fino": d, "ora": le["startDate"][11:16] if le["startDate"][11:16] not in ("", "00:00") else "n.d.",
-                         "biglietti": url(x), "biglietti_tipo": "Acquista", "disp_verificata": OGGI}
+                         "biglietti": url(x), "biglietti_tipo": "Acquista", "disp_verificata": OGGI, "disp_nota": ""}
+                nuovo.pop("date", None)   # i giorni della scheda copiata non sono i suoi
                 R["date_mancanti"] += 1
                 cand.append({"data": d, "fino": d, "ora": nuovo["ora"], "titolo": base["artista"], "luogo": base["luogo"], "comune": base.get("citta", ""),
                              "url": url(x), "genere": f"{base.get('genere','')}/{base.get('tipo','')}".strip("/"), "descrizione": base.get("descrizione", ""),
