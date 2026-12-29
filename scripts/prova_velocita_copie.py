@@ -39,6 +39,10 @@ src = open(os.path.join(QUI, "velocita.py"), encoding="utf-8").read()
 guide = "\n".join(l for l in src[src.index("GUIDE = {"):src.index("def contesto(")].split("\n") if not l.strip().startswith("#"))   # senza i commenti
 for vecchio in ("#grid", "filtri.html", "button.card", "article.card').length"):
     ok(vecchio not in guide, f"la misura non aspetta più «{vecchio}» della guida di prima")
+# 29/12/2026 (Cobra): le copie si montano come le pubblicazioni vere; la ricerca si trova dov'è (su Places in alto)
+cop = open(os.path.join(QUI, "copie_siti.sh"), encoding="utf-8").read()
+ok(not any("istantanea.py" in r and "achplaces" in r for r in cop.splitlines() if not r.startswith("#")), "Places si misura com'è online, senza la copia inerte")
+ok("nav.basso button[data-v=\"cerca\"]')\n    misura" not in src and 'button[data-v="cerca"]:visible' in src, "la ricerca si tocca dove si vede")
 ok("VEL_COPIE" in src and "servi_copie" in src, "con VEL_COPIE la misura apre le copie")
 print("TUTTO OK" if not errori else f"{len(errori)} prove fallite")
 sys.exit(1 if errori else 0)
