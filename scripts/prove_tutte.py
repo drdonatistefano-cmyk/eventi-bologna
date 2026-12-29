@@ -5,26 +5,31 @@
 «Prove di Events» (.github/workflows/prove_events.yml).
     python3 scripts/prove_tutte.py [--gruppo 1/4] [--esito FILE.json] [NOME ...]
 Una prova che cade si rifà una volta (rete lenta, macchina carica): conta solo se cade due volte. Una prova nuova entra da sola."""
-import glob, json, os, subprocess, sys, time
+import glob, json, os, signal, subprocess, sys, time
 R = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 LIMITE = 900   # secondi per prova
-a = sys.argv[1:]; gruppo = (1, 1); esito = None; nomi = []
+LENTE = {"prova_scorri_giro"}   # il giro di tutta la guida dura quasi mezz'ora: ha i suoi lavori nel flusso, divisi per schermo e città (--con)
+a = sys.argv[1:]; gruppo = (1, 1); esito = None; nomi = []; con = []
 while a:
     x = a.pop(0)
     if x == "--gruppo": gruppo = tuple(int(n) for n in a.pop(0).split("/"))
     elif x == "--esito": esito = a.pop(0)
+    elif x == "--con": con = a.pop(0).split("|"); LIMITE = 2700   # argomenti per la prova, separati da |
     else: nomi.append(x)
 tutte = sorted(glob.glob(os.path.join(R, "scripts", "prova_*.py")))
+if not nomi: tutte = [p for p in tutte if os.path.basename(p)[:-3] not in LENTE]
 if nomi: tutte = [p for p in tutte if any(n in os.path.basename(p) for n in nomi)]
 mie = tutte[gruppo[0] - 1::gruppo[1]]
 
 
 def lancia(p):
     t = time.time()
+    q = subprocess.Popen([sys.executable, "-B", p, *con], cwd=R, stdout=subprocess.PIPE, stderr=subprocess.STDOUT, text=True, start_new_session=True)
     try:
-        r = subprocess.run([sys.executable, "-B", p], cwd=R, capture_output=True, text=True, timeout=LIMITE)
-        return r.returncode, (r.stdout + r.stderr).strip(), time.time() - t
+        testo, _ = q.communicate(timeout=LIMITE)
+        return q.returncode, testo.strip(), time.time() - t
     except subprocess.TimeoutExpired:
+        os.killpg(q.pid, signal.SIGKILL); q.communicate()   # anche il server locale della prova: se resta, la prova dopo trova la porta occupata
         return 124, f"oltre {LIMITE} secondi", time.time() - t
 
 

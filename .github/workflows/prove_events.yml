@@ -41,9 +41,32 @@ jobs:
           name: esito-${{ matrix.gruppo }}
           path: esito-${{ matrix.gruppo }}.json
           if-no-files-found: ignore
+  giro:   # il giro completo della guida come lo farebbe una persona (prova_scorri_giro.py), diviso in quattro
+    runs-on: ubuntu-latest
+    timeout-minutes: 100
+    strategy:
+      fail-fast: false
+      matrix:
+        solo: [telefono, PC]
+        citta: ["Milano,Ferrara,Modena", "Bologna,Firenze,Ravenna,Forlì-Cesena"]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install -q playwright && python3 -m playwright install --with-deps chromium >/dev/null
+      - name: Giro
+        env:
+          TZ: Europe/Rome
+        run: python3 scripts/prove_tutte.py prova_scorri_giro.py --con "--solo|${{ matrix.solo }}|--citta|${{ matrix.citta }}" --esito esito-giro-${{ strategy.job-index }}.json
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: esito-giro-${{ strategy.job-index }}
+          path: esito-giro-${{ strategy.job-index }}.json
+          if-no-files-found: ignore
   allarme:
-    needs: prove
-    if: always() && github.ref == 'refs/heads/main' && needs.prove.result != 'cancelled'
+    needs: [prove, giro]
+    if: always() && github.ref == 'refs/heads/main' && needs.prove.result != 'cancelled' && needs.giro.result != 'cancelled'
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
@@ -59,7 +82,7 @@ jobs:
           import glob, json
           f = sorted(glob.glob("esiti/esito-*.json")); d = [json.load(open(x)) for x in f]; c = [z for x in d for z in x["cadute"]]
           p = []
-          if len(f) < 6: p.append(f"{6 - len(f)} gruppi di prove su 6 non sono finiti")
+          if len(f) < 10: p.append(f"{10 - len(f)} gruppi di prove su 10 non sono finiti")
           if c: p.append(f"{len(c)} prove cadute: " + "; ".join(f"{z['prova']} ({z['dice'][:160]})" for z in c[:8]))
           print(". ".join(p).replace("\n", " "))
           P
