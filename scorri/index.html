@@ -6,7 +6,7 @@
 <meta name="robots" content="noindex, nofollow">
 <meta name="theme-color" content="#f6efe4">
 <title>Ach's Events · Scorri (prototipo)</title>
-<script>try{if(localStorage.getItem("ach-forma")==="fitto")document.documentElement.classList.add("fitto")}catch(e){}</script>
+<script>try{var f=localStorage.getItem("ach-forma");if(f==="fitto"||f==="medio")document.documentElement.classList.add(f)}catch(e){}</script>
 <!-- 2/12/2026. Stefano 21:32: «riscrivere il sito con le tecnologie di TikTok o comunque fornendo la medesima esperienza
      utente? nel caso prototipo». 21:38: «così perdiamo funzionalità, possiamo inserire anche le varie funzionalità e
      schede? usa i colori events». Prototipo v2: lo scorrimento a tutto schermo di TikTok, con dentro tutto quello che fa la
@@ -1011,12 +1011,11 @@ body.compatto .pmRiga{opacity:0;pointer-events:none}
 /* ===== «Elenco» (29/12/2026 19:54, Stefano: «porta su Events la modalità Elenco di Places, esattamente uguale»): la stessa scheda con un altro
    vestito, la classe «fitto» su <html>. Righe di 55 px: disegno del genere 46×46, titolo, e sotto data e ora · luogo · comune · genere · prezzo.
    Misure di Places (sorgenti/scorri/modello.html), colori di Events. La scelta resta (memoria «ach-forma»). Prova: prova_elenco_forma.py ===== */
-.rigaV,.cop .cig{display:none}
-.forma .fg{display:none!important}html.fitto .forma .fe{display:none!important}html.fitto .forma svg.fg{display:block!important}html.fitto .forma span.fg{display:inline!important}
+.rigaV,.cop .cig,.vdt .ore{display:none}.vdt i{font-style:normal}html.medio .vdt .ore{display:inline}html.medio .vdt .gg{display:none}
 .forma svg{width:20px;height:20px;flex:none;fill:none;stroke:currentColor;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
 #filtri .chip.forma,.ltit .pforma{flex:none!important;width:auto!important;display:inline-flex!important;flex-direction:row!important;align-items:center;gap:7px!important;min-height:40px;padding:0 15px 0 12px!important;margin:0 0 4px!important;align-self:center;border:1px solid var(--line)!important;border-radius:20px!important;background:var(--paper)!important;color:var(--ink)!important;font-size:14.5px!important;font-weight:650!important;letter-spacing:0!important}
 #filtri .chip.forma>span{max-width:none!important}html.fitto #filtri{gap:8px}
-.ltit .pforma{padding:0 11px!important;margin:0!important}.ltit{display:flex;align-items:center;justify-content:space-between;gap:10px}
+.ltit .pforma{padding:0 11px!important;margin:0!important}.ltit .pforma span{display:none}.ltit{display:flex;align-items:center;justify-content:space-between;gap:10px}
 @media (max-width:699px){#filtri .chip.forma{padding:0 11px!important}html #filtri .chip.forma>span{display:none!important}}
 html.fitto #vista .elenco-pag{grid-template-columns:minmax(0,1fr);row-gap:0}
 html.fitto #vista .voce{display:flex;flex-direction:row;align-items:center;gap:12px;height:auto;margin:0;padding:4px 44px 4px 0;border:0;border-bottom:1px solid var(--line);border-radius:0;background:none;box-shadow:none;position:relative;contain-intrinsic-size:auto 46px;overflow:hidden;transform:none}
@@ -1041,6 +1040,84 @@ html.fitto .filtri.fa .chip:not(.filtrib):not(.forma)>span{max-width:none}html.f
  html.fitto #vista .voce .corpo>.vd{display:block;flex:1 1 0;min-width:0;margin:0;font-size:13.5px;line-height:22px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;color:var(--faint)}html.fitto .voce .vd::before{content:" · ";white-space:pre}
  html.fitto #vista .voce:hover{background:var(--terra-soft)}}
 @media (min-width:1700px){html.fitto #vista .elenco-pag{grid-template-columns:repeat(3,minmax(0,1fr))}}
+/* ===== vista «Media» (29/12/2026): fra la griglia e l'elenco, schede di 100 px con la data, il titolo su due righe, quando e dove ===== */
+html.medio #vista .voce{height:100px;contain-intrinsic-size:auto 78px;align-items:center;gap:13px;margin-top:8px;padding:10px 52px 10px 10px;position:relative;overflow:hidden}
+html.medio .voce .sx{flex:0 0 64px;align-self:center}html.medio .voce .vcom{display:none}
+html.medio .voce .cop{flex:none;width:64px;height:78px;aspect-ratio:auto;padding:0;border-radius:12px;align-items:center;justify-content:center;gap:2px;box-shadow:inset 0 0 0 1px color-mix(in srgb,var(--c) 16%,transparent)}
+html.medio .voce .cop>.cfil,html.medio .voce .cop>.ch,html.medio .voce .cop .cb{display:none}
+html.medio .voce .cop .ct{position:static;display:block}html.medio .voce .cop .cg{display:block;font-size:10px;letter-spacing:.06em;white-space:nowrap}
+html.medio .voce .cop .cn{font-size:30px;letter-spacing:-.04em;line-height:1}html.medio .voce .cop .cm{margin:0;font-size:10.500px;letter-spacing:.1em}
+html.medio .voce .corpo{display:flex;flex-direction:column;justify-content:center;gap:1px;min-width:0;overflow:hidden}
+html.medio .voce .corpo>*{display:none}
+html.medio #vista .voce h4{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;margin:0 0 2px;font-size:17px;line-height:1.16}
+html.medio .voce .corpo>.rigaV{display:block;min-width:0;font-size:13.500px;line-height:19px}
+html.medio .voce .vdt{display:block;font-weight:700;color:var(--terra-ink)}
+html.medio .voce .vinfo{color:var(--mute);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}html.medio .voce .vinfo span+span::before{content:" · ";white-space:pre}
+html.medio .voce .corpo>.vazioni{display:block;position:absolute;right:5px;top:50%;transform:translateY(-50%);margin:0;padding:0;width:44px;height:44px}
+html.medio .voce .vazioni>*{display:none}
+html.medio .voce .vazioni>.link,html.medio .voce .vazioni:not(.conl)>.suMappa{display:grid;place-items:center;width:44px;height:44px;margin:0;border:0;border-radius:50%;background:none;box-shadow:none}
+html.medio #vista .voce .vazioni svg{width:22px;height:22px;fill:none;stroke:var(--terra);stroke-width:1.8;stroke-linejoin:round}
+
+/* ===== scheda a tutto schermo, vestito nuovo (29/12/2026, Stefano: «fai in modo più elegante la parte slide») =====
+   Sopra, il colore del genere con la data grande; sotto, il foglio bianco. Se lo spazio è poco adattaCarte() toglie a passi (f1…f4). */
+#schermo .nu .sfondo{inset:0;transform:none;transition:none;background:color-mix(in srgb,var(--c) 17%,#fbf7f0)!important}#schermo .nu .sfondo::after{display:none}
+#schermo .nu .testo.t2{inset:0;z-index:2;max-width:none;max-height:none;padding:0;display:flex;flex-direction:column;overflow:hidden}
+#schermo .nu .s2top{position:relative;flex:1 0 auto;display:flex;flex-direction:column;align-items:flex-start;justify-content:flex-end;gap:0;padding:calc(66px + env(safe-area-inset-top)) 22px 20px;overflow:hidden}
+#schermo .nu .s2dis{position:absolute;right:-34px;top:calc(50% + 14px);transform:translateY(-50%);width:230px;height:230px;fill:none;stroke:var(--c);stroke-width:.34;stroke-linecap:round;stroke-linejoin:round;opacity:.5}
+#schermo .nu .genere.g2{position:relative;margin:0 0 8px;padding:5px 11px;font-size:11.500px;font-weight:700;letter-spacing:.09em;box-shadow:none;background:color-mix(in srgb,var(--c) 88%,#000)}
+#schermo .nu .s2data{position:relative;width:auto;height:auto;display:grid;grid-template-columns:auto auto;column-gap:12px;align-items:center;justify-content:start;background:none;box-shadow:none;border-radius:0}
+#schermo .nu .s2data em{grid-column:1/3;font-style:normal;font-size:19px;line-height:1.2;margin-bottom:6px;color:color-mix(in srgb,var(--c) 60%,#000)}#schermo .nu.f3 .s2data em,#schermo .nu.f4 .s2data em{font-size:13px;margin-bottom:2px}
+#schermo .nu .s2data b{grid-row:span 2;font-family:var(--serif);font-size:104px;font-weight:700;line-height:.86;letter-spacing:-.05em;color:color-mix(in srgb,var(--c) 78%,#000);font-variant-numeric:lining-nums}
+#schermo .nu .s2data span{align-self:end;font-size:19px;font-weight:500;line-height:1.2;letter-spacing:0;text-transform:none;color:color-mix(in srgb,var(--c) 60%,#000)}#schermo .nu .s2data span:last-child{align-self:start}
+#schermo .nu .s2pie{position:relative;width:100%;display:flex;align-items:flex-end;justify-content:space-between;gap:16px;margin-top:14px}
+#schermo .nu .s2q{font-size:18px;font-weight:650;color:var(--ink)}#schermo .nu .s2q b{font-weight:750;color:inherit}#schermo .nu .s2n{font-size:14.500px;margin-top:1px}
+#schermo .nu .s2com{flex:0 1 auto;display:block;min-width:0;max-width:50%;padding:0;border:0;box-shadow:none;text-align:right;color:var(--ink)}
+#schermo .nu .s2com b{display:inline;font:650 16px/1.25 var(--sans);overflow-wrap:break-word}#schermo .nu .s2com small{font:600 12.500px/1 var(--sans);letter-spacing:.04em;opacity:1;color:var(--mute);margin-left:5px}
+#schermo .nu .s2fo{position:relative;flex:0 0 auto;display:flex;flex-direction:column;min-height:0;background:#fff;border-radius:26px 26px 0 0;padding:22px 22px calc(18px + env(safe-area-inset-bottom));box-shadow:0 -6px 30px rgba(60,40,20,.07);overflow:hidden}
+#schermo .nu .s2mezzo{flex:0 0 auto;display:block;margin:0;padding:0}
+#schermo .nu h2{font-size:clamp(26px,7.400vw,34px);line-height:1.1;letter-spacing:-.015em;margin:0;overflow-wrap:anywhere}
+#schermo .nu .chiS{margin:5px 0 0;font-size:15.500px;font-weight:500;color:var(--mute)}
+#schermo .nu .s2descr{margin-top:10px;font-size:16px;line-height:1.5;color:#3f372f;-webkit-line-clamp:4;padding:0}
+#schermo .nu .durM.gr{margin:14px 0 2px;padding:0;background:none;box-shadow:none;border-radius:0}#schermo .nu .durM.gr .durT{font-size:15px;font-weight:500}#schermo .nu .durM.gr .durT b{font-weight:650}#schermo .nu .durM.gr .durB{height:4px}#schermo .nu .durM.gr .durB em{width:10px;height:10px;margin:-5px 0 0 -5px;border-width:2px;border-color:#fff;box-shadow:0 0 0 1px var(--c);background:var(--c)}#schermo .nu .durM.gr .stM{font-size:13px;font-weight:650;padding:3px 10px}
+#schermo .nu .s2foglio{margin-top:16px;padding:0;border:0;border-top:1px solid #ece6dc;border-radius:0;box-shadow:none;background:#fff}
+#schermo .nu .s2riga{min-height:46px;padding:9px 0;gap:12px;border-bottom:1px solid #ece6dc}
+#schermo .nu .s2riga:not(.vaiLuogo){min-height:0}
+#schermo .nu .s2ic{width:22px;height:22px;border-radius:0;background:none}#schermo .nu svg.ln{width:22px;height:22px;fill:none!important;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}#schermo .nu .s2ic{color:color-mix(in srgb,var(--c) 85%,#000)}
+#schermo .nu .s2t b{font-size:16px;font-weight:650}#schermo .nu .s2t small{font-size:14px;margin-top:1px}
+#schermo .nu .s2va{padding:0;background:none;color:color-mix(in srgb,var(--c) 85%,#000);font-size:14.500px;font-weight:650}
+#schermo .nu .s2orari{gap:4px 16px}#schermo .nu .s2orari span{padding:0;background:none;border-radius:0;font-size:16px;font-weight:600;font-variant-numeric:tabular-nums;color:var(--ink)}
+#schermo .nu .prezzoS,#schermo .nu .prezzoS.verde{padding:0;background:none;border-radius:0;font-size:16px;font-weight:600;color:var(--ink)}#schermo .nu .prezzoS.verde{color:#23713c}
+#schermo .nu .rotaia{position:static;flex:none;flex-direction:row;justify-content:space-between;align-items:stretch;gap:0;margin:8px -8px 0}
+#schermo .nu .tasto{flex:1 1 0;min-width:0;min-height:52px;justify-content:center;gap:4px;font-size:12px;font-weight:500;color:var(--ink)}
+#schermo .nu .tasto .icona{width:24px;height:24px;border-radius:0;background:none;box-shadow:none}#schermo .nu .tasto svg{width:24px;height:24px}#schermo .nu .tasto.wa svg{width:22px;height:22px;fill:var(--ink)}
+#schermo .nu .tasto.salvato svg.ln{fill:#d6365a!important;stroke:#d6365a}#schermo .nu .rotaia .tasto>span:not(.icona){line-height:16px;white-space:nowrap}
+#schermo .nu .s2cta{flex:none;display:flex;align-items:center;justify-content:center;gap:9px;height:50px;margin-top:8px;border-radius:25px;background:color-mix(in srgb,var(--c) 86%,#000);color:#fff;font-size:16.500px;font-weight:650;text-decoration:none}#schermo .nu .s2cta:active{opacity:.88}
+/* cinema in più sale: le sale stanno nel foglio, senza un altro riquadro */
+#schermo .nu.film .s2fo{flex:0 1 auto}#schermo .nu.film .s2mezzo{margin:0;padding:0}
+#schermo .nu .sale{flex:0 1 auto;min-height:0;max-height:none;margin-top:14px;border:0;border-top:1px solid #ece6dc;border-radius:0;box-shadow:none;background:#fff}
+#schermo .nu .sale.compatte .saleT{padding:10px 0 4px;border:0}#schermo .nu .sale.compatte .saleT b{font-size:16px;font-family:var(--sans);font-weight:650}#schermo .nu .saleT small{font-size:13px;font-weight:500;letter-spacing:0;text-transform:none;color:var(--mute)}
+#schermo .nu .salaC{padding:7px 0;border-bottom:1px solid #f1ece3}#schermo .nu .salaC .salaN b{font-weight:600}#schermo .nu .salaT b{font-weight:700}
+#schermo .nu .salaBigl.mini{background:none;box-shadow:none}#schermo .nu .salaBigl.mini svg{width:20px;height:20px;fill:none;stroke:var(--c);stroke-width:1.8;stroke-linejoin:round}
+#schermo .nu .vediSale{width:100%;margin:10px 0 0;padding:11px;border:1px solid color-mix(in srgb,var(--c) 45%,#fff);border-radius:24px;font-weight:650;color:color-mix(in srgb,var(--c) 82%,#000)}
+#schermo .nu .timbro{font-size:19px;gap:7px;font-weight:600}#schermo .nu .timbro .sig{width:28px;height:28px}
+/* computer: il marchio in alto, il foglio con più aria */
+@media (min-width:700px){#schermo .nu .s2top{padding-left:32px;padding-right:32px}#schermo .nu .s2fo{padding-left:32px;padding-right:32px}#schermo .nu h2{font-size:36px}#schermo .nu .s2data b{font-size:120px}#schermo .nu .s2dis{width:280px;height:280px}#schermo .nu .tasto:hover,#schermo .nu .s2va:hover{color:var(--c)}}
+/* passi quando lo spazio è poco */
+#schermo .nu.f1 .s2data b,#schermo .nu.f2 .s2data b{font-size:76px}#schermo .nu.f1 .s2data span,#schermo .nu.f2 .s2data span{font-size:16px}#schermo .nu.f1 .s2descr{-webkit-line-clamp:2}#schermo .nu.f1 .s2top{padding-top:calc(60px + env(safe-area-inset-top));padding-bottom:14px}#schermo .nu.f1 .s2dis{width:170px;height:170px}
+#schermo .nu.f2 .s2descr,#schermo .nu.f2 .chiS+.chiS{display:none}#schermo .nu.f2 .s2data b{font-size:58px}#schermo .nu.f2 h2{font-size:25px}#schermo .nu.f2 .s2fo{padding-top:16px;padding-bottom:calc(12px + env(safe-area-inset-bottom))}#schermo .nu.f2 .s2foglio,#schermo .nu.f2 .sale{margin-top:10px}#schermo .nu.f2 .s2pie{margin-top:8px}
+#schermo .nu.f3 .s2data{column-gap:8px}#schermo .nu.f3 .s2data b{font-size:44px}#schermo .nu.f3 .s2data span{font-size:13px}#schermo .nu.f3 .chiS{display:none}#schermo .nu.f3 h2{font-size:22px;padding:0}#schermo .nu.f3 .s2riga{min-height:0;padding:6px 0}#schermo .nu.f3 .s2cta{height:44px;margin-top:4px}#schermo .nu.f3 .rotaia{margin-top:2px}#schermo .nu.f3 .tasto{min-height:46px}
+#schermo .nu.f3 .durM.gr .durN,#schermo .nu.f4 .durM.gr .durB{display:none}
+#schermo .nu.f4 .timbro,#schermo .nu.f4 .s2dis,#schermo .nu.f4 .tasto>span:not(.icona),#schermo .nu.f4 .genere{display:none}#schermo .nu.f4 .tasto{min-height:42px}
+#schermo .nu.f4 .s2top{padding:calc(14px + env(safe-area-inset-top)) 18px 10px 66px}#schermo .nu.f4 .s2data{display:grid}#schermo .nu.f4 h2{font-size:20px;-webkit-line-clamp:2}#schermo .nu.f4 .s2fo{padding-top:12px;border-radius:20px 20px 0 0}#schermo .nu.f4 .s2t small{display:-webkit-box;-webkit-line-clamp:1;-webkit-box-orient:vertical;overflow:hidden}
+#schermo .nu.f4 .s2sx{width:auto}
+/* finestra bassa e larga (telefono coricato, computer con la finestra corta): data a sinistra, foglio a destra */
+@media (min-width:500px) and (max-height:620px){
+ #schermo .nu .testo.t2{flex-direction:row}#schermo .nu .timbro{display:none}
+ #schermo .nu .s2top{flex:0 0 36%;padding:64px 16px 20px 20px}#schermo .nu .s2pie{flex-direction:column;align-items:flex-start;gap:6px}#schermo .nu .s2com{text-align:left;max-width:100%}
+ #schermo .nu .s2data b{font-size:72px}#schermo .nu .s2data span{font-size:15px}#schermo .nu .s2dis{width:170px;height:170px;top:34%}
+ #schermo .nu .s2fo,#schermo .nu.film .s2fo{flex:1 1 0;min-width:0;height:100%;justify-content:center;border-radius:26px 0 0 26px;padding:16px 24px}#schermo .nu h2{font-size:26px}
+ #schermo .nu.f4 .s2top{padding:56px 12px 12px 16px}
+}
 </style>
 </head>
 <body>
@@ -1407,11 +1484,8 @@ function adattaSale(c){var S=c.querySelector(".sale.compatte");if(!S)return;var 
   c.classList.remove("stretta");if(S.scrollHeight>S.clientHeight+1)c.classList.add("stretta");   // prima via cast e descrizione, poi le sale
   var v=R.length;while(S.scrollHeight>S.clientHeight+1&&v>1){R[--v].hidden=true;if(B)B.classList.remove("nascosto")}}
 /* 27/12/2026: la scheda si adatta allo spazio vero, per qualunque finestra: prima si misurano tutte, poi si cambiano (un passo per volta) */
-function cartaEntra(c){var S=c.querySelector(".sale.compatte"),m=c.querySelector(".s2mezzo"),T=c.querySelector(".testo");if(!m)return true;
-  if(T.scrollHeight>T.clientHeight+1)return false;
-  if(S)return S.scrollHeight<=S.clientHeight+1;
-  var k=[].filter.call(m.children,function(e){return e.offsetHeight});if(!k.length)return true;
-  var r=m.getBoundingClientRect();return k[0].getBoundingClientRect().top>=r.top+7&&k[k.length-1].getBoundingClientRect().bottom<=r.bottom-7}   // 7 px d'aria sopra e sotto
+function cartaEntra(c){var S=c.querySelector(".sale.compatte"),l=[".testo",".s2top",".s2fo"].map(function(s){return c.querySelector(s)});
+  return !l.concat(S||[]).some(function(e){return e&&e.scrollHeight>e.clientHeight+1})}
 function adattaCarte(l){l=[].slice.call(l);l.forEach(function(c){c.classList.remove("f1","f2","f3","f4");adattaSale(c)});
   for(var p=1;p<5&&l.length;p++){l=l.filter(function(c){return !cartaEntra(c)});l.forEach(function(c){c.classList.add("f"+p);adattaSale(c)})}}
 var attesaAdatta=0;function riadatta(){clearTimeout(attesaAdatta);var S=document.getElementById("flusso");if(S)S.dataset.adatta="1";attesaAdatta=setTimeout(function(){
@@ -1586,12 +1660,17 @@ var MESI_APERTI=false;
 function PROTO_FILTRI(){return MODO_FILTRI==="airbnb"||MODO_FILTRI==="compatto"}
 function conIcona(t,n,c){if(MODO_FILTRI!=="airbnb"&&MODO_FILTRI!=="compatto")return null;c=/^#[0-9a-f]{6}$/i.test(c||"")?c:"#231d18";
   return '<i class="gw" style="--c:'+c+';background:'+c+'1f;color:'+c+'"><svg viewBox="0 0 24 24" class="gi" aria-hidden="true"><path d="'+iconaFiltro(t)+'"/></svg>'+(n==null?"":"<small>"+n+"</small>")+'</i><span>'+esc(t)+'</span>'}
-/* «Elenco» o «Griglia» (29/12/2026, come Places): cambia solo la classe «fitto», niente si ridisegna; la scheda in cima allo schermo resta in cima */
-var ICF_FORMA='<svg class="fe" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h4v4H4zM4 15h4v4H4zM12 7h8M12 17h8"/></svg><svg class="fg" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h7v10H4zM14 4h6v10h-6zM4 18h7M14 18h6"/></svg>';
-function segnaForma(b){var on=document.documentElement.classList.contains("fitto");b.setAttribute("aria-pressed",on?"true":"false");b.setAttribute("aria-label",on?"Passa alla griglia":"Passa all'elenco");return b}
+/* tre viste (29/12/2026, Stefano: «inserisci anche una visualizzazione intermedia»): griglia → media → elenco, un tasto solo che dice dove porta.
+   Cambia solo la classe su <html>, niente si ridisegna; la scheda in cima allo schermo resta in cima */
+var FORME=["","medio","fitto"],FORME_N={"":"Griglia",medio:"Media",fitto:"Elenco"},FORME_I={"":'<path d="M4 4h7v10H4zM14 4h6v10h-6zM4 18h7M14 18h6"/>',medio:'<path d="M4 4h5v6H4zM4 14h5v6H4zM12.500 5.500H20M12.500 8.500H17M12.500 15.500H20M12.500 18.500H17"/>',fitto:'<path d="M4 5h4v4H4zM4 15h4v4H4zM12 7h8M12 17h8"/>'};
+function formaOra(){var c=document.documentElement.classList;return c.contains("fitto")?"fitto":c.contains("medio")?"medio":""}
+function segnaForma(b){var o=formaOra(),n=FORME[(FORME.indexOf(o)+1)%3];
+  b.innerHTML='<svg viewBox="0 0 24 24" aria-hidden="true">'+FORME_I[n]+"</svg><span>"+FORME_N[n]+"</span>";b.dataset.forma=o||"griglia";
+  b.setAttribute("aria-label","Vista "+FORME_N[o].toLowerCase()+": passa a "+FORME_N[n].toLowerCase());b.title="Passa a "+FORME_N[n].toLowerCase();return b}
 function cambiaForma(){var P=document.querySelector("#vista .pagina"),v=null,y=0,su=P&&P.getBoundingClientRect().top;
   if(P&&P.scrollTop>4){v=[].find.call(P.querySelectorAll(".voce"),function(a){return a.getBoundingClientRect().bottom>su+30});if(v)y=Math.max(0,v.getBoundingClientRect().top-su)}
-  var on=document.documentElement.classList.toggle("fitto");try{localStorage.setItem("ach-forma",on?"fitto":"")}catch(e){/* muto: memoria chiusa, la scelta vale finché la pagina è aperta */}
+  var n=FORME[(FORME.indexOf(formaOra())+1)%3],c=document.documentElement.classList;c.remove("fitto","medio");if(n)c.add(n);
+  try{localStorage.setItem("ach-forma",n)}catch(e){/* muto: memoria chiusa, la scelta vale finché la pagina è aperta */}
   document.querySelectorAll(".forma").forEach(segnaForma);altezzaTestata();
   if(v)for(var i=0;i<3;i++)P.scrollTop+=v.getBoundingClientRect().top-P.getBoundingClientRect().top-Math.min(y,60);
   if(P)P.dispatchEvent(new Event("scroll"))}
@@ -1609,7 +1688,7 @@ function disegnaFiltri(){
   // 12/12/2026: con «Tutto» primo, il tasto sta in fondo, dopo i mesi
   if(PROTO_FILTRI()&&mesiQ.length>1)chip(T,MESI_APERTI?"Meno mesi ▴":"Altri mesi ▾",false,function(){MESI_APERTI=!MESI_APERTI;disegnaFiltri()},"mese");
   var on=T.querySelector(".on");if(on)setTimeout(function(){on.scrollIntoView({inline:"center",block:"nearest"})},0);
-  segnaForma(chip(el,ICF_FORMA+'<span class="fe">Elenco</span><span class="fg">Griglia</span>',false,cambiaForma,"forma"));
+  segnaForma(chip(el,"",false,cambiaForma,"forma"));
   var n=nFiltri();chip(el,'<svg viewBox="0 0 24 24" class="ics"><path d="M4 6h10M18 6h2M4 12h4M12 12h8M4 18h12M20 18h0"/><circle cx="16" cy="6" r="2"/><circle cx="10" cy="12" r="2"/><circle cx="18" cy="18" r="2"/></svg>Filtri'+(n?' <small class="nb">'+n+"</small>":""),n>0,apriFiltri,"filtrib");
   var campo=GRUPPI[stato.sez][0][0],conta={};
   (D[stato.citta]&&D[stato.citta][stato.sez]||[]).forEach(function(x){if(passa(x,campo))valori(x,campo).forEach(function(v){conta[v]=(conta[v]||0)+1})});
@@ -1749,6 +1828,10 @@ function quandoGrande(x){
   var d=giornoDi(x),o=x.ora&&!/^n\.?d\.?$/i.test(x.ora.trim())?x.ora.split(/\s*\/\s*/):[];
   return {a:d===oggi?"Oggi":d===domani?"Domani":giorno(d),b:x.fine>d?"repliche fino al "+giorno(x.fine):"",orari:o};
 }
+var LN={cuore:'<path d="M12 20s-7.500-4.500-9-9C2 7.800 4 5 7 5c2.200 0 3.800 1.200 5 3 1.200-1.800 2.800-3 5-3 3 0 5 2.800 4 6-1.500 4.500-9 9-9 9z"/>',invia:'<path d="M12 15V4M8 7.500 12 3.500l4 4M6 11H5v9h14v-9h-1"/>',
+  mappa:'<path d="M12 21.500s-6.500-6.200-6.500-11.300a6.500 6.500 0 0 1 13 0c0 5.100-6.500 11.300-6.500 11.300z"/><circle cx="12" cy="10" r="2.400"/>',cal:'<path d="M4 6h16v14H4zM4 10h16M8 3.500V7M16 3.500V7"/>',ora:'<circle cx="12" cy="12" r="8.500"/><path d="M12 7v5l3.500 2"/>',
+  info:'<circle cx="12" cy="12" r="8.500"/><path d="M12 11v5M12 7.800v.1"/>',biglietti:'<path d="M3 6h18v4a2 2 0 0 0 0 4v4H3v-4a2 2 0 0 0 0-4zM14 6v2.500M14 11v2M14 15.500V18"/>'};
+Object.keys(LN).forEach(function(k){LN[k]='<svg class="ln" viewBox="0 0 24 24" aria-hidden="true">'+LN[k]+"</svg>"});
 var TIMBRO='<div class="timbro"><svg class="sig" viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="48" fill="#3d5f7d"/><circle cx="50" cy="50" r="44" fill="none" stroke="#f6efe4" stroke-width="1.6"/><circle cx="50" cy="50" r="33" fill="#f6efe4"/><g transform="translate(29 29) scale(.42)" stroke="#3d5f7d" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="M18 30h64v12a8 8 0 0 0 0 16v12H18V58a8 8 0 0 0 0-16Z"/><path d="M60 32v6M60 47v6M60 62v6"/></g></svg><span>Ach\'s <i>Events</i></span></div>';
 function dataBlocco(x,q){var d=giornoDi(x),gb=giornoBreve(d);
   return '<div class="dataS"><div class="dataT"><span>'+esc(gb.g)+'</span><b>'+gb.n+'</b><span>'+esc(gb.m)+'</span></div><div class="dataD">'+
@@ -1772,30 +1855,35 @@ function carta(x){
      l'estetica»): sotto il box della data, come nell'elenco */
   var cbS=comuneBox(x);
   el.style.setProperty("--c",c);
-  el.innerHTML='<div class="sfondo" style="background:'+sfondo(c)+'"></div>'+ARCHI+TIMBRO+
+  /* 29/12/2026 (Stefano: «fai in modo più elegante la parte slide»): in alto il colore del genere col suo disegno a linea e la data grande;
+     sotto un foglio bianco con titolo, descrizione, luogo, orari, i tasti in fila a linea e un solo tasto pieno, i biglietti */
+  el.classList.add("nu");
+  var gd=gD(x.sez==="m"?x.fine:d0),lungo=function(o){return gd.toLocaleDateString("it-IT",o)},inCarta=function(ic,n){return '<span class="icona">'+ic+"</span><span>"+n+"</span>"};
+  el.innerHTML='<div class="sfondo"></div>'+TIMBRO+
    '<div class="testo t2">'+
-     '<div class="s2top"><div class="s2sx"><div class="s2data"><span>'+esc(gb.g)+'</span><b>'+gb.n+'</b><span>'+esc(gb.m)+'</span></div>'+
-       (cbS?'<div class="s2com"><b>'+esc(cbS.t)+'</b>'+(cbS.sg?"<small>"+cbS.sg+"</small>":"")+"</div>":"")+'</div>'+
-       '<div class="s2cosa"><span class="genere g2"><i aria-hidden="true"></i>'+esc(gen)+'</span><div class="s2q">'+esc(q.a)+(gruppo?" · in <b>"+x.sale.length+" sale</b>":orari.length?" · <b>"+esc(orari[0])+"</b>":"")+'</div>'+
-       (gruppo?(pr0?'<div class="s2n">prossimo spettacolo alle '+esc(pr0)+"</div>":""):q.b?'<div class="s2n">'+esc(q.b)+"</div>":"")+"</div></div>"+
-     '<div class="s2mezzo"><h2>'+esc(x.titolo)+"</h2>"+
+     '<div class="s2top"><svg class="s2dis" viewBox="0 0 24 24" aria-hidden="true"><path d="'+iconaFiltro(gen)+'"/></svg>'+
+       '<span class="genere g2">'+esc(gen)+'</span>'+
+       '<div class="s2data">'+(x.sez==="m"?'<em>fino al</em>':"")+'<b>'+gb.n+'</b><span>'+esc(lungo({weekday:"long"}))+'</span><span>'+esc(lungo({month:"long"}))+'</span></div>'+
+       '<div class="s2pie"><div class="s2cosa"><div class="s2q">'+esc(q.a)+(gruppo?" · in <b>"+x.sale.length+" sale</b>":orari.length?" · <b>"+esc(orari[0])+"</b>":"")+'</div>'+
+       (gruppo?(pr0?'<div class="s2n">prossimo spettacolo alle '+esc(pr0)+"</div>":""):q.b&&x.sez!=="m"?'<div class="s2n">'+esc(q.b)+"</div>":"")+"</div>"+
+       (cbS?'<div class="s2com"><b>'+esc(cbS.t)+'</b>'+(cbS.sg?"<small>"+cbS.sg+"</small>":"")+"</div>":"")+"</div></div>"+
+     '<div class="s2fo"><div class="s2mezzo"><h2>'+esc(x.titolo)+"</h2>"+
        (chi?'<div class="chiS">'+esc(chi)+"</div>":"")+(con?'<div class="chiS">'+esc(con)+"</div>":"")+
        (x.sez==="m"?barraMostra(x,true):"")+(x.descr?'<div class="descrS s2descr">'+esc(x.descr)+"</div>":"")+"</div>"+
      (gruppo?elencoSale(x):'<div class="s2foglio">'+
-       '<button class="s2riga vaiLuogo"><span class="s2ic">'+IC.mappa+'</span><span class="s2t"><b>'+esc(x.luogo)+'</b><small>'+esc(indirizzoBreve(x.indirizzo,x.citta))+'</small></span><span class="s2va">Entra ›</span></button>'+
-       (orari.length>1||(x.sez!=="m"&&!orari.length&&!q.finito)?'<div class="s2riga"><span class="s2ic">'+IC.cal+'</span><span class="s2t">'+(orari.length?'<span class="s2orari">'+orari.map(function(h){return "<span>"+esc(h)+"</span>"}).join("")+"</span>":"<small>Orario da confermare</small>")+"</span></div>":"")+
-       (prezzo?'<div class="s2riga"><span class="s2ic">'+IC.biglietti+'</span><span class="s2t"><span class="prezzoS'+(x.gratis?" verde":"")+'">'+esc(prezzo)+"</span></span></div>":"")+
+       '<button class="s2riga vaiLuogo"><span class="s2ic">'+LN.mappa+'</span><span class="s2t"><b>'+esc(x.luogo)+'</b><small>'+esc(indirizzoBreve(x.indirizzo,x.citta))+'</small></span><span class="s2va">Entra ›</span></button>'+
+       (orari.length>1||(x.sez!=="m"&&!orari.length&&!q.finito)?'<div class="s2riga"><span class="s2ic">'+LN.ora+'</span><span class="s2t">'+(orari.length?'<span class="s2orari">'+orari.map(function(h){return "<span>"+esc(h)+"</span>"}).join("")+"</span>":"<small>Orario da confermare</small>")+"</span></div>":"")+
+       (prezzo?'<div class="s2riga"><span class="s2ic">'+LN.biglietti+'</span><span class="s2t"><span class="prezzoS'+(x.gratis?" verde":"")+'">'+esc(prezzo)+"</span></span></div>":"")+
      "</div>")+
-   "</div>"+
    '<div class="rotaia">'+
-   '<button class="tasto salva'+(eSalvato(x)?" salvato":"")+'" aria-label="Salva"><span class="icona">'+IC.cuore+'</span><span>Salva</span></button>'+
-   '<button class="tasto invia" aria-label="Condividi"><span class="icona">'+IC.invia+'</span><span>Invia</span></button>'+
-   '<a class="tasto wa" href="'+esc(waEv(x))+'" target="_blank" rel="noopener" aria-label="Condividi su WhatsApp"><span class="icona">'+WAI+'</span><span>WhatsApp</span></a>'+
-   '<button class="tasto suMappa" aria-label="Sulla mappa"><span class="icona">'+IC.mappa+'</span><span>Mappa</span></button>'+
-   (x.scheda?'<a class="tasto" href="'+esc(x.scheda)+'" target="_blank" rel="noopener"><span class="icona ii">i</span><span>Scheda</span></a>':"")+
-   '<button class="tasto calendario" aria-label="Nel calendario"><span class="icona">'+IC.cal+'</span><span>Agenda</span></button>'+
-   (x.link&&!gruppo?'<a class="tasto" href="'+esc(x.link)+'" target="_blank" rel="noopener"><span class="icona">'+IC.biglietti+'</span><span>'+(x.haBigl===false?"Info":x.bigliettiTipo==="Biglietteria"?'<i class="lunga">Biglietteria</i>':"Biglietti")+'</span></a>':"")+
-   '</div><div class="barra"><i></i></div>';
+   '<button class="tasto salva'+(eSalvato(x)?" salvato":"")+'" aria-label="Salva">'+inCarta(LN.cuore,"Salva")+'</button>'+
+   '<button class="tasto invia" aria-label="Condividi">'+inCarta(LN.invia,"Invia")+'</button>'+
+   '<a class="tasto wa" href="'+esc(waEv(x))+'" target="_blank" rel="noopener" aria-label="Condividi su WhatsApp">'+inCarta(WAI,"WhatsApp")+'</a>'+
+   '<button class="tasto suMappa" aria-label="Sulla mappa">'+inCarta(LN.mappa,"Mappa")+'</button>'+
+   '<button class="tasto calendario" aria-label="Nel calendario">'+inCarta(LN.cal,"Agenda")+'</button>'+
+   (x.scheda?'<a class="tasto" href="'+esc(x.scheda)+'" target="_blank" rel="noopener">'+inCarta(LN.info,"Scheda")+'</a>':"")+"</div>"+
+   (x.link&&!gruppo?'<a class="s2cta" href="'+esc(x.link)+'" target="_blank" rel="noopener">'+(x.haBigl===false?LN.info:LN.biglietti)+"<span>"+(x.haBigl===false?"Informazioni":x.bigliettiTipo==="Biglietteria"?"Biglietteria":"Biglietti")+"</span></a>":"")+
+   "</div></div>"+'<div class="barra"><i></i></div>';
   return el;
 }
 var osserva=new IntersectionObserver(function(v){v.forEach(function(e){e.target.classList.toggle("viva",e.isIntersecting&&e.intersectionRatio>.6)})},{threshold:[.6]});
@@ -1934,6 +2022,8 @@ function dataRiga(x,d){function b(g){var z=giornoBreve(g);return z.g+" "+z.n+" "
     var a=oraAdesso(),z=Object.keys(x.giorni).filter(function(g){return g>oggi&&(x.giorni[g]||[]).length}).sort()[0],f=(x.giorni[d]||[]).concat().sort().filter(function(h){return h>=a})[0];
     if(f)o=f;else if(z&&z<=rangoQuando(stato.quando)[1]){d=z;o=x.giorni[z][0]}}
   return b(d)+(o?", "+o:"")}
+function dataHtml(x,d){var s=dataRiga(x,d),z=giornoBreve(d),g=z.g+" "+z.n+" "+z.m+", ";   // nella vista Media il giorno è già nel riquadro a sinistra: resta l'ora
+  return x.sez!=="m"&&s.indexOf(g)===0?'<i class="gg">'+esc(g)+'</i><i class="ore">ore </i>'+esc(s.slice(g.length)):esc(s)}
 function rigaInfo(x,d,cb){var g=x.sez==="c"?(x.generiFilm||[])[0]||x.genere:x.genere;
   return [x.sale?"in "+x.sale.length+" cinema":x.luogo,cb&&cb.t,g,prezzoRiga(x)].map(function(s,i){return s?"<span"+(i<2?' class="qui"':"")+">"+esc(s)+"</span>":""}).join("")}
 function voce(x,i){
@@ -1947,7 +2037,7 @@ function voce(x,i){
   var cb=comuneBox(x),cbx=!!cb&&!x.sale;
   return '<article class="voce" data-i="'+i+'">'+
     '<div class="sx" style="--c:'+c+'">'+copertina(x,c,gb,o,d)+(cb?'<div class="vcom"><b>'+esc(cb.t)+'</b>'+(cb.sg?"<small>"+cb.sg+"</small>":"")+'</div>':"")+"</div>"+
-    '<div class="corpo"><div class="vq">'+quando+'</div><h4>'+esc(x.titolo)+'</h4><div class="rigaV"><span class="vdt">'+esc(dataRiga(x,d))+'</span><p class="vinfo">'+rigaInfo(x,d,cb)+'</p></div>'+
+    '<div class="corpo"><div class="vq">'+quando+'</div><h4>'+esc(x.titolo)+'</h4><div class="rigaV"><span class="vdt">'+dataHtml(x,d)+'</span><p class="vinfo">'+rigaInfo(x,d,cb)+'</p></div>'+
       (m?'<div class="vm">'+m+"</div>":"")+(x.sez==="m"?barraMostra(x):"")+
       (x.sale?'<div class="vl vsale">📍 In <b>'+x.sale.length+' cinema</b>: '+esc(x.sale.slice(0,3).map(function(s){return s.luogo.replace(/^(Cinema|Pop Up Cinema)\s+/,"")}).join(", "))+(x.sale.length===4?" e un altro":x.sale.length>4?" e altri "+(x.sale.length-3):"")+' <span class="entra">tutte le sale ›</span></div>':
       '<div class="vl">📍 <b>'+esc(x.luogo)+"</b>"+(x.citta&&!cbx?" · "+esc(x.citta):"")+' <span class="entra">programma ›</span></div>')+
@@ -1993,7 +2083,7 @@ function vistaElenco(lista,salvatiPag){
     if(ev.target.closest(".suMappa")){mostraSuMappa(uno(x));return}
     if(ev.target.closest("a"))return;
     if(ev.target.closest(".vl")&&!x.sale){apriLuogo(x.luogo);return}
-    if(ev.target.closest(".vd")&&!document.documentElement.classList.contains("fitto")&&!ev.target.closest(".vd").classList.contains("aperta")){ev.target.closest(".vd").classList.add("aperta");return}
+    if(ev.target.closest(".vd")&&!formaOra()&&!ev.target.closest(".vd").classList.contains("aperta")){ev.target.closest(".vd").classList.add("aperta");return}
     vistaScorri(lista,+a.dataset.i)});
   document.getElementById("chiediAch").onclick=apriAch;
   var fatte=PEZZO,an=document.getElementById("ancora"),Pg=V.querySelector(".pagina");
@@ -2047,7 +2137,7 @@ function vistaLuogo(rifatta){
       '<div class="ldove">📍 '+esc(ind||x0.citta||stato.citta)+'</div>'+
       '<div class="lnum">'+SEZ.filter(function(s){return per[s.k]}).map(function(s){return '<span><b>'+per[s.k]+"</b> "+s.nome.toLowerCase()+"</span>"}).join("")+'</div>'+
       '<div class="lazioni"><button id="lscorri" class="lpr">▶ Scorri il programma</button><button id="lmappa">🗺 Mappa</button>'+(sito?'<a href="'+esc(sito)+'" target="_blank" rel="noopener">🌐 Sito</a>':"")+'<button id="linvia">↗ Invia</button></div>'+dintorni(x0.citta||stato.citta,x0)+'</div>'+
-    '<h3 class="ltit">Programma · '+tutti.length+(tutti.length===1?" appuntamento":" appuntamenti")+'<button class="forma pforma" id="lforma">'+ICF_FORMA+"</button></h3>";
+    '<h3 class="ltit">Programma · '+tutti.length+(tutti.length===1?" appuntamento":" appuntamenti")+'<button class="forma pforma" id="lforma"></button></h3>';
   if(!tutti.length)h+='<p class="vuoto chiaro">Per ora nessun appuntamento in programma.</p>';
   var ordine=mostre.concat(altri),corr="";
   ordine.forEach(function(x,i){var g=x.sez==="m"?"In mostra ora":titoloGiorno(giornoDi(x));if(g!==corr){corr=g;h+='<h3 class="giorno">'+esc(g)+"</h3>"}h+=voce(x,i)});
