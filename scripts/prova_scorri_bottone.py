@@ -1,4 +1,4 @@
-"""Prova (5/12/2026): sul telefono il bottone «Scorri» in basso a destra si vede e si tocca, in ogni città, sia con la
+"""Prova (5/12/2026): sul telefono il bottone in basso a destra (dal 29/12/2026 «Chiedi ad Ach», prima «Scorri») si vede e si tocca, in ogni città, sia con la
 barra in basso visibile sia dopo aver scorso l'elenco (barra nascosta). Il 3/12, con la zona dell'elenco sempre grande
 (correzione degli scatti), il bottone era finito sotto la barra in basso: nessuno poteva toccarlo."""
 import os, subprocess, sys, time
@@ -6,7 +6,7 @@ RADICE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 PORTA = 8898
 CITTA = ["", "milano/", "ferrara/", "ravenna/"]
 DIFETTI, VISTI = [], [0]
-SOPRA = """()=>{const a=document.querySelector('#avvia');if(!a)return 'manca';const r=a.getBoundingClientRect();
+SOPRA = """()=>{const a=document.querySelector('#chiediAch');if(!a)return 'manca';const r=a.getBoundingClientRect();
   const e=document.elementFromPoint(r.left+r.width/2,r.top+r.height/2);return (e&&a.contains(e))?'ok':('coperto da '+(e?e.outerHTML.slice(0,60):'niente'))}"""
 
 
@@ -43,10 +43,10 @@ def main():
                 e = pg.evaluate(SOPRA)
                 if e == "manca": continue
                 VISTI[0] += 1
-                if e != "ok": DIFETTI.append(f"/{c}: barra visibile, bottone Scorri {e}")
+                if e != "ok": DIFETTI.append(f"/{c}: barra visibile, bottone «Chiedi ad Ach» {e}")
                 pg.mouse.move(195, 500); pg.mouse.wheel(0, 900); pg.wait_for_timeout(900)
                 e = pg.evaluate(SOPRA)
-                if e != "ok": DIFETTI.append(f"/{c}: dopo lo scorrimento, bottone Scorri {e}")
+                if e != "ok": DIFETTI.append(f"/{c}: dopo lo scorrimento, bottone «Chiedi ad Ach» {e}")
             b.close()
     finally:
         srv.terminate()
@@ -58,7 +58,7 @@ if __name__ == "__main__":
         main()
     except ImportError:
         t = open(os.path.join(RADICE, "scorri", "index.html"), encoding="utf-8").read()
-        if ">.avvia{transform:translateY(calc(-1 * var(--basso)))" not in t: DIFETTI.append("scorri/index.html: manca la regola del bottone Scorri sopra la barra")
+        if ">.avvia{transform:translateY(calc(-1 * var(--basso)))" not in t: DIFETTI.append("scorri/index.html: manca la regola del bottone «Chiedi ad Ach» sopra la barra")
     if DIFETTI:
         print("prova_scorri_bottone: FALLITA"); [print("  -", d) for d in DIFETTI]; sys.exit(1)
     print(f"prova_scorri_bottone: riuscita ({VISTI[0]} città)")

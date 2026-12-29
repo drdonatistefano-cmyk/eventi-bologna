@@ -261,8 +261,8 @@ def tocchi_events(pg):
         misura(pg, "cerca «jazz»", lambda: (cerca.tap(), pg.wait_for_timeout(200), pg.keyboard.type("jazz", delay=80)), r)
         pg.locator("nav.basso button[data-v='elenco']").tap()
         pg.wait_for_timeout(400)
-    if pg.locator("#avvia").count():
-        misura(pg, "apri lo scorrimento", lambda: pg.locator("#avvia").tap(), r)
+    if pg.locator(".voce h4").count():
+        misura(pg, "apri lo scorrimento", lambda: pg.locator(".voce h4").first.tap(), r)
     return r
 
 

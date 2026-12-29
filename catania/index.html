@@ -260,8 +260,8 @@ border:1px solid var(--line);box-shadow:0 6px 16px rgba(0,0,0,.08);text-decorati
 .fpiede{display:flex;gap:10px;padding:10px 14px calc(12px + env(safe-area-inset-bottom));border-top:1px solid var(--line)}
 .fpiede button{flex:1;width:auto!important;text-align:center!important;border-radius:999px!important;padding:12px!important;font-weight:800!important;border:1px solid var(--line)!important}
 .fpiede .fvedi{background:var(--terra);color:#fff;border-color:var(--terra)!important}
-.avvia{position:absolute;right:14px;bottom:14px;z-index:5;display:flex;align-items:center;gap:6px;background:var(--terra);color:#fff;font-weight:800;font-size:15px;border-radius:999px;padding:12px 18px 12px 14px;box-shadow:0 6px 20px rgba(47,77,104,.45)}
-.avvia svg{width:20px;height:20px;fill:#fff}
+.avvia{position:absolute;right:14px;bottom:14px;z-index:5;display:flex;align-items:center;gap:8px;background:var(--paper);color:var(--terra-ink);border:1.5px solid var(--terra);font-weight:800;font-size:15px;border-radius:999px;padding:7px 16px 7px 8px;min-height:48px;box-shadow:0 6px 20px rgba(47,77,104,.3)}
+.avvia svg{width:32px;height:32px;flex:none}
 .vuoto.chiaro{color:var(--mute);height:auto;padding:60px 20px}
 .avvisoC{grid-column:1/-1;color:var(--mute);font-size:14px;line-height:1.45;margin:2px 4px 12px}
 #schermo{position:fixed;inset:0;z-index:30;background:#111}
@@ -369,7 +369,7 @@ nav.basso button.on svg{width:48px;height:32px}
 #schermo .testo{max-width:680px;padding:0 120px 40px 40px}
 #schermo .carta h2{font-size:clamp(40px,5vw,58px)}.descrS{font-size:19px;max-height:32vh}.quandoS{font-size:25px}.lS1{font-size:21px}
 #schermo .rotaia{right:28px;gap:18px}.tasto .icona{width:56px;height:56px}.tasto svg{width:27px;height:27px}.tasto{font-size:13px}
-.avvia{right:24px;bottom:22px;font-size:17px;padding:14px 22px 14px 18px}
+.avvia{right:24px;bottom:22px;font-size:17px;padding:9px 20px 9px 10px}
 .vicino{bottom:24px}
 }
 @media (min-width:1100px){
@@ -1601,7 +1601,8 @@ var q=rangoQuando(stato.quando);
 if(x.sez==="c"){var g=Object.keys(x.giorni||{}).filter(function(d){return d>=oggi}).sort();
 var gp=g.filter(function(d){return d>=q[0]&&d<=q[1]});return gp[0]||g[0]||oggi}
 var d0=x.inizio<oggi?oggi:x.inizio;return d0<q[0]&&x.fine&&x.fine>=q[0]?q[0]:d0}
-function rangoQuando(q){if(q==="domani")return [domani,domani];if(q==="weekend")return [venerdi<oggi?oggi:venerdi,domenica];
+function rangoQuando(q){if(stato.periodoAch)return stato.periodoAch;   // 29/12/2026: le schede aperte da «Chiedi ad Ach» mostrano il giorno chiesto
+if(q==="domani")return [domani,domani];if(q==="weekend")return [venerdi<oggi?oggi:venerdi,domenica];
 if(q==="sette")return [oggi,fra7];var mm=meseDa(q);return mm||[oggi,"9999-12-31"]}
 var AVVISO_C="I cinema pubblicano gli orari giorno per giorno, di solito la mattina stessa: quelli di domani arrivano domattina. Qui ci sono solo le sale che li hanno già dati.";
 function titoloGiorno(d){return d===oggi?"Oggi":d===domani?"Domani":giorno(d).replace(/^\w/,function(c){return c.toUpperCase()})}
@@ -1663,10 +1664,23 @@ return '<article class="voce" data-i="'+i+'">'+
 "</div></article>";
 }
 var PIEDE='<footer class="piede">Date, orari e disponibilità possono cambiare: verifica sempre sul sito del luogo o della biglietteria prima dell\'acquisto.<span class="legale"><a href="/chi-siamo/">Chi siamo</a> · <a href="/privacy/">Privacy</a> · <a href="/collaborano/">Collaborano con noi</a> · <a href="https://www.tiktok.com/@achevents.com" rel="noopener" target="_blank">🎬 Il weekend in 15 secondi: seguici su TikTok</a></span></footer>';
+var TASTO_ACH='<button class="avvia" id="chiediAch">'+document.querySelector(".marchio .sig").outerHTML+"Chiedi ad Ach</button>";
+var spostaG=function(d,k){var p=d.split("-");return iso(new Date(+p[0],+p[1]-1,+p[2]+k,12))};
+function achVia(){if(window.ACH_CHIEDI)ACH_CHIEDI.chiudi()}
+function achApi(){return {esc:esc,piu:piu,oggi:oggi,spostaG:spostaG,weekend:function(){return [venerdi<oggi?oggi:venerdi,domenica]},adesso:oraAdesso,
+giorniFra:function(a,b){return Math.round((gD(b)-gD(a))/864e5)},oraDi:oraDi,cercaIn:corrispondeQ,D:function(){return D},SEZ:SEZ,CITTA:CITTA,SIGLA:SIGLA,stato:stato,
+prepara:prepara,completo:completo,serve:serve,coord:function(){return COORD},coordinate:coordinate,provDi:function(x){return window.PM_PROVDI?PM_PROVDI(x):null},
+capo:function(c){return capo(c).split("-")[0]},colore:function(x){return (x.sez==="c"&&colFilm(x))||col(x.genere,x.sez)},eSalvato:eSalvato,alterna:alterna,contaSalvati:contaSalvati,track:track,
+sigillo:document.querySelector(".marchio .sig").outerHTML,chiuso:function(){stato.periodoAch=null},
+apriSchede:function(prov,lista,i,periodo){stato.periodoAch=periodo;if(stato.citta!==prov||stato.vista!=="elenco"){if(stato.citta!==prov)stato.f={};stato.citta=prov;stato.vista="elenco";stato.q="";tutto()}vistaScorri(lista,i)}}}
+function apriAch(){var b=document.getElementById("chiediAch");
+if(window.ACH_CHIEDI)return ACH_CHIEDI.apri(achApi());
+if(b)b.setAttribute("aria-busy","true");
+carica("/scorri/ach.js?v="+Math.floor(Date.now()/36e5)).then(function(){if(b)b.removeAttribute("aria-busy");if(window.ACH_CHIEDI)ACH_CHIEDI.apri(achApi());else avvisoM("Ach non è arrivato: controlla la connessione e riprova.")})}
 function vistaElenco(lista,salvatiPag){
 var V=document.getElementById("vista");
 if(!lista.length){V.innerHTML='<div class="pagina"><div class="vuoto chiaro">'+(salvatiPag?"Niente di salvato.<br>Tocca il cuore su un evento per ritrovarlo qui.":stato.sez==="c"&&rangoQuando(stato.quando)[0]>oggi?AVVISO_C:"Nessun appuntamento con questi filtri.")+
-(salvatiPag?"":'<button id="vuotoTutto">Mostra tutto il periodo</button>')+"</div></div>";
+(salvatiPag?"":'<button id="vuotoTutto">Mostra tutto il periodo</button>')+"</div></div>"+TASTO_ACH;document.getElementById("chiediAch").onclick=apriAch;
 var b=document.getElementById("vuotoTutto");if(b)b.onclick=function(){stato.quando="tutto";stato.f={};tutto()};return}
 var sez=SEZ.find(function(s){return s.k===stato.sez}),h='<div class="pagina elenco-pag">';
 if(!salvatiPag)h+='<div class="testa"><span><b>'+(stato.sez==="c"?nFilm(lista):numTesta(lista))+"</b> "+(stato.sez==="m"?(lista.length===1?"mostra":"mostre"):stato.sez==="c"?("film in "+nSale(piatta(lista))+(nSale(piatta(lista))===1?" sala":" sale")+" · "+piatta(lista).length+" proiezioni"):(stato.sez==="v"?(lista.length===1?"visita guidata":"visite guidate"):lista.length===1?"appuntamento":"appuntamenti"))+" · "+esc(sez.nome)+" · "+esc(quandoDi()[stato.quando])+(nFiltri()?" · "+nFiltri()+" filtri":"")+"</span></div>";
@@ -1675,7 +1689,7 @@ var corr="",PEZZO=40;
 function pezzo(da,a){var s="";for(var i=da;i<a&&i<lista.length;i++){var x=lista[i],d=giornoDi(x);
 if(!salvatiPag&&x.sez!=="m"&&d!==corr){corr=d;s+='<h3 class="giorno">'+esc(titoloGiorno(d))+"</h3>"}s+=voce(x,i)}return s}
 h+=pezzo(0,PEZZO)+(lista.length>PEZZO?'<div class="ancora" id="ancora" aria-hidden="true"></div>':"")+PIEDE+"</div>";
-V.innerHTML=h+'<button class="avvia" id="avvia"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>Scorri</button>';
+V.innerHTML=h+TASTO_ACH;
 V.querySelector(".pagina").addEventListener("click",function(ev){var a=ev.target.closest(".voce");if(!a)return;var x=lista[+a.dataset.i];
 if(ev.target.closest(".salva")){ev.target.closest(".salva").classList.toggle("salvato",alterna(uno(x)));contaSalvati();return}
 if(ev.target.closest(".invia")){condividi(x,ev.target.closest(".invia"));return}
@@ -1684,7 +1698,7 @@ if(ev.target.closest("a"))return;
 if(ev.target.closest(".vl")&&!x.sale){apriLuogo(x.luogo);return}
 if(ev.target.closest(".vd")&&!ev.target.closest(".vd").classList.contains("aperta")){ev.target.closest(".vd").classList.add("aperta");return}
 vistaScorri(lista,+a.dataset.i)});
-document.getElementById("avvia").onclick=function(){vistaScorri(lista,0)};
+document.getElementById("chiediAch").onclick=apriAch;
 var fatte=PEZZO,an=document.getElementById("ancora"),Pg=V.querySelector(".pagina");
 var rq=0;function riempi(){if(!rq)rq=requestAnimationFrame(riempi1)}
 function riempi1(){rq=0;if(an&&fatte<lista.length&&an.getBoundingClientRect().top<innerHeight+1500){
@@ -1693,7 +1707,7 @@ if(an&&fatte>=lista.length){an.remove();an=null;Pg.removeEventListener("scroll",
 if(an){Pg.addEventListener("scroll",riempi,{passive:true});if("IntersectionObserver" in window){var io=new IntersectionObserver(function(en){if(en[0].isIntersecting)riempi();if(!an)io.disconnect()},{root:Pg,rootMargin:"1200px"});io.observe(an)}else riempi()}
 }
 var prima=null;
-function apriLuogo(nome){if(stato.vista!=="luogo")prima={vista:stato.vista,f:JSON.parse(JSON.stringify(stato.f)),quando:stato.quando};stato.luogoAperto=nome;stato.vista="luogo";tutto()}
+function apriLuogo(nome){achVia();if(stato.vista!=="luogo")prima={vista:stato.vista,f:JSON.parse(JSON.stringify(stato.f)),quando:stato.quando};stato.luogoAperto=nome;stato.vista="luogo";tutto()}
 function esciLuogo(){var p=prima||{vista:"elenco",f:{},quando:stato.quando};stato.vista=p.vista;stato.f=p.f;stato.quando=p.quando;prima=null;tutto()}
 function dintorni(comune,x0){
 var g=(GV||{})[comune]||{},kk=(GV||{})[capo(stato.citta)]||{},pv=((g.s||kk.s||"").match(/provincia-([a-z]{2})$/)||[])[1]||"";
@@ -1787,7 +1801,7 @@ var p=COORD[x.luogo+"|"+(x.citta||stato.citta)]||COORD[x.luogo+"|"+stato.citta];
 if(!p){var q=puntoDi(x);if(!q)return null;for(var k in COORD){var v=COORD[k];if(v&&v[0]===q[0]&&v[1]===q[1]){p=v;break}}}
 return p&&p[0]&&p[2]!=="comune"?[p[0],p[1]]:null}
 var fuoco=null;
-function mostraSuMappa(x){chiudiScorri();fuoco=x;stato.vista="mappa";segnaBasso();vistaMappa()}
+function mostraSuMappa(x){achVia();chiudiScorri();fuoco=x;stato.vista="mappa";segnaBasso();vistaMappa()}
 var MT_DUR=150,MT_PRIMA=120,mappaCitta=null,strato=null;
 function orariDi(x,g){if(x.sez==="c")return (x.giorni&&x.giorni[g])||(g===oggi?x.orariOggi:[])||[];if(x.sez==="m")return[];
 if(!(x.inizio<=g&&x.fine>=g))return[];if(x.fine>x.inizio&&(new Date(x.fine)-new Date(x.inizio))/864e5>31)return[];
@@ -1915,7 +1929,7 @@ if(stato.vista==="cerca")return vistaCerca();
 if(stato.vista==="salvati")return vistaElenco(salvati().map(function(s){return s.x}),true);
 vistaElenco(stato.sez==="c"?perFilm(elenco()):elenco());
 }
-document.querySelectorAll("nav.basso button").forEach(function(b){b.onclick=function(){chiudiScorri();stato.vista=b.dataset.v;if(b.dataset.v!=="cerca")stato.q="";tutto()}});
+document.querySelectorAll("nav.basso button").forEach(function(b){b.onclick=function(){achVia();chiudiScorri();stato.vista=b.dataset.v;if(b.dataset.v!=="cerca")stato.q="";tutto()}});
 var foglio=document.getElementById("foglio");
 var PIN='<span class="pin"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22s7-6.2 7-12a7 7 0 0 0-14 0c0 5.8 7 12 7 12zm0-9.5a2.5 2.5 0 1 0 0-5 2.5 2.5 0 0 0 0 5z"/></svg></span>',
 SPUNTA='<svg class="spunta" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>';

@@ -115,8 +115,8 @@ def giro(b, w, h, nome):
             pg.locator("#tempo button", has_text=re.compile("^Tutt")).first.click()
             pg.wait_for_timeout(400)
             # scorrimento
-            if pg.locator("#avvia").count():
-                clic("#avvia")
+            if pg.locator(".voce h4").count():
+                clic(".voce h4")
                 pg.wait_for_timeout(600)
                 controlla(pg, f"{dove} · {sez} · scorri")
                 pg.keyboard.press("ArrowDown")

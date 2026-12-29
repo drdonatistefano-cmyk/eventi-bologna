@@ -36,9 +36,9 @@ def giro(pg, nome, base):
         pg.evaluate("(i)=>document.querySelectorAll('#sezioni button')[i].click()", i); pg.wait_for_timeout(400)
         pg.evaluate("()=>{const t=[...document.querySelectorAll('#tempo button')].find(b=>/^7 giorni$|^Tutte$/.test(b.textContent.trim()));t&&t.click()}")
         pg.wait_for_timeout(400)
-        if not pg.evaluate("()=>!!document.getElementById('avvia')"):
+        if not pg.evaluate("()=>!!document.querySelector('.voce h4')"):
             continue
-        pg.evaluate("()=>document.getElementById('avvia').click()"); pg.wait_for_timeout(900)
+        pg.evaluate("()=>document.querySelector('.voce h4').click()"); pg.wait_for_timeout(900)
         for n in range(6):
             VISTE[0] += 1
             for t in pg.evaluate(TAGLIATI, DA_VEDERE):

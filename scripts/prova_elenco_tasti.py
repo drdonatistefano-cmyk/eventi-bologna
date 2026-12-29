@@ -57,7 +57,8 @@ def main():
                 if not n: D.append(f"{nome}: nessuna scheda nell'elenco")
                 # nella scheda aperta «Invia» resta
                 pg.goto(f"http://localhost:{PORTA}/", wait_until="load"); pg.wait_for_timeout(2200)
-                pg.click("#avvia", force=True); pg.wait_for_timeout(1500)
+                pg.locator(".voce h4").first.click()   # 29/12/2026: «Scorri» non c'è più, si tocca la scheda
+                pg.wait_for_timeout(1500)
                 if not pg.locator("#schermo .tasto.invia").count(): D.append(f"{nome}: nella scheda aperta manca «Invia»")
                 if err: D.append(f"{nome}: errori {err[:2]}")
                 VISTI.append(f"{nome} {n} schede")

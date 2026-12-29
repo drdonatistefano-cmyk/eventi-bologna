@@ -49,9 +49,9 @@ def main(arg):
             for i in range(g.locator("#sezioni button").count()):
                 g.evaluate("i=>document.querySelectorAll('#sezioni button')[i].click()", i); g.wait_for_timeout(500)
                 nome = g.evaluate("i=>document.querySelectorAll('#sezioni button')[i].lastChild.textContent", i)
-                if not g.evaluate("!!document.querySelector('.avvia')"): continue
+                if not g.evaluate("!!document.querySelector('.voce h4')"): continue
                 g.set_viewport_size({"width": 1280, "height": 670})
-                g.evaluate("document.querySelector('.avvia').click()"); g.wait_for_timeout(250)
+                g.evaluate("document.querySelector('.voce h4').click()"); g.wait_for_timeout(250)
                 g.evaluate("""async max=>{const F=document.querySelector('#flusso');F.style.scrollSnapType='none';let n=-1,f=0;
                   while(f<3&&n<max){const k=F.querySelectorAll('.carta').length;f=k===n?f+1:0;n=k;F.scrollTop=F.scrollHeight;await new Promise(r=>setTimeout(r,f?120:20))}}""", 400 if sg == "italia" else 99999)
                 for w, h in FINESTRE:
