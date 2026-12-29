@@ -76,13 +76,10 @@ jobs:
         env:
           TZ: Europe/Rome
           MOTORE: webkit
-        run: mkdir -p foto && python3 scripts/prove_tutte.py prova_elenco_forma.py --con foto --esito esito-safari.json
+        run: python3 scripts/prove_tutte.py prova_elenco_forma.py prova_fluidita.py --esito esito-safari.json
       - uses: actions/upload-artifact@v4
         if: always()
         with: { name: esito-safari, path: esito-safari.json, if-no-files-found: ignore }
-      - uses: actions/upload-artifact@v4
-        if: always()
-        with: { name: foto-safari, path: foto, retention-days: 3, if-no-files-found: ignore }
   allarme:
     needs: [prove, giro, safari]
     if: always() && github.ref == 'refs/heads/main' && needs.prove.result != 'cancelled' && needs.giro.result != 'cancelled' && needs.safari.result != 'cancelled'
