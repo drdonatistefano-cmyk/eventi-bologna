@@ -7,6 +7,12 @@ PORTA = 8896
 EMOJI = re.compile("[\U0001F300-\U0001FAFF☀-➿]")
 DIFETTI, VISTE = [], [0]
 
+def contrasto(rgb):   # sul bianco: dal 29/12/2026 (stile «Rivista») l'etichetta è bianca con la scritta del colore del genere
+    v = [int(x) / 255 for x in re.findall(r"\d+", rgb)[:3]]
+    l = sum(k * (c / 12.92 if c <= .03928 else ((c + .055) / 1.055) ** 2.4) for k, c in zip((.2126, .7152, .0722), v))
+    return 1.05 / (l + .05)
+
+
 async def main():
     from playwright.async_api import async_playwright
     # 8/12/2026 (Cobra): se la porta risponde già, è un server rimasto da un'altra prova: si dice subito
@@ -49,7 +55,7 @@ async def main():
                     VISTE[0] += 1
                     if not g["t"]: DIFETTI.append(f"sezione {i}: etichetta del genere vuota")
                     if EMOJI.search(g["t"]): DIFETTI.append(f"sezione {i}: faccina nel genere «{g['t']}»")
-                    if g["col"] != "rgb(255, 255, 255)" or g["bg"] in ("rgb(255, 255, 255)", "rgba(0, 0, 0, 0)"): DIFETTI.append(f"sezione {i}: genere non pieno {g}")
+                    if g["bg"] != "rgb(255, 255, 255)" or contrasto(g["col"]) < 4.5: DIFETTI.append(f"sezione {i}: genere poco leggibile {g}")
                 await pg.keyboard.press("Escape"); await pg.wait_for_timeout(300)
             if err: DIFETTI.append(f"errori {err[:3]}")
             await b.close()

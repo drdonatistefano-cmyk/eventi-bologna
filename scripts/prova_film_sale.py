@@ -31,7 +31,7 @@ def sale_dai_dati(cartella, titolo):
     return [c["nome"] for c in d["sale"] if any(n(f["titolo"]) == n(titolo) for f in c.get("film") or [])]
 SCHEDA = """()=>{const F=document.getElementById('flusso').getBoundingClientRect().top;const c=[...document.querySelectorAll('#flusso .carta')].find(c=>{const r=c.getBoundingClientRect();return r.top>F-5&&r.top<F+45});
   if(!c)return null;const L=c.querySelector('.saleL');const V=c.querySelector('.vediSale');const st=L?getComputedStyle(L):null;
-  return {film:c.classList.contains('film'),titolo:c.querySelector('h2').textContent,
+  return {oggiFinito:!!c.dataset.giorno&&c.dataset.giorno!==c.dataset.primo,n:c._v&&c._v.sale?c._v.sale.length:1,film:c.classList.contains('film'),titolo:c.querySelector('h2').textContent,
     sale:[...c.querySelectorAll('.sala,.salaC')].map(s=>({nome:s.querySelector('.salaN b').textContent,orari:s.querySelectorAll('.salaO span').length,
       dentro:(()=>{const r=s.querySelector('.salaN').getBoundingClientRect(),k=c.getBoundingClientRect();return r.right<=k.right+1&&r.left>=k.left-1})()})),
     vedi:V?+V.textContent.replace(/\\D/g,''):0,
@@ -56,6 +56,9 @@ def giro(pg, base, nome):
     pg.evaluate("(i)=>{const v=document.querySelector('.voce[data-i=\"'+i+'\"]');v.scrollIntoView();v.querySelector('h4').click()}", g["i"])
     pg.wait_for_timeout(1300)
     s = pg.evaluate(SCHEDA)
+    if s and s["oggiFinito"]:   # 29/12/2026: finiti gli spettacoli di oggi la scheda parte dal giorno dopo, con le sale di quel giorno
+        if s["n"] < 2: return
+        g = dict(g, n=s["n"])
     if not s or not s["film"]: DIFETTI.append(f"{nome}: «{g['t']}» in {g['n']} cinema ma la scheda grande non ha il foglio delle sale"); return
     if g["n"] > 6:
         if s["vedi"] != g["n"] or len(s["sale"]) != 5: DIFETTI.append(f"{nome}: «{g['t']}» in {g['n']} cinema: nella scheda {len(s['sale'])} sale e «Vedi tutte» {s['vedi']}")

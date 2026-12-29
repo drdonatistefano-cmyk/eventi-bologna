@@ -76,7 +76,7 @@ jobs:
         env:
           TZ: Europe/Rome
           MOTORE: webkit
-        run: python3 scripts/prove_tutte.py prova_elenco_forma.py prova_fluidita.py --esito esito-safari.json
+        run: python3 scripts/prove_tutte.py prova_elenco_forma.py prova_fluidita.py prova_scheda_rivista.py --esito esito-safari.json
       - uses: actions/upload-artifact@v4
         if: always()
         with: { name: esito-safari, path: esito-safari.json, if-no-files-found: ignore }
