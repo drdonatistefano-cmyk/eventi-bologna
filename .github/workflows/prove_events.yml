@@ -64,9 +64,28 @@ jobs:
           name: esito-giro-${{ strategy.job-index }}
           path: esito-giro-${{ strategy.job-index }}.json
           if-no-files-found: ignore
+  safari:   # la modalità «Elenco» col motore di Safari (29/12/2026)
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install -q playwright && python3 -m playwright install --with-deps webkit >/dev/null
+      - name: Elenco con Safari
+        env:
+          TZ: Europe/Rome
+          MOTORE: webkit
+        run: mkdir -p foto && python3 scripts/prove_tutte.py prova_elenco_forma.py --con foto --esito esito-safari.json
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: { name: esito-safari, path: esito-safari.json, if-no-files-found: ignore }
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: { name: foto-safari, path: foto, retention-days: 3, if-no-files-found: ignore }
   allarme:
-    needs: [prove, giro]
-    if: always() && github.ref == 'refs/heads/main' && needs.prove.result != 'cancelled' && needs.giro.result != 'cancelled'
+    needs: [prove, giro, safari]
+    if: always() && github.ref == 'refs/heads/main' && needs.prove.result != 'cancelled' && needs.giro.result != 'cancelled' && needs.safari.result != 'cancelled'
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
@@ -82,7 +101,7 @@ jobs:
           import glob, json
           f = sorted(glob.glob("esiti/esito-*.json")); d = [json.load(open(x)) for x in f]; c = [z for x in d for z in x["cadute"]]
           p = []
-          if len(f) < 10: p.append(f"{10 - len(f)} gruppi di prove su 10 non sono finiti")
+          if len(f) < 11: p.append(f"{11 - len(f)} gruppi di prove su 11 non sono finiti")
           if c: p.append(f"{len(c)} prove cadute: " + "; ".join(f"{z['prova']} ({z['dice'][:160]})" for z in c[:8]))
           print(". ".join(p).replace("\n", " "))
           P
