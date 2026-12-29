@@ -69,6 +69,30 @@
    "mymovies": "https://www.mymovies.it/cinema/messina/barcellonapozzodigotto/4999/",
    "film": [
     {
+     "titolo": "Bentornati al Sud",
+     "orari": [
+      "17:15",
+      "19:10",
+      "21:00"
+     ],
+     "giorni": {
+      "2026-12-29": [
+       "17:15",
+       "19:10",
+       "21:00"
+      ]
+     },
+     "versione": "",
+     "genere": "Commedia",
+     "regia": "Luca Miniero",
+     "biglietti": "https://www.nuovocorallo.com/public/default.asp",
+     "interpreti": "Claudio Bisio, Alessandro Siani, Angela Finocchiaro e Nunzia Schiano",
+     "paese": "Italia",
+     "durata": 103,
+     "anno": 2026,
+     "scheda": "https://it.wikipedia.org/wiki/Bentornati_al_Sud"
+    },
+    {
      "titolo": "Avengers: Doomsday",
      "orari": [
       "18:15",
@@ -129,23 +153,35 @@
      "interpreti": "Robert Downey Jr., Pedro Pascal, Chris Hemsworth e Vanessa Kirby",
      "durata": 150,
      "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday",
-     "paese": "USA"
+     "paese": "USA",
+     "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday"
     },
     {
      "titolo": "Bentornati al Sud",
      "orari": [
+      "16:00",
       "17:00",
-      "19:15"
+      "18:00",
+      "19:15",
+      "20:00",
+      "22:00"
      ],
      "giorni": {
       "2026-12-29": [
+       "16:00",
        "17:00",
-       "19:15"
+       "18:00",
+       "19:15",
+       "20:00",
+       "22:00"
       ],
       "2026-12-30": [
+       "16:00",
        "17:00",
-       "19:15"
+       "18:00",
+       "19:15",
+       "20:00",
+       "22:00"
       ],
       "2027-01-01": [
        "17:00",
@@ -167,8 +203,8 @@
      "interpreti": "Claudio Bisio, Valentina Lodovini e Alessandro Siani",
      "durata": 90,
      "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Bentornati_al_Sud",
-     "paese": "Italia"
+     "paese": "Italia",
+     "scheda": "https://it.wikipedia.org/wiki/Bentornati_al_Sud"
     }
    ],
    "auto": true,
@@ -204,14 +240,14 @@
       ]
      },
      "versione": "",
-     "genere": "Azione, Avventura, Fantascienza",
+     "genere": "Azione, Fantascienza",
      "regia": "Anthony Russo e Joe Russo",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/ME/5469",
      "interpreti": "Robert Downey Jr., Pedro Pascal e Chris Hemsworth",
      "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday",
      "paese": "USA",
-     "durata": 150
+     "durata": 150,
+     "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday"
     },
     {
      "titolo": "Bentornati al Sud",
@@ -238,9 +274,9 @@
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/ME/5469",
      "interpreti": "Claudio Bisio, Valentina Lodovini e Alessandro Siani",
      "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Bentornati_al_Sud",
      "paese": "Italia",
-     "durata": 103
+     "durata": 103,
+     "scheda": "https://it.wikipedia.org/wiki/Bentornati_al_Sud"
     },
     {
      "titolo": "Dune - Parte tre",
@@ -256,14 +292,14 @@
       ]
      },
      "versione": "",
-     "genere": "Azione, Avventura, Drammatico, Fantascienza, Thriller",
+     "genere": "Azione, Drammatico, Fantascienza",
      "regia": "Denis Villeneuve",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/ME/5469",
      "interpreti": "Jason Momoa, Timothée Chalamet e Anya Taylor-Joy",
      "durata": 150,
      "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre",
-     "paese": "USA"
+     "paese": "USA",
+     "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre"
     },
     {
      "titolo": "Jumanji: Open World",
@@ -282,14 +318,14 @@
       ]
      },
      "versione": "",
-     "genere": "Azione, Avventura, Commedia, Fantastico",
+     "genere": "Azione, Avventura, Commedia",
      "regia": "Jake Kasdan",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/ME/5469",
      "interpreti": "Dwayne Johnson, Karen Gillan e Jack Black",
      "durata": 126,
      "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Jumanji%3A_Open_World",
-     "paese": "USA"
+     "paese": "USA",
+     "scheda": "https://it.wikipedia.org/wiki/Jumanji%3A_Open_World"
     },
     {
      "titolo": "La notte delle fragole",
@@ -311,8 +347,8 @@
      "interpreti": "Vittoria Puccini, Anna Foglietta e Salvatore Ficarra",
      "durata": 92,
      "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/La_notte_delle_fragole",
-     "paese": "Italia"
+     "paese": "Italia",
+     "scheda": "https://it.wikipedia.org/wiki/La_notte_delle_fragole"
     },
     {
      "titolo": "Nella gioia e nel dolore",
@@ -334,7 +370,7 @@
       ]
      },
      "versione": "",
-     "genere": "Drammatico, Commedia",
+     "genere": "Drammatico",
      "regia": "Ferzan Ozpetek",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/ME/5469",
      "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero",
@@ -405,6 +441,35 @@
    "mymovies": "https://www.mymovies.it/cinema/messina/24173/",
    "film": [
     {
+     "titolo": "Angry Birds 3 - Terremoto in famiglia",
+     "orari": [],
+     "giorni": {
+      "2026-12-31": [
+       "15:30",
+       "17:35"
+      ],
+      "2027-01-01": [
+       "16:15",
+       "17:50"
+      ],
+      "2027-01-02": [
+       "16:15",
+       "17:50"
+      ],
+      "2027-01-03": [
+       "16:15",
+       "17:50"
+      ]
+     },
+     "versione": "",
+     "genere": "Commedia",
+     "regia": "John Rice",
+     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/ME/5623",
+     "scheda": "https://it.wikipedia.org/wiki/Angry_Birds_3_-_Terremoto_in_famiglia",
+     "paese": "Stati Uniti",
+     "anno": 2026
+    },
+    {
      "titolo": "Avengers: Doomsday",
      "orari": [
       "16:00",
@@ -427,6 +492,28 @@
        "19:15",
        "21:00",
        "22:20"
+      ],
+      "2026-12-31": [
+       "15:30",
+       "17:00"
+      ],
+      "2027-01-01": [
+       "16:30",
+       "18:15",
+       "21:20",
+       "22:25"
+      ],
+      "2027-01-02": [
+       "16:30",
+       "18:15",
+       "21:20",
+       "22:25"
+      ],
+      "2027-01-03": [
+       "16:30",
+       "18:15",
+       "21:20",
+       "22:25"
       ]
      },
      "versione": "",
@@ -436,8 +523,8 @@
      "interpreti": "Chris Hemsworth",
      "durata": 150,
      "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday",
-     "paese": "USA"
+     "paese": "USA",
+     "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday"
     },
     {
      "titolo": "Bentornati al Sud",
@@ -462,6 +549,37 @@
        "20:15",
        "21:20",
        "22:30"
+      ],
+      "2026-12-31": [
+       "15:30",
+       "17:45"
+      ],
+      "2027-01-01": [
+       "15:45",
+       "17:00",
+       "18:00",
+       "19:15",
+       "20:15",
+       "21:30",
+       "22:30"
+      ],
+      "2027-01-02": [
+       "15:45",
+       "17:00",
+       "18:00",
+       "19:15",
+       "20:15",
+       "21:30",
+       "22:30"
+      ],
+      "2027-01-03": [
+       "15:45",
+       "17:00",
+       "18:00",
+       "19:15",
+       "20:15",
+       "21:30",
+       "22:30"
       ]
      },
      "versione": "",
@@ -471,23 +589,8 @@
      "interpreti": "Claudio Bisio, Valentina Lodovini e Alessandro Siani",
      "durata": 90,
      "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Bentornati_al_Sud",
-     "paese": "Italia"
-    },
-    {
-     "titolo": "Bts W.t. 'Arirang' in Jakarta Live",
-     "orari": [
-      "12:45"
-     ],
-     "giorni": {
-      "2026-12-29": [
-       "12:45"
-      ]
-     },
-     "versione": "",
-     "genere": "",
-     "regia": "",
-     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/ME/5623"
+     "paese": "Italia",
+     "scheda": "https://it.wikipedia.org/wiki/Bentornati_al_Sud"
     },
     {
      "titolo": "Dune - Parte tre",
@@ -503,6 +606,21 @@
       "2026-12-30": [
        "18:30",
        "21:45"
+      ],
+      "2026-12-31": [
+       "16:30"
+      ],
+      "2027-01-01": [
+       "18:30",
+       "21:40"
+      ],
+      "2027-01-02": [
+       "18:30",
+       "21:40"
+      ],
+      "2027-01-03": [
+       "18:30",
+       "21:40"
       ]
      },
      "versione": "",
@@ -512,8 +630,8 @@
      "interpreti": "Timothée Chalamet e Zendaya",
      "durata": 150,
      "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre",
-     "paese": "USA"
+     "paese": "USA",
+     "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre"
     },
     {
      "titolo": "Hexe - Il regno delle streghe",
@@ -538,8 +656,8 @@
      "interpreti": "Mariasole Pollio, Claudia Pandolfi, Isabella Ferrari e Hailee Steinfeld",
      "durata": 103,
      "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Hexe_-_Il_regno_delle_streghe",
-     "paese": "Stati Uniti"
+     "paese": "USA",
+     "scheda": "https://it.wikipedia.org/wiki/Hexe_-_Il_regno_delle_streghe"
     },
     {
      "titolo": "Il re dei re - La più grande storia mai raccontata",
@@ -580,6 +698,27 @@
        "17:15",
        "19:50",
        "22:30"
+      ],
+      "2026-12-31": [
+       "16:45"
+      ],
+      "2027-01-01": [
+       "15:45",
+       "17:15",
+       "19:50",
+       "22:30"
+      ],
+      "2027-01-02": [
+       "15:45",
+       "17:15",
+       "19:50",
+       "22:30"
+      ],
+      "2027-01-03": [
+       "15:45",
+       "17:15",
+       "19:50",
+       "22:30"
       ]
      },
      "versione": "",
@@ -589,8 +728,8 @@
      "interpreti": "Jack Black e Kevin Hart",
      "durata": 121,
      "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Jumanji%3A_Open_World",
-     "paese": "USA"
+     "paese": "USA",
+     "scheda": "https://it.wikipedia.org/wiki/Jumanji%3A_Open_World"
     },
     {
      "titolo": "La notte delle fragole",
@@ -612,6 +751,25 @@
        "18:30",
        "20:30",
        "22:30"
+      ],
+      "2026-12-31": [
+       "15:30",
+       "17:30"
+      ],
+      "2027-01-01": [
+       "18:30",
+       "20:30",
+       "22:30"
+      ],
+      "2027-01-02": [
+       "18:30",
+       "20:30",
+       "22:30"
+      ],
+      "2027-01-03": [
+       "18:30",
+       "20:30",
+       "22:30"
       ]
      },
      "versione": "",
@@ -621,8 +779,8 @@
      "interpreti": "Valentino Picone, Salvo Ficarra, Anna Foglietta e Vittoria Puccini",
      "durata": 92,
      "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/La_notte_delle_fragole",
-     "paese": "Italia"
+     "paese": "Italia",
+     "scheda": "https://it.wikipedia.org/wiki/La_notte_delle_fragole"
     },
     {
      "titolo": "Nella gioia e nel dolore",
@@ -644,6 +802,24 @@
        "18:30",
        "19:45",
        "21:30"
+      ],
+      "2026-12-31": [
+       "16:30"
+      ],
+      "2027-01-01": [
+       "15:45",
+       "18:30",
+       "20:00"
+      ],
+      "2027-01-02": [
+       "15:45",
+       "18:30",
+       "20:00"
+      ],
+      "2027-01-03": [
+       "15:45",
+       "18:30",
+       "20:00"
       ]
      },
      "versione": "",
@@ -654,6 +830,39 @@
      "durata": 90,
      "anno": 2026,
      "paese": "Italia"
+    },
+    {
+     "titolo": "Rocky sono io",
+     "orari": [],
+     "giorni": {
+      "2026-12-31": [
+       "17:15"
+      ],
+      "2027-01-01": [
+       "17:20",
+       "19:50",
+       "22:30"
+      ],
+      "2027-01-02": [
+       "17:20",
+       "19:50",
+       "22:30"
+      ],
+      "2027-01-03": [
+       "17:20",
+       "19:50",
+       "22:30"
+      ]
+     },
+     "versione": "",
+     "genere": "Drammatico, Biografico",
+     "regia": "Peter Farrelly",
+     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/ME/5623",
+     "scheda": "https://it.wikipedia.org/wiki/Rocky_sono_io",
+     "interpreti": "Anthony Ippolito, Stephan James e AnnaSophia Robb",
+     "paese": "Stati Uniti",
+     "durata": 128,
+     "anno": 2026
     },
     {
      "titolo": "Salute!",
@@ -675,6 +884,25 @@
        "18:05",
        "20:15",
        "22:20"
+      ],
+      "2026-12-31": [
+       "15:30",
+       "17:40"
+      ],
+      "2027-01-01": [
+       "16:00",
+       "18:15",
+       "20:20"
+      ],
+      "2027-01-02": [
+       "16:00",
+       "18:15",
+       "20:20"
+      ],
+      "2027-01-03": [
+       "16:00",
+       "18:15",
+       "20:20"
       ]
      },
      "versione": "",
@@ -686,6 +914,48 @@
      "anno": 2026,
      "paese": "Italia",
      "scheda": "https://it.wikipedia.org/wiki/Salute%21_%28film%29"
+    },
+    {
+     "titolo": "Werwulf",
+     "orari": [],
+     "giorni": {
+      "2027-01-01": [
+       "20:00",
+       "22:30"
+      ],
+      "2027-01-02": [
+       "20:00",
+       "22:30"
+      ],
+      "2027-01-03": [
+       "20:00",
+       "22:30"
+      ]
+     },
+     "versione": "",
+     "genere": "",
+     "regia": "Robert Eggers",
+     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/ME/5623",
+     "scheda": "https://it.wikipedia.org/wiki/Werwulf",
+     "interpreti": "Aaron Taylor-Johnson, Lily-Rose Depp e Willem Dafoe",
+     "paese": "Regno Unito, Stati Uniti",
+     "anno": 2026,
+     "durata": 120
+    },
+    {
+     "titolo": "Bts W.t. 'Arirang' in Jakarta Live",
+     "orari": [
+      "12:45"
+     ],
+     "giorni": {
+      "2026-12-29": [
+       "12:45"
+      ]
+     },
+     "versione": "",
+     "genere": "",
+     "regia": "",
+     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/ME/5623"
     }
    ],
    "auto": true,
@@ -707,6 +977,18 @@
      "giorni": {
       "2026-12-31": [
        "15:30"
+      ],
+      "2027-01-01": [
+       "15:15",
+       "18:00"
+      ],
+      "2027-01-02": [
+       "15:15",
+       "18:00"
+      ],
+      "2027-01-03": [
+       "15:15",
+       "18:00"
       ]
      },
      "versione": "",
@@ -737,6 +1019,21 @@
       ],
       "2026-12-31": [
        "17:00"
+      ],
+      "2027-01-01": [
+       "15:45",
+       "18:45",
+       "22:25"
+      ],
+      "2027-01-02": [
+       "15:45",
+       "18:45",
+       "22:25"
+      ],
+      "2027-01-03": [
+       "15:45",
+       "18:45",
+       "22:25"
       ]
      },
      "versione": "",
@@ -746,8 +1043,8 @@
      "interpreti": "Chris Hemsworth",
      "durata": 150,
      "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday",
-     "paese": "USA"
+     "paese": "USA",
+     "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday"
     },
     {
      "titolo": "Bentornati al Sud",
@@ -773,6 +1070,24 @@
       "2026-12-31": [
        "15:30",
        "17:40"
+      ],
+      "2027-01-01": [
+       "15:30",
+       "17:45",
+       "20:10",
+       "22:30"
+      ],
+      "2027-01-02": [
+       "15:30",
+       "17:45",
+       "20:10",
+       "22:30"
+      ],
+      "2027-01-03": [
+       "15:30",
+       "17:45",
+       "20:10",
+       "22:30"
       ]
      },
      "versione": "",
@@ -782,8 +1097,8 @@
      "interpreti": "Claudio Bisio, Valentina Lodovini e Alessandro Siani",
      "durata": 90,
      "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Bentornati_al_Sud",
-     "paese": "Italia"
+     "paese": "Italia",
+     "scheda": "https://it.wikipedia.org/wiki/Bentornati_al_Sud"
     },
     {
      "titolo": "Dune - Parte tre",
@@ -802,6 +1117,15 @@
       ],
       "2026-12-31": [
        "16:45"
+      ],
+      "2027-01-01": [
+       "21:45"
+      ],
+      "2027-01-02": [
+       "21:45"
+      ],
+      "2027-01-03": [
+       "21:45"
       ]
      },
      "versione": "",
@@ -811,8 +1135,8 @@
      "interpreti": "Timothée Chalamet e Zendaya",
      "durata": 150,
      "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre",
-     "paese": "USA"
+     "paese": "USA",
+     "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre"
     },
     {
      "titolo": "Hexe - Il regno delle streghe",
@@ -834,8 +1158,8 @@
      "interpreti": "Mariasole Pollio, Claudia Pandolfi, Isabella Ferrari e Hailee Steinfeld",
      "durata": 103,
      "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Hexe_-_Il_regno_delle_streghe",
-     "paese": "Stati Uniti"
+     "paese": "USA",
+     "scheda": "https://it.wikipedia.org/wiki/Hexe_-_Il_regno_delle_streghe"
     },
     {
      "titolo": "Jumanji: Open World",
@@ -857,6 +1181,21 @@
       ],
       "2026-12-31": [
        "17:35"
+      ],
+      "2027-01-01": [
+       "17:20",
+       "20:10",
+       "22:35"
+      ],
+      "2027-01-02": [
+       "17:20",
+       "20:10",
+       "22:35"
+      ],
+      "2027-01-03": [
+       "17:20",
+       "20:10",
+       "22:35"
       ]
      },
      "versione": "",
@@ -866,8 +1205,8 @@
      "interpreti": "Jack Black e Kevin Hart",
      "durata": 121,
      "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Jumanji%3A_Open_World",
-     "paese": "USA"
+     "paese": "USA",
+     "scheda": "https://it.wikipedia.org/wiki/Jumanji%3A_Open_World"
     },
     {
      "titolo": "La notte delle fragole",
@@ -886,6 +1225,15 @@
       ],
       "2026-12-31": [
        "15:30"
+      ],
+      "2027-01-01": [
+       "16:00"
+      ],
+      "2027-01-02": [
+       "16:00"
+      ],
+      "2027-01-03": [
+       "16:00"
       ]
      },
      "versione": "",
@@ -895,8 +1243,8 @@
      "interpreti": "Valentino Picone, Salvo Ficarra, Anna Foglietta e Vittoria Puccini",
      "durata": 92,
      "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/La_notte_delle_fragole",
-     "paese": "Italia"
+     "paese": "Italia",
+     "scheda": "https://it.wikipedia.org/wiki/La_notte_delle_fragole"
     },
     {
      "titolo": "Nella gioia e nel dolore",
@@ -918,6 +1266,21 @@
       ],
       "2026-12-31": [
        "17:35"
+      ],
+      "2027-01-01": [
+       "15:30",
+       "17:25",
+       "19:50"
+      ],
+      "2027-01-02": [
+       "15:30",
+       "17:25",
+       "19:50"
+      ],
+      "2027-01-03": [
+       "15:30",
+       "17:25",
+       "19:50"
       ]
      },
      "versione": "",
@@ -935,6 +1298,18 @@
      "giorni": {
       "2026-12-31": [
        "17:30"
+      ],
+      "2027-01-01": [
+       "20:00",
+       "22:35"
+      ],
+      "2027-01-02": [
+       "20:00",
+       "22:35"
+      ],
+      "2027-01-03": [
+       "20:00",
+       "22:35"
       ]
      },
      "versione": "",
@@ -967,6 +1342,21 @@
       ],
       "2026-12-31": [
        "15:30"
+      ],
+      "2027-01-01": [
+       "15:15",
+       "18:15",
+       "20:20"
+      ],
+      "2027-01-02": [
+       "15:15",
+       "18:15",
+       "20:20"
+      ],
+      "2027-01-03": [
+       "15:15",
+       "18:15",
+       "20:20"
       ]
      },
      "versione": "",
@@ -978,6 +1368,30 @@
      "anno": 2026,
      "paese": "Italia",
      "scheda": "https://it.wikipedia.org/wiki/Salute%21_%28film%29"
+    },
+    {
+     "titolo": "Werwulf",
+     "orari": [],
+     "giorni": {
+      "2027-01-01": [
+       "22:40"
+      ],
+      "2027-01-02": [
+       "22:40"
+      ],
+      "2027-01-03": [
+       "22:40"
+      ]
+     },
+     "versione": "",
+     "genere": "",
+     "regia": "Robert Eggers",
+     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/ME/5463",
+     "scheda": "https://it.wikipedia.org/wiki/Werwulf",
+     "interpreti": "Aaron Taylor-Johnson, Lily-Rose Depp e Willem Dafoe",
+     "paese": "Regno Unito, Stati Uniti",
+     "anno": 2026,
+     "durata": 120
     }
    ],
    "auto": true,
@@ -1022,8 +1436,8 @@
      "interpreti": "Claudio Bisio, Valentina Lodovini e Alessandro Siani",
      "durata": 90,
      "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Bentornati_al_Sud",
-     "paese": "Italia"
+     "paese": "Italia",
+     "scheda": "https://it.wikipedia.org/wiki/Bentornati_al_Sud"
     }
    ],
    "auto": true
