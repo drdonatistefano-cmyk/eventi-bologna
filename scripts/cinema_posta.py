@@ -47,8 +47,9 @@ def applica(d, cartella, oggi, programmi=None):
                 link = next((x["biglietti"] for x in s["film"] if x.get("biglietti")), "")
                 if link: f["biglietti"] = link
                 s["film"].append(f); per[chiave(m["titolo"])] = f
-            for k in ("durata", "regia"):   # scritti nel programma del cinema: riempiono solo i campi vuoti
+            for k in ("durata", "regia", "interpreti"):   # scritti nel programma del cinema: riempiono solo i campi vuoti
                 if m.get(k) and not f.get(k): f[k] = m[k]
+            if m.get("versione"): f["versione"] = m["versione"]   # es. le proiezioni in lingua originale, scritte dal cinema
             for g in giorni:
                 x = sorted(m["giorni"].get(g, []) if m.get("giorni") else m["orari"])
                 if x: f["giorni"][g] = x

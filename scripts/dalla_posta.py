@@ -95,6 +95,9 @@ def applica(ev, out="eventi.js", f=FILE):
         e = trova(ev, c)
         if e is not None:
             e.update(c.get("campi") or {})
+            # 29/12/2026 (TaG Teatro a Granarolo): cambiata l'ora, la frase «… domenica 14 febbraio alle 17:00» restava vecchia
+            if (c.get("campi") or {}).get("ora") and "descrizione" not in c["campi"]:
+                e["descrizione"] = re.sub(r"\balle \d{1,2}[:.]\d{2}(?=\.?$)", "alle " + c["campi"]["ora"], e.get("descrizione") or "")
     for a in d["aggiunte"]:
         if a.get("cartella", "bologna") != cart or not isinstance(a.get("evento"), dict):
             continue
