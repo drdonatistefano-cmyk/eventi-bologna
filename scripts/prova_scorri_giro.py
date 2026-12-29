@@ -112,7 +112,7 @@ def giro(b, w, h, nome):
             controlla(pg, f"{dove} · {sez} · filtro")
             if pg.locator("#filtri button", has_text="Azzera").count():
                 clic("#filtri button", has_text="Azzera")
-            pg.locator("#tempo button", has_text=re.compile("^Tutt")).first.click()
+            pg.locator("#tempo button", has_text=re.compile("^7 giorni" if sez.startswith("Cinema") else "^Tutt")).first.click()   # nel Cinema «Tutto» non c'è più (Stefano 18/12)
             pg.wait_for_timeout(400)
             # scorrimento
             if pg.locator(".voce h4").count():
