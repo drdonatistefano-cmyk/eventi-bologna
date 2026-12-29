@@ -1049,8 +1049,9 @@ function iso(d){return d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0"
 function piu(n){return iso(new Date(OGGI.getTime()+n*864e5))}
 var oggi=iso(OGGI),domani=piu(1),fra7=piu(7);
 var dow=OGGI.getDay(),venerdi=piu(dow===0?-2:dow===6?-1:5-dow),domenica=piu(dow===0?0:7-dow);   // il weekend in corso o il prossimo
+var DATE={t:new Intl.DateTimeFormat("it-IT",{weekday:"short",day:"numeric",month:"short"}),g:new Intl.DateTimeFormat("it-IT",{weekday:"short"}),m:new Intl.DateTimeFormat("it-IT",{month:"short"})};
 var giornoV=Object.create(null);function giorno(d){return giornoV[d]||(giornoV[d]=giorno0(d))}
-function giorno0(d){var p=d.split("-");return new Date(+p[0],+p[1]-1,+p[2]).toLocaleDateString("it-IT",{weekday:"short",day:"numeric",month:"short"})}
+function giorno0(d){var p=d.split("-");return DATE.t.format(new Date(+p[0],+p[1]-1,+p[2]))}
 function esc(s){return String(s==null?"":s).replace(/[&<>"]/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]})}
 function pianoT(s){return String(s||"").normalize("NFD").replace(/[̀-ͯ]/g,"").toLowerCase()}
 var CITTA=window.ACH_CITTA||[["Bologna","..","Emilia-Romagna"],["Ferrara","/ferrara","Emilia-Romagna"],["Ravenna","/ravenna","Emilia-Romagna"],["Modena","/modena","Emilia-Romagna"],["Forlì-Cesena","/forli-cesena","Emilia-Romagna"],["Milano","/milano","Lombardia"],["Firenze","/firenze","Toscana"]];
@@ -1749,7 +1750,7 @@ function oraDi(x){if(x.sale&&x._prossima)return x._prossima;if(x.sez==="c"){var 
 var m=/(\d{1,2})[:.](\d{2})/.exec(x.ora||"");return m?m[1].padStart(2,"0")+":"+m[2]:""}
 function ricorda1(f){var m=Object.create(null);return function(k){return k in m?m[k]:(m[k]=f(k))}}
 var giornoBreve=ricorda1(giornoBreve0);
-function giornoBreve0(d){var p=d.split("-"),x=new Date(+p[0],+p[1]-1,+p[2]);return {g:x.toLocaleDateString("it-IT",{weekday:"short"}).replace(".",""),n:x.getDate(),m:x.toLocaleDateString("it-IT",{month:"short"}).replace(".","")}}
+function giornoBreve0(d){var p=d.split("-"),x=new Date(+p[0],+p[1]-1,+p[2]);return {g:DATE.g.format(x).replace(".",""),n:x.getDate(),m:DATE.m.format(x).replace(".","")}}
 function metaDi(x){   // la riga «chi e cosa»: attori, regia, rassegna, tipo, squadra
 if(x.sez==="c")return [x.generiFilm&&x.generiFilm.slice(0,2).join(", "),x.regia&&("di <b>"+esc(x.regia)+"</b>"),x.anno,x.durata&&(x.durata+" min"),x.paese].filter(Boolean).map(function(s,i){return i===1?s:esc(s)}).join(" · ")+
 (x.interpreti?'<div class="cast">con <b>'+esc(x.interpreti.split(/\s*,\s*/).slice(0,4).join(", "))+"</b></div>":"");
@@ -1902,8 +1903,11 @@ var V=document.getElementById("vista"),h='<div class="pagina luogo-pag">'+
 '<h3 class="ltit">Programma · '+tutti.length+(tutti.length===1?" appuntamento":" appuntamenti")+'<button class="forma pforma" id="lforma"></button></h3>';
 if(!tutti.length)h+='<p class="vuoto chiaro">Per ora nessun appuntamento in programma.</p>';
 var ordine=mostre.concat(altri),corr="";
-ordine.forEach(function(x,i){var g=x.sez==="m"?"In mostra ora":titoloGiorno(giornoDi(x));if(g!==corr){corr=g;h+='<h3 class="giorno">'+esc(g)+"</h3>"}h+=voce(x,i)});
-V.innerHTML=h+PIEDE+"</div>";
+function voceL(x,i){var s="",g=x.sez==="m"?"In mostra ora":titoloGiorno(giornoDi(x));if(g!==corr){corr=g;s+='<h3 class="giorno">'+esc(g)+"</h3>"}return s+voce(x,i)}
+var nl=Math.min(8,ordine.length);for(var il=0;il<nl;il++)h+=voceL(ordine[il],il);
+V.innerHTML=h+(nl<ordine.length?'<i id="lresto" hidden></i>':"")+PIEDE+"</div>";
+(function resto(){var R=document.getElementById("lresto");if(!R)return;setTimeout(function(){if(!R.isConnected)return;var s="",f=Math.min(nl+8,ordine.length);for(;nl<f;nl++)s+=voceL(ordine[nl],nl);
+R.insertAdjacentHTML("beforebegin",s);if(nl<ordine.length)resto();else R.remove()},nl===8?60:0)})();
 document.getElementById("lind").onclick=esciLuogo;var lf=document.getElementById("lforma");segnaForma(lf).onclick=cambiaForma;
 document.getElementById("lscorri").onclick=function(){vistaScorri(ordine,0)};
 document.getElementById("lmappa").onclick=function(){if(x0.luogo)mostraSuMappa(x0)};
@@ -2460,7 +2464,7 @@ coordinate().then(function(){stato.ordine="vicino";tutto()})})},
 function(){stato.ordine="data";disegna();if(avvisa)avvisoM("Posizione non disponibile: consenti la posizione al browser e riprova.");else tutto()},
 {enableHighAccuracy:false,timeout:10000,maximumAge:600000})}
 var tutto1=tutto;tutto=function(){var r=tutto1.apply(this,arguments);
-var vedi=stato.citta==="Italia"&&stato.vista==="elenco";O.hidden=!vedi;disegna();allinea();setTimeout(altezzaTestata,30);return r};
+var vedi=stato.citta==="Italia"&&stato.vista==="elenco";O.hidden=!vedi;disegna();if(vedi)allinea();setTimeout(altezzaTestata,30);return r};
 O.hidden=!(stato.citta==="Italia"&&stato.vista==="elenco");
 disegna();
 if(!stato.ordine){stato.ordine="vicino";disegna();if(stato.citta==="Italia")posizione(false)}
