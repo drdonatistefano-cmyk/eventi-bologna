@@ -23,5 +23,5 @@ sito() { r=$1; shift; d="$DEST/$r"; rm -rf "$d/_site"; mkdir "$d/_site"
 sito achplaces python3 sorgenti/scorri/radice.py _site
 sito achdinners.com python3 scripts/radice.py _site
 # 10/12/2026: come nella pubblicazione, la prima schermata scritta nella pagina (istantanea), così la misura è quella del sito
-python3 "$(dirname "$0")/istantanea.py" "$DEST/achplaces/_site" --parti vista,sezioni,filtri --memoria ach-places-scorri-2 --nascondi carica || true
+# (29/12/2026: Places non la usa più, la prima schermata viva è già nella sua pagina)
 python3 "$(dirname "$0")/istantanea.py" "$DEST/achdinners.com/_site" --parti vista,sezioni,tempo,dove,filtri --memoria ach-scorri-dinners --nascondi carica || true

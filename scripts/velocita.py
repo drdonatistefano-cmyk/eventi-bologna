@@ -207,7 +207,7 @@ def tocchi_guida_nuova(pg, parola):
     misura(pg, "apri scheda", lambda: pg.locator(".voce:visible").nth(2).tap(), r)
     pg.keyboard.press("Escape")
     pg.wait_for_timeout(500)
-    cerca = pg.locator('nav.basso button[data-v="cerca"]')
+    cerca = pg.locator('button[data-v="cerca"]:visible').first   # 29/12: su Places la ricerca sta in alto (#cercab), non più nella barra
     misura(pg, f"cerca «{parola}»", lambda: (cerca.tap(), pg.wait_for_timeout(200), pg.keyboard.type(parola, delay=80)), r)
     if pg.locator('nav.basso button[data-v="mappa"]').count():   # Dishes non ha la mappa
         misura(pg, "apri la mappa", lambda: pg.locator('nav.basso button[data-v="mappa"]').tap(), r)
