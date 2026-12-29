@@ -66,7 +66,7 @@ function conta(cart, oggi) {
     const t = ctx.pianoT(x.titolo), f = film[t] = film[t] || { g: {}, fine: "", oggi: 0 };
     Object.keys(x.giorni || {}).forEach(d => f.g[d] = 1);
     if (x.fine > f.fine) f.fine = x.fine;
-    if ((x.orariOggi || []).length) f.oggi = 1;
+    if ((x.orariOggi || []).length && !Object.keys(x.giorni || {}).length) f.oggi = 1;   // 30/12/2026: con i giorni scritti non serve, e dopo mezzanotte contava ancora i film di ieri
   });
   return {
     aggiornato: oggi,

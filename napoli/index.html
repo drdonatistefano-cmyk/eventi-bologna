@@ -983,7 +983,7 @@ html.medio #vista .voce .vazioni svg{width:22px;height:22px;fill:none;stroke:var
 #schermo .nu .s2va{flex:none;padding:0;background:none;color:var(--c);font-size:15px;font-weight:650}
 #schermo .nu .s2giorni{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;margin:0;padding:0}#schermo .nu .s2giorni::-webkit-scrollbar{display:none}
 #schermo .nu .s2giorni button{flex:none;min-height:44px;padding:0 15px;border-radius:22px;border:1px solid color-mix(in srgb,var(--c) 35%,#fff);background:#fff;color:var(--ink);font-size:15px;font-weight:600}#schermo .nu .s2giorni button[aria-pressed=true]{background:var(--c);border-color:var(--c);color:#fff}
-#schermo .nu .s2orari{display:flex;flex-wrap:wrap;gap:4px 20px;align-items:baseline;font-size:20px;font-weight:600;font-variant-numeric:tabular-nums;color:var(--ink)}#schermo .nu .s2orari span{padding:0;background:none;border-radius:0;font:inherit;color:inherit}#schermo .nu .s2orari small{font-size:15px;font-weight:400;color:var(--mute)}
+#schermo .nu .s2orari{display:flex;flex-wrap:wrap;gap:4px 20px;align-items:baseline;font-size:20px;font-weight:600;font-variant-numeric:tabular-nums;color:var(--ink)}#schermo .nu .s2orari span{padding:0;background:none;border-radius:0;font:inherit;color:inherit}#schermo .nu .s2orari.tante{font-size:17px;gap:3px 16px}#schermo .nu .s2orari small{font-size:15px;font-weight:400;color:var(--mute)}
 #schermo .nu .durM.gr{margin:0;padding:0;background:none;box-shadow:none;border-radius:0}#schermo .nu .durM.gr .durT{font-size:15px;font-weight:500}#schermo .nu .durM.gr .durT b{font-weight:650}#schermo .nu .durM.gr .durB{height:6px;margin-left:7px;margin-right:7px}#schermo .nu .durM.gr .durB em{width:12px;height:12px;margin:-6px 0 0 -6px;border-width:2px;border-color:#fff;box-shadow:0 0 0 1px var(--c);background:var(--c)}#schermo .nu .durM.gr .stM{font-size:14px;font-weight:650;padding:3px 10px}#schermo .nu .durM.gr .durN{display:none}
 #schermo .nu .s2altri{gap:0}#schermo .nu .s2altri h3{margin:0 0 6px;font:650 15px/1.3 var(--sans);color:var(--ink)}
 #schermo .nu .s2altri button{display:flex;gap:14px;align-items:baseline;width:100%;min-height:44px;padding:7px 0;border:0;border-top:1px solid #efe9df;background:none;text-align:left;color:var(--ink)}#schermo .nu .s2altri h3+button{border-top:0}
@@ -1676,7 +1676,7 @@ el=el||cartaVuota(x);el._vuota=false;
 var gf=x.sez==="c"?giorniFilm(x):[];
 if(x.sez==="c"){if(!g&&gf.length&&quandoGrande(x).finito)g=gf[0];if(g&&gf.indexOf(g)>=0)x=filmNelGiorno(x,g)}   // finiti gli spettacoli di oggi si parte dal giorno dopo
 el._v=x;el.dataset.giorno=giornoDi(x);el.dataset.primo=giornoDi(el._x);   // si leggono nelle prove
-var kd=disegnoDi(x),sez=SEZ.find(function(s){return s.k===x.sez}),q=quandoGrande(x),d0=giornoDi(x),gruppo=!!x.sale,orari=gruppo?[]:(q.orari||[]).slice(0,8),pr0=gruppo?x._prossima:"";
+var kd=disegnoDi(x),sez=SEZ.find(function(s){return s.k===x.sez}),q=quandoGrande(x),d0=giornoDi(x),gruppo=!!x.sale,orari=gruppo?[]:(q.orari||[]),pr0=gruppo?x._prossima:"";
 var gen=x.sez==="c"?((x.generiFilm&&x.generiFilm[0])||"Cinema"):(x.genere||sez.nome);
 var nota=(x.nota||"").trim(),buona=nota&&nota.length<60&&!/da verificare|da confermare/i.test(nota),prezzo=x.gratis?"Ingresso gratuito":x.disp==="Esaurito"||x.disp==="Ultimi posti"?x.disp:x.sez!=="c"&&buona?nota:"";
 var F=[],agg=function(n,v){v=String(v||"").trim();if(v)F.push([n,v])};
@@ -1698,7 +1698,7 @@ el.innerHTML='<div class="sfondo"></div>'+TIMBRO+
 (gruppo?"<div>"+tastiGiorni(gf,d0)+elencoSale(x)+"</div>":'<div class="s2foglio">'+
 '<button class="s2riga vaiLuogo"><span class="s2ic">'+LN.mappa+'</span><span class="s2t"><b>'+esc(x.luogo)+'</b><small>'+esc(indirizzoBreve(x.indirizzo,x.citta))+(cb&&cb.sg?" ("+cb.sg+")":"")+'</small></span><span class="s2va">Entra ›</span></button>'+
 tastiGiorni(gf,d0)+
-(orari.length>1?'<div class="s2orari">'+orari.map(function(h){return "<span>"+esc(h)+"</span>"}).join("")+"</div>":x.sez!=="m"&&!orari.length?'<div class="s2orari"><small>'+(q.finito?"Per oggi gli spettacoli sono finiti":"Orario da confermare")+"</small></div>":"")+
+(orari.length>1?'<div class="s2orari'+(orari.length>8?" tante":"")+'">'+orari.map(function(h){return "<span>"+esc(h)+"</span>"}).join("")+"</div>":x.sez!=="m"&&!orari.length?'<div class="s2orari"><small>'+(q.finito?"Per oggi gli spettacoli sono finiti":"Orario da confermare")+"</small></div>":"")+
 (x.sez==="m"?barraMostra(x,true):"")+"</div>")+
 (A?'<div class="s2altri"><h3>'+esc(A.t)+"</h3>"+A.l.map(function(y,i){var b=giornoBreve(y.inizio<oggi?oggi:y.inizio);return '<button data-p="'+i+'"><time>'+(A.film?esc(nonPassati(y.giorni[A.film],A.film)[0]):y.sez==="m"&&y.inizio<=oggi?"Ora":y.inizio<=oggi?"Oggi":b.n+" "+esc(b.m.toLowerCase()))+"</time><span><b>"+esc(y.titolo)+"</b><small>"+esc((A.film?[(y.generiFilm||[])[0]||"Film"]:[oraDi(y)&&y.sez!=="m"?"ore "+oraDi(y):"",A.q?y.luogo:y.tipo||y.genere]).filter(Boolean).join(" · "))+"</small></span></button>"}).join("")+"</div>":"")+
 "</div></div>"+
