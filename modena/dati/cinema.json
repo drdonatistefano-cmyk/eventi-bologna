@@ -1,6 +1,6 @@
 {
- "aggiornato": "2026-12-30",
- "giorno_orari": "2026-12-30",
+ "aggiornato": "2026-12-31",
+ "giorno_orari": "2026-12-31",
  "sale": [
   {
    "id": "c001",
@@ -48,14 +48,12 @@
     {
      "titolo": "Bentornati al Sud",
      "orari": [
+      "15:00",
       "17:00",
+      "19:00",
       "21:15"
      ],
      "giorni": {
-      "2026-12-30": [
-       "17:00",
-       "21:15"
-      ],
       "2026-12-31": [
        "15:00",
        "17:00",
@@ -92,26 +90,6 @@
      "scheda": "https://it.wikipedia.org/wiki/Bentornati_al_Sud"
     },
     {
-     "titolo": "I Swear",
-     "orari": [
-      "19:00"
-     ],
-     "giorni": {
-      "2026-12-30": [
-       "19:00"
-      ]
-     },
-     "versione": "",
-     "genere": "Drammatico",
-     "regia": "Kirk Jones",
-     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/MO/5336",
-     "interpreti": "Robert Aramayo, Peter Mullan e Maxine Peake",
-     "durata": 120,
-     "anno": 2026,
-     "paese": "Gran Bretagna",
-     "scheda": "https://it.wikipedia.org/wiki/I_Swear_%28film%29"
-    },
-    {
      "titolo": "Un talento per il crimine",
      "orari": [],
      "giorni": {
@@ -146,36 +124,13 @@
    "cinemap": "https://www.cinemap.it/carpi/cinema/eden-carpi",
    "film": [
     {
-     "titolo": "Club Kid",
-     "orari": [
-      "18:45"
-     ],
-     "giorni": {
-      "2026-12-30": [
-       "18:45"
-      ]
-     },
-     "versione": "",
-     "genere": "Drammatico",
-     "regia": "Jordan Firstman",
-     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/MO/5154",
-     "interpreti": "Jordan Firstman, Reggie Absolom e Cara Delevingne",
-     "durata": 122,
-     "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Club_Kid",
-     "paese": "Stati Uniti"
-    },
-    {
      "titolo": "Nella gioia e nel dolore",
      "orari": [
-      "16:15",
+      "16:00",
+      "18:30",
       "21:00"
      ],
      "giorni": {
-      "2026-12-30": [
-       "16:15",
-       "21:00"
-      ],
       "2026-12-31": [
        "16:00",
        "18:30",
@@ -224,7 +179,10 @@
    "film": [
     {
      "titolo": "Angry Birds 3 - Terremoto in famiglia",
-     "orari": [],
+     "orari": [
+      "15:00",
+      "17:30"
+     ],
      "giorni": {
       "2026-12-31": [
        "15:00",
@@ -244,26 +202,22 @@
       ]
      },
      "versione": "",
-     "genere": "Commedia",
+     "genere": "Animazione",
      "regia": "John Rice",
      "biglietti": "https://cinema.spacecity.spacecity.it/film/118012",
-     "scheda": "https://it.wikipedia.org/wiki/Angry_Birds_3_-_Terremoto_in_famiglia",
-     "paese": "Stati Uniti",
-     "anno": 2026
+     "interpreti": "Marcello Macchia, Alessandro Cattelan, Francesco Pannofino e Jason Sudeikis",
+     "paese": "USA",
+     "durata": 98,
+     "anno": 2026,
+     "scheda": "https://it.wikipedia.org/wiki/Angry_Birds_3_-_Terremoto_in_famiglia"
     },
     {
      "titolo": "Avengers: Doomsday",
      "orari": [
-      "17:30",
       "19:30",
       "22:30"
      ],
      "giorni": {
-      "2026-12-30": [
-       "17:30",
-       "19:30",
-       "22:30"
-      ],
       "2026-12-31": [
        "19:30",
        "22:30"
@@ -297,9 +251,6 @@
       "22:30"
      ],
      "giorni": {
-      "2026-12-30": [
-       "22:30"
-      ],
       "2026-12-31": [
        "22:30"
       ],
@@ -326,16 +277,11 @@
     {
      "titolo": "Jumanji: Open World",
      "orari": [
+      "15:00",
       "17:30",
-      "20:00",
-      "22:30"
+      "20:00"
      ],
      "giorni": {
-      "2026-12-30": [
-       "17:30",
-       "20:00",
-       "22:30"
-      ],
       "2026-12-31": [
        "15:00",
        "17:30",
@@ -369,7 +315,10 @@
     },
     {
      "titolo": "Rocky sono io",
-     "orari": [],
+     "orari": [
+      "20:00",
+      "22:30"
+     ],
      "giorni": {
       "2026-12-31": [
        "20:00",
@@ -389,26 +338,22 @@
       ]
      },
      "versione": "",
-     "genere": "Drammatico, Biografico",
+     "genere": "Biografico, Drammatico",
      "regia": "Peter Farrelly",
      "biglietti": "https://cinema.spacecity.spacecity.it/film/103395",
-     "scheda": "https://it.wikipedia.org/wiki/Rocky_sono_io",
-     "interpreti": "Anthony Ippolito, Stephan James e AnnaSophia Robb",
-     "paese": "Stati Uniti",
+     "interpreti": "Anthony Ippolito, AnnaSophia Robb, Toby Kebbell e P.J. Byrne",
+     "paese": "USA",
      "durata": 128,
-     "anno": 2026
+     "anno": 2026,
+     "scheda": "https://it.wikipedia.org/wiki/Rocky_sono_io"
     },
     {
      "titolo": "Salute!",
      "orari": [
-      "17:30",
-      "20:30"
+      "15:30",
+      "18:00"
      ],
      "giorni": {
-      "2026-12-30": [
-       "17:30",
-       "20:30"
-      ],
       "2026-12-31": [
        "15:30",
        "18:00"
@@ -478,8 +423,8 @@
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/MO/5542",
      "paese": "Francia",
      "anno": 2026,
-     "durata": 123,
-     "interpreti": "Pio Marmaï, Anaïs Demoustier e Gilles Lellouche"
+     "durata": 122,
+     "interpreti": "Pio Marmaï, Anaïs Demoustier, Gilles Lellouche e Vimala Pons"
     },
     {
      "titolo": "Succederà questa notte",
@@ -585,15 +530,10 @@
      "titolo": "Avengers: Doomsday",
      "orari": [
       "17:30",
-      "19:45",
+      "19:40",
       "22:15"
      ],
      "giorni": {
-      "2026-12-30": [
-       "17:30",
-       "19:45",
-       "22:15"
-      ],
       "2026-12-31": [
        "17:30",
        "19:40",
@@ -630,11 +570,6 @@
       "22:15"
      ],
      "giorni": {
-      "2026-12-30": [
-       "18:00",
-       "20:10",
-       "22:15"
-      ],
       "2026-12-31": [
        "18:00",
        "20:10",
@@ -675,10 +610,6 @@
       "21:15"
      ],
      "giorni": {
-      "2026-12-30": [
-       "18:30",
-       "21:15"
-      ],
       "2026-12-31": [
        "18:30",
        "21:15"
@@ -706,14 +637,9 @@
     {
      "titolo": "Jumanji: Open World",
      "orari": [
-      "17:30",
-      "20:10"
+      "17:30"
      ],
      "giorni": {
-      "2026-12-30": [
-       "17:30",
-       "20:10"
-      ],
       "2026-12-31": [
        "17:30"
       ],
@@ -741,15 +667,9 @@
      "titolo": "Nella gioia e nel dolore",
      "orari": [
       "18:00",
-      "20:45",
-      "22:30"
+      "20:45"
      ],
      "giorni": {
-      "2026-12-30": [
-       "18:00",
-       "20:45",
-       "22:30"
-      ],
       "2026-12-31": [
        "18:00",
        "20:45"
@@ -781,7 +701,10 @@
     },
     {
      "titolo": "Rocky sono io",
-     "orari": [],
+     "orari": [
+      "20:00",
+      "22:30"
+     ],
      "giorni": {
       "2026-12-31": [
        "20:00",
@@ -801,28 +724,23 @@
       ]
      },
      "versione": "",
-     "genere": "Drammatico, Biografico",
+     "genere": "Biografico, Drammatico",
      "regia": "Peter Farrelly",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/MO/5095",
-     "scheda": "https://it.wikipedia.org/wiki/Rocky_sono_io",
-     "interpreti": "Anthony Ippolito, Stephan James e AnnaSophia Robb",
-     "paese": "Stati Uniti",
+     "interpreti": "Anthony Ippolito, AnnaSophia Robb, Toby Kebbell e P.J. Byrne",
+     "paese": "USA",
      "durata": 128,
-     "anno": 2026
+     "anno": 2026,
+     "scheda": "https://it.wikipedia.org/wiki/Rocky_sono_io"
     },
     {
      "titolo": "Salute!",
      "orari": [
       "17:50",
-      "20:20",
-      "22:40"
+      "20:25",
+      "22:35"
      ],
      "giorni": {
-      "2026-12-30": [
-       "17:50",
-       "20:20",
-       "22:40"
-      ],
       "2026-12-31": [
        "17:50",
        "20:25",
@@ -942,25 +860,6 @@
      "anno": 2026
     },
     {
-     "titolo": "Il canto della foresta",
-     "orari": [
-      "19:00"
-     ],
-     "giorni": {
-      "2026-12-30": [
-       "19:00"
-      ]
-     },
-     "versione": "",
-     "genere": "Documentario",
-     "regia": "Vincent Munier",
-     "biglietti": "https://www.liveticket.it/evento.aspx?Id=724631",
-     "interpreti": "Vincent Munier, Simon Munier e Michel Munier",
-     "durata": 95,
-     "anno": 2025,
-     "paese": "Francia"
-    },
-    {
      "titolo": "Il corsetto",
      "orari": [],
      "giorni": {
@@ -1019,26 +918,21 @@
     },
     {
      "titolo": "Wild Horse Nine",
-     "orari": [
-      "21:15"
-     ],
+     "orari": [],
      "giorni": {
-      "2026-12-30": [
-       "21:15"
-      ],
       "2027-01-01": [
        "18:00"
       ]
      },
      "versione": "",
-     "genere": "Commedia, Drammatico",
+     "genere": "Poliziesco, Drammatico, Thriller",
      "regia": "Martin McDonagh",
-     "biglietti": "https://www.liveticket.it/evento.aspx?Id=724619",
+     "biglietti": "https://www.liveticket.it/evento.aspx?Id=724653",
      "interpreti": "Sam Rockwell, Parker Posey e Steve Buscemi",
      "anno": 2026,
+     "scheda": "https://it.wikipedia.org/wiki/Wild_Horse_Nine",
      "paese": "Regno Unito",
-     "durata": 118,
-     "scheda": "https://it.wikipedia.org/wiki/Wild_Horse_Nine"
+     "durata": 118
     }
    ],
    "mymovies": "https://www.mymovies.it/cinema/modena/20057/",
@@ -1061,7 +955,11 @@
    "film": [
     {
      "titolo": "Angry Birds 3 - Terremoto in famiglia",
-     "orari": [],
+     "orari": [
+      "15:00",
+      "17:15",
+      "19:30"
+     ],
      "giorni": {
       "2026-12-31": [
        "15:00",
@@ -1070,8 +968,7 @@
       ],
       "2027-01-01": [
        "15:00",
-       "17:10",
-       "19:20"
+       "17:10"
       ],
       "2027-01-02": [
        "15:00",
@@ -1086,38 +983,25 @@
       ]
      },
      "versione": "",
-     "genere": "Commedia",
+     "genere": "Animazione",
      "regia": "John Rice",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/MO/5103",
-     "scheda": "https://it.wikipedia.org/wiki/Angry_Birds_3_-_Terremoto_in_famiglia",
-     "paese": "Stati Uniti",
-     "anno": 2026
+     "interpreti": "Marcello Macchia, Alessandro Cattelan, Francesco Pannofino e Jason Sudeikis",
+     "paese": "USA",
+     "durata": 98,
+     "anno": 2026,
+     "scheda": "https://it.wikipedia.org/wiki/Angry_Birds_3_-_Terremoto_in_famiglia"
     },
     {
      "titolo": "Avengers: Doomsday",
      "orari": [
       "15:00",
-      "16:15",
       "17:00",
       "18:00",
-      "19:15",
-      "20:00",
       "21:00",
-      "21:45",
-      "22:30"
+      "21:40"
      ],
      "giorni": {
-      "2026-12-30": [
-       "15:00",
-       "16:15",
-       "17:00",
-       "18:00",
-       "19:15",
-       "20:00",
-       "21:00",
-       "21:45",
-       "22:30"
-      ],
       "2026-12-31": [
        "15:00",
        "17:00",
@@ -1155,28 +1039,14 @@
     {
      "titolo": "Bentornati al Sud",
      "orari": [
-      "15:15",
-      "15:30",
-      "17:40",
-      "18:00",
-      "19:30",
+      "15:00",
+      "17:20",
+      "19:25",
       "20:00",
-      "20:30",
-      "22:20",
-      "22:45"
+      "21:40",
+      "22:40"
      ],
      "giorni": {
-      "2026-12-30": [
-       "15:15",
-       "15:30",
-       "17:40",
-       "18:00",
-       "19:30",
-       "20:00",
-       "20:30",
-       "22:20",
-       "22:45"
-      ],
       "2026-12-31": [
        "15:00",
        "17:20",
@@ -1224,18 +1094,12 @@
     {
      "titolo": "Dune - Parte tre",
      "orari": [
-      "15:10",
-      "17:15",
-      "20:15",
-      "22:35"
+      "15:15",
+      "18:15",
+      "21:15",
+      "22:10"
      ],
      "giorni": {
-      "2026-12-30": [
-       "15:10",
-       "17:15",
-       "20:15",
-       "22:35"
-      ],
       "2026-12-31": [
        "15:15",
        "18:15",
@@ -1272,14 +1136,9 @@
     {
      "titolo": "Hexe - Il regno delle streghe",
      "orari": [
-      "15:00",
-      "15:15"
+      "15:00"
      ],
      "giorni": {
-      "2026-12-30": [
-       "15:00",
-       "15:15"
-      ],
       "2026-12-31": [
        "15:00"
       ],
@@ -1301,17 +1160,12 @@
      "titolo": "Jumanji: Open World",
      "orari": [
       "15:00",
-      "17:40",
-      "20:20",
-      "22:45"
+      "17:35",
+      "20:15",
+      "21:30",
+      "22:40"
      ],
      "giorni": {
-      "2026-12-30": [
-       "15:00",
-       "17:40",
-       "20:20",
-       "22:45"
-      ],
       "2026-12-31": [
        "15:00",
        "17:35",
@@ -1352,16 +1206,11 @@
     {
      "titolo": "Nella gioia e nel dolore",
      "orari": [
-      "15:15",
-      "17:50",
-      "20:30"
+      "15:00",
+      "17:35",
+      "20:10"
      ],
      "giorni": {
-      "2026-12-30": [
-       "15:15",
-       "17:50",
-       "20:30"
-      ],
       "2026-12-31": [
        "15:00",
        "17:35",
@@ -1395,7 +1244,12 @@
     },
     {
      "titolo": "Rocky sono io",
-     "orari": [],
+     "orari": [
+      "15:15",
+      "17:50",
+      "20:00",
+      "22:30"
+     ],
      "giorni": {
       "2026-12-31": [
        "15:15",
@@ -1424,28 +1278,24 @@
       ]
      },
      "versione": "",
-     "genere": "Drammatico, Biografico",
+     "genere": "Biografico, Drammatico",
      "regia": "Peter Farrelly",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/MO/5103",
-     "scheda": "https://it.wikipedia.org/wiki/Rocky_sono_io",
-     "interpreti": "Anthony Ippolito, Stephan James e AnnaSophia Robb",
-     "paese": "Stati Uniti",
+     "interpreti": "Anthony Ippolito, AnnaSophia Robb, Toby Kebbell e P.J. Byrne",
+     "paese": "USA",
      "durata": 128,
-     "anno": 2026
+     "anno": 2026,
+     "scheda": "https://it.wikipedia.org/wiki/Rocky_sono_io"
     },
     {
      "titolo": "Salute!",
      "orari": [
-      "15:00",
-      "18:15",
-      "20:30"
+      "15:10",
+      "17:15",
+      "20:20",
+      "22:40"
      ],
      "giorni": {
-      "2026-12-30": [
-       "15:00",
-       "18:15",
-       "20:30"
-      ],
       "2026-12-31": [
        "15:10",
        "17:15",
@@ -1454,6 +1304,7 @@
       ],
       "2027-01-01": [
        "15:10",
+       "19:20",
        "21:00"
       ],
       "2027-01-02": [
@@ -1481,12 +1332,11 @@
     {
      "titolo": "Scrooge e gli spiriti del Natale",
      "orari": [
-      "17:10"
+      "15:00",
+      "17:10",
+      "19:15"
      ],
      "giorni": {
-      "2026-12-30": [
-       "17:10"
-      ],
       "2026-12-31": [
        "15:00",
        "17:10",
@@ -1574,24 +1424,19 @@
       ]
      },
      "versione": "",
-     "genere": "Drammatico, Biografico",
+     "genere": "Biografico, Drammatico",
      "regia": "Peter Farrelly",
      "biglietti": "https://teatrocarani.vivaticket.it/it/event/rocky-sono-io/328613",
-     "scheda": "https://it.wikipedia.org/wiki/Rocky_sono_io",
-     "interpreti": "Anthony Ippolito, Stephan James e AnnaSophia Robb",
-     "paese": "Stati Uniti",
+     "interpreti": "Anthony Ippolito, AnnaSophia Robb, Toby Kebbell e P.J. Byrne",
+     "paese": "USA",
      "durata": 128,
-     "anno": 2026
+     "anno": 2026,
+     "scheda": "https://it.wikipedia.org/wiki/Rocky_sono_io"
     },
     {
      "titolo": "Salute!",
-     "orari": [
-      "20:30"
-     ],
+     "orari": [],
      "giorni": {
-      "2026-12-30": [
-       "20:30"
-      ],
       "2027-01-01": [
        "18:00"
       ],
@@ -1732,7 +1577,9 @@
    "film": [
     {
      "titolo": "Angry Birds 3 - Terremoto in famiglia",
-     "orari": [],
+     "orari": [
+      "16:20"
+     ],
      "giorni": {
       "2026-12-31": [
        "16:20"
@@ -1748,22 +1595,21 @@
       ]
      },
      "versione": "",
-     "genere": "Commedia",
+     "genere": "Animazione",
      "regia": "John Rice",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/MO/5535",
-     "scheda": "https://it.wikipedia.org/wiki/Angry_Birds_3_-_Terremoto_in_famiglia",
-     "paese": "Stati Uniti",
-     "anno": 2026
+     "interpreti": "Marcello Macchia, Alessandro Cattelan, Francesco Pannofino e Jason Sudeikis",
+     "paese": "USA",
+     "durata": 98,
+     "anno": 2026,
+     "scheda": "https://it.wikipedia.org/wiki/Angry_Birds_3_-_Terremoto_in_famiglia"
     },
     {
      "titolo": "Avengers: Doomsday",
      "orari": [
-      "20:50"
+      "18:10"
      ],
      "giorni": {
-      "2026-12-30": [
-       "20:50"
-      ],
       "2026-12-31": [
        "18:10"
       ]
@@ -1781,14 +1627,10 @@
     {
      "titolo": "Bentornati al Sud",
      "orari": [
-      "16:30",
-      "18:30"
+      "16:20",
+      "21:00"
      ],
      "giorni": {
-      "2026-12-30": [
-       "16:30",
-       "18:30"
-      ],
       "2026-12-31": [
        "16:20",
        "21:00"
@@ -1821,34 +1663,12 @@
      "scheda": "https://it.wikipedia.org/wiki/Bentornati_al_Sud"
     },
     {
-     "titolo": "Jumanji: Open World",
-     "orari": [
-      "16:20"
-     ],
-     "giorni": {
-      "2026-12-30": [
-       "16:20"
-      ]
-     },
-     "versione": "",
-     "genere": "Azione, Avventura, Commedia",
-     "regia": "Jake Kasdan",
-     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/MO/5535",
-     "interpreti": "Dwayne Johnson, Karen Gillan e Jack Black",
-     "durata": 126,
-     "anno": 2026,
-     "paese": "USA",
-     "scheda": "https://it.wikipedia.org/wiki/Jumanji%3A_Open_World"
-    },
-    {
      "titolo": "Nella gioia e nel dolore",
      "orari": [
-      "21:00"
+      "10:15",
+      "18:30"
      ],
      "giorni": {
-      "2026-12-30": [
-       "21:00"
-      ],
       "2026-12-31": [
        "10:15",
        "18:30"
@@ -1889,24 +1709,22 @@
       ]
      },
      "versione": "",
-     "genere": "Drammatico, Biografico",
+     "genere": "Biografico, Drammatico",
      "regia": "Peter Farrelly",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/MO/5535",
-     "scheda": "https://it.wikipedia.org/wiki/Rocky_sono_io",
-     "interpreti": "Anthony Ippolito, Stephan James e AnnaSophia Robb",
-     "paese": "Stati Uniti",
+     "interpreti": "Anthony Ippolito, AnnaSophia Robb, Toby Kebbell e P.J. Byrne",
+     "paese": "USA",
      "durata": 128,
-     "anno": 2026
+     "anno": 2026,
+     "scheda": "https://it.wikipedia.org/wiki/Rocky_sono_io"
     },
     {
      "titolo": "Salute!",
      "orari": [
-      "18:40"
+      "10:15",
+      "21:00"
      ],
      "giorni": {
-      "2026-12-30": [
-       "18:40"
-      ],
       "2026-12-31": [
        "10:15",
        "21:00"
@@ -2035,16 +1853,20 @@
       ]
      },
      "versione": "",
-     "genere": "Commedia",
+     "genere": "Animazione",
      "regia": "John Rice",
      "biglietti": "https://www.happyticket.com/it/modena/acquista-biglietti/1-329327-angry-birds-3-terremoto-in-famiglia.htm",
      "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Angry_Birds_3_-_Terremoto_in_famiglia",
-     "paese": "Stati Uniti"
+     "interpreti": "Marcello Macchia, Alessandro Cattelan, Francesco Pannofino e Jason Sudeikis",
+     "paese": "USA",
+     "durata": 98,
+     "scheda": "https://it.wikipedia.org/wiki/Angry_Birds_3_-_Terremoto_in_famiglia"
     },
     {
      "titolo": "Rocky sono io",
-     "orari": [],
+     "orari": [
+      "20:30"
+     ],
      "giorni": {
       "2026-12-31": [
        "20:30"
@@ -2060,24 +1882,21 @@
       ]
      },
      "versione": "",
-     "genere": "Drammatico, Biografico",
+     "genere": "Biografico, Drammatico",
      "regia": "Peter Farrelly",
      "biglietti": "https://www.happyticket.com/it/modena/acquista-biglietti/1-328184-rocky-sono-io.htm",
      "interpreti": "Anthony Ippolito, Stephan James e AnnaSophia Robb",
      "durata": 128,
      "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Rocky_sono_io",
-     "paese": "Stati Uniti"
+     "paese": "USA",
+     "scheda": "https://it.wikipedia.org/wiki/Rocky_sono_io"
     },
     {
      "titolo": "Salute!",
      "orari": [
-      "21:00"
+      "18:30"
      ],
      "giorni": {
-      "2026-12-30": [
-       "21:00"
-      ],
       "2026-12-31": [
        "18:30"
       ],
@@ -2179,24 +1998,21 @@
       ]
      },
      "versione": "",
-     "genere": "Commedia",
+     "genere": "Animazione",
      "regia": "John Rice",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/MO/5521",
-     "scheda": "https://it.wikipedia.org/wiki/Angry_Birds_3_-_Terremoto_in_famiglia",
-     "paese": "Stati Uniti",
-     "anno": 2026
+     "interpreti": "Marcello Macchia, Alessandro Cattelan, Francesco Pannofino e Jason Sudeikis",
+     "paese": "USA",
+     "durata": 98,
+     "anno": 2026,
+     "scheda": "https://it.wikipedia.org/wiki/Angry_Birds_3_-_Terremoto_in_famiglia"
     },
     {
      "titolo": "Avengers: Doomsday",
      "orari": [
-      "14:30",
-      "21:15"
+      "15:50"
      ],
      "giorni": {
-      "2026-12-30": [
-       "14:30",
-       "21:15"
-      ],
       "2026-12-31": [
        "15:50"
       ]
@@ -2214,18 +2030,11 @@
     {
      "titolo": "Bentornati al Sud",
      "orari": [
-      "16:40",
-      "16:45",
-      "18:45",
-      "21:15"
+      "18:41",
+      "20:30",
+      "22:16"
      ],
      "giorni": {
-      "2026-12-30": [
-       "16:40",
-       "16:45",
-       "18:45",
-       "21:15"
-      ],
       "2026-12-31": [
        "18:41",
        "20:30",
@@ -2258,30 +2067,9 @@
      "scheda": "https://it.wikipedia.org/wiki/Bentornati_al_Sud"
     },
     {
-     "titolo": "Dune - Parte tre",
-     "orari": [
-      "21:15"
-     ],
-     "giorni": {
-      "2026-12-30": [
-       "21:15"
-      ]
-     },
-     "versione": "",
-     "genere": "Azione, Drammatico, Fantascienza",
-     "regia": "Denis Villeneuve",
-     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/MO/5521",
-     "interpreti": "Jason Momoa, Timothée Chalamet e Anya Taylor-Joy",
-     "durata": 150,
-     "anno": 2026,
-     "paese": "USA",
-     "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre"
-    },
-    {
      "titolo": "Jumanji: Open World",
      "orari": [
-      "09:45",
-      "14:30"
+      "16:20"
      ],
      "giorni": {
       "2026-12-31": [
@@ -2294,10 +2082,6 @@
        "14:30"
       ],
       "2027-01-03": [
-       "14:30"
-      ],
-      "2026-12-30": [
-       "09:45",
        "14:30"
       ]
      },
@@ -2314,16 +2098,9 @@
     {
      "titolo": "Nella gioia e nel dolore",
      "orari": [
-      "09:30",
-      "16:20",
-      "18:45"
+      "16:30"
      ],
      "giorni": {
-      "2026-12-30": [
-       "09:30",
-       "16:20",
-       "18:45"
-      ],
       "2026-12-31": [
        "16:30"
       ],
@@ -2351,7 +2128,10 @@
     },
     {
      "titolo": "Rocky sono io",
-     "orari": [],
+     "orari": [
+      "18:50",
+      "21:40"
+     ],
      "giorni": {
       "2026-12-31": [
        "18:50",
@@ -2371,30 +2151,23 @@
       ]
      },
      "versione": "",
-     "genere": "Drammatico, Biografico",
+     "genere": "Biografico, Drammatico",
      "regia": "Peter Farrelly",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/MO/5521",
-     "scheda": "https://it.wikipedia.org/wiki/Rocky_sono_io",
-     "interpreti": "Anthony Ippolito, Stephan James e AnnaSophia Robb",
-     "paese": "Stati Uniti",
+     "interpreti": "Anthony Ippolito, AnnaSophia Robb, Toby Kebbell e P.J. Byrne",
+     "paese": "USA",
      "durata": 128,
-     "anno": 2026
+     "anno": 2026,
+     "scheda": "https://it.wikipedia.org/wiki/Rocky_sono_io"
     },
     {
      "titolo": "Salute!",
      "orari": [
-      "10:00",
-      "14:30",
-      "17:20",
-      "19:00"
+      "18:40",
+      "20:30",
+      "22:10"
      ],
      "giorni": {
-      "2026-12-30": [
-       "10:00",
-       "14:30",
-       "17:20",
-       "19:00"
-      ],
       "2026-12-31": [
        "18:40",
        "20:30",
@@ -2479,22 +2252,21 @@
       ]
      },
      "versione": "",
-     "genere": "Commedia",
+     "genere": "Animazione",
      "regia": "John Rice",
      "biglietti": "https://cinemateatromacmazzieri.it/evento/angry-birds-terremoto-in-famiglia-da-domenica-3-a-mercoledi-6-gennaio/",
      "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Angry_Birds_3_-_Terremoto_in_famiglia",
-     "paese": "Stati Uniti"
+     "interpreti": "Marcello Macchia, Alessandro Cattelan, Francesco Pannofino e Jason Sudeikis",
+     "paese": "USA",
+     "durata": 98,
+     "scheda": "https://it.wikipedia.org/wiki/Angry_Birds_3_-_Terremoto_in_famiglia"
     },
     {
      "titolo": "Jumanji: Open World",
      "orari": [
-      "18:45"
+      "16:30"
      ],
      "giorni": {
-      "2026-12-30": [
-       "18:45"
-      ],
       "2026-12-31": [
        "16:30"
       ],
@@ -2517,7 +2289,9 @@
     },
     {
      "titolo": "Rocky sono io",
-     "orari": [],
+     "orari": [
+      "21:00"
+     ],
      "giorni": {
       "2026-12-31": [
        "21:00"
@@ -2533,24 +2307,21 @@
       ]
      },
      "versione": "",
-     "genere": "Drammatico, Biografico",
+     "genere": "Biografico, Drammatico",
      "regia": "Peter Farrelly",
      "biglietti": "https://cinemateatromacmazzieri.it/evento/rocky-sono-io-da-giovedi-31-dicembre-a-mercoledi-6-gennaio/",
      "interpreti": "Anthony Ippolito, Stephan James e AnnaSophia Robb",
      "durata": 128,
      "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Rocky_sono_io",
-     "paese": "Stati Uniti"
+     "paese": "USA",
+     "scheda": "https://it.wikipedia.org/wiki/Rocky_sono_io"
     },
     {
      "titolo": "Salute!",
      "orari": [
-      "21:00"
+      "18:45"
      ],
      "giorni": {
-      "2026-12-30": [
-       "21:00"
-      ],
       "2026-12-31": [
        "18:45"
       ],
@@ -2604,37 +2375,18 @@
       "21:00"
      ],
      "versione": "",
-     "genere": "Drammatico",
+     "genere": "Drammatico, Storico",
      "regia": "Kirk Jones",
      "interpreti": "Robert Aramayo, Peter Mullan e Maxine Peake",
      "durata": 120,
      "anno": 2026,
      "giorni": {
-      "2026-12-30": [
+      "2026-12-31": [
        "21:00"
       ]
      },
-     "paese": "Gran Bretagna",
-     "scheda": "https://it.wikipedia.org/wiki/I_Swear_%28film%29"
-    },
-    {
-     "titolo": "I Swear - È più forte di me",
-     "orari": [
-      "21:00"
-     ],
-     "versione": "",
-     "genere": "Drammatico",
-     "regia": "Kirk Jones",
-     "interpreti": "Robert Aramayo, Maxine Peake, Shirley Henderson e Peter Mullan",
-     "durata": 120,
-     "anno": 2025,
-     "scheda": "https://it.wikipedia.org/wiki/I_Swear_-_%C3%88_pi%C3%B9_forte_di_me",
-     "giorni": {
-      "2026-12-30": [
-       "21:00"
-      ]
-     },
-     "paese": "Gran Bretagna"
+     "scheda": "https://it.wikipedia.org/wiki/I_Swear_%28film%29",
+     "paese": "Regno Unito"
     }
    ],
    "auto": true,
