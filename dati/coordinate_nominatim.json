@@ -20587,8 +20587,8 @@
 "Chiesa di Santa Maria degli Angeli, Brindisi": "2026-12-16",
 "Parrocchia S.Vito Martire Commenda in Via Calabria, Brindisi": "2026-12-16",
 "P|Parrocchia S.Vito Martire Commenda in Via Calabria, Brindisi": "2026-12-16",
-"Oristano, città metropolitana di Oristano": "2026-12-16",
-"Ghilarza, città metropolitana di Oristano": "2026-12-16",
+"Oristano, città metropolitana di Oristano": "2026-12-30",
+"Ghilarza, città metropolitana di Oristano": "2026-12-30",
 "Dorgali, città metropolitana di Nuoro": "2026-12-16",
 "P|Dorgali, città metropolitana di Nuoro": "2026-12-16",
 "Nuoro, città metropolitana di Nuoro": "2026-12-16",
@@ -21648,7 +21648,10 @@
 "Pasian di Prato, città metropolitana di Udine": "2026-12-30",
 "Parrocchia di San Martino, Verona": "2026-12-30",
 "Cinema Teatro Cristallo, Castione della Presolana": "2026-12-30",
-"Istituto de’ Bardi, Firenze": "2026-12-30"
+"Istituto de’ Bardi, Firenze": "2026-12-30",
+"Chiesa di San Paolo Apostolo, Podenzano": "2026-12-30",
+"varie location Malgrate, Malgrate": "2026-12-30",
+"P|varie location Malgrate, Malgrate": "2026-12-30"
 },
 "Vicolo Alemagna, Bologna": [
 {
@@ -177474,6 +177477,193 @@
 "classe": "office",
 "comune": "Firenze",
 "fonte": "photon"
+}
+],
+"W|Istituto de’ Bardi|Firenze": [],
+"Auditorium di Gallio, Gallio": [
+{
+"lat": 45.8928502,
+"lon": 11.5492523,
+"tipo": "sports_centre",
+"nome": "Auditorium/Palestra",
+"classe": "leisure",
+"comune": "Gallio"
+}
+],
+"W|Auditorium di Gallio|Gallio": [],
+"Podenzano, provincia di Piacenza": [
+{
+"lat": 44.956363,
+"lon": 9.684967,
+"tipo": "administrative",
+"nome": "Podenzano",
+"classe": "boundary",
+"comune": "Podenzano"
+}
+],
+"Chiesa di San Paolo Apostolo, Podenzano": [],
+"P|Chiesa di San Paolo Apostolo, Podenzano": [
+{
+"lat": 42.9561341,
+"lon": 12.6883349,
+"tipo": "place_of_worship",
+"nome": "Chiesa di San Paolo Apostolo",
+"classe": "amenity",
+"comune": "Foligno",
+"fonte": "photon"
+},
+{
+"lat": 45.770295,
+"lon": 9.4532639,
+"tipo": "place_of_worship",
+"nome": "Chiesa di San Paolo Apostolo",
+"classe": "amenity",
+"comune": "Monte Marenzo",
+"fonte": "photon"
+},
+{
+"lat": 46.1278466,
+"lon": 13.5833502,
+"tipo": "place_of_worship",
+"nome": "Chiesa di San Paolo Apostolo",
+"classe": "amenity",
+"comune": "Stregna / Sriednje",
+"fonte": "photon"
+}
+],
+"W|Chiesa di San Paolo Apostolo|Podenzano": [
+[
+37.064752,
+14.902639
+],
+[
+37.064656,
+14.902775
+],
+[
+45.54452,
+9.2991
+],
+[
+43.9255,
+12.4996
+],
+[
+42.9562,
+12.6885
+],
+[
+44.951898,
+7.972578
+]
+],
+"Teatro Bobbio, Trieste": [
+{
+"lat": 45.6420404,
+"lon": 13.7870171,
+"tipo": "theatre",
+"nome": "Teatro Orazio Bobbio",
+"classe": "amenity",
+"comune": "Trieste"
+}
+],
+"Parco delle Rimembranze Erchie, Erchie": [
+{
+"lat": 40.4368645,
+"lon": 17.7342767,
+"tipo": "square",
+"nome": "piazza Parco delle RImembranze",
+"classe": "place",
+"comune": "Erchie"
+}
+],
+"W|Parco delle Rimembranze Erchie|Erchie": [],
+"Brescia Città, Brescia": [
+{
+"lat": 45.4716016,
+"lon": 9.1454166,
+"tipo": "bicycle_rental",
+"nome": "Brescia",
+"classe": "amenity",
+"comune": "Milano"
+},
+{
+"lat": 41.9108877,
+"lon": 12.4727638,
+"tipo": "parking",
+"nome": "Parcheggio Lungotevere Arnaldo da Brescia",
+"classe": "amenity",
+"comune": "Roma"
+}
+],
+"W|Brescia Città|Brescia": [],
+"Castello di Andraz, Livinallongo del Col di Lana": [
+{
+"lat": 46.504482,
+"lon": 11.9889044,
+"tipo": "yes",
+"nome": "Castello di Andraz",
+"classe": "building",
+"comune": "Livinallongo del Col di Lana"
+}
+],
+"Livinallongo del Col di Lana, provincia di Belluno": [
+{
+"lat": 46.5066339,
+"lon": 11.9368121,
+"tipo": "administrative",
+"nome": "Livinallongo del Col di Lana",
+"classe": "boundary",
+"comune": "Livinallongo del Col di Lana"
+},
+{
+"lat": 46.4825098,
+"lon": 11.9540457,
+"tipo": "village",
+"nome": "Livinallongo del Col di Lana",
+"classe": "place",
+"comune": "Livinallongo del Col di Lana"
+}
+],
+"Rocca Sforzesca, Soncino": [
+{
+"lat": 45.3974945,
+"lon": 9.8714619,
+"tipo": "castle",
+"nome": "Rocca Sforzesca",
+"classe": "historic",
+"comune": "Soncino"
+}
+],
+"Soncino, provincia di Cremona": [
+{
+"lat": 45.4043663,
+"lon": 9.8597075,
+"tipo": "administrative",
+"nome": "Soncino",
+"classe": "boundary",
+"comune": "Soncino"
+},
+{
+"lat": 45.3997776,
+"lon": 9.8735176,
+"tipo": "town",
+"nome": "Soncino",
+"classe": "place",
+"comune": "Soncino"
+}
+],
+"varie location Malgrate, Malgrate": [],
+"P|varie location Malgrate, Malgrate": [],
+"W|varie location Malgrate|Malgrate": [],
+"Malgrate, provincia di Lecco": [
+{
+"lat": 45.8526004,
+"lon": 9.3752977,
+"tipo": "administrative",
+"nome": "Malgrate",
+"classe": "boundary",
+"comune": "Malgrate"
 }
 ]
 }
