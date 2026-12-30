@@ -1,6 +1,6 @@
 {
- "aggiornato": "2026-12-29",
- "giorno_orari": "2026-12-29",
+ "aggiornato": "2026-12-30",
+ "giorno_orari": "2026-12-30",
  "sale": [
   {
    "id": "c001",
@@ -18,9 +18,6 @@
       "17:30"
      ],
      "giorni": {
-      "2026-12-29": [
-       "17:30"
-      ],
       "2026-12-30": [
        "17:30"
       ],
@@ -54,10 +51,6 @@
       "22:30"
      ],
      "giorni": {
-      "2026-12-29": [
-       "20:30",
-       "22:30"
-      ],
       "2026-12-30": [
        "20:30",
        "22:30"
@@ -151,16 +144,6 @@
       "23:00"
      ],
      "giorni": {
-      "2026-12-29": [
-       "09:40",
-       "11:40",
-       "13:30",
-       "15:45",
-       "17:20",
-       "19:15",
-       "21:20",
-       "23:00"
-      ],
       "2026-12-30": [
        "09:40",
        "11:40",
@@ -185,11 +168,16 @@
     {
      "titolo": "Bentornati al Sud",
      "orari": [
+      "00:10",
+      "00:30",
       "10:30",
       "14:30",
       "15:20",
       "16:00",
+      "16:50",
       "17:10",
+      "17:40",
+      "18:00",
       "18:10",
       "19:00",
       "19:40",
@@ -197,30 +185,14 @@
       "20:30",
       "21:00",
       "21:40",
+      "21:50",
+      "22:00",
       "22:20",
       "22:40",
       "23:20",
       "23:50"
      ],
      "giorni": {
-      "2026-12-29": [
-       "10:30",
-       "14:30",
-       "15:20",
-       "16:00",
-       "17:10",
-       "18:10",
-       "19:00",
-       "19:40",
-       "20:00",
-       "20:30",
-       "21:00",
-       "21:40",
-       "22:20",
-       "22:40",
-       "23:20",
-       "23:50"
-      ],
       "2026-12-30": [
        "00:10",
        "00:30",
@@ -305,16 +277,9 @@
      "orari": [
       "11:10",
       "14:50",
-      "18:20",
-      "21:50"
+      "18:20"
      ],
      "giorni": {
-      "2026-12-29": [
-       "11:10",
-       "14:50",
-       "18:20",
-       "21:50"
-      ],
       "2026-12-30": [
        "11:10",
        "14:50",
@@ -335,15 +300,9 @@
      "titolo": "Hexe - Il regno delle streghe",
      "orari": [
       "11:20",
-      "14:10",
-      "17:20"
+      "14:10"
      ],
      "giorni": {
-      "2026-12-29": [
-       "11:20",
-       "14:10",
-       "17:20"
-      ],
       "2026-12-30": [
        "11:20",
        "14:10"
@@ -356,18 +315,16 @@
      "interpreti": "Hailee Steinfeld e Rashida Jones",
      "anno": 2026,
      "scheda": "https://it.wikipedia.org/wiki/Hexe_-_Il_regno_delle_streghe",
-     "paese": "Stati Uniti",
+     "paese": "USA",
      "durata": 103
     },
     {
      "titolo": "Il re dei re - La più grande storia mai raccontata",
      "orari": [
-      "16:50"
+      "10:40",
+      "13:50"
      ],
      "giorni": {
-      "2026-12-29": [
-       "16:50"
-      ],
       "2026-12-30": [
        "10:40",
        "13:50"
@@ -392,13 +349,6 @@
       "22:30"
      ],
      "giorni": {
-      "2026-12-29": [
-       "10:30",
-       "13:20",
-       "16:30",
-       "19:30",
-       "22:30"
-      ],
       "2026-12-30": [
        "10:30",
        "13:20",
@@ -430,9 +380,6 @@
      "giorni": {
       "2026-12-30": [
        "10:50"
-      ],
-      "2026-12-29": [
-       "10:50"
       ]
      },
      "versione": "Versione originale",
@@ -449,16 +396,9 @@
      "orari": [
       "10:10",
       "14:40",
-      "18:00",
       "21:10"
      ],
      "giorni": {
-      "2026-12-29": [
-       "10:10",
-       "14:40",
-       "18:00",
-       "21:10"
-      ],
       "2026-12-30": [
        "10:10",
        "14:40",
@@ -510,17 +450,9 @@
       "11:00",
       "14:00",
       "16:40",
-      "19:20",
-      "22:00"
+      "19:20"
      ],
      "giorni": {
-      "2026-12-29": [
-       "11:00",
-       "14:00",
-       "16:40",
-       "19:20",
-       "22:00"
-      ],
       "2026-12-30": [
        "11:00",
        "14:00",
@@ -561,21 +493,6 @@
      "paese": "Regno Unito, Stati Uniti",
      "anno": 2026,
      "durata": 120
-    },
-    {
-     "titolo": "Bts W.t. 'Arirang' in Jakarta:live",
-     "orari": [
-      "12:45"
-     ],
-     "giorni": {
-      "2026-12-29": [
-       "12:45"
-      ]
-     },
-     "versione": "Versione originale",
-     "genere": "",
-     "regia": "",
-     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/CE/5286"
     }
    ],
    "auto": true,
@@ -603,9 +520,6 @@
       "18:30"
      ],
      "giorni": {
-      "2026-12-29": [
-       "18:30"
-      ],
       "2026-12-30": [
        "18:30"
       ],
@@ -636,9 +550,6 @@
       "17:00"
      ],
      "giorni": {
-      "2026-12-29": [
-       "17:00"
-      ],
       "2026-12-30": [
        "17:00"
       ]
@@ -660,10 +571,6 @@
       "21:30"
      ],
      "giorni": {
-      "2026-12-29": [
-       "19:30",
-       "21:30"
-      ],
       "2026-12-30": [
        "19:30",
        "21:30"
@@ -701,9 +608,6 @@
       "20:30"
      ],
      "giorni": {
-      "2026-12-29": [
-       "20:30"
-      ],
       "2026-12-30": [
        "20:30"
       ],
@@ -736,9 +640,6 @@
       "19:30"
      ],
      "giorni": {
-      "2026-12-29": [
-       "19:30"
-      ],
       "2026-12-30": [
        "19:30"
       ],
@@ -792,10 +693,6 @@
       "21:00"
      ],
      "giorni": {
-      "2026-12-29": [
-       "17:00",
-       "21:00"
-      ],
       "2026-12-30": [
        "17:00",
        "21:00"
@@ -810,7 +707,7 @@
      "versione": "",
      "genere": "Azione, Avventura, Fantascienza",
      "regia": "Anthony Russo e Joe Russo",
-     "biglietti": "https://www.liveticket.it/evento.aspx?Id=724228",
+     "biglietti": "https://www.liveticket.it/evento.aspx?Id=725750",
      "interpreti": "Robert Downey Jr., Pedro Pascal e Chris Hemsworth",
      "anno": 2026,
      "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday",
@@ -825,11 +722,6 @@
       "21:30"
      ],
      "giorni": {
-      "2026-12-29": [
-       "17:00",
-       "19:15",
-       "21:30"
-      ],
       "2026-12-30": [
        "17:00",
        "19:15",
@@ -854,7 +746,7 @@
      "versione": "",
      "genere": "Commedia",
      "regia": "Luca Miniero",
-     "biglietti": "https://www.liveticket.it/evento.aspx?Id=719992",
+     "biglietti": "https://www.liveticket.it/evento.aspx?Id=719993",
      "interpreti": "Claudio Bisio, Valentina Lodovini e Alessandro Siani",
      "anno": 2026,
      "scheda": "https://it.wikipedia.org/wiki/Bentornati_al_Sud",
@@ -933,12 +825,10 @@
     {
      "titolo": "Nella gioia e nel dolore",
      "orari": [
-      "19:15"
+      "17:00",
+      "21:00"
      ],
      "giorni": {
-      "2026-12-29": [
-       "19:15"
-      ],
       "2026-12-30": [
        "17:00",
        "21:00"
@@ -956,23 +846,18 @@
      "versione": "",
      "genere": "Drammatico",
      "regia": "Ferzan Ozpetek",
-     "biglietti": "https://teatroricciardi.it/event/nella-gioia-e-nel-dolore-9/",
+     "biglietti": "https://teatroricciardi.it/event/nella-gioia-e-nel-dolore-10/",
      "paese": "Italia",
      "anno": 2026,
      "durata": 136,
-     "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero"
+     "interpreti": "Vanessa Scalera, Sabrina Ferilli, Luca Argentero e Miguel Ángel Silvestre"
     },
     {
      "titolo": "Salute!",
      "orari": [
-      "17:30",
-      "21:30"
+      "19:20"
      ],
      "giorni": {
-      "2026-12-29": [
-       "17:30",
-       "21:30"
-      ],
       "2026-12-30": [
        "19:20"
       ],
@@ -989,7 +874,7 @@
      "versione": "",
      "genere": "Commedia",
      "regia": "Riccardo Milani",
-     "biglietti": "https://teatroricciardi.it/event/salute-7/",
+     "biglietti": "https://teatroricciardi.it/event/salute-9/",
      "scheda": "https://it.wikipedia.org/wiki/Salute%21_%28film%29",
      "interpreti": "Antonio Albanese, Marina Confalone e Leo Gullotta",
      "paese": "Italia",
@@ -1093,7 +978,7 @@
      "durata": 150,
      "anno": 2026,
      "giorni": {
-      "2026-12-29": [
+      "2026-12-30": [
        "18:40",
        "21:30"
       ]
@@ -1116,7 +1001,7 @@
      "durata": 90,
      "anno": 2026,
      "giorni": {
-      "2026-12-29": [
+      "2026-12-30": [
        "16:40",
        "18:40",
        "20:40",
@@ -1140,7 +1025,7 @@
      "durata": 97,
      "anno": 2026,
      "giorni": {
-      "2026-12-29": [
+      "2026-12-30": [
        "17:00",
        "19:00",
        "21:00"
