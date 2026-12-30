@@ -1,6 +1,6 @@
 {
- "aggiornato": "2026-12-30",
- "giorno_orari": "2026-12-30",
+ "aggiornato": "2026-12-31",
+ "giorno_orari": "2026-12-31",
  "sale": [
   {
    "id": "c001",
@@ -14,7 +14,9 @@
    "film": [
     {
      "titolo": "Bentornati al Sud",
-     "orari": [],
+     "orari": [
+      "21:00"
+     ],
      "giorni": {
       "2026-12-31": [
        "21:00"
@@ -64,12 +66,10 @@
     {
      "titolo": "Bentornati al Sud",
      "orari": [
-      "17:00"
+      "21:00",
+      "23:00"
      ],
      "giorni": {
-      "2026-12-30": [
-       "17:00"
-      ],
       "2026-12-31": [
        "21:00",
        "23:00"
@@ -100,12 +100,9 @@
     {
      "titolo": "Salute!",
      "orari": [
-      "21:00"
+      "18:00"
      ],
      "giorni": {
-      "2026-12-30": [
-       "21:00"
-      ],
       "2026-12-31": [
        "18:00"
       ],
@@ -153,13 +150,8 @@
    "film": [
     {
      "titolo": "Nella gioia e nel dolore",
-     "orari": [
-      "21:00"
-     ],
+     "orari": [],
      "giorni": {
-      "2026-12-30": [
-       "21:00"
-      ],
       "2027-01-01": [
        "18:30"
       ],
@@ -216,26 +208,6 @@
    "mymovies": "https://www.mymovies.it/cinema/lecco/5498/",
    "film": [
     {
-     "titolo": "Avengers: Doomsday",
-     "orari": [
-      "17:00"
-     ],
-     "giorni": {
-      "2026-12-30": [
-       "17:00"
-      ]
-     },
-     "versione": "",
-     "genere": "Azione, Fantascienza",
-     "regia": "Anthony Russo e Joe Russo",
-     "biglietti": "https://ticket.cinemapalladium.com/evento/2148_avengers-doomsday",
-     "interpreti": "Robert Downey Jr., Pedro Pascal e Chris Hemsworth",
-     "anno": 2026,
-     "paese": "USA",
-     "durata": 150,
-     "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday"
-    },
-    {
      "titolo": "Bentornati al Sud",
      "orari": [],
      "giorni": {
@@ -262,13 +234,8 @@
     },
     {
      "titolo": "Dune - Parte tre",
-     "orari": [
-      "20:30"
-     ],
+     "orari": [],
      "giorni": {
-      "2026-12-30": [
-       "20:30"
-      ],
       "2027-01-01": [
        "21:00"
       ],
@@ -280,14 +247,14 @@
       ]
      },
      "versione": "",
-     "genere": "Azione, Drammatico, Fantascienza",
+     "genere": "Azione, Avventura, Drammatico, Fantascienza, Thriller",
      "regia": "Denis Villeneuve",
      "biglietti": "https://ticket.cinemapalladium.com/titolo/427_dune-parte-tre",
      "interpreti": "Jason Momoa, Timothée Chalamet e Anya Taylor-Joy",
      "durata": 150,
      "anno": 2026,
-     "paese": "USA",
-     "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre"
+     "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre",
+     "paese": "USA"
     }
    ],
    "auto": true,
@@ -311,13 +278,8 @@
    "film": [
     {
      "titolo": "Salute!",
-     "orari": [
-      "21:00"
-     ],
+     "orari": [],
      "giorni": {
-      "2026-12-30": [
-       "21:00"
-      ],
       "2027-01-01": [
        "18:00"
       ],
@@ -390,7 +352,9 @@
     },
     {
      "titolo": "Salute! - Cinecapodanno al Jolly",
-     "orari": [],
+     "orari": [
+      "21:30"
+     ],
      "giorni": {
       "2026-12-31": [
        "21:30"
@@ -437,25 +401,6 @@
      "paese": "Corea del sud"
     },
     {
-     "titolo": "Nella gioia e nel dolore",
-     "orari": [
-      "21:00"
-     ],
-     "giorni": {
-      "2026-12-30": [
-       "21:00"
-      ]
-     },
-     "versione": "",
-     "genere": "Drammatico",
-     "regia": "Ferzan Ozpetek",
-     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/LC/5616",
-     "interpreti": "Vanessa Scalera, Sabrina Ferilli, Luca Argentero e Miguel Ángel Silvestre",
-     "durata": 90,
-     "anno": 2026,
-     "paese": "Italia"
-    },
-    {
      "titolo": "Salute!",
      "orari": [],
      "giorni": {
@@ -474,11 +419,11 @@
      "genere": "Commedia",
      "regia": "Riccardo Milani",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/LC/5616",
-     "scheda": "https://it.wikipedia.org/wiki/Salute%21_%28film%29",
      "interpreti": "Antonio Albanese, Marina Confalone e Leo Gullotta",
-     "paese": "Italia",
      "durata": 97,
-     "anno": 2026
+     "anno": 2026,
+     "scheda": "https://it.wikipedia.org/wiki/Salute%21_%28film%29",
+     "paese": "Italia"
     }
    ],
    "auto": true,
@@ -593,28 +538,7 @@
    "sito": "https://calolziocorte.18tickets.it/",
    "fonte": "https://movieplayer.it/cinema/auditorium_2497/",
    "cinemap": "https://www.cinemap.it/calolziocorte/cinema/auditorium-calolziocorte",
-   "film": [
-    {
-     "titolo": "Bentornati al Sud",
-     "orari": [
-      "21:00"
-     ],
-     "giorni": {
-      "2026-12-30": [
-       "21:00"
-      ]
-     },
-     "versione": "",
-     "genere": "Commedia",
-     "regia": "Luca Miniero",
-     "biglietti": "https://calolziocorte.18tickets.it/film/232101",
-     "scheda": "https://it.wikipedia.org/wiki/Bentornati_al_Sud",
-     "interpreti": "Alessandro Siani, Claudio Bisio e Angela Finocchiaro",
-     "paese": "Italia",
-     "durata": 90,
-     "anno": 2026
-    }
-   ],
+   "film": [],
    "auto": true,
    "fonti_altre": [
     "https://www.cinemap.it/calolziocorte/cinema/auditorium-calolziocorte"

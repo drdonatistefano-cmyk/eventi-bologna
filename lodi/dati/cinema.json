@@ -1,6 +1,6 @@
 {
- "aggiornato": "2026-12-30",
- "giorno_orari": "2026-12-30",
+ "aggiornato": "2026-12-31",
+ "giorno_orari": "2026-12-31",
  "sale": [
   {
    "id": "c001",
@@ -45,46 +45,7 @@
    "sito": "",
    "fonte": "https://movieplayer.it/cinema/moderno-multisala_646/",
    "mymovies": "https://www.mymovies.it/cinema/lodi/5492/",
-   "film": [
-    {
-     "titolo": "Dune: Parte Tre",
-     "orari": [
-      "21:00"
-     ],
-     "versione": "",
-     "genere": "Azione, Drammatico, Fantascienza",
-     "regia": "Denis Villeneuve",
-     "interpreti": "Jason Momoa, Timothée Chalamet e Anya Taylor-Joy",
-     "durata": 150,
-     "anno": 2026,
-     "giorni": {
-      "2026-12-30": [
-       "21:00"
-      ]
-     },
-     "paese": "USA",
-     "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre"
-    },
-    {
-     "titolo": "Salute!",
-     "orari": [
-      "21:00"
-     ],
-     "versione": "",
-     "genere": "Commedia",
-     "regia": "Riccardo Milani",
-     "interpreti": "Antonio Albanese, Marina Confalone e Leo Gullotta",
-     "durata": 97,
-     "anno": 2026,
-     "giorni": {
-      "2026-12-30": [
-       "21:00"
-      ]
-     },
-     "paese": "Italia",
-     "scheda": "https://it.wikipedia.org/wiki/Salute%21_%28film%29"
-    }
-   ],
+   "film": [],
    "auto": true,
    "cinemap": "https://www.cinemap.it/lodi/cinema/moderno-lodi",
    "fonti_altre": [
@@ -107,34 +68,26 @@
     {
      "titolo": "Bentornati al Sud",
      "orari": [
-      "21:15"
+      "17:00",
+      "19:00",
+      "21:00"
      ],
      "giorni": {
-      "2026-12-30": [
-       "21:15"
-      ],
       "2026-12-31": [
        "17:00",
        "19:00",
        "21:00"
       ],
       "2027-01-01": [
-       "16:00",
-       "18:10",
-       "21:15"
+       "16:00"
       ],
       "2027-01-02": [
        "16:00",
-       "18:10",
        "18:15",
        "21:15"
       ],
       "2027-01-03": [
-       "15:00",
-       "16:00",
-       "17:00",
-       "19:00",
-       "21:10"
+       "16:00"
       ]
      },
      "versione": "",
@@ -142,9 +95,9 @@
      "regia": "Luca Miniero",
      "interpreti": "Claudio Bisio, Valentina Lodovini e Alessandro Siani",
      "anno": 2026,
+     "scheda": "https://it.wikipedia.org/wiki/Bentornati_al_Sud",
      "paese": "Italia",
-     "durata": 103,
-     "scheda": "https://it.wikipedia.org/wiki/Bentornati_al_Sud"
+     "durata": 103
     }
    ],
    "auto": true,
@@ -189,23 +142,18 @@
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/LO/5302",
      "scheda": "https://it.wikipedia.org/wiki/Angry_Birds_3_-_Terremoto_in_famiglia",
      "paese": "Stati Uniti",
-     "anno": 2026
+     "anno": 2026,
+     "durata": 98,
+     "interpreti": "Marcello Macchia, Alessandro Cattelan, Francesco Pannofino e Jason Sudeikis"
     },
     {
      "titolo": "Avengers: Doomsday",
      "orari": [
-      "15:40",
-      "19:00",
-      "21:10",
-      "22:15"
+      "14:00",
+      "17:20",
+      "20:40"
      ],
      "giorni": {
-      "2026-12-30": [
-       "15:40",
-       "19:00",
-       "21:10",
-       "22:15"
-      ],
       "2026-12-31": [
        "14:00",
        "17:20",
@@ -243,19 +191,15 @@
       "15:00",
       "17:40",
       "20:10",
+      "21:10",
       "22:40"
      ],
      "giorni": {
-      "2026-12-30": [
-       "15:00",
-       "17:40",
-       "20:10",
-       "22:40"
-      ],
       "2026-12-31": [
        "15:00",
        "17:40",
        "20:10",
+       "21:10",
        "22:40"
       ],
       "2027-01-01": [
@@ -283,9 +227,9 @@
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/LO/5302",
      "interpreti": "Claudio Bisio, Valentina Lodovini e Alessandro Siani",
      "anno": 2026,
+     "scheda": "https://it.wikipedia.org/wiki/Bentornati_al_Sud",
      "paese": "Italia",
-     "durata": 103,
-     "scheda": "https://it.wikipedia.org/wiki/Bentornati_al_Sud"
+     "durata": 103
     },
     {
      "titolo": "Dune - Parte tre",
@@ -294,10 +238,6 @@
       "21:30"
      ],
      "giorni": {
-      "2026-12-30": [
-       "17:45",
-       "21:30"
-      ],
       "2026-12-31": [
        "17:45",
        "21:30"
@@ -331,12 +271,6 @@
       "22:40"
      ],
      "giorni": {
-      "2026-12-30": [
-       "14:20",
-       "17:10",
-       "20:00",
-       "22:40"
-      ],
       "2026-12-31": [
        "14:20",
        "17:10",
@@ -375,19 +309,15 @@
     {
      "titolo": "Nella gioia e nel dolore",
      "orari": [
-      "16:00",
-      "19:00",
-      "22:00"
+      "15:00",
+      "18:00",
+      "21:00"
      ],
      "giorni": {
-      "2026-12-30": [
-       "16:00",
-       "19:00",
-       "22:00"
-      ],
       "2026-12-31": [
        "15:00",
-       "18:00"
+       "18:00",
+       "21:00"
       ],
       "2027-01-01": [
        "14:15"
@@ -443,11 +373,6 @@
       "19:10"
      ],
      "giorni": {
-      "2026-12-30": [
-       "14:30",
-       "16:50",
-       "19:10"
-      ],
       "2026-12-31": [
        "14:30",
        "16:50",
@@ -485,9 +410,6 @@
       "15:00"
      ],
      "giorni": {
-      "2026-12-30": [
-       "15:00"
-      ],
       "2026-12-31": [
        "15:00"
       ]
