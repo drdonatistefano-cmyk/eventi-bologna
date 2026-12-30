@@ -39,6 +39,21 @@ src = open(os.path.join(QUI, "velocita.py"), encoding="utf-8").read()
 guide = "\n".join(l for l in src[src.index("GUIDE = {"):src.index("def contesto(")].split("\n") if not l.strip().startswith("#"))   # senza i commenti
 for vecchio in ("#grid", "filtri.html", "button.card", "article.card').length"):
     ok(vecchio not in guide, f"la misura non aspetta più «{vecchio}» della guida di prima")
+# 30/12/2026 (Cobra): una macchina lenta rallenta meno il browser, una svelta di più, entro la metà e il doppio
+import velocita as _V
+class _Pg:
+    def __init__(s, ms): s.ms = ms
+    def goto(s, u): pass
+    def evaluate(s, x): return s.ms
+class _B:
+    def __init__(s, ms): s.ms = ms
+    def new_context(s): return s
+    def new_page(s): return _Pg(s.ms)
+    def close(s): pass
+_per = {}
+for _ms in (10, 20, 40, 400):
+    _V.tara(_B(_ms)); _per[_ms] = _V.TARA["per"]
+ok(_per == {10: 2.0, 20: 1.0, 40: 0.5, 400: 0.5}, "la misura si tara sulla velocità della macchina")
 # 29/12/2026 (Cobra): le copie si montano come le pubblicazioni vere; la ricerca si trova dov'è (su Places in alto)
 cop = open(os.path.join(QUI, "copie_siti.sh"), encoding="utf-8").read()
 ok(not any("istantanea.py" in r and "achplaces" in r for r in cop.splitlines() if not r.startswith("#")), "Places si misura com'è online, senza la copia inerte")

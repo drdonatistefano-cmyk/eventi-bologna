@@ -94,9 +94,25 @@ def contesto(b, telefono=True):
         locale="it-IT")
 
 
+# 30/12/2026 (Cobra; Stefano 29/12 «dai un'occhiata a tutte le velocità»): le macchine di GitHub vanno a velocità diverse, e il blocco di
+# tutte le guide saliva e scendeva insieme (Dinners, mai toccata: 163 il 29/12, 263 il 30/12), con i colori che ballavano. Ora prima di ogni
+# guida si fa un conto sempre uguale e si rallenta il browser quanto serve perché ogni giorno il telefono finto vada alla stessa velocità.
+CONTO = """()=>{const t=performance.now();let a=[];for(let i=0;i<60000;i++)a.push({id:'comune-'+i%900+'--'+i,n:(i*7919)%60000});
+ a=a.filter(x=>x.id.length>3).sort((x,y)=>x.n-y.n);const m={};for(const x of a)m[x.id]=x;return performance.now()-t}"""
+CONTO_MS = float(os.environ.get("VEL_CONTO", "20"))   # ms del conto sulla macchina di riferimento (30/12: 17-20 ms, Dinners 143-146); 0 = senza taratura
+TARA = {"conto": None, "per": 1.0}
+
+
+def tara(b):
+    c = b.new_context(); pg = c.new_page(); pg.goto("about:blank")
+    TARA["conto"] = round(min(pg.evaluate(CONTO) for _ in range(12)), 1); c.close()
+    TARA["per"] = min(2.0, max(0.5, CONTO_MS / TARA["conto"])) if CONTO_MS else 1.0
+    print(f"  macchina: conto {TARA['conto']} ms, rallentamento {4 * TARA['per']:.1f} volte")
+
+
 def prepara(c, pg, rete, cpu):
     s = c.new_cdp_session(pg)
-    s.send("Emulation.setCPUThrottlingRate", {"rate": cpu})
+    s.send("Emulation.setCPUThrottlingRate", {"rate": max(1, cpu * TARA["per"])})
     s.send("Network.enable")
     if rete:
         s.send("Network.emulateNetworkConditions", {"offline": False, **RETI[rete]})
@@ -343,6 +359,7 @@ def main():
             out = {"nome": g["nome"], "sito": vero, "pagine": {}}
             if chiave in serviti:
                 out["misurata_su"] = "copia del sito pubblicato servita come GitHub Pages (Cloudflare Bot Fight Mode ferma il browser di GitHub)"
+            tara(b); out["macchina"] = dict(TARA)
             for nome_p, p in g["pagine"].items():
                 print(f"{g['nome']} · {nome_p}")
                 v = {"prima visita 4G": apertura(b, g, nome_p, p, "4G", 4)}
