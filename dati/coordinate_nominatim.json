@@ -18493,8 +18493,8 @@
 "P|Auditorium Fondazione Paolo Grassi, Taranto": "2026-12-13",
 "Biblioteca comunale \"Mastromarino\", Statte": "2026-12-13",
 "P|Biblioteca comunale \"Mastromarino\", Statte": "2026-12-13",
-"Gebenà, Carosino": "2026-12-13",
-"P|Gebenà, Carosino": "2026-12-13",
+"Gebenà, Carosino": "2026-12-30",
+"P|Gebenà, Carosino": "2026-12-30",
 "MASSERIA FEUDO Taranto, Taranto": "2026-12-13",
 "La Svolta, Taranto": "2026-12-27",
 "Ex Chiesa Madonna della Scala, Taranto": "2026-12-13",
@@ -20495,7 +20495,7 @@
 "P|Econtemporary, Trieste": "2026-12-29",
 "Museo archeologico nazionale di Fratta Polesine (barchessa di Villa Badoer), Fratta Polesine": "2026-12-29",
 "P|Museo archeologico nazionale di Fratta Polesine (barchessa di Villa Badoer), Fratta Polesine": "2026-12-29",
-"Fiera di San Nicola, Sassari": "2026-12-15",
+"Fiera di San Nicola, Sassari": "2026-12-30",
 "Palmieri Contemporary, Celle Ligure": "2026-12-29",
 "P|Palmieri Contemporary, Celle Ligure": "2026-12-29",
 "l Cinema Teatro Busnelli, Dueville": "2026-12-15",
@@ -20548,7 +20548,7 @@
 "P|Spazio Well Lab, Catanzaro": "2026-12-29",
 "Sublime, Campobasso": "2026-12-29",
 "P|Sublime, Campobasso": "2026-12-29",
-"Della Quattordicesima, San Donato Milanese": "2026-12-16",
+"Della Quattordicesima, San Donato Milanese": "2026-12-30",
 "Salone Margherita, Milano": "2026-12-16",
 "Teatro Comunale di S. Gavino Monreale, San Gavino Monreale": "2026-12-16",
 "San Gavino Monreale, provincia di Sud Sardegna": "2026-12-16",
@@ -21626,7 +21626,29 @@
 "Piazza Vittorio Veneto 12, Altare": "2026-12-29",
 "Cinema Aprica, Aprica": "2026-12-29",
 "Via Giacomo Perlasca, Rezzato": "2026-12-29",
-"Cinema Teatro Nuovo, Siderno": "2026-12-29"
+"Cinema Teatro Nuovo, Siderno": "2026-12-29",
+"Sant'Agnello, provincia di Napoli": "2026-12-30",
+"Palazzo Cappuccini Art Relais, Napoli": "2026-12-30",
+"P|Palazzo Cappuccini Art Relais, Napoli": "2026-12-30",
+"Galleria Poggiali, Milano": "2026-12-30",
+"Fondazione ICA Milano, Milano": "2026-12-30",
+"Chiosco delle Streghe, Roma": "2026-12-30",
+"Teatro Sant’Eugenio, Palermo": "2026-12-30",
+"Hauskonzerte Taranto, Taranto": "2026-12-30",
+"La Svolta Pinseria Trattoria Viale Jonio 355, Taranto": "2026-12-30",
+"P|La Svolta Pinseria Trattoria Viale Jonio 355, Taranto": "2026-12-30",
+"galleria del Centro Commerciale di Via Larga a Bologna, Bologna": "2026-12-30",
+"Ex Ospedale dei Bastardini Bologna, Bologna": "2026-12-30",
+"P|Ex Ospedale dei Bastardini Bologna, Bologna": "2026-12-30",
+"Auditorium scuola \"E. Duse\", Bari": "2026-12-30",
+"Centro storico, Giovinazzo": "2026-12-30",
+"sala Mario Galassi, casa di riposo “Pietro Zangheri”, Forlì": "2026-12-30",
+"P|sala Mario Galassi, casa di riposo “Pietro Zangheri”, Forlì": "2026-12-30",
+"sala Mario Galassi, Forlì": "2026-12-30",
+"Pasian di Prato, città metropolitana di Udine": "2026-12-30",
+"Parrocchia di San Martino, Verona": "2026-12-30",
+"Cinema Teatro Cristallo, Castione della Presolana": "2026-12-30",
+"Istituto de’ Bardi, Firenze": "2026-12-30"
 },
 "Vicolo Alemagna, Bologna": [
 {
@@ -176718,5 +176740,740 @@
 "O|Teglio|Teglio": [],
 "O|Piazza Trento Trieste|Ferrara": [],
 "O|Comacchio|Comacchio": [],
-"O|Centro Culturale Mercato|Argenta": []
+"O|Centro Culturale Mercato|Argenta": [],
+"Sant'Agnello, provincia di Napoli": [],
+"P|Sant'Agnello, provincia di Napoli": [
+{
+"lat": 40.8531354,
+"lon": 14.2525384,
+"tipo": "church",
+"nome": "Chiesa di Sant'Aniello a Caponapoli",
+"classe": "building",
+"comune": "Napoli",
+"fonte": "photon"
+},
+{
+"lat": 40.6304706,
+"lon": 14.3987849,
+"tipo": "townhall",
+"nome": "Comune di Sant'Agnello",
+"classe": "amenity",
+"comune": "Sant'Agnello",
+"fonte": "photon"
+},
+{
+"lat": 40.63365,
+"lon": 14.3965005,
+"tipo": "marketplace",
+"nome": "Mercato di Sant'Agnello",
+"classe": "amenity",
+"comune": "Sant'Agnello",
+"fonte": "photon"
+}
+],
+"Sant'Agnello, città metropolitana di Napoli": [
+{
+"lat": 40.630006,
+"lon": 14.397136,
+"tipo": "administrative",
+"nome": "Sant'Agnello",
+"classe": "boundary",
+"comune": "Sant'Agnello"
+}
+],
+"Sant'Agnello, Sant'Agnello": [
+{
+"lat": 40.6311016,
+"lon": 14.3979917,
+"tipo": "halt",
+"nome": "Sant'Agnello",
+"classe": "railway",
+"comune": "Sant'Agnello"
+},
+{
+"lat": 40.631171,
+"lon": 14.397994,
+"tipo": "platform",
+"nome": "Sant'Agnello",
+"classe": "railway",
+"comune": "Sant'Agnello"
+},
+{
+"lat": 40.6310196,
+"lon": 14.397377,
+"tipo": "platform",
+"nome": "Sant'Agnello",
+"classe": "railway",
+"comune": "Sant'Agnello"
+}
+],
+"W|Sant'Agnello|Sant'Agnello": [
+[
+40.62942,
+14.39957
+],
+[
+42.50885,
+13.98935
+],
+[
+40.62942,
+14.39957
+],
+[
+40.6311,
+14.3979
+]
+],
+"Quarto, Quarto": [
+{
+"lat": 40.8802969,
+"lon": 14.1361829,
+"tipo": "station",
+"nome": "Quarto",
+"classe": "railway",
+"comune": "Quarto"
+},
+{
+"lat": 41.7568201,
+"lon": 14.4376793,
+"tipo": "isolated_dwelling",
+"nome": "Quarto (Secondo - Caino)",
+"classe": "place",
+"comune": "Poggio Sannita"
+},
+{
+"lat": 40.8803497,
+"lon": 14.1362897,
+"tipo": "stop",
+"nome": "Quarto",
+"classe": "railway",
+"comune": "Quarto"
+}
+],
+"W|Quarto|Quarto": [
+[
+40.883333,
+14.133333
+]
+],
+"Bourbon Street, Napoli": [
+{
+"lat": 40.8501986,
+"lon": 14.2507815,
+"tipo": "bar",
+"nome": "Bourbon Street",
+"classe": "amenity",
+"comune": "Napoli"
+}
+],
+"Complesso Dell'annunziata, Napoli": [
+{
+"lat": 40.8514278,
+"lon": 14.2654185,
+"tipo": "museum",
+"nome": "Complesso Monumentale dell'Annunziata Ruota",
+"classe": "tourism",
+"comune": "Napoli"
+}
+],
+"W|Complesso Dell'annunziata|Napoli": [
+[
+42.049228,
+13.92343
+],
+[
+44.355186,
+11.70747
+],
+[
+40.969368,
+14.208893
+]
+],
+"Palazzo Cappuccini Art Relais, Napoli": [],
+"P|Palazzo Cappuccini Art Relais, Napoli": [],
+"W|Palazzo Cappuccini Art Relais|Napoli": [],
+"Galleria Poggiali, Milano": [],
+"P|Galleria Poggiali, Milano": [
+{
+"lat": 45.4647182,
+"lon": 9.1900276,
+"tipo": "pedestrian",
+"nome": "Galleria Vittorio Emanuele Secondo",
+"classe": "highway",
+"comune": "Milano",
+"fonte": "photon"
+},
+{
+"lat": 45.4656422,
+"lon": 9.1900059,
+"tipo": "attraction",
+"nome": "Galleria Vittorio Emanuele Secondo",
+"classe": "tourism",
+"comune": "Milano",
+"fonte": "photon"
+},
+{
+"lat": 45.4725327,
+"lon": 9.199676,
+"tipo": "museum",
+"nome": "Galleria d'Arte Moderna",
+"classe": "tourism",
+"comune": "Milano",
+"fonte": "photon"
+}
+],
+"W|Galleria Poggiali|Milano": [],
+"O|Galleria Poggiali|Milano": [],
+"Fondazione ICA Milano, Milano": [],
+"P|Fondazione ICA Milano, Milano": [
+{
+"lat": 45.4439225,
+"lon": 9.2043224,
+"tipo": "museum",
+"nome": "Fondazione Prada",
+"classe": "tourism",
+"comune": "Milano",
+"fonte": "photon"
+},
+{
+"lat": 45.4854203,
+"lon": 9.1930998,
+"tipo": "park",
+"nome": "Giardino della Fondazione Catella",
+"classe": "leisure",
+"comune": "Milano",
+"fonte": "photon"
+},
+{
+"lat": 45.4872464,
+"lon": 9.1720163,
+"tipo": "fitness_centre",
+"nome": "Fondazione Maitreya di Milano",
+"classe": "leisure",
+"comune": "Milano",
+"fonte": "photon"
+}
+],
+"W|Fondazione ICA Milano|Milano": [
+[
+45.440623,
+9.205091
+]
+],
+"Chiosco delle Streghe, Roma": [],
+"P|Chiosco delle Streghe, Roma": [
+{
+"lat": 46.4244514,
+"lon": 9.367323,
+"tipo": "kiosk",
+"nome": "Chiosco Lago Azzurro",
+"classe": "shop",
+"comune": "Madesimo",
+"fonte": "photon"
+},
+{
+"lat": 44.8285347,
+"lon": 11.7611703,
+"tipo": "track",
+"nome": "Via delle Streghe",
+"classe": "highway",
+"comune": "Ferrara",
+"fonte": "photon"
+},
+{
+"lat": 44.2799575,
+"lon": 10.7734717,
+"tipo": "locality",
+"nome": "Il Pianello delle Streghe",
+"classe": "place",
+"comune": "Montecreto",
+"fonte": "photon"
+}
+],
+"W|Chiosco delle Streghe|Roma": [],
+"PPP, Palermo": [
+{
+"lat": 38.1215153,
+"lon": 13.3536119,
+"tipo": "fast_food",
+"nome": "PPP Burger",
+"classe": "amenity",
+"comune": "Palermo"
+}
+],
+"W|PPP|Palermo": [],
+"Teatro Sant’Eugenio, Palermo": [],
+"P|Teatro Sant’Eugenio, Palermo": [
+{
+"lat": 38.0941778,
+"lon": 13.5317758,
+"tipo": "yes",
+"nome": "Teatro di Solunto",
+"classe": "building",
+"comune": "Santa Flavia",
+"fonte": "photon"
+},
+{
+"lat": 38.1140636,
+"lon": 13.3658026,
+"tipo": "theatre",
+"nome": "Teatro Santa Cecilia",
+"classe": "amenity",
+"comune": "Palermo",
+"fonte": "photon"
+},
+{
+"lat": 44.4077994,
+"lon": 8.9350024,
+"tipo": "pedestrian",
+"nome": "Passo Eugenio Montale",
+"classe": "highway",
+"comune": "Genova",
+"fonte": "photon"
+}
+],
+"W|Teatro Sant’Eugenio|Palermo": [],
+"Parrocchia Maria SS.ma del Rosario, Taranto": [
+{
+"lat": 40.5627502,
+"lon": 17.2063144,
+"tipo": "place_of_worship",
+"nome": "Parrocchia Maria Santissima del San Rosario",
+"classe": "amenity",
+"comune": "Statte"
+}
+],
+"W|Parrocchia Maria SS.ma del Rosario|Taranto": [],
+"Hauskonzerte Taranto, Taranto": [],
+"P|Hauskonzerte Taranto, Taranto": [
+{
+"lat": 40.4712427,
+"lon": 17.2432278,
+"tipo": "city",
+"nome": "Taranto",
+"classe": "place",
+"comune": "",
+"fonte": "photon"
+},
+{
+"lat": 40.5488156,
+"lon": 17.0805801,
+"tipo": "administrative",
+"nome": "Taranto",
+"classe": "boundary",
+"comune": "",
+"fonte": "photon"
+},
+{
+"lat": 40.4836925,
+"lon": 17.2242148,
+"tipo": "station",
+"nome": "Taranto",
+"classe": "railway",
+"comune": "Taranto",
+"fonte": "photon"
+}
+],
+"W|Hauskonzerte Taranto|Taranto": [],
+"Brazen Head, Fragagnano": [
+{
+"lat": 40.4270684,
+"lon": 17.480082,
+"tipo": "restaurant",
+"nome": "Brazen Head",
+"classe": "amenity",
+"comune": "Fragagnano"
+}
+],
+"La Svolta Pinseria Trattoria Viale Jonio 355, Taranto": [],
+"P|La Svolta Pinseria Trattoria Viale Jonio 355, Taranto": [],
+"W|La Svolta Pinseria Trattoria Viale Jonio 355|Taranto": [],
+"galleria del Centro Commerciale di Via Larga a Bologna, Bologna": [],
+"P|galleria del Centro Commerciale di Via Larga a Bologna, Bologna": [
+{
+"lat": 44.4981129,
+"lon": 11.3906704,
+"tipo": "pharmacy",
+"nome": "Via Larga",
+"classe": "amenity",
+"comune": "Bologna",
+"fonte": "photon"
+},
+{
+"lat": 44.5367245,
+"lon": 11.3023491,
+"tipo": "defibrillator",
+"nome": "Defibrillatore Centro Commerciale Castaldini",
+"classe": "emergency",
+"comune": "Lippo",
+"fonte": "photon"
+},
+{
+"lat": 44.346239,
+"lon": 11.4068745,
+"tipo": "mall",
+"nome": "Centro commerciale Albatros",
+"classe": "shop",
+"comune": "Pizzano",
+"fonte": "photon"
+}
+],
+"W|galleria del Centro Commerciale di Via Larga a Bologna|Bologna": [],
+"Ex Ospedale dei Bastardini Bologna, Bologna": [],
+"P|Ex Ospedale dei Bastardini Bologna, Bologna": [],
+"W|Ex Ospedale dei Bastardini Bologna|Bologna": [],
+"Auditorium scuola \"E. Duse\", Bari": [],
+"P|Auditorium scuola \"E. Duse\", Bari": [
+{
+"lat": 41.1372725,
+"lon": 16.843597,
+"tipo": "school",
+"nome": "Scuola Primaria e dell'Infanzia \"Guglielmo Marconi\"",
+"classe": "amenity",
+"comune": "Bari",
+"fonte": "photon"
+}
+],
+"W|Auditorium scuola \"E. Duse\"|Bari": [],
+"Centro storico, Giovinazzo": [],
+"P|Centro storico, Giovinazzo": [
+{
+"lat": 43.4678366,
+"lon": 11.0431816,
+"tipo": "neighbourhood",
+"nome": "Centro storico di San Gimignano",
+"classe": "place",
+"comune": "San Gimignano",
+"fonte": "photon"
+},
+{
+"lat": 45.4672826,
+"lon": 9.1859764,
+"tipo": "administrative",
+"nome": "Municipio 1",
+"classe": "boundary",
+"comune": "Milano",
+"fonte": "photon"
+}
+],
+"W|Centro storico|Giovinazzo": [
+[
+42.760587,
+11.114023
+],
+[
+41.899,
+12.4766
+]
+],
+"Castello de' Monti, Corigliano d'Otranto": [
+{
+"lat": 40.1585519,
+"lon": 18.2568815,
+"tipo": "castle",
+"nome": "Castello Volante (de Monti)",
+"classe": "historic",
+"comune": "Corigliano d'Otranto"
+}
+],
+"teatro comunale, Tuglie": [
+{
+"lat": 40.0813249,
+"lon": 18.0915038,
+"tipo": "theatre",
+"nome": "Teatro Comunale di Tuglie",
+"classe": "amenity",
+"comune": "Tuglie"
+}
+],
+"Tuglie, provincia di Lecce": [
+{
+"lat": 40.073821,
+"lon": 18.098125,
+"tipo": "administrative",
+"nome": "Tuglie",
+"classe": "boundary",
+"comune": "Tuglie"
+}
+],
+"Riviera di Ponente Porto Cesareo, Porto Cesareo": [
+{
+"lat": 40.258592,
+"lon": 17.8907108,
+"tipo": "boat_rental",
+"nome": "Darsena Riviera di Ponente",
+"classe": "amenity",
+"comune": "Porto Cesareo"
+}
+],
+"W|Riviera di Ponente Porto Cesareo|Porto Cesareo": [],
+"X-Ray, Forlì": [
+{
+"lat": 44.2269217,
+"lon": 12.0681139,
+"tipo": "pub",
+"nome": "X-ray pub",
+"classe": "amenity",
+"comune": "Forlì"
+}
+],
+"W|X-Ray|Forlì": [],
+"sala Mario Galassi, casa di riposo “Pietro Zangheri”, Forlì": [],
+"P|sala Mario Galassi, casa di riposo “Pietro Zangheri”, Forlì": [],
+"sala Mario Galassi, Forlì": [],
+"P|sala Mario Galassi, Forlì": [
+{
+"lat": 44.1638058,
+"lon": 12.3929583,
+"tipo": "company",
+"nome": "Villa Galassi",
+"classe": "office",
+"comune": "Cesenatico",
+"fonte": "photon"
+},
+{
+"lat": 44.2236123,
+"lon": 12.036636,
+"tipo": "house",
+"nome": "Sala San Francesco",
+"classe": "place",
+"comune": "Forlì",
+"fonte": "photon"
+},
+{
+"lat": 44.1550165,
+"lon": 12.3847461,
+"tipo": "place_of_worship",
+"nome": "Chiesa Santa Maria Del Rosario",
+"classe": "amenity",
+"comune": "Cesenatico",
+"fonte": "photon"
+}
+],
+"casa di riposo “Pietro Zangheri”, Forlì": [
+{
+"lat": 44.2195474,
+"lon": 12.0348894,
+"tipo": "social_facility",
+"nome": "Casa di Riposo Pietro Zangheri",
+"classe": "amenity",
+"comune": "Forlì"
+}
+],
+"Cattedrale Santa Maria, Alghero": [
+{
+"lat": 40.5590258,
+"lon": 8.3126532,
+"tipo": "place_of_worship",
+"nome": "Cattedrale di Santa Maria",
+"classe": "amenity",
+"comune": "l'Alguer/Alghero"
+}
+],
+"W|Cattedrale Santa Maria|Alghero": [
+[
+41.619566,
+13.799904
+]
+],
+"Pasian di Prato, provincia di Udine": [
+{
+"lat": 46.0502867,
+"lon": 13.188822,
+"tipo": "political_party",
+"nome": "Partito Democratico della Provincia di Udine",
+"classe": "office",
+"comune": "Santa Caterina"
+}
+],
+"Pasian di Prato, città metropolitana di Udine": [],
+"P|Pasian di Prato, città metropolitana di Udine": [
+{
+"lat": 46.0594922,
+"lon": 13.1681381,
+"tipo": "administrative",
+"nome": "Pasian di Prato",
+"classe": "boundary",
+"comune": "",
+"fonte": "photon"
+},
+{
+"lat": 46.0507619,
+"lon": 13.1445123,
+"tipo": "village",
+"nome": "Colloredo di Prato",
+"classe": "place",
+"comune": "Pasian di Prato",
+"fonte": "photon"
+},
+{
+"lat": 46.0485134,
+"lon": 13.1875972,
+"tipo": "village",
+"nome": "Pasian di Prato",
+"classe": "place",
+"comune": "Pasian di Prato",
+"fonte": "photon"
+}
+],
+"Auditorium Comunale, Pasian di Prato": [
+{
+"lat": 46.0494105,
+"lon": 13.190062,
+"tipo": "theatre",
+"nome": "Auditorium Comunale \"Elio Venier\"",
+"classe": "amenity",
+"comune": "Santa Caterina"
+}
+],
+"W|Auditorium Comunale|Pasian di Prato": [
+[
+46.48449,
+12.44184
+],
+[
+41.4138,
+13.2422
+],
+[
+40.73,
+8.5655
+]
+],
+"Parrocchia di San Martino, Verona": [],
+"P|Parrocchia di San Martino, Verona": [
+{
+"lat": 45.0962447,
+"lon": 7.526597,
+"tipo": "place_of_worship",
+"nome": "Chiesa parrocchiale di San Martino vescovo",
+"classe": "amenity",
+"comune": "Alpignano",
+"fonte": "photon"
+},
+{
+"lat": 45.44401,
+"lon": 10.9943487,
+"tipo": "place_of_worship",
+"nome": "Parrocchia di san Nicola Taumaturgo",
+"classe": "amenity",
+"comune": "Verona",
+"fonte": "photon"
+},
+{
+"lat": 45.3114666,
+"lon": 7.977612,
+"tipo": "place_of_worship",
+"nome": "Chiesa parrocchiale di San Martino Vescovo",
+"classe": "amenity",
+"comune": "Villareggia",
+"fonte": "photon"
+}
+],
+"W|Parrocchia di San Martino|Verona": [
+[
+44.062422,
+12.567186
+],
+[
+44.062699,
+12.567627
+],
+[
+44.477089,
+11.285544
+],
+[
+44.15037,
+7.91267
+],
+[
+45.72282,
+8.83603
+]
+],
+"Teatro Corallo, Bardolino": [
+{
+"lat": 45.5481995,
+"lon": 10.7219522,
+"tipo": "theatre",
+"nome": "Cinema Teatro Corallo",
+"classe": "amenity",
+"comune": "Bardolino"
+}
+],
+"Hotel Mioni Royal San, Montegrotto Terme": [
+{
+"lat": 45.3270892,
+"lon": 11.7955385,
+"tipo": "hotel",
+"nome": "Hotel Mioni Royal San",
+"classe": "tourism",
+"comune": "Montegrotto Terme"
+}
+],
+"Cinema Teatro Cristallo, Castione della Presolana": [],
+"P|Cinema Teatro Cristallo, Castione della Presolana": [
+{
+"lat": 45.9074749,
+"lon": 10.0331137,
+"tipo": "cinema",
+"nome": "Cinema Cristallo",
+"classe": "amenity",
+"comune": "Castione della Presolana",
+"fonte": "photon"
+}
+],
+"Castione della Presolana, provincia di Bergamo": [
+{
+"lat": 45.907455,
+"lon": 10.0350592,
+"tipo": "administrative",
+"nome": "Castione della Presolana",
+"classe": "boundary",
+"comune": "Castione della Presolana"
+}
+],
+"Marienplatz, Bergamo": [
+{
+"lat": 45.6992068,
+"lon": 9.6752354,
+"tipo": "pub",
+"nome": "Marienplatz",
+"classe": "amenity",
+"comune": "Bergamo"
+}
+],
+"Istituto de’ Bardi, Firenze": [],
+"P|Istituto de’ Bardi, Firenze": [
+{
+"lat": 43.7676642,
+"lon": 11.2559063,
+"tipo": "museum",
+"nome": "Museo Galileo - Istituto e Museo di Storia della Scienza",
+"classe": "tourism",
+"comune": "Firenze",
+"fonte": "photon"
+},
+{
+"lat": 43.7706428,
+"lon": 11.262857,
+"tipo": "research_institute",
+"nome": "ISTAT Ufficio Regionale Toscana",
+"classe": "amenity",
+"comune": "Firenze",
+"fonte": "photon"
+},
+{
+"lat": 43.7706428,
+"lon": 11.262857,
+"tipo": "research",
+"nome": "ISTAT Ufficio Regionale Toscana",
+"classe": "office",
+"comune": "Firenze",
+"fonte": "photon"
+}
+]
 }
