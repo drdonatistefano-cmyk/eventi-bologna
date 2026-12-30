@@ -734,7 +734,7 @@
      "versione": "",
      "genere": "Commedia",
      "regia": "John Rice",
-     "biglietti": "https://roma.andromeda.18tickets.it/film/103214",
+     "biglietti": "https://roma.andromeda.andromedacinema.it/film/103214",
      "scheda": "https://it.wikipedia.org/wiki/Angry_Birds_3_-_Terremoto_in_famiglia",
      "paese": "Stati Uniti",
      "anno": 2026
@@ -773,7 +773,7 @@
      "versione": "Versione originale (solo ore 21:15)",
      "genere": "Azione, Fantascienza",
      "regia": "Anthony Russo e Joe Russo",
-     "biglietti": "https://roma.andromeda.18tickets.it/film/81401",
+     "biglietti": "https://roma.andromeda.andromedacinema.it/film/81401",
      "interpreti": "Robert Downey Jr., Pedro Pascal e Chris Hemsworth",
      "anno": 2026,
      "paese": "USA",
@@ -832,7 +832,7 @@
      "versione": "",
      "genere": "Commedia",
      "regia": "Luca Miniero",
-     "biglietti": "https://roma.andromeda.18tickets.it/film/99023",
+     "biglietti": "https://roma.andromeda.andromedacinema.it/film/99023",
      "interpreti": "Claudio Bisio, Valentina Lodovini e Alessandro Siani",
      "anno": 2026,
      "paese": "Italia",
@@ -866,7 +866,7 @@
      "versione": "",
      "genere": "Azione, Drammatico, Fantascienza",
      "regia": "Denis Villeneuve",
-     "biglietti": "https://roma.andromeda.18tickets.it/film/76088",
+     "biglietti": "https://roma.andromeda.andromedacinema.it/film/76088",
      "interpreti": "Jason Momoa, Timothée Chalamet e Anya Taylor-Joy",
      "durata": 150,
      "anno": 2026,
@@ -981,7 +981,7 @@
      "versione": "Versione originale (solo ore 21:15)",
      "genere": "Drammatico, Biografico",
      "regia": "Peter Farrelly",
-     "biglietti": "https://roma.andromeda.18tickets.it/film/103181",
+     "biglietti": "https://roma.andromeda.andromedacinema.it/film/103181",
      "scheda": "https://it.wikipedia.org/wiki/Rocky_sono_io",
      "interpreti": "Anthony Ippolito, Stephan James e AnnaSophia Robb",
      "paese": "Stati Uniti",
@@ -1045,7 +1045,7 @@
      "versione": "",
      "genere": "Drammatico",
      "regia": "Nanni Moretti",
-     "biglietti": "https://roma.andromeda.18tickets.it/film/95624",
+     "biglietti": "https://roma.andromeda.andromedacinema.it/film/95624",
      "interpreti": "Louis Garrel, Jasmine Trinca e Angela Finocchiaro",
      "durata": 103,
      "anno": 2026,
@@ -1069,7 +1069,7 @@
      "versione": "",
      "genere": "",
      "regia": "Robert Eggers",
-     "biglietti": "https://roma.andromeda.18tickets.it/film/101069",
+     "biglietti": "https://roma.andromeda.andromedacinema.it/film/101069",
      "scheda": "https://it.wikipedia.org/wiki/Werwulf",
      "interpreti": "Aaron Taylor-Johnson, Lily-Rose Depp e Willem Dafoe",
      "paese": "Regno Unito, Stati Uniti",
@@ -2107,14 +2107,14 @@
       ]
      },
      "versione": "Versione originale (solo ore 11:00, 13:30, 14:00, 15:00, 18:30, 18:45, 20:30, 20:40)",
-     "genere": "Musicale",
+     "genere": "Drammatico",
      "regia": "Jesse Eisenberg",
      "biglietti": "https://cinema.barberini.18tickets.it/film/118584",
-     "scheda": "https://it.wikipedia.org/wiki/The_Debut_-_La_grande_occasione",
-     "interpreti": "Julianne Moore, Paul Giamatti e Halle Bailey",
-     "paese": "Stati Uniti",
+     "interpreti": "Julianne Moore, Paul Giamatti, Halle Bailey e Bernadette Peters",
+     "paese": "USA",
      "durata": 105,
-     "anno": 2026
+     "anno": 2026,
+     "scheda": "https://it.wikipedia.org/wiki/The_Debut_-_La_grande_occasione"
     },
     {
      "titolo": "Werwulf",
@@ -2196,8 +2196,13 @@
     },
     {
      "titolo": "Avengers: Doomsday",
-     "orari": [],
+     "orari": [
+      "17:45"
+     ],
      "giorni": {
+      "2026-12-30": [
+       "17:45"
+      ],
       "2026-12-31": [
        "17:00"
       ],
@@ -2288,6 +2293,26 @@
      "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre"
     },
     {
+     "titolo": "Hexe - Il regno delle streghe",
+     "orari": [
+      "15:00"
+     ],
+     "giorni": {
+      "2026-12-30": [
+       "15:00"
+      ]
+     },
+     "versione": "",
+     "genere": "Animazione",
+     "regia": "Jason Hand e Josie Trinidad",
+     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/RM/5307",
+     "interpreti": "Hailee Steinfeld e Rashida Jones",
+     "anno": 2026,
+     "paese": "USA",
+     "durata": 103,
+     "scheda": "https://it.wikipedia.org/wiki/Hexe_-_Il_regno_delle_streghe"
+    },
+    {
      "titolo": "Jumanji: Open World",
      "orari": [
       "15:20"
@@ -2358,10 +2383,12 @@
     {
      "titolo": "Salute!",
      "orari": [
+      "15:50",
       "19:25"
      ],
      "giorni": {
       "2026-12-30": [
+       "15:50",
        "19:25"
       ],
       "2026-12-31": [
@@ -2838,10 +2865,12 @@
     {
      "titolo": "Succederà questa notte",
      "orari": [
+      "15:45",
       "16:00"
      ],
      "giorni": {
       "2026-12-30": [
+       "15:45",
        "16:00"
       ]
      },
@@ -2889,23 +2918,25 @@
       ]
      },
      "versione": "",
-     "genere": "Musicale",
+     "genere": "Drammatico",
      "regia": "Jesse Eisenberg",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/RM/5329",
-     "scheda": "https://it.wikipedia.org/wiki/The_Debut_-_La_grande_occasione",
-     "interpreti": "Julianne Moore, Paul Giamatti e Halle Bailey",
-     "paese": "Stati Uniti",
+     "interpreti": "Julianne Moore, Paul Giamatti, Halle Bailey e Bernadette Peters",
+     "paese": "USA",
      "durata": 105,
-     "anno": 2026
+     "anno": 2026,
+     "scheda": "https://it.wikipedia.org/wiki/The_Debut_-_La_grande_occasione"
     },
     {
      "titolo": "Un talento per il crimine",
      "orari": [
-      "18:10"
+      "18:10",
+      "20:35"
      ],
      "giorni": {
       "2026-12-30": [
-       "18:10"
+       "18:10",
+       "20:35"
       ]
      },
      "versione": "",
@@ -3557,14 +3588,14 @@
       ]
      },
      "versione": "",
-     "genere": "Musicale",
+     "genere": "Drammatico",
      "regia": "Jesse Eisenberg",
      "biglietti": "https://eden.efc.18tickets.it/film/120883",
-     "scheda": "https://it.wikipedia.org/wiki/The_Debut_-_La_grande_occasione",
-     "interpreti": "Julianne Moore, Paul Giamatti e Halle Bailey",
-     "paese": "Stati Uniti",
+     "interpreti": "Julianne Moore, Paul Giamatti, Halle Bailey e Bernadette Peters",
+     "paese": "USA",
      "durata": 105,
-     "anno": 2026
+     "anno": 2026,
+     "scheda": "https://it.wikipedia.org/wiki/The_Debut_-_La_grande_occasione"
     },
     {
      "titolo": "Un talento per il crimine",
@@ -3650,7 +3681,14 @@
        "21:30"
       ],
       "2027-01-02": [
-       "15:30"
+       "15:30",
+       "18:30",
+       "21:30"
+      ],
+      "2027-01-03": [
+       "15:30",
+       "18:30",
+       "21:30"
       ]
      },
      "versione": "",
@@ -3687,6 +3725,18 @@
        "17:30",
        "19:30",
        "21:30"
+      ],
+      "2027-01-02": [
+       "15:30",
+       "17:30",
+       "19:30",
+       "21:30"
+      ],
+      "2027-01-03": [
+       "15:30",
+       "17:30",
+       "19:30",
+       "21:30"
       ]
      },
      "versione": "",
@@ -3716,6 +3766,16 @@
        "16:30"
       ],
       "2027-01-01": [
+       "15:30",
+       "18:30",
+       "21:30"
+      ],
+      "2027-01-02": [
+       "15:30",
+       "18:30",
+       "21:30"
+      ],
+      "2027-01-03": [
        "15:30",
        "18:30",
        "21:30"
@@ -3755,6 +3815,18 @@
        "18:10",
        "20:45",
        "21:30"
+      ],
+      "2027-01-02": [
+       "15:30",
+       "18:10",
+       "20:45",
+       "21:30"
+      ],
+      "2027-01-03": [
+       "15:30",
+       "18:10",
+       "20:45",
+       "21:30"
       ]
      },
      "versione": "",
@@ -3786,6 +3858,20 @@
        "17:30"
       ],
       "2027-01-01": [
+       "15:45",
+       "17:15",
+       "17:45",
+       "19:45",
+       "21:45"
+      ],
+      "2027-01-02": [
+       "15:45",
+       "17:15",
+       "17:45",
+       "19:45",
+       "21:45"
+      ],
+      "2027-01-03": [
        "15:45",
        "17:15",
        "17:45",
@@ -3827,6 +3913,18 @@
        "17:30",
        "19:30",
        "21:30"
+      ],
+      "2027-01-02": [
+       "15:30",
+       "17:30",
+       "19:30",
+       "21:30"
+      ],
+      "2027-01-03": [
+       "15:30",
+       "17:30",
+       "19:30",
+       "21:30"
       ]
      },
      "versione": "",
@@ -3857,6 +3955,14 @@
        "17:30"
       ],
       "2027-01-01": [
+       "15:15",
+       "19:15"
+      ],
+      "2027-01-02": [
+       "15:15",
+       "19:15"
+      ],
+      "2027-01-03": [
        "15:15",
        "19:15"
       ]
@@ -4050,13 +4156,13 @@
       ]
      },
      "versione": "Versione originale (solo ore 16:10, 21:30)",
-     "genere": "Musicale",
+     "genere": "Drammatico",
      "regia": "Jesse Eisenberg",
-     "scheda": "https://it.wikipedia.org/wiki/The_Debut_-_La_grande_occasione",
-     "interpreti": "Julianne Moore, Paul Giamatti e Halle Bailey",
-     "paese": "Stati Uniti",
+     "interpreti": "Julianne Moore, Paul Giamatti, Halle Bailey e Bernadette Peters",
+     "paese": "USA",
      "durata": 105,
-     "anno": 2026
+     "anno": 2026,
+     "scheda": "https://it.wikipedia.org/wiki/The_Debut_-_La_grande_occasione"
     },
     {
      "titolo": "Wild Horse Nine",
@@ -4115,6 +4221,14 @@
       "2027-01-01": [
        "18:30",
        "21:30"
+      ],
+      "2027-01-02": [
+       "18:30",
+       "21:30"
+      ],
+      "2027-01-03": [
+       "18:30",
+       "21:30"
       ]
      },
      "versione": "Versione originale (solo ore 18:30, 21:30)",
@@ -4147,6 +4261,18 @@
        "17:30"
       ],
       "2027-01-01": [
+       "15:30",
+       "17:30",
+       "19:30",
+       "21:30"
+      ],
+      "2027-01-02": [
+       "15:30",
+       "17:30",
+       "19:30",
+       "21:30"
+      ],
+      "2027-01-03": [
        "15:30",
        "17:30",
        "19:30",
@@ -4195,6 +4321,14 @@
       "2027-01-01": [
        "15:30",
        "19:05"
+      ],
+      "2027-01-02": [
+       "15:30",
+       "19:05"
+      ],
+      "2027-01-03": [
+       "15:30",
+       "19:05"
       ]
      },
      "versione": "Versione originale (solo ore 18:30, 19:05, 21:30)",
@@ -4231,8 +4365,16 @@
        "19:00",
        "21:45"
       ],
+      "2027-01-02": [
+       "16:30",
+       "19:00",
+       "21:45"
+      ],
       "2027-01-03": [
-       "10:45"
+       "10:45",
+       "16:30",
+       "19:00",
+       "21:45"
       ]
      },
      "versione": "Versione originale (solo ore 10:45, 21:45)",
@@ -4281,11 +4423,22 @@
       ],
       "2027-01-01": [
        "15:45",
+       "16:15",
        "18:20",
-       "21:00"
+       "18:50",
+       "21:00",
+       "21:31"
+      ],
+      "2027-01-02": [
+       "16:15",
+       "18:50",
+       "21:31"
       ],
       "2027-01-03": [
-       "10:45"
+       "10:45",
+       "16:15",
+       "18:50",
+       "21:31"
       ]
      },
      "versione": "",
@@ -4302,6 +4455,16 @@
      "orari": [],
      "giorni": {
       "2027-01-01": [
+       "16:00",
+       "18:30",
+       "21:30"
+      ],
+      "2027-01-02": [
+       "16:00",
+       "18:30",
+       "21:30"
+      ],
+      "2027-01-03": [
        "16:00",
        "18:30",
        "21:30"
@@ -4342,8 +4505,18 @@
        "19:30",
        "21:30"
       ],
+      "2027-01-02": [
+       "15:30",
+       "17:30",
+       "19:30",
+       "21:30"
+      ],
       "2027-01-03": [
-       "11:15"
+       "11:15",
+       "15:30",
+       "17:30",
+       "19:30",
+       "21:30"
       ]
      },
      "versione": "",
@@ -4381,8 +4554,18 @@
        "19:30",
        "21:30"
       ],
+      "2027-01-02": [
+       "15:30",
+       "17:30",
+       "19:30",
+       "21:30"
+      ],
       "2027-01-03": [
-       "11:15"
+       "11:15",
+       "15:30",
+       "17:30",
+       "19:30",
+       "21:30"
       ]
      },
      "versione": "",
@@ -4415,8 +4598,14 @@
        "15:15",
        "17:10"
       ],
+      "2027-01-02": [
+       "15:15",
+       "17:10"
+      ],
       "2027-01-03": [
-       "11:15"
+       "11:15",
+       "15:15",
+       "17:10"
       ]
      },
      "versione": "Versione originale (solo ore 11:15)",
@@ -4434,6 +4623,12 @@
      "orari": [],
      "giorni": {
       "2027-01-01": [
+       "21:00"
+      ],
+      "2027-01-02": [
+       "21:00"
+      ],
+      "2027-01-03": [
        "21:00"
       ]
      },
@@ -4574,14 +4769,14 @@
       ]
      },
      "versione": "Versione originale (solo ore 21:15)",
-     "genere": "Musicale",
+     "genere": "Drammatico",
      "regia": "Jesse Eisenberg",
      "biglietti": "https://green.multisalagreenwichroma.com/film/118475",
-     "scheda": "https://it.wikipedia.org/wiki/The_Debut_-_La_grande_occasione",
-     "interpreti": "Julianne Moore, Paul Giamatti e Halle Bailey",
-     "paese": "Stati Uniti",
+     "interpreti": "Julianne Moore, Paul Giamatti, Halle Bailey e Bernadette Peters",
+     "paese": "USA",
      "durata": 105,
-     "anno": 2026
+     "anno": 2026,
+     "scheda": "https://it.wikipedia.org/wiki/The_Debut_-_La_grande_occasione"
     },
     {
      "titolo": "Un talento per il crimine",
@@ -5726,14 +5921,14 @@
       ]
      },
      "versione": "",
-     "genere": "Musicale",
+     "genere": "Drammatico",
      "regia": "Jesse Eisenberg",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/RM/5192",
-     "scheda": "https://it.wikipedia.org/wiki/The_Debut_-_La_grande_occasione",
-     "interpreti": "Julianne Moore, Paul Giamatti e Halle Bailey",
-     "paese": "Stati Uniti",
+     "interpreti": "Julianne Moore, Paul Giamatti, Halle Bailey e Bernadette Peters",
+     "paese": "USA",
      "durata": 105,
-     "anno": 2026
+     "anno": 2026,
+     "scheda": "https://it.wikipedia.org/wiki/The_Debut_-_La_grande_occasione"
     },
     {
      "titolo": "Werwulf",
@@ -5988,14 +6183,14 @@
       ]
      },
      "versione": "",
-     "genere": "Musicale",
+     "genere": "Drammatico",
      "regia": "Jesse Eisenberg",
      "biglietti": "https://mignon.multisalagreenwichroma.com/film/118475",
-     "scheda": "https://it.wikipedia.org/wiki/The_Debut_-_La_grande_occasione",
-     "interpreti": "Julianne Moore, Paul Giamatti e Halle Bailey",
-     "paese": "Stati Uniti",
+     "interpreti": "Julianne Moore, Paul Giamatti, Halle Bailey e Bernadette Peters",
+     "paese": "USA",
      "durata": 105,
-     "anno": 2026
+     "anno": 2026,
+     "scheda": "https://it.wikipedia.org/wiki/The_Debut_-_La_grande_occasione"
     },
     {
      "titolo": "Wild Horse Nine",
@@ -6674,14 +6869,14 @@
       ]
      },
      "versione": "Versione originale",
-     "genere": "Drammatico",
+     "genere": "Commedia",
      "regia": "George Stevens",
      "biglietti": "https://nuovoolimpia.ccroma.18tickets.it/film/101531",
-     "scheda": "https://it.wikipedia.org/wiki/Ho_sognato_un_angelo",
-     "interpreti": "Irene Dunne, Cary Grant e Beulah Bondi",
-     "paese": "Stati Uniti",
-     "durata": 119,
-     "anno": 1941
+     "interpreti": "Irene Dunne, Cary Grant, Beulah Bondi e Edgar Buchanan",
+     "paese": "USA",
+     "durata": 125,
+     "anno": 1941,
+     "scheda": "https://it.wikipedia.org/wiki/Ho_sognato_un_angelo"
     },
     {
      "titolo": "Il Settimo Sigillo",
@@ -6700,6 +6895,37 @@
      "paese": "Svezia",
      "durata": 96,
      "anno": 1957
+    },
+    {
+     "titolo": "In the Mood for Love",
+     "orari": [],
+     "giorni": {
+      "2027-01-03": [
+       "16:00"
+      ]
+     },
+     "versione": "Versione originale",
+     "genere": "",
+     "regia": "",
+     "biglietti": "https://nuovoolimpia.ccroma.18tickets.it/film/91764"
+    },
+    {
+     "titolo": "L'essere amato",
+     "orari": [],
+     "giorni": {
+      "2027-01-03": [
+       "15:45"
+      ]
+     },
+     "versione": "Versione originale",
+     "genere": "Drammatico",
+     "regia": "Rodrigo Sorogoyen",
+     "biglietti": "https://nuovoolimpia.ccroma.18tickets.it/film/97835",
+     "interpreti": "Javier Bardem, Vicky Luengo, Melina Matthews e Marina Foïs",
+     "paese": "Spagna",
+     "durata": 135,
+     "anno": 2026,
+     "scheda": "https://it.wikipedia.org/wiki/L%27essere_amato"
     },
     {
      "titolo": "La bambola di carne",
@@ -6727,6 +6953,9 @@
      "giorni": {
       "2026-12-30": [
        "15:30"
+      ],
+      "2027-01-03": [
+       "20:15"
       ]
      },
      "versione": "Versione originale",
@@ -6830,7 +7059,8 @@
      "biglietti": "https://nuovoolimpia.ccroma.18tickets.it/film/76552",
      "interpreti": "Faye Dunaway, Peter Finch e William Holden",
      "durata": 120,
-     "anno": 1976
+     "anno": 1976,
+     "paese": "USA"
     },
     {
      "titolo": "Soldato blu",
@@ -6879,6 +7109,9 @@
       ],
       "2027-01-02": [
        "20:30"
+      ],
+      "2027-01-03": [
+       "18:00"
       ]
      },
      "versione": "Versione originale",
@@ -7067,6 +7300,16 @@
        "16:00",
        "18:20",
        "20:45"
+      ],
+      "2027-01-02": [
+       "16:00",
+       "18:20",
+       "20:45"
+      ],
+      "2027-01-03": [
+       "16:00",
+       "18:20",
+       "20:45"
       ]
      },
      "versione": "Versione originale (solo ore 20:45, 21:40)",
@@ -7131,8 +7374,16 @@
        "18:20",
        "20:45"
       ],
+      "2027-01-02": [
+       "16:00",
+       "18:20",
+       "20:45"
+      ],
       "2027-01-03": [
-       "11:15"
+       "11:15",
+       "16:00",
+       "18:20",
+       "20:45"
       ]
      },
      "versione": "Versione originale",
@@ -7184,6 +7435,18 @@
        "17:30",
        "19:30",
        "21:30"
+      ],
+      "2027-01-02": [
+       "15:30",
+       "17:30",
+       "19:30",
+       "21:30"
+      ],
+      "2027-01-03": [
+       "15:30",
+       "17:30",
+       "19:30",
+       "21:30"
       ]
      },
      "versione": "",
@@ -7212,6 +7475,18 @@
        "21:30"
       ],
       "2027-01-01": [
+       "15:30",
+       "17:30",
+       "19:30",
+       "21:30"
+      ],
+      "2027-01-02": [
+       "15:30",
+       "17:30",
+       "19:30",
+       "21:30"
+      ],
+      "2027-01-03": [
        "15:30",
        "17:30",
        "19:30",
@@ -7906,7 +8181,7 @@
      "versione": "Versione originale (solo ore 18:30)",
      "genere": "Azione, Fantascienza",
      "regia": "Anthony Russo e Joe Russo",
-     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1021/HO00003467/34227",
+     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1021/HO00003467/34238",
      "interpreti": "Robert Downey Jr., Pedro Pascal e Chris Hemsworth",
      "anno": 2026,
      "paese": "USA",
@@ -7966,7 +8241,7 @@
      "versione": "",
      "genere": "Commedia",
      "regia": "Luca Miniero",
-     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1021/HO00003799/34237",
+     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1021/HO00003799/34216",
      "interpreti": "Claudio Bisio, Valentina Lodovini e Alessandro Siani",
      "anno": 2026,
      "paese": "Italia",
@@ -8060,7 +8335,7 @@
      "versione": "",
      "genere": "Azione, Avventura, Commedia",
      "regia": "Jake Kasdan",
-     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1021/HO00003605/34215",
+     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1021/HO00003605/34217",
      "interpreti": "Dwayne Johnson, Karen Gillan e Jack Black",
      "durata": 126,
      "anno": 2026,
@@ -8082,7 +8357,7 @@
      "versione": "",
      "genere": "Drammatico",
      "regia": "Ferzan Ozpetek",
-     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1021/HO00003592/34243",
+     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1021/HO00003592/34252",
      "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero",
      "anno": 2026,
      "paese": "Italia",
@@ -8151,7 +8426,7 @@
      "versione": "",
      "genere": "Commedia",
      "regia": "Riccardo Milani",
-     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1021/HO00003800/34249",
+     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1021/HO00003800/34068",
      "interpreti": "Antonio Albanese, Marina Confalone e Leo Gullotta",
      "anno": 2026,
      "paese": "Italia",
@@ -8327,6 +8602,7 @@
        "12:30",
        "13:30",
        "15:30",
+       "15:35",
        "16:15",
        "17:10",
        "18:00",
@@ -8378,10 +8654,10 @@
        "23:00"
       ]
      },
-     "versione": "Versione originale (solo ore 11:10, 11:50, 19:00)",
+     "versione": "Versione originale (solo ore 11:10, 19:00)",
      "genere": "Azione, Fantascienza",
      "regia": "Anthony Russo e Joe Russo",
-     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1025/HO00003467/132115",
+     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1025/HO00003467/131965",
      "interpreti": "Robert Downey Jr., Pedro Pascal e Chris Hemsworth",
      "anno": 2026,
      "paese": "USA",
@@ -8491,7 +8767,7 @@
      "versione": "",
      "genere": "Commedia",
      "regia": "Luca Miniero",
-     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1025/HO00003799/132085",
+     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1025/HO00003799/132086",
      "interpreti": "Claudio Bisio, Valentina Lodovini e Alessandro Siani",
      "anno": 2026,
      "paese": "Italia",
@@ -8569,7 +8845,7 @@
      "versione": "",
      "genere": "Azione, Drammatico, Fantascienza",
      "regia": "Denis Villeneuve",
-     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1025/HO00003598/132108",
+     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1025/HO00003598/132045",
      "interpreti": "Jason Momoa, Timothée Chalamet e Anya Taylor-Joy",
      "durata": 150,
      "anno": 2026,
@@ -8596,7 +8872,7 @@
      "versione": "",
      "genere": "Animazione",
      "regia": "Jason Hand e Josie Trinidad",
-     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1025/HO00003604/131964",
+     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1025/HO00003604/131977",
      "interpreti": "Hailee Steinfeld e Rashida Jones",
      "anno": 2026,
      "paese": "USA",
@@ -8609,9 +8885,6 @@
       "11:45"
      ],
      "giorni": {
-      "2026-12-30": [
-       "11:45"
-      ],
       "2026-12-31": [
        "11:45"
       ],
@@ -8623,12 +8896,15 @@
       ],
       "2027-01-03": [
        "11:50"
+      ],
+      "2026-12-30": [
+       "11:45"
       ]
      },
      "versione": "",
      "genere": "Animazione",
      "regia": "Seong-ho Jang",
-     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1025/HO00003845/132070",
+     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1025/HO00003845/132416",
      "interpreti": "Kenneth Branagh, Oscar Isaac e Uma Thurman",
      "durata": 104,
      "anno": 2025,
@@ -8703,6 +8979,7 @@
        "11:25",
        "12:10",
        "13:25",
+       "14:50",
        "14:55",
        "15:20",
        "16:10",
@@ -8716,7 +8993,7 @@
      "versione": "",
      "genere": "Azione, Avventura, Commedia",
      "regia": "Jake Kasdan",
-     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1025/HO00003605/131903",
+     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1025/HO00003605/132033",
      "interpreti": "Dwayne Johnson, Karen Gillan e Jack Black",
      "durata": 126,
      "anno": 2026,
@@ -8742,7 +9019,7 @@
      "versione": "",
      "genere": "Commedia",
      "regia": "Alessandro Genovesi",
-     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1025/HO00003833/132032",
+     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1025/HO00003833/132071",
      "interpreti": "Vittoria Puccini, Anna Foglietta e Salvatore Ficarra",
      "durata": 92,
      "anno": 2026,
@@ -8796,7 +9073,7 @@
      "versione": "",
      "genere": "Drammatico",
      "regia": "Ferzan Ozpetek",
-     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1025/HO00003592/131952",
+     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1025/HO00003592/131953",
      "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero",
      "anno": 2026,
      "paese": "Italia",
@@ -8931,32 +9208,12 @@
      "versione": "",
      "genere": "Commedia",
      "regia": "Riccardo Milani",
-     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1025/HO00003800/131938",
+     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1025/HO00003800/131939",
      "interpreti": "Antonio Albanese, Marina Confalone e Leo Gullotta",
      "anno": 2026,
      "paese": "Italia",
      "durata": 97,
      "scheda": "https://it.wikipedia.org/wiki/Salute%21_%28film%29"
-    },
-    {
-     "titolo": "Succederà questa notte",
-     "orari": [
-      "11:15"
-     ],
-     "giorni": {
-      "2026-12-30": [
-       "11:15"
-      ]
-     },
-     "versione": "",
-     "genere": "Drammatico",
-     "regia": "Nanni Moretti",
-     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1025/HO00003495/132044",
-     "interpreti": "Louis Garrel, Jasmine Trinca e Angela Finocchiaro",
-     "durata": 103,
-     "anno": 2026,
-     "paese": "Italia",
-     "scheda": "https://it.wikipedia.org/wiki/Succeder%C3%A0_questa_notte"
     },
     {
      "titolo": "The Debut - La grande occasione",
@@ -8984,14 +9241,14 @@
       ]
      },
      "versione": "",
-     "genere": "Musicale",
+     "genere": "Drammatico",
      "regia": "Jesse Eisenberg",
      "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1025/HO00003962/131941",
-     "scheda": "https://it.wikipedia.org/wiki/The_Debut_-_La_grande_occasione",
-     "interpreti": "Julianne Moore, Paul Giamatti e Halle Bailey",
-     "paese": "Stati Uniti",
+     "interpreti": "Julianne Moore, Paul Giamatti, Halle Bailey e Bernadette Peters",
+     "paese": "USA",
      "durata": 105,
-     "anno": 2026
+     "anno": 2026,
+     "scheda": "https://it.wikipedia.org/wiki/The_Debut_-_La_grande_occasione"
     },
     {
      "titolo": "Werwulf",
@@ -9057,6 +9314,26 @@
      "durata": 132,
      "anno": 2026,
      "interpreti": "Peyton Elizabeth Lee, Jacob Tremblay, Carey Mulligan e Mahershala Ali"
+    },
+    {
+     "titolo": "Succederà questa notte",
+     "orari": [
+      "11:15"
+     ],
+     "giorni": {
+      "2026-12-30": [
+       "11:15"
+      ]
+     },
+     "versione": "",
+     "genere": "Drammatico",
+     "regia": "Nanni Moretti",
+     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1025/HO00003495/132044",
+     "interpreti": "Louis Garrel, Jasmine Trinca e Angela Finocchiaro",
+     "durata": 103,
+     "anno": 2026,
+     "paese": "Italia",
+     "scheda": "https://it.wikipedia.org/wiki/Succeder%C3%A0_questa_notte"
     }
    ],
    "auto": true,
@@ -10227,6 +10504,41 @@
      "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday"
     },
     {
+     "titolo": "Avengers: Doomsday Infinity",
+     "orari": [
+      "15:20"
+     ],
+     "giorni": {
+      "2026-12-30": [
+       "15:20"
+      ],
+      "2026-12-31": [
+       "00:15"
+      ],
+      "2027-01-01": [
+       "14:00",
+       "17:30",
+       "21:00"
+      ],
+      "2027-01-02": [
+       "09:40",
+       "13:20",
+       "17:00",
+       "20:40"
+      ],
+      "2027-01-03": [
+       "09:40",
+       "13:20",
+       "17:00",
+       "20:40"
+      ]
+     },
+     "versione": "",
+     "genere": "",
+     "regia": "",
+     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/RM/5547"
+    },
+    {
      "titolo": "Bentornati al Sud",
      "orari": [
       "00:45",
@@ -10337,28 +10649,6 @@
      "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre"
     },
     {
-     "titolo": "Hexe - Il regno delle streghe",
-     "orari": [
-      "09:30",
-      "13:10"
-     ],
-     "giorni": {
-      "2026-12-30": [
-       "09:30",
-       "13:10"
-      ]
-     },
-     "versione": "",
-     "genere": "Animazione",
-     "regia": "Jason Hand e Fawn Veerasunthorn",
-     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/RM/5547",
-     "interpreti": "Mariasole Pollio, Claudia Pandolfi, Isabella Ferrari e Hailee Steinfeld",
-     "durata": 103,
-     "anno": 2026,
-     "paese": "USA",
-     "scheda": "https://it.wikipedia.org/wiki/Hexe_-_Il_regno_delle_streghe"
-    },
-    {
      "titolo": "Jumanji: Open World",
      "orari": [
       "01:00",
@@ -10442,9 +10732,9 @@
      "regia": "Ferzan Ozpetek",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/RM/5547",
      "interpreti": "Vanessa Scalera, Sabrina Ferilli, Luca Argentero e Miguel Ángel Silvestre",
-     "paese": "Italia",
      "durata": 136,
-     "anno": 2026
+     "anno": 2026,
+     "paese": "Italia"
     },
     {
      "titolo": "Rocky sono io",
@@ -10484,11 +10774,11 @@
      "genere": "Drammatico, Biografico",
      "regia": "Peter Farrelly",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/RM/5547",
-     "scheda": "https://it.wikipedia.org/wiki/Rocky_sono_io",
      "interpreti": "Anthony Ippolito, Stephan James e AnnaSophia Robb",
-     "paese": "Stati Uniti",
      "durata": 128,
-     "anno": 2026
+     "anno": 2026,
+     "scheda": "https://it.wikipedia.org/wiki/Rocky_sono_io",
+     "paese": "Stati Uniti"
     },
     {
      "titolo": "Salute!",
@@ -10496,9 +10786,6 @@
       "10:10"
      ],
      "giorni": {
-      "2026-12-30": [
-       "10:10"
-      ],
       "2026-12-31": [
        "01:05",
        "22:50"
@@ -10511,6 +10798,9 @@
       ],
       "2027-01-03": [
        "14:30"
+      ],
+      "2026-12-30": [
+       "10:10"
       ]
      },
      "versione": "",
@@ -10546,11 +10836,33 @@
      "genere": "",
      "regia": "Robert Eggers",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/RM/5547",
-     "scheda": "https://it.wikipedia.org/wiki/Werwulf",
      "interpreti": "Aaron Taylor-Johnson, Lily-Rose Depp e Willem Dafoe",
-     "paese": "Regno Unito, Stati Uniti",
+     "durata": 120,
      "anno": 2026,
-     "durata": 120
+     "scheda": "https://it.wikipedia.org/wiki/Werwulf",
+     "paese": "Regno Unito, Stati Uniti"
+    },
+    {
+     "titolo": "Hexe - Il regno delle streghe",
+     "orari": [
+      "09:30",
+      "13:10"
+     ],
+     "giorni": {
+      "2026-12-30": [
+       "09:30",
+       "13:10"
+      ]
+     },
+     "versione": "",
+     "genere": "Animazione",
+     "regia": "Jason Hand e Fawn Veerasunthorn",
+     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/RM/5547",
+     "interpreti": "Mariasole Pollio, Claudia Pandolfi, Isabella Ferrari e Hailee Steinfeld",
+     "durata": 103,
+     "anno": 2026,
+     "paese": "USA",
+     "scheda": "https://it.wikipedia.org/wiki/Hexe_-_Il_regno_delle_streghe"
     }
    ],
    "auto": true,
@@ -10642,18 +10954,24 @@
        "22:30"
       ],
       "2027-01-01": [
+       "17:45",
        "18:30",
        "20:30",
+       "21:30",
        "22:30"
       ],
       "2027-01-02": [
+       "17:45",
        "18:30",
        "20:30",
+       "21:30",
        "22:30"
       ],
       "2027-01-03": [
+       "17:45",
        "18:30",
        "20:30",
+       "21:30",
        "22:30"
       ]
      },
@@ -10737,6 +11055,18 @@
      ],
      "giorni": {
       "2026-12-30": [
+       "16:00",
+       "19:45"
+      ],
+      "2027-01-01": [
+       "16:00",
+       "19:45"
+      ],
+      "2027-01-02": [
+       "16:00",
+       "19:45"
+      ],
+      "2027-01-03": [
        "16:00",
        "19:45"
       ]
@@ -11340,6 +11670,59 @@
    "mymovies": "https://www.mymovies.it/cinema/roma/trevignanoromano/5023/",
    "film": [
     {
+     "titolo": "Bentornati al Sud",
+     "orari": [],
+     "giorni": {
+      "2027-01-01": [
+       "15:00",
+       "19:00",
+       "21:30"
+      ],
+      "2027-01-02": [
+       "17:30",
+       "21:30"
+      ],
+      "2027-01-03": [
+       "15:00",
+       "16:50",
+       "21:30"
+      ]
+     },
+     "versione": "",
+     "genere": "Commedia",
+     "regia": "Luca Miniero",
+     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/RM/5513",
+     "interpreti": "Claudio Bisio, Alessandro Siani, Angela Finocchiaro e Nunzia Schiano",
+     "paese": "Italia",
+     "durata": 103,
+     "anno": 2026,
+     "scheda": "https://it.wikipedia.org/wiki/Bentornati_al_Sud"
+    },
+    {
+     "titolo": "Dune - Parte tre",
+     "orari": [],
+     "giorni": {
+      "2027-01-01": [
+       "21:00"
+      ],
+      "2027-01-02": [
+       "16:50"
+      ],
+      "2027-01-03": [
+       "18:50"
+      ]
+     },
+     "versione": "Versione originale (solo ore 16:50)",
+     "genere": "Azione, Drammatico, Fantascienza",
+     "regia": "Denis Villeneuve",
+     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/RM/5513",
+     "interpreti": "Timothée Chalamet, Zendaya, Jason Momoa e Florence Pugh",
+     "paese": "USA",
+     "durata": 150,
+     "anno": 2026,
+     "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre"
+    },
+    {
      "titolo": "I Swear",
      "orari": [
       "21:30"
@@ -11379,6 +11762,24 @@
      "anno": 2025
     },
     {
+     "titolo": "La Gabbianella e il Gatto",
+     "orari": [],
+     "giorni": {
+      "2027-01-03": [
+       "15:00"
+      ]
+     },
+     "versione": "",
+     "genere": "Animazione",
+     "regia": "Enzo d'Alò",
+     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/RM/5513",
+     "interpreti": "Carlo Verdone, Antonio Albanese, Paola Tedesco e Luca Biagini",
+     "paese": "Italia",
+     "durata": 85,
+     "anno": 1998,
+     "scheda": "https://it.wikipedia.org/wiki/La_gabbianella_e_il_gatto"
+    },
+    {
      "titolo": "Nella gioia e nel dolore",
      "orari": [
       "16:50",
@@ -11393,6 +11794,15 @@
       ],
       "2026-12-31": [
        "16:00"
+      ],
+      "2027-01-01": [
+       "17:00"
+      ],
+      "2027-01-02": [
+       "15:00"
+      ],
+      "2027-01-03": [
+       "19:00"
       ]
      },
      "versione": "",
@@ -11419,6 +11829,20 @@
       ],
       "2026-12-31": [
        "16:00"
+      ],
+      "2027-01-01": [
+       "15:00",
+       "17:00",
+       "19:30"
+      ],
+      "2027-01-02": [
+       "15:00",
+       "19:30",
+       "21:30"
+      ],
+      "2027-01-03": [
+       "17:00",
+       "21:30"
       ]
      },
      "versione": "",
@@ -11652,25 +12076,6 @@
      "scheda": "https://it.wikipedia.org/wiki/Exit_8_%28film%29"
     },
     {
-     "titolo": "Kiki - Consegne a Domicilio - 4k - (Ried",
-     "orari": [
-      "13:00"
-     ],
-     "giorni": {
-      "2026-12-30": [
-       "13:00"
-      ]
-     },
-     "versione": "",
-     "genere": "Animazione",
-     "regia": "Hayao Miyazaki",
-     "biglietti": "https://www.liveticket.it/evento.aspx?Id=723664&InstantBuy=1&CallingPageUrl=http%3a%2f%2fwww.liveticket.it%2fpalazzosanlorenzo",
-     "interpreti": "Minami Takayama, Kappei Yamaguchi, Rei Sakuma e Akio Ôtsuka",
-     "durata": 102,
-     "anno": 1989,
-     "paese": "Giappone"
-    },
-    {
      "titolo": "La distruzione del mondo",
      "orari": [
       "20:00"
@@ -11727,6 +12132,25 @@
      "interpreti": "Tsutomu Tatsumi, Ayano Shiraishi, Yoshiko Shinohara e Akemi Yamaguchi",
      "durata": 90,
      "anno": 1988,
+     "paese": "Giappone"
+    },
+    {
+     "titolo": "Kiki - Consegne a Domicilio - 4k - (Ried",
+     "orari": [
+      "13:00"
+     ],
+     "giorni": {
+      "2026-12-30": [
+       "13:00"
+      ]
+     },
+     "versione": "",
+     "genere": "Animazione",
+     "regia": "Hayao Miyazaki",
+     "biglietti": "https://www.liveticket.it/evento.aspx?Id=723664&InstantBuy=1&CallingPageUrl=http%3a%2f%2fwww.liveticket.it%2fpalazzosanlorenzo",
+     "interpreti": "Minami Takayama, Kappei Yamaguchi, Rei Sakuma e Akio Ôtsuka",
+     "durata": 102,
+     "anno": 1989,
      "paese": "Giappone"
     }
    ],
@@ -11816,14 +12240,14 @@
       ]
      },
      "versione": "Versione originale (solo ore 22:15)",
-     "genere": "Musicale",
+     "genere": "Drammatico",
      "regia": "Jesse Eisenberg",
      "biglietti": "https://tibur.cdr.18tickets.it/film/115547",
-     "scheda": "https://it.wikipedia.org/wiki/The_Debut_-_La_grande_occasione",
-     "interpreti": "Julianne Moore, Paul Giamatti e Halle Bailey",
-     "paese": "Stati Uniti",
+     "interpreti": "Julianne Moore, Paul Giamatti, Halle Bailey e Bernadette Peters",
+     "paese": "USA",
      "durata": 105,
-     "anno": 2026
+     "anno": 2026,
+     "scheda": "https://it.wikipedia.org/wiki/The_Debut_-_La_grande_occasione"
     },
     {
      "titolo": "Un talento per il crimine",
@@ -12528,14 +12952,14 @@
       ]
      },
      "versione": "",
-     "genere": "Musicale",
+     "genere": "Drammatico",
      "regia": "Jesse Eisenberg",
      "biglietti": "https://lux.cdr.18tickets.it/film/115547",
-     "scheda": "https://it.wikipedia.org/wiki/The_Debut_-_La_grande_occasione",
-     "interpreti": "Julianne Moore, Paul Giamatti e Halle Bailey",
-     "paese": "Stati Uniti",
+     "interpreti": "Julianne Moore, Paul Giamatti, Halle Bailey e Bernadette Peters",
+     "paese": "USA",
      "durata": 105,
-     "anno": 2026
+     "anno": 2026,
+     "scheda": "https://it.wikipedia.org/wiki/The_Debut_-_La_grande_occasione"
     },
     {
      "titolo": "Un talento per il crimine",
@@ -13017,27 +13441,6 @@
      "scheda": "https://it.wikipedia.org/wiki/Hexe_-_Il_regno_delle_streghe"
     },
     {
-     "titolo": "Il re dei re - La più grande storia mai raccontata",
-     "orari": [
-      "10:20",
-      "13:20"
-     ],
-     "giorni": {
-      "2026-12-30": [
-       "10:20",
-       "13:20"
-      ]
-     },
-     "versione": "",
-     "genere": "Animazione",
-     "regia": "Seong-ho Jang",
-     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/RM/5119",
-     "interpreti": "Kenneth Branagh, Oscar Isaac e Uma Thurman",
-     "durata": 104,
-     "anno": 2025,
-     "paese": "Corea del sud"
-    },
-    {
      "titolo": "Jumanji: Open World",
      "orari": [
       "00:35",
@@ -13109,7 +13512,7 @@
        "22:10"
       ]
      },
-     "versione": "Versione originale (solo ore 09:50, 12:50)",
+     "versione": "",
      "genere": "Azione, Avventura, Commedia",
      "regia": "Jake Kasdan",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/RM/5119",
@@ -13311,14 +13714,14 @@
       ]
      },
      "versione": "",
-     "genere": "Musicale",
+     "genere": "Drammatico",
      "regia": "Jesse Eisenberg",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/RM/5119",
-     "scheda": "https://it.wikipedia.org/wiki/The_Debut_-_La_grande_occasione",
-     "interpreti": "Julianne Moore, Paul Giamatti e Halle Bailey",
-     "paese": "Stati Uniti",
+     "interpreti": "Julianne Moore, Paul Giamatti, Halle Bailey e Bernadette Peters",
+     "paese": "USA",
      "durata": 105,
-     "anno": 2026
+     "anno": 2026,
+     "scheda": "https://it.wikipedia.org/wiki/The_Debut_-_La_grande_occasione"
     },
     {
      "titolo": "Werwulf",
@@ -13354,6 +13757,27 @@
      "paese": "Regno Unito, Stati Uniti",
      "anno": 2026,
      "durata": 120
+    },
+    {
+     "titolo": "Il re dei re - La più grande storia mai raccontata",
+     "orari": [
+      "10:20",
+      "13:20"
+     ],
+     "giorni": {
+      "2026-12-30": [
+       "10:20",
+       "13:20"
+      ]
+     },
+     "versione": "",
+     "genere": "Animazione",
+     "regia": "Seong-ho Jang",
+     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/RM/5119",
+     "interpreti": "Kenneth Branagh, Oscar Isaac e Uma Thurman",
+     "durata": 104,
+     "anno": 2025,
+     "paese": "Corea del sud"
     },
     {
      "titolo": "Scrooge e gli spiriti del Natale",
@@ -13508,7 +13932,7 @@
        "23:30"
       ]
      },
-     "versione": "Versione originale (solo ore 12:30)",
+     "versione": "",
      "genere": "Azione, Fantascienza",
      "regia": "Anthony Russo e Joe Russo",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/RM/5102",
@@ -13517,6 +13941,43 @@
      "paese": "USA",
      "durata": 150,
      "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday"
+    },
+    {
+     "titolo": "Avengers: Doomsday Infinity",
+     "orari": [
+      "17:20",
+      "21:20"
+     ],
+     "giorni": {
+      "2026-12-30": [
+       "17:20",
+       "21:20"
+      ],
+      "2026-12-31": [
+       "13:30",
+       "17:30",
+       "21:00"
+      ],
+      "2027-01-01": [
+       "14:00",
+       "17:30",
+       "21:00"
+      ],
+      "2027-01-02": [
+       "14:00",
+       "17:30",
+       "21:00"
+      ],
+      "2027-01-03": [
+       "14:00",
+       "17:30",
+       "21:00"
+      ]
+     },
+     "versione": "",
+     "genere": "",
+     "regia": "",
+     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/RM/5102"
     },
     {
      "titolo": "Bentornati al Sud",
@@ -13703,27 +14164,6 @@
      "scheda": "https://it.wikipedia.org/wiki/Hexe_-_Il_regno_delle_streghe"
     },
     {
-     "titolo": "Il re dei re - La più grande storia mai raccontata",
-     "orari": [
-      "10:10",
-      "13:40"
-     ],
-     "giorni": {
-      "2026-12-30": [
-       "10:10",
-       "13:40"
-      ]
-     },
-     "versione": "",
-     "genere": "Animazione",
-     "regia": "Seong-ho Jang",
-     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/RM/5102",
-     "interpreti": "Kenneth Branagh, Oscar Isaac e Uma Thurman",
-     "durata": 104,
-     "anno": 2025,
-     "paese": "Corea del sud"
-    },
-    {
      "titolo": "Jumanji: Open World",
      "orari": [
       "10:50",
@@ -13792,9 +14232,6 @@
       "11:40"
      ],
      "giorni": {
-      "2026-12-30": [
-       "11:40"
-      ],
       "2026-12-31": [
        "12:00"
       ],
@@ -13803,6 +14240,9 @@
       ],
       "2027-01-03": [
        "12:00"
+      ],
+      "2026-12-30": [
+       "11:40"
       ]
      },
      "versione": "Versione originale",
@@ -13991,6 +14431,27 @@
      "paese": "Regno Unito, Stati Uniti",
      "anno": 2026,
      "durata": 120
+    },
+    {
+     "titolo": "Il re dei re - La più grande storia mai raccontata",
+     "orari": [
+      "10:10",
+      "13:40"
+     ],
+     "giorni": {
+      "2026-12-30": [
+       "10:10",
+       "13:40"
+      ]
+     },
+     "versione": "",
+     "genere": "Animazione",
+     "regia": "Seong-ho Jang",
+     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/RM/5102",
+     "interpreti": "Kenneth Branagh, Oscar Isaac e Uma Thurman",
+     "durata": 104,
+     "anno": 2025,
+     "paese": "Corea del sud"
     }
    ],
    "auto": true,
@@ -14745,6 +15206,44 @@
      "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday"
     },
     {
+     "titolo": "Avengers: Doomsday Infinity",
+     "orari": [
+      "17:20",
+      "21:20"
+     ],
+     "giorni": {
+      "2026-12-30": [
+       "17:20",
+       "21:20"
+      ],
+      "2026-12-31": [
+       "10:00",
+       "13:30",
+       "17:20",
+       "20:45"
+      ],
+      "2027-01-01": [
+       "14:20",
+       "17:50",
+       "21:30"
+      ],
+      "2027-01-02": [
+       "14:20",
+       "17:50",
+       "21:30"
+      ],
+      "2027-01-03": [
+       "14:20",
+       "17:50",
+       "21:30"
+      ]
+     },
+     "versione": "",
+     "genere": "",
+     "regia": "",
+     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/RM/5122"
+    },
+    {
      "titolo": "Bentornati al Sud",
      "orari": [
       "10:30",
@@ -14888,7 +15387,7 @@
        "22:00"
       ]
      },
-     "versione": "Versione originale (solo ore 12:30)",
+     "versione": "",
      "genere": "Azione, Drammatico, Fantascienza",
      "regia": "Denis Villeneuve",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/RM/5122",
@@ -15044,9 +15543,6 @@
       "12:00"
      ],
      "giorni": {
-      "2026-12-30": [
-       "12:00"
-      ],
       "2026-12-31": [
        "12:00"
       ],
@@ -15054,6 +15550,9 @@
        "12:00"
       ],
       "2027-01-03": [
+       "12:00"
+      ],
+      "2026-12-30": [
        "12:00"
       ]
      },
@@ -15255,14 +15754,14 @@
       ]
      },
      "versione": "",
-     "genere": "Musicale",
+     "genere": "Drammatico",
      "regia": "Jesse Eisenberg",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/RM/5122",
-     "scheda": "https://it.wikipedia.org/wiki/The_Debut_-_La_grande_occasione",
-     "interpreti": "Julianne Moore, Paul Giamatti e Halle Bailey",
-     "paese": "Stati Uniti",
+     "interpreti": "Julianne Moore, Paul Giamatti, Halle Bailey e Bernadette Peters",
+     "paese": "USA",
      "durata": 105,
-     "anno": 2026
+     "anno": 2026,
+     "scheda": "https://it.wikipedia.org/wiki/The_Debut_-_La_grande_occasione"
     },
     {
      "titolo": "Werwulf",
@@ -15401,7 +15900,8 @@
        "16:30",
        "18:30",
        "20:00",
-       "21:30"
+       "21:30",
+       "21:45"
       ],
       "2027-01-02": [
        "15:50",
@@ -15465,26 +15965,6 @@
      "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre"
     },
     {
-     "titolo": "Hexe - Il regno delle streghe",
-     "orari": [
-      "11:00"
-     ],
-     "giorni": {
-      "2026-12-30": [
-       "11:00"
-      ]
-     },
-     "versione": "",
-     "genere": "Animazione",
-     "regia": "Jason Hand e Fawn Veerasunthorn",
-     "biglietti": "https://frascati.politeama.it/film/107231",
-     "interpreti": "Mariasole Pollio, Claudia Pandolfi, Isabella Ferrari e Hailee Steinfeld",
-     "paese": "USA",
-     "durata": 103,
-     "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Hexe_-_Il_regno_delle_streghe"
-    },
-    {
      "titolo": "Jumanji: Open Word",
      "orari": [
       "11:00",
@@ -15501,6 +15981,7 @@
       ],
       "2027-01-01": [
        "15:30",
+       "17:25",
        "18:00"
       ],
       "2027-01-02": [
@@ -15577,6 +16058,7 @@
       "2027-01-01": [
        "18:00",
        "19:30",
+       "19:50",
        "22:10"
       ],
       "2027-01-02": [
@@ -15599,6 +16081,26 @@
      "paese": "Italia",
      "durata": 97,
      "scheda": "https://it.wikipedia.org/wiki/Salute%21_%28film%29"
+    },
+    {
+     "titolo": "Hexe - Il regno delle streghe",
+     "orari": [
+      "11:00"
+     ],
+     "giorni": {
+      "2026-12-30": [
+       "11:00"
+      ]
+     },
+     "versione": "",
+     "genere": "Animazione",
+     "regia": "Jason Hand e Fawn Veerasunthorn",
+     "biglietti": "https://frascati.politeama.it/film/107231",
+     "interpreti": "Mariasole Pollio, Claudia Pandolfi, Isabella Ferrari e Hailee Steinfeld",
+     "paese": "USA",
+     "durata": 103,
+     "anno": 2026,
+     "scheda": "https://it.wikipedia.org/wiki/Hexe_-_Il_regno_delle_streghe"
     }
    ],
    "auto": true,
@@ -15747,26 +16249,6 @@
      "anno": 2026,
      "paese": "USA",
      "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre"
-    },
-    {
-     "titolo": "Hexe - Il regno delle streghe",
-     "orari": [
-      "10:30"
-     ],
-     "giorni": {
-      "2026-12-30": [
-       "10:30"
-      ]
-     },
-     "versione": "",
-     "genere": "Animazione",
-     "regia": "Jason Hand e Josie Trinidad",
-     "biglietti": "https://genzano.cinemagenzano.it/film/112016",
-     "interpreti": "Hailee Steinfeld e Rashida Jones",
-     "anno": 2026,
-     "paese": "USA",
-     "durata": 103,
-     "scheda": "https://it.wikipedia.org/wiki/Hexe_-_Il_regno_delle_streghe"
     },
     {
      "titolo": "Jumanji: Open World",
@@ -15944,6 +16426,26 @@
      "paese": "Regno Unito, Stati Uniti",
      "anno": 2026,
      "durata": 120
+    },
+    {
+     "titolo": "Hexe - Il regno delle streghe",
+     "orari": [
+      "10:30"
+     ],
+     "giorni": {
+      "2026-12-30": [
+       "10:30"
+      ]
+     },
+     "versione": "",
+     "genere": "Animazione",
+     "regia": "Jason Hand e Josie Trinidad",
+     "biglietti": "https://genzano.cinemagenzano.it/film/112016",
+     "interpreti": "Hailee Steinfeld e Rashida Jones",
+     "anno": 2026,
+     "paese": "USA",
+     "durata": 103,
+     "scheda": "https://it.wikipedia.org/wiki/Hexe_-_Il_regno_delle_streghe"
     }
    ],
    "auto": true,
@@ -16075,10 +16577,10 @@
       "14:30"
      ],
      "giorni": {
-      "2026-12-30": [
+      "2026-12-31": [
        "14:30"
       ],
-      "2026-12-31": [
+      "2026-12-30": [
        "14:30"
       ]
      },
@@ -16356,10 +16858,10 @@
        "21:55"
       ]
      },
-     "versione": "Versione originale (solo ore 11:00)",
+     "versione": "",
      "genere": "Azione, Fantascienza",
      "regia": "Anthony Russo e Joe Russo",
-     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1007/HO00003467/70676",
+     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1007/HO00003467/70761",
      "interpreti": "Robert Downey Jr., Pedro Pascal e Chris Hemsworth",
      "anno": 2026,
      "paese": "USA",
@@ -16446,7 +16948,7 @@
      "versione": "",
      "genere": "Commedia",
      "regia": "Luca Miniero",
-     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1007/HO00003799/70700",
+     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1007/HO00003799/70701",
      "interpreti": "Claudio Bisio, Valentina Lodovini e Alessandro Siani",
      "anno": 2026,
      "paese": "Italia",
@@ -16505,51 +17007,12 @@
      "versione": "",
      "genere": "Azione, Drammatico, Fantascienza",
      "regia": "Denis Villeneuve",
-     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1007/HO00003598/70736",
+     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1007/HO00003598/70737",
      "interpreti": "Jason Momoa, Timothée Chalamet e Anya Taylor-Joy",
      "durata": 150,
      "anno": 2026,
      "paese": "USA",
      "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre"
-    },
-    {
-     "titolo": "Hexe - Il regno delle streghe",
-     "orari": [
-      "11:00"
-     ],
-     "giorni": {
-      "2026-12-30": [
-       "11:00"
-      ]
-     },
-     "versione": "",
-     "genere": "Animazione",
-     "regia": "Jason Hand e Josie Trinidad",
-     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1007/HO00003604/70760",
-     "interpreti": "Hailee Steinfeld e Rashida Jones",
-     "anno": 2026,
-     "paese": "USA",
-     "durata": 103,
-     "scheda": "https://it.wikipedia.org/wiki/Hexe_-_Il_regno_delle_streghe"
-    },
-    {
-     "titolo": "Il re dei re - La più grande storia mai raccontata",
-     "orari": [
-      "11:15"
-     ],
-     "giorni": {
-      "2026-12-30": [
-       "11:15"
-      ]
-     },
-     "versione": "",
-     "genere": "Animazione",
-     "regia": "Seong-ho Jang",
-     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1007/HO00003845/70745",
-     "interpreti": "Kenneth Branagh, Oscar Isaac e Uma Thurman",
-     "durata": 104,
-     "anno": 2025,
-     "paese": "Corea del sud"
     },
     {
      "titolo": "Jumanji: Open World",
@@ -16603,7 +17066,7 @@
      "versione": "",
      "genere": "Azione, Avventura, Commedia",
      "regia": "Jake Kasdan",
-     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1007/HO00003605/70715",
+     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1007/HO00003605/70725",
      "interpreti": "Dwayne Johnson, Karen Gillan e Jack Black",
      "durata": 126,
      "anno": 2026,
@@ -16736,32 +17199,12 @@
      "versione": "",
      "genere": "Commedia",
      "regia": "Riccardo Milani",
-     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1007/HO00003800/70724",
+     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1007/HO00003800/70677",
      "interpreti": "Antonio Albanese, Marina Confalone e Leo Gullotta",
      "anno": 2026,
      "paese": "Italia",
      "durata": 97,
      "scheda": "https://it.wikipedia.org/wiki/Salute%21_%28film%29"
-    },
-    {
-     "titolo": "Succederà questa notte",
-     "orari": [
-      "12:20"
-     ],
-     "giorni": {
-      "2026-12-30": [
-       "12:20"
-      ]
-     },
-     "versione": "",
-     "genere": "Drammatico",
-     "regia": "Nanni Moretti",
-     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1007/HO00003495/70688",
-     "interpreti": "Louis Garrel, Jasmine Trinca e Angela Finocchiaro",
-     "durata": 103,
-     "anno": 2026,
-     "paese": "Italia",
-     "scheda": "https://it.wikipedia.org/wiki/Succeder%C3%A0_questa_notte"
     },
     {
      "titolo": "Werwulf",
@@ -16815,6 +17258,65 @@
      "durata": 132,
      "anno": 2026,
      "interpreti": "Peyton Elizabeth Lee, Jacob Tremblay, Carey Mulligan e Mahershala Ali"
+    },
+    {
+     "titolo": "Hexe - Il regno delle streghe",
+     "orari": [
+      "11:00"
+     ],
+     "giorni": {
+      "2026-12-30": [
+       "11:00"
+      ]
+     },
+     "versione": "",
+     "genere": "Animazione",
+     "regia": "Jason Hand e Josie Trinidad",
+     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1007/HO00003604/70760",
+     "interpreti": "Hailee Steinfeld e Rashida Jones",
+     "anno": 2026,
+     "paese": "USA",
+     "durata": 103,
+     "scheda": "https://it.wikipedia.org/wiki/Hexe_-_Il_regno_delle_streghe"
+    },
+    {
+     "titolo": "Il re dei re - La più grande storia mai raccontata",
+     "orari": [
+      "11:15"
+     ],
+     "giorni": {
+      "2026-12-30": [
+       "11:15"
+      ]
+     },
+     "versione": "",
+     "genere": "Animazione",
+     "regia": "Seong-ho Jang",
+     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1007/HO00003845/70745",
+     "interpreti": "Kenneth Branagh, Oscar Isaac e Uma Thurman",
+     "durata": 104,
+     "anno": 2025,
+     "paese": "Corea del sud"
+    },
+    {
+     "titolo": "Succederà questa notte",
+     "orari": [
+      "12:20"
+     ],
+     "giorni": {
+      "2026-12-30": [
+       "12:20"
+      ]
+     },
+     "versione": "",
+     "genere": "Drammatico",
+     "regia": "Nanni Moretti",
+     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1007/HO00003495/70688",
+     "interpreti": "Louis Garrel, Jasmine Trinca e Angela Finocchiaro",
+     "durata": 103,
+     "anno": 2026,
+     "paese": "Italia",
+     "scheda": "https://it.wikipedia.org/wiki/Succeder%C3%A0_questa_notte"
     }
    ],
    "auto": true,

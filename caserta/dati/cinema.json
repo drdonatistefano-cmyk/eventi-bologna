@@ -393,10 +393,6 @@
       "14:10"
      ],
      "giorni": {
-      "2026-12-30": [
-       "11:20",
-       "14:10"
-      ],
       "2026-12-31": [
        "11:20",
        "14:20"
@@ -411,6 +407,10 @@
       "2027-01-03": [
        "10:40",
        "13:40"
+      ],
+      "2026-12-30": [
+       "11:20",
+       "14:10"
       ]
      },
      "versione": "",
@@ -422,27 +422,6 @@
      "scheda": "https://it.wikipedia.org/wiki/Hexe_-_Il_regno_delle_streghe",
      "paese": "USA",
      "durata": 103
-    },
-    {
-     "titolo": "Il re dei re - La più grande storia mai raccontata",
-     "orari": [
-      "10:40",
-      "13:50"
-     ],
-     "giorni": {
-      "2026-12-30": [
-       "10:40",
-       "13:50"
-      ]
-     },
-     "versione": "",
-     "genere": "Animazione, Ragazzi",
-     "regia": "Seong-ho Jang",
-     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/CE/5286",
-     "interpreti": "Kenneth Branagh, Oscar Isaac e Uma Thurman",
-     "durata": 104,
-     "anno": 2025,
-     "paese": "Corea del sud"
     },
     {
      "titolo": "Jumanji: Open World",
@@ -498,7 +477,7 @@
      "durata": 126,
      "anno": 2026,
      "scheda": "https://it.wikipedia.org/wiki/Jumanji%3A_Open_World",
-     "paese": "USA"
+     "paese": "Stati Uniti"
     },
     {
      "titolo": "King",
@@ -506,10 +485,10 @@
       "10:50"
      ],
      "giorni": {
-      "2026-12-30": [
+      "2026-12-31": [
        "10:50"
       ],
-      "2026-12-31": [
+      "2026-12-30": [
        "10:50"
       ]
      },
@@ -673,6 +652,27 @@
      "paese": "Regno Unito, Stati Uniti",
      "anno": 2026,
      "durata": 120
+    },
+    {
+     "titolo": "Il re dei re - La più grande storia mai raccontata",
+     "orari": [
+      "10:40",
+      "13:50"
+     ],
+     "giorni": {
+      "2026-12-30": [
+       "10:40",
+       "13:50"
+      ]
+     },
+     "versione": "",
+     "genere": "Animazione, Ragazzi",
+     "regia": "Seong-ho Jang",
+     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/CE/5286",
+     "interpreti": "Kenneth Branagh, Oscar Isaac e Uma Thurman",
+     "durata": 104,
+     "anno": 2025,
+     "paese": "Corea del sud"
     }
    ],
    "auto": true,
@@ -694,36 +694,6 @@
    "fonte": "https://movieplayer.it/cinema/ariston_307/",
    "mymovies": "https://www.mymovies.it/cinema/caserta/mondragone/20079/",
    "film": [
-    {
-     "titolo": "Angry Birds 3 - Terremoto in famiglia",
-     "orari": [
-      "18:30"
-     ],
-     "giorni": {
-      "2026-12-30": [
-       "18:30"
-      ],
-      "2026-12-31": [
-       "18:30"
-      ],
-      "2027-01-01": [
-       "18:30"
-      ],
-      "2027-01-02": [
-       "18:30"
-      ],
-      "2027-01-03": [
-       "18:30"
-      ]
-     },
-     "versione": "",
-     "genere": "Commedia",
-     "regia": "John Rice",
-     "biglietti": "https://cinemamondragone.it/",
-     "scheda": "https://it.wikipedia.org/wiki/Angry_Birds_3_-_Terremoto_in_famiglia",
-     "paese": "Stati Uniti",
-     "anno": 2026
-    },
     {
      "titolo": "Avengers: Doomsday",
      "orari": [
@@ -747,27 +717,33 @@
     {
      "titolo": "Bentornati al Sud",
      "orari": [
+      "17:30",
       "19:30",
       "21:30"
      ],
      "giorni": {
       "2026-12-30": [
+       "17:30",
        "19:30",
        "21:30"
       ],
       "2026-12-31": [
+       "17:30",
        "19:30",
        "21:30"
       ],
       "2027-01-01": [
+       "17:30",
        "19:30",
        "21:30"
       ],
       "2027-01-02": [
+       "17:30",
        "19:30",
        "21:30"
       ],
       "2027-01-03": [
+       "17:30",
        "19:30",
        "21:30"
       ]
@@ -783,25 +759,63 @@
      "durata": 90
     },
     {
-     "titolo": "Rocky sono io",
+     "titolo": "Jumanji: Open World",
      "orari": [
-      "20:30"
+      "17:00"
      ],
      "giorni": {
       "2026-12-30": [
-       "20:30"
+       "17:00"
       ],
       "2026-12-31": [
-       "20:30"
+       "17:00"
       ],
       "2027-01-01": [
-       "20:30"
+       "17:00"
       ],
       "2027-01-02": [
-       "20:30"
+       "17:00"
       ],
       "2027-01-03": [
-       "20:30"
+       "17:00"
+      ]
+     },
+     "versione": "",
+     "genere": "Avventura, Commedia",
+     "regia": "Jake Kasdan",
+     "biglietti": "https://cinemamondragone.it/",
+     "scheda": "https://it.wikipedia.org/wiki/Jumanji%3A_Open_World",
+     "interpreti": "Jack Black e Kevin Hart",
+     "paese": "Stati Uniti",
+     "durata": 121,
+     "anno": 2026
+    },
+    {
+     "titolo": "Rocky sono io",
+     "orari": [
+      "20:30",
+      "21:00"
+     ],
+     "giorni": {
+      "2026-12-30": [
+       "20:30",
+       "21:00"
+      ],
+      "2026-12-31": [
+       "20:30",
+       "21:00"
+      ],
+      "2027-01-01": [
+       "20:30",
+       "21:00"
+      ],
+      "2027-01-02": [
+       "20:30",
+       "21:00"
+      ],
+      "2027-01-03": [
+       "20:30",
+       "21:00"
       ]
      },
      "versione": "",
@@ -844,6 +858,36 @@
      "interpreti": "Antonio Albanese, Marina Confalone e Leo Gullotta",
      "paese": "Italia",
      "durata": 97,
+     "anno": 2026
+    },
+    {
+     "titolo": "Angry Birds 3 - Terremoto in famiglia",
+     "orari": [
+      "18:30"
+     ],
+     "giorni": {
+      "2026-12-30": [
+       "18:30"
+      ],
+      "2026-12-31": [
+       "18:30"
+      ],
+      "2027-01-01": [
+       "18:30"
+      ],
+      "2027-01-02": [
+       "18:30"
+      ],
+      "2027-01-03": [
+       "18:30"
+      ]
+     },
+     "versione": "",
+     "genere": "Commedia",
+     "regia": "John Rice",
+     "biglietti": "https://cinemamondragone.it/",
+     "scheda": "https://it.wikipedia.org/wiki/Angry_Birds_3_-_Terremoto_in_famiglia",
+     "paese": "Stati Uniti",
      "anno": 2026
     }
    ],
