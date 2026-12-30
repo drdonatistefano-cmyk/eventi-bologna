@@ -26,20 +26,20 @@ for n, a in {"Aosta": "ad Aosta", "Bologna": "a Bologna", "L'Aquila": "a L'Aquil
 MISURA = """()=>{const h=document.getElementById('titoloH'),r=h.getBoundingClientRect();
  const t=(e)=>{const q=e.getBoundingClientRect();return q.width&&q.height&&!(q.right<=r.left+.5||q.left>=r.right-.5||q.bottom<=r.top+.5||q.top>=r.bottom-.5)};
  return {testo:h.textContent,n:document.querySelectorAll('h1').length,alto:r.height,vede:r.width>50&&r.left>=0&&r.right<=innerWidth&&h.scrollWidth<=h.clientWidth+1,
-  sopra:[...document.querySelectorAll('header .marchio,header .cittab,header .guide a,header .sezioni button,header .tempo,header .filtri,header .pmRiga')].filter(t).map(e=>e.className||e.id),
+  sopra:[...document.querySelectorAll('header .marchio,header .cittab,header .guide a,header .sezioni button,header .tempo,header .filtri,header .pmRiga>*')].filter(t).map(e=>e.className||e.id),
   citta:document.getElementById('cittab').textContent,largo:document.documentElement.scrollWidth>innerWidth}}"""
 from playwright.sync_api import sync_playwright
 srv, url = servi(R)
 try:
     with sync_playwright() as p:
         b = p.chromium.launch(channel="chrome") if os.path.exists("/usr/bin/google-chrome") else p.chromium.launch()
-        for vp in ((360, 740), (390, 844), (768, 1024), (1024, 768), (1440, 900)):
+        for vp in ((360, 740), (390, 844), (768, 1024), (1024, 768), (1440, 900), (1440, 760), (1100, 700)):
             for via in ("", "?citta=bo", "aosta/", "barletta-andria-trani/", "verbano-cusio-ossola/"):
                 if via.endswith("/") and not os.path.isdir(os.path.join(R, via)): continue
                 g = b.new_page(viewport={"width": vp[0], "height": vp[1]}); errori = []
                 g.on("pageerror", lambda e: errori.append(str(e)))
                 g.goto(url.rstrip("/") + "/" + via); g.wait_for_selector("#vista article", timeout=30000); g.wait_for_timeout(500)
-                m = g.evaluate(MISURA); dove = f"{vp[0]} px /{via}"
+                m = g.evaluate(MISURA); dove = f"{vp[0]}×{vp[1]} /{via}"
                 if m["testo"] != f"Concerti, teatro, mostre e cinema {PS.in_citta(m['citta'].replace(' ▾', ''))}": no(f"{dove}: {m}")
                 if m["n"] != 1 or not m["vede"] or m["sopra"] or m["largo"] or errori: no(f"{dove}: {m} {errori}")
                 if vp[0] < 700:
@@ -49,7 +49,7 @@ try:
                     if g.evaluate("()=>document.getElementById('titoloH').getBoundingClientRect().bottom") > 1: no(f"{dove}: scorrendo il titolo resta")
                 if os.environ.get("FOTO"): 
                     g.reload(); g.wait_for_selector("#vista article"); g.wait_for_timeout(1500)
-                    g.screenshot(path=os.path.join(os.environ["FOTO"], f"{vp[0]}-{re.sub('[^a-z]', '', via) or 'home'}.png"))
+                    g.screenshot(path=os.path.join(os.environ["FOTO"], f"{vp[0]}x{vp[1]}-{re.sub('[^a-z]', '', via) or 'home'}.png"))
                 g.close()
         b.close()
 finally:
