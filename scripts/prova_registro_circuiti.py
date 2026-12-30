@@ -27,7 +27,7 @@ aperte = [r["regione"] for r in reg if r["stato"] in K.APERTI]
 if len(aperte) > TETTO_APERTE: D.append(f"{len(aperte)} regioni aperte, il tetto è {TETTO_APERTE}: {aperte}")
 finto = {"circuiti": {"regioni": [dict(regione="A", nome="a", stato="letto"), dict(regione="B", nome="b", stato="letto"), dict(regione="C", nome="c", stato="da fare")]}}
 if [c["caduto"] for c in K.circuiti(finto, lambda r: 0 if r["regione"] == "A" else 7)] != [True, False, False]: D.append("il circuito caduto a zero non si vede")
-zero = [{"sul_sito": 0, "secondi": 2, "esito": "ok"}] * 3   # 28/12/2026: come li scrive resa_fonti.aggiorna
+zero = [{"data": f"2026-12-0{g}", "sul_sito": 0, "secondi": 2, "esito": "ok"} for g in (1, 4, 8)]   # 28/12/2026: come li scrive resa_fonti.aggiorna
 if F.in_pausa({"bl": {"Circuito": zero, "Teatro": zero}}, {"Circuito"}) != {"bl": ["Teatro"]}: D.append("un circuito finisce in pausa")
 for x in D: print("FALLITA", x)
 print("prova_registro_circuiti:", "riuscita" if not D else f"{len(D)} problemi", f"· regioni aperte {len(aperte)} su {len(reg)}")
