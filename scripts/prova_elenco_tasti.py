@@ -42,7 +42,7 @@ def main():
     try:
         with sync_playwright() as p:
             b = p.chromium.launch()
-            for nome, vp, mob in (("telefono", (390, 844), True), ("telefono stretto", (360, 740), True), ("computer", (1440, 900), False)):
+            for nome, vp, mob in (("telefono", (390, 844), True), ("telefono stretto", (360, 740), True), ("iPad mini", (744, 1133), True), ("iPad", (768, 1024), True), ("iPad largo", (820, 1180), True), ("computer", (1440, 900), False)):
                 pg = b.new_page(viewport={"width": vp[0], "height": vp[1]}, is_mobile=mob, has_touch=mob)
                 err = []; pg.on("pageerror", lambda e: err.append(str(e)))
                 n = 0

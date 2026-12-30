@@ -48,6 +48,13 @@ def testa(c):
         '<meta name="apple-mobile-web-app-title" content="Events">'])
 
 
+def in_citta(n):
+    """30/12/2026: «a Bologna», «ad Aosta», «nel Sud Sardegna», «in tutta Italia» per il titolo della pagina (come inCitta nel modello)"""
+    if n == "Italia": return "in tutta Italia"
+    if n.startswith(("Verbano", "Sud Sardegna")): return "nel " + n
+    return ("ad " if n.startswith("A") else "a ") + n
+
+
 def snella(s):
     """8/12/2026 (Stefano: «velocizza il sito»): la pagina che arriva al telefono senza commenti e senza rientri.
     I commenti (le note del perché di ogni scelta) restano nel modello scorri/index.html; nella pagina pubblicata erano
@@ -82,6 +89,9 @@ def pagina(modello, c, cartella, accesa, elenco):
     t = testa(c)
     s = s.replace('<meta name="theme-color" content="#f6efe4">', '<meta name="theme-color" content="#f6efe4">\n' + t
                   + ("" if accesa else '\n<meta name="robots" content="noindex">'), 1)
+    h1 = "Concerti, teatro, mostre e cinema a Bologna</h1>"
+    if s.count(h1) != 1: raise SystemExit("pagine_scorri: nel modello manca il titolo H1")
+    s = s.replace(h1, f"Concerti, teatro, mostre e cinema {in_citta(nome)}</h1>")
     # indirizzi dalla radice del sito (il modello sta in /scorri/ e usa ../)
     s = s.replace('"../', '"/').replace("'../", "'/").replace('fetch("guide_vicine.json")', 'fetch("/scorri/guide_vicine.json")')
     s = s.replace('href="../"', 'href="/"')
