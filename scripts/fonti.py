@@ -235,7 +235,7 @@ def registro(m, voci):
     regioni = {}
     for k in CC.TUTTE: regioni.setdefault(CC.regione(k) or "Altro", []).append(k)
     ind = ["# Registro delle fonti di Events", "",
-           "Lo scrive da solo `python3 scripts/fonti.py --md` dopo ogni lettura automatica (lunedì e giovedì): non si corregge a mano. Si cambiano "
+           "Lo scrive da solo `python3 scripts/fonti.py --md` dopo ogni lettura automatica (ogni giorno): non si corregge a mano. Si cambiano "
            "`dati/locali_sito.json` (letture automatiche), `dati/stagioni_lette.txt` (stagioni lette in chat, da rifare a ottobre) e `dati/fonti.json` (pagine sorvegliate).", "",
            "Stati: " + " · ".join(STATI.values()) + ". In pausa = 0 spettacoli per tre giri di fila: si rilegge da sola nella prima settimana del mese.", "",
            "| Regione | Province | Fonti | Danno spettacoli | Lette in chat | Vuote | In pausa | Errori o da rileggere | Ferme |", "|---|---|---|---|---|---|---|---|---|"]

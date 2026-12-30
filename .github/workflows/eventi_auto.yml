@@ -1,4 +1,6 @@
 name: Eventi e mostre automatici
+# 30/12/2026: un giro di prova o di alcune città ha un titolo suo, così non vale come «giro di oggi già fatto»
+run-name: ${{ (inputs.citta || inputs.prova) && 'Parziale (prova o alcune città)' || 'Eventi e mostre automatici' }}
 # 7/12/2026 18:28 (Stefano: «non puoi impiegare 3 ore e 22 a fare una cosa … ho bisogno di operazioni veloci»): le città si
 # leggono IN PARALLELO, una macchina per città (prima una dopo l'altra: circa 80 minuti con 12 città). Il tempo totale è
 # quello della città più lenta. Un ultimo lavoro raccoglie i file di tutte, unisce le memorie in comune (generi, Visit
@@ -7,7 +9,7 @@ name: Eventi e mostre automatici
 # claude/events-fonti-*, quelle di dati/prova_auto.txt (il salvataggio va sul ramo, mai su main).
 on:
   schedule:
-    - cron: "41 4 * * 1,4"   # lunedì e giovedì alle 5:41 ora italiana (inverno)
+    - cron: "41 4 * * *"   # 30/12/2026 (Stefano «Sì»): ogni giorno alle 5:41 ora italiana (inverno); prima lunedì e giovedì
   workflow_dispatch:
     inputs:
       prova:
@@ -34,6 +36,7 @@ jobs:
     timeout-minutes: 5
     outputs:
       citta: ${{ steps.c.outputs.citta }}
+      fatto: ${{ steps.g.outputs.fatto }}
     steps:
       - uses: actions/checkout@v4
         with: { sparse-checkout: dati }
@@ -47,9 +50,21 @@ jobs:
           else L=$(python3 -c "import json;print(' '.join(json.load(open('dati/citta_attive.json'))['attive']))"); fi
           # solo sigle di due lettere (una riga di commento o un orario non diventano «città»)
           echo "citta=$(python3 -c "import json,re,sys;print(json.dumps([x for x in sys.argv[1].split() if re.fullmatch(r'[a-z]{2}',x)]))" "$L")" >> "$GITHUB_OUTPUT"
+      # 30/12/2026: l'orario di GitHub parte con ore di ritardo e la riserva fa prima il giro; senza questo passo, col giro di
+      # ogni giorno, i siti delle fonti si leggerebbero due volte al giorno. Nel dubbio (GitHub non risponde) il giro si fa.
+      - id: g
+        if: ${{ github.event_name == 'schedule' }}
+        env: { GH_TOKEN: "${{ github.token }}" }
+        run: |
+          OGGI=$(TZ=Europe/Rome date +%F)
+          N=$(gh run list -R "$GITHUB_REPOSITORY" --workflow eventi_auto.yml --branch main --status success --limit 20 --json createdAt,displayTitle \
+            | python3 -c "import json,sys,datetime as d,zoneinfo as z;r=z.ZoneInfo('Europe/Rome');print(sum(not x['displayTitle'].startswith('Parziale') and d.datetime.fromisoformat(x['createdAt'].replace('Z','+00:00')).astimezone(r).date().isoformat()==sys.argv[1] for x in json.load(sys.stdin)))" "$OGGI" || echo 0)
+          if [ "${N:-0}" -gt 0 ]; then echo "fatto=si" >> "$GITHUB_OUTPUT"; echo "giro di oggi già riuscito: non si ripete"; fi
   # 17/12/2026 (Stefano: «rifai una ricerca su tutta Italia… gli aggiornamenti settimanali recepiscano le nuove fonti»): le
   # pagine nazionali di arte.it dei prossimi 90 giorni, una volta sola per giro; ogni provincia prende le sue (arte()).
   aperture:
+    needs: elenco
+    if: ${{ needs.elenco.outputs.fatto != 'si' }}
     runs-on: ubuntu-latest
     timeout-minutes: 15
     steps:
@@ -80,7 +95,7 @@ jobs:
   leggi:
     needs: [elenco, aperture]
     # le province si leggono anche se il passo «aperture» non riesce (restano le pagine della provincia)
-    if: ${{ !cancelled() && needs.elenco.result == 'success' }}
+    if: ${{ !cancelled() && needs.elenco.result == 'success' && needs.elenco.outputs.fatto != 'si' }}
     runs-on: ubuntu-latest
     timeout-minutes: 60
     strategy:
@@ -138,7 +153,7 @@ jobs:
           retention-days: 2
   salva:
     needs: [elenco, leggi]
-    if: ${{ always() && !inputs.prova && needs.elenco.result == 'success' }}
+    if: ${{ always() && !inputs.prova && needs.elenco.result == 'success' && needs.elenco.outputs.fatto != 'si' }}
     runs-on: ubuntu-latest
     timeout-minutes: 15
     steps:

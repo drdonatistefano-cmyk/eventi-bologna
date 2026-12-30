@@ -180,8 +180,8 @@ def copie_diverse(copie):
     return [g for g, c in lette.items() if c != comune]
 
 
-# 29/11/2026 (proposta da approvare): i giri di Events sono il lunedì e il giovedì → fino a 4 giorni è normale.
-EV_VERDE, EV_GRAVE = 4, 6
+# 30/12/2026 (Stefano «Sì»): il giro di Events è di ogni giorno → 2 giorni è normale (un ritardo di GitHub), oltre 4 è grave.
+EV_VERDE, EV_GRAVE = 2, 4
 
 
 def eta_aggiornamento(eta):

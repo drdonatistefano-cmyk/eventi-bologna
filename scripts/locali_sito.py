@@ -1447,7 +1447,8 @@ def config(citta, tutte=False):
         _dec = _VL.carica()
         conf = [c for c in conf if not _VL.in_quarantena(c.get("url"), citta, _dec)]
     except ImportError: pass   # muto: senza il modulo la quarantena non c'è
-    if datetime.date.today().day <= 7: return conf
+    # 30/12/2026: col giro di ogni giorno la rilettura di tutte resta due volte (lunedì e giovedì), come prima, non sette
+    if datetime.date.today().day <= 7 and datetime.date.today().weekday() in (0, 3): return conf
     try: pausa = set(json.load(open(os.path.join(r, "dati", "fonti_in_pausa.json"))).get(citta, []))
     except Exception: pausa = set()
     # 26/12/2026: il Teatro Sette, passato da «elenco» a «modello» con lo stesso nome, restava in pausa coi vecchi zeri e non si leggeva

@@ -2,7 +2,8 @@ name: Riserva eventi e cinema
 # 20/11/2026, richiesta di Stefano: «verifica bene che eventi e cinema siano sempre aggiornati».
 # I giri programmati di GitHub a volte partono tardi o saltano. Questo flusso controlla due volte al giorno:
 #  - cinema: se le pagine di una città non hanno gli orari di oggi, rilancia cinema.yml;
-#  - eventi, incontri, serate, sport (lunedì e giovedì): se il giro dell'ultimo lunedì/giovedì
+#  - eventi (ogni giorno dal 30/12/2026): se il giro di oggi non è riuscito, lo rilancia;
+#  - incontri e serate (lunedì e giovedì): se il giro dell'ultimo lunedì/giovedì
 #    non è riuscito, lo rilancia (anche il martedì e il venerdì, per recuperare).
 # Non legge siti e non modifica i dati: lancia solo i flussi che li aggiornano.
 # 17/12/2026 (Stefano: «a Roma non vedo la mostra… com'è possibile?»): gli orari di GitHub su questo repository partono
@@ -51,7 +52,7 @@ jobs:
               return subprocess.run(["gh", *a, "-R", repo], capture_output=True, text=True)
 
           def runs(wf, n=10):
-              r = gh("run", "list", "--workflow", wf, "--limit", str(n), "--json", "status,conclusion,createdAt,event")
+              r = gh("run", "list", "--workflow", wf, "--limit", str(n), "--json", "status,conclusion,createdAt,event,displayTitle")
               try:
                   return json.loads(r.stdout or "[]")
               except Exception:
@@ -92,21 +93,25 @@ jobs:
           else:
               print("cinema: aggiornato a oggi" if not vecchie else "cinema: troppo presto per rilanciare")
 
-          # Flussi del lunedì e giovedì: dall'ultimo lunedì/giovedì ci dev'essere un giro riuscito
-          d = ora.date()
-          while d.isoweekday() not in (1, 4):
-              d -= datetime.timedelta(days=1)
-          giorni = (ora.date() - d).days
-          inizio = datetime.datetime.combine(d, datetime.time(0, 0), rome)
-          # 17/12/2026: dalle 7 (il giro è alle 5:41 e dura meno di un'ora), non più dalle 9
-          if giorni <= 1 and not (giorni == 0 and ora.hour < 7):
-              for wf in ["eventi_auto.yml", "incontri.yml", "serate.yml"]:
-                  ok = [x for x in runs(wf, 15) if x["conclusion"] == "success"
-                        and datetime.datetime.fromisoformat(x["createdAt"].replace("Z", "+00:00")) >= inizio]
-                  if ok:
-                      print(f"{wf}: giro riuscito dal {d}")
-                  else:
-                      lancia(wf, f"nessun giro riuscito dal {d}")
-          else:
-              print(f"flussi del lunedì/giovedì: niente da controllare oggi (ultimo giorno previsto {d})")
+          # Il giro degli eventi è di ogni giorno (30/12/2026, Stefano «Sì»); incontri e serate di lunedì e giovedì, da
+          # recuperare anche il giorno dopo. 17/12/2026: dalle 7 (il giro è alle 5:41 e dura meno di un'ora), non più dalle 9
+          def controlla(wf, previsti, recupero):
+              d = ora.date()
+              while d.isoweekday() not in previsti:
+                  d -= datetime.timedelta(days=1)
+              giorni = (ora.date() - d).days
+              if giorni > recupero or (giorni == 0 and ora.hour < 7):
+                  print(f"{wf}: niente da controllare adesso (ultimo giorno previsto {d})")
+                  return
+              inizio = datetime.datetime.combine(d, datetime.time(0, 0), rome)
+              ok = [x for x in runs(wf, 15) if x["conclusion"] == "success" and not x.get("displayTitle", "").startswith("Parziale")
+                    and datetime.datetime.fromisoformat(x["createdAt"].replace("Z", "+00:00")) >= inizio]
+              if ok:
+                  print(f"{wf}: giro riuscito dal {d}")
+              else:
+                  lancia(wf, f"nessun giro riuscito dal {d}")
+
+          controlla("eventi_auto.yml", range(1, 8), 0)
+          for wf in ["incontri.yml", "serate.yml"]:
+              controlla(wf, (1, 4), 1)
           PY

@@ -4,7 +4,7 @@ Stefano 9/12/2026: «fai una bella verifica molto accurata che tutti i luoghi di
 con le affiliazioni che abbiamo fatto». Il controllo incrociato ha trovato 75 spettacoli in vendita su TicketOne con un
 altro link o senza link (Brignano, Ruffini, Frassica, Salemme, Recalcati, Saviano a Bologna; Harry Potter a Firenze…): erano
 entrati in guida dopo il giro della domenica (cartelloni.py), l'unico che abbinava i gruppi TicketOne. Ora ogni giro che
-aggiunge spettacoli (eventi_auto.py, lunedì e giovedì) rilegge l'ultimo elenco TicketOne della città (ramo «cartelloni»,
+aggiunge spettacoli (eventi_auto.py, ogni giorno) rilegge l'ultimo elenco TicketOne della città (ramo «cartelloni»,
 <sigla>/ticketone.json) e lancia lo stesso abbinamento (ticketone_abbina.py, senza aggiungere spettacoli nuovi).
 
 Uso: import ticketone_ponte as T; n = T.applica(eventi, sigla, nome_capoluogo)   → quanti link cambiati
