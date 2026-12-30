@@ -106,7 +106,9 @@ TARA = {"conto": None, "per": 1.0}
 def tara(b):
     c = b.new_context(); pg = c.new_page(); pg.goto("about:blank")
     TARA["conto"] = round(min(pg.evaluate(CONTO) for _ in range(12)), 1); c.close()
-    TARA["per"] = min(2.0, max(0.5, CONTO_MS / TARA["conto"])) if CONTO_MS else 1.0
+    # radice quadrata: il blocco conta solo ciò che passa i 50 ms e scende più in fretta del rallentamento; in proporzione piena una macchina
+    # da 26 ms dava 74 a Dinners contro 143-146 di quelle da 17-20 (30/12): correggeva troppo e nascondeva
+    TARA["per"] = min(1.5, max(0.65, (CONTO_MS / TARA["conto"]) ** .5)) if CONTO_MS else 1.0
     print(f"  macchina: conto {TARA['conto']} ms, rallentamento {4 * TARA['per']:.1f} volte")
 
 
