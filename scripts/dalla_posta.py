@@ -123,9 +123,15 @@ def applica_mostre(ms, out="mostre.js", f=FILE):
         if a.get("cartella", "bologna") != cart or not isinstance(n, dict):
             continue
         pt = _parole(n.get("titolo"))
-        if not any(isinstance(m, dict) and (m.get("sede") or "").lower() == (n.get("sede") or "").lower()
-                   and pt & _parole(m.get("titolo")) for m in ms):
+        gia = [m for m in ms if isinstance(m, dict) and (m.get("sede") or "").lower() == (n.get("sede") or "").lower()
+               and pt & _parole(m.get("titolo"))]
+        if not gia:
             ms.append(dict(n))
+        # 30/12/2026 (Antonacci Lapiccirella: orari e link ufficiale): la mostra c'è già → vale ciò che scrive la sede, ma
+        # solo se il titolo è proprio lo stesso (una parola in comune non basta per riscrivere una scheda)
+        for m in gia:
+            if pt == _parole(m.get("titolo")):
+                m.update({k: v for k, v in n.items() if v and k != "id"})
     return ms
 
 

@@ -61,6 +61,11 @@ with tempfile.TemporaryDirectory() as d:
     D.applica_mostre(ms, os.path.join(D.CASA, "varese", "mostre.js"), f)
     D.applica_mostre(ms, os.path.join(D.CASA, "varese", "mostre.js"), f)
     ok(len(ms) == 1 and ms[0]["titolo"] == "Presepi in mostra", "mostra dalla posta aggiunta una volta sola")
+    ms3 = [{"id": "m1", "titolo": "Presepi in mostra", "sede": "Chiesa di Sant'Alessandro", "orari": "", "fine": "2026-12-20"},
+           {"id": "m2", "titolo": "Presepi dal mondo", "sede": "Chiesa di Sant'Alessandro", "orari": "", "fine": "2026-12-20"}]
+    D.applica_mostre(ms3, os.path.join(D.CASA, "varese", "mostre.js"), f)
+    ok(len(ms3) == 2 and ms3[0]["id"] == "m1" and ms3[0]["fine"] == ms[0]["fine"], "mostra già in guida: prende i dati mandati dalla sede e tiene l'id")
+    ok(ms3[1]["fine"] == "2026-12-20", "una mostra con un altro titolo nella stessa sede non si tocca")
     D.applica_mostre(ms2 := [], os.path.join(D.CASA, "milano", "mostre.js"), f)
     ok(ms2 == [], "la mostra di Varese non entra a Milano")
 ok("applica_mostre" in open(os.path.join(QUI, "aggiorna.py"), encoding="utf-8").read(), "aggiorna.py applica le mostre dalla posta")
