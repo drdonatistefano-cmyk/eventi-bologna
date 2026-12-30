@@ -43,6 +43,9 @@ try:
                 if m["testo"] != f"Concerti, teatro, mostre e cinema {PS.in_citta(m['citta'].replace(' ▾', ''))}": no(f"{dove}: {m}")
                 if m["n"] != 1 or not m["vede"] or m["sopra"] or m["largo"] or errori: no(f"{dove}: {m} {errori}")
                 if vp[0] < 700:
+                    # la testata non deve crescere: una riga in meno nella vista «Elenco» (30/12/2026, prova con Safari)
+                    alta, tetto = g.evaluate("()=>document.querySelector('header').offsetHeight"), {360: 340, 390: 356}[vp[0]]
+                    if not via and alta > tetto: no(f"{dove}: testata alta {alta} px, al massimo {tetto}")
                     g.mouse.move(vp[0] / 2, vp[1] * .7)
                     for _ in range(5): g.mouse.wheel(0, 150); g.wait_for_timeout(120)
                     g.wait_for_timeout(600)
