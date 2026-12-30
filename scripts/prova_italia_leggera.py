@@ -18,6 +18,13 @@ DIFF = ("italia/eventi-resto.js", "italia/cinema.js", "italia/visite.js", "itali
 D = []
 
 
+def di_notte():
+    import datetime, re, zoneinfo
+    ora = datetime.datetime.now(zoneinfo.ZoneInfo("Europe/Rome"))
+    m = re.search(r'"aggiornato":"([0-9-]+)"', open(os.path.join(R, "italia", "conteggi.js"), encoding="utf-8").read(300))
+    return ora.hour < 6 and bool(m) and m.group(1) == str(ora.date() - datetime.timedelta(days=1))
+
+
 def porta_libera():
     s = socket.socket(); s.bind(("127.0.0.1", 0)); p = s.getsockname()[1]; s.close(); return p
 
@@ -62,6 +69,9 @@ def main():
             for q in periodi:
                 for sez in ("s", "k", "v", "c", "m", "p", "i"):
                     if prima[q].get(sez) != dopo[q].get(sez):
+                        # 30/12/2026 (Cobra): i film del giorno si ricontano ogni notte verso le 3:45 (versioni.yml): da mezzanotte alle 6
+                        # il numero del cinema è ancora quello di ieri. Di giorno resta un errore.
+                        if sez == "c" and di_notte(): print(f"  cinema, {q}: numeri di ieri, si rifanno stanotte"); continue
                         D.append(f"periodo {q}, {sez}: dai conteggi {prima[q].get(sez)}, con tutti i dati {dopo[q].get(sez)}")
             # 3. ogni file arriva quando serve
             for clic, file in (("Cinema", "italia/cinema.js"), ("Visite guidate", "italia/visite.js"), ("Clubs", "italia/serate.js"),

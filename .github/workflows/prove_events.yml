@@ -15,8 +15,12 @@ permissions:
 concurrency:
   group: prove-events-${{ github.ref }}
   cancel-in-progress: true
+# 29/12/2026 (Stefano 23:16, «continuano ad arrivarmi una marea di email … lavori falliti»): su un ramo di lavoro una prova che cade è un
+# risultato per la chat, non un guasto: il giro non finisce rosso (GitHub scriverebbe a Stefano a ogni tentativo), il gruppo caduto resta
+# rosso dentro il giro. La chat guarda i gruppi, non il giro: gh run view NUMERO --json jobs. Su main niente cambia.
 jobs:
   prove:
+    continue-on-error: ${{ startsWith(github.ref, 'refs/heads/claude/') }}
     runs-on: ubuntu-latest
     timeout-minutes: 90
     strategy:
@@ -42,6 +46,7 @@ jobs:
           path: esito-${{ matrix.gruppo }}.json
           if-no-files-found: ignore
   giro:   # il giro completo della guida come lo farebbe una persona (prova_scorri_giro.py), diviso in quattro
+    continue-on-error: ${{ startsWith(github.ref, 'refs/heads/claude/') }}
     runs-on: ubuntu-latest
     timeout-minutes: 100
     strategy:
@@ -65,6 +70,7 @@ jobs:
           path: esito-giro-${{ strategy.job-index }}.json
           if-no-files-found: ignore
   safari:   # la modalità «Elenco» col motore di Safari (29/12/2026)
+    continue-on-error: ${{ startsWith(github.ref, 'refs/heads/claude/') }}
     runs-on: ubuntu-latest
     timeout-minutes: 40
     steps:

@@ -1,6 +1,6 @@
 {
- "aggiornato": "2026-12-29",
- "giorno_orari": "2026-12-29",
+ "aggiornato": "2026-12-30",
+ "giorno_orari": "2026-12-30",
  "sale": [
   {
    "id": "c001",
@@ -51,12 +51,6 @@
       "21:30"
      ],
      "giorni": {
-      "2026-12-29": [
-       "17:30",
-       "18:00",
-       "21:00",
-       "21:30"
-      ],
       "2026-12-30": [
        "17:30",
        "18:00",
@@ -91,7 +85,7 @@
      "interpreti": "Robert Downey Jr., Pedro Pascal e Chris Hemsworth",
      "anno": 2026,
      "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday",
-     "paese": "USA",
+     "paese": "Stati Uniti",
      "durata": 150
     },
     {
@@ -103,12 +97,6 @@
       "22:20"
      ],
      "giorni": {
-      "2026-12-29": [
-       "17:10",
-       "19:45",
-       "21:00",
-       "22:20"
-      ],
       "2026-12-30": [
        "17:10",
        "19:45",
@@ -148,7 +136,7 @@
      "anno": 2026,
      "scheda": "https://it.wikipedia.org/wiki/Bentornati_al_Sud",
      "paese": "Italia",
-     "durata": 103
+     "durata": 90
     },
     {
      "titolo": "Dune - Parte tre",
@@ -158,11 +146,6 @@
       "21:45"
      ],
      "giorni": {
-      "2026-12-29": [
-       "18:20",
-       "20:30",
-       "21:45"
-      ],
       "2026-12-30": [
        "18:20",
        "20:30",
@@ -205,9 +188,6 @@
       "17:30"
      ],
      "giorni": {
-      "2026-12-29": [
-       "17:30"
-      ],
       "2026-12-30": [
        "17:30"
       ]
@@ -219,7 +199,7 @@
      "interpreti": "Hailee Steinfeld e Rashida Jones",
      "anno": 2026,
      "scheda": "https://it.wikipedia.org/wiki/Hexe_-_Il_regno_delle_streghe",
-     "paese": "Stati Uniti",
+     "paese": "USA",
      "durata": 103
     },
     {
@@ -231,12 +211,6 @@
       "22:10"
      ],
      "giorni": {
-      "2026-12-29": [
-       "16:30",
-       "18:00",
-       "19:30",
-       "22:10"
-      ],
       "2026-12-30": [
        "16:30",
        "18:00",
@@ -342,7 +316,136 @@
      "paese": "Regno Unito, Stati Uniti",
      "anno": 2026,
      "durata": 120
+    }
+   ],
+   "auto": true,
+   "cinemap": "https://www.cinemap.it/borgo-vercelli/cinema/movie-planet-borgo-vercelli",
+   "fonti_altre": [
+    "https://www.mymovies.it/cinema/vercelli/borgovercelli/20362/"
+   ],
+   "altri_nomi": [
+    "Cinema Movie Planet Borgo Vercelli"
+   ]
+  },
+  {
+   "id": "c002",
+   "nome": "Cinema Lux",
+   "citta": "Borgosesia",
+   "indirizzo": "Via Alberto Giordano, 32 - Borgosesia (Vercelli)",
+   "tipo": "D'essai",
+   "sito": "",
+   "fonte": "https://movieplayer.it/cinema/lux_1566/",
+   "mymovies": "https://www.mymovies.it/cinema/vercelli/borgosesia/6818/",
+   "film": [],
+   "auto": true,
+   "fonti_altre": [
+    "https://www.mymovies.it/cinema/vercelli/borgosesia/6818/"
+   ]
+  },
+  {
+   "id": "c003",
+   "nome": "Cinema Oratorio Sottoriva",
+   "citta": "Varallo",
+   "indirizzo": "Via Don Giovanni Bosco, 5 - Varallo (Vercelli)",
+   "tipo": "Sala di comunità",
+   "sito": "",
+   "fonte": "https://www.mymovies.it/cinema/vercelli/varallo/6558/",
+   "mymovies": "https://www.mymovies.it/cinema/vercelli/varallo/6558/",
+   "film": [
+    {
+     "titolo": "Bentornati al Sud",
+     "orari": [],
+     "giorni": {
+      "2027-01-03": [
+       "18:00"
+      ]
+     },
+     "versione": "",
+     "genere": "Commedia",
+     "regia": "Luca Miniero",
+     "biglietti": "https://www.cinemasottoriva.com/bentornati-al-sud/",
+     "scheda": "https://it.wikipedia.org/wiki/Bentornati_al_Sud",
+     "interpreti": "Alessandro Siani, Claudio Bisio e Angela Finocchiaro",
+     "paese": "Italia",
+     "durata": 90,
+     "anno": 2026
     },
+    {
+     "titolo": "Hexe - Il regno delle streghe",
+     "orari": [],
+     "giorni": {
+      "2027-01-01": [
+       "18:00"
+      ]
+     },
+     "versione": "",
+     "genere": "Fantasy, Commedia, Azione",
+     "regia": "Fawn Veerasunthorn e Jason Hand",
+     "biglietti": "https://www.cinemasottoriva.com/hexe-il-regno-delle-streghe/",
+     "interpreti": "Hailee Steinfeld e Rashida Jones",
+     "durata": 103,
+     "anno": 2026,
+     "scheda": "https://it.wikipedia.org/wiki/Hexe_-_Il_regno_delle_streghe",
+     "paese": "USA"
+    },
+    {
+     "titolo": "Jumanji: Open World",
+     "orari": [],
+     "giorni": {
+      "2027-01-02": [
+       "21:00"
+      ],
+      "2027-01-03": [
+       "21:00"
+      ]
+     },
+     "versione": "",
+     "genere": "Avventura, Commedia",
+     "regia": "Jake Kasdan",
+     "biglietti": "https://www.cinemasottoriva.com/jumanji-open-world/",
+     "interpreti": "Jack Black e Kevin Hart",
+     "durata": 121,
+     "anno": 2026,
+     "scheda": "https://it.wikipedia.org/wiki/Jumanji%3A_Open_World",
+     "paese": "USA"
+    },
+    {
+     "titolo": "Salute!",
+     "orari": [
+      "21:00"
+     ],
+     "giorni": {
+      "2026-12-30": [
+       "21:00"
+      ],
+      "2027-01-01": [
+       "21:00"
+      ]
+     },
+     "versione": "",
+     "genere": "Commedia",
+     "regia": "Riccardo Milani",
+     "biglietti": "https://www.cinemasottoriva.com/salute/",
+     "interpreti": "Antonio Albanese, Virginia Raffaele, Francesco Paolantoni e Biagio Izzo",
+     "durata": 97,
+     "anno": 2026,
+     "scheda": "https://it.wikipedia.org/wiki/Salute%21_%28film%29",
+     "paese": "Italia"
+    }
+   ],
+   "auto": true,
+   "cinemap": "https://www.cinemap.it/varallo/cinema/sottoriva-varallo"
+  },
+  {
+   "id": "c004",
+   "nome": "Movie Planet",
+   "citta": "Vercelli",
+   "indirizzo": "Piazza Pietro Paietta Nedo, 3/5 - Vercelli",
+   "tipo": "D'essai",
+   "sito": "https://www.movieplanetgroup.it/mp_italia/index.php",
+   "fonte": "https://movieplayer.it/cinema/italia_1570/",
+   "mymovies": "https://www.mymovies.it/cinema/vercelli/5216/",
+   "film": [
     {
      "titolo": "Nella gioia e nel dolore",
      "orari": [
@@ -350,10 +453,6 @@
       "21:00"
      ],
      "giorni": {
-      "2026-12-29": [
-       "18:00",
-       "21:00"
-      ],
       "2026-12-30": [
        "18:00",
        "21:00"
@@ -394,11 +493,6 @@
       "21:45"
      ],
      "giorni": {
-      "2026-12-29": [
-       "17:15",
-       "19:30",
-       "21:45"
-      ],
       "2026-12-30": [
        "17:15",
        "19:30",
@@ -436,214 +530,6 @@
      "scheda": "https://it.wikipedia.org/wiki/Salute%21_%28film%29",
      "paese": "Italia",
      "durata": 97
-    }
-   ],
-   "auto": true,
-   "cinemap": "https://www.cinemap.it/borgo-vercelli/cinema/movie-planet-borgo-vercelli",
-   "fonti_altre": [
-    "https://www.mymovies.it/cinema/vercelli/borgovercelli/20362/"
-   ],
-   "altri_nomi": [
-    "Cinema Movie Planet Borgo Vercelli"
-   ]
-  },
-  {
-   "id": "c002",
-   "nome": "Cinema Lux",
-   "citta": "Borgosesia",
-   "indirizzo": "Via Alberto Giordano, 32 - Borgosesia (Vercelli)",
-   "tipo": "D'essai",
-   "sito": "",
-   "fonte": "https://movieplayer.it/cinema/lux_1566/",
-   "mymovies": "https://www.mymovies.it/cinema/vercelli/borgosesia/6818/",
-   "film": [],
-   "auto": true,
-   "fonti_altre": [
-    "https://www.mymovies.it/cinema/vercelli/borgosesia/6818/"
-   ]
-  },
-  {
-   "id": "c003",
-   "nome": "Cinema Oratorio Sottoriva",
-   "citta": "Varallo",
-   "indirizzo": "Via Don Giovanni Bosco, 5 - Varallo (Vercelli)",
-   "tipo": "Sala di comunità",
-   "sito": "",
-   "fonte": "https://www.mymovies.it/cinema/vercelli/varallo/6558/",
-   "mymovies": "https://www.mymovies.it/cinema/vercelli/varallo/6558/",
-   "film": [
-    {
-     "titolo": "Hexe - Il regno delle streghe",
-     "orari": [],
-     "giorni": {
-      "2027-01-01": [
-       "18:00"
-      ]
-     },
-     "versione": "",
-     "genere": "Fantasy, Commedia, Azione",
-     "regia": "Fawn Veerasunthorn e Jason Hand",
-     "biglietti": "https://www.cinemasottoriva.com/hexe-il-regno-delle-streghe/",
-     "interpreti": "Hailee Steinfeld e Rashida Jones",
-     "durata": 103,
-     "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Hexe_-_Il_regno_delle_streghe",
-     "paese": "Stati Uniti"
-    },
-    {
-     "titolo": "Jumanji: Open World",
-     "orari": [],
-     "giorni": {
-      "2027-01-02": [
-       "21:00"
-      ],
-      "2027-01-03": [
-       "21:00"
-      ]
-     },
-     "versione": "",
-     "genere": "Avventura, Commedia",
-     "regia": "Jake Kasdan",
-     "biglietti": "https://www.cinemasottoriva.com/jumanji-open-world/",
-     "interpreti": "Jack Black e Kevin Hart",
-     "durata": 121,
-     "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Jumanji%3A_Open_World",
-     "paese": "USA"
-    },
-    {
-     "titolo": "Salute!",
-     "orari": [
-      "21:00"
-     ],
-     "giorni": {
-      "2026-12-29": [
-       "21:00"
-      ],
-      "2026-12-30": [
-       "21:00"
-      ],
-      "2027-01-01": [
-       "21:00"
-      ]
-     },
-     "versione": "",
-     "genere": "Commedia",
-     "regia": "Riccardo Milani",
-     "biglietti": "https://www.cinemasottoriva.com/salute/",
-     "interpreti": "Antonio Albanese, Virginia Raffaele, Francesco Paolantoni e Biagio Izzo",
-     "durata": 97,
-     "anno": 2026,
-     "paese": "Italia",
-     "scheda": "https://it.wikipedia.org/wiki/Salute%21_%28film%29"
-    }
-   ],
-   "auto": true,
-   "cinemap": "https://www.cinemap.it/varallo/cinema/sottoriva-varallo"
-  },
-  {
-   "id": "c004",
-   "nome": "Movie Planet",
-   "citta": "Vercelli",
-   "indirizzo": "Piazza Pietro Paietta Nedo, 3/5 - Vercelli",
-   "tipo": "D'essai",
-   "sito": "https://www.movieplanetgroup.it/mp_italia/index.php",
-   "fonte": "https://movieplayer.it/cinema/italia_1570/",
-   "mymovies": "https://www.mymovies.it/cinema/vercelli/5216/",
-   "film": [
-    {
-     "titolo": "Nella gioia e nel dolore",
-     "orari": [
-      "18:00",
-      "21:00"
-     ],
-     "giorni": {
-      "2026-12-29": [
-       "18:00",
-       "21:00"
-      ],
-      "2026-12-30": [
-       "18:00",
-       "21:00"
-      ],
-      "2026-12-31": [
-       "18:00",
-       "21:00"
-      ],
-      "2027-01-01": [
-       "18:00",
-       "21:00"
-      ],
-      "2027-01-02": [
-       "15:00",
-       "18:00",
-       "21:00"
-      ],
-      "2027-01-03": [
-       "15:00",
-       "18:00",
-       "21:00"
-      ]
-     },
-     "versione": "",
-     "genere": "Drammatico",
-     "regia": "Ferzan Ozpetek",
-     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/VC/5334",
-     "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero",
-     "anno": 2026,
-     "paese": "Italia",
-     "durata": 136
-    },
-    {
-     "titolo": "Salute!",
-     "orari": [
-      "17:15",
-      "19:30",
-      "21:45"
-     ],
-     "giorni": {
-      "2026-12-29": [
-       "17:15",
-       "19:30",
-       "21:45"
-      ],
-      "2026-12-30": [
-       "17:15",
-       "19:30",
-       "21:45"
-      ],
-      "2026-12-31": [
-       "17:15",
-       "19:30",
-       "21:45"
-      ],
-      "2027-01-01": [
-       "17:15",
-       "19:30",
-       "21:45"
-      ],
-      "2027-01-02": [
-       "14:45",
-       "17:15",
-       "19:30",
-       "21:45"
-      ],
-      "2027-01-03": [
-       "14:45",
-       "17:15",
-       "19:30",
-       "21:45"
-      ]
-     },
-     "versione": "",
-     "genere": "Commedia",
-     "regia": "Riccardo Milani",
-     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/VC/5334",
-     "interpreti": "Antonio Albanese, Marina Confalone e Leo Gullotta",
-     "anno": 2026,
-     "paese": "Italia",
-     "durata": 97,
-     "scheda": "https://it.wikipedia.org/wiki/Salute%21_%28film%29"
     }
    ],
    "auto": true,

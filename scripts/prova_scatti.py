@@ -12,6 +12,19 @@ def statica():
     if "#vista:has(>.pagina:not(.luogo-pag)){top:calc(var(--alto) - var(--su,0px))" not in t:
         DIFETTI.append("scorri/index.html: manca la regola che tiene ferma la zona che scorre negli elenchi")
 
+    # 29/12/2026 (Cobra, «tutte le velocità»): aprire un luogo costava 0,2-0,6 s: la lingua delle date rifatta a ogni riga, la barra
+    # nascosta misurata lo stesso, tutto il programma disegnato prima di mostrare la pagina
+    if t.count("toLocaleDateString(") and any("toLocaleDateString(" in r for r in t.splitlines() if "function giorno" in r):
+        DIFETTI.append("scorri/index.html: giorno e giornoBreve rifanno la lingua delle date a ogni riga (usare DATE)")
+    if "if(vedi)allinea()" not in t:
+        DIFETTI.append("scorri/index.html: la barra degli strumenti si misura anche quando è nascosta")
+
+# un luogo col programma lungo: prima poche voci, poi tutte, senza doppioni né buchi
+LUOGO = """async()=>{const n={};document.querySelectorAll('.voce .vl').forEach(b=>{const k=b.textContent.trim();n[k]=(n[k]||0)+1});
+ const k=Object.keys(n).sort((a,b)=>n[b]-n[a])[0];if(!k)return null;[...document.querySelectorAll('.voce .vl')].find(b=>b.textContent.trim()===k).click();
+ await new Promise(r=>setTimeout(r,4000));const v=[...document.querySelectorAll('.luogo-pag .voce')].map(e=>+e.dataset.i);
+ const s=document.querySelector('.ltit');return {luogo:k,scritti:parseInt((s?s.textContent:'').replace(/[^0-9]/g,'')),voci:v.length,ordine:v.every((x,i)=>x===i),resto:!!document.getElementById('lresto')}}"""
+
 SCORRI = """async()=>{const P=document.querySelector('#vista .elenco-pag');if(!P)return {nulla:1};const voci=P.querySelectorAll('.voce');
  if(voci.length<6)return {poche:voci.length};const it=voci[3],V=document.getElementById('vista');
  let prev=it.getBoundingClientRect().top,salti=0,cambi=0,pc=document.body.classList.contains('compatto'),alt=new Set([V.clientHeight]);
@@ -71,6 +84,10 @@ async def main():
         async with async_playwright() as p:
             b = await p.chromium.launch()
             for c in ("", "milano/"): await giro(b, c)
+            for c in ("", "milano/"):
+                g = await b.new_page(viewport={"width": 390, "height": 844}); await g.goto(f"http://localhost:{PORTA}/{c}"); await g.wait_for_selector(".voce .vl", timeout=60000)
+                await g.wait_for_timeout(1500); r = await g.evaluate(LUOGO); await g.close(); print("  luogo", c or "bologna/", r)
+                if not r or r["voci"] != r["scritti"] or not r["ordine"] or r["resto"]: DIFETTI.append(f"{c or 'bologna'}: la pagina del luogo non ha tutto il programma: {r}")
             await b.close()
     finally:
         srv.terminate()
