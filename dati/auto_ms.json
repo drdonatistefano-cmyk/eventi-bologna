@@ -41,7 +41,7 @@
   },
   "siti dei musei": {
    "musei": 1,
-   "letti": 1,
+   "letti": 0,
    "aggiunti": 0
   },
   "visitromagna": {
@@ -55,7 +55,7 @@
     "in_guida": 0,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 7
+    "secondi": 5
    },
    "Oooh.events – biglietteria": {
     "sul_sito": 0,
@@ -76,11 +76,13 @@
     "in_guida": 0,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 5
+    "secondi": 2
    }
   }
  },
- "errori": [],
+ "errori": [
+  "https://www.museoguadagnucci.it/?ical=1: <urlopen error timed out>"
+ ],
  "non_spettacoli": [
   "Mentelocale – agenda della provincia: Charm City Singers International (genere non riconoscibile)",
   "Mentelocale – agenda della provincia: Nord-Ost (genere non riconoscibile)",
@@ -114,14 +116,14 @@
   "Mentelocale – schede degli ultimi mesi: Capitol'ho (genere non riconoscibile)"
  ],
  "memoria_pagine": {
-  "rete": 1,
-  "memoria": 79,
+  "rete": 0,
+  "memoria": 80,
   "salvagente": 0
  },
  "link_ticketone": 0,
  "dai_cartelloni": 0,
  "scartate": [],
- "data": "2026-12-26T14:14",
+ "data": "2026-12-26T16:24",
  "eventi_totali": 35,
  "mostre_totali": 2
 }
