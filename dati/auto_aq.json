@@ -1,5 +1,14 @@
 {
- "aggiunti": [],
+ "aggiunti": [
+  "2027-01-02 Spettacolo al Planetario – Planetario Torre delle Stelle (Planetario Torre delle Stelle)",
+  "2027-01-02 Osservazione astronomica: Saturno e il cielo invernale – Planetario Torre delle Stelle (Planetario Torre delle Stelle)",
+  "2027-01-03 Il Sole – Planetario Torre delle Stelle (Planetario Torre delle Stelle)",
+  "2027-01-03 Il Planetario – Planetario Torre delle Stelle (Planetario Torre delle Stelle)",
+  "2027-01-09 Osservazione astronomica: Saturno e il cielo invernale – Planetario Torre delle Stelle (Planetario Torre delle Stelle)",
+  "2027-01-10 Il Sole – Planetario Torre delle Stelle (Planetario Torre delle Stelle)",
+  "2027-02-11 Thauma Percussion Ensemble – Auditorium del Parco (Società dei Concerti Barattelli – prossimi eventi)",
+  "2027-02-14 Angela Hewitt piano solo – Auditorium del Parco (Società dei Concerti Barattelli – prossimi eventi)"
+ ],
  "link_biglietti": 0,
  "fonti": {
   "DICE locali": {
@@ -10,13 +19,13 @@
   },
   "Ticketmaster": "manca la chiave TICKETMASTER_KEY",
   "arte.it": {
-   "letti": 460,
+   "letti": 466,
    "aggiunti": 0,
    "scartate": {
     "già in guida": 3,
-    "fuori perimetro": 457
+    "fuori perimetro": 463
    },
-   "pagine nazionali (tutta Italia)": 460
+   "pagine nazionali (tutta Italia)": 466
   },
   "Citynews – mostre": {
    "letti": 0,
@@ -24,8 +33,8 @@
    "esito": "nessun giornale Citynews"
   },
   "cosedicasa": {
-   "schede": 0,
-   "lette": 0,
+   "schede": 2,
+   "lette": 2,
    "aggiunti": 0
   },
   "artribune": {
@@ -48,29 +57,29 @@
   "visitromagna": {
    "letti": 0,
    "aggiunti": 0,
-   "schede nuove lette": 3
+   "schede nuove lette": 4
   },
   "siti dei locali": {
    "Teatro dei Marsi": {
-    "sul_sito": 0,
-    "in_guida": 14,
+    "sul_sito": 6,
+    "in_guida": 13,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 40
+    "secondi": 3
    },
    "Mentelocale – agenda della provincia": {
     "sul_sito": 1,
     "in_guida": 0,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 4
+    "secondi": 5
    },
    "Planetario Torre delle Stelle": {
-    "sul_sito": 5,
-    "in_guida": 5,
-    "aggiunti": 0,
+    "sul_sito": 10,
+    "in_guida": 10,
+    "aggiunti": 6,
     "esito": "ok",
-    "secondi": 4
+    "secondi": 37
    },
    "Oooh.events – biglietteria": {
     "sul_sito": 0,
@@ -94,32 +103,32 @@
     "secondi": 3
    },
    "Solisti Aquilani – Musica per la città": {
-    "sul_sito": 0,
-    "in_guida": 18,
+    "sul_sito": 11,
+    "in_guida": 16,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 40
+    "secondi": 5
    },
    "Società dei Concerti Barattelli – prossimi eventi": {
     "sul_sito": 9,
+    "in_guida": 0,
+    "aggiunti": 2,
+    "esito": "ok",
+    "secondi": 2
+   },
+   "Comune di Gioia dei Marsi – agenda": {
+    "sul_sito": 2,
     "in_guida": 0,
     "aggiunti": 0,
     "esito": "ok",
     "secondi": 3
    },
-   "Comune di Gioia dei Marsi – agenda": {
-    "sul_sito": 0,
-    "in_guida": 0,
-    "aggiunti": 0,
-    "esito": "ok",
-    "secondi": 40
-   },
    "Comune di Ovindoli – agenda": {
-    "sul_sito": 0,
+    "sul_sito": 3,
     "in_guida": 0,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 40
+    "secondi": 2
    },
    "Comune di Rivisondoli – agenda": {
     "sul_sito": 0,
@@ -137,23 +146,23 @@
    }
   }
  },
- "errori": [
-  "https://www.cosedicasa.com/mostre/provincia/l-aquila/mese/dicembre-2026: <urlopen error timed out>",
-  "https://www.cosedicasa.com/mostre/regione/abruzzo/mese/dicembre-2026: <urlopen error timed out>",
-  "https://www.cosedicasa.com/mostre/regione/abruzzo: <urlopen error timed out>",
-  "https://www.cosedicasa.com/mostre/provincia/l-aquila/mese/gennaio-2027: <urlopen error timed out>",
-  "https://www.cosedicasa.com/mostre/regione/abruzzo/mese/gennaio-2027: <urlopen error timed out>",
-  "https://www.cosedicasa.com/mostre/regione/abruzzo: <urlopen error timed out>"
+ "errori": [],
+ "non_spettacoli": [
+  "Comune di Gioia dei Marsi – agenda: Commemorazione delle vittime del terremoto del 13/1/1915 (genere non riconoscibile)",
+  "Comune di Gioia dei Marsi – agenda: Stramanaforno (altro, tipo scritto dalla fonte)",
+  "Comune di Ovindoli – agenda: Natale a Ovindoli (altro, tipo scritto dalla fonte)",
+  "Comune di Ovindoli – agenda: Ufficio IAT: apertura invernale (altro, tipo scritto dalla fonte)",
+  "Comune di Ovindoli – agenda: Servizio navetta Ovindoli (pagina che raccoglie più eventi, non uno spettacolo con la sua data)"
  ],
  "memoria_pagine": {
   "rete": 0,
-  "memoria": 5,
+  "memoria": 12,
   "salvagente": 0
  },
  "link_ticketone": 0,
  "dai_cartelloni": 0,
  "scartate": [],
- "data": "2026-12-28T14:23",
- "eventi_totali": 67,
+ "data": "2026-12-30T09:42",
+ "eventi_totali": 75,
  "mostre_totali": 5
 }

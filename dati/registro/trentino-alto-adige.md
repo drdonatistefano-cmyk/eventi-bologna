@@ -4,33 +4,33 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 ## Bolzano
 
-7 fonti danno spettacoli su 17.
+9 fonti danno spettacoli su 17.
 
 ### Teatri e luoghi
 
 | comune | fonte | stato | spettacoli | letta il | nota |
 |---|---|---|---|---|---|
-| Laives | [Teatro delle Muse di Laives – rassegna](https://www.teatrodellemusepineta.it/date/127/27%5E_RASSEGNA_TEATRALE_-_TATRO_IN_PIMETA_2026-27.html) | 🟢 dà spettacoli | 4 | 2026-12-28 |  |
-| Senales | [archeoParc val Senales](https://www.archeoparc.it/?ical=1) | 🟢 dà spettacoli | 30 | 2026-12-28 |  |
-| Dobbiaco | [Centro culturale Euregio Dobbiaco – concerti](https://www.kulturzentrum-toblach.eu/it/programma-culturale/festival-dolomites-1245.html) | 🟡 letta, 0 spettacoli |  | 2026-12-28 |  |
-| Marlengo | [Nörder's Musikantenstadl](https://musikantenstadl.it) | 🟡 letta, 0 spettacoli |  | 2026-12-28 |  |
+| Dobbiaco | [Centro culturale Euregio Dobbiaco – concerti](https://www.kulturzentrum-toblach.eu/it/programma-culturale/festival-dolomites-1245.html) | 🟢 dà spettacoli | 6 | 2026-12-30 |  |
+| Laives | [Teatro delle Muse di Laives – rassegna](https://www.teatrodellemusepineta.it/date/127/27%5E_RASSEGNA_TEATRALE_-_TATRO_IN_PIMETA_2026-27.html) | 🟢 dà spettacoli | 4 | 2026-12-30 |  |
+| Marlengo | [Nörder's Musikantenstadl](https://musikantenstadl.it) | 🟢 dà spettacoli | 2 | 2026-12-30 |  |
+| Senales | [archeoParc val Senales](https://www.archeoparc.it/?ical=1) | 🟢 dà spettacoli | 30 | 2026-12-30 |  |
 | Fiè allo Sciliar | [Stanglerhof](https://www.stanglerhof.bz.it/de/events) | ⚪ in pausa |  | 2026-12-17 |  |
 
 ### Circuiti regionali
 
 | comune | fonte | stato | spettacoli | letta il | nota |
 |---|---|---|---|---|---|
-| — | [Teatro Stabile di Bolzano – calendario](https://www.teatro-bolzano.it/calendario) | 🟢 dà spettacoli | 43 | 2026-12-28 |  |
+| — | [Teatro Stabile di Bolzano – calendario](https://www.teatro-bolzano.it/calendario) | 🟢 dà spettacoli | 42 | 2026-12-30 |  |
 
 ### Agende, giornali e biglietterie
 
 | comune | fonte | stato | spettacoli | letta il | nota |
 |---|---|---|---|---|---|
-| — | [Il Tacco di Bacco – concerti](https://iltaccodibacco.it/bolzano/concerti/) | 🟢 dà spettacoli | 2 | 2026-12-28 |  |
-| — | [Il Tacco di Bacco – spettacoli](https://iltaccodibacco.it/bolzano/spettacoli/) | 🟢 dà spettacoli | 3 | 2026-12-28 |  |
-| — | [Songkick – concerti](https://www.songkick.com/metro-areas/30286-italy-bolzano) | 🟢 dà spettacoli | 6 | 2026-12-28 |  |
-| — | [Xceed – serate e club](https://xceed.me/it/bolzano/events) | 🟢 dà spettacoli | 5 | 2026-12-28 |  |
-| — | [Oooh.events – biglietteria](https://oooh.events/) | 🟡 letta, 0 spettacoli |  | 2026-12-28 |  |
+| — | [Il Tacco di Bacco – concerti](https://iltaccodibacco.it/bolzano/concerti/) | 🟢 dà spettacoli | 2 | 2026-12-30 |  |
+| — | [Il Tacco di Bacco – spettacoli](https://iltaccodibacco.it/bolzano/spettacoli/) | 🟢 dà spettacoli | 3 | 2026-12-30 |  |
+| — | [Songkick – concerti](https://www.songkick.com/metro-areas/30286-italy-bolzano) | 🟢 dà spettacoli | 5 | 2026-12-30 |  |
+| — | [Xceed – serate e club](https://xceed.me/it/bolzano/events) | 🟢 dà spettacoli | 5 | 2026-12-30 |  |
+| — | [Oooh.events – biglietteria](https://oooh.events/) | 🟡 letta, 0 spettacoli |  | 2026-12-30 |  |
 | — | [Il Tacco di Bacco – cabaret](https://iltaccodibacco.it/bolzano/cabaret/) | ⚪ in pausa |  | 2026-12-22 |  |
 | — | [Il Tacco di Bacco – classica-lirica-sinfonica](https://iltaccodibacco.it/bolzano/classica-lirica-sinfonica/) | ⚪ in pausa |  | 2026-12-11 |  |
 | — | [Il Tacco di Bacco – danza](https://iltaccodibacco.it/bolzano/danza/) | ⚪ in pausa |  | 2026-12-11 |  |
@@ -65,15 +65,15 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 ## Trento
 
-11 fonti danno spettacoli su 26.
+5 fonti danno spettacoli su 26.
 
 ### Teatri e luoghi
 
 | comune | fonte | stato | spettacoli | letta il | nota |
 |---|---|---|---|---|---|
-| — | [Teatro Telaio – calendario](https://www.teatrotelaio.it/calendario/) | 🟢 dà spettacoli | 1 | 2026-12-28 |  |
-| Borgo Valsugana | [Arte Sella](https://artesella.it/calendario/) | 🟢 dà spettacoli | 1 | 2026-12-28 |  |
-| Trento | [Teatro di Meano](https://www.teatrodimeano.it) | 🟢 dà spettacoli | 13 | 2026-12-28 |  |
+| — | [Teatro Telaio – calendario](https://www.teatrotelaio.it/calendario/) | 🟡 letta, 0 spettacoli |  | 2026-12-30 |  |
+| Borgo Valsugana | [Arte Sella](https://artesella.it/calendario/) | 🟡 letta, 0 spettacoli |  | 2026-12-30 |  |
+| Trento | [Teatro di Meano](https://www.teatrodimeano.it) | 🟡 letta, 0 spettacoli |  | 2026-12-30 |  |
 | Levico Terme | [PalaLevico](https://www.palalevico.com/eventi-valsugana-trentino-2025.htm) | ⚪ in pausa |  | 2026-12-17 |  |
 | Rovereto | [Museo di arte moderna e contemporanea di Trento e Rovereto](https://www.mart.tn.it/mostre-eventi) | ⚪ in pausa |  | 2026-12-17 |  |
 | Rovereto | [Teatro-oratorio parrocchiale](https://parrocchielizzanamarco.diocesitn.it/category/appuntamenti/) | ⚪ in pausa |  | 2026-12-17 |  |
@@ -86,21 +86,21 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 | comune | fonte | stato | spettacoli | letta il | nota |
 |---|---|---|---|---|---|
-| — | [Coordinamento Teatrale Trentino – biglietteria](https://biglietteria.trentinospettacoli.it/list/events) | 🟢 dà spettacoli | 92 | 2026-12-28 |  |
+| — | [Coordinamento Teatrale Trentino – biglietteria](https://biglietteria.trentinospettacoli.it/list/events) | 🟡 letta, 0 spettacoli |  | 2026-12-30 |  |
 
 ### Agende, giornali e biglietterie
 
 | comune | fonte | stato | spettacoli | letta il | nota |
 |---|---|---|---|---|---|
-| — | [Il Tacco di Bacco – cabaret](https://iltaccodibacco.it/trento/cabaret/) | 🟢 dà spettacoli | 1 | 2026-12-28 |  |
-| — | [Il Tacco di Bacco – concerti](https://iltaccodibacco.it/trento/concerti/) | 🟢 dà spettacoli | 9 | 2026-12-28 |  |
-| — | [Il Tacco di Bacco – spettacoli](https://iltaccodibacco.it/trento/spettacoli/) | 🟢 dà spettacoli | 17 | 2026-12-28 |  |
-| — | [Oooh.events – biglietteria](https://oooh.events/) | 🟢 dà spettacoli | 2 | 2026-12-28 |  |
-| — | [Songkick – concerti](https://www.songkick.com/metro-areas/30380-italy-trento) | 🟢 dà spettacoli | 19 | 2026-12-28 |  |
-| — | [Trentino Cultura – agenda della provincia](https://www.cultura.trentino.it) | 🟢 dà spettacoli | 415 | 2026-12-28 |  |
-| Trento | [Agenda – buonconsiglio.it](https://www.buonconsiglio.it/?ical=1) | 🟢 dà spettacoli | 10 | 2026-12-28 |  |
-| — | [Giornale – trentotoday.it](https://www.trentotoday.it/eventi/) | 🟡 letta, 0 spettacoli |  | 2026-12-28 |  |
-| Borgo Valsugana | [Comune di Borgo Valsugana – agenda](https://www.comune.borgo-valsugana.tn.it/it/eventi) | 🟡 letta, 0 spettacoli |  | 2026-12-28 |  |
+| — | [Il Tacco di Bacco – cabaret](https://iltaccodibacco.it/trento/cabaret/) | 🟢 dà spettacoli | 1 | 2026-12-30 |  |
+| — | [Il Tacco di Bacco – concerti](https://iltaccodibacco.it/trento/concerti/) | 🟢 dà spettacoli | 9 | 2026-12-30 |  |
+| — | [Il Tacco di Bacco – spettacoli](https://iltaccodibacco.it/trento/spettacoli/) | 🟢 dà spettacoli | 17 | 2026-12-30 |  |
+| — | [Oooh.events – biglietteria](https://oooh.events/) | 🟢 dà spettacoli | 2 | 2026-12-30 |  |
+| — | [Songkick – concerti](https://www.songkick.com/metro-areas/30380-italy-trento) | 🟢 dà spettacoli | 19 | 2026-12-30 |  |
+| — | [Giornale – trentotoday.it](https://www.trentotoday.it/eventi/) | 🟡 letta, 0 spettacoli |  | 2026-12-30 |  |
+| — | [Trentino Cultura – agenda della provincia](https://www.cultura.trentino.it) | 🟡 letta, 0 spettacoli |  | 2026-12-30 |  |
+| Borgo Valsugana | [Comune di Borgo Valsugana – agenda](https://www.comune.borgo-valsugana.tn.it/it/eventi) | 🟡 letta, 0 spettacoli |  | 2026-12-30 |  |
+| Trento | [Agenda – buonconsiglio.it](https://www.buonconsiglio.it/?ical=1) | 🟡 letta, 0 spettacoli |  | 2026-12-30 |  |
 | — | [Il Tacco di Bacco – classica-lirica-sinfonica](https://iltaccodibacco.it/trento/classica-lirica-sinfonica/) | ⚪ in pausa |  | 2026-12-11 |  |
 | — | [Il Tacco di Bacco – danza](https://iltaccodibacco.it/trento/danza/) | ⚪ in pausa |  | 2026-12-11 |  |
 | — | [Il Tacco di Bacco – jazz](https://iltaccodibacco.it/trento/jazz/) | ⚪ in pausa |  | 2026-12-11 |  |

@@ -12,12 +12,12 @@
   },
   "Ticketmaster": "manca la chiave TICKETMASTER_KEY",
   "arte.it": {
-   "letti": 460,
+   "letti": 466,
    "aggiunti": 0,
    "scartate": {
-    "fuori perimetro": 460
+    "fuori perimetro": 466
    },
-   "pagine nazionali (tutta Italia)": 460
+   "pagine nazionali (tutta Italia)": 466
   },
   "Il Tacco di Bacco – mostre": {
    "letti": 1,
@@ -41,7 +41,10 @@
    "aggiunti": 0
   },
   "mic": {
-   "nota": "modulo non letto o regione regione-lombardia assente"
+   "regione": "regione-lombardia",
+   "risultati": 0,
+   "schede della provincia": 0,
+   "aggiunti": 0
   },
   "siti dei musei": {
    "musei": 0,
@@ -51,7 +54,7 @@
   "visitromagna": {
    "letti": 0,
    "aggiunti": 0,
-   "schede nuove lette": 3
+   "schede nuove lette": 4
   },
   "siti dei locali": {
    "Il Tacco di Bacco – concerti": {
@@ -73,7 +76,7 @@
     "in_guida": 0,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 12
+    "secondi": 18
    },
    "Oooh.events – biglietteria": {
     "sul_sito": 0,
@@ -94,14 +97,14 @@
     "in_guida": 9,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 4
+    "secondi": 5
    },
    "Teatro alle Vigne di Lodi – tutta la stagione": {
     "sul_sito": 20,
     "in_guida": 22,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 4
+    "secondi": 2
    },
    "Comune di Casalmaiocco – agenda": {
     "sul_sito": 0,
@@ -125,18 +128,18 @@
     "secondi": 2
    },
    "Comune di Sordio – agenda": {
-    "sul_sito": 3,
+    "sul_sito": 1,
     "in_guida": 0,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 3
+    "secondi": 8
    },
    "Mentelocale – schede degli ultimi mesi": {
     "sul_sito": 23,
     "in_guida": 0,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 26
+    "secondi": 21
    }
   }
  },
@@ -162,8 +165,6 @@
   "Comune di Codogno – agenda: 2^ Befana treffen (genere non riconoscibile)",
   "Comune di Codogno – agenda: Spazio ricreativo anziani (pagina che raccoglie più eventi, non uno spettacolo con la sua data)",
   "Comune di Galgagnano – agenda: Illuminiamo il Natale: Lla sfida delle luminarie! (pagina che raccoglie più eventi, non uno spettacolo con la sua data)",
-  "Comune di Sordio – agenda: Consiglio Comunale (genere non riconoscibile)",
-  "Comune di Sordio – agenda: Pranzo sociale anziani (genere non riconoscibile)",
   "Comune di Sordio – agenda: Giovedì 31 dicembre 2026 uffici aperti mezza giornata (genere non riconoscibile)",
   "Mentelocale – schede degli ultimi mesi: Bentornati al Sud (genere non riconoscibile)",
   "Mentelocale – schede degli ultimi mesi: Sheep in the Box (genere non riconoscibile)",
@@ -182,7 +183,7 @@
   "Mentelocale – schede degli ultimi mesi: Faber Experience (genere non riconoscibile)"
  ],
  "memoria_pagine": {
-  "rete": 15,
+  "rete": 14,
   "memoria": 150,
   "salvagente": 0
  },
@@ -192,7 +193,7 @@
   "2027-01-16 Workshop di Litografia"
  ],
  "scartate": [],
- "data": "2026-12-28T14:15",
+ "data": "2026-12-30T09:36",
  "eventi_totali": 36,
  "mostre_totali": 1
 }

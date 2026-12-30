@@ -4,37 +4,37 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 ## Cagliari
 
-13 fonti danno spettacoli su 20.
+12 fonti danno spettacoli su 20.
 
 ### Teatri e luoghi
 
 | comune | fonte | stato | spettacoli | letta il | nota |
 |---|---|---|---|---|---|
-| Cagliari | [Lazzaretto di Cagliari](https://www.lazzarettodicagliari.it/events/?ical=1) | 🟢 dà spettacoli | 1 | 2026-12-28 |  |
-| Cagliari | [Teatro Lirico di Cagliari – calendario](https://www.teatroliricodicagliari.it) | 🟢 dà spettacoli | 3 | 2026-12-28 |  |
-| Cagliari | [Teatro delle Saline – prosa](https://www.thotel.it/teatro-delle-saline) | 🟢 dà spettacoli | 2 | 2026-12-28 |  |
+| Cagliari | [Teatro Lirico di Cagliari – calendario](https://www.teatroliricodicagliari.it) | 🟢 dà spettacoli | 3 | 2026-12-30 |  |
+| Cagliari | [Teatro delle Saline – prosa](https://www.thotel.it/teatro-delle-saline) | 🟢 dà spettacoli | 2 | 2026-12-30 |  |
+| Cagliari | [Lazzaretto di Cagliari](https://www.lazzarettodicagliari.it/events/?ical=1) | 🟡 letta, 0 spettacoli |  | 2026-12-30 |  |
 | Cagliari | [Teatro Lirico di Cagliari](https://www.liricocagliari.it/archivio-stagioni/) | ⚪ in pausa |  | 2026-12-17 |  |
 
 ### Circuiti regionali
 
 | comune | fonte | stato | spettacoli | letta il | nota |
 |---|---|---|---|---|---|
-| — | [CeDAC – circuito della Sardegna](https://www.cedacsardegna.it/wp-json/wp/v2/posts?per_page=100&after=2026-06-15T00:00:00&_fields=link,date,title,content) | 🟢 dà spettacoli | 13 | 2026-12-28 |  |
+| — | [CeDAC – circuito della Sardegna](https://www.cedacsardegna.it/wp-json/wp/v2/posts?per_page=100&after=2026-06-15T00:00:00&_fields=link,date,title,content) | 🟢 dà spettacoli | 13 | 2026-12-30 |  |
 
 ### Agende, giornali e biglietterie
 
 | comune | fonte | stato | spettacoli | letta il | nota |
 |---|---|---|---|---|---|
-| — | [Giornale – cagliaritoday.it](https://www.cagliaritoday.it/eventi/) | 🟢 dà spettacoli | 2 | 2026-12-28 |  |
-| — | [Il Tacco di Bacco – cabaret](https://iltaccodibacco.it/cagliari/cabaret/) | 🟢 dà spettacoli | 3 | 2026-12-28 |  |
-| — | [Il Tacco di Bacco – concerti](https://iltaccodibacco.it/cagliari/concerti/) | 🟢 dà spettacoli | 9 | 2026-12-28 |  |
-| — | [Il Tacco di Bacco – spettacoli](https://iltaccodibacco.it/cagliari/spettacoli/) | 🟢 dà spettacoli | 11 | 2026-12-28 |  |
-| — | [Mentelocale – agenda della provincia](https://www.mentelocale.it/cagliari/) | 🟢 dà spettacoli | 35 | 2026-12-28 |  |
-| — | [Songkick – concerti](https://www.songkick.com/metro-areas/30290-italy-cagliari) | 🟢 dà spettacoli | 10 | 2026-12-28 |  |
-| — | [Xceed – serate e club](https://xceed.me/it/cagliari/events) | 🟢 dà spettacoli | 2 | 2026-12-28 |  |
-| Sardegna | [Sardegna Turismo – eventi](https://www.sardegnaturismo.it/it/eventi) | 🟢 dà spettacoli | 4 | 2026-12-28 |  |
-| Sestu | [Comune di Sestu – agenda](https://comune.sestu.ca.it/vivere-il-comune/eventi/) | 🟢 dà spettacoli | 1 | 2026-12-28 |  |
-| — | [Oooh.events – biglietteria](https://oooh.events/) | 🟡 letta, 0 spettacoli |  | 2026-12-28 |  |
+| — | [Giornale – cagliaritoday.it](https://www.cagliaritoday.it/eventi/) | 🟢 dà spettacoli | 2 | 2026-12-30 |  |
+| — | [Il Tacco di Bacco – cabaret](https://iltaccodibacco.it/cagliari/cabaret/) | 🟢 dà spettacoli | 4 | 2026-12-30 |  |
+| — | [Il Tacco di Bacco – concerti](https://iltaccodibacco.it/cagliari/concerti/) | 🟢 dà spettacoli | 7 | 2026-12-30 |  |
+| — | [Il Tacco di Bacco – spettacoli](https://iltaccodibacco.it/cagliari/spettacoli/) | 🟢 dà spettacoli | 10 | 2026-12-30 |  |
+| — | [Mentelocale – agenda della provincia](https://www.mentelocale.it/cagliari/) | 🟢 dà spettacoli | 35 | 2026-12-30 |  |
+| — | [Songkick – concerti](https://www.songkick.com/metro-areas/30290-italy-cagliari) | 🟢 dà spettacoli | 9 | 2026-12-30 |  |
+| — | [Xceed – serate e club](https://xceed.me/it/cagliari/events) | 🟢 dà spettacoli | 2 | 2026-12-30 |  |
+| Sardegna | [Sardegna Turismo – eventi](https://www.sardegnaturismo.it/it/eventi) | 🟢 dà spettacoli | 3 | 2026-12-30 |  |
+| Sestu | [Comune di Sestu – agenda](https://comune.sestu.ca.it/vivere-il-comune/eventi/) | 🟢 dà spettacoli | 1 | 2026-12-30 |  |
+| — | [Oooh.events – biglietteria](https://oooh.events/) | 🟡 letta, 0 spettacoli |  | 2026-12-30 |  |
 | — | [Il Tacco di Bacco – classica-lirica-sinfonica](https://iltaccodibacco.it/cagliari/classica-lirica-sinfonica/) | ⚪ in pausa |  | 2026-12-11 |  |
 | — | [Il Tacco di Bacco – danza](https://iltaccodibacco.it/cagliari/danza/) | ⚪ in pausa |  | 2026-12-11 |  |
 | — | [Il Tacco di Bacco – jazz](https://iltaccodibacco.it/cagliari/jazz/) | ⚪ in pausa |  | 2026-12-11 |  |
@@ -56,28 +56,28 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 ## Nuoro
 
-3 fonti danno spettacoli su 16.
+4 fonti danno spettacoli su 16.
 
 ### Teatri e luoghi
 
 | comune | fonte | stato | spettacoli | letta il | nota |
 |---|---|---|---|---|---|
-| Nùgoro/Nuoro | [Museo d'arte della provincia di Nuoro](http://www.museoman.it/?ical=1) | 🟢 dà spettacoli | 4 | 2026-12-28 |  |
+| Nùgoro/Nuoro | [Museo d'arte della provincia di Nuoro](http://www.museoman.it/?ical=1) | 🟢 dà spettacoli | 4 | 2026-12-30 |  |
 | Nuoro | [Bocheteatro](https://www.bocheteatro.com/spettacoli/) | ⚪ in pausa |  | 2026-12-17 |  |
 
 ### Circuiti regionali
 
 | comune | fonte | stato | spettacoli | letta il | nota |
 |---|---|---|---|---|---|
-| — | [CeDAC – circuito della Sardegna](https://www.cedacsardegna.it/wp-json/wp/v2/posts?per_page=100&after=2026-06-15T00:00:00&_fields=link,date,title,content) | 🟡 letta, 0 spettacoli |  | 2026-12-28 |  |
+| — | [CeDAC – circuito della Sardegna](https://www.cedacsardegna.it/wp-json/wp/v2/posts?per_page=100&after=2026-06-15T00:00:00&_fields=link,date,title,content) | 🟢 dà spettacoli | 36 | 2026-12-30 |  |
 
 ### Agende, giornali e biglietterie
 
 | comune | fonte | stato | spettacoli | letta il | nota |
 |---|---|---|---|---|---|
-| Sardegna | [Sardegna Turismo – eventi](https://www.sardegnaturismo.it/it/eventi) | 🟢 dà spettacoli | 8 | 2026-12-28 |  |
-| Triei | [Comune di Triei – agenda](https://www.comune.triei.nu.it/it/vivere/eventi) | 🟢 dà spettacoli | 1 | 2026-12-28 |  |
-| — | [Oooh.events – biglietteria](https://oooh.events/) | 🟡 letta, 0 spettacoli |  | 2026-12-28 |  |
+| Sardegna | [Sardegna Turismo – eventi](https://www.sardegnaturismo.it/it/eventi) | 🟢 dà spettacoli | 8 | 2026-12-30 |  |
+| Triei | [Comune di Triei – agenda](https://www.comune.triei.nu.it/it/vivere/eventi) | 🟢 dà spettacoli | 1 | 2026-12-30 |  |
+| — | [Oooh.events – biglietteria](https://oooh.events/) | 🟡 letta, 0 spettacoli |  | 2026-12-30 |  |
 | — | [Il Tacco di Bacco – cabaret](https://iltaccodibacco.it/nuoro/cabaret/) | ⚪ in pausa |  | 2026-12-15 |  |
 | — | [Il Tacco di Bacco – classica-lirica-sinfonica](https://iltaccodibacco.it/nuoro/classica-lirica-sinfonica/) | ⚪ in pausa |  | 2026-12-15 |  |
 | — | [Il Tacco di Bacco – concerti](https://iltaccodibacco.it/nuoro/concerti/) | ⚪ in pausa |  | 2026-12-15 |  |
@@ -105,24 +105,24 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 ## Oristano
 
-4 fonti danno spettacoli su 14.
+5 fonti danno spettacoli su 14.
 
 ### Circuiti regionali
 
 | comune | fonte | stato | spettacoli | letta il | nota |
 |---|---|---|---|---|---|
-| — | [CeDAC – circuito della Sardegna](https://www.cedacsardegna.it/wp-json/wp/v2/posts?per_page=100&after=2026-06-15T00:00:00&_fields=link,date,title,content) | 🟢 dà spettacoli | 6 | 2026-12-28 |  |
+| — | [CeDAC – circuito della Sardegna](https://www.cedacsardegna.it/wp-json/wp/v2/posts?per_page=100&after=2026-06-15T00:00:00&_fields=link,date,title,content) | 🟢 dà spettacoli | 6 | 2026-12-30 |  |
 
 ### Agende, giornali e biglietterie
 
 | comune | fonte | stato | spettacoli | letta il | nota |
 |---|---|---|---|---|---|
-| — | [Il Tacco di Bacco – cabaret](https://iltaccodibacco.it/oristano/cabaret/) | 🟢 dà spettacoli | 1 | 2026-12-28 |  |
-| — | [Mentelocale – agenda della provincia](https://www.mentelocale.it/oristano/) | 🟢 dà spettacoli | 7 | 2026-12-28 |  |
-| Sardegna | [Sardegna Turismo – eventi](https://www.sardegnaturismo.it/it/eventi) | 🟢 dà spettacoli | 3 | 2026-12-28 |  |
-| — | [Oooh.events – biglietteria](https://oooh.events/) | 🟡 letta, 0 spettacoli |  | 2026-12-28 |  |
-| — | [Xceed – serate e club](https://xceed.me/it/oristano/events) | 🟡 letta, 0 spettacoli |  | 2026-12-28 |  |
-| Bosa | [Comune di Bosa – agenda](https://comune.bosa.or.it/vivere-il-comune/eventi/) | 🟡 letta, 0 spettacoli |  | 2026-12-28 |  |
+| — | [Il Tacco di Bacco – cabaret](https://iltaccodibacco.it/oristano/cabaret/) | 🟢 dà spettacoli | 1 | 2026-12-30 |  |
+| — | [Mentelocale – agenda della provincia](https://www.mentelocale.it/oristano/) | 🟢 dà spettacoli | 7 | 2026-12-30 |  |
+| Bosa | [Comune di Bosa – agenda](https://comune.bosa.or.it/vivere-il-comune/eventi/) | 🟢 dà spettacoli | 1 | 2026-12-30 |  |
+| Sardegna | [Sardegna Turismo – eventi](https://www.sardegnaturismo.it/it/eventi) | 🟢 dà spettacoli | 3 | 2026-12-30 |  |
+| — | [Oooh.events – biglietteria](https://oooh.events/) | 🟡 letta, 0 spettacoli |  | 2026-12-30 |  |
+| — | [Xceed – serate e club](https://xceed.me/it/oristano/events) | 🟡 letta, 0 spettacoli |  | 2026-12-30 |  |
 | — | [Il Tacco di Bacco – classica-lirica-sinfonica](https://iltaccodibacco.it/oristano/classica-lirica-sinfonica/) | ⚪ in pausa |  | 2026-12-15 |  |
 | — | [Il Tacco di Bacco – concerti](https://iltaccodibacco.it/oristano/concerti/) | ⚪ in pausa |  | 2026-12-15 |  |
 | — | [Il Tacco di Bacco – danza](https://iltaccodibacco.it/oristano/danza/) | ⚪ in pausa |  | 2026-12-15 |  |
@@ -144,25 +144,25 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 ## Sassari
 
-5 fonti danno spettacoli su 14.
+7 fonti danno spettacoli su 14.
 
 ### Circuiti regionali
 
 | comune | fonte | stato | spettacoli | letta il | nota |
 |---|---|---|---|---|---|
-| — | [CeDAC – circuito della Sardegna](https://www.cedacsardegna.it/wp-json/wp/v2/posts?per_page=100&after=2026-06-15T00:00:00&_fields=link,date,title,content) | 🟡 letta, 0 spettacoli |  | 2026-12-28 |  |
+| — | [CeDAC – circuito della Sardegna](https://www.cedacsardegna.it/wp-json/wp/v2/posts?per_page=100&after=2026-06-15T00:00:00&_fields=link,date,title,content) | 🟢 dà spettacoli | 28 | 2026-12-30 |  |
 
 ### Agende, giornali e biglietterie
 
 | comune | fonte | stato | spettacoli | letta il | nota |
 |---|---|---|---|---|---|
-| — | [Il Tacco di Bacco – concerti](https://iltaccodibacco.it/sassari/concerti/) | 🟢 dà spettacoli | 4 | 2026-12-28 |  |
-| — | [Il Tacco di Bacco – jazz](https://iltaccodibacco.it/sassari/jazz/) | 🟢 dà spettacoli | 1 | 2026-12-28 |  |
-| — | [Il Tacco di Bacco – spettacoli](https://iltaccodibacco.it/sassari/spettacoli/) | 🟢 dà spettacoli | 9 | 2026-12-28 |  |
-| — | [Xceed – serate e club](https://xceed.me/it/sassari/events) | 🟢 dà spettacoli | 2 | 2026-12-28 |  |
-| Sardegna | [Sardegna Turismo – eventi](https://www.sardegnaturismo.it/it/eventi) | 🟢 dà spettacoli | 14 | 2026-12-28 |  |
-| — | [Oooh.events – biglietteria](https://oooh.events/) | 🟡 letta, 0 spettacoli |  | 2026-12-28 |  |
-| Alghero | [Comune di Alghero – agenda](https://algheroturismo.eu/events/) | 🟡 letta, 0 spettacoli |  | 2026-12-28 |  |
+| — | [Il Tacco di Bacco – concerti](https://iltaccodibacco.it/sassari/concerti/) | 🟢 dà spettacoli | 4 | 2026-12-30 |  |
+| — | [Il Tacco di Bacco – jazz](https://iltaccodibacco.it/sassari/jazz/) | 🟢 dà spettacoli | 1 | 2026-12-30 |  |
+| — | [Il Tacco di Bacco – spettacoli](https://iltaccodibacco.it/sassari/spettacoli/) | 🟢 dà spettacoli | 9 | 2026-12-30 |  |
+| — | [Xceed – serate e club](https://xceed.me/it/sassari/events) | 🟢 dà spettacoli | 3 | 2026-12-30 |  |
+| Alghero | [Comune di Alghero – agenda](https://algheroturismo.eu/events/) | 🟢 dà spettacoli | 12 | 2026-12-30 |  |
+| Sardegna | [Sardegna Turismo – eventi](https://www.sardegnaturismo.it/it/eventi) | 🟢 dà spettacoli | 14 | 2026-12-30 |  |
+| — | [Oooh.events – biglietteria](https://oooh.events/) | 🟡 letta, 0 spettacoli |  | 2026-12-30 |  |
 | — | [Giornale – sassaritoday.it](https://www.sassaritoday.it/eventi/) | ⚪ in pausa |  | 2026-12-26 |  |
 | — | [Il Tacco di Bacco – cabaret](https://iltaccodibacco.it/sassari/cabaret/) | ⚪ in pausa |  | 2026-12-24 |  |
 | — | [Il Tacco di Bacco – classica-lirica-sinfonica](https://iltaccodibacco.it/sassari/classica-lirica-sinfonica/) | ⚪ in pausa |  | 2026-12-12 |  |
@@ -194,17 +194,17 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 | comune | fonte | stato | spettacoli | letta il | nota |
 |---|---|---|---|---|---|
-| — | [CeDAC – circuito della Sardegna](https://www.cedacsardegna.it/wp-json/wp/v2/posts?per_page=100&after=2026-06-15T00:00:00&_fields=link,date,title,content) | 🟢 dà spettacoli | 23 | 2026-12-28 |  |
+| — | [CeDAC – circuito della Sardegna](https://www.cedacsardegna.it/wp-json/wp/v2/posts?per_page=100&after=2026-06-15T00:00:00&_fields=link,date,title,content) | 🟢 dà spettacoli | 23 | 2026-12-30 |  |
 
 ### Agende, giornali e biglietterie
 
 | comune | fonte | stato | spettacoli | letta il | nota |
 |---|---|---|---|---|---|
-| — | [Mentelocale – agenda della provincia](https://www.mentelocale.it/sud-sardegna/) | 🟢 dà spettacoli | 17 | 2026-12-28 |  |
-| Sanluri | [Comune di Sanluri – agenda](https://www.comune.sanluri.su.it/eventi/) | 🟢 dà spettacoli | 1 | 2026-12-28 |  |
-| Sardegna | [Sardegna Turismo – eventi](https://www.sardegnaturismo.it/it/eventi) | 🟢 dà spettacoli | 7 | 2026-12-28 |  |
-| — | [Oooh.events – biglietteria](https://oooh.events/) | 🟡 letta, 0 spettacoli |  | 2026-12-28 |  |
-| Carbonia | [Comune di Carbonia – agenda](https://www.comune.carbonia.su.it/eventi/) | 🟡 letta, 0 spettacoli |  | 2026-12-28 |  |
+| — | [Mentelocale – agenda della provincia](https://www.mentelocale.it/sud-sardegna/) | 🟢 dà spettacoli | 17 | 2026-12-30 |  |
+| Sanluri | [Comune di Sanluri – agenda](https://www.comune.sanluri.su.it/eventi/) | 🟢 dà spettacoli | 1 | 2026-12-30 |  |
+| Sardegna | [Sardegna Turismo – eventi](https://www.sardegnaturismo.it/it/eventi) | 🟢 dà spettacoli | 7 | 2026-12-30 |  |
+| — | [Oooh.events – biglietteria](https://oooh.events/) | 🟡 letta, 0 spettacoli |  | 2026-12-30 |  |
+| Carbonia | [Comune di Carbonia – agenda](https://www.comune.carbonia.su.it/eventi/) | 🟡 letta, 0 spettacoli |  | 2026-12-30 |  |
 | — | [Il Tacco di Bacco – cabaret](https://iltaccodibacco.it/sud-sardegna/cabaret/) | ⚪ in pausa |  | 2026-12-15 |  |
 | — | [Il Tacco di Bacco – classica-lirica-sinfonica](https://iltaccodibacco.it/sud-sardegna/classica-lirica-sinfonica/) | ⚪ in pausa |  | 2026-12-15 |  |
 | — | [Il Tacco di Bacco – concerti](https://iltaccodibacco.it/sud-sardegna/concerti/) | ⚪ in pausa |  | 2026-12-15 |  |

@@ -4,19 +4,19 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 ## Campobasso
 
-3 fonti danno spettacoli su 14.
+2 fonti danno spettacoli su 14.
 
 ### Teatri e luoghi
 
 | comune | fonte | stato | spettacoli | letta il | nota |
 |---|---|---|---|---|---|
-| Ferrazzano | [Teatro del Loto](https://www.teatrodelloto.it/?ical=1) | 🟢 dà spettacoli | 2 | 2026-12-28 |  |
+| Ferrazzano | [Teatro del Loto](https://www.teatrodelloto.it/?ical=1) | 🟢 dà spettacoli | 1 | 2026-12-30 |  |
 
 ### Agende, giornali e biglietterie
 
 | comune | fonte | stato | spettacoli | letta il | nota |
 |---|---|---|---|---|---|
-| — | [Oooh.events – biglietteria](https://oooh.events/) | 🟡 letta, 0 spettacoli |  | 2026-12-28 |  |
+| — | [Oooh.events – biglietteria](https://oooh.events/) | 🟡 letta, 0 spettacoli |  | 2026-12-30 |  |
 | — | [Il Tacco di Bacco – cabaret](https://iltaccodibacco.it/campobasso/cabaret/) | ⚪ in pausa |  | 2026-12-14 |  |
 | — | [Il Tacco di Bacco – classica-lirica-sinfonica](https://iltaccodibacco.it/campobasso/classica-lirica-sinfonica/) | ⚪ in pausa |  | 2026-12-14 |  |
 | — | [Il Tacco di Bacco – concerti](https://iltaccodibacco.it/campobasso/concerti/) | ⚪ in pausa |  | 2026-12-14 |  |
@@ -32,8 +32,8 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 | comune | fonte | stato | spettacoli | letta il | nota |
 |---|---|---|---|---|---|
-| Campobasso | [Teatro Savoia](https://www.informamolise.com/post/natale-al-teatro-savoia-belle-e-la-bestia-e-al-cavallino-bianco-23-e-28-dicembre-2026) | ✍️ letta in chat | 1 | 2026-12-27 | ultima data 2026-12-28 |
 | Larino | [Teatro Risorgimento](https://www.quotidianomolise.com/articolo/larino-presenta-la-stagione-teatrale-frentana-2027-11-spettacoli-al-teatro-risorgimento) | ✍️ letta in chat | 11 | 2026-12-26 | ultima data 2027-04-11 |
+| Campobasso | [Teatro Savoia](https://www.informamolise.com/post/natale-al-teatro-savoia-belle-e-la-bestia-e-al-cavallino-bianco-23-e-28-dicembre-2026) | 🔴 da rileggere | 1 | 2026-12-27 | ultima data 2026-12-28 |
 
 ### Pagine sorvegliate (la sentinella dice se cambiano)
 
@@ -50,10 +50,10 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 | comune | fonte | stato | spettacoli | letta il | nota |
 |---|---|---|---|---|---|
-| — | [Il Tacco di Bacco – cabaret](https://iltaccodibacco.it/isernia/cabaret/) | 🟢 dà spettacoli | 1 | 2026-12-28 |  |
-| — | [Il Tacco di Bacco – concerti](https://iltaccodibacco.it/isernia/concerti/) | 🟢 dà spettacoli | 5 | 2026-12-28 |  |
-| — | [Il Tacco di Bacco – spettacoli](https://iltaccodibacco.it/isernia/spettacoli/) | 🟢 dà spettacoli | 2 | 2026-12-28 |  |
-| — | [Oooh.events – biglietteria](https://oooh.events/) | 🟡 letta, 0 spettacoli |  | 2026-12-28 |  |
+| — | [Il Tacco di Bacco – cabaret](https://iltaccodibacco.it/isernia/cabaret/) | 🟢 dà spettacoli | 1 | 2026-12-30 |  |
+| — | [Il Tacco di Bacco – concerti](https://iltaccodibacco.it/isernia/concerti/) | 🟢 dà spettacoli | 5 | 2026-12-30 |  |
+| — | [Il Tacco di Bacco – spettacoli](https://iltaccodibacco.it/isernia/spettacoli/) | 🟢 dà spettacoli | 2 | 2026-12-30 |  |
+| — | [Oooh.events – biglietteria](https://oooh.events/) | 🟡 letta, 0 spettacoli |  | 2026-12-30 |  |
 | — | [Il Tacco di Bacco – classica-lirica-sinfonica](https://iltaccodibacco.it/isernia/classica-lirica-sinfonica/) | ⚪ in pausa |  | 2026-12-15 |  |
 | — | [Il Tacco di Bacco – danza](https://iltaccodibacco.it/isernia/danza/) | ⚪ in pausa |  | 2026-12-15 |  |
 | — | [Il Tacco di Bacco – jazz](https://iltaccodibacco.it/isernia/jazz/) | ⚪ in pausa |  | 2026-12-15 |  |

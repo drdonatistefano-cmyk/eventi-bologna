@@ -10,12 +10,12 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 | comune | fonte | stato | spettacoli | letta il | nota |
 |---|---|---|---|---|---|
-| — | [Teatro Telaio – calendario](https://www.teatrotelaio.it/calendario/) | 🟢 dà spettacoli | 1 | 2026-12-28 |  |
-| Bergamo | [Teatro Donizetti](https://www.teatrodonizetti.it/fondazione/luoghi/il-teatro-donizetti/) | 🟢 dà spettacoli | 1 | 2026-12-28 |  |
-| Bergamo | [Teatro Donizetti – stagione di prosa](https://www.teatrodonizetti.it/programmazione/stagione-di-prosa/) | 🟢 dà spettacoli | 6 | 2026-12-28 |  |
-| Leffe | [Cinema Teatro Centrale di Leffe – rassegna](https://www.valseriana.eu/eventi/rassegna-teatrale-a-leffe/) | 🟢 dà spettacoli | 2 | 2026-12-28 |  |
-| Treviglio | [TNT Teatro Nuovo Treviglio – stagione](https://www.comune.treviglio.bg.it/it/news/nuova-stagione-teatrale-2026-2027-al-tnt-18-appuntamenti-tra-prosa-e-teatro-in-famiglia) | 🟢 dà spettacoli | 12 | 2026-12-28 |  |
-| — | [Il Socco e la Maschera – prossime date](https://www.ilsoccoelamaschera.it/prossime-date/) | 🟡 letta, 0 spettacoli |  | 2026-12-28 |  |
+| — | [Teatro Telaio – calendario](https://www.teatrotelaio.it/calendario/) | 🟢 dà spettacoli | 1 | 2026-12-30 |  |
+| Bergamo | [Teatro Donizetti](https://www.teatrodonizetti.it/fondazione/luoghi/il-teatro-donizetti/) | 🟢 dà spettacoli | 1 | 2026-12-30 |  |
+| Bergamo | [Teatro Donizetti – stagione di prosa](https://www.teatrodonizetti.it/programmazione/stagione-di-prosa/) | 🟢 dà spettacoli | 6 | 2026-12-30 |  |
+| Leffe | [Cinema Teatro Centrale di Leffe – rassegna](https://www.valseriana.eu/eventi/rassegna-teatrale-a-leffe/) | 🟢 dà spettacoli | 2 | 2026-12-30 |  |
+| Treviglio | [TNT Teatro Nuovo Treviglio – stagione](https://www.comune.treviglio.bg.it/it/news/nuova-stagione-teatrale-2026-2027-al-tnt-18-appuntamenti-tra-prosa-e-teatro-in-famiglia) | 🟢 dà spettacoli | 12 | 2026-12-30 |  |
+| — | [Il Socco e la Maschera – prossime date](https://www.ilsoccoelamaschera.it/prossime-date/) | 🟡 letta, 0 spettacoli |  | 2026-12-30 |  |
 | Bergamo | [gres art 671](https://gresart671.org/2026/12/26/pinocchio-di-qua-e-di-la-teatro-allimprovviso/) | ⚪ in pausa |  | 2026-12-17 |  |
 | Curno | [Dance Project School](https://www.danceprojectschool.it/eventi/) | ⚪ in pausa |  | 2026-12-17 |  |
 
@@ -23,28 +23,28 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 | comune | fonte | stato | spettacoli | letta il | nota |
 |---|---|---|---|---|---|
-| — | [CLAPS – circuito lombardo](https://www.claps.lombardia.it/wp-json/wp/v2/ajde_events?per_page=100&_fields=link) | 🟡 letta, 0 spettacoli |  | 2026-12-28 |  |
+| — | [CLAPS – circuito lombardo](https://www.claps.lombardia.it/wp-json/wp/v2/ajde_events?per_page=100&_fields=link) | 🟡 letta, 0 spettacoli |  | 2026-12-30 |  |
 
 ### Agende, giornali e biglietterie
 
 | comune | fonte | stato | spettacoli | letta il | nota |
 |---|---|---|---|---|---|
-| — | [Eppen – Eco di Bergamo](https://www.ecodibergamo.it/eventi/eppen/) | 🟢 dà spettacoli | 13 | 2026-12-28 |  |
-| — | [Il Tacco di Bacco – cabaret](https://iltaccodibacco.it/bergamo/cabaret/) | 🟢 dà spettacoli | 4 | 2026-12-28 |  |
-| — | [Il Tacco di Bacco – concerti](https://iltaccodibacco.it/bergamo/concerti/) | 🟢 dà spettacoli | 25 | 2026-12-28 |  |
-| — | [Il Tacco di Bacco – danza](https://iltaccodibacco.it/bergamo/danza/) | 🟢 dà spettacoli | 2 | 2026-12-28 |  |
-| — | [Il Tacco di Bacco – musical](https://iltaccodibacco.it/bergamo/musical/) | 🟢 dà spettacoli | 2 | 2026-12-28 |  |
-| — | [Il Tacco di Bacco – spettacoli](https://iltaccodibacco.it/bergamo/spettacoli/) | 🟢 dà spettacoli | 29 | 2026-12-28 |  |
-| Caravaggio | [Comune di Caravaggio – agenda](https://www.comune.caravaggio.bg.it/it/eventi) | 🟢 dà spettacoli | 2 | 2026-12-28 |  |
-| Cene | [Comune di Cene – agenda](https://www.comune.cene.bg.it/it/eventi) | 🟢 dà spettacoli | 1 | 2026-12-28 |  |
-| Clusone | [Comune di Clusone – agenda](https://comune.clusone.bg.it/it/eventi) | 🟢 dà spettacoli | 1 | 2026-12-28 |  |
-| Nembro | [Comune di Nembro – agenda](https://www.comune.nembro.bg.it/it/eventi) | 🟢 dà spettacoli | 2 | 2026-12-28 |  |
-| Palazzago | [Comune di Palazzago – agenda](https://comune.palazzago.bg.it/vivere-il-comune/eventi/) | 🟢 dà spettacoli | 1 | 2026-12-28 |  |
-| San Pellegrino Terme | [Comune di San Pellegrino Terme – agenda](https://www.comune.sanpellegrinoterme.bg.it/it/events) | 🟢 dà spettacoli | 1 | 2026-12-28 |  |
-| Seriate | [Comune di Seriate – agenda](https://comune.seriate.bg.it/vivere-il-comune/eventi/) | 🟢 dà spettacoli | 19 | 2026-12-28 |  |
-| — | [Oooh.events – biglietteria](https://oooh.events/) | 🟡 letta, 0 spettacoli |  | 2026-12-28 |  |
-| Osio Sotto | [Comune di Osio Sotto – agenda](https://www.comune.osiosotto.bg.it/it/eventi) | 🟡 letta, 0 spettacoli |  | 2026-12-28 |  |
-| Sarnico | [Comune di Sarnico – agenda](https://www.comune.sarnico.bg.it/it/eventi) | 🟡 letta, 0 spettacoli |  | 2026-12-28 |  |
+| — | [Eppen – Eco di Bergamo](https://www.ecodibergamo.it/eventi/eppen/) | 🟢 dà spettacoli | 10 | 2026-12-30 |  |
+| — | [Il Tacco di Bacco – cabaret](https://iltaccodibacco.it/bergamo/cabaret/) | 🟢 dà spettacoli | 4 | 2026-12-30 |  |
+| — | [Il Tacco di Bacco – concerti](https://iltaccodibacco.it/bergamo/concerti/) | 🟢 dà spettacoli | 25 | 2026-12-30 |  |
+| — | [Il Tacco di Bacco – danza](https://iltaccodibacco.it/bergamo/danza/) | 🟢 dà spettacoli | 2 | 2026-12-30 |  |
+| — | [Il Tacco di Bacco – musical](https://iltaccodibacco.it/bergamo/musical/) | 🟢 dà spettacoli | 2 | 2026-12-30 |  |
+| — | [Il Tacco di Bacco – spettacoli](https://iltaccodibacco.it/bergamo/spettacoli/) | 🟢 dà spettacoli | 29 | 2026-12-30 |  |
+| Caravaggio | [Comune di Caravaggio – agenda](https://www.comune.caravaggio.bg.it/it/eventi) | 🟢 dà spettacoli | 2 | 2026-12-30 |  |
+| Cene | [Comune di Cene – agenda](https://www.comune.cene.bg.it/it/eventi) | 🟢 dà spettacoli | 1 | 2026-12-30 |  |
+| Clusone | [Comune di Clusone – agenda](https://comune.clusone.bg.it/it/eventi) | 🟢 dà spettacoli | 1 | 2026-12-30 |  |
+| Nembro | [Comune di Nembro – agenda](https://www.comune.nembro.bg.it/it/eventi) | 🟢 dà spettacoli | 2 | 2026-12-30 |  |
+| Palazzago | [Comune di Palazzago – agenda](https://comune.palazzago.bg.it/vivere-il-comune/eventi/) | 🟢 dà spettacoli | 8 | 2026-12-30 |  |
+| San Pellegrino Terme | [Comune di San Pellegrino Terme – agenda](https://www.comune.sanpellegrinoterme.bg.it/it/events) | 🟢 dà spettacoli | 1 | 2026-12-30 |  |
+| Seriate | [Comune di Seriate – agenda](https://comune.seriate.bg.it/vivere-il-comune/eventi/) | 🟢 dà spettacoli | 19 | 2026-12-30 |  |
+| — | [Oooh.events – biglietteria](https://oooh.events/) | 🟡 letta, 0 spettacoli |  | 2026-12-30 |  |
+| Osio Sotto | [Comune di Osio Sotto – agenda](https://www.comune.osiosotto.bg.it/it/eventi) | 🟡 letta, 0 spettacoli |  | 2026-12-30 |  |
+| Sarnico | [Comune di Sarnico – agenda](https://www.comune.sarnico.bg.it/it/eventi) | 🟡 letta, 0 spettacoli |  | 2026-12-30 |  |
 | — | [Il Tacco di Bacco – classica-lirica-sinfonica](https://iltaccodibacco.it/bergamo/classica-lirica-sinfonica/) | ⚪ in pausa |  | 2026-12-17 |  |
 | — | [Il Tacco di Bacco – jazz](https://iltaccodibacco.it/bergamo/jazz/) | ⚪ in pausa |  | 2026-12-14 |  |
 | — | [Il Tacco di Bacco – nightlife](https://iltaccodibacco.it/bergamo/nightlife/) | ⚪ in pausa |  | 2026-12-14 |  |
@@ -92,16 +92,16 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 | comune | fonte | stato | spettacoli | letta il | nota |
 |---|---|---|---|---|---|
-| — | [Teatro Telaio – calendario](https://www.teatrotelaio.it/calendario/) | 🟢 dà spettacoli | 3 | 2026-12-28 |  |
-| Brescia | [Cieli Vibranti](https://www.cielivibranti.it/eventi) | 🟢 dà spettacoli | 2 | 2026-12-28 |  |
-| Brescia | [Der Mast](https://www.dermast.it/events) | 🟢 dà spettacoli | 19 | 2026-12-28 |  |
-| Brescia | [Teatro Clerici](https://zedlive.com/eventi/) | 🟢 dà spettacoli | 16 | 2026-12-28 |  |
-| Brescia | [Teatro Grande di Brescia – prossimi spettacoli](https://teatrogrande.it) | 🟢 dà spettacoli | 9 | 2026-12-28 |  |
-| Brescia | [Teatro Santa Giulia di Brescia – cartellone](https://www.teatrosantagiulia.org/cartellone) | 🟢 dà spettacoli | 6 | 2026-12-28 |  |
-| Brescia | [Teatro Stabile di Brescia](https://www.centroteatralebresciano.it/spettacoli/produzioni-ctb) | 🟢 dà spettacoli | 1 | 2026-12-28 |  |
-| Lumezzane | [Vers e Ùs – rassegna di Lumezzane](https://www.visitvalletrompia.it/esperienze/eventi/rassegna-vers-e-us/) | 🟢 dà spettacoli | 12 | 2026-12-28 |  |
-| Montichiari | [Teatro Bonoris di Montichiari – calendario](https://www.teatrobonoris.com/calendario-completo/) | 🟢 dà spettacoli | 10 | 2026-12-28 |  |
-| Pontevico | [Teatro di Pontevico – spettacoli](https://teatropontevico.it/) | 🟢 dà spettacoli | 8 | 2026-12-28 |  |
+| — | [Teatro Telaio – calendario](https://www.teatrotelaio.it/calendario/) | 🟢 dà spettacoli | 2 | 2026-12-30 |  |
+| Brescia | [Cieli Vibranti](https://www.cielivibranti.it/eventi) | 🟢 dà spettacoli | 2 | 2026-12-30 |  |
+| Brescia | [Der Mast](https://www.dermast.it/events) | 🟢 dà spettacoli | 19 | 2026-12-30 |  |
+| Brescia | [Teatro Clerici](https://zedlive.com/eventi/) | 🟢 dà spettacoli | 16 | 2026-12-30 |  |
+| Brescia | [Teatro Grande di Brescia – prossimi spettacoli](https://teatrogrande.it) | 🟢 dà spettacoli | 9 | 2026-12-30 |  |
+| Brescia | [Teatro Santa Giulia di Brescia – cartellone](https://www.teatrosantagiulia.org/cartellone) | 🟢 dà spettacoli | 5 | 2026-12-30 |  |
+| Brescia | [Teatro Stabile di Brescia](https://www.centroteatralebresciano.it/spettacoli/produzioni-ctb) | 🟢 dà spettacoli | 1 | 2026-12-30 |  |
+| Lumezzane | [Vers e Ùs – rassegna di Lumezzane](https://www.visitvalletrompia.it/esperienze/eventi/rassegna-vers-e-us/) | 🟢 dà spettacoli | 12 | 2026-12-30 |  |
+| Montichiari | [Teatro Bonoris di Montichiari – calendario](https://www.teatrobonoris.com/calendario-completo/) | 🟢 dà spettacoli | 10 | 2026-12-30 |  |
+| Pontevico | [Teatro di Pontevico – spettacoli](https://teatropontevico.it/) | 🟢 dà spettacoli | 8 | 2026-12-30 |  |
 | Brescia | [Brixia Forum](https://brixiaforum.it/calendario/) | ⚪ in pausa |  | 2026-12-17 |  |
 | Montirone | [Teatro Sicomoro](https://teatrosicomoro.it/events/?ical=1) | ⚪ in pausa |  | 2026-12-17 |  |
 | Provaglio d'Iseo | [Teatro di Psicodramma](http://www.psicosociodramma.it/teatro/) | ⚪ in pausa |  | 2026-12-17 |  |
@@ -112,26 +112,26 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 | comune | fonte | stato | spettacoli | letta il | nota |
 |---|---|---|---|---|---|
-| — | [CLAPS – circuito lombardo](https://www.claps.lombardia.it/wp-json/wp/v2/ajde_events?per_page=100&_fields=link) | 🟢 dà spettacoli | 28 | 2026-12-28 |  |
+| — | [CLAPS – circuito lombardo](https://www.claps.lombardia.it/wp-json/wp/v2/ajde_events?per_page=100&_fields=link) | 🟢 dà spettacoli | 28 | 2026-12-30 |  |
 
 ### Agende, giornali e biglietterie
 
 | comune | fonte | stato | spettacoli | letta il | nota |
 |---|---|---|---|---|---|
-| — | [Agenda – sistemamuseale.cmvs.it](https://www.sistemamuseale.cmvs.it/?ical=1) | 🟢 dà spettacoli | 1 | 2026-12-28 |  |
-| — | [Il Tacco di Bacco – cabaret](https://iltaccodibacco.it/brescia/cabaret/) | 🟢 dà spettacoli | 6 | 2026-12-28 |  |
-| — | [Il Tacco di Bacco – concerti](https://iltaccodibacco.it/brescia/concerti/) | 🟢 dà spettacoli | 13 | 2026-12-28 |  |
-| — | [Il Tacco di Bacco – musical](https://iltaccodibacco.it/brescia/musical/) | 🟢 dà spettacoli | 1 | 2026-12-28 |  |
-| — | [Il Tacco di Bacco – spettacoli](https://iltaccodibacco.it/brescia/spettacoli/) | 🟢 dà spettacoli | 21 | 2026-12-28 |  |
-| Brescia | [Comune di Brescia – agenda](https://www.comune.brescia.it/it/eventi) | 🟢 dà spettacoli | 6 | 2026-12-28 |  |
-| Calvagese della Riviera | [Comune di Calvagese della Riviera – agenda](https://www.comune.calvagesedellariviera.bs.it/it/eventi) | 🟢 dà spettacoli | 2 | 2026-12-28 |  |
-| Concesio | [Comune di Concesio – agenda](https://www.comune.concesio.brescia.it/it/eventi) | 🟢 dà spettacoli | 1 | 2026-12-28 |  |
-| Lumezzane | [Comune di Lumezzane – agenda](https://www.comune.lumezzane.bs.it/it/eventi) | 🟢 dà spettacoli | 2 | 2026-12-28 |  |
-| Roccafranca | [Comune di Roccafranca – agenda](https://www.comune.roccafranca.bs.it/it/eventi) | 🟢 dà spettacoli | 2 | 2026-12-28 |  |
-| Villa Carcina | [Comune di Villa Carcina – agenda](https://www.comune.villacarcina.bs.it/it/eventi) | 🟢 dà spettacoli | 1 | 2026-12-28 |  |
-| — | [Oooh.events – biglietteria](https://oooh.events/) | 🟡 letta, 0 spettacoli |  | 2026-12-28 |  |
-| Chiari | [Agenda – morcellirepossi.it](http://morcellirepossi.it/?ical=1) | 🟡 letta, 0 spettacoli |  | 2026-12-28 |  |
-| Leno | [Comune di Leno – agenda](https://www.comune.leno.bs.it/it/eventi) | 🟡 letta, 0 spettacoli |  | 2026-12-28 |  |
+| — | [Agenda – sistemamuseale.cmvs.it](https://www.sistemamuseale.cmvs.it/?ical=1) | 🟢 dà spettacoli | 1 | 2026-12-30 |  |
+| — | [Il Tacco di Bacco – cabaret](https://iltaccodibacco.it/brescia/cabaret/) | 🟢 dà spettacoli | 6 | 2026-12-30 |  |
+| — | [Il Tacco di Bacco – concerti](https://iltaccodibacco.it/brescia/concerti/) | 🟢 dà spettacoli | 13 | 2026-12-30 |  |
+| — | [Il Tacco di Bacco – musical](https://iltaccodibacco.it/brescia/musical/) | 🟢 dà spettacoli | 1 | 2026-12-30 |  |
+| — | [Il Tacco di Bacco – spettacoli](https://iltaccodibacco.it/brescia/spettacoli/) | 🟢 dà spettacoli | 21 | 2026-12-30 |  |
+| Brescia | [Comune di Brescia – agenda](https://www.comune.brescia.it/it/eventi) | 🟢 dà spettacoli | 7 | 2026-12-30 |  |
+| Calvagese della Riviera | [Comune di Calvagese della Riviera – agenda](https://www.comune.calvagesedellariviera.bs.it/it/eventi) | 🟢 dà spettacoli | 1 | 2026-12-30 |  |
+| Concesio | [Comune di Concesio – agenda](https://www.comune.concesio.brescia.it/it/eventi) | 🟢 dà spettacoli | 1 | 2026-12-30 |  |
+| Lumezzane | [Comune di Lumezzane – agenda](https://www.comune.lumezzane.bs.it/it/eventi) | 🟢 dà spettacoli | 2 | 2026-12-30 |  |
+| Roccafranca | [Comune di Roccafranca – agenda](https://www.comune.roccafranca.bs.it/it/eventi) | 🟢 dà spettacoli | 2 | 2026-12-30 |  |
+| Villa Carcina | [Comune di Villa Carcina – agenda](https://www.comune.villacarcina.bs.it/it/eventi) | 🟢 dà spettacoli | 1 | 2026-12-30 |  |
+| — | [Oooh.events – biglietteria](https://oooh.events/) | 🟡 letta, 0 spettacoli |  | 2026-12-30 |  |
+| Chiari | [Agenda – morcellirepossi.it](http://morcellirepossi.it/?ical=1) | 🟡 letta, 0 spettacoli |  | 2026-12-30 |  |
+| Leno | [Comune di Leno – agenda](https://www.comune.leno.bs.it/it/eventi) | 🟡 letta, 0 spettacoli |  | 2026-12-30 |  |
 | — | [Giornale – bresciatoday.it](https://www.bresciatoday.it/eventi/) | ⚪ in pausa |  | 2026-12-17 |  |
 | — | [Il Tacco di Bacco – classica-lirica-sinfonica](https://iltaccodibacco.it/brescia/classica-lirica-sinfonica/) | ⚪ in pausa |  | 2026-12-24 |  |
 | — | [Il Tacco di Bacco – danza](https://iltaccodibacco.it/brescia/danza/) | ⚪ in pausa |  | 2026-12-14 |  |
@@ -190,17 +190,17 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 ## Como
 
-14 fonti danno spettacoli su 24.
+13 fonti danno spettacoli su 24.
 
 ### Teatri e luoghi
 
 | comune | fonte | stato | spettacoli | letta il | nota |
 |---|---|---|---|---|---|
-| Cantù | [Teatro Fumagalli di Cantù – programma](https://www.teatrofumagalli.it/programma) | 🟢 dà spettacoli | 7 | 2026-12-28 |  |
-| Cantù | [Teatro San Teodoro di Cantù – prossimi spettacoli](https://www.teatrosanteodoro.it/) | 🟢 dà spettacoli | 3 | 2026-12-28 |  |
-| Cantù | [Teatro San Teodoro di Cantù – stagione 26-27](https://www.teatrosanteodoro.it/anno/stagione-2026-27/) | 🟢 dà spettacoli | 14 | 2026-12-28 |  |
-| Como | [Accademia dei Trasformati – rassegna Gener-Azioni](https://www.accademiadeitrasformati.org/rassegna-teatrale) | 🟢 dà spettacoli | 9 | 2026-12-28 |  |
-| Erba | [Club Modà](https://clubmoda.it/eventi/) | 🟢 dà spettacoli | 2 | 2026-12-28 |  |
+| Cantù | [Teatro Fumagalli di Cantù – programma](https://www.teatrofumagalli.it/programma) | 🟢 dà spettacoli | 7 | 2026-12-30 |  |
+| Cantù | [Teatro San Teodoro di Cantù – prossimi spettacoli](https://www.teatrosanteodoro.it/) | 🟢 dà spettacoli | 3 | 2026-12-30 |  |
+| Cantù | [Teatro San Teodoro di Cantù – stagione 26-27](https://www.teatrosanteodoro.it/anno/stagione-2026-27/) | 🟢 dà spettacoli | 14 | 2026-12-30 |  |
+| Como | [Accademia dei Trasformati – rassegna Gener-Azioni](https://www.accademiadeitrasformati.org/rassegna-teatrale) | 🟢 dà spettacoli | 9 | 2026-12-30 |  |
+| Erba | [Club Modà](https://clubmoda.it/eventi/) | 🟡 letta, 0 spettacoli |  | 2026-12-30 |  |
 | Como | [Joshua Blues Club](https://www.joshuabc.it/) | ⚪ in pausa |  | 2026-12-17 |  |
 | Como | [Teatro Sociale di Como](https://teatrosocialecomo.it/) | ⚪ in pausa |  | 2026-12-24 |  |
 | Cantù | [Teatro Comunale San Teodoro](https://www.teatrosanteodoro.it/stagione/teatro/) | ⛔ ferma |  |  | 27/12/2026: non dava più niente; il teatro lo legge «Teatro San Teodoro di Cantù – stagione 26-27» |
@@ -209,21 +209,21 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 | comune | fonte | stato | spettacoli | letta il | nota |
 |---|---|---|---|---|---|
-| — | [CLAPS – circuito lombardo](https://www.claps.lombardia.it/wp-json/wp/v2/ajde_events?per_page=100&_fields=link) | 🟡 letta, 0 spettacoli |  | 2026-12-28 |  |
+| — | [CLAPS – circuito lombardo](https://www.claps.lombardia.it/wp-json/wp/v2/ajde_events?per_page=100&_fields=link) | 🟡 letta, 0 spettacoli |  | 2026-12-30 |  |
 
 ### Agende, giornali e biglietterie
 
 | comune | fonte | stato | spettacoli | letta il | nota |
 |---|---|---|---|---|---|
-| — | [Giornale – quicomo.it](https://www.quicomo.it/eventi/) | 🟢 dà spettacoli | 3 | 2026-12-28 |  |
-| — | [Il Tacco di Bacco – classica-lirica-sinfonica](https://iltaccodibacco.it/como/classica-lirica-sinfonica/) | 🟢 dà spettacoli | 4 | 2026-12-28 |  |
-| — | [Il Tacco di Bacco – concerti](https://iltaccodibacco.it/como/concerti/) | 🟢 dà spettacoli | 8 | 2026-12-28 |  |
-| — | [Il Tacco di Bacco – musical](https://iltaccodibacco.it/como/musical/) | 🟢 dà spettacoli | 1 | 2026-12-28 |  |
-| — | [Il Tacco di Bacco – spettacoli](https://iltaccodibacco.it/como/spettacoli/) | 🟢 dà spettacoli | 1 | 2026-12-28 |  |
-| — | [Mentelocale – agenda della provincia](https://www.mentelocale.it/como/) | 🟢 dà spettacoli | 12 | 2026-12-28 |  |
-| Cermenate | [Comune di Cermenate – agenda](https://comune.cermenate.co.it/it/eventi) | 🟢 dà spettacoli | 1 | 2026-12-28 |  |
-| Erba | [Comune di Erba – agenda](https://comune.erba.co.it/it/eventi) | 🟢 dà spettacoli | 5 | 2026-12-28 |  |
-| — | [Oooh.events – biglietteria](https://oooh.events/) | 🟡 letta, 0 spettacoli |  | 2026-12-28 |  |
+| — | [Giornale – quicomo.it](https://www.quicomo.it/eventi/) | 🟢 dà spettacoli | 2 | 2026-12-30 |  |
+| — | [Il Tacco di Bacco – classica-lirica-sinfonica](https://iltaccodibacco.it/como/classica-lirica-sinfonica/) | 🟢 dà spettacoli | 5 | 2026-12-30 |  |
+| — | [Il Tacco di Bacco – concerti](https://iltaccodibacco.it/como/concerti/) | 🟢 dà spettacoli | 7 | 2026-12-30 |  |
+| — | [Il Tacco di Bacco – musical](https://iltaccodibacco.it/como/musical/) | 🟢 dà spettacoli | 1 | 2026-12-30 |  |
+| — | [Il Tacco di Bacco – spettacoli](https://iltaccodibacco.it/como/spettacoli/) | 🟢 dà spettacoli | 1 | 2026-12-30 |  |
+| — | [Mentelocale – agenda della provincia](https://www.mentelocale.it/como/) | 🟢 dà spettacoli | 12 | 2026-12-30 |  |
+| Cermenate | [Comune di Cermenate – agenda](https://comune.cermenate.co.it/it/eventi) | 🟢 dà spettacoli | 1 | 2026-12-30 |  |
+| Erba | [Comune di Erba – agenda](https://comune.erba.co.it/it/eventi) | 🟢 dà spettacoli | 5 | 2026-12-30 |  |
+| — | [Oooh.events – biglietteria](https://oooh.events/) | 🟡 letta, 0 spettacoli |  | 2026-12-30 |  |
 | — | [Il Tacco di Bacco – cabaret](https://iltaccodibacco.it/como/cabaret/) | ⚪ in pausa |  | 2026-12-12 |  |
 | — | [Il Tacco di Bacco – danza](https://iltaccodibacco.it/como/danza/) | ⚪ in pausa |  | 2026-12-12 |  |
 | — | [Il Tacco di Bacco – jazz](https://iltaccodibacco.it/como/jazz/) | ⚪ in pausa |  | 2026-12-12 |  |
@@ -258,16 +258,16 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 ## Cremona
 
-14 fonti danno spettacoli su 25.
+15 fonti danno spettacoli su 25.
 
 ### Teatri e luoghi
 
 | comune | fonte | stato | spettacoli | letta il | nota |
 |---|---|---|---|---|---|
-| Casalmaggiore | [Teatro Comunale di Casalmaggiore – calendario](https://www.teatrocasalmaggiore.it/it/calendario/index.html?stagione=stagioni%2F2026-2027%2Fstagione-teatrale%2F) | 🟢 dà spettacoli | 7 | 2026-12-28 |  |
-| Crema | [Teatro San Domenico di Crema – stagione](https://biglietti.teatrosandomenico.com/categorie/stagione-teatro-san-domenico.htm) | 🟢 dà spettacoli | 6 | 2026-12-28 |  |
-| — | [Teatro del Viale – Sifasera](https://teatrodelviale.it/events/) | 🟡 letta, 0 spettacoli |  | 2026-12-28 |  |
-| Cremona | [Teatro Ponchielli di Cremona – calendario](https://www.teatroponchielli.it/calendario-eventi/) | 🟡 letta, 0 spettacoli |  | 2026-12-28 |  |
+| — | [Teatro del Viale – Sifasera](https://teatrodelviale.it/events/) | 🟢 dà spettacoli | 10 | 2026-12-30 |  |
+| Casalmaggiore | [Teatro Comunale di Casalmaggiore – calendario](https://www.teatrocasalmaggiore.it/it/calendario/index.html?stagione=stagioni%2F2026-2027%2Fstagione-teatrale%2F) | 🟢 dà spettacoli | 7 | 2026-12-30 |  |
+| Crema | [Teatro San Domenico di Crema – stagione](https://biglietti.teatrosandomenico.com/categorie/stagione-teatro-san-domenico.htm) | 🟢 dà spettacoli | 6 | 2026-12-30 |  |
+| Cremona | [Teatro Ponchielli di Cremona – calendario](https://www.teatroponchielli.it/calendario-eventi/) | 🟢 dà spettacoli | 39 | 2026-12-30 |  |
 | Bagnolo Cremasco | [Magika Disco Club](https://www.magikadisco.com/events/?ical=1) | ⚪ in pausa |  | 2026-12-17 |  |
 | Crema | [Teatro San Domenico](https://teatrosandomenico.com/concerto-di-capodanno-con-lorchestra-filarmonica-italiana-29-dicembre-ore-2100/) | ⛔ ferma |  | 2026-12-17 | 26/12/2026: non dava più niente; il teatro lo legge «Teatro San Domenico di Crema – stagione» |
 | Cremona | [Teatro Ponchielli](https://www.teatroponchielli.it/) | ⛔ ferma | 15 | 2026-12-26 | 26/12/2026: dava date sbagliate (Circe il 10 marzo, Cavalleria il 17 maggio); la sostituisce il calendario ufficiale, voce «Teatro Ponchielli di Cremona – calendario» |
@@ -276,24 +276,24 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 | comune | fonte | stato | spettacoli | letta il | nota |
 |---|---|---|---|---|---|
-| — | [CLAPS – circuito lombardo](https://www.claps.lombardia.it/wp-json/wp/v2/ajde_events?per_page=100&_fields=link) | 🟡 letta, 0 spettacoli |  | 2026-12-28 |  |
+| — | [CLAPS – circuito lombardo](https://www.claps.lombardia.it/wp-json/wp/v2/ajde_events?per_page=100&_fields=link) | 🟡 letta, 0 spettacoli |  | 2026-12-30 |  |
 
 ### Agende, giornali e biglietterie
 
 | comune | fonte | stato | spettacoli | letta il | nota |
 |---|---|---|---|---|---|
-| — | [Il Tacco di Bacco – cabaret](https://iltaccodibacco.it/cremona/cabaret/) | 🟢 dà spettacoli | 1 | 2026-12-28 |  |
-| — | [Il Tacco di Bacco – classica-lirica-sinfonica](https://iltaccodibacco.it/cremona/classica-lirica-sinfonica/) | 🟢 dà spettacoli | 1 | 2026-12-28 |  |
-| — | [Il Tacco di Bacco – concerti](https://iltaccodibacco.it/cremona/concerti/) | 🟢 dà spettacoli | 8 | 2026-12-28 |  |
-| — | [Il Tacco di Bacco – spettacoli](https://iltaccodibacco.it/cremona/spettacoli/) | 🟢 dà spettacoli | 12 | 2026-12-28 |  |
-| — | [Mentelocale – agenda della provincia](https://www.mentelocale.it/cremona/) | 🟢 dà spettacoli | 52 | 2026-12-28 |  |
-| — | [Oooh.events – biglietteria](https://oooh.events/) | 🟢 dà spettacoli | 1 | 2026-12-28 |  |
-| Calvatone | [Comune di Calvatone – agenda](https://www.comune.calvatone.cr.it/vivere-il-comune/eventi/) | 🟢 dà spettacoli | 1 | 2026-12-28 |  |
-| Crema | [Comune di Crema – agenda](https://www.comune.crema.cr.it/it/eventi) | 🟢 dà spettacoli | 1 | 2026-12-28 |  |
-| Cremona | [Agenda – museodelviolino.org](https://www.museodelviolino.org/?ical=1) | 🟢 dà spettacoli | 9 | 2026-12-28 |  |
-| Grontardo | [Comune di Grontardo – agenda](https://www.comune.grontardo.cr.it/it/eventi) | 🟢 dà spettacoli | 1 | 2026-12-28 |  |
-| Rivolta d'Adda | [Comune di Rivolta d'Adda – agenda](https://www.comune.rivoltadadda.cr.it/it/eventi) | 🟢 dà spettacoli | 1 | 2026-12-28 |  |
-| Soncino | [Comune di Soncino – agenda](https://www.comune.soncino.cr.it/it/events) | 🟢 dà spettacoli | 1 | 2026-12-28 |  |
+| — | [Il Tacco di Bacco – cabaret](https://iltaccodibacco.it/cremona/cabaret/) | 🟢 dà spettacoli | 1 | 2026-12-30 |  |
+| — | [Il Tacco di Bacco – classica-lirica-sinfonica](https://iltaccodibacco.it/cremona/classica-lirica-sinfonica/) | 🟢 dà spettacoli | 1 | 2026-12-30 |  |
+| — | [Il Tacco di Bacco – concerti](https://iltaccodibacco.it/cremona/concerti/) | 🟢 dà spettacoli | 9 | 2026-12-30 |  |
+| — | [Il Tacco di Bacco – spettacoli](https://iltaccodibacco.it/cremona/spettacoli/) | 🟢 dà spettacoli | 13 | 2026-12-30 |  |
+| — | [Mentelocale – agenda della provincia](https://www.mentelocale.it/cremona/) | 🟢 dà spettacoli | 52 | 2026-12-30 |  |
+| Calvatone | [Comune di Calvatone – agenda](https://www.comune.calvatone.cr.it/vivere-il-comune/eventi/) | 🟢 dà spettacoli | 1 | 2026-12-30 |  |
+| Crema | [Comune di Crema – agenda](https://www.comune.crema.cr.it/it/eventi) | 🟢 dà spettacoli | 1 | 2026-12-30 |  |
+| Cremona | [Agenda – museodelviolino.org](https://www.museodelviolino.org/?ical=1) | 🟢 dà spettacoli | 9 | 2026-12-30 |  |
+| Grontardo | [Comune di Grontardo – agenda](https://www.comune.grontardo.cr.it/it/eventi) | 🟢 dà spettacoli | 1 | 2026-12-30 |  |
+| Rivolta d'Adda | [Comune di Rivolta d'Adda – agenda](https://www.comune.rivoltadadda.cr.it/it/eventi) | 🟢 dà spettacoli | 1 | 2026-12-30 |  |
+| Soncino | [Comune di Soncino – agenda](https://www.comune.soncino.cr.it/it/events) | 🟢 dà spettacoli | 2 | 2026-12-30 |  |
+| — | [Oooh.events – biglietteria](https://oooh.events/) | 🟡 letta, 0 spettacoli |  | 2026-12-30 |  |
 | — | [Il Tacco di Bacco – danza](https://iltaccodibacco.it/cremona/danza/) | ⚪ in pausa |  | 2026-12-15 |  |
 | — | [Il Tacco di Bacco – jazz](https://iltaccodibacco.it/cremona/jazz/) | ⚪ in pausa |  | 2026-12-15 |  |
 | — | [Il Tacco di Bacco – musical](https://iltaccodibacco.it/cremona/musical/) | ⚪ in pausa |  | 2026-12-15 |  |
@@ -321,31 +321,31 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 | comune | fonte | stato | spettacoli | letta il | nota |
 |---|---|---|---|---|---|
-| — | [Il Socco e la Maschera – prossime date](https://www.ilsoccoelamaschera.it/prossime-date/) | 🟢 dà spettacoli | 2 | 2026-12-28 |  |
-| Casatenovo | [Auditorium di Casatenovo – stagione](https://auditoriumcasatenovo.com/eventi-2026-2027/stagione-teatrale.htm) | 🟢 dà spettacoli | 4 | 2026-12-28 |  |
-| Lecco | [Teatro Invito di Lecco – spettacoli](https://www.teatroinvito.it/event_listing_category/ce-spettacolo-a-teatro/) | 🟢 dà spettacoli | 6 | 2026-12-28 |  |
-| Valmadrera | [Artesfera di Valmadrera – teatro](https://www.artesfera.it/programmazione/teatro) | 🟢 dà spettacoli | 5 | 2026-12-28 |  |
+| — | [Il Socco e la Maschera – prossime date](https://www.ilsoccoelamaschera.it/prossime-date/) | 🟢 dà spettacoli | 2 | 2026-12-30 |  |
+| Casatenovo | [Auditorium di Casatenovo – stagione](https://auditoriumcasatenovo.com/eventi-2026-2027/stagione-teatrale.htm) | 🟢 dà spettacoli | 4 | 2026-12-30 |  |
+| Lecco | [Teatro Invito di Lecco – spettacoli](https://www.teatroinvito.it/event_listing_category/ce-spettacolo-a-teatro/) | 🟢 dà spettacoli | 6 | 2026-12-30 |  |
+| Valmadrera | [Artesfera di Valmadrera – teatro](https://www.artesfera.it/programmazione/teatro) | 🟢 dà spettacoli | 5 | 2026-12-30 |  |
 | Lecco | [Teatro della Società](https://teatrosocietalecco.it/) | ⚪ in pausa |  | 2026-12-17 |  |
 
 ### Circuiti regionali
 
 | comune | fonte | stato | spettacoli | letta il | nota |
 |---|---|---|---|---|---|
-| — | [CLAPS – circuito lombardo](https://www.claps.lombardia.it/wp-json/wp/v2/ajde_events?per_page=100&_fields=link) | 🟡 letta, 0 spettacoli |  | 2026-12-28 |  |
+| — | [CLAPS – circuito lombardo](https://www.claps.lombardia.it/wp-json/wp/v2/ajde_events?per_page=100&_fields=link) | 🟡 letta, 0 spettacoli |  | 2026-12-30 |  |
 
 ### Agende, giornali e biglietterie
 
 | comune | fonte | stato | spettacoli | letta il | nota |
 |---|---|---|---|---|---|
-| — | [Il Tacco di Bacco – concerti](https://iltaccodibacco.it/lecco/concerti/) | 🟢 dà spettacoli | 11 | 2026-12-28 |  |
-| — | [Il Tacco di Bacco – spettacoli](https://iltaccodibacco.it/lecco/spettacoli/) | 🟢 dà spettacoli | 2 | 2026-12-28 |  |
-| — | [Mentelocale – agenda della provincia](https://www.mentelocale.it/lecco/) | 🟢 dà spettacoli | 25 | 2026-12-28 |  |
-| Calco | [Comune di Calco – agenda](https://comune.calco.lc.it/vivere-il-comune/eventi/) | 🟢 dà spettacoli | 1 | 2026-12-28 |  |
-| Dervio | [Comune di Dervio – agenda](https://www.comune.dervio.lc.it/it/eventi) | 🟢 dà spettacoli | 1 | 2026-12-28 |  |
-| Paderno d'Adda | [Comune di Paderno d'Adda – agenda](https://comune.padernodadda.lc.it/vivere-il-comune/eventi/) | 🟢 dà spettacoli | 2 | 2026-12-28 |  |
-| Robbiate | [Comune di Robbiate – agenda](https://comune.robbiate.lc.it/vivere-il-comune/eventi/) | 🟢 dà spettacoli | 4 | 2026-12-28 |  |
-| — | [Oooh.events – biglietteria](https://oooh.events/) | 🟡 letta, 0 spettacoli |  | 2026-12-28 |  |
-| Galbiate | [Comune di Galbiate – agenda](https://www.comune.galbiate.lc.it/it-it/vivere-il-comune/eventi/) | 🟡 letta, 0 spettacoli |  | 2026-12-28 |  |
+| — | [Il Tacco di Bacco – concerti](https://iltaccodibacco.it/lecco/concerti/) | 🟢 dà spettacoli | 10 | 2026-12-30 |  |
+| — | [Il Tacco di Bacco – spettacoli](https://iltaccodibacco.it/lecco/spettacoli/) | 🟢 dà spettacoli | 2 | 2026-12-30 |  |
+| — | [Mentelocale – agenda della provincia](https://www.mentelocale.it/lecco/) | 🟢 dà spettacoli | 25 | 2026-12-30 |  |
+| Calco | [Comune di Calco – agenda](https://comune.calco.lc.it/vivere-il-comune/eventi/) | 🟢 dà spettacoli | 1 | 2026-12-30 |  |
+| Dervio | [Comune di Dervio – agenda](https://www.comune.dervio.lc.it/it/eventi) | 🟢 dà spettacoli | 1 | 2026-12-30 |  |
+| Paderno d'Adda | [Comune di Paderno d'Adda – agenda](https://comune.padernodadda.lc.it/vivere-il-comune/eventi/) | 🟢 dà spettacoli | 2 | 2026-12-30 |  |
+| Robbiate | [Comune di Robbiate – agenda](https://comune.robbiate.lc.it/vivere-il-comune/eventi/) | 🟢 dà spettacoli | 3 | 2026-12-30 |  |
+| — | [Oooh.events – biglietteria](https://oooh.events/) | 🟡 letta, 0 spettacoli |  | 2026-12-30 |  |
+| Galbiate | [Comune di Galbiate – agenda](https://www.comune.galbiate.lc.it/it-it/vivere-il-comune/eventi/) | 🟡 letta, 0 spettacoli |  | 2026-12-30 |  |
 | — | [Giornale – leccotoday.it](https://www.leccotoday.it/eventi/) | ⚪ in pausa |  | 2026-12-25 |  |
 | — | [Il Tacco di Bacco – cabaret](https://iltaccodibacco.it/lecco/cabaret/) | ⚪ in pausa |  | 2026-12-15 |  |
 | — | [Il Tacco di Bacco – classica-lirica-sinfonica](https://iltaccodibacco.it/lecco/classica-lirica-sinfonica/) | ⚪ in pausa |  | 2026-12-15 |  |
@@ -377,28 +377,28 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 | comune | fonte | stato | spettacoli | letta il | nota |
 |---|---|---|---|---|---|
-| Casalpusterlengo | [Teatro Carlo Rossi di Casalpusterlengo – stagione](https://www.teatrocasalpusterlengo.it/stagione-teatrale-2026-27/) | 🟢 dà spettacoli | 9 | 2026-12-28 |  |
-| Lodi | [Teatro alle Vigne di Lodi – tutta la stagione](https://www.teatroallevigne.com/spettacoli/stagione-2026-2027/tutti) | 🟢 dà spettacoli | 20 | 2026-12-28 |  |
+| Casalpusterlengo | [Teatro Carlo Rossi di Casalpusterlengo – stagione](https://www.teatrocasalpusterlengo.it/stagione-teatrale-2026-27/) | 🟢 dà spettacoli | 9 | 2026-12-30 |  |
+| Lodi | [Teatro alle Vigne di Lodi – tutta la stagione](https://www.teatroallevigne.com/spettacoli/stagione-2026-2027/tutti) | 🟢 dà spettacoli | 20 | 2026-12-30 |  |
 | Lodi | [Teatro alle Vigne – stagione](https://www.teatroallevigne.com/spettacoli/stagione-2026-2027/tutti) | ⛔ ferma | 20 | 2026-12-26 | 26/12/2026: stessa pagina letta due volte; resta «Teatro alle Vigne di Lodi – tutta la stagione» |
 
 ### Circuiti regionali
 
 | comune | fonte | stato | spettacoli | letta il | nota |
 |---|---|---|---|---|---|
-| — | [CLAPS – circuito lombardo](https://www.claps.lombardia.it/wp-json/wp/v2/ajde_events?per_page=100&_fields=link) | 🟡 letta, 0 spettacoli |  | 2026-12-28 |  |
+| — | [CLAPS – circuito lombardo](https://www.claps.lombardia.it/wp-json/wp/v2/ajde_events?per_page=100&_fields=link) | 🟡 letta, 0 spettacoli |  | 2026-12-30 |  |
 
 ### Agende, giornali e biglietterie
 
 | comune | fonte | stato | spettacoli | letta il | nota |
 |---|---|---|---|---|---|
-| — | [Il Tacco di Bacco – cabaret](https://iltaccodibacco.it/lodi/cabaret/) | 🟢 dà spettacoli | 2 | 2026-12-28 |  |
-| — | [Il Tacco di Bacco – concerti](https://iltaccodibacco.it/lodi/concerti/) | 🟢 dà spettacoli | 1 | 2026-12-28 |  |
-| — | [Mentelocale – agenda della provincia](https://www.mentelocale.it/lodi/) | 🟢 dà spettacoli | 23 | 2026-12-28 |  |
-| Codogno | [Comune di Codogno – agenda](https://comune.codogno.lo.it/vivere-il-comune/eventi/) | 🟢 dà spettacoli | 3 | 2026-12-28 |  |
-| Galgagnano | [Comune di Galgagnano – agenda](https://www.comune.galgagnano.lo.it/it/eventi) | 🟢 dà spettacoli | 1 | 2026-12-28 |  |
-| Sordio | [Comune di Sordio – agenda](https://comune.sordio.lo.it/vivere-il-comune/eventi/) | 🟢 dà spettacoli | 3 | 2026-12-28 |  |
-| — | [Oooh.events – biglietteria](https://oooh.events/) | 🟡 letta, 0 spettacoli |  | 2026-12-28 |  |
-| Casalmaiocco | [Comune di Casalmaiocco – agenda](https://www.comune.casalmaiocco.lo.it/it/events) | 🟡 letta, 0 spettacoli |  | 2026-12-28 |  |
+| — | [Il Tacco di Bacco – cabaret](https://iltaccodibacco.it/lodi/cabaret/) | 🟢 dà spettacoli | 2 | 2026-12-30 |  |
+| — | [Il Tacco di Bacco – concerti](https://iltaccodibacco.it/lodi/concerti/) | 🟢 dà spettacoli | 1 | 2026-12-30 |  |
+| — | [Mentelocale – agenda della provincia](https://www.mentelocale.it/lodi/) | 🟢 dà spettacoli | 23 | 2026-12-30 |  |
+| Codogno | [Comune di Codogno – agenda](https://comune.codogno.lo.it/vivere-il-comune/eventi/) | 🟢 dà spettacoli | 3 | 2026-12-30 |  |
+| Galgagnano | [Comune di Galgagnano – agenda](https://www.comune.galgagnano.lo.it/it/eventi) | 🟢 dà spettacoli | 1 | 2026-12-30 |  |
+| Sordio | [Comune di Sordio – agenda](https://comune.sordio.lo.it/vivere-il-comune/eventi/) | 🟢 dà spettacoli | 1 | 2026-12-30 |  |
+| — | [Oooh.events – biglietteria](https://oooh.events/) | 🟡 letta, 0 spettacoli |  | 2026-12-30 |  |
+| Casalmaiocco | [Comune di Casalmaiocco – agenda](https://www.comune.casalmaiocco.lo.it/it/events) | 🟡 letta, 0 spettacoli |  | 2026-12-30 |  |
 | — | [Il Tacco di Bacco – classica-lirica-sinfonica](https://iltaccodibacco.it/lodi/classica-lirica-sinfonica/) | ⚪ in pausa |  | 2026-12-15 |  |
 | — | [Il Tacco di Bacco – danza](https://iltaccodibacco.it/lodi/danza/) | ⚪ in pausa |  | 2026-12-15 |  |
 | — | [Il Tacco di Bacco – jazz](https://iltaccodibacco.it/lodi/jazz/) | ⚪ in pausa |  | 2026-12-15 |  |
@@ -416,21 +416,21 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 ## Mantova
 
-16 fonti danno spettacoli su 32.
+18 fonti danno spettacoli su 32.
 
 ### Teatri e luoghi
 
 | comune | fonte | stato | spettacoli | letta il | nota |
 |---|---|---|---|---|---|
-| Castiglione delle Stiviere | [Teatro Sociale di Castiglione delle Stiviere – eventi](https://www.valorecastiglione.it/mostre-spettacoli-eventi/) | 🟢 dà spettacoli | 2 | 2026-12-28 |  |
-| Gonzaga | [Gonzaga – eventi di teatro del Comune](https://www.comune.gonzaga.mn.it/it/events-category/80933) | 🟢 dà spettacoli | 6 | 2026-12-28 |  |
-| Mantova | [Orchestra da Camera di Mantova – appuntamenti](https://www.oficinaocm.com) | 🟢 dà spettacoli | 2 | 2026-12-28 |  |
-| Mantova | [Teatro Sociale di Mantova – spettacoli](https://www.teatrosocialemantova.it/it-it/spettacoli.aspx) | 🟢 dà spettacoli | 6 | 2026-12-28 |  |
-| Mantova | [Teatro Sociale di Mantova – stagione](https://www.mantovateatro.it/teatro-sociale-stagione-2026-2027/) | 🟢 dà spettacoli | 19 | 2026-12-28 |  |
-| Viadana | [Teatro Vittoria di Viadana – stagione](https://comune.viadana.mn.it/eventi/3669845/teatro-vittoria-viadana-via-nuova-stagione) | 🟢 dà spettacoli | 8 | 2026-12-28 |  |
-| — | [Il Socco e la Maschera – prossime date](https://www.ilsoccoelamaschera.it/prossime-date/) | 🟡 letta, 0 spettacoli |  | 2026-12-28 |  |
-| — | [Teatro Telaio – calendario](https://www.teatrotelaio.it/calendario/) | 🟡 letta, 0 spettacoli |  | 2026-12-28 |  |
-| Asola | [Teatro Sociale di Asola – stagione](https://www.comune.asola.mn.it/novita/stagione-teatrale-2026-2027/) | 🟡 letta, 0 spettacoli |  | 2026-12-28 |  |
+| Asola | [Teatro Sociale di Asola – stagione](https://www.comune.asola.mn.it/novita/stagione-teatrale-2026-2027/) | 🟢 dà spettacoli | 6 | 2026-12-30 |  |
+| Castiglione delle Stiviere | [Teatro Sociale di Castiglione delle Stiviere – eventi](https://www.valorecastiglione.it/mostre-spettacoli-eventi/) | 🟢 dà spettacoli | 2 | 2026-12-30 |  |
+| Gonzaga | [Gonzaga – eventi di teatro del Comune](https://www.comune.gonzaga.mn.it/it/events-category/80933) | 🟢 dà spettacoli | 6 | 2026-12-30 |  |
+| Mantova | [Orchestra da Camera di Mantova – appuntamenti](https://www.oficinaocm.com) | 🟢 dà spettacoli | 2 | 2026-12-30 |  |
+| Mantova | [Teatro Sociale di Mantova – spettacoli](https://www.teatrosocialemantova.it/it-it/spettacoli.aspx) | 🟢 dà spettacoli | 6 | 2026-12-30 |  |
+| Mantova | [Teatro Sociale di Mantova – stagione](https://www.mantovateatro.it/teatro-sociale-stagione-2026-2027/) | 🟢 dà spettacoli | 19 | 2026-12-30 |  |
+| Viadana | [Teatro Vittoria di Viadana – stagione](https://comune.viadana.mn.it/eventi/3669845/teatro-vittoria-viadana-via-nuova-stagione) | 🟢 dà spettacoli | 8 | 2026-12-30 |  |
+| — | [Il Socco e la Maschera – prossime date](https://www.ilsoccoelamaschera.it/prossime-date/) | 🟡 letta, 0 spettacoli |  | 2026-12-30 |  |
+| — | [Teatro Telaio – calendario](https://www.teatrotelaio.it/calendario/) | 🟡 letta, 0 spettacoli |  | 2026-12-30 |  |
 | Mantova | [Vanità Club](https://rivieradisco.it/tickets/vanita-club/) | ⚪ in pausa |  | 2026-12-12 |  |
 | Poggio Rusco | [Priscilla Club](https://rivieradisco.it/tickets/priscilla-club-disco/) | ⚪ in pausa |  | 2026-12-12 |  |
 | Mantova | [Teatro Sociale](https://www.teatrosocialemantova.it/it-it/spettacoli.aspx) | ⛔ ferma |  | 2026-12-17 | 27/12/2026: non dava più niente; il teatro lo legge «Teatro Sociale di Mantova – spettacoli» |
@@ -439,23 +439,23 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 | comune | fonte | stato | spettacoli | letta il | nota |
 |---|---|---|---|---|---|
-| — | [CLAPS – circuito lombardo](https://www.claps.lombardia.it/wp-json/wp/v2/ajde_events?per_page=100&_fields=link) | 🟡 letta, 0 spettacoli |  | 2026-12-28 |  |
+| — | [CLAPS – circuito lombardo](https://www.claps.lombardia.it/wp-json/wp/v2/ajde_events?per_page=100&_fields=link) | 🟡 letta, 0 spettacoli |  | 2026-12-30 |  |
 
 ### Agende, giornali e biglietterie
 
 | comune | fonte | stato | spettacoli | letta il | nota |
 |---|---|---|---|---|---|
-| — | [Il Tacco di Bacco – cabaret](https://iltaccodibacco.it/mantova/cabaret/) | 🟢 dà spettacoli | 1 | 2026-12-28 |  |
-| — | [Il Tacco di Bacco – concerti](https://iltaccodibacco.it/mantova/concerti/) | 🟢 dà spettacoli | 5 | 2026-12-28 |  |
-| — | [Il Tacco di Bacco – spettacoli](https://iltaccodibacco.it/mantova/spettacoli/) | 🟢 dà spettacoli | 6 | 2026-12-28 |  |
-| — | [Songkick – concerti](https://www.songkick.com/metro-areas/35242-italy-mantova) | 🟢 dà spettacoli | 8 | 2026-12-28 |  |
-| Canneto sull'Oglio | [Comune di Canneto sull'Oglio – agenda](https://comune.canneto.mn.it/vivere-il-comune/eventi/) | 🟢 dà spettacoli | 1 | 2026-12-28 |  |
-| Castel d'Ario | [Comune di Castel d'Ario – agenda](https://www.comune.casteldario.mn.it/it/eventi) | 🟢 dà spettacoli | 2 | 2026-12-28 |  |
-| Mantova | [Comune di Mantova – agenda](https://www.comune.mantova.it/it/eventi) | 🟢 dà spettacoli | 1 | 2026-12-28 |  |
-| San Benedetto Po | [Comune di San Benedetto Po – agenda](https://www.comune.san-benedetto-po.mn.it/it/eventi) | 🟢 dà spettacoli | 6 | 2026-12-28 |  |
-| — | [Oooh.events – biglietteria](https://oooh.events/) | 🟡 letta, 0 spettacoli |  | 2026-12-28 |  |
-| Goito | [Comune di Goito – agenda](https://www.comune.goito.mn.it/it-it/vivere-il-comune/eventi/) | 🟡 letta, 0 spettacoli |  | 2026-12-28 |  |
-| Rodigo | [Comune di Rodigo – agenda](https://www.comune.rodigo.mn.it/vivere-il-comune/eventi/) | 🟡 letta, 0 spettacoli |  | 2026-12-28 |  |
+| — | [Il Tacco di Bacco – cabaret](https://iltaccodibacco.it/mantova/cabaret/) | 🟢 dà spettacoli | 1 | 2026-12-30 |  |
+| — | [Il Tacco di Bacco – concerti](https://iltaccodibacco.it/mantova/concerti/) | 🟢 dà spettacoli | 5 | 2026-12-30 |  |
+| — | [Il Tacco di Bacco – spettacoli](https://iltaccodibacco.it/mantova/spettacoli/) | 🟢 dà spettacoli | 6 | 2026-12-30 |  |
+| — | [Songkick – concerti](https://www.songkick.com/metro-areas/35242-italy-mantova) | 🟢 dà spettacoli | 8 | 2026-12-30 |  |
+| Canneto sull'Oglio | [Comune di Canneto sull'Oglio – agenda](https://comune.canneto.mn.it/vivere-il-comune/eventi/) | 🟢 dà spettacoli | 1 | 2026-12-30 |  |
+| Castel d'Ario | [Comune di Castel d'Ario – agenda](https://www.comune.casteldario.mn.it/it/eventi) | 🟢 dà spettacoli | 2 | 2026-12-30 |  |
+| Mantova | [Comune di Mantova – agenda](https://www.comune.mantova.it/it/eventi) | 🟢 dà spettacoli | 1 | 2026-12-30 |  |
+| Rodigo | [Comune di Rodigo – agenda](https://www.comune.rodigo.mn.it/vivere-il-comune/eventi/) | 🟢 dà spettacoli | 2 | 2026-12-30 |  |
+| San Benedetto Po | [Comune di San Benedetto Po – agenda](https://www.comune.san-benedetto-po.mn.it/it/eventi) | 🟢 dà spettacoli | 6 | 2026-12-30 |  |
+| — | [Oooh.events – biglietteria](https://oooh.events/) | 🟡 letta, 0 spettacoli |  | 2026-12-30 |  |
+| Goito | [Comune di Goito – agenda](https://www.comune.goito.mn.it/it-it/vivere-il-comune/eventi/) | 🟡 letta, 0 spettacoli |  | 2026-12-30 |  |
 | — | [Il Tacco di Bacco – classica-lirica-sinfonica](https://iltaccodibacco.it/mantova/classica-lirica-sinfonica/) | ⚪ in pausa |  | 2026-12-11 |  |
 | — | [Il Tacco di Bacco – danza](https://iltaccodibacco.it/mantova/danza/) | ⚪ in pausa |  | 2026-12-24 |  |
 | — | [Il Tacco di Bacco – jazz](https://iltaccodibacco.it/mantova/jazz/) | ⚪ in pausa |  | 2026-12-11 |  |
@@ -490,61 +490,61 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 ## Milano
 
-65 fonti danno spettacoli su 114.
+58 fonti danno spettacoli su 114.
 
 ### Teatri e luoghi
 
 | comune | fonte | stato | spettacoli | letta il | nota |
 |---|---|---|---|---|---|
-| — | [Auditorium di Milano](https://www.sinfonicadimilano.org) | 🟢 dà spettacoli | 8 | 2026-12-28 |  |
-| — | [Conservatorio di Milano](https://www.consmilano.it) | 🟢 dà spettacoli | 66 | 2026-12-28 |  |
-| — | [Ecoteatro](https://www.ecoteatro.it) | 🟢 dà spettacoli | 15 | 2026-12-28 |  |
-| — | [Gate Milano](https://www.gatemilano.it) | 🟢 dà spettacoli | 39 | 2026-12-28 |  |
-| — | [Il Socco e la Maschera – prossime date](https://www.ilsoccoelamaschera.it/prossime-date/) | 🟢 dà spettacoli | 2 | 2026-12-28 |  |
-| — | [Magazzini Generali](https://www.magazzinigenerali.org) | 🟢 dà spettacoli | 37 | 2026-12-28 |  |
-| — | [Santeria Toscana 31](https://www.santeria.milano.it) | 🟢 dà spettacoli | 20 | 2026-12-28 |  |
-| — | [Teatro Elfo Puccini](https://www.elfo.org) | 🟢 dà spettacoli | 34 | 2026-12-28 |  |
-| — | [Teatro Filodrammatici](https://www.teatrofilodrammatici.eu) | 🟢 dà spettacoli | 22 | 2026-12-28 |  |
-| — | [Teatro Gerolamo](https://www.teatrogerolamo.it) | 🟢 dà spettacoli | 23 | 2026-12-28 |  |
-| — | [Teatro Principe](https://www.teatroprincipe.com) | 🟢 dà spettacoli | 2 | 2026-12-28 |  |
-| — | [Teatro della Cooperativa](https://www.teatrodellacooperativa.it) | 🟢 dà spettacoli | 10 | 2026-12-28 |  |
-| — | [Unipol Dome](https://www.unipoldome.it) | 🟢 dà spettacoli | 9 | 2026-12-28 |  |
-| Assago | [Teatro Repower – stagione](https://www.teatrorepower.com/stagione20262027) | 🟢 dà spettacoli | 22 | 2026-12-28 |  |
-| Bollate | [Teatro La Bolla](https://labollateatro.it/) | 🟢 dà spettacoli | 6 | 2026-12-28 |  |
-| Cinisello Balsamo | [Cineteatro Pax](https://www.cineteatropax.it/mec-category/teatro-fuoriabbonamento/) | 🟢 dà spettacoli | 8 | 2026-12-28 |  |
-| Legnano | [Teatro Cinema Galleria di Legnano – prossimi spettacoli](https://www.teatrogalleria.it/prossimi-spettacoli/) | 🟢 dà spettacoli | 40 | 2026-12-28 |  |
-| Legnano | [Teatro Tirinnanzi di Legnano – spettacoli](https://www.teatrotirinnanzi.it/spettacoli/) | 🟢 dà spettacoli | 5 | 2026-12-28 |  |
-| Melzo | [Teatro Trivulzio di Melzo – prossimi eventi](https://www.teatrotrivulzio.it/) | 🟢 dà spettacoli | 5 | 2026-12-28 |  |
-| Milano | [Blue Note Milano – calendario](https://bluenotemilano.com/category/show/?anno=2027&mese=01) | 🟢 dà spettacoli | 42 | 2026-12-28 |  |
-| Milano | [CIQ](https://www.ciqmilano.it) | 🟢 dà spettacoli | 7 | 2026-12-28 |  |
-| Milano | [EcoTeatro – stagione](https://www.ecoteatro.com/stagione-26-27/) | 🟢 dà spettacoli | 13 | 2026-12-28 |  |
-| Milano | [Manifatture Teatrali Milanesi – in scena](https://www.mtmteatro.it) | 🟢 dà spettacoli | 2 | 2026-12-28 |  |
-| Milano | [Marionette Colla – calendario](https://marionettecolla.org/) | 🟢 dà spettacoli | 6 | 2026-12-28 |  |
-| Milano | [Pacta Salone](https://www.pacta.org) | 🟢 dà spettacoli | 43 | 2026-12-28 |  |
-| Milano | [Piccolo Teatro di Milano – stagione](https://www.piccoloteatro.org/it/seasons/stagione-202627?sort_bef_combine=period_DESC) | 🟢 dà spettacoli | 14 | 2026-12-28 |  |
-| Milano | [Rosetum](https://rosetum.it/cosa-facciamo/concerti/musica-classica-progressione-armonica/) | 🟢 dà spettacoli | 4 | 2026-12-28 |  |
-| Milano | [Società Umanitaria – concerti](https://www.umanitaria.it/milano/cultura/musica/) | 🟢 dà spettacoli | 3 | 2026-12-28 |  |
-| Milano | [Teatro Carcano – stagione 26-27](https://www.teatrocarcano.com/rassegne/stagione-26-27.htm) | 🟢 dà spettacoli | 16 | 2026-12-28 |  |
-| Milano | [Teatro Degli Olivetani](https://www.teatrocolla.org/stagione) | 🟢 dà spettacoli | 5 | 2026-12-28 |  |
-| Milano | [Teatro Fontana – prosa](https://teatrofontana.it/prosa/) | 🟢 dà spettacoli | 34 | 2026-12-28 |  |
-| Milano | [Teatro Franco Parenti](https://teatrofrancoparenti.it/) | 🟢 dà spettacoli | 6 | 2026-12-28 |  |
-| Milano | [Teatro Menotti](https://www.teatromenotti.org/in-scena/tutti-gli-spettacoli.aspx) | 🟢 dà spettacoli | 2 | 2026-12-28 |  |
-| Milano | [Teatro Nazionale – stagione](https://www.teatronazionale.it/) | 🟢 dà spettacoli | 5 | 2026-12-28 |  |
-| Milano | [Teatro Ringhiera](https://www.atirteatroringhiera.it) | 🟢 dà spettacoli | 5 | 2026-12-28 |  |
-| Milano | [Teatro San Babila – stagione 26-27](https://teatrosanbabilamilano.it/stagione26-27/) | 🟢 dà spettacoli | 5 | 2026-12-28 |  |
-| Milano | [Teatro del Buratto – famiglie](https://www.teatrodelburatto.com/insieme-a-teatro-26-27) | 🟢 dà spettacoli | 26 | 2026-12-28 |  |
-| Milano | [Teatro del Buratto – serali](https://www.teatrodelburatto.com/stagione-serali-2026-2027) | 🟢 dà spettacoli | 11 | 2026-12-28 |  |
-| Milano | [Teatro del Vigentino](https://www.teatrodelvigentino.it/) | 🟢 dà spettacoli | 20 | 2026-12-28 |  |
-| Milano | [Teatro della Memoria – calendario](https://teatrodellamemoria.it/) | 🟢 dà spettacoli | 24 | 2026-12-28 |  |
-| Milano | [Teatro della Quattordicesima – eventi](https://teatrodellaquattordicesima.it/eventi-alla-quattordicesima/) | 🟢 dà spettacoli | 18 | 2026-12-28 |  |
-| Milano | [The Club](https://www.theclubmilano.com/events) | 🟢 dà spettacoli | 14 | 2026-12-28 |  |
-| Paderno Dugnano | [Station Live Club – eventi](https://www.stationliveclub.com/eventi) | 🟢 dà spettacoli | 6 | 2026-12-28 |  |
-| Rho | [Teatro Civico Rho – stagione](https://www.teatrocivicorho.com/la-stagione-2026-27) | 🟢 dà spettacoli | 9 | 2026-12-28 |  |
-| Segrate | [Circolo Magnolia](https://www.circolomagnolia.it) | 🟢 dà spettacoli | 21 | 2026-12-28 |  |
-| Trezzo sull'Adda | [Le cave del ceppo](https://www.lecavedelceppo.it/it_it/eventi/) | 🟢 dà spettacoli | 2 | 2026-12-28 |  |
-| Trezzo sull'Adda | [Live Club di Trezzo – tutti gli eventi](https://www.liveclub.it/tutti-gli-eventi/) | 🟢 dà spettacoli | 3 | 2026-12-28 |  |
-| — | [Teatro Telaio – calendario](https://www.teatrotelaio.it/calendario/) | 🟡 letta, 0 spettacoli |  | 2026-12-28 |  |
-| Milano | [Teatro Dal Verme](https://www.ipomeriggi.it/rassegna/stagione-2026-2027-prove-aperte-per-le-scuole/) | 🟡 letta, 0 spettacoli |  | 2026-12-28 |  |
+| — | [Auditorium di Milano](https://www.sinfonicadimilano.org) | 🟢 dà spettacoli | 7 | 2026-12-30 |  |
+| — | [Conservatorio di Milano](https://www.consmilano.it) | 🟢 dà spettacoli | 66 | 2026-12-30 |  |
+| — | [Ecoteatro](https://www.ecoteatro.it) | 🟢 dà spettacoli | 15 | 2026-12-30 |  |
+| — | [Gate Milano](https://www.gatemilano.it) | 🟢 dà spettacoli | 39 | 2026-12-30 |  |
+| — | [Il Socco e la Maschera – prossime date](https://www.ilsoccoelamaschera.it/prossime-date/) | 🟢 dà spettacoli | 2 | 2026-12-30 |  |
+| — | [Magazzini Generali](https://www.magazzinigenerali.org) | 🟢 dà spettacoli | 37 | 2026-12-30 |  |
+| — | [Santeria Toscana 31](https://www.santeria.milano.it) | 🟢 dà spettacoli | 20 | 2026-12-30 |  |
+| — | [Teatro Elfo Puccini](https://www.elfo.org) | 🟢 dà spettacoli | 34 | 2026-12-30 |  |
+| — | [Teatro Filodrammatici](https://www.teatrofilodrammatici.eu) | 🟢 dà spettacoli | 22 | 2026-12-30 |  |
+| — | [Teatro Principe](https://www.teatroprincipe.com) | 🟢 dà spettacoli | 2 | 2026-12-30 |  |
+| — | [Teatro della Cooperativa](https://www.teatrodellacooperativa.it) | 🟢 dà spettacoli | 10 | 2026-12-30 |  |
+| — | [Unipol Dome](https://www.unipoldome.it) | 🟢 dà spettacoli | 9 | 2026-12-30 |  |
+| Assago | [Teatro Repower – stagione](https://www.teatrorepower.com/stagione20262027) | 🟢 dà spettacoli | 22 | 2026-12-30 |  |
+| Cinisello Balsamo | [Cineteatro Pax](https://www.cineteatropax.it/mec-category/teatro-fuoriabbonamento/) | 🟢 dà spettacoli | 8 | 2026-12-30 |  |
+| Legnano | [Teatro Cinema Galleria di Legnano – prossimi spettacoli](https://www.teatrogalleria.it/prossimi-spettacoli/) | 🟢 dà spettacoli | 40 | 2026-12-30 |  |
+| Legnano | [Teatro Tirinnanzi di Legnano – spettacoli](https://www.teatrotirinnanzi.it/spettacoli/) | 🟢 dà spettacoli | 5 | 2026-12-30 |  |
+| Melzo | [Teatro Trivulzio di Melzo – prossimi eventi](https://www.teatrotrivulzio.it/) | 🟢 dà spettacoli | 5 | 2026-12-30 |  |
+| Milano | [Blue Note Milano – calendario](https://bluenotemilano.com/category/show/?anno=2027&mese=01) | 🟢 dà spettacoli | 46 | 2026-12-30 |  |
+| Milano | [CIQ](https://www.ciqmilano.it) | 🟢 dà spettacoli | 7 | 2026-12-30 |  |
+| Milano | [EcoTeatro – stagione](https://www.ecoteatro.com/stagione-26-27/) | 🟢 dà spettacoli | 13 | 2026-12-30 |  |
+| Milano | [Marionette Colla – calendario](https://marionettecolla.org/) | 🟢 dà spettacoli | 6 | 2026-12-30 |  |
+| Milano | [Piccolo Teatro di Milano – stagione](https://www.piccoloteatro.org/it/seasons/stagione-202627?sort_bef_combine=period_DESC) | 🟢 dà spettacoli | 14 | 2026-12-30 |  |
+| Milano | [Rosetum](https://rosetum.it/cosa-facciamo/concerti/musica-classica-progressione-armonica/) | 🟢 dà spettacoli | 4 | 2026-12-30 |  |
+| Milano | [Società Umanitaria – concerti](https://www.umanitaria.it/milano/cultura/musica/) | 🟢 dà spettacoli | 3 | 2026-12-30 |  |
+| Milano | [Teatro Carcano – stagione 26-27](https://www.teatrocarcano.com/rassegne/stagione-26-27.htm) | 🟢 dà spettacoli | 16 | 2026-12-30 |  |
+| Milano | [Teatro Degli Olivetani](https://www.teatrocolla.org/stagione) | 🟢 dà spettacoli | 5 | 2026-12-30 |  |
+| Milano | [Teatro Fontana – prosa](https://teatrofontana.it/prosa/) | 🟢 dà spettacoli | 34 | 2026-12-30 |  |
+| Milano | [Teatro Franco Parenti](https://teatrofrancoparenti.it/) | 🟢 dà spettacoli | 6 | 2026-12-30 |  |
+| Milano | [Teatro Menotti](https://www.teatromenotti.org/in-scena/tutti-gli-spettacoli.aspx) | 🟢 dà spettacoli | 2 | 2026-12-30 |  |
+| Milano | [Teatro Nazionale – stagione](https://www.teatronazionale.it/) | 🟢 dà spettacoli | 5 | 2026-12-30 |  |
+| Milano | [Teatro Ringhiera](https://www.atirteatroringhiera.it) | 🟢 dà spettacoli | 5 | 2026-12-30 |  |
+| Milano | [Teatro San Babila – stagione 26-27](https://teatrosanbabilamilano.it/stagione26-27/) | 🟢 dà spettacoli | 5 | 2026-12-30 |  |
+| Milano | [Teatro del Buratto – famiglie](https://www.teatrodelburatto.com/insieme-a-teatro-26-27) | 🟢 dà spettacoli | 26 | 2026-12-30 |  |
+| Milano | [Teatro del Buratto – serali](https://www.teatrodelburatto.com/stagione-serali-2026-2027) | 🟢 dà spettacoli | 11 | 2026-12-30 |  |
+| Milano | [Teatro della Memoria – calendario](https://teatrodellamemoria.it/) | 🟢 dà spettacoli | 24 | 2026-12-30 |  |
+| Milano | [The Club](https://www.theclubmilano.com/events) | 🟢 dà spettacoli | 16 | 2026-12-30 |  |
+| Paderno Dugnano | [Station Live Club – eventi](https://www.stationliveclub.com/eventi) | 🟢 dà spettacoli | 6 | 2026-12-30 |  |
+| Rho | [Teatro Civico Rho – stagione](https://www.teatrocivicorho.com/la-stagione-2026-27) | 🟢 dà spettacoli | 9 | 2026-12-30 |  |
+| Segrate | [Circolo Magnolia](https://www.circolomagnolia.it) | 🟢 dà spettacoli | 21 | 2026-12-30 |  |
+| Trezzo sull'Adda | [Live Club di Trezzo – tutti gli eventi](https://www.liveclub.it/tutti-gli-eventi/) | 🟢 dà spettacoli | 3 | 2026-12-30 |  |
+| — | [Teatro Gerolamo](https://www.teatrogerolamo.it) | 🟡 letta, 0 spettacoli |  | 2026-12-30 |  |
+| — | [Teatro Telaio – calendario](https://www.teatrotelaio.it/calendario/) | 🟡 letta, 0 spettacoli |  | 2026-12-30 |  |
+| Bollate | [Teatro La Bolla](https://labollateatro.it/) | 🟡 letta, 0 spettacoli |  | 2026-12-30 |  |
+| Milano | [Manifatture Teatrali Milanesi – in scena](https://www.mtmteatro.it) | 🟡 letta, 0 spettacoli |  | 2026-12-30 |  |
+| Milano | [Pacta Salone](https://www.pacta.org) | 🟡 letta, 0 spettacoli |  | 2026-12-30 |  |
+| Milano | [Teatro Dal Verme](https://www.ipomeriggi.it/rassegna/stagione-2026-2027-prove-aperte-per-le-scuole/) | 🟡 letta, 0 spettacoli |  | 2026-12-30 |  |
+| Milano | [Teatro del Vigentino](https://www.teatrodelvigentino.it/) | 🟡 letta, 0 spettacoli |  | 2026-12-30 |  |
+| Milano | [Teatro della Quattordicesima – eventi](https://teatrodellaquattordicesima.it/eventi-alla-quattordicesima/) | 🟡 letta, 0 spettacoli |  | 2026-12-30 |  |
+| Trezzo sull'Adda | [Le cave del ceppo](https://www.lecavedelceppo.it/it_it/eventi/) | 🟡 letta, 0 spettacoli |  | 2026-12-30 |  |
 | — | [BASE Milano](https://base.milano.it) | ⚪ in pausa |  | 2026-12-26 |  |
 | — | [Teatro Out Off](https://www.teatrooutoff.it) | ⚪ in pausa |  | 2026-12-11 |  |
 | Cusano Milanino | [La Cripta Club](https://www.criptaclub.com/events/?ical=1) | ⚪ in pausa |  | 2026-12-16 |  |
@@ -585,41 +585,41 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 | comune | fonte | stato | spettacoli | letta il | nota |
 |---|---|---|---|---|---|
-| — | [CLAPS – circuito lombardo](https://www.claps.lombardia.it/wp-json/wp/v2/ajde_events?per_page=100&_fields=link) | 🟢 dà spettacoli | 4 | 2026-12-28 |  |
+| — | [CLAPS – circuito lombardo](https://www.claps.lombardia.it/wp-json/wp/v2/ajde_events?per_page=100&_fields=link) | 🟢 dà spettacoli | 4 | 2026-12-30 |  |
 
 ### Agende, giornali e biglietterie
 
 | comune | fonte | stato | spettacoli | letta il | nota |
 |---|---|---|---|---|---|
-| — | [Giornale – milanotoday.it](https://www.milanotoday.it/eventi/) | 🟢 dà spettacoli | 6 | 2026-12-28 |  |
-| — | [Il Tacco di Bacco – cabaret](https://iltaccodibacco.it/milano/cabaret/) | 🟢 dà spettacoli | 15 | 2026-12-28 |  |
-| — | [Il Tacco di Bacco – classica-lirica-sinfonica](https://iltaccodibacco.it/milano/classica-lirica-sinfonica/) | 🟢 dà spettacoli | 3 | 2026-12-28 |  |
-| — | [Il Tacco di Bacco – concerti](https://iltaccodibacco.it/milano/concerti/) | 🟢 dà spettacoli | 51 | 2026-12-28 |  |
-| — | [Il Tacco di Bacco – danza](https://iltaccodibacco.it/milano/danza/) | 🟢 dà spettacoli | 1 | 2026-12-28 |  |
-| — | [Il Tacco di Bacco – jazz](https://iltaccodibacco.it/milano/jazz/) | 🟢 dà spettacoli | 4 | 2026-12-28 |  |
-| — | [Il Tacco di Bacco – musical](https://iltaccodibacco.it/milano/musical/) | 🟢 dà spettacoli | 10 | 2026-12-28 |  |
-| — | [Il Tacco di Bacco – nightlife](https://iltaccodibacco.it/milano/nightlife/) | 🟢 dà spettacoli | 5 | 2026-12-28 |  |
-| — | [Il Tacco di Bacco – spettacoli](https://iltaccodibacco.it/milano/spettacoli/) | 🟢 dà spettacoli | 45 | 2026-12-28 |  |
-| — | [Oooh.events – biglietteria](https://oooh.events/) | 🟢 dà spettacoli | 1 | 2026-12-28 |  |
-| — | [Xceed – serate e club](https://xceed.me/it/milano/events) | 🟢 dà spettacoli | 39 | 2026-12-28 |  |
-| — | [Zero – agenda](https://zero.eu/it/milano/eventi/) | 🟢 dà spettacoli | 9 | 2026-12-28 |  |
-| Arese | [Comune di Arese – agenda](https://comune.arese.mi.it/vivere-il-comune/eventi/) | 🟢 dà spettacoli | 5 | 2026-12-28 |  |
-| Bresso | [Comune di Bresso – agenda](https://www.comune.bresso.mi.it/it/eventi) | 🟢 dà spettacoli | 3 | 2026-12-28 |  |
-| Cologno Monzese | [Comune di Cologno Monzese – agenda](https://www.comune.colognomonzese.mi.it/it/eventi) | 🟢 dà spettacoli | 2 | 2026-12-28 |  |
-| Pioltello | [Comune di Pioltello – agenda](https://www.comune.pioltello.mi.it/it/eventi) | 🟢 dà spettacoli | 1 | 2026-12-28 |  |
-| San Donato Milanese | [Comune di San Donato Milanese – agenda](https://www.comune.sandonatomilanese.mi.it) | 🟢 dà spettacoli | 9 | 2026-12-28 |  |
-| Arconate | [Comune di Arconate – agenda](https://www.comune.arconate.mi.it/vivere-il-comune/eventi/) | 🟡 letta, 0 spettacoli |  | 2026-12-28 |  |
-| Busto Garolfo | [Comune di Busto Garolfo – agenda](https://www.comune.bustogarolfo.mi.it/it-it/vivere-il-comune/eventi/) | 🟡 letta, 0 spettacoli |  | 2026-12-28 |  |
-| Cambiago | [Comune di Cambiago – agenda](https://www.comune.cambiago.mi.it/it/events) | 🟡 letta, 0 spettacoli |  | 2026-12-28 |  |
-| Canegrate | [Comune di Canegrate – agenda](https://comune.canegrate.mi.it/vivere-il-comune/eventi/) | 🟡 letta, 0 spettacoli |  | 2026-12-28 |  |
-| Gessate | [Comune di Gessate – agenda](https://www.comune.gessate.mi.it/it/eventi) | 🟡 letta, 0 spettacoli |  | 2026-12-28 |  |
-| Lainate | [Comune di Lainate – agenda](https://comune.lainate.mi.it/vivere-il-comune/eventi/) | 🟡 letta, 0 spettacoli |  | 2026-12-28 |  |
-| Marcallo con Casone | [Comune di Marcallo con Casone – agenda](https://comune.marcalloconcasone.mi.it/vivere-il-comune/eventi/) | 🟡 letta, 0 spettacoli |  | 2026-12-28 |  |
-| Melegnano | [Comune di Melegnano – agenda](https://www.comune.melegnano.mi.it/it/eventi) | 🟡 letta, 0 spettacoli |  | 2026-12-28 |  |
-| Rescaldina | [Comune di Rescaldina – agenda](https://www.comune.rescaldina.mi.it/it/eventi) | 🟡 letta, 0 spettacoli |  | 2026-12-28 |  |
-| Rho | [Comune di Rho – agenda](https://www.comune.rho.mi.it/it-it/vivere-il-comune/eventi/) | 🟡 letta, 0 spettacoli |  | 2026-12-28 |  |
-| Sedriano | [Comune di Sedriano – agenda](https://comune.sedriano.mi.it/vivere-il-comune/eventi/) | 🟡 letta, 0 spettacoli |  | 2026-12-28 |  |
-| Settimo Milanese | [Comune di Settimo Milanese – agenda](https://comune.settimomilanese.mi.it/vivere-il-comune/eventi/) | 🟡 letta, 0 spettacoli |  | 2026-12-28 |  |
+| — | [Giornale – milanotoday.it](https://www.milanotoday.it/eventi/) | 🟢 dà spettacoli | 8 | 2026-12-30 |  |
+| — | [Il Tacco di Bacco – cabaret](https://iltaccodibacco.it/milano/cabaret/) | 🟢 dà spettacoli | 15 | 2026-12-30 |  |
+| — | [Il Tacco di Bacco – classica-lirica-sinfonica](https://iltaccodibacco.it/milano/classica-lirica-sinfonica/) | 🟢 dà spettacoli | 4 | 2026-12-30 |  |
+| — | [Il Tacco di Bacco – concerti](https://iltaccodibacco.it/milano/concerti/) | 🟢 dà spettacoli | 51 | 2026-12-30 |  |
+| — | [Il Tacco di Bacco – danza](https://iltaccodibacco.it/milano/danza/) | 🟢 dà spettacoli | 2 | 2026-12-30 |  |
+| — | [Il Tacco di Bacco – jazz](https://iltaccodibacco.it/milano/jazz/) | 🟢 dà spettacoli | 4 | 2026-12-30 |  |
+| — | [Il Tacco di Bacco – musical](https://iltaccodibacco.it/milano/musical/) | 🟢 dà spettacoli | 11 | 2026-12-30 |  |
+| — | [Il Tacco di Bacco – nightlife](https://iltaccodibacco.it/milano/nightlife/) | 🟢 dà spettacoli | 5 | 2026-12-30 |  |
+| — | [Il Tacco di Bacco – spettacoli](https://iltaccodibacco.it/milano/spettacoli/) | 🟢 dà spettacoli | 45 | 2026-12-30 |  |
+| — | [Oooh.events – biglietteria](https://oooh.events/) | 🟢 dà spettacoli | 1 | 2026-12-30 |  |
+| — | [Xceed – serate e club](https://xceed.me/it/milano/events) | 🟢 dà spettacoli | 39 | 2026-12-30 |  |
+| — | [Zero – agenda](https://zero.eu/it/milano/eventi/) | 🟢 dà spettacoli | 9 | 2026-12-30 |  |
+| Arese | [Comune di Arese – agenda](https://comune.arese.mi.it/vivere-il-comune/eventi/) | 🟢 dà spettacoli | 5 | 2026-12-30 |  |
+| Bresso | [Comune di Bresso – agenda](https://www.comune.bresso.mi.it/it/eventi) | 🟢 dà spettacoli | 3 | 2026-12-30 |  |
+| Cologno Monzese | [Comune di Cologno Monzese – agenda](https://www.comune.colognomonzese.mi.it/it/eventi) | 🟢 dà spettacoli | 3 | 2026-12-30 |  |
+| Pioltello | [Comune di Pioltello – agenda](https://www.comune.pioltello.mi.it/it/eventi) | 🟢 dà spettacoli | 1 | 2026-12-30 |  |
+| San Donato Milanese | [Comune di San Donato Milanese – agenda](https://www.comune.sandonatomilanese.mi.it) | 🟢 dà spettacoli | 8 | 2026-12-30 |  |
+| Arconate | [Comune di Arconate – agenda](https://www.comune.arconate.mi.it/vivere-il-comune/eventi/) | 🟡 letta, 0 spettacoli |  | 2026-12-30 |  |
+| Busto Garolfo | [Comune di Busto Garolfo – agenda](https://www.comune.bustogarolfo.mi.it/it-it/vivere-il-comune/eventi/) | 🟡 letta, 0 spettacoli |  | 2026-12-30 |  |
+| Cambiago | [Comune di Cambiago – agenda](https://www.comune.cambiago.mi.it/it/events) | 🟡 letta, 0 spettacoli |  | 2026-12-30 |  |
+| Canegrate | [Comune di Canegrate – agenda](https://comune.canegrate.mi.it/vivere-il-comune/eventi/) | 🟡 letta, 0 spettacoli |  | 2026-12-30 |  |
+| Gessate | [Comune di Gessate – agenda](https://www.comune.gessate.mi.it/it/eventi) | 🟡 letta, 0 spettacoli |  | 2026-12-30 |  |
+| Lainate | [Comune di Lainate – agenda](https://comune.lainate.mi.it/vivere-il-comune/eventi/) | 🟡 letta, 0 spettacoli |  | 2026-12-30 |  |
+| Marcallo con Casone | [Comune di Marcallo con Casone – agenda](https://comune.marcalloconcasone.mi.it/vivere-il-comune/eventi/) | 🟡 letta, 0 spettacoli |  | 2026-12-30 |  |
+| Melegnano | [Comune di Melegnano – agenda](https://www.comune.melegnano.mi.it/it/eventi) | 🟡 letta, 0 spettacoli |  | 2026-12-30 |  |
+| Rescaldina | [Comune di Rescaldina – agenda](https://www.comune.rescaldina.mi.it/it/eventi) | 🟡 letta, 0 spettacoli |  | 2026-12-30 |  |
+| Rho | [Comune di Rho – agenda](https://www.comune.rho.mi.it/it-it/vivere-il-comune/eventi/) | 🟡 letta, 0 spettacoli |  | 2026-12-30 |  |
+| Sedriano | [Comune di Sedriano – agenda](https://comune.sedriano.mi.it/vivere-il-comune/eventi/) | 🟡 letta, 0 spettacoli |  | 2026-12-30 |  |
+| Settimo Milanese | [Comune di Settimo Milanese – agenda](https://comune.settimomilanese.mi.it/vivere-il-comune/eventi/) | 🟡 letta, 0 spettacoli |  | 2026-12-30 |  |
 
 ### Pagine sorvegliate (la sentinella dice se cambiano)
 
@@ -702,18 +702,18 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 ## Monza e Brianza
 
-20 fonti danno spettacoli su 40.
+21 fonti danno spettacoli su 40.
 
 ### Teatri e luoghi
 
 | comune | fonte | stato | spettacoli | letta il | nota |
 |---|---|---|---|---|---|
-| Limbiate | [Teatro Comunale di Limbiate – stagione](https://teatrocomunalelimbiate.it/) | 🟢 dà spettacoli | 4 | 2026-12-28 |  |
-| Monza | [Teatro Binario 7 – stagione](https://teatro.binario7.org/) | 🟢 dà spettacoli | 27 | 2026-12-28 |  |
-| Monza | [Teatro Manzoni di Monza – stagione](https://www.teatromanzonimonza.it/stagione-teatrale) | 🟢 dà spettacoli | 14 | 2026-12-28 |  |
-| Nova Milanese | [Teatro Binario Nova – stagione](https://www.teatrobinarionova.com/stagione-2026-27) | 🟢 dà spettacoli | 9 | 2026-12-28 |  |
-| Vimercate | [Teatro Civico di Vimercate – calendario](https://www.teatrocivicovimercate.it/calendario) | 🟢 dà spettacoli | 6 | 2026-12-28 |  |
-| — | [Il Socco e la Maschera – prossime date](https://www.ilsoccoelamaschera.it/prossime-date/) | 🟡 letta, 0 spettacoli |  | 2026-12-28 |  |
+| Limbiate | [Teatro Comunale di Limbiate – stagione](https://teatrocomunalelimbiate.it/) | 🟢 dà spettacoli | 4 | 2026-12-30 |  |
+| Monza | [Teatro Binario 7 – stagione](https://teatro.binario7.org/) | 🟢 dà spettacoli | 27 | 2026-12-30 |  |
+| Monza | [Teatro Manzoni di Monza – stagione](https://www.teatromanzonimonza.it/stagione-teatrale) | 🟢 dà spettacoli | 14 | 2026-12-30 |  |
+| Nova Milanese | [Teatro Binario Nova – stagione](https://www.teatrobinarionova.com/stagione-2026-27) | 🟢 dà spettacoli | 9 | 2026-12-30 |  |
+| Vimercate | [Teatro Civico di Vimercate – calendario](https://www.teatrocivicovimercate.it/calendario) | 🟢 dà spettacoli | 6 | 2026-12-30 |  |
+| — | [Il Socco e la Maschera – prossime date](https://www.ilsoccoelamaschera.it/prossime-date/) | 🟡 letta, 0 spettacoli |  | 2026-12-30 |  |
 | Barlassina | [Teatro Antonio Belloni](https://www.teatrobelloni.it/) | ⚪ in pausa |  | 2026-12-17 |  |
 | Limbiate | [Teatro comunale di Limbiate](https://teatro.comune.limbiate.mb.it/stagione/) | ⚪ in pausa |  | 2026-12-17 |  |
 | Seveso | [M'Ama Danza Arte Terapia](https://www.mamadanza.it/eventi/?ical=1) | ⚪ in pausa |  | 2026-12-17 |  |
@@ -724,31 +724,31 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 | comune | fonte | stato | spettacoli | letta il | nota |
 |---|---|---|---|---|---|
-| — | [CLAPS – circuito lombardo](https://www.claps.lombardia.it/wp-json/wp/v2/ajde_events?per_page=100&_fields=link) | 🟡 letta, 0 spettacoli |  | 2026-12-28 |  |
+| — | [CLAPS – circuito lombardo](https://www.claps.lombardia.it/wp-json/wp/v2/ajde_events?per_page=100&_fields=link) | 🟡 letta, 0 spettacoli |  | 2026-12-30 |  |
 
 ### Agende, giornali e biglietterie
 
 | comune | fonte | stato | spettacoli | letta il | nota |
 |---|---|---|---|---|---|
-| — | [Giornale – monzatoday.it](https://www.monzatoday.it/eventi/) | 🟢 dà spettacoli | 1 | 2026-12-28 |  |
-| — | [Mentelocale – agenda della provincia](https://www.mentelocale.it/monza-brianza/) | 🟢 dà spettacoli | 67 | 2026-12-28 |  |
-| — | [Oooh.events – biglietteria](https://oooh.events/) | 🟢 dà spettacoli | 2 | 2026-12-28 |  |
-| Agrate Brianza | [Comune di Agrate Brianza – agenda](https://comune.agratebrianza.mb.it/vivere-il-comune/eventi/) | 🟢 dà spettacoli | 3 | 2026-12-28 |  |
-| Bernareggio | [Comune di Bernareggio – agenda](https://www.comune.bernareggio.mb.it/it/eventi) | 🟢 dà spettacoli | 1 | 2026-12-28 |  |
-| Besana in Brianza | [Comune di Besana in Brianza – agenda](https://www.comune.besanainbrianza.mb.it/it/eventi) | 🟢 dà spettacoli | 1 | 2026-12-28 |  |
-| Desio | [Comune di Desio – agenda](https://www.comune.desio.mb.it/it/eventi) | 🟢 dà spettacoli | 1 | 2026-12-28 |  |
-| Giussano | [Comune di Giussano – agenda](https://www.comune.giussano.mb.it/it/eventi) | 🟢 dà spettacoli | 1 | 2026-12-28 |  |
-| Lentate sul Seveso | [Comune di Lentate sul Seveso – agenda](https://comune.lentatesulseveso.mb.it/eventi/) | 🟢 dà spettacoli | 4 | 2026-12-28 |  |
-| Monza | [Comune di Monza – agenda](https://www.comune.monza.it/it/events) | 🟢 dà spettacoli | 10 | 2026-12-28 |  |
-| Muggiò | [Comune di Muggiò – agenda](https://www.comune.muggio.mb.it/it/eventi) | 🟢 dà spettacoli | 2 | 2026-12-28 |  |
-| Seregno | [Comune di Seregno – agenda](https://www.comune.seregno.mb.it/it/eventi) | 🟢 dà spettacoli | 5 | 2026-12-28 |  |
-| Triuggio | [Comune di Triuggio – agenda](https://comune.triuggio.mb.it/eventi/) | 🟢 dà spettacoli | 2 | 2026-12-28 |  |
-| Villasanta | [Comune di Villasanta – agenda](https://www.comune.villasanta.mb.it/it/eventi) | 🟢 dà spettacoli | 1 | 2026-12-28 |  |
-| Vimercate | [Comune di Vimercate – agenda](https://www.comune.vimercate.mb.it/it/eventi) | 🟢 dà spettacoli | 3 | 2026-12-28 |  |
-| Brugherio | [Comune di Brugherio – agenda](https://www.comune.brugherio.mb.it/it/eventi) | 🟡 letta, 0 spettacoli |  | 2026-12-28 |  |
-| Carnate | [Comune di Carnate – agenda](https://www.comune.carnate.mb.it/it/eventi) | 🟡 letta, 0 spettacoli |  | 2026-12-28 |  |
-| Concorezzo | [Comune di Concorezzo – agenda](https://www.comune.concorezzo.mb.it/it/eventi) | 🟡 letta, 0 spettacoli |  | 2026-12-28 |  |
-| Vedano al Lambro | [Comune di Vedano al Lambro – agenda](https://www.comune.vedanoallambro.mb.it/vivere-il-comune/eventi/) | 🟡 letta, 0 spettacoli |  | 2026-12-28 |  |
+| — | [Giornale – monzatoday.it](https://www.monzatoday.it/eventi/) | 🟢 dà spettacoli | 1 | 2026-12-30 |  |
+| — | [Mentelocale – agenda della provincia](https://www.mentelocale.it/monza-brianza/) | 🟢 dà spettacoli | 68 | 2026-12-30 |  |
+| — | [Oooh.events – biglietteria](https://oooh.events/) | 🟢 dà spettacoli | 2 | 2026-12-30 |  |
+| Agrate Brianza | [Comune di Agrate Brianza – agenda](https://comune.agratebrianza.mb.it/vivere-il-comune/eventi/) | 🟢 dà spettacoli | 3 | 2026-12-30 |  |
+| Bernareggio | [Comune di Bernareggio – agenda](https://www.comune.bernareggio.mb.it/it/eventi) | 🟢 dà spettacoli | 1 | 2026-12-30 |  |
+| Besana in Brianza | [Comune di Besana in Brianza – agenda](https://www.comune.besanainbrianza.mb.it/it/eventi) | 🟢 dà spettacoli | 1 | 2026-12-30 |  |
+| Desio | [Comune di Desio – agenda](https://www.comune.desio.mb.it/it/eventi) | 🟢 dà spettacoli | 1 | 2026-12-30 |  |
+| Giussano | [Comune di Giussano – agenda](https://www.comune.giussano.mb.it/it/eventi) | 🟢 dà spettacoli | 1 | 2026-12-30 |  |
+| Lentate sul Seveso | [Comune di Lentate sul Seveso – agenda](https://comune.lentatesulseveso.mb.it/eventi/) | 🟢 dà spettacoli | 3 | 2026-12-30 |  |
+| Monza | [Comune di Monza – agenda](https://www.comune.monza.it/it/events) | 🟢 dà spettacoli | 10 | 2026-12-30 |  |
+| Muggiò | [Comune di Muggiò – agenda](https://www.comune.muggio.mb.it/it/eventi) | 🟢 dà spettacoli | 2 | 2026-12-30 |  |
+| Seregno | [Comune di Seregno – agenda](https://www.comune.seregno.mb.it/it/eventi) | 🟢 dà spettacoli | 5 | 2026-12-30 |  |
+| Triuggio | [Comune di Triuggio – agenda](https://comune.triuggio.mb.it/eventi/) | 🟢 dà spettacoli | 2 | 2026-12-30 |  |
+| Vedano al Lambro | [Comune di Vedano al Lambro – agenda](https://www.comune.vedanoallambro.mb.it/vivere-il-comune/eventi/) | 🟢 dà spettacoli | 2 | 2026-12-30 |  |
+| Villasanta | [Comune di Villasanta – agenda](https://www.comune.villasanta.mb.it/it/eventi) | 🟢 dà spettacoli | 1 | 2026-12-30 |  |
+| Vimercate | [Comune di Vimercate – agenda](https://www.comune.vimercate.mb.it/it/eventi) | 🟢 dà spettacoli | 4 | 2026-12-30 |  |
+| Brugherio | [Comune di Brugherio – agenda](https://www.comune.brugherio.mb.it/it/eventi) | 🟡 letta, 0 spettacoli |  | 2026-12-30 |  |
+| Carnate | [Comune di Carnate – agenda](https://www.comune.carnate.mb.it/it/eventi) | 🟡 letta, 0 spettacoli |  | 2026-12-30 |  |
+| Concorezzo | [Comune di Concorezzo – agenda](https://www.comune.concorezzo.mb.it/it/eventi) | 🟡 letta, 0 spettacoli |  | 2026-12-30 |  |
 | — | [Il Tacco di Bacco – cabaret](https://iltaccodibacco.it/monza-e-brianza/cabaret/) | ⚪ in pausa |  | 2026-12-15 |  |
 | — | [Il Tacco di Bacco – classica-lirica-sinfonica](https://iltaccodibacco.it/monza-e-brianza/classica-lirica-sinfonica/) | ⚪ in pausa |  | 2026-12-15 |  |
 | — | [Il Tacco di Bacco – concerti](https://iltaccodibacco.it/monza-e-brianza/concerti/) | ⚪ in pausa |  | 2026-12-15 |  |
@@ -787,36 +787,36 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 | comune | fonte | stato | spettacoli | letta il | nota |
 |---|---|---|---|---|---|
-| Pavia | [Teatro Fraschini](https://www.teatrofraschini.it) | 🟢 dà spettacoli | 42 | 2026-12-28 |  |
-| Stradella | [Teatro Sociale di Stradella](https://www.teatrosocialestradella.it) | 🟢 dà spettacoli | 18 | 2026-12-28 |  |
-| Voghera | [Ridotto del Teatro Valentino Garavani](https://www.teatrovalentinogaravani.it) | 🟢 dà spettacoli | 9 | 2026-12-28 |  |
-| Voghera | [Teatro Valentino Garavani di Voghera – eventi](https://www.teatrovalentinogaravani.it/eventi/) | 🟢 dà spettacoli | 9 | 2026-12-28 |  |
+| Pavia | [Teatro Fraschini](https://www.teatrofraschini.it) | 🟢 dà spettacoli | 42 | 2026-12-30 |  |
+| Stradella | [Teatro Sociale di Stradella](https://www.teatrosocialestradella.it) | 🟢 dà spettacoli | 18 | 2026-12-30 |  |
+| Voghera | [Ridotto del Teatro Valentino Garavani](https://www.teatrovalentinogaravani.it) | 🟢 dà spettacoli | 9 | 2026-12-30 |  |
+| Voghera | [Teatro Valentino Garavani di Voghera – eventi](https://www.teatrovalentinogaravani.it/eventi/) | 🟢 dà spettacoli | 9 | 2026-12-30 |  |
 
 ### Circuiti regionali
 
 | comune | fonte | stato | spettacoli | letta il | nota |
 |---|---|---|---|---|---|
-| — | [CLAPS – circuito lombardo](https://www.claps.lombardia.it/wp-json/wp/v2/ajde_events?per_page=100&_fields=link) | 🟡 letta, 0 spettacoli |  | 2026-12-28 |  |
+| — | [CLAPS – circuito lombardo](https://www.claps.lombardia.it/wp-json/wp/v2/ajde_events?per_page=100&_fields=link) | 🟡 letta, 0 spettacoli |  | 2026-12-30 |  |
 
 ### Agende, giornali e biglietterie
 
 | comune | fonte | stato | spettacoli | letta il | nota |
 |---|---|---|---|---|---|
-| — | [Il Tacco di Bacco – concerti](https://iltaccodibacco.it/pavia/concerti/) | 🟢 dà spettacoli | 2 | 2026-12-28 |  |
-| — | [Il Tacco di Bacco – spettacoli](https://iltaccodibacco.it/pavia/spettacoli/) | 🟢 dà spettacoli | 5 | 2026-12-28 |  |
-| — | [Mentelocale – agenda della provincia](https://www.mentelocale.it/pavia/) | 🟢 dà spettacoli | 76 | 2026-12-28 |  |
-| Gropello Cairoli | [Comune di Gropello Cairoli – agenda](https://comune.gropellocairoli.pv.it/vivere-il-comune/eventi/) | 🟢 dà spettacoli | 1 | 2026-12-28 |  |
-| Siziano | [Comune di Siziano – agenda](https://comune.siziano.pv.it/vivere-il-comune/eventi/) | 🟢 dà spettacoli | 2 | 2026-12-28 |  |
-| Vigevano | [Comune di Vigevano – agenda](https://comune.vigevano.pv.it/vivere-il-comune/eventi/) | 🟢 dà spettacoli | 6 | 2026-12-28 |  |
-| Voghera | [Comune di Voghera – agenda](https://www.comune.voghera.pv.it/it/eventi) | 🟢 dà spettacoli | 2 | 2026-12-28 |  |
-| — | [Oooh.events – biglietteria](https://oooh.events/) | 🟡 letta, 0 spettacoli |  | 2026-12-28 |  |
-| Cava Manara | [Comune di Cava Manara – agenda](https://www.comune.cavamanara.pv.it/it-it/vivere-il-comune/eventi/) | 🟡 letta, 0 spettacoli |  | 2026-12-28 |  |
-| Monticelli Pavese | [Comune di Monticelli Pavese – agenda](https://www.comune.monticellipavese.pv.it/it-it/vivere-il-comune/eventi/) | 🟡 letta, 0 spettacoli |  | 2026-12-28 |  |
-| Pinarolo Po | [Comune di Pinarolo Po – agenda](https://www.comune.pinarolopo.pv.it/it-it/vivere-il-comune/eventi/) | 🟡 letta, 0 spettacoli |  | 2026-12-28 |  |
-| Rea | [Comune di Rea – agenda](https://www.comune.rea.pv.it/it-it/appuntamenti) | 🟡 letta, 0 spettacoli |  | 2026-12-28 |  |
-| Sannazzaro de' Burgondi | [Comune di Sannazzaro de' Burgondi – agenda](https://www.comune.sannazzarodeburgondi.pv.it/it-it/vivere-il-comune/eventi/) | 🟡 letta, 0 spettacoli |  | 2026-12-28 |  |
-| Scaldasole | [Comune di Scaldasole – agenda](https://www.comune.scaldasole.pv.it/it-it/vivere-il-comune/eventi/) | 🟡 letta, 0 spettacoli |  | 2026-12-28 |  |
-| Valle Lomellina | [Comune di Valle Lomellina – agenda](https://www.comune.vallelomellina.pv.it/it-it/vivere-il-comune/eventi/) | 🟡 letta, 0 spettacoli |  | 2026-12-28 |  |
+| — | [Il Tacco di Bacco – concerti](https://iltaccodibacco.it/pavia/concerti/) | 🟢 dà spettacoli | 2 | 2026-12-30 |  |
+| — | [Il Tacco di Bacco – spettacoli](https://iltaccodibacco.it/pavia/spettacoli/) | 🟢 dà spettacoli | 4 | 2026-12-30 |  |
+| — | [Mentelocale – agenda della provincia](https://www.mentelocale.it/pavia/) | 🟢 dà spettacoli | 76 | 2026-12-30 |  |
+| Gropello Cairoli | [Comune di Gropello Cairoli – agenda](https://comune.gropellocairoli.pv.it/vivere-il-comune/eventi/) | 🟢 dà spettacoli | 1 | 2026-12-30 |  |
+| Siziano | [Comune di Siziano – agenda](https://comune.siziano.pv.it/vivere-il-comune/eventi/) | 🟢 dà spettacoli | 2 | 2026-12-30 |  |
+| Vigevano | [Comune di Vigevano – agenda](https://comune.vigevano.pv.it/vivere-il-comune/eventi/) | 🟢 dà spettacoli | 6 | 2026-12-30 |  |
+| Voghera | [Comune di Voghera – agenda](https://www.comune.voghera.pv.it/it/eventi) | 🟢 dà spettacoli | 2 | 2026-12-30 |  |
+| — | [Oooh.events – biglietteria](https://oooh.events/) | 🟡 letta, 0 spettacoli |  | 2026-12-30 |  |
+| Cava Manara | [Comune di Cava Manara – agenda](https://www.comune.cavamanara.pv.it/it-it/vivere-il-comune/eventi/) | 🟡 letta, 0 spettacoli |  | 2026-12-30 |  |
+| Monticelli Pavese | [Comune di Monticelli Pavese – agenda](https://www.comune.monticellipavese.pv.it/it-it/vivere-il-comune/eventi/) | 🟡 letta, 0 spettacoli |  | 2026-12-30 |  |
+| Pinarolo Po | [Comune di Pinarolo Po – agenda](https://www.comune.pinarolopo.pv.it/it-it/vivere-il-comune/eventi/) | 🟡 letta, 0 spettacoli |  | 2026-12-30 |  |
+| Rea | [Comune di Rea – agenda](https://www.comune.rea.pv.it/it-it/appuntamenti) | 🟡 letta, 0 spettacoli |  | 2026-12-30 |  |
+| Sannazzaro de' Burgondi | [Comune di Sannazzaro de' Burgondi – agenda](https://www.comune.sannazzarodeburgondi.pv.it/it-it/vivere-il-comune/eventi/) | 🟡 letta, 0 spettacoli |  | 2026-12-30 |  |
+| Scaldasole | [Comune di Scaldasole – agenda](https://www.comune.scaldasole.pv.it/it-it/vivere-il-comune/eventi/) | 🟡 letta, 0 spettacoli |  | 2026-12-30 |  |
+| Valle Lomellina | [Comune di Valle Lomellina – agenda](https://www.comune.vallelomellina.pv.it/it-it/vivere-il-comune/eventi/) | 🟡 letta, 0 spettacoli |  | 2026-12-30 |  |
 | — | [Il Tacco di Bacco – cabaret](https://iltaccodibacco.it/pavia/cabaret/) | ⚪ in pausa |  | 2026-12-15 |  |
 | — | [Il Tacco di Bacco – classica-lirica-sinfonica](https://iltaccodibacco.it/pavia/classica-lirica-sinfonica/) | ⚪ in pausa |  | 2026-12-24 |  |
 | — | [Il Tacco di Bacco – danza](https://iltaccodibacco.it/pavia/danza/) | ⚪ in pausa |  | 2026-12-24 |  |
@@ -839,35 +839,35 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 ## Sondrio
 
-13 fonti danno spettacoli su 24.
+14 fonti danno spettacoli su 24.
 
 ### Teatri e luoghi
 
 | comune | fonte | stato | spettacoli | letta il | nota |
 |---|---|---|---|---|---|
-| — | [Teatro Telaio – calendario](https://www.teatrotelaio.it/calendario/) | 🟢 dà spettacoli | 1 | 2026-12-28 |  |
-| Morbegno | [Museo civico di storia naturale](https://www.museostorianaturale.it/events/) | 🟡 letta, 0 spettacoli |  | 2026-12-28 |  |
+| — | [Teatro Telaio – calendario](https://www.teatrotelaio.it/calendario/) | 🟢 dà spettacoli | 1 | 2026-12-30 |  |
+| Morbegno | [Museo civico di storia naturale](https://www.museostorianaturale.it/events/) | 🟢 dà spettacoli | 1 | 2026-12-30 |  |
 
 ### Circuiti regionali
 
 | comune | fonte | stato | spettacoli | letta il | nota |
 |---|---|---|---|---|---|
-| — | [CLAPS – circuito lombardo](https://www.claps.lombardia.it/wp-json/wp/v2/ajde_events?per_page=100&_fields=link) | 🟡 letta, 0 spettacoli |  | 2026-12-28 |  |
+| — | [CLAPS – circuito lombardo](https://www.claps.lombardia.it/wp-json/wp/v2/ajde_events?per_page=100&_fields=link) | 🟡 letta, 0 spettacoli |  | 2026-12-30 |  |
 
 ### Agende, giornali e biglietterie
 
 | comune | fonte | stato | spettacoli | letta il | nota |
 |---|---|---|---|---|---|
-| — | [Il Tacco di Bacco – cabaret](https://iltaccodibacco.it/sondrio/cabaret/) | 🟢 dà spettacoli | 1 | 2026-12-28 |  |
-| — | [Il Tacco di Bacco – concerti](https://iltaccodibacco.it/sondrio/concerti/) | 🟢 dà spettacoli | 2 | 2026-12-28 |  |
-| — | [Il Tacco di Bacco – spettacoli](https://iltaccodibacco.it/sondrio/spettacoli/) | 🟢 dà spettacoli | 4 | 2026-12-28 |  |
-| — | [Mentelocale – agenda della provincia](https://www.mentelocale.it/sondrio/) | 🟢 dà spettacoli | 15 | 2026-12-28 |  |
-| Grosio | [Comune di Grosio – agenda](https://comune.grosio.so.it/vivere-il-comune/eventi/) | 🟢 dà spettacoli | 4 | 2026-12-28 |  |
-| Grosotto | [Comune di Grosotto – agenda](https://comune.grosotto.so.it/vivere-il-comune/eventi/) | 🟢 dà spettacoli | 18 | 2026-12-28 |  |
-| Sondrio | [Comune di Sondrio – agenda](https://comune.sondrio.it/vivere-il-comune/eventi/) | 🟢 dà spettacoli | 6 | 2026-12-28 |  |
-| Villa di Tirano | [Comune di Villa di Tirano – agenda](https://comune.villaditirano.so.it/vivere-il-comune/eventi/) | 🟢 dà spettacoli | 1 | 2026-12-28 |  |
-| — | [Oooh.events – biglietteria](https://oooh.events/) | 🟡 letta, 0 spettacoli |  | 2026-12-28 |  |
-| Vervio | [Comune di Vervio – agenda](https://comune.vervio.so.it/vivere-il-comune/eventi/) | 🟡 letta, 0 spettacoli |  | 2026-12-28 |  |
+| — | [Il Tacco di Bacco – cabaret](https://iltaccodibacco.it/sondrio/cabaret/) | 🟢 dà spettacoli | 1 | 2026-12-30 |  |
+| — | [Il Tacco di Bacco – concerti](https://iltaccodibacco.it/sondrio/concerti/) | 🟢 dà spettacoli | 2 | 2026-12-30 |  |
+| — | [Il Tacco di Bacco – spettacoli](https://iltaccodibacco.it/sondrio/spettacoli/) | 🟢 dà spettacoli | 4 | 2026-12-30 |  |
+| — | [Mentelocale – agenda della provincia](https://www.mentelocale.it/sondrio/) | 🟢 dà spettacoli | 15 | 2026-12-30 |  |
+| Grosio | [Comune di Grosio – agenda](https://comune.grosio.so.it/vivere-il-comune/eventi/) | 🟢 dà spettacoli | 3 | 2026-12-30 |  |
+| Grosotto | [Comune di Grosotto – agenda](https://comune.grosotto.so.it/vivere-il-comune/eventi/) | 🟢 dà spettacoli | 17 | 2026-12-30 |  |
+| Sondrio | [Comune di Sondrio – agenda](https://comune.sondrio.it/vivere-il-comune/eventi/) | 🟢 dà spettacoli | 6 | 2026-12-30 |  |
+| Villa di Tirano | [Comune di Villa di Tirano – agenda](https://comune.villaditirano.so.it/vivere-il-comune/eventi/) | 🟢 dà spettacoli | 1 | 2026-12-30 |  |
+| — | [Oooh.events – biglietteria](https://oooh.events/) | 🟡 letta, 0 spettacoli |  | 2026-12-30 |  |
+| Vervio | [Comune di Vervio – agenda](https://comune.vervio.so.it/vivere-il-comune/eventi/) | 🟡 letta, 0 spettacoli |  | 2026-12-30 |  |
 | — | [Giornale – sondriotoday.it](https://www.sondriotoday.it/eventi/) | ⚪ in pausa |  | 2026-12-16 |  |
 | — | [Il Tacco di Bacco – classica-lirica-sinfonica](https://iltaccodibacco.it/sondrio/classica-lirica-sinfonica/) | ⚪ in pausa |  | 2026-12-15 |  |
 | — | [Il Tacco di Bacco – danza](https://iltaccodibacco.it/sondrio/danza/) | ⚪ in pausa |  | 2026-12-15 |  |
@@ -901,15 +901,15 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 | comune | fonte | stato | spettacoli | letta il | nota |
 |---|---|---|---|---|---|
-| Busto Arsizio | [Cinema Teatro Manzoni di Busto Arsizio – teatro](https://www.cinemateatromanzoni.it/manzoni/teatro.php) | 🟢 dà spettacoli | 3 | 2026-12-28 |  |
-| Cassano Magnago | [Cube Club](https://rivieradisco.it/tickets/cube-club/) | 🟢 dà spettacoli | 2 | 2026-12-28 |  |
-| Cassano Valcuvia | [Teatro Comunale](https://teatroperiferico.it/programmazione/) | 🟢 dà spettacoli | 2 | 2026-12-28 |  |
-| Gallarate | [Teatro Condominio di Gallarate – stagione](https://teatrocondominio.com/stagione/) | 🟢 dà spettacoli | 32 | 2026-12-28 |  |
-| Gallarate | [Teatro Nuovo di Gallarate – stagione](https://www.teatronuovogallarate.it/stagione-artistica-2026-2027/) | 🟢 dà spettacoli | 9 | 2026-12-28 |  |
-| Gallarate | [Teatro delle Arti di Gallarate – stagione](https://www.teatrodellearti.it/teatro/stagione-teatrale.html?r=STAGIONE) | 🟢 dà spettacoli | 6 | 2026-12-28 |  |
-| Saronno | [Teatro Giuditta Pasta](https://www.teatrogiudittapasta.it/studenti-in-scena/) | 🟢 dà spettacoli | 1 | 2026-12-28 |  |
-| Varese | [Associazione Amici di Piero Chiara-Premio Chiara-Festival del Racconto](https://www.premiochiara.it/festival/calendario-2026/) | 🟢 dà spettacoli | 1 | 2026-12-28 |  |
-| Varese | [Teatro di Varese](https://www.teatrodivarese.com/?ical=1) | 🟢 dà spettacoli | 29 | 2026-12-28 |  |
+| Busto Arsizio | [Cinema Teatro Manzoni di Busto Arsizio – teatro](https://www.cinemateatromanzoni.it/manzoni/teatro.php) | 🟢 dà spettacoli | 3 | 2026-12-30 |  |
+| Cassano Magnago | [Cube Club](https://rivieradisco.it/tickets/cube-club/) | 🟢 dà spettacoli | 1 | 2026-12-30 |  |
+| Cassano Valcuvia | [Teatro Comunale](https://teatroperiferico.it/programmazione/) | 🟢 dà spettacoli | 2 | 2026-12-30 |  |
+| Gallarate | [Teatro Condominio di Gallarate – stagione](https://teatrocondominio.com/stagione/) | 🟢 dà spettacoli | 32 | 2026-12-30 |  |
+| Gallarate | [Teatro Nuovo di Gallarate – stagione](https://www.teatronuovogallarate.it/stagione-artistica-2026-2027/) | 🟢 dà spettacoli | 9 | 2026-12-30 |  |
+| Gallarate | [Teatro delle Arti di Gallarate – stagione](https://www.teatrodellearti.it/teatro/stagione-teatrale.html?r=STAGIONE) | 🟢 dà spettacoli | 6 | 2026-12-30 |  |
+| Saronno | [Teatro Giuditta Pasta](https://www.teatrogiudittapasta.it/studenti-in-scena/) | 🟢 dà spettacoli | 1 | 2026-12-30 |  |
+| Varese | [Associazione Amici di Piero Chiara-Premio Chiara-Festival del Racconto](https://www.premiochiara.it/festival/calendario-2026/) | 🟢 dà spettacoli | 1 | 2026-12-30 |  |
+| Varese | [Teatro di Varese](https://www.teatrodivarese.com/?ical=1) | 🟢 dà spettacoli | 28 | 2026-12-30 |  |
 | Cadegliano-Viconago | [Teatro Blu](https://www.teatroblu.it/events/?ical=1) | ⚪ in pausa |  | 2026-12-17 |  |
 | Uboldo | [Cine-Teatro Sala della Comunità San Pio](https://teatrosanpio.uboldo.info) | ⚪ in pausa |  | 2026-12-17 |  |
 | Vergiate | [Discoteca Picasso](https://discotecapicasso.it/) | ⚪ in pausa |  | 2026-12-17 |  |
@@ -918,24 +918,24 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 | comune | fonte | stato | spettacoli | letta il | nota |
 |---|---|---|---|---|---|
-| — | [CLAPS – circuito lombardo](https://www.claps.lombardia.it/wp-json/wp/v2/ajde_events?per_page=100&_fields=link) | 🟢 dà spettacoli | 5 | 2026-12-28 |  |
-| — | [Teatro Giuditta Pasta – biglietteria](https://biglietteria.teatrogiudittapasta.it/list/events) | 🟢 dà spettacoli | 23 | 2026-12-28 |  |
+| — | [CLAPS – circuito lombardo](https://www.claps.lombardia.it/wp-json/wp/v2/ajde_events?per_page=100&_fields=link) | 🟢 dà spettacoli | 5 | 2026-12-30 |  |
+| — | [Teatro Giuditta Pasta – biglietteria](https://biglietteria.teatrogiudittapasta.it/list/events) | 🟢 dà spettacoli | 23 | 2026-12-30 |  |
 
 ### Agende, giornali e biglietterie
 
 | comune | fonte | stato | spettacoli | letta il | nota |
 |---|---|---|---|---|---|
-| — | [Il Tacco di Bacco – cabaret](https://iltaccodibacco.it/varese/cabaret/) | 🟢 dà spettacoli | 7 | 2026-12-28 |  |
-| — | [Il Tacco di Bacco – concerti](https://iltaccodibacco.it/varese/concerti/) | 🟢 dà spettacoli | 38 | 2026-12-28 |  |
-| — | [Il Tacco di Bacco – musical](https://iltaccodibacco.it/varese/musical/) | 🟢 dà spettacoli | 2 | 2026-12-28 |  |
-| — | [Il Tacco di Bacco – spettacoli](https://iltaccodibacco.it/varese/spettacoli/) | 🟢 dà spettacoli | 47 | 2026-12-28 |  |
-| Busto Arsizio | [Comune di Busto Arsizio – agenda](https://www.comune.bustoarsizio.va.it/it/eventi) | 🟢 dà spettacoli | 1 | 2026-12-28 |  |
-| Caronno Pertusella | [Comune di Caronno Pertusella – agenda](https://www.comune.caronnopertusella.va.it/it/eventi) | 🟢 dà spettacoli | 1 | 2026-12-28 |  |
-| Cuasso al Monte | [Comune di Cuasso al Monte – agenda](https://www.comune.cuassoalmonte.va.it/it/eventi) | 🟢 dà spettacoli | 1 | 2026-12-28 |  |
-| Gerenzano | [Comune di Gerenzano – agenda](https://www.comune.gerenzano.va.it/it/eventi) | 🟢 dà spettacoli | 1 | 2026-12-28 |  |
-| Ispra | [Comune di Ispra – agenda](https://comune.ispra.va.it/vivere-il-comune/eventi/) | 🟢 dà spettacoli | 1 | 2026-12-28 |  |
-| — | [Oooh.events – biglietteria](https://oooh.events/) | 🟡 letta, 0 spettacoli |  | 2026-12-28 |  |
-| Brusimpiano | [Comune di Brusimpiano – agenda](https://www.comune.brusimpiano.va.it/it-it/vivere-il-comune/eventi/) | 🟡 letta, 0 spettacoli |  | 2026-12-28 |  |
+| — | [Il Tacco di Bacco – cabaret](https://iltaccodibacco.it/varese/cabaret/) | 🟢 dà spettacoli | 7 | 2026-12-30 |  |
+| — | [Il Tacco di Bacco – concerti](https://iltaccodibacco.it/varese/concerti/) | 🟢 dà spettacoli | 38 | 2026-12-30 |  |
+| — | [Il Tacco di Bacco – musical](https://iltaccodibacco.it/varese/musical/) | 🟢 dà spettacoli | 1 | 2026-12-30 |  |
+| — | [Il Tacco di Bacco – spettacoli](https://iltaccodibacco.it/varese/spettacoli/) | 🟢 dà spettacoli | 47 | 2026-12-30 |  |
+| Busto Arsizio | [Comune di Busto Arsizio – agenda](https://www.comune.bustoarsizio.va.it/it/eventi) | 🟢 dà spettacoli | 1 | 2026-12-30 |  |
+| Caronno Pertusella | [Comune di Caronno Pertusella – agenda](https://www.comune.caronnopertusella.va.it/it/eventi) | 🟢 dà spettacoli | 1 | 2026-12-30 |  |
+| Cuasso al Monte | [Comune di Cuasso al Monte – agenda](https://www.comune.cuassoalmonte.va.it/it/eventi) | 🟢 dà spettacoli | 1 | 2026-12-30 |  |
+| Gerenzano | [Comune di Gerenzano – agenda](https://www.comune.gerenzano.va.it/it/eventi) | 🟢 dà spettacoli | 1 | 2026-12-30 |  |
+| Ispra | [Comune di Ispra – agenda](https://comune.ispra.va.it/vivere-il-comune/eventi/) | 🟢 dà spettacoli | 1 | 2026-12-30 |  |
+| — | [Oooh.events – biglietteria](https://oooh.events/) | 🟡 letta, 0 spettacoli |  | 2026-12-30 |  |
+| Brusimpiano | [Comune di Brusimpiano – agenda](https://www.comune.brusimpiano.va.it/it-it/vivere-il-comune/eventi/) | 🟡 letta, 0 spettacoli |  | 2026-12-30 |  |
 | — | [Il Tacco di Bacco – classica-lirica-sinfonica](https://iltaccodibacco.it/varese/classica-lirica-sinfonica/) | ⚪ in pausa |  | 2026-12-24 |  |
 | — | [Il Tacco di Bacco – danza](https://iltaccodibacco.it/varese/danza/) | ⚪ in pausa |  | 2026-12-11 |  |
 | — | [Il Tacco di Bacco – jazz](https://iltaccodibacco.it/varese/jazz/) | ⚪ in pausa |  | 2026-12-11 |  |

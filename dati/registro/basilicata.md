@@ -10,20 +10,20 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 | comune | fonte | stato | spettacoli | letta il | nota |
 |---|---|---|---|---|---|
-| Ferrandina | [CineTeatro Bellocchio – Teatro Festival «A Mimì»](https://www.postoriservato.it/elenco-date.html?idSpace=705) | 🟢 dà spettacoli | 5 | 2026-12-28 |  |
+| Ferrandina | [CineTeatro Bellocchio – Teatro Festival «A Mimì»](https://www.postoriservato.it/elenco-date.html?idSpace=705) | 🟢 dà spettacoli | 7 | 2026-12-30 |  |
 | Matera | [Conservatorio Egidio Romualdo Duni](https://www.conservatoriomatera.it/) | ⚪ in pausa |  | 2026-12-17 |  |
 
 ### Agende, giornali e biglietterie
 
 | comune | fonte | stato | spettacoli | letta il | nota |
 |---|---|---|---|---|---|
-| — | [Il Tacco di Bacco – cabaret](https://iltaccodibacco.it/matera/cabaret/) | 🟢 dà spettacoli | 1 | 2026-12-28 |  |
-| — | [Il Tacco di Bacco – classica-lirica-sinfonica](https://iltaccodibacco.it/matera/classica-lirica-sinfonica/) | 🟢 dà spettacoli | 2 | 2026-12-28 |  |
-| — | [Il Tacco di Bacco – concerti](https://iltaccodibacco.it/matera/concerti/) | 🟢 dà spettacoli | 3 | 2026-12-28 |  |
-| — | [Il Tacco di Bacco – jazz](https://iltaccodibacco.it/matera/jazz/) | 🟢 dà spettacoli | 1 | 2026-12-28 |  |
-| — | [Il Tacco di Bacco – spettacoli](https://iltaccodibacco.it/matera/spettacoli/) | 🟢 dà spettacoli | 2 | 2026-12-28 |  |
-| — | [Oooh.events – biglietteria](https://oooh.events/) | 🟡 letta, 0 spettacoli |  | 2026-12-28 |  |
-| Matera | [Agenda – chiesadimaterairsina.it](https://www.chiesadimaterairsina.it/eventi/) | 🟡 letta, 0 spettacoli |  | 2026-12-28 |  |
+| — | [Il Tacco di Bacco – cabaret](https://iltaccodibacco.it/matera/cabaret/) | 🟢 dà spettacoli | 1 | 2026-12-30 |  |
+| — | [Il Tacco di Bacco – classica-lirica-sinfonica](https://iltaccodibacco.it/matera/classica-lirica-sinfonica/) | 🟢 dà spettacoli | 2 | 2026-12-30 |  |
+| — | [Il Tacco di Bacco – concerti](https://iltaccodibacco.it/matera/concerti/) | 🟢 dà spettacoli | 2 | 2026-12-30 |  |
+| — | [Il Tacco di Bacco – jazz](https://iltaccodibacco.it/matera/jazz/) | 🟢 dà spettacoli | 1 | 2026-12-30 |  |
+| — | [Il Tacco di Bacco – spettacoli](https://iltaccodibacco.it/matera/spettacoli/) | 🟢 dà spettacoli | 2 | 2026-12-30 |  |
+| — | [Oooh.events – biglietteria](https://oooh.events/) | 🟡 letta, 0 spettacoli |  | 2026-12-30 |  |
+| Matera | [Agenda – chiesadimaterairsina.it](https://www.chiesadimaterairsina.it/eventi/) | 🟡 letta, 0 spettacoli |  | 2026-12-30 |  |
 | — | [Il Tacco di Bacco – danza](https://iltaccodibacco.it/matera/danza/) | ⚪ in pausa |  | 2026-12-12 |  |
 | — | [Il Tacco di Bacco – musical](https://iltaccodibacco.it/matera/musical/) | ⚪ in pausa |  | 2026-12-12 |  |
 | — | [Il Tacco di Bacco – nightlife](https://iltaccodibacco.it/matera/nightlife/) | ⚪ in pausa |  | 2026-12-12 |  |
@@ -38,27 +38,27 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 ## Potenza
 
-10 fonti danno spettacoli su 15.
+9 fonti danno spettacoli su 15.
 
 ### Teatri e luoghi
 
 | comune | fonte | stato | spettacoli | letta il | nota |
 |---|---|---|---|---|---|
-| Potenza | [Cineteatro Don Bosco di Potenza – teatro](https://www.cineteatrodonbosco.com/teatro/) | 🟢 dà spettacoli | 3 | 2026-12-28 |  |
+| Potenza | [Cineteatro Don Bosco di Potenza – teatro](https://www.cineteatrodonbosco.com/teatro/) | 🟢 dà spettacoli | 2 | 2026-12-30 |  |
 | Potenza | [Cineteatro Don Bosco](http://www.cineteatrodonbosco.com/?ical=1) | ⚪ in pausa |  | 2026-12-26 |  |
 
 ### Agende, giornali e biglietterie
 
 | comune | fonte | stato | spettacoli | letta il | nota |
 |---|---|---|---|---|---|
-| — | [Il Tacco di Bacco – cabaret](https://iltaccodibacco.it/potenza/cabaret/) | 🟢 dà spettacoli | 2 | 2026-12-28 |  |
-| — | [Il Tacco di Bacco – classica-lirica-sinfonica](https://iltaccodibacco.it/potenza/classica-lirica-sinfonica/) | 🟢 dà spettacoli | 1 | 2026-12-28 |  |
-| — | [Il Tacco di Bacco – concerti](https://iltaccodibacco.it/potenza/concerti/) | 🟢 dà spettacoli | 1 | 2026-12-28 |  |
-| — | [Il Tacco di Bacco – musical](https://iltaccodibacco.it/potenza/musical/) | 🟢 dà spettacoli | 1 | 2026-12-28 |  |
-| — | [Il Tacco di Bacco – nightlife](https://iltaccodibacco.it/potenza/nightlife/) | 🟢 dà spettacoli | 1 | 2026-12-28 |  |
-| — | [Il Tacco di Bacco – spettacoli](https://iltaccodibacco.it/potenza/spettacoli/) | 🟢 dà spettacoli | 2 | 2026-12-28 |  |
-| — | [Mentelocale – agenda della provincia](https://www.mentelocale.it/potenza/) | 🟢 dà spettacoli | 1 | 2026-12-28 |  |
-| — | [Oooh.events – biglietteria](https://oooh.events/) | 🟡 letta, 0 spettacoli |  | 2026-12-28 |  |
+| — | [Il Tacco di Bacco – cabaret](https://iltaccodibacco.it/potenza/cabaret/) | 🟢 dà spettacoli | 2 | 2026-12-30 |  |
+| — | [Il Tacco di Bacco – classica-lirica-sinfonica](https://iltaccodibacco.it/potenza/classica-lirica-sinfonica/) | 🟢 dà spettacoli | 2 | 2026-12-30 |  |
+| — | [Il Tacco di Bacco – concerti](https://iltaccodibacco.it/potenza/concerti/) | 🟢 dà spettacoli | 2 | 2026-12-30 |  |
+| — | [Il Tacco di Bacco – nightlife](https://iltaccodibacco.it/potenza/nightlife/) | 🟢 dà spettacoli | 1 | 2026-12-30 |  |
+| — | [Il Tacco di Bacco – spettacoli](https://iltaccodibacco.it/potenza/spettacoli/) | 🟢 dà spettacoli | 2 | 2026-12-30 |  |
+| — | [Mentelocale – agenda della provincia](https://www.mentelocale.it/potenza/) | 🟢 dà spettacoli | 2 | 2026-12-30 |  |
+| — | [Il Tacco di Bacco – musical](https://iltaccodibacco.it/potenza/musical/) | 🟡 letta, 0 spettacoli |  | 2026-12-30 |  |
+| — | [Oooh.events – biglietteria](https://oooh.events/) | 🟡 letta, 0 spettacoli |  | 2026-12-30 |  |
 | — | [Il Tacco di Bacco – danza](https://iltaccodibacco.it/potenza/danza/) | ⚪ in pausa |  | 2026-12-15 |  |
 | — | [Il Tacco di Bacco – jazz](https://iltaccodibacco.it/potenza/jazz/) | ⚪ in pausa |  | 2026-12-15 |  |
 | — | [Xceed – serate e club](https://xceed.me/it/potenza/events) | ⚪ in pausa |  | 2026-12-15 |  |

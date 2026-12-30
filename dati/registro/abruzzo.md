@@ -4,15 +4,15 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 ## Chieti
 
-8 fonti danno spettacoli su 22.
+10 fonti danno spettacoli su 22.
 
 ### Teatri e luoghi
 
 | comune | fonte | stato | spettacoli | letta il | nota |
 |---|---|---|---|---|---|
-| Vasto | [Teatro Rossetti di Vasto – cartellone](https://teatrorossetti.it/cartellone-eventi/) | 🟢 dà spettacoli | 15 | 2026-12-28 |  |
-| Chieti | [Teatro Marrucino](https://www.teatromarrucino.eu) | 🟡 letta, 0 spettacoli |  | 2026-12-28 |  |
-| Chieti | [Teatro Marrucino – prosa](https://www.teatromarrucino.eu/stagione-di-prosa/) | 🟡 letta, 0 spettacoli |  | 2026-12-28 |  |
+| Chieti | [Teatro Marrucino](https://www.teatromarrucino.eu) | 🟢 dà spettacoli | 22 | 2026-12-30 |  |
+| Chieti | [Teatro Marrucino – prosa](https://www.teatromarrucino.eu/stagione-di-prosa/) | 🟢 dà spettacoli | 9 | 2026-12-30 |  |
+| Vasto | [Teatro Rossetti di Vasto – cartellone](https://teatrorossetti.it/cartellone-eventi/) | 🟢 dà spettacoli | 15 | 2026-12-30 |  |
 | Chieti | [New Gilda](https://www.newgilda.it/) | ⚪ in pausa |  | 2026-12-17 |  |
 | Tornareccio | [Invizin](https://invizin.it/calendar/) | ⚪ in pausa |  | 2026-12-17 |  |
 
@@ -20,9 +20,9 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 | comune | fonte | stato | spettacoli | letta il | nota |
 |---|---|---|---|---|---|
-| — | [Il Tacco di Bacco – concerti](https://iltaccodibacco.it/chieti/concerti/) | 🟢 dà spettacoli | 2 | 2026-12-28 |  |
-| — | [Xceed – serate e club](https://xceed.me/it/chieti/events) | 🟢 dà spettacoli | 1 | 2026-12-28 |  |
-| — | [Oooh.events – biglietteria](https://oooh.events/) | 🟡 letta, 0 spettacoli |  | 2026-12-28 |  |
+| — | [Il Tacco di Bacco – concerti](https://iltaccodibacco.it/chieti/concerti/) | 🟢 dà spettacoli | 2 | 2026-12-30 |  |
+| — | [Xceed – serate e club](https://xceed.me/it/chieti/events) | 🟢 dà spettacoli | 1 | 2026-12-30 |  |
+| — | [Oooh.events – biglietteria](https://oooh.events/) | 🟡 letta, 0 spettacoli |  | 2026-12-30 |  |
 | — | [Giornale – chietitoday.it](https://www.chietitoday.it/eventi/) | ⚪ in pausa |  | 2026-12-28 |  |
 | — | [Il Tacco di Bacco – cabaret](https://iltaccodibacco.it/chieti/cabaret/) | ⚪ in pausa |  | 2026-12-15 |  |
 | — | [Il Tacco di Bacco – classica-lirica-sinfonica](https://iltaccodibacco.it/chieti/classica-lirica-sinfonica/) | ⚪ in pausa |  | 2026-12-15 |  |
@@ -58,28 +58,28 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 ## L'Aquila
 
-6 fonti danno spettacoli su 22.
+10 fonti danno spettacoli su 22.
 
 ### Teatri e luoghi
 
 | comune | fonte | stato | spettacoli | letta il | nota |
 |---|---|---|---|---|---|
-| — | [Società dei Concerti Barattelli – prossimi eventi](https://barattelli.it/ente/) | 🟢 dà spettacoli | 9 | 2026-12-28 |  |
-| Aielli | [Planetario Torre delle Stelle](https://www.torredellestelleaielli.it/?ical=1) | 🟢 dà spettacoli | 5 | 2026-12-28 |  |
-| Avezzano | [Teatro Off Limits di Avezzano – stagione](https://www.i-ticket.it/teatro-off-limits-avezzano-eventi-prosa-biglietteria) | 🟢 dà spettacoli | 8 | 2026-12-28 |  |
-| Avezzano | [Teatro dei Marsi](https://www.harmonianovissima.it) | 🟡 letta, 0 spettacoli |  | 2026-12-28 |  |
-| L'Aquila | [Solisti Aquilani – Musica per la città](https://www.solistiaquilani.it/mxc-musica-per-la-citta/) | 🟡 letta, 0 spettacoli |  | 2026-12-28 |  |
+| — | [Società dei Concerti Barattelli – prossimi eventi](https://barattelli.it/ente/) | 🟢 dà spettacoli | 9 | 2026-12-30 |  |
+| Aielli | [Planetario Torre delle Stelle](https://www.torredellestelleaielli.it/?ical=1) | 🟢 dà spettacoli | 10 | 2026-12-30 |  |
+| Avezzano | [Teatro Off Limits di Avezzano – stagione](https://www.i-ticket.it/teatro-off-limits-avezzano-eventi-prosa-biglietteria) | 🟢 dà spettacoli | 8 | 2026-12-30 |  |
+| Avezzano | [Teatro dei Marsi](https://www.harmonianovissima.it) | 🟢 dà spettacoli | 6 | 2026-12-30 |  |
+| L'Aquila | [Solisti Aquilani – Musica per la città](https://www.solistiaquilani.it/mxc-musica-per-la-citta/) | 🟢 dà spettacoli | 11 | 2026-12-30 |  |
 | San Demetrio ne' Vestini | [Spazio Nobelperlapace](https://www.artiespettacolo.org/chi-siamo/) | ⚪ in pausa |  | 2026-12-17 |  |
 
 ### Agende, giornali e biglietterie
 
 | comune | fonte | stato | spettacoli | letta il | nota |
 |---|---|---|---|---|---|
-| — | [Mentelocale – agenda della provincia](https://www.mentelocale.it/laquila/) | 🟢 dà spettacoli | 1 | 2026-12-28 |  |
-| — | [Oooh.events – biglietteria](https://oooh.events/) | 🟡 letta, 0 spettacoli |  | 2026-12-28 |  |
-| Gioia dei Marsi | [Comune di Gioia dei Marsi – agenda](https://comune.gioiadeimarsi.aq.it/vivere-il-comune/eventi/) | 🟡 letta, 0 spettacoli |  | 2026-12-28 |  |
-| Ovindoli | [Comune di Ovindoli – agenda](https://www.comune.ovindoli.aq.it/vivere-il-comune/eventi/) | 🟡 letta, 0 spettacoli |  | 2026-12-28 |  |
-| Rivisondoli | [Comune di Rivisondoli – agenda](http://comune.rivisondoli.aq.it/vivere-il-comune/eventi/) | 🟡 letta, 0 spettacoli |  | 2026-12-28 |  |
+| — | [Mentelocale – agenda della provincia](https://www.mentelocale.it/laquila/) | 🟢 dà spettacoli | 1 | 2026-12-30 |  |
+| Gioia dei Marsi | [Comune di Gioia dei Marsi – agenda](https://comune.gioiadeimarsi.aq.it/vivere-il-comune/eventi/) | 🟢 dà spettacoli | 2 | 2026-12-30 |  |
+| Ovindoli | [Comune di Ovindoli – agenda](https://www.comune.ovindoli.aq.it/vivere-il-comune/eventi/) | 🟢 dà spettacoli | 3 | 2026-12-30 |  |
+| — | [Oooh.events – biglietteria](https://oooh.events/) | 🟡 letta, 0 spettacoli |  | 2026-12-30 |  |
+| Rivisondoli | [Comune di Rivisondoli – agenda](http://comune.rivisondoli.aq.it/vivere-il-comune/eventi/) | 🟡 letta, 0 spettacoli |  | 2026-12-30 |  |
 | — | [Il Tacco di Bacco – cabaret](https://iltaccodibacco.it/l-aquila/cabaret/) | ⚪ in pausa |  | 2026-12-15 |  |
 | — | [Il Tacco di Bacco – classica-lirica-sinfonica](https://iltaccodibacco.it/l-aquila/classica-lirica-sinfonica/) | ⚪ in pausa |  | 2026-12-15 |  |
 | — | [Il Tacco di Bacco – concerti](https://iltaccodibacco.it/l-aquila/concerti/) | ⚪ in pausa |  | 2026-12-15 |  |
@@ -123,13 +123,13 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 | comune | fonte | stato | spettacoli | letta il | nota |
 |---|---|---|---|---|---|
-| — | [Il Tacco di Bacco – cabaret](https://iltaccodibacco.it/pescara/cabaret/) | 🟢 dà spettacoli | 2 | 2026-12-28 |  |
-| — | [Il Tacco di Bacco – concerti](https://iltaccodibacco.it/pescara/concerti/) | 🟢 dà spettacoli | 14 | 2026-12-28 |  |
-| — | [Il Tacco di Bacco – spettacoli](https://iltaccodibacco.it/pescara/spettacoli/) | 🟢 dà spettacoli | 17 | 2026-12-28 |  |
-| — | [Xceed – serate e club](https://xceed.me/it/pescara/events) | 🟢 dà spettacoli | 2 | 2026-12-28 |  |
-| Caramanico Terme | [Comune di Caramanico Terme – agenda](https://www.comune.caramanicoterme.pe.it/it/eventi) | 🟢 dà spettacoli | 1 | 2026-12-28 |  |
-| Sant'Eufemia a Maiella | [Comune di Sant'Eufemia a Maiella – agenda](https://www.comune.santeufemiaamaiella.pe.it/it/eventi) | 🟢 dà spettacoli | 2 | 2026-12-28 |  |
-| — | [Oooh.events – biglietteria](https://oooh.events/) | 🟡 letta, 0 spettacoli |  | 2026-12-28 |  |
+| — | [Il Tacco di Bacco – cabaret](https://iltaccodibacco.it/pescara/cabaret/) | 🟢 dà spettacoli | 3 | 2026-12-30 |  |
+| — | [Il Tacco di Bacco – concerti](https://iltaccodibacco.it/pescara/concerti/) | 🟢 dà spettacoli | 14 | 2026-12-30 |  |
+| — | [Il Tacco di Bacco – spettacoli](https://iltaccodibacco.it/pescara/spettacoli/) | 🟢 dà spettacoli | 17 | 2026-12-30 |  |
+| — | [Xceed – serate e club](https://xceed.me/it/pescara/events) | 🟢 dà spettacoli | 3 | 2026-12-30 |  |
+| Caramanico Terme | [Comune di Caramanico Terme – agenda](https://www.comune.caramanicoterme.pe.it/it/eventi) | 🟢 dà spettacoli | 1 | 2026-12-30 |  |
+| Sant'Eufemia a Maiella | [Comune di Sant'Eufemia a Maiella – agenda](https://www.comune.santeufemiaamaiella.pe.it/it/eventi) | 🟢 dà spettacoli | 2 | 2026-12-30 |  |
+| — | [Oooh.events – biglietteria](https://oooh.events/) | 🟡 letta, 0 spettacoli |  | 2026-12-30 |  |
 | — | [Giornale – ilpescara.it](https://www.ilpescara.it/eventi/) | ⚪ in pausa |  | 2026-12-17 |  |
 | — | [Il Tacco di Bacco – classica-lirica-sinfonica](https://iltaccodibacco.it/pescara/classica-lirica-sinfonica/) | ⚪ in pausa |  | 2026-12-15 |  |
 | — | [Il Tacco di Bacco – danza](https://iltaccodibacco.it/pescara/danza/) | ⚪ in pausa |  | 2026-12-15 |  |
@@ -165,8 +165,8 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 | comune | fonte | stato | spettacoli | letta il | nota |
 |---|---|---|---|---|---|
-| Teramo | [Società Primo Riccitelli – stagione di prosa](https://www.primoriccitelli.it/spettacoli.asp) | 🟢 dà spettacoli | 4 | 2026-12-28 |  |
-| — | [Oooh.events – biglietteria](https://oooh.events/) | 🟡 letta, 0 spettacoli |  | 2026-12-28 |  |
+| Teramo | [Società Primo Riccitelli – stagione di prosa](https://www.primoriccitelli.it/spettacoli.asp) | 🟢 dà spettacoli | 4 | 2026-12-30 |  |
+| — | [Oooh.events – biglietteria](https://oooh.events/) | 🟡 letta, 0 spettacoli |  | 2026-12-30 |  |
 | — | [Il Tacco di Bacco – cabaret](https://iltaccodibacco.it/teramo/cabaret/) | ⚪ in pausa |  | 2026-12-15 |  |
 | — | [Il Tacco di Bacco – classica-lirica-sinfonica](https://iltaccodibacco.it/teramo/classica-lirica-sinfonica/) | ⚪ in pausa |  | 2026-12-15 |  |
 | — | [Il Tacco di Bacco – concerti](https://iltaccodibacco.it/teramo/concerti/) | ⚪ in pausa |  | 2026-12-15 |  |
