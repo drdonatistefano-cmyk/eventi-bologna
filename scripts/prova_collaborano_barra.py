@@ -27,6 +27,7 @@ try:
         M = os.environ.get("MOTORE", "chromium"); b = getattr(p, M).launch(**({"channel": "chrome"} if M == "chromium" and os.path.exists("/usr/bin/google-chrome") else {}))
         for w, h in ((320, 568), (360, 740), (390, 844), (768, 1024), (1024, 768), (1100, 700), (1440, 760), (1440, 900)):
             g = b.new_page(viewport={"width": w, "height": h}); g.goto(url + "?citta=bo"); g.wait_for_selector("#vista article", timeout=30000); g.wait_for_timeout(500)
+            if w >= 1100: g.add_style_tag(content="nav.basso *{font-family:'DejaVu Sans',Verdana,sans-serif!important}")   # il carattere largo dei server: la scritta andava a capo
             g.evaluate("()=>{const n=document.getElementById('nSalvati');n.hidden=false;n.textContent='12'}")   # il caso più largo
             m = g.evaluate(MISURA); V = m["V"]; c = V[-1]; o = [v for v in V[:-1] if not v["on"]][-1]
             if len(V) != 6 or not c["n"].startswith("Collaborano"): no(f"{w}: voci {[v['n'] for v in V]}")
