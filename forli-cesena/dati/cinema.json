@@ -518,11 +518,13 @@
       "2027-01-01": [
        "15:30",
        "18:00",
+       "20:30",
        "21:00"
       ],
       "2027-01-02": [
        "15:30",
        "18:00",
+       "20:30",
        "21:00"
       ],
       "2027-01-03": [
@@ -1009,6 +1011,7 @@
        "11:00",
        "11:30",
        "12:20",
+       "15:00",
        "16:10",
        "17:20",
        "18:30",
@@ -1034,6 +1037,7 @@
        "11:30",
        "15:00",
        "16:10",
+       "16:20",
        "17:20",
        "18:30",
        "19:40",
@@ -1055,7 +1059,7 @@
        "23:10"
       ]
      },
-     "versione": "Versione originale (solo ore 10:30, 11:00, 14:30)",
+     "versione": "Versione originale (solo ore 10:30)",
      "genere": "Azione, Fantascienza",
      "regia": "Anthony Russo e Joe Russo",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/FC/5126",
@@ -1236,17 +1240,17 @@
       "13:00"
      ],
      "giorni": {
+      "2026-12-31": [
+       "13:20"
+      ],
+      "2027-01-03": [
+       "13:20"
+      ],
       "2026-12-30": [
        "10:15",
        "13:00"
       ],
-      "2026-12-31": [
-       "13:20"
-      ],
       "2027-01-02": [
-       "13:20"
-      ],
-      "2027-01-03": [
        "13:20"
       ]
      },
@@ -1259,25 +1263,6 @@
      "paese": "USA",
      "durata": 103,
      "scheda": "https://it.wikipedia.org/wiki/Hexe_-_Il_regno_delle_streghe"
-    },
-    {
-     "titolo": "Il re dei re - La più grande storia mai raccontata",
-     "orari": [
-      "10:10"
-     ],
-     "giorni": {
-      "2026-12-30": [
-       "10:10"
-      ]
-     },
-     "versione": "",
-     "genere": "Animazione, Ragazzi",
-     "regia": "Seong-ho Jang",
-     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/FC/5126",
-     "interpreti": "Kenneth Branagh, Oscar Isaac e Uma Thurman",
-     "durata": 104,
-     "anno": 2025,
-     "paese": "Corea del sud"
     },
     {
      "titolo": "Jumanji: Open World",
@@ -1383,6 +1368,23 @@
      "anno": 2026,
      "paese": "Italia",
      "durata": 136
+    },
+    {
+     "titolo": "PAW Patrol - Missione Dinosauri",
+     "orari": [],
+     "giorni": {
+      "2027-01-02": [
+       "14:30"
+      ]
+     },
+     "versione": "",
+     "genere": "Azione, Avventura",
+     "regia": "Cal Brunker",
+     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/FC/5126",
+     "scheda": "https://it.wikipedia.org/wiki/PAW_Patrol_-_Missione_dinosauri",
+     "paese": "Canada, Stati Uniti",
+     "durata": 88,
+     "anno": 2026
     },
     {
      "titolo": "Rocky sono io",
@@ -1541,6 +1543,25 @@
      "paese": "Regno Unito, Stati Uniti",
      "anno": 2026,
      "durata": 120
+    },
+    {
+     "titolo": "Il re dei re - La più grande storia mai raccontata",
+     "orari": [
+      "10:10"
+     ],
+     "giorni": {
+      "2026-12-30": [
+       "10:10"
+      ]
+     },
+     "versione": "",
+     "genere": "Animazione, Ragazzi",
+     "regia": "Seong-ho Jang",
+     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/FC/5126",
+     "interpreti": "Kenneth Branagh, Oscar Isaac e Uma Thurman",
+     "durata": 104,
+     "anno": 2025,
+     "paese": "Corea del sud"
     }
    ],
    "mymovies": "https://www.mymovies.it/cinema/forlicesena/savignanosulrubicone/6029/",
@@ -1600,7 +1621,7 @@
      "orari": [
       "21:00"
      ],
-     "versione": "",
+     "versione": "Versione originale",
      "genere": "Commedia",
      "regia": "Pierre Salvadori",
      "interpreti": "Pio Marmaï, Anaïs Demoustier e Gilles Lellouche",
@@ -2000,14 +2021,14 @@
       ]
      },
      "versione": "",
-     "genere": "Fantasy",
+     "genere": "Fantastico",
      "regia": "Ti West",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/FC/5648",
+     "interpreti": "Johnny Depp, Sam Claflin e Daisy Ridley",
+     "anno": 2026,
      "scheda": "https://it.wikipedia.org/wiki/Scrooge_e_gli_spiriti_del_Natale",
-     "interpreti": "Johnny Depp, Andrea Riseborough e Tramell Tillman",
      "paese": "Regno Unito, Stati Uniti",
-     "durata": 116,
-     "anno": 2026
+     "durata": 116
     },
     {
      "titolo": "Werwulf",
@@ -2261,11 +2282,11 @@
      "genere": "Commedia",
      "regia": "John Hamburg",
      "biglietti": "https://www.multisalaabbondanza.it/programmazione/index.html",
-     "scheda": "https://it.wikipedia.org/wiki/Ti_presento_i_Fotter",
-     "interpreti": "Robert De Niro, Ben Stiller e Teri Polo",
-     "paese": "Stati Uniti",
+     "interpreti": "Robert De Niro, Owen Wilson e Ben Stiller",
      "durata": 105,
-     "anno": 2026
+     "anno": 2026,
+     "scheda": "https://it.wikipedia.org/wiki/Ti_presento_i_Fotter",
+     "paese": "Stati Uniti"
     },
     {
      "titolo": "Il fuoco che ti porti dentro",
