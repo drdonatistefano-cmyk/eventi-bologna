@@ -27,11 +27,11 @@
      "genere": "Commedia",
      "regia": "Luciano De Crescenzo",
      "biglietti": "https://casacinema.18tickets.it/film/120200",
-     "scheda": "https://it.wikipedia.org/wiki/32_dicembre",
      "interpreti": "Luciano De Crescenzo, Silvio Ceccato e Benedetto Casillo",
-     "paese": "Italia",
      "durata": 101,
-     "anno": 1988
+     "anno": 1988,
+     "scheda": "https://it.wikipedia.org/wiki/32_dicembre",
+     "paese": "Italia"
     },
     {
      "titolo": "Cambiare l'acqua ai fiori",
@@ -45,10 +45,10 @@
      "genere": "Drammatico",
      "regia": "Jean-Pierre Jeunet",
      "biglietti": "https://casacinema.18tickets.it/film/118847",
-     "paese": "Francia",
-     "anno": 2026,
+     "interpreti": "Leïla Bekhti, Matthias Schoenaerts, Melvil Poupaud e Anouk Grinberg",
      "durata": 132,
-     "interpreti": "Leïla Bekhti, Matthias Schoenaerts, Melvil Poupaud e Anouk Grinberg"
+     "anno": 2026,
+     "paese": "Francia"
     },
     {
      "titolo": "Così parlò Bellavista",
@@ -67,8 +67,8 @@
      "interpreti": "Renato Scarpa, Tommaso Bianco e Giovanni Attanasio",
      "durata": 105,
      "anno": 1984,
-     "scheda": "https://it.wikipedia.org/wiki/Cos%C3%AC_parl%C3%B2_Bellavista_%28film%29",
-     "paese": "Italia"
+     "paese": "Italia",
+     "scheda": "https://it.wikipedia.org/wiki/Cos%C3%AC_parl%C3%B2_Bellavista_%28film%29"
     },
     {
      "titolo": "Dune - Parte tre",
@@ -115,8 +115,8 @@
      "interpreti": "Robert Aramayo, Maxine Peake, Shirley Henderson e Peter Mullan",
      "durata": 120,
      "anno": 2025,
-     "paese": "Gran Bretagna",
-     "scheda": "https://it.wikipedia.org/wiki/I_Swear_%28film%29"
+     "scheda": "https://it.wikipedia.org/wiki/I_Swear_%28film%29",
+     "paese": "Regno Unito"
     },
     {
      "titolo": "Il gatto col cappello",
@@ -140,26 +140,6 @@
      "paese": "Stati Uniti"
     },
     {
-     "titolo": "Kiki - Consegne a domicilio",
-     "orari": [
-      "11:00"
-     ],
-     "giorni": {
-      "2026-12-31": [
-       "11:00"
-      ]
-     },
-     "versione": "",
-     "genere": "Animazione",
-     "regia": "Hayao Miyazaki",
-     "biglietti": "https://casacinema.18tickets.it/film/119177",
-     "interpreti": "Minami Takayama, Kappei Yamaguchi, Rei Sakuma e Akio Ôtsuka",
-     "durata": 103,
-     "anno": 1989,
-     "paese": "Giappone",
-     "scheda": "https://it.wikipedia.org/wiki/Kiki_-_Consegne_a_domicilio"
-    },
-    {
      "titolo": "La bola negra",
      "orari": [
       "11:30",
@@ -172,14 +152,14 @@
       ]
      },
      "versione": "Versione originale",
-     "genere": "Drammatico, Storico, Romantico",
+     "genere": "Drammatico, Musical",
      "regia": "Javier Calvo e Javier Ambrossi",
      "biglietti": "https://casacinema.18tickets.it/film/119309",
      "interpreti": "Guitarricadelafuente, Miguel Bernardeau e Carlos González",
      "durata": 159,
      "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/La_bola_negra",
-     "paese": "Spagna, Francia"
+     "paese": "Spagna",
+     "scheda": "https://it.wikipedia.org/wiki/La_bola_negra"
     },
     {
      "titolo": "La venere elettrica",
@@ -248,9 +228,6 @@
       "13:00"
      ],
      "giorni": {
-      "2026-12-31": [
-       "13:00"
-      ],
       "2027-01-01": [
        "17:00",
        "21:30"
@@ -263,6 +240,9 @@
       "2027-01-03": [
        "16:15",
        "21:15"
+      ],
+      "2026-12-31": [
+       "13:00"
       ]
      },
      "versione": "Versione originale",
@@ -272,8 +252,8 @@
      "interpreti": "Julianne Moore, Paul Giamatti e Halle Bailey",
      "durata": 105,
      "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/The_Debut_-_La_grande_occasione",
-     "paese": "Stati Uniti"
+     "paese": "USA",
+     "scheda": "https://it.wikipedia.org/wiki/The_Debut_-_La_grande_occasione"
     },
     {
      "titolo": "Werwulf",
@@ -295,14 +275,34 @@
       ]
      },
      "versione": "Versione originale",
-     "genere": "",
+     "genere": "Horror",
      "regia": "Robert Eggers",
      "biglietti": "https://casacinema.18tickets.it/film/119870",
      "interpreti": "Aaron Taylor-Johnson, Lily-Rose Depp e Willem Dafoe",
      "durata": 120,
      "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Werwulf",
-     "paese": "Regno Unito, Stati Uniti"
+     "paese": "Regno Unito",
+     "scheda": "https://it.wikipedia.org/wiki/Werwulf"
+    },
+    {
+     "titolo": "Kiki - Consegne a domicilio",
+     "orari": [
+      "11:00"
+     ],
+     "giorni": {
+      "2026-12-31": [
+       "11:00"
+      ]
+     },
+     "versione": "",
+     "genere": "Animazione",
+     "regia": "Hayao Miyazaki",
+     "biglietti": "https://casacinema.18tickets.it/film/119177",
+     "interpreti": "Minami Takayama, Kappei Yamaguchi, Rei Sakuma e Akio Ôtsuka",
+     "durata": 103,
+     "anno": 1989,
+     "paese": "Giappone",
+     "scheda": "https://it.wikipedia.org/wiki/Kiki_-_Consegne_a_domicilio"
     }
    ],
    "auto": true,
@@ -386,10 +386,10 @@
      "genere": "Drammatico",
      "regia": "Nanni Moretti",
      "biglietti": "https://america.cinemadinapoli.18tickets.it/film/113369",
-     "interpreti": "Louis Garrel, Jasmine Trinca e Angela Finocchiaro",
+     "interpreti": "Louis Garrel, Jasmine Trinca, Hippolyte Girardot e Angela Finocchiaro",
+     "paese": "Italia",
      "durata": 103,
      "anno": 2026,
-     "paese": "Italia",
      "scheda": "https://it.wikipedia.org/wiki/Succeder%C3%A0_questa_notte"
     },
     {
@@ -402,14 +402,14 @@
       ]
      },
      "versione": "",
-     "genere": "Musicale",
+     "genere": "Drammatico",
      "regia": "Jesse Eisenberg",
      "biglietti": "https://america.cinemadinapoli.18tickets.it/film/119441",
-     "scheda": "https://it.wikipedia.org/wiki/The_Debut_-_La_grande_occasione",
-     "interpreti": "Julianne Moore, Paul Giamatti e Halle Bailey",
-     "paese": "Stati Uniti",
+     "interpreti": "Julianne Moore, Paul Giamatti, Halle Bailey e Bernadette Peters",
+     "paese": "USA",
      "durata": 105,
-     "anno": 2026
+     "anno": 2026,
+     "scheda": "https://it.wikipedia.org/wiki/The_Debut_-_La_grande_occasione"
     }
    ],
    "auto": true,
@@ -444,14 +444,14 @@
       ]
      },
      "versione": "",
-     "genere": "Commedia",
+     "genere": "Animazione",
      "regia": "John Rice",
      "biglietti": "https://metropolitan.ccroma.18tickets.it/film/104370",
-     "scheda": "https://it.wikipedia.org/wiki/Angry_Birds_3_-_Terremoto_in_famiglia",
-     "paese": "Stati Uniti",
-     "anno": 2026,
+     "interpreti": "Marcello Macchia, Alessandro Cattelan, Francesco Pannofino e Jason Sudeikis",
+     "paese": "USA",
      "durata": 98,
-     "interpreti": "Marcello Macchia, Alessandro Cattelan, Francesco Pannofino e Jason Sudeikis"
+     "anno": 2026,
+     "scheda": "https://it.wikipedia.org/wiki/Angry_Birds_3_-_Terremoto_in_famiglia"
     },
     {
      "titolo": "Avengers: Doomsday",
@@ -477,10 +477,10 @@
      "genere": "Azione, Fantascienza",
      "regia": "Anthony Russo e Joe Russo",
      "biglietti": "https://metropolitan.ccroma.18tickets.it/film/82325",
-     "interpreti": "Robert Downey Jr., Pedro Pascal e Chris Hemsworth",
-     "anno": 2026,
+     "interpreti": "Robert Downey Jr., Pedro Pascal, Chris Hemsworth e Vanessa Kirby",
      "paese": "USA",
      "durata": 150,
+     "anno": 2026,
      "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday"
     },
     {
@@ -519,10 +519,10 @@
      "genere": "Commedia",
      "regia": "Luca Miniero",
      "biglietti": "https://metropolitan.ccroma.18tickets.it/film/95431",
-     "interpreti": "Claudio Bisio, Valentina Lodovini e Alessandro Siani",
-     "anno": 2026,
+     "interpreti": "Claudio Bisio, Alessandro Siani, Angela Finocchiaro e Nunzia Schiano",
      "paese": "Italia",
      "durata": 103,
+     "anno": 2026,
      "scheda": "https://it.wikipedia.org/wiki/Bentornati_al_Sud"
     },
     {
@@ -549,10 +549,10 @@
      "genere": "Azione, Drammatico, Fantascienza",
      "regia": "Denis Villeneuve",
      "biglietti": "https://metropolitan.ccroma.18tickets.it/film/76352",
-     "interpreti": "Jason Momoa, Timothée Chalamet e Anya Taylor-Joy",
+     "interpreti": "Timothée Chalamet, Zendaya, Jason Momoa e Florence Pugh",
+     "paese": "USA",
      "durata": 150,
      "anno": 2026,
-     "paese": "USA",
      "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre"
     },
     {
@@ -579,10 +579,10 @@
      "genere": "Azione, Avventura, Commedia",
      "regia": "Jake Kasdan",
      "biglietti": "https://metropolitan.ccroma.18tickets.it/film/95433",
-     "interpreti": "Dwayne Johnson, Karen Gillan e Jack Black",
+     "interpreti": "Jack Black, Dwayne Johnson, Kevin Hart e Karen Gillan",
+     "paese": "USA",
      "durata": 126,
      "anno": 2026,
-     "paese": "USA",
      "scheda": "https://it.wikipedia.org/wiki/Jumanji%3A_Open_World"
     },
     {
@@ -612,10 +612,10 @@
      "genere": "Commedia",
      "regia": "Riccardo Milani",
      "biglietti": "https://metropolitan.ccroma.18tickets.it/film/95432",
-     "interpreti": "Antonio Albanese, Marina Confalone e Leo Gullotta",
-     "anno": 2026,
+     "interpreti": "Antonio Albanese, Virginia Raffaele, Francesco Paolantoni e Biagio Izzo",
      "paese": "Italia",
      "durata": 97,
+     "anno": 2026,
      "scheda": "https://it.wikipedia.org/wiki/Salute%21_%28film%29"
     },
     {
@@ -636,14 +636,14 @@
       ]
      },
      "versione": "",
-     "genere": "",
+     "genere": "Horror",
      "regia": "Robert Eggers",
      "biglietti": "https://metropolitan.ccroma.18tickets.it/film/104369",
-     "scheda": "https://it.wikipedia.org/wiki/Werwulf",
-     "interpreti": "Aaron Taylor-Johnson, Lily-Rose Depp e Willem Dafoe",
-     "paese": "Regno Unito, Stati Uniti",
+     "interpreti": "Aaron Taylor-Johnson, Willem Dafoe, Lily-Rose Depp e Bodhi Rae Breathnach",
+     "paese": "Regno Unito",
+     "durata": 120,
      "anno": 2026,
-     "durata": 120
+     "scheda": "https://it.wikipedia.org/wiki/Werwulf"
     }
    ],
    "auto": true,
@@ -757,14 +757,14 @@
       ]
      },
      "versione": "",
-     "genere": "Commedia",
+     "genere": "Animazione",
      "regia": "John Rice",
      "biglietti": "https://modernissimo.andromeda.18tickets.it/film/103214",
-     "scheda": "https://it.wikipedia.org/wiki/Angry_Birds_3_-_Terremoto_in_famiglia",
-     "paese": "Stati Uniti",
-     "anno": 2026,
+     "interpreti": "Marcello Macchia, Alessandro Cattelan, Francesco Pannofino e Jason Sudeikis",
+     "paese": "USA",
      "durata": 98,
-     "interpreti": "Marcello Macchia, Alessandro Cattelan, Francesco Pannofino e Jason Sudeikis"
+     "anno": 2026,
+     "scheda": "https://it.wikipedia.org/wiki/Angry_Birds_3_-_Terremoto_in_famiglia"
     },
     {
      "titolo": "Avengers: Doomsday",
@@ -772,9 +772,6 @@
       "10:45"
      ],
      "giorni": {
-      "2026-12-31": [
-       "10:45"
-      ],
       "2027-01-01": [
        "21:15"
       ],
@@ -785,12 +782,15 @@
       "2027-01-03": [
        "13:30",
        "21:15"
+      ],
+      "2026-12-31": [
+       "10:45"
       ]
      },
-     "versione": "Versione originale (solo ore 10:45)",
+     "versione": "",
      "genere": "Azione, Fantascienza",
      "regia": "Anthony Russo e Joe Russo",
-     "biglietti": "https://modernissimo.andromeda.18tickets.it/film/100310",
+     "biglietti": "https://modernissimo.andromeda.18tickets.it/film/81401",
      "interpreti": "Robert Downey Jr., Pedro Pascal e Chris Hemsworth",
      "anno": 2026,
      "paese": "USA",
@@ -851,9 +851,6 @@
       "11:00"
      ],
      "giorni": {
-      "2026-12-31": [
-       "11:00"
-      ],
       "2027-01-01": [
        "18:45"
       ],
@@ -864,6 +861,9 @@
       "2027-01-03": [
        "16:45",
        "18:45"
+      ],
+      "2026-12-31": [
+       "11:00"
       ]
      },
      "versione": "",
@@ -914,9 +914,6 @@
       "13:30"
      ],
      "giorni": {
-      "2026-12-31": [
-       "13:30"
-      ],
       "2027-01-01": [
        "19:00",
        "21:30"
@@ -930,6 +927,9 @@
        "11:00",
        "19:00",
        "21:30"
+      ],
+      "2026-12-31": [
+       "13:30"
       ]
      },
      "versione": "Versione originale (solo ore 11:00)",
@@ -982,9 +982,6 @@
       "13:30"
      ],
      "giorni": {
-      "2026-12-31": [
-       "13:30"
-      ],
       "2027-01-01": [
        "17:00"
       ],
@@ -993,6 +990,9 @@
       ],
       "2027-01-03": [
        "14:45"
+      ],
+      "2026-12-31": [
+       "13:30"
       ]
      },
      "versione": "",
@@ -1174,7 +1174,7 @@
      "versione": "",
      "genere": "Commedia",
      "regia": "Luca Miniero",
-     "biglietti": "https://plaza.plazanapoli.multisalaplaza.it/film/109898",
+     "biglietti": "https://plaza.plazanapoli.18tickets.it/film/109898",
      "interpreti": "Claudio Bisio, Valentina Lodovini e Alessandro Siani",
      "anno": 2026,
      "paese": "Italia",
@@ -1225,7 +1225,7 @@
      "versione": "",
      "genere": "Drammatico",
      "regia": "Ferzan Ozpetek",
-     "biglietti": "https://plaza.plazanapoli.multisalaplaza.it/film/109865",
+     "biglietti": "https://plaza.plazanapoli.18tickets.it/film/109865",
      "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero",
      "anno": 2026,
      "paese": "Italia",
@@ -1255,7 +1255,7 @@
      "versione": "",
      "genere": "Commedia",
      "regia": "Riccardo Milani",
-     "biglietti": "https://plaza.plazanapoli.multisalaplaza.it/film/111086",
+     "biglietti": "https://plaza.plazanapoli.18tickets.it/film/111086",
      "interpreti": "Antonio Albanese, Marina Confalone e Leo Gullotta",
      "anno": 2026,
      "paese": "Italia",
@@ -1314,14 +1314,14 @@
       ]
      },
      "versione": "",
-     "genere": "Commedia",
+     "genere": "Animazione",
      "regia": "John Rice",
-     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1019/HO00003675/93593",
-     "scheda": "https://it.wikipedia.org/wiki/Angry_Birds_3_-_Terremoto_in_famiglia",
-     "paese": "Stati Uniti",
-     "anno": 2026,
+     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1019/HO00003675/93741",
+     "interpreti": "Marcello Macchia, Alessandro Cattelan, Francesco Pannofino e Jason Sudeikis",
+     "paese": "USA",
      "durata": 98,
-     "interpreti": "Marcello Macchia, Alessandro Cattelan, Francesco Pannofino e Jason Sudeikis"
+     "anno": 2026,
+     "scheda": "https://it.wikipedia.org/wiki/Angry_Birds_3_-_Terremoto_in_famiglia"
     },
     {
      "titolo": "Avengers: Doomsday",
@@ -1360,7 +1360,7 @@
      "versione": "",
      "genere": "Azione, Fantascienza",
      "regia": "Anthony Russo e Joe Russo",
-     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1019/HO00003467/93618",
+     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1019/HO00003467/93144",
      "interpreti": "Robert Downey Jr., Pedro Pascal e Chris Hemsworth",
      "anno": 2026,
      "paese": "USA",
@@ -1450,7 +1450,7 @@
      "versione": "",
      "genere": "Commedia",
      "regia": "Luca Miniero",
-     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1019/HO00003799/93669",
+     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1019/HO00003799/93670",
      "interpreti": "Claudio Bisio, Valentina Lodovini e Alessandro Siani",
      "anno": 2026,
      "paese": "Italia",
@@ -1504,7 +1504,7 @@
      "versione": "",
      "genere": "Azione, Drammatico, Fantascienza",
      "regia": "Denis Villeneuve",
-     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1019/HO00003598/93627",
+     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1019/HO00003598/93549",
      "interpreti": "Jason Momoa, Timothée Chalamet e Anya Taylor-Joy",
      "durata": 150,
      "anno": 2026,
@@ -1552,7 +1552,7 @@
      "versione": "",
      "genere": "Azione, Avventura, Commedia",
      "regia": "Jake Kasdan",
-     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1019/HO00003605/93648",
+     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1019/HO00003605/93506",
      "interpreti": "Dwayne Johnson, Karen Gillan e Jack Black",
      "durata": 126,
      "anno": 2026,
@@ -1590,7 +1590,7 @@
      "versione": "",
      "genere": "Drammatico",
      "regia": "Ferzan Ozpetek",
-     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1019/HO00003592/93692",
+     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1019/HO00003592/93499",
      "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero",
      "anno": 2026,
      "paese": "Italia",
@@ -1637,7 +1637,7 @@
      "versione": "Versione originale (solo ore 11:10)",
      "genere": "Biografico, Drammatico",
      "regia": "Peter Farrelly",
-     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1019/HO00003960/93705",
+     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1019/HO00003960/93649",
      "interpreti": "Anthony Ippolito, AnnaSophia Robb, Toby Kebbell e P.J. Byrne",
      "paese": "USA",
      "durata": 128,
@@ -1681,7 +1681,7 @@
      "versione": "",
      "genere": "Commedia",
      "regia": "Riccardo Milani",
-     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1019/HO00003800/93729",
+     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1019/HO00003800/93628",
      "interpreti": "Antonio Albanese, Marina Confalone e Leo Gullotta",
      "anno": 2026,
      "paese": "Italia",
@@ -1703,14 +1703,14 @@
       ]
      },
      "versione": "",
-     "genere": "Musicale",
+     "genere": "Drammatico",
      "regia": "Jesse Eisenberg",
      "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1019/HO00003962/93666",
-     "scheda": "https://it.wikipedia.org/wiki/The_Debut_-_La_grande_occasione",
-     "interpreti": "Julianne Moore, Paul Giamatti e Halle Bailey",
-     "paese": "Stati Uniti",
+     "interpreti": "Julianne Moore, Paul Giamatti, Halle Bailey e Bernadette Peters",
+     "paese": "USA",
      "durata": 105,
-     "anno": 2026
+     "anno": 2026,
+     "scheda": "https://it.wikipedia.org/wiki/The_Debut_-_La_grande_occasione"
     },
     {
      "titolo": "Werwulf",
@@ -1740,14 +1740,14 @@
       ]
      },
      "versione": "Versione originale (solo ore 11:30)",
-     "genere": "",
+     "genere": "Horror",
      "regia": "Robert Eggers",
      "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1019/HO00003674/93714",
-     "scheda": "https://it.wikipedia.org/wiki/Werwulf",
-     "interpreti": "Aaron Taylor-Johnson, Lily-Rose Depp e Willem Dafoe",
-     "paese": "Regno Unito, Stati Uniti",
+     "interpreti": "Aaron Taylor-Johnson, Willem Dafoe, Lily-Rose Depp e Bodhi Rae Breathnach",
+     "paese": "Regno Unito",
+     "durata": 120,
      "anno": 2026,
-     "durata": 120
+     "scheda": "https://it.wikipedia.org/wiki/Werwulf"
     },
     {
      "titolo": "Wildwood - I segreti del bosco proibito",
@@ -1808,14 +1808,14 @@
       ]
      },
      "versione": "",
-     "genere": "Commedia",
+     "genere": "Animazione",
      "regia": "John Rice",
      "biglietti": "https://vittoria.18tickets.it/film/112307",
-     "scheda": "https://it.wikipedia.org/wiki/Angry_Birds_3_-_Terremoto_in_famiglia",
-     "paese": "Stati Uniti",
-     "anno": 2026,
+     "interpreti": "Marcello Macchia, Alessandro Cattelan, Francesco Pannofino e Jason Sudeikis",
+     "paese": "USA",
      "durata": 98,
-     "interpreti": "Marcello Macchia, Alessandro Cattelan, Francesco Pannofino e Jason Sudeikis"
+     "anno": 2026,
+     "scheda": "https://it.wikipedia.org/wiki/Angry_Birds_3_-_Terremoto_in_famiglia"
     },
     {
      "titolo": "Avengers: Doomsday",
@@ -1945,14 +1945,14 @@
       ]
      },
      "versione": "",
-     "genere": "Commedia",
+     "genere": "Animazione",
      "regia": "John Rice",
      "biglietti": "https://happy.andromeda.18tickets.it/film/103214",
-     "scheda": "https://it.wikipedia.org/wiki/Angry_Birds_3_-_Terremoto_in_famiglia",
-     "paese": "Stati Uniti",
-     "anno": 2026,
+     "interpreti": "Marcello Macchia, Alessandro Cattelan, Francesco Pannofino e Jason Sudeikis",
+     "paese": "USA",
      "durata": 98,
-     "interpreti": "Marcello Macchia, Alessandro Cattelan, Francesco Pannofino e Jason Sudeikis"
+     "anno": 2026,
+     "scheda": "https://it.wikipedia.org/wiki/Angry_Birds_3_-_Terremoto_in_famiglia"
     },
     {
      "titolo": "Avengers: Doomsday",
@@ -1960,9 +1960,6 @@
       "12:30"
      ],
      "giorni": {
-      "2026-12-31": [
-       "12:30"
-      ],
       "2027-01-01": [
        "19:00",
        "21:50"
@@ -1974,6 +1971,9 @@
       "2027-01-03": [
        "19:00",
        "21:50"
+      ],
+      "2026-12-31": [
+       "12:30"
       ]
      },
      "versione": "",
@@ -1994,11 +1994,6 @@
       "14:15"
      ],
      "giorni": {
-      "2026-12-31": [
-       "12:00",
-       "13:15",
-       "14:15"
-      ],
       "2027-01-01": [
        "16:00",
        "16:10",
@@ -2064,12 +2059,17 @@
        "22:45",
        "22:55",
        "23:00"
+      ],
+      "2026-12-31": [
+       "12:00",
+       "13:15",
+       "14:15"
       ]
      },
      "versione": "",
      "genere": "Commedia",
      "regia": "Luca Miniero",
-     "biglietti": "https://happy.andromeda.andromedacinema.it/film/99023",
+     "biglietti": "https://happy.andromeda.18tickets.it/film/99023",
      "interpreti": "Claudio Bisio, Valentina Lodovini e Alessandro Siani",
      "anno": 2026,
      "paese": "Italia",
@@ -2082,9 +2082,6 @@
       "13:15"
      ],
      "giorni": {
-      "2026-12-31": [
-       "13:15"
-      ],
       "2027-01-01": [
        "19:00",
        "21:45"
@@ -2096,12 +2093,15 @@
       "2027-01-03": [
        "19:00",
        "21:45"
+      ],
+      "2026-12-31": [
+       "13:15"
       ]
      },
      "versione": "",
      "genere": "Azione, Drammatico, Fantascienza",
      "regia": "Denis Villeneuve",
-     "biglietti": "https://happy.andromeda.18tickets.it/film/88529",
+     "biglietti": "https://happy.andromeda.andromedacinema.it/film/88529",
      "interpreti": "Jason Momoa, Timothée Chalamet e Anya Taylor-Joy",
      "durata": 150,
      "anno": 2026,
@@ -2117,14 +2117,14 @@
       ]
      },
      "versione": "",
-     "genere": "Animazione",
-     "regia": "Jason Hand e Josie Trinidad",
+     "genere": "Fantasy, Commedia, Azione",
+     "regia": "Fawn Veerasunthorn e Jason Hand",
      "biglietti": "https://happy.andromeda.18tickets.it/film/95592",
-     "interpreti": "Hailee Steinfeld e Rashida Jones",
-     "anno": 2026,
-     "paese": "USA",
+     "scheda": "https://it.wikipedia.org/wiki/Hexe_-_Il_regno_delle_streghe",
+     "paese": "Stati Uniti",
      "durata": 103,
-     "scheda": "https://it.wikipedia.org/wiki/Hexe_-_Il_regno_delle_streghe"
+     "anno": 2026,
+     "interpreti": "Hailee Steinfeld e Rashida Jones"
     },
     {
      "titolo": "Jumanji: Open World",
@@ -2132,9 +2132,6 @@
       "12:00"
      ],
      "giorni": {
-      "2026-12-31": [
-       "12:00"
-      ],
       "2027-01-01": [
        "16:15",
        "18:10",
@@ -2152,6 +2149,9 @@
        "18:10",
        "20:45",
        "22:30"
+      ],
+      "2026-12-31": [
+       "12:00"
       ]
      },
      "versione": "",
@@ -2170,9 +2170,6 @@
       "12:30"
      ],
      "giorni": {
-      "2026-12-31": [
-       "12:30"
-      ],
       "2027-01-01": [
        "16:00"
       ],
@@ -2181,6 +2178,9 @@
       ],
       "2027-01-03": [
        "16:00"
+      ],
+      "2026-12-31": [
+       "12:30"
       ]
      },
      "versione": "",
@@ -2198,9 +2198,6 @@
       "12:00"
      ],
      "giorni": {
-      "2026-12-31": [
-       "12:00"
-      ],
       "2027-01-01": [
        "18:15",
        "20:40",
@@ -2215,12 +2212,15 @@
        "18:15",
        "20:40",
        "23:00"
+      ],
+      "2026-12-31": [
+       "12:00"
       ]
      },
      "versione": "",
      "genere": "Biografico, Drammatico",
      "regia": "Peter Farrelly",
-     "biglietti": "https://happy.andromeda.andromedacinema.it/film/103181",
+     "biglietti": "https://happy.andromeda.18tickets.it/film/103181",
      "interpreti": "Anthony Ippolito, AnnaSophia Robb, Toby Kebbell e P.J. Byrne",
      "paese": "USA",
      "durata": 128,
@@ -2280,14 +2280,14 @@
       ]
      },
      "versione": "",
-     "genere": "",
+     "genere": "Horror",
      "regia": "Robert Eggers",
      "biglietti": "https://happy.andromeda.18tickets.it/film/101069",
-     "scheda": "https://it.wikipedia.org/wiki/Werwulf",
-     "interpreti": "Aaron Taylor-Johnson, Lily-Rose Depp e Willem Dafoe",
-     "paese": "Regno Unito, Stati Uniti",
+     "interpreti": "Aaron Taylor-Johnson, Willem Dafoe, Lily-Rose Depp e Bodhi Rae Breathnach",
+     "paese": "Regno Unito",
+     "durata": 120,
      "anno": 2026,
-     "durata": 120
+     "scheda": "https://it.wikipedia.org/wiki/Werwulf"
     }
    ],
    "auto": true,
@@ -2571,10 +2571,10 @@
      "genere": "Azione, Avventura, Commedia",
      "regia": "Jake Kasdan",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/NA/5138",
-     "interpreti": "Jack Black, Dwayne Johnson, Kevin Hart e Karen Gillan",
-     "paese": "USA",
+     "interpreti": "Dwayne Johnson, Karen Gillan e Jack Black",
      "durata": 126,
      "anno": 2026,
+     "paese": "USA",
      "scheda": "https://it.wikipedia.org/wiki/Jumanji%3A_Open_World"
     },
     {
@@ -2736,14 +2736,14 @@
       ]
      },
      "versione": "",
-     "genere": "Commedia",
+     "genere": "Animazione",
      "regia": "John Rice",
-     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1033/HO00003675/62662",
-     "scheda": "https://it.wikipedia.org/wiki/Angry_Birds_3_-_Terremoto_in_famiglia",
-     "paese": "Stati Uniti",
-     "anno": 2026,
+     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1033/HO00003675/62287",
+     "interpreti": "Marcello Macchia, Alessandro Cattelan, Francesco Pannofino e Jason Sudeikis",
+     "paese": "USA",
      "durata": 98,
-     "interpreti": "Marcello Macchia, Alessandro Cattelan, Francesco Pannofino e Jason Sudeikis"
+     "anno": 2026,
+     "scheda": "https://it.wikipedia.org/wiki/Angry_Birds_3_-_Terremoto_in_famiglia"
     },
     {
      "titolo": "Avengers: Doomsday",
@@ -2777,7 +2777,7 @@
      "versione": "",
      "genere": "Azione, Fantascienza",
      "regia": "Anthony Russo e Joe Russo",
-     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1033/HO00003467/62601",
+     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1033/HO00003467/62233",
      "interpreti": "Robert Downey Jr., Pedro Pascal e Chris Hemsworth",
      "anno": 2026,
      "paese": "USA",
@@ -2863,7 +2863,7 @@
      "versione": "",
      "genere": "Commedia",
      "regia": "Luca Miniero",
-     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1033/HO00003799/62652",
+     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1033/HO00003799/62611",
      "interpreti": "Claudio Bisio, Valentina Lodovini e Alessandro Siani",
      "anno": 2026,
      "paese": "Italia",
@@ -2915,7 +2915,7 @@
      "versione": "",
      "genere": "Azione, Drammatico, Fantascienza",
      "regia": "Denis Villeneuve",
-     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1033/HO00003598/62681",
+     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1033/HO00003598/62544",
      "interpreti": "Jason Momoa, Timothée Chalamet e Anya Taylor-Joy",
      "durata": 150,
      "anno": 2026,
@@ -2960,7 +2960,7 @@
      "versione": "",
      "genere": "Azione, Avventura, Commedia",
      "regia": "Jake Kasdan",
-     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1033/HO00003605/62623",
+     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1033/HO00003605/62524",
      "interpreti": "Dwayne Johnson, Karen Gillan e Jack Black",
      "durata": 126,
      "anno": 2026,
@@ -2995,7 +2995,7 @@
      "versione": "",
      "genere": "Drammatico",
      "regia": "Ferzan Ozpetek",
-     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1033/HO00003592/62690",
+     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1033/HO00003592/62543",
      "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero",
      "anno": 2026,
      "paese": "Italia",
@@ -3042,7 +3042,7 @@
      "versione": "Versione originale (solo ore 11:30)",
      "genere": "Biografico, Drammatico",
      "regia": "Peter Farrelly",
-     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1033/HO00003960/62610",
+     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1033/HO00003960/62691",
      "interpreti": "Anthony Ippolito, AnnaSophia Robb, Toby Kebbell e P.J. Byrne",
      "paese": "USA",
      "durata": 128,
@@ -3109,14 +3109,14 @@
       ]
      },
      "versione": "Versione originale (solo ore 12:10)",
-     "genere": "",
+     "genere": "Horror",
      "regia": "Robert Eggers",
      "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1033/HO00003674/62620",
-     "scheda": "https://it.wikipedia.org/wiki/Werwulf",
-     "interpreti": "Aaron Taylor-Johnson, Lily-Rose Depp e Willem Dafoe",
-     "paese": "Regno Unito, Stati Uniti",
+     "interpreti": "Aaron Taylor-Johnson, Willem Dafoe, Lily-Rose Depp e Bodhi Rae Breathnach",
+     "paese": "Regno Unito",
+     "durata": 120,
      "anno": 2026,
-     "durata": 120
+     "scheda": "https://it.wikipedia.org/wiki/Werwulf"
     },
     {
      "titolo": "Wildwood - I segreti del bosco proibito",
@@ -3169,14 +3169,14 @@
       ]
      },
      "versione": "",
-     "genere": "Commedia",
+     "genere": "Animazione",
      "regia": "John Rice",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/NA/5350",
-     "scheda": "https://it.wikipedia.org/wiki/Angry_Birds_3_-_Terremoto_in_famiglia",
-     "paese": "Stati Uniti",
-     "anno": 2026,
+     "interpreti": "Marcello Macchia, Alessandro Cattelan, Francesco Pannofino e Jason Sudeikis",
+     "paese": "USA",
      "durata": 98,
-     "interpreti": "Marcello Macchia, Alessandro Cattelan, Francesco Pannofino e Jason Sudeikis"
+     "anno": 2026,
+     "scheda": "https://it.wikipedia.org/wiki/Angry_Birds_3_-_Terremoto_in_famiglia"
     },
     {
      "titolo": "Avengers: Doomsday",
@@ -3315,14 +3315,14 @@
       ]
      },
      "versione": "",
-     "genere": "Commedia",
+     "genere": "Animazione",
      "regia": "John Rice",
      "biglietti": "https://cinema.nexuspompeii.it/prenota/?pid=18225&eid=1147",
      "interpreti": "Marcello Macchia, Alessandro Cattelan, Francesco Pannofino e Jason Sudeikis",
      "durata": 98,
      "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Angry_Birds_3_-_Terremoto_in_famiglia",
-     "paese": "Stati Uniti"
+     "paese": "USA",
+     "scheda": "https://it.wikipedia.org/wiki/Angry_Birds_3_-_Terremoto_in_famiglia"
     },
     {
      "titolo": "Avengers: Doomsday",
@@ -3529,14 +3529,14 @@
       ]
      },
      "versione": "",
-     "genere": "",
+     "genere": "Horror",
      "regia": "Robert Eggers",
      "biglietti": "https://cinema.nexuspompeii.it/prenota/?pid=18241&eid=1149",
      "interpreti": "Aaron Taylor-Johnson, Lily-Rose Depp e Willem Dafoe",
      "durata": 120,
      "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Werwulf",
-     "paese": "Regno Unito, Stati Uniti"
+     "paese": "Regno Unito",
+     "scheda": "https://it.wikipedia.org/wiki/Werwulf"
     }
    ],
    "auto": true,
@@ -3659,14 +3659,14 @@
       ]
      },
      "versione": "",
-     "genere": "Commedia",
+     "genere": "Animazione",
      "regia": "John Rice",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/NA/5089",
-     "scheda": "https://it.wikipedia.org/wiki/Angry_Birds_3_-_Terremoto_in_famiglia",
-     "paese": "Stati Uniti",
-     "anno": 2026,
+     "interpreti": "Marcello Macchia, Alessandro Cattelan, Francesco Pannofino e Jason Sudeikis",
+     "paese": "USA",
      "durata": 98,
-     "interpreti": "Marcello Macchia, Alessandro Cattelan, Francesco Pannofino e Jason Sudeikis"
+     "anno": 2026,
+     "scheda": "https://it.wikipedia.org/wiki/Angry_Birds_3_-_Terremoto_in_famiglia"
     },
     {
      "titolo": "Avengers: Doomsday",
@@ -3908,10 +3908,6 @@
       "13:10"
      ],
      "giorni": {
-      "2026-12-31": [
-       "10:40",
-       "13:10"
-      ],
       "2027-01-01": [
        "14:15"
       ],
@@ -3922,17 +3918,21 @@
       "2027-01-03": [
        "10:40",
        "14:00"
+      ],
+      "2026-12-31": [
+       "10:40",
+       "13:10"
       ]
      },
      "versione": "",
-     "genere": "Animazione",
+     "genere": "Animazione, Avventura, Commedia, Ragazzi, Fantastico",
      "regia": "Jason Hand e Josie Trinidad",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/NA/5089",
      "interpreti": "Hailee Steinfeld e Rashida Jones",
      "anno": 2026,
+     "scheda": "https://it.wikipedia.org/wiki/Hexe_-_Il_regno_delle_streghe",
      "paese": "USA",
-     "durata": 103,
-     "scheda": "https://it.wikipedia.org/wiki/Hexe_-_Il_regno_delle_streghe"
+     "durata": 103
     },
     {
      "titolo": "Jumanji: Open World",
@@ -4122,14 +4122,14 @@
       ]
      },
      "versione": "",
-     "genere": "",
+     "genere": "Horror",
      "regia": "Robert Eggers",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/NA/5089",
-     "scheda": "https://it.wikipedia.org/wiki/Werwulf",
-     "interpreti": "Aaron Taylor-Johnson, Lily-Rose Depp e Willem Dafoe",
-     "paese": "Regno Unito, Stati Uniti",
+     "interpreti": "Aaron Taylor-Johnson, Willem Dafoe, Lily-Rose Depp e Bodhi Rae Breathnach",
+     "paese": "Regno Unito",
+     "durata": 120,
      "anno": 2026,
-     "durata": 120
+     "scheda": "https://it.wikipedia.org/wiki/Werwulf"
     }
    ],
    "auto": true,
@@ -4166,14 +4166,14 @@
       ]
      },
      "versione": "",
-     "genere": "Commedia",
+     "genere": "Animazione",
      "regia": "John Rice",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/NA/5789",
-     "scheda": "https://it.wikipedia.org/wiki/Angry_Birds_3_-_Terremoto_in_famiglia",
-     "paese": "Stati Uniti",
-     "anno": 2026,
+     "interpreti": "Marcello Macchia, Alessandro Cattelan, Francesco Pannofino e Jason Sudeikis",
+     "paese": "USA",
      "durata": 98,
-     "interpreti": "Marcello Macchia, Alessandro Cattelan, Francesco Pannofino e Jason Sudeikis"
+     "anno": 2026,
+     "scheda": "https://it.wikipedia.org/wiki/Angry_Birds_3_-_Terremoto_in_famiglia"
     },
     {
      "titolo": "Bentornati al Sud",
@@ -4226,10 +4226,10 @@
      "genere": "Azione, Avventura, Commedia",
      "regia": "Jake Kasdan",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/NA/5789",
-     "interpreti": "Jack Black, Dwayne Johnson, Kevin Hart e Karen Gillan",
-     "paese": "USA",
+     "interpreti": "Dwayne Johnson, Karen Gillan e Jack Black",
      "durata": 126,
      "anno": 2026,
+     "paese": "USA",
      "scheda": "https://it.wikipedia.org/wiki/Jumanji%3A_Open_World"
     },
     {
@@ -4367,10 +4367,10 @@
      "genere": "Commedia",
      "regia": "Luca Miniero",
      "biglietti": "https://drivein.18tickets.it/film/219098",
-     "interpreti": "Claudio Bisio, Valentina Lodovini e Alessandro Siani",
-     "anno": 2026,
+     "interpreti": "Claudio Bisio, Alessandro Siani, Angela Finocchiaro e Nunzia Schiano",
      "paese": "Italia",
      "durata": 103,
+     "anno": 2026,
      "scheda": "https://it.wikipedia.org/wiki/Bentornati_al_Sud"
     }
    ],
@@ -4419,14 +4419,14 @@
       ]
      },
      "versione": "",
-     "genere": "Commedia",
+     "genere": "Animazione",
      "regia": "John Rice",
      "biglietti": "https://www.multisalacorallo.it/film/angry-birds-3-terremoto-in-famiglia/",
-     "scheda": "https://it.wikipedia.org/wiki/Angry_Birds_3_-_Terremoto_in_famiglia",
-     "paese": "Stati Uniti",
-     "anno": 2026,
+     "interpreti": "Marcello Macchia, Alessandro Cattelan, Francesco Pannofino e Jason Sudeikis",
+     "paese": "USA",
      "durata": 98,
-     "interpreti": "Marcello Macchia, Alessandro Cattelan, Francesco Pannofino e Jason Sudeikis"
+     "anno": 2026,
+     "scheda": "https://it.wikipedia.org/wiki/Angry_Birds_3_-_Terremoto_in_famiglia"
     },
     {
      "titolo": "Avengers: Doomsday",
@@ -4446,10 +4446,10 @@
      "genere": "Azione, Fantascienza",
      "regia": "Anthony Russo e Joe Russo",
      "biglietti": "https://www.multisalacorallo.it/film/avengers-doomsday/",
-     "interpreti": "Robert Downey Jr., Pedro Pascal e Chris Hemsworth",
-     "anno": 2026,
+     "interpreti": "Robert Downey Jr., Pedro Pascal, Chris Hemsworth e Vanessa Kirby",
      "paese": "USA",
      "durata": 150,
+     "anno": 2026,
      "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday"
     },
     {
@@ -4476,10 +4476,10 @@
      "genere": "Commedia",
      "regia": "Luca Miniero",
      "biglietti": "https://www.multisalacorallo.it/film/bentornati-al-sud/",
-     "interpreti": "Claudio Bisio, Valentina Lodovini e Alessandro Siani",
-     "anno": 2026,
+     "interpreti": "Claudio Bisio, Alessandro Siani, Angela Finocchiaro e Nunzia Schiano",
      "paese": "Italia",
      "durata": 103,
+     "anno": 2026,
      "scheda": "https://it.wikipedia.org/wiki/Bentornati_al_Sud"
     },
     {
@@ -4500,10 +4500,10 @@
      "genere": "Azione, Avventura, Commedia",
      "regia": "Jake Kasdan",
      "biglietti": "https://www.multisalacorallo.it/film/jumanji-open-world/",
-     "interpreti": "Dwayne Johnson, Karen Gillan e Jack Black",
+     "interpreti": "Jack Black, Dwayne Johnson, Kevin Hart e Karen Gillan",
+     "paese": "USA",
      "durata": 126,
      "anno": 2026,
-     "paese": "USA",
      "scheda": "https://it.wikipedia.org/wiki/Jumanji%3A_Open_World"
     },
     {
@@ -4527,10 +4527,10 @@
      "genere": "Drammatico",
      "regia": "Ferzan Ozpetek",
      "biglietti": "https://www.multisalacorallo.it/film/nella-gioia-e-nel-dolore/",
-     "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero",
-     "anno": 2026,
+     "interpreti": "Vanessa Scalera, Sabrina Ferilli, Luca Argentero e Miguel Ángel Silvestre",
      "paese": "Italia",
-     "durata": 136
+     "durata": 136,
+     "anno": 2026
     },
     {
      "titolo": "Rocky sono io",
@@ -4580,10 +4580,10 @@
      "genere": "Commedia",
      "regia": "Riccardo Milani",
      "biglietti": "https://www.multisalacorallo.it/film/salute/",
-     "interpreti": "Antonio Albanese, Marina Confalone e Leo Gullotta",
-     "anno": 2026,
+     "interpreti": "Antonio Albanese, Virginia Raffaele, Francesco Paolantoni e Biagio Izzo",
      "paese": "Italia",
      "durata": 97,
+     "anno": 2026,
      "scheda": "https://it.wikipedia.org/wiki/Salute%21_%28film%29"
     }
    ],
@@ -4647,7 +4647,68 @@
    "tipo": "Sala di comunità",
    "sito": "",
    "fonte": "https://movieplayer.it/cinema/pierrot_1735/",
-   "film": [],
+   "film": [
+    {
+     "titolo": "Bentornati al Sud",
+     "orari": [
+      "18:30",
+      "20:30"
+     ],
+     "versione": "",
+     "genere": "Commedia",
+     "regia": "Luca Miniero",
+     "interpreti": "Claudio Bisio, Valentina Lodovini e Alessandro Siani",
+     "durata": 103,
+     "anno": 2026,
+     "giorni": {
+      "2026-12-31": [
+       "18:30",
+       "20:30"
+      ]
+     },
+     "paese": "Italia",
+     "scheda": "https://it.wikipedia.org/wiki/Bentornati_al_Sud"
+    },
+    {
+     "titolo": "Nella gioia e nel dolore",
+     "orari": [
+      "16:30"
+     ],
+     "versione": "",
+     "genere": "Drammatico",
+     "regia": "Ferzan Ozpetek",
+     "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero",
+     "durata": 136,
+     "anno": 2026,
+     "giorni": {
+      "2026-12-31": [
+       "16:30"
+      ]
+     },
+     "paese": "Italia"
+    },
+    {
+     "titolo": "Salute!",
+     "orari": [
+      "19:00",
+      "20:45"
+     ],
+     "versione": "",
+     "genere": "Commedia",
+     "regia": "Riccardo Milani",
+     "interpreti": "Antonio Albanese, Marina Confalone e Leo Gullotta",
+     "durata": 97,
+     "anno": 2026,
+     "giorni": {
+      "2026-12-31": [
+       "19:00",
+       "20:45"
+      ]
+     },
+     "paese": "Italia",
+     "scheda": "https://it.wikipedia.org/wiki/Salute%21_%28film%29"
+    }
+   ],
    "auto": true
   },
   {

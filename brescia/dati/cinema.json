@@ -63,10 +63,10 @@
      "genere": "Drammatico",
      "regia": "Jean-Pierre Jeunet",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/BS/5431",
+     "interpreti": "Leïla Bekhti, Matthias Schoenaerts, Melvil Poupaud e Anouk Grinberg",
      "paese": "Francia",
-     "anno": 2026,
      "durata": 132,
-     "interpreti": "Leïla Bekhti, Matthias Schoenaerts, Melvil Poupaud e Anouk Grinberg"
+     "anno": 2026
     },
     {
      "titolo": "Club Kid",
@@ -136,10 +136,10 @@
      "genere": "Drammatico",
      "regia": "Simon Stone",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/BS/5431",
-     "interpreti": "Andrew Scott, Olivia Colman, Monica Dolan e David Webber",
+     "interpreti": "Andrew Scott e Olivia Colman",
+     "anno": 2026,
      "paese": "Gran Bretagna",
      "durata": 111,
-     "anno": 2026,
      "scheda": "https://it.wikipedia.org/wiki/Elsinore_%28film%29"
     },
     {
@@ -160,31 +160,11 @@
      "genere": "Drammatico",
      "regia": "Kirk Jones",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/BS/5431",
-     "interpreti": "Robert Aramayo, Peter Mullan e Maxine Peake",
-     "durata": 120,
-     "anno": 2026,
+     "interpreti": "Robert Aramayo, Maxine Peake, Shirley Henderson e Peter Mullan",
      "paese": "Gran Bretagna",
+     "durata": 120,
+     "anno": 2025,
      "scheda": "https://it.wikipedia.org/wiki/I_Swear_%28film%29"
-    },
-    {
-     "titolo": "Il rumore delle cose nuove",
-     "orari": [
-      "12:40"
-     ],
-     "giorni": {
-      "2026-12-31": [
-       "12:40"
-      ]
-     },
-     "versione": "",
-     "genere": "Commedia",
-     "regia": "Paolo Genovese",
-     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/BS/5431",
-     "interpreti": "Stefano Accorsi, Emanuela Fanelli e Lino Musella",
-     "anno": 2026,
-     "paese": "Italia",
-     "durata": 113,
-     "scheda": "https://it.wikipedia.org/wiki/Il_rumore_delle_cose_nuove"
     },
     {
      "titolo": "La bola negra",
@@ -197,14 +177,14 @@
       ]
      },
      "versione": "Versione originale",
-     "genere": "Drammatico, Storico, Romantico",
-     "regia": "Javier Calvo e Javier Ambrossi",
+     "genere": "Drammatico, Musical",
+     "regia": "Javier Ambrossi e Javier Calvo",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/BS/5431",
-     "scheda": "https://it.wikipedia.org/wiki/La_bola_negra",
-     "interpreti": "Guitarricadelafuente, Miguel Bernardeau e Carlos González",
-     "paese": "Spagna, Francia",
-     "durata": 159,
-     "anno": 2026
+     "durata": 160,
+     "anno": 2026,
+     "interpreti": "Guitarricadelafuente, Lorenzo Zurzolo, Javier Butler e Teo Lucadamo",
+     "paese": "Spagna",
+     "scheda": "https://it.wikipedia.org/wiki/La_bola_negra"
     },
     {
      "titolo": "La venere elettrica",
@@ -395,14 +375,14 @@
       ]
      },
      "versione": "",
-     "genere": "Musicale",
+     "genere": "Drammatico",
      "regia": "Jesse Eisenberg",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/BS/5431",
-     "scheda": "https://it.wikipedia.org/wiki/The_Debut_-_La_grande_occasione",
-     "interpreti": "Julianne Moore, Paul Giamatti e Halle Bailey",
-     "paese": "Stati Uniti",
+     "interpreti": "Julianne Moore, Paul Giamatti, Halle Bailey e Bernadette Peters",
+     "paese": "USA",
      "durata": 105,
-     "anno": 2026
+     "anno": 2026,
+     "scheda": "https://it.wikipedia.org/wiki/The_Debut_-_La_grande_occasione"
     },
     {
      "titolo": "Un talento per il crimine",
@@ -411,10 +391,6 @@
       "14:20"
      ],
      "giorni": {
-      "2026-12-31": [
-       "11:00",
-       "14:20"
-      ],
       "2027-01-01": [
        "13:00"
       ],
@@ -423,6 +399,10 @@
       ],
       "2027-01-03": [
        "13:00"
+      ],
+      "2026-12-31": [
+       "11:00",
+       "14:20"
       ]
      },
      "versione": "",
@@ -458,6 +438,26 @@
      "paese": "Regno Unito, Stati Uniti",
      "anno": 2026,
      "durata": 120
+    },
+    {
+     "titolo": "Il rumore delle cose nuove",
+     "orari": [
+      "12:40"
+     ],
+     "giorni": {
+      "2026-12-31": [
+       "12:40"
+      ]
+     },
+     "versione": "",
+     "genere": "Commedia",
+     "regia": "Paolo Genovese",
+     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/BS/5431",
+     "interpreti": "Stefano Accorsi, Emanuela Fanelli e Lino Musella",
+     "anno": 2026,
+     "paese": "Italia",
+     "durata": 113,
+     "scheda": "https://it.wikipedia.org/wiki/Il_rumore_delle_cose_nuove"
     }
    ],
    "auto": true,
@@ -621,12 +621,12 @@
      },
      "versione": "",
      "genere": "Drammatico",
-     "regia": "Georgia Oakley",
+     "regia": "Ang Lee",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/BS/5209",
-     "interpreti": "Esme Creed-Miles, Bodhi Rae Breathnach, James Carcaterra e Daisy Edgar-Jones",
+     "interpreti": "Emma Thompson, Kate Winslet e Gemma Jones",
+     "durata": 136,
+     "anno": 1995,
      "paese": "USA",
-     "durata": 132,
-     "anno": 2026,
      "scheda": "https://it.wikipedia.org/wiki/Ragione_e_sentimento_%28film_1995%29"
     },
     {
@@ -653,10 +653,10 @@
      "genere": "Commedia, Drammatico",
      "regia": "Martin McDonagh",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/BS/5209",
-     "interpreti": "John Malkovich, Sam Rockwell, Steve Buscemi e Bastián Bodenhöfer",
+     "interpreti": "Sam Rockwell, Parker Posey e Steve Buscemi",
+     "anno": 2026,
      "paese": "Regno Unito",
      "durata": 118,
-     "anno": 2026,
      "scheda": "https://it.wikipedia.org/wiki/Wild_Horse_Nine"
     }
    ],
@@ -754,14 +754,14 @@
       ]
      },
      "versione": "",
-     "genere": "Commedia",
+     "genere": "Animazione",
      "regia": "John Rice",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/BS/5160",
-     "scheda": "https://it.wikipedia.org/wiki/Angry_Birds_3_-_Terremoto_in_famiglia",
-     "paese": "Stati Uniti",
-     "anno": 2026,
+     "interpreti": "Marcello Macchia, Alessandro Cattelan, Francesco Pannofino e Jason Sudeikis",
+     "paese": "USA",
      "durata": 98,
-     "interpreti": "Marcello Macchia, Alessandro Cattelan, Francesco Pannofino e Jason Sudeikis"
+     "anno": 2026,
+     "scheda": "https://it.wikipedia.org/wiki/Angry_Birds_3_-_Terremoto_in_famiglia"
     },
     {
      "titolo": "Bentornati al Sud",
@@ -798,10 +798,10 @@
      "genere": "Commedia",
      "regia": "Luca Miniero",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/BS/5160",
-     "interpreti": "Claudio Bisio, Alessandro Siani, Angela Finocchiaro e Nunzia Schiano",
+     "interpreti": "Claudio Bisio, Valentina Lodovini e Alessandro Siani",
+     "anno": 2026,
      "paese": "Italia",
      "durata": 103,
-     "anno": 2026,
      "scheda": "https://it.wikipedia.org/wiki/Bentornati_al_Sud"
     },
     {
@@ -817,10 +817,10 @@
      "genere": "Drammatico",
      "regia": "Jean-Pierre Jeunet",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/BS/5160",
+     "interpreti": "Leïla Bekhti, Matthias Schoenaerts, Melvil Poupaud e Anouk Grinberg",
      "paese": "Francia",
-     "anno": 2026,
      "durata": 132,
-     "interpreti": "Leïla Bekhti, Matthias Schoenaerts, Melvil Poupaud e Anouk Grinberg"
+     "anno": 2026
     },
     {
      "titolo": "Jumanji: Open World",
@@ -912,10 +912,10 @@
      "genere": "Commedia",
      "regia": "Riccardo Milani",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/BS/5160",
-     "interpreti": "Antonio Albanese, Virginia Raffaele, Francesco Paolantoni e Biagio Izzo",
+     "interpreti": "Antonio Albanese, Marina Confalone e Leo Gullotta",
+     "anno": 2026,
      "paese": "Italia",
      "durata": 97,
-     "anno": 2026,
      "scheda": "https://it.wikipedia.org/wiki/Salute%21_%28film%29"
     }
    ],
@@ -995,14 +995,14 @@
       ]
      },
      "versione": "",
-     "genere": "Commedia",
+     "genere": "Animazione",
      "regia": "John Rice",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/BS/5084",
-     "scheda": "https://it.wikipedia.org/wiki/Angry_Birds_3_-_Terremoto_in_famiglia",
-     "paese": "Stati Uniti",
-     "anno": 2026,
+     "interpreti": "Marcello Macchia, Alessandro Cattelan, Francesco Pannofino e Jason Sudeikis",
+     "paese": "USA",
      "durata": 98,
-     "interpreti": "Marcello Macchia, Alessandro Cattelan, Francesco Pannofino e Jason Sudeikis"
+     "anno": 2026,
+     "scheda": "https://it.wikipedia.org/wiki/Angry_Birds_3_-_Terremoto_in_famiglia"
     },
     {
      "titolo": "Avengers: Doomsday",
@@ -1464,14 +1464,14 @@
       ]
      },
      "versione": "",
-     "genere": "Commedia",
+     "genere": "Animazione",
      "regia": "John Rice",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/BS/5059",
-     "scheda": "https://it.wikipedia.org/wiki/Angry_Birds_3_-_Terremoto_in_famiglia",
-     "paese": "Stati Uniti",
-     "anno": 2026,
+     "interpreti": "Marcello Macchia, Alessandro Cattelan, Francesco Pannofino e Jason Sudeikis",
+     "paese": "USA",
      "durata": 98,
-     "interpreti": "Marcello Macchia, Alessandro Cattelan, Francesco Pannofino e Jason Sudeikis"
+     "anno": 2026,
+     "scheda": "https://it.wikipedia.org/wiki/Angry_Birds_3_-_Terremoto_in_famiglia"
     },
     {
      "titolo": "Avengers: Doomsday",
@@ -2062,14 +2062,14 @@
       ]
      },
      "versione": "",
-     "genere": "Musicale",
+     "genere": "Drammatico",
      "regia": "Jesse Eisenberg",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/BS/5174",
-     "scheda": "https://it.wikipedia.org/wiki/The_Debut_-_La_grande_occasione",
-     "interpreti": "Julianne Moore, Paul Giamatti e Halle Bailey",
-     "paese": "Stati Uniti",
+     "interpreti": "Julianne Moore, Paul Giamatti, Halle Bailey e Bernadette Peters",
+     "paese": "USA",
      "durata": 105,
-     "anno": 2026
+     "anno": 2026,
+     "scheda": "https://it.wikipedia.org/wiki/The_Debut_-_La_grande_occasione"
     }
    ],
    "auto": true,
@@ -2332,14 +2332,14 @@
       ]
      },
      "versione": "",
-     "genere": "Commedia",
+     "genere": "Animazione",
      "regia": "John Rice",
      "biglietti": "https://multisalegardeniride.it/",
-     "scheda": "https://it.wikipedia.org/wiki/Angry_Birds_3_-_Terremoto_in_famiglia",
-     "paese": "Stati Uniti",
-     "anno": 2026,
+     "interpreti": "Marcello Macchia, Alessandro Cattelan, Francesco Pannofino e Jason Sudeikis",
+     "paese": "USA",
      "durata": 98,
-     "interpreti": "Marcello Macchia, Alessandro Cattelan, Francesco Pannofino e Jason Sudeikis"
+     "anno": 2026,
+     "scheda": "https://it.wikipedia.org/wiki/Angry_Birds_3_-_Terremoto_in_famiglia"
     },
     {
      "titolo": "Avengers: Doomsday",
@@ -2771,14 +2771,14 @@
       ]
      },
      "versione": "",
-     "genere": "Commedia",
+     "genere": "Animazione",
      "regia": "John Rice",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/BS/5517",
      "interpreti": "Marcello Macchia, Alessandro Cattelan, Francesco Pannofino e Jason Sudeikis",
      "durata": 98,
      "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Angry_Birds_3_-_Terremoto_in_famiglia",
-     "paese": "Stati Uniti"
+     "paese": "USA",
+     "scheda": "https://it.wikipedia.org/wiki/Angry_Birds_3_-_Terremoto_in_famiglia"
     },
     {
      "titolo": "Avengers: Doomsday",
@@ -3348,14 +3348,14 @@
       ]
      },
      "versione": "",
-     "genere": "Commedia",
+     "genere": "Animazione",
      "regia": "John Rice",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/BS/5212",
      "interpreti": "Marcello Macchia, Alessandro Cattelan, Francesco Pannofino e Jason Sudeikis",
      "durata": 98,
      "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Angry_Birds_3_-_Terremoto_in_famiglia",
-     "paese": "Stati Uniti"
+     "paese": "USA",
+     "scheda": "https://it.wikipedia.org/wiki/Angry_Birds_3_-_Terremoto_in_famiglia"
     },
     {
      "titolo": "Avengers: Doomsday",
@@ -3413,10 +3413,10 @@
      "genere": "Drammatico",
      "regia": "Jean-Pierre Jeunet",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/BS/5212",
-     "paese": "Francia",
-     "anno": 2026,
+     "interpreti": "Leïla Bekhti, Matthias Schoenaerts, Melvil Poupaud e Anouk Grinberg",
      "durata": 132,
-     "interpreti": "Leïla Bekhti, Matthias Schoenaerts, Melvil Poupaud e Anouk Grinberg"
+     "anno": 2026,
+     "paese": "Francia"
     },
     {
      "titolo": "Jumanji: Open World",
@@ -3468,9 +3468,9 @@
      "regia": "Riccardo Milani",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/BS/5212",
      "interpreti": "Antonio Albanese, Virginia Raffaele, Francesco Paolantoni e Biagio Izzo",
-     "paese": "Italia",
      "durata": 97,
      "anno": 2026,
+     "paese": "Italia",
      "scheda": "https://it.wikipedia.org/wiki/Salute%21_%28film%29"
     },
     {
