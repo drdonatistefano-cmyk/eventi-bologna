@@ -64,9 +64,10 @@ def voci(sigla, cfg):
     # solo gli eventi coi comuni della provincia
     for n in cfg.get("nazionali") or []:
         if not n.get("accesa") or n.get("id") in senza: continue
+        if n.get("solo_province") and sigla not in n["solo_province"]: continue   # 31/12/2026: un'agenda di una regione sola
         e = {"nome": n["nome"], "comune": "", "citta": sigla, "metodo": "nazionale", "leggi_come": n.get("leggi_come") or n["metodo"], "url": n["url"],
              "luogo_da_evento": True, "comune_obbligatorio": True, "misto": True, "standard": True, "escludi": n.get("escludi") or ESC}
-        e.update({k: n[k] for k in ("peso", "pagine", "link", "max", "dai_fatti") if k in n}); out.append(e)
+        e.update({k: n[k] for k in ("peso", "pagine", "link", "max", "dai_fatti", "solo_nel_giro") if k in n}); out.append(e)
     return out
 
 

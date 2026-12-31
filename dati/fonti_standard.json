@@ -127,6 +127,72 @@
    "url": "https://www.go2.it/",
    "max": 40,
    "nota": "esplorazione del 22/12: elenco; da contare"
+  },
+  {
+   "id": "rivieradisco",
+   "nome": "Riviera Disco – serate nei club",
+   "metodo": "rivieradisco",
+   "url": "https://www.rivieradisco.it/",
+   "peso": 3000000,
+   "max": 250,
+   "accesa": true,
+   "solo_nel_giro": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|\\bcena\\b(?! con delitto)|abbonament|\\bcarnet\\b|gift card|buono regalo|parcheggio|navetta|stage|open bar minorenni",
+   "nota": "31/12/2026 (Stefano: «usa l'orchestra potenziato»), scripts/agende_serate.py: 356 serate in 186 locali di tutta Italia"
+  },
+  {
+   "id": "faitango",
+   "nome": "FAItango – milonghe",
+   "metodo": "faitango",
+   "url": "https://www.faitango.it/agenda-eventi",
+   "pagine": 6,
+   "max": 700,
+   "accesa": true,
+   "solo_nel_giro": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|\\bcena\\b(?! con delitto)|abbonament|\\bcarnet\\b|gift card|buono regalo|parcheggio|navetta|stage|open bar minorenni",
+   "nota": "31/12/2026 (Stefano: «usa l'orchestra potenziato»), scripts/agende_serate.py: agenda dei prossimi 30 giorni, una scheda per ogni data col locale"
+  },
+  {
+   "id": "ticketnation",
+   "nome": "TicketNation – biglietteria",
+   "metodo": "ticketnation",
+   "url": "https://www.ticketnation.it",
+   "accesa": true,
+   "solo_nel_giro": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|\\bcena\\b(?! con delitto)|abbonament|\\bcarnet\\b|gift card|buono regalo|parcheggio|navetta|stage|open bar minorenni",
+   "nota": "31/12/2026 (Stefano: «usa l'orchestra potenziato»), scripts/agende_serate.py: comune nell'indirizzo, locale e data nell'elenco"
+  },
+  {
+   "id": "mailticket",
+   "nome": "Mailticket – biglietteria",
+   "metodo": "mailticket",
+   "url": [
+    "https://www.mailticket.it/",
+    "https://www.mailticket.it/SearchEvents?sh=concerti",
+    "https://www.mailticket.it/SearchEvents?sh=all",
+    "https://www.mailticket.it/SearchEvents?sh=teatro-comedy",
+    "https://www.mailticket.it/SearchEvents?sh=concerti-hardrock-metal",
+    "https://www.mailticket.it/SearchEvents?sh=concerti-classica-jazz-blues-rnb"
+   ],
+   "max": 300,
+   "accesa": true,
+   "solo_nel_giro": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|\\bcena\\b(?! con delitto)|abbonament|\\bcarnet\\b|gift card|buono regalo|parcheggio|navetta|stage|open bar minorenni",
+   "nota": "31/12/2026 (Stefano: «usa l'orchestra potenziato»), scripts/agende_serate.py: comune e ora nell'elenco, locale nella scheda"
+  },
+  {
+   "id": "altoadige",
+   "nome": "Open Data Hub Alto Adige – musica e teatro",
+   "metodo": "altoadige",
+   "url": "https://tourism.opendatahub.com/v1/Event?pagenumber={p}&pagesize=200&active=true&begindate={oggi}&fields=Id,Topics,EventDate,LocationInfo,EventAdditionalInfos,ContactInfos,Detail",
+   "pagine": 15,
+   "accesa": true,
+   "solo_nel_giro": true,
+   "solo_province": [
+    "bz"
+   ],
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|\\bcena\\b(?! con delitto)|abbonament|\\bcarnet\\b|gift card|buono regalo|parcheggio|navetta|stage|open bar minorenni",
+   "nota": "31/12/2026 (Stefano: «usa l'orchestra potenziato»), scripts/agende_serate.py: dati aperti, licenza CC0"
   }
  ]
 }

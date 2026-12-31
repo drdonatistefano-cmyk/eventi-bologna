@@ -13,10 +13,11 @@ concurrency:
 jobs:
   sonda:
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    timeout-minutes: 60
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with: { python-version: "3.12" }
       - name: Sonda
+        env: { ACH_RICORDO: "/tmp/ricordo" }   # 31/12/2026: i comuni dei locali imparati restano fra una fonte e l'altra
         run: python3 -u scripts/sonda.py dati/sonda.json

@@ -1151,11 +1151,22 @@ def m_nazionale(c, file=None):
         ev = (d.get("fonti") or {}).get(c["nome"]) if fresco else None
     except (OSError, ValueError):
         ev = None   # muto: senza il file del giro si legge la fonte qui sotto
+    # 31/12/2026: le agende che aprono centinaia di schede (FAItango) si leggono SOLO nel passo comune: 107 province che le
+    # rileggono da sole sarebbero decine di migliaia di richieste allo stesso sito. Quel giorno restano le serate già in guida.
+    if ev is None and c.get("solo_nel_giro"): return []
     if ev is None: ev = METODI[c.get("leggi_come") or "jsonld"](c)
     return [dict(e) for e in ev]
 
 
-METODI = {"comune": m_comune, "plone": m_plone, "opencity": m_opencity, "tribe": m_tribe, "ics": m_ics, "jsonld": m_jsonld, "elenco": m_elenco, "ics_pagine": m_ics_pagine, "sardegna_turismo": m_sardegna_turismo, "citynews": m_citynews, "atcl": m_atcl, "ertfvg": m_ertfvg, "righe": m_righe, "nazionale": m_nazionale, "circuito": m_circuito, "modello": m_modello}
+def _serate(nome):
+    """31/12/2026: lettori delle agende nazionali di serate e balli (scripts/agende_serate.py), caricati solo se servono."""
+    def leggi_agenda(c):
+        import agende_serate as AS
+        return AS.METODI[nome](c)
+    return leggi_agenda
+
+
+METODI = {**{n: _serate(n) for n in ("rivieradisco", "faitango", "ticketnation", "mailticket", "altoadige")}, "comune": m_comune, "plone": m_plone, "opencity": m_opencity, "tribe": m_tribe, "ics": m_ics, "jsonld": m_jsonld, "elenco": m_elenco, "ics_pagine": m_ics_pagine, "sardegna_turismo": m_sardegna_turismo, "citynews": m_citynews, "atcl": m_atcl, "ertfvg": m_ertfvg, "righe": m_righe, "nazionale": m_nazionale, "circuito": m_circuito, "modello": m_modello}
 
 
 def leggi(c):

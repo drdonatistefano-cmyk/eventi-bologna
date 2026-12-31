@@ -1,77 +1,12 @@
 [
  {
-  "nome": "Assaggio 4",
-  "assaggia": [
-   [
-    "ODH 128",
-    "https://tourism.opendatahub.com/v1/Event?pagenumber=1&pagesize=60&active=true&begindate=2026-12-31&enddate=2027-02-28&language=it&topicfilter=128&fields=Id,Shortname,Topics,EventDate,LocationInfo.MunicipalityInfo.Name.it,EventAdditionalInfos.it.Location,Detail.it.Title,ContactInfos.it.Url,ContactInfos.it.CompanyName,ContactInfos.de.CompanyName,EventAdditionalInfos.de.Location,LicenseInfo.License",
-    {
-     "intera": true
-    }
-   ],
-   [
-    "ODH 32",
-    "https://tourism.opendatahub.com/v1/Event?pagenumber=1&pagesize=60&active=true&begindate=2026-12-31&enddate=2027-02-28&language=it&topicfilter=32&fields=Id,Shortname,Topics,EventDate,LocationInfo.MunicipalityInfo.Name.it,EventAdditionalInfos.it.Location,Detail.it.Title,ContactInfos.it.Url,ContactInfos.it.CompanyName,ContactInfos.de.CompanyName,EventAdditionalInfos.de.Location,LicenseInfo.License",
-    {
-     "intera": true
-    }
-   ],
-   [
-    "ODH temi",
-    "https://tourism.opendatahub.com/v1/EventTopics",
-    {
-     "intera": true
-    }
-   ],
-   [
-    "MT nightlife",
-    "https://www.mailticket.it/SearchEvents?sh=nightlife",
-    {
-     "intera": true
-    }
-   ],
-   [
-    "MT clubbing",
-    "https://www.mailticket.it/SearchEvents?sh=clubbing",
-    {
-     "intera": true
-    }
-   ],
-   [
-    "MT night",
-    "https://www.mailticket.it/SearchEvents?sh=night",
-    {
-     "intera": true
-    }
-   ],
-   [
-    "MT concerti-pop-rock",
-    "https://www.mailticket.it/SearchEvents?sh=concerti-pop-rock",
-    {
-     "intera": true
-    }
-   ],
-   [
-    "MT concerti-hardrock-metal",
-    "https://www.mailticket.it/SearchEvents?sh=concerti-hardrock-metal",
-    {
-     "intera": true
-    }
-   ],
-   [
-    "MT concerti-classica-jazz-blues-rnb",
-    "https://www.mailticket.it/SearchEvents?sh=concerti-classica-jazz-blues-rnb",
-    {
-     "intera": true
-    }
-   ],
-   [
-    "MT all",
-    "https://www.mailticket.it/SearchEvents?sh=all",
-    {
-     "intera": true
-    }
-   ]
+  "nome": "Agende nazionali",
+  "nazionali": [
+   "rivieradisco",
+   "faitango",
+   "ticketnation",
+   "mailticket",
+   "altoadige"
   ]
  }
 ]
