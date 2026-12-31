@@ -1,6 +1,6 @@
 {
- "aggiornato": "2026-12-31",
- "giorno_orari": "2026-12-31",
+ "aggiornato": "2027-01-01",
+ "giorno_orari": "2027-01-01",
  "sale": [
   {
    "id": "c001",
@@ -14,7 +14,9 @@
    "film": [
     {
      "titolo": "Angry Birds 3 - Terremoto in famiglia",
-     "orari": [],
+     "orari": [
+      "16:30"
+     ],
      "giorni": {
       "2027-01-01": [
        "16:30"
@@ -39,7 +41,6 @@
     {
      "titolo": "Avengers: Doomsday",
      "orari": [
-      "19:00",
       "21:30"
      ],
      "giorni": {
@@ -50,10 +51,6 @@
        "21:30"
       ],
       "2027-01-03": [
-       "21:30"
-      ],
-      "2026-12-31": [
-       "19:00",
        "21:30"
       ]
      },
@@ -70,9 +67,9 @@
     {
      "titolo": "Bentornati al Sud",
      "orari": [
-      "17:10",
-      "19:45",
-      "22:15"
+      "17:00",
+      "19:15",
+      "21:30"
      ],
      "giorni": {
       "2027-01-01": [
@@ -89,11 +86,6 @@
        "17:00",
        "19:15",
        "21:30"
-      ],
-      "2026-12-31": [
-       "17:10",
-       "19:45",
-       "22:15"
       ]
      },
      "versione": "",
@@ -109,8 +101,7 @@
     {
      "titolo": "Jumanji: Open World",
      "orari": [
-      "16:30",
-      "18:50"
+      "19:00"
      ],
      "giorni": {
       "2027-01-01": [
@@ -121,10 +112,6 @@
       ],
       "2027-01-03": [
        "19:00"
-      ],
-      "2026-12-31": [
-       "16:30",
-       "18:50"
       ]
      },
      "versione": "",
@@ -140,8 +127,8 @@
     {
      "titolo": "Nella gioia e nel dolore",
      "orari": [
-      "17:00",
-      "19:30"
+      "16:30",
+      "19:00"
      ],
      "giorni": {
       "2027-01-01": [
@@ -155,10 +142,6 @@
       "2027-01-03": [
        "16:30",
        "19:00"
-      ],
-      "2026-12-31": [
-       "17:00",
-       "19:30"
       ]
      },
      "versione": "",
@@ -172,7 +155,10 @@
     },
     {
      "titolo": "Rocky sono io",
-     "orari": [],
+     "orari": [
+      "18:40",
+      "21:30"
+     ],
      "giorni": {
       "2027-01-01": [
        "18:40",
@@ -200,8 +186,8 @@
     {
      "titolo": "Salute!",
      "orari": [
-      "16:40",
-      "22:00"
+      "17:00",
+      "21:30"
      ],
      "giorni": {
       "2027-01-01": [
@@ -215,10 +201,6 @@
       "2027-01-03": [
        "17:00",
        "21:30"
-      ],
-      "2026-12-31": [
-       "16:40",
-       "22:00"
       ]
      },
      "versione": "",
@@ -230,25 +212,6 @@
      "durata": 97,
      "anno": 2026,
      "scheda": "https://it.wikipedia.org/wiki/Salute%21_%28film%29"
-    },
-    {
-     "titolo": "Dune: Parte Tre",
-     "orari": [
-      "21:45"
-     ],
-     "versione": "",
-     "genere": "Azione, Avventura, Drammatico, Fantascienza, Thriller",
-     "regia": "Denis Villeneuve",
-     "interpreti": "Jason Momoa, Timothée Chalamet e Anya Taylor-Joy",
-     "durata": 150,
-     "anno": 2026,
-     "giorni": {
-      "2026-12-31": [
-       "21:45"
-      ]
-     },
-     "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre",
-     "paese": "USA"
     }
    ],
    "auto": true,
@@ -272,7 +235,9 @@
    "film": [
     {
      "titolo": "Bentornati al Sud",
-     "orari": [],
+     "orari": [
+      "20:15"
+     ],
      "giorni": {
       "2027-01-01": [
        "20:15"
@@ -296,7 +261,9 @@
     },
     {
      "titolo": "Jumanji: Open World",
-     "orari": [],
+     "orari": [
+      "18:00"
+     ],
      "giorni": {
       "2027-01-01": [
        "18:00"
@@ -334,28 +301,7 @@
    "sito": "",
    "fonte": "https://movieplayer.it/cinema/don-bosco_1468/",
    "mymovies": "https://www.mymovies.it/cinema/trapani/marsala/6089/",
-   "film": [
-    {
-     "titolo": "Nella gioia e nel dolore",
-     "orari": [
-      "18:30",
-      "21:30"
-     ],
-     "versione": "",
-     "genere": "Drammatico",
-     "regia": "Ferzan Ozpetek",
-     "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero",
-     "durata": 136,
-     "anno": 2026,
-     "giorni": {
-      "2026-12-31": [
-       "18:30",
-       "21:30"
-      ]
-     },
-     "paese": "Italia"
-    }
-   ],
+   "film": [],
    "auto": true,
    "fonti_altre": [
     "https://www.mymovies.it/cinema/trapani/marsala/6089/"
@@ -376,7 +322,10 @@
    "film": [
     {
      "titolo": "Bentornati al Sud",
-     "orari": [],
+     "orari": [
+      "20:00",
+      "22:00"
+     ],
      "giorni": {
       "2027-01-01": [
        "20:00",
@@ -403,7 +352,9 @@
     },
     {
      "titolo": "Salute!",
-     "orari": [],
+     "orari": [
+      "18:00"
+     ],
      "giorni": {
       "2027-01-01": [
        "18:00"
@@ -457,7 +408,7 @@
      "durata": 126,
      "anno": 2026,
      "giorni": {
-      "2026-12-31": [
+      "2027-01-01": [
        "16:30"
       ]
      },
@@ -467,9 +418,7 @@
     {
      "titolo": "Nella gioia e nel dolore",
      "orari": [
-      "18:00",
       "18:30",
-      "20:15",
       "20:45"
      ],
      "versione": "",
@@ -479,35 +428,12 @@
      "durata": 136,
      "anno": 2026,
      "giorni": {
-      "2026-12-31": [
-       "18:00",
+      "2027-01-01": [
        "18:30",
-       "20:15",
        "20:45"
       ]
      },
      "paese": "Italia"
-    },
-    {
-     "titolo": "Salute!",
-     "orari": [
-      "16:30",
-      "22:30"
-     ],
-     "versione": "",
-     "genere": "Commedia",
-     "regia": "Riccardo Milani",
-     "interpreti": "Antonio Albanese, Marina Confalone e Leo Gullotta",
-     "durata": 97,
-     "anno": 2026,
-     "giorni": {
-      "2026-12-31": [
-       "16:30",
-       "22:30"
-      ]
-     },
-     "paese": "Italia",
-     "scheda": "https://it.wikipedia.org/wiki/Salute%21_%28film%29"
     }
    ],
    "auto": true,
@@ -531,7 +457,6 @@
     {
      "titolo": "Avengers: Doomsday",
      "orari": [
-      "19:30",
       "22:30"
      ],
      "giorni": {
@@ -542,10 +467,6 @@
        "22:30"
       ],
       "2027-01-03": [
-       "22:30"
-      ],
-      "2026-12-31": [
-       "19:30",
        "22:30"
       ]
      },
@@ -564,7 +485,8 @@
      "orari": [
       "16:30",
       "18:30",
-      "20:30"
+      "20:30",
+      "22:30"
      ],
      "giorni": {
       "2027-01-01": [
@@ -584,11 +506,6 @@
        "18:30",
        "20:30",
        "22:30"
-      ],
-      "2026-12-31": [
-       "16:30",
-       "18:30",
-       "20:30"
       ]
      },
      "versione": "",
@@ -603,7 +520,10 @@
     },
     {
      "titolo": "Salute!",
-     "orari": [],
+     "orari": [
+      "18:30",
+      "20:30"
+     ],
      "giorni": {
       "2027-01-01": [
        "18:30",
@@ -627,44 +547,6 @@
      "durata": 97,
      "anno": 2026,
      "scheda": "https://it.wikipedia.org/wiki/Salute%21_%28film%29"
-    },
-    {
-     "titolo": "Dune: Parte Tre",
-     "orari": [
-      "22:30"
-     ],
-     "versione": "",
-     "genere": "Azione, Avventura, Drammatico, Fantascienza, Thriller",
-     "regia": "Denis Villeneuve",
-     "interpreti": "Jason Momoa, Timothée Chalamet e Anya Taylor-Joy",
-     "durata": 150,
-     "anno": 2026,
-     "giorni": {
-      "2026-12-31": [
-       "22:30"
-      ]
-     },
-     "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre",
-     "paese": "USA"
-    },
-    {
-     "titolo": "Jumanji: Open world",
-     "orari": [
-      "17:00"
-     ],
-     "versione": "",
-     "genere": "Azione, Avventura, Commedia, Fantastico",
-     "regia": "Jake Kasdan",
-     "interpreti": "Dwayne Johnson, Karen Gillan e Jack Black",
-     "durata": 126,
-     "anno": 2026,
-     "giorni": {
-      "2026-12-31": [
-       "17:00"
-      ]
-     },
-     "scheda": "https://it.wikipedia.org/wiki/Jumanji%3A_Open_World",
-     "paese": "Stati Uniti"
     }
    ],
    "auto": true,
@@ -1543,7 +1425,7 @@
       ]
      },
      "versione": "",
-     "genere": "",
+     "genere": "Horror",
      "regia": "Robert Eggers",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/TP/5778",
      "scheda": "https://it.wikipedia.org/wiki/Werwulf",
@@ -1567,7 +1449,10 @@
    "film": [
     {
      "titolo": "Avengers: Doomsday",
-     "orari": [],
+     "orari": [
+      "18:00",
+      "21:30"
+     ],
      "giorni": {
       "2027-01-01": [
        "18:00",
@@ -1614,7 +1499,11 @@
    "film": [
     {
      "titolo": "Bentornati al Sud",
-     "orari": [],
+     "orari": [
+      "18:00",
+      "20:00",
+      "22:00"
+     ],
      "giorni": {
       "2027-01-01": [
        "18:00",
@@ -1644,7 +1533,9 @@
     },
     {
      "titolo": "Jumanji: Open World",
-     "orari": [],
+     "orari": [
+      "16:30"
+     ],
      "giorni": {
       "2027-01-01": [
        "16:30"
@@ -1668,7 +1559,10 @@
     },
     {
      "titolo": "Nella gioia e nel dolore",
-     "orari": [],
+     "orari": [
+      "19:00",
+      "21:30"
+     ],
      "giorni": {
       "2027-01-01": [
        "19:00",
@@ -1711,7 +1605,11 @@
    "film": [
     {
      "titolo": "Salute!",
-     "orari": [],
+     "orari": [
+      "17:30",
+      "19:30",
+      "21:30"
+     ],
      "giorni": {
       "2027-01-01": [
        "17:30",
@@ -1761,7 +1659,9 @@
    "film": [
     {
      "titolo": "Angry Birds 3 - Terremoto in famiglia",
-     "orari": [],
+     "orari": [
+      "16:00"
+     ],
      "giorni": {
       "2027-01-01": [
        "16:00"
@@ -1785,7 +1685,10 @@
     },
     {
      "titolo": "Avengers: Doomsday",
-     "orari": [],
+     "orari": [
+      "16:00",
+      "21:45"
+     ],
      "giorni": {
       "2027-01-01": [
        "16:00",
@@ -1812,7 +1715,12 @@
     },
     {
      "titolo": "Bentornati al Sud",
-     "orari": [],
+     "orari": [
+      "16:00",
+      "18:10",
+      "20:30",
+      "22:40"
+     ],
      "giorni": {
       "2027-01-01": [
        "16:00",
@@ -1845,7 +1753,9 @@
     },
     {
      "titolo": "Dune - Parte tre",
-     "orari": [],
+     "orari": [
+      "16:00"
+     ],
      "giorni": {
       "2027-01-01": [
        "16:00"
@@ -1864,12 +1774,17 @@
      "interpreti": "Timothée Chalamet e Zendaya",
      "durata": 150,
      "anno": 2026,
-     "paese": "USA",
-     "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre"
+     "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre",
+     "paese": "USA"
     },
     {
      "titolo": "Jumanji: Open World",
-     "orari": [],
+     "orari": [
+      "16:00",
+      "18:00",
+      "20:20",
+      "22:40"
+     ],
      "giorni": {
       "2027-01-01": [
        "16:00",
@@ -1902,7 +1817,10 @@
     },
     {
      "titolo": "La notte delle fragole",
-     "orari": [],
+     "orari": [
+      "18:30",
+      "20:30"
+     ],
      "giorni": {
       "2027-01-01": [
        "18:30",
@@ -1929,7 +1847,10 @@
     },
     {
      "titolo": "Nella gioia e nel dolore",
-     "orari": [],
+     "orari": [
+      "19:00",
+      "21:30"
+     ],
      "giorni": {
       "2027-01-01": [
        "19:00",
@@ -1955,7 +1876,11 @@
     },
     {
      "titolo": "Rocky sono io",
-     "orari": [],
+     "orari": [
+      "17:45",
+      "20:15",
+      "22:40"
+     ],
      "giorni": {
       "2027-01-01": [
        "17:45",
@@ -1985,7 +1910,11 @@
     },
     {
      "titolo": "Salute!",
-     "orari": [],
+     "orari": [
+      "16:00",
+      "18:30",
+      "20:10"
+     ],
      "giorni": {
       "2027-01-01": [
        "16:00",
@@ -2015,7 +1944,9 @@
     },
     {
      "titolo": "Werwulf",
-     "orari": [],
+     "orari": [
+      "22:40"
+     ],
      "giorni": {
       "2027-01-01": [
        "22:40"
@@ -2028,7 +1959,7 @@
       ]
      },
      "versione": "",
-     "genere": "",
+     "genere": "Horror",
      "regia": "Robert Eggers",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/TP/5778",
      "interpreti": "Aaron Taylor-Johnson, Lily-Rose Depp e Willem Dafoe",
@@ -2109,31 +2040,7 @@
    "tipo": "Sala di comunità",
    "sito": "",
    "fonte": "https://movieplayer.it/cinema/rivoli_1472/",
-   "film": [
-    {
-     "titolo": "La notte delle fragole",
-     "orari": [
-      "18:30",
-      "20:30",
-      "22:30"
-     ],
-     "versione": "",
-     "genere": "Commedia",
-     "regia": "Alessandro Genovesi",
-     "interpreti": "Vittoria Puccini, Anna Foglietta e Salvatore Ficarra",
-     "durata": 92,
-     "anno": 2026,
-     "giorni": {
-      "2026-12-31": [
-       "18:30",
-       "20:30",
-       "22:30"
-      ]
-     },
-     "scheda": "https://it.wikipedia.org/wiki/La_notte_delle_fragole",
-     "paese": "Italia"
-    }
-   ],
+   "film": [],
    "auto": true
   }
  ],

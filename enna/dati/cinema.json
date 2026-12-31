@@ -1,6 +1,6 @@
 {
- "aggiornato": "2026-12-31",
- "giorno_orari": "2026-12-31",
+ "aggiornato": "2027-01-01",
+ "giorno_orari": "2027-01-01",
  "sale": [
   {
    "id": "c001",
@@ -13,24 +13,41 @@
    "mymovies": "https://www.mymovies.it/cinema/enna/leonforte/20703/",
    "film": [
     {
+     "titolo": "Salute!",
+     "orari": [
+      "18:30"
+     ],
+     "versione": "",
+     "genere": "Commedia",
+     "regia": "Riccardo Milani",
+     "interpreti": "Antonio Albanese, Virginia Raffaele, Francesco Paolantoni e Biagio Izzo",
+     "durata": 97,
+     "anno": 2026,
+     "scheda": "https://it.wikipedia.org/wiki/Salute%21_%28film%29",
+     "giorni": {
+      "2027-01-01": [
+       "18:30"
+      ]
+     },
+     "paese": "Italia"
+    },
+    {
      "titolo": "Bentornati al Sud",
      "orari": [
-      "18:30",
       "21:00"
      ],
      "versione": "",
      "genere": "Commedia",
      "regia": "Luca Miniero",
-     "interpreti": "Claudio Bisio, Valentina Lodovini e Alessandro Siani",
+     "interpreti": "Claudio Bisio, Alessandro Siani, Angela Finocchiaro e Nunzia Schiano",
      "durata": 103,
      "anno": 2026,
+     "scheda": "https://it.wikipedia.org/wiki/Bentornati_al_Sud",
      "giorni": {
-      "2026-12-31": [
-       "18:30",
+      "2027-01-01": [
        "21:00"
       ]
      },
-     "scheda": "https://it.wikipedia.org/wiki/Bentornati_al_Sud",
      "paese": "Italia"
     }
    ],
@@ -54,7 +71,10 @@
    "film": [
     {
      "titolo": "Bentornati al Sud",
-     "orari": [],
+     "orari": [
+      "18:30",
+      "21:00"
+     ],
      "giorni": {
       "2027-01-01": [
        "18:30",
@@ -96,10 +116,6 @@
       "21:00"
      ],
      "giorni": {
-      "2026-12-31": [
-       "18:30",
-       "21:00"
-      ],
       "2027-01-01": [
        "18:30",
        "21:00"
@@ -148,12 +164,12 @@
      "durata": 150,
      "anno": 2026,
      "giorni": {
-      "2026-12-31": [
+      "2027-01-01": [
        "21:30"
       ]
      },
      "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday",
-     "paese": "USA"
+     "paese": "Stati Uniti"
     },
     {
      "titolo": "Bentornati al Sud",
@@ -168,7 +184,7 @@
      "durata": 103,
      "anno": 2026,
      "giorni": {
-      "2026-12-31": [
+      "2027-01-01": [
        "17:00",
        "19:00"
       ]

@@ -1,6 +1,6 @@
 {
- "aggiornato": "2026-12-31",
- "giorno_orari": "2026-12-31",
+ "aggiornato": "2027-01-01",
+ "giorno_orari": "2027-01-01",
  "sale": [
   {
    "id": "c001",
@@ -15,12 +15,11 @@
     {
      "titolo": "Bentornati al Sud",
      "orari": [
-      "17:30"
+      "16:30",
+      "18:15",
+      "21:45"
      ],
      "giorni": {
-      "2026-12-31": [
-       "17:30"
-      ],
       "2027-01-01": [
        "16:30",
        "18:15",
@@ -43,19 +42,16 @@
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/TA/5470",
      "interpreti": "Claudio Bisio, Valentina Lodovini e Alessandro Siani",
      "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Bentornati_al_Sud",
      "paese": "Italia",
-     "durata": 90
+     "durata": 103,
+     "scheda": "https://it.wikipedia.org/wiki/Bentornati_al_Sud"
     },
     {
      "titolo": "Salute!",
      "orari": [
-      "19:15"
+      "20:00"
      ],
      "giorni": {
-      "2026-12-31": [
-       "19:15"
-      ],
       "2027-01-01": [
        "20:00"
       ],
@@ -72,9 +68,9 @@
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/TA/5470",
      "interpreti": "Antonio Albanese, Marina Confalone e Leo Gullotta",
      "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Salute%21_%28film%29",
      "paese": "Italia",
-     "durata": 97
+     "durata": 97,
+     "scheda": "https://it.wikipedia.org/wiki/Salute%21_%28film%29"
     }
    ],
    "auto": true,
@@ -95,7 +91,11 @@
    "film": [
     {
      "titolo": "Bentornati al Sud",
-     "orari": [],
+     "orari": [
+      "17:30",
+      "19:30",
+      "21:30"
+     ],
      "giorni": {
       "2027-01-01": [
        "17:30",
@@ -107,33 +107,38 @@
      "genere": "Commedia",
      "regia": "Luca Miniero",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/TA/6040",
-     "scheda": "https://it.wikipedia.org/wiki/Bentornati_al_Sud",
-     "interpreti": "Alessandro Siani, Claudio Bisio e Angela Finocchiaro",
+     "interpreti": "Claudio Bisio, Alessandro Siani, Angela Finocchiaro e Nunzia Schiano",
      "paese": "Italia",
-     "durata": 90,
-     "anno": 2026
+     "durata": 103,
+     "anno": 2026,
+     "scheda": "https://it.wikipedia.org/wiki/Bentornati_al_Sud"
     },
     {
      "titolo": "Jumanji: Open World",
-     "orari": [],
+     "orari": [
+      "19:15"
+     ],
      "giorni": {
       "2027-01-01": [
        "19:15"
       ]
      },
      "versione": "",
-     "genere": "Avventura, Commedia",
+     "genere": "Azione, Avventura, Commedia",
      "regia": "Jake Kasdan",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/TA/6040",
-     "scheda": "https://it.wikipedia.org/wiki/Jumanji%3A_Open_World",
-     "interpreti": "Jack Black e Kevin Hart",
-     "paese": "Stati Uniti",
-     "durata": 121,
-     "anno": 2026
+     "interpreti": "Jack Black, Dwayne Johnson, Kevin Hart e Karen Gillan",
+     "paese": "USA",
+     "durata": 126,
+     "anno": 2026,
+     "scheda": "https://it.wikipedia.org/wiki/Jumanji%3A_Open_World"
     },
     {
      "titolo": "Nella gioia e nel dolore",
-     "orari": [],
+     "orari": [
+      "15:00",
+      "21:30"
+     ],
      "giorni": {
       "2027-01-01": [
        "15:00",
@@ -151,7 +156,9 @@
     },
     {
      "titolo": "Salute!",
-     "orari": [],
+     "orari": [
+      "17:30"
+     ],
      "giorni": {
       "2027-01-01": [
        "17:30"
@@ -161,11 +168,11 @@
      "genere": "Commedia",
      "regia": "Riccardo Milani",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/TA/6040",
-     "scheda": "https://it.wikipedia.org/wiki/Salute%21_%28film%29",
-     "interpreti": "Antonio Albanese, Marina Confalone e Leo Gullotta",
+     "interpreti": "Antonio Albanese, Virginia Raffaele, Francesco Paolantoni e Biagio Izzo",
      "paese": "Italia",
      "durata": 97,
-     "anno": 2026
+     "anno": 2026,
+     "scheda": "https://it.wikipedia.org/wiki/Salute%21_%28film%29"
     }
    ],
    "auto": true,
@@ -189,7 +196,11 @@
    "film": [
     {
      "titolo": "Salute!",
-     "orari": [],
+     "orari": [
+      "17:30",
+      "19:15",
+      "21:00"
+     ],
      "giorni": {
       "2027-01-01": [
        "17:30",
@@ -211,11 +222,11 @@
      "genere": "Commedia",
      "regia": "Riccardo Milani",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/TA/5678",
-     "scheda": "https://it.wikipedia.org/wiki/Salute%21_%28film%29",
-     "interpreti": "Antonio Albanese, Marina Confalone e Leo Gullotta",
+     "interpreti": "Antonio Albanese, Virginia Raffaele, Francesco Paolantoni e Biagio Izzo",
      "paese": "Italia",
      "durata": 97,
-     "anno": 2026
+     "anno": 2026,
+     "scheda": "https://it.wikipedia.org/wiki/Salute%21_%28film%29"
     }
    ],
    "auto": true,
@@ -239,7 +250,9 @@
    "film": [
     {
      "titolo": "Angry Birds 3 - Terremoto in famiglia",
-     "orari": [],
+     "orari": [
+      "16:00"
+     ],
      "giorni": {
       "2027-01-01": [
        "16:00"
@@ -257,7 +270,11 @@
     },
     {
      "titolo": "Avengers: Doomsday",
-     "orari": [],
+     "orari": [
+      "16:00",
+      "17:50",
+      "21:00"
+     ],
      "giorni": {
       "2027-01-01": [
        "16:00",
@@ -277,7 +294,12 @@
     },
     {
      "titolo": "Bentornati al Sud",
-     "orari": [],
+     "orari": [
+      "16:00",
+      "18:05",
+      "20:10",
+      "22:15"
+     ],
      "giorni": {
       "2027-01-01": [
        "16:00",
@@ -302,15 +324,19 @@
      "genere": "Commedia",
      "regia": "Luca Miniero",
      "biglietti": "https://savoia.cinetar.18tickets.it/film/110625",
-     "scheda": "https://it.wikipedia.org/wiki/Bentornati_al_Sud",
-     "interpreti": "Alessandro Siani, Claudio Bisio e Angela Finocchiaro",
+     "interpreti": "Claudio Bisio, Alessandro Siani, Angela Finocchiaro e Nunzia Schiano",
      "paese": "Italia",
-     "durata": 90,
-     "anno": 2026
+     "durata": 103,
+     "anno": 2026,
+     "scheda": "https://it.wikipedia.org/wiki/Bentornati_al_Sud"
     },
     {
      "titolo": "Jumanji: Open World",
-     "orari": [],
+     "orari": [
+      "17:50",
+      "20:10",
+      "22:30"
+     ],
      "giorni": {
       "2027-01-01": [
        "17:50",
@@ -319,18 +345,22 @@
       ]
      },
      "versione": "",
-     "genere": "Avventura, Commedia",
+     "genere": "Azione, Avventura, Commedia",
      "regia": "Jake Kasdan",
      "biglietti": "https://savoia.cinetar.18tickets.it/film/110626",
-     "scheda": "https://it.wikipedia.org/wiki/Jumanji%3A_Open_World",
-     "interpreti": "Jack Black e Kevin Hart",
-     "paese": "Stati Uniti",
-     "durata": 121,
-     "anno": 2026
+     "interpreti": "Jack Black, Dwayne Johnson, Kevin Hart e Karen Gillan",
+     "paese": "USA",
+     "durata": 126,
+     "anno": 2026,
+     "scheda": "https://it.wikipedia.org/wiki/Jumanji%3A_Open_World"
     },
     {
      "titolo": "Nella gioia e nel dolore",
-     "orari": [],
+     "orari": [
+      "16:00",
+      "18:30",
+      "21:00"
+     ],
      "giorni": {
       "2027-01-01": [
        "16:00",
@@ -345,11 +375,14 @@
      "paese": "Italia",
      "anno": 2026,
      "durata": 136,
-     "interpreti": "Vanessa Scalera, Sabrina Ferilli, Luca Argentero e Miguel Ángel Silvestre"
+     "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero"
     },
     {
      "titolo": "Rocky sono io",
-     "orari": [],
+     "orari": [
+      "16:00",
+      "18:45"
+     ],
      "giorni": {
       "2027-01-01": [
        "16:00",
@@ -368,7 +401,12 @@
     },
     {
      "titolo": "Salute!",
-     "orari": [],
+     "orari": [
+      "16:00",
+      "18:30",
+      "20:40",
+      "22:30"
+     ],
      "giorni": {
       "2027-01-01": [
        "16:00",
@@ -381,15 +419,18 @@
      "genere": "Commedia",
      "regia": "Riccardo Milani",
      "biglietti": "https://savoia.cinetar.18tickets.it/film/110624",
-     "scheda": "https://it.wikipedia.org/wiki/Salute%21_%28film%29",
-     "interpreti": "Antonio Albanese, Marina Confalone e Leo Gullotta",
+     "interpreti": "Antonio Albanese, Virginia Raffaele, Francesco Paolantoni e Biagio Izzo",
      "paese": "Italia",
      "durata": 97,
-     "anno": 2026
+     "anno": 2026,
+     "scheda": "https://it.wikipedia.org/wiki/Salute%21_%28film%29"
     },
     {
      "titolo": "Werwulf",
-     "orari": [],
+     "orari": [
+      "20:20",
+      "22:30"
+     ],
      "giorni": {
       "2027-01-01": [
        "20:20",
@@ -397,7 +438,7 @@
       ]
      },
      "versione": "",
-     "genere": "",
+     "genere": "Horror",
      "regia": "Robert Eggers",
      "biglietti": "https://savoia.cinetar.18tickets.it/film/113396",
      "scheda": "https://it.wikipedia.org/wiki/Werwulf",
@@ -443,7 +484,10 @@
    "film": [
     {
      "titolo": "Angry Birds 3 - Terremoto in famiglia",
-     "orari": [],
+     "orari": [
+      "15:40",
+      "17:40"
+     ],
      "giorni": {
       "2027-01-01": [
        "15:40",
@@ -466,17 +510,18 @@
      "durata": 98,
      "anno": 2026,
      "scheda": "https://it.wikipedia.org/wiki/Angry_Birds_3_-_Terremoto_in_famiglia",
-     "paese": "Stati Uniti"
+     "paese": "USA"
     },
     {
      "titolo": "Avengers: Doomsday",
      "orari": [
-      "15:30"
+      "14:35",
+      "15:15",
+      "17:35",
+      "18:50",
+      "21:30"
      ],
      "giorni": {
-      "2026-12-31": [
-       "15:30"
-      ],
       "2027-01-01": [
        "14:35",
        "15:15",
@@ -493,7 +538,6 @@
       ],
       "2027-01-03": [
        "14:35",
-       "15:15",
        "17:00",
        "17:35",
        "18:50",
@@ -513,12 +557,18 @@
     {
      "titolo": "Bentornati al Sud",
      "orari": [
-      "16:05"
+      "15:05",
+      "17:25",
+      "17:45",
+      "18:05",
+      "19:25",
+      "19:45",
+      "20:25",
+      "21:45",
+      "22:15",
+      "22:30"
      ],
      "giorni": {
-      "2026-12-31": [
-       "16:05"
-      ],
       "2027-01-01": [
        "15:05",
        "17:25",
@@ -562,18 +612,13 @@
      "interpreti": "Claudio Bisio, Valentina Lodovini e Alessandro Siani",
      "durata": 90,
      "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Bentornati_al_Sud",
-     "paese": "Italia"
+     "paese": "Italia",
+     "scheda": "https://it.wikipedia.org/wiki/Bentornati_al_Sud"
     },
     {
      "titolo": "Dune - Parte tre",
-     "orari": [
-      "15:35"
-     ],
+     "orari": [],
      "giorni": {
-      "2026-12-31": [
-       "15:35"
-      ],
       "2027-01-02": [
        "21:45"
       ],
@@ -594,12 +639,12 @@
     {
      "titolo": "Jumanji: Open World",
      "orari": [
-      "16:00"
+      "14:45",
+      "17:05",
+      "19:55",
+      "22:20"
      ],
      "giorni": {
-      "2026-12-31": [
-       "16:00"
-      ],
       "2027-01-01": [
        "14:45",
        "17:05",
@@ -625,18 +670,18 @@
      "interpreti": "Jack Black e Kevin Hart",
      "durata": 121,
      "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Jumanji%3A_Open_World",
-     "paese": "Stati Uniti"
+     "paese": "USA",
+     "scheda": "https://it.wikipedia.org/wiki/Jumanji%3A_Open_World"
     },
     {
      "titolo": "Nella gioia e nel dolore",
      "orari": [
-      "15:45"
+      "14:55",
+      "17:10",
+      "19:30",
+      "21:50"
      ],
      "giorni": {
-      "2026-12-31": [
-       "15:45"
-      ],
       "2027-01-01": [
        "14:55",
        "17:10",
@@ -668,12 +713,12 @@
     {
      "titolo": "Rocky sono io",
      "orari": [
-      "15:40"
+      "15:00",
+      "17:30",
+      "19:40",
+      "22:10"
      ],
      "giorni": {
-      "2026-12-31": [
-       "15:40"
-      ],
       "2027-01-01": [
        "15:00",
        "17:30",
@@ -706,12 +751,12 @@
     {
      "titolo": "Salute!",
      "orari": [
-      "16:10"
+      "14:50",
+      "16:50",
+      "20:10",
+      "22:05"
      ],
      "giorni": {
-      "2026-12-31": [
-       "16:10"
-      ],
       "2027-01-01": [
        "14:50",
        "16:50",
@@ -738,12 +783,16 @@
      "interpreti": "Antonio Albanese, Marina Confalone e Leo Gullotta",
      "durata": 97,
      "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Salute%21_%28film%29",
-     "paese": "Italia"
+     "paese": "Italia",
+     "scheda": "https://it.wikipedia.org/wiki/Salute%21_%28film%29"
     },
     {
      "titolo": "Werwulf",
-     "orari": [],
+     "orari": [
+      "14:40",
+      "20:00",
+      "22:25"
+     ],
      "giorni": {
       "2027-01-01": [
        "14:40",
@@ -762,7 +811,7 @@
       ]
      },
      "versione": "",
-     "genere": "",
+     "genere": "Horror",
      "regia": "Robert Eggers",
      "biglietti": "https://casablanca.multicine.casablancamulticine.com/film/153248",
      "interpreti": "Aaron Taylor-Johnson, Lily-Rose Depp e Willem Dafoe",
@@ -808,52 +857,25 @@
     {
      "titolo": "Bentornati al Sud",
      "orari": [
-      "01:55",
       "18:15",
-      "18:35",
       "20:15",
-      "20:25",
-      "22:00",
-      "23:25"
+      "22:00"
      ],
      "versione": "",
      "genere": "Commedia",
      "regia": "Luca Miniero",
      "interpreti": "Claudio Bisio, Valentina Lodovini e Alessandro Siani",
-     "durata": 90,
+     "durata": 103,
      "anno": 2026,
      "giorni": {
-      "2026-12-31": [
-       "01:55",
+      "2027-01-01": [
        "18:15",
-       "18:35",
        "20:15",
-       "20:25",
-       "22:00",
-       "23:25"
+       "22:00"
       ]
      },
-     "scheda": "https://it.wikipedia.org/wiki/Bentornati_al_Sud",
-     "paese": "Italia"
-    },
-    {
-     "titolo": "Dune: Parte Tre",
-     "orari": [
-      "16:00"
-     ],
-     "versione": "",
-     "genere": "Azione, Drammatico, Fantascienza",
-     "regia": "Denis Villeneuve",
-     "interpreti": "Jason Momoa, Timothée Chalamet e Anya Taylor-Joy",
-     "durata": 150,
-     "anno": 2026,
-     "giorni": {
-      "2026-12-31": [
-       "16:00"
-      ]
-     },
-     "paese": "USA",
-     "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre"
+     "paese": "Italia",
+     "scheda": "https://it.wikipedia.org/wiki/Bentornati_al_Sud"
     }
    ],
    "auto": true
