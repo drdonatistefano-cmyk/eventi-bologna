@@ -45,7 +45,49 @@
    "sito": "",
    "fonte": "https://movieplayer.it/cinema/moderno-multisala_646/",
    "mymovies": "https://www.mymovies.it/cinema/lodi/5492/",
-   "film": [],
+   "film": [
+    {
+     "titolo": "Salute!",
+     "orari": [
+      "18:30",
+      "20:30"
+     ],
+     "versione": "",
+     "genere": "Commedia",
+     "regia": "Riccardo Milani",
+     "interpreti": "Antonio Albanese, Virginia Raffaele, Francesco Paolantoni e Biagio Izzo",
+     "durata": 97,
+     "anno": 2026,
+     "scheda": "https://it.wikipedia.org/wiki/Salute%21_%28film%29",
+     "giorni": {
+      "2026-12-31": [
+       "18:30",
+       "20:30"
+      ]
+     },
+     "paese": "Italia"
+    },
+    {
+     "titolo": "Nella gioia e nel dolore",
+     "orari": [
+      "18:00",
+      "20:45"
+     ],
+     "versione": "",
+     "genere": "Drammatico",
+     "regia": "Ferzan Ozpetek",
+     "interpreti": "Vanessa Scalera, Sabrina Ferilli, Luca Argentero e Miguel Ángel Silvestre",
+     "durata": 136,
+     "anno": 2026,
+     "giorni": {
+      "2026-12-31": [
+       "18:00",
+       "20:45"
+      ]
+     },
+     "paese": "Italia"
+    }
+   ],
    "auto": true,
    "cinemap": "https://www.cinemap.it/lodi/cinema/moderno-lodi",
    "fonti_altre": [
@@ -95,9 +137,9 @@
      "regia": "Luca Miniero",
      "interpreti": "Claudio Bisio, Valentina Lodovini e Alessandro Siani",
      "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Bentornati_al_Sud",
      "paese": "Italia",
-     "durata": 103
+     "durata": 103,
+     "scheda": "https://it.wikipedia.org/wiki/Bentornati_al_Sud"
     }
    ],
    "auto": true,
@@ -182,7 +224,7 @@
      "interpreti": "Robert Downey Jr., Pedro Pascal e Chris Hemsworth",
      "anno": 2026,
      "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday",
-     "paese": "USA",
+     "paese": "Stati Uniti",
      "durata": 150
     },
     {
@@ -227,9 +269,9 @@
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/LO/5302",
      "interpreti": "Claudio Bisio, Valentina Lodovini e Alessandro Siani",
      "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Bentornati_al_Sud",
      "paese": "Italia",
-     "durata": 103
+     "durata": 103,
+     "scheda": "https://it.wikipedia.org/wiki/Bentornati_al_Sud"
     },
     {
      "titolo": "Dune - Parte tre",
@@ -330,7 +372,7 @@
       ]
      },
      "versione": "",
-     "genere": "Drammatico, Commedia",
+     "genere": "Drammatico",
      "regia": "Ferzan Ozpetek",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/LO/5302",
      "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero",
@@ -400,9 +442,9 @@
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/LO/5302",
      "interpreti": "Antonio Albanese, Marina Confalone e Leo Gullotta",
      "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Salute%21_%28film%29",
      "paese": "Italia",
-     "durata": 97
+     "durata": 97,
+     "scheda": "https://it.wikipedia.org/wiki/Salute%21_%28film%29"
     },
     {
      "titolo": "Scrooge e gli spiriti del Natale",
