@@ -58,16 +58,22 @@ assert [(e["sede"], e["ora"], e["genere"]) for e in ev] == [("Druso Circus, Rani
 # 5. Ciaotickets: elenco con locale e comune, titolo intero e tutte le date dalla scheda; i-Ticket: la scheda dell'evento
 def ci(slug, tit, luogo): return f'<div class="views-row views-row-1"><h3 class="field-content"><a href="/it/biglietti/{slug}">{tit}</a></h3><span content="{iso}T21:00:00+02:00">x</span><div class="views-field-field-luogo"> <div class="field-content">{luogo}</div></div></div>'
 g2 = (g + datetime.timedelta(days=1)).isoformat()
-PAG["https://c.it/it/categoria/teatro"] = ci("a", "La cicala, la formica e...", "Teatro Comunale - Atri") + ci("b", "Senza comune", "Tour italiano")
+PAG["https://c.it/it/categoria/teatro"] = ci("a", "La cicala, la formica e...", "Teatro Prova - Atri") + ci("b", "Senza comune", "Tour italiano")
 PAG["https://c.it/it/biglietti/a"] = '"ct_calendar":{"nome_evento":"La cicala, la formica e \\"il grillo\\"","num_date":2,"eventi":[{"data":"%s","info":[{"orario":"17:30","id":"1"}]},{"data":"%s","info":[{"orario":"21:00","id":"2"}]}],"prima_data_disponibile":"%s"}' % (iso, g2, iso)
 ev = A.ciaotickets({"url": "https://c.it"})
-assert [(e["titolo"], e["data"], e["ora"], e["sede"]) for e in ev] == [('La cicala, la formica e "il grillo"', iso, "17:30", "Teatro Comunale, Atri"), ('La cicala, la formica e "il grillo"', g2, "21:00", "Teatro Comunale, Atri")], ev
+assert [(e["titolo"], e["data"], e["ora"], e["sede"]) for e in ev] == [('La cicala, la formica e "il grillo"', iso, "17:30", "Teatro Prova, Atri"), ('La cicala, la formica e "il grillo"', g2, "21:00", "Teatro Prova, Atri")], ev
 gg = f"{g.day} {'gennaio febbraio marzo aprile maggio giugno luglio agosto settembre ottobre novembre dicembre'.split()[g.month - 1]} {g.year}"
 s = A.scheda_iticket(f'<div class="event-date pb-3"> <strong>Giovedì {gg}</strong> / 20:30 </div><div class="event-title"><h1>CASADILEGO</h1></div><div class="event-location"><i></i> CASTELLO ORSINI - AVEZZANO (AQ) || </div>')
 assert s == ("CASADILEGO", iso, "20:30", "CASTELLO ORSINI", "Avezzano"), s
 assert A.evento("2027 | VISION CLUB", iso, "VISION CLUB, L'Aquila", "x")["titolo"] == "2027"
 
 assert A.evento("Vision", iso, "Fabrique Milano, Milano", "x")["sede"] == "Fabrique, Milano", "un locale, un nome solo"
+
+# un club, una sera, una scheda: lo stesso locale scritto in due modi (regole_auto.stesso_club)
+import regole_auto as RA  # noqa: E402
+L = lambda l, c="Milano": {"luogo": l, "citta": c}
+assert RA.stesso_club(L("Rock Planet", "Cervia"), L("Rock Planet Club", "Cervia")) and RA.stesso_club(L("AMNESIA Milano"), L("Amnesia Milano")) and RA.stesso_club(L("The Hoxton Rome", "Roma"), L("The Hoxton Hotel Roma", "Roma"))
+assert not RA.stesso_club(L("Play Club"), L("The Club")) and not RA.stesso_club(L("Main Club"), L("Gate Milano")) and not RA.stesso_club(L("Hall", "Padova"), L("Hall", "Milano"))
 
 # 6. una lettura sola per giro: senza il file del giro la provincia non rilegge l'agenda
 v = [x for x in FS.voci("cr", json.load(open(FS.STD, encoding="utf-8"))) if x["metodo"] == "nazionale" and x.get("leggi_come") in A.METODI]

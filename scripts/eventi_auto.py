@@ -228,10 +228,32 @@ def nomi_dice(x):
     return [n for n in out if n]
 
 
+_AGENDE, _SERATE = [], []
+def agende_di_serate():
+    """I nomi delle agende nazionali accese (dati/fonti_standard.json, «nazionali»)."""
+    if not _AGENDE:
+        try: _AGENDE.append({n["nome"] for n in json.load(open(os.path.join(RADICE, "dati", "fonti_standard.json"), encoding="utf-8"))["nazionali"]})
+        except (OSError, ValueError, KeyError): _AGENDE.append(set())   # muto: senza l'elenco vale solo gia()
+    return _AGENDE[0]
+
+
+def serate_js():
+    """Le serate di technoairlines della città (serate.js), per non ripeterle."""
+    if not _SERATE:
+        import copertura as K, citta_cfg as CC
+        _SERATE.append(K.leggi_js(os.path.join(RADICE, CC.TUTTE[CITTA][1], "serate.js")).get("serate") or [])
+    return _SERATE[0]
+
+
 def aggiungi(x, fonte_nome):
     if x.get("citta") == CFG["nome"]:   # 26/12/2026: il teatro è di un altro comune, e la guida lo sa già
         x["citta"] = RA.comune_dal_luogo(x["luogo"], x["citta"], CFG["nome"], {(y["luogo"], y.get("citta")) for y in ev if y.get("sezione") != "v"})
     e = gia(x)
+    # 31/12/2026: un club, una sera, una scheda. Clubbel, technoairlines e le agende nazionali danno alla stessa serata titoli
+    # diversi («Playa - Epiphany Party» e «Playa Malindi»): se il club ha già la serata di quel giorno, la seconda non entra
+    if not e and fonte_nome in agende_di_serate() and "club" in x["genere"].lower():
+        doppia = next((y for y in ev + serate_js() if y["data"] == x["data"] and "club" in str(y.get("genere") or "").lower() and RA.stesso_club(x, y)), None)
+        if doppia: R.setdefault("serate_gia_in_guida", []).append(f'{x["data"]} {x["artista"][:50]} – {x["luogo"]} (= {doppia["artista"][:50]})'); return False
     chi, certo = x.pop("_chi", ""), x.pop("_certo", None)
     if e:
         if certo and certo[0] == "Teatro" != e.get("genere") and e.get("sezione") != "v" and A.stesso_titolo(e["artista"], x["artista"]):

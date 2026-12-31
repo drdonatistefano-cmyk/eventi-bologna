@@ -21,7 +21,7 @@ LUOGHI = os.path.join(R, "dati", "locali_nazionali.json")
 CLUB, MUSICA = ("Serate e club", "Serata"), ("Pop e altra musica", "Pop")
 # un concerto in un club è uno spettacolo (regola del 7/12: si giudica la serata, non il locale)
 CONCERTO = re.compile(r"(?i)\blive\b(?! set)|\btour\b|in concerto|\bconcerto\b|\bunplugged\b|dal vivo|tribute|\bband\b")
-BALLO = re.compile(r"(?i)dj[ -]?set|\bdj\b|discotec|\bparty\b|dance|hip ?hop|reggaeton|techno|house|revival|commerciale|serata|festa|capodanno|new year|\bnye\b|night")
+BALLO = re.compile(r"(?i)dj[ -]?set|\bdj\b|discotec|\bparty\b|dance|hip ?hop|reggaeton|techno|house|revival|commerciale|serata|festa|\bballo\b|\bafro\b|\bnotte\b|resident|capodanno|new year|\bnye\b|night")
 MESI3 = {m: i + 1 for i, m in enumerate("gen feb mar apr mag giu lug ago set ott nov dic".split())}
 
 
@@ -169,7 +169,8 @@ _DATA_TIT = re.compile(r"(?i)\s*%s?\s*\d{1,2}°?\s+(?:gennaio|febbraio|marzo|apr
 
 def titolo_faitango(t, locale):
     """Via la data scritta nel titolo («Venerdì 1° gennaio 2027 · Primo Abrazo»); se non resta altro: «Milonga – Buena Onda»."""
-    t = _DATA_TIT.sub(" ", t).strip(" ·:,|–-")
+    t = re.sub(r"\b(?:[A-Z] ){4,}[A-Z]\b", lambda m: m.group().replace(" ", "").capitalize(), t)   # «D O M E N I C A»
+    t = _DATA_TIT.sub(" ", t).strip(" ·:,|–-.")
     if len(t) < 4 or re.fullmatch(r"(?i)(?:evento|serata|milonga|tango)", t): t = f"Milonga – {locale}"
     return t if re.search(r"(?i)tango|milong", t) else t + " – serata di tango"
 
