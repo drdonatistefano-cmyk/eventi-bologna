@@ -973,6 +973,8 @@ html.medio #vista .voce .vazioni svg{width:22px;height:22px;fill:none;stroke:var
 #schermo .nu .testo.t2{position:absolute;inset:0;z-index:2;max-width:none;max-height:none;padding:0;display:flex;flex-direction:column;overflow:hidden}
 #schermo .nu .s2top{position:relative;flex:1000 1 26%;min-height:calc(112px + env(safe-area-inset-top));max-height:44%;overflow:hidden;background:var(--c)}
 #schermo .nu .s2dis{position:absolute;inset:0}#schermo .nu .s2dis svg{display:block;width:100%;height:100%}
+#schermo .nu .s2foto{position:absolute;inset:0;margin:0;animation:fotoEntra .35s ease-out}#schermo .nu .s2foto img{display:block;width:100%;height:100%;object-fit:cover;object-position:50% 62%}@keyframes fotoEntra{from{opacity:0}}@media (prefers-reduced-motion:reduce){#schermo .nu .s2foto{animation:none}}
+#schermo .nu .s2foto figcaption{position:absolute;right:16px;bottom:14px;padding:3px 10px;border-radius:12px;background:rgba(20,16,12,.72);color:#fff;font-size:13px;line-height:1.4}#schermo .nu.piu .s2foto figcaption,#schermo .nu.letta .s2foto figcaption{bottom:54px}
 #schermo .nu .genere.g2{position:absolute;left:20px;bottom:14px;margin:0;padding:6px 14px;border-radius:16px;box-shadow:none;background:#fff;color:var(--c);font-size:14px;font-weight:650;letter-spacing:0;text-transform:none;line-height:1.4}
 #schermo .nu .s2piu{position:absolute;right:16px;bottom:9px;display:none;min-height:44px;align-items:center}#schermo .nu .s2piu span{padding:6px 14px;border-radius:16px;background:#211c17;color:#fff;font-size:14px;font-weight:600;line-height:1.4}#schermo .nu.piu .s2piu,#schermo .nu.letta .s2piu{display:flex}
 #schermo .nu .timbro{z-index:3;padding:4px 12px 4px 5px;border-radius:20px;background:#fff;color:var(--ink);font-size:16px;gap:7px;font-weight:600}#schermo .nu .timbro .sig{width:26px;height:26px}
@@ -1025,6 +1027,7 @@ html.medio #vista .voce .vazioni svg{width:22px;height:22px;fill:none;stroke:var
 #schermo .nu.f6 h2{font-size:20px;-webkit-line-clamp:2}#schermo .nu.f6 .s2mid{gap:4px}#schermo .nu.f6 .s2t small{display:-webkit-box;-webkit-line-clamp:1;-webkit-box-orient:vertical;overflow:hidden}#schermo .nu.f6 .s2foglio{gap:4px;padding-top:4px}#schermo .nu.f6 .s2fo{padding-top:8px}
 @media (min-width:500px) and (max-height:620px){
 #schermo .nu .testo.t2{flex-direction:row}#schermo .nu .timbro{display:none}
+#schermo .nu .s2foto figcaption{right:auto;left:16px;bottom:54px}#schermo .nu.piu .s2foto figcaption,#schermo .nu.letta .s2foto figcaption{bottom:98px}
 #schermo .nu .s2top{flex:0 0 30%;height:100%;max-height:none;min-height:0}#schermo .nu .genere.g2{left:16px;bottom:16px}#schermo .nu .s2piu{right:auto;left:16px;bottom:48px}
 #schermo .nu .s2fo{flex:1 1 0;min-width:0;height:100%;padding:14px 24px 10px}#schermo .nu h2{font-size:32px}#schermo .nu.letta .s2top{height:100%}#schermo .nu .s2descr{font-size:17px}#schermo .nu .s2mid{gap:12px}#schermo .nu .s2cta{flex-basis:170px}#schermo .nu .s2due{gap:12px 28px}
 #schermo .nu .s2giorni{flex-wrap:nowrap}#schermo .nu.f5 .saleT{display:none}#schermo .nu.f5 .vediSale{margin-top:4px;padding:9px}#schermo .nu.f5 .s2giorni+.sale{margin-top:4px}
@@ -1270,7 +1273,7 @@ var g=a.film[i],ng=Object.keys(g.giorni||{}).length+(g.orari||[]).length,nf=Obje
 function normalizza(k,raw,citta){
 var l=[];
 if(k==="m")raw.forEach(function(m){var gr=/gratu|libero/i.test(m.ingresso||"");l.push({id:m.id,sez:k,inizio:m.inizio,fine:m.fine||m.inizio,ora:m.orari||"",titolo:m.titolo,luogo:m.sede,citta:m.citta||citta,indirizzo:m.indirizzo||"",
-genere:m.categoria||"Mostra",descr:m.descrizione||"",link:m.biglietti||m.sito||m.fonte||"",haBigl:!!m.biglietti,sitoLuogo:m.sito||"",orariM:m.orari||"",nota:m.ingresso||"",gratis:gr,
+genere:m.categoria||"Mostra",foto:m.foto||null,descr:m.descrizione||"",link:m.biglietti||m.sito||m.fonte||"",haBigl:!!m.biglietti,sitoLuogo:m.sito||"",orariM:m.orari||"",nota:m.ingresso||"",gratis:gr,
 f:{genere:m.categoria||"Mostra",dove:m.citta||citta,tipoLuogo:tipoLuogo(m.sede,k),luogo:m.sede,ingresso:gr?"Ingresso gratuito":(m.ingresso?"A pagamento":"")}})});
 else if(k==="c")unisciSale(raw).forEach(function(s){(s.film||[]).forEach(function(f,j){var g=Object.keys(f.giorni||{}).sort();
 if(!g.length&&f.orari&&f.orari.length)g=[oggi];if(!g.length)return;
@@ -1664,6 +1667,9 @@ if(g==="Jazz")return "jazz";if(g==="Rock"||p==="Concerto rock")return "rock";if(
 if(g==="Teatro"&&p!=="Concerto")return fra(["teatro2","teatro3","teatro"]);return fra(["concerto2","concerto"])}
 var arrivoDis=null;
 function riempiDisegno(el){var b=el.querySelector(".s2dis");if(b&&!b.firstChild&&window.ACH_DISEGNI)b.innerHTML=ACH_DISEGNI(b.dataset.k,DIS[b.dataset.k])}
+function mettiFoto(el){var x=el._v,f=x&&x.foto,t=el.querySelector(".s2top");if(!f||!f.file||!t||t.querySelector(".s2foto")||el._foto===f.file)return;el._foto=f.file;
+var i=new Image();i.alt=f.testo||"";i.onerror=function(){el._foto=""};i.onload=function(){if(el._v!==x||!t.isConnected)return;var q=document.createElement("figure");q.className="s2foto";q.appendChild(i);
+if(f.credito){var c=document.createElement("figcaption");c.textContent="Foto: "+f.credito;q.appendChild(c)}t.querySelector(".s2dis").after(q)};i.src="/"+f.file}
 function chiediDisegni(){if(window.ACH_DISEGNI)return;if(!arrivoDis)arrivoDis=carica("/scorri/disegni.js?v="+Math.floor(Date.now()/36e5)).then(function(){arrivoDis=null;document.querySelectorAll("#flusso .nu").forEach(riempiDisegno)})}
 var INDICE=null;
 function indiceAltri(){var d=D[stato.citta];if(INDICE&&INDICE.d===d)return INDICE;var I={d:d,l:{},c:{}},tutti=[];
@@ -1722,10 +1728,10 @@ tastiGiorni(gf,d0)+
 (x.scheda?'<a class="tasto" href="'+esc(x.scheda)+'" target="_blank" rel="noopener" aria-label="Scheda">'+inCarta(LN.info,"Scheda")+'</a>':"")+"</div>"+
 (x.link&&!gruppo?'<a class="s2cta" href="'+esc(x.link)+'" target="_blank" rel="noopener">'+(x.haBigl===false?LN.info:LN.biglietti)+"<span>"+(x.haBigl===false?"Informazioni":x.bigliettiTipo==="Biglietteria"?"Biglietteria":"Biglietti")+"</span></a>":"")+
 "</div></div></div>"+'<div class="barra"><i></i></div>';
-riempiDisegno(el);return el;
+riempiDisegno(el);el._foto="";if(el.classList.contains("viva"))mettiFoto(el);return el;
 }
 function tastiGiorni(l,g){return l.length>1?'<div class="s2giorni" role="group" aria-label="Giorno">'+l.slice(0,8).map(function(d){return '<button data-g="'+d+'" aria-pressed="'+(d===g)+'">'+esc(etGiorno(d))+"</button>"}).join("")+"</div>":""}
-var osserva=new IntersectionObserver(function(v){v.forEach(function(e){e.target.classList.toggle("viva",e.isIntersecting&&e.intersectionRatio>.6)})},{threshold:[.6]});
+var osserva=new IntersectionObserver(function(v){v.forEach(function(e){var v=e.isIntersecting&&e.intersectionRatio>.6;e.target.classList.toggle("viva",v);if(v)mettiFoto(e.target)})},{threshold:[.6]});
 function vistaScorri(lista,da){
 var V=document.getElementById("schermo");V.hidden=false;document.body.classList.add("aperto");
 V.innerHTML='<div id="flusso"></div><button class="chiudi" id="chiudi" aria-label="Torna all\'elenco">✕</button><div class="sottot" id="sottot"></div>';
