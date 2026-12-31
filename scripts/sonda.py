@@ -75,4 +75,13 @@ if __name__ == "__main__":
         print("\n=== " + prova["nome"], flush=True)
         if prova.get("esplora"):   # 26/12/2026: tanti teatri insieme, vedi esplora_teatri.py
             import esplora_teatri; esplora_teatri.tutti(prova["esplora"]); continue
+        if prova.get("nazionali"):   # 31/12/2026: legge le agende nazionali e stampa il risultato intero, compresso
+            import agende_nazionali as AN, datetime as dt
+            fonti = [f for f in json.load(open(AN.STD, encoding="utf-8"))["nazionali"] if f["id"] in prova["nazionali"]]
+            ev, err = AN.leggi_fonti(fonti, LS.METODI, dt.date.today().isoformat())
+            for n, e in ev.items(): print(n, len(e), "eventi in", len(AN.comuni_scritti(e)), "comuni")
+            print("errori:", err); import agende_serate as AS
+            print("RISULTATO " + base64.b64encode(zlib.compress(json.dumps({"fonti": ev, "locali": AS.luoghi_noti()}, ensure_ascii=False).encode(), 9)).decode()); continue
+        if prova.get("assaggia"):   # 31/12/2026: tante fonti insieme, col giudizio, vedi assaggia.py
+            import assaggia; assaggia.tutti(prova["assaggia"]); continue
         esegui(prova)

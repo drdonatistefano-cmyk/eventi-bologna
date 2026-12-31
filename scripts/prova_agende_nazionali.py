@@ -21,7 +21,8 @@ assert AN.comuni_scritti(out["A"]) == {"Crema": 1, "Follonica": 1}
 
 # 2. il lettore «nazionale»: dal file del giro; se il file è vecchio o manca, legge la fonte da solo (mai muta)
 voce = [v for v in FS.voci("cr", json.load(open(FS.STD, encoding="utf-8"))) if v["metodo"] == "nazionale"]
-assert [v["nome"] for v in voce] == ["Oooh.events – biglietteria"], "in ogni provincia entra solo la fonte nazionale accesa"
+accese = [f["nome"] for f in json.load(open(FS.STD, encoding="utf-8"))["nazionali"] if f.get("accesa")]
+assert [v["nome"] for v in voce] == accese and accese[0] == "Oooh.events – biglietteria", "in ogni provincia entrano le fonti nazionali accese, solo quelle"
 voce = voce[0]
 assert voce["leggi_come"] == "jsonld" and voce["luogo_da_evento"] and voce["comune_obbligatorio"] and voce["misto"] and voce["standard"]
 vero = LS.METODI["jsonld"]; chiamate = []

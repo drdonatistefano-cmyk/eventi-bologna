@@ -10,7 +10,7 @@ suoi eventi dal file (lettore «nazionale» di scripts/locali_sito.py: tiene sol
 L'elenco delle fonti è in dati/fonti_standard.json, voce «nazionali»: «accesa»: true = entra in ogni provincia
 (scripts/fonti_standard.py); senza = solo contata qui nel registro, per decidere se accenderla.
 Uso: python3 scripts/agende_nazionali.py        Prova: scripts/prova_agende_nazionali.py"""
-import collections, datetime, json, os, sys
+import collections, concurrent.futures, datetime, json, os, sys
 
 R = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.join(R, "scripts"))
@@ -20,10 +20,13 @@ STD, OUT = os.path.join(R, "dati", "fonti_standard.json"), os.path.join(R, "dati
 def leggi_fonti(fonti, metodi, oggi):
     """{nome: [eventi grezzi futuri con la sede]} e l'elenco degli errori (una fonte che cade non ferma le altre)."""
     out, errori = {}, []
-    for f in fonti:
-        try: ev = metodi[f.get("leggi_come") or f["metodo"]](dict(f))
-        except Exception as ex:
-            errori.append(f"{f['nome']}: {type(ex).__name__}: {str(ex)[:100]}"); continue
+    # 31/12/2026: siti diversi insieme (ognuno resta letto con le sue pause): il passo dura quanto la fonte più lunga
+    def una(f):
+        try: return metodi[f.get("leggi_come") or f["metodo"]](dict(f)), ""
+        except Exception as ex: return None, f"{f['nome']}: {type(ex).__name__}: {str(ex)[:100]}"
+    with concurrent.futures.ThreadPoolExecutor(8) as ex: letti = list(ex.map(una, fonti))
+    for f, (ev, err) in zip(fonti, letti):
+        if err: errori.append(err); continue
         out[f["nome"]] = [e for e in ev if e.get("sede") and (e.get("fino") or e.get("data") or "") >= oggi]
     return out, errori
 

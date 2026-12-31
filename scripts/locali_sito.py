@@ -1151,11 +1151,22 @@ def m_nazionale(c, file=None):
         ev = (d.get("fonti") or {}).get(c["nome"]) if fresco else None
     except (OSError, ValueError):
         ev = None   # muto: senza il file del giro si legge la fonte qui sotto
+    # 31/12/2026: le agende che aprono centinaia di schede (FAItango) si leggono SOLO nel passo comune: 107 province che le
+    # rileggono da sole sarebbero decine di migliaia di richieste allo stesso sito. Quel giorno restano le serate già in guida.
+    if ev is None and c.get("solo_nel_giro"): return []
     if ev is None: ev = METODI[c.get("leggi_come") or "jsonld"](c)
     return [dict(e) for e in ev]
 
 
-METODI = {"comune": m_comune, "plone": m_plone, "opencity": m_opencity, "tribe": m_tribe, "ics": m_ics, "jsonld": m_jsonld, "elenco": m_elenco, "ics_pagine": m_ics_pagine, "sardegna_turismo": m_sardegna_turismo, "citynews": m_citynews, "atcl": m_atcl, "ertfvg": m_ertfvg, "righe": m_righe, "nazionale": m_nazionale, "circuito": m_circuito, "modello": m_modello}
+def _serate(nome):
+    """31/12/2026: lettori delle agende nazionali di serate e balli (scripts/agende_serate.py), caricati solo se servono."""
+    def leggi_agenda(c):
+        import agende_serate as AS
+        return AS.METODI[nome](c)
+    return leggi_agenda
+
+
+METODI = {**{n: _serate(n) for n in ("rivieradisco", "faitango", "ticketnation", "mailticket", "ciaotickets", "iticket")}, "comune": m_comune, "plone": m_plone, "opencity": m_opencity, "tribe": m_tribe, "ics": m_ics, "jsonld": m_jsonld, "elenco": m_elenco, "ics_pagine": m_ics_pagine, "sardegna_turismo": m_sardegna_turismo, "citynews": m_citynews, "atcl": m_atcl, "ertfvg": m_ertfvg, "righe": m_righe, "nazionale": m_nazionale, "circuito": m_circuito, "modello": m_modello}
 
 
 def leggi(c):
@@ -1241,7 +1252,7 @@ def leggi(c):
                 mm = ["gennaio", "febbraio", "marzo", "aprile", "maggio", "giugno", "luglio", "agosto", "settembre", "ottobre", "novembre", "dicembre"][g.month - 1]
                 ora = e.get("ora") or ""
                 _l, _c = luogo or c.get("nome"), com or c.get("comune") or ""   # un locale solo: il suo nome e comune
-                frase = f"«{tit}», serata al {_l}{' (' + _c + ')' if _c else ''}, {gg} {g.day} {mm}" + (f" dalle {ora}" if re.match(r"\d{1,2}[:.]\d{2}$", ora) else "") + f". {c.get('dai_fatti')}"
+                frase = f"«{tit}», serata {al_luogo(_l)}{' (' + _c + ')' if _c else ''}, {gg} {g.day} {mm}" + (f" dalle {ora}" if re.match(r"\d{1,2}[:.]\d{2}$", ora) else "") + f". {c.get('dai_fatti')}"
             except Exception:
                 pass
         out.append({"certa": e.get("certa", True), "giorni": e.get("giorni") or [], "luogo": luogo, "comune": com, "titolo": tit, "data": e["data"], "fino": max(e.get("fino") or e["data"], e["data"]), "ora": e.get("ora") or "",
@@ -1265,6 +1276,14 @@ def leggi(c):
     link_del_modello(unite)
     unite.sort(key=lambda e: (e["data"], e["ora"]))
     return unite, "ok"
+
+
+def al_luogo(l):
+    """31/12/2026: «al Circolo Alma», «alla Sala Polivalente», «all'Associazione…», «allo Storya Club» (prima sempre «al»)."""
+    p = (l or "").split(" ")[0].lower()
+    if p[:1] in tuple("aeiouàèéìòù"): return "all'" + l
+    if p in ("sala", "villa", "casa", "palestra", "discoteca", "fondazione", "cascina", "scuola", "taverna", "pista", "trattoria", "locanda", "casetta", "piscina", "birreria", "cantina", "bocciofila", "polisportiva", "palazzina"): return "alla " + l
+    return ("allo " if re.match(r"z|s[bcdfgklmnpqrtvz]|ps|gn", p) else "al ") + l
 
 
 def data_del_sito(eventi, minimo=3):

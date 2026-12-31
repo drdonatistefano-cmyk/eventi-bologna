@@ -81,52 +81,80 @@
    "nota": "sonda del 24/12/2026: eventi schema.org col teatro e il comune (Crema, Follonica, Latina, La Spezia, Ragusa, Rovereto, Pisa, Torino, Roma, Milano…)"
   },
   {
-   "id": "postoriservato",
-   "nome": "Postoriservato – biglietteria",
-   "metodo": "jsonld",
-   "url": "https://www.postoriservato.it/elenco-date.html?idProductCategory=10",
-   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|cenone|\\bcena\\b|pranzo|abbonament|\\bcarnet\\b|gift card|buono regalo|parcheggio|navetta",
-   "nota": "sonda del 24/12/2026: eventi schema.org, ma solo 4 comuni (Busseto, Milano, Paestum, Pontecagnano): contata, non accesa"
+   "id": "rivieradisco",
+   "nome": "Riviera Disco – serate nei club",
+   "metodo": "rivieradisco",
+   "url": "https://www.rivieradisco.it/",
+   "peso": 3000000,
+   "max": 250,
+   "accesa": true,
+   "solo_nel_giro": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|\\bcena\\b(?! con delitto)|abbonament|\\bcarnet\\b|gift card|buono regalo|parcheggio|navetta|stage|open bar minorenni",
+   "nota": "31/12/2026 (Stefano: «usa l'orchestra potenziato»), scripts/agende_serate.py: 356 serate in 186 locali di tutta Italia"
   },
   {
-   "id": "midaticket",
-   "nome": "Midaticket – biglietteria",
-   "metodo": "elenco",
-   "url": "https://www.midaticket.it/eventi/",
-   "max": 40,
-   "nota": "esplorazione del 22/12: elenco; da contare"
+   "id": "faitango",
+   "nome": "FAItango – milonghe",
+   "metodo": "faitango",
+   "url": "https://www.faitango.it/agenda-eventi",
+   "pagine": 6,
+   "max": 700,
+   "accesa": true,
+   "solo_nel_giro": true,
+   "escludi": "(?i)abbonament|vacanza|crociera|viaggio|online|\\bpratica\\b(?!.*milong)",
+   "nota": "31/12/2026 (Stefano: «usa l'orchestra potenziato»), scripts/agende_serate.py: agenda dei prossimi 30 giorni, una scheda per ogni data col locale",
+   "dai_fatti": "Si balla il tango."
   },
   {
-   "id": "ticketitalia",
-   "nome": "TicketItalia – biglietteria",
-   "metodo": "elenco",
-   "url": "https://ticketitalia.com/",
-   "max": 40,
-   "nota": "esplorazione del 22/12: elenco; da contare"
+   "id": "ticketnation",
+   "nome": "TicketNation – biglietteria",
+   "metodo": "ticketnation",
+   "url": "https://www.ticketnation.it",
+   "accesa": true,
+   "solo_nel_giro": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|\\bcena\\b(?! con delitto)|abbonament|\\bcarnet\\b|gift card|buono regalo|parcheggio|navetta|stage|open bar minorenni",
+   "nota": "31/12/2026 (Stefano: «usa l'orchestra potenziato»), scripts/agende_serate.py: comune nell'indirizzo, locale e data nell'elenco"
   },
   {
-   "id": "2tickets",
-   "nome": "2tickets – biglietteria",
-   "metodo": "elenco",
-   "url": "https://www.2tickets.it/biglietto",
-   "max": 40,
-   "nota": "esplorazione del 22/12: elenco; da contare"
+   "id": "mailticket",
+   "nome": "Mailticket – biglietteria",
+   "metodo": "mailticket",
+   "url": [
+    "https://www.mailticket.it/",
+    "https://www.mailticket.it/SearchEvents?sh=concerti",
+    "https://www.mailticket.it/SearchEvents?sh=all",
+    "https://www.mailticket.it/SearchEvents?sh=teatro-comedy",
+    "https://www.mailticket.it/SearchEvents?sh=concerti-hardrock-metal",
+    "https://www.mailticket.it/SearchEvents?sh=concerti-classica-jazz-blues-rnb"
+   ],
+   "max": 300,
+   "accesa": true,
+   "solo_nel_giro": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|\\bcena\\b(?! con delitto)|abbonament|\\bcarnet\\b|gift card|buono regalo|parcheggio|navetta|stage|open bar minorenni",
+   "nota": "31/12/2026 (Stefano: «usa l'orchestra potenziato»), scripts/agende_serate.py: comune e ora nell'elenco, locale nella scheda"
   },
   {
-   "id": "diyticket",
-   "nome": "Diyticket – biglietteria",
-   "metodo": "elenco",
-   "url": "https://www.diyticket.it/",
-   "max": 40,
-   "nota": "esplorazione del 22/12: elenco; da contare"
+   "id": "ciaotickets",
+   "nome": "Ciaotickets – biglietteria",
+   "metodo": "ciaotickets",
+   "url": "https://www.ciaotickets.com",
+   "pagine": 20,
+   "max": 700,
+   "accesa": true,
+   "solo_nel_giro": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|\\bcena\\b(?! con delitto)|abbonament|\\bcarnet\\b|gift card|buono regalo|parcheggio|navetta|stage",
+   "nota": "31/12/2026, scripts/agende_serate.py: elenco per categoria con locale e comune, tutte le date dalla scheda"
   },
   {
-   "id": "go2",
-   "nome": "Go2 – biglietteria della Campania",
-   "metodo": "elenco",
-   "url": "https://www.go2.it/",
-   "max": 40,
-   "nota": "esplorazione del 22/12: elenco; da contare"
+   "id": "iticket",
+   "nome": "i-Ticket – biglietteria",
+   "metodo": "iticket",
+   "url": "https://www.i-ticket.it",
+   "max": 250,
+   "accesa": true,
+   "solo_nel_giro": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|\\bcena\\b(?! con delitto)|abbonament|\\bcarnet\\b|gift card|buono regalo|parcheggio|navetta|stage",
+   "nota": "31/12/2026, scripts/agende_serate.py: Lazio, Abruzzo, Campania"
   }
  ]
 }

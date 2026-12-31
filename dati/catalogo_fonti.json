@@ -299,6 +299,77 @@
    "province": "ca ss or su nu ba bt br fg le ta pg tr bo mo re pr pc fe ra fc rn ve pd vr vi tv ro bl vt fr lt ri go ts pn ud cz vv an pu mc fm ap",
    "programma": "circuiti.py (metodi «circuito», «atcl», «ertfvg» di locali_sito.py)",
    "accensione": "una voce in dati/locali_sito.json per ogni provincia della regione; stato di ogni regione nella voce «circuiti» di questo file"
+  },
+  {
+   "id": "rivieradisco",
+   "nome": "Riviera Disco: serate di circa 190 club di tutta Italia, con comune",
+   "sezioni": [
+    "club",
+    "spettacoli"
+   ],
+   "ambito": "nazionale",
+   "province": "tutte",
+   "accensione": "automatico: agenda nazionale (dati/fonti_standard.json, lettore in scripts/agende_serate.py)",
+   "programma": "agende_serate.py rivieradisco()"
+  },
+  {
+   "id": "faitango",
+   "nome": "FAItango: milonghe e feste di tango, locale e via per ogni data",
+   "sezioni": [
+    "club"
+   ],
+   "ambito": "nazionale",
+   "province": "tutte",
+   "accensione": "automatico: agenda nazionale",
+   "programma": "agende_serate.py faitango()"
+  },
+  {
+   "id": "ticketnation",
+   "nome": "TicketNation: biglietteria di club, concerti e teatri",
+   "sezioni": [
+    "club",
+    "spettacoli"
+   ],
+   "ambito": "nazionale",
+   "province": "tutte",
+   "accensione": "automatico: agenda nazionale",
+   "programma": "agende_serate.py ticketnation()"
+  },
+  {
+   "id": "mailticket",
+   "nome": "Mailticket: concerti nei locali, serate, comicità",
+   "sezioni": [
+    "club",
+    "spettacoli"
+   ],
+   "ambito": "nazionale",
+   "province": "tutte",
+   "accensione": "automatico: agenda nazionale",
+   "programma": "agende_serate.py mailticket()"
+  },
+  {
+   "id": "ciaotickets",
+   "nome": "Ciaotickets: concerti, teatro e discoteche, forte in Abruzzo, Molise, Puglia e Sicilia",
+   "sezioni": [
+    "spettacoli",
+    "club"
+   ],
+   "ambito": "nazionale",
+   "province": "tutte",
+   "accensione": "automatico: agenda nazionale (dati/fonti_standard.json, lettore in scripts/agende_serate.py)",
+   "programma": "agende_serate.py ciaotickets()"
+  },
+  {
+   "id": "iticket",
+   "nome": "i-Ticket: concerti, teatro e discoteche di Lazio, Abruzzo e Campania",
+   "sezioni": [
+    "spettacoli",
+    "club"
+   ],
+   "ambito": "nazionale",
+   "province": "tutte",
+   "accensione": "automatico: agenda nazionale (dati/fonti_standard.json, lettore in scripts/agende_serate.py)",
+   "programma": "agende_serate.py iticket()"
   }
  ],
  "circuiti": {
@@ -485,5 +556,42 @@
     "guardato": "26/12/2026"
    }
   ]
- }
+ },
+ "scartate": [
+  {
+   "fonte": "salsavida.com",
+   "quando": "2026-12-31",
+   "perche": "serate latine leggibili (circa 20 per regione) ma le date sono «ogni martedì» ripetute in automatico, non confermate una per una"
+  },
+  {
+   "fonte": "rockol.it, lifestyleblog.it, bandsintown.com, ra.co, shotgun.live, boxol.it, bookingshow.it, liveticket.it",
+   "quando": "2026-12-31",
+   "perche": "nessuna risposta leggibile dalle macchine di GitHub (31/12/2026)"
+  },
+  {
+   "fonte": "rockit.it/concerti",
+   "quando": "2026-12-31",
+   "perche": "la pagina letta da GitHub non ha date di concerti, solo i bandi per suonare"
+  },
+  {
+   "fonte": "zero.eu Torino, Firenze, Venezia, Napoli",
+   "quando": "2026-12-31",
+   "perche": "pagine senza eventi (la voce nazionale resta per Bologna, Milano e Roma)"
+  },
+  {
+   "fonte": "goabase.net",
+   "quando": "2026-12-31",
+   "perche": "pochi eventi e senza un comune preciso («Salento»)"
+  },
+  {
+   "fonte": "tourism.opendatahub.com (Open Data Hub Alto Adige)",
+   "quando": "2026-12-31",
+   "perche": "2.211 eventi con licenza libera, ma senza il nome del luogo e senza categoria (temi vuoti): schede vuote, e gite e mercatini mescolati ai concerti"
+  },
+  {
+   "fonte": "midaticket.it, ticketitalia.com, 2tickets.it, diyticket.it, go2.it, postoriservato.it",
+   "quando": "2026-12-31",
+   "perche": "contate a ogni giro dal 24/12: 0 eventi con luogo e data (Postoriservato 7 in 3 comuni); tolte, facevano solo perdere tempo al giro"
+  }
+ ]
 }

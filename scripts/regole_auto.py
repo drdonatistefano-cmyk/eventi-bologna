@@ -762,6 +762,20 @@ def _conta_musica(schede, conti):
     return conti
 
 
+_PAROLE_CLUB = {"club", "disco", "discoteca", "dinner", "live", "the", "di", "del", "della", "la", "il", "le", "lo", "hotel", "bar"}
+
+
+def stesso_club(x, y):
+    """31/12/2026: «Rock Planet» e «Rock Planet Club», «AMNESIA Milano» e «Amnesia» nello stesso comune sono lo stesso locale:
+    le parole che contano dell'uno stanno tutte nell'altro."""
+    if (x.get("citta") or "") != (y.get("citta") or ""): return False
+    via = _PAROLE_CLUB | set(re.findall(r"\w+", (x.get("citta") or "").lower())) | {"rome", "milan"}
+    a, b = ({w for w in re.findall(r"\w+", (e.get("luogo") or "").lower())} for e in (x, y))
+    if a == b: return True
+    a, b = a - via, b - via
+    return bool(a and b) and (a <= b or b <= a)
+
+
 def genere_evento(c, e, TIPO_G, genere_mb):
     """16/12/2026 (Stefano 12:48: «vedi bene la classificazione»): genere e tipo di uno spettacolo letto dal calendario di un
     luogo (dati/locali_sito.json, scripts/locali_sito.py). Restituisce (genere, tipo), oppure una stringa col motivo se non è
