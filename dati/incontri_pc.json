@@ -7,17 +7,19 @@
   "agende col tipo scritto": 0,
   "agende": 1,
   "citynews": {
-   "letti": 11,
-   "presi": 4,
-   "esito": "14 schede, 11 con dati"
+   "letti": 9,
+   "presi": 3,
+   "esito": "11 schede, 9 con dati"
   }
  },
- "errori": [],
+ "errori": [
+  "https://www.ilpiacenza.it/eventi/tipo/incontri/pag/2/: HTTP Error 503: Backend fetch failed"
+ ],
  "per_genere": {
-  "Incontri e conferenze": 5
+  "Incontri e conferenze": 4
  },
  "mostre_dagli_incontri": [],
- "totale": 5,
- "gratuiti": 4,
- "giorno": "2026-12-28"
+ "totale": 4,
+ "gratuiti": 1,
+ "giorno": "2026-12-31"
 }
