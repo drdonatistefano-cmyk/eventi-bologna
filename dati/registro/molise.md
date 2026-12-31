@@ -4,7 +4,7 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 ## Campobasso
 
-2 fonti danno spettacoli su 14.
+4 fonti danno spettacoli su 20.
 
 ### Teatri e luoghi
 
@@ -16,7 +16,13 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 | comune | fonte | stato | spettacoli | letta il | nota |
 |---|---|---|---|---|---|
+| — | [Ciaotickets – biglietteria](https://www.ciaotickets.com) | 🟢 dà spettacoli | 8 | 2026-12-31 |  |
+| — | [Riviera Disco – serate nei club](https://www.rivieradisco.it/) | 🟢 dà spettacoli | 1 | 2026-12-31 |  |
+| — | [FAItango – milonghe](https://www.faitango.it/agenda-eventi) | 🟡 letta, 0 spettacoli |  | 2026-12-31 |  |
+| — | [Mailticket – biglietteria](https://www.mailticket.it/) | 🟡 letta, 0 spettacoli |  | 2026-12-31 |  |
 | — | [Oooh.events – biglietteria](https://oooh.events/) | 🟡 letta, 0 spettacoli |  | 2026-12-31 |  |
+| — | [TicketNation – biglietteria](https://www.ticketnation.it) | 🟡 letta, 0 spettacoli |  | 2026-12-31 |  |
+| — | [i-Ticket – biglietteria](https://www.i-ticket.it) | 🟡 letta, 0 spettacoli |  | 2026-12-31 |  |
 | — | [Il Tacco di Bacco – cabaret](https://iltaccodibacco.it/campobasso/cabaret/) | ⚪ in pausa |  | 2026-12-14 |  |
 | — | [Il Tacco di Bacco – classica-lirica-sinfonica](https://iltaccodibacco.it/campobasso/classica-lirica-sinfonica/) | ⚪ in pausa |  | 2026-12-14 |  |
 | — | [Il Tacco di Bacco – concerti](https://iltaccodibacco.it/campobasso/concerti/) | ⚪ in pausa |  | 2026-12-14 |  |
@@ -44,16 +50,22 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 ## Isernia
 
-5 fonti danno spettacoli su 13.
+6 fonti danno spettacoli su 19.
 
 ### Agende, giornali e biglietterie
 
 | comune | fonte | stato | spettacoli | letta il | nota |
 |---|---|---|---|---|---|
+| — | [Ciaotickets – biglietteria](https://www.ciaotickets.com) | 🟢 dà spettacoli | 8 | 2026-12-31 |  |
 | — | [Il Tacco di Bacco – cabaret](https://iltaccodibacco.it/isernia/cabaret/) | 🟢 dà spettacoli | 1 | 2026-12-31 |  |
 | — | [Il Tacco di Bacco – concerti](https://iltaccodibacco.it/isernia/concerti/) | 🟢 dà spettacoli | 5 | 2026-12-31 |  |
 | — | [Il Tacco di Bacco – spettacoli](https://iltaccodibacco.it/isernia/spettacoli/) | 🟢 dà spettacoli | 2 | 2026-12-31 |  |
+| — | [FAItango – milonghe](https://www.faitango.it/agenda-eventi) | 🟡 letta, 0 spettacoli |  | 2026-12-31 |  |
+| — | [Mailticket – biglietteria](https://www.mailticket.it/) | 🟡 letta, 0 spettacoli |  | 2026-12-31 |  |
 | — | [Oooh.events – biglietteria](https://oooh.events/) | 🟡 letta, 0 spettacoli |  | 2026-12-31 |  |
+| — | [Riviera Disco – serate nei club](https://www.rivieradisco.it/) | 🟡 letta, 0 spettacoli |  | 2026-12-31 |  |
+| — | [TicketNation – biglietteria](https://www.ticketnation.it) | 🟡 letta, 0 spettacoli |  | 2026-12-31 |  |
+| — | [i-Ticket – biglietteria](https://www.i-ticket.it) | 🟡 letta, 0 spettacoli |  | 2026-12-31 |  |
 | — | [Il Tacco di Bacco – classica-lirica-sinfonica](https://iltaccodibacco.it/isernia/classica-lirica-sinfonica/) | ⚪ in pausa |  | 2026-12-15 |  |
 | — | [Il Tacco di Bacco – danza](https://iltaccodibacco.it/isernia/danza/) | ⚪ in pausa |  | 2026-12-15 |  |
 | — | [Il Tacco di Bacco – jazz](https://iltaccodibacco.it/isernia/jazz/) | ⚪ in pausa |  | 2026-12-15 |  |

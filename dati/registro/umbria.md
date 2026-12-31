@@ -4,7 +4,7 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 ## Perugia
 
-16 fonti danno spettacoli su 22.
+20 fonti danno spettacoli su 28.
 
 ### Teatri e luoghi
 
@@ -27,16 +27,22 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 | comune | fonte | stato | spettacoli | letta il | nota |
 |---|---|---|---|---|---|
+| — | [Ciaotickets – biglietteria](https://www.ciaotickets.com) | 🟢 dà spettacoli | 1 | 2026-12-31 |  |
+| — | [FAItango – milonghe](https://www.faitango.it/agenda-eventi) | 🟢 dà spettacoli | 1 | 2026-12-31 |  |
 | — | [Il Tacco di Bacco – cabaret](https://iltaccodibacco.it/perugia/cabaret/) | 🟢 dà spettacoli | 3 | 2026-12-31 |  |
 | — | [Il Tacco di Bacco – concerti](https://iltaccodibacco.it/perugia/concerti/) | 🟢 dà spettacoli | 15 | 2026-12-31 |  |
 | — | [Il Tacco di Bacco – danza](https://iltaccodibacco.it/perugia/danza/) | 🟢 dà spettacoli | 1 | 2026-12-31 |  |
 | — | [Il Tacco di Bacco – musical](https://iltaccodibacco.it/perugia/musical/) | 🟢 dà spettacoli | 3 | 2026-12-31 |  |
 | — | [Il Tacco di Bacco – spettacoli](https://iltaccodibacco.it/perugia/spettacoli/) | 🟢 dà spettacoli | 15 | 2026-12-31 |  |
+| — | [Riviera Disco – serate nei club](https://www.rivieradisco.it/) | 🟢 dà spettacoli | 4 | 2026-12-31 |  |
 | — | [Ticket Italia – biglietti](https://shop.ticketitalia.com/) | 🟢 dà spettacoli | 46 | 2026-12-31 |  |
+| — | [TicketNation – biglietteria](https://www.ticketnation.it) | 🟢 dà spettacoli | 1 | 2026-12-31 |  |
 | — | [Xceed – serate e club](https://xceed.me/it/perugia/events) | 🟢 dà spettacoli | 2 | 2026-12-31 |  |
 | Marsciano | [Comune di Marsciano – agenda](https://www.comune.marsciano.pg.it/it/events) | 🟢 dà spettacoli | 1 | 2026-12-31 |  |
 | Spoleto | [Comune di Spoleto – agenda](https://www.comune.spoleto.pg.it/it/eventi) | 🟢 dà spettacoli | 3 | 2026-12-31 |  |
+| — | [Mailticket – biglietteria](https://www.mailticket.it/) | 🟡 letta, 0 spettacoli |  | 2026-12-31 |  |
 | — | [Oooh.events – biglietteria](https://oooh.events/) | 🟡 letta, 0 spettacoli |  | 2026-12-31 |  |
+| — | [i-Ticket – biglietteria](https://www.i-ticket.it) | 🟡 letta, 0 spettacoli |  | 2026-12-31 |  |
 | — | [Giornale – perugiatoday.it](https://www.perugiatoday.it/eventi/) | ⚪ in pausa |  | 2026-12-25 |  |
 | — | [Il Tacco di Bacco – classica-lirica-sinfonica](https://iltaccodibacco.it/perugia/classica-lirica-sinfonica/) | ⚪ in pausa |  | 2026-12-12 |  |
 | — | [Il Tacco di Bacco – jazz](https://iltaccodibacco.it/perugia/jazz/) | ⚪ in pausa |  | 2026-12-12 |  |
@@ -78,7 +84,7 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 ## Terni
 
-4 fonti danno spettacoli su 16.
+6 fonti danno spettacoli su 22.
 
 ### Teatri e luoghi
 
@@ -96,11 +102,17 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 | comune | fonte | stato | spettacoli | letta il | nota |
 |---|---|---|---|---|---|
+| — | [Ciaotickets – biglietteria](https://www.ciaotickets.com) | 🟢 dà spettacoli | 1 | 2026-12-31 |  |
 | — | [Il Tacco di Bacco – spettacoli](https://iltaccodibacco.it/terni/spettacoli/) | 🟢 dà spettacoli | 3 | 2026-12-31 |  |
 | — | [Mentelocale – agenda della provincia](https://www.mentelocale.it/terni/) | 🟢 dà spettacoli | 31 | 2026-12-31 |  |
+| — | [Riviera Disco – serate nei club](https://www.rivieradisco.it/) | 🟢 dà spettacoli | 2 | 2026-12-31 |  |
 | — | [Ticket Italia – biglietti](https://shop.ticketitalia.com/) | 🟢 dà spettacoli | 24 | 2026-12-31 |  |
+| — | [FAItango – milonghe](https://www.faitango.it/agenda-eventi) | 🟡 letta, 0 spettacoli |  | 2026-12-31 |  |
+| — | [Mailticket – biglietteria](https://www.mailticket.it/) | 🟡 letta, 0 spettacoli |  | 2026-12-31 |  |
 | — | [Oooh.events – biglietteria](https://oooh.events/) | 🟡 letta, 0 spettacoli |  | 2026-12-31 |  |
+| — | [TicketNation – biglietteria](https://www.ticketnation.it) | 🟡 letta, 0 spettacoli |  | 2026-12-31 |  |
 | — | [Xceed – serate e club](https://xceed.me/it/terni/events) | 🟡 letta, 0 spettacoli |  | 2026-12-31 |  |
+| — | [i-Ticket – biglietteria](https://www.i-ticket.it) | 🟡 letta, 0 spettacoli |  | 2026-12-31 |  |
 | Orvieto | [Comune di Orvieto – agenda](https://www.comune.orvieto.tr.it/it/eventi) | 🟡 letta, 0 spettacoli |  | 2026-12-31 |  |
 | — | [Giornale – ternitoday.it](https://www.ternitoday.it/eventi/) | ⚪ in pausa |  | 2026-12-17 |  |
 | — | [Il Tacco di Bacco – cabaret](https://iltaccodibacco.it/terni/cabaret/) | ⚪ in pausa |  | 2026-12-15 |  |

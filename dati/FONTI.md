@@ -6,45 +6,47 @@ Stati: 🟢 dà spettacoli · 🟡 letta, 0 spettacoli · ⚪ in pausa · 🔴 e
 
 | Regione | Province | Fonti | Danno spettacoli | Lette in chat | Vuote | In pausa | Errori o da rileggere | Ferme |
 |---|---|---|---|---|---|---|---|---|
-| [Abruzzo](registro/abruzzo.md) | 4 | 75 | 21 | 11 | 4 | 39 | 0 | 0 |
-| [Basilicata](registro/basilicata.md) | 2 | 28 | 12 | 2 | 5 | 9 | 0 | 0 |
-| [Calabria](registro/calabria.md) | 5 | 85 | 27 | 14 | 5 | 39 | 0 | 0 |
-| [Campania](registro/campania.md) | 5 | 142 | 54 | 40 | 13 | 33 | 0 | 2 |
-| [Emilia-Romagna](registro/emilia-romagna.md) | 9 | 254 | 150 | 1 | 35 | 59 | 0 | 9 |
-| [Friuli-Venezia Giulia](registro/friuli-venezia-giulia.md) | 4 | 82 | 42 | 3 | 7 | 27 | 0 | 3 |
-| [Lazio](registro/lazio.md) | 5 | 153 | 86 | 8 | 7 | 44 | 0 | 8 |
-| [Liguria](registro/liguria.md) | 4 | 91 | 39 | 8 | 9 | 32 | 0 | 3 |
-| [Lombardia](registro/lombardia.md) | 12 | 427 | 229 | 8 | 57 | 112 | 0 | 21 |
-| [Marche](registro/marche.md) | 5 | 110 | 57 | 1 | 9 | 40 | 0 | 3 |
-| [Molise](registro/molise.md) | 2 | 27 | 4 | 3 | 2 | 17 | 1 | 0 |
-| [Piemonte](registro/piemonte.md) | 8 | 262 | 104 | 20 | 82 | 51 | 0 | 5 |
-| [Puglia](registro/puglia.md) | 6 | 116 | 73 | 2 | 12 | 25 | 0 | 4 |
-| [Sardegna](registro/sardegna.md) | 5 | 80 | 31 | 0 | 9 | 40 | 0 | 0 |
-| [Sicilia](registro/sicilia.md) | 9 | 198 | 74 | 30 | 20 | 71 | 0 | 3 |
-| [Toscana](registro/toscana.md) | 10 | 242 | 97 | 31 | 30 | 78 | 0 | 6 |
-| [Trentino-Alto Adige](registro/trentino-alto-adige.md) | 2 | 43 | 20 | 0 | 3 | 19 | 0 | 1 |
-| [Umbria](registro/umbria.md) | 2 | 38 | 19 | 1 | 4 | 14 | 0 | 0 |
-| [Valle d'Aosta](registro/valle-d-aosta.md) | 1 | 18 | 6 | 0 | 5 | 7 | 0 | 0 |
-| [Veneto](registro/veneto.md) | 7 | 184 | 94 | 8 | 19 | 58 | 0 | 5 |
-| **Italia** | 107 | 2655 | 1239 | 191 | 337 | 814 | 1 | 73 |
+| [Abruzzo](registro/abruzzo.md) | 4 | 99 | 27 | 11 | 22 | 39 | 0 | 0 |
+| [Basilicata](registro/basilicata.md) | 2 | 40 | 11 | 2 | 18 | 9 | 0 | 0 |
+| [Calabria](registro/calabria.md) | 5 | 115 | 28 | 14 | 34 | 39 | 0 | 0 |
+| [Campania](registro/campania.md) | 5 | 172 | 63 | 40 | 34 | 33 | 0 | 2 |
+| [Emilia-Romagna](registro/emilia-romagna.md) | 9 | 308 | 181 | 1 | 58 | 59 | 0 | 9 |
+| [Friuli-Venezia Giulia](registro/friuli-venezia-giulia.md) | 4 | 106 | 45 | 3 | 28 | 27 | 0 | 3 |
+| [Lazio](registro/lazio.md) | 5 | 183 | 98 | 8 | 25 | 44 | 0 | 8 |
+| [Liguria](registro/liguria.md) | 4 | 115 | 46 | 8 | 26 | 32 | 0 | 3 |
+| [Lombardia](registro/lombardia.md) | 12 | 499 | 251 | 8 | 107 | 112 | 0 | 21 |
+| [Marche](registro/marche.md) | 5 | 140 | 68 | 1 | 28 | 40 | 0 | 3 |
+| [Molise](registro/molise.md) | 2 | 39 | 7 | 3 | 11 | 17 | 1 | 0 |
+| [Piemonte](registro/piemonte.md) | 8 | 310 | 125 | 20 | 109 | 51 | 0 | 5 |
+| [Puglia](registro/puglia.md) | 6 | 152 | 84 | 2 | 37 | 25 | 0 | 4 |
+| [Sardegna](registro/sardegna.md) | 5 | 110 | 32 | 0 | 38 | 40 | 0 | 0 |
+| [Sicilia](registro/sicilia.md) | 9 | 252 | 86 | 30 | 62 | 71 | 0 | 3 |
+| [Toscana](registro/toscana.md) | 10 | 302 | 122 | 31 | 65 | 78 | 0 | 6 |
+| [Trentino-Alto Adige](registro/trentino-alto-adige.md) | 2 | 55 | 24 | 0 | 11 | 19 | 0 | 1 |
+| [Umbria](registro/umbria.md) | 2 | 50 | 25 | 1 | 10 | 14 | 0 | 0 |
+| [Valle d'Aosta](registro/valle-d-aosta.md) | 1 | 24 | 7 | 0 | 10 | 7 | 0 | 0 |
+| [Veneto](registro/veneto.md) | 7 | 226 | 110 | 8 | 45 | 58 | 0 | 5 |
+| **Italia** | 107 | 3297 | 1440 | 191 | 778 | 814 | 1 | 73 |
 
 ## Da guardare
 
 - 🔴 da rileggere · Campobasso: [Teatro Savoia](https://www.informamolise.com/post/natale-al-teatro-savoia-belle-e-la-bestia-e-al-cavallino-bianco-23-e-28-dicembre-2026) 
 
-## Teatri e luoghi muti (208)
+## Teatri e luoghi muti (211)
 
 Il sito si legge ma non dà date: indirizzo da cambiare, stagione non uscita o luogo senza spettacoli. Si riesplorano con `scripts/esplora_teatri.py`.
 
 - Ancona, Maiolati Spontini: [Teatro Gaspare Spontini](https://www.museospontini.it/eventi/mostre-ed-eventi-passati/)
 - Ancona, Montemarciano: [Teatro Vittorio Alfieri](http://www.montemarcianoturismo.it/category/news/eventi/)
 - Ancona, Sassoferrato: [Teatro del Sentino](https://www.sassoferratoturismo.it/events/?ical=1)
+- Ancona, Senigallia: [Teatro Nuovo Melograno – stagione](https://www.nuovomelograno.it/stagione-teatrale-2026-2027.html)
 - Ascoli Piceno, —: [Teatro Telaio – calendario](https://www.teatrotelaio.it/calendario/)
 - Bari, Bari: [Palazzo Starita](https://www.palazzostarita.it/concerti-al-tramonto/)
 - Bari, Bari: [Teatro Margherita](https://www.spaziomurat.it/)
 - Bari, Bari: [TeatroTeam di Bari – calendario](https://www.teatroteam.it)
 - Bari, Castellana Grotte: [Tenuta Barberio](https://www.tenutabarberio.com)
 - Barletta-Andria-Trani, Bisceglie: [Villa Ciardi](https://villaciardi.it/eventi/)
+- Belluno, Belluno: [Teatro Dino Buzzati](https://www.fondazioneteatridolomiti.it)
 - Belluno, Setteville: [Centro culturale Bice Lazzari](https://centroculturalequero.it/evento/concerto-di-natale/)
 - Bergamo, —: [Il Socco e la Maschera – prossime date](https://www.ilsoccoelamaschera.it/prossime-date/)
 - Bergamo, Bergamo: [gres art 671](https://gresart671.org/2026/12/26/pinocchio-di-qua-e-di-la-teatro-allimprovviso/)
@@ -62,6 +64,7 @@ Il sito si legge ma non dà date: indirizzo da cambiare, stagione non uscita o l
 - Bologna, Valsamoggia: [Teatro delle Ariette](https://www.teatrodelleariette.it/index.asp)
 - Bolzano, Fiè allo Sciliar: [Stanglerhof](https://www.stanglerhof.bz.it/de/events)
 - Brescia, Brescia: [Brixia Forum](https://brixiaforum.it/calendario/)
+- Brescia, Brescia: [Teatro Santa Giulia di Brescia – cartellone](https://www.teatrosantagiulia.org/cartellone)
 - Brescia, Montirone: [Teatro Sicomoro](https://teatrosicomoro.it/events/?ical=1)
 - Brescia, Provaglio d'Iseo: [Teatro di Psicodramma](http://www.psicosociodramma.it/teatro/)
 - Brindisi, Brindisi: [0831](https://www.0831space.com/eventi-in-arrivo/)
@@ -77,8 +80,8 @@ Il sito si legge ma non dà date: indirizzo da cambiare, stagione non uscita o l
 - Como, Como: [Teatro Sociale di Como](https://teatrosocialecomo.it/)
 - Cosenza, Cosenza: [Teatro Alfonso Rendano](https://www.teatrorendanocosenza.it/biglietteria-teatro-rendano/)
 - Cremona, Bagnolo Cremasco: [Magika Disco Club](https://www.magikadisco.com/events/?ical=1)
-- Cuneo, Alba: [Percorsi a Teatro di Alba – biglietti](https://ptk-ticket.it/rassegna/percorsi-a-teatro-2026-2027/)
 - Cuneo, Caraglio: [Filatoio di Caraglio](https://www.filatoiocaraglio.it/calendario/)
+- Enna, Enna: [Teatro Neglia – La stagione più vicina alle stelle](https://ennavivi.it/ennatale-2026-e-la-stagione-piu-vicina-alle-stelle)
 - Fermo, Montegranaro: [Villa Bianca](https://ristorantevillabianca.it/)
 - Fermo, Porto Sant'Elpidio: [Mormora Bay](https://www.mormorabay.it/events/?ical=1)
 - Ferrara, Argenta: [Teatro dei Fluttuanti](https://www.teatrodeifluttuanti.com/events/?ical=1)
@@ -89,16 +92,11 @@ Il sito si legge ma non dà date: indirizzo da cambiare, stagione non uscita o l
 - Firenze, Castelfiorentino: [Teatro C'art](https://teatrocart.com/)
 - Firenze, Firenze: [Auditorium FLOG](webcal://www.flog.it/?post_type=tribe_events&#038;ical=1&#038;eventDisplay=list)
 - Firenze, Firenze: [Teatro Niccolini](https://www.teatroniccolini.com/)
-- Firenze, Firenze: [Teatro Verdi](https://www.teatroverdifirenze.it/programma/)
 - Firenze, Firenze: [Teatro dell'Affratellamento](https://www.affratellamento.it/category/eventi/)
-- Firenze, Firenze: [Teatro della Pergola](https://www.teatrodellatoscana.it/it)
-- Firenze, Firenze: [Teatro di Rifredi – in programma](https://www.teatrodirifredi.it/it/in-programma)
-- Foggia, Foggia: [Teatro comunale Umberto Giordano](https://www.teatrogiordano.it/)
 - Genova, Genova: [museo del convento di Santa Maria di Castello](https://www.santamariadicastello.it/eventi/?ical=1)
 - Genova, Genova: [Teatro Akropolis](https://www.teatroakropolis.com)
 - Genova, Genova: [Teatro dell'Ortica](https://www.teatrortica.it/stagione-bambini-26-27/)
 - Gorizia, —: [Associazione Teatrale Friulana – calendario](https://associazioneteatralefriulana.com/calendario/)
-- Grosseto, Grosseto: [Teatri di Grosseto – prossimi spettacoli](https://www.teatroindustri.it)
 - Imperia, Sanremo: [Club Tenco](https://www.clubtenco.it/agenda/?ical=1)
 - L'Aquila, San Demetrio ne' Vestini: [Spazio Nobelperlapace](https://www.artiespettacolo.org/chi-siamo/)
 - La Spezia, Sarzana: [Fondazione Devlata](https://www.fondazionedevlata.eu/it/)
@@ -109,6 +107,7 @@ Il sito si legge ma non dà date: indirizzo da cambiare, stagione non uscita o l
 - Lecco, Lecco: [Teatro della Società](https://teatrosocietalecco.it/)
 - Lucca, —: [Teatro di San Girolamo](https://www.teatrodelgigliogiacomopuccini.it/it/cartellone/stagione/2023-2024/)
 - Lucca, Forte dei Marmi: [Villa Bertelli](https://www.villabertelli.it/)
+- Lucca, Pietrasanta: [Teatro Comunale di Pietrasanta – stagione](https://versilianafestival.it/eventi/categoria/teatro-comunale-pietrasanta/)
 - Mantova, —: [Il Socco e la Maschera – prossime date](https://www.ilsoccoelamaschera.it/prossime-date/)
 - Mantova, —: [Teatro Telaio – calendario](https://www.teatrotelaio.it/calendario/)
 - Mantova, Mantova: [Vanità Club](https://rivieradisco.it/tickets/vanita-club/)
@@ -127,9 +126,12 @@ Il sito si legge ma non dà date: indirizzo da cambiare, stagione non uscita o l
 - Milano, Milano: [Auditorium San Fedele](https://www.sanfedele.net/sanfedele-calendario/)
 - Milano, Milano: [Fabbrica dell'esperienza](https://www.fabbricaesperienza.it/)
 - Milano, Milano: [Lab Arca](https://www.lab-arca.it/eventi)
+- Milano, Milano: [Pacta Salone](https://www.pacta.org)
 - Milano, Milano: [Palazzo Citterio - Grande Brera](https://palazzocitterio.org/stampa/rassegna-stampa/)
 - Milano, Milano: [Salone Margherita](https://ambrosianeum.org)
+- Milano, Milano: [Teatro Dal Verme](https://www.ipomeriggi.it/rassegna/stagione-2026-2027-prove-aperte-per-le-scuole/)
 - Milano, Milano: [Teatro PIM OFF](http://www.pimoff.it/stagione-18)
+- Milano, Milano: [Teatro del Vigentino](https://www.teatrodelvigentino.it/)
 - Milano, Milano: [Teatro della Contraddizione](https://teatrodellacontraddizione.it/programma/archivio/)
 - Milano, Milano: [Zelig](https://www.areazelig.it/)
 - Milano, Milano: [Extasià](https://extasiadiscotopless.com)
@@ -140,8 +142,11 @@ Il sito si legge ma non dà date: indirizzo da cambiare, stagione non uscita o l
 - Milano, Milano: [Teatro Alta Luce](https://www.altaluceteatro.com/stagione/)
 - Milano, Milano: [Teatro La Cucina](https://teatrolacucina.org/laboratori-teatro-milano/)
 - Milano, Milano: [Teatro i](https://www.teatroi.org/stagioni/020-021/)
+- Milano, Milano: [Teatro della Memoria – calendario](https://teatrodellamemoria.it/)
+- Milano, Milano: [Teatro della Quattordicesima – eventi](https://teatrodellaquattordicesima.it/eventi-alla-quattordicesima/)
 - Milano, Segrate: [Palazzo del Ghiaccio](http://www.frigoriferimilanesi.it/it/eventi/)
 - Milano, Sesto San Giovanni: [Teatro Officina](https://teatroofficina.it/eventi-spettacoli/il-comico/)
+- Milano, Trezzo sull'Adda: [Le cave del ceppo](https://www.lecavedelceppo.it/it_it/eventi/)
 - Modena, Modena: [Museo della Società dell'Ottavo Reparto 1919](https://www.sandrone.net/evento)
 - Monza e Brianza, —: [Il Socco e la Maschera – prossime date](https://www.ilsoccoelamaschera.it/prossime-date/)
 - Monza e Brianza, Barlassina: [Teatro Antonio Belloni](https://www.teatrobelloni.it/)
@@ -173,13 +178,10 @@ Il sito si legge ma non dà date: indirizzo da cambiare, stagione non uscita o l
 - Pistoia, Pescia: [Fondazione nazionale "Carlo Collodi"](https://www.pomaliberatutti.it)
 - Pordenone, Chions: [Multi-Purpose P. A. S. (The old barn)](https://artaiafvg.wordpress.com/)
 - Potenza, Potenza: [Cineteatro Don Bosco](http://www.cineteatrodonbosco.com/?ical=1)
-- Prato, Carmignano: [Polisportiva Bacchereto](https://www.bacchereto.it/)
+- Potenza, Potenza: [Cineteatro Don Bosco di Potenza – teatro](https://www.cineteatrodonbosco.com/teatro/)
 - Prato, Prato: [Teatro Fabbrichino](https://www.metastasio.it/it/teatri)
 - Ravenna, —: [Teatro Telaio – calendario](https://www.teatrotelaio.it/calendario/)
-- Ravenna, Faenza: [Teatro Masini](https://www.accademiaperduta.it)
 - Ravenna, Faenza: [Sala Fellini Faenza](https://compagniadellefeste.it/category/spettacoli/)
-- Ravenna, Lugo: [Teatro Rossini](https://www.teatrorossini.it/spettacoli/)
-- Ravenna, Ravenna: [Teatro Luigi Rasi](https://ravennateatro.com/stagioni/la-stagione-dei-teatri/)
 - Reggio Calabria, Reggio di Calabria: [Arena dello Stretto](https://turismo.reggiocal.it/eventi/cultura-musica-e-teatro)
 - Reggio Emilia, Correggio: [teatrino del Convitto Nazionale Rinaldo Corso](https://www.convittocorreggio.edu.it/evento/)
 - Reggio Emilia, Gualtieri: [Teatro Sociale](https://www.teatrosocialegualtieri.it/biglietteria/)
@@ -200,10 +202,7 @@ Il sito si legge ma non dà date: indirizzo da cambiare, stagione non uscita o l
 - Roma, Roma: [basilica sotterranea di Porta Maggiore](https://soprintendenzaspecialeroma.it/luoghi/basilica-sotterranea-di-porta-maggiore/)
 - Roma, Valmontone: [Baia incantata](https://magicland.it/it/eventi)
 - Salerno, Pagani: [Teatro Centro Sociale](https://www.casababylon.it/)
-- Siena, Siena: [Teatri di Siena – Sipario Rosso](https://teatridisiena.it/)
-- Siena, Siena: [Teatri di Siena – Sipario Blu ed Extra](https://teatridisiena.it/)
 - Siracusa, Noto: [Tenuta San Marco](https://www.tenutasanmarco.com/it/location-eventi-noto-sicilia)
-- Siracusa, Siracusa: [Teatro Massimo di Siracusa – stagione](https://www.teatromassimosiracusa.it/stagione-teatrale-2026-27/)
 - Sud Sardegna, Genoni: [Museo del Cavallino della Giara](https://museocavallinodellagiara.it/?ical=1)
 - Taranto, Statte: [TaTà](https://www.teatrocrest.it/)
 - Terni, Calvi dell'Umbria: [Teatro degli occhi](https://teatrodegliocchi.com/spettacoli/)
@@ -219,9 +218,11 @@ Il sito si legge ma non dà date: indirizzo da cambiare, stagione non uscita o l
 - Trento, Trento: [Spazio PierA](https://spaziopiera.com/home/mostre/)
 - Treviso, Salgareda: [Casa di Cultura Goffredo Parise](https://www.goffredoparise.it/index.php?area=66&amp;menu=30)
 - Treviso, Villorba: [Gigglemugs - Teatro Del Pane](https://www.teatrodelpane.it/spettacoli/spettacoli.aspx)
+- Trieste, Trieste: [Sala Lelio Luttazzi](https://salaluttazzi.comune.trieste.it)
 - Trieste, Trieste: [Slovensko stalno gledališče / Teatro Stabile Sloveno](https://www.teaterssg.com/)
 - Trieste, Trieste: [Teatro Miela Bonawentura](https://www.icsufficiorifugiati.org/)
 - Trieste, Trieste: [Teatro Rojan](https://parrocchiaroiano.it/calendario/gruppo-adolescenti-gr-ado-1)
+- Trieste, Trieste: [Teatro Lirico Verdi di Trieste – calendario](https://www.teatroverdi-trieste.com/it/calendario-spettacoli)
 - Udine, —: [Teatro Telaio – calendario](https://www.teatrotelaio.it/calendario/)
 - Varese, Cadegliano-Viconago: [Teatro Blu](https://www.teatroblu.it/events/?ical=1)
 - Varese, Uboldo: [Cine-Teatro Sala della Comunità San Pio](https://teatrosanpio.uboldo.info)
@@ -239,7 +240,9 @@ Il sito si legge ma non dà date: indirizzo da cambiare, stagione non uscita o l
 - Verona, Grezzana: [CEA - centro educazione artistica](https://prolocogrezzana.it/2026/09/07/spettacolo-pirotecnico-annullato-sagra-grezzana-2026-stasera-si-balla-con-larry-band/)
 - Verona, Grezzana: [ValART - Valpantena arts centre](https://www.valart.it/eventi-valart)
 - Verona, Verona: [Arena di Verona](https://www.arena.it/it/arena-di-verona-opera-festival)
+- Verona, Verona: [Teatro Camploy](https://www.spettacoloverona.it/)
 - Verona, Verona: [Teatro Nuovo](https://www.teatronuovoverona.it/)
+- Verona, Verona: [Dorian Gray](https://www.discotecadoriangray.it)
 - Verona, Verona: [Teatro Santa Teresa](https://www.teatrosantateresa.org/teatro-aperto-2026.html)
 - Vicenza, —: [Teatro Da Ponte – in tour](https://teatrolorenzodaponte.it/in-tour-2/)
 - Viterbo, Viterbo: [Teatro dell'Unione](http://www.teatrounioneviterbo.it/la-stagione/)
