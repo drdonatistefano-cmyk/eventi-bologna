@@ -75,4 +75,6 @@ if __name__ == "__main__":
         print("\n=== " + prova["nome"], flush=True)
         if prova.get("esplora"):   # 26/12/2026: tanti teatri insieme, vedi esplora_teatri.py
             import esplora_teatri; esplora_teatri.tutti(prova["esplora"]); continue
+        if prova.get("assaggia"):   # 31/12/2026: tante fonti insieme, col giudizio, vedi assaggia.py
+            import assaggia; assaggia.tutti(prova["assaggia"]); continue
         esegui(prova)
