@@ -1,243 +1,143 @@
 [
  {
-  "nome": "Assaggio 2",
+  "nome": "Assaggio 3 dettagli",
   "assaggia": [
    [
-    "RD home",
-    "https://www.rivieradisco.it/",
+    "FAI scheda",
+    "https://www.faitango.it/agenda-eventi?page=4",
+    {
+     "segui": "scheda-evento",
+     "n": 3,
+     "intera": true
+    }
+   ],
+   [
+    "RD vicenza",
+    "https://rivieradisco.it/ticket/arya-di-san-silvestro-arya-club/",
     {
      "intera": true
     }
    ],
    [
-    "RD tickets",
-    "https://www.rivieradisco.it/tickets/",
+    "RD discoteche",
+    "https://rivieradisco.it/discoteche/",
+    {}
+   ],
+   [
+    "MT nightlife",
+    "https://www.mailticket.it/SearchEvents?sh=nightlife",
     {
-     "segui": "rivieradisco\\.it/ticket/",
+     "intera": true
+    }
+   ],
+   [
+    "MT concerti",
+    "https://www.mailticket.it/SearchEvents?sh=concerti",
+    {
+     "intera": true
+    }
+   ],
+   [
+    "MT teatro",
+    "https://www.mailticket.it/SearchEvents?sh=teatro-comedy",
+    {
+     "segui": "/evento/\\d+",
      "n": 2,
      "intera": true
     }
    ],
    [
-    "TN home",
-    "https://www.ticketnation.it/",
+    "IT eventi",
+    "https://www.i-ticket.it/eventi",
     {
+     "segui": "/eventi/.*biglietti",
+     "n": 2,
      "intera": true
     }
    ],
    [
-    "Clappit lista",
+    "Clappit",
     "https://www.clappit.com/lista-eventi.html",
     {
+     "segui": "clappit\\.com/(?:.*/)?biglietti/.*\\d",
+     "n": 2,
      "intera": true
     }
    ],
    [
-    "Clappit concerti",
-    "https://www.clappit.com/biglietti/concerti"
+    "TI concerti",
+    "https://ticketitalia.com/concerti",
+    {
+     "segui": "ticketitalia\\.com/concerti/.",
+     "n": 2,
+     "intera": true
+    }
    ],
    [
-    "Mailticket",
-    "https://www.mailticket.it/",
+    "TI teatro",
+    "https://ticketitalia.com/teatro",
+    {
+     "segui": "ticketitalia\\.com/teatro/.",
+     "n": 1,
+     "intera": true
+    }
+   ],
+   [
+    "TN discoteche",
+    "https://www.ticketnation.it/discoteche",
     {
      "intera": true
     }
    ],
    [
-    "iticket",
-    "https://www.i-ticket.it/",
+    "TN cities",
+    "https://www.ticketnation.it/cities"
+   ],
+   [
+    "TN llms",
+    "https://www.ticketnation.it/llms.txt",
     {
      "intera": true
     }
    ],
    [
-    "Faitango agenda",
-    "https://www.faitango.it/agenda-eventi",
+    "TN evento",
+    "https://www.ticketnation.it/cagliari/big-bang-village-capodanno-2027-cagliari.10738",
     {
      "intera": true
     }
    ],
    [
-    "Goabase",
-    "https://www.goabase.net/api/party/json/?country=IT",
+    "Ciao",
+    "https://www.ciaotickets.com/it/categoria/concerti",
+    {
+     "segui": "/it/biglietti/",
+     "n": 2,
+     "intera": true
+    }
+   ],
+   [
+    "2tickets",
+    "https://www.2tickets.it/biglietto",
+    {
+     "segui": "Dettaglio/\\d+",
+     "n": 1,
+     "intera": true
+    }
+   ],
+   [
+    "ODH eventi",
+    "https://tourism.opendatahub.com/v1/Event?pagenumber=1&pagesize=3&active=true&begindate=2026-12-31&language=it",
     {
      "intera": true
     }
    ],
    [
-    "Goabase robots",
-    "https://www.goabase.net/robots.txt",
+    "SV evento",
+    "https://www.salsavida.com/it/guides/italy/veneto/socials/",
     {
-     "intera": true
-    }
-   ],
-   [
-    "Zero roma p2",
-    "https://zero.eu/it/roma/eventi/page/2/"
-   ],
-   [
-    "Zero roma club",
-    "https://zero.eu/it/roma/eventi/clubbing/",
-    {
-     "intera": true
-    }
-   ],
-   [
-    "Zero bologna club",
-    "https://zero.eu/it/bologna/eventi/clubbing/"
-   ],
-   [
-    "Zero bologna",
-    "https://zero.eu/it/bologna/eventi/"
-   ],
-   [
-    "Zero bologna concerti",
-    "https://zero.eu/it/bologna/eventi/concerti/"
-   ],
-   [
-    "Zero torino club",
-    "https://zero.eu/it/torino/eventi/clubbing/"
-   ],
-   [
-    "Zero torino",
-    "https://zero.eu/it/torino/eventi/"
-   ],
-   [
-    "Zero torino concerti",
-    "https://zero.eu/it/torino/eventi/concerti/"
-   ],
-   [
-    "Zero firenze club",
-    "https://zero.eu/it/firenze/eventi/clubbing/"
-   ],
-   [
-    "Zero firenze",
-    "https://zero.eu/it/firenze/eventi/"
-   ],
-   [
-    "Zero firenze concerti",
-    "https://zero.eu/it/firenze/eventi/concerti/"
-   ],
-   [
-    "Zero venezia club",
-    "https://zero.eu/it/venezia/eventi/clubbing/"
-   ],
-   [
-    "Zero venezia",
-    "https://zero.eu/it/venezia/eventi/"
-   ],
-   [
-    "Zero venezia concerti",
-    "https://zero.eu/it/venezia/eventi/concerti/"
-   ],
-   [
-    "Zero napoli club",
-    "https://zero.eu/it/napoli/eventi/clubbing/"
-   ],
-   [
-    "Zero napoli",
-    "https://zero.eu/it/napoli/eventi/"
-   ],
-   [
-    "Zero napoli concerti",
-    "https://zero.eu/it/napoli/eventi/concerti/"
-   ],
-   [
-    "SV lombardy",
-    "https://www.salsavida.com/it/guides/italy/lombardy/socials/"
-   ],
-   [
-    "SV veneto",
-    "https://www.salsavida.com/it/guides/italy/veneto/socials/"
-   ],
-   [
-    "SV piedmont",
-    "https://www.salsavida.com/it/guides/italy/piedmont/socials/"
-   ],
-   [
-    "SV tuscany",
-    "https://www.salsavida.com/it/guides/italy/tuscany/socials/"
-   ],
-   [
-    "SV lazio",
-    "https://www.salsavida.com/it/guides/italy/lazio/socials/"
-   ],
-   [
-    "SV campania",
-    "https://www.salsavida.com/it/guides/italy/campania/socials/"
-   ],
-   [
-    "SV apulia",
-    "https://www.salsavida.com/it/guides/italy/apulia/socials/"
-   ],
-   [
-    "SV sicily",
-    "https://www.salsavida.com/it/guides/italy/sicily/socials/"
-   ],
-   [
-    "SV liguria",
-    "https://www.salsavida.com/it/guides/italy/liguria/socials/"
-   ],
-   [
-    "SV marche",
-    "https://www.salsavida.com/it/guides/italy/marche/socials/"
-   ],
-   [
-    "SV friuli-venezia-giulia",
-    "https://www.salsavida.com/it/guides/italy/friuli-venezia-giulia/socials/"
-   ],
-   [
-    "SV umbria",
-    "https://www.salsavida.com/it/guides/italy/umbria/socials/"
-   ],
-   [
-    "SV abruzzo",
-    "https://www.salsavida.com/it/guides/italy/abruzzo/socials/"
-   ],
-   [
-    "SV sardinia",
-    "https://www.salsavida.com/it/guides/italy/sardinia/socials/"
-   ],
-   [
-    "SV calabria",
-    "https://www.salsavida.com/it/guides/italy/calabria/socials/"
-   ],
-   [
-    "SV trentino-alto-adige",
-    "https://www.salsavida.com/it/guides/italy/trentino-alto-adige/socials/"
-   ],
-   [
-    "SV rome",
-    "https://www.salsavida.com/it/guides/italy/rome/socials/"
-   ],
-   [
-    "SV milan",
-    "https://www.salsavida.com/it/guides/italy/milan/socials/"
-   ],
-   [
-    "SV turin",
-    "https://www.salsavida.com/it/guides/italy/turin/socials/"
-   ],
-   [
-    "SV naples",
-    "https://www.salsavida.com/it/guides/italy/naples/socials/"
-   ],
-   [
-    "SV verona",
-    "https://www.salsavida.com/it/guides/italy/verona/socials/"
-   ],
-   [
-    "Metalitalia c",
-    "https://metalitalia.com/category/concerti/"
-   ],
-   [
-    "Rockit w",
-    "https://www.rockit.it/w/concerti.php?citta=50"
-   ],
-   [
-    "Truemetal",
-    "https://www.truemetal.it/concerti",
-    {
+     "segui": "/it/event/italy/",
+     "n": 1,
      "intera": true
     }
    ]
