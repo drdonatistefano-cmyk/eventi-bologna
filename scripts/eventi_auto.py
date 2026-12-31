@@ -251,7 +251,8 @@ def aggiungi(x, fonte_nome):
     e = gia(x)
     # 31/12/2026: un club, una sera, una scheda. Clubbel, technoairlines e le agende nazionali danno alla stessa serata titoli
     # diversi («Playa - Epiphany Party» e «Playa Malindi»): se il club ha già la serata di quel giorno, la seconda non entra
-    if not e and fonte_nome in agende_di_serate() and "club" in x["genere"].lower():
+    # (vale anche se la seconda fonte la dà come concerto: «Rosa» al Bronson; il teatro no)
+    if not e and fonte_nome in agende_di_serate() and x["genere"] != "Teatro":
         doppia = next((y for y in ev + serate_js() if y["data"] == x["data"] and "club" in str(y.get("genere") or "").lower() and RA.stesso_club(x, y)), None)
         if doppia: R.setdefault("serate_gia_in_guida", []).append(f'{x["data"]} {x["artista"][:50]} – {x["luogo"]} (= {doppia["artista"][:50]})'); return False
     chi, certo = x.pop("_chi", ""), x.pop("_certo", None)
