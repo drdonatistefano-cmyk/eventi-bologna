@@ -4,6 +4,10 @@ import json, os, sys, tempfile
 QUI = os.path.dirname(os.path.abspath(__file__)); R = os.path.dirname(QUI)
 sys.path.insert(0, QUI)
 import versioni as V
+I = V.indirizzi()   # 31/12/2026: l'indirizzo scritto dalla sede (dalla_posta.json) vale sopra quello preso dalla mappa
+for a in json.load(open(os.path.join(R, "dati", "dalla_posta.json"), encoding="utf-8"))["mostre"]:
+    n = a["mostra"]
+    if n.get("indirizzo") and n.get("citta"): assert I[f"{n['sede']}|{n['citta']}".lower()] == n["indirizzo"], n["sede"]
 V._IND = {"teatro prova|roma": "Via Roma 1", "museo prova|roma": "Piazza Grande 2"}
 d = tempfile.mkdtemp()
 open(os.path.join(d, "eventi.js"), "w").write('window.EVENTI_DATA={"eventi":[{"luogo":"Teatro Prova","citta":"Roma"},{"luogo":"Altro","citta":"Roma"}]};\n')
