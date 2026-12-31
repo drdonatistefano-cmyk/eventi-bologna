@@ -10,7 +10,7 @@ Stati: 🟢 dà spettacoli · 🟡 letta, 0 spettacoli · ⚪ in pausa · 🔴 e
 | [Basilicata](registro/basilicata.md) | 2 | 40 | 12 | 2 | 17 | 9 | 0 | 0 |
 | [Calabria](registro/calabria.md) | 5 | 115 | 27 | 14 | 35 | 39 | 0 | 0 |
 | [Campania](registro/campania.md) | 5 | 172 | 64 | 40 | 33 | 33 | 0 | 2 |
-| [Emilia-Romagna](registro/emilia-romagna.md) | 9 | 308 | 180 | 1 | 59 | 59 | 0 | 9 |
+| [Emilia-Romagna](registro/emilia-romagna.md) | 9 | 308 | 181 | 1 | 58 | 59 | 0 | 9 |
 | [Friuli-Venezia Giulia](registro/friuli-venezia-giulia.md) | 4 | 106 | 45 | 3 | 28 | 27 | 0 | 3 |
 | [Lazio](registro/lazio.md) | 5 | 183 | 98 | 8 | 25 | 44 | 0 | 8 |
 | [Liguria](registro/liguria.md) | 4 | 115 | 46 | 8 | 26 | 32 | 0 | 3 |
@@ -26,13 +26,13 @@ Stati: 🟢 dà spettacoli · 🟡 letta, 0 spettacoli · ⚪ in pausa · 🔴 e
 | [Umbria](registro/umbria.md) | 2 | 50 | 25 | 1 | 10 | 14 | 0 | 0 |
 | [Valle d'Aosta](registro/valle-d-aosta.md) | 1 | 24 | 7 | 0 | 10 | 7 | 0 | 0 |
 | [Veneto](registro/veneto.md) | 7 | 226 | 111 | 8 | 44 | 58 | 0 | 5 |
-| **Italia** | 107 | 3297 | 1441 | 191 | 777 | 814 | 1 | 73 |
+| **Italia** | 107 | 3297 | 1442 | 191 | 776 | 814 | 1 | 73 |
 
 ## Da guardare
 
 - 🔴 da rileggere · Campobasso: [Teatro Savoia](https://www.informamolise.com/post/natale-al-teatro-savoia-belle-e-la-bestia-e-al-cavallino-bianco-23-e-28-dicembre-2026) 
 
-## Teatri e luoghi muti (207)
+## Teatri e luoghi muti (206)
 
 Il sito si legge ma non dà date: indirizzo da cambiare, stagione non uscita o luogo senza spettacoli. Si riesplorano con `scripts/esplora_teatri.py`.
 
@@ -176,7 +176,6 @@ Il sito si legge ma non dà date: indirizzo da cambiare, stagione non uscita o l
 - Reggio Emilia, Gualtieri: [Teatro Sociale](https://www.teatrosocialegualtieri.it/biglietteria/)
 - Reggio Emilia, Reggio nell'Emilia: [Teatro Piccolo Orologio](https://www.mamimo.it)
 - Rimini, Pennabilli: [Teatro Vittoria](http://www.teatrivalmarecchia.it/stagione.asp?tea=3&sta=4)
-- Rimini, Riccione: [Spazio Tondelli](https://www.riccioneteatro.it/calendario)
 - Rimini, San Giovanni in Marignano: [Casa Motus](https://www.casamotus.com/eventi)
 - Roma, Roma: [Il fantastico mondo del fantastico](https://www.fantasticomondo.it/)
 - Roma, Roma: [Largo Venue](https://largovenue.com/)

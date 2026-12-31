@@ -757,7 +757,7 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 ## Rimini
 
-14 fonti danno spettacoli su 29.
+15 fonti danno spettacoli su 29.
 
 ### Teatri e luoghi
 
@@ -765,7 +765,7 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 |---|---|---|---|---|---|
 | Cattolica | [Teatro della Regina](https://teatrodellaregina.it) | 🟢 dà spettacoli | 17 | 2026-12-31 |  |
 | Mondaino | [Teatro dimora dell‘Arboreto](https://www.arboreto.org/programma/) | 🟢 dà spettacoli | 26 | 2026-12-31 |  |
-| Riccione | [Spazio Tondelli](https://www.riccioneteatro.it/calendario) | 🟡 letta, 0 spettacoli |  | 2026-12-31 |  |
+| Riccione | [Spazio Tondelli](https://www.riccioneteatro.it/calendario) | 🟢 dà spettacoli | 12 | 2026-12-31 |  |
 | Pennabilli | [Teatro Vittoria](http://www.teatrivalmarecchia.it/stagione.asp?tea=3&sta=4) | ⚪ in pausa |  | 2026-12-17 |  |
 | San Giovanni in Marignano | [Casa Motus](https://www.casamotus.com/eventi) | ⚪ in pausa |  | 2026-12-17 |  |
 | Montefiore Conca | [teatro comunale Malatesta](https://www.romagna.net/eventi/) | ⛔ ferma | 3 | 2026-12-24 | 25/12/2026: portale romagna.net, non il teatro |
