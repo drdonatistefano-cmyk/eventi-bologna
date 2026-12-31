@@ -107,6 +107,13 @@ def indirizzi():
         for k, v in json.load(open(p, encoding="utf-8")).items():
             if k.startswith("_") or not isinstance(v, dict) or not v.get("via"): continue
             _IND[k.lower()] = (v["via"] + (" " + v["civico"] if v.get("civico") else "")).strip()
+    # 31/12/2026 (Rerum, Livorno: 32/B scritto dalla galleria, rimesso a «34» dal punto della mappa): l'indirizzo scritto dalla sede vale su tutti
+    p = os.path.join(base, "dalla_posta.json")
+    if os.path.exists(p):
+        d = json.load(open(p, encoding="utf-8"))
+        for v in [a.get("mostra") for a in d.get("mostre") or []] + [a.get("evento") for a in d.get("aggiunte") or []]:
+            if isinstance(v, dict) and v.get("indirizzo") and (v.get("sede") or v.get("luogo")) and v.get("citta"):
+                _IND[f"{v.get('sede') or v.get('luogo')}|{v['citta']}".lower()] = v["indirizzo"].strip()
     return _IND
 
 
