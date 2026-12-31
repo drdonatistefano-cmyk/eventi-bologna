@@ -4,32 +4,32 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 ## Bologna
 
-35 fonti danno spettacoli su 66.
+45 fonti danno spettacoli su 68.
 
 ### Teatri e luoghi
 
 | comune | fonte | stato | spettacoli | letta il | nota |
 |---|---|---|---|---|---|
 | — | [Arena del Sole](https://bologna.emiliaromagnateatro.com) | 🟢 dà spettacoli | 15 | 2026-12-31 |  |
+| — | [Auditorium Manzoni](https://www.tcbo.it) | 🟢 dà spettacoli | 16 | 2026-12-31 |  |
+| — | [Auditorium Manzoni](https://www.musicainsiemebologna.it) | 🟢 dà spettacoli | 16 | 2026-12-31 |  |
+| — | [Bravo Caffè](https://www.bravocaffe.it) | 🟢 dà spettacoli | 34 | 2026-12-31 |  |
 | — | [Estragon Club](https://www.estragon.it) | 🟢 dà spettacoli | 25 | 2026-12-31 |  |
 | — | [Teatro Telaio – calendario](https://www.teatrotelaio.it/calendario/) | 🟢 dà spettacoli | 1 | 2026-12-31 |  |
 | Bologna | [Circolo il Fossolo](https://www.fossolo.it/eventi-e-spettacoli/archivio-eventi/) | 🟢 dà spettacoli | 5 | 2026-12-31 |  |
-| Bologna | [Freakout Club – biglietti](https://www.freakoutbologna.com/tickets) | 🟢 dà spettacoli | 21 | 2026-12-31 |  |
+| Bologna | [Freakout Club – biglietti](https://www.freakoutbologna.com/tickets) | 🟢 dà spettacoli | 24 | 2026-12-31 |  |
 | Calderara di Reno | [Teatro Spazio Reno – cartellone](https://www.culturara.it/la-nuova-stagione-del-teatro-spazio-reno) | 🟢 dà spettacoli | 8 | 2026-12-31 |  |
 | Casalecchio di Reno | [Teatro Comunale Laura Betti](https://www.teatrocasalecchio.it) | 🟢 dà spettacoli | 19 | 2026-12-31 |  |
 | Castenaso | [Circolo Red](https://www.redbologna.it/programma/archivio-eventi/) | 🟢 dà spettacoli | 2 | 2026-12-31 |  |
 | Castenaso | [Link](https://www.link.bo.it) | 🟢 dà spettacoli | 4 | 2026-12-31 |  |
 | Granarolo dell'Emilia | [TAG Teatro Granarolo – stagione](https://www.teatroagranarolo.it/) | 🟢 dà spettacoli | 24 | 2026-12-31 |  |
 | Imola | [Cinema Teatro Don Fiorentini – rassegna dialettale](https://www.donfiorentini.com/2026/11/07/xxvii-rassegna-teatro-dialettale-don-romano-fiorentini/) | 🟢 dà spettacoli | 10 | 2026-12-31 |  |
+| Imola | [Parco delle Acque Minerali](https://acquemineraliimola.it/eventi/) | 🟢 dà spettacoli | 4 | 2026-12-31 |  |
 | Imola | [Teatro Ebe Stignani](https://www.teatrostignani.it) | 🟢 dà spettacoli | 6 | 2026-12-31 |  |
 | Imola | [Teatro Stignani di Imola – stagione](https://www.teatrostignani.it/spettacoli&_=1&IdCatEventi=3) | 🟢 dà spettacoli | 6 | 2026-12-31 |  |
 | Minerbio | [Palazzo Minerva di Minerbio – stagione](https://www.palazzominerva.it/it-it/stagioni-eventi/avvisi/2026/stagione-2026-2027/stagione-2026-2027-401046-1-1b1f75ffe2f5e937bba6c7c11b327b12) | 🟢 dà spettacoli | 6 | 2026-12-31 |  |
 | Sant'Agata Bolognese | [Teatro Bibiena di Sant’Agata – programmazione](https://teatrobibiena.it/programmazione/) | 🟢 dà spettacoli | 5 | 2026-12-31 |  |
-| — | [Auditorium Manzoni](https://www.tcbo.it) | 🟡 letta, 0 spettacoli |  | 2026-12-31 |  |
-| — | [Auditorium Manzoni](https://www.musicainsiemebologna.it) | 🟡 letta, 0 spettacoli |  | 2026-12-31 |  |
-| — | [Bravo Caffè](https://www.bravocaffe.it) | 🟡 letta, 0 spettacoli |  | 2026-12-31 |  |
 | Bologna | [Fondazione MAST](https://www.mast.org/archivio-eventi/) | 🟡 letta, 0 spettacoli |  | 2026-12-31 |  |
-| Imola | [Parco delle Acque Minerali](https://acquemineraliimola.it/eventi/) | 🟡 letta, 0 spettacoli |  | 2026-12-31 |  |
 | — | [Accademia Filarmonica](https://www.accademiafilarmonica.it) | ⚪ in pausa |  | 2026-12-17 |  |
 | Bologna | [Camere D'Aria](https://cameredaria.net/calendario/?ical=1) | ⚪ in pausa |  | 2026-12-17 |  |
 | Bologna | [Dispositivo Arti Sperimentali](https://www.dasbologna.org/eventi/) | ⚪ in pausa |  | 2026-12-27 |  |
@@ -49,14 +49,20 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 | comune | fonte | stato | spettacoli | letta il | nota |
 |---|---|---|---|---|---|
+| — | [Ciaotickets – biglietteria](https://www.ciaotickets.com) | 🟢 dà spettacoli | 1 | 2026-12-31 |  |
+| — | [FAItango – milonghe](https://www.faitango.it/agenda-eventi) | 🟢 dà spettacoli | 19 | 2026-12-31 |  |
 | — | [Giornale – bolognatoday.it](https://www.bolognatoday.it/eventi/) | 🟢 dà spettacoli | 24 | 2026-12-31 |  |
 | — | [Il Tacco di Bacco – cabaret](https://iltaccodibacco.it/bologna/cabaret/) | 🟢 dà spettacoli | 10 | 2026-12-31 |  |
 | — | [Il Tacco di Bacco – concerti](https://iltaccodibacco.it/bologna/concerti/) | 🟢 dà spettacoli | 58 | 2026-12-31 |  |
 | — | [Il Tacco di Bacco – musical](https://iltaccodibacco.it/bologna/musical/) | 🟢 dà spettacoli | 2 | 2026-12-31 |  |
 | — | [Il Tacco di Bacco – nightlife](https://iltaccodibacco.it/bologna/nightlife/) | 🟢 dà spettacoli | 2 | 2026-12-31 |  |
 | — | [Il Tacco di Bacco – spettacoli](https://iltaccodibacco.it/bologna/spettacoli/) | 🟢 dà spettacoli | 37 | 2026-12-31 |  |
+| — | [Mailticket – biglietteria](https://www.mailticket.it/) | 🟢 dà spettacoli | 9 | 2026-12-31 |  |
+| — | [Riviera Disco – serate nei club](https://www.rivieradisco.it/) | 🟢 dà spettacoli | 14 | 2026-12-31 |  |
+| — | [TicketNation – biglietteria](https://www.ticketnation.it) | 🟢 dà spettacoli | 2 | 2026-12-31 |  |
 | — | [ViviBO – locali](https://www.vivibo.it/event-location/studio-54/) | 🟢 dà spettacoli | 7 | 2026-12-31 |  |
 | — | [Xceed – serate e club](https://xceed.me/it/bologna/events) | 🟢 dà spettacoli | 7 | 2026-12-31 |  |
+| — | [Zero – agenda](https://zero.eu/it/bologna/eventi/) | 🟢 dà spettacoli | 8 | 2026-12-31 |  |
 | Argelato | [Comune di Argelato – agenda](https://www.comune.argelato.bo.it) | 🟢 dà spettacoli | 10 | 2026-12-31 |  |
 | Bologna | [Agenda – basilicadisanpetronio.org](http://www.basilicadisanpetronio.org/eventi/) | 🟢 dà spettacoli | 3 | 2026-12-31 |  |
 | Borgo Tossignano | [Comune di Borgo Tossignano – agenda](https://www.comune.borgotossignano.bo.it) | 🟢 dà spettacoli | 6 | 2026-12-31 |  |
@@ -69,7 +75,7 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 | Imola | [Comune di Imola – agenda](https://www.comune.imola.bo.it) | 🟢 dà spettacoli | 3 | 2026-12-31 |  |
 | Pieve di Cento | [Comune di Pieve di Cento – agenda](https://www.comune.pievedicento.bo.it) | 🟢 dà spettacoli | 2 | 2026-12-31 |  |
 | — | [Oooh.events – biglietteria](https://oooh.events/) | 🟡 letta, 0 spettacoli |  | 2026-12-31 |  |
-| — | [Zero – agenda](https://zero.eu/it/bologna/eventi/) | 🟡 letta, 0 spettacoli |  | 2026-12-31 |  |
+| — | [i-Ticket – biglietteria](https://www.i-ticket.it) | 🟡 letta, 0 spettacoli |  | 2026-12-31 |  |
 | Baricella | [Comune di Baricella – agenda](https://www.comune.baricella.bo.it/it-it/vivere-il-comune/eventi/) | 🟡 letta, 0 spettacoli |  | 2026-12-31 |  |
 | Bentivoglio | [Comune di Bentivoglio – agenda](https://www.comune.bentivoglio.bo.it) | 🟡 letta, 0 spettacoli |  | 2026-12-31 |  |
 | Castenaso | [Comune di Castenaso – agenda](https://www.comune.castenaso.bo.it/it-it/vivere-il-comune/eventi/) | 🟡 letta, 0 spettacoli |  | 2026-12-31 |  |
@@ -82,10 +88,6 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 | — | [Il Tacco di Bacco – classica-lirica-sinfonica](https://iltaccodibacco.it/bologna/classica-lirica-sinfonica/) | ⚪ in pausa |  | 2026-12-10 |  |
 | — | [Il Tacco di Bacco – danza](https://iltaccodibacco.it/bologna/danza/) | ⚪ in pausa |  | 2026-12-11 |  |
 | — | [Il Tacco di Bacco – jazz](https://iltaccodibacco.it/bologna/jazz/) | ⚪ in pausa |  | 2026-12-11 |  |
-| — | [FAItango – milonghe](https://www.faitango.it/agenda-eventi) | 🔵 nuova |  |  |  |
-| — | [Mailticket – biglietteria](https://www.mailticket.it/) | 🔵 nuova |  |  |  |
-| — | [Riviera Disco – serate nei club](https://www.rivieradisco.it/) | 🔵 nuova |  |  |  |
-| — | [TicketNation – biglietteria](https://www.ticketnation.it) | 🔵 nuova |  |  |  |
 
 ### Pagine sorvegliate (la sentinella dice se cambiano)
 
@@ -161,7 +163,7 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 ## Ferrara
 
-9 fonti danno spettacoli su 25.
+12 fonti danno spettacoli su 27.
 
 ### Teatri e luoghi
 
@@ -187,21 +189,23 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 | comune | fonte | stato | spettacoli | letta il | nota |
 |---|---|---|---|---|---|
+| — | [Ciaotickets – biglietteria](https://www.ciaotickets.com) | 🟢 dà spettacoli | 2 | 2026-12-31 |  |
+| — | [FAItango – milonghe](https://www.faitango.it/agenda-eventi) | 🟢 dà spettacoli | 2 | 2026-12-31 |  |
 | — | [Giornale – ferraratoday.it](https://www.ferraratoday.it/eventi/) | 🟢 dà spettacoli | 4 | 2026-12-31 |  |
 | — | [Il Tacco di Bacco – cabaret](https://iltaccodibacco.it/ferrara/cabaret/) | 🟢 dà spettacoli | 3 | 2026-12-31 |  |
 | — | [Il Tacco di Bacco – concerti](https://iltaccodibacco.it/ferrara/concerti/) | 🟢 dà spettacoli | 4 | 2026-12-31 |  |
 | — | [Il Tacco di Bacco – musical](https://iltaccodibacco.it/ferrara/musical/) | 🟢 dà spettacoli | 1 | 2026-12-31 |  |
 | — | [Il Tacco di Bacco – spettacoli](https://iltaccodibacco.it/ferrara/spettacoli/) | 🟢 dà spettacoli | 14 | 2026-12-31 |  |
+| — | [Riviera Disco – serate nei club](https://www.rivieradisco.it/) | 🟢 dà spettacoli | 3 | 2026-12-31 |  |
 | Cento | [Comune di Cento – agenda](https://comune.cento.fe.it/it/eventi) | 🟢 dà spettacoli | 6 | 2026-12-31 |  |
+| — | [Mailticket – biglietteria](https://www.mailticket.it/) | 🟡 letta, 0 spettacoli |  | 2026-12-31 |  |
 | — | [Oooh.events – biglietteria](https://oooh.events/) | 🟡 letta, 0 spettacoli |  | 2026-12-31 |  |
+| — | [TicketNation – biglietteria](https://www.ticketnation.it) | 🟡 letta, 0 spettacoli |  | 2026-12-31 |  |
+| — | [i-Ticket – biglietteria](https://www.i-ticket.it) | 🟡 letta, 0 spettacoli |  | 2026-12-31 |  |
 | — | [Il Tacco di Bacco – classica-lirica-sinfonica](https://iltaccodibacco.it/ferrara/classica-lirica-sinfonica/) | ⚪ in pausa |  | 2026-12-17 |  |
 | — | [Il Tacco di Bacco – danza](https://iltaccodibacco.it/ferrara/danza/) | ⚪ in pausa |  | 2026-12-11 |  |
 | — | [Il Tacco di Bacco – jazz](https://iltaccodibacco.it/ferrara/jazz/) | ⚪ in pausa |  | 2026-12-11 |  |
 | — | [Il Tacco di Bacco – nightlife](https://iltaccodibacco.it/ferrara/nightlife/) | ⚪ in pausa |  | 2026-12-10 |  |
-| — | [FAItango – milonghe](https://www.faitango.it/agenda-eventi) | 🔵 nuova |  |  |  |
-| — | [Mailticket – biglietteria](https://www.mailticket.it/) | 🔵 nuova |  |  |  |
-| — | [Riviera Disco – serate nei club](https://www.rivieradisco.it/) | 🔵 nuova |  |  |  |
-| — | [TicketNation – biglietteria](https://www.ticketnation.it) | 🔵 nuova |  |  |  |
 
 ### Pagine sorvegliate (la sentinella dice se cambiano)
 
@@ -237,17 +241,17 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 ## Forlì-Cesena
 
-17 fonti danno spettacoli su 28.
+16 fonti danno spettacoli su 30.
 
 ### Teatri e luoghi
 
 | comune | fonte | stato | spettacoli | letta il | nota |
 |---|---|---|---|---|---|
 | — | [Artusi Jazz Inverno](https://www.daidejazz.it/artusi-jazz-inverno-um-unlimited-music-2027/) | 🟢 dà spettacoli | 10 | 2026-12-31 |  |
-| Cesena | [Magazzino Parallelo](https://magazzinoparallelo.it) | 🟢 dà spettacoli | 7 | 2026-12-31 |  |
 | Cesena | [Teatro Alessandro Bonci](https://cesena.emiliaromagnateatro.com/la-stagione-2026-2027/) | 🟢 dà spettacoli | 24 | 2026-12-31 |  |
 | Cesenatico | [Teatro Comunale di Cesenatico – prossimi eventi](https://teatrocomunalecesenatico.it) | 🟢 dà spettacoli | 3 | 2026-12-31 |  |
-| Forlì | [Auditorium Conad Città di Forlì](https://auditoriumconadforli.it/) | 🟢 dà spettacoli | 8 | 2026-12-31 |  |
+| Cesena | [Magazzino Parallelo](https://magazzinoparallelo.it) | 🟡 letta, 0 spettacoli |  | 2026-12-31 |  |
+| Forlì | [Auditorium Conad Città di Forlì](https://auditoriumconadforli.it/) | 🟡 letta, 0 spettacoli |  | 2026-12-31 |  |
 
 ### Circuiti regionali
 
@@ -260,26 +264,28 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 | comune | fonte | stato | spettacoli | letta il | nota |
 |---|---|---|---|---|---|
 | — | [Giornale – cesenatoday.it](https://www.cesenatoday.it/eventi/) | 🟢 dà spettacoli | 4 | 2026-12-31 |  |
+| — | [Giornale – forlitoday.it](https://www.forlitoday.it/eventi/) | 🟢 dà spettacoli | 14 | 2026-12-31 |  |
 | — | [Il Tacco di Bacco – concerti](https://iltaccodibacco.it/cesena/concerti/) | 🟢 dà spettacoli | 2 | 2026-12-31 |  |
 | — | [Il Tacco di Bacco – musical](https://iltaccodibacco.it/cesena/musical/) | 🟢 dà spettacoli | 1 | 2026-12-31 |  |
 | — | [Il Tacco di Bacco – spettacoli](https://iltaccodibacco.it/cesena/spettacoli/) | 🟢 dà spettacoli | 10 | 2026-12-31 |  |
-| Bagno di Romagna | [Agenda – bagnodiromagnaturismo.it](https://www.bagnodiromagnaturismo.it/eventi/) | 🟢 dà spettacoli | 1 | 2026-12-31 |  |
+| — | [Riviera Disco – serate nei club](https://www.rivieradisco.it/) | 🟢 dà spettacoli | 11 | 2026-12-31 |  |
 | Forlì | [Comune di Forlì – agenda](https://www.comune.forli.fc.it/it/eventi) | 🟢 dà spettacoli | 5 | 2026-12-31 |  |
 | Gambettola | [Comune di Gambettola – agenda](https://www.comune.gambettola.fc.it/it/eventi) | 🟢 dà spettacoli | 2 | 2026-12-31 |  |
 | Gatteo | [Comune di Gatteo – agenda](https://www.comunegatteo.it/it/eventi) | 🟢 dà spettacoli | 1 | 2026-12-31 |  |
 | San Mauro Pascoli | [Comune di San Mauro Pascoli – agenda](https://www.comune.sanmauropascoli.fc.it/it/eventi) | 🟢 dà spettacoli | 1 | 2026-12-31 |  |
 | Savignano sul Rubicone | [Comune di Savignano sul Rubicone – agenda](https://www.comune.savignano-sul-rubicone.fc.it/it/eventi) | 🟢 dà spettacoli | 1 | 2026-12-31 |  |
-| — | [Giornale – forlitoday.it](https://www.forlitoday.it/eventi/) | 🟡 letta, 0 spettacoli |  | 2026-12-31 |  |
+| — | [Ciaotickets – biglietteria](https://www.ciaotickets.com) | 🟡 letta, 0 spettacoli |  | 2026-12-31 |  |
+| — | [FAItango – milonghe](https://www.faitango.it/agenda-eventi) | 🟡 letta, 0 spettacoli |  | 2026-12-31 |  |
+| — | [Mailticket – biglietteria](https://www.mailticket.it/) | 🟡 letta, 0 spettacoli |  | 2026-12-31 |  |
 | — | [Oooh.events – biglietteria](https://oooh.events/) | 🟡 letta, 0 spettacoli |  | 2026-12-31 |  |
+| — | [TicketNation – biglietteria](https://www.ticketnation.it) | 🟡 letta, 0 spettacoli |  | 2026-12-31 |  |
+| — | [i-Ticket – biglietteria](https://www.i-ticket.it) | 🟡 letta, 0 spettacoli |  | 2026-12-31 |  |
+| Bagno di Romagna | [Agenda – bagnodiromagnaturismo.it](https://www.bagnodiromagnaturismo.it/eventi/) | 🟡 letta, 0 spettacoli |  | 2026-12-31 |  |
 | — | [Il Tacco di Bacco – cabaret](https://iltaccodibacco.it/cesena/cabaret/) | ⚪ in pausa |  | 2026-12-11 |  |
 | — | [Il Tacco di Bacco – classica-lirica-sinfonica](https://iltaccodibacco.it/cesena/classica-lirica-sinfonica/) | ⚪ in pausa |  | 2026-12-10 |  |
 | — | [Il Tacco di Bacco – danza](https://iltaccodibacco.it/cesena/danza/) | ⚪ in pausa |  | 2026-12-11 |  |
 | — | [Il Tacco di Bacco – jazz](https://iltaccodibacco.it/cesena/jazz/) | ⚪ in pausa |  | 2026-12-11 |  |
 | — | [Il Tacco di Bacco – nightlife](https://iltaccodibacco.it/cesena/nightlife/) | ⚪ in pausa |  | 2026-12-10 |  |
-| — | [FAItango – milonghe](https://www.faitango.it/agenda-eventi) | 🔵 nuova |  |  |  |
-| — | [Mailticket – biglietteria](https://www.mailticket.it/) | 🔵 nuova |  |  |  |
-| — | [Riviera Disco – serate nei club](https://www.rivieradisco.it/) | 🔵 nuova |  |  |  |
-| — | [TicketNation – biglietteria](https://www.ticketnation.it) | 🔵 nuova |  |  |  |
 
 ### Stagioni lette in chat
 
@@ -314,7 +320,7 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 ## Modena
 
-28 fonti danno spettacoli su 36.
+30 fonti danno spettacoli su 38.
 
 ### Teatri e luoghi
 
@@ -339,14 +345,16 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 | comune | fonte | stato | spettacoli | letta il | nota |
 |---|---|---|---|---|---|
-| — | [Giornale – modenatoday.it](https://www.modenatoday.it/eventi/) | 🟢 dà spettacoli | 3 | 2026-12-31 |  |
+| — | [FAItango – milonghe](https://www.faitango.it/agenda-eventi) | 🟢 dà spettacoli | 14 | 2026-12-31 |  |
+| — | [Giornale – modenatoday.it](https://www.modenatoday.it/eventi/) | 🟢 dà spettacoli | 5 | 2026-12-31 |  |
 | — | [Il Tacco di Bacco – cabaret](https://iltaccodibacco.it/modena/cabaret/) | 🟢 dà spettacoli | 4 | 2026-12-31 |  |
 | — | [Il Tacco di Bacco – classica-lirica-sinfonica](https://iltaccodibacco.it/modena/classica-lirica-sinfonica/) | 🟢 dà spettacoli | 8 | 2026-12-31 |  |
-| — | [Il Tacco di Bacco – concerti](https://iltaccodibacco.it/modena/concerti/) | 🟢 dà spettacoli | 13 | 2026-12-31 |  |
+| — | [Il Tacco di Bacco – concerti](https://iltaccodibacco.it/modena/concerti/) | 🟢 dà spettacoli | 14 | 2026-12-31 |  |
 | — | [Il Tacco di Bacco – danza](https://iltaccodibacco.it/modena/danza/) | 🟢 dà spettacoli | 7 | 2026-12-31 |  |
 | — | [Il Tacco di Bacco – musical](https://iltaccodibacco.it/modena/musical/) | 🟢 dà spettacoli | 2 | 2026-12-31 |  |
 | — | [Il Tacco di Bacco – spettacoli](https://iltaccodibacco.it/modena/spettacoli/) | 🟢 dà spettacoli | 15 | 2026-12-31 |  |
 | — | [Oooh.events – biglietteria](https://oooh.events/) | 🟢 dà spettacoli | 1 | 2026-12-31 |  |
+| — | [Riviera Disco – serate nei club](https://www.rivieradisco.it/) | 🟢 dà spettacoli | 10 | 2026-12-31 |  |
 | Concordia sulla Secchia | [Comune di Concordia sulla Secchia – agenda](https://www.comune.concordia.mo.it) | 🟢 dà spettacoli | 4 | 2026-12-31 |  |
 | Finale Emilia | [Comune di Finale Emilia – agenda](https://www.comune.finale.mo.it) | 🟢 dà spettacoli | 6 | 2026-12-31 |  |
 | Fiorano Modenese | [Comune di Fiorano Modenese – agenda](https://www.comune.fiorano-modenese.mo.it) | 🟢 dà spettacoli | 27 | 2026-12-31 |  |
@@ -359,13 +367,13 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 | San Felice sul Panaro | [Comune di San Felice sul Panaro – agenda](https://www.comune.sanfelice.mo.it) | 🟢 dà spettacoli | 1 | 2026-12-31 |  |
 | San Possidonio | [Comune di San Possidonio – agenda](https://www.comune.sanpossidonio.mo.it) | 🟢 dà spettacoli | 3 | 2026-12-31 |  |
 | Sassuolo | [Comune di Sassuolo – agenda](https://www.comune.sassuolo.mo.it) | 🟢 dà spettacoli | 4 | 2026-12-31 |  |
+| — | [Ciaotickets – biglietteria](https://www.ciaotickets.com) | 🟡 letta, 0 spettacoli |  | 2026-12-31 |  |
+| — | [Mailticket – biglietteria](https://www.mailticket.it/) | 🟡 letta, 0 spettacoli |  | 2026-12-31 |  |
+| — | [TicketNation – biglietteria](https://www.ticketnation.it) | 🟡 letta, 0 spettacoli |  | 2026-12-31 |  |
+| — | [i-Ticket – biglietteria](https://www.i-ticket.it) | 🟡 letta, 0 spettacoli |  | 2026-12-31 |  |
 | Montefiorino | [Comune di Montefiorino – agenda](https://www.comune.montefiorino.mo.it) | 🟡 letta, 0 spettacoli |  | 2026-12-31 |  |
 | — | [Il Tacco di Bacco – jazz](https://iltaccodibacco.it/modena/jazz/) | ⚪ in pausa |  | 2026-12-11 |  |
 | — | [Il Tacco di Bacco – nightlife](https://iltaccodibacco.it/modena/nightlife/) | ⚪ in pausa |  | 2026-12-10 |  |
-| — | [FAItango – milonghe](https://www.faitango.it/agenda-eventi) | 🔵 nuova |  |  |  |
-| — | [Mailticket – biglietteria](https://www.mailticket.it/) | 🔵 nuova |  |  |  |
-| — | [Riviera Disco – serate nei club](https://www.rivieradisco.it/) | 🔵 nuova |  |  |  |
-| — | [TicketNation – biglietteria](https://www.ticketnation.it) | 🔵 nuova |  |  |  |
 
 ### Pagine sorvegliate (la sentinella dice se cambiano)
 
@@ -404,7 +412,7 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 ## Parma
 
-15 fonti danno spettacoli su 25.
+16 fonti danno spettacoli su 27.
 
 ### Teatri e luoghi
 
@@ -430,6 +438,7 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 | comune | fonte | stato | spettacoli | letta il | nota |
 |---|---|---|---|---|---|
+| — | [Ciaotickets – biglietteria](https://www.ciaotickets.com) | 🟢 dà spettacoli | 3 | 2026-12-31 |  |
 | — | [FAItango – milonghe](https://www.faitango.it/agenda-eventi) | 🟢 dà spettacoli | 7 | 2026-12-31 |  |
 | — | [Giornale – parmatoday.it](https://www.parmatoday.it/eventi/) | 🟢 dà spettacoli | 7 | 2026-12-31 |  |
 | — | [Il Tacco di Bacco – concerti](https://iltaccodibacco.it/parma/concerti/) | 🟢 dà spettacoli | 9 | 2026-12-31 |  |
@@ -439,6 +448,7 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 | Parma | [Comune di Parma – agenda](https://www.comune.parma.it) | 🟢 dà spettacoli | 13 | 2026-12-31 |  |
 | — | [Mailticket – biglietteria](https://www.mailticket.it/) | 🟡 letta, 0 spettacoli |  | 2026-12-31 |  |
 | — | [Oooh.events – biglietteria](https://oooh.events/) | 🟡 letta, 0 spettacoli |  | 2026-12-31 |  |
+| — | [i-Ticket – biglietteria](https://www.i-ticket.it) | 🟡 letta, 0 spettacoli |  | 2026-12-31 |  |
 | — | [Il Tacco di Bacco – cabaret](https://iltaccodibacco.it/parma/cabaret/) | ⚪ in pausa |  | 2026-12-11 |  |
 | — | [Il Tacco di Bacco – classica-lirica-sinfonica](https://iltaccodibacco.it/parma/classica-lirica-sinfonica/) | ⚪ in pausa |  | 2026-12-11 |  |
 | — | [Il Tacco di Bacco – danza](https://iltaccodibacco.it/parma/danza/) | ⚪ in pausa |  | 2026-12-11 |  |
@@ -507,7 +517,7 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 ## Piacenza
 
-12 fonti danno spettacoli su 24.
+13 fonti danno spettacoli su 26.
 
 ### Teatri e luoghi
 
@@ -527,26 +537,28 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 | comune | fonte | stato | spettacoli | letta il | nota |
 |---|---|---|---|---|---|
+| — | [Ciaotickets – biglietteria](https://www.ciaotickets.com) | 🟢 dà spettacoli | 2 | 2026-12-31 |  |
 | — | [Giornale – ilpiacenza.it](https://www.ilpiacenza.it/eventi/) | 🟢 dà spettacoli | 5 | 2026-12-31 |  |
 | — | [Il Tacco di Bacco – cabaret](https://iltaccodibacco.it/piacenza/cabaret/) | 🟢 dà spettacoli | 3 | 2026-12-31 |  |
 | — | [Il Tacco di Bacco – concerti](https://iltaccodibacco.it/piacenza/concerti/) | 🟢 dà spettacoli | 6 | 2026-12-31 |  |
 | — | [Il Tacco di Bacco – spettacoli](https://iltaccodibacco.it/piacenza/spettacoli/) | 🟢 dà spettacoli | 11 | 2026-12-31 |  |
 | Fiorenzuola d'Arda | [Comune di Fiorenzuola d'Arda – agenda](https://www.comune.fiorenzuola.pc.it/it/eventi) | 🟢 dà spettacoli | 4 | 2026-12-31 |  |
 | Gossolengo | [Comune di Gossolengo – agenda](https://www.comune.gossolengo.pc.it/it/events) | 🟢 dà spettacoli | 1 | 2026-12-31 |  |
-| Piacenza | [Comune di Piacenza – agenda](https://www.comune.piacenza.it/it/eventi) | 🟢 dà spettacoli | 10 | 2026-12-31 |  |
+| Piacenza | [Comune di Piacenza – agenda](https://www.comune.piacenza.it/it/eventi) | 🟢 dà spettacoli | 11 | 2026-12-31 |  |
 | Piacenza | [vivipiacenza – musica](https://vivipiacenza.it/agenda/musica) | 🟢 dà spettacoli | 17 | 2026-12-31 |  |
 | Piacenza | [vivipiacenza – teatro](https://vivipiacenza.it/agenda/teatro) | 🟢 dà spettacoli | 34 | 2026-12-31 |  |
 | Rottofreno | [Comune di Rottofreno – agenda](https://www.comune.rottofreno.pc.it/it/eventi) | 🟢 dà spettacoli | 1 | 2026-12-31 |  |
+| — | [FAItango – milonghe](https://www.faitango.it/agenda-eventi) | 🟡 letta, 0 spettacoli |  | 2026-12-31 |  |
+| — | [Mailticket – biglietteria](https://www.mailticket.it/) | 🟡 letta, 0 spettacoli |  | 2026-12-31 |  |
 | — | [Oooh.events – biglietteria](https://oooh.events/) | 🟡 letta, 0 spettacoli |  | 2026-12-31 |  |
+| — | [Riviera Disco – serate nei club](https://www.rivieradisco.it/) | 🟡 letta, 0 spettacoli |  | 2026-12-31 |  |
+| — | [TicketNation – biglietteria](https://www.ticketnation.it) | 🟡 letta, 0 spettacoli |  | 2026-12-31 |  |
+| — | [i-Ticket – biglietteria](https://www.i-ticket.it) | 🟡 letta, 0 spettacoli |  | 2026-12-31 |  |
 | — | [Il Tacco di Bacco – classica-lirica-sinfonica](https://iltaccodibacco.it/piacenza/classica-lirica-sinfonica/) | ⚪ in pausa |  | 2026-12-10 |  |
 | — | [Il Tacco di Bacco – danza](https://iltaccodibacco.it/piacenza/danza/) | ⚪ in pausa |  | 2026-12-11 |  |
 | — | [Il Tacco di Bacco – jazz](https://iltaccodibacco.it/piacenza/jazz/) | ⚪ in pausa |  | 2026-12-11 |  |
 | — | [Il Tacco di Bacco – musical](https://iltaccodibacco.it/piacenza/musical/) | ⚪ in pausa |  | 2026-12-24 |  |
 | — | [Il Tacco di Bacco – nightlife](https://iltaccodibacco.it/piacenza/nightlife/) | ⚪ in pausa |  | 2026-12-10 |  |
-| — | [FAItango – milonghe](https://www.faitango.it/agenda-eventi) | 🔵 nuova |  |  |  |
-| — | [Mailticket – biglietteria](https://www.mailticket.it/) | 🔵 nuova |  |  |  |
-| — | [Riviera Disco – serate nei club](https://www.rivieradisco.it/) | 🔵 nuova |  |  |  |
-| — | [TicketNation – biglietteria](https://www.ticketnation.it) | 🔵 nuova |  |  |  |
 
 ### Pagine sorvegliate (la sentinella dice se cambiano)
 
@@ -575,18 +587,18 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 ## Ravenna
 
-8 fonti danno spettacoli su 24.
+16 fonti danno spettacoli su 26.
 
 ### Teatri e luoghi
 
 | comune | fonte | stato | spettacoli | letta il | nota |
 |---|---|---|---|---|---|
+| Faenza | [Teatro Masini](https://www.accademiaperduta.it) | 🟢 dà spettacoli | 10 | 2026-12-31 |  |
+| Lugo | [Teatro Rossini](https://www.teatrorossini.it/spettacoli/) | 🟢 dà spettacoli | 3 | 2026-12-31 |  |
 | Ravenna | [Mama's Club](https://www.mamasclub.it) | 🟢 dà spettacoli | 4 | 2026-12-31 |  |
+| Ravenna | [Teatro Luigi Rasi](https://ravennateatro.com/stagioni/la-stagione-dei-teatri/) | 🟢 dà spettacoli | 10 | 2026-12-31 |  |
 | Ravenna | [Teatro Socjale](https://www.teatrosocjale.it) | 🟢 dà spettacoli | 13 | 2026-12-31 |  |
 | — | [Teatro Telaio – calendario](https://www.teatrotelaio.it/calendario/) | 🟡 letta, 0 spettacoli |  | 2026-12-31 |  |
-| Faenza | [Teatro Masini](https://www.accademiaperduta.it) | 🟡 letta, 0 spettacoli |  | 2026-12-31 |  |
-| Lugo | [Teatro Rossini](https://www.teatrorossini.it/spettacoli/) | 🟡 letta, 0 spettacoli |  | 2026-12-31 |  |
-| Ravenna | [Teatro Luigi Rasi](https://ravennateatro.com/stagioni/la-stagione-dei-teatri/) | 🟡 letta, 0 spettacoli |  | 2026-12-31 |  |
 | Faenza | [Sala Fellini Faenza](https://compagniadellefeste.it/category/spettacoli/) | ⚪ in pausa |  | 2026-12-17 |  |
 
 ### Circuiti regionali
@@ -600,21 +612,23 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 | comune | fonte | stato | spettacoli | letta il | nota |
 |---|---|---|---|---|---|
 | — | [Agenda – micfaenza.org](https://www.micfaenza.org) | 🟢 dà spettacoli | 11 | 2026-12-31 |  |
+| — | [Ciaotickets – biglietteria](https://www.ciaotickets.com) | 🟢 dà spettacoli | 3 | 2026-12-31 |  |
+| — | [FAItango – milonghe](https://www.faitango.it/agenda-eventi) | 🟢 dà spettacoli | 4 | 2026-12-31 |  |
 | — | [Giornale – ravennatoday.it](https://www.ravennatoday.it/eventi/) | 🟢 dà spettacoli | 9 | 2026-12-31 |  |
 | — | [Il Tacco di Bacco – musical](https://iltaccodibacco.it/ravenna/musical/) | 🟢 dà spettacoli | 1 | 2026-12-31 |  |
 | — | [Il Tacco di Bacco – spettacoli](https://iltaccodibacco.it/ravenna/spettacoli/) | 🟢 dà spettacoli | 10 | 2026-12-31 |  |
-| Russi | [Comune di Russi – agenda](https://www.comune.russi.ra.it) | 🟢 dà spettacoli | 4 | 2026-12-31 |  |
+| — | [Mailticket – biglietteria](https://www.mailticket.it/) | 🟢 dà spettacoli | 1 | 2026-12-31 |  |
+| — | [Riviera Disco – serate nei club](https://www.rivieradisco.it/) | 🟢 dà spettacoli | 14 | 2026-12-31 |  |
+| — | [TicketNation – biglietteria](https://www.ticketnation.it) | 🟢 dà spettacoli | 8 | 2026-12-31 |  |
+| Russi | [Comune di Russi – agenda](https://www.comune.russi.ra.it) | 🟢 dà spettacoli | 5 | 2026-12-31 |  |
 | — | [Oooh.events – biglietteria](https://oooh.events/) | 🟡 letta, 0 spettacoli |  | 2026-12-31 |  |
+| — | [i-Ticket – biglietteria](https://www.i-ticket.it) | 🟡 letta, 0 spettacoli |  | 2026-12-31 |  |
 | — | [Il Tacco di Bacco – cabaret](https://iltaccodibacco.it/ravenna/cabaret/) | ⚪ in pausa |  | 2026-12-11 |  |
 | — | [Il Tacco di Bacco – classica-lirica-sinfonica](https://iltaccodibacco.it/ravenna/classica-lirica-sinfonica/) | ⚪ in pausa |  | 2026-12-24 |  |
 | — | [Il Tacco di Bacco – concerti](https://iltaccodibacco.it/ravenna/concerti/) | ⚪ in pausa |  | 2026-12-17 |  |
 | — | [Il Tacco di Bacco – danza](https://iltaccodibacco.it/ravenna/danza/) | ⚪ in pausa |  | 2026-12-11 |  |
 | — | [Il Tacco di Bacco – jazz](https://iltaccodibacco.it/ravenna/jazz/) | ⚪ in pausa |  | 2026-12-11 |  |
 | — | [Il Tacco di Bacco – nightlife](https://iltaccodibacco.it/ravenna/nightlife/) | ⚪ in pausa |  | 2026-12-11 |  |
-| — | [FAItango – milonghe](https://www.faitango.it/agenda-eventi) | 🔵 nuova |  |  |  |
-| — | [Mailticket – biglietteria](https://www.mailticket.it/) | 🔵 nuova |  |  |  |
-| — | [Riviera Disco – serate nei club](https://www.rivieradisco.it/) | 🔵 nuova |  |  |  |
-| — | [TicketNation – biglietteria](https://www.ticketnation.it) | 🔵 nuova |  |  |  |
 
 ### Pagine sorvegliate (la sentinella dice se cambiano)
 
@@ -657,7 +671,7 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 ## Reggio Emilia
 
-18 fonti danno spettacoli su 35.
+19 fonti danno spettacoli su 37.
 
 ### Teatri e luoghi
 
@@ -668,9 +682,9 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 | Correggio | [Teatro Asioli](https://www.teatroasioli.it/?ical=1) | 🟢 dà spettacoli | 19 | 2026-12-31 |  |
 | Novellara | [Teatro Novellara](https://teatronovellara.it) | 🟢 dà spettacoli | 13 | 2026-12-31 |  |
 | Reggio nell'Emilia | [I Teatri di Reggio Emilia – stagione](https://www.iteatri.re.it/rassegna/stagione-2026-2027/?month=all) | 🟢 dà spettacoli | 36 | 2026-12-31 |  |
-| Reggio nell'Emilia | [Teatro Piccolo Orologio](https://www.mamimo.it) | 🟢 dà spettacoli | 2 | 2026-12-31 |  |
 | Rio Saliceto | [Teatro Comunale di Rio Saliceto – stagione](https://teatrocomunaleriosaliceto.it/) | 🟢 dà spettacoli | 8 | 2026-12-31 |  |
 | Rubiera | [Teatro Herberia di Rubiera – prosa](https://corteospitale.org/site/category/stagione-di-prosa/stagione-di-prosa-2026-27/) | 🟢 dà spettacoli | 7 | 2026-12-31 |  |
+| Reggio nell'Emilia | [Teatro Piccolo Orologio](https://www.mamimo.it) | 🟡 letta, 0 spettacoli |  | 2026-12-31 |  |
 | Correggio | [teatrino del Convitto Nazionale Rinaldo Corso](https://www.convittocorreggio.edu.it/evento/) | ⚪ in pausa |  | 2026-12-17 |  |
 | Gualtieri | [Teatro Sociale](https://www.teatrosocialegualtieri.it/biglietteria/) | ⚪ in pausa |  | 2026-12-25 |  |
 | Canossa | [Arena Bosco dell'Impero](https://spettacolo.emiliaromagnacultura.it/it/) | ⛔ ferma | 3 | 2026-12-24 | 25/12/2026: portale della Regione: eventi in tutta l'Emilia-Romagna |
@@ -687,16 +701,22 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 | comune | fonte | stato | spettacoli | letta il | nota |
 |---|---|---|---|---|---|
+| — | [FAItango – milonghe](https://www.faitango.it/agenda-eventi) | 🟢 dà spettacoli | 7 | 2026-12-31 |  |
 | — | [Il Tacco di Bacco – musical](https://iltaccodibacco.it/reggio-emilia/musical/) | 🟢 dà spettacoli | 1 | 2026-12-31 |  |
 | — | [Il Tacco di Bacco – spettacoli](https://iltaccodibacco.it/reggio-emilia/spettacoli/) | 🟢 dà spettacoli | 3 | 2026-12-31 |  |
+| — | [Riviera Disco – serate nei club](https://www.rivieradisco.it/) | 🟢 dà spettacoli | 3 | 2026-12-31 |  |
 | Castellarano | [Comune di Castellarano – agenda](https://www.comune.castellarano.re.it/it/eventi) | 🟢 dà spettacoli | 3 | 2026-12-31 |  |
 | Montecchio Emilia | [Comune di Montecchio Emilia – agenda](https://www.comune.montecchio-emilia.re.it) | 🟢 dà spettacoli | 1 | 2026-12-31 |  |
 | Novellara | [Comune di Novellara – agenda](https://www.comune.novellara.re.it) | 🟢 dà spettacoli | 1 | 2026-12-31 |  |
 | Reggio Emilia | [Comune di Reggio Emilia – agenda](https://www.comune.reggioemilia.it) | 🟢 dà spettacoli | 62 | 2026-12-31 |  |
-| San Polo d'Enza | [Comune di San Polo d'Enza – agenda](https://www.comune.sanpolodenza.re.it) | 🟢 dà spettacoli | 7 | 2026-12-31 |  |
+| San Polo d'Enza | [Comune di San Polo d'Enza – agenda](https://www.comune.sanpolodenza.re.it) | 🟢 dà spettacoli | 6 | 2026-12-31 |  |
 | Sant'Ilario d'Enza | [Comune di Sant'Ilario d'Enza – agenda](https://www.comune.santilariodenza.re.it) | 🟢 dà spettacoli | 1 | 2026-12-31 |  |
 | Viano | [Comune di Viano – agenda](https://www.comune.viano.re.it/it/eventi) | 🟢 dà spettacoli | 1 | 2026-12-31 |  |
+| — | [Ciaotickets – biglietteria](https://www.ciaotickets.com) | 🟡 letta, 0 spettacoli |  | 2026-12-31 |  |
+| — | [Mailticket – biglietteria](https://www.mailticket.it/) | 🟡 letta, 0 spettacoli |  | 2026-12-31 |  |
 | — | [Oooh.events – biglietteria](https://oooh.events/) | 🟡 letta, 0 spettacoli |  | 2026-12-31 |  |
+| — | [TicketNation – biglietteria](https://www.ticketnation.it) | 🟡 letta, 0 spettacoli |  | 2026-12-31 |  |
+| — | [i-Ticket – biglietteria](https://www.i-ticket.it) | 🟡 letta, 0 spettacoli |  | 2026-12-31 |  |
 | Campagnola Emilia | [Comune di Campagnola Emilia – agenda](https://www.comune.campagnola-emilia.re.it/vivere-il-comune/eventi/) | 🟡 letta, 0 spettacoli |  | 2026-12-31 |  |
 | — | [Il Tacco di Bacco – cabaret](https://iltaccodibacco.it/reggio-emilia/cabaret/) | ⚪ in pausa |  | 2026-12-11 |  |
 | — | [Il Tacco di Bacco – classica-lirica-sinfonica](https://iltaccodibacco.it/reggio-emilia/classica-lirica-sinfonica/) | ⚪ in pausa |  | 2026-12-10 |  |
@@ -704,10 +724,6 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 | — | [Il Tacco di Bacco – danza](https://iltaccodibacco.it/reggio-emilia/danza/) | ⚪ in pausa |  | 2026-12-11 |  |
 | — | [Il Tacco di Bacco – jazz](https://iltaccodibacco.it/reggio-emilia/jazz/) | ⚪ in pausa |  | 2026-12-11 |  |
 | — | [Il Tacco di Bacco – nightlife](https://iltaccodibacco.it/reggio-emilia/nightlife/) | ⚪ in pausa |  | 2026-12-10 |  |
-| — | [FAItango – milonghe](https://www.faitango.it/agenda-eventi) | 🔵 nuova |  |  |  |
-| — | [Mailticket – biglietteria](https://www.mailticket.it/) | 🔵 nuova |  |  |  |
-| — | [Riviera Disco – serate nei club](https://www.rivieradisco.it/) | 🔵 nuova |  |  |  |
-| — | [TicketNation – biglietteria](https://www.ticketnation.it) | 🔵 nuova |  |  |  |
 
 ### Pagine sorvegliate (la sentinella dice se cambiano)
 
@@ -741,7 +757,7 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 ## Rimini
 
-12 fonti danno spettacoli su 27.
+14 fonti danno spettacoli su 29.
 
 ### Teatri e luoghi
 
@@ -749,7 +765,7 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 |---|---|---|---|---|---|
 | Cattolica | [Teatro della Regina](https://teatrodellaregina.it) | 🟢 dà spettacoli | 17 | 2026-12-31 |  |
 | Mondaino | [Teatro dimora dell‘Arboreto](https://www.arboreto.org/programma/) | 🟢 dà spettacoli | 26 | 2026-12-31 |  |
-| Riccione | [Spazio Tondelli](https://www.riccioneteatro.it/calendario) | 🟢 dà spettacoli | 12 | 2026-12-31 |  |
+| Riccione | [Spazio Tondelli](https://www.riccioneteatro.it/calendario) | 🟡 letta, 0 spettacoli |  | 2026-12-31 |  |
 | Pennabilli | [Teatro Vittoria](http://www.teatrivalmarecchia.it/stagione.asp?tea=3&sta=4) | ⚪ in pausa |  | 2026-12-17 |  |
 | San Giovanni in Marignano | [Casa Motus](https://www.casamotus.com/eventi) | ⚪ in pausa |  | 2026-12-17 |  |
 | Montefiore Conca | [teatro comunale Malatesta](https://www.romagna.net/eventi/) | ⛔ ferma | 3 | 2026-12-24 | 25/12/2026: portale romagna.net, non il teatro |
@@ -764,15 +780,21 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 | comune | fonte | stato | spettacoli | letta il | nota |
 |---|---|---|---|---|---|
+| — | [FAItango – milonghe](https://www.faitango.it/agenda-eventi) | 🟢 dà spettacoli | 6 | 2026-12-31 |  |
 | — | [Giornale – riminitoday.it](https://www.riminitoday.it/eventi/) | 🟢 dà spettacoli | 7 | 2026-12-31 |  |
 | — | [Il Tacco di Bacco – cabaret](https://iltaccodibacco.it/rimini/cabaret/) | 🟢 dà spettacoli | 3 | 2026-12-31 |  |
 | — | [Il Tacco di Bacco – concerti](https://iltaccodibacco.it/rimini/concerti/) | 🟢 dà spettacoli | 2 | 2026-12-31 |  |
 | — | [Il Tacco di Bacco – spettacoli](https://iltaccodibacco.it/rimini/spettacoli/) | 🟢 dà spettacoli | 3 | 2026-12-31 |  |
+| — | [Riviera Disco – serate nei club](https://www.rivieradisco.it/) | 🟢 dà spettacoli | 18 | 2026-12-31 |  |
+| — | [TicketNation – biglietteria](https://www.ticketnation.it) | 🟢 dà spettacoli | 7 | 2026-12-31 |  |
 | Bellaria-Igea Marina | [Comune di Bellaria-Igea Marina – agenda](https://www.comune.bellaria-igea-marina.rn.it/it/eventi) | 🟢 dà spettacoli | 6 | 2026-12-31 |  |
 | Poggio Torriana | [Comune di Poggio Torriana – agenda](https://comune.poggiotorriana.rn.it/vivere-il-comune/eventi/) | 🟢 dà spettacoli | 1 | 2026-12-31 |  |
 | Riccione | [Comune di Riccione – agenda](https://www.comune.riccione.rn.it/it/eventi) | 🟢 dà spettacoli | 4 | 2026-12-31 |  |
 | Santarcangelo di Romagna | [Comune di Santarcangelo di Romagna – agenda](https://www.comune.santarcangelo.rn.it/it/eventi) | 🟢 dà spettacoli | 2 | 2026-12-31 |  |
+| — | [Ciaotickets – biglietteria](https://www.ciaotickets.com) | 🟡 letta, 0 spettacoli |  | 2026-12-31 |  |
+| — | [Mailticket – biglietteria](https://www.mailticket.it/) | 🟡 letta, 0 spettacoli |  | 2026-12-31 |  |
 | — | [Oooh.events – biglietteria](https://oooh.events/) | 🟡 letta, 0 spettacoli |  | 2026-12-31 |  |
+| — | [i-Ticket – biglietteria](https://www.i-ticket.it) | 🟡 letta, 0 spettacoli |  | 2026-12-31 |  |
 | Misano Adriatico | [Comune di Misano Adriatico – agenda](https://comune.misano-adriatico.rn.it/it-it/vivere-il-comune/eventi/) | 🟡 letta, 0 spettacoli |  | 2026-12-31 |  |
 | Rimini | [Comune di Rimini – agenda](https://www.comune.rimini.it/vivere-il-comune/eventi) | 🟡 letta, 0 spettacoli |  | 2026-12-31 |  |
 | — | [Il Tacco di Bacco – classica-lirica-sinfonica](https://iltaccodibacco.it/rimini/classica-lirica-sinfonica/) | ⚪ in pausa |  | 2026-12-10 |  |
@@ -780,10 +802,6 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 | — | [Il Tacco di Bacco – jazz](https://iltaccodibacco.it/rimini/jazz/) | ⚪ in pausa |  | 2026-12-11 |  |
 | — | [Il Tacco di Bacco – musical](https://iltaccodibacco.it/rimini/musical/) | ⚪ in pausa |  | 2026-12-11 |  |
 | — | [Il Tacco di Bacco – nightlife](https://iltaccodibacco.it/rimini/nightlife/) | ⚪ in pausa |  | 2026-12-10 |  |
-| — | [FAItango – milonghe](https://www.faitango.it/agenda-eventi) | 🔵 nuova |  |  |  |
-| — | [Mailticket – biglietteria](https://www.mailticket.it/) | 🔵 nuova |  |  |  |
-| — | [Riviera Disco – serate nei club](https://www.rivieradisco.it/) | 🔵 nuova |  |  |  |
-| — | [TicketNation – biglietteria](https://www.ticketnation.it) | 🔵 nuova |  |  |  |
 
 ### Pagine sorvegliate (la sentinella dice se cambiano)
 

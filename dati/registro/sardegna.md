@@ -4,7 +4,7 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 ## Cagliari
 
-14 fonti danno spettacoli su 24.
+14 fonti danno spettacoli su 26.
 
 ### Teatri e luoghi
 
@@ -36,9 +36,11 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 | — | [Xceed – serate e club](https://xceed.me/it/cagliari/events) | 🟢 dà spettacoli | 2 | 2026-12-31 |  |
 | Sardegna | [Sardegna Turismo – eventi](https://www.sardegnaturismo.it/it/eventi) | 🟢 dà spettacoli | 2 | 2026-12-31 |  |
 | Sestu | [Comune di Sestu – agenda](https://comune.sestu.ca.it/vivere-il-comune/eventi/) | 🟢 dà spettacoli | 1 | 2026-12-31 |  |
+| — | [Ciaotickets – biglietteria](https://www.ciaotickets.com) | 🟡 letta, 0 spettacoli |  | 2026-12-31 |  |
 | — | [FAItango – milonghe](https://www.faitango.it/agenda-eventi) | 🟡 letta, 0 spettacoli |  | 2026-12-31 |  |
 | — | [Mailticket – biglietteria](https://www.mailticket.it/) | 🟡 letta, 0 spettacoli |  | 2026-12-31 |  |
 | — | [Oooh.events – biglietteria](https://oooh.events/) | 🟡 letta, 0 spettacoli |  | 2026-12-31 |  |
+| — | [i-Ticket – biglietteria](https://www.i-ticket.it) | 🟡 letta, 0 spettacoli |  | 2026-12-31 |  |
 | — | [Il Tacco di Bacco – classica-lirica-sinfonica](https://iltaccodibacco.it/cagliari/classica-lirica-sinfonica/) | ⚪ in pausa |  | 2026-12-11 |  |
 | — | [Il Tacco di Bacco – danza](https://iltaccodibacco.it/cagliari/danza/) | ⚪ in pausa |  | 2026-12-11 |  |
 | — | [Il Tacco di Bacco – jazz](https://iltaccodibacco.it/cagliari/jazz/) | ⚪ in pausa |  | 2026-12-11 |  |
@@ -60,7 +62,7 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 ## Nuoro
 
-4 fonti danno spettacoli su 20.
+4 fonti danno spettacoli su 22.
 
 ### Teatri e luoghi
 
@@ -81,7 +83,13 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 |---|---|---|---|---|---|
 | Sardegna | [Sardegna Turismo – eventi](https://www.sardegnaturismo.it/it/eventi) | 🟢 dà spettacoli | 8 | 2026-12-31 |  |
 | Triei | [Comune di Triei – agenda](https://www.comune.triei.nu.it/it/vivere/eventi) | 🟢 dà spettacoli | 1 | 2026-12-31 |  |
+| — | [Ciaotickets – biglietteria](https://www.ciaotickets.com) | 🟡 letta, 0 spettacoli |  | 2026-12-31 |  |
+| — | [FAItango – milonghe](https://www.faitango.it/agenda-eventi) | 🟡 letta, 0 spettacoli |  | 2026-12-31 |  |
+| — | [Mailticket – biglietteria](https://www.mailticket.it/) | 🟡 letta, 0 spettacoli |  | 2026-12-31 |  |
 | — | [Oooh.events – biglietteria](https://oooh.events/) | 🟡 letta, 0 spettacoli |  | 2026-12-31 |  |
+| — | [Riviera Disco – serate nei club](https://www.rivieradisco.it/) | 🟡 letta, 0 spettacoli |  | 2026-12-31 |  |
+| — | [TicketNation – biglietteria](https://www.ticketnation.it) | 🟡 letta, 0 spettacoli |  | 2026-12-31 |  |
+| — | [i-Ticket – biglietteria](https://www.i-ticket.it) | 🟡 letta, 0 spettacoli |  | 2026-12-31 |  |
 | — | [Il Tacco di Bacco – cabaret](https://iltaccodibacco.it/nuoro/cabaret/) | ⚪ in pausa |  | 2026-12-15 |  |
 | — | [Il Tacco di Bacco – classica-lirica-sinfonica](https://iltaccodibacco.it/nuoro/classica-lirica-sinfonica/) | ⚪ in pausa |  | 2026-12-15 |  |
 | — | [Il Tacco di Bacco – concerti](https://iltaccodibacco.it/nuoro/concerti/) | ⚪ in pausa |  | 2026-12-15 |  |
@@ -92,10 +100,6 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 | — | [Il Tacco di Bacco – spettacoli](https://iltaccodibacco.it/nuoro/spettacoli/) | ⚪ in pausa |  | 2026-12-15 |  |
 | — | [Mentelocale – agenda della provincia](https://www.mentelocale.it/nuoro/) | ⚪ in pausa |  | 2026-12-17 |  |
 | — | [Xceed – serate e club](https://xceed.me/it/nuoro/events) | ⚪ in pausa |  | 2026-12-15 |  |
-| — | [FAItango – milonghe](https://www.faitango.it/agenda-eventi) | 🔵 nuova |  |  |  |
-| — | [Mailticket – biglietteria](https://www.mailticket.it/) | 🔵 nuova |  |  |  |
-| — | [Riviera Disco – serate nei club](https://www.rivieradisco.it/) | 🔵 nuova |  |  |  |
-| — | [TicketNation – biglietteria](https://www.ticketnation.it) | 🔵 nuova |  |  |  |
 
 ### Pagine sorvegliate (la sentinella dice se cambiano)
 
@@ -113,13 +117,13 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 ## Oristano
 
-3 fonti danno spettacoli su 18.
+4 fonti danno spettacoli su 20.
 
 ### Circuiti regionali
 
 | comune | fonte | stato | spettacoli | letta il | nota |
 |---|---|---|---|---|---|
-| — | [CeDAC – circuito della Sardegna](https://www.cedacsardegna.it/wp-json/wp/v2/posts?per_page=100&after=2026-06-15T00:00:00&_fields=link,date,title,content) | 🟡 letta, 0 spettacoli |  | 2026-12-31 |  |
+| — | [CeDAC – circuito della Sardegna](https://www.cedacsardegna.it/wp-json/wp/v2/posts?per_page=100&after=2026-06-15T00:00:00&_fields=link,date,title,content) | 🟢 dà spettacoli | 6 | 2026-12-31 |  |
 
 ### Agende, giornali e biglietterie
 
@@ -128,12 +132,14 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 | — | [Il Tacco di Bacco – cabaret](https://iltaccodibacco.it/oristano/cabaret/) | 🟢 dà spettacoli | 1 | 2026-12-31 |  |
 | — | [Mentelocale – agenda della provincia](https://www.mentelocale.it/oristano/) | 🟢 dà spettacoli | 7 | 2026-12-31 |  |
 | Sardegna | [Sardegna Turismo – eventi](https://www.sardegnaturismo.it/it/eventi) | 🟢 dà spettacoli | 3 | 2026-12-31 |  |
+| — | [Ciaotickets – biglietteria](https://www.ciaotickets.com) | 🟡 letta, 0 spettacoli |  | 2026-12-31 |  |
 | — | [FAItango – milonghe](https://www.faitango.it/agenda-eventi) | 🟡 letta, 0 spettacoli |  | 2026-12-31 |  |
 | — | [Mailticket – biglietteria](https://www.mailticket.it/) | 🟡 letta, 0 spettacoli |  | 2026-12-31 |  |
 | — | [Oooh.events – biglietteria](https://oooh.events/) | 🟡 letta, 0 spettacoli |  | 2026-12-31 |  |
 | — | [Riviera Disco – serate nei club](https://www.rivieradisco.it/) | 🟡 letta, 0 spettacoli |  | 2026-12-31 |  |
 | — | [TicketNation – biglietteria](https://www.ticketnation.it) | 🟡 letta, 0 spettacoli |  | 2026-12-31 |  |
 | — | [Xceed – serate e club](https://xceed.me/it/oristano/events) | 🟡 letta, 0 spettacoli |  | 2026-12-31 |  |
+| — | [i-Ticket – biglietteria](https://www.i-ticket.it) | 🟡 letta, 0 spettacoli |  | 2026-12-31 |  |
 | Bosa | [Comune di Bosa – agenda](https://comune.bosa.or.it/vivere-il-comune/eventi/) | 🟡 letta, 0 spettacoli |  | 2026-12-31 |  |
 | — | [Il Tacco di Bacco – classica-lirica-sinfonica](https://iltaccodibacco.it/oristano/classica-lirica-sinfonica/) | ⚪ in pausa |  | 2026-12-15 |  |
 | — | [Il Tacco di Bacco – concerti](https://iltaccodibacco.it/oristano/concerti/) | ⚪ in pausa |  | 2026-12-15 |  |
@@ -156,7 +162,7 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 ## Sassari
 
-7 fonti danno spettacoli su 18.
+7 fonti danno spettacoli su 20.
 
 ### Circuiti regionali
 
@@ -172,19 +178,21 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 | — | [Il Tacco di Bacco – jazz](https://iltaccodibacco.it/sassari/jazz/) | 🟢 dà spettacoli | 1 | 2026-12-31 |  |
 | — | [Il Tacco di Bacco – spettacoli](https://iltaccodibacco.it/sassari/spettacoli/) | 🟢 dà spettacoli | 9 | 2026-12-31 |  |
 | — | [Xceed – serate e club](https://xceed.me/it/sassari/events) | 🟢 dà spettacoli | 3 | 2026-12-31 |  |
-| Alghero | [Comune di Alghero – agenda](https://algheroturismo.eu/events/) | 🟢 dà spettacoli | 10 | 2026-12-31 |  |
+| Alghero | [Comune di Alghero – agenda](https://algheroturismo.eu/events/) | 🟢 dà spettacoli | 11 | 2026-12-31 |  |
 | Sardegna | [Sardegna Turismo – eventi](https://www.sardegnaturismo.it/it/eventi) | 🟢 dà spettacoli | 14 | 2026-12-31 |  |
+| — | [Ciaotickets – biglietteria](https://www.ciaotickets.com) | 🟡 letta, 0 spettacoli |  | 2026-12-31 |  |
+| — | [FAItango – milonghe](https://www.faitango.it/agenda-eventi) | 🟡 letta, 0 spettacoli |  | 2026-12-31 |  |
+| — | [Mailticket – biglietteria](https://www.mailticket.it/) | 🟡 letta, 0 spettacoli |  | 2026-12-31 |  |
 | — | [Oooh.events – biglietteria](https://oooh.events/) | 🟡 letta, 0 spettacoli |  | 2026-12-31 |  |
+| — | [Riviera Disco – serate nei club](https://www.rivieradisco.it/) | 🟡 letta, 0 spettacoli |  | 2026-12-31 |  |
+| — | [TicketNation – biglietteria](https://www.ticketnation.it) | 🟡 letta, 0 spettacoli |  | 2026-12-31 |  |
+| — | [i-Ticket – biglietteria](https://www.i-ticket.it) | 🟡 letta, 0 spettacoli |  | 2026-12-31 |  |
 | — | [Giornale – sassaritoday.it](https://www.sassaritoday.it/eventi/) | ⚪ in pausa |  | 2026-12-26 |  |
 | — | [Il Tacco di Bacco – cabaret](https://iltaccodibacco.it/sassari/cabaret/) | ⚪ in pausa |  | 2026-12-24 |  |
 | — | [Il Tacco di Bacco – classica-lirica-sinfonica](https://iltaccodibacco.it/sassari/classica-lirica-sinfonica/) | ⚪ in pausa |  | 2026-12-12 |  |
 | — | [Il Tacco di Bacco – danza](https://iltaccodibacco.it/sassari/danza/) | ⚪ in pausa |  | 2026-12-12 |  |
 | — | [Il Tacco di Bacco – musical](https://iltaccodibacco.it/sassari/musical/) | ⚪ in pausa |  | 2026-12-12 |  |
 | — | [Il Tacco di Bacco – nightlife](https://iltaccodibacco.it/sassari/nightlife/) | ⚪ in pausa |  | 2026-12-12 |  |
-| — | [FAItango – milonghe](https://www.faitango.it/agenda-eventi) | 🔵 nuova |  |  |  |
-| — | [Mailticket – biglietteria](https://www.mailticket.it/) | 🔵 nuova |  |  |  |
-| — | [Riviera Disco – serate nei club](https://www.rivieradisco.it/) | 🔵 nuova |  |  |  |
-| — | [TicketNation – biglietteria](https://www.ticketnation.it) | 🔵 nuova |  |  |  |
 
 ### Pagine sorvegliate (la sentinella dice se cambiano)
 
@@ -198,7 +206,7 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 ## Sud Sardegna
 
-4 fonti danno spettacoli su 20.
+4 fonti danno spettacoli su 22.
 
 ### Teatri e luoghi
 
@@ -219,7 +227,13 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 | — | [Mentelocale – agenda della provincia](https://www.mentelocale.it/sud-sardegna/) | 🟢 dà spettacoli | 17 | 2026-12-31 |  |
 | Sanluri | [Comune di Sanluri – agenda](https://www.comune.sanluri.su.it/eventi/) | 🟢 dà spettacoli | 1 | 2026-12-31 |  |
 | Sardegna | [Sardegna Turismo – eventi](https://www.sardegnaturismo.it/it/eventi) | 🟢 dà spettacoli | 7 | 2026-12-31 |  |
+| — | [Ciaotickets – biglietteria](https://www.ciaotickets.com) | 🟡 letta, 0 spettacoli |  | 2026-12-31 |  |
+| — | [FAItango – milonghe](https://www.faitango.it/agenda-eventi) | 🟡 letta, 0 spettacoli |  | 2026-12-31 |  |
+| — | [Mailticket – biglietteria](https://www.mailticket.it/) | 🟡 letta, 0 spettacoli |  | 2026-12-31 |  |
 | — | [Oooh.events – biglietteria](https://oooh.events/) | 🟡 letta, 0 spettacoli |  | 2026-12-31 |  |
+| — | [Riviera Disco – serate nei club](https://www.rivieradisco.it/) | 🟡 letta, 0 spettacoli |  | 2026-12-31 |  |
+| — | [TicketNation – biglietteria](https://www.ticketnation.it) | 🟡 letta, 0 spettacoli |  | 2026-12-31 |  |
+| — | [i-Ticket – biglietteria](https://www.i-ticket.it) | 🟡 letta, 0 spettacoli |  | 2026-12-31 |  |
 | Carbonia | [Comune di Carbonia – agenda](https://www.comune.carbonia.su.it/eventi/) | 🟡 letta, 0 spettacoli |  | 2026-12-31 |  |
 | — | [Il Tacco di Bacco – cabaret](https://iltaccodibacco.it/sud-sardegna/cabaret/) | ⚪ in pausa |  | 2026-12-15 |  |
 | — | [Il Tacco di Bacco – classica-lirica-sinfonica](https://iltaccodibacco.it/sud-sardegna/classica-lirica-sinfonica/) | ⚪ in pausa |  | 2026-12-15 |  |
@@ -230,10 +244,6 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 | — | [Il Tacco di Bacco – nightlife](https://iltaccodibacco.it/sud-sardegna/nightlife/) | ⚪ in pausa |  | 2026-12-15 |  |
 | — | [Il Tacco di Bacco – spettacoli](https://iltaccodibacco.it/sud-sardegna/spettacoli/) | ⚪ in pausa |  | 2026-12-15 |  |
 | — | [Xceed – serate e club](https://xceed.me/it/sud-sardegna/events) | ⚪ in pausa |  | 2026-12-15 |  |
-| — | [FAItango – milonghe](https://www.faitango.it/agenda-eventi) | 🔵 nuova |  |  |  |
-| — | [Mailticket – biglietteria](https://www.mailticket.it/) | 🔵 nuova |  |  |  |
-| — | [Riviera Disco – serate nei club](https://www.rivieradisco.it/) | 🔵 nuova |  |  |  |
-| — | [TicketNation – biglietteria](https://www.ticketnation.it) | 🔵 nuova |  |  |  |
 
 ### Pagine sorvegliate (la sentinella dice se cambiano)
 

@@ -4,7 +4,7 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 ## Frosinone
 
-12 fonti danno spettacoli su 25.
+14 fonti danno spettacoli su 27.
 
 ### Circuiti regionali
 
@@ -16,14 +16,20 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 | comune | fonte | stato | spettacoli | letta il | nota |
 |---|---|---|---|---|---|
+| — | [Ciaotickets – biglietteria](https://www.ciaotickets.com) | 🟢 dà spettacoli | 1 | 2026-12-31 |  |
 | — | [Ciociaria Turismo – eventi](http://www.ciociariaturismo.it) | 🟢 dà spettacoli | 1 | 2026-12-31 |  |
 | — | [Giornale – frosinonetoday.it](https://www.frosinonetoday.it/eventi/) | 🟢 dà spettacoli | 1 | 2026-12-31 |  |
 | — | [Il Tacco di Bacco – cabaret](https://iltaccodibacco.it/frosinone/cabaret/) | 🟢 dà spettacoli | 1 | 2026-12-31 |  |
 | — | [Il Tacco di Bacco – spettacoli](https://iltaccodibacco.it/frosinone/spettacoli/) | 🟢 dà spettacoli | 2 | 2026-12-31 |  |
 | — | [Mentelocale – agenda della provincia](https://www.mentelocale.it/frosinone/) | 🟢 dà spettacoli | 2 | 2026-12-31 |  |
 | — | [Visit Lazio – eventi della regione](https://www.visitlazio.com/eventi/) | 🟢 dà spettacoli | 2 | 2026-12-31 |  |
+| — | [i-Ticket – biglietteria](https://www.i-ticket.it) | 🟢 dà spettacoli | 1 | 2026-12-31 |  |
 | Colfelice | [Comune di Colfelice – agenda](https://comune.colfelice.fr.it/vivere-il-comune/eventi/) | 🟢 dà spettacoli | 1 | 2026-12-31 |  |
+| — | [FAItango – milonghe](https://www.faitango.it/agenda-eventi) | 🟡 letta, 0 spettacoli |  | 2026-12-31 |  |
+| — | [Mailticket – biglietteria](https://www.mailticket.it/) | 🟡 letta, 0 spettacoli |  | 2026-12-31 |  |
 | — | [Oooh.events – biglietteria](https://oooh.events/) | 🟡 letta, 0 spettacoli |  | 2026-12-31 |  |
+| — | [Riviera Disco – serate nei club](https://www.rivieradisco.it/) | 🟡 letta, 0 spettacoli |  | 2026-12-31 |  |
+| — | [TicketNation – biglietteria](https://www.ticketnation.it) | 🟡 letta, 0 spettacoli |  | 2026-12-31 |  |
 | Cassino | [Comune di Cassino – agenda](https://www.comune.cassino.fr.it/it-it/vivere-il-comune/eventi/) | 🟡 letta, 0 spettacoli |  | 2026-12-31 |  |
 | — | [Il Tacco di Bacco – classica-lirica-sinfonica](https://iltaccodibacco.it/frosinone/classica-lirica-sinfonica/) | ⚪ in pausa |  | 2026-12-15 |  |
 | — | [Il Tacco di Bacco – concerti](https://iltaccodibacco.it/frosinone/concerti/) | ⚪ in pausa |  | 2026-12-15 |  |
@@ -32,10 +38,6 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 | — | [Il Tacco di Bacco – musical](https://iltaccodibacco.it/frosinone/musical/) | ⚪ in pausa |  | 2026-12-15 |  |
 | — | [Il Tacco di Bacco – nightlife](https://iltaccodibacco.it/frosinone/nightlife/) | ⚪ in pausa |  | 2026-12-15 |  |
 | — | [Xceed – serate e club](https://xceed.me/it/frosinone/events) | ⚪ in pausa |  | 2026-12-28 |  |
-| — | [FAItango – milonghe](https://www.faitango.it/agenda-eventi) | 🔵 nuova |  |  |  |
-| — | [Mailticket – biglietteria](https://www.mailticket.it/) | 🔵 nuova |  |  |  |
-| — | [Riviera Disco – serate nei club](https://www.rivieradisco.it/) | 🔵 nuova |  |  |  |
-| — | [TicketNation – biglietteria](https://www.ticketnation.it) | 🔵 nuova |  |  |  |
 
 ### Stagioni lette in chat
 
@@ -59,7 +61,7 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 ## Latina
 
-9 fonti danno spettacoli su 21.
+10 fonti danno spettacoli su 23.
 
 ### Teatri e luoghi
 
@@ -79,12 +81,18 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 | comune | fonte | stato | spettacoli | letta il | nota |
 |---|---|---|---|---|---|
+| — | [Ciaotickets – biglietteria](https://www.ciaotickets.com) | 🟢 dà spettacoli | 9 | 2026-12-31 |  |
 | — | [Giornale – latinatoday.it](https://www.latinatoday.it/eventi/) | 🟢 dà spettacoli | 5 | 2026-12-31 |  |
 | — | [Il Tacco di Bacco – cabaret](https://iltaccodibacco.it/latina/cabaret/) | 🟢 dà spettacoli | 3 | 2026-12-31 |  |
 | — | [Il Tacco di Bacco – concerti](https://iltaccodibacco.it/latina/concerti/) | 🟢 dà spettacoli | 5 | 2026-12-31 |  |
 | — | [Il Tacco di Bacco – spettacoli](https://iltaccodibacco.it/latina/spettacoli/) | 🟢 dà spettacoli | 10 | 2026-12-31 |  |
 | — | [Oooh.events – biglietteria](https://oooh.events/) | 🟢 dà spettacoli | 1 | 2026-12-31 |  |
 | — | [Visit Lazio – eventi della regione](https://www.visitlazio.com/eventi/) | 🟢 dà spettacoli | 9 | 2026-12-31 |  |
+| — | [FAItango – milonghe](https://www.faitango.it/agenda-eventi) | 🟡 letta, 0 spettacoli |  | 2026-12-31 |  |
+| — | [Mailticket – biglietteria](https://www.mailticket.it/) | 🟡 letta, 0 spettacoli |  | 2026-12-31 |  |
+| — | [Riviera Disco – serate nei club](https://www.rivieradisco.it/) | 🟡 letta, 0 spettacoli |  | 2026-12-31 |  |
+| — | [TicketNation – biglietteria](https://www.ticketnation.it) | 🟡 letta, 0 spettacoli |  | 2026-12-31 |  |
+| — | [i-Ticket – biglietteria](https://www.i-ticket.it) | 🟡 letta, 0 spettacoli |  | 2026-12-31 |  |
 | Gaeta | [Comune di Gaeta – agenda](https://www.comune.gaeta.lt.it/it/events) | 🟡 letta, 0 spettacoli |  | 2026-12-31 |  |
 | — | [Il Tacco di Bacco – classica-lirica-sinfonica](https://iltaccodibacco.it/latina/classica-lirica-sinfonica/) | ⚪ in pausa |  | 2026-12-15 |  |
 | — | [Il Tacco di Bacco – danza](https://iltaccodibacco.it/latina/danza/) | ⚪ in pausa |  | 2026-12-15 |  |
@@ -92,10 +100,6 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 | — | [Il Tacco di Bacco – musical](https://iltaccodibacco.it/latina/musical/) | ⚪ in pausa |  | 2026-12-15 |  |
 | — | [Il Tacco di Bacco – nightlife](https://iltaccodibacco.it/latina/nightlife/) | ⚪ in pausa |  | 2026-12-15 |  |
 | — | [Xceed – serate e club](https://xceed.me/it/latina/events) | ⚪ in pausa |  | 2026-12-24 |  |
-| — | [FAItango – milonghe](https://www.faitango.it/agenda-eventi) | 🔵 nuova |  |  |  |
-| — | [Mailticket – biglietteria](https://www.mailticket.it/) | 🔵 nuova |  |  |  |
-| — | [Riviera Disco – serate nei club](https://www.rivieradisco.it/) | 🔵 nuova |  |  |  |
-| — | [TicketNation – biglietteria](https://www.ticketnation.it) | 🔵 nuova |  |  |  |
 
 ### Pagine sorvegliate (la sentinella dice se cambiano)
 
@@ -108,7 +112,7 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 ## Rieti
 
-9 fonti danno spettacoli su 19.
+10 fonti danno spettacoli su 21.
 
 ### Circuiti regionali
 
@@ -121,23 +125,25 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 | comune | fonte | stato | spettacoli | letta il | nota |
 |---|---|---|---|---|---|
 | — | [Il Tacco di Bacco – cabaret](https://iltaccodibacco.it/rieti/cabaret/) | 🟢 dà spettacoli | 3 | 2026-12-31 |  |
-| — | [Il Tacco di Bacco – concerti](https://iltaccodibacco.it/rieti/concerti/) | 🟢 dà spettacoli | 2 | 2026-12-31 |  |
+| — | [Il Tacco di Bacco – concerti](https://iltaccodibacco.it/rieti/concerti/) | 🟢 dà spettacoli | 3 | 2026-12-31 |  |
 | — | [Il Tacco di Bacco – spettacoli](https://iltaccodibacco.it/rieti/spettacoli/) | 🟢 dà spettacoli | 3 | 2026-12-31 |  |
 | — | [Mentelocale – agenda della provincia](https://www.mentelocale.it/rieti/) | 🟢 dà spettacoli | 1 | 2026-12-31 |  |
 | — | [Oooh.events – biglietteria](https://oooh.events/) | 🟢 dà spettacoli | 1 | 2026-12-31 |  |
 | — | [Visit Lazio – eventi della regione](https://www.visitlazio.com/eventi/) | 🟢 dà spettacoli | 10 | 2026-12-31 |  |
+| — | [i-Ticket – biglietteria](https://www.i-ticket.it) | 🟢 dà spettacoli | 1 | 2026-12-31 |  |
 | Borbona | [Comune di Borbona – agenda](https://www.comune.borbona.rieti.it/it/eventi) | 🟢 dà spettacoli | 2 | 2026-12-31 |  |
 | Nespolo | [Comune di Nespolo – agenda](https://www.comune.nespolo.ri.it/it/eventi) | 🟢 dà spettacoli | 1 | 2026-12-31 |  |
+| — | [Ciaotickets – biglietteria](https://www.ciaotickets.com) | 🟡 letta, 0 spettacoli |  | 2026-12-31 |  |
+| — | [FAItango – milonghe](https://www.faitango.it/agenda-eventi) | 🟡 letta, 0 spettacoli |  | 2026-12-31 |  |
+| — | [Mailticket – biglietteria](https://www.mailticket.it/) | 🟡 letta, 0 spettacoli |  | 2026-12-31 |  |
+| — | [Riviera Disco – serate nei club](https://www.rivieradisco.it/) | 🟡 letta, 0 spettacoli |  | 2026-12-31 |  |
+| — | [TicketNation – biglietteria](https://www.ticketnation.it) | 🟡 letta, 0 spettacoli |  | 2026-12-31 |  |
 | — | [Il Tacco di Bacco – classica-lirica-sinfonica](https://iltaccodibacco.it/rieti/classica-lirica-sinfonica/) | ⚪ in pausa |  | 2026-12-15 |  |
 | — | [Il Tacco di Bacco – danza](https://iltaccodibacco.it/rieti/danza/) | ⚪ in pausa |  | 2026-12-16 |  |
 | — | [Il Tacco di Bacco – jazz](https://iltaccodibacco.it/rieti/jazz/) | ⚪ in pausa |  | 2026-12-15 |  |
 | — | [Il Tacco di Bacco – musical](https://iltaccodibacco.it/rieti/musical/) | ⚪ in pausa |  | 2026-12-15 |  |
 | — | [Il Tacco di Bacco – nightlife](https://iltaccodibacco.it/rieti/nightlife/) | ⚪ in pausa |  | 2026-12-15 |  |
 | — | [Xceed – serate e club](https://xceed.me/it/rieti/events) | ⚪ in pausa |  | 2026-12-15 |  |
-| — | [FAItango – milonghe](https://www.faitango.it/agenda-eventi) | 🔵 nuova |  |  |  |
-| — | [Mailticket – biglietteria](https://www.mailticket.it/) | 🔵 nuova |  |  |  |
-| — | [Riviera Disco – serate nei club](https://www.rivieradisco.it/) | 🔵 nuova |  |  |  |
-| — | [TicketNation – biglietteria](https://www.ticketnation.it) | 🔵 nuova |  |  |  |
 
 ### Pagine sorvegliate (la sentinella dice se cambiano)
 
@@ -149,7 +155,7 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 ## Roma
 
-59 fonti danno spettacoli su 85.
+61 fonti danno spettacoli su 87.
 
 ### Teatri e luoghi
 
@@ -219,6 +225,7 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 | comune | fonte | stato | spettacoli | letta il | nota |
 |---|---|---|---|---|---|
+| — | [Ciaotickets – biglietteria](https://www.ciaotickets.com) | 🟢 dà spettacoli | 20 | 2026-12-31 |  |
 | — | [Giornale – romatoday.it](https://www.romatoday.it/eventi/) | 🟢 dà spettacoli | 36 | 2026-12-31 |  |
 | — | [Il Tacco di Bacco – cabaret](https://iltaccodibacco.it/roma/cabaret/) | 🟢 dà spettacoli | 10 | 2026-12-31 |  |
 | — | [Il Tacco di Bacco – classica-lirica-sinfonica](https://iltaccodibacco.it/roma/classica-lirica-sinfonica/) | 🟢 dà spettacoli | 42 | 2026-12-31 |  |
@@ -234,6 +241,7 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 | — | [Visit Lazio – eventi della regione](https://www.visitlazio.com/eventi/) | 🟢 dà spettacoli | 2 | 2026-12-31 |  |
 | — | [Xceed – serate e club](https://xceed.me/it/roma/events) | 🟢 dà spettacoli | 29 | 2026-12-31 |  |
 | — | [Zero – agenda](https://zero.eu/it/roma/eventi/) | 🟢 dà spettacoli | 10 | 2026-12-31 |  |
+| — | [i-Ticket – biglietteria](https://www.i-ticket.it) | 🟢 dà spettacoli | 3 | 2026-12-31 |  |
 | Albano Laziale | [Comune di Albano Laziale – agenda](https://comune.albanolaziale.rm.it/vivere-il-comune/eventi/) | 🟢 dà spettacoli | 9 | 2026-12-31 |  |
 | Ciampino | [Comune di Ciampino – agenda](https://www.comune.ciampino.roma.it/it/eventi) | 🟢 dà spettacoli | 2 | 2026-12-31 |  |
 | Palestrina | [Comune di Palestrina – agenda](https://www.comune.palestrina.rm.it/it/eventi) | 🟢 dà spettacoli | 1 | 2026-12-31 |  |
@@ -368,7 +376,7 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 ## Viterbo
 
-7 fonti danno spettacoli su 23.
+11 fonti danno spettacoli su 25.
 
 ### Teatri e luoghi
 
@@ -388,12 +396,18 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 | comune | fonte | stato | spettacoli | letta il | nota |
 |---|---|---|---|---|---|
+| — | [Ciaotickets – biglietteria](https://www.ciaotickets.com) | 🟢 dà spettacoli | 34 | 2026-12-31 |  |
+| — | [FAItango – milonghe](https://www.faitango.it/agenda-eventi) | 🟢 dà spettacoli | 1 | 2026-12-31 |  |
 | — | [Il Tacco di Bacco – cabaret](https://iltaccodibacco.it/viterbo/cabaret/) | 🟢 dà spettacoli | 1 | 2026-12-31 |  |
 | — | [Visit Lazio – eventi della regione](https://www.visitlazio.com/eventi/) | 🟢 dà spettacoli | 23 | 2026-12-31 |  |
 | — | [Xceed – serate e club](https://xceed.me/it/viterbo/events) | 🟢 dà spettacoli | 3 | 2026-12-31 |  |
+| — | [i-Ticket – biglietteria](https://www.i-ticket.it) | 🟢 dà spettacoli | 3 | 2026-12-31 |  |
 | Bagnoregio | [Comune di Bagnoregio – agenda](https://www.comune.bagnoregio.vt.it/it/eventi) | 🟢 dà spettacoli | 1 | 2026-12-31 |  |
+| Capranica | [Comune di Capranica – agenda](https://comune.capranica.vt.it/vivere-il-comune/eventi/) | 🟢 dà spettacoli | 1 | 2026-12-31 |  |
+| — | [Mailticket – biglietteria](https://www.mailticket.it/) | 🟡 letta, 0 spettacoli |  | 2026-12-31 |  |
 | — | [Oooh.events – biglietteria](https://oooh.events/) | 🟡 letta, 0 spettacoli |  | 2026-12-31 |  |
-| Capranica | [Comune di Capranica – agenda](https://comune.capranica.vt.it/vivere-il-comune/eventi/) | 🟡 letta, 0 spettacoli |  | 2026-12-31 |  |
+| — | [Riviera Disco – serate nei club](https://www.rivieradisco.it/) | 🟡 letta, 0 spettacoli |  | 2026-12-31 |  |
+| — | [TicketNation – biglietteria](https://www.ticketnation.it) | 🟡 letta, 0 spettacoli |  | 2026-12-31 |  |
 | — | [Giornale – viterbotoday.it](https://www.viterbotoday.it/eventi/) | ⚪ in pausa |  | 2026-12-17 |  |
 | — | [Il Tacco di Bacco – classica-lirica-sinfonica](https://iltaccodibacco.it/viterbo/classica-lirica-sinfonica/) | ⚪ in pausa |  | 2026-12-14 |  |
 | — | [Il Tacco di Bacco – concerti](https://iltaccodibacco.it/viterbo/concerti/) | ⚪ in pausa |  | 2026-12-14 |  |
@@ -402,10 +416,6 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 | — | [Il Tacco di Bacco – musical](https://iltaccodibacco.it/viterbo/musical/) | ⚪ in pausa |  | 2026-12-14 |  |
 | — | [Il Tacco di Bacco – nightlife](https://iltaccodibacco.it/viterbo/nightlife/) | ⚪ in pausa |  | 2026-12-14 |  |
 | — | [Il Tacco di Bacco – spettacoli](https://iltaccodibacco.it/viterbo/spettacoli/) | ⚪ in pausa |  | 2026-12-24 |  |
-| — | [FAItango – milonghe](https://www.faitango.it/agenda-eventi) | 🔵 nuova |  |  |  |
-| — | [Mailticket – biglietteria](https://www.mailticket.it/) | 🔵 nuova |  |  |  |
-| — | [Riviera Disco – serate nei club](https://www.rivieradisco.it/) | 🔵 nuova |  |  |  |
-| — | [TicketNation – biglietteria](https://www.ticketnation.it) | 🔵 nuova |  |  |  |
 
 ### Stagioni lette in chat
 
