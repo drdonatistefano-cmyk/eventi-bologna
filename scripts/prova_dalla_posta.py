@@ -68,6 +68,13 @@ with tempfile.TemporaryDirectory() as d:
     ok(ms3[1]["fine"] == "2026-12-20", "una mostra con un altro titolo nella stessa sede non si tocca")
     D.applica_mostre(ms2 := [], os.path.join(D.CASA, "milano", "mostre.js"), f)
     ok(ms2 == [], "la mostra di Varese non entra a Milano")
+_g = os.path.join(tempfile.mkdtemp(), "p.json")
+D.salva({"mostre": [{"cartella": "livorno", "mostra": {"titolo": "Cinque teste", "sede": "Rerum", "inizio": "2026-11-14", "fine": "2027-01-30"}}]}, _g)
+_m = [{"id": "m3", "titolo": "Cinque teste", "sede": "Rerum", "inizio": "2026-11-14", "fine": "2027-01-16"},
+      {"id": "m4", "titolo": "\"Cinque teste\", dal 14 novembre la mostra alla galleria Rerum", "sede": "Rerum", "inizio": "2026-11-14"},
+      {"id": "m5", "titolo": "Altre cinque teste nuove", "sede": "Rerum", "inizio": "2027-03-01"}]
+D.applica_mostre(_m, os.path.join(D.CASA, "livorno", "mostre.js"), _g)
+ok([x["id"] for x in _m] == ["m3", "m5"] and _m[0]["fine"] == "2027-01-30", "mostra doppia col titolo dell'articolo: resta quella della sede, un'altra mostra non si tocca")
 ok("applica_mostre" in open(os.path.join(QUI, "aggiorna.py"), encoding="utf-8").read(), "aggiorna.py applica le mostre dalla posta")
 ok(D.cartella_di(os.path.join(D.CASA, "eventi.js")) == "bologna", "Bologna sta nella radice")
 ok(D.cartella_di("/tmp/qualsiasi/eventi.js") == "", "un file fuori dalla copia (prove) non è di nessuna città: la posta di Bologna non ci entra")

@@ -132,6 +132,11 @@ def applica_mostre(ms, out="mostre.js", f=FILE):
         for m in gia:
             if pt == _parole(m.get("titolo")):
                 m.update({k: v for k, v in n.items() if v and k != "id"})
+        # 31/12/2026 (Rerum, Livorno): la stessa mostra due volte, la seconda col titolo dell'articolo («"Cinque teste", dal 14
+        # novembre al…»): stessa sede, stesso inizio e tutto il titolo della sede dentro → resta solo la scheda della sede
+        if len(pt) >= 2 and any(pt == _parole(m.get("titolo")) for m in gia):
+            via = [m for m in gia if pt < _parole(m.get("titolo")) and m.get("inizio") == n.get("inizio")]
+            ms[:] = [m for m in ms if not any(m is v for v in via)]
     return ms
 
 
