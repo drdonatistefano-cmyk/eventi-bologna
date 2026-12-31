@@ -97,11 +97,11 @@
      "genere": "Commedia",
      "regia": "Luca Miniero",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/MB/5227",
+     "interpreti": "Claudio Bisio, Valentina Lodovini e Alessandro Siani",
+     "anno": 2026,
      "scheda": "https://it.wikipedia.org/wiki/Bentornati_al_Sud",
-     "interpreti": "Alessandro Siani, Claudio Bisio e Angela Finocchiaro",
      "paese": "Italia",
-     "durata": 90,
-     "anno": 2026
+     "durata": 90
     }
    ],
    "auto": true,
@@ -622,7 +622,7 @@
      "interpreti": "Robert Downey Jr., Pedro Pascal e Chris Hemsworth",
      "anno": 2026,
      "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday",
-     "paese": "Stati Uniti",
+     "paese": "USA",
      "durata": 150
     },
     {
@@ -917,11 +917,11 @@
      "genere": "Commedia",
      "regia": "Luca Miniero",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/MB/5211",
-     "interpreti": "Claudio Bisio, Valentina Lodovini e Alessandro Siani",
-     "anno": 2026,
      "scheda": "https://it.wikipedia.org/wiki/Bentornati_al_Sud",
+     "interpreti": "Alessandro Siani, Claudio Bisio e Angela Finocchiaro",
      "paese": "Italia",
-     "durata": 90
+     "durata": 90,
+     "anno": 2026
     },
     {
      "titolo": "Nella gioia e nel dolore",
@@ -935,13 +935,13 @@
       ]
      },
      "versione": "",
-     "genere": "Drammatico, Commedia",
+     "genere": "Drammatico",
      "regia": "Ferzan Ozpetek",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/MB/5211",
      "paese": "Italia",
      "anno": 2026,
      "durata": 136,
-     "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero"
+     "interpreti": "Vanessa Scalera, Sabrina Ferilli, Luca Argentero e Miguel Ángel Silvestre"
     }
    ],
    "auto": true,
@@ -1162,7 +1162,7 @@
      "interpreti": "Robert Downey Jr., Pedro Pascal e Chris Hemsworth",
      "anno": 2026,
      "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday",
-     "paese": "Stati Uniti",
+     "paese": "USA",
      "durata": 150
     },
     {
@@ -1341,9 +1341,6 @@
       "13:45"
      ],
      "giorni": {
-      "2026-12-31": [
-       "13:45"
-      ],
       "2027-01-02": [
        "10:45",
        "13:45"
@@ -1351,17 +1348,20 @@
       "2027-01-03": [
        "10:45",
        "13:45"
+      ],
+      "2026-12-31": [
+       "13:45"
       ]
      },
      "versione": "",
-     "genere": "Fantasy, Commedia, Azione",
-     "regia": "Fawn Veerasunthorn e Jason Hand",
+     "genere": "Animazione, Avventura, Commedia, Ragazzi, Fantastico",
+     "regia": "Jason Hand e Josie Trinidad",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/MB/5046",
-     "scheda": "https://it.wikipedia.org/wiki/Hexe_-_Il_regno_delle_streghe",
-     "paese": "Stati Uniti",
-     "durata": 103,
+     "interpreti": "Hailee Steinfeld e Rashida Jones",
      "anno": 2026,
-     "interpreti": "Hailee Steinfeld e Rashida Jones"
+     "scheda": "https://it.wikipedia.org/wiki/Hexe_-_Il_regno_delle_streghe",
+     "paese": "USA",
+     "durata": 103
     },
     {
      "titolo": "Jumanji: Open World",
@@ -1439,14 +1439,14 @@
       "14:00"
      ],
      "giorni": {
-      "2026-12-31": [
-       "14:00"
-      ],
       "2027-01-02": [
        "10:50"
       ],
       "2027-01-03": [
        "10:50"
+      ],
+      "2026-12-31": [
+       "14:00"
       ]
      },
      "versione": "",
@@ -1526,6 +1526,7 @@
        "23:40"
       ],
       "2027-01-01": [
+       "14:00",
        "15:00",
        "17:10",
        "19:50"
@@ -1693,7 +1694,27 @@
    "sito": "https://teatrosanrocco.com/",
    "fonte": "https://movieplayer.it/cinema/san-rocco_816/",
    "cinemap": "https://www.cinemap.it/seregno/cinema/san-rocco-seregno",
-   "film": [],
+   "film": [
+    {
+     "titolo": "Bentornati al Sud",
+     "orari": [
+      "21:15"
+     ],
+     "versione": "",
+     "genere": "Commedia",
+     "regia": "Luca Miniero",
+     "interpreti": "Claudio Bisio, Valentina Lodovini e Alessandro Siani",
+     "durata": 90,
+     "anno": 2026,
+     "giorni": {
+      "2026-12-31": [
+       "21:15"
+      ]
+     },
+     "scheda": "https://it.wikipedia.org/wiki/Bentornati_al_Sud",
+     "paese": "Italia"
+    }
+   ],
    "auto": true,
    "fonti_altre": [
     "https://www.cinemap.it/seregno/cinema/san-rocco-seregno"
@@ -1873,13 +1894,13 @@
       ]
      },
      "versione": "",
-     "genere": "Drammatico, Commedia",
+     "genere": "Drammatico",
      "regia": "Ferzan Ozpetek",
      "biglietti": "https://ticket.cinebot.it/nuovocinemasovico/titolo/12355_nella-gioia-e-nel-do",
-     "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero",
-     "anno": 2026,
      "paese": "Italia",
-     "durata": 136
+     "anno": 2026,
+     "durata": 136,
+     "interpreti": "Vanessa Scalera, Sabrina Ferilli, Luca Argentero e Miguel Ángel Silvestre"
     },
     {
      "titolo": "Rocky sono io",
@@ -2099,7 +2120,7 @@
      "versione": "",
      "genere": "Commedia",
      "regia": "John Rice",
-     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1030/HO00003675/126380",
+     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1030/HO00003675/126202",
      "scheda": "https://it.wikipedia.org/wiki/Angry_Birds_3_-_Terremoto_in_famiglia",
      "paese": "Stati Uniti",
      "anno": 2026,
@@ -2164,11 +2185,11 @@
      "versione": "Versione originale (solo ore 15:20)",
      "genere": "Azione, Avventura, Fantascienza",
      "regia": "Anthony Russo e Joe Russo",
-     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1030/HO00003467/126370",
+     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1030/HO00003467/126165",
      "interpreti": "Robert Downey Jr., Pedro Pascal e Chris Hemsworth",
      "anno": 2026,
      "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday",
-     "paese": "Stati Uniti",
+     "paese": "USA",
      "durata": 150
     },
     {
@@ -2259,7 +2280,7 @@
      "versione": "",
      "genere": "Commedia",
      "regia": "Luca Miniero",
-     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1030/HO00003799/126460",
+     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1030/HO00003799/126286",
      "interpreti": "Claudio Bisio, Valentina Lodovini e Alessandro Siani",
      "anno": 2026,
      "scheda": "https://it.wikipedia.org/wiki/Bentornati_al_Sud",
@@ -2321,7 +2342,7 @@
      "versione": "",
      "genere": "Azione, Avventura, Drammatico, Fantascienza, Thriller",
      "regia": "Denis Villeneuve",
-     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1030/HO00003598/126421",
+     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1030/HO00003598/126130",
      "interpreti": "Jason Momoa, Timothée Chalamet e Anya Taylor-Joy",
      "durata": 150,
      "anno": 2026,
@@ -2334,9 +2355,6 @@
       "11:05"
      ],
      "giorni": {
-      "2026-12-31": [
-       "11:05"
-      ],
       "2027-01-01": [
        "14:00"
       ],
@@ -2345,12 +2363,15 @@
       ],
       "2027-01-03": [
        "14:10"
+      ],
+      "2026-12-31": [
+       "11:05"
       ]
      },
      "versione": "",
      "genere": "Animazione, Avventura, Commedia, Ragazzi, Fantastico",
      "regia": "Jason Hand e Josie Trinidad",
-     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1030/HO00003604/126362",
+     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1030/HO00003604/126440",
      "interpreti": "Hailee Steinfeld e Rashida Jones",
      "anno": 2026,
      "scheda": "https://it.wikipedia.org/wiki/Hexe_-_Il_regno_delle_streghe",
@@ -2428,7 +2449,7 @@
      "versione": "",
      "genere": "Azione, Avventura, Commedia, Fantastico",
      "regia": "Jake Kasdan",
-     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1030/HO00003605/126490",
+     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1030/HO00003605/126258",
      "interpreti": "Dwayne Johnson, Karen Gillan e Jack Black",
      "durata": 126,
      "anno": 2026,
@@ -2458,11 +2479,11 @@
      "genere": "Commedia",
      "regia": "Alessandro Genovesi",
      "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1030/HO00003833/126336",
+     "interpreti": "Vittoria Puccini, Anna Foglietta e Salvatore Ficarra",
+     "durata": 92,
+     "anno": 2026,
      "scheda": "https://it.wikipedia.org/wiki/La_notte_delle_fragole",
-     "interpreti": "Salvatore Ficarra, Valentino Picone e Anna Foglietta",
-     "paese": "Italia",
-     "durata": 91,
-     "anno": 2026
+     "paese": "Italia"
     },
     {
      "titolo": "Nella gioia e nel dolore",
@@ -2496,7 +2517,7 @@
      "versione": "",
      "genere": "Drammatico, Commedia",
      "regia": "Ferzan Ozpetek",
-     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1030/HO00003592/126240",
+     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1030/HO00003592/126241",
      "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero",
      "anno": 2026,
      "paese": "Italia",
@@ -2558,10 +2579,10 @@
        "22:00"
       ]
      },
-     "versione": "Versione originale (solo ore 11:15, 18:50)",
+     "versione": "Versione originale (solo ore 18:50)",
      "genere": "Drammatico, Biografico",
      "regia": "Peter Farrelly",
-     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1030/HO00003960/126406",
+     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1030/HO00003960/126407",
      "scheda": "https://it.wikipedia.org/wiki/Rocky_sono_io",
      "interpreti": "Anthony Ippolito, Stephan James e AnnaSophia Robb",
      "paese": "Stati Uniti",
@@ -2616,7 +2637,7 @@
      "versione": "",
      "genere": "Commedia",
      "regia": "Riccardo Milani",
-     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1030/HO00003800/126333",
+     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1030/HO00003800/126189",
      "interpreti": "Antonio Albanese, Marina Confalone e Leo Gullotta",
      "anno": 2026,
      "scheda": "https://it.wikipedia.org/wiki/Salute%21_%28film%29",
@@ -2648,7 +2669,7 @@
       ]
      },
      "versione": "",
-     "genere": "Musicale",
+     "genere": "Musicale, Commedia, Drammatico",
      "regia": "Jesse Eisenberg",
      "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1030/HO00003962/126148",
      "scheda": "https://it.wikipedia.org/wiki/The_Debut_-_La_grande_occasione",
@@ -2784,7 +2805,7 @@
      "interpreti": "Robert Downey Jr., Pedro Pascal e Chris Hemsworth",
      "anno": 2026,
      "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday",
-     "paese": "Stati Uniti",
+     "paese": "USA",
      "durata": 150
     },
     {
@@ -2866,14 +2887,14 @@
       ]
      },
      "versione": "",
-     "genere": "Drammatico, Storico",
+     "genere": "Biografico, Drammatico",
      "regia": "Kirk Jones",
      "biglietti": "https://capitol.spaziocinema.18tickets.it/film/129871",
-     "interpreti": "Robert Aramayo, Peter Mullan e Maxine Peake",
-     "durata": 120,
-     "anno": 2026,
      "scheda": "https://it.wikipedia.org/wiki/I_Swear_%28film%29",
-     "paese": "Regno Unito"
+     "interpreti": "Robert Aramayo e Maxine Peake",
+     "paese": "Regno Unito",
+     "durata": 120,
+     "anno": 2025
     },
     {
      "titolo": "La bola negra",
@@ -2886,14 +2907,14 @@
       ]
      },
      "versione": "",
-     "genere": "Drammatico, Storico, Romantico",
+     "genere": "Drammatico, Storico, Romantico, Guerra",
      "regia": "Javier Calvo e Javier Ambrossi",
      "biglietti": "https://capitol.spaziocinema.18tickets.it/film/143136",
+     "durata": 160,
+     "anno": 2026,
      "scheda": "https://it.wikipedia.org/wiki/La_bola_negra",
      "interpreti": "Guitarricadelafuente, Miguel Bernardeau e Carlos González",
-     "paese": "Spagna, Francia",
-     "durata": 159,
-     "anno": 2026
+     "paese": "Spagna, Francia"
     },
     {
      "titolo": "La venere elettrica",
@@ -3063,7 +3084,7 @@
       ]
      },
      "versione": "",
-     "genere": "Musicale",
+     "genere": "Musicale, Commedia, Drammatico",
      "regia": "Jesse Eisenberg",
      "biglietti": "https://capitol.spaziocinema.18tickets.it/film/144390",
      "scheda": "https://it.wikipedia.org/wiki/The_Debut_-_La_grande_occasione",
