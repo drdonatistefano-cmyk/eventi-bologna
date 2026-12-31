@@ -1,6 +1,6 @@
 {
- "aggiornato": "2026-12-30",
- "giorno_orari": "2026-12-30",
+ "aggiornato": "2026-12-31",
+ "giorno_orari": "2026-12-31",
  "sale": [
   {
    "id": "c001",
@@ -14,7 +14,9 @@
    "film": [
     {
      "titolo": "Angry Birds 3 - Terremoto in famiglia",
-     "orari": [],
+     "orari": [
+      "17:00"
+     ],
      "giorni": {
       "2026-12-31": [
        "17:00"
@@ -38,27 +40,16 @@
      "biglietti": "https://brindisi.andromeda.18tickets.it/film/103214",
      "scheda": "https://it.wikipedia.org/wiki/Angry_Birds_3_-_Terremoto_in_famiglia",
      "paese": "Stati Uniti",
-     "anno": 2026
+     "anno": 2026,
+     "durata": 98,
+     "interpreti": "Marcello Macchia, Alessandro Cattelan, Francesco Pannofino e Jason Sudeikis"
     },
     {
      "titolo": "Avengers: Doomsday",
      "orari": [
-      "16:30",
-      "17:30",
-      "18:30",
-      "19:00",
-      "20:30",
-      "21:30"
+      "16:30"
      ],
      "giorni": {
-      "2026-12-30": [
-       "16:30",
-       "17:30",
-       "18:30",
-       "19:00",
-       "20:30",
-       "21:30"
-      ],
       "2026-12-31": [
        "16:30"
       ],
@@ -79,36 +70,22 @@
       ]
      },
      "versione": "",
-     "genere": "Azione, Fantascienza",
+     "genere": "Azione, Avventura, Fantascienza",
      "regia": "Anthony Russo e Joe Russo",
      "biglietti": "https://brindisi.andromeda.18tickets.it/film/81401",
      "interpreti": "Robert Downey Jr., Pedro Pascal e Chris Hemsworth",
      "anno": 2026,
-     "paese": "USA",
-     "durata": 150,
-     "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday"
+     "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday",
+     "paese": "Stati Uniti",
+     "durata": 150
     },
     {
      "titolo": "Bentornati al Sud",
      "orari": [
-      "16:00",
-      "17:00",
-      "18:00",
-      "19:00",
-      "20:00",
-      "21:00",
-      "22:00"
+      "16:30",
+      "17:30"
      ],
      "giorni": {
-      "2026-12-30": [
-       "16:00",
-       "17:00",
-       "18:00",
-       "19:00",
-       "20:00",
-       "21:00",
-       "22:00"
-      ],
       "2026-12-31": [
        "16:30",
        "17:30"
@@ -153,21 +130,16 @@
      "biglietti": "https://brindisi.andromeda.18tickets.it/film/99023",
      "interpreti": "Claudio Bisio, Valentina Lodovini e Alessandro Siani",
      "anno": 2026,
+     "scheda": "https://it.wikipedia.org/wiki/Bentornati_al_Sud",
      "paese": "Italia",
-     "durata": 103,
-     "scheda": "https://it.wikipedia.org/wiki/Bentornati_al_Sud"
+     "durata": 103
     },
     {
      "titolo": "Dune - Parte tre",
      "orari": [
-      "18:30",
-      "21:30"
+      "16:30"
      ],
      "giorni": {
-      "2026-12-30": [
-       "18:30",
-       "21:30"
-      ],
       "2026-12-31": [
        "16:30"
       ],
@@ -182,24 +154,19 @@
       ]
      },
      "versione": "",
-     "genere": "Azione, Drammatico, Fantascienza",
+     "genere": "Azione, Avventura, Drammatico, Fantascienza, Thriller",
      "regia": "Denis Villeneuve",
      "biglietti": "https://brindisi.andromeda.18tickets.it/film/99650",
      "interpreti": "Jason Momoa, Timothée Chalamet e Anya Taylor-Joy",
      "durata": 150,
      "anno": 2026,
-     "paese": "USA",
-     "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre"
+     "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre",
+     "paese": "USA"
     },
     {
      "titolo": "Hexe - Il regno delle streghe",
-     "orari": [
-      "16:30"
-     ],
+     "orari": [],
      "giorni": {
-      "2026-12-30": [
-       "16:30"
-      ],
       "2027-01-01": [
        "16:00"
       ],
@@ -211,47 +178,21 @@
       ]
      },
      "versione": "",
-     "genere": "Animazione",
+     "genere": "Animazione, Avventura, Commedia, Ragazzi, Fantastico",
      "regia": "Jason Hand e Josie Trinidad",
      "biglietti": "https://brindisi.andromeda.18tickets.it/film/95592",
      "interpreti": "Hailee Steinfeld e Rashida Jones",
      "anno": 2026,
+     "scheda": "https://it.wikipedia.org/wiki/Hexe_-_Il_regno_delle_streghe",
      "paese": "USA",
-     "durata": 103,
-     "scheda": "https://it.wikipedia.org/wiki/Hexe_-_Il_regno_delle_streghe"
-    },
-    {
-     "titolo": "Il re dei re - La più grande storia mai raccontata",
-     "orari": [
-      "16:00"
-     ],
-     "giorni": {
-      "2026-12-30": [
-       "16:00"
-      ]
-     },
-     "versione": "",
-     "genere": "Animazione",
-     "regia": "Seong-ho Jang",
-     "biglietti": "https://brindisi.andromeda.18tickets.it/film/96682",
-     "interpreti": "Kenneth Branagh, Oscar Isaac e Uma Thurman",
-     "durata": 104,
-     "anno": 2025,
-     "paese": "Corea del sud"
+     "durata": 103
     },
     {
      "titolo": "Jumanji: Open World",
      "orari": [
-      "16:30",
-      "19:00",
-      "21:45"
+      "17:15"
      ],
      "giorni": {
-      "2026-12-30": [
-       "16:30",
-       "19:00",
-       "21:45"
-      ],
       "2026-12-31": [
        "17:15"
       ],
@@ -272,30 +213,21 @@
       ]
      },
      "versione": "",
-     "genere": "Azione, Avventura, Commedia",
+     "genere": "Azione, Avventura, Commedia, Fantastico",
      "regia": "Jake Kasdan",
      "biglietti": "https://brindisi.andromeda.18tickets.it/film/100772",
      "interpreti": "Dwayne Johnson, Karen Gillan e Jack Black",
      "durata": 126,
      "anno": 2026,
-     "paese": "USA",
-     "scheda": "https://it.wikipedia.org/wiki/Jumanji%3A_Open_World"
+     "scheda": "https://it.wikipedia.org/wiki/Jumanji%3A_Open_World",
+     "paese": "USA"
     },
     {
      "titolo": "Nella gioia e nel dolore",
      "orari": [
-      "16:15",
-      "19:00",
-      "20:30",
-      "21:45"
+      "17:15"
      ],
      "giorni": {
-      "2026-12-30": [
-       "16:15",
-       "19:00",
-       "20:30",
-       "21:45"
-      ],
       "2026-12-31": [
        "17:15"
       ],
@@ -311,12 +243,11 @@
       ],
       "2027-01-03": [
        "16:15",
-       "19:00",
-       "21:45"
+       "19:00"
       ]
      },
      "versione": "",
-     "genere": "Drammatico",
+     "genere": "Drammatico, Commedia",
      "regia": "Ferzan Ozpetek",
      "biglietti": "https://brindisi.andromeda.18tickets.it/film/98759",
      "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero",
@@ -326,7 +257,9 @@
     },
     {
      "titolo": "Rocky sono io",
-     "orari": [],
+     "orari": [
+      "17:00"
+     ],
      "giorni": {
       "2026-12-31": [
        "17:00"
@@ -360,16 +293,9 @@
     {
      "titolo": "Salute!",
      "orari": [
-      "18:00",
-      "20:00",
-      "22:00"
+      "17:30"
      ],
      "giorni": {
-      "2026-12-30": [
-       "18:00",
-       "20:00",
-       "22:00"
-      ],
       "2026-12-31": [
        "17:30"
       ],
@@ -395,29 +321,27 @@
      "biglietti": "https://brindisi.andromeda.18tickets.it/film/101102",
      "interpreti": "Antonio Albanese, Marina Confalone e Leo Gullotta",
      "anno": 2026,
+     "scheda": "https://it.wikipedia.org/wiki/Salute%21_%28film%29",
      "paese": "Italia",
-     "durata": 97,
-     "scheda": "https://it.wikipedia.org/wiki/Salute%21_%28film%29"
+     "durata": 97
     },
     {
-     "titolo": "Succederà questa notte",
-     "orari": [
-      "16:30"
-     ],
+     "titolo": "The Debut - La grande occasione",
+     "orari": [],
      "giorni": {
-      "2026-12-30": [
-       "16:30"
+      "2027-01-03": [
+       "21:30"
       ]
      },
      "versione": "",
-     "genere": "Drammatico",
-     "regia": "Nanni Moretti",
-     "biglietti": "https://brindisi.andromeda.18tickets.it/film/95624",
-     "interpreti": "Louis Garrel, Jasmine Trinca e Angela Finocchiaro",
-     "durata": 103,
-     "anno": 2026,
-     "paese": "Italia",
-     "scheda": "https://it.wikipedia.org/wiki/Succeder%C3%A0_questa_notte"
+     "genere": "Musicale",
+     "regia": "Jesse Eisenberg",
+     "biglietti": "https://brindisi.andromeda.18tickets.it/film/104699",
+     "scheda": "https://it.wikipedia.org/wiki/The_Debut_-_La_grande_occasione",
+     "interpreti": "Julianne Moore, Paul Giamatti e Halle Bailey",
+     "paese": "Stati Uniti",
+     "durata": 105,
+     "anno": 2026
     },
     {
      "titolo": "Werwulf",
@@ -606,18 +530,18 @@
       "21:30"
      ],
      "versione": "",
-     "genere": "Azione, Fantascienza",
+     "genere": "Azione, Avventura, Fantascienza",
      "regia": "Anthony Russo e Joe Russo",
      "interpreti": "Robert Downey Jr., Pedro Pascal e Chris Hemsworth",
      "durata": 150,
      "anno": 2026,
      "giorni": {
-      "2026-12-30": [
+      "2026-12-31": [
        "21:30"
       ]
      },
-     "paese": "USA",
-     "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday"
+     "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday",
+     "paese": "Stati Uniti"
     },
     {
      "titolo": "Bentornati al Sud",
@@ -632,13 +556,13 @@
      "durata": 103,
      "anno": 2026,
      "giorni": {
-      "2026-12-30": [
+      "2026-12-31": [
        "17:45",
        "19:30"
       ]
      },
-     "paese": "Italia",
-     "scheda": "https://it.wikipedia.org/wiki/Bentornati_al_Sud"
+     "scheda": "https://it.wikipedia.org/wiki/Bentornati_al_Sud",
+     "paese": "Italia"
     },
     {
      "titolo": "Salute!",
@@ -652,12 +576,12 @@
      "durata": 97,
      "anno": 2026,
      "giorni": {
-      "2026-12-30": [
+      "2026-12-31": [
        "16:00"
       ]
      },
-     "paese": "Italia",
-     "scheda": "https://it.wikipedia.org/wiki/Salute%21_%28film%29"
+     "scheda": "https://it.wikipedia.org/wiki/Salute%21_%28film%29",
+     "paese": "Italia"
     }
    ],
    "auto": true,
@@ -684,40 +608,38 @@
       "16:00",
       "18:15"
      ],
+     "versione": "",
+     "genere": "Drammatico, Commedia",
+     "regia": "Ferzan Ozpetek",
+     "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero",
+     "durata": 136,
+     "anno": 2026,
      "giorni": {
-      "2026-12-30": [
+      "2026-12-31": [
        "16:00",
        "18:15"
       ]
      },
-     "versione": "",
-     "genere": "Drammatico",
-     "regia": "Ferzan Ozpetek",
-     "biglietti": "https://www.palazzoromaostuni.com/cinema-teatro/",
-     "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero",
-     "anno": 2026,
-     "paese": "Italia",
-     "durata": 136
+     "paese": "Italia"
     },
     {
      "titolo": "Salute!",
      "orari": [
       "20:30"
      ],
-     "giorni": {
-      "2026-12-30": [
-       "20:30"
-      ]
-     },
      "versione": "",
      "genere": "Commedia",
      "regia": "Riccardo Milani",
-     "biglietti": "https://www.palazzoromaostuni.com/cinema-teatro/",
      "interpreti": "Antonio Albanese, Marina Confalone e Leo Gullotta",
-     "anno": 2026,
-     "paese": "Italia",
      "durata": 97,
-     "scheda": "https://it.wikipedia.org/wiki/Salute%21_%28film%29"
+     "anno": 2026,
+     "giorni": {
+      "2026-12-31": [
+       "20:30"
+      ]
+     },
+     "scheda": "https://it.wikipedia.org/wiki/Salute%21_%28film%29",
+     "paese": "Italia"
     }
    ],
    "auto": true,
@@ -751,12 +673,12 @@
      "durata": 103,
      "anno": 2026,
      "giorni": {
-      "2026-12-30": [
+      "2026-12-31": [
        "18:15"
       ]
      },
-     "paese": "Italia",
-     "scheda": "https://it.wikipedia.org/wiki/Bentornati_al_Sud"
+     "scheda": "https://it.wikipedia.org/wiki/Bentornati_al_Sud",
+     "paese": "Italia"
     },
     {
      "titolo": "Nella gioia e nel dolore",
@@ -764,13 +686,13 @@
       "20:10"
      ],
      "versione": "",
-     "genere": "Drammatico",
+     "genere": "Drammatico, Commedia",
      "regia": "Ferzan Ozpetek",
      "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero",
      "durata": 136,
      "anno": 2026,
      "giorni": {
-      "2026-12-30": [
+      "2026-12-31": [
        "20:10"
       ]
      },
@@ -788,12 +710,12 @@
      "durata": 97,
      "anno": 2026,
      "giorni": {
-      "2026-12-30": [
+      "2026-12-31": [
        "16:30"
       ]
      },
-     "paese": "Italia",
-     "scheda": "https://it.wikipedia.org/wiki/Salute%21_%28film%29"
+     "scheda": "https://it.wikipedia.org/wiki/Salute%21_%28film%29",
+     "paese": "Italia"
     }
    ],
    "auto": true,
@@ -907,13 +829,13 @@
       "17:00"
      ],
      "versione": "",
-     "genere": "Drammatico",
+     "genere": "Drammatico, Commedia",
      "regia": "Ferzan Ozpetek",
      "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero",
      "durata": 136,
      "anno": 2026,
      "giorni": {
-      "2026-12-30": [
+      "2026-12-31": [
        "17:00"
       ]
      },

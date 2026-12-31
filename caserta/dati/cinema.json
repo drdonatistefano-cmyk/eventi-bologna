@@ -1,6 +1,6 @@
 {
- "aggiornato": "2026-12-30",
- "giorno_orari": "2026-12-30",
+ "aggiornato": "2026-12-31",
+ "giorno_orari": "2026-12-31",
  "sale": [
   {
    "id": "c001",
@@ -18,9 +18,6 @@
       "17:30"
      ],
      "giorni": {
-      "2026-12-30": [
-       "17:30"
-      ],
       "2026-12-31": [
        "17:30"
       ],
@@ -51,10 +48,6 @@
       "22:30"
      ],
      "giorni": {
-      "2026-12-30": [
-       "20:30",
-       "22:30"
-      ],
       "2026-12-31": [
        "20:30",
        "22:30"
@@ -101,7 +94,11 @@
    "film": [
     {
      "titolo": "Angry Birds 3 - Terremoto in famiglia",
-     "orari": [],
+     "orari": [
+      "11:30",
+      "14:10",
+      "16:50"
+     ],
      "giorni": {
       "2026-12-31": [
        "11:30",
@@ -132,31 +129,22 @@
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/CE/5286",
      "scheda": "https://it.wikipedia.org/wiki/Angry_Birds_3_-_Terremoto_in_famiglia",
      "paese": "Stati Uniti",
-     "anno": 2026
+     "anno": 2026,
+     "durata": 98,
+     "interpreti": "Marcello Macchia, Alessandro Cattelan, Francesco Pannofino e Jason Sudeikis"
     },
     {
      "titolo": "Avengers: Doomsday",
      "orari": [
-      "09:40",
+      "10:15",
       "11:40",
-      "13:30",
-      "15:45",
-      "17:20",
-      "19:15",
-      "21:20",
-      "23:00"
+      "13:40",
+      "15:40",
+      "17:30",
+      "21:10",
+      "22:00"
      ],
      "giorni": {
-      "2026-12-30": [
-       "09:40",
-       "11:40",
-       "13:30",
-       "15:45",
-       "17:20",
-       "19:15",
-       "21:20",
-       "23:00"
-      ],
       "2026-12-31": [
        "10:15",
        "11:40",
@@ -200,15 +188,12 @@
      "titolo": "Bentornati al Sud",
      "orari": [
       "00:10",
-      "00:30",
       "10:30",
       "14:30",
       "15:20",
       "16:00",
-      "16:50",
       "17:10",
       "17:40",
-      "18:00",
       "18:10",
       "19:00",
       "19:40",
@@ -216,42 +201,12 @@
       "20:30",
       "21:00",
       "21:40",
-      "21:50",
-      "22:00",
-      "22:20",
-      "22:40",
-      "23:20",
-      "23:50"
+      "22:15",
+      "22:40"
      ],
      "giorni": {
-      "2026-12-30": [
-       "00:10",
-       "00:30",
-       "10:30",
-       "14:30",
-       "15:20",
-       "16:00",
-       "16:50",
-       "17:10",
-       "17:40",
-       "18:00",
-       "18:10",
-       "19:00",
-       "19:40",
-       "20:00",
-       "20:30",
-       "21:00",
-       "21:40",
-       "21:50",
-       "22:00",
-       "22:20",
-       "22:40",
-       "23:20",
-       "23:50"
-      ],
       "2026-12-31": [
        "00:10",
-       "00:30",
        "10:30",
        "14:30",
        "15:20",
@@ -350,14 +305,10 @@
      "orari": [
       "11:10",
       "14:50",
-      "18:20"
+      "18:20",
+      "21:50"
      ],
      "giorni": {
-      "2026-12-30": [
-       "11:10",
-       "14:50",
-       "18:20"
-      ],
       "2026-12-31": [
        "11:10",
        "14:50",
@@ -390,7 +341,7 @@
      "titolo": "Hexe - Il regno delle streghe",
      "orari": [
       "11:20",
-      "14:10"
+      "14:20"
      ],
      "giorni": {
       "2026-12-31": [
@@ -407,10 +358,6 @@
       "2027-01-03": [
        "10:40",
        "13:40"
-      ],
-      "2026-12-30": [
-       "11:20",
-       "14:10"
       ]
      },
      "versione": "",
@@ -427,19 +374,11 @@
      "titolo": "Jumanji: Open World",
      "orari": [
       "10:30",
-      "13:20",
       "16:30",
       "19:30",
-      "22:30"
+      "22:50"
      ],
      "giorni": {
-      "2026-12-30": [
-       "10:30",
-       "13:20",
-       "16:30",
-       "19:30",
-       "22:30"
-      ],
       "2026-12-31": [
        "10:30",
        "16:30",
@@ -487,9 +426,6 @@
      "giorni": {
       "2026-12-31": [
        "10:50"
-      ],
-      "2026-12-30": [
-       "10:50"
       ]
      },
      "versione": "Versione originale",
@@ -504,16 +440,10 @@
     {
      "titolo": "Nella gioia e nel dolore",
      "orari": [
-      "10:10",
-      "14:40",
-      "21:10"
+      "18:00",
+      "21:20"
      ],
      "giorni": {
-      "2026-12-30": [
-       "10:10",
-       "14:40",
-       "21:10"
-      ],
       "2026-12-31": [
        "18:00",
        "21:20"
@@ -541,7 +471,12 @@
     },
     {
      "titolo": "Rocky sono io",
-     "orari": [],
+     "orari": [
+      "14:40",
+      "16:40",
+      "19:20",
+      "22:30"
+     ],
      "giorni": {
       "2026-12-31": [
        "14:40",
@@ -586,16 +521,9 @@
      "orari": [
       "11:00",
       "14:00",
-      "16:40",
-      "19:20"
+      "19:15"
      ],
      "giorni": {
-      "2026-12-30": [
-       "11:00",
-       "14:00",
-       "16:40",
-       "19:20"
-      ],
       "2026-12-31": [
        "11:00",
        "14:00",
@@ -636,10 +564,12 @@
       ],
       "2027-01-02": [
        "16:40",
+       "19:40",
        "22:40"
       ],
       "2027-01-03": [
        "16:40",
+       "19:40",
        "22:40"
       ]
      },
@@ -652,27 +582,6 @@
      "paese": "Regno Unito, Stati Uniti",
      "anno": 2026,
      "durata": 120
-    },
-    {
-     "titolo": "Il re dei re - La più grande storia mai raccontata",
-     "orari": [
-      "10:40",
-      "13:50"
-     ],
-     "giorni": {
-      "2026-12-30": [
-       "10:40",
-       "13:50"
-      ]
-     },
-     "versione": "",
-     "genere": "Animazione, Ragazzi",
-     "regia": "Seong-ho Jang",
-     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/CE/5286",
-     "interpreti": "Kenneth Branagh, Oscar Isaac e Uma Thurman",
-     "durata": 104,
-     "anno": 2025,
-     "paese": "Corea del sud"
     }
    ],
    "auto": true,
@@ -695,56 +604,26 @@
    "mymovies": "https://www.mymovies.it/cinema/caserta/mondragone/20079/",
    "film": [
     {
-     "titolo": "Avengers: Doomsday",
-     "orari": [
-      "17:00"
-     ],
-     "giorni": {
-      "2026-12-30": [
-       "17:00"
-      ]
-     },
-     "versione": "",
-     "genere": "Fantascienza, Azione, Avventura",
-     "regia": "Joe Russo e Anthony Russo",
-     "biglietti": "https://cinemamondragone.it/",
-     "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday",
-     "interpreti": "Chris Hemsworth",
-     "paese": "Stati Uniti",
-     "durata": 150,
-     "anno": 2026
-    },
-    {
      "titolo": "Bentornati al Sud",
      "orari": [
       "17:30",
-      "19:30",
       "21:30"
      ],
      "giorni": {
-      "2026-12-30": [
-       "17:30",
-       "19:30",
-       "21:30"
-      ],
       "2026-12-31": [
        "17:30",
-       "19:30",
        "21:30"
       ],
       "2027-01-01": [
        "17:30",
-       "19:30",
        "21:30"
       ],
       "2027-01-02": [
        "17:30",
-       "19:30",
        "21:30"
       ],
       "2027-01-03": [
        "17:30",
-       "19:30",
        "21:30"
       ]
      },
@@ -764,9 +643,6 @@
       "17:00"
      ],
      "giorni": {
-      "2026-12-30": [
-       "17:00"
-      ],
       "2026-12-31": [
        "17:00"
       ],
@@ -793,28 +669,19 @@
     {
      "titolo": "Rocky sono io",
      "orari": [
-      "20:30",
       "21:00"
      ],
      "giorni": {
-      "2026-12-30": [
-       "20:30",
-       "21:00"
-      ],
       "2026-12-31": [
-       "20:30",
        "21:00"
       ],
       "2027-01-01": [
-       "20:30",
        "21:00"
       ],
       "2027-01-02": [
-       "20:30",
        "21:00"
       ],
       "2027-01-03": [
-       "20:30",
        "21:00"
       ]
      },
@@ -834,9 +701,6 @@
       "19:30"
      ],
      "giorni": {
-      "2026-12-30": [
-       "19:30"
-      ],
       "2026-12-31": [
        "19:30"
       ],
@@ -858,36 +722,6 @@
      "interpreti": "Antonio Albanese, Marina Confalone e Leo Gullotta",
      "paese": "Italia",
      "durata": 97,
-     "anno": 2026
-    },
-    {
-     "titolo": "Angry Birds 3 - Terremoto in famiglia",
-     "orari": [
-      "18:30"
-     ],
-     "giorni": {
-      "2026-12-30": [
-       "18:30"
-      ],
-      "2026-12-31": [
-       "18:30"
-      ],
-      "2027-01-01": [
-       "18:30"
-      ],
-      "2027-01-02": [
-       "18:30"
-      ],
-      "2027-01-03": [
-       "18:30"
-      ]
-     },
-     "versione": "",
-     "genere": "Commedia",
-     "regia": "John Rice",
-     "biglietti": "https://cinemamondragone.it/",
-     "scheda": "https://it.wikipedia.org/wiki/Angry_Birds_3_-_Terremoto_in_famiglia",
-     "paese": "Stati Uniti",
      "anno": 2026
     }
    ],
@@ -912,15 +746,8 @@
    "film": [
     {
      "titolo": "Avengers: Doomsday",
-     "orari": [
-      "17:00",
-      "21:00"
-     ],
+     "orari": [],
      "giorni": {
-      "2026-12-30": [
-       "17:00",
-       "21:00"
-      ],
       "2027-01-01": [
        "21:30"
       ],
@@ -931,7 +758,7 @@
      "versione": "",
      "genere": "Azione, Avventura, Fantascienza",
      "regia": "Anthony Russo e Joe Russo",
-     "biglietti": "https://www.liveticket.it/evento.aspx?Id=725750",
+     "biglietti": "https://www.liveticket.it/evento.aspx?Id=726352",
      "interpreti": "Robert Downey Jr., Pedro Pascal e Chris Hemsworth",
      "anno": 2026,
      "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday",
@@ -940,17 +767,8 @@
     },
     {
      "titolo": "Bentornati al Sud",
-     "orari": [
-      "17:00",
-      "19:15",
-      "21:30"
-     ],
+     "orari": [],
      "giorni": {
-      "2026-12-30": [
-       "17:00",
-       "19:15",
-       "21:30"
-      ],
       "2027-01-01": [
        "17:00",
        "19:15",
@@ -970,7 +788,7 @@
      "versione": "",
      "genere": "Commedia",
      "regia": "Luca Miniero",
-     "biglietti": "https://www.liveticket.it/evento.aspx?Id=719993",
+     "biglietti": "https://www.liveticket.it/evento.aspx?Id=725752",
      "interpreti": "Claudio Bisio, Valentina Lodovini e Alessandro Siani",
      "anno": 2026,
      "scheda": "https://it.wikipedia.org/wiki/Bentornati_al_Sud",
@@ -1048,15 +866,8 @@
     },
     {
      "titolo": "Nella gioia e nel dolore",
-     "orari": [
-      "17:00",
-      "21:00"
-     ],
+     "orari": [],
      "giorni": {
-      "2026-12-30": [
-       "17:00",
-       "21:00"
-      ],
       "2027-01-01": [
        "21:30"
       ],
@@ -1068,9 +879,9 @@
       ]
      },
      "versione": "",
-     "genere": "Drammatico",
+     "genere": "Drammatico, Commedia",
      "regia": "Ferzan Ozpetek",
-     "biglietti": "https://teatroricciardi.it/event/nella-gioia-e-nel-dolore-10/",
+     "biglietti": "https://teatroricciardi.it/event/nella-gioia-e-nel-dolore-12/",
      "paese": "Italia",
      "anno": 2026,
      "durata": 136,
@@ -1078,13 +889,8 @@
     },
     {
      "titolo": "Salute!",
-     "orari": [
-      "19:20"
-     ],
+     "orari": [],
      "giorni": {
-      "2026-12-30": [
-       "19:20"
-      ],
       "2027-01-01": [
        "17:45"
       ],
@@ -1098,7 +904,7 @@
      "versione": "",
      "genere": "Commedia",
      "regia": "Riccardo Milani",
-     "biglietti": "https://teatroricciardi.it/event/salute-9/",
+     "biglietti": "https://teatroricciardi.it/event/salute-10/",
      "scheda": "https://it.wikipedia.org/wiki/Salute%21_%28film%29",
      "interpreti": "Antonio Albanese, Marina Confalone e Leo Gullotta",
      "paese": "Italia",
@@ -1202,7 +1008,7 @@
      "durata": 150,
      "anno": 2026,
      "giorni": {
-      "2026-12-30": [
+      "2026-12-31": [
        "18:40",
        "21:30"
       ]
@@ -1225,7 +1031,7 @@
      "durata": 90,
      "anno": 2026,
      "giorni": {
-      "2026-12-30": [
+      "2026-12-31": [
        "16:40",
        "18:40",
        "20:40",
@@ -1249,7 +1055,7 @@
      "durata": 97,
      "anno": 2026,
      "giorni": {
-      "2026-12-30": [
+      "2026-12-31": [
        "17:00",
        "19:00",
        "21:00"
