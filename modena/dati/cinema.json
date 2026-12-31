@@ -184,10 +184,6 @@
       "17:30"
      ],
      "giorni": {
-      "2026-12-31": [
-       "15:00",
-       "17:30"
-      ],
       "2027-01-01": [
        "15:00",
        "17:30"
@@ -197,6 +193,10 @@
        "17:30"
       ],
       "2027-01-03": [
+       "15:00",
+       "17:30"
+      ],
+      "2026-12-31": [
        "15:00",
        "17:30"
       ]
@@ -354,10 +354,6 @@
       "18:00"
      ],
      "giorni": {
-      "2026-12-31": [
-       "15:30",
-       "18:00"
-      ],
       "2027-01-01": [
        "15:30",
        "18:00"
@@ -367,6 +363,10 @@
        "18:00"
       ],
       "2027-01-03": [
+       "15:30",
+       "18:00"
+      ],
+      "2026-12-31": [
        "15:30",
        "18:00"
       ]
@@ -640,9 +640,6 @@
       "17:30"
      ],
      "giorni": {
-      "2026-12-31": [
-       "17:30"
-      ],
       "2027-01-01": [
        "16:15"
       ],
@@ -651,6 +648,9 @@
       ],
       "2027-01-03": [
        "16:00"
+      ],
+      "2026-12-31": [
+       "17:30"
       ]
      },
      "versione": "",
@@ -797,7 +797,7 @@
       ]
      },
      "versione": "Versione originale (solo ore 21:15)",
-     "genere": "",
+     "genere": "Horror",
      "regia": "Robert Eggers",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/MO/5095",
      "scheda": "https://it.wikipedia.org/wiki/Werwulf",
@@ -1142,14 +1142,14 @@
       "15:00"
      ],
      "giorni": {
-      "2026-12-31": [
-       "15:00"
-      ],
       "2027-01-01": [
        "15:00"
       ],
       "2027-01-03": [
        "10:45"
+      ],
+      "2026-12-31": [
+       "15:00"
       ]
      },
      "versione": "",
@@ -1389,7 +1389,7 @@
       ]
      },
      "versione": "",
-     "genere": "",
+     "genere": "Horror",
      "regia": "Robert Eggers",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/MO/5103",
      "scheda": "https://it.wikipedia.org/wiki/Werwulf",
@@ -1589,9 +1589,6 @@
       "16:20"
      ],
      "giorni": {
-      "2026-12-31": [
-       "16:20"
-      ],
       "2027-01-01": [
        "15:30"
       ],
@@ -1600,6 +1597,9 @@
       ],
       "2027-01-03": [
        "15:30"
+      ],
+      "2026-12-31": [
+       "16:20"
       ]
      },
      "versione": "",
@@ -1611,26 +1611,6 @@
      "durata": 98,
      "anno": 2026,
      "scheda": "https://it.wikipedia.org/wiki/Angry_Birds_3_-_Terremoto_in_famiglia"
-    },
-    {
-     "titolo": "Avengers: Doomsday",
-     "orari": [
-      "18:10"
-     ],
-     "giorni": {
-      "2026-12-31": [
-       "18:10"
-      ]
-     },
-     "versione": "",
-     "genere": "Azione, Fantascienza",
-     "regia": "Anthony Russo e Joe Russo",
-     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/MO/5535",
-     "interpreti": "Robert Downey Jr., Pedro Pascal e Chris Hemsworth",
-     "anno": 2026,
-     "paese": "USA",
-     "durata": 150,
-     "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday"
     },
     {
      "titolo": "Bentornati al Sud",
@@ -1677,10 +1657,6 @@
       "18:30"
      ],
      "giorni": {
-      "2026-12-31": [
-       "10:15",
-       "18:30"
-      ],
       "2027-01-01": [
        "19:30"
       ],
@@ -1689,6 +1665,10 @@
       ],
       "2027-01-03": [
        "18:15"
+      ],
+      "2026-12-31": [
+       "10:15",
+       "18:30"
       ]
      },
      "versione": "",
@@ -1759,6 +1739,26 @@
      "paese": "Italia",
      "durata": 97,
      "scheda": "https://it.wikipedia.org/wiki/Salute%21_%28film%29"
+    },
+    {
+     "titolo": "Avengers: Doomsday",
+     "orari": [
+      "18:10"
+     ],
+     "giorni": {
+      "2026-12-31": [
+       "18:10"
+      ]
+     },
+     "versione": "",
+     "genere": "Azione, Fantascienza",
+     "regia": "Anthony Russo e Joe Russo",
+     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/MO/5535",
+     "interpreti": "Robert Downey Jr., Pedro Pascal e Chris Hemsworth",
+     "anno": 2026,
+     "paese": "USA",
+     "durata": 150,
+     "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday"
     }
    ],
    "auto": true,
@@ -1905,11 +1905,11 @@
       "18:30"
      ],
      "giorni": {
-      "2026-12-31": [
-       "18:30"
-      ],
       "2027-01-01": [
        "21:00"
+      ],
+      "2026-12-31": [
+       "18:30"
       ]
      },
      "versione": "",
@@ -2016,26 +2016,6 @@
      "scheda": "https://it.wikipedia.org/wiki/Angry_Birds_3_-_Terremoto_in_famiglia"
     },
     {
-     "titolo": "Avengers: Doomsday",
-     "orari": [
-      "15:50"
-     ],
-     "giorni": {
-      "2026-12-31": [
-       "15:50"
-      ]
-     },
-     "versione": "",
-     "genere": "Azione, Fantascienza",
-     "regia": "Anthony Russo e Joe Russo",
-     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/MO/5521",
-     "interpreti": "Robert Downey Jr., Pedro Pascal e Chris Hemsworth",
-     "anno": 2026,
-     "paese": "USA",
-     "durata": 150,
-     "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday"
-    },
-    {
      "titolo": "Bentornati al Sud",
      "orari": [
       "18:41",
@@ -2080,9 +2060,6 @@
       "16:20"
      ],
      "giorni": {
-      "2026-12-31": [
-       "16:20"
-      ],
       "2027-01-01": [
        "14:30"
       ],
@@ -2091,6 +2068,9 @@
       ],
       "2027-01-03": [
        "14:30"
+      ],
+      "2026-12-31": [
+       "16:20"
       ]
      },
      "versione": "",
@@ -2109,9 +2089,6 @@
       "16:30"
      ],
      "giorni": {
-      "2026-12-31": [
-       "16:30"
-      ],
       "2027-01-01": [
        "16:45",
        "21:15"
@@ -2123,6 +2100,9 @@
       "2027-01-03": [
        "16:45",
        "21:15"
+      ],
+      "2026-12-31": [
+       "16:30"
       ]
      },
      "versione": "",
@@ -2222,7 +2202,7 @@
       ]
      },
      "versione": "",
-     "genere": "",
+     "genere": "Horror",
      "regia": "Robert Eggers",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/MO/5521",
      "scheda": "https://it.wikipedia.org/wiki/Werwulf",
@@ -2230,6 +2210,26 @@
      "paese": "Regno Unito, Stati Uniti",
      "anno": 2026,
      "durata": 120
+    },
+    {
+     "titolo": "Avengers: Doomsday",
+     "orari": [
+      "15:50"
+     ],
+     "giorni": {
+      "2026-12-31": [
+       "15:50"
+      ]
+     },
+     "versione": "",
+     "genere": "Azione, Fantascienza",
+     "regia": "Anthony Russo e Joe Russo",
+     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/MO/5521",
+     "interpreti": "Robert Downey Jr., Pedro Pascal e Chris Hemsworth",
+     "anno": 2026,
+     "paese": "USA",
+     "durata": 150,
+     "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday"
     }
    ],
    "auto": true,
@@ -2275,14 +2275,14 @@
       "16:30"
      ],
      "giorni": {
-      "2026-12-31": [
-       "16:30"
-      ],
       "2027-01-01": [
        "21:00"
       ],
       "2027-01-02": [
        "16:00"
+      ],
+      "2026-12-31": [
+       "16:30"
       ]
      },
      "versione": "",
