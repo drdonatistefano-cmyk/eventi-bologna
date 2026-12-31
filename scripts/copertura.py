@@ -17,7 +17,7 @@ import citta_cfg as CC  # noqa: E402
 
 SEZIONI = [("spettacoli", "Spettacoli", ["eventi.js:eventi", "eventi-presto.js:eventi", "eventi-resto.js:eventi"]),
            ("mostre", "Mostre", ["mostre.js:mostre"]), ("incontri", "Incontri", ["incontri.js:incontri"]),
-           ("club", "Club", ["serate.js:serate"]), ("cinema", "Cinema (sale con film)", ["cinema.js:sale"])]
+           ("club", "Club", ["serate.js:serate", "eventi.js:eventi", "eventi-presto.js:eventi", "eventi-resto.js:eventi"]), ("cinema", "Cinema (sale con film)", ["cinema.js:sale"])]
 # sotto queste soglie (voci nei prossimi 30 giorni) la casella è debole: misure prese dalle province che vanno bene,
 # ridotte per le province piccole
 SOGLIA = {"spettacoli": 40, "mostre": 10, "incontri": 10, "club": 5, "cinema": 10}
@@ -45,6 +45,9 @@ def conta(base, sez, file_, oggi, fine):
             if k in visti or not ini:
                 continue
             visti.add(k)
+            # 31/12/2026: le serate arrivate da Xceed e dalle agende stanno in eventi.js col genere «Serate e club»: la tabella le
+            # contava fra gli Spettacoli e dava Club 0 a Napoli, Rimini e altre 46 province che invece ne avevano
+            if sez in ("spettacoli", "club") and nome.startswith("eventi") and (sez == "club") != ("club" in str(e.get("genere") or "").lower()): continue
             if ini <= fine and fin >= oggi:
                 n += 1
     return n

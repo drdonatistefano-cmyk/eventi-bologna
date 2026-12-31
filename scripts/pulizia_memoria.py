@@ -10,7 +10,7 @@ def da_togliere(copie):
     """copie: [{"id", "key", "ref", "createdAt"}] → gli id da togliere: tutte tranne la più recente per (provincia, ramo)."""
     ultime, via = {}, []
     for c in sorted(copie, key=lambda c: c.get("createdAt", ""), reverse=True):
-        m = re.match(r"ricordo-([a-z]{2})-\d+$", c.get("key", ""))
+        m = re.match(r"ricordo-([a-z]{2}|nazionali)-\d+$", c.get("key", ""))
         if not m: continue   # non è una copia della memoria: non si tocca
         k = (m.group(1), c.get("ref", ""))
         if k in ultime: via.append(c["id"])

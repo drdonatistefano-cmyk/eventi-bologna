@@ -66,7 +66,7 @@ jobs:
     needs: elenco
     if: ${{ needs.elenco.outputs.fatto != 'si' }}
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 50   # 31/12/2026: le agende di serate aprono una scheda per data (la prima volta; poi dalla memoria)
     steps:
       - uses: actions/checkout@v4
         with:
@@ -74,13 +74,28 @@ jobs:
           sparse-checkout: |
             scripts
             dati/fonti_standard.json
+            dati/comuni_italia.json
+            dati/locali_nazionali.json
       - uses: actions/setup-python@v5
         with: { python-version: "3.12" }
       - run: mkdir -p dati && python3 scripts/arte_aperture.py
       # 24/12/2026 (Stefano: «vedi se trovi altro»): biglietterie e agende nazionali, una lettura sola per giro; ogni
       # provincia prende i suoi comuni dal file (lettore «nazionale»). Se cade, le province leggono la fonte da sole.
+      # 31/12/2026: memoria delle schede già lette (come nelle province): ogni giorno si aprono solo le serate nuove
+      - uses: actions/cache/restore@v4
+        with:
+          path: .ricordo
+          key: ricordo-nazionali-${{ github.run_id }}
+          restore-keys: ricordo-nazionali-
       - run: python3 -u scripts/agende_nazionali.py
+        timeout-minutes: 40
+        env: { ACH_RICORDO: ".ricordo" }
         continue-on-error: true
+      - uses: actions/cache/save@v4
+        if: ${{ always() && hashFiles('.ricordo/indice.json') != '' }}
+        with:
+          path: .ricordo
+          key: ricordo-nazionali-${{ github.run_id }}
       # 17/12/2026 (Stefano 09:50: spettacoli e incontri): indice delle schede di Mentelocale degli ultimi mesi
       - run: python3 scripts/mentelocale_indice.py
         continue-on-error: true

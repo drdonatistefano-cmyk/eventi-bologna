@@ -149,8 +149,9 @@
    "max": 700,
    "accesa": true,
    "solo_nel_giro": true,
-   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|\\bcena\\b(?! con delitto)|abbonament|\\bcarnet\\b|gift card|buono regalo|parcheggio|navetta|stage|open bar minorenni",
-   "nota": "31/12/2026 (Stefano: «usa l'orchestra potenziato»), scripts/agende_serate.py: agenda dei prossimi 30 giorni, una scheda per ogni data col locale"
+   "escludi": "(?i)abbonament|vacanza|crociera|viaggio|online|\\bpratica\\b(?!.*milong)",
+   "nota": "31/12/2026 (Stefano: «usa l'orchestra potenziato»), scripts/agende_serate.py: agenda dei prossimi 30 giorni, una scheda per ogni data col locale",
+   "dai_fatti": "Si balla il tango."
   },
   {
    "id": "ticketnation",
@@ -179,20 +180,6 @@
    "solo_nel_giro": true,
    "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|\\bcena\\b(?! con delitto)|abbonament|\\bcarnet\\b|gift card|buono regalo|parcheggio|navetta|stage|open bar minorenni",
    "nota": "31/12/2026 (Stefano: «usa l'orchestra potenziato»), scripts/agende_serate.py: comune e ora nell'elenco, locale nella scheda"
-  },
-  {
-   "id": "altoadige",
-   "nome": "Open Data Hub Alto Adige – musica e teatro",
-   "metodo": "altoadige",
-   "url": "https://tourism.opendatahub.com/v1/Event?pagenumber={p}&pagesize=200&active=true&begindate={oggi}&fields=Id,Topics,EventDate,LocationInfo,EventAdditionalInfos,ContactInfos,Detail",
-   "pagine": 15,
-   "accesa": true,
-   "solo_nel_giro": true,
-   "solo_province": [
-    "bz"
-   ],
-   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|\\bcena\\b(?! con delitto)|abbonament|\\bcarnet\\b|gift card|buono regalo|parcheggio|navetta|stage|open bar minorenni",
-   "nota": "31/12/2026 (Stefano: «usa l'orchestra potenziato»), scripts/agende_serate.py: dati aperti, licenza CC0"
   }
  ]
 }

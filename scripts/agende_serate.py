@@ -8,17 +8,16 @@ provincia tiene i suoi comuni (lettore «nazionale»). Sono lettori di scripts/l
   - rivieradisco: rivieradisco.it, 350 serate in 190 locali; il comune sta nella scheda della serata («Discoteche Udine»):
     si apre una scheda per LOCALE nuovo e lo si ricorda (dati/locali_nazionali.json e la memoria del giro);
   - faitango: agenda di FAItango (milonghe e feste di tango, 30 giorni); locale, via e ora dalla scheda dell'evento;
-  - ticketnation, mailticket: biglietterie; comune e ora nell'elenco, per Mailticket il locale nella scheda;
-  - altoadige: dati aperti (CC0) di Open Data Hub, musica e teatro di Bolzano e provincia.
+  - ticketnation, mailticket: biglietterie; comune e ora nell'elenco, per Mailticket il locale nella scheda.
 Robots.txt rispettato, una pagina ogni 1,5 secondi per sito, schede già lette dalla memoria: un evento senza locale o senza
-comune certo resta fuori e si conta nel registro. Scartata: salsavida.com (date «ogni martedì» ripetute in automatico, non
-confermate una per una; dati/catalogo_fonti.json). Prova: scripts/prova_agende_serate.py (senza rete)."""
+comune certo resta fuori e si conta nel registro. Fonti provate
+e scartate, col perché: dati/catalogo_fonti.json, voce «scartate». Prova: scripts/prova_agende_serate.py (senza rete)."""
 import collections, datetime, html, json, os, re, sys, urllib.parse
 
 R = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.join(R, "scripts"))
 LUOGHI = os.path.join(R, "dati", "locali_nazionali.json")
-CLUB = ("Serate e club", "Serata")
+CLUB, MUSICA = ("Serate e club", "Serata"), ("Pop e altra musica", "Pop")
 # un concerto in un club è uno spettacolo (regola del 7/12: si giudica la serata, non il locale)
 CONCERTO = re.compile(r"(?i)\blive\b(?! set)|\btour\b|in concerto|\bconcerto\b|\bunplugged\b|dal vivo|tribute|\bband\b")
 BALLO = re.compile(r"(?i)dj[ -]?set|\bdj\b|discotec|\bparty\b|dance|hip ?hop|reggaeton|techno|house|revival|commerciale|serata|festa|capodanno|\bnye\b|night")
@@ -38,9 +37,25 @@ def evento(titolo, data, sede, fonte, ora="", biglietti="", descrizione="", gene
     return e
 
 
-def genere_serata(testo):
-    """Club se è una serata da ballare; per un concerto niente: decide la regola di tutti (regole_auto.genere_evento)."""
-    return None if CONCERTO.search(testo or "") and not re.search(r"(?i)dj[ -]?set|\bdj\b", testo) else CLUB
+NON_SERATA = re.compile(r"(?i)\bincontro\b|conferenza|presentazione|\bcalcio\b|\bmostra\b|\bfiera\b|commedia|dialettal|spettacolo teatrale|abbonament")
+CLUB_NOME = re.compile(r"(?i)\bclub|disco|dancing|\blive\b|magazzini generali|fabrique|tenax|cocoric|rock planet|\bhall\b")
+
+
+def genere_serata(testo, locale=""):
+    """Club se è una serata da ballare; un concerto in un club è musica; per il resto decide la regola di tutti
+    (regole_auto.genere_evento), che in un'agenda mista lascia fuori ciò che non si riconosce."""
+    testo = testo or ""
+    if NON_SERATA.search(testo): return None
+    if CONCERTO.search(testo) and not re.search(r"(?i)dj[ -]?set|\bdj\b", testo): return MUSICA if CLUB_NOME.search(locale) else None
+    return CLUB if BALLO.search(testo) else MUSICA if CLUB_NOME.search(locale) else None
+
+
+COMUNI = {}
+def comune_vero(n):
+    """Il nome scritto come nell'elenco ISTAT («TORINO», «Cortina D'Ampezzo» → «Torino», «Cortina d'Ampezzo»)."""
+    if not COMUNI: COMUNI.update({k.lower(): k for k in json.load(open(os.path.join(R, "dati", "comuni_italia.json"), encoding="utf-8"))["comuni"]})
+    n = re.sub(r"\s+", " ", n or "").strip(); n = ALIAS.get(n.lower(), n)
+    return COMUNI.get(n.lower().replace("’", "'"), "")
 
 
 # ---------- comune dei locali: imparato una volta, ricordato ----------
@@ -66,7 +81,7 @@ def scrivi_luoghi(d, dove=None):
               open(p, "w", encoding="utf-8"), ensure_ascii=False, indent=0)
 
 
-ALIAS = {"m. marittima": "Cervia", "milano marittima": "Cervia", "marina di ravenna": "Ravenna", "lido di jesolo": "Jesolo", "jesolo lido": "Jesolo"}
+ALIAS = {"m. marittima": "Cervia", "milano marittima": "Cervia", "marina di ravenna": "Ravenna", "lido di jesolo": "Jesolo", "jesolo lido": "Jesolo", "pinarella di cervia": "Cervia", "reggio emilia": "Reggio nell'Emilia"}
 
 
 def comune_da_etichette(h):
@@ -74,8 +89,8 @@ def comune_da_etichette(h):
     for t in re.findall(r'rel="tag">\s*([^<]+?)\s*</a>', h):
         m = re.match(r"(?i)discotec(?:he|a)\s+(?:(?:a|ad|di|in)\s+)?(.+)$", html.unescape(t))
         if not m: continue
-        n = m.group(1).strip(); n = ALIAS.get(n.lower(), n)
-        if n.lower() in _LS().comuni_italia(): return n
+        n = comune_vero(m.group(1))
+        if n: return n
     return ""
 
 
@@ -94,7 +109,7 @@ def rivieradisco(c):
         com = noti.get(k) or ""
         if not com: senza[locale] += 1; continue
         t = re.sub(r"\s*\|\s*[^|]+$", "", e["titolo"])   # «Arya di San Silvestro | ARYA CLUB»: il locale non è nel titolo
-        out.append(evento(t, d, f"{locale}, {com}", scheda or u, ora, scheda, e["descrizione"][:300], genere_serata(t + " " + e["descrizione"])))
+        out.append(evento(t, d, f"{locale}, {com}", scheda or u, ora, scheda, e["descrizione"][:300], genere_serata(t + " " + e["descrizione"], locale)))
     scrivi_luoghi(noti)
     print(f"   rivieradisco: {len(out)} serate, {aperte} locali cercati, senza comune {sum(senza.values())}: " + ", ".join(list(senza)[:25]), flush=True)
     return out
@@ -110,21 +125,38 @@ def elenco_faitango(h):
     return out
 
 
-def scheda_faitango(h, t=None):
-    """Data, ora, locale, via e comune dalla scheda: «Localita: Piazza Robilant 16, Torino , Torino Locale: Centro Robilant»."""
-    LS = _LS(); t = LS.testo(h)
-    d = re.search(r"Data evento\s*:\s*\S*\s*(\d\d)/(\d\d)/(20\d\d)", t); o = re.search(r"Ora evento\s*:\s*(\d\d?:\d\d)", t)
-    lo = re.search(r"Localit[aà]\s*:\s*(.+?)\s+Locale\s*:\s*(.+)", t)
-    if not d or not lo: return None
-    # il nome del locale arriva fino al testo libero: nell'HTML sta nella sua riga
-    m = re.search(r"Locale\s*:\s*(?:</?\w+[^>]*>|\s)*([^<]{2,80})", h)
-    locale = html.unescape(m.group(1)).strip(" ,.-\n\t") if m else ""
-    parti = [x.strip() for x in lo.group(1).split(",") if x.strip()]
-    com = next((x for x in reversed(parti[:-1] or parti) if x.lower() in LS.comuni_italia()), "")
-    if not com and parti and parti[-1].lower() in LS.comuni_italia() and len(parti) == 1: com = parti[-1]
-    if not com or len(locale) < 3: return None
-    via = parti[0] if re.match(r"(?i)(via|viale|piazza|piazzale|corso|largo|strada|vicolo|contrada|localit|lungo)", parti[0]) else ""
-    return f"{d.group(3)}-{d.group(2)}-{d.group(1)}", (o.group(1) if o else ""), ", ".join(x for x in (locale, via, com) if x)
+PROVINCE = {}
+QUARTIERI = {("novoli", "fi"): "Firenze"}   # a Firenze Novoli è un quartiere, il comune omonimo è in provincia di Lecce
+
+
+def comune_faitango(localita, provincia):
+    """«Villorba», «Treviso» → Villorba; «Mestre», «Venezia» → Venezia (frazione nota); «Novoli», «Firenze» → Firenze, non il
+    comune omonimo di un'altra provincia. Una località che non si riconosce resta fuori: mai il capoluogo per buono."""
+    LS = _LS(); import citta_cfg as CC
+    if not PROVINCE:
+        PROVINCE.update({v[0].lower(): k for k, v in CC.TUTTE.items()})
+        PROVINCE.update({"reggio nell'emilia": "re", "monza e della brianza": "mb", "forlì": "fc", "cesena": "fc", "pesaro": "pu", "urbino": "pu", "massa": "ms", "carrara": "ms", "monza": "mb", "bolzano/bozen": "bz", "aosta": "ao", "reggio di calabria": "rc"})
+    s = PROVINCE.get(provincia.lower().strip())
+    if not s: return ""
+    c = comune_vero(localita)
+    return QUARTIERI.get((localita.lower().strip(), s)) or (c if c and CC_sigla(c) == s else "") or comune_vero(LS.comune_perimetro(localita, s) or "")
+
+
+def CC_sigla(comune):
+    if "_s" not in COMUNI: COMUNI["_s"] = json.load(open(os.path.join(R, "dati", "comuni_italia.json"), encoding="utf-8"))["comuni"]
+    return str(COMUNI["_s"].get(comune) or "").lower()
+
+
+def scheda_faitango(h):
+    """Data, ora, locale, via e comune dalla scheda: «Localita: Via Roma 5, Villorba , Treviso» e «Locale: Circolo Alma»."""
+    campo = lambda n: (lambda m: html.unescape(re.sub(r"\s+", " ", m.group(1))).strip(" ,.-") if m else "")(re.search(r"<b>\s*" + n + r"\s*:\s*</b>([^<]*)", h))
+    d = re.search(r"(\d\d)/(\d\d)/(20\d\d)", campo("Data evento")); o = re.search(r"\d\d?:\d\d", campo("Ora evento")); locale = campo("Locale")
+    parti = [x.strip() for x in campo("Localit[aà]").split(",") if x.strip()]
+    if not d or len(locale) < 3 or len(parti) < 2: return None
+    com = comune_faitango(parti[-2] if len(parti) > 2 or not re.search(r"\d|(?i:\bvia\b|\bpiazza\b)", parti[-2]) else parti[-1], parti[-1])
+    if not com: return None
+    via = parti[0] if re.match(r"(?i)(via|viale|v\.le|piazza|piazzale|corso|largo|strada|vicolo|contrada|lungo)", parti[0]) else ""
+    return f"{d.group(3)}-{d.group(2)}-{d.group(1)}", (o.group(0) if o else ""), ", ".join(x for x in (re.sub(r"\s*,\s*", " ", locale), via, com) if x)
 
 
 def faitango(c):
@@ -161,7 +193,7 @@ def elenco_ticketnation(h, base="https://www.ticketnation.it"):
 
 def ticketnation(c):
     LS = _LS(); com = {re.sub(r"[^a-z0-9]+", "-", LS_piano(x)).strip("-"): x for x in LS.comuni_italia()}; out, visti = [], set()
-    for sez in c.get("sezioni") or ("", "discoteche", "concerti", "teatro"):
+    for sez in c.get("sezioni") or ("discoteche", "concerti", "teatro", ""):
         for s in range(0, 200, 20 if sez else 15):
             u = c["url"].rstrip("/") + "/" + sez + (f"?start={s}" if s else "")
             if not LS.permesso(u): break
@@ -171,8 +203,9 @@ def ticketnation(c):
                 visti.add(v["url"])
                 nome = com.get(v["citta"])
                 if not nome or v["data"] < LS.OGGI or re.search(r"(?i)calcio|abbonament|fiera|mostra", v["titolo"]): continue
-                g = (("Teatro", "Prosa") if sez == "teatro" else None if sez == "concerti" else CLUB if BALLO.search(v["titolo"]) and not CONCERTO.search(v["titolo"]) or sez == "discoteche" and not CONCERTO.search(v["titolo"]) else None)
-                out.append(evento(v["titolo"], v["data"], f"{v['locale']}, {nome.title() if nome == nome.lower() else nome}", v["url"], v["ora"], v["url"], genere=g))
+                if NON_SERATA.search(v["titolo"]) and sez != "teatro": continue
+                g = ("Teatro", "Prosa") if sez == "teatro" else MUSICA if sez == "concerti" else CLUB if sez == "discoteche" and not CONCERTO.search(v["titolo"]) else genere_serata(v["titolo"], v["locale"])
+                out.append(evento(v["titolo"], v["data"], f"{v['locale']}, {comune_vero(nome)}", v["url"], v["ora"], v["url"], genere=g))
     print(f"   ticketnation: {len(visti)} schede, {len(out)} con comune e data", flush=True)
     return out
 
@@ -201,7 +234,7 @@ def locale_mailticket(h, titolo=""):
     """«…le prevendite per TITOLO - Capodoglio Murazzi - giovedì 14/01/2027 - 21:00» → («Capodoglio Murazzi», «21:00»)."""
     m = re.search(r'name="description" content="[^"]*? per (.+?) - ([^"]+?) - \w+[ìi]?\s+\d\d/\d\d/20\d\d(?:\s*-\s*(\d\d:\d\d))?', h)
     if not m: return "", ""
-    return html.unescape(m.group(2)).split(" - ")[-1].strip(), m.group(3) or ""
+    return re.split(r"\s*\|\s*", html.unescape(m.group(2)).split(" - ")[-1])[0].strip(), m.group(3) or ""   # «Hiroshima mon Amour | Ballo»
 
 
 def mailticket(c):
@@ -215,49 +248,13 @@ def mailticket(c):
     for v in sorted(voci.values(), key=lambda v: v["data"])[:int(c.get("max", 300))]:
         if v["data"] < LS.OGGI or re.search(r"fier|mostr|sport|experience|cinema", v["tipo"]): continue
         _, h = LS.pagina_evento(v["url"]); lo, ora = locale_mailticket(h or "")
-        if not lo: muti += 1; continue
+        com = comune_vero(v["comune"])
+        if not lo or not com: muti += 1; continue
+        ora = v["ora"] or ora; ora = "" if "05:00" < ora < "13:00" else ora   # le 11 del mattino sono l'apertura della vendita, non il concerto
         g = CLUB if re.search(r"night|club|disco", v["tipo"]) else ("Teatro", "Prosa") if "teatr" in v["tipo"] else None
-        out.append(evento(v["titolo"], v["data"], f"{lo}, {v['comune']}", v["url"], v["ora"] or ora, v["url"], genere=g or ("Pop e altra musica", "Pop")))
+        out.append(evento(v["titolo"], v["data"], f"{lo}, {com}", v["url"], ora, v["url"], genere=g or MUSICA))
     print(f"   mailticket: {len(voci)} schede, {len(out)} col locale, {muti} senza", flush=True)
     return out
 
 
-# ---------- dati aperti dell'Alto Adige ----------
-def voci_altoadige(d, oggi, limite):
-    """Musica (128) e teatro (32) dai dati aperti: il luogo e il comune in italiano, una scheda per data (al massimo 12 repliche)."""
-    LS = _LS(); out = []
-    for x in d.get("Items") or []:
-        temi = {str(t.get("TopicInfo") or t.get("Name") or "").lower() for t in x.get("Topics") or []}
-        testo = " ".join(temi)
-        mus, tea = re.search(r"musi", testo), re.search(r"theat|teatr", testo)
-        det = x.get("Detail") or {}; t = ((det.get("it") or {}).get("Title") or "").strip()
-        info = x.get("EventAdditionalInfos") or {}; cont = x.get("ContactInfos") or {}
-        luogo = ((info.get("it") or {}).get("Location") or (info.get("de") or {}).get("Location") or "").strip()
-        com = ((((x.get("LocationInfo") or {}).get("MunicipalityInfo") or {}).get("Name") or {}).get("it") or "").strip()
-        if not (mus or tea) or not t or not com or len(luogo) < 4: continue
-        if re.search(r"(?i)\bcorso\b|\bkurs\b|cinema|\bkino\b|\bfilm\b|laborator|mercatin|prove aperte|lezion", t): continue
-        luogo = re.split(r"\s*[,;(]\s*", luogo)[0]
-        for g in (x.get("EventDate") or [])[:12]:
-            a, b = str(g.get("From") or "")[:10], str(g.get("To") or "")[:10]
-            if a != b or not oggi <= a <= limite or str(g.get("Cancelled") or "0") not in ("0", "", "None", "False"): continue
-            ora = str(g.get("Begin") or "")[:5]
-            out.append(evento(t, a, f"{luogo}, {com}", (cont.get("it") or {}).get("Url") or f"https://www.suedtirol.info/it/it/eventi", "" if ora == "00:00" else ora,
-                              genere=("Teatro", "Prosa") if tea and not mus else ("Pop e altra musica", "Pop")))
-    return out
-
-
-def altoadige(c):
-    LS = _LS(); out = []
-    for p in range(1, 1 + int(c.get("pagine", 12))):
-        u = c["url"].replace("{p}", str(p)).replace("{oggi}", LS.OGGI)
-        if not LS.permesso(u): break
-        _, h = LS.get(u, 60_000_000)
-        try: d = json.loads(h)
-        except ValueError: print("   altoadige: risposta non leggibile a pagina", p, h[:80]); break
-        out += voci_altoadige(d, LS.OGGI, LS.LIMITE)
-        if p >= int(d.get("TotalPages") or 1): break
-    print(f"   altoadige: {len(out)} date di musica e teatro", flush=True)
-    return out
-
-
-METODI = {"rivieradisco": rivieradisco, "faitango": faitango, "ticketnation": ticketnation, "mailticket": mailticket, "altoadige": altoadige}
+METODI = {"rivieradisco": rivieradisco, "faitango": faitango, "ticketnation": ticketnation, "mailticket": mailticket}
