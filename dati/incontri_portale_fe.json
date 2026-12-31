@@ -12,19 +12,6 @@
   "prezzi": " Da concordare previa prenotazione ",
   "cat": "guided_tours"
  },
- "https://www.ferrarainfo.com/it/vivi-gli-eventi/tutti-gli-eventi/visite-guidate/ferrara-city-tour-1": {
-  "modified": "2026-08-05T13:29:47+00:00",
-  "titolo": "Ferrara City Tour",
-  "start": "2026-06-27T08:30:00+00:00",
-  "end": "2027-01-06T18:20:00+00:00",
-  "rec": "DTSTART:20260627T083000Z\nRRULE:UNTIL=20270106T182000Z;FREQ=WEEKLY;INTERVAL=1;WKST=MO;BYDAY=SA,SU\nRDATE:20260501T000000Z",
-  "intero": false,
-  "citta": "Ferrara",
-  "via": "Corso Martiri della Libertà, 26",
-  "descr": "A bordo del trenino turistico o del minibus elettrico per la visita della città. Week end e festivi",
-  "prezzi": "  - Biglietto intero:  8,00 €  (trenino o bus)   - Biglietto ridotto:  6,00 €  bambini 6-10 anni, disabili ed accompagnatore (a testa), scolaresche in gita, possessori myfecard (trenino o bus)   - Biglietto  KIDS  3,00€ da 0 a 5 anni (per uno o entrambi i giri)   Due percorsi: 13 € trenino + minibus; 9 € ridotto trenino + minibus   Il biglietto permette di effettuare un giro completo dell'itinerario scelto, con possibilità di scendere in una delle fermate intermedie e risalire in presenza di posti liberi.  ",
-  "cat": "guided_tours"
- },
  "https://www.ferrarainfo.com/it/vivi-gli-eventi/tutti-gli-eventi/visite-guidate/gocce-balsamiche": {
   "modified": "2026-08-10T11:00:49+00:00",
   "titolo": "Gocce Balsamiche",
@@ -116,19 +103,6 @@
   "prezzi": "  Tariffe:  €10,00 intero  €5,00 bambini da 6-10 anni  Gratuito bambini 0-5 anni  ",
   "cat": "guided_tours"
  },
- "https://www.ferrarainfo.com/it/pianifica-il-viaggio/visite-guidate/escursioni-comacchio/aperi-art-con-gli-antichi": {
-  "modified": "2026-11-21T09:28:01+00:00",
-  "titolo": "Aperi-art con gli antichi",
-  "start": "2026-12-07T15:00:00+00:00",
-  "end": "2026-12-28T17:00:00+00:00",
-  "rec": "",
-  "intero": false,
-  "citta": "Comacchio",
-  "via": "Via Agatopisto, 2 c\\o Museo Delta Antico",
-  "descr": "Immergetevi nell’atmosfera più suggestiva delle festività con un’esperienza che unisce creatività, storia e profumi d’altri tempi.",
-  "prezzi": "  Tariffe: intero €15,00 - ridotto da 11 a 18 anni €10,00     Per i partecipanti all’attività sarà previsto il biglietto ridotto per l’ingresso al Museo.   ",
-  "cat": "guided_tours"
- },
  "https://www.ferrarainfo.com/it/vivi-gli-eventi/tutti-gli-eventi/incontri-e-conferenze/amf-showcase": {
   "modified": "2026-11-30T15:37:19+00:00",
   "titolo": "AMF Showcase",
@@ -194,6 +168,19 @@
   "prezzi": " Visita compresa nel prezzo del biglietto di ingresso del MEIS (10€ intero, 8€ ridotto) ",
   "cat": "guided_tours"
  },
+ "https://www.ferrarainfo.com/it/vivi-gli-eventi/tutti-gli-eventi/visite-guidate/ferrara-city-tour-1": {
+  "modified": "2026-12-29T11:25:51+00:00",
+  "titolo": "Ferrara City Tour",
+  "start": "2026-12-29T09:30:00+00:00",
+  "end": "2028-01-09T18:20:00+00:00",
+  "rec": "DTSTART:20261229T093000Z\nRRULE:UNTIL=20280109T182000Z;FREQ=WEEKLY;INTERVAL=1;WKST=MO;BYDAY=SA,SU\nRDATE:20261229T000000Z,20261230T000000Z,20261231T000000Z,20270101T000000Z",
+  "intero": false,
+  "citta": "Ferrara",
+  "via": "Corso Martiri della Libertà, 26",
+  "descr": "A bordo del trenino turistico o del minibus elettrico per la visita della città. Week end e festivi",
+  "prezzi": "  - Biglietto intero:  8,00 €  (trenino o bus)   - Biglietto ridotto:  6,00 €  bambini 6-10 anni, disabili ed accompagnatore (a testa), scolaresche in gita, possessori myfecard (trenino o bus)   - Biglietto  KIDS  3,00€ da 0 a 5 anni (per uno o entrambi i giri)   Due percorsi: 13 € trenino + minibus; 9 € ridotto trenino + minibus   Il biglietto permette di effettuare un giro completo dell'itinerario scelto, con possibilità di scendere in una delle fermate intermedie e risalire in presenza di posti liberi.  ",
+  "cat": "guided_tours"
+ },
  "https://www.ferrarainfo.com/it/vivi-gli-eventi/tutti-gli-eventi/visite-guidate/dentro-e-fuori-larcheologia": {
   "modified": "2026-12-26T11:19:54+00:00",
   "titolo": "Dentro e fuori l'archeologia",
@@ -207,12 +194,25 @@
   "prezzi": "  Visita guidata presso la Sezione Open Air € 5,00  Visita guidata c\\o Museo Delta Antico € 3,00 + extra ticket da tariffario  ",
   "cat": "guided_tours"
  },
+ "https://www.ferrarainfo.com/it/vivi-gli-eventi/tutti-gli-eventi/incontri-e-conferenze/promozione-alla-lettura": {
+  "modified": "2026-12-29T16:32:58+00:00",
+  "titolo": "Promozione alla lettura",
+  "start": "2027-01-07T16:00:00+00:00",
+  "end": "2027-01-29T18:00:00+00:00",
+  "rec": "DTSTART:20270107T160000Z\nRRULE:UNTIL=20270129T180000Z;FREQ=WEEKLY;INTERVAL=1;WKST=MO;BYDAY=MO,TU,WE,TH,FR\nEXDATE:20270125T160000Z",
+  "intero": false,
+  "citta": "Ferrara",
+  "via": "Biblioteca Comunale Ariostea- Sala Agnelli - Via Scienze 17",
+  "descr": "Incontri culturali e presentazioni librarie alla Biblioteca Ariostea",
+  "prezzi": " Ingresso gratuito ",
+  "cat": "meetings_conferences"
+ },
  "https://www.ferrarainfo.com/it/vivi-gli-eventi/tutti-gli-eventi/incontri-e-conferenze/incontri-alla-libreria-libraccio": {
-  "modified": "2026-12-23T15:34:38+00:00",
+  "modified": "2026-12-29T16:38:23+00:00",
   "titolo": "Incontri alla Libreria Libraccio",
-  "start": "2027-01-12T16:30:00+00:00",
-  "end": "2027-01-22T18:00:00+00:00",
-  "rec": "DTSTART:20270112T163000Z\nRRULE:UNTIL=20270122T180000Z;FREQ=WEEKLY;INTERVAL=1;BYDAY=WE,TH,FR\nEXDATE:20270115T163000Z,20270120T163000Z",
+  "start": "2027-01-13T16:30:00+00:00",
+  "end": "2027-01-28T18:00:00+00:00",
+  "rec": "DTSTART:20270113T163000Z\nRRULE:UNTIL=20270128T180000Z;FREQ=WEEKLY;INTERVAL=1;BYDAY=WE,TU,TH,FR\nEXDATE:20270115T163000Z,20270119T163000Z,20270120T163000Z,20270127T163000Z",
   "intero": false,
   "citta": "Ferrara",
   "via": "Palazzo San Crispino - Piazza Trento Trieste",
