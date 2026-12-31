@@ -1166,7 +1166,7 @@ def _serate(nome):
     return leggi_agenda
 
 
-METODI = {**{n: _serate(n) for n in ("rivieradisco", "faitango", "ticketnation", "mailticket")}, "comune": m_comune, "plone": m_plone, "opencity": m_opencity, "tribe": m_tribe, "ics": m_ics, "jsonld": m_jsonld, "elenco": m_elenco, "ics_pagine": m_ics_pagine, "sardegna_turismo": m_sardegna_turismo, "citynews": m_citynews, "atcl": m_atcl, "ertfvg": m_ertfvg, "righe": m_righe, "nazionale": m_nazionale, "circuito": m_circuito, "modello": m_modello}
+METODI = {**{n: _serate(n) for n in ("rivieradisco", "faitango", "ticketnation", "mailticket", "ciaotickets", "iticket")}, "comune": m_comune, "plone": m_plone, "opencity": m_opencity, "tribe": m_tribe, "ics": m_ics, "jsonld": m_jsonld, "elenco": m_elenco, "ics_pagine": m_ics_pagine, "sardegna_turismo": m_sardegna_turismo, "citynews": m_citynews, "atcl": m_atcl, "ertfvg": m_ertfvg, "righe": m_righe, "nazionale": m_nazionale, "circuito": m_circuito, "modello": m_modello}
 
 
 def leggi(c):

@@ -1,27 +1,20 @@
 [
  {
-  "nome": "ODH",
+  "nome": "nuove",
+  "nazionali": [
+   "ciaotickets",
+   "iticket"
+  ]
+ },
+ {
+  "nome": "jazz ferrara",
   "assaggia": [
    [
-    "ODH",
-    "https://tourism.opendatahub.com/v1/Event?pagenumber=2&pagesize=40&active=true&begindate=2026-12-31&fields=Id,Topics,EventDate,LocationInfo,EventAdditionalInfos,ContactInfos,Detail",
+    "JCF",
+    "https://www.jazzclubferrara.com",
     {
-     "intera": true
-    }
-   ],
-   [
-    "ODH t",
-    "https://tourism.opendatahub.com/v1/Event?pagenumber=1&pagesize=20&active=true&begindate=2026-12-31&topicfilter=128",
-    {
-     "intera": true
-    }
-   ],
-   [
-    "FAI senza",
-    "https://www.faitango.it/agenda-eventi?page=2",
-    {
-     "segui": "scheda-evento-\\d+/[^?]+$",
-     "n": 25,
+     "segui": "event|concert|program",
+     "n": 3,
      "intera": true
     }
    ]

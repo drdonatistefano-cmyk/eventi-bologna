@@ -8,7 +8,8 @@ provincia tiene i suoi comuni (lettore «nazionale»). Sono lettori di scripts/l
   - rivieradisco: rivieradisco.it, 350 serate in 190 locali; il comune sta nella scheda della serata («Discoteche Udine»):
     si apre una scheda per LOCALE nuovo e lo si ricorda (dati/locali_nazionali.json e la memoria del giro);
   - faitango: agenda di FAItango (milonghe e feste di tango, 30 giorni); locale, via e ora dalla scheda dell'evento;
-  - ticketnation, mailticket: biglietterie; comune e ora nell'elenco, per Mailticket il locale nella scheda.
+  - ticketnation, mailticket: biglietterie; comune e ora nell'elenco, per Mailticket il locale nella scheda;
+  - ciaotickets, iticket: biglietterie forti al Centro-Sud, concerti, teatro e discoteche.
 Robots.txt rispettato, una pagina ogni 1,5 secondi per sito, schede già lette dalla memoria: un evento senza locale o senza
 comune certo resta fuori e si conta nel registro. Fonti provate
 e scartate, col perché: dati/catalogo_fonti.json, voce «scartate». Prova: scripts/prova_agende_serate.py (senza rete)."""
@@ -257,4 +258,80 @@ def mailticket(c):
     return out
 
 
-METODI = {"rivieradisco": rivieradisco, "faitango": faitango, "ticketnation": ticketnation, "mailticket": mailticket}
+# ---------- Ciaotickets (forte in Abruzzo, Molise, Puglia, Sicilia) ----------
+TIPI_CIAO = {"concerti": MUSICA, "teatro": ("Teatro", "Prosa"), "disco": CLUB, "danza-0": ("Teatro", "Danza"), "cabaret": ("Teatro", "Comicità"), "musical": ("Teatro", "Musical"),
+             "lirica": ("Teatro", "Opera"), "classica": ("Classica", ""), "jazz": ("Jazz", ""), "rock": ("Rock", "")}
+
+
+def elenco_ciaotickets(h):
+    """[(indirizzo, titolo, prima data, ora, «Teatro Massimo - Pescara»)] di una pagina di categoria."""
+    out = []
+    for b in re.split(r'<div class="views-row ', h)[1:]:
+        a = re.search(r'<h3[^>]*>\s*<a href="(/it/biglietti/[^"?#]+)">\s*([^<]+?)\s*</a>', b); d = re.search(r'content="(20\d\d-\d\d-\d\d)T(\d\d:\d\d)', b)
+        l = re.search(r'field-luogo">\s*<div class="field-content">\s*([^<]+?)\s*</div>', b)
+        if a and d and l: out.append((a.group(1), html.unescape(a.group(2)), d.group(1), d.group(2), html.unescape(l.group(1))))
+    return out
+
+
+def date_ciaotickets(h):
+    """Tutte le date e ore dello spettacolo, dal calendario scritto nella pagina."""
+    m = re.search(r'"ct_calendar":\{.*?"eventi":(\[.*?\}\])\s*,\s*"prima_data', h, re.S)
+    try: return [(x["data"], (x.get("info") or [{}])[0].get("orario") or "") for x in json.loads(m.group(1))] if m else []
+    except (ValueError, KeyError, TypeError): return []   # muto: senza calendario leggibile vale la data dell'elenco
+
+
+def ciaotickets(c):
+    LS = _LS(); voci, pagine = {}, 0
+    # le categorie precise per ultime: «Concerti» le contiene tutte, la più precisa decide il genere
+    for cat in ("concerti", "teatro", "disco", "classica", "jazz", "rock", "danza-0", "cabaret", "musical", "lirica"):
+        for p in range(0, int(c.get("pagine", 20))):
+            u = f"{c['url'].rstrip('/')}/it/categoria/{cat}" + (f"?page={p}" if p else "")
+            if not LS.permesso(u): break
+            _, h = LS.get(u, 1_000_000); righe = elenco_ciaotickets(h); pagine += 1
+            if not righe: break
+            for r in righe: voci[r[0]] = (r, TIPI_CIAO[cat])
+            if f"page={p + 1}" not in h: break
+    out, senza = [], 0
+    for r, g in sorted(voci.values(), key=lambda x: x[0][2])[:int(c.get("max", 700))]:
+        luogo, _, com = r[4].rpartition(" - "); com = comune_vero(re.sub(r"\s*\(\w\w\)$", "", com)); u = c["url"].rstrip("/") + r[0]
+        if not luogo or not com or NON_SERATA.search(r[1]) and g == CLUB: senza += 1; continue
+        _, h = LS.pagina_evento(u)
+        for d, ora in (date_ciaotickets(h or "") or [(r[2], r[3])])[:20]:
+            if d >= LS.OGGI: out.append(evento(r[1], d, f"{luogo.strip()}, {com}", u, "" if ora in ("00:00", "00:01") else ora, u, genere=g if g[1] else (g[0], None)))
+    print(f"   ciaotickets: {pagine} pagine, {len(voci)} spettacoli, {len(out)} date, {senza} senza comune", flush=True)
+    return out
+
+
+# ---------- i-Ticket (Lazio, Abruzzo, Campania) ----------
+def scheda_iticket(h):
+    """(titolo, data, ora, locale, comune) dalla pagina di un evento."""
+    LS = _LS(); d = re.search(r'class="event-date[^"]*">\s*<strong>\s*([^<]+?)\s*</strong>\s*(?:/\s*(\d\d:\d\d))?', h)
+    t = re.search(r'class="event-title[^"]*">\s*<h1>\s*(.+?)\s*</h1>', h, re.S); l = re.search(r'class="event-location[^"]*">(.+?)</div>', h, re.S)
+    if not (d and t and l): return None
+    data = LS.date_testo(d.group(1))[0]; luogo = re.sub(r"\s+", " ", LS.testo(l.group(1))).strip()
+    m = re.match(r"(.+?)\s+-\s+([^-]+?)\s*\((\w\w)\)", luogo)
+    if not data or not m or not comune_vero(m.group(2)): return None
+    return LS.testo(t.group(1)), data, d.group(2) or "", m.group(1), comune_vero(m.group(2))
+
+
+def iticket(c):
+    LS = _LS(); base = c["url"].rstrip("/"); link, gruppi = [], []
+    def prendi(u):
+        if not LS.permesso(u): return
+        _, h = LS.get(u, 1_000_000)
+        for a in re.findall(r'href="(' + re.escape(base) + r'/(?:eventi|groups)/[^"?#]+)"', h):
+            (link if "/eventi/" in a else gruppi).append(a) if a not in link and a not in gruppi else None
+    for s in ("", "/eventi", "/tags/musica", "/tags/arte-teatro", "/tags/festival"): prendi(base + s)
+    for u in gruppi[:25]: prendi(u)
+    out, muti = [], 0
+    for u in link[:int(c.get("max", 250))]:
+        if re.search(r"open-biglietti|farfalle|abbonament|parco|museo|natale-delle-favole", u): continue
+        _, h = LS.pagina_evento(u); s = scheda_iticket(h or "")
+        if not s: muti += 1; continue
+        if s[1] < LS.OGGI: continue
+        out.append(evento(s[0], s[1], f"{s[3]}, {s[4]}", u, s[2], u, genere=("Teatro", "Prosa") if re.search(r"prosa|teatr", u + " " + s[3], re.I) else genere_serata(s[0], s[3])))
+    print(f"   iticket: {len(link)} schede, {len(out)} con luogo e data, {muti} non leggibili", flush=True)
+    return out
+
+
+METODI = {"rivieradisco": rivieradisco, "faitango": faitango, "ticketnation": ticketnation, "mailticket": mailticket, "ciaotickets": ciaotickets, "iticket": iticket}

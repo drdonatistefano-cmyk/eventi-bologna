@@ -346,6 +346,30 @@
    "province": "tutte",
    "accensione": "automatico: agenda nazionale",
    "programma": "agende_serate.py mailticket()"
+  },
+  {
+   "id": "ciaotickets",
+   "nome": "Ciaotickets: concerti, teatro e discoteche, forte in Abruzzo, Molise, Puglia e Sicilia",
+   "sezioni": [
+    "spettacoli",
+    "club"
+   ],
+   "ambito": "nazionale",
+   "province": "tutte",
+   "accensione": "automatico: agenda nazionale (dati/fonti_standard.json, lettore in scripts/agende_serate.py)",
+   "programma": "agende_serate.py ciaotickets()"
+  },
+  {
+   "id": "iticket",
+   "nome": "i-Ticket: concerti, teatro e discoteche di Lazio, Abruzzo e Campania",
+   "sezioni": [
+    "spettacoli",
+    "club"
+   ],
+   "ambito": "nazionale",
+   "province": "tutte",
+   "accensione": "automatico: agenda nazionale (dati/fonti_standard.json, lettore in scripts/agende_serate.py)",
+   "programma": "agende_serate.py iticket()"
   }
  ],
  "circuiti": {

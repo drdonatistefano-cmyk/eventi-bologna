@@ -180,6 +180,29 @@
    "solo_nel_giro": true,
    "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|\\bcena\\b(?! con delitto)|abbonament|\\bcarnet\\b|gift card|buono regalo|parcheggio|navetta|stage|open bar minorenni",
    "nota": "31/12/2026 (Stefano: «usa l'orchestra potenziato»), scripts/agende_serate.py: comune e ora nell'elenco, locale nella scheda"
+  },
+  {
+   "id": "ciaotickets",
+   "nome": "Ciaotickets – biglietteria",
+   "metodo": "ciaotickets",
+   "url": "https://www.ciaotickets.com",
+   "pagine": 20,
+   "max": 700,
+   "accesa": true,
+   "solo_nel_giro": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|\\bcena\\b(?! con delitto)|abbonament|\\bcarnet\\b|gift card|buono regalo|parcheggio|navetta|stage",
+   "nota": "31/12/2026, scripts/agende_serate.py: elenco per categoria con locale e comune, tutte le date dalla scheda"
+  },
+  {
+   "id": "iticket",
+   "nome": "i-Ticket – biglietteria",
+   "metodo": "iticket",
+   "url": "https://www.i-ticket.it",
+   "max": 250,
+   "accesa": true,
+   "solo_nel_giro": true,
+   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|\\bcena\\b(?! con delitto)|abbonament|\\bcarnet\\b|gift card|buono regalo|parcheggio|navetta|stage",
+   "nota": "31/12/2026, scripts/agende_serate.py: Lazio, Abruzzo, Campania"
   }
  ]
 }
