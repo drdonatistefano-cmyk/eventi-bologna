@@ -4,7 +4,7 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 ## Agrigento
 
-10 fonti danno spettacoli su 21.
+10 fonti danno spettacoli su 25.
 
 ### Teatri e luoghi
 
@@ -32,6 +32,10 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 | — | [Il Tacco di Bacco – nightlife](https://iltaccodibacco.it/agrigento/nightlife/) | ⚪ in pausa |  | 2026-12-15 |  |
 | — | [Il Tacco di Bacco – spettacoli](https://iltaccodibacco.it/agrigento/spettacoli/) | ⚪ in pausa |  | 2026-12-15 |  |
 | — | [Xceed – serate e club](https://xceed.me/it/agrigento/events) | ⚪ in pausa |  | 2026-12-15 |  |
+| — | [FAItango – milonghe](https://www.faitango.it/agenda-eventi) | 🔵 nuova |  |  |  |
+| — | [Mailticket – biglietteria](https://www.mailticket.it/) | 🔵 nuova |  |  |  |
+| — | [Riviera Disco – serate nei club](https://www.rivieradisco.it/) | 🔵 nuova |  |  |  |
+| — | [TicketNation – biglietteria](https://www.ticketnation.it) | 🔵 nuova |  |  |  |
 
 ### Stagioni lette in chat
 
@@ -54,7 +58,7 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 ## Caltanissetta
 
-8 fonti danno spettacoli su 18.
+8 fonti danno spettacoli su 22.
 
 ### Teatri e luoghi
 
@@ -80,6 +84,10 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 | — | [Il Tacco di Bacco – spettacoli](https://iltaccodibacco.it/caltanissetta/spettacoli/) | ⚪ in pausa |  | 2026-12-15 |  |
 | — | [Mentelocale – agenda della provincia](https://www.mentelocale.it/caltanissetta/) | ⚪ in pausa |  | 2026-12-15 |  |
 | — | [Xceed – serate e club](https://xceed.me/it/caltanissetta/events) | ⚪ in pausa |  | 2026-12-15 |  |
+| — | [FAItango – milonghe](https://www.faitango.it/agenda-eventi) | 🔵 nuova |  |  |  |
+| — | [Mailticket – biglietteria](https://www.mailticket.it/) | 🔵 nuova |  |  |  |
+| — | [Riviera Disco – serate nei club](https://www.rivieradisco.it/) | 🔵 nuova |  |  |  |
+| — | [TicketNation – biglietteria](https://www.ticketnation.it) | 🔵 nuova |  |  |  |
 
 ### Stagioni lette in chat
 
@@ -99,7 +107,7 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 ## Catania
 
-21 fonti danno spettacoli su 31.
+21 fonti danno spettacoli su 35.
 
 ### Teatri e luoghi
 
@@ -138,6 +146,10 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 | — | [Il Tacco di Bacco – jazz](https://iltaccodibacco.it/catania/jazz/) | ⚪ in pausa |  | 2026-12-15 |  |
 | — | [Il Tacco di Bacco – musical](https://iltaccodibacco.it/catania/musical/) | ⚪ in pausa |  | 2026-12-15 |  |
 | — | [Il Tacco di Bacco – nightlife](https://iltaccodibacco.it/catania/nightlife/) | ⚪ in pausa |  | 2026-12-15 |  |
+| — | [FAItango – milonghe](https://www.faitango.it/agenda-eventi) | 🔵 nuova |  |  |  |
+| — | [Mailticket – biglietteria](https://www.mailticket.it/) | 🔵 nuova |  |  |  |
+| — | [Riviera Disco – serate nei club](https://www.rivieradisco.it/) | 🔵 nuova |  |  |  |
+| — | [TicketNation – biglietteria](https://www.ticketnation.it) | 🔵 nuova |  |  |  |
 
 ### Stagioni lette in chat
 
@@ -163,19 +175,23 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 ## Enna
 
-3 fonti danno spettacoli su 14.
+2 fonti danno spettacoli su 18.
 
 ### Teatri e luoghi
 
 | comune | fonte | stato | spettacoli | letta il | nota |
 |---|---|---|---|---|---|
-| Enna | [Teatro Neglia – La stagione più vicina alle stelle](https://ennavivi.it/ennatale-2026-e-la-stagione-piu-vicina-alle-stelle) | 🟢 dà spettacoli | 10 | 2026-12-31 |  |
+| Enna | [Teatro Neglia – La stagione più vicina alle stelle](https://ennavivi.it/ennatale-2026-e-la-stagione-piu-vicina-alle-stelle) | 🟡 letta, 0 spettacoli |  | 2026-12-31 |  |
 
 ### Agende, giornali e biglietterie
 
 | comune | fonte | stato | spettacoli | letta il | nota |
 |---|---|---|---|---|---|
+| — | [FAItango – milonghe](https://www.faitango.it/agenda-eventi) | 🟡 letta, 0 spettacoli |  | 2026-12-31 |  |
+| — | [Mailticket – biglietteria](https://www.mailticket.it/) | 🟡 letta, 0 spettacoli |  | 2026-12-31 |  |
 | — | [Oooh.events – biglietteria](https://oooh.events/) | 🟡 letta, 0 spettacoli |  | 2026-12-31 |  |
+| — | [Riviera Disco – serate nei club](https://www.rivieradisco.it/) | 🟡 letta, 0 spettacoli |  | 2026-12-31 |  |
+| — | [TicketNation – biglietteria](https://www.ticketnation.it) | 🟡 letta, 0 spettacoli |  | 2026-12-31 |  |
 | — | [Il Tacco di Bacco – cabaret](https://iltaccodibacco.it/enna/cabaret/) | ⚪ in pausa |  | 2026-12-15 |  |
 | — | [Il Tacco di Bacco – classica-lirica-sinfonica](https://iltaccodibacco.it/enna/classica-lirica-sinfonica/) | ⚪ in pausa |  | 2026-12-15 |  |
 | — | [Il Tacco di Bacco – concerti](https://iltaccodibacco.it/enna/concerti/) | ⚪ in pausa |  | 2026-12-15 |  |
@@ -204,7 +220,7 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 ## Messina
 
-15 fonti danno spettacoli su 23.
+15 fonti danno spettacoli su 27.
 
 ### Teatri e luoghi
 
@@ -232,6 +248,10 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 | — | [Il Tacco di Bacco – musical](https://iltaccodibacco.it/messina/musical/) | ⚪ in pausa |  | 2026-12-15 |  |
 | — | [Il Tacco di Bacco – nightlife](https://iltaccodibacco.it/messina/nightlife/) | ⚪ in pausa |  | 2026-12-15 |  |
 | — | [Xceed – serate e club](https://xceed.me/it/messina/events) | ⚪ in pausa |  | 2026-12-15 |  |
+| — | [FAItango – milonghe](https://www.faitango.it/agenda-eventi) | 🔵 nuova |  |  |  |
+| — | [Mailticket – biglietteria](https://www.mailticket.it/) | 🔵 nuova |  |  |  |
+| — | [Riviera Disco – serate nei club](https://www.rivieradisco.it/) | 🔵 nuova |  |  |  |
+| — | [TicketNation – biglietteria](https://www.ticketnation.it) | 🔵 nuova |  |  |  |
 
 ### Stagioni lette in chat
 
@@ -256,7 +276,7 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 ## Palermo
 
-22 fonti danno spettacoli su 32.
+22 fonti danno spettacoli su 36.
 
 ### Teatri e luoghi
 
@@ -295,6 +315,10 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 | — | [Il Tacco di Bacco – nightlife](https://iltaccodibacco.it/palermo/nightlife/) | ⚪ in pausa |  | 2026-12-11 |  |
 | Palermo | [Teatro Biondo](https://iltaccodibacco.it/palermo/teatro-biondo) | ⚪ in pausa |  | 2026-12-11 |  |
 | Palermo | [Teatro Massimo](https://iltaccodibacco.it/palermo/teatro-massimo) | ⚪ in pausa |  | 2026-12-11 |  |
+| — | [FAItango – milonghe](https://www.faitango.it/agenda-eventi) | 🔵 nuova |  |  |  |
+| — | [Mailticket – biglietteria](https://www.mailticket.it/) | 🔵 nuova |  |  |  |
+| — | [Riviera Disco – serate nei club](https://www.rivieradisco.it/) | 🔵 nuova |  |  |  |
+| — | [TicketNation – biglietteria](https://www.ticketnation.it) | 🔵 nuova |  |  |  |
 
 ### Stagioni lette in chat
 
@@ -326,7 +350,7 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 ## Ragusa
 
-11 fonti danno spettacoli su 22.
+11 fonti danno spettacoli su 26.
 
 ### Teatri e luoghi
 
@@ -355,6 +379,10 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 | — | [Il Tacco di Bacco – musical](https://iltaccodibacco.it/ragusa/musical/) | ⚪ in pausa |  | 2026-12-15 |  |
 | — | [Il Tacco di Bacco – nightlife](https://iltaccodibacco.it/ragusa/nightlife/) | ⚪ in pausa |  | 2026-12-15 |  |
 | — | [Xceed – serate e club](https://xceed.me/it/ragusa/events) | ⚪ in pausa |  | 2026-12-15 |  |
+| — | [FAItango – milonghe](https://www.faitango.it/agenda-eventi) | 🔵 nuova |  |  |  |
+| — | [Mailticket – biglietteria](https://www.mailticket.it/) | 🔵 nuova |  |  |  |
+| — | [Riviera Disco – serate nei club](https://www.rivieradisco.it/) | 🔵 nuova |  |  |  |
+| — | [TicketNation – biglietteria](https://www.ticketnation.it) | 🔵 nuova |  |  |  |
 
 ### Stagioni lette in chat
 
@@ -376,7 +404,7 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 ## Siracusa
 
-5 fonti danno spettacoli su 18.
+5 fonti danno spettacoli su 22.
 
 ### Teatri e luoghi
 
@@ -393,7 +421,11 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 | — | [Il Tacco di Bacco – concerti](https://iltaccodibacco.it/siracusa/concerti/) | 🟢 dà spettacoli | 3 | 2026-12-31 |  |
 | — | [Il Tacco di Bacco – spettacoli](https://iltaccodibacco.it/siracusa/spettacoli/) | 🟢 dà spettacoli | 1 | 2026-12-31 |  |
 | — | [Mentelocale – agenda della provincia](https://www.mentelocale.it/siracusa/) | 🟢 dà spettacoli | 14 | 2026-12-31 |  |
+| — | [FAItango – milonghe](https://www.faitango.it/agenda-eventi) | 🟡 letta, 0 spettacoli |  | 2026-12-31 |  |
+| — | [Mailticket – biglietteria](https://www.mailticket.it/) | 🟡 letta, 0 spettacoli |  | 2026-12-31 |  |
 | — | [Oooh.events – biglietteria](https://oooh.events/) | 🟡 letta, 0 spettacoli |  | 2026-12-31 |  |
+| — | [Riviera Disco – serate nei club](https://www.rivieradisco.it/) | 🟡 letta, 0 spettacoli |  | 2026-12-31 |  |
+| — | [TicketNation – biglietteria](https://www.ticketnation.it) | 🟡 letta, 0 spettacoli |  | 2026-12-31 |  |
 | Augusta | [Comune di Augusta – agenda](https://www.comune.augusta.sr.it/events/) | 🟡 letta, 0 spettacoli |  | 2026-12-31 |  |
 | Buccheri | [Comune di Buccheri – agenda](https://comune.buccheri.sr.it/vivere-il-comune/eventi/) | 🟡 letta, 0 spettacoli |  | 2026-12-31 |  |
 | — | [Il Tacco di Bacco – cabaret](https://iltaccodibacco.it/siracusa/cabaret/) | ⚪ in pausa |  | 2026-12-15 |  |
@@ -424,7 +456,7 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 ## Trapani
 
-9 fonti danno spettacoli su 19.
+9 fonti danno spettacoli su 23.
 
 ### Teatri e luoghi
 
@@ -452,6 +484,10 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 | — | [Il Tacco di Bacco – jazz](https://iltaccodibacco.it/trapani/jazz/) | ⚪ in pausa |  | 2026-12-15 |  |
 | — | [Il Tacco di Bacco – nightlife](https://iltaccodibacco.it/trapani/nightlife/) | ⚪ in pausa |  | 2026-12-15 |  |
 | — | [Xceed – serate e club](https://xceed.me/it/trapani/events) | ⚪ in pausa |  | 2026-12-15 |  |
+| — | [FAItango – milonghe](https://www.faitango.it/agenda-eventi) | 🔵 nuova |  |  |  |
+| — | [Mailticket – biglietteria](https://www.mailticket.it/) | 🔵 nuova |  |  |  |
+| — | [Riviera Disco – serate nei club](https://www.rivieradisco.it/) | 🔵 nuova |  |  |  |
+| — | [TicketNation – biglietteria](https://www.ticketnation.it) | 🔵 nuova |  |  |  |
 
 ### Stagioni lette in chat
 

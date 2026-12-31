@@ -6,33 +6,33 @@ Stati: 🟢 dà spettacoli · 🟡 letta, 0 spettacoli · ⚪ in pausa · 🔴 e
 
 | Regione | Province | Fonti | Danno spettacoli | Lette in chat | Vuote | In pausa | Errori o da rileggere | Ferme |
 |---|---|---|---|---|---|---|---|---|
-| [Abruzzo](registro/abruzzo.md) | 4 | 75 | 21 | 11 | 4 | 39 | 0 | 0 |
-| [Basilicata](registro/basilicata.md) | 2 | 28 | 12 | 2 | 5 | 9 | 0 | 0 |
-| [Calabria](registro/calabria.md) | 5 | 85 | 27 | 14 | 5 | 39 | 0 | 0 |
-| [Campania](registro/campania.md) | 5 | 142 | 54 | 40 | 13 | 33 | 0 | 2 |
-| [Emilia-Romagna](registro/emilia-romagna.md) | 9 | 254 | 150 | 1 | 35 | 59 | 0 | 9 |
-| [Friuli-Venezia Giulia](registro/friuli-venezia-giulia.md) | 4 | 82 | 42 | 3 | 7 | 27 | 0 | 3 |
-| [Lazio](registro/lazio.md) | 5 | 153 | 86 | 8 | 7 | 44 | 0 | 8 |
-| [Liguria](registro/liguria.md) | 4 | 91 | 39 | 8 | 9 | 32 | 0 | 3 |
-| [Lombardia](registro/lombardia.md) | 12 | 427 | 229 | 8 | 57 | 112 | 0 | 21 |
-| [Marche](registro/marche.md) | 5 | 110 | 57 | 1 | 9 | 40 | 0 | 3 |
-| [Molise](registro/molise.md) | 2 | 27 | 4 | 3 | 2 | 17 | 1 | 0 |
-| [Piemonte](registro/piemonte.md) | 8 | 262 | 104 | 20 | 82 | 51 | 0 | 5 |
-| [Puglia](registro/puglia.md) | 6 | 116 | 73 | 2 | 12 | 25 | 0 | 4 |
-| [Sardegna](registro/sardegna.md) | 5 | 80 | 31 | 0 | 9 | 40 | 0 | 0 |
-| [Sicilia](registro/sicilia.md) | 9 | 198 | 74 | 30 | 20 | 71 | 0 | 3 |
-| [Toscana](registro/toscana.md) | 10 | 242 | 97 | 31 | 30 | 78 | 0 | 6 |
-| [Trentino-Alto Adige](registro/trentino-alto-adige.md) | 2 | 43 | 20 | 0 | 3 | 19 | 0 | 1 |
-| [Umbria](registro/umbria.md) | 2 | 38 | 19 | 1 | 4 | 14 | 0 | 0 |
-| [Valle d'Aosta](registro/valle-d-aosta.md) | 1 | 18 | 6 | 0 | 5 | 7 | 0 | 0 |
-| [Veneto](registro/veneto.md) | 7 | 184 | 94 | 8 | 19 | 58 | 0 | 5 |
-| **Italia** | 107 | 2655 | 1239 | 191 | 337 | 814 | 1 | 73 |
+| [Abruzzo](registro/abruzzo.md) | 4 | 91 | 21 | 11 | 20 | 39 | 0 | 0 |
+| [Basilicata](registro/basilicata.md) | 2 | 36 | 12 | 2 | 13 | 9 | 0 | 0 |
+| [Calabria](registro/calabria.md) | 5 | 105 | 27 | 14 | 25 | 39 | 0 | 0 |
+| [Campania](registro/campania.md) | 5 | 162 | 54 | 40 | 33 | 33 | 0 | 2 |
+| [Emilia-Romagna](registro/emilia-romagna.md) | 9 | 290 | 153 | 1 | 68 | 59 | 0 | 9 |
+| [Friuli-Venezia Giulia](registro/friuli-venezia-giulia.md) | 4 | 98 | 42 | 3 | 23 | 27 | 0 | 3 |
+| [Lazio](registro/lazio.md) | 5 | 173 | 88 | 8 | 25 | 44 | 0 | 8 |
+| [Liguria](registro/liguria.md) | 4 | 107 | 40 | 8 | 24 | 32 | 0 | 3 |
+| [Lombardia](registro/lombardia.md) | 12 | 475 | 239 | 8 | 95 | 112 | 0 | 21 |
+| [Marche](registro/marche.md) | 5 | 130 | 57 | 1 | 29 | 40 | 0 | 3 |
+| [Molise](registro/molise.md) | 2 | 35 | 5 | 3 | 9 | 17 | 1 | 0 |
+| [Piemonte](registro/piemonte.md) | 8 | 294 | 106 | 20 | 112 | 51 | 0 | 5 |
+| [Puglia](registro/puglia.md) | 6 | 140 | 74 | 2 | 35 | 25 | 0 | 4 |
+| [Sardegna](registro/sardegna.md) | 5 | 100 | 32 | 0 | 28 | 40 | 0 | 0 |
+| [Sicilia](registro/sicilia.md) | 9 | 234 | 73 | 30 | 57 | 71 | 0 | 3 |
+| [Toscana](registro/toscana.md) | 10 | 282 | 101 | 31 | 66 | 78 | 0 | 6 |
+| [Trentino-Alto Adige](registro/trentino-alto-adige.md) | 2 | 51 | 21 | 0 | 10 | 19 | 0 | 1 |
+| [Umbria](registro/umbria.md) | 2 | 46 | 19 | 1 | 12 | 14 | 0 | 0 |
+| [Valle d'Aosta](registro/valle-d-aosta.md) | 1 | 22 | 7 | 0 | 8 | 7 | 0 | 0 |
+| [Veneto](registro/veneto.md) | 7 | 212 | 101 | 8 | 40 | 58 | 0 | 5 |
+| **Italia** | 107 | 3083 | 1272 | 191 | 732 | 814 | 1 | 73 |
 
 ## Da guardare
 
 - 🔴 da rileggere · Campobasso: [Teatro Savoia](https://www.informamolise.com/post/natale-al-teatro-savoia-belle-e-la-bestia-e-al-cavallino-bianco-23-e-28-dicembre-2026) 
 
-## Teatri e luoghi muti (208)
+## Teatri e luoghi muti (211)
 
 Il sito si legge ma non dà date: indirizzo da cambiare, stagione non uscita o luogo senza spettacoli. Si riesplorano con `scripts/esplora_teatri.py`.
 
@@ -61,6 +61,7 @@ Il sito si legge ma non dà date: indirizzo da cambiare, stagione non uscita o l
 - Bologna, Imola: [Parco delle Acque Minerali](https://acquemineraliimola.it/eventi/)
 - Bologna, Valsamoggia: [Teatro delle Ariette](https://www.teatrodelleariette.it/index.asp)
 - Bolzano, Fiè allo Sciliar: [Stanglerhof](https://www.stanglerhof.bz.it/de/events)
+- Bolzano, Marlengo: [Nörder's Musikantenstadl](https://musikantenstadl.it)
 - Brescia, Brescia: [Brixia Forum](https://brixiaforum.it/calendario/)
 - Brescia, Montirone: [Teatro Sicomoro](https://teatrosicomoro.it/events/?ical=1)
 - Brescia, Provaglio d'Iseo: [Teatro di Psicodramma](http://www.psicosociodramma.it/teatro/)
@@ -79,6 +80,7 @@ Il sito si legge ma non dà date: indirizzo da cambiare, stagione non uscita o l
 - Cremona, Bagnolo Cremasco: [Magika Disco Club](https://www.magikadisco.com/events/?ical=1)
 - Cuneo, Alba: [Percorsi a Teatro di Alba – biglietti](https://ptk-ticket.it/rassegna/percorsi-a-teatro-2026-2027/)
 - Cuneo, Caraglio: [Filatoio di Caraglio](https://www.filatoiocaraglio.it/calendario/)
+- Enna, Enna: [Teatro Neglia – La stagione più vicina alle stelle](https://ennavivi.it/ennatale-2026-e-la-stagione-piu-vicina-alle-stelle)
 - Fermo, Montegranaro: [Villa Bianca](https://ristorantevillabianca.it/)
 - Fermo, Porto Sant'Elpidio: [Mormora Bay](https://www.mormorabay.it/events/?ical=1)
 - Ferrara, Argenta: [Teatro dei Fluttuanti](https://www.teatrodeifluttuanti.com/events/?ical=1)
@@ -234,6 +236,7 @@ Il sito si legge ma non dà date: indirizzo da cambiare, stagione non uscita o l
 - Venezia, Venezia: [C.T.R. (centro teatrale di ricerca)](https://www.ctrteatro.it/news/)
 - Venezia, Venezia: [Museo della Musica](https://www.museodellamusica.com/i-tours/xxxv-stagione-concertistica-interpreti-veneziani)
 - Venezia, Venezia: [Fortuny Showroom and Factory](https://fortuny.visitmuve.it/evento/)
+- Verbano-Cusio-Ossola, Verbania: [Teatro che passione – Verbania](https://www.distrettolaghi.it/it/eventi/verbania-teatro-che-passione-stagione-2026/2027)
 - Vercelli, —: [Il Contato del Canavese – prossimamente in scena](https://www.ilcontato.it/)
 - Vercelli, Vercelli: [Studio 10](https://studiodiecivercelli.org/eventi/)
 - Verona, Grezzana: [CEA - centro educazione artistica](https://prolocogrezzana.it/2026/09/07/spettacolo-pirotecnico-annullato-sagra-grezzana-2026-stasera-si-balla-con-larry-band/)

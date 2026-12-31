@@ -4,7 +4,7 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 ## Bologna
 
-35 fonti danno spettacoli su 62.
+35 fonti danno spettacoli su 66.
 
 ### Teatri e luoghi
 
@@ -82,6 +82,10 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 | — | [Il Tacco di Bacco – classica-lirica-sinfonica](https://iltaccodibacco.it/bologna/classica-lirica-sinfonica/) | ⚪ in pausa |  | 2026-12-10 |  |
 | — | [Il Tacco di Bacco – danza](https://iltaccodibacco.it/bologna/danza/) | ⚪ in pausa |  | 2026-12-11 |  |
 | — | [Il Tacco di Bacco – jazz](https://iltaccodibacco.it/bologna/jazz/) | ⚪ in pausa |  | 2026-12-11 |  |
+| — | [FAItango – milonghe](https://www.faitango.it/agenda-eventi) | 🔵 nuova |  |  |  |
+| — | [Mailticket – biglietteria](https://www.mailticket.it/) | 🔵 nuova |  |  |  |
+| — | [Riviera Disco – serate nei club](https://www.rivieradisco.it/) | 🔵 nuova |  |  |  |
+| — | [TicketNation – biglietteria](https://www.ticketnation.it) | 🔵 nuova |  |  |  |
 
 ### Pagine sorvegliate (la sentinella dice se cambiano)
 
@@ -157,7 +161,7 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 ## Ferrara
 
-9 fonti danno spettacoli su 21.
+9 fonti danno spettacoli su 25.
 
 ### Teatri e luoghi
 
@@ -194,6 +198,10 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 | — | [Il Tacco di Bacco – danza](https://iltaccodibacco.it/ferrara/danza/) | ⚪ in pausa |  | 2026-12-11 |  |
 | — | [Il Tacco di Bacco – jazz](https://iltaccodibacco.it/ferrara/jazz/) | ⚪ in pausa |  | 2026-12-11 |  |
 | — | [Il Tacco di Bacco – nightlife](https://iltaccodibacco.it/ferrara/nightlife/) | ⚪ in pausa |  | 2026-12-10 |  |
+| — | [FAItango – milonghe](https://www.faitango.it/agenda-eventi) | 🔵 nuova |  |  |  |
+| — | [Mailticket – biglietteria](https://www.mailticket.it/) | 🔵 nuova |  |  |  |
+| — | [Riviera Disco – serate nei club](https://www.rivieradisco.it/) | 🔵 nuova |  |  |  |
+| — | [TicketNation – biglietteria](https://www.ticketnation.it) | 🔵 nuova |  |  |  |
 
 ### Pagine sorvegliate (la sentinella dice se cambiano)
 
@@ -229,7 +237,7 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 ## Forlì-Cesena
 
-17 fonti danno spettacoli su 24.
+17 fonti danno spettacoli su 28.
 
 ### Teatri e luoghi
 
@@ -268,6 +276,10 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 | — | [Il Tacco di Bacco – danza](https://iltaccodibacco.it/cesena/danza/) | ⚪ in pausa |  | 2026-12-11 |  |
 | — | [Il Tacco di Bacco – jazz](https://iltaccodibacco.it/cesena/jazz/) | ⚪ in pausa |  | 2026-12-11 |  |
 | — | [Il Tacco di Bacco – nightlife](https://iltaccodibacco.it/cesena/nightlife/) | ⚪ in pausa |  | 2026-12-10 |  |
+| — | [FAItango – milonghe](https://www.faitango.it/agenda-eventi) | 🔵 nuova |  |  |  |
+| — | [Mailticket – biglietteria](https://www.mailticket.it/) | 🔵 nuova |  |  |  |
+| — | [Riviera Disco – serate nei club](https://www.rivieradisco.it/) | 🔵 nuova |  |  |  |
+| — | [TicketNation – biglietteria](https://www.ticketnation.it) | 🔵 nuova |  |  |  |
 
 ### Stagioni lette in chat
 
@@ -302,7 +314,7 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 ## Modena
 
-28 fonti danno spettacoli su 32.
+28 fonti danno spettacoli su 36.
 
 ### Teatri e luoghi
 
@@ -350,6 +362,10 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 | Montefiorino | [Comune di Montefiorino – agenda](https://www.comune.montefiorino.mo.it) | 🟡 letta, 0 spettacoli |  | 2026-12-31 |  |
 | — | [Il Tacco di Bacco – jazz](https://iltaccodibacco.it/modena/jazz/) | ⚪ in pausa |  | 2026-12-11 |  |
 | — | [Il Tacco di Bacco – nightlife](https://iltaccodibacco.it/modena/nightlife/) | ⚪ in pausa |  | 2026-12-10 |  |
+| — | [FAItango – milonghe](https://www.faitango.it/agenda-eventi) | 🔵 nuova |  |  |  |
+| — | [Mailticket – biglietteria](https://www.mailticket.it/) | 🔵 nuova |  |  |  |
+| — | [Riviera Disco – serate nei club](https://www.rivieradisco.it/) | 🔵 nuova |  |  |  |
+| — | [TicketNation – biglietteria](https://www.ticketnation.it) | 🔵 nuova |  |  |  |
 
 ### Pagine sorvegliate (la sentinella dice se cambiano)
 
@@ -388,7 +404,7 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 ## Parma
 
-12 fonti danno spettacoli su 21.
+15 fonti danno spettacoli su 25.
 
 ### Teatri e luoghi
 
@@ -414,10 +430,14 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 | comune | fonte | stato | spettacoli | letta il | nota |
 |---|---|---|---|---|---|
+| — | [FAItango – milonghe](https://www.faitango.it/agenda-eventi) | 🟢 dà spettacoli | 7 | 2026-12-31 |  |
 | — | [Giornale – parmatoday.it](https://www.parmatoday.it/eventi/) | 🟢 dà spettacoli | 7 | 2026-12-31 |  |
 | — | [Il Tacco di Bacco – concerti](https://iltaccodibacco.it/parma/concerti/) | 🟢 dà spettacoli | 9 | 2026-12-31 |  |
 | — | [Il Tacco di Bacco – spettacoli](https://iltaccodibacco.it/parma/spettacoli/) | 🟢 dà spettacoli | 6 | 2026-12-31 |  |
+| — | [Riviera Disco – serate nei club](https://www.rivieradisco.it/) | 🟢 dà spettacoli | 2 | 2026-12-31 |  |
+| — | [TicketNation – biglietteria](https://www.ticketnation.it) | 🟢 dà spettacoli | 1 | 2026-12-31 |  |
 | Parma | [Comune di Parma – agenda](https://www.comune.parma.it) | 🟢 dà spettacoli | 13 | 2026-12-31 |  |
+| — | [Mailticket – biglietteria](https://www.mailticket.it/) | 🟡 letta, 0 spettacoli |  | 2026-12-31 |  |
 | — | [Oooh.events – biglietteria](https://oooh.events/) | 🟡 letta, 0 spettacoli |  | 2026-12-31 |  |
 | — | [Il Tacco di Bacco – cabaret](https://iltaccodibacco.it/parma/cabaret/) | ⚪ in pausa |  | 2026-12-11 |  |
 | — | [Il Tacco di Bacco – classica-lirica-sinfonica](https://iltaccodibacco.it/parma/classica-lirica-sinfonica/) | ⚪ in pausa |  | 2026-12-11 |  |
@@ -487,7 +507,7 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 ## Piacenza
 
-12 fonti danno spettacoli su 20.
+12 fonti danno spettacoli su 24.
 
 ### Teatri e luoghi
 
@@ -523,6 +543,10 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 | — | [Il Tacco di Bacco – jazz](https://iltaccodibacco.it/piacenza/jazz/) | ⚪ in pausa |  | 2026-12-11 |  |
 | — | [Il Tacco di Bacco – musical](https://iltaccodibacco.it/piacenza/musical/) | ⚪ in pausa |  | 2026-12-24 |  |
 | — | [Il Tacco di Bacco – nightlife](https://iltaccodibacco.it/piacenza/nightlife/) | ⚪ in pausa |  | 2026-12-10 |  |
+| — | [FAItango – milonghe](https://www.faitango.it/agenda-eventi) | 🔵 nuova |  |  |  |
+| — | [Mailticket – biglietteria](https://www.mailticket.it/) | 🔵 nuova |  |  |  |
+| — | [Riviera Disco – serate nei club](https://www.rivieradisco.it/) | 🔵 nuova |  |  |  |
+| — | [TicketNation – biglietteria](https://www.ticketnation.it) | 🔵 nuova |  |  |  |
 
 ### Pagine sorvegliate (la sentinella dice se cambiano)
 
@@ -551,7 +575,7 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 ## Ravenna
 
-8 fonti danno spettacoli su 20.
+8 fonti danno spettacoli su 24.
 
 ### Teatri e luoghi
 
@@ -587,6 +611,10 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 | — | [Il Tacco di Bacco – danza](https://iltaccodibacco.it/ravenna/danza/) | ⚪ in pausa |  | 2026-12-11 |  |
 | — | [Il Tacco di Bacco – jazz](https://iltaccodibacco.it/ravenna/jazz/) | ⚪ in pausa |  | 2026-12-11 |  |
 | — | [Il Tacco di Bacco – nightlife](https://iltaccodibacco.it/ravenna/nightlife/) | ⚪ in pausa |  | 2026-12-11 |  |
+| — | [FAItango – milonghe](https://www.faitango.it/agenda-eventi) | 🔵 nuova |  |  |  |
+| — | [Mailticket – biglietteria](https://www.mailticket.it/) | 🔵 nuova |  |  |  |
+| — | [Riviera Disco – serate nei club](https://www.rivieradisco.it/) | 🔵 nuova |  |  |  |
+| — | [TicketNation – biglietteria](https://www.ticketnation.it) | 🔵 nuova |  |  |  |
 
 ### Pagine sorvegliate (la sentinella dice se cambiano)
 
@@ -629,7 +657,7 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 ## Reggio Emilia
 
-18 fonti danno spettacoli su 31.
+18 fonti danno spettacoli su 35.
 
 ### Teatri e luoghi
 
@@ -676,6 +704,10 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 | — | [Il Tacco di Bacco – danza](https://iltaccodibacco.it/reggio-emilia/danza/) | ⚪ in pausa |  | 2026-12-11 |  |
 | — | [Il Tacco di Bacco – jazz](https://iltaccodibacco.it/reggio-emilia/jazz/) | ⚪ in pausa |  | 2026-12-11 |  |
 | — | [Il Tacco di Bacco – nightlife](https://iltaccodibacco.it/reggio-emilia/nightlife/) | ⚪ in pausa |  | 2026-12-10 |  |
+| — | [FAItango – milonghe](https://www.faitango.it/agenda-eventi) | 🔵 nuova |  |  |  |
+| — | [Mailticket – biglietteria](https://www.mailticket.it/) | 🔵 nuova |  |  |  |
+| — | [Riviera Disco – serate nei club](https://www.rivieradisco.it/) | 🔵 nuova |  |  |  |
+| — | [TicketNation – biglietteria](https://www.ticketnation.it) | 🔵 nuova |  |  |  |
 
 ### Pagine sorvegliate (la sentinella dice se cambiano)
 
@@ -709,7 +741,7 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 ## Rimini
 
-12 fonti danno spettacoli su 23.
+12 fonti danno spettacoli su 27.
 
 ### Teatri e luoghi
 
@@ -748,6 +780,10 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 | — | [Il Tacco di Bacco – jazz](https://iltaccodibacco.it/rimini/jazz/) | ⚪ in pausa |  | 2026-12-11 |  |
 | — | [Il Tacco di Bacco – musical](https://iltaccodibacco.it/rimini/musical/) | ⚪ in pausa |  | 2026-12-11 |  |
 | — | [Il Tacco di Bacco – nightlife](https://iltaccodibacco.it/rimini/nightlife/) | ⚪ in pausa |  | 2026-12-10 |  |
+| — | [FAItango – milonghe](https://www.faitango.it/agenda-eventi) | 🔵 nuova |  |  |  |
+| — | [Mailticket – biglietteria](https://www.mailticket.it/) | 🔵 nuova |  |  |  |
+| — | [Riviera Disco – serate nei club](https://www.rivieradisco.it/) | 🔵 nuova |  |  |  |
+| — | [TicketNation – biglietteria](https://www.ticketnation.it) | 🔵 nuova |  |  |  |
 
 ### Pagine sorvegliate (la sentinella dice se cambiano)
 

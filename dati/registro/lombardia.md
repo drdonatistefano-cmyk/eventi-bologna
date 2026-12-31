@@ -4,7 +4,7 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 ## Bergamo
 
-18 fonti danno spettacoli su 31.
+18 fonti danno spettacoli su 35.
 
 ### Teatri e luoghi
 
@@ -49,6 +49,10 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 | — | [Il Tacco di Bacco – jazz](https://iltaccodibacco.it/bergamo/jazz/) | ⚪ in pausa |  | 2026-12-14 |  |
 | — | [Il Tacco di Bacco – nightlife](https://iltaccodibacco.it/bergamo/nightlife/) | ⚪ in pausa |  | 2026-12-14 |  |
 | — | [Xceed – serate e club](https://xceed.me/it/bergamo/events) | ⚪ in pausa |  | 2026-12-14 |  |
+| — | [FAItango – milonghe](https://www.faitango.it/agenda-eventi) | 🔵 nuova |  |  |  |
+| — | [Mailticket – biglietteria](https://www.mailticket.it/) | 🔵 nuova |  |  |  |
+| — | [Riviera Disco – serate nei club](https://www.rivieradisco.it/) | 🔵 nuova |  |  |  |
+| — | [TicketNation – biglietteria](https://www.ticketnation.it) | 🔵 nuova |  |  |  |
 | Brembate di Sopra | [Agenda – latorredelsole.it](https://www.latorredelsole.it) | ⛔ ferma |  |  | 27/12/2026: planetario e osservazioni del cielo: non sono spettacoli |
 | Fara Gera d'Adda | [Agenda – anticobenessere.it](https://www.anticobenessere.it/eventi/) | ⛔ ferma |  |  | 27/12/2026: pacchetti di soggiorno di una spa |
 
@@ -86,7 +90,7 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 ## Brescia
 
-22 fonti danno spettacoli su 38.
+25 fonti danno spettacoli su 42.
 
 ### Teatri e luoghi
 
@@ -119,16 +123,20 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 | comune | fonte | stato | spettacoli | letta il | nota |
 |---|---|---|---|---|---|
 | — | [Agenda – sistemamuseale.cmvs.it](https://www.sistemamuseale.cmvs.it/?ical=1) | 🟢 dà spettacoli | 1 | 2026-12-31 |  |
+| — | [FAItango – milonghe](https://www.faitango.it/agenda-eventi) | 🟢 dà spettacoli | 17 | 2026-12-31 |  |
 | — | [Il Tacco di Bacco – cabaret](https://iltaccodibacco.it/brescia/cabaret/) | 🟢 dà spettacoli | 6 | 2026-12-31 |  |
 | — | [Il Tacco di Bacco – concerti](https://iltaccodibacco.it/brescia/concerti/) | 🟢 dà spettacoli | 13 | 2026-12-31 |  |
 | — | [Il Tacco di Bacco – musical](https://iltaccodibacco.it/brescia/musical/) | 🟢 dà spettacoli | 1 | 2026-12-31 |  |
 | — | [Il Tacco di Bacco – spettacoli](https://iltaccodibacco.it/brescia/spettacoli/) | 🟢 dà spettacoli | 22 | 2026-12-31 |  |
-| Brescia | [Comune di Brescia – agenda](https://www.comune.brescia.it/it/eventi) | 🟢 dà spettacoli | 7 | 2026-12-31 |  |
+| — | [Mailticket – biglietteria](https://www.mailticket.it/) | 🟢 dà spettacoli | 1 | 2026-12-31 |  |
+| — | [Riviera Disco – serate nei club](https://www.rivieradisco.it/) | 🟢 dà spettacoli | 11 | 2026-12-31 |  |
+| Brescia | [Comune di Brescia – agenda](https://www.comune.brescia.it/it/eventi) | 🟢 dà spettacoli | 6 | 2026-12-31 |  |
 | Calvagese della Riviera | [Comune di Calvagese della Riviera – agenda](https://www.comune.calvagesedellariviera.bs.it/it/eventi) | 🟢 dà spettacoli | 1 | 2026-12-31 |  |
 | Lumezzane | [Comune di Lumezzane – agenda](https://www.comune.lumezzane.bs.it/it/eventi) | 🟢 dà spettacoli | 2 | 2026-12-31 |  |
 | Roccafranca | [Comune di Roccafranca – agenda](https://www.comune.roccafranca.bs.it/it/eventi) | 🟢 dà spettacoli | 2 | 2026-12-31 |  |
 | Villa Carcina | [Comune di Villa Carcina – agenda](https://www.comune.villacarcina.bs.it/it/eventi) | 🟢 dà spettacoli | 1 | 2026-12-31 |  |
 | — | [Oooh.events – biglietteria](https://oooh.events/) | 🟡 letta, 0 spettacoli |  | 2026-12-31 |  |
+| — | [TicketNation – biglietteria](https://www.ticketnation.it) | 🟡 letta, 0 spettacoli |  | 2026-12-31 |  |
 | Chiari | [Agenda – morcellirepossi.it](http://morcellirepossi.it/?ical=1) | 🟡 letta, 0 spettacoli |  | 2026-12-31 |  |
 | Concesio | [Comune di Concesio – agenda](https://www.comune.concesio.brescia.it/it/eventi) | 🟡 letta, 0 spettacoli |  | 2026-12-31 |  |
 | Leno | [Comune di Leno – agenda](https://www.comune.leno.bs.it/it/eventi) | 🟡 letta, 0 spettacoli |  | 2026-12-31 |  |
@@ -190,7 +198,7 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 ## Como
 
-13 fonti danno spettacoli su 24.
+13 fonti danno spettacoli su 28.
 
 ### Teatri e luoghi
 
@@ -229,6 +237,10 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 | — | [Il Tacco di Bacco – jazz](https://iltaccodibacco.it/como/jazz/) | ⚪ in pausa |  | 2026-12-12 |  |
 | — | [Il Tacco di Bacco – nightlife](https://iltaccodibacco.it/como/nightlife/) | ⚪ in pausa |  | 2026-12-12 |  |
 | — | [Xceed – serate e club](https://xceed.me/it/como/events) | ⚪ in pausa |  | 2026-12-12 |  |
+| — | [FAItango – milonghe](https://www.faitango.it/agenda-eventi) | 🔵 nuova |  |  |  |
+| — | [Mailticket – biglietteria](https://www.mailticket.it/) | 🔵 nuova |  |  |  |
+| — | [Riviera Disco – serate nei club](https://www.rivieradisco.it/) | 🔵 nuova |  |  |  |
+| — | [TicketNation – biglietteria](https://www.ticketnation.it) | 🔵 nuova |  |  |  |
 
 ### Stagioni lette in chat
 
@@ -258,7 +270,7 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 ## Cremona
 
-15 fonti danno spettacoli su 25.
+15 fonti danno spettacoli su 29.
 
 ### Teatri e luoghi
 
@@ -299,6 +311,10 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 | — | [Il Tacco di Bacco – musical](https://iltaccodibacco.it/cremona/musical/) | ⚪ in pausa |  | 2026-12-15 |  |
 | — | [Il Tacco di Bacco – nightlife](https://iltaccodibacco.it/cremona/nightlife/) | ⚪ in pausa |  | 2026-12-15 |  |
 | — | [Xceed – serate e club](https://xceed.me/it/cremona/events) | ⚪ in pausa |  | 2026-12-15 |  |
+| — | [FAItango – milonghe](https://www.faitango.it/agenda-eventi) | 🔵 nuova |  |  |  |
+| — | [Mailticket – biglietteria](https://www.mailticket.it/) | 🔵 nuova |  |  |  |
+| — | [Riviera Disco – serate nei club](https://www.rivieradisco.it/) | 🔵 nuova |  |  |  |
+| — | [TicketNation – biglietteria](https://www.ticketnation.it) | 🔵 nuova |  |  |  |
 
 ### Pagine sorvegliate (la sentinella dice se cambiano)
 
@@ -315,7 +331,7 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 ## Lecco
 
-11 fonti danno spettacoli su 23.
+11 fonti danno spettacoli su 27.
 
 ### Teatri e luoghi
 
@@ -354,6 +370,10 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 | — | [Il Tacco di Bacco – musical](https://iltaccodibacco.it/lecco/musical/) | ⚪ in pausa |  | 2026-12-15 |  |
 | — | [Il Tacco di Bacco – nightlife](https://iltaccodibacco.it/lecco/nightlife/) | ⚪ in pausa |  | 2026-12-15 |  |
 | — | [Xceed – serate e club](https://xceed.me/it/lecco/events) | ⚪ in pausa |  | 2026-12-15 |  |
+| — | [FAItango – milonghe](https://www.faitango.it/agenda-eventi) | 🔵 nuova |  |  |  |
+| — | [Mailticket – biglietteria](https://www.mailticket.it/) | 🔵 nuova |  |  |  |
+| — | [Riviera Disco – serate nei club](https://www.rivieradisco.it/) | 🔵 nuova |  |  |  |
+| — | [TicketNation – biglietteria](https://www.ticketnation.it) | 🔵 nuova |  |  |  |
 
 ### Pagine sorvegliate (la sentinella dice se cambiano)
 
@@ -371,7 +391,7 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 ## Lodi
 
-8 fonti danno spettacoli su 19.
+8 fonti danno spettacoli su 23.
 
 ### Teatri e luoghi
 
@@ -406,6 +426,10 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 | — | [Il Tacco di Bacco – nightlife](https://iltaccodibacco.it/lodi/nightlife/) | ⚪ in pausa |  | 2026-12-15 |  |
 | — | [Il Tacco di Bacco – spettacoli](https://iltaccodibacco.it/lodi/spettacoli/) | ⚪ in pausa |  | 2026-12-15 |  |
 | — | [Xceed – serate e club](https://xceed.me/it/lodi/events) | ⚪ in pausa |  | 2026-12-15 |  |
+| — | [FAItango – milonghe](https://www.faitango.it/agenda-eventi) | 🔵 nuova |  |  |  |
+| — | [Mailticket – biglietteria](https://www.mailticket.it/) | 🔵 nuova |  |  |  |
+| — | [Riviera Disco – serate nei club](https://www.rivieradisco.it/) | 🔵 nuova |  |  |  |
+| — | [TicketNation – biglietteria](https://www.ticketnation.it) | 🔵 nuova |  |  |  |
 
 ### Pagine sorvegliate (la sentinella dice se cambiano)
 
@@ -416,7 +440,7 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 ## Mantova
 
-18 fonti danno spettacoli su 32.
+21 fonti danno spettacoli su 36.
 
 ### Teatri e luoghi
 
@@ -424,7 +448,7 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 |---|---|---|---|---|---|
 | Asola | [Teatro Sociale di Asola – stagione](https://www.comune.asola.mn.it/novita/stagione-teatrale-2026-2027/) | 🟢 dà spettacoli | 6 | 2026-12-31 |  |
 | Castiglione delle Stiviere | [Teatro Sociale di Castiglione delle Stiviere – eventi](https://www.valorecastiglione.it/mostre-spettacoli-eventi/) | 🟢 dà spettacoli | 2 | 2026-12-31 |  |
-| Gonzaga | [Gonzaga – eventi di teatro del Comune](https://www.comune.gonzaga.mn.it/it/events-category/80933) | 🟢 dà spettacoli | 6 | 2026-12-31 |  |
+| Gonzaga | [Gonzaga – eventi di teatro del Comune](https://www.comune.gonzaga.mn.it/it/events-category/80933) | 🟢 dà spettacoli | 7 | 2026-12-31 |  |
 | Mantova | [Orchestra da Camera di Mantova – appuntamenti](https://www.oficinaocm.com) | 🟢 dà spettacoli | 2 | 2026-12-31 |  |
 | Mantova | [Teatro Sociale di Mantova – spettacoli](https://www.teatrosocialemantova.it/it-it/spettacoli.aspx) | 🟢 dà spettacoli | 6 | 2026-12-31 |  |
 | Mantova | [Teatro Sociale di Mantova – stagione](https://www.mantovateatro.it/teatro-sociale-stagione-2026-2027/) | 🟢 dà spettacoli | 19 | 2026-12-31 |  |
@@ -445,9 +469,12 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 | comune | fonte | stato | spettacoli | letta il | nota |
 |---|---|---|---|---|---|
+| — | [FAItango – milonghe](https://www.faitango.it/agenda-eventi) | 🟢 dà spettacoli | 2 | 2026-12-31 |  |
 | — | [Il Tacco di Bacco – cabaret](https://iltaccodibacco.it/mantova/cabaret/) | 🟢 dà spettacoli | 1 | 2026-12-31 |  |
 | — | [Il Tacco di Bacco – concerti](https://iltaccodibacco.it/mantova/concerti/) | 🟢 dà spettacoli | 5 | 2026-12-31 |  |
 | — | [Il Tacco di Bacco – spettacoli](https://iltaccodibacco.it/mantova/spettacoli/) | 🟢 dà spettacoli | 6 | 2026-12-31 |  |
+| — | [Mailticket – biglietteria](https://www.mailticket.it/) | 🟢 dà spettacoli | 1 | 2026-12-31 |  |
+| — | [Riviera Disco – serate nei club](https://www.rivieradisco.it/) | 🟢 dà spettacoli | 3 | 2026-12-31 |  |
 | — | [Songkick – concerti](https://www.songkick.com/metro-areas/35242-italy-mantova) | 🟢 dà spettacoli | 8 | 2026-12-31 |  |
 | Canneto sull'Oglio | [Comune di Canneto sull'Oglio – agenda](https://comune.canneto.mn.it/vivere-il-comune/eventi/) | 🟢 dà spettacoli | 1 | 2026-12-31 |  |
 | Castel d'Ario | [Comune di Castel d'Ario – agenda](https://www.comune.casteldario.mn.it/it/eventi) | 🟢 dà spettacoli | 2 | 2026-12-31 |  |
@@ -455,6 +482,7 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 | Rodigo | [Comune di Rodigo – agenda](https://www.comune.rodigo.mn.it/vivere-il-comune/eventi/) | 🟢 dà spettacoli | 2 | 2026-12-31 |  |
 | San Benedetto Po | [Comune di San Benedetto Po – agenda](https://www.comune.san-benedetto-po.mn.it/it/eventi) | 🟢 dà spettacoli | 6 | 2026-12-31 |  |
 | — | [Oooh.events – biglietteria](https://oooh.events/) | 🟡 letta, 0 spettacoli |  | 2026-12-31 |  |
+| — | [TicketNation – biglietteria](https://www.ticketnation.it) | 🟡 letta, 0 spettacoli |  | 2026-12-31 |  |
 | Goito | [Comune di Goito – agenda](https://www.comune.goito.mn.it/it-it/vivere-il-comune/eventi/) | 🟡 letta, 0 spettacoli |  | 2026-12-31 |  |
 | — | [Il Tacco di Bacco – classica-lirica-sinfonica](https://iltaccodibacco.it/mantova/classica-lirica-sinfonica/) | ⚪ in pausa |  | 2026-12-11 |  |
 | — | [Il Tacco di Bacco – danza](https://iltaccodibacco.it/mantova/danza/) | ⚪ in pausa |  | 2026-12-24 |  |
@@ -490,7 +518,7 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 ## Milano
 
-66 fonti danno spettacoli su 114.
+70 fonti danno spettacoli su 118.
 
 ### Teatri e luoghi
 
@@ -498,7 +526,7 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 |---|---|---|---|---|---|
 | — | [Auditorium di Milano](https://www.sinfonicadimilano.org) | 🟢 dà spettacoli | 7 | 2026-12-31 |  |
 | — | [Conservatorio di Milano](https://www.consmilano.it) | 🟢 dà spettacoli | 66 | 2026-12-31 |  |
-| — | [Ecoteatro](https://www.ecoteatro.it) | 🟢 dà spettacoli | 15 | 2026-12-31 |  |
+| — | [Ecoteatro](https://www.ecoteatro.it) | 🟢 dà spettacoli | 16 | 2026-12-31 |  |
 | — | [Gate Milano](https://www.gatemilano.it) | 🟢 dà spettacoli | 39 | 2026-12-31 |  |
 | — | [Il Socco e la Maschera – prossime date](https://www.ilsoccoelamaschera.it/prossime-date/) | 🟢 dà spettacoli | 2 | 2026-12-31 |  |
 | — | [Magazzini Generali](https://www.magazzinigenerali.org) | 🟢 dà spettacoli | 37 | 2026-12-31 |  |
@@ -517,7 +545,7 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 | Melzo | [Teatro Trivulzio di Melzo – prossimi eventi](https://www.teatrotrivulzio.it/) | 🟢 dà spettacoli | 5 | 2026-12-31 |  |
 | Milano | [Blue Note Milano – calendario](https://bluenotemilano.com/category/show/?anno=2027&mese=01) | 🟢 dà spettacoli | 46 | 2026-12-31 |  |
 | Milano | [CIQ](https://www.ciqmilano.it) | 🟢 dà spettacoli | 7 | 2026-12-31 |  |
-| Milano | [EcoTeatro – stagione](https://www.ecoteatro.com/stagione-26-27/) | 🟢 dà spettacoli | 13 | 2026-12-31 |  |
+| Milano | [EcoTeatro – stagione](https://www.ecoteatro.com/stagione-26-27/) | 🟢 dà spettacoli | 14 | 2026-12-31 |  |
 | Milano | [Manifatture Teatrali Milanesi – in scena](https://www.mtmteatro.it) | 🟢 dà spettacoli | 2 | 2026-12-31 |  |
 | Milano | [Marionette Colla – calendario](https://marionettecolla.org/) | 🟢 dà spettacoli | 6 | 2026-12-31 |  |
 | Milano | [Pacta Salone](https://www.pacta.org) | 🟢 dà spettacoli | 43 | 2026-12-31 |  |
@@ -591,6 +619,7 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 | comune | fonte | stato | spettacoli | letta il | nota |
 |---|---|---|---|---|---|
+| — | [FAItango – milonghe](https://www.faitango.it/agenda-eventi) | 🟢 dà spettacoli | 24 | 2026-12-31 |  |
 | — | [Giornale – milanotoday.it](https://www.milanotoday.it/eventi/) | 🟢 dà spettacoli | 8 | 2026-12-31 |  |
 | — | [Il Tacco di Bacco – cabaret](https://iltaccodibacco.it/milano/cabaret/) | 🟢 dà spettacoli | 15 | 2026-12-31 |  |
 | — | [Il Tacco di Bacco – classica-lirica-sinfonica](https://iltaccodibacco.it/milano/classica-lirica-sinfonica/) | 🟢 dà spettacoli | 4 | 2026-12-31 |  |
@@ -600,8 +629,11 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 | — | [Il Tacco di Bacco – musical](https://iltaccodibacco.it/milano/musical/) | 🟢 dà spettacoli | 11 | 2026-12-31 |  |
 | — | [Il Tacco di Bacco – nightlife](https://iltaccodibacco.it/milano/nightlife/) | 🟢 dà spettacoli | 5 | 2026-12-31 |  |
 | — | [Il Tacco di Bacco – spettacoli](https://iltaccodibacco.it/milano/spettacoli/) | 🟢 dà spettacoli | 45 | 2026-12-31 |  |
-| — | [Oooh.events – biglietteria](https://oooh.events/) | 🟢 dà spettacoli | 1 | 2026-12-31 |  |
-| — | [Xceed – serate e club](https://xceed.me/it/milano/events) | 🟢 dà spettacoli | 38 | 2026-12-31 |  |
+| — | [Mailticket – biglietteria](https://www.mailticket.it/) | 🟢 dà spettacoli | 36 | 2026-12-31 |  |
+| — | [Oooh.events – biglietteria](https://oooh.events/) | 🟢 dà spettacoli | 2 | 2026-12-31 |  |
+| — | [Riviera Disco – serate nei club](https://www.rivieradisco.it/) | 🟢 dà spettacoli | 41 | 2026-12-31 |  |
+| — | [TicketNation – biglietteria](https://www.ticketnation.it) | 🟢 dà spettacoli | 33 | 2026-12-31 |  |
+| — | [Xceed – serate e club](https://xceed.me/it/milano/events) | 🟢 dà spettacoli | 39 | 2026-12-31 |  |
 | — | [Zero – agenda](https://zero.eu/it/milano/eventi/) | 🟢 dà spettacoli | 9 | 2026-12-31 |  |
 | Arese | [Comune di Arese – agenda](https://comune.arese.mi.it/vivere-il-comune/eventi/) | 🟢 dà spettacoli | 5 | 2026-12-31 |  |
 | Bresso | [Comune di Bresso – agenda](https://www.comune.bresso.mi.it/it/eventi) | 🟢 dà spettacoli | 2 | 2026-12-31 |  |
@@ -702,7 +734,7 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 ## Monza e Brianza
 
-21 fonti danno spettacoli su 40.
+21 fonti danno spettacoli su 44.
 
 ### Teatri e luoghi
 
@@ -758,6 +790,10 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 | — | [Il Tacco di Bacco – nightlife](https://iltaccodibacco.it/monza-e-brianza/nightlife/) | ⚪ in pausa |  | 2026-12-15 |  |
 | — | [Il Tacco di Bacco – spettacoli](https://iltaccodibacco.it/monza-e-brianza/spettacoli/) | ⚪ in pausa |  | 2026-12-15 |  |
 | — | [Xceed – serate e club](https://xceed.me/it/monza-e-brianza/events) | ⚪ in pausa |  | 2026-12-15 |  |
+| — | [FAItango – milonghe](https://www.faitango.it/agenda-eventi) | 🔵 nuova |  |  |  |
+| — | [Mailticket – biglietteria](https://www.mailticket.it/) | 🔵 nuova |  |  |  |
+| — | [Riviera Disco – serate nei club](https://www.rivieradisco.it/) | 🔵 nuova |  |  |  |
+| — | [TicketNation – biglietteria](https://www.ticketnation.it) | 🔵 nuova |  |  |  |
 
 ### Pagine sorvegliate (la sentinella dice se cambiano)
 
@@ -781,7 +817,7 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 ## Pavia
 
-11 fonti danno spettacoli su 27.
+11 fonti danno spettacoli su 31.
 
 ### Teatri e luoghi
 
@@ -824,6 +860,10 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 | — | [Il Tacco di Bacco – musical](https://iltaccodibacco.it/pavia/musical/) | ⚪ in pausa |  | 2026-12-15 |  |
 | — | [Il Tacco di Bacco – nightlife](https://iltaccodibacco.it/pavia/nightlife/) | ⚪ in pausa |  | 2026-12-15 |  |
 | — | [Xceed – serate e club](https://xceed.me/it/pavia/events) | ⚪ in pausa |  | 2026-12-15 |  |
+| — | [FAItango – milonghe](https://www.faitango.it/agenda-eventi) | 🔵 nuova |  |  |  |
+| — | [Mailticket – biglietteria](https://www.mailticket.it/) | 🔵 nuova |  |  |  |
+| — | [Riviera Disco – serate nei club](https://www.rivieradisco.it/) | 🔵 nuova |  |  |  |
+| — | [TicketNation – biglietteria](https://www.ticketnation.it) | 🔵 nuova |  |  |  |
 
 ### Pagine sorvegliate (la sentinella dice se cambiano)
 
@@ -839,7 +879,7 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 ## Sondrio
 
-14 fonti danno spettacoli su 24.
+14 fonti danno spettacoli su 28.
 
 ### Teatri e luoghi
 
@@ -875,6 +915,10 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 | — | [Il Tacco di Bacco – musical](https://iltaccodibacco.it/sondrio/musical/) | ⚪ in pausa |  | 2026-12-15 |  |
 | — | [Il Tacco di Bacco – nightlife](https://iltaccodibacco.it/sondrio/nightlife/) | ⚪ in pausa |  | 2026-12-15 |  |
 | — | [Xceed – serate e club](https://xceed.me/it/sondrio/events) | ⚪ in pausa |  | 2026-12-15 |  |
+| — | [FAItango – milonghe](https://www.faitango.it/agenda-eventi) | 🔵 nuova |  |  |  |
+| — | [Mailticket – biglietteria](https://www.mailticket.it/) | 🔵 nuova |  |  |  |
+| — | [Riviera Disco – serate nei club](https://www.rivieradisco.it/) | 🔵 nuova |  |  |  |
+| — | [TicketNation – biglietteria](https://www.ticketnation.it) | 🔵 nuova |  |  |  |
 
 ### Stagioni lette in chat
 
@@ -895,7 +939,7 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 ## Varese
 
-20 fonti danno spettacoli su 30.
+20 fonti danno spettacoli su 34.
 
 ### Teatri e luoghi
 
@@ -941,6 +985,10 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 | — | [Il Tacco di Bacco – jazz](https://iltaccodibacco.it/varese/jazz/) | ⚪ in pausa |  | 2026-12-11 |  |
 | — | [Il Tacco di Bacco – nightlife](https://iltaccodibacco.it/varese/nightlife/) | ⚪ in pausa |  | 2026-12-11 |  |
 | — | [Xceed – serate e club](https://xceed.me/it/varese/events) | ⚪ in pausa |  | 2026-12-11 |  |
+| — | [FAItango – milonghe](https://www.faitango.it/agenda-eventi) | 🔵 nuova |  |  |  |
+| — | [Mailticket – biglietteria](https://www.mailticket.it/) | 🔵 nuova |  |  |  |
+| — | [Riviera Disco – serate nei club](https://www.rivieradisco.it/) | 🔵 nuova |  |  |  |
+| — | [TicketNation – biglietteria](https://www.ticketnation.it) | 🔵 nuova |  |  |  |
 
 ### Pagine sorvegliate (la sentinella dice se cambiano)
 

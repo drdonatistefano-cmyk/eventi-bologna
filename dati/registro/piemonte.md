@@ -4,7 +4,7 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 ## Alessandria
 
-11 fonti danno spettacoli su 25.
+11 fonti danno spettacoli su 29.
 
 ### Teatri e luoghi
 
@@ -37,6 +37,10 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 | — | [Il Tacco di Bacco – jazz](https://iltaccodibacco.it/alessandria/jazz/) | ⚪ in pausa |  | 2026-12-15 |  |
 | — | [Il Tacco di Bacco – musical](https://iltaccodibacco.it/alessandria/musical/) | ⚪ in pausa |  | 2026-12-15 |  |
 | — | [Il Tacco di Bacco – nightlife](https://iltaccodibacco.it/alessandria/nightlife/) | ⚪ in pausa |  | 2026-12-15 |  |
+| — | [FAItango – milonghe](https://www.faitango.it/agenda-eventi) | 🔵 nuova |  |  |  |
+| — | [Mailticket – biglietteria](https://www.mailticket.it/) | 🔵 nuova |  |  |  |
+| — | [Riviera Disco – serate nei club](https://www.rivieradisco.it/) | 🔵 nuova |  |  |  |
+| — | [TicketNation – biglietteria](https://www.ticketnation.it) | 🔵 nuova |  |  |  |
 
 ### Stagioni lette in chat
 
@@ -63,7 +67,7 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 ## Asti
 
-16 fonti danno spettacoli su 23.
+16 fonti danno spettacoli su 27.
 
 ### Teatri e luoghi
 
@@ -95,6 +99,10 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 | — | [Il Tacco di Bacco – musical](https://iltaccodibacco.it/asti/musical/) | ⚪ in pausa |  | 2026-12-15 |  |
 | — | [Il Tacco di Bacco – nightlife](https://iltaccodibacco.it/asti/nightlife/) | ⚪ in pausa |  | 2026-12-15 |  |
 | — | [Xceed – serate e club](https://xceed.me/it/asti/events) | ⚪ in pausa |  | 2026-12-15 |  |
+| — | [FAItango – milonghe](https://www.faitango.it/agenda-eventi) | 🔵 nuova |  |  |  |
+| — | [Mailticket – biglietteria](https://www.mailticket.it/) | 🔵 nuova |  |  |  |
+| — | [Riviera Disco – serate nei club](https://www.rivieradisco.it/) | 🔵 nuova |  |  |  |
+| — | [TicketNation – biglietteria](https://www.ticketnation.it) | 🔵 nuova |  |  |  |
 
 ### Stagioni lette in chat
 
@@ -116,7 +124,7 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 ## Biella
 
-7 fonti danno spettacoli su 16.
+7 fonti danno spettacoli su 20.
 
 ### Teatri e luoghi
 
@@ -142,6 +150,10 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 | — | [Il Tacco di Bacco – jazz](https://iltaccodibacco.it/biella/jazz/) | ⚪ in pausa |  | 2026-12-15 |  |
 | — | [Il Tacco di Bacco – musical](https://iltaccodibacco.it/biella/musical/) | ⚪ in pausa |  | 2026-12-15 |  |
 | — | [Il Tacco di Bacco – nightlife](https://iltaccodibacco.it/biella/nightlife/) | ⚪ in pausa |  | 2026-12-15 |  |
+| — | [FAItango – milonghe](https://www.faitango.it/agenda-eventi) | 🔵 nuova |  |  |  |
+| — | [Mailticket – biglietteria](https://www.mailticket.it/) | 🔵 nuova |  |  |  |
+| — | [Riviera Disco – serate nei club](https://www.rivieradisco.it/) | 🔵 nuova |  |  |  |
+| — | [TicketNation – biglietteria](https://www.ticketnation.it) | 🔵 nuova |  |  |  |
 
 ### Stagioni lette in chat
 
@@ -161,7 +173,7 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 ## Cuneo
 
-20 fonti danno spettacoli su 32.
+20 fonti danno spettacoli su 36.
 
 ### Teatri e luoghi
 
@@ -201,6 +213,10 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 | — | [Il Tacco di Bacco – jazz](https://iltaccodibacco.it/cuneo/jazz/) | ⚪ in pausa |  | 2026-12-15 |  |
 | — | [Il Tacco di Bacco – musical](https://iltaccodibacco.it/cuneo/musical/) | ⚪ in pausa |  | 2026-12-15 |  |
 | — | [Il Tacco di Bacco – nightlife](https://iltaccodibacco.it/cuneo/nightlife/) | ⚪ in pausa |  | 2026-12-15 |  |
+| — | [FAItango – milonghe](https://www.faitango.it/agenda-eventi) | 🔵 nuova |  |  |  |
+| — | [Mailticket – biglietteria](https://www.mailticket.it/) | 🔵 nuova |  |  |  |
+| — | [Riviera Disco – serate nei club](https://www.rivieradisco.it/) | 🔵 nuova |  |  |  |
+| — | [TicketNation – biglietteria](https://www.ticketnation.it) | 🔵 nuova |  |  |  |
 
 ### Stagioni lette in chat
 
@@ -238,7 +254,7 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 ## Novara
 
-8 fonti danno spettacoli su 24.
+8 fonti danno spettacoli su 28.
 
 ### Teatri e luoghi
 
@@ -273,6 +289,10 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 | — | [Il Tacco di Bacco – jazz](https://iltaccodibacco.it/novara/jazz/) | ⚪ in pausa |  | 2026-12-15 |  |
 | — | [Il Tacco di Bacco – musical](https://iltaccodibacco.it/novara/musical/) | ⚪ in pausa |  | 2026-12-15 |  |
 | — | [Il Tacco di Bacco – nightlife](https://iltaccodibacco.it/novara/nightlife/) | ⚪ in pausa |  | 2026-12-15 |  |
+| — | [FAItango – milonghe](https://www.faitango.it/agenda-eventi) | 🔵 nuova |  |  |  |
+| — | [Mailticket – biglietteria](https://www.mailticket.it/) | 🔵 nuova |  |  |  |
+| — | [Riviera Disco – serate nei club](https://www.rivieradisco.it/) | 🔵 nuova |  |  |  |
+| — | [TicketNation – biglietteria](https://www.ticketnation.it) | 🔵 nuova |  |  |  |
 
 ### Pagine sorvegliate (la sentinella dice se cambiano)
 
@@ -287,7 +307,7 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 ## Torino
 
-49 fonti danno spettacoli su 91.
+53 fonti danno spettacoli su 95.
 
 ### Teatri e luoghi
 
@@ -324,6 +344,7 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 | comune | fonte | stato | spettacoli | letta il | nota |
 |---|---|---|---|---|---|
+| — | [FAItango – milonghe](https://www.faitango.it/agenda-eventi) | 🟢 dà spettacoli | 26 | 2026-12-31 |  |
 | — | [Giornale – torinotoday.it](https://www.torinotoday.it/eventi/) | 🟢 dà spettacoli | 1 | 2026-12-31 |  |
 | — | [Il Tacco di Bacco – cabaret](https://iltaccodibacco.it/torino/cabaret/) | 🟢 dà spettacoli | 17 | 2026-12-31 |  |
 | — | [Il Tacco di Bacco – classica-lirica-sinfonica](https://iltaccodibacco.it/torino/classica-lirica-sinfonica/) | 🟢 dà spettacoli | 1 | 2026-12-31 |  |
@@ -333,7 +354,10 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 | — | [Il Tacco di Bacco – musical](https://iltaccodibacco.it/torino/musical/) | 🟢 dà spettacoli | 4 | 2026-12-31 |  |
 | — | [Il Tacco di Bacco – nightlife](https://iltaccodibacco.it/torino/nightlife/) | 🟢 dà spettacoli | 4 | 2026-12-31 |  |
 | — | [Il Tacco di Bacco – spettacoli](https://iltaccodibacco.it/torino/spettacoli/) | 🟢 dà spettacoli | 51 | 2026-12-31 |  |
+| — | [Mailticket – biglietteria](https://www.mailticket.it/) | 🟢 dà spettacoli | 69 | 2026-12-31 |  |
 | — | [Oooh.events – biglietteria](https://oooh.events/) | 🟢 dà spettacoli | 2 | 2026-12-31 |  |
+| — | [Riviera Disco – serate nei club](https://www.rivieradisco.it/) | 🟢 dà spettacoli | 2 | 2026-12-31 |  |
+| — | [TicketNation – biglietteria](https://www.ticketnation.it) | 🟢 dà spettacoli | 1 | 2026-12-31 |  |
 | — | [Xceed – serate e club](https://xceed.me/it/torino/events) | 🟢 dà spettacoli | 31 | 2026-12-31 |  |
 | Almese | [Comune di Almese – agenda](https://comune.almese.to.it/vivere-il-comune/eventi/) | 🟢 dà spettacoli | 6 | 2026-12-31 |  |
 | Bardonecchia | [Comune di Bardonecchia – agenda](https://comune.bardonecchia.to.it/vivere-il-comune/eventi/) | 🟢 dà spettacoli | 1 | 2026-12-31 |  |
@@ -489,7 +513,7 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 ## Verbano-Cusio-Ossola
 
-8 fonti danno spettacoli su 32.
+6 fonti danno spettacoli su 36.
 
 ### Teatri e luoghi
 
@@ -498,8 +522,8 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 | — | [Il Contato del Canavese – prossimamente in scena](https://www.ilcontato.it/) | 🟢 dà spettacoli | 1 | 2026-12-31 |  |
 | Domodossola | [Musei Civici "Gian Giacomo Galletti"](https://museicivicidomodossola.it/?ical=1) | 🟢 dà spettacoli | 1 | 2026-12-31 |  |
 | Verbania | [Il Maggiore di Verbania – eventi](https://ilmaggioreverbania.it/eventi/) | 🟢 dà spettacoli | 13 | 2026-12-31 |  |
-| Verbania | [Teatro che passione – Verbania](https://www.distrettolaghi.it/it/eventi/verbania-teatro-che-passione-stagione-2026/2027) | 🟢 dà spettacoli | 5 | 2026-12-31 |  |
 | Villadossola | [Teatro La Fabbrica di Villadossola – stagione](https://www.comune.villadossola.vb.it/it-it/vivere-il-comune/eventi/stagione-teatrale-comunale-2026-2027-130194-1-adcdf0f777fa3f89cad5240e241844f9) | 🟢 dà spettacoli | 6 | 2026-12-31 |  |
+| Verbania | [Teatro che passione – Verbania](https://www.distrettolaghi.it/it/eventi/verbania-teatro-che-passione-stagione-2026/2027) | 🟡 letta, 0 spettacoli |  | 2026-12-31 |  |
 | Verbania | [Centro Eventi Multifunzionale "Il Maggiore"](https://ilmaggioreverbania.it/) | ⛔ ferma |  | 2026-12-17 | 27/12/2026: non dava più niente; il teatro lo legge «Il Maggiore di Verbania – eventi» |
 | Verbania | [Teatro Il Maggiore](https://ilmaggioreverbania.it/eventi/) | ⛔ ferma |  | 2026-12-17 | 27/12/2026: non dava più niente; il teatro lo legge «Il Maggiore di Verbania – eventi» |
 
@@ -508,8 +532,11 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 | comune | fonte | stato | spettacoli | letta il | nota |
 |---|---|---|---|---|---|
 | — | [Mentelocale – agenda della provincia](https://www.mentelocale.it/verbano-cusio-ossola/) | 🟢 dà spettacoli | 9 | 2026-12-31 |  |
-| Trarego Viggiona | [Comune di Trarego Viggiona – agenda](https://www.comune.traregoviggiona.vb.it/vivere-il-comune/eventi/) | 🟢 dà spettacoli | 1 | 2026-12-31 |  |
+| — | [FAItango – milonghe](https://www.faitango.it/agenda-eventi) | 🟡 letta, 0 spettacoli |  | 2026-12-31 |  |
+| — | [Mailticket – biglietteria](https://www.mailticket.it/) | 🟡 letta, 0 spettacoli |  | 2026-12-31 |  |
 | — | [Oooh.events – biglietteria](https://oooh.events/) | 🟡 letta, 0 spettacoli |  | 2026-12-31 |  |
+| — | [Riviera Disco – serate nei club](https://www.rivieradisco.it/) | 🟡 letta, 0 spettacoli |  | 2026-12-31 |  |
+| — | [TicketNation – biglietteria](https://www.ticketnation.it) | 🟡 letta, 0 spettacoli |  | 2026-12-31 |  |
 | Baveno | [Comune di Baveno – agenda](https://www.comune.baveno.vb.it/it-it/vivere-il-comune/eventi/) | 🟡 letta, 0 spettacoli |  | 2026-12-31 |  |
 | Borgomezzavalle | [Comune di Borgomezzavalle – agenda](https://www.comune.borgomezzavalle.vb.it/it-it/appuntamenti) | 🟡 letta, 0 spettacoli |  | 2026-12-31 |  |
 | Calasca-Castiglione | [Comune di Calasca-Castiglione – agenda](https://www.comune.calascacastiglione.vb.it/it-it/appuntamenti) | 🟡 letta, 0 spettacoli |  | 2026-12-31 |  |
@@ -520,6 +547,7 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 | Malesco | [Comune di Malesco – agenda](https://www.comune.malesco.vb.it/it-it/vivere-il-comune/eventi/) | 🟡 letta, 0 spettacoli |  | 2026-12-31 |  |
 | Premia | [Comune di Premia – agenda](https://www.comune.premia.vb.it/it-it/vivere-il-comune/eventi/) | 🟡 letta, 0 spettacoli |  | 2026-12-31 |  |
 | Stresa | [Comune di Stresa – agenda](https://www.comune.stresa.vb.it/it-it/vivere-il-comune/eventi/) | 🟡 letta, 0 spettacoli |  | 2026-12-31 |  |
+| Trarego Viggiona | [Comune di Trarego Viggiona – agenda](https://www.comune.traregoviggiona.vb.it/vivere-il-comune/eventi/) | 🟡 letta, 0 spettacoli |  | 2026-12-31 |  |
 | Villette | [Comune di Villette – agenda](https://www.comune.villette.vb.it/it-it/vivere-il-comune/eventi/) | 🟡 letta, 0 spettacoli |  | 2026-12-31 |  |
 | — | [Il Tacco di Bacco – cabaret](https://iltaccodibacco.it/verbano/cabaret/) | ⚪ in pausa |  | 2026-12-15 |  |
 | — | [Il Tacco di Bacco – classica-lirica-sinfonica](https://iltaccodibacco.it/verbano/classica-lirica-sinfonica/) | ⚪ in pausa |  | 2026-12-15 |  |
@@ -553,7 +581,7 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 ## Vercelli
 
-5 fonti danno spettacoli su 19.
+5 fonti danno spettacoli su 23.
 
 ### Teatri e luoghi
 
@@ -581,6 +609,10 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 | — | [Il Tacco di Bacco – musical](https://iltaccodibacco.it/vercelli/musical/) | ⚪ in pausa |  | 2026-12-15 |  |
 | — | [Il Tacco di Bacco – nightlife](https://iltaccodibacco.it/vercelli/nightlife/) | ⚪ in pausa |  | 2026-12-15 |  |
 | — | [Xceed – serate e club](https://xceed.me/it/vercelli/events) | ⚪ in pausa |  | 2026-12-15 |  |
+| — | [FAItango – milonghe](https://www.faitango.it/agenda-eventi) | 🔵 nuova |  |  |  |
+| — | [Mailticket – biglietteria](https://www.mailticket.it/) | 🔵 nuova |  |  |  |
+| — | [Riviera Disco – serate nei club](https://www.rivieradisco.it/) | 🔵 nuova |  |  |  |
+| — | [TicketNation – biglietteria](https://www.ticketnation.it) | 🔵 nuova |  |  |  |
 
 ### Stagioni lette in chat
 
