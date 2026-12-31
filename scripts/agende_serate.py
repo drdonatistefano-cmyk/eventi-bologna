@@ -21,7 +21,7 @@ LUOGHI = os.path.join(R, "dati", "locali_nazionali.json")
 CLUB, MUSICA = ("Serate e club", "Serata"), ("Pop e altra musica", "Pop")
 # un concerto in un club è uno spettacolo (regola del 7/12: si giudica la serata, non il locale)
 CONCERTO = re.compile(r"(?i)\blive\b(?! set)|\btour\b|in concerto|\bconcerto\b|\bunplugged\b|dal vivo|tribute|\bband\b")
-BALLO = re.compile(r"(?i)dj[ -]?set|\bdj\b|discotec|\bparty\b|dance|hip ?hop|reggaeton|techno|house|revival|commerciale|serata|festa|capodanno|\bnye\b|night")
+BALLO = re.compile(r"(?i)dj[ -]?set|\bdj\b|discotec|\bparty\b|dance|hip ?hop|reggaeton|techno|house|revival|commerciale|serata|festa|capodanno|new year|\bnye\b|night")
 MESI3 = {m: i + 1 for i, m in enumerate("gen feb mar apr mag giu lug ago set ott nov dic".split())}
 
 
@@ -30,15 +30,29 @@ def _LS():
     return LS
 
 
+UNITI = {}
+def _carica_uniti():
+    try: return json.load(open(os.path.join(R, "dati", "luoghi_uniti.json"), encoding="utf-8"))["comuni"]
+    except (OSError, ValueError, KeyError): return {}   # muto: senza l'elenco restano i nomi della fonte
+
+
 def evento(titolo, data, sede, fonte, ora="", biglietti="", descrizione="", genere=None, artisti=()):
     """Una serata finisce il giorno in cui comincia: la fine «domattina alle 5» della biglietteria non è un secondo giorno."""
+    luogo, *resto = sede.split(", ")
+    if len(luogo) > 5 and luogo.isupper(): sede = ", ".join([_LS().senza_maiuscolo(luogo)] + resto)   # «TEATRO DEI MARSI»
+    # lo stesso locale ha un nome solo già adesso, prima del confronto coi doppioni («Fabrique Milano» = «Fabrique»)
+    if not UNITI: UNITI.update({"_": 1, **_carica_uniti()})
+    nome, *resto = sede.split(", ")
+    if resto: sede = ", ".join([UNITI.get(resto[-1], {}).get(nome, nome)] + resto)
+    # «2027 – NEW YEAR | VISION CLUB» al Vision Club, «… | PRIMO SPETTACOLO»: il locale e il turno non sono nel titolo
+    titolo = re.sub(r"(?i)\s*\|\s*(?:%s|(?:primo|secondo) spettacolo)\s*$" % re.escape(luogo.strip()), "", titolo)
     e = {"titolo": html.unescape(re.sub(r"\s+", " ", titolo)).strip(" |–-"), "data": data, "fino": data, "ora": ora, "fonte": fonte, "biglietti": biglietti,
          "descrizione": descrizione, "stato": "", "sede": html.unescape(re.sub(r"\s+", " ", sede)).strip(" ,"), "artisti": list(artisti)}
     if genere: e["genere"], e["tipo_genere"] = genere
     return e
 
 
-NON_SERATA = re.compile(r"(?i)\bincontro\b|conferenza|presentazione|\bcalcio\b|\bmostra\b|\bfiera\b|commedia|dialettal|spettacolo teatrale|abbonament")
+NON_SERATA = re.compile(r"(?i)\bincontro\b|conferenza|presentazione|\bcalcio\b|\bmostra\b|\bfiera\b|commedia|dialettal|runway|sfilata|spettacolo teatrale|abbonament")
 CLUB_NOME = re.compile(r"(?i)\bclub|disco|dancing|\blive\b|magazzini generali|fabrique|tenax|cocoric|rock planet|\bhall\b")
 
 
@@ -148,12 +162,26 @@ def CC_sigla(comune):
     return str(COMUNI["_s"].get(comune) or "").lower()
 
 
+GENERICO = re.compile(r"(?i)(?:(?:asd|a\.s\.d\.?|ssd|aps|associazione|sportiva|dilettantistica|culturale|scuola|sala|di|da|del|ballo|danza|circolo|palestra|locale|centro|sociale|club|ristorante|bar|tango|argentino|vedi|locandina|privata|sede|tbd|tba|da definire)[\s.,]*)+")
+_GG = r"(?:luned[iì]|marted[iì]|mercoled[iì]|gioved[iì]|venerd[iì]|sabato|domenica)"
+_DATA_TIT = re.compile(r"(?i)\s*%s?\s*\d{1,2}°?\s+(?:gennaio|febbraio|marzo|aprile|maggio|giugno|luglio|agosto|settembre|ottobre|novembre|dicembre)(?:\s+20\d\d)?\s*[·:,|–-]*\s*" % _GG)
+
+
+def titolo_faitango(t, locale):
+    """Via la data scritta nel titolo («Venerdì 1° gennaio 2027 · Primo Abrazo»); se non resta altro: «Milonga – Buena Onda»."""
+    t = _DATA_TIT.sub(" ", t).strip(" ·:,|–-")
+    if len(t) < 4 or re.fullmatch(r"(?i)(?:evento|serata|milonga|tango)", t): t = f"Milonga – {locale}"
+    return t if re.search(r"(?i)tango|milong", t) else t + " – serata di tango"
+
+
 def scheda_faitango(h):
     """Data, ora, locale, via e comune dalla scheda: «Localita: Via Roma 5, Villorba , Treviso» e «Locale: Circolo Alma»."""
     campo = lambda n: (lambda m: html.unescape(re.sub(r"\s+", " ", m.group(1))).strip(" ,.-") if m else "")(re.search(r"<b>\s*" + n + r"\s*:\s*</b>([^<]*)", h))
     d = re.search(r"(\d\d)/(\d\d)/(20\d\d)", campo("Data evento")); o = re.search(r"\d\d?:\d\d", campo("Ora evento")); locale = campo("Locale")
     parti = [x.strip() for x in campo("Localit[aà]").split(",") if x.strip()]
     if not d or len(locale) < 3 or len(parti) < 2: return None
+    locale = locale.replace("*", "").strip()
+    if GENERICO.fullmatch(locale): return None   # «Associazione Sportiva Dilettantistica», «Sala da ballo»: non dice dove si va
     com = comune_faitango(parti[-2] if len(parti) > 2 or not re.search(r"\d|(?i:\bvia\b|\bpiazza\b)", parti[-2]) else parti[-1], parti[-1])
     if not com: return None
     via = parti[0] if re.match(r"(?i)(via|viale|v\.le|piazza|piazzale|corso|largo|strada|vicolo|contrada|lungo)", parti[0]) else ""
@@ -171,7 +199,7 @@ def faitango(c):
     for tipo, u, titolo in [v for v in voci if v[0] in ("milonga", "festa")][:int(c.get("max", 700))]:
         _, h = LS.pagina_evento(u); s = scheda_faitango(h) if h else None
         if not s: saltati += 1; continue
-        if "tango" not in titolo.lower() and "milong" not in titolo.lower(): titolo += " – serata di tango"
+        titolo = titolo_faitango(titolo, s[2].split(",")[0])
         out.append(evento(titolo, s[0], s[2], u, s[1], genere=CLUB))
     print(f"   faitango: {len(voci)} voci in agenda, {len(out)} serate col locale, {saltati} senza locale o comune", flush=True)
     return out
@@ -295,9 +323,11 @@ def ciaotickets(c):
     for r, g in sorted(voci.values(), key=lambda x: x[0][2])[:int(c.get("max", 700))]:
         luogo, _, com = r[4].rpartition(" - "); com = comune_vero(re.sub(r"\s*\(\w\w\)$", "", com)); u = c["url"].rstrip("/") + r[0]
         if not luogo or not com or NON_SERATA.search(r[1]) and g == CLUB: senza += 1; continue
-        _, h = LS.pagina_evento(u)
+        _, h = LS.pagina_evento(u); m = re.search(r'"nome_evento":("(?:[^"\\]|\\.)*")', h or ""); titolo = r[1]
+        if m: titolo = html.unescape(json.loads(m.group(1))).strip() or titolo   # nell'elenco i titoli lunghi finiscono con «...»
+        if titolo.endswith(("...", "…")): titolo = titolo.rstrip(".… ").rstrip("|-– ")
         for d, ora in (date_ciaotickets(h or "") or [(r[2], r[3])])[:20]:
-            if d >= LS.OGGI: out.append(evento(r[1], d, f"{luogo.strip()}, {com}", u, "" if ora in ("00:00", "00:01") else ora, u, genere=g if g[1] else (g[0], None)))
+            if d >= LS.OGGI: out.append(evento(titolo, d, f"{luogo.strip()}, {com}", u, "" if ora in ("00:00", "00:01") else ora, u, genere=g if g[1] else (g[0], None)))
     print(f"   ciaotickets: {pagine} pagine, {len(voci)} spettacoli, {len(out)} date, {senza} senza comune", flush=True)
     return out
 
@@ -329,7 +359,7 @@ def iticket(c):
         _, h = LS.pagina_evento(u); s = scheda_iticket(h or "")
         if not s: muti += 1; continue
         if s[1] < LS.OGGI: continue
-        out.append(evento(s[0], s[1], f"{s[3]}, {s[4]}", u, s[2], u, genere=("Teatro", "Prosa") if re.search(r"prosa|teatr", u + " " + s[3], re.I) else genere_serata(s[0], s[3])))
+        out.append(evento(s[0], s[1], f"{s[3]}, {s[4]}", u, s[2], u, genere=("Teatro", "Prosa") if re.search(r"prosa|teatr", u + " " + s[3], re.I) and not CONCERTO.search(s[0]) else genere_serata(s[0], s[3]) or (MUSICA if re.search(r"(?i)filarmonica|auditorium", s[3]) or CONCERTO.search(s[0]) else None)))
     print(f"   iticket: {len(link)} schede, {len(out)} con luogo e data, {muti} non leggibili", flush=True)
     return out
 

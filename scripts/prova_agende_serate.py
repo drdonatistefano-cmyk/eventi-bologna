@@ -23,7 +23,7 @@ PAG["rd"] = rd("Notte Revival", "Arya Club", "s1") + rd("Altra notte", "ARYA CLU
 PAG["s1"] = '<a href="/x">Discoteche Rimini</a> <a href="y" rel="tag">Dance</a>, <a href="z" rel="tag">Discoteche Udine</a>'
 PAG["s2"] = '<a href="/x">Discoteche Rimini</a> <a rel="tag">Commerciale</a>'
 ev = A.rivieradisco({"url": "rd"})
-assert [(e["titolo"], e["sede"]) for e in ev] == [("Notte Revival", "Arya Club, Udine"), ("Altra notte", "ARYA CLUB, Udine"), ("Coma Cose Tour", "Arya Club, Udine")], ev
+assert [(e["titolo"], e["sede"]) for e in ev] == [("Notte Revival", "Arya Club, Udine"), ("Altra notte", "Arya Club, Udine"), ("Coma Cose Tour", "Arya Club, Udine")], ev
 assert aperte == ["s1", "s2"], f"una scheda per locale nuovo: {aperte}"
 assert all(e["data"] == e["fino"] == iso and e["ora"] == "22:00" for e in ev), "la serata resta di un giorno"
 assert ev[0]["genere"] == "Serate e club" and ("genere" not in ev[2] or ev[2]["genere"] != "Serate e club"), "un concerto in un club non è una serata"
@@ -38,6 +38,8 @@ ev = A.faitango({"url": "fai", "pagine": 3})
 assert len(ev) == 1 and ev[0]["sede"] == "Circolo Alma, Via Roma 5, Villorba" and ev[0]["data"] == iso and ev[0]["ora"] == "21:30", ev
 assert A.comune_faitango("Novoli", "Firenze") == "Firenze" and A.comune_faitango("Mestre", "Venezia") == "Venezia" and A.comune_faitango("Dosson", "Treviso") == ""
 assert A.genere_serata("un incontro a cura di Ilaria Chia", "Palazzo Pallavicini") is None and A.comune_vero("TORINO") == "Torino"
+assert A.titolo_faitango("Mercoledì 6 Gennaio 2027", "Buena Onda") == "Milonga – Buena Onda" and A.titolo_faitango("Venerdì 1° gennaio 2027 · Primo Abrazo", "X") == "Primo Abrazo – serata di tango"
+assert A.GENERICO.fullmatch("Associazione Sportiva Dilettantistica") and A.GENERICO.fullmatch("Sala Da Ballo") and not A.GENERICO.fullmatch("Asd La Balera") and not A.GENERICO.fullmatch("Universo Club")
 assert "tango" in ev[0]["titolo"].lower() and ev[0]["genere"] == "Serate e club"
 
 # 3. TicketNation: comune dall'indirizzo, calcio e abbonamenti fuori
@@ -51,9 +53,23 @@ def mt(i, tipo, tit): return f'<li data-type="spettacolo_{tipo}" data-type-label
 PAG["m"] = mt(1, "Nightlife", "WE LOVE 2000") + mt(2, "Concerti", "SO PURE") + mt(3, "Fiere", "Fiera")
 PAG["https://www.mailticket.it/evento/1/x"] = f'<meta name="description" content="Solo su Mailticket, le prevendite per WE LOVE 2000 - Druso - sabato {it} - 21:30" />'
 ev = A.mailticket({"url": ["m"]})
-assert [(e["sede"], e["ora"], e["genere"]) for e in ev] == [("Druso, Ranica", "21:30", "Serate e club")], ev
+assert [(e["sede"], e["ora"], e["genere"]) for e in ev] == [("Druso Circus, Ranica", "21:30", "Serate e club")], ev
 
-# 5. una lettura sola per giro: senza il file del giro la provincia non rilegge l'agenda
+# 5. Ciaotickets: elenco con locale e comune, titolo intero e tutte le date dalla scheda; i-Ticket: la scheda dell'evento
+def ci(slug, tit, luogo): return f'<div class="views-row views-row-1"><h3 class="field-content"><a href="/it/biglietti/{slug}">{tit}</a></h3><span content="{iso}T21:00:00+02:00">x</span><div class="views-field-field-luogo"> <div class="field-content">{luogo}</div></div></div>'
+g2 = (g + datetime.timedelta(days=1)).isoformat()
+PAG["https://c.it/it/categoria/teatro"] = ci("a", "La cicala, la formica e...", "Teatro Comunale - Atri") + ci("b", "Senza comune", "Tour italiano")
+PAG["https://c.it/it/biglietti/a"] = '"ct_calendar":{"nome_evento":"La cicala, la formica e \\"il grillo\\"","num_date":2,"eventi":[{"data":"%s","info":[{"orario":"17:30","id":"1"}]},{"data":"%s","info":[{"orario":"21:00","id":"2"}]}],"prima_data_disponibile":"%s"}' % (iso, g2, iso)
+ev = A.ciaotickets({"url": "https://c.it"})
+assert [(e["titolo"], e["data"], e["ora"], e["sede"]) for e in ev] == [('La cicala, la formica e "il grillo"', iso, "17:30", "Teatro Comunale, Atri"), ('La cicala, la formica e "il grillo"', g2, "21:00", "Teatro Comunale, Atri")], ev
+gg = f"{g.day} {'gennaio febbraio marzo aprile maggio giugno luglio agosto settembre ottobre novembre dicembre'.split()[g.month - 1]} {g.year}"
+s = A.scheda_iticket(f'<div class="event-date pb-3"> <strong>Giovedì {gg}</strong> / 20:30 </div><div class="event-title"><h1>CASADILEGO</h1></div><div class="event-location"><i></i> CASTELLO ORSINI - AVEZZANO (AQ) || </div>')
+assert s == ("CASADILEGO", iso, "20:30", "CASTELLO ORSINI", "Avezzano"), s
+assert A.evento("2027 | VISION CLUB", iso, "VISION CLUB, L'Aquila", "x")["titolo"] == "2027"
+
+assert A.evento("Vision", iso, "Fabrique Milano, Milano", "x")["sede"] == "Fabrique, Milano", "un locale, un nome solo"
+
+# 6. una lettura sola per giro: senza il file del giro la provincia non rilegge l'agenda
 v = [x for x in FS.voci("cr", json.load(open(FS.STD, encoding="utf-8"))) if x["metodo"] == "nazionale" and x.get("leggi_come") in A.METODI]
 assert v and all(x.get("solo_nel_giro") and x["comune_obbligatorio"] for x in v)
 aperte.clear(); assert LS.m_nazionale(dict(v[0], citta="cr"), os.path.join(tempfile.gettempdir(), "manca-serate.json")) == [] and not aperte

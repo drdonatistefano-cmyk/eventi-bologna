@@ -2,7 +2,9 @@
  "_nota": "27/12/2026: lo stesso luogo scritto in più modi dalle fonti → un nome solo, per comune («nome|comune» se anche il comune era sbagliato). Lo applica scripts/aggiorna.py a ogni giro; il nome vecchio resta in «luogo_anche», così i link già mandati e la ricerca funzionano.",
  "comuni": {
   "Alba": {
-   "Teatro Sociale Giorgio Busca": "Teatro Sociale"
+   "Teatro Sociale Giorgio Busca": "Teatro Sociale",
+   "Collisioni Circus": "Collisioni Music Circus",
+   "Teatro Sociale \"Giorgio Busca\"": "Teatro Sociale"
   },
   "Alessandria": {
    "Cinema Teatro Alessandrino": "Teatro Alessandrino"
@@ -47,7 +49,8 @@
    "Teatro Abeliano": "Nuovo Teatro Abeliano",
    "Teatro Bravò Via Stoppelli n. 18 Bari Bari": "Teatro Bravò",
    "Teatro Multisala SHOWVILLE": "Multisala Uci Showville",
-   "TeatroTeam": "Teatro Team"
+   "TeatroTeam": "Teatro Team",
+   "Anchecinema": "Anche Cinema"
   },
   "Bassano del Grappa": {
    "Teatro Jacopo da Ponte Bassano del Grappa": "Teatro Jacopo da Ponte"
@@ -57,7 +60,8 @@
    "Teatro Comunale Dino Buzzati": "Teatro Dino Buzzati"
   },
   "Benevento": {
-   "Teatro Comunale Vittorio Emanuele": "Teatro Comunale Vittorio Emmanuele"
+   "Teatro Comunale Vittorio Emanuele": "Teatro Comunale Vittorio Emmanuele",
+   "Teatro Comunale V. Emmanuele": "Teatro Comunale Vittorio Emmanuele"
   },
   "Bergamo": {
    "Cineteatro Colognola": "Teatro Colognola"
@@ -80,7 +84,8 @@
    "Teatro Rosmini Borgomanero": "Teatro Rosmini"
   },
   "Brescia": {
-   "Teatro Dis_play c/o Brixia Forum": "Teatro Dis_Play"
+   "Teatro Dis_play c/o Brixia Forum": "Teatro Dis_Play",
+   "Der MAST": "Der Mast"
   },
   "Bressanone": {
    "Forum Bressanone": "Forum Brixen"
@@ -123,7 +128,8 @@
    "Teatro Vittorio Alfieri": "Teatro Alfieri"
   },
   "Catania": {
-   "Teatro Ambasciatori Catania": "Teatro Ambasciatori"
+   "Teatro Ambasciatori Catania": "Teatro Ambasciatori",
+   "Ecs Dogana": "ECS Dogana"
   },
   "Catanzaro": {
    "Teatro Politeama di Catanzaro": "Teatro Politeama"
@@ -161,7 +167,9 @@
   "Firenze": {
    "Nelson Mandela Forum": "Mandela Forum",
    "Teatro di Fiesole": "Teatro di Fiesole|Fiesole",
-   "Viper Theatre Firenze C/O Tenax": "Viper Theatre"
+   "Viper Theatre Firenze C/O Tenax": "Viper Theatre",
+   "Circolo Arci Il Progresso": "Circolo Arci il Progresso",
+   "La Limonaia Strozzi": "Limonaia di Villa Strozzi"
   },
   "Foggia": {
    "Teatro Umberto Giordano": "Teatro comunale Umberto Giordano"
@@ -190,7 +198,8 @@
    "Teatro Stignani": "Teatro Ebe Stignani"
   },
   "Isernia": {
-   "Auditorium 10 Settembre 1943": "Auditorium \"10 Settembre 1943\""
+   "Auditorium 10 Settembre 1943": "Auditorium \"10 Settembre 1943\"",
+   "Auditorium 10 settembre 1943": "Auditorium \"10 Settembre 1943\""
   },
   "La Spezia": {
    "Ridotto del Teatro degli Impavidi": "Ridotto del Teatro degli Impavidi|Sarzana",
@@ -224,10 +233,12 @@
   },
   "Lugo": {
    "Teatro Gioacchino Rossini": "Teatro Rossini",
-   "teatro Rossini di Lugo": "Teatro Rossini"
+   "teatro Rossini di Lugo": "Teatro Rossini",
+   "Baccara Discoclub": "BACCARA DISCO CLUB"
   },
   "Mantova": {
-   "PalaUnical Arena": "PalaUnical"
+   "PalaUnical Arena": "PalaUnical",
+   "Arci Tom Mantova": "Arci Tom"
   },
   "Marostica": {
    "Teatro Politeama Marostica": "Teatro Politeama"
@@ -259,7 +270,10 @@
    "Teatro Grassi": "Piccolo Teatro Grassi",
    "Teatro degli Arcimboldi": "Teatro Arcimboldi",
    "Tieffe Teatro Menotti": "Teatro Menotti",
-   "Unipol Dome - Milano Santa Giulia": "Unipol Dome"
+   "Unipol Dome - Milano Santa Giulia": "Unipol Dome",
+   "Money Club": "Money Club Milano",
+   "Fabrique Milano": "Fabrique",
+   "LIME Milano": "Lime"
   },
   "Modena": {
    "BPER Forum Monzani Modena": "Forum Guido Monzani",
@@ -271,7 +285,8 @@
    "Teatro Garibaldi Modica": "Teatro Garibaldi"
   },
   "Modugno": {
-   "Demodè": "Demodè Club"
+   "Demodè": "Demodè Club",
+   "Demode Club": "Demodè Club"
   },
   "Molfetta": {
    "La Cittadella degli Artisti": "Cittadella degli Artisti"
@@ -297,12 +312,14 @@
    "Arena Spettacoli - Fiera di Padova": "Arena Spettacoli",
    "Gran Teatro GEOX di Padova": "Gran Teatro Geox",
    "Stadio Euganeo Padova": "Stadio Euganeo",
-   "Teatro Ai Colli": "Teatro ai Colli"
+   "Teatro Ai Colli": "Teatro ai Colli",
+   "HALL": "Hall"
   },
   "Palermo": {
    "Cinema Teatro Golden": "Teatro Golden",
    "Teatro Al Massimo": "Teatro al Massimo",
-   "Teatro Apparte 2.0": "Teatro Apparte"
+   "Teatro Apparte 2.0": "Teatro Apparte",
+   "Velodromo Paolo Borsellino": "Velodromo Borsellino"
   },
   "Perugia": {
    "Auditorium San Francesco al prato": "Auditorium San Francesco al Prato",
@@ -318,7 +335,11 @@
    "Cinema Circus": "Teatro Circus",
    "Cinema Teatro Massimo": "Teatro Massimo",
    "Porto Turistico di Pescara Pescara": "Porto Turistico",
-   "Teatro Sophia Pescara": "Teatro Sophia"
+   "Teatro Sophia Pescara": "Teatro Sophia",
+   "Madonna Del Rosario - Teatro Cavour": "Teatro Cavour",
+   "Auditorium Cerulli La Casa delle Arti": "Auditorium Cerulli",
+   "Stadio Adriatico Giovanni Cornacchia": "Stadio Adriatico G. Cornacchia Pescara",
+   "Porto turistico Marina di Pescara": "Porto Turistico"
   },
   "Piacenza": {
    "Cinema Politeama Multisala": "Cinema Teatro Politeama",
@@ -353,7 +374,9 @@
    "Teatro Corona": "Cinema Corona"
   },
   "Ravenna": {
-   "teatro Rasi": "Teatro Luigi Rasi"
+   "teatro Rasi": "Teatro Luigi Rasi",
+   "Mercato Coperto": "Mercato Coperto - Ravenna",
+   "BBK": "BBK Pleasure Beach"
   },
   "Reggio di Calabria": {
    "Teatro Cilea": "Teatro Francesco Cilea",
@@ -370,14 +393,20 @@
    "Teatro Comunale \"Flavio Vespasiano\"": "Teatro Flavio Vespasiano"
   },
   "Rimini": {
-   "Teatro Degli Atti": "Teatro degli Atti"
+   "Teatro Degli Atti": "Teatro degli Atti",
+   "Coconuts Dream SRL": "Coconuts",
+   "Frontemare": "Frontemare Ristorante & Musica"
   },
   "Roma": {
    "Auditorium Conciliazione": "Auditorium della Conciliazione",
    "Auditorium Parco della Musica": "Auditorium Parco della Musica Ennio Morricone",
    "Monk": "MONK Roma",
    "Palazzo Dello Sport": "Palazzo dello Sport",
-   "Traffic live club": "Traffic Live"
+   "Traffic live club": "Traffic Live",
+   "Atlantico Live": "Atlantico live",
+   "Terminal 1 c/o Cinecittà World": "Cinecittà World",
+   "Traffic Live Club": "Traffic Live",
+   "Cometa Off": "Teatro Cometa Off"
   },
   "Rovereto": {
    "Teatro Zandonai Rovereto": "Teatro Zandonai"
@@ -435,7 +464,11 @@
    "Inalpi Arena (ex Pala Alpitour)": "Inalpi Arena",
    "OFF Topic": "Off Topic",
    "Spazio 211": "sPAZIO211",
-   "Teatro Regio di Torino": "Teatro Regio"
+   "Teatro Regio di Torino": "Teatro Regio",
+   "Hiroshima mon Amour": "Hiroshima Mon Amour",
+   "Magazzino sul Po": "Magazzino Sul Po",
+   "Capodoglio Murazzi": "Capodoglio",
+   "Teatro Grande Valdocco": "Teatro Valdocco Sala Grande"
   },
   "Trapani": {
    "Cinema Ariston": "Teatro Ariston"
@@ -474,13 +507,112 @@
    "Cinema Teatro Nuovo San Michele": "Cinema Nuovo San Michele",
    "Cinema Teatro San Michele": "Cinema Nuovo San Michele",
    "Teatro Alcione (VR)": "Teatro Alcione",
-   "Teatro Camploy (VR)": "Teatro Camploy"
+   "Teatro Camploy (VR)": "Teatro Camploy",
+   "Berfi S Club": "Berfi's Club"
   },
   "Vicenza": {
    "Teatro Comunale Città di Vicenza": "Teatro comunale Città di Vicenza"
   },
   "Zero Branco": {
    "Villa Guidini Zero Branco": "Villa Guidini"
+  },
+  "Monza": {
+   "Autodromo Nazionale Di Monza": "Autodromo Nazionale di Monza"
+  },
+  "Castrocaro Terme e Terra del Sole": {
+   "LE Chateau Club": "Le Chateau Club"
+  },
+  "Riccione": {
+   "Beso Club Riccione": "Beso Club",
+   "Cocorico": "Cocoricò"
+  },
+  "Roncade": {
+   "NEW AGE Club": "New Age Club"
+  },
+  "Parma": {
+   "Campus industry": "Campus Industry"
+  },
+  "Grottammare": {
+   "Teatro Delle Energie": "Teatro delle Energie"
+  },
+  "Castel San Pietro Terme": {
+   "Teatro comunale Cassero": "Teatro Comunale Cassero"
+  },
+  "San Benedetto del Tronto": {
+   "Palariviera": "PalaRiviera"
+  },
+  "Taormina": {
+   "Teatro Antico": "Teatro Antico di Taormina"
+  },
+  "Lanciano": {
+   "Parco di Villa delle Rose": "Parco Villa delle Rose Lanciano"
+  },
+  "Atri": {
+   "Teatro Comunale": "Teatro Comunale di Atri"
+  },
+  "Mondolfo": {
+   "Miu Disco": "MIU DISCO DINNER"
+  },
+  "Cervia": {
+   "Pineta": "PINETA Milano Marittima"
+  },
+  "Jesolo": {
+   "ilMuretto": "il Muretto"
+  },
+  "Cattolica": {
+   "Bikini Disco": "Bikini Disco Dinner"
+  },
+  "Venaria Reale": {
+   "Teatro Concordia": "Teatro della Concordia"
+  },
+  "Sesto San Giovanni": {
+   "Carro Social Club - Carroponte": "Carroponte"
+  },
+  "Ranica": {
+   "Druso": "Druso Circus"
+  },
+  "Gallio": {
+   "Auditorum": "Auditorium di Gallio"
+  },
+  "Canosa di Puglia": {
+   "Teatro Lembo": "Teatro Raffaele Lembo"
+  },
+  "Agnone": {
+   "Cinema Teatro Italo Argentino": "Teatro Italo Argentino"
+  },
+  "Civitavecchia": {
+   "Teatro Nuova Sala Gassman": "Teatro Nuovo Sala Gassman"
+  },
+  "L'Aquila": {
+   "Ridotto del Teatro Comunale - ISA": "Ridotto del Teatro Comunale",
+   "Teatro San Filippo": "Teatro San Filippo Neri"
+  },
+  "Vigliano Biellese": {
+   "Teatro Erios": "Cineteatro Erios"
+  },
+  "Montegiorgio": {
+   "Teatro Alaleona": "Teatro Domenico Alaleona"
+  },
+  "Larino": {
+   "Teatro Cinema Risorgimento": "Teatro Risorgimento"
+  },
+  "Apiro": {
+   "Teatro Giovanni Mestica": "Teatro Mestica"
+  },
+  "Ripatransone": {
+   "Teatro Luigi Mercantini": "Teatro Mercantini"
+  },
+  "Castellaneta": {
+   "Cineteatro Valentino": "Cinema Teatro Valentino"
+  },
+  "Rivoli": {
+   "Cinema Teatro Don Bosco": "Teatro Don Bosco"
+  },
+  "Gallarate": {
+   "Cinema Teatro Delle Arti": "Teatro delle Arti"
+  },
+  "Piossasco": {
+   "Cinema Teatro il Mulino": "Teatro Il Mulino"
   }
  }
 }

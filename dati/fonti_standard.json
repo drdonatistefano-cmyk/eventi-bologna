@@ -81,54 +81,6 @@
    "nota": "sonda del 24/12/2026: eventi schema.org col teatro e il comune (Crema, Follonica, Latina, La Spezia, Ragusa, Rovereto, Pisa, Torino, Roma, Milano…)"
   },
   {
-   "id": "postoriservato",
-   "nome": "Postoriservato – biglietteria",
-   "metodo": "jsonld",
-   "url": "https://www.postoriservato.it/elenco-date.html?idProductCategory=10",
-   "escludi": "(?i)mercatin|sagra|visita guidata|escursion|laborator|scuol|corso di|degustazion|presentazione del libro|mostra|cenone|\\bcena\\b|pranzo|abbonament|\\bcarnet\\b|gift card|buono regalo|parcheggio|navetta",
-   "nota": "sonda del 24/12/2026: eventi schema.org, ma solo 4 comuni (Busseto, Milano, Paestum, Pontecagnano): contata, non accesa"
-  },
-  {
-   "id": "midaticket",
-   "nome": "Midaticket – biglietteria",
-   "metodo": "elenco",
-   "url": "https://www.midaticket.it/eventi/",
-   "max": 40,
-   "nota": "esplorazione del 22/12: elenco; da contare"
-  },
-  {
-   "id": "ticketitalia",
-   "nome": "TicketItalia – biglietteria",
-   "metodo": "elenco",
-   "url": "https://ticketitalia.com/",
-   "max": 40,
-   "nota": "esplorazione del 22/12: elenco; da contare"
-  },
-  {
-   "id": "2tickets",
-   "nome": "2tickets – biglietteria",
-   "metodo": "elenco",
-   "url": "https://www.2tickets.it/biglietto",
-   "max": 40,
-   "nota": "esplorazione del 22/12: elenco; da contare"
-  },
-  {
-   "id": "diyticket",
-   "nome": "Diyticket – biglietteria",
-   "metodo": "elenco",
-   "url": "https://www.diyticket.it/",
-   "max": 40,
-   "nota": "esplorazione del 22/12: elenco; da contare"
-  },
-  {
-   "id": "go2",
-   "nome": "Go2 – biglietteria della Campania",
-   "metodo": "elenco",
-   "url": "https://www.go2.it/",
-   "max": 40,
-   "nota": "esplorazione del 22/12: elenco; da contare"
-  },
-  {
    "id": "rivieradisco",
    "nome": "Riviera Disco – serate nei club",
    "metodo": "rivieradisco",

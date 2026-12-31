@@ -76,6 +76,7 @@ jobs:
             dati/fonti_standard.json
             dati/comuni_italia.json
             dati/locali_nazionali.json
+            dati/luoghi_uniti.json
       - uses: actions/setup-python@v5
         with: { python-version: "3.12" }
       - run: mkdir -p dati && python3 scripts/arte_aperture.py
