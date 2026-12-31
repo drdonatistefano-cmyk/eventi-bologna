@@ -10,20 +10,20 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 | comune | fonte | stato | spettacoli | letta il | nota |
 |---|---|---|---|---|---|
-| Catanzaro | [Fondazione Politeama di Catanzaro – spettacoli](https://www.politeamacatanzaro.net/) | 🟢 dà spettacoli | 11 | 2026-12-30 |  |
-| Soverato | [Teatro del Grillo di Soverato – stagione](https://www.teatrodelgrillo.it/) | 🟢 dà spettacoli | 5 | 2026-12-30 |  |
+| Catanzaro | [Fondazione Politeama di Catanzaro – spettacoli](https://www.politeamacatanzaro.net/) | 🟢 dà spettacoli | 11 | 2026-12-31 |  |
+| Soverato | [Teatro del Grillo di Soverato – stagione](https://www.teatrodelgrillo.it/) | 🟢 dà spettacoli | 5 | 2026-12-31 |  |
 | Catanzaro | [Cinema Teatro Comunale](https://www.ilcomunalecz.it/eventi/?ical=1) | ⚪ in pausa |  | 2026-12-17 |  |
 
 ### Agende, giornali e biglietterie
 
 | comune | fonte | stato | spettacoli | letta il | nota |
 |---|---|---|---|---|---|
-| — | [AMA Calabria – stagione di Lamezia Terme](https://www.amaeventi.org/?ical=1) | 🟢 dà spettacoli | 29 | 2026-12-30 |  |
-| — | [Il Tacco di Bacco – concerti](https://iltaccodibacco.it/catanzaro/concerti/) | 🟢 dà spettacoli | 15 | 2026-12-30 |  |
-| — | [Il Tacco di Bacco – spettacoli](https://iltaccodibacco.it/catanzaro/spettacoli/) | 🟢 dà spettacoli | 24 | 2026-12-30 |  |
-| Lamezia Terme | [Comune di Lamezia Terme – agenda](https://www.comune.lamezia-terme.cz.it/it/eventi) | 🟢 dà spettacoli | 4 | 2026-12-30 |  |
-| Sant'Andrea Apostolo dello Ionio | [Comune di Sant'Andrea Apostolo dello Ionio – agenda](https://comune.santandrea.cz.it/vivere-il-comune/eventi/) | 🟢 dà spettacoli | 1 | 2026-12-30 |  |
-| — | [Oooh.events – biglietteria](https://oooh.events/) | 🟡 letta, 0 spettacoli |  | 2026-12-30 |  |
+| — | [AMA Calabria – stagione di Lamezia Terme](https://www.amaeventi.org/?ical=1) | 🟢 dà spettacoli | 29 | 2026-12-31 |  |
+| — | [Il Tacco di Bacco – concerti](https://iltaccodibacco.it/catanzaro/concerti/) | 🟢 dà spettacoli | 15 | 2026-12-31 |  |
+| — | [Il Tacco di Bacco – spettacoli](https://iltaccodibacco.it/catanzaro/spettacoli/) | 🟢 dà spettacoli | 24 | 2026-12-31 |  |
+| Lamezia Terme | [Comune di Lamezia Terme – agenda](https://www.comune.lamezia-terme.cz.it/it/eventi) | 🟢 dà spettacoli | 3 | 2026-12-31 |  |
+| Sant'Andrea Apostolo dello Ionio | [Comune di Sant'Andrea Apostolo dello Ionio – agenda](https://comune.santandrea.cz.it/vivere-il-comune/eventi/) | 🟢 dà spettacoli | 1 | 2026-12-31 |  |
+| — | [Oooh.events – biglietteria](https://oooh.events/) | 🟡 letta, 0 spettacoli |  | 2026-12-31 |  |
 | — | [Il Tacco di Bacco – cabaret](https://iltaccodibacco.it/catanzaro/cabaret/) | ⚪ in pausa |  | 2026-12-15 |  |
 | — | [Il Tacco di Bacco – classica-lirica-sinfonica](https://iltaccodibacco.it/catanzaro/classica-lirica-sinfonica/) | ⚪ in pausa |  | 2026-12-15 |  |
 | — | [Il Tacco di Bacco – danza](https://iltaccodibacco.it/catanzaro/danza/) | ⚪ in pausa |  | 2026-12-15 |  |
@@ -61,12 +61,12 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 | comune | fonte | stato | spettacoli | letta il | nota |
 |---|---|---|---|---|---|
-| — | [Il Tacco di Bacco – cabaret](https://iltaccodibacco.it/cosenza/cabaret/) | 🟢 dà spettacoli | 3 | 2026-12-30 |  |
-| — | [Il Tacco di Bacco – concerti](https://iltaccodibacco.it/cosenza/concerti/) | 🟢 dà spettacoli | 1 | 2026-12-30 |  |
-| — | [Il Tacco di Bacco – spettacoli](https://iltaccodibacco.it/cosenza/spettacoli/) | 🟢 dà spettacoli | 5 | 2026-12-30 |  |
-| — | [Mentelocale – agenda della provincia](https://www.mentelocale.it/cosenza/) | 🟢 dà spettacoli | 2 | 2026-12-30 |  |
-| Cassano all'Ionio | [Comune di Cassano all'Ionio – agenda](https://www.comune.cassanoalloionio.cs.it/it/eventi) | 🟢 dà spettacoli | 1 | 2026-12-30 |  |
-| — | [Oooh.events – biglietteria](https://oooh.events/) | 🟡 letta, 0 spettacoli |  | 2026-12-30 |  |
+| — | [Il Tacco di Bacco – cabaret](https://iltaccodibacco.it/cosenza/cabaret/) | 🟢 dà spettacoli | 3 | 2026-12-31 |  |
+| — | [Il Tacco di Bacco – concerti](https://iltaccodibacco.it/cosenza/concerti/) | 🟢 dà spettacoli | 1 | 2026-12-31 |  |
+| — | [Il Tacco di Bacco – spettacoli](https://iltaccodibacco.it/cosenza/spettacoli/) | 🟢 dà spettacoli | 5 | 2026-12-31 |  |
+| — | [Mentelocale – agenda della provincia](https://www.mentelocale.it/cosenza/) | 🟢 dà spettacoli | 2 | 2026-12-31 |  |
+| Cassano all'Ionio | [Comune di Cassano all'Ionio – agenda](https://www.comune.cassanoalloionio.cs.it/it/eventi) | 🟢 dà spettacoli | 1 | 2026-12-31 |  |
+| — | [Oooh.events – biglietteria](https://oooh.events/) | 🟡 letta, 0 spettacoli |  | 2026-12-31 |  |
 | — | [Il Tacco di Bacco – classica-lirica-sinfonica](https://iltaccodibacco.it/cosenza/classica-lirica-sinfonica/) | ⚪ in pausa |  | 2026-12-15 |  |
 | — | [Il Tacco di Bacco – danza](https://iltaccodibacco.it/cosenza/danza/) | ⚪ in pausa |  | 2026-12-15 |  |
 | — | [Il Tacco di Bacco – jazz](https://iltaccodibacco.it/cosenza/jazz/) | ⚪ in pausa |  | 2026-12-15 |  |
@@ -101,9 +101,9 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 | comune | fonte | stato | spettacoli | letta il | nota |
 |---|---|---|---|---|---|
-| — | [Il Tacco di Bacco – concerti](https://iltaccodibacco.it/crotone/concerti/) | 🟢 dà spettacoli | 1 | 2026-12-30 |  |
-| Crotone | [Comune di Crotone – agenda](https://www.comune.crotone.it/vivere-il-comune/eventi/) | 🟢 dà spettacoli | 10 | 2026-12-30 |  |
-| — | [Oooh.events – biglietteria](https://oooh.events/) | 🟡 letta, 0 spettacoli |  | 2026-12-30 |  |
+| — | [Il Tacco di Bacco – concerti](https://iltaccodibacco.it/crotone/concerti/) | 🟢 dà spettacoli | 1 | 2026-12-31 |  |
+| Crotone | [Comune di Crotone – agenda](https://www.comune.crotone.it/vivere-il-comune/eventi/) | 🟢 dà spettacoli | 7 | 2026-12-31 |  |
+| — | [Oooh.events – biglietteria](https://oooh.events/) | 🟡 letta, 0 spettacoli |  | 2026-12-31 |  |
 | — | [Il Tacco di Bacco – cabaret](https://iltaccodibacco.it/crotone/cabaret/) | ⚪ in pausa |  | 2026-12-15 |  |
 | — | [Il Tacco di Bacco – classica-lirica-sinfonica](https://iltaccodibacco.it/crotone/classica-lirica-sinfonica/) | ⚪ in pausa |  | 2026-12-15 |  |
 | — | [Il Tacco di Bacco – danza](https://iltaccodibacco.it/crotone/danza/) | ⚪ in pausa |  | 2026-12-15 |  |
@@ -137,23 +137,23 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 | comune | fonte | stato | spettacoli | letta il | nota |
 |---|---|---|---|---|---|
-| — | [Dracma – Filadelfia e Roccella Jonica](https://www.dracma.org/stagioni/2026-2027/) | 🟢 dà spettacoli | 13 | 2026-12-30 |  |
-| Cittanova | [Teatro Gentile di Cittanova – spettacoli](https://www.associazionekalomena.it/biglietti-singoli-spettacoli/) | 🟢 dà spettacoli | 6 | 2026-12-30 |  |
-| Reggio Calabria | [Catonateatro – stagione al Teatro Cilea](https://www.catonateatro.it/edizione/2027/) | 🟢 dà spettacoli | 10 | 2026-12-30 |  |
+| — | [Dracma – Filadelfia e Roccella Jonica](https://www.dracma.org/stagioni/2026-2027/) | 🟢 dà spettacoli | 13 | 2026-12-31 |  |
+| Cittanova | [Teatro Gentile di Cittanova – spettacoli](https://www.associazionekalomena.it/biglietti-singoli-spettacoli/) | 🟢 dà spettacoli | 6 | 2026-12-31 |  |
+| Reggio Calabria | [Catonateatro – stagione al Teatro Cilea](https://www.catonateatro.it/edizione/2027/) | 🟢 dà spettacoli | 10 | 2026-12-31 |  |
 | Reggio di Calabria | [Arena dello Stretto](https://turismo.reggiocal.it/eventi/cultura-musica-e-teatro) | ⚪ in pausa |  | 2026-12-17 |  |
 
 ### Agende, giornali e biglietterie
 
 | comune | fonte | stato | spettacoli | letta il | nota |
 |---|---|---|---|---|---|
-| — | [Giornale – reggiotoday.it](https://www.reggiotoday.it/eventi/) | 🟢 dà spettacoli | 2 | 2026-12-30 |  |
-| — | [Il Tacco di Bacco – cabaret](https://iltaccodibacco.it/reggio-calabria/cabaret/) | 🟢 dà spettacoli | 3 | 2026-12-30 |  |
-| — | [Il Tacco di Bacco – concerti](https://iltaccodibacco.it/reggio-calabria/concerti/) | 🟢 dà spettacoli | 6 | 2026-12-30 |  |
-| — | [Il Tacco di Bacco – musical](https://iltaccodibacco.it/reggio-calabria/musical/) | 🟢 dà spettacoli | 2 | 2026-12-30 |  |
-| — | [Il Tacco di Bacco – spettacoli](https://iltaccodibacco.it/reggio-calabria/spettacoli/) | 🟢 dà spettacoli | 9 | 2026-12-30 |  |
-| — | [Mentelocale – agenda della provincia](https://www.mentelocale.it/reggio-calabria/) | 🟢 dà spettacoli | 22 | 2026-12-30 |  |
-| Scilla | [Comune di Scilla – agenda](https://www.comune.scilla.rc.it/it/events) | 🟢 dà spettacoli | 1 | 2026-12-30 |  |
-| — | [Oooh.events – biglietteria](https://oooh.events/) | 🟡 letta, 0 spettacoli |  | 2026-12-30 |  |
+| — | [Giornale – reggiotoday.it](https://www.reggiotoday.it/eventi/) | 🟢 dà spettacoli | 2 | 2026-12-31 |  |
+| — | [Il Tacco di Bacco – cabaret](https://iltaccodibacco.it/reggio-calabria/cabaret/) | 🟢 dà spettacoli | 3 | 2026-12-31 |  |
+| — | [Il Tacco di Bacco – concerti](https://iltaccodibacco.it/reggio-calabria/concerti/) | 🟢 dà spettacoli | 6 | 2026-12-31 |  |
+| — | [Il Tacco di Bacco – musical](https://iltaccodibacco.it/reggio-calabria/musical/) | 🟢 dà spettacoli | 2 | 2026-12-31 |  |
+| — | [Il Tacco di Bacco – spettacoli](https://iltaccodibacco.it/reggio-calabria/spettacoli/) | 🟢 dà spettacoli | 9 | 2026-12-31 |  |
+| — | [Mentelocale – agenda della provincia](https://www.mentelocale.it/reggio-calabria/) | 🟢 dà spettacoli | 22 | 2026-12-31 |  |
+| Scilla | [Comune di Scilla – agenda](https://www.comune.scilla.rc.it/it/events) | 🟢 dà spettacoli | 1 | 2026-12-31 |  |
+| — | [Oooh.events – biglietteria](https://oooh.events/) | 🟡 letta, 0 spettacoli |  | 2026-12-31 |  |
 | — | [Il Tacco di Bacco – classica-lirica-sinfonica](https://iltaccodibacco.it/reggio-calabria/classica-lirica-sinfonica/) | ⚪ in pausa |  | 2026-12-25 |  |
 | — | [Il Tacco di Bacco – danza](https://iltaccodibacco.it/reggio-calabria/danza/) | ⚪ in pausa |  | 2026-12-14 |  |
 | — | [Il Tacco di Bacco – jazz](https://iltaccodibacco.it/reggio-calabria/jazz/) | ⚪ in pausa |  | 2026-12-14 |  |
@@ -190,15 +190,15 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 | comune | fonte | stato | spettacoli | letta il | nota |
 |---|---|---|---|---|---|
-| — | [Dracma – Filadelfia e Roccella Jonica](https://www.dracma.org/stagioni/2026-2027/) | 🟢 dà spettacoli | 12 | 2026-12-30 |  |
+| — | [Dracma – Filadelfia e Roccella Jonica](https://www.dracma.org/stagioni/2026-2027/) | 🟢 dà spettacoli | 12 | 2026-12-31 |  |
 
 ### Agende, giornali e biglietterie
 
 | comune | fonte | stato | spettacoli | letta il | nota |
 |---|---|---|---|---|---|
-| — | [AMA Calabria – stagione di Vibo Valentia](https://www.amaeventi.org/eventi/categoria/teatro/stvv2627e/) | 🟢 dà spettacoli | 1 | 2026-12-30 |  |
-| — | [Mentelocale – agenda della provincia](https://www.mentelocale.it/vibo-valentia/) | 🟢 dà spettacoli | 11 | 2026-12-30 |  |
-| — | [Oooh.events – biglietteria](https://oooh.events/) | 🟡 letta, 0 spettacoli |  | 2026-12-30 |  |
+| — | [AMA Calabria – stagione di Vibo Valentia](https://www.amaeventi.org/eventi/categoria/teatro/stvv2627e/) | 🟢 dà spettacoli | 1 | 2026-12-31 |  |
+| — | [Mentelocale – agenda della provincia](https://www.mentelocale.it/vibo-valentia/) | 🟢 dà spettacoli | 11 | 2026-12-31 |  |
+| — | [Oooh.events – biglietteria](https://oooh.events/) | 🟡 letta, 0 spettacoli |  | 2026-12-31 |  |
 | — | [Il Tacco di Bacco – cabaret](https://iltaccodibacco.it/vibo-valentia/cabaret/) | ⚪ in pausa |  | 2026-12-15 |  |
 | — | [Il Tacco di Bacco – classica-lirica-sinfonica](https://iltaccodibacco.it/vibo-valentia/classica-lirica-sinfonica/) | ⚪ in pausa |  | 2026-12-15 |  |
 | — | [Il Tacco di Bacco – concerti](https://iltaccodibacco.it/vibo-valentia/concerti/) | ⚪ in pausa |  | 2026-12-15 |  |

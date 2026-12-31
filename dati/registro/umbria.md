@@ -10,33 +10,33 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 | comune | fonte | stato | spettacoli | letta il | nota |
 |---|---|---|---|---|---|
-| Bettona | [Teatro Excelsior](https://www.teatroexcelsiorbettona.it/ita/2/stagione/) | 🟢 dà spettacoli | 4 | 2026-12-30 |  |
-| Foligno | [Teatro San Carlo di Foligno – stagione](https://www.teatrosancarlofoligno.it/stagioni/2026-27/stagione-teatrale-2026-27/) | 🟢 dà spettacoli | 5 | 2026-12-30 |  |
-| Monte Castello di Vibio | [Teatro della Concordia](https://www.teatropiccolo.it/concordia/spettacoli/) | 🟢 dà spettacoli | 3 | 2026-12-30 |  |
-| Perugia | [Fuseum](http://www.fuseum.eu/?ical=1) | 🟢 dà spettacoli | 1 | 2026-12-30 |  |
-| Perugia | [Villa Taticchi](https://www.villataticchi.it/eventi/) | 🟢 dà spettacoli | 3 | 2026-12-30 |  |
+| Bettona | [Teatro Excelsior](https://www.teatroexcelsiorbettona.it/ita/2/stagione/) | 🟢 dà spettacoli | 4 | 2026-12-31 |  |
+| Foligno | [Teatro San Carlo di Foligno – stagione](https://www.teatrosancarlofoligno.it/stagioni/2026-27/stagione-teatrale-2026-27/) | 🟢 dà spettacoli | 5 | 2026-12-31 |  |
+| Monte Castello di Vibio | [Teatro della Concordia](https://www.teatropiccolo.it/concordia/spettacoli/) | 🟢 dà spettacoli | 2 | 2026-12-31 |  |
+| Perugia | [Fuseum](http://www.fuseum.eu/?ical=1) | 🟢 dà spettacoli | 1 | 2026-12-31 |  |
+| Perugia | [Villa Taticchi](https://www.villataticchi.it/eventi/) | 🟢 dà spettacoli | 3 | 2026-12-31 |  |
 | Perugia | [Teatro Morlacchi](https://www.teatrostabile.umbria.it/) | ⚪ in pausa |  | 2026-12-24 |  |
 
 ### Circuiti regionali
 
 | comune | fonte | stato | spettacoli | letta il | nota |
 |---|---|---|---|---|---|
-| — | [Teatro Stabile dell’Umbria – calendario](https://www.teatrostabile.umbria.it/calendario/) | 🟢 dà spettacoli | 99 | 2026-12-30 |  |
+| — | [Teatro Stabile dell’Umbria – calendario](https://www.teatrostabile.umbria.it/calendario/) | 🟢 dà spettacoli | 99 | 2026-12-31 |  |
 
 ### Agende, giornali e biglietterie
 
 | comune | fonte | stato | spettacoli | letta il | nota |
 |---|---|---|---|---|---|
-| — | [Il Tacco di Bacco – cabaret](https://iltaccodibacco.it/perugia/cabaret/) | 🟢 dà spettacoli | 3 | 2026-12-30 |  |
-| — | [Il Tacco di Bacco – concerti](https://iltaccodibacco.it/perugia/concerti/) | 🟢 dà spettacoli | 15 | 2026-12-30 |  |
-| — | [Il Tacco di Bacco – danza](https://iltaccodibacco.it/perugia/danza/) | 🟢 dà spettacoli | 1 | 2026-12-30 |  |
-| — | [Il Tacco di Bacco – musical](https://iltaccodibacco.it/perugia/musical/) | 🟢 dà spettacoli | 3 | 2026-12-30 |  |
-| — | [Il Tacco di Bacco – spettacoli](https://iltaccodibacco.it/perugia/spettacoli/) | 🟢 dà spettacoli | 15 | 2026-12-30 |  |
-| — | [Ticket Italia – biglietti](https://shop.ticketitalia.com/) | 🟢 dà spettacoli | 46 | 2026-12-30 |  |
-| — | [Xceed – serate e club](https://xceed.me/it/perugia/events) | 🟢 dà spettacoli | 2 | 2026-12-30 |  |
-| Marsciano | [Comune di Marsciano – agenda](https://www.comune.marsciano.pg.it/it/events) | 🟢 dà spettacoli | 1 | 2026-12-30 |  |
-| Spoleto | [Comune di Spoleto – agenda](https://www.comune.spoleto.pg.it/it/eventi) | 🟢 dà spettacoli | 3 | 2026-12-30 |  |
-| — | [Oooh.events – biglietteria](https://oooh.events/) | 🟡 letta, 0 spettacoli |  | 2026-12-30 |  |
+| — | [Il Tacco di Bacco – cabaret](https://iltaccodibacco.it/perugia/cabaret/) | 🟢 dà spettacoli | 3 | 2026-12-31 |  |
+| — | [Il Tacco di Bacco – concerti](https://iltaccodibacco.it/perugia/concerti/) | 🟢 dà spettacoli | 15 | 2026-12-31 |  |
+| — | [Il Tacco di Bacco – danza](https://iltaccodibacco.it/perugia/danza/) | 🟢 dà spettacoli | 1 | 2026-12-31 |  |
+| — | [Il Tacco di Bacco – musical](https://iltaccodibacco.it/perugia/musical/) | 🟢 dà spettacoli | 3 | 2026-12-31 |  |
+| — | [Il Tacco di Bacco – spettacoli](https://iltaccodibacco.it/perugia/spettacoli/) | 🟢 dà spettacoli | 15 | 2026-12-31 |  |
+| — | [Ticket Italia – biglietti](https://shop.ticketitalia.com/) | 🟢 dà spettacoli | 46 | 2026-12-31 |  |
+| — | [Xceed – serate e club](https://xceed.me/it/perugia/events) | 🟢 dà spettacoli | 2 | 2026-12-31 |  |
+| Marsciano | [Comune di Marsciano – agenda](https://www.comune.marsciano.pg.it/it/events) | 🟢 dà spettacoli | 1 | 2026-12-31 |  |
+| Spoleto | [Comune di Spoleto – agenda](https://www.comune.spoleto.pg.it/it/eventi) | 🟢 dà spettacoli | 3 | 2026-12-31 |  |
+| — | [Oooh.events – biglietteria](https://oooh.events/) | 🟡 letta, 0 spettacoli |  | 2026-12-31 |  |
 | — | [Giornale – perugiatoday.it](https://www.perugiatoday.it/eventi/) | ⚪ in pausa |  | 2026-12-25 |  |
 | — | [Il Tacco di Bacco – classica-lirica-sinfonica](https://iltaccodibacco.it/perugia/classica-lirica-sinfonica/) | ⚪ in pausa |  | 2026-12-12 |  |
 | — | [Il Tacco di Bacco – jazz](https://iltaccodibacco.it/perugia/jazz/) | ⚪ in pausa |  | 2026-12-12 |  |
@@ -90,18 +90,18 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 | comune | fonte | stato | spettacoli | letta il | nota |
 |---|---|---|---|---|---|
-| — | [Teatro Stabile dell’Umbria – calendario](https://www.teatrostabile.umbria.it/calendario/) | 🟢 dà spettacoli | 12 | 2026-12-30 |  |
+| — | [Teatro Stabile dell’Umbria – calendario](https://www.teatrostabile.umbria.it/calendario/) | 🟢 dà spettacoli | 12 | 2026-12-31 |  |
 
 ### Agende, giornali e biglietterie
 
 | comune | fonte | stato | spettacoli | letta il | nota |
 |---|---|---|---|---|---|
-| — | [Il Tacco di Bacco – spettacoli](https://iltaccodibacco.it/terni/spettacoli/) | 🟢 dà spettacoli | 3 | 2026-12-30 |  |
-| — | [Mentelocale – agenda della provincia](https://www.mentelocale.it/terni/) | 🟢 dà spettacoli | 31 | 2026-12-30 |  |
-| — | [Ticket Italia – biglietti](https://shop.ticketitalia.com/) | 🟢 dà spettacoli | 24 | 2026-12-30 |  |
-| — | [Oooh.events – biglietteria](https://oooh.events/) | 🟡 letta, 0 spettacoli |  | 2026-12-30 |  |
-| — | [Xceed – serate e club](https://xceed.me/it/terni/events) | 🟡 letta, 0 spettacoli |  | 2026-12-30 |  |
-| Orvieto | [Comune di Orvieto – agenda](https://www.comune.orvieto.tr.it/it/eventi) | 🟡 letta, 0 spettacoli |  | 2026-12-30 |  |
+| — | [Il Tacco di Bacco – spettacoli](https://iltaccodibacco.it/terni/spettacoli/) | 🟢 dà spettacoli | 3 | 2026-12-31 |  |
+| — | [Mentelocale – agenda della provincia](https://www.mentelocale.it/terni/) | 🟢 dà spettacoli | 31 | 2026-12-31 |  |
+| — | [Ticket Italia – biglietti](https://shop.ticketitalia.com/) | 🟢 dà spettacoli | 24 | 2026-12-31 |  |
+| — | [Oooh.events – biglietteria](https://oooh.events/) | 🟡 letta, 0 spettacoli |  | 2026-12-31 |  |
+| — | [Xceed – serate e club](https://xceed.me/it/terni/events) | 🟡 letta, 0 spettacoli |  | 2026-12-31 |  |
+| Orvieto | [Comune di Orvieto – agenda](https://www.comune.orvieto.tr.it/it/eventi) | 🟡 letta, 0 spettacoli |  | 2026-12-31 |  |
 | — | [Giornale – ternitoday.it](https://www.ternitoday.it/eventi/) | ⚪ in pausa |  | 2026-12-17 |  |
 | — | [Il Tacco di Bacco – cabaret](https://iltaccodibacco.it/terni/cabaret/) | ⚪ in pausa |  | 2026-12-15 |  |
 | — | [Il Tacco di Bacco – classica-lirica-sinfonica](https://iltaccodibacco.it/terni/classica-lirica-sinfonica/) | ⚪ in pausa |  | 2026-12-15 |  |
