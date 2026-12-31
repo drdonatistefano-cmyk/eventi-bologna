@@ -17805,8 +17805,8 @@
 "Sudwerk, Bolzano": "2026-12-24",
 "JUMP OUT FESTIVAL, Bolzano": "2026-12-10",
 "P|JUMP OUT FESTIVAL, Bolzano": "2026-12-10",
-"PIPPO.food.chill.stage, Bolzano": "2026-12-10",
-"P|PIPPO.food.chill.stage, Bolzano": "2026-12-10",
+"PIPPO.food.chill.stage, Bolzano": "2026-12-31",
+"P|PIPPO.food.chill.stage, Bolzano": "2026-12-31",
 "Biancaneve Family Hotel, Selva di Val Gardena": "2026-12-24",
 "Fondazione Cassa Di Risparmio, Bolzano": "2026-12-24",
 "Big Club, Padova": "2026-12-24",
@@ -21703,7 +21703,8 @@
 "Biblioteca civica \"G. Faraone\" a Palazzo Mazziotti, Caiazzo": "2026-12-31",
 "P|Biblioteca civica \"G. Faraone\" a Palazzo Mazziotti, Caiazzo": "2026-12-31",
 "Centro Polifunzionale \"Maria Ciccotti\", Valfornace": "2026-12-31",
-"P|Centro Polifunzionale \"Maria Ciccotti\", Valfornace": "2026-12-31"
+"P|Centro Polifunzionale \"Maria Ciccotti\", Valfornace": "2026-12-31",
+"Biblioteca F. Guerrazzi Villa Fabbricotti, Livorno": "2026-12-31"
 },
 "Vicolo Alemagna, Bologna": [
 {
@@ -179676,5 +179677,56 @@
 "classe": "amenity",
 "comune": "Barletta"
 }
+],
+"Museo Revoltella, Trieste": [
+{
+"lat": 45.6471762,
+"lon": 13.7634234,
+"tipo": "museum",
+"nome": "Museo Revoltella - Galleria d'arte moderna",
+"classe": "tourism",
+"comune": "Trieste"
+}
+],
+"W|Museo Revoltella|Trieste": [
+[
+45.646944,
+13.763056
+],
+[
+45.64684,
+13.763183
 ]
+],
+"Biblioteca F. Guerrazzi Villa Fabbricotti, Livorno": [],
+"P|Biblioteca F. Guerrazzi Villa Fabbricotti, Livorno": [
+{
+"lat": 43.5365612,
+"lon": 10.3168564,
+"tipo": "library",
+"nome": "Biblioteca Labronica \"F.D. Guerrazzi\"",
+"classe": "amenity",
+"comune": "Livorno",
+"fonte": "photon"
+},
+{
+"lat": 43.5366152,
+"lon": 10.3167162,
+"tipo": "library",
+"nome": "Biblioteca Labronica F. D. Guerrazzi - Centro di documentazione sull'antifascismo e la Resistenza",
+"classe": "amenity",
+"comune": "Livorno",
+"fonte": "photon"
+},
+{
+"lat": 43.5366402,
+"lon": 10.316823,
+"tipo": "library",
+"nome": "Biblioteca Labronica F. D. Guerrazzi - Centro di documentazione e ricerca visiva",
+"classe": "amenity",
+"comune": "Livorno",
+"fonte": "photon"
+}
+],
+"W|Biblioteca F. Guerrazzi Villa Fabbricotti|Livorno": []
 }
