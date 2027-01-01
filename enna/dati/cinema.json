@@ -1,6 +1,6 @@
 {
- "aggiornato": "2027-01-01",
- "giorno_orari": "2027-01-01",
+ "aggiornato": "2027-01-02",
+ "giorno_orari": "2027-01-02",
  "sale": [
   {
    "id": "c001",
@@ -24,7 +24,7 @@
      "durata": 90,
      "anno": 2026,
      "giorni": {
-      "2027-01-01": [
+      "2027-01-02": [
        "21:00"
       ]
      },
@@ -43,7 +43,7 @@
      "durata": 97,
      "anno": 2026,
      "giorni": {
-      "2027-01-01": [
+      "2027-01-02": [
        "18:30"
       ]
      },
@@ -71,15 +71,8 @@
    "film": [
     {
      "titolo": "Bentornati al Sud",
-     "orari": [
-      "18:30",
-      "21:00"
-     ],
+     "orari": [],
      "giorni": {
-      "2027-01-01": [
-       "18:30",
-       "21:00"
-      ],
       "2027-01-03": [
        "18:30",
        "21:00"
@@ -116,10 +109,6 @@
       "21:00"
      ],
      "giorni": {
-      "2027-01-01": [
-       "18:30",
-       "21:00"
-      ],
       "2027-01-02": [
        "18:30",
        "21:00"
@@ -155,8 +144,7 @@
     {
      "titolo": "Bentornati al Sud",
      "orari": [
-      "17:00",
-      "19:00"
+      "17:00"
      ],
      "versione": "",
      "genere": "Commedia",
@@ -165,9 +153,8 @@
      "durata": 90,
      "anno": 2026,
      "giorni": {
-      "2027-01-01": [
-       "17:00",
-       "19:00"
+      "2027-01-02": [
+       "17:00"
       ]
      },
      "scheda": "https://it.wikipedia.org/wiki/Bentornati_al_Sud",
@@ -186,32 +173,13 @@
      "durata": 97,
      "anno": 2026,
      "giorni": {
-      "2027-01-01": [
+      "2027-01-02": [
        "19:00",
        "21:30"
       ]
      },
      "scheda": "https://it.wikipedia.org/wiki/Salute%21_%28film%29",
      "paese": "Italia"
-    },
-    {
-     "titolo": "Avengers: Doomsday",
-     "orari": [
-      "21:30"
-     ],
-     "versione": "",
-     "genere": "Azione, Avventura, Fantascienza",
-     "regia": "Anthony Russo e Joe Russo",
-     "interpreti": "Robert Downey Jr., Pedro Pascal e Chris Hemsworth",
-     "durata": 150,
-     "anno": 2026,
-     "giorni": {
-      "2027-01-01": [
-       "21:30"
-      ]
-     },
-     "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday",
-     "paese": "Stati Uniti"
     }
    ],
    "auto": true,
