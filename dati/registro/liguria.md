@@ -10,14 +10,14 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 | comune | fonte | stato | spettacoli | letta il | nota |
 |---|---|---|---|---|---|
-| — | [Teatro Nazionale di Genova – stagione](https://www.teatronazionalegenova.it/stagione-2026-2027/) | 🟢 dà spettacoli | 53 | 2026-12-31 |  |
-| Camogli | [Teatro Sociale](https://www.teatrosocialecamogli.it) | 🟢 dà spettacoli | 20 | 2026-12-31 |  |
-| Cicagna | [Teatro di Cicagna – stagione](https://www.teatrodicicagna.it/stagione-2026-2027/) | 🟢 dà spettacoli | 12 | 2026-12-31 |  |
-| Genova | [Crazy Bull](https://www.crazybullgenova.it/) | 🟢 dà spettacoli | 2 | 2026-12-31 |  |
-| Genova | [Teatro Carlo Felice – cartellone](https://www.carlofelice.it/) | 🟢 dà spettacoli | 8 | 2026-12-31 |  |
-| Genova | [Teatro Carlo Felice – concerti](https://www.carlofelice.it/) | 🟢 dà spettacoli | 7 | 2026-12-31 |  |
-| Genova | [Teatro Garage – spettacoli](https://www.teatrogarage.it/spettacoli_tg/) | 🟢 dà spettacoli | 24 | 2026-12-31 |  |
-| Genova | [Teatro della Tosse](https://teatrodellatosse.it/news/anticipazioni-spettacoli-gennaio-maggio.htm) | 🟢 dà spettacoli | 8 | 2026-12-31 |  |
+| — | [Teatro Nazionale di Genova – stagione](https://www.teatronazionalegenova.it/stagione-2026-2027/) | 🟢 dà spettacoli | 53 | 2027-01-01 |  |
+| Camogli | [Teatro Sociale](https://www.teatrosocialecamogli.it) | 🟢 dà spettacoli | 18 | 2027-01-01 |  |
+| Cicagna | [Teatro di Cicagna – stagione](https://www.teatrodicicagna.it/stagione-2026-2027/) | 🟢 dà spettacoli | 11 | 2027-01-01 |  |
+| Genova | [Crazy Bull](https://www.crazybullgenova.it/) | 🟢 dà spettacoli | 3 | 2027-01-01 |  |
+| Genova | [Teatro Carlo Felice – cartellone](https://www.carlofelice.it/) | 🟢 dà spettacoli | 8 | 2027-01-01 |  |
+| Genova | [Teatro Carlo Felice – concerti](https://www.carlofelice.it/) | 🟢 dà spettacoli | 7 | 2027-01-01 |  |
+| Genova | [Teatro Garage – spettacoli](https://www.teatrogarage.it/spettacoli_tg/) | 🟢 dà spettacoli | 23 | 2027-01-01 |  |
+| Genova | [Teatro della Tosse](https://teatrodellatosse.it/news/anticipazioni-spettacoli-gennaio-maggio.htm) | 🟢 dà spettacoli | 8 | 2027-01-01 |  |
 | Genova | [Teatro Akropolis](https://www.teatroakropolis.com) | ⚪ in pausa |  | 2026-12-24 |  |
 | Genova | [Teatro dell'Ortica](https://www.teatrortica.it/stagione-bambini-26-27/) | ⚪ in pausa |  | 2026-12-17 |  |
 | Genova | [museo del convento di Santa Maria di Castello](https://www.santamariadicastello.it/eventi/?ical=1) | ⚪ in pausa |  | 2026-12-17 |  |
@@ -28,22 +28,22 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 | comune | fonte | stato | spettacoli | letta il | nota |
 |---|---|---|---|---|---|
-| — | [Ciaotickets – biglietteria](https://www.ciaotickets.com) | 🟢 dà spettacoli | 3 | 2026-12-31 |  |
-| — | [Giornale – genovatoday.it](https://www.genovatoday.it/eventi/) | 🟢 dà spettacoli | 7 | 2026-12-31 |  |
-| — | [Il Tacco di Bacco – cabaret](https://iltaccodibacco.it/genova/cabaret/) | 🟢 dà spettacoli | 6 | 2026-12-31 |  |
-| — | [Il Tacco di Bacco – classica-lirica-sinfonica](https://iltaccodibacco.it/genova/classica-lirica-sinfonica/) | 🟢 dà spettacoli | 2 | 2026-12-31 |  |
-| — | [Il Tacco di Bacco – concerti](https://iltaccodibacco.it/genova/concerti/) | 🟢 dà spettacoli | 19 | 2026-12-31 |  |
-| — | [Il Tacco di Bacco – spettacoli](https://iltaccodibacco.it/genova/spettacoli/) | 🟢 dà spettacoli | 30 | 2026-12-31 |  |
-| — | [Riviera Disco – serate nei club](https://www.rivieradisco.it/) | 🟢 dà spettacoli | 1 | 2026-12-31 |  |
-| — | [TicketNation – biglietteria](https://www.ticketnation.it) | 🟢 dà spettacoli | 1 | 2026-12-31 |  |
-| — | [Xceed – serate e club](https://xceed.me/it/genova/events) | 🟢 dà spettacoli | 5 | 2026-12-31 |  |
-| Chiavari | [Comune di Chiavari – agenda](https://www.comune.chiavari.ge.it/it/eventi) | 🟢 dà spettacoli | 5 | 2026-12-31 |  |
-| Coreglia Ligure | [Comune di Coreglia Ligure – agenda](https://www.comune.coreglialigure.ge.it/vivere-il-comune/eventi/) | 🟢 dà spettacoli | 2 | 2026-12-31 |  |
-| — | [FAItango – milonghe](https://www.faitango.it/agenda-eventi) | 🟡 letta, 0 spettacoli |  | 2026-12-31 |  |
-| — | [Mailticket – biglietteria](https://www.mailticket.it/) | 🟡 letta, 0 spettacoli |  | 2026-12-31 |  |
-| — | [Oooh.events – biglietteria](https://oooh.events/) | 🟡 letta, 0 spettacoli |  | 2026-12-31 |  |
-| — | [i-Ticket – biglietteria](https://www.i-ticket.it) | 🟡 letta, 0 spettacoli |  | 2026-12-31 |  |
-| Zoagli | [Comune di Zoagli – agenda](https://www.comune.zoagli.ge.it/it/eventi) | 🟡 letta, 0 spettacoli |  | 2026-12-31 |  |
+| — | [Ciaotickets – biglietteria](https://www.ciaotickets.com) | 🟢 dà spettacoli | 2 | 2027-01-01 |  |
+| — | [Giornale – genovatoday.it](https://www.genovatoday.it/eventi/) | 🟢 dà spettacoli | 5 | 2027-01-01 |  |
+| — | [Il Tacco di Bacco – cabaret](https://iltaccodibacco.it/genova/cabaret/) | 🟢 dà spettacoli | 6 | 2027-01-01 |  |
+| — | [Il Tacco di Bacco – classica-lirica-sinfonica](https://iltaccodibacco.it/genova/classica-lirica-sinfonica/) | 🟢 dà spettacoli | 2 | 2027-01-01 |  |
+| — | [Il Tacco di Bacco – concerti](https://iltaccodibacco.it/genova/concerti/) | 🟢 dà spettacoli | 19 | 2027-01-01 |  |
+| — | [Il Tacco di Bacco – spettacoli](https://iltaccodibacco.it/genova/spettacoli/) | 🟢 dà spettacoli | 30 | 2027-01-01 |  |
+| — | [Riviera Disco – serate nei club](https://www.rivieradisco.it/) | 🟢 dà spettacoli | 1 | 2027-01-01 |  |
+| — | [TicketNation – biglietteria](https://www.ticketnation.it) | 🟢 dà spettacoli | 1 | 2027-01-01 |  |
+| — | [Xceed – serate e club](https://xceed.me/it/genova/events) | 🟢 dà spettacoli | 3 | 2027-01-01 |  |
+| Chiavari | [Comune di Chiavari – agenda](https://www.comune.chiavari.ge.it/it/eventi) | 🟢 dà spettacoli | 4 | 2027-01-01 |  |
+| Coreglia Ligure | [Comune di Coreglia Ligure – agenda](https://www.comune.coreglialigure.ge.it/vivere-il-comune/eventi/) | 🟢 dà spettacoli | 2 | 2027-01-01 |  |
+| — | [FAItango – milonghe](https://www.faitango.it/agenda-eventi) | 🟡 letta, 0 spettacoli |  | 2027-01-01 |  |
+| — | [Mailticket – biglietteria](https://www.mailticket.it/) | 🟡 letta, 0 spettacoli |  | 2027-01-01 |  |
+| — | [Oooh.events – biglietteria](https://oooh.events/) | 🟡 letta, 0 spettacoli |  | 2027-01-01 |  |
+| — | [i-Ticket – biglietteria](https://www.i-ticket.it) | 🟡 letta, 0 spettacoli |  | 2027-01-01 |  |
+| Zoagli | [Comune di Zoagli – agenda](https://www.comune.zoagli.ge.it/it/eventi) | 🟡 letta, 0 spettacoli |  | 2027-01-01 |  |
 | — | [Il Tacco di Bacco – danza](https://iltaccodibacco.it/genova/danza/) | ⚪ in pausa |  | 2026-12-11 |  |
 | — | [Il Tacco di Bacco – jazz](https://iltaccodibacco.it/genova/jazz/) | ⚪ in pausa |  | 2026-12-11 |  |
 | — | [Il Tacco di Bacco – musical](https://iltaccodibacco.it/genova/musical/) | ⚪ in pausa |  | 2026-12-26 |  |
@@ -87,13 +87,13 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 ## Imperia
 
-13 fonti danno spettacoli su 31.
+12 fonti danno spettacoli su 31.
 
 ### Teatri e luoghi
 
 | comune | fonte | stato | spettacoli | letta il | nota |
 |---|---|---|---|---|---|
-| Imperia | [Teatro Cavour – calendario del Comune](https://www.comune.imperia.it/it/page/calendario-della-stagione-teatrale-2026-2027) | 🟢 dà spettacoli | 13 | 2026-12-31 |  |
+| Imperia | [Teatro Cavour – calendario del Comune](https://www.comune.imperia.it/it/page/calendario-della-stagione-teatrale-2026-2027) | 🟢 dà spettacoli | 13 | 2027-01-01 |  |
 | Sanremo | [Club Tenco](https://www.clubtenco.it/agenda/?ical=1) | ⚪ in pausa |  | 2026-12-16 |  |
 | Imperia | [Ridotto Teatro Cavour](https://www.teatrocavour.it/) | ⛔ ferma |  | 2026-12-16 | 26/12/2026: non dava più niente; il teatro lo legge «Teatro Cavour – calendario del Comune» |
 
@@ -101,21 +101,21 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 | comune | fonte | stato | spettacoli | letta il | nota |
 |---|---|---|---|---|---|
-| — | [FAItango – milonghe](https://www.faitango.it/agenda-eventi) | 🟢 dà spettacoli | 2 | 2026-12-31 |  |
-| — | [Il Tacco di Bacco – cabaret](https://iltaccodibacco.it/imperia/cabaret/) | 🟢 dà spettacoli | 1 | 2026-12-31 |  |
-| — | [Il Tacco di Bacco – concerti](https://iltaccodibacco.it/imperia/concerti/) | 🟢 dà spettacoli | 3 | 2026-12-31 |  |
-| — | [Il Tacco di Bacco – spettacoli](https://iltaccodibacco.it/imperia/spettacoli/) | 🟢 dà spettacoli | 4 | 2026-12-31 |  |
-| Montegrosso Pian Latte | [Comune di Montegrosso Pian Latte – agenda](https://comune.montegrossopianlatte.im.it/vivere-il-comune/eventi/) | 🟢 dà spettacoli | 1 | 2026-12-31 |  |
-| Sanremo | [Comune di Sanremo – agenda](https://www.comune.sanremo.im.it/it/eventi) | 🟢 dà spettacoli | 2 | 2026-12-31 |  |
-| — | [Ciaotickets – biglietteria](https://www.ciaotickets.com) | 🟡 letta, 0 spettacoli |  | 2026-12-31 |  |
-| — | [Mailticket – biglietteria](https://www.mailticket.it/) | 🟡 letta, 0 spettacoli |  | 2026-12-31 |  |
-| — | [Oooh.events – biglietteria](https://oooh.events/) | 🟡 letta, 0 spettacoli |  | 2026-12-31 |  |
-| — | [Riviera Disco – serate nei club](https://www.rivieradisco.it/) | 🟡 letta, 0 spettacoli |  | 2026-12-31 |  |
-| — | [TicketNation – biglietteria](https://www.ticketnation.it) | 🟡 letta, 0 spettacoli |  | 2026-12-31 |  |
-| — | [i-Ticket – biglietteria](https://www.i-ticket.it) | 🟡 letta, 0 spettacoli |  | 2026-12-31 |  |
-| Ceriana | [Comune di Ceriana – agenda](https://www.comune.ceriana.im.it/it-it/vivere-il-comune/eventi/) | 🟡 letta, 0 spettacoli |  | 2026-12-31 |  |
-| Ranzo | [Comune di Ranzo – agenda](https://www.comune.ranzo.im.it/it/eventi) | 🟡 letta, 0 spettacoli |  | 2026-12-31 |  |
-| Ventimiglia | [Comune di Ventimiglia – agenda](https://www.comune.ventimiglia.im.it/it-it/vivere-il-comune/eventi/) | 🟡 letta, 0 spettacoli |  | 2026-12-31 |  |
+| — | [FAItango – milonghe](https://www.faitango.it/agenda-eventi) | 🟢 dà spettacoli | 2 | 2027-01-01 |  |
+| — | [Il Tacco di Bacco – cabaret](https://iltaccodibacco.it/imperia/cabaret/) | 🟢 dà spettacoli | 1 | 2027-01-01 |  |
+| — | [Il Tacco di Bacco – concerti](https://iltaccodibacco.it/imperia/concerti/) | 🟢 dà spettacoli | 3 | 2027-01-01 |  |
+| — | [Il Tacco di Bacco – spettacoli](https://iltaccodibacco.it/imperia/spettacoli/) | 🟢 dà spettacoli | 4 | 2027-01-01 |  |
+| Sanremo | [Comune di Sanremo – agenda](https://www.comune.sanremo.im.it/it/eventi) | 🟢 dà spettacoli | 2 | 2027-01-01 |  |
+| — | [Ciaotickets – biglietteria](https://www.ciaotickets.com) | 🟡 letta, 0 spettacoli |  | 2027-01-01 |  |
+| — | [Mailticket – biglietteria](https://www.mailticket.it/) | 🟡 letta, 0 spettacoli |  | 2027-01-01 |  |
+| — | [Oooh.events – biglietteria](https://oooh.events/) | 🟡 letta, 0 spettacoli |  | 2027-01-01 |  |
+| — | [Riviera Disco – serate nei club](https://www.rivieradisco.it/) | 🟡 letta, 0 spettacoli |  | 2027-01-01 |  |
+| — | [TicketNation – biglietteria](https://www.ticketnation.it) | 🟡 letta, 0 spettacoli |  | 2027-01-01 |  |
+| — | [i-Ticket – biglietteria](https://www.i-ticket.it) | 🟡 letta, 0 spettacoli |  | 2027-01-01 |  |
+| Ceriana | [Comune di Ceriana – agenda](https://www.comune.ceriana.im.it/it-it/vivere-il-comune/eventi/) | 🟡 letta, 0 spettacoli |  | 2027-01-01 |  |
+| Montegrosso Pian Latte | [Comune di Montegrosso Pian Latte – agenda](https://comune.montegrossopianlatte.im.it/vivere-il-comune/eventi/) | 🟡 letta, 0 spettacoli |  | 2027-01-01 |  |
+| Ranzo | [Comune di Ranzo – agenda](https://www.comune.ranzo.im.it/it/eventi) | 🟡 letta, 0 spettacoli |  | 2027-01-01 |  |
+| Ventimiglia | [Comune di Ventimiglia – agenda](https://www.comune.ventimiglia.im.it/it-it/vivere-il-comune/eventi/) | 🟡 letta, 0 spettacoli |  | 2027-01-01 |  |
 | — | [Il Tacco di Bacco – classica-lirica-sinfonica](https://iltaccodibacco.it/imperia/classica-lirica-sinfonica/) | ⚪ in pausa |  | 2026-12-12 |  |
 | — | [Il Tacco di Bacco – danza](https://iltaccodibacco.it/imperia/danza/) | ⚪ in pausa |  | 2026-12-12 |  |
 | — | [Il Tacco di Bacco – jazz](https://iltaccodibacco.it/imperia/jazz/) | ⚪ in pausa |  | 2026-12-12 |  |
@@ -149,34 +149,34 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 ## La Spezia
 
-10 fonti danno spettacoli su 24.
+9 fonti danno spettacoli su 24.
 
 ### Teatri e luoghi
 
 | comune | fonte | stato | spettacoli | letta il | nota |
 |---|---|---|---|---|---|
-| La Spezia | [Teatro Civico della Spezia – fuori abbonamento](https://teatrocivico.it/calendario_stagione_teatrale/) | 🟢 dà spettacoli | 5 | 2026-12-31 |  |
-| La Spezia | [Teatro Civico della Spezia – prosa](https://teatrocivico.it/stagione-di-prosa-26-27/) | 🟢 dà spettacoli | 9 | 2026-12-31 |  |
-| Sarzana | [Teatro degli Impavidi](https://www.teatroimpavidisarzana.it/stagione/prosa/) | 🟢 dà spettacoli | 17 | 2026-12-31 |  |
+| La Spezia | [Teatro Civico della Spezia – fuori abbonamento](https://teatrocivico.it/calendario_stagione_teatrale/) | 🟢 dà spettacoli | 5 | 2027-01-01 |  |
+| La Spezia | [Teatro Civico della Spezia – prosa](https://teatrocivico.it/stagione-di-prosa-26-27/) | 🟢 dà spettacoli | 9 | 2027-01-01 |  |
+| Sarzana | [Teatro degli Impavidi](https://www.teatroimpavidisarzana.it/stagione/prosa/) | 🟢 dà spettacoli | 17 | 2027-01-01 |  |
 | Sarzana | [Fondazione Devlata](https://www.fondazionedevlata.eu/it/) | ⚪ in pausa |  | 2026-12-17 |  |
 
 ### Agende, giornali e biglietterie
 
 | comune | fonte | stato | spettacoli | letta il | nota |
 |---|---|---|---|---|---|
-| — | [FAItango – milonghe](https://www.faitango.it/agenda-eventi) | 🟢 dà spettacoli | 6 | 2026-12-31 |  |
-| — | [Il Tacco di Bacco – musical](https://iltaccodibacco.it/la-spezia/musical/) | 🟢 dà spettacoli | 1 | 2026-12-31 |  |
-| — | [Il Tacco di Bacco – spettacoli](https://iltaccodibacco.it/la-spezia/spettacoli/) | 🟢 dà spettacoli | 4 | 2026-12-31 |  |
-| — | [Mentelocale – agenda della provincia](https://www.mentelocale.it/la-spezia/) | 🟢 dà spettacoli | 47 | 2026-12-31 |  |
-| — | [Oooh.events – biglietteria](https://oooh.events/) | 🟢 dà spettacoli | 1 | 2026-12-31 |  |
-| Bolano | [Comune di Bolano – agenda](https://www.comune.bolano.sp.it/it/eventi) | 🟢 dà spettacoli | 1 | 2026-12-31 |  |
-| La Spezia | [Comune di La Spezia – agenda](https://www.comune.laspezia.it) | 🟢 dà spettacoli | 3 | 2026-12-31 |  |
-| — | [Ciaotickets – biglietteria](https://www.ciaotickets.com) | 🟡 letta, 0 spettacoli |  | 2026-12-31 |  |
-| — | [Mailticket – biglietteria](https://www.mailticket.it/) | 🟡 letta, 0 spettacoli |  | 2026-12-31 |  |
-| — | [Riviera Disco – serate nei club](https://www.rivieradisco.it/) | 🟡 letta, 0 spettacoli |  | 2026-12-31 |  |
-| — | [TicketNation – biglietteria](https://www.ticketnation.it) | 🟡 letta, 0 spettacoli |  | 2026-12-31 |  |
-| — | [i-Ticket – biglietteria](https://www.i-ticket.it) | 🟡 letta, 0 spettacoli |  | 2026-12-31 |  |
-| Castelnuovo Magra | [Comune di Castelnuovo Magra – agenda](https://comune.castelnuovomagra.sp.it/it-it/vivere-il-comune/eventi/) | 🟡 letta, 0 spettacoli |  | 2026-12-31 |  |
+| — | [FAItango – milonghe](https://www.faitango.it/agenda-eventi) | 🟢 dà spettacoli | 6 | 2027-01-01 |  |
+| — | [Il Tacco di Bacco – musical](https://iltaccodibacco.it/la-spezia/musical/) | 🟢 dà spettacoli | 1 | 2027-01-01 |  |
+| — | [Il Tacco di Bacco – spettacoli](https://iltaccodibacco.it/la-spezia/spettacoli/) | 🟢 dà spettacoli | 4 | 2027-01-01 |  |
+| — | [Mentelocale – agenda della provincia](https://www.mentelocale.it/la-spezia/) | 🟢 dà spettacoli | 47 | 2027-01-01 |  |
+| — | [Oooh.events – biglietteria](https://oooh.events/) | 🟢 dà spettacoli | 1 | 2027-01-01 |  |
+| La Spezia | [Comune di La Spezia – agenda](https://www.comune.laspezia.it) | 🟢 dà spettacoli | 3 | 2027-01-01 |  |
+| — | [Ciaotickets – biglietteria](https://www.ciaotickets.com) | 🟡 letta, 0 spettacoli |  | 2027-01-01 |  |
+| — | [Mailticket – biglietteria](https://www.mailticket.it/) | 🟡 letta, 0 spettacoli |  | 2027-01-01 |  |
+| — | [Riviera Disco – serate nei club](https://www.rivieradisco.it/) | 🟡 letta, 0 spettacoli |  | 2027-01-01 |  |
+| — | [TicketNation – biglietteria](https://www.ticketnation.it) | 🟡 letta, 0 spettacoli |  | 2027-01-01 |  |
+| — | [i-Ticket – biglietteria](https://www.i-ticket.it) | 🟡 letta, 0 spettacoli |  | 2027-01-01 |  |
+| Bolano | [Comune di Bolano – agenda](https://www.comune.bolano.sp.it/it/eventi) | 🟡 letta, 0 spettacoli |  | 2027-01-01 |  |
+| Castelnuovo Magra | [Comune di Castelnuovo Magra – agenda](https://comune.castelnuovomagra.sp.it/it-it/vivere-il-comune/eventi/) | 🟡 letta, 0 spettacoli |  | 2027-01-01 |  |
 | — | [Il Tacco di Bacco – cabaret](https://iltaccodibacco.it/la-spezia/cabaret/) | ⚪ in pausa |  | 2026-12-15 |  |
 | — | [Il Tacco di Bacco – classica-lirica-sinfonica](https://iltaccodibacco.it/la-spezia/classica-lirica-sinfonica/) | ⚪ in pausa |  | 2026-12-15 |  |
 | — | [Il Tacco di Bacco – concerti](https://iltaccodibacco.it/la-spezia/concerti/) | ⚪ in pausa |  | 2026-12-15 |  |
@@ -202,27 +202,27 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 | comune | fonte | stato | spettacoli | letta il | nota |
 |---|---|---|---|---|---|
-| Alassio | [Alassio a teatro](https://www.comune.alassio.sv.it/it-it/vivere-il-comune/eventi/alassio-a-teatro-lasciati-sorprendere-dalla-scena-132711-1-97db92deb3d3da2c875673ae5e8d9be6) | 🟢 dà spettacoli | 3 | 2026-12-31 |  |
-| Pietra Ligure | [Teatro Guido Moretti](https://www.teatromorettipietra.it/stagione-invernale/) | 🟢 dà spettacoli | 6 | 2026-12-31 |  |
-| Savona | [Teatro Chiabrera](https://teatrochiabrera.it) | 🟢 dà spettacoli | 19 | 2026-12-31 |  |
+| Alassio | [Alassio a teatro](https://www.comune.alassio.sv.it/it-it/vivere-il-comune/eventi/alassio-a-teatro-lasciati-sorprendere-dalla-scena-132711-1-97db92deb3d3da2c875673ae5e8d9be6) | 🟢 dà spettacoli | 3 | 2027-01-01 |  |
+| Pietra Ligure | [Teatro Guido Moretti](https://www.teatromorettipietra.it/stagione-invernale/) | 🟢 dà spettacoli | 6 | 2027-01-01 |  |
+| Savona | [Teatro Chiabrera](https://teatrochiabrera.it) | 🟢 dà spettacoli | 19 | 2027-01-01 |  |
 
 ### Agende, giornali e biglietterie
 
 | comune | fonte | stato | spettacoli | letta il | nota |
 |---|---|---|---|---|---|
-| — | [Ciaotickets – biglietteria](https://www.ciaotickets.com) | 🟢 dà spettacoli | 5 | 2026-12-31 |  |
-| — | [FAItango – milonghe](https://www.faitango.it/agenda-eventi) | 🟢 dà spettacoli | 4 | 2026-12-31 |  |
-| — | [Mentelocale – agenda della provincia](https://www.mentelocale.it/savona/) | 🟢 dà spettacoli | 20 | 2026-12-31 |  |
-| — | [Xceed – serate e club](https://xceed.me/it/savona/events) | 🟢 dà spettacoli | 1 | 2026-12-31 |  |
-| Borghetto Santo Spirito | [Comune di Borghetto Santo Spirito – agenda](https://comune.borghettosantospirito.sv.it/eventi/) | 🟢 dà spettacoli | 4 | 2026-12-31 |  |
-| Cairo Montenotte | [Comune di Cairo Montenotte – agenda](https://www.comune.cairomontenotte.sv.it/it/eventi) | 🟢 dà spettacoli | 5 | 2026-12-31 |  |
-| Savona | [Comune di Savona – agenda](https://www.comune.savona.it/it/events) | 🟢 dà spettacoli | 1 | 2026-12-31 |  |
-| — | [Mailticket – biglietteria](https://www.mailticket.it/) | 🟡 letta, 0 spettacoli |  | 2026-12-31 |  |
-| — | [Oooh.events – biglietteria](https://oooh.events/) | 🟡 letta, 0 spettacoli |  | 2026-12-31 |  |
-| — | [Riviera Disco – serate nei club](https://www.rivieradisco.it/) | 🟡 letta, 0 spettacoli |  | 2026-12-31 |  |
-| — | [TicketNation – biglietteria](https://www.ticketnation.it) | 🟡 letta, 0 spettacoli |  | 2026-12-31 |  |
-| — | [i-Ticket – biglietteria](https://www.i-ticket.it) | 🟡 letta, 0 spettacoli |  | 2026-12-31 |  |
-| Spotorno | [Comune di Spotorno – agenda](https://comune.spotorno.sv.it/vivere-il-comune/eventi/) | 🟡 letta, 0 spettacoli |  | 2026-12-31 |  |
+| — | [Ciaotickets – biglietteria](https://www.ciaotickets.com) | 🟢 dà spettacoli | 5 | 2027-01-01 |  |
+| — | [FAItango – milonghe](https://www.faitango.it/agenda-eventi) | 🟢 dà spettacoli | 3 | 2027-01-01 |  |
+| — | [Mentelocale – agenda della provincia](https://www.mentelocale.it/savona/) | 🟢 dà spettacoli | 20 | 2027-01-01 |  |
+| — | [Xceed – serate e club](https://xceed.me/it/savona/events) | 🟢 dà spettacoli | 1 | 2027-01-01 |  |
+| Borghetto Santo Spirito | [Comune di Borghetto Santo Spirito – agenda](https://comune.borghettosantospirito.sv.it/eventi/) | 🟢 dà spettacoli | 5 | 2027-01-01 |  |
+| Cairo Montenotte | [Comune di Cairo Montenotte – agenda](https://www.comune.cairomontenotte.sv.it/it/eventi) | 🟢 dà spettacoli | 5 | 2027-01-01 |  |
+| Savona | [Comune di Savona – agenda](https://www.comune.savona.it/it/events) | 🟢 dà spettacoli | 1 | 2027-01-01 |  |
+| — | [Mailticket – biglietteria](https://www.mailticket.it/) | 🟡 letta, 0 spettacoli |  | 2027-01-01 |  |
+| — | [Oooh.events – biglietteria](https://oooh.events/) | 🟡 letta, 0 spettacoli |  | 2027-01-01 |  |
+| — | [Riviera Disco – serate nei club](https://www.rivieradisco.it/) | 🟡 letta, 0 spettacoli |  | 2027-01-01 |  |
+| — | [TicketNation – biglietteria](https://www.ticketnation.it) | 🟡 letta, 0 spettacoli |  | 2027-01-01 |  |
+| — | [i-Ticket – biglietteria](https://www.i-ticket.it) | 🟡 letta, 0 spettacoli |  | 2027-01-01 |  |
+| Spotorno | [Comune di Spotorno – agenda](https://comune.spotorno.sv.it/vivere-il-comune/eventi/) | 🟡 letta, 0 spettacoli |  | 2027-01-01 |  |
 | — | [Il Tacco di Bacco – cabaret](https://iltaccodibacco.it/savona/cabaret/) | ⚪ in pausa |  | 2026-12-15 |  |
 | — | [Il Tacco di Bacco – classica-lirica-sinfonica](https://iltaccodibacco.it/savona/classica-lirica-sinfonica/) | ⚪ in pausa |  | 2026-12-15 |  |
 | — | [Il Tacco di Bacco – concerti](https://iltaccodibacco.it/savona/concerti/) | ⚪ in pausa |  | 2026-12-24 |  |

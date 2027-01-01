@@ -10,33 +10,33 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 | comune | fonte | stato | spettacoli | letta il | nota |
 |---|---|---|---|---|---|
-| Dobbiaco | [Centro culturale Euregio Dobbiaco – concerti](https://www.kulturzentrum-toblach.eu/it/programma-culturale/festival-dolomites-1245.html) | 🟢 dà spettacoli | 6 | 2026-12-31 |  |
-| Laives | [Teatro delle Muse di Laives – rassegna](https://www.teatrodellemusepineta.it/date/127/27%5E_RASSEGNA_TEATRALE_-_TATRO_IN_PIMETA_2026-27.html) | 🟢 dà spettacoli | 4 | 2026-12-31 |  |
-| Marlengo | [Nörder's Musikantenstadl](https://musikantenstadl.it) | 🟢 dà spettacoli | 1 | 2026-12-31 |  |
-| Senales | [archeoParc val Senales](https://www.archeoparc.it/?ical=1) | 🟢 dà spettacoli | 30 | 2026-12-31 |  |
+| Dobbiaco | [Centro culturale Euregio Dobbiaco – concerti](https://www.kulturzentrum-toblach.eu/it/programma-culturale/festival-dolomites-1245.html) | 🟢 dà spettacoli | 6 | 2027-01-01 |  |
+| Laives | [Teatro delle Muse di Laives – rassegna](https://www.teatrodellemusepineta.it/date/127/27%5E_RASSEGNA_TEATRALE_-_TATRO_IN_PIMETA_2026-27.html) | 🟢 dà spettacoli | 4 | 2027-01-01 |  |
+| Marlengo | [Nörder's Musikantenstadl](https://musikantenstadl.it) | 🟢 dà spettacoli | 1 | 2027-01-01 |  |
+| Senales | [archeoParc val Senales](https://www.archeoparc.it/?ical=1) | 🟢 dà spettacoli | 30 | 2027-01-01 |  |
 | Fiè allo Sciliar | [Stanglerhof](https://www.stanglerhof.bz.it/de/events) | ⚪ in pausa |  | 2026-12-17 |  |
 
 ### Circuiti regionali
 
 | comune | fonte | stato | spettacoli | letta il | nota |
 |---|---|---|---|---|---|
-| — | [Teatro Stabile di Bolzano – calendario](https://www.teatro-bolzano.it/calendario) | 🟢 dà spettacoli | 42 | 2026-12-31 |  |
+| — | [Teatro Stabile di Bolzano – calendario](https://www.teatro-bolzano.it/calendario) | 🟢 dà spettacoli | 42 | 2027-01-01 |  |
 
 ### Agende, giornali e biglietterie
 
 | comune | fonte | stato | spettacoli | letta il | nota |
 |---|---|---|---|---|---|
-| — | [Ciaotickets – biglietteria](https://www.ciaotickets.com) | 🟢 dà spettacoli | 2 | 2026-12-31 |  |
-| — | [FAItango – milonghe](https://www.faitango.it/agenda-eventi) | 🟢 dà spettacoli | 4 | 2026-12-31 |  |
-| — | [Il Tacco di Bacco – concerti](https://iltaccodibacco.it/bolzano/concerti/) | 🟢 dà spettacoli | 2 | 2026-12-31 |  |
-| — | [Il Tacco di Bacco – spettacoli](https://iltaccodibacco.it/bolzano/spettacoli/) | 🟢 dà spettacoli | 3 | 2026-12-31 |  |
-| — | [Songkick – concerti](https://www.songkick.com/metro-areas/30286-italy-bolzano) | 🟢 dà spettacoli | 6 | 2026-12-31 |  |
-| — | [Xceed – serate e club](https://xceed.me/it/bolzano/events) | 🟢 dà spettacoli | 5 | 2026-12-31 |  |
-| — | [Mailticket – biglietteria](https://www.mailticket.it/) | 🟡 letta, 0 spettacoli |  | 2026-12-31 |  |
-| — | [Oooh.events – biglietteria](https://oooh.events/) | 🟡 letta, 0 spettacoli |  | 2026-12-31 |  |
-| — | [Riviera Disco – serate nei club](https://www.rivieradisco.it/) | 🟡 letta, 0 spettacoli |  | 2026-12-31 |  |
-| — | [TicketNation – biglietteria](https://www.ticketnation.it) | 🟡 letta, 0 spettacoli |  | 2026-12-31 |  |
-| — | [i-Ticket – biglietteria](https://www.i-ticket.it) | 🟡 letta, 0 spettacoli |  | 2026-12-31 |  |
+| — | [Ciaotickets – biglietteria](https://www.ciaotickets.com) | 🟢 dà spettacoli | 2 | 2027-01-01 |  |
+| — | [FAItango – milonghe](https://www.faitango.it/agenda-eventi) | 🟢 dà spettacoli | 4 | 2027-01-01 |  |
+| — | [Il Tacco di Bacco – concerti](https://iltaccodibacco.it/bolzano/concerti/) | 🟢 dà spettacoli | 2 | 2027-01-01 |  |
+| — | [Il Tacco di Bacco – spettacoli](https://iltaccodibacco.it/bolzano/spettacoli/) | 🟢 dà spettacoli | 3 | 2027-01-01 |  |
+| — | [Songkick – concerti](https://www.songkick.com/metro-areas/30286-italy-bolzano) | 🟢 dà spettacoli | 6 | 2027-01-01 |  |
+| — | [Xceed – serate e club](https://xceed.me/it/bolzano/events) | 🟢 dà spettacoli | 2 | 2027-01-01 |  |
+| — | [Mailticket – biglietteria](https://www.mailticket.it/) | 🟡 letta, 0 spettacoli |  | 2027-01-01 |  |
+| — | [Oooh.events – biglietteria](https://oooh.events/) | 🟡 letta, 0 spettacoli |  | 2027-01-01 |  |
+| — | [Riviera Disco – serate nei club](https://www.rivieradisco.it/) | 🟡 letta, 0 spettacoli |  | 2027-01-01 |  |
+| — | [TicketNation – biglietteria](https://www.ticketnation.it) | 🟡 letta, 0 spettacoli |  | 2027-01-01 |  |
+| — | [i-Ticket – biglietteria](https://www.i-ticket.it) | 🟡 letta, 0 spettacoli |  | 2027-01-01 |  |
 | — | [Il Tacco di Bacco – cabaret](https://iltaccodibacco.it/bolzano/cabaret/) | ⚪ in pausa |  | 2026-12-22 |  |
 | — | [Il Tacco di Bacco – classica-lirica-sinfonica](https://iltaccodibacco.it/bolzano/classica-lirica-sinfonica/) | ⚪ in pausa |  | 2026-12-11 |  |
 | — | [Il Tacco di Bacco – danza](https://iltaccodibacco.it/bolzano/danza/) | ⚪ in pausa |  | 2026-12-11 |  |
@@ -71,15 +71,15 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 ## Trento
 
-13 fonti danno spettacoli su 32.
+12 fonti danno spettacoli su 32.
 
 ### Teatri e luoghi
 
 | comune | fonte | stato | spettacoli | letta il | nota |
 |---|---|---|---|---|---|
-| — | [Teatro Telaio – calendario](https://www.teatrotelaio.it/calendario/) | 🟢 dà spettacoli | 1 | 2026-12-31 |  |
-| Borgo Valsugana | [Arte Sella](https://artesella.it/calendario/) | 🟢 dà spettacoli | 1 | 2026-12-31 |  |
-| Trento | [Teatro di Meano](https://www.teatrodimeano.it) | 🟢 dà spettacoli | 13 | 2026-12-31 |  |
+| — | [Teatro Telaio – calendario](https://www.teatrotelaio.it/calendario/) | 🟢 dà spettacoli | 1 | 2027-01-01 |  |
+| Borgo Valsugana | [Arte Sella](https://artesella.it/calendario/) | 🟢 dà spettacoli | 2 | 2027-01-01 |  |
+| Trento | [Teatro di Meano](https://www.teatrodimeano.it) | 🟢 dà spettacoli | 13 | 2027-01-01 |  |
 | Levico Terme | [PalaLevico](https://www.palalevico.com/eventi-valsugana-trentino-2025.htm) | ⚪ in pausa |  | 2026-12-17 |  |
 | Rovereto | [Museo di arte moderna e contemporanea di Trento e Rovereto](https://www.mart.tn.it/mostre-eventi) | ⚪ in pausa |  | 2026-12-17 |  |
 | Rovereto | [Teatro-oratorio parrocchiale](https://parrocchielizzanamarco.diocesitn.it/category/appuntamenti/) | ⚪ in pausa |  | 2026-12-17 |  |
@@ -92,27 +92,27 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 | comune | fonte | stato | spettacoli | letta il | nota |
 |---|---|---|---|---|---|
-| — | [Coordinamento Teatrale Trentino – biglietteria](https://biglietteria.trentinospettacoli.it/list/events) | 🟢 dà spettacoli | 88 | 2026-12-31 |  |
+| — | [Coordinamento Teatrale Trentino – biglietteria](https://biglietteria.trentinospettacoli.it/list/events) | 🟢 dà spettacoli | 88 | 2027-01-01 |  |
 
 ### Agende, giornali e biglietterie
 
 | comune | fonte | stato | spettacoli | letta il | nota |
 |---|---|---|---|---|---|
-| — | [FAItango – milonghe](https://www.faitango.it/agenda-eventi) | 🟢 dà spettacoli | 1 | 2026-12-31 |  |
-| — | [Il Tacco di Bacco – cabaret](https://iltaccodibacco.it/trento/cabaret/) | 🟢 dà spettacoli | 1 | 2026-12-31 |  |
-| — | [Il Tacco di Bacco – concerti](https://iltaccodibacco.it/trento/concerti/) | 🟢 dà spettacoli | 9 | 2026-12-31 |  |
-| — | [Il Tacco di Bacco – spettacoli](https://iltaccodibacco.it/trento/spettacoli/) | 🟢 dà spettacoli | 17 | 2026-12-31 |  |
-| — | [Oooh.events – biglietteria](https://oooh.events/) | 🟢 dà spettacoli | 2 | 2026-12-31 |  |
-| — | [Riviera Disco – serate nei club](https://www.rivieradisco.it/) | 🟢 dà spettacoli | 2 | 2026-12-31 |  |
-| — | [Songkick – concerti](https://www.songkick.com/metro-areas/30380-italy-trento) | 🟢 dà spettacoli | 20 | 2026-12-31 |  |
-| — | [Trentino Cultura – agenda della provincia](https://www.cultura.trentino.it) | 🟢 dà spettacoli | 515 | 2026-12-31 |  |
-| Trento | [Agenda – buonconsiglio.it](https://www.buonconsiglio.it/?ical=1) | 🟢 dà spettacoli | 12 | 2026-12-31 |  |
-| — | [Ciaotickets – biglietteria](https://www.ciaotickets.com) | 🟡 letta, 0 spettacoli |  | 2026-12-31 |  |
-| — | [Giornale – trentotoday.it](https://www.trentotoday.it/eventi/) | 🟡 letta, 0 spettacoli |  | 2026-12-31 |  |
-| — | [Mailticket – biglietteria](https://www.mailticket.it/) | 🟡 letta, 0 spettacoli |  | 2026-12-31 |  |
-| — | [TicketNation – biglietteria](https://www.ticketnation.it) | 🟡 letta, 0 spettacoli |  | 2026-12-31 |  |
-| — | [i-Ticket – biglietteria](https://www.i-ticket.it) | 🟡 letta, 0 spettacoli |  | 2026-12-31 |  |
-| Borgo Valsugana | [Comune di Borgo Valsugana – agenda](https://www.comune.borgo-valsugana.tn.it/it/eventi) | 🟡 letta, 0 spettacoli |  | 2026-12-31 |  |
+| — | [FAItango – milonghe](https://www.faitango.it/agenda-eventi) | 🟢 dà spettacoli | 1 | 2027-01-01 |  |
+| — | [Il Tacco di Bacco – cabaret](https://iltaccodibacco.it/trento/cabaret/) | 🟢 dà spettacoli | 1 | 2027-01-01 |  |
+| — | [Il Tacco di Bacco – concerti](https://iltaccodibacco.it/trento/concerti/) | 🟢 dà spettacoli | 9 | 2027-01-01 |  |
+| — | [Il Tacco di Bacco – spettacoli](https://iltaccodibacco.it/trento/spettacoli/) | 🟢 dà spettacoli | 17 | 2027-01-01 |  |
+| — | [Oooh.events – biglietteria](https://oooh.events/) | 🟢 dà spettacoli | 2 | 2027-01-01 |  |
+| — | [Songkick – concerti](https://www.songkick.com/metro-areas/30380-italy-trento) | 🟢 dà spettacoli | 20 | 2027-01-01 |  |
+| — | [Trentino Cultura – agenda della provincia](https://www.cultura.trentino.it) | 🟢 dà spettacoli | 507 | 2027-01-01 |  |
+| Trento | [Agenda – buonconsiglio.it](https://www.buonconsiglio.it/?ical=1) | 🟢 dà spettacoli | 12 | 2027-01-01 |  |
+| — | [Ciaotickets – biglietteria](https://www.ciaotickets.com) | 🟡 letta, 0 spettacoli |  | 2027-01-01 |  |
+| — | [Giornale – trentotoday.it](https://www.trentotoday.it/eventi/) | 🟡 letta, 0 spettacoli |  | 2027-01-01 |  |
+| — | [Mailticket – biglietteria](https://www.mailticket.it/) | 🟡 letta, 0 spettacoli |  | 2027-01-01 |  |
+| — | [Riviera Disco – serate nei club](https://www.rivieradisco.it/) | 🟡 letta, 0 spettacoli |  | 2027-01-01 |  |
+| — | [TicketNation – biglietteria](https://www.ticketnation.it) | 🟡 letta, 0 spettacoli |  | 2027-01-01 |  |
+| — | [i-Ticket – biglietteria](https://www.i-ticket.it) | 🟡 letta, 0 spettacoli |  | 2027-01-01 |  |
+| Borgo Valsugana | [Comune di Borgo Valsugana – agenda](https://www.comune.borgo-valsugana.tn.it/it/eventi) | 🟡 letta, 0 spettacoli |  | 2027-01-01 |  |
 | — | [Il Tacco di Bacco – classica-lirica-sinfonica](https://iltaccodibacco.it/trento/classica-lirica-sinfonica/) | ⚪ in pausa |  | 2026-12-11 |  |
 | — | [Il Tacco di Bacco – danza](https://iltaccodibacco.it/trento/danza/) | ⚪ in pausa |  | 2026-12-11 |  |
 | — | [Il Tacco di Bacco – jazz](https://iltaccodibacco.it/trento/jazz/) | ⚪ in pausa |  | 2026-12-11 |  |

@@ -1,13 +1,5 @@
 {
- "aggiunti": [
-  "2027-01-07 Margherita Hack. Una stella infinita – Teatro Sociale (Il Tacco di Bacco – spettacoli)",
-  "2026-12-31 Zarrodanno – Albert Club (Riviera Disco – serate nei club)",
-  "2027-01-05 Lacrima – Albert Club (Riviera Disco – serate nei club)",
-  "2027-01-22 Levels – Albert Club (Riviera Disco – serate nei club)",
-  "2026-12-31 New Year's Eve – Aura Lake Como (Ciaotickets – biglietteria)",
-  "2027-02-06 Todd Terry – Aura Lake Como (Ciaotickets – biglietteria)",
-  "2027-12-31 New Year's Eve – Aura Lake Como (Ciaotickets – biglietteria)"
- ],
+ "aggiunti": [],
  "link_biglietti": 0,
  "fonti": {
   "DICE locali": {
@@ -18,13 +10,13 @@
   },
   "Ticketmaster": "manca la chiave TICKETMASTER_KEY",
   "arte.it": {
-   "letti": 490,
+   "letti": 480,
    "aggiunti": 0,
    "scartate": {
     "già in guida": 1,
-    "fuori perimetro": 489
+    "fuori perimetro": 479
    },
-   "pagine nazionali (tutta Italia)": 490
+   "pagine nazionali (tutta Italia)": 480
   },
   "Il Tacco di Bacco – mostre": {
    "letti": 0,
@@ -72,9 +64,9 @@
     "secondi": 2
    },
    "Il Tacco di Bacco – spettacoli": {
-    "sul_sito": 1,
+    "sul_sito": 2,
     "in_guida": 0,
-    "aggiunti": 1,
+    "aggiunti": 0,
     "esito": "ok",
     "secondi": 3
    },
@@ -93,25 +85,25 @@
     "secondi": 6
    },
    "Giornale – quicomo.it": {
-    "sul_sito": 2,
+    "sul_sito": 0,
     "in_guida": 0,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 5
+    "secondi": 4
    },
    "Club Modà": {
     "sul_sito": 2,
     "in_guida": 2,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 13
+    "secondi": 4
    },
    "Mentelocale – agenda della provincia": {
-    "sul_sito": 12,
+    "sul_sito": 11,
     "in_guida": 0,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 14
+    "secondi": 4
    },
    "Oooh.events – biglietteria": {
     "sul_sito": 0,
@@ -125,14 +117,14 @@
     "in_guida": 0,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 139
+    "secondi": 160
    },
    "Stagioni lette in chat": {
     "sul_sito": 3,
     "in_guida": 0,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 140
+    "secondi": 162
    },
    "Accademia dei Trasformati – rassegna Gener-Azioni": {
     "sul_sito": 9,
@@ -150,17 +142,17 @@
    },
    "Teatro San Teodoro di Cantù – prossimi spettacoli": {
     "sul_sito": 3,
-    "in_guida": 16,
-    "aggiunti": 0,
-    "esito": "ok",
-    "secondi": 3
-   },
-   "Teatro San Teodoro di Cantù – stagione 26-27": {
-    "sul_sito": 14,
-    "in_guida": 16,
+    "in_guida": 15,
     "aggiunti": 0,
     "esito": "ok",
     "secondi": 4
+   },
+   "Teatro San Teodoro di Cantù – stagione 26-27": {
+    "sul_sito": 14,
+    "in_guida": 15,
+    "aggiunti": 0,
+    "esito": "ok",
+    "secondi": 6
    },
    "Comune di Cermenate – agenda": {
     "sul_sito": 1,
@@ -174,21 +166,21 @@
     "in_guida": 0,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 3
+    "secondi": 4
    },
    "Riviera Disco – serate nei club": {
-    "sul_sito": 3,
+    "sul_sito": 2,
     "in_guida": 0,
-    "aggiunti": 3,
+    "aggiunti": 0,
     "esito": "ok",
-    "secondi": 1
+    "secondi": 0
    },
    "FAItango – milonghe": {
     "sul_sito": 0,
     "in_guida": 0,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 1
+    "secondi": 0
    },
    "TicketNation – biglietteria": {
     "sul_sito": 0,
@@ -202,12 +194,12 @@
     "in_guida": 0,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 1
+    "secondi": 0
    },
    "Ciaotickets – biglietteria": {
-    "sul_sito": 3,
+    "sul_sito": 1,
     "in_guida": 0,
-    "aggiunti": 3,
+    "aggiunti": 0,
     "esito": "ok",
     "secondi": 1
    },
@@ -219,17 +211,17 @@
     "secondi": 0
    },
    "Mentelocale – schede degli ultimi mesi": {
-    "sul_sito": 12,
+    "sul_sito": 11,
     "in_guida": 0,
     "aggiunti": 0,
     "esito": "ok",
-    "secondi": 19
+    "secondi": 2
    }
   }
  },
  "errori": [],
+ "ore_trovate": 2,
  "non_spettacoli": [
-  "Giornale – quicomo.it: Capodanno al Casinò di Campione, arriva Mietta: musica, magia e cena di gala vis (non è uno spettacolo)",
   "Comune di Cermenate – agenda: Calendario eventi 2026 (pagina che raccoglie più eventi, non uno spettacolo con la sua data)",
   "Comune di Erba – agenda: Santo Natale 2026 (altro, tipo scritto dalla fonte)",
   "Comune di Erba – agenda: 17° Trofeo Gianluca Citterio (altro, tipo scritto dalla fonte)",
@@ -237,17 +229,15 @@
   "Comune di Erba – agenda: Festa di Sant'Antonio (altro, tipo scritto dalla fonte)",
   "Comune di Erba – agenda: Vette di crescita (altro, tipo scritto dalla fonte)"
  ],
- "ore_trovate": 2,
  "memoria_pagine": {
-  "rete": 22,
-  "memoria": 120,
+  "rete": 2,
+  "memoria": 132,
   "salvagente": 0
  },
  "link_ticketone": 0,
  "dai_cartelloni": 0,
- "ore_dal_testo": 1,
  "scartate": [],
- "data": "2026-12-31T18:05",
+ "data": "2027-01-01T07:49",
  "eventi_totali": 100,
  "mostre_totali": 5
 }

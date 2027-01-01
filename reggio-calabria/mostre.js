@@ -1,1 +1,1 @@
-window.MOSTRE_DATA={"aggiornato":"2026-12-31","mostre":[{"id":"m003","titolo":"La pesca: ieri, oggi, domani","sede":"Marina Grande","citta":"Scilla","inizio":"2025-10-01","fine":"2026-12-31","categoria":"Pittura","descrizione":"","ingresso":"da verificare","orari":"","fonte":"https://www.comune.scilla.rc.it/it/eventi/la-pesca-ieri-oggi-domani","sito":"","biglietti":"","biglietti_tipo":""}]};
+window.MOSTRE_DATA={"aggiornato":"2027-01-01","mostre":[]};
