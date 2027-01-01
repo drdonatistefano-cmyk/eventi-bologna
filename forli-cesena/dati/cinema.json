@@ -210,11 +210,11 @@
      "genere": "Horror",
      "regia": "Robert Eggers",
      "biglietti": "https://www.incinema.it/",
-     "scheda": "https://it.wikipedia.org/wiki/Werwulf",
-     "interpreti": "Aaron Taylor-Johnson, Lily-Rose Depp e Willem Dafoe",
-     "paese": "Regno Unito, Stati Uniti",
+     "interpreti": "Aaron Taylor-Johnson, Willem Dafoe, Lily-Rose Depp e Bodhi Rae Breathnach",
+     "paese": "Regno Unito",
+     "durata": 120,
      "anno": 2026,
-     "durata": 120
+     "scheda": "https://it.wikipedia.org/wiki/Werwulf"
     }
    ],
    "mymovies": "https://www.mymovies.it/cinema/forlicesena/20031/",
@@ -348,10 +348,10 @@
      "genere": "Azione, Drammatico, Fantascienza",
      "regia": "Denis Villeneuve",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/FC/5139",
-     "interpreti": "Timothée Chalamet, Zendaya, Jason Momoa e Florence Pugh",
-     "paese": "USA",
+     "interpreti": "Jason Momoa, Timothée Chalamet e Anya Taylor-Joy",
      "durata": 150,
      "anno": 2026,
+     "paese": "USA",
      "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre"
     },
     {
@@ -471,10 +471,10 @@
      "genere": "Commedia",
      "regia": "Riccardo Milani",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/FC/5139",
-     "interpreti": "Antonio Albanese, Virginia Raffaele, Francesco Paolantoni e Biagio Izzo",
+     "interpreti": "Antonio Albanese, Marina Confalone e Leo Gullotta",
+     "anno": 2026,
      "paese": "Italia",
      "durata": 97,
-     "anno": 2026,
      "scheda": "https://it.wikipedia.org/wiki/Salute%21_%28film%29"
     },
     {
@@ -749,11 +749,11 @@
      "genere": "Horror",
      "regia": "Robert Eggers",
      "biglietti": "https://www.cinemaastoria.it/programmazione/",
-     "scheda": "https://it.wikipedia.org/wiki/Werwulf",
-     "interpreti": "Aaron Taylor-Johnson, Lily-Rose Depp e Willem Dafoe",
-     "paese": "Regno Unito, Stati Uniti",
+     "interpreti": "Aaron Taylor-Johnson, Willem Dafoe, Lily-Rose Depp e Bodhi Rae Breathnach",
+     "paese": "Regno Unito",
+     "durata": 120,
      "anno": 2026,
-     "durata": 120
+     "scheda": "https://it.wikipedia.org/wiki/Werwulf"
     }
    ],
    "mymovies": "https://www.mymovies.it/cinema/forlicesena/5938/",
@@ -1097,14 +1097,14 @@
       ]
      },
      "versione": "",
-     "genere": "Animazione, Avventura, Commedia, Ragazzi, Fantastico",
-     "regia": "Jason Hand e Josie Trinidad",
+     "genere": "Fantasy, Commedia, Azione",
+     "regia": "Fawn Veerasunthorn e Jason Hand",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/FC/5126",
-     "interpreti": "Hailee Steinfeld e Rashida Jones",
-     "anno": 2026,
      "scheda": "https://it.wikipedia.org/wiki/Hexe_-_Il_regno_delle_streghe",
-     "paese": "USA",
-     "durata": 103
+     "paese": "Stati Uniti",
+     "durata": 103,
+     "anno": 2026,
+     "interpreti": "Hailee Steinfeld e Rashida Jones"
     },
     {
      "titolo": "Jumanji: Open World",
@@ -1158,15 +1158,15 @@
       "14:00"
      ],
      "giorni": {
-      "2027-01-01": [
-       "14:00"
-      ],
       "2027-01-02": [
        "10:10",
        "14:00"
       ],
       "2027-01-03": [
        "10:10",
+       "14:00"
+      ],
+      "2027-01-01": [
        "14:00"
       ]
      },
@@ -1334,11 +1334,11 @@
      "genere": "Horror",
      "regia": "Robert Eggers",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/FC/5126",
-     "scheda": "https://it.wikipedia.org/wiki/Werwulf",
-     "interpreti": "Aaron Taylor-Johnson, Lily-Rose Depp e Willem Dafoe",
-     "paese": "Regno Unito, Stati Uniti",
+     "interpreti": "Aaron Taylor-Johnson, Willem Dafoe, Lily-Rose Depp e Bodhi Rae Breathnach",
+     "paese": "Regno Unito",
+     "durata": 120,
      "anno": 2026,
-     "durata": 120
+     "scheda": "https://it.wikipedia.org/wiki/Werwulf"
     }
    ],
    "mymovies": "https://www.mymovies.it/cinema/forlicesena/savignanosulrubicone/6029/",
@@ -1373,7 +1373,53 @@
    "sito": "https://sititematici.comune.cesena.fc.it/cesenacinema",
    "fonte": "https://movieplayer.it/cinema/san-biagio_493/",
    "cinemap": "https://www.cinemap.it/cesena/cinema/san-biagio-cesena",
-   "film": [],
+   "film": [
+    {
+     "titolo": "I Swear",
+     "orari": [
+      "16:00",
+      "18:30",
+      "21:00"
+     ],
+     "versione": "Versione originale (solo ore 16:00, 18:30)",
+     "genere": "Drammatico",
+     "regia": "Kirk Jones",
+     "interpreti": "Robert Aramayo, Peter Mullan e Maxine Peake",
+     "durata": 120,
+     "anno": 2026,
+     "giorni": {
+      "2027-01-01": [
+       "16:00",
+       "18:30",
+       "21:00"
+      ]
+     },
+     "paese": "Gran Bretagna",
+     "scheda": "https://it.wikipedia.org/wiki/I_Swear_%28film%29"
+    },
+    {
+     "titolo": "La Venere Elettrica",
+     "orari": [
+      "16:00",
+      "18:30",
+      "21:00"
+     ],
+     "versione": "Versione originale (solo ore 18:30, 21:00)",
+     "genere": "Commedia",
+     "regia": "Pierre Salvadori",
+     "interpreti": "Pio Marmaï, Anaïs Demoustier e Gilles Lellouche",
+     "durata": 123,
+     "anno": 2026,
+     "giorni": {
+      "2027-01-01": [
+       "16:00",
+       "18:30",
+       "21:00"
+      ]
+     },
+     "paese": "Francia"
+    }
+   ],
    "auto": true,
    "fonti_altre": [
     "https://www.cinemap.it/cesena/cinema/san-biagio-cesena"
@@ -1692,11 +1738,11 @@
      "genere": "Horror",
      "regia": "Robert Eggers",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/FC/5648",
-     "scheda": "https://it.wikipedia.org/wiki/Werwulf",
-     "interpreti": "Aaron Taylor-Johnson, Lily-Rose Depp e Willem Dafoe",
-     "paese": "Regno Unito, Stati Uniti",
+     "interpreti": "Aaron Taylor-Johnson, Willem Dafoe, Lily-Rose Depp e Bodhi Rae Breathnach",
+     "paese": "Regno Unito",
+     "durata": 120,
      "anno": 2026,
-     "durata": 120
+     "scheda": "https://it.wikipedia.org/wiki/Werwulf"
     }
    ],
    "auto": true,
@@ -2137,6 +2183,8 @@
     {
      "titolo": "Succederà questa notte",
      "orari": [
+      "16:00",
+      "18:30",
       "21:00"
      ],
      "versione": "",
@@ -2147,6 +2195,8 @@
      "anno": 2026,
      "giorni": {
       "2027-01-01": [
+       "16:00",
+       "18:30",
        "21:00"
       ]
      },
