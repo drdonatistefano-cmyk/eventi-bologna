@@ -53,7 +53,31 @@
    "sito": "",
    "fonte": "https://movieplayer.it/cinema/alambra_1302/",
    "mymovies": "https://www.mymovies.it/cinema/salerno/cavadetirreni/5958/",
-   "film": [],
+   "film": [
+    {
+     "titolo": "Bentornati al Sud",
+     "orari": [
+      "17:30",
+      "19:45",
+      "21:45"
+     ],
+     "versione": "",
+     "genere": "Commedia",
+     "regia": "Luca Miniero",
+     "interpreti": "Claudio Bisio, Valentina Lodovini e Alessandro Siani",
+     "durata": 103,
+     "anno": 2026,
+     "giorni": {
+      "2027-01-01": [
+       "17:30",
+       "19:45",
+       "21:45"
+      ]
+     },
+     "paese": "Italia",
+     "scheda": "https://it.wikipedia.org/wiki/Bentornati_al_Sud"
+    }
+   ],
    "auto": true,
    "fonti_altre": [
     "https://www.mymovies.it/cinema/salerno/cavadetirreni/5958/"
@@ -594,6 +618,7 @@
      "orari": [
       "18:00",
       "20:00",
+      "20:30",
       "22:00"
      ],
      "versione": "",
@@ -606,6 +631,7 @@
       "2027-01-01": [
        "18:00",
        "20:00",
+       "20:30",
        "22:00"
       ]
      },
@@ -792,7 +818,7 @@
      "versione": "",
      "genere": "Animazione",
      "regia": "John Rice",
-     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1015/HO00003675/76305",
+     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1015/HO00003675/75893",
      "interpreti": "Marcello Macchia, Alessandro Cattelan, Francesco Pannofino e Jason Sudeikis",
      "paese": "USA",
      "durata": 98,
@@ -830,7 +856,7 @@
      "versione": "",
      "genere": "Azione, Fantascienza",
      "regia": "Anthony Russo e Joe Russo",
-     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1015/HO00003467/76274",
+     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1015/HO00003467/76275",
      "interpreti": "Robert Downey Jr., Pedro Pascal e Chris Hemsworth",
      "anno": 2026,
      "paese": "USA",
@@ -933,7 +959,7 @@
      "versione": "",
      "genere": "Commedia",
      "regia": "Luca Miniero",
-     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1015/HO00003799/76282",
+     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1015/HO00003799/76292",
      "interpreti": "Claudio Bisio, Valentina Lodovini e Alessandro Siani",
      "anno": 2026,
      "paese": "Italia",
@@ -955,11 +981,11 @@
      "versione": "",
      "genere": "Drammatico",
      "regia": "Jean-Pierre Jeunet",
-     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1015/HO00003963/76291",
+     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1015/HO00003963/76228",
+     "interpreti": "Leïla Bekhti, Matthias Schoenaerts, Melvil Poupaud e Anouk Grinberg",
      "paese": "Francia",
-     "anno": 2026,
      "durata": 132,
-     "interpreti": "Leïla Bekhti, Matthias Schoenaerts, Melvil Poupaud e Anouk Grinberg"
+     "anno": 2026
     },
     {
      "titolo": "Dune - Parte tre",
@@ -993,20 +1019,20 @@
       "12:00"
      ],
      "giorni": {
-      "2027-01-01": [
-       "12:00"
-      ],
       "2027-01-02": [
        "11:40"
       ],
       "2027-01-03": [
        "11:20"
+      ],
+      "2027-01-01": [
+       "12:00"
       ]
      },
      "versione": "",
      "genere": "Animazione",
      "regia": "Jason Hand e Josie Trinidad",
-     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1015/HO00003604/76366",
+     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1015/HO00003604/76378",
      "interpreti": "Hailee Steinfeld e Rashida Jones",
      "anno": 2026,
      "paese": "USA",
@@ -1047,7 +1073,7 @@
      "versione": "",
      "genere": "Azione, Avventura, Commedia",
      "regia": "Jake Kasdan",
-     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1015/HO00003605/76342",
+     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1015/HO00003605/76367",
      "interpreti": "Dwayne Johnson, Karen Gillan e Jack Black",
      "durata": 126,
      "anno": 2026,
@@ -1119,7 +1145,7 @@
      "versione": "Versione originale (solo ore 11:10)",
      "genere": "Biografico, Drammatico",
      "regia": "Peter Farrelly",
-     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1015/HO00003960/76393",
+     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1015/HO00003960/76317",
      "interpreti": "Anthony Ippolito, AnnaSophia Robb, Toby Kebbell e P.J. Byrne",
      "paese": "USA",
      "durata": 128,
@@ -1154,7 +1180,7 @@
      "versione": "",
      "genere": "Commedia",
      "regia": "Riccardo Milani",
-     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1015/HO00003800/76328",
+     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1015/HO00003800/76384",
      "interpreti": "Antonio Albanese, Marina Confalone e Leo Gullotta",
      "anno": 2026,
      "paese": "Italia",
@@ -1185,7 +1211,7 @@
      "versione": "",
      "genere": "Drammatico",
      "regia": "Jesse Eisenberg",
-     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1015/HO00003962/76329",
+     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1015/HO00003962/76307",
      "interpreti": "Julianne Moore, Paul Giamatti, Halle Bailey e Bernadette Peters",
      "paese": "USA",
      "durata": 105,
@@ -1230,7 +1256,7 @@
      "versione": "Versione originale (solo ore 11:20)",
      "genere": "Horror",
      "regia": "Robert Eggers",
-     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1015/HO00003674/76343",
+     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1015/HO00003674/76330",
      "interpreti": "Aaron Taylor-Johnson, Willem Dafoe, Lily-Rose Depp e Bodhi Rae Breathnach",
      "paese": "Regno Unito",
      "durata": 120,

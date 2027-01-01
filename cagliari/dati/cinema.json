@@ -13,25 +13,88 @@
    "mymovies": "https://www.mymovies.it/cinema/cagliari/5604/",
    "film": [
     {
+     "titolo": "I Swear",
+     "orari": [
+      "20:30"
+     ],
+     "giorni": {
+      "2027-01-01": [
+       "20:30"
+      ],
+      "2027-01-02": [
+       "17:00",
+       "19:15"
+      ],
+      "2027-01-03": [
+       "17:00"
+      ]
+     },
+     "versione": "",
+     "genere": "Drammatico",
+     "regia": "Kirk Jones",
+     "biglietti": "https://www.liveticket.it/evento.aspx?Id=727570",
+     "interpreti": "Robert Aramayo, Maxine Peake, Shirley Henderson e Peter Mullan",
+     "paese": "Gran Bretagna",
+     "durata": 120,
+     "anno": 2025,
+     "scheda": "https://it.wikipedia.org/wiki/I_Swear_%28film%29"
+    },
+    {
      "titolo": "The Debut - La grande occasione",
      "orari": [
       "18:30",
       "20:30"
      ],
-     "versione": "",
-     "genere": "Drammatico",
-     "regia": "Jesse Eisenberg",
-     "interpreti": "Julianne Moore, Paul Giamatti, Halle Bailey e Bernadette Peters",
-     "durata": 105,
-     "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/The_Debut_-_La_grande_occasione",
      "giorni": {
       "2027-01-01": [
        "18:30",
        "20:30"
+      ],
+      "2027-01-02": [
+       "17:00",
+       "19:00",
+       "21:00"
+      ],
+      "2027-01-03": [
+       "17:00",
+       "19:00"
       ]
      },
-     "paese": "USA"
+     "versione": "",
+     "genere": "Drammatico",
+     "regia": "Jesse Eisenberg",
+     "biglietti": "https://www.liveticket.it/evento.aspx?Id=727542",
+     "interpreti": "Julianne Moore, Paul Giamatti, Halle Bailey e Bernadette Peters",
+     "paese": "USA",
+     "durata": 105,
+     "anno": 2026,
+     "scheda": "https://it.wikipedia.org/wiki/The_Debut_-_La_grande_occasione"
+    },
+    {
+     "titolo": "Un talento per il crimine",
+     "orari": [
+      "18:30"
+     ],
+     "giorni": {
+      "2027-01-01": [
+       "18:30"
+      ],
+      "2027-01-02": [
+       "21:20"
+      ],
+      "2027-01-03": [
+       "19:15"
+      ]
+     },
+     "versione": "",
+     "genere": "Drammatico",
+     "regia": "Anton Corbijn",
+     "biglietti": "https://www.liveticket.it/evento.aspx?Id=727569",
+     "interpreti": "Helen Mirren, Olivia Cooke, Alden Ehrenreich e Juliet Stevenson",
+     "paese": "Australia",
+     "durata": 106,
+     "anno": 2026,
+     "scheda": "https://it.wikipedia.org/wiki/Un_talento_per_il_crimine"
     },
     {
      "titolo": "I Swear - È più forte di me",
@@ -51,25 +114,6 @@
       ]
      },
      "paese": "Gran Bretagna"
-    },
-    {
-     "titolo": "Un Talento per il Crimine",
-     "orari": [
-      "18:30"
-     ],
-     "versione": "",
-     "genere": "Drammatico",
-     "regia": "Anton Corbijn",
-     "interpreti": "Helen Mirren, Olivia Cooke, Alden Ehrenreich e Juliet Stevenson",
-     "durata": 106,
-     "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Un_talento_per_il_crimine",
-     "giorni": {
-      "2027-01-01": [
-       "18:30"
-      ]
-     },
-     "paese": "Australia"
     }
    ],
    "auto": true,
@@ -115,10 +159,10 @@
      "genere": "Drammatico",
      "regia": "Ferzan Ozpetek",
      "biglietti": "https://www.cinemaodissea.it/booking-calendar/nella-gioia-e-nel-dolore",
-     "interpreti": "Vanessa Scalera, Sabrina Ferilli, Luca Argentero e Miguel Ángel Silvestre",
+     "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero",
+     "anno": 2026,
      "paese": "Italia",
-     "durata": 136,
-     "anno": 2026
+     "durata": 136
     },
     {
      "titolo": "Salute!",
@@ -146,10 +190,10 @@
      "genere": "Commedia",
      "regia": "Riccardo Milani",
      "biglietti": "https://www.cinemaodissea.it/booking-calendar/salute",
-     "interpreti": "Antonio Albanese, Virginia Raffaele, Francesco Paolantoni e Biagio Izzo",
+     "interpreti": "Antonio Albanese, Marina Confalone e Leo Gullotta",
+     "anno": 2026,
      "paese": "Italia",
      "durata": 97,
-     "anno": 2026,
      "scheda": "https://it.wikipedia.org/wiki/Salute%21_%28film%29"
     }
    ],
@@ -497,6 +541,7 @@
       "16:55",
       "19:35",
       "22:05",
+      "22:30",
       "23:50"
      ],
      "giorni": {
@@ -505,6 +550,7 @@
        "16:55",
        "19:35",
        "22:05",
+       "22:30",
        "23:50"
       ],
       "2027-01-02": [
@@ -2185,10 +2231,10 @@
      "genere": "Drammatico",
      "regia": "Jean-Pierre Jeunet",
      "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1014/HO00003963/73779",
+     "interpreti": "Leïla Bekhti, Matthias Schoenaerts, Melvil Poupaud e Anouk Grinberg",
      "paese": "Francia",
-     "anno": 2026,
      "durata": 132,
-     "interpreti": "Leïla Bekhti, Matthias Schoenaerts, Melvil Poupaud e Anouk Grinberg"
+     "anno": 2026
     },
     {
      "titolo": "Dune - Parte tre",
@@ -2613,7 +2659,7 @@
      "versione": "",
      "genere": "Animazione",
      "regia": "John Rice",
-     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1029/HO00003675/76362",
+     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1029/HO00003675/76328",
      "interpreti": "Marcello Macchia, Alessandro Cattelan, Francesco Pannofino e Jason Sudeikis",
      "paese": "USA",
      "durata": 98,
@@ -2664,7 +2710,7 @@
      "versione": "",
      "genere": "Azione, Fantascienza",
      "regia": "Anthony Russo e Joe Russo",
-     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1029/HO00003467/76332",
+     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1029/HO00003467/76351",
      "interpreti": "Robert Downey Jr., Pedro Pascal e Chris Hemsworth",
      "anno": 2026,
      "paese": "USA",
@@ -2734,7 +2780,7 @@
      "versione": "",
      "genere": "Commedia",
      "regia": "Luca Miniero",
-     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1029/HO00003799/76279",
+     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1029/HO00003799/76372",
      "interpreti": "Claudio Bisio, Valentina Lodovini e Alessandro Siani",
      "anno": 2026,
      "paese": "Italia",
@@ -2756,11 +2802,11 @@
      "versione": "",
      "genere": "Drammatico",
      "regia": "Jean-Pierre Jeunet",
-     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1029/HO00003963/76301",
+     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1029/HO00003963/76194",
+     "interpreti": "Leïla Bekhti, Matthias Schoenaerts, Melvil Poupaud e Anouk Grinberg",
      "paese": "Francia",
-     "anno": 2026,
      "durata": 132,
-     "interpreti": "Leïla Bekhti, Matthias Schoenaerts, Melvil Poupaud e Anouk Grinberg"
+     "anno": 2026
     },
     {
      "titolo": "Dune - Parte tre",
@@ -2789,7 +2835,7 @@
      "versione": "",
      "genere": "Azione, Drammatico, Fantascienza",
      "regia": "Denis Villeneuve",
-     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1029/HO00003598/76319",
+     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1029/HO00003598/76193",
      "interpreti": "Jason Momoa, Timothée Chalamet e Anya Taylor-Joy",
      "durata": 150,
      "anno": 2026,
@@ -2802,20 +2848,20 @@
       "11:15"
      ],
      "giorni": {
-      "2027-01-01": [
-       "11:15"
-      ],
       "2027-01-02": [
        "11:10"
       ],
       "2027-01-03": [
        "11:00"
+      ],
+      "2027-01-01": [
+       "11:15"
       ]
      },
      "versione": "",
      "genere": "Animazione",
      "regia": "Jason Hand e Josie Trinidad",
-     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1029/HO00003604/76350",
+     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1029/HO00003604/76346",
      "interpreti": "Hailee Steinfeld e Rashida Jones",
      "anno": 2026,
      "paese": "USA",
@@ -2863,7 +2909,7 @@
      "versione": "",
      "genere": "Azione, Avventura, Commedia",
      "regia": "Jake Kasdan",
-     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1029/HO00003605/76327",
+     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1029/HO00003605/76292",
      "interpreti": "Dwayne Johnson, Karen Gillan e Jack Black",
      "durata": 126,
      "anno": 2026,
@@ -2934,7 +2980,7 @@
      "versione": "Versione originale (solo ore 11:00)",
      "genere": "Biografico, Drammatico",
      "regia": "Peter Farrelly",
-     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1029/HO00003960/76371",
+     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1029/HO00003960/76385",
      "interpreti": "Anthony Ippolito, AnnaSophia Robb, Toby Kebbell e P.J. Byrne",
      "paese": "USA",
      "durata": 128,
@@ -2973,7 +3019,7 @@
      "versione": "",
      "genere": "Commedia",
      "regia": "Riccardo Milani",
-     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1029/HO00003800/76313",
+     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1029/HO00003800/76363",
      "interpreti": "Antonio Albanese, Marina Confalone e Leo Gullotta",
      "anno": 2026,
      "paese": "Italia",
@@ -3002,7 +3048,7 @@
      "versione": "",
      "genere": "Drammatico",
      "regia": "Jesse Eisenberg",
-     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1029/HO00003962/76384",
+     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1029/HO00003962/76387",
      "interpreti": "Julianne Moore, Paul Giamatti, Halle Bailey e Bernadette Peters",
      "paese": "USA",
      "durata": 105,
@@ -3055,7 +3101,7 @@
      "versione": "Versione originale (solo ore 11:50, 17:00, 18:10)",
      "genere": "Horror",
      "regia": "Robert Eggers",
-     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1029/HO00003674/76338",
+     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1029/HO00003674/76339",
      "interpreti": "Aaron Taylor-Johnson, Willem Dafoe, Lily-Rose Depp e Bodhi Rae Breathnach",
      "paese": "Regno Unito",
      "durata": 120,
