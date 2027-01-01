@@ -21999,7 +21999,29 @@
 "P|Centro Congressi Salinello, Tortoreto": "2027-01-01",
 "Sala Polifunzionale I Pioppi, Giulianova": "2027-01-01",
 "P|Sala Polifunzionale I Pioppi, Giulianova": "2027-01-01",
-"Auditorium di SAN Rocco, Senigallia": "2027-01-01"
+"Auditorium di SAN Rocco, Senigallia": "2027-01-01",
+"La Casa Del Tango Savona, Savona": "2027-01-01",
+"Studio Uno Clubbing, Caserta": "2027-01-01",
+"Teatro Hype, Castel Volturno": "2027-01-01",
+"P|Teatro Hype, Castel Volturno": "2027-01-01",
+"Lago Diana, Cancello ed Arnone": "2027-01-01",
+"P|Lago Diana, Cancello ed Arnone": "2027-01-01",
+"Auditorium Sirena, Francavilla al Mare": "2027-01-01",
+"Auditorium Comunale, Casalbordino": "2027-01-01",
+"Circolo Auser, Scarlino": "2027-01-01",
+"Sede Blue Moon Tango, Grosseto": "2027-01-01",
+"P|Sede Blue Moon Tango, Grosseto": "2027-01-01",
+"Sala Picasso, Monza": "2027-01-01",
+"Vanità Club, Mantova": "2027-01-01",
+"Aura Club, Curtatone": "2027-01-01",
+"P|Aura Club, Curtatone": "2027-01-01",
+"Palazzetto dello Sport Fara Sabina, Rieti": "2027-01-01",
+"P|Palazzetto dello Sport Fara Sabina, Rieti": "2027-01-01",
+"Teatro G. Cordova, Pescara": "2027-01-01",
+"Hierbas Cortina, Cortina d'Ampezzo": "2027-01-01",
+"Galleria D'arte Contini Cortina, Cortina d'Ampezzo": "2027-01-01",
+"Teatro Comunale Giacomo Emiliani, Rapagnano": "2027-01-01",
+"Galleria D'arte Vega, Messina": "2027-01-01"
 },
 "Vicolo Alemagna, Bologna": [
 {
@@ -185866,6 +185888,702 @@
 "nome": "Montemarciano",
 "classe": "place",
 "comune": "Montemarciano"
+}
+],
+"La Casa Del Tango Savona, Savona": [],
+"P|La Casa Del Tango Savona, Savona": [
+{
+"lat": 44.1893515,
+"lon": 8.3909676,
+"tipo": "guest_house",
+"nome": "La Casa del Leccio",
+"classe": "tourism",
+"comune": "Finale Ligure",
+"fonte": "photon"
+},
+{
+"lat": 43.9654802,
+"lon": 8.1452127,
+"tipo": "restaurant",
+"nome": "La Casa del Priore",
+"classe": "amenity",
+"comune": "Andora",
+"fonte": "photon"
+},
+{
+"lat": 44.3770121,
+"lon": 8.2470372,
+"tipo": "guest_house",
+"nome": "La Casa del Daino - B&B",
+"classe": "tourism",
+"comune": "Cosseria",
+"fonte": "photon"
+}
+],
+"W|La Casa Del Tango Savona|Savona": [],
+"Asd Semplicemente Danza, Savona": [
+{
+"lat": 44.300302,
+"lon": 8.4632351,
+"tipo": "dancing_school",
+"nome": "Asd Semplicemente Danza",
+"classe": "amenity",
+"comune": "Savona"
+},
+{
+"lat": 44.3003066,
+"lon": 8.4632419,
+"tipo": "defibrillator",
+"nome": "Asd Semplicemente Danza",
+"classe": "emergency",
+"comune": "Savona"
+}
+],
+"Studio Uno Clubbing, Caserta": [],
+"P|Studio Uno Clubbing, Caserta": [
+{
+"lat": 41.0392399,
+"lon": 14.3252619,
+"tipo": "studio",
+"nome": "Studio Uno Sound",
+"classe": "amenity",
+"comune": "San Nicola La Strada",
+"fonte": "photon"
+},
+{
+"lat": 41.0393045,
+"lon": 14.3261322,
+"tipo": "food_court",
+"nome": "Studio Uno Village",
+"classe": "amenity",
+"comune": "San Nicola La Strada",
+"fonte": "photon"
+}
+],
+"W|Studio Uno Clubbing|Caserta": [],
+"Teatro Hype, Castel Volturno": [],
+"P|Teatro Hype, Castel Volturno": [],
+"W|Teatro Hype|Castel Volturno": [],
+"Lago Diana, Cancello ed Arnone": [],
+"P|Lago Diana, Cancello ed Arnone": [],
+"W|Lago Diana|Cancello ed Arnone": [
+[
+-51.857222,
+-72.1525
+]
+],
+"Cancello ed Arnone, provincia di Caserta": [
+{
+"lat": 41.074112,
+"lon": 14.027423,
+"tipo": "administrative",
+"nome": "Cancello ed Arnone",
+"classe": "boundary",
+"comune": "Cancello ed Arnone"
+}
+],
+"Auditorium Sirena, Francavilla al Mare": [],
+"P|Auditorium Sirena, Francavilla al Mare": [
+{
+"lat": 42.4204602,
+"lon": 14.2923608,
+"tipo": "unclassified",
+"nome": "Piazza Sirena",
+"classe": "highway",
+"comune": "Francavilla al Mare",
+"fonte": "photon"
+},
+{
+"lat": 42.4203357,
+"lon": 14.2919464,
+"tipo": "pedestrian",
+"nome": "Piazza Sirena",
+"classe": "highway",
+"comune": "Francavilla al Mare",
+"fonte": "photon"
+},
+{
+"lat": 42.4203415,
+"lon": 14.2922806,
+"tipo": "civic",
+"nome": "Palazzo Sirena",
+"classe": "building",
+"comune": "Francavilla al Mare",
+"fonte": "photon"
+}
+],
+"W|Auditorium Sirena|Francavilla al Mare": [
+[
+42.420342,
+14.292296
+]
+],
+"Teatro Comunale di Orsogna, Orsogna": [
+{
+"lat": 42.2185816,
+"lon": 14.2825833,
+"tipo": "theatre",
+"nome": "Teatro Comunale",
+"classe": "amenity",
+"comune": "Orsogna"
+}
+],
+"Orsogna, provincia di Chieti": [
+{
+"lat": 42.218939,
+"lon": 14.279112,
+"tipo": "administrative",
+"nome": "Orsogna",
+"classe": "boundary",
+"comune": "Orsogna"
+}
+],
+"Casalbordino, provincia di Chieti": [
+{
+"lat": 42.1506013,
+"lon": 14.5847977,
+"tipo": "administrative",
+"nome": "Casalbordino",
+"classe": "boundary",
+"comune": "Casalbordino"
+}
+],
+"Auditorium Comunale, Casalbordino": [],
+"P|Auditorium Comunale, Casalbordino": [
+{
+"lat": 39.2153902,
+"lon": 9.1146369,
+"tipo": "theatre",
+"nome": "Auditorium Comunale / Teatro Dettori",
+"classe": "amenity",
+"comune": "Casteddu/Cagliari",
+"fonte": "photon"
+},
+{
+"lat": 42.1497366,
+"lon": 14.5762563,
+"tipo": "theatre",
+"nome": "Auditorium \"Tito Molisani\"",
+"classe": "amenity",
+"comune": "Casalbordino",
+"fonte": "photon"
+},
+{
+"lat": 45.7180872,
+"lon": 9.6073164,
+"tipo": "community_centre",
+"nome": "Auditorium Comunale",
+"classe": "amenity",
+"comune": "Valbrembo",
+"fonte": "photon"
+}
+],
+"W|Auditorium Comunale|Casalbordino": [
+[
+46.48449,
+12.44184
+],
+[
+41.4138,
+13.2422
+],
+[
+40.73,
+8.5655
+]
+],
+"San Salvo, provincia di Chieti": [
+{
+"lat": 42.0477408,
+"lon": 14.7425273,
+"tipo": "administrative",
+"nome": "San Salvo",
+"classe": "boundary",
+"comune": "San Salvo"
+},
+{
+"lat": 42.0433265,
+"lon": 14.7272302,
+"tipo": "town",
+"nome": "San Salvo",
+"classe": "place",
+"comune": "San Salvo"
+}
+],
+"Teatro Comunale, San Salvo": [
+{
+"lat": 37.9185592,
+"lon": 15.7853583,
+"tipo": "theatre",
+"nome": "Anfiteatro Villa Comunale",
+"classe": "amenity",
+"comune": "Melito di Porto Salvo"
+}
+],
+"W|Teatro Comunale|San Salvo": [
+[
+44.496353,
+11.350529
+],
+[
+44.496367,
+11.350729
+],
+[
+44.496552,
+11.351384
+],
+[
+44.496352,
+11.350529
+],
+[
+45.6509,
+13.7687
+],
+[
+43.775,
+11.239
+],
+[
+44.83686,
+11.61985
+],
+[
+44.837531,
+11.620342
+],
+[
+44.837632,
+11.620392
+]
+],
+"Circolo Auser, Scarlino": [],
+"P|Circolo Auser, Scarlino": [
+{
+"lat": 44.803502,
+"lon": 12.0108514,
+"tipo": "yes",
+"nome": "Circolo AUSER",
+"classe": "building",
+"comune": "Fiscaglia",
+"fonte": "photon"
+},
+{
+"lat": 45.4224082,
+"lon": 11.1768018,
+"tipo": "social_centre",
+"nome": "Circolo Auser",
+"classe": "amenity",
+"comune": "Colognola ai Colli",
+"fonte": "photon"
+},
+{
+"lat": 42.8896315,
+"lon": 10.7922992,
+"tipo": "social_facility",
+"nome": "Auser Centro Sociale Puntone",
+"classe": "amenity",
+"comune": "Scarlino",
+"fonte": "photon"
+}
+],
+"W|Circolo Auser|Scarlino": [],
+"Scarlino, provincia di Grosseto": [
+{
+"lat": 42.9074021,
+"lon": 10.8519749,
+"tipo": "administrative",
+"nome": "Scarlino",
+"classe": "boundary",
+"comune": "Scarlino"
+}
+],
+"Sede Blue Moon Tango, Grosseto": [],
+"P|Sede Blue Moon Tango, Grosseto": [],
+"W|Sede Blue Moon Tango|Grosseto": [],
+"Teatro Ideal, Varedo": [
+{
+"lat": 45.599214,
+"lon": 9.1564637,
+"tipo": "theatre",
+"nome": "Cine teatro Ideal",
+"classe": "amenity",
+"comune": "Varedo"
+}
+],
+"Varedo, provincia di Monza e Brianza": [
+{
+"lat": 45.5973268,
+"lon": 9.1565874,
+"tipo": "administrative",
+"nome": "Varedo",
+"classe": "boundary",
+"comune": "Varedo"
+}
+],
+"Circolo Arci Blob, Arcore": [
+{
+"lat": 45.6259601,
+"lon": 9.3250338,
+"tipo": "bar",
+"nome": "Circolo Arci Blob",
+"classe": "amenity",
+"comune": "Arcore"
+}
+],
+"Sala Picasso, Monza": [],
+"P|Sala Picasso, Monza": [
+{
+"lat": 45.5712435,
+"lon": 9.2855133,
+"tipo": "residential",
+"nome": "Via Pablo Picasso",
+"classe": "highway",
+"comune": "Monza",
+"fonte": "photon"
+},
+{
+"lat": 45.6548381,
+"lon": 9.1863254,
+"tipo": "residential",
+"nome": "Via Pablo Picasso",
+"classe": "highway",
+"comune": "Seregno",
+"fonte": "photon"
+}
+],
+"W|Sala Picasso|Monza": [],
+"Vanità Club, Mantova": [],
+"P|Vanità Club, Mantova": [
+{
+"lat": 45.145555,
+"lon": 10.8126673,
+"tipo": "marina",
+"nome": "Club Motonautico Mantovano",
+"classe": "leisure",
+"comune": "Mantova",
+"fonte": "photon"
+},
+{
+"lat": 45.1408061,
+"lon": 10.7990507,
+"tipo": "sports_centre",
+"nome": "Tennis Club Mantova",
+"classe": "leisure",
+"comune": "Mantova",
+"fonte": "photon"
+},
+{
+"lat": 45.1456565,
+"lon": 10.7973897,
+"tipo": "association",
+"nome": "Club Alpino Italiano - Sezione Mantova",
+"classe": "office",
+"comune": "Mantova",
+"fonte": "photon"
+}
+],
+"W|Vanità Club|Mantova": [],
+"Aura Club, Curtatone": [],
+"P|Aura Club, Curtatone": [],
+"W|Aura Club|Curtatone": [],
+"El Viejo Almacen Papelero, Mantova": [
+{
+"lat": 45.1475638,
+"lon": 10.7638064,
+"tipo": "dance",
+"nome": "El Viejo Almacen Papelero",
+"classe": "leisure",
+"comune": "Mantova"
+}
+],
+"Dancing, La Spezia": [
+{
+"lat": 44.1097236,
+"lon": 9.8171607,
+"tipo": "dance",
+"nome": "Il Tempio dancing club",
+"classe": "leisure",
+"comune": "La Spezia"
+}
+],
+"W|Dancing|La Spezia": [],
+"Terminal Crociere, La Spezia": [
+{
+"lat": 44.1068326,
+"lon": 9.8303063,
+"tipo": "ferry_terminal",
+"nome": "Terminal Crociere di La Spezia",
+"classe": "amenity",
+"comune": "La Spezia"
+}
+],
+"Municipio, La Spezia": [
+{
+"lat": 44.141377,
+"lon": 9.8846532,
+"tipo": "house",
+"nome": "Municipio",
+"classe": "building",
+"comune": "Vezzano Ligure"
+},
+{
+"lat": 44.0528985,
+"lon": 9.9891971,
+"tipo": "residential",
+"nome": "Via Municipio",
+"classe": "highway",
+"comune": "Fiumaretta"
+},
+{
+"lat": 44.1696108,
+"lon": 9.6125672,
+"tipo": "service",
+"nome": "Via al Municipio",
+"classe": "highway",
+"comune": "Levanto"
+}
+],
+"W|Municipio|La Spezia": [
+[
+40.8397,
+14.2522
+]
+],
+"Palazzetto dello Sport Fara Sabina, Rieti": [],
+"P|Palazzetto dello Sport Fara Sabina, Rieti": [],
+"W|Palazzetto dello Sport Fara Sabina|Rieti": [],
+"Rivodutri, Rivodutri": [
+{
+"lat": 42.5032403,
+"lon": 12.8570485,
+"tipo": "secondary",
+"nome": "Strada Provinciale 3 di Rivodutri",
+"classe": "highway",
+"comune": "Rivodutri"
+},
+{
+"lat": 42.5156257,
+"lon": 12.8446333,
+"tipo": "secondary",
+"nome": "Strada Provinciale 3 di Rivodutri",
+"classe": "highway",
+"comune": "Rivodutri"
+}
+],
+"W|Rivodutri|Rivodutri": [
+[
+42.516667,
+12.85
+],
+[
+42.51684,
+12.85595
+]
+],
+"Rivodutri, provincia di Rieti": [
+{
+"lat": 42.516434,
+"lon": 12.854977,
+"tipo": "administrative",
+"nome": "Rivodutri",
+"classe": "boundary",
+"comune": "Rivodutri"
+}
+],
+"Teatro G. Cordova, Pescara": [],
+"P|Teatro G. Cordova, Pescara": [
+{
+"lat": 42.4805296,
+"lon": 14.1940779,
+"tipo": "theatre",
+"nome": "Teatro Gianni Cordova Pescara",
+"classe": "amenity",
+"comune": "Pescara",
+"fonte": "photon"
+}
+],
+"Hierbas Cortina, Cortina d'Ampezzo": [],
+"P|Hierbas Cortina, Cortina d'Ampezzo": [
+{
+"lat": 46.5685125,
+"lon": 12.1323186,
+"tipo": "administrative",
+"nome": "Cortina d'Ampezzo",
+"classe": "boundary",
+"comune": "",
+"fonte": "photon"
+},
+{
+"lat": 46.4765417,
+"lon": 12.1116671,
+"tipo": "region",
+"nome": "Gruppo Croda da Lago-Cernera",
+"classe": "place",
+"comune": "Cortina d'Ampezzo",
+"fonte": "photon"
+},
+{
+"lat": 46.4765417,
+"lon": 12.1116671,
+"tipo": "region",
+"nome": "Gruppo Croda da Lago-Cernera",
+"classe": "place",
+"comune": "Cortina d'Ampezzo",
+"fonte": "photon"
+}
+],
+"W|Hierbas Cortina|Cortina d'Ampezzo": [],
+"Belvedere Disco, Cortina d'Ampezzo": [
+{
+"lat": 46.5250112,
+"lon": 12.1176596,
+"tipo": "nightclub",
+"nome": "Belvedere Disco Club",
+"classe": "amenity",
+"comune": "Cortina d'Ampezzo"
+}
+],
+"Galleria D'arte Contini Cortina, Cortina d'Ampezzo": [],
+"P|Galleria D'arte Contini Cortina, Cortina d'Ampezzo": [
+{
+"lat": 41.9365425,
+"lon": 12.4307778,
+"tipo": "motorway_junction",
+"nome": "Via Cortina d'Ampezzo",
+"classe": "highway",
+"comune": "Roma",
+"fonte": "photon"
+},
+{
+"lat": 41.9413552,
+"lon": 12.4429091,
+"tipo": "motorway_junction",
+"nome": "Via Mario Fani;Via Cortina d'Ampezzo",
+"classe": "highway",
+"comune": "Roma",
+"fonte": "photon"
+},
+{
+"lat": 46.5369279,
+"lon": 12.1371836,
+"tipo": "museum",
+"nome": "Museo d'Arte Moderna Mario Rimoldi",
+"classe": "tourism",
+"comune": "Cortina d'Ampezzo",
+"fonte": "photon"
+}
+],
+"W|Galleria D'arte Contini Cortina|Cortina d'Ampezzo": [],
+"Teatro Ermete Novelli, Grottazzolina": [
+{
+"lat": 43.1108684,
+"lon": 13.6002572,
+"tipo": "theatre",
+"nome": "Teatro Ermete Novelli",
+"classe": "amenity",
+"comune": "Grottazzolina"
+}
+],
+"Grottazzolina, provincia di Fermo": [
+{
+"lat": 43.1117111,
+"lon": 13.6029809,
+"tipo": "administrative",
+"nome": "Grottazzolina",
+"classe": "boundary",
+"comune": "Grottazzolina"
+}
+],
+"Teatro Comunale Giacomo Emiliani, Rapagnano": [],
+"P|Teatro Comunale Giacomo Emiliani, Rapagnano": [
+{
+"lat": 43.1609316,
+"lon": 13.5946633,
+"tipo": "theatre",
+"nome": "Teatro G. Emiliani",
+"classe": "amenity",
+"comune": "Rapagnano",
+"fonte": "photon"
+}
+],
+"W|Teatro Comunale Giacomo Emiliani|Rapagnano": [],
+"Rapagnano, provincia di Fermo": [
+{
+"lat": 43.1612526,
+"lon": 13.5929049,
+"tipo": "administrative",
+"nome": "Rapagnano",
+"classe": "boundary",
+"comune": "Rapagnano"
+}
+],
+"Teatro Vincenzo Pagani, Monterubbiano": [
+{
+"lat": 43.08577,
+"lon": 13.7171059,
+"tipo": "theatre",
+"nome": "Teatro Vincenzo Pagani",
+"classe": "amenity",
+"comune": "Monterubbiano"
+}
+],
+"Monterubbiano, provincia di Fermo": [
+{
+"lat": 43.084754,
+"lon": 13.719887,
+"tipo": "administrative",
+"nome": "Monterubbiano",
+"classe": "boundary",
+"comune": "Monterubbiano"
+}
+],
+"Teatro Comunale dell'Iride, Petritoli": [
+{
+"lat": 43.0675342,
+"lon": 13.654385,
+"tipo": "theatre",
+"nome": "Teatro comunale dell'Iride",
+"classe": "amenity",
+"comune": "Moregnano"
+}
+],
+"W|Teatro Comunale dell'Iride|Petritoli": [
+[
+43.067478,
+13.654221
+]
+],
+"Petritoli, provincia di Fermo": [
+{
+"lat": 43.067494,
+"lon": 13.6562399,
+"tipo": "administrative",
+"nome": "Petritoli",
+"classe": "boundary",
+"comune": "Petritoli"
+}
+],
+"Galleria D'arte Vega, Messina": [],
+"P|Galleria D'arte Vega, Messina": [
+{
+"lat": 38.193227,
+"lon": 15.5524444,
+"tipo": "gallery",
+"nome": "Galleria d'Arte \"Lucio Barbera\"",
+"classe": "tourism",
+"comune": "Messina",
+"fonte": "photon"
+},
+{
+"lat": 37.9903962,
+"lon": 15.4091111,
+"tipo": "gallery",
+"nome": "Galleria d'Arte Moderna e Contemporanea Corrado Cagli",
+"classe": "tourism",
+"comune": "Nizza di Sicilia",
+"fonte": "photon"
 }
 ]
 }
