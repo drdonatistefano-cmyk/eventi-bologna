@@ -20868,8 +20868,8 @@
 "Via Salvatore Rebecchini 3, Roma": "2026-12-18",
 "S2|Via Salvatore Rebecchini|3|Roma": "2026-12-18",
 "Via Vallassina 30, Arosio": "2026-12-18",
-"Via dell'Incoronata 8, Valmadrera": "2026-12-18",
-"Via dell'Incoronata, Valmadrera": "2026-12-18",
+"Via dell'Incoronata 8, Valmadrera": "2027-01-01",
+"Via dell'Incoronata, Valmadrera": "2027-01-01",
 "Controsenso Club, Forlì": "2026-12-18",
 "Cinema Arena Eliseo, Forlì": "2027-01-01",
 "Cinema Astra d'essai, Parma": "2026-12-18",
@@ -22021,7 +22021,33 @@
 "Hierbas Cortina, Cortina d'Ampezzo": "2027-01-01",
 "Galleria D'arte Contini Cortina, Cortina d'Ampezzo": "2027-01-01",
 "Teatro Comunale Giacomo Emiliani, Rapagnano": "2027-01-01",
-"Galleria D'arte Vega, Messina": "2027-01-01"
+"Galleria D'arte Vega, Messina": "2027-01-01",
+"Abitart, Bormio": "2027-01-01",
+"P|Abitart, Bormio": "2027-01-01",
+"Arci Stella, Sissa Trecasali": "2027-01-01",
+"PalaSabione, Borgo Val di Taro": "2027-01-01",
+"Tango23 Tango Club, Bolzano": "2027-01-01",
+"P|Tango23 Tango Club, Bolzano": "2027-01-01",
+"Bressanone, città metropolitana di Bolzano": "2027-01-01",
+"P|Bressanone, città metropolitana di Bolzano": "2027-01-01",
+"Opi Arena, Narni": "2027-01-01",
+"Cyborg Sala 1500, Attigliano": "2027-01-01",
+"P|Cyborg Sala 1500, Attigliano": "2027-01-01",
+"Ex Collegio dei Gesuiti, Piazza Armerina": "2027-01-01",
+"Divine Club, Bisceglie": "2027-01-01",
+"Grace Club, Lodi Vecchio": "2027-01-01",
+"Ginarteria Club, Vigevano": "2027-01-01",
+"Auditorium Città di Mortara, Mortara": "2027-01-01",
+"Dancing, Taggia": "2027-01-01",
+"P|Dancing, Taggia": "2027-01-01",
+"Fisa, Riva Ligure": "2027-01-01",
+"Trarego Viggiona, provincia di Verbano-Cusio-Ossola": "2027-01-01",
+"Damisela, Rovigo": "2027-01-01",
+"P|Damisela, Rovigo": "2027-01-01",
+"Arcadia, Santa Croce Camerina": "2027-01-01",
+"Cineteatro San Filippo Neri, San Benedetto del Tronto": "2027-01-01",
+"Sala Parrocchiale Anton Gregorcic, Gorizia": "2027-01-01",
+"P|Sala Parrocchiale Anton Gregorcic, Gorizia": "2027-01-01"
 },
 "Vicolo Alemagna, Bologna": [
 {
@@ -186585,5 +186611,534 @@
 "comune": "Nizza di Sicilia",
 "fonte": "photon"
 }
+],
+"W|Galleria D'arte Vega|Messina": [],
+"Abitart, Bormio": [],
+"P|Abitart, Bormio": [],
+"W|Abitart|Bormio": [],
+"Arci Stella, Sissa Trecasali": [],
+"P|Arci Stella, Sissa Trecasali": [
+{
+"lat": 44.9543484,
+"lon": 10.2763768,
+"tipo": "yes",
+"nome": "Stalla e fienile",
+"classe": "building",
+"comune": "Sissa",
+"fonte": "photon"
+}
+],
+"W|Arci Stella|Sissa Trecasali": [],
+"Sissa Trecasali, provincia di Parma": [
+{
+"lat": 44.9455937,
+"lon": 10.2799467,
+"tipo": "administrative",
+"nome": "Sissa Trecasali",
+"classe": "boundary",
+"comune": "Sissa Trecasali"
+}
+],
+"PalaSabione, Borgo Val di Taro": [],
+"P|PalaSabione, Borgo Val di Taro": [
+{
+"lat": 44.487053,
+"lon": 9.765777,
+"tipo": "town",
+"nome": "Borgo Val di Taro",
+"classe": "place",
+"comune": "",
+"fonte": "photon"
+},
+{
+"lat": 44.4865271,
+"lon": 9.7814396,
+"tipo": "station",
+"nome": "Borgo Val di Taro",
+"classe": "railway",
+"comune": "Borgo Val di Taro",
+"fonte": "photon"
+},
+{
+"lat": 44.488789,
+"lon": 9.7688258,
+"tipo": "yes",
+"nome": "Castello di Borgo Val di Taro",
+"classe": "building",
+"comune": "Borgo Val di Taro",
+"fonte": "photon"
+}
+],
+"W|PalaSabione|Borgo Val di Taro": [],
+"Borgo Val di Taro, provincia di Parma": [
+{
+"lat": 44.487053,
+"lon": 9.765777,
+"tipo": "administrative",
+"nome": "Borgo Val di Taro",
+"classe": "boundary",
+"comune": "Borgo Val di Taro"
+}
+],
+"Tango23 Tango Club, Bolzano": [],
+"P|Tango23 Tango Club, Bolzano": [],
+"W|Tango23 Tango Club|Bolzano": [],
+"Hofburg Brixen, Bressanone": [
+{
+"lat": 46.714853,
+"lon": 11.6559027,
+"tipo": "castle",
+"nome": "Hofburg - Palazzo Vescovile",
+"classe": "historic",
+"comune": "Brixen - Bressanone"
+}
+],
+"W|Hofburg Brixen|Bressanone": [
+[
+46.71492,
+11.6556
 ]
+],
+"Bressanone, città metropolitana di Bolzano": [],
+"P|Bressanone, città metropolitana di Bolzano": [],
+"Bressanone, Bolzano": [
+{
+"lat": 46.716413,
+"lon": 11.657792,
+"tipo": "administrative",
+"nome": "Brixen - Bressanone",
+"classe": "boundary",
+"comune": "Brixen - Bressanone"
+}
+],
+"Bressanone, Italia": [
+{
+"lat": 46.716413,
+"lon": 11.657792,
+"tipo": "administrative",
+"nome": "Brixen - Bressanone",
+"classe": "boundary",
+"comune": "Brixen - Bressanone"
+}
+],
+"Opi Arena, Narni": [],
+"P|Opi Arena, Narni": [
+{
+"lat": 45.5854242,
+"lon": 9.3091024,
+"tipo": "stadium",
+"nome": "Opiquad Arena",
+"classe": "leisure",
+"comune": "Monza",
+"fonte": "photon"
+}
+],
+"W|Opi Arena|Narni": [],
+"Cyborg Sala 1500, Attigliano": [],
+"P|Cyborg Sala 1500, Attigliano": [],
+"W|Cyborg Sala 1500|Attigliano": [],
+"Attigliano, provincia di Terni": [
+{
+"lat": 42.5143337,
+"lon": 12.2925076,
+"tipo": "administrative",
+"nome": "Attigliano",
+"classe": "boundary",
+"comune": "Attigliano"
+}
+],
+"Ex Collegio dei Gesuiti, Piazza Armerina": [],
+"P|Ex Collegio dei Gesuiti, Piazza Armerina": [
+{
+"lat": 37.3831993,
+"lon": 14.3646437,
+"tipo": "monastery",
+"nome": "Collegio dei Gesuiti",
+"classe": "building",
+"comune": "Piazza Armerina",
+"fonte": "photon"
+},
+{
+"lat": 44.3881019,
+"lon": 7.8294642,
+"tipo": "yes",
+"nome": "Palazzo Ex Collegio dei Gesuiti",
+"classe": "building",
+"comune": "Mondovì",
+"fonte": "photon"
+}
+],
+"Divine Club, Bisceglie": [],
+"P|Divine Club, Bisceglie": [
+{
+"lat": 41.2320566,
+"lon": 16.4868902,
+"tipo": "sports_centre",
+"nome": "Sporting Club Bisceglie",
+"classe": "leisure",
+"comune": "Bisceglie",
+"fonte": "photon"
+},
+{
+"lat": 41.2313044,
+"lon": 16.5200371,
+"tipo": "nightclub",
+"nome": "Fico club",
+"classe": "amenity",
+"comune": "Bisceglie",
+"fonte": "photon"
+}
+],
+"W|Divine Club|Bisceglie": [],
+"Chiesa del SS.mo Crocifisso, Barletta": [
+{
+"lat": 41.3080281,
+"lon": 16.2873595,
+"tipo": "place_of_worship",
+"nome": "Chiesa del Santissimo Crocifisso",
+"classe": "amenity",
+"comune": "Barletta"
+}
+],
+"W|Chiesa del SS.mo Crocifisso|Barletta": [],
+"Grace Club, Lodi Vecchio": [],
+"P|Grace Club, Lodi Vecchio": [
+{
+"lat": 45.3086341,
+"lon": 9.4122501,
+"tipo": "swingerclub",
+"nome": "Fermento Club Privé",
+"classe": "amenity",
+"comune": "Lodi Vecchio",
+"fonte": "photon"
+}
+],
+"W|Grace Club|Lodi Vecchio": [],
+"Lodi Vecchio, provincia di Lodi": [
+{
+"lat": 45.301075,
+"lon": 9.4165986,
+"tipo": "administrative",
+"nome": "Lodi Vecchio",
+"classe": "boundary",
+"comune": "Lodi Vecchio"
+}
+],
+"Ginarteria Club, Vigevano": [],
+"P|Ginarteria Club, Vigevano": [
+{
+"lat": 45.3023949,
+"lon": 8.9011354,
+"tipo": "golf_course",
+"nome": "Golf Club Vigevano \"S.Martretta\"",
+"classe": "leisure",
+"comune": "Vigevano",
+"fonte": "photon"
+},
+{
+"lat": 45.3093441,
+"lon": 8.8388823,
+"tipo": "association",
+"nome": "Club Alpino Italiano - Sezione Vigevano",
+"classe": "office",
+"comune": "Vigevano",
+"fonte": "photon"
+},
+{
+"lat": 45.4531317,
+"lon": 9.1729146,
+"tipo": "restaurant",
+"nome": "Tenoha ramen club",
+"classe": "amenity",
+"comune": "Milano",
+"fonte": "photon"
+}
+],
+"W|Ginarteria Club|Vigevano": [],
+"Auditorium Città di Mortara, Mortara": [],
+"P|Auditorium Città di Mortara, Mortara": [
+{
+"lat": 45.2414856,
+"lon": 8.7487196,
+"tipo": "veterinary",
+"nome": "Clinica Veterinaria Città Di Mortara",
+"classe": "amenity",
+"comune": "Mortara",
+"fonte": "photon"
+},
+{
+"lat": 45.8639164,
+"lon": 7.9094408,
+"tipo": "alpine_hut",
+"nome": "Rifugio Città di Mortara - Grande Halte",
+"classe": "tourism",
+"comune": "Alagna Valsesia / Im Land",
+"fonte": "photon"
+},
+{
+"lat": 44.8363042,
+"lon": 11.6343771,
+"tipo": "residential",
+"nome": "Via Fossato di Mortara",
+"classe": "highway",
+"comune": "Ferrara",
+"fonte": "photon"
+}
+],
+"W|Auditorium Città di Mortara|Mortara": [],
+"Mortara, provincia di Pavia": [
+{
+"lat": 45.2518433,
+"lon": 8.7377449,
+"tipo": "administrative",
+"nome": "Mortara",
+"classe": "boundary",
+"comune": "Mortara"
+}
+],
+"Magazzino 27, Trieste": [
+{
+"lat": 45.6803189,
+"lon": 13.8048532,
+"tipo": "industrial",
+"nome": "Magazzino ANAS",
+"classe": "landuse",
+"comune": "Trieste"
+}
+],
+"W|Magazzino 27|Trieste": [],
+"Dancing, Taggia": [],
+"P|Dancing, Taggia": [],
+"W|Dancing|Taggia": [],
+"Fisa, Riva Ligure": [],
+"P|Fisa, Riva Ligure": [
+{
+"lat": 43.8383252,
+"lon": 7.8826679,
+"tipo": "village",
+"nome": "Riva Ligure",
+"classe": "place",
+"comune": "",
+"fonte": "photon"
+},
+{
+"lat": 43.8384855,
+"lon": 7.8922181,
+"tipo": "yes",
+"nome": "ex Stazione di Santo Stefano-Riva Ligure",
+"classe": "building",
+"comune": "Santo Stefano al Mare",
+"fonte": "photon"
+},
+{
+"lat": 43.8408434,
+"lon": 7.8834759,
+"tipo": "cemetery",
+"nome": "Cimitero di Riva Ligure",
+"classe": "landuse",
+"comune": "Riva Ligure",
+"fonte": "photon"
+}
+],
+"W|Fisa|Riva Ligure": [
+[
+46.52,
+6.61
+]
+],
+"Riva Ligure, provincia di Imperia": [
+{
+"lat": 43.8383252,
+"lon": 7.8826679,
+"tipo": "administrative",
+"nome": "Riva Ligure",
+"classe": "boundary",
+"comune": "Riva Ligure"
+}
+],
+"Trarego Viggiona, Trarego Viggiona": [
+{
+"lat": 46.0338999,
+"lon": 8.6639912,
+"tipo": "townhall",
+"nome": "Municipio di Trarego Viggiona",
+"classe": "amenity",
+"comune": "Trarego Viggiona"
+}
+],
+"Trarego Viggiona, provincia di Verbano-Cusio-Ossola": [],
+"P|Trarego Viggiona, provincia di Verbano-Cusio-Ossola": [
+{
+"lat": 46.0386921,
+"lon": 8.646128,
+"tipo": "administrative",
+"nome": "Trarego Viggiona",
+"classe": "boundary",
+"comune": "",
+"fonte": "photon"
+},
+{
+"lat": 46.0338999,
+"lon": 8.6639912,
+"tipo": "townhall",
+"nome": "Municipio di Trarego Viggiona",
+"classe": "amenity",
+"comune": "Trarego Viggiona",
+"fonte": "photon"
+},
+{
+"lat": 46.0348894,
+"lon": 8.6958715,
+"tipo": "cemetery",
+"nome": "Cimitero di Viggiona",
+"classe": "landuse",
+"comune": "Trarego Viggiona",
+"fonte": "photon"
+}
+],
+"Gattinara, provincia di Vercelli": [
+{
+"lat": 45.6142424,
+"lon": 8.3711382,
+"tipo": "administrative",
+"nome": "Gattinara",
+"classe": "boundary",
+"comune": "Gattinara"
+}
+],
+"Damisela, Rovigo": [],
+"P|Damisela, Rovigo": [],
+"W|Damisela|Rovigo": [],
+"Crossover Ballroom, Prato": [
+{
+"lat": 43.8648998,
+"lon": 11.0996284,
+"tipo": "dance",
+"nome": "Crossover Ballroom",
+"classe": "leisure",
+"comune": "Prato"
+}
+],
+"parco La camilla, Aulla": [
+{
+"lat": 44.2121747,
+"lon": 9.9673685,
+"tipo": "park",
+"nome": "La Camilla",
+"classe": "leisure",
+"comune": "Aulla"
+}
+],
+"W|parco La camilla|Aulla": [],
+"Aulla, provincia di Massa-Carrara": [
+{
+"lat": 44.214548,
+"lon": 9.967787,
+"tipo": "administrative",
+"nome": "Aulla",
+"classe": "boundary",
+"comune": "Aulla"
+}
+],
+"Arcadia, Santa Croce Camerina": [],
+"P|Arcadia, Santa Croce Camerina": [
+{
+"lat": 36.827897,
+"lon": 14.5255384,
+"tipo": "town",
+"nome": "Santa Croce Camerina",
+"classe": "place",
+"comune": "",
+"fonte": "photon"
+},
+{
+"lat": 36.8292399,
+"lon": 14.5268109,
+"tipo": "post_office",
+"nome": "Santa Croce Camerina",
+"classe": "amenity",
+"comune": "Santa Croce Camerina",
+"fonte": "photon"
+},
+{
+"lat": 36.8328765,
+"lon": 14.5359639,
+"tipo": "cemetery",
+"nome": "Cimitero di Santa Croce Camerina",
+"classe": "landuse",
+"comune": "Santa Croce Camerina",
+"fonte": "photon"
+}
+],
+"W|Arcadia|Santa Croce Camerina": [
+[
+37.4936,
+22.3559
+],
+[
+34.132778,
+-118.036389
+],
+[
+37.6,
+22.2
+],
+[
+27.216667,
+-81.866667
+]
+],
+"Palestra Zaist, Cremona": [
+{
+"lat": 45.1354692,
+"lon": 10.0444022,
+"tipo": "sports_centre",
+"nome": "Palestra Spettacolo",
+"classe": "leisure",
+"comune": "Cremona"
+},
+{
+"lat": 45.139082,
+"lon": 10.0408566,
+"tipo": "sports_hall",
+"nome": "Palestra Olympia",
+"classe": "leisure",
+"comune": "Cremona"
+}
+],
+"W|Palestra Zaist|Cremona": [],
+"Cineteatro San Filippo Neri, San Benedetto del Tronto": [],
+"P|Cineteatro San Filippo Neri, San Benedetto del Tronto": [
+{
+"lat": 42.9590818,
+"lon": 13.8782157,
+"tipo": "administrative",
+"nome": "San Filippo Neri",
+"classe": "boundary",
+"comune": "San Benedetto del Tronto",
+"fonte": "photon"
+},
+{
+"lat": 42.9593849,
+"lon": 13.8760778,
+"tipo": "quarter",
+"nome": "San Filippo Neri",
+"classe": "place",
+"comune": "San Benedetto del Tronto",
+"fonte": "photon"
+},
+{
+"lat": 42.9606309,
+"lon": 13.8759965,
+"tipo": "square",
+"nome": "Piazza San Filippo Neri",
+"classe": "place",
+"comune": "San Benedetto del Tronto",
+"fonte": "photon"
+}
+],
+"W|Cineteatro San Filippo Neri|San Benedetto del Tronto": [],
+"Sala Parrocchiale Anton Gregorcic, Gorizia": [],
+"P|Sala Parrocchiale Anton Gregorcic, Gorizia": [],
+"W|Sala Parrocchiale Anton Gregorcic|Gorizia": []
 }
