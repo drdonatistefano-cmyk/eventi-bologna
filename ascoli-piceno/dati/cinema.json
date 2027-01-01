@@ -1,6 +1,6 @@
 {
- "aggiornato": "2026-12-31",
- "giorno_orari": "2026-12-31",
+ "aggiornato": "2027-01-01",
+ "giorno_orari": "2027-01-01",
  "sale": [
   {
    "id": "c001",
@@ -15,12 +15,12 @@
     {
      "titolo": "Angry Birds 3 - Terremoto in famiglia",
      "orari": [
-      "16:20"
+      "15:40",
+      "16:40",
+      "17:50",
+      "20:00"
      ],
      "giorni": {
-      "2026-12-31": [
-       "16:20"
-      ],
       "2027-01-01": [
        "15:40",
        "16:40",
@@ -41,20 +41,11 @@
     {
      "titolo": "Avengers: Doomsday",
      "orari": [
-      "15:50",
-      "17:00",
+      "15:20",
       "18:30",
-      "20:50",
       "21:40"
      ],
      "giorni": {
-      "2026-12-31": [
-       "15:50",
-       "17:00",
-       "18:30",
-       "20:50",
-       "21:40"
-      ],
       "2027-01-01": [
        "15:20",
        "18:30",
@@ -74,6 +65,7 @@
     {
      "titolo": "Bentornati al Sud",
      "orari": [
+      "15:20",
       "16:10",
       "17:30",
       "18:20",
@@ -83,15 +75,6 @@
       "22:40"
      ],
      "giorni": {
-      "2026-12-31": [
-       "16:10",
-       "17:30",
-       "18:20",
-       "19:40",
-       "20:30",
-       "21:50",
-       "22:40"
-      ],
       "2027-01-01": [
        "15:20",
        "16:10",
@@ -116,18 +99,10 @@
     {
      "titolo": "Dune - Parte tre",
      "orari": [
-      "15:50",
-      "16:10",
       "18:50",
       "21:50"
      ],
      "giorni": {
-      "2026-12-31": [
-       "15:50",
-       "16:10",
-       "18:50",
-       "21:50"
-      ],
       "2027-01-01": [
        "18:50",
        "21:50"
@@ -146,14 +121,9 @@
     {
      "titolo": "Hexe - Il regno delle streghe",
      "orari": [
-      "16:10",
-      "17:40"
+      "16:40"
      ],
      "giorni": {
-      "2026-12-31": [
-       "16:10",
-       "17:40"
-      ],
       "2027-01-01": [
        "16:40"
       ]
@@ -171,12 +141,9 @@
     {
      "titolo": "Il re dei re - La più grande storia mai raccontata",
      "orari": [
-      "16:10"
+      "15:20"
      ],
      "giorni": {
-      "2026-12-31": [
-       "16:10"
-      ],
       "2027-01-01": [
        "15:20"
       ]
@@ -193,22 +160,13 @@
     {
      "titolo": "Jumanji: Open World",
      "orari": [
-      "16:00",
-      "16:20",
-      "17:50",
-      "19:20",
+      "15:30",
+      "18:10",
+      "19:30",
       "21:00",
       "22:10"
      ],
      "giorni": {
-      "2026-12-31": [
-       "16:00",
-       "16:20",
-       "17:50",
-       "19:20",
-       "21:00",
-       "22:10"
-      ],
       "2027-01-01": [
        "15:30",
        "18:10",
@@ -230,18 +188,11 @@
     {
      "titolo": "Nella gioia e nel dolore",
      "orari": [
-      "16:00",
+      "15:30",
       "18:20",
-      "20:00",
       "21:20"
      ],
      "giorni": {
-      "2026-12-31": [
-       "16:00",
-       "18:20",
-       "20:00",
-       "21:20"
-      ],
       "2027-01-01": [
        "15:30",
        "18:20",
@@ -260,12 +211,12 @@
     {
      "titolo": "Rocky sono io",
      "orari": [
-      "16:00"
+      "15:30",
+      "18:10",
+      "20:50",
+      "22:20"
      ],
      "giorni": {
-      "2026-12-31": [
-       "16:00"
-      ],
       "2027-01-01": [
        "15:30",
        "18:10",
@@ -286,22 +237,14 @@
     {
      "titolo": "Salute!",
      "orari": [
+      "15:20",
       "16:20",
-      "17:20",
+      "17:30",
       "18:30",
       "20:40",
-      "21:40",
       "22:40"
      ],
      "giorni": {
-      "2026-12-31": [
-       "16:20",
-       "17:20",
-       "18:30",
-       "20:40",
-       "21:40",
-       "22:40"
-      ],
       "2027-01-01": [
        "15:20",
        "16:20",
@@ -324,14 +267,11 @@
     {
      "titolo": "Scrooge e gli spiriti del Natale",
      "orari": [
-      "19:20"
+      "19:00"
      ],
      "giorni": {
       "2027-01-01": [
        "19:00"
-      ],
-      "2026-12-31": [
-       "19:20"
       ]
      },
      "versione": "",
@@ -346,7 +286,12 @@
     },
     {
      "titolo": "Werwulf",
-     "orari": [],
+     "orari": [
+      "17:30",
+      "20:00",
+      "21:30",
+      "22:30"
+     ],
      "giorni": {
       "2027-01-01": [
        "17:30",
@@ -356,7 +301,7 @@
       ]
      },
      "versione": "",
-     "genere": "",
+     "genere": "Horror",
      "regia": "Robert Eggers",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/AP/5332",
      "scheda": "https://it.wikipedia.org/wiki/Werwulf",
@@ -364,25 +309,6 @@
      "paese": "Regno Unito, Stati Uniti",
      "anno": 2026,
      "durata": 120
-    },
-    {
-     "titolo": "Succederà questa notte",
-     "orari": [
-      "22:40"
-     ],
-     "versione": "",
-     "genere": "Commedia, Drammatico, Romantico",
-     "regia": "Nanni Moretti",
-     "interpreti": "Louis Garrel, Jasmine Trinca e Angela Finocchiaro",
-     "durata": 103,
-     "anno": 2026,
-     "giorni": {
-      "2026-12-31": [
-       "22:40"
-      ]
-     },
-     "scheda": "https://it.wikipedia.org/wiki/Succeder%C3%A0_questa_notte",
-     "paese": "Italia"
     }
    ],
    "auto": true,
@@ -405,7 +331,10 @@
    "film": [
     {
      "titolo": "Angry Birds 3 - Terremoto in famiglia",
-     "orari": [],
+     "orari": [
+      "15:30",
+      "17:20"
+     ],
      "giorni": {
       "2027-01-01": [
        "15:30",
@@ -433,12 +362,10 @@
     {
      "titolo": "Avengers: Doomsday",
      "orari": [
-      "15:30"
+      "15:30",
+      "21:31"
      ],
      "giorni": {
-      "2026-12-31": [
-       "15:30"
-      ],
       "2027-01-01": [
        "15:30",
        "21:31"
@@ -465,12 +392,12 @@
     {
      "titolo": "Bentornati al Sud",
      "orari": [
-      "15:30"
+      "15:30",
+      "17:30",
+      "19:30",
+      "21:30"
      ],
      "giorni": {
-      "2026-12-31": [
-       "15:30"
-      ],
       "2027-01-01": [
        "15:30",
        "17:30",
@@ -503,12 +430,9 @@
     {
      "titolo": "Dune - Parte tre",
      "orari": [
-      "15:30"
+      "21:30"
      ],
      "giorni": {
-      "2026-12-31": [
-       "15:30"
-      ],
       "2027-01-01": [
        "21:30"
       ],
@@ -532,12 +456,10 @@
     {
      "titolo": "Jumanji: Open World",
      "orari": [
-      "15:30"
+      "15:30",
+      "18:00"
      ],
      "giorni": {
-      "2026-12-31": [
-       "15:30"
-      ],
       "2027-01-01": [
        "15:30",
        "18:00"
@@ -564,12 +486,10 @@
     {
      "titolo": "Nella gioia e nel dolore",
      "orari": [
-      "15:30"
+      "16:00",
+      "18:40"
      ],
      "giorni": {
-      "2026-12-31": [
-       "15:30"
-      ],
       "2027-01-01": [
        "16:00",
        "18:40"
@@ -590,11 +510,14 @@
      "paese": "Italia",
      "anno": 2026,
      "durata": 136,
-     "interpreti": "Vanessa Scalera, Sabrina Ferilli, Luca Argentero e Miguel Ángel Silvestre"
+     "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero"
     },
     {
      "titolo": "Rocky sono io",
-     "orari": [],
+     "orari": [
+      "19:20",
+      "21:30"
+     ],
      "giorni": {
       "2027-01-01": [
        "19:20",
@@ -622,12 +545,12 @@
     {
      "titolo": "Salute!",
      "orari": [
-      "15:30"
+      "15:30",
+      "17:30",
+      "19:30",
+      "21:30"
      ],
      "giorni": {
-      "2026-12-31": [
-       "15:30"
-      ],
       "2027-01-01": [
        "15:30",
        "17:30",
@@ -659,7 +582,10 @@
     },
     {
      "titolo": "Werwulf",
-     "orari": [],
+     "orari": [
+      "18:30",
+      "21:40"
+     ],
      "giorni": {
       "2027-01-01": [
        "18:30",
@@ -675,7 +601,7 @@
       ]
      },
      "versione": "",
-     "genere": "",
+     "genere": "Horror",
      "regia": "Robert Eggers",
      "biglietti": "https://palariviera.18tickets.it/film/112704",
      "scheda": "https://it.wikipedia.org/wiki/Werwulf",

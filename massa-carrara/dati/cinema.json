@@ -1,6 +1,6 @@
 {
- "aggiornato": "2026-12-31",
- "giorno_orari": "2026-12-31",
+ "aggiornato": "2027-01-01",
+ "giorno_orari": "2027-01-01",
  "sale": [
   {
    "id": "c001",
@@ -13,32 +13,15 @@
    "mymovies": "https://www.mymovies.it/cinema/massacarrara/carrara/22926/",
    "film": [
     {
-     "titolo": "Nella gioia e nel dolore",
-     "orari": [
-      "18:00"
-     ],
-     "giorni": {
-      "2026-12-31": [
-       "18:00"
-      ]
-     },
-     "versione": "",
-     "genere": "Drammatico",
-     "regia": "Ferzan Ozpetek",
-     "biglietti": "https://garibaldi.nuovospezia.18tickets.it/film/232331",
-     "interpreti": "Vanessa Scalera, Sabrina Ferilli, Luca Argentero e Miguel Ángel Silvestre",
-     "durata": 136,
-     "anno": 2026,
-     "paese": "Italia"
-    },
-    {
      "titolo": "Salute!",
      "orari": [
-      "16:00"
+      "15:00",
+      "19:00"
      ],
      "giorni": {
-      "2026-12-31": [
-       "16:00"
+      "2027-01-01": [
+       "15:00",
+       "19:00"
       ]
      },
      "versione": "",
@@ -48,12 +31,15 @@
      "interpreti": "Antonio Albanese, Virginia Raffaele, Francesco Paolantoni e Biagio Izzo",
      "durata": 97,
      "anno": 2026,
-     "paese": "Italia",
-     "scheda": "https://it.wikipedia.org/wiki/Salute%21_%28film%29"
+     "scheda": "https://it.wikipedia.org/wiki/Salute%21_%28film%29",
+     "paese": "Italia"
     },
     {
      "titolo": "The Debut - La grande occasione",
-     "orari": [],
+     "orari": [
+      "17:00",
+      "21:00"
+     ],
      "giorni": {
       "2027-01-01": [
        "17:00",
@@ -61,14 +47,14 @@
       ]
      },
      "versione": "",
-     "genere": "Musicale",
+     "genere": "Drammatico",
      "regia": "Jesse Eisenberg",
      "biglietti": "https://garibaldi.nuovospezia.18tickets.it/film/237017",
      "interpreti": "Julianne Moore, Paul Giamatti e Halle Bailey",
      "durata": 105,
      "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/The_Debut_-_La_grande_occasione",
-     "paese": "Stati Uniti"
+     "paese": "USA",
+     "scheda": "https://it.wikipedia.org/wiki/The_Debut_-_La_grande_occasione"
     }
    ],
    "auto": true,
@@ -87,14 +73,10 @@
     {
      "titolo": "Angry Birds 3 - Terremoto in famiglia",
      "orari": [
-      "15:20",
-      "18:25"
+      "15:10",
+      "17:25"
      ],
      "giorni": {
-      "2026-12-31": [
-       "15:20",
-       "18:25"
-      ],
       "2027-01-01": [
        "15:10",
        "17:25"
@@ -115,18 +97,17 @@
      "interpreti": "Marcello Macchia, Alessandro Cattelan, Francesco Pannofino e Jason Sudeikis",
      "durata": 98,
      "anno": 2026,
-     "paese": "USA",
-     "scheda": "https://it.wikipedia.org/wiki/Angry_Birds_3_-_Terremoto_in_famiglia"
+     "scheda": "https://it.wikipedia.org/wiki/Angry_Birds_3_-_Terremoto_in_famiglia",
+     "paese": "USA"
     },
     {
      "titolo": "Avengers: Doomsday",
      "orari": [
-      "17:40"
+      "15:30",
+      "18:30",
+      "21:30"
      ],
      "giorni": {
-      "2026-12-31": [
-       "17:40"
-      ],
       "2027-01-01": [
        "15:30",
        "18:30",
@@ -150,20 +131,18 @@
      "interpreti": "Robert Downey Jr., Pedro Pascal, Chris Hemsworth e Vanessa Kirby",
      "durata": 150,
      "anno": 2026,
-     "paese": "USA",
-     "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday"
+     "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday",
+     "paese": "Stati Uniti"
     },
     {
      "titolo": "Bentornati al Sud",
      "orari": [
-      "15:40",
-      "18:15"
+      "15:00",
+      "17:20",
+      "19:40",
+      "22:00"
      ],
      "giorni": {
-      "2026-12-31": [
-       "15:40",
-       "18:15"
-      ],
       "2027-01-01": [
        "15:00",
        "17:20",
@@ -190,18 +169,16 @@
      "interpreti": "Claudio Bisio, Valentina Lodovini e Alessandro Siani",
      "durata": 90,
      "anno": 2026,
-     "paese": "Italia",
-     "scheda": "https://it.wikipedia.org/wiki/Bentornati_al_Sud"
+     "scheda": "https://it.wikipedia.org/wiki/Bentornati_al_Sud",
+     "paese": "Italia"
     },
     {
      "titolo": "Dune - Parte tre",
      "orari": [
-      "15:35"
+      "18:25",
+      "21:20"
      ],
      "giorni": {
-      "2026-12-31": [
-       "15:35"
-      ],
       "2027-01-01": [
        "18:25",
        "21:20"
@@ -222,20 +199,18 @@
      "interpreti": "Timothée Chalamet, Zendaya, Jason Momoa e Florence Pugh",
      "durata": 150,
      "anno": 2026,
-     "paese": "USA",
-     "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre"
+     "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre",
+     "paese": "USA"
     },
     {
      "titolo": "Jumanji: Open World",
      "orari": [
-      "15:10",
-      "17:45"
+      "15:00",
+      "17:30",
+      "20:00",
+      "22:20"
      ],
      "giorni": {
-      "2026-12-31": [
-       "15:10",
-       "17:45"
-      ],
       "2027-01-01": [
        "15:00",
        "17:30",
@@ -262,20 +237,16 @@
      "interpreti": "Jack Black e Kevin Hart",
      "durata": 121,
      "anno": 2026,
-     "paese": "USA",
-     "scheda": "https://it.wikipedia.org/wiki/Jumanji%3A_Open_World"
+     "scheda": "https://it.wikipedia.org/wiki/Jumanji%3A_Open_World",
+     "paese": "USA"
     },
     {
      "titolo": "Nella gioia e nel dolore",
      "orari": [
-      "15:15",
-      "18:00"
+      "16:00",
+      "21:40"
      ],
      "giorni": {
-      "2026-12-31": [
-       "15:15",
-       "18:00"
-      ],
       "2027-01-01": [
        "16:00",
        "21:40"
@@ -301,14 +272,11 @@
     {
      "titolo": "Rocky sono io",
      "orari": [
-      "15:00",
-      "17:30"
+      "15:45",
+      "19:30",
+      "22:15"
      ],
      "giorni": {
-      "2026-12-31": [
-       "15:00",
-       "17:30"
-      ],
       "2027-01-01": [
        "15:45",
        "19:30",
@@ -332,20 +300,16 @@
      "interpreti": "Anthony Ippolito, Stephan James e AnnaSophia Robb",
      "durata": 128,
      "anno": 2026,
-     "paese": "USA",
-     "scheda": "https://it.wikipedia.org/wiki/Rocky_sono_io"
+     "scheda": "https://it.wikipedia.org/wiki/Rocky_sono_io",
+     "paese": "USA"
     },
     {
      "titolo": "Salute!",
      "orari": [
-      "16:01",
-      "18:30"
+      "18:00",
+      "20:15"
      ],
      "giorni": {
-      "2026-12-31": [
-       "16:01",
-       "18:30"
-      ],
       "2027-01-01": [
        "18:00",
        "20:15"
@@ -366,14 +330,15 @@
      "interpreti": "Antonio Albanese, Marina Confalone e Leo Gullotta",
      "durata": 97,
      "anno": 2026,
-     "paese": "Italia",
-     "scheda": "https://it.wikipedia.org/wiki/Salute%21_%28film%29"
+     "scheda": "https://it.wikipedia.org/wiki/Salute%21_%28film%29",
+     "paese": "Italia"
     },
     {
      "titolo": "Werwulf",
      "orari": [
-      "16:00",
-      "18:00"
+      "15:20",
+      "19:00",
+      "22:30"
      ],
      "giorni": {
       "2027-01-01": [
@@ -390,14 +355,10 @@
        "15:20",
        "19:00",
        "22:30"
-      ],
-      "2026-12-31": [
-       "16:00",
-       "18:00"
       ]
      },
      "versione": "",
-     "genere": "",
+     "genere": "Horror",
      "regia": "Robert Eggers",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/MS/5129",
      "interpreti": "Aaron Taylor-Johnson, Lily-Rose Depp e Willem Dafoe",
@@ -422,7 +383,9 @@
    "film": [
     {
      "titolo": "La venere elettrica",
-     "orari": [],
+     "orari": [
+      "16:00"
+     ],
      "giorni": {
       "2027-01-01": [
        "16:00"
@@ -446,7 +409,10 @@
     },
     {
      "titolo": "The Debut - La grande occasione",
-     "orari": [],
+     "orari": [
+      "18:30",
+      "21:15"
+     ],
      "giorni": {
       "2027-01-01": [
        "18:30",
@@ -461,14 +427,14 @@
       ]
      },
      "versione": "",
-     "genere": "Musicale",
+     "genere": "Drammatico",
      "regia": "Jesse Eisenberg",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/MS/6228",
      "interpreti": "Julianne Moore, Paul Giamatti e Halle Bailey",
      "durata": 105,
      "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/The_Debut_-_La_grande_occasione",
-     "paese": "Stati Uniti"
+     "paese": "USA",
+     "scheda": "https://it.wikipedia.org/wiki/The_Debut_-_La_grande_occasione"
     }
    ],
    "auto": true,
@@ -486,7 +452,9 @@
    "film": [
     {
      "titolo": "Kiki - Consegne a domicilio",
-     "orari": [],
+     "orari": [
+      "17:00"
+     ],
      "giorni": {
       "2027-01-01": [
        "17:00"
@@ -514,9 +482,6 @@
       "21:00"
      ],
      "giorni": {
-      "2026-12-31": [
-       "21:00"
-      ],
       "2027-01-01": [
        "21:00"
       ],
@@ -534,8 +499,8 @@
      "interpreti": "Antonio Albanese, Virginia Raffaele, Francesco Paolantoni e Biagio Izzo",
      "durata": 97,
      "anno": 2026,
-     "paese": "Italia",
-     "scheda": "https://it.wikipedia.org/wiki/Salute%21_%28film%29"
+     "scheda": "https://it.wikipedia.org/wiki/Salute%21_%28film%29",
+     "paese": "Italia"
     }
    ],
    "auto": true,

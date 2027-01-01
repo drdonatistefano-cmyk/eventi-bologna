@@ -1,6 +1,6 @@
 {
- "aggiornato": "2026-12-31",
- "giorno_orari": "2026-12-31",
+ "aggiornato": "2027-01-01",
+ "giorno_orari": "2027-01-01",
  "sale": [
   {
    "id": "c001",
@@ -14,7 +14,10 @@
    "film": [
     {
      "titolo": "Angry Birds 3 - Terremoto in famiglia",
-     "orari": [],
+     "orari": [
+      "15:30",
+      "17:30"
+     ],
      "giorni": {
       "2027-01-01": [
        "15:30",
@@ -30,18 +33,20 @@
       ]
      },
      "versione": "",
-     "genere": "Animazione",
+     "genere": "Commedia",
      "regia": "John Rice",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/SI/5163",
-     "interpreti": "Marcello Macchia, Alessandro Cattelan, Francesco Pannofino e Jason Sudeikis",
-     "paese": "USA",
-     "durata": 98,
+     "scheda": "https://it.wikipedia.org/wiki/Angry_Birds_3_-_Terremoto_in_famiglia",
+     "paese": "Stati Uniti",
      "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Angry_Birds_3_-_Terremoto_in_famiglia"
+     "durata": 98,
+     "interpreti": "Marcello Macchia, Alessandro Cattelan, Francesco Pannofino e Jason Sudeikis"
     },
     {
      "titolo": "Avengers: Doomsday",
-     "orari": [],
+     "orari": [
+      "21:45"
+     ],
      "giorni": {
       "2027-01-01": [
        "21:45"
@@ -65,7 +70,12 @@
     },
     {
      "titolo": "Bentornati al Sud",
-     "orari": [],
+     "orari": [
+      "15:20",
+      "17:30",
+      "19:45",
+      "22:20"
+     ],
      "giorni": {
       "2027-01-01": [
        "15:20",
@@ -97,7 +107,9 @@
     },
     {
      "titolo": "Dune - Parte tre",
-     "orari": [],
+     "orari": [
+      "15:10"
+     ],
      "giorni": {
       "2027-01-01": [
        "15:10"
@@ -121,7 +133,11 @@
     },
     {
      "titolo": "Jumanji: Open World",
-     "orari": [],
+     "orari": [
+      "15:15",
+      "17:45",
+      "20:00"
+     ],
      "giorni": {
       "2027-01-01": [
        "15:15",
@@ -138,18 +154,21 @@
       ]
      },
      "versione": "",
-     "genere": "Azione, Avventura, Commedia",
+     "genere": "Avventura, Commedia",
      "regia": "Jake Kasdan",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/SI/5163",
-     "interpreti": "Jack Black, Dwayne Johnson, Kevin Hart e Karen Gillan",
-     "paese": "USA",
-     "durata": 126,
-     "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Jumanji%3A_Open_World"
+     "scheda": "https://it.wikipedia.org/wiki/Jumanji%3A_Open_World",
+     "interpreti": "Jack Black e Kevin Hart",
+     "paese": "Stati Uniti",
+     "durata": 121,
+     "anno": 2026
     },
     {
      "titolo": "Nella gioia e nel dolore",
-     "orari": [],
+     "orari": [
+      "15:15",
+      "21:45"
+     ],
      "giorni": {
       "2027-01-01": [
        "15:15",
@@ -164,17 +183,20 @@
       ]
      },
      "versione": "",
-     "genere": "Drammatico",
+     "genere": "Drammatico, Commedia",
      "regia": "Ferzan Ozpetek",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/SI/5163",
      "paese": "Italia",
      "anno": 2026,
      "durata": 136,
-     "interpreti": "Vanessa Scalera, Sabrina Ferilli, Luca Argentero e Miguel Ángel Silvestre"
+     "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero"
     },
     {
      "titolo": "Rocky sono io",
-     "orari": [],
+     "orari": [
+      "19:50",
+      "22:20"
+     ],
      "giorni": {
       "2027-01-01": [
        "19:50",
@@ -202,7 +224,10 @@
     },
     {
      "titolo": "Salute!",
-     "orari": [],
+     "orari": [
+      "18:00",
+      "20:00"
+     ],
      "giorni": {
       "2027-01-01": [
        "18:00",
@@ -228,7 +253,9 @@
     },
     {
      "titolo": "The Debut - La grande occasione",
-     "orari": [],
+     "orari": [
+      "17:45"
+     ],
      "giorni": {
       "2027-01-01": [
        "17:45"
@@ -253,7 +280,10 @@
     },
     {
      "titolo": "Werwulf",
-     "orari": [],
+     "orari": [
+      "20:00",
+      "22:20"
+     ],
      "giorni": {
       "2027-01-01": [
        "20:00",
@@ -319,12 +349,10 @@
     {
      "titolo": "Nella gioia e nel dolore",
      "orari": [
-      "19:30"
+      "17:30",
+      "21:30"
      ],
      "giorni": {
-      "2026-12-31": [
-       "19:30"
-      ],
       "2027-01-01": [
        "17:30",
        "21:30"
@@ -350,14 +378,10 @@
     {
      "titolo": "Salute!",
      "orari": [
-      "17:45",
-      "22:00"
+      "15:45",
+      "19:45"
      ],
      "giorni": {
-      "2026-12-31": [
-       "17:45",
-       "22:00"
-      ],
       "2027-01-01": [
        "15:45",
        "19:45"
@@ -401,9 +425,6 @@
       "15:30"
      ],
      "giorni": {
-      "2026-12-31": [
-       "15:30"
-      ],
       "2027-01-01": [
        "15:30"
       ],
@@ -415,18 +436,21 @@
       ]
      },
      "versione": "",
-     "genere": "Animazione",
+     "genere": "Commedia",
      "regia": "John Rice",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/SI/5256",
-     "interpreti": "Marcello Macchia, Alessandro Cattelan, Francesco Pannofino e Jason Sudeikis",
-     "paese": "USA",
-     "durata": 98,
+     "scheda": "https://it.wikipedia.org/wiki/Angry_Birds_3_-_Terremoto_in_famiglia",
+     "paese": "Stati Uniti",
      "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Angry_Birds_3_-_Terremoto_in_famiglia"
+     "durata": 98,
+     "interpreti": "Marcello Macchia, Alessandro Cattelan, Francesco Pannofino e Jason Sudeikis"
     },
     {
      "titolo": "Bentornati al Sud",
-     "orari": [],
+     "orari": [
+      "20:00",
+      "22:00"
+     ],
      "giorni": {
       "2027-01-01": [
        "20:00",
@@ -457,9 +481,6 @@
       "17:30"
      ],
      "giorni": {
-      "2026-12-31": [
-       "17:30"
-      ],
       "2027-01-01": [
        "17:30"
       ],
@@ -471,14 +492,14 @@
       ]
      },
      "versione": "",
-     "genere": "Azione, Avventura, Commedia",
+     "genere": "Azione, Avventura, Commedia, Fantastico",
      "regia": "Jake Kasdan",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/SI/5256",
      "interpreti": "Dwayne Johnson, Karen Gillan e Jack Black",
      "durata": 126,
      "anno": 2026,
-     "paese": "USA",
-     "scheda": "https://it.wikipedia.org/wiki/Jumanji%3A_Open_World"
+     "scheda": "https://it.wikipedia.org/wiki/Jumanji%3A_Open_World",
+     "paese": "Stati Uniti"
     }
    ],
    "auto": true,
@@ -496,43 +517,7 @@
    "sito": "https://www.cinemanuovopendola.it/",
    "fonte": "https://movieplayer.it/cinema/nuovo-pendola_1360/",
    "mymovies": "https://www.mymovies.it/cinema/siena/5109/",
-   "film": [
-    {
-     "titolo": "La Venere Elettrica",
-     "orari": [
-      "20:30"
-     ],
-     "versione": "",
-     "genere": "Commedia",
-     "regia": "Pierre Salvadori",
-     "interpreti": "Pio Marmaï, Anaïs Demoustier e Gilles Lellouche",
-     "durata": 123,
-     "anno": 2026,
-     "giorni": {
-      "2026-12-31": [
-       "20:30"
-      ]
-     },
-     "paese": "Francia"
-    },
-    {
-     "titolo": "Switzerland",
-     "orari": [
-      "18:30"
-     ],
-     "versione": "Versione originale",
-     "genere": "",
-     "regia": "Anton Corbijn",
-     "interpreti": "Helen Mirren, Olivia Cooke e Alden Ehrenreich",
-     "durata": null,
-     "anno": 2026,
-     "giorni": {
-      "2026-12-31": [
-       "18:30"
-      ]
-     }
-    }
-   ],
+   "film": [],
    "auto": true,
    "cinemap": "https://www.cinemap.it/siena/cinema/nuovo-pendola-siena",
    "fonti_altre": [
@@ -552,14 +537,11 @@
     {
      "titolo": "Angry Birds 3 - Terremoto in famiglia",
      "orari": [
-      "15:30",
-      "17:45"
+      "15:00",
+      "17:25",
+      "19:40"
      ],
      "giorni": {
-      "2026-12-31": [
-       "15:30",
-       "17:45"
-      ],
       "2027-01-01": [
        "15:00",
        "17:25",
@@ -585,43 +567,31 @@
      "interpreti": "Marcello Macchia, Alessandro Cattelan, Francesco Pannofino e Jason Sudeikis",
      "durata": 98,
      "anno": 2026,
-     "paese": "USA",
-     "scheda": "https://it.wikipedia.org/wiki/Angry_Birds_3_-_Terremoto_in_famiglia"
+     "scheda": "https://it.wikipedia.org/wiki/Angry_Birds_3_-_Terremoto_in_famiglia",
+     "paese": "Stati Uniti"
     },
     {
      "titolo": "Avengers: Doomsday",
      "orari": [
-      "14:30",
-      "17:40"
+      "14:00",
+      "21:20",
+      "23:55"
      ],
      "giorni": {
-      "2026-12-31": [
-       "14:30",
-       "17:40"
-      ],
       "2027-01-01": [
        "14:00",
-       "14:50",
-       "18:00",
-       "21:10",
        "21:20",
        "23:55"
       ],
       "2027-01-02": [
        "10:40",
        "14:00",
-       "14:50",
-       "18:00",
-       "21:10",
        "21:20",
        "23:55"
       ],
       "2027-01-03": [
        "10:40",
        "14:00",
-       "14:50",
-       "18:00",
-       "21:10",
        "21:20"
       ]
      },
@@ -639,13 +609,11 @@
      "titolo": "Bentornati al Sud",
      "orari": [
       "15:20",
-      "17:40"
+      "17:40",
+      "20:00",
+      "22:20"
      ],
      "giorni": {
-      "2026-12-31": [
-       "15:20",
-       "17:40"
-      ],
       "2027-01-01": [
        "15:20",
        "17:40",
@@ -653,7 +621,6 @@
        "22:20"
       ],
       "2027-01-02": [
-       "00:20",
        "00:30",
        "11:00",
        "15:20",
@@ -662,7 +629,6 @@
        "22:20"
       ],
       "2027-01-03": [
-       "00:20",
        "00:30",
        "11:00",
        "15:20",
@@ -684,28 +650,21 @@
     {
      "titolo": "Dune - Parte tre",
      "orari": [
-      "14:40",
-      "17:45"
+      "15:10",
+      "18:15"
      ],
      "giorni": {
-      "2026-12-31": [
-       "14:40",
-       "17:45"
-      ],
       "2027-01-01": [
        "15:10",
-       "18:15",
-       "21:20"
+       "18:15"
       ],
       "2027-01-02": [
        "15:10",
-       "18:15",
-       "21:20"
+       "18:15"
       ],
       "2027-01-03": [
        "15:10",
-       "18:15",
-       "21:20"
+       "18:15"
       ]
      },
      "versione": "",
@@ -721,14 +680,12 @@
     {
      "titolo": "Jumanji: Open World",
      "orari": [
-      "15:20",
-      "18:00"
+      "14:15",
+      "16:50",
+      "19:25",
+      "22:00"
      ],
      "giorni": {
-      "2026-12-31": [
-       "15:20",
-       "18:00"
-      ],
       "2027-01-01": [
        "14:15",
        "16:50",
@@ -759,12 +716,16 @@
      "interpreti": "Jack Black e Kevin Hart",
      "durata": 121,
      "anno": 2026,
-     "paese": "USA",
-     "scheda": "https://it.wikipedia.org/wiki/Jumanji%3A_Open_World"
+     "scheda": "https://it.wikipedia.org/wiki/Jumanji%3A_Open_World",
+     "paese": "Stati Uniti"
     },
     {
      "titolo": "Nella gioia e nel dolore",
-     "orari": [],
+     "orari": [
+      "14:00",
+      "16:55",
+      "21:50"
+     ],
      "giorni": {
       "2027-01-01": [
        "14:00",
@@ -794,14 +755,12 @@
     {
      "titolo": "Rocky sono io",
      "orari": [
-      "14:45",
-      "17:30"
+      "14:35",
+      "17:20",
+      "20:05",
+      "22:45"
      ],
      "giorni": {
-      "2026-12-31": [
-       "14:45",
-       "17:30"
-      ],
       "2027-01-01": [
        "14:35",
        "17:20",
@@ -834,18 +793,16 @@
     {
      "titolo": "Salute!",
      "orari": [
-      "16:15",
-      "18:30"
+      "14:20",
+      "17:05",
+      "19:10",
+      "19:30",
+      "21:45"
      ],
      "giorni": {
-      "2026-12-31": [
-       "16:15",
-       "18:30"
-      ],
       "2027-01-01": [
        "14:20",
        "17:05",
-       "17:15",
        "19:10",
        "19:30",
        "21:45"
@@ -853,17 +810,13 @@
       "2027-01-02": [
        "14:20",
        "17:05",
-       "17:15",
        "19:10",
-       "19:30",
        "21:45"
       ],
       "2027-01-03": [
        "14:20",
        "17:05",
-       "17:15",
        "19:10",
-       "19:30",
        "21:45"
       ]
      },
@@ -880,14 +833,10 @@
     {
      "titolo": "The Debut - La grande occasione",
      "orari": [
-      "15:00",
-      "17:30"
+      "19:10",
+      "21:30"
      ],
      "giorni": {
-      "2026-12-31": [
-       "15:00",
-       "17:30"
-      ],
       "2027-01-01": [
        "19:10",
        "21:30"
@@ -913,26 +862,25 @@
     },
     {
      "titolo": "Werwulf",
-     "orari": [],
+     "orari": [
+      "16:35",
+      "19:50",
+      "22:30"
+     ],
      "giorni": {
       "2027-01-01": [
-       "14:40",
        "16:35",
        "19:50",
        "22:30"
       ],
       "2027-01-02": [
-       "00:05",
        "00:30",
-       "14:40",
        "16:35",
        "19:50",
        "22:30"
       ],
       "2027-01-03": [
-       "00:05",
        "00:30",
-       "14:40",
        "16:35",
        "19:50",
        "22:30"
@@ -964,7 +912,9 @@
    "film": [
     {
      "titolo": "Nella gioia e nel dolore",
-     "orari": [],
+     "orari": [
+      "15:30"
+     ],
      "giorni": {
       "2027-01-01": [
        "15:30"
@@ -977,17 +927,19 @@
       ]
      },
      "versione": "",
-     "genere": "Drammatico",
+     "genere": "Drammatico, Commedia",
      "regia": "Ferzan Ozpetek",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/SI/5257",
      "paese": "Italia",
      "anno": 2026,
      "durata": 136,
-     "interpreti": "Vanessa Scalera, Sabrina Ferilli, Luca Argentero e Miguel Ángel Silvestre"
+     "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero"
     },
     {
      "titolo": "Rocky sono io",
-     "orari": [],
+     "orari": [
+      "22:00"
+     ],
      "giorni": {
       "2027-01-01": [
        "22:00"
@@ -1011,7 +963,10 @@
     },
     {
      "titolo": "Salute!",
-     "orari": [],
+     "orari": [
+      "18:00",
+      "20:00"
+     ],
      "giorni": {
       "2027-01-01": [
        "18:00",
@@ -1057,7 +1012,9 @@
    "film": [
     {
      "titolo": "Avengers: Doomsday",
-     "orari": [],
+     "orari": [
+      "17:00"
+     ],
      "giorni": {
       "2027-01-01": [
        "17:00"
@@ -1081,7 +1038,9 @@
     },
     {
      "titolo": "Bentornati al Sud",
-     "orari": [],
+     "orari": [
+      "21:30"
+     ],
      "giorni": {
       "2027-01-01": [
        "21:30"
@@ -1123,7 +1082,9 @@
    "film": [
     {
      "titolo": "Hexe - Il regno delle streghe",
-     "orari": [],
+     "orari": [
+      "21:30"
+     ],
      "giorni": {
       "2027-01-01": [
        "21:30"
@@ -1143,7 +1104,9 @@
     },
     {
      "titolo": "Salute!",
-     "orari": [],
+     "orari": [
+      "21:30"
+     ],
      "giorni": {
       "2027-01-01": [
        "21:30"
@@ -1180,7 +1143,9 @@
    "film": [
     {
      "titolo": "Angry Birds 3 - Terremoto in famiglia",
-     "orari": [],
+     "orari": [
+      "15:30"
+     ],
      "giorni": {
       "2027-01-01": [
        "15:30"
@@ -1193,24 +1158,21 @@
       ]
      },
      "versione": "",
-     "genere": "Animazione",
+     "genere": "Commedia",
      "regia": "John Rice",
      "biglietti": "https://www.anyticket.it/anyticketprod/Default.aspx?partner=POGG",
-     "interpreti": "Marcello Macchia, Alessandro Cattelan, Francesco Pannofino e Jason Sudeikis",
-     "paese": "USA",
-     "durata": 98,
+     "scheda": "https://it.wikipedia.org/wiki/Angry_Birds_3_-_Terremoto_in_famiglia",
+     "paese": "Stati Uniti",
      "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Angry_Birds_3_-_Terremoto_in_famiglia"
+     "durata": 98,
+     "interpreti": "Marcello Macchia, Alessandro Cattelan, Francesco Pannofino e Jason Sudeikis"
     },
     {
      "titolo": "Avengers: Doomsday",
      "orari": [
-      "19:15"
+      "21:30"
      ],
      "giorni": {
-      "2026-12-31": [
-       "19:15"
-      ],
       "2027-01-01": [
        "21:30"
       ],
@@ -1234,14 +1196,11 @@
     {
      "titolo": "Bentornati al Sud",
      "orari": [
+      "15:30",
       "17:30",
-      "22:00"
+      "19:30"
      ],
      "giorni": {
-      "2026-12-31": [
-       "17:30",
-       "22:00"
-      ],
       "2027-01-01": [
        "15:30",
        "17:30",
@@ -1274,9 +1233,6 @@
       "17:15"
      ],
      "giorni": {
-      "2026-12-31": [
-       "17:15"
-      ],
       "2027-01-01": [
        "17:15"
       ],
@@ -1288,14 +1244,14 @@
       ]
      },
      "versione": "",
-     "genere": "Azione, Avventura, Commedia",
+     "genere": "Azione, Avventura, Commedia, Fantastico",
      "regia": "Jake Kasdan",
      "biglietti": "https://www.anyticket.it/anyticketprod/Default.aspx?partner=POGG",
      "interpreti": "Dwayne Johnson, Karen Gillan e Jack Black",
      "durata": 126,
      "anno": 2026,
-     "paese": "USA",
-     "scheda": "https://it.wikipedia.org/wiki/Jumanji%3A_Open_World"
+     "scheda": "https://it.wikipedia.org/wiki/Jumanji%3A_Open_World",
+     "paese": "Stati Uniti"
     },
     {
      "titolo": "Rocky sono io",
@@ -1304,10 +1260,6 @@
       "21:30"
      ],
      "giorni": {
-      "2026-12-31": [
-       "19:15",
-       "21:30"
-      ],
       "2027-01-01": [
        "19:15",
        "21:30"

@@ -1,6 +1,6 @@
 {
- "aggiornato": "2026-12-31",
- "giorno_orari": "2026-12-31",
+ "aggiornato": "2027-01-01",
+ "giorno_orari": "2027-01-01",
  "sale": [
   {
    "id": "c002",
@@ -69,7 +69,11 @@
    "film": [
     {
      "titolo": "Angry Birds 3 - Terremoto in famiglia",
-     "orari": [],
+     "orari": [
+      "15:00",
+      "16:15",
+      "17:15"
+     ],
      "giorni": {
       "2027-01-01": [
        "15:00",
@@ -99,7 +103,11 @@
     },
     {
      "titolo": "Avengers: Doomsday",
-     "orari": [],
+     "orari": [
+      "15:30",
+      "18:45",
+      "22:15"
+     ],
      "giorni": {
       "2027-01-01": [
        "15:30",
@@ -129,7 +137,13 @@
     },
     {
      "titolo": "Bentornati al Sud",
-     "orari": [],
+     "orari": [
+      "15:30",
+      "17:50",
+      "20:10",
+      "21:00",
+      "22:30"
+     ],
      "giorni": {
       "2027-01-01": [
        "15:30",
@@ -165,7 +179,10 @@
     },
     {
      "titolo": "Dune - Parte tre",
-     "orari": [],
+     "orari": [
+      "18:30",
+      "21:30"
+     ],
      "giorni": {
       "2027-01-01": [
        "18:30",
@@ -192,7 +209,9 @@
     },
     {
      "titolo": "Hexe - Il regno delle streghe",
-     "orari": [],
+     "orari": [
+      "16:00"
+     ],
      "giorni": {
       "2027-01-01": [
        "16:00"
@@ -212,11 +231,16 @@
      "paese": "Stati Uniti",
      "durata": 103,
      "anno": 2026,
-     "interpreti": "Hailee Steinfeld e Rashida Jones"
+     "interpreti": "Mariasole Pollio, Claudia Pandolfi, Isabella Ferrari e Hailee Steinfeld"
     },
     {
      "titolo": "Jumanji: Open World",
-     "orari": [],
+     "orari": [
+      "15:00",
+      "17:30",
+      "20:00",
+      "22:30"
+     ],
      "giorni": {
       "2027-01-01": [
        "15:00",
@@ -249,7 +273,11 @@
     },
     {
      "titolo": "Nella gioia e nel dolore",
-     "orari": [],
+     "orari": [
+      "15:30",
+      "18:30",
+      "21:30"
+     ],
      "giorni": {
       "2027-01-01": [
        "15:30",
@@ -268,17 +296,21 @@
       ]
      },
      "versione": "",
-     "genere": "Drammatico",
+     "genere": "Drammatico, Commedia",
      "regia": "Ferzan Ozpetek",
      "biglietti": "https://dreamcinema.dreamcinema.net/film/120190",
      "paese": "Italia",
      "anno": 2026,
      "durata": 136,
-     "interpreti": "Vanessa Scalera, Sabrina Ferilli, Luca Argentero e Miguel Ángel Silvestre"
+     "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero"
     },
     {
      "titolo": "Rocky sono io",
-     "orari": [],
+     "orari": [
+      "15:45",
+      "18:45",
+      "21:45"
+     ],
      "giorni": {
       "2027-01-01": [
        "15:45",
@@ -308,7 +340,12 @@
     },
     {
      "titolo": "Salute!",
-     "orari": [],
+     "orari": [
+      "15:00",
+      "17:15",
+      "19:30",
+      "21:45"
+     ],
      "giorni": {
       "2027-01-01": [
        "15:00",
@@ -341,7 +378,11 @@
     },
     {
      "titolo": "Werwulf",
-     "orari": [],
+     "orari": [
+      "18:30",
+      "19:30",
+      "22:00"
+     ],
      "giorni": {
       "2027-01-01": [
        "18:30",
@@ -360,7 +401,7 @@
       ]
      },
      "versione": "",
-     "genere": "",
+     "genere": "Horror",
      "regia": "Robert Eggers",
      "biglietti": "https://dreamcinema.dreamcinema.net/film/121974",
      "scheda": "https://it.wikipedia.org/wiki/Werwulf",
@@ -392,12 +433,10 @@
     {
      "titolo": "Bentornati al Sud",
      "orari": [
-      "17:30"
+      "16:00",
+      "18:30"
      ],
      "giorni": {
-      "2026-12-31": [
-       "17:30"
-      ],
       "2027-01-01": [
        "16:00",
        "18:30"
@@ -420,7 +459,7 @@
     {
      "titolo": "Salute!",
      "orari": [
-      "15:00"
+      "21:00"
      ],
      "giorni": {
       "2027-01-01": [
@@ -428,9 +467,6 @@
       ],
       "2027-01-02": [
        "18:30"
-      ],
-      "2026-12-31": [
-       "15:00"
       ]
      },
      "versione": "",

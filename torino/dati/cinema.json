@@ -1,6 +1,6 @@
 {
- "aggiornato": "2026-12-31",
- "giorno_orari": "2026-12-31",
+ "aggiornato": "2027-01-01",
+ "giorno_orari": "2027-01-01",
  "sale": [
   {
    "id": "c002",
@@ -14,7 +14,9 @@
    "film": [
     {
      "titolo": "Bentornati al Sud",
-     "orari": [],
+     "orari": [
+      "21:15"
+     ],
      "giorni": {
       "2027-01-01": [
        "21:15"
@@ -38,7 +40,9 @@
     },
     {
      "titolo": "Jumanji: Open World",
-     "orari": [],
+     "orari": [
+      "18:30"
+     ],
      "giorni": {
       "2027-01-01": [
        "18:30"
@@ -62,7 +66,9 @@
     },
     {
      "titolo": "Salute!",
-     "orari": [],
+     "orari": [
+      "16:00"
+     ],
      "giorni": {
       "2027-01-01": [
        "16:00"
@@ -101,12 +107,9 @@
     {
      "titolo": "Angry Birds 3 - Terremoto in famiglia",
      "orari": [
-      "16:30"
+      "15:30"
      ],
      "giorni": {
-      "2026-12-31": [
-       "16:30"
-      ],
       "2027-01-01": [
        "15:30"
       ],
@@ -126,7 +129,9 @@
     },
     {
      "titolo": "Avengers: Doomsday",
-     "orari": [],
+     "orari": [
+      "17:15"
+     ],
      "giorni": {
       "2027-01-01": [
        "17:15"
@@ -162,7 +167,9 @@
     },
     {
      "titolo": "Cambiare l'acqua ai fiori",
-     "orari": [],
+     "orari": [
+      "20:00"
+     ],
      "giorni": {
       "2027-01-01": [
        "20:00"
@@ -172,10 +179,10 @@
      "genere": "Drammatico",
      "regia": "Jean-Pierre Jeunet",
      "biglietti": "https://www.anyticket.it/anyticketprod/Default.aspx?partner=SABR",
-     "interpreti": "Leïla Bekhti, Matthias Schoenaerts, Melvil Poupaud e Anouk Grinberg",
      "paese": "Francia",
+     "anno": 2026,
      "durata": 132,
-     "anno": 2026
+     "interpreti": "Leïla Bekhti, Matthias Schoenaerts, Melvil Poupaud e Anouk Grinberg"
     },
     {
      "titolo": "Dune - Parte tre",
@@ -194,26 +201,6 @@
      "durata": 150,
      "anno": 2026,
      "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre"
-    },
-    {
-     "titolo": "I Swear",
-     "orari": [
-      "21:15"
-     ],
-     "giorni": {
-      "2026-12-31": [
-       "21:15"
-      ]
-     },
-     "versione": "",
-     "genere": "Drammatico",
-     "regia": "Kirk Jones",
-     "biglietti": "https://www.anyticket.it/anyticketprod/Default.aspx?partner=SABR",
-     "interpreti": "Robert Aramayo, Peter Mullan e Maxine Peake",
-     "durata": 120,
-     "anno": 2026,
-     "paese": "Gran Bretagna",
-     "scheda": "https://it.wikipedia.org/wiki/I_Swear_%28film%29"
     },
     {
      "titolo": "Jumanji: Open World",
@@ -273,13 +260,8 @@
     },
     {
      "titolo": "Rocky sono io",
-     "orari": [
-      "18:30"
-     ],
+     "orari": [],
      "giorni": {
-      "2026-12-31": [
-       "18:30"
-      ],
       "2027-01-02": [
        "18:10"
       ]
@@ -332,7 +314,9 @@
     },
     {
      "titolo": "Werwulf",
-     "orari": [],
+     "orari": [
+      "22:30"
+     ],
      "giorni": {
       "2027-01-01": [
        "22:30"
@@ -342,31 +326,11 @@
      "genere": "Horror",
      "regia": "Robert Eggers",
      "biglietti": "https://www.anyticket.it/anyticketprod/Default.aspx?partner=SABR",
-     "scheda": "https://it.wikipedia.org/wiki/Werwulf",
-     "interpreti": "Aaron Taylor-Johnson, Lily-Rose Depp e Willem Dafoe",
-     "paese": "Regno Unito, Stati Uniti",
+     "interpreti": "Aaron Taylor-Johnson, Willem Dafoe, Lily-Rose Depp e Bodhi Rae Breathnach",
+     "paese": "Regno Unito",
+     "durata": 120,
      "anno": 2026,
-     "durata": 120
-    },
-    {
-     "titolo": "Dio ride",
-     "orari": [
-      "11:00"
-     ],
-     "giorni": {
-      "2026-12-31": [
-       "11:00"
-      ]
-     },
-     "versione": "",
-     "genere": "Commedia",
-     "regia": "Giovanni Veronesi",
-     "biglietti": "https://www.anyticket.it/anyticketprod/Default.aspx?partner=SABR",
-     "interpreti": "Pierfrancesco Favino, Silvio Orlando, Alma Noce e Francesco Gheghi",
-     "paese": "Italia",
-     "durata": 114,
-     "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Dio_ride"
+     "scheda": "https://it.wikipedia.org/wiki/Werwulf"
     }
    ],
    "auto": true,
@@ -391,45 +355,33 @@
     {
      "titolo": "Angry Birds 3 - Terremoto in famiglia",
      "orari": [
-      "11:10",
+      "11:00",
       "14:00",
-      "16:30"
+      "17:30"
      ],
      "giorni": {
-      "2026-12-31": [
-       "11:10",
-       "14:00",
-       "16:30"
-      ],
       "2027-01-01": [
        "11:00",
-       "11:10",
-       "13:35",
        "14:00",
-       "16:05",
        "17:30"
       ],
       "2027-01-02": [
        "11:00",
        "13:40",
-       "14:30",
        "15:40",
-       "17:00",
        "17:30"
       ],
       "2027-01-03": [
-       "11:00",
        "11:20",
        "14:00",
        "15:00",
-       "17:00",
        "17:30"
       ]
      },
      "versione": "",
      "genere": "Animazione",
      "regia": "John Rice",
-     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1028/HO00003675/61044",
+     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1028/HO00003675/61055",
      "interpreti": "Marcello Macchia, Alessandro Cattelan, Francesco Pannofino e Jason Sudeikis",
      "paese": "USA",
      "durata": 98,
@@ -440,37 +392,19 @@
      "titolo": "Avengers: Doomsday",
      "orari": [
       "11:05",
-      "13:00",
-      "13:30",
-      "14:30",
-      "16:25",
       "18:00",
-      "20:00",
       "21:30",
-      "22:00"
+      "22:10"
      ],
      "giorni": {
-      "2026-12-31": [
-       "11:05",
-       "13:00",
-       "13:30",
-       "14:30",
-       "16:25",
-       "18:00",
-       "20:00",
-       "21:30",
-       "22:00"
-      ],
       "2027-01-01": [
        "11:05",
-       "14:30",
        "18:00",
        "21:30",
        "22:10"
       ],
       "2027-01-02": [
        "11:05",
-       "13:00",
        "14:30",
        "18:00",
        "21:30",
@@ -478,8 +412,6 @@
       ],
       "2027-01-03": [
        "11:00",
-       "11:05",
-       "13:00",
        "13:45",
        "14:30",
        "18:00",
@@ -489,7 +421,7 @@
      "versione": "",
      "genere": "Azione, Fantascienza",
      "regia": "Anthony Russo e Joe Russo",
-     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1028/HO00003467/61070",
+     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1028/HO00003467/60970",
      "interpreti": "Robert Downey Jr., Pedro Pascal e Chris Hemsworth",
      "anno": 2026,
      "paese": "USA",
@@ -499,93 +431,47 @@
     {
      "titolo": "Bentornati al Sud",
      "orari": [
-      "11:40",
+      "11:10",
       "13:30",
-      "13:40",
-      "15:00",
+      "14:40",
       "16:00",
-      "16:15",
       "17:20",
       "18:40",
-      "18:50",
-      "19:50",
-      "20:00",
+      "20:10",
       "21:20",
-      "21:40",
-      "22:40",
-      "23:25"
+      "22:30"
      ],
      "giorni": {
-      "2026-12-31": [
-       "11:40",
-       "13:30",
-       "13:40",
-       "15:00",
-       "16:00",
-       "16:15",
-       "17:20",
-       "18:40",
-       "18:50",
-       "19:50",
-       "20:00",
-       "21:20",
-       "21:40",
-       "22:40",
-       "23:25"
-      ],
       "2027-01-01": [
-       "11:00",
        "11:10",
        "13:30",
-       "13:40",
        "14:40",
-       "15:35",
        "16:00",
-       "16:20",
        "17:20",
-       "18:20",
        "18:40",
-       "19:00",
        "20:10",
-       "20:20",
        "21:20",
-       "21:40",
        "22:30"
       ],
       "2027-01-02": [
        "00:10",
-       "00:20",
        "11:05",
-       "11:50",
        "13:25",
-       "13:30",
-       "15:35",
        "16:00",
-       "16:30",
        "17:20",
-       "18:20",
        "18:40",
-       "19:00",
        "20:00",
-       "20:20",
        "21:20",
-       "21:40",
        "22:30"
       ],
       "2027-01-03": [
        "00:10",
        "11:10",
        "13:30",
-       "14:45",
        "16:00",
-       "16:05",
-       "16:30",
        "17:10",
-       "17:25",
        "18:40",
-       "19:30",
        "19:45",
-       "20:00",
        "21:20",
        "22:20"
       ]
@@ -593,7 +479,7 @@
      "versione": "",
      "genere": "Commedia",
      "regia": "Luca Miniero",
-     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1028/HO00003799/61038",
+     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1028/HO00003799/61017",
      "interpreti": "Claudio Bisio, Valentina Lodovini e Alessandro Siani",
      "anno": 2026,
      "paese": "Italia",
@@ -602,62 +488,50 @@
     },
     {
      "titolo": "Cambiare l'acqua ai fiori",
-     "orari": [],
+     "orari": [
+      "11:10",
+      "18:20"
+     ],
      "giorni": {
       "2027-01-01": [
        "11:10",
-       "12:40",
-       "18:20",
-       "18:40"
+       "18:20"
       ]
      },
      "versione": "",
      "genere": "Drammatico",
      "regia": "Jean-Pierre Jeunet",
      "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1028/HO00003963/61085",
-     "interpreti": "Leïla Bekhti, Matthias Schoenaerts, Melvil Poupaud e Anouk Grinberg",
      "paese": "Francia",
+     "anno": 2026,
      "durata": 132,
-     "anno": 2026
+     "interpreti": "Leïla Bekhti, Matthias Schoenaerts, Melvil Poupaud e Anouk Grinberg"
     },
     {
      "titolo": "Dune - Parte tre",
      "orari": [
-      "12:45",
-      "17:00",
-      "21:50",
-      "22:05"
+      "14:20",
+      "22:10"
      ],
      "giorni": {
-      "2026-12-31": [
-       "12:45",
-       "17:00",
-       "21:50",
-       "22:05"
-      ],
       "2027-01-01": [
-       "12:20",
        "14:20",
-       "22:05",
        "22:10"
       ],
       "2027-01-02": [
        "11:30",
-       "12:30",
        "14:10",
-       "22:05",
        "22:10"
       ],
       "2027-01-03": [
        "15:30",
-       "22:05",
        "22:10"
       ]
      },
      "versione": "",
      "genere": "Azione, Drammatico, Fantascienza",
      "regia": "Denis Villeneuve",
-     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1028/HO00003598/61088",
+     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1028/HO00003598/61089",
      "interpreti": "Jason Momoa, Timothée Chalamet e Anya Taylor-Joy",
      "durata": 150,
      "anno": 2026,
@@ -666,7 +540,9 @@
     },
     {
      "titolo": "Hexe - Il regno delle streghe",
-     "orari": [],
+     "orari": [
+      "11:05"
+     ],
      "giorni": {
       "2027-01-01": [
        "11:05"
@@ -679,86 +555,51 @@
       ]
      },
      "versione": "",
-     "genere": "Animazione",
+     "genere": "Animazione, Avventura, Commedia, Ragazzi, Fantastico",
      "regia": "Jason Hand e Josie Trinidad",
      "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1028/HO00003604/61065",
      "interpreti": "Hailee Steinfeld e Rashida Jones",
      "anno": 2026,
+     "scheda": "https://it.wikipedia.org/wiki/Hexe_-_Il_regno_delle_streghe",
      "paese": "USA",
-     "durata": 103,
-     "scheda": "https://it.wikipedia.org/wiki/Hexe_-_Il_regno_delle_streghe"
+     "durata": 103
     },
     {
      "titolo": "Jumanji: Open World",
      "orari": [
-      "11:05",
-      "13:40",
-      "14:40",
-      "14:55",
-      "16:10",
+      "11:15",
+      "14:05",
+      "15:00",
       "17:45",
-      "18:20",
-      "19:05",
-      "19:10",
-      "20:40",
-      "21:15",
-      "22:30"
+      "20:40"
      ],
      "giorni": {
-      "2026-12-31": [
-       "11:05",
-       "13:40",
-       "14:40",
-       "14:55",
-       "16:10",
-       "17:45",
-       "18:20",
-       "19:05",
-       "19:10",
-       "20:40",
-       "21:15",
-       "22:30"
-      ],
       "2027-01-01": [
        "11:15",
-       "11:25",
-       "12:35",
        "14:05",
        "15:00",
-       "15:55",
        "17:45",
-       "18:20",
-       "20:40",
-       "21:15"
+       "20:40"
       ],
       "2027-01-02": [
-       "00:10",
        "11:15",
-       "11:25",
        "14:40",
-       "15:55",
        "16:15",
        "17:45",
-       "18:15",
-       "20:40",
-       "21:10"
+       "20:40"
       ],
       "2027-01-03": [
        "11:15",
-       "11:55",
        "14:40",
-       "15:55",
        "16:25",
        "17:45",
-       "18:15",
-       "20:40",
-       "21:10"
+       "20:40"
       ]
      },
      "versione": "",
      "genere": "Azione, Avventura, Commedia",
      "regia": "Jake Kasdan",
-     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1028/HO00003605/61022",
+     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1028/HO00003605/60995",
      "interpreti": "Dwayne Johnson, Karen Gillan e Jack Black",
      "durata": 126,
      "anno": 2026,
@@ -768,33 +609,23 @@
     {
      "titolo": "Nella gioia e nel dolore",
      "orari": [
-      "12:35",
-      "19:00",
-      "20:40"
+      "19:00"
      ],
      "giorni": {
-      "2026-12-31": [
-       "12:35",
-       "19:00",
-       "20:40"
-      ],
       "2027-01-01": [
-       "18:50",
        "19:00"
       ],
       "2027-01-02": [
-       "18:50",
        "19:00"
       ],
       "2027-01-03": [
-       "18:50",
        "19:00"
       ]
      },
      "versione": "",
      "genere": "Drammatico",
      "regia": "Ferzan Ozpetek",
-     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1028/HO00003592/61071",
+     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1028/HO00003592/60933",
      "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero",
      "anno": 2026,
      "paese": "Italia",
@@ -803,54 +634,39 @@
     {
      "titolo": "Rocky sono io",
      "orari": [
-      "14:20",
-      "16:00",
+      "11:20",
+      "14:50",
       "17:50",
       "21:00",
-      "22:10"
+      "23:40"
      ],
      "giorni": {
-      "2026-12-31": [
-       "14:20",
-       "16:00",
-       "17:50",
-       "21:00",
-       "22:10"
-      ],
       "2027-01-01": [
        "11:20",
-       "14:20",
        "14:50",
-       "17:20",
        "17:50",
        "21:00",
-       "22:00",
        "23:40"
       ],
       "2027-01-02": [
        "11:20",
-       "14:20",
        "14:50",
-       "17:20",
        "17:50",
-       "19:30",
        "21:00",
        "23:40"
       ],
       "2027-01-03": [
        "11:00",
-       "11:10",
        "11:30",
        "14:50",
        "17:50",
-       "21:00",
-       "22:10"
+       "21:00"
       ]
      },
      "versione": "Versione originale (solo ore 11:00)",
      "genere": "Biografico, Drammatico",
      "regia": "Peter Farrelly",
-     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1028/HO00003960/61058",
+     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1028/HO00003960/60984",
      "interpreti": "Anthony Ippolito, AnnaSophia Robb, Toby Kebbell e P.J. Byrne",
      "paese": "USA",
      "durata": 128,
@@ -860,41 +676,26 @@
     {
      "titolo": "Salute!",
      "orari": [
-      "12:25",
-      "14:50",
+      "11:05",
+      "14:00",
       "15:50",
-      "16:40",
-      "19:00",
-      "21:40"
+      "20:00"
      ],
      "giorni": {
-      "2026-12-31": [
-       "12:25",
-       "14:50",
-       "15:50",
-       "16:40",
-       "19:00",
-       "21:40"
-      ],
       "2027-01-01": [
        "11:05",
-       "13:50",
        "14:00",
        "15:50",
        "20:00"
       ],
       "2027-01-02": [
        "11:00",
-       "13:15",
        "13:50",
        "14:50",
-       "15:45",
        "20:00"
       ],
       "2027-01-03": [
-       "13:15",
        "13:50",
-       "15:45",
        "20:00",
        "22:30"
       ]
@@ -902,7 +703,7 @@
      "versione": "",
      "genere": "Commedia",
      "regia": "Riccardo Milani",
-     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1028/HO00003800/60998",
+     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1028/HO00003800/61100",
      "interpreti": "Antonio Albanese, Marina Confalone e Leo Gullotta",
      "anno": 2026,
      "paese": "Italia",
@@ -912,12 +713,9 @@
     {
      "titolo": "The Debut - La grande occasione",
      "orari": [
-      "19:10"
+      "16:30"
      ],
      "giorni": {
-      "2026-12-31": [
-       "19:10"
-      ],
       "2027-01-01": [
        "16:30"
       ],
@@ -931,7 +729,7 @@
      "versione": "",
      "genere": "Drammatico",
      "regia": "Jesse Eisenberg",
-     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1028/HO00003962/60924",
+     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1028/HO00003962/61067",
      "interpreti": "Julianne Moore, Paul Giamatti, Halle Bailey e Bernadette Peters",
      "paese": "USA",
      "durata": 105,
@@ -940,49 +738,48 @@
     },
     {
      "titolo": "Werwulf",
-     "orari": [],
+     "orari": [
+      "11:20",
+      "16:20",
+      "19:10",
+      "22:00",
+      "22:50"
+     ],
      "giorni": {
       "2027-01-01": [
-       "11:00",
        "11:20",
        "16:20",
        "19:10",
        "22:00",
-       "22:50",
-       "23:00"
+       "22:50"
       ],
       "2027-01-02": [
        "00:05",
        "11:20",
-       "12:40",
        "16:10",
        "19:10",
        "20:50",
        "22:00",
-       "23:00",
        "23:45"
       ],
       "2027-01-03": [
        "00:05",
        "11:30",
-       "11:55",
-       "14:10",
        "16:15",
        "19:10",
        "21:30",
-       "22:00",
-       "22:35"
+       "22:00"
       ]
      },
      "versione": "Versione originale (solo ore 11:20, 11:30)",
      "genere": "Horror",
      "regia": "Robert Eggers",
      "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1028/HO00003674/61035",
-     "scheda": "https://it.wikipedia.org/wiki/Werwulf",
-     "interpreti": "Aaron Taylor-Johnson, Lily-Rose Depp e Willem Dafoe",
-     "paese": "Regno Unito, Stati Uniti",
+     "interpreti": "Aaron Taylor-Johnson, Willem Dafoe, Lily-Rose Depp e Bodhi Rae Breathnach",
+     "paese": "Regno Unito",
+     "durata": 120,
      "anno": 2026,
-     "durata": 120
+     "scheda": "https://it.wikipedia.org/wiki/Werwulf"
     },
     {
      "titolo": "Wildwood - I segreti del bosco proibito",
@@ -1024,7 +821,9 @@
    "film": [
     {
      "titolo": "Angry Birds 3 - Terremoto in famiglia",
-     "orari": [],
+     "orari": [
+      "16:30"
+     ],
      "giorni": {
       "2027-01-01": [
        "16:30"
@@ -1084,7 +883,9 @@
     },
     {
      "titolo": "Rocky sono io",
-     "orari": [],
+     "orari": [
+      "21:00"
+     ],
      "giorni": {
       "2027-01-01": [
        "21:00"
@@ -1105,7 +906,9 @@
     },
     {
      "titolo": "Salute!",
-     "orari": [],
+     "orari": [
+      "18:30"
+     ],
      "giorni": {
       "2027-01-01": [
        "18:30"
@@ -1144,12 +947,9 @@
     {
      "titolo": "Angry Birds 3 - Terremoto in famiglia",
      "orari": [
-      "15:30"
+      "17:45"
      ],
      "giorni": {
-      "2026-12-31": [
-       "15:30"
-      ],
       "2027-01-01": [
        "17:45"
       ],
@@ -1169,13 +969,8 @@
     },
     {
      "titolo": "Bentornati al Sud",
-     "orari": [
-      "17:40"
-     ],
+     "orari": [],
      "giorni": {
-      "2026-12-31": [
-       "17:40"
-      ],
       "2027-01-03": [
        "20:15"
       ]
@@ -1192,7 +987,9 @@
     },
     {
      "titolo": "Jumanji: Open World",
-     "orari": [],
+     "orari": [
+      "15:30"
+     ],
      "giorni": {
       "2027-01-01": [
        "15:30"
@@ -1217,9 +1014,6 @@
       "20:00"
      ],
      "giorni": {
-      "2026-12-31": [
-       "20:00"
-      ],
       "2027-01-01": [
        "20:00"
       ],
@@ -1277,7 +1071,9 @@
    "film": [
     {
      "titolo": "Avengers: Doomsday",
-     "orari": [],
+     "orari": [
+      "18:30"
+     ],
      "giorni": {
       "2027-01-01": [
        "18:30"
@@ -1299,14 +1095,11 @@
     {
      "titolo": "Bentornati al Sud",
      "orari": [
+      "14:30",
       "16:30",
-      "21:15"
+      "21:30"
      ],
      "giorni": {
-      "2026-12-31": [
-       "16:30",
-       "21:15"
-      ],
       "2027-01-01": [
        "14:30",
        "16:30",
@@ -1335,13 +1128,8 @@
     },
     {
      "titolo": "Dune - Parte tre",
-     "orari": [
-      "18:30"
-     ],
+     "orari": [],
      "giorni": {
-      "2026-12-31": [
-       "18:30"
-      ],
       "2027-01-03": [
        "21:30"
       ]
@@ -1349,7 +1137,7 @@
      "versione": "",
      "genere": "Azione, Drammatico, Fantascienza",
      "regia": "Denis Villeneuve",
-     "biglietti": "https://ticket.cinebot.it/margherita/titolo/457_dune-parte-tre",
+     "biglietti": "https://ticket.cinebot.it/margherita/evento/2953_dune-parte-tre",
      "interpreti": "Timothée Chalamet, Zendaya, Jason Momoa e Florence Pugh",
      "paese": "USA",
      "durata": 150,
@@ -1378,7 +1166,9 @@
    "film": [
     {
      "titolo": "Bentornati al Sud",
-     "orari": [],
+     "orari": [
+      "20:30"
+     ],
      "giorni": {
       "2027-01-01": [
        "20:30"
@@ -1418,8 +1208,8 @@
      "interpreti": "Mariasole Pollio, Claudia Pandolfi, Isabella Ferrari e Hailee Steinfeld",
      "durata": 103,
      "anno": 2026,
-     "paese": "USA",
-     "scheda": "https://it.wikipedia.org/wiki/Hexe_-_Il_regno_delle_streghe"
+     "scheda": "https://it.wikipedia.org/wiki/Hexe_-_Il_regno_delle_streghe",
+     "paese": "USA"
     }
    ],
    "auto": true,
@@ -1437,7 +1227,9 @@
    "film": [
     {
      "titolo": "Avengers: Doomsday",
-     "orari": [],
+     "orari": [
+      "21:30"
+     ],
      "giorni": {
       "2027-01-01": [
        "21:30"
@@ -1461,7 +1253,9 @@
     },
     {
      "titolo": "Bentornati al Sud",
-     "orari": [],
+     "orari": [
+      "17:00"
+     ],
      "giorni": {
       "2027-01-01": [
        "17:00"
@@ -1502,7 +1296,10 @@
     },
     {
      "titolo": "Salute!",
-     "orari": [],
+     "orari": [
+      "14:45",
+      "19:15"
+     ],
      "giorni": {
       "2027-01-01": [
        "14:45",
@@ -1578,12 +1375,9 @@
     {
      "titolo": "Angry Birds 3 - Terremoto in famiglia",
      "orari": [
-      "15:00"
+      "15:30"
      ],
      "giorni": {
-      "2026-12-31": [
-       "15:00"
-      ],
       "2027-01-01": [
        "15:30"
       ],
@@ -1606,7 +1400,9 @@
     },
     {
      "titolo": "Avengers: Doomsday",
-     "orari": [],
+     "orari": [
+      "18:20"
+     ],
      "giorni": {
       "2027-01-01": [
        "18:20"
@@ -1631,16 +1427,11 @@
     {
      "titolo": "Bentornati al Sud",
      "orari": [
-      "15:30",
-      "17:35",
-      "20:00"
+      "17:40",
+      "20:00",
+      "22:15"
      ],
      "giorni": {
-      "2026-12-31": [
-       "15:30",
-       "17:35",
-       "20:00"
-      ],
       "2027-01-01": [
        "17:40",
        "20:00",
@@ -1670,12 +1461,9 @@
     {
      "titolo": "Jumanji: Open World",
      "orari": [
-      "15:10"
+      "15:30"
      ],
      "giorni": {
-      "2026-12-31": [
-       "15:10"
-      ],
       "2027-01-01": [
        "15:30"
       ],
@@ -1697,35 +1485,13 @@
      "scheda": "https://it.wikipedia.org/wiki/Jumanji%3A_Open_World"
     },
     {
-     "titolo": "Nella gioia e nel dolore",
-     "orari": [
-      "17:50"
-     ],
-     "giorni": {
-      "2026-12-31": [
-       "17:50"
-      ]
-     },
-     "versione": "",
-     "genere": "Drammatico",
-     "regia": "Ferzan Ozpetek",
-     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/TO/5229",
-     "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero",
-     "anno": 2026,
-     "paese": "Italia",
-     "durata": 136
-    },
-    {
      "titolo": "Rocky sono io",
      "orari": [
-      "17:10",
-      "19:20"
+      "15:45",
+      "20:00",
+      "21:15"
      ],
      "giorni": {
-      "2026-12-31": [
-       "17:10",
-       "19:20"
-      ],
       "2027-01-01": [
        "15:45",
        "20:00",
@@ -1755,12 +1521,10 @@
     {
      "titolo": "Salute!",
      "orari": [
-      "20:05"
+      "17:55",
+      "22:30"
      ],
      "giorni": {
-      "2026-12-31": [
-       "20:05"
-      ],
       "2027-01-01": [
        "17:55",
        "22:30"
@@ -1824,7 +1588,9 @@
     },
     {
      "titolo": "Avengers: Doomsday",
-     "orari": [],
+     "orari": [
+      "21:00"
+     ],
      "giorni": {
       "2027-01-01": [
        "21:00"
@@ -1842,7 +1608,9 @@
     },
     {
      "titolo": "Bentornati al Sud",
-     "orari": [],
+     "orari": [
+      "18:45"
+     ],
      "giorni": {
       "2027-01-01": [
        "18:45"
@@ -1867,12 +1635,9 @@
     {
      "titolo": "Jumanji: Open World",
      "orari": [
-      "20:00"
+      "16:00"
      ],
      "giorni": {
-      "2026-12-31": [
-       "20:00"
-      ],
       "2027-01-01": [
        "16:00"
       ],
@@ -1912,7 +1677,9 @@
    "film": [
     {
      "titolo": "Dune - Parte tre",
-     "orari": [],
+     "orari": [
+      "20:00"
+     ],
      "giorni": {
       "2027-01-01": [
        "20:00"
@@ -1930,7 +1697,9 @@
     },
     {
      "titolo": "Nella gioia e nel dolore",
-     "orari": [],
+     "orari": [
+      "17:15"
+     ],
      "giorni": {
       "2027-01-01": [
        "17:15"
@@ -1951,12 +1720,9 @@
     {
      "titolo": "Salute!",
      "orari": [
-      "20:00"
+      "15:00"
      ],
      "giorni": {
-      "2026-12-31": [
-       "20:00"
-      ],
       "2027-01-01": [
        "15:00"
       ],
@@ -2043,7 +1809,27 @@
    "sito": "https://www.cinemaborgonuovo.it",
    "fonte": "https://movieplayer.it/cinema/cinema-teatro-borgonuovo_1429/",
    "mymovies": "https://www.mymovies.it/cinema/torino/rivoli/6431/",
-   "film": [],
+   "film": [
+    {
+     "titolo": "Salute!",
+     "orari": [
+      "17:00"
+     ],
+     "versione": "",
+     "genere": "Commedia",
+     "regia": "Riccardo Milani",
+     "interpreti": "Antonio Albanese, Virginia Raffaele, Francesco Paolantoni e Biagio Izzo",
+     "durata": 97,
+     "anno": 2026,
+     "scheda": "https://it.wikipedia.org/wiki/Salute%21_%28film%29",
+     "giorni": {
+      "2027-01-01": [
+       "17:00"
+      ]
+     },
+     "paese": "Italia"
+    }
+   ],
    "auto": true,
    "fonti_altre": [
     "https://www.mymovies.it/cinema/torino/rivoli/6431/"
@@ -2132,12 +1918,9 @@
     {
      "titolo": "Angry Birds 3 - Terremoto in famiglia",
      "orari": [
-      "16:20"
+      "18:50"
      ],
      "giorni": {
-      "2026-12-31": [
-       "16:20"
-      ],
       "2027-01-01": [
        "18:50"
       ],
@@ -2157,13 +1940,8 @@
     },
     {
      "titolo": "Bentornati al Sud",
-     "orari": [
-      "20:40"
-     ],
+     "orari": [],
      "giorni": {
-      "2026-12-31": [
-       "20:40"
-      ],
       "2027-01-02": [
        "18:45"
       ],
@@ -2183,7 +1961,9 @@
     },
     {
      "titolo": "Jumanji: Open World",
-     "orari": [],
+     "orari": [
+      "16:30"
+     ],
      "giorni": {
       "2027-01-01": [
        "16:30"
@@ -2222,12 +2002,9 @@
     {
      "titolo": "Rocky sono io",
      "orari": [
-      "18:15"
+      "21:00"
      ],
      "giorni": {
-      "2026-12-31": [
-       "18:15"
-      ],
       "2027-01-01": [
        "21:00"
       ]
@@ -2279,7 +2056,9 @@
    "film": [
     {
      "titolo": "Angry Birds 3 - Terremoto in famiglia",
-     "orari": [],
+     "orari": [
+      "15:30"
+     ],
      "giorni": {
       "2027-01-01": [
        "15:30"
@@ -2303,7 +2082,9 @@
     },
     {
      "titolo": "Avengers: Doomsday",
-     "orari": [],
+     "orari": [
+      "18:00"
+     ],
      "giorni": {
       "2027-01-01": [
        "18:00"
@@ -2328,12 +2109,10 @@
     {
      "titolo": "Bentornati al Sud",
      "orari": [
-      "15:45"
+      "15:45",
+      "21:15"
      ],
      "giorni": {
-      "2026-12-31": [
-       "15:45"
-      ],
       "2027-01-01": [
        "15:45",
        "21:15"
@@ -2358,29 +2137,11 @@
      "scheda": "https://it.wikipedia.org/wiki/Bentornati_al_Sud"
     },
     {
-     "titolo": "Capodanno 2023",
-     "orari": [
-      "22:00"
-     ],
-     "giorni": {
-      "2026-12-31": [
-       "22:00"
-      ]
-     },
-     "versione": "",
-     "genere": "",
-     "regia": "",
-     "biglietti": "https://www.anyticket.it/anyticketprod/Default.aspx?partner=PETR"
-    },
-    {
      "titolo": "Jumanji: Open World",
      "orari": [
-      "16:00"
+      "17:40"
      ],
      "giorni": {
-      "2026-12-31": [
-       "16:00"
-      ],
       "2027-01-01": [
        "17:40"
       ],
@@ -2404,12 +2165,9 @@
     {
      "titolo": "Nella gioia e nel dolore",
      "orari": [
-      "18:15"
+      "15:20"
      ],
      "giorni": {
-      "2026-12-31": [
-       "18:15"
-      ],
       "2027-01-01": [
        "15:20"
       ],
@@ -2431,7 +2189,10 @@
     },
     {
      "titolo": "Rocky sono io",
-     "orari": [],
+     "orari": [
+      "18:15",
+      "20:45"
+     ],
      "giorni": {
       "2027-01-01": [
        "18:15",
@@ -2459,12 +2220,9 @@
     {
      "titolo": "Salute!",
      "orari": [
-      "18:00"
+      "21:00"
      ],
      "giorni": {
-      "2026-12-31": [
-       "18:00"
-      ],
       "2027-01-01": [
        "21:00"
       ],
@@ -2508,12 +2266,9 @@
     {
      "titolo": "Dune - Parte tre",
      "orari": [
-      "20:00"
+      "16:00"
      ],
      "giorni": {
-      "2026-12-31": [
-       "20:00"
-      ],
       "2027-01-01": [
        "16:00"
       ],
@@ -2536,13 +2291,8 @@
     },
     {
      "titolo": "I Swear",
-     "orari": [
-      "17:45"
-     ],
+     "orari": [],
      "giorni": {
-      "2026-12-31": [
-       "17:45"
-      ],
       "2027-01-02": [
        "16:00"
       ],
@@ -2581,12 +2331,10 @@
     {
      "titolo": "The Debut - La grande occasione",
      "orari": [
-      "15:45"
+      "18:45",
+      "21:00"
      ],
      "giorni": {
-      "2026-12-31": [
-       "15:45"
-      ],
       "2027-01-01": [
        "18:45",
        "21:00"
@@ -2632,16 +2380,13 @@
    "mymovies": "https://www.mymovies.it/cinema/torino/5070/",
    "film": [
     {
-     "titolo": "30/12 – the Debut – la Grande Occasione",
+     "titolo": "The Debut - La grande occasione",
      "orari": [
       "16:00",
-      "18:15"
+      "18:15",
+      "20:45"
      ],
      "giorni": {
-      "2026-12-31": [
-       "16:00",
-       "18:15"
-      ],
       "2027-01-01": [
        "16:00",
        "18:15",
@@ -2659,9 +2404,14 @@
       ]
      },
      "versione": "",
-     "genere": "",
-     "regia": "",
-     "biglietti": "https://www.circuitograntorino.com/film/the-debut/"
+     "genere": "Drammatico",
+     "regia": "Jesse Eisenberg",
+     "biglietti": "https://www.circuitograntorino.com/film/the-debut/",
+     "interpreti": "Julianne Moore, Paul Giamatti, Halle Bailey e Bernadette Peters",
+     "paese": "USA",
+     "durata": 105,
+     "anno": 2026,
+     "scheda": "https://it.wikipedia.org/wiki/The_Debut_-_La_grande_occasione"
     }
    ],
    "auto": true,
@@ -2684,13 +2434,10 @@
      "titolo": "Nella gioia e nel dolore",
      "orari": [
       "16:00",
-      "18:45"
+      "18:45",
+      "21:15"
      ],
      "giorni": {
-      "2026-12-31": [
-       "16:00",
-       "18:45"
-      ],
       "2027-01-01": [
        "16:00",
        "18:45",
@@ -2721,14 +2468,10 @@
      "orari": [
       "15:30",
       "17:25",
-      "19:20"
+      "19:20",
+      "21:30"
      ],
      "giorni": {
-      "2026-12-31": [
-       "15:30",
-       "17:25",
-       "19:20"
-      ],
       "2027-01-01": [
        "15:30",
        "17:25",
@@ -2763,14 +2506,10 @@
      "orari": [
       "15:30",
       "17:30",
-      "19:30"
+      "19:30",
+      "21:30"
      ],
      "giorni": {
-      "2026-12-31": [
-       "15:30",
-       "17:30",
-       "19:30"
-      ],
       "2027-01-01": [
        "15:30",
        "17:30",
@@ -2913,26 +2652,6 @@
    "mymovies": "https://www.mymovies.it/cinema/torino/20133/",
    "film": [
     {
-     "titolo": "A spasso con i dinosauri",
-     "orari": [
-      "16:00"
-     ],
-     "giorni": {
-      "2026-12-31": [
-       "16:00"
-      ]
-     },
-     "versione": "",
-     "genere": "Animazione",
-     "regia": "Barry Cook e Neil Nightingale",
-     "biglietti": "https://www.cinemamassimotorino.it/",
-     "interpreti": "Charlie Rowe, Karl Urban e Angourie Rice",
-     "durata": 87,
-     "anno": 2013,
-     "paese": "USA",
-     "scheda": "https://it.wikipedia.org/wiki/A_spasso_con_i_dinosauri"
-    },
-    {
      "titolo": "Baby - Il segreto della leggenda perduta",
      "orari": [],
      "giorni": {
@@ -2952,32 +2671,32 @@
     },
     {
      "titolo": "Dinosauri",
-     "orari": [],
+     "orari": [
+      "16:00"
+     ],
      "giorni": {
       "2027-01-01": [
        "16:00"
       ]
      },
      "versione": "",
-     "genere": "Avventura",
-     "regia": "Ralph Zondag e Eric Leighton",
+     "genere": "Fantastico",
+     "regia": "Brett Thompson",
      "biglietti": "https://www.cinemamassimotorino.it/",
-     "scheda": "https://it.wikipedia.org/wiki/Dinosauri_%28film%29",
-     "paese": "Stati Uniti",
-     "durata": 82,
-     "anno": 2000
+     "interpreti": "Omri Katz, Shawn Hoffman, Tiffanie Poston e Marc Martorana",
+     "paese": "USA",
+     "durata": 90,
+     "anno": 1991,
+     "scheda": "https://it.wikipedia.org/wiki/Dinosauri_%28film%29"
     },
     {
      "titolo": "I Swear",
      "orari": [
       "15:30",
-      "18:00"
+      "18:00",
+      "20:30"
      ],
      "giorni": {
-      "2026-12-31": [
-       "15:30",
-       "18:00"
-      ],
       "2027-01-01": [
        "15:30",
        "18:00",
@@ -3007,12 +2726,10 @@
     {
      "titolo": "Minotaur",
      "orari": [
-      "18:00"
+      "18:00",
+      "20:30"
      ],
      "giorni": {
-      "2026-12-31": [
-       "18:00"
-      ],
       "2027-01-01": [
        "18:00",
        "20:30"
@@ -3040,13 +2757,10 @@
      "titolo": "Nella gioia e nel dolore",
      "orari": [
       "15:30",
-      "18:00"
+      "18:00",
+      "20:30"
      ],
      "giorni": {
-      "2026-12-31": [
-       "15:30",
-       "18:00"
-      ],
       "2027-01-01": [
        "15:30",
        "18:00",
@@ -3112,13 +2826,10 @@
      "titolo": "Fjord",
      "orari": [
       "15:45",
-      "18:35"
+      "18:35",
+      "21:15"
      ],
      "giorni": {
-      "2026-12-31": [
-       "15:45",
-       "18:35"
-      ],
       "2027-01-01": [
        "15:45",
        "18:35",
@@ -3138,7 +2849,7 @@
      "versione": "",
      "genere": "Drammatico",
      "regia": "Cristian Mungiu",
-     "biglietti": "https://romano.cctorino.18tickets.it/film/147716",
+     "biglietti": "https://romano.cctorino.cinemaromanotorino.com/film/147716",
      "interpreti": "Sebastian Stan, Renate Reinsve e Lisa Carlehed",
      "durata": 146,
      "anno": 2026,
@@ -3150,14 +2861,10 @@
      "orari": [
       "15:30",
       "17:30",
-      "19:30"
+      "19:30",
+      "21:30"
      ],
      "giorni": {
-      "2026-12-31": [
-       "15:30",
-       "17:30",
-       "19:30"
-      ],
       "2027-01-01": [
        "15:30",
        "17:30",
@@ -3191,15 +2898,9 @@
      "titolo": "Un talento per il crimine",
      "orari": [
       "15:15",
-      "17:20",
       "19:30"
      ],
      "giorni": {
-      "2026-12-31": [
-       "15:15",
-       "17:20",
-       "19:30"
-      ],
       "2027-01-01": [
        "15:15",
        "19:30"
@@ -3225,7 +2926,10 @@
     },
     {
      "titolo": "Wild Horse Nine",
-     "orari": [],
+     "orari": [
+      "17:20",
+      "21:30"
+     ],
      "giorni": {
       "2027-01-01": [
        "17:20",
@@ -3243,7 +2947,7 @@
      "versione": "",
      "genere": "Commedia, Drammatico",
      "regia": "Martin McDonagh",
-     "biglietti": "https://romano.cctorino.18tickets.it/film/138773",
+     "biglietti": "https://romano.cctorino.cinemaromanotorino.com/film/138773",
      "interpreti": "John Malkovich, Sam Rockwell, Steve Buscemi e Bastián Bodenhöfer",
      "paese": "Regno Unito",
      "durata": 118,
@@ -3275,14 +2979,10 @@
      "orari": [
       "15:20",
       "17:20",
-      "19:20"
+      "19:20",
+      "21:20"
      ],
      "giorni": {
-      "2026-12-31": [
-       "15:20",
-       "17:20",
-       "19:20"
-      ],
       "2027-01-01": [
        "15:20",
        "17:20",
@@ -3317,14 +3017,10 @@
      "orari": [
       "15:30",
       "17:30",
-      "19:30"
+      "19:30",
+      "21:30"
      ],
      "giorni": {
-      "2026-12-31": [
-       "15:30",
-       "17:30",
-       "19:30"
-      ],
       "2027-01-01": [
        "15:30",
        "17:30",
@@ -3380,13 +3076,10 @@
      "titolo": "Dune - Parte tre",
      "orari": [
       "15:15",
-      "18:10"
+      "18:10",
+      "21:00"
      ],
      "giorni": {
-      "2026-12-31": [
-       "15:15",
-       "18:10"
-      ],
       "2027-01-01": [
        "15:15",
        "18:10",
@@ -3406,7 +3099,7 @@
      "versione": "Versione originale (solo ore 18:10)",
      "genere": "Azione, Drammatico, Fantascienza",
      "regia": "Denis Villeneuve",
-     "biglietti": "https://fratellimarx.cctorino.18tickets.it/film/159728",
+     "biglietti": "https://fratellimarx.cctorino.18tickets.it/film/122241",
      "interpreti": "Timothée Chalamet, Zendaya, Rebecca Ferguson e Josh Brolin",
      "durata": 166,
      "anno": 2024,
@@ -3417,13 +3110,10 @@
      "titolo": "Nella gioia e nel dolore",
      "orari": [
       "16:00",
-      "18:40"
+      "18:40",
+      "21:15"
      ],
      "giorni": {
-      "2026-12-31": [
-       "16:00",
-       "18:40"
-      ],
       "2027-01-01": [
        "16:00",
        "18:40",
@@ -3454,14 +3144,10 @@
      "orari": [
       "15:30",
       "17:30",
-      "19:30"
+      "19:30",
+      "21:30"
      ],
      "giorni": {
-      "2026-12-31": [
-       "15:30",
-       "17:30",
-       "19:30"
-      ],
       "2027-01-01": [
        "15:30",
        "17:30",
@@ -3507,7 +3193,9 @@
    "film": [
     {
      "titolo": "Club Kid",
-     "orari": [],
+     "orari": [
+      "21:30"
+     ],
      "giorni": {
       "2027-01-01": [
        "21:30"
@@ -3523,47 +3211,17 @@
      "genere": "Drammatico",
      "regia": "Jordan Firstman",
      "biglietti": "https://www.circuitograntorino.com/film/club-kid/",
-     "scheda": "https://it.wikipedia.org/wiki/Club_Kid",
-     "interpreti": "Jordan Firstman, Cara Delevingne e Diego Calva",
-     "paese": "Stati Uniti",
+     "interpreti": "Colleen Camp, Jordan Firstman, Cara Delevingne e Diego Calva",
+     "paese": "USA",
      "durata": 121,
-     "anno": 2026
-    },
-    {
-     "titolo": "Dal 31/12 – Rocky Sono Io",
-     "orari": [
-      "15:30",
-      "18:30"
-     ],
-     "giorni": {
-      "2026-12-31": [
-       "15:30",
-       "18:30"
-      ],
-      "2027-01-01": [
-       "15:30",
-       "18:30",
-       "21:00"
-      ],
-      "2027-01-02": [
-       "15:30",
-       "18:30",
-       "21:00"
-      ],
-      "2027-01-03": [
-       "15:30",
-       "18:30",
-       "21:00"
-      ]
-     },
-     "versione": "",
-     "genere": "",
-     "regia": "",
-     "biglietti": "https://www.circuitograntorino.com/film/rocky-sono-io/"
+     "anno": 2026,
+     "scheda": "https://it.wikipedia.org/wiki/Club_Kid"
     },
     {
      "titolo": "Dune - Parte tre",
-     "orari": [],
+     "orari": [
+      "20:30"
+     ],
      "giorni": {
       "2027-01-01": [
        "20:30"
@@ -3592,10 +3250,6 @@
       "17:15"
      ],
      "giorni": {
-      "2026-12-31": [
-       "15:30",
-       "17:15"
-      ],
       "2027-01-01": [
        "15:30",
        "17:15"
@@ -3626,10 +3280,6 @@
       "18:15"
      ],
      "giorni": {
-      "2026-12-31": [
-       "15:45",
-       "18:15"
-      ],
       "2027-01-01": [
        "15:45",
        "18:15"
@@ -3657,13 +3307,10 @@
      "titolo": "La venere elettrica",
      "orari": [
       "15:30",
-      "18:00"
+      "18:00",
+      "19:00"
      ],
      "giorni": {
-      "2026-12-31": [
-       "15:30",
-       "18:00"
-      ],
       "2027-01-01": [
        "15:30",
        "18:00",
@@ -3690,8 +3337,44 @@
      "paese": "Francia"
     },
     {
+     "titolo": "Rocky sono io",
+     "orari": [
+      "15:30",
+      "18:30",
+      "21:00"
+     ],
+     "giorni": {
+      "2027-01-01": [
+       "15:30",
+       "18:30",
+       "21:00"
+      ],
+      "2027-01-02": [
+       "15:30",
+       "18:30",
+       "21:00"
+      ],
+      "2027-01-03": [
+       "15:30",
+       "18:30",
+       "21:00"
+      ]
+     },
+     "versione": "",
+     "genere": "Biografico, Drammatico",
+     "regia": "Peter Farrelly",
+     "biglietti": "https://www.circuitograntorino.com/film/rocky-sono-io/",
+     "interpreti": "Anthony Ippolito, AnnaSophia Robb, Toby Kebbell e P.J. Byrne",
+     "paese": "USA",
+     "durata": 128,
+     "anno": 2026,
+     "scheda": "https://it.wikipedia.org/wiki/Rocky_sono_io"
+    },
+    {
      "titolo": "Wild Horse Nine",
-     "orari": [],
+     "orari": [
+      "21:00"
+     ],
      "giorni": {
       "2027-01-01": [
        "21:00"
@@ -3751,10 +3434,6 @@
       "2027-01-03": [
        "15:00",
        "17:25"
-      ],
-      "2026-12-31": [
-       "15:00",
-       "17:25"
       ]
      },
      "versione": "",
@@ -3770,14 +3449,11 @@
     {
      "titolo": "Avengers: Doomsday",
      "orari": [
-      "15:30",
-      "18:30"
+      "15:15",
+      "18:15",
+      "21:15"
      ],
      "giorni": {
-      "2026-12-31": [
-       "15:30",
-       "18:30"
-      ],
       "2027-01-01": [
        "15:15",
        "18:15",
@@ -3807,12 +3483,10 @@
     {
      "titolo": "Dune - Parte tre",
      "orari": [
-      "18:30"
+      "18:30",
+      "21:30"
      ],
      "giorni": {
-      "2026-12-31": [
-       "18:30"
-      ],
       "2027-01-01": [
        "18:30",
        "21:30"
@@ -3840,13 +3514,9 @@
      "titolo": "Jumanji: Open World",
      "orari": [
       "15:40",
-      "19:15"
+      "21:30"
      ],
      "giorni": {
-      "2026-12-31": [
-       "15:40",
-       "19:15"
-      ],
       "2027-01-01": [
        "15:40",
        "21:30"
@@ -3873,7 +3543,8 @@
     {
      "titolo": "Nella gioia e nel dolore",
      "orari": [
-      "17:10"
+      "14:50",
+      "17:20"
      ],
      "giorni": {
       "2027-01-01": [
@@ -3885,11 +3556,7 @@
        "17:20"
       ],
       "2027-01-03": [
-       "14:50",
        "17:20"
-      ],
-      "2026-12-31": [
-       "17:10"
       ]
      },
      "versione": "",
@@ -3908,10 +3575,6 @@
       "19:00"
      ],
      "giorni": {
-      "2026-12-31": [
-       "15:00",
-       "19:00"
-      ],
       "2027-01-01": [
        "15:00",
        "19:00"
@@ -3938,16 +3601,11 @@
     {
      "titolo": "Salute!",
      "orari": [
-      "15:10",
       "17:00",
-      "19:40"
+      "19:50",
+      "21:40"
      ],
      "giorni": {
-      "2026-12-31": [
-       "15:10",
-       "17:00",
-       "19:40"
-      ],
       "2027-01-01": [
        "17:00",
        "19:50",
@@ -3976,7 +3634,10 @@
     },
     {
      "titolo": "Werwulf",
-     "orari": [],
+     "orari": [
+      "19:15",
+      "21:30"
+     ],
      "giorni": {
       "2027-01-01": [
        "19:15",
@@ -3996,11 +3657,11 @@
      "genere": "Horror",
      "regia": "Robert Eggers",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/TO/5362",
-     "scheda": "https://it.wikipedia.org/wiki/Werwulf",
-     "interpreti": "Aaron Taylor-Johnson, Lily-Rose Depp e Willem Dafoe",
-     "paese": "Regno Unito, Stati Uniti",
+     "interpreti": "Aaron Taylor-Johnson, Willem Dafoe, Lily-Rose Depp e Bodhi Rae Breathnach",
+     "paese": "Regno Unito",
+     "durata": 120,
      "anno": 2026,
-     "durata": 120
+     "scheda": "https://it.wikipedia.org/wiki/Werwulf"
     }
    ],
    "auto": true,
@@ -4024,7 +3685,9 @@
    "film": [
     {
      "titolo": "Angry Birds 3 - Terremoto in famiglia",
-     "orari": [],
+     "orari": [
+      "17:40"
+     ],
      "giorni": {
       "2027-01-01": [
        "17:40"
@@ -4039,7 +3702,7 @@
      "versione": "",
      "genere": "Animazione",
      "regia": "John Rice",
-     "biglietti": "https://repositorino.18tickets.it/film/112340",
+     "biglietti": "https://repositorino.multisalareposi.it/film/112340",
      "interpreti": "Marcello Macchia, Alessandro Cattelan, Francesco Pannofino e Jason Sudeikis",
      "paese": "USA",
      "durata": 98,
@@ -4050,13 +3713,10 @@
      "titolo": "Avengers: Doomsday",
      "orari": [
       "15:30",
-      "18:30"
+      "18:30",
+      "21:30"
      ],
      "giorni": {
-      "2026-12-31": [
-       "15:30",
-       "18:30"
-      ],
       "2027-01-01": [
        "15:30",
        "18:30",
@@ -4088,14 +3748,10 @@
      "orari": [
       "15:30",
       "17:40",
-      "19:50"
+      "19:50",
+      "22:00"
      ],
      "giorni": {
-      "2026-12-31": [
-       "15:30",
-       "17:40",
-       "19:50"
-      ],
       "2027-01-01": [
        "15:30",
        "17:40",
@@ -4126,34 +3782,12 @@
      "scheda": "https://it.wikipedia.org/wiki/Bentornati_al_Sud"
     },
     {
-     "titolo": "Hexe - Il regno delle streghe",
-     "orari": [
-      "17:40"
-     ],
-     "giorni": {
-      "2026-12-31": [
-       "17:40"
-      ]
-     },
-     "versione": "",
-     "genere": "Animazione",
-     "regia": "Jason Hand e Josie Trinidad",
-     "biglietti": "https://repositorino.multisalareposi.it/film/103398",
-     "interpreti": "Hailee Steinfeld e Rashida Jones",
-     "anno": 2026,
-     "paese": "USA",
-     "durata": 103,
-     "scheda": "https://it.wikipedia.org/wiki/Hexe_-_Il_regno_delle_streghe"
-    },
-    {
      "titolo": "Jumanji: Open World",
      "orari": [
-      "15:25"
+      "15:25",
+      "22:00"
      ],
      "giorni": {
-      "2026-12-31": [
-       "15:25"
-      ],
       "2027-01-01": [
        "15:25",
        "22:00"
@@ -4180,12 +3814,10 @@
     {
      "titolo": "Nella gioia e nel dolore",
      "orari": [
-      "18:15"
+      "18:15",
+      "21:15"
      ],
      "giorni": {
-      "2026-12-31": [
-       "18:15"
-      ],
       "2027-01-01": [
        "18:15",
        "21:15"
@@ -4212,13 +3844,10 @@
      "titolo": "Rocky sono io",
      "orari": [
       "15:30",
-      "19:50"
+      "19:40",
+      "21:50"
      ],
      "giorni": {
-      "2026-12-31": [
-       "15:30",
-       "19:50"
-      ],
       "2027-01-01": [
        "15:30",
        "19:40",
@@ -4238,7 +3867,7 @@
      "versione": "",
      "genere": "Biografico, Drammatico",
      "regia": "Peter Farrelly",
-     "biglietti": "https://repositorino.18tickets.it/film/109437",
+     "biglietti": "https://repositorino.multisalareposi.it/film/109437",
      "interpreti": "Anthony Ippolito, AnnaSophia Robb, Toby Kebbell e P.J. Byrne",
      "paese": "USA",
      "durata": 128,
@@ -4248,16 +3877,11 @@
     {
      "titolo": "Salute!",
      "orari": [
-      "15:30",
+      "15:35",
       "17:40",
-      "19:50"
+      "19:45"
      ],
      "giorni": {
-      "2026-12-31": [
-       "15:30",
-       "17:40",
-       "19:50"
-      ],
       "2027-01-01": [
        "15:35",
        "17:40",
@@ -4305,55 +3929,13 @@
    "mymovies": "https://www.mymovies.it/cinema/torino/4954/",
    "film": [
     {
-     "titolo": "Cambiare l'acqua ai fiori",
-     "orari": [
-      "21:15"
-     ],
-     "giorni": {
-      "2026-12-31": [
-       "21:15"
-      ]
-     },
-     "versione": "Versione originale",
-     "genere": "Drammatico",
-     "regia": "Jean-Pierre Jeunet",
-     "biglietti": "https://nazionale.cctorino.cinemanazionaletorino.com/film/158441",
-     "interpreti": "Leïla Bekhti, Matthias Schoenaerts, Melvil Poupaud e Anouk Grinberg",
-     "paese": "Francia",
-     "durata": 132,
-     "anno": 2026
-    },
-    {
-     "titolo": "Elsinore",
-     "orari": [
-      "21:30"
-     ],
-     "giorni": {
-      "2026-12-31": [
-       "21:30"
-      ]
-     },
-     "versione": "Versione originale",
-     "genere": "Drammatico",
-     "regia": "Simon Stone",
-     "biglietti": "https://nazionale.cctorino.cinemanazionaletorino.com/film/158443",
-     "interpreti": "Andrew Scott e Olivia Colman",
-     "anno": 2026,
-     "paese": "Gran Bretagna",
-     "durata": 111,
-     "scheda": "https://it.wikipedia.org/wiki/Elsinore_%28film%29"
-    },
-    {
      "titolo": "I Swear",
      "orari": [
       "16:00",
-      "18:20"
+      "18:20",
+      "20:45"
      ],
      "giorni": {
-      "2026-12-31": [
-       "16:00",
-       "18:20"
-      ],
       "2027-01-01": [
        "16:00",
        "18:20",
@@ -4400,36 +3982,13 @@
      "anno": 1973
     },
     {
-     "titolo": "La bola negra",
-     "orari": [
-      "21:00"
-     ],
-     "giorni": {
-      "2026-12-31": [
-       "21:00"
-      ]
-     },
-     "versione": "Versione originale",
-     "genere": "Drammatico, Musical",
-     "regia": "Javier Ambrossi e Javier Calvo",
-     "biglietti": "https://nazionale.cctorino.cinemanazionaletorino.com/film/158442",
-     "durata": 160,
-     "anno": 2026,
-     "interpreti": "Guitarricadelafuente, Lorenzo Zurzolo, Javier Butler e Teo Lucadamo",
-     "paese": "Spagna",
-     "scheda": "https://it.wikipedia.org/wiki/La_bola_negra"
-    },
-    {
      "titolo": "Nella gioia e nel dolore",
      "orari": [
       "15:45",
-      "18:40"
+      "18:40",
+      "21:15"
      ],
      "giorni": {
-      "2026-12-31": [
-       "15:45",
-       "18:40"
-      ],
       "2027-01-01": [
        "15:45",
        "18:40",
@@ -4478,13 +4037,11 @@
      "titolo": "Succederà questa notte",
      "orari": [
       "15:30",
-      "17:30"
+      "17:30",
+      "19:30",
+      "21:30"
      ],
      "giorni": {
-      "2026-12-31": [
-       "15:30",
-       "17:30"
-      ],
       "2027-01-01": [
        "15:30",
        "17:30",
@@ -4516,7 +4073,11 @@
     },
     {
      "titolo": "The Debut - La grande occasione",
-     "orari": [],
+     "orari": [
+      "16:30",
+      "18:40",
+      "21:00"
+     ],
      "giorni": {
       "2027-01-01": [
        "16:30",
@@ -4543,30 +4104,6 @@
      "durata": 105,
      "anno": 2026,
      "scheda": "https://it.wikipedia.org/wiki/The_Debut_-_La_grande_occasione"
-    },
-    {
-     "titolo": "Wild Horse Nine",
-     "orari": [
-      "16:00",
-      "18:30",
-      "21:00"
-     ],
-     "giorni": {
-      "2026-12-31": [
-       "16:00",
-       "18:30",
-       "21:00"
-      ]
-     },
-     "versione": "",
-     "genere": "Commedia, Drammatico",
-     "regia": "Martin McDonagh",
-     "biglietti": "https://nazionale.cctorino.cinemanazionaletorino.com/film/138773",
-     "interpreti": "Sam Rockwell, Parker Posey e Steve Buscemi",
-     "anno": 2026,
-     "paese": "Regno Unito",
-     "durata": 118,
-     "scheda": "https://it.wikipedia.org/wiki/Wild_Horse_Nine"
     }
    ],
    "auto": true,
@@ -4592,15 +4129,10 @@
      "titolo": "Angry Birds 3 - Terremoto in famiglia",
      "orari": [
       "11:10",
-      "14:00",
-      "16:30"
+      "13:35",
+      "16:05"
      ],
      "giorni": {
-      "2026-12-31": [
-       "11:10",
-       "14:00",
-       "16:30"
-      ],
       "2027-01-01": [
        "11:10",
        "13:35",
@@ -4619,7 +4151,7 @@
      "versione": "",
      "genere": "Animazione",
      "regia": "John Rice",
-     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1018/HO00003675/58332",
+     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1018/HO00003675/58328",
      "interpreti": "Marcello Macchia, Alessandro Cattelan, Francesco Pannofino e Jason Sudeikis",
      "paese": "USA",
      "durata": 98,
@@ -4630,23 +4162,11 @@
      "titolo": "Avengers: Doomsday",
      "orari": [
       "11:05",
-      "13:00",
       "14:30",
-      "16:25",
       "18:00",
-      "20:00",
       "21:30"
      ],
      "giorni": {
-      "2026-12-31": [
-       "11:05",
-       "13:00",
-       "14:30",
-       "16:25",
-       "18:00",
-       "20:00",
-       "21:30"
-      ],
       "2027-01-01": [
        "11:05",
        "14:30",
@@ -4671,7 +4191,7 @@
      "versione": "",
      "genere": "Azione, Fantascienza",
      "regia": "Anthony Russo e Joe Russo",
-     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1018/HO00003467/58277",
+     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1018/HO00003467/58282",
      "interpreti": "Robert Downey Jr., Pedro Pascal e Chris Hemsworth",
      "anno": 2026,
      "paese": "USA",
@@ -4681,26 +4201,16 @@
     {
      "titolo": "Bentornati al Sud",
      "orari": [
-      "11:40",
+      "11:00",
       "13:40",
-      "16:15",
-      "17:20",
-      "18:50",
-      "19:50",
-      "21:40",
-      "23:25"
+      "15:35",
+      "16:20",
+      "18:20",
+      "19:00",
+      "20:20",
+      "21:40"
      ],
      "giorni": {
-      "2026-12-31": [
-       "11:40",
-       "13:40",
-       "16:15",
-       "17:20",
-       "18:50",
-       "19:50",
-       "21:40",
-       "23:25"
-      ],
       "2027-01-01": [
        "11:00",
        "13:40",
@@ -4738,7 +4248,7 @@
      "versione": "",
      "genere": "Commedia",
      "regia": "Luca Miniero",
-     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1018/HO00003799/58321",
+     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1018/HO00003799/58363",
      "interpreti": "Claudio Bisio, Valentina Lodovini e Alessandro Siani",
      "anno": 2026,
      "paese": "Italia",
@@ -4747,7 +4257,10 @@
     },
     {
      "titolo": "Cambiare l'acqua ai fiori",
-     "orari": [],
+     "orari": [
+      "12:40",
+      "18:40"
+     ],
      "giorni": {
       "2027-01-01": [
        "12:40",
@@ -4758,22 +4271,18 @@
      "genere": "Drammatico",
      "regia": "Jean-Pierre Jeunet",
      "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1018/HO00003963/58304",
-     "interpreti": "Leïla Bekhti, Matthias Schoenaerts, Melvil Poupaud e Anouk Grinberg",
      "paese": "Francia",
+     "anno": 2026,
      "durata": 132,
-     "anno": 2026
+     "interpreti": "Leïla Bekhti, Matthias Schoenaerts, Melvil Poupaud e Anouk Grinberg"
     },
     {
      "titolo": "Dune - Parte tre",
      "orari": [
-      "12:45",
+      "12:20",
       "22:05"
      ],
      "giorni": {
-      "2026-12-31": [
-       "12:45",
-       "22:05"
-      ],
       "2027-01-01": [
        "12:20",
        "22:05"
@@ -4789,7 +4298,7 @@
      "versione": "",
      "genere": "Azione, Drammatico, Fantascienza",
      "regia": "Denis Villeneuve",
-     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1018/HO00003598/58253",
+     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1018/HO00003598/58309",
      "interpreti": "Jason Momoa, Timothée Chalamet e Anya Taylor-Joy",
      "durata": 150,
      "anno": 2026,
@@ -4799,24 +4308,13 @@
     {
      "titolo": "Jumanji: Open World",
      "orari": [
-      "11:05",
-      "14:55",
-      "16:10",
+      "11:25",
+      "12:35",
+      "15:55",
       "18:20",
-      "19:05",
-      "21:15",
-      "22:30"
+      "21:15"
      ],
      "giorni": {
-      "2026-12-31": [
-       "11:05",
-       "14:55",
-       "16:10",
-       "18:20",
-       "19:05",
-       "21:15",
-       "22:30"
-      ],
       "2027-01-01": [
        "11:25",
        "12:35",
@@ -4841,7 +4339,7 @@
      "versione": "",
      "genere": "Azione, Avventura, Commedia",
      "regia": "Jake Kasdan",
-     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1018/HO00003605/58285",
+     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1018/HO00003605/58344",
      "interpreti": "Dwayne Johnson, Karen Gillan e Jack Black",
      "durata": 126,
      "anno": 2026,
@@ -4851,14 +4349,9 @@
     {
      "titolo": "Nella gioia e nel dolore",
      "orari": [
-      "12:35",
-      "19:00"
+      "18:50"
      ],
      "giorni": {
-      "2026-12-31": [
-       "12:35",
-       "19:00"
-      ],
       "2027-01-01": [
        "18:50"
       ],
@@ -4872,7 +4365,7 @@
      "versione": "",
      "genere": "Drammatico",
      "regia": "Ferzan Ozpetek",
-     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1018/HO00003592/58252",
+     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1018/HO00003592/58262",
      "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero",
      "anno": 2026,
      "paese": "Italia",
@@ -4882,17 +4375,11 @@
      "titolo": "Rocky sono io",
      "orari": [
       "14:20",
-      "17:50",
+      "17:20",
       "21:00",
-      "22:10"
+      "22:00"
      ],
      "giorni": {
-      "2026-12-31": [
-       "14:20",
-       "17:50",
-       "21:00",
-       "22:10"
-      ],
       "2027-01-01": [
        "14:20",
        "17:20",
@@ -4916,7 +4403,7 @@
      "versione": "Versione originale (solo ore 11:10)",
      "genere": "Biografico, Drammatico",
      "regia": "Peter Farrelly",
-     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1018/HO00003960/58350",
+     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1018/HO00003960/58345",
      "interpreti": "Anthony Ippolito, AnnaSophia Robb, Toby Kebbell e P.J. Byrne",
      "paese": "USA",
      "durata": 128,
@@ -4926,14 +4413,10 @@
     {
      "titolo": "Salute!",
      "orari": [
-      "12:25",
+      "13:50",
       "15:50"
      ],
      "giorni": {
-      "2026-12-31": [
-       "12:25",
-       "15:50"
-      ],
       "2027-01-01": [
        "13:50",
        "15:50"
@@ -4950,7 +4433,7 @@
      "versione": "",
      "genere": "Commedia",
      "regia": "Riccardo Milani",
-     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1018/HO00003800/58220",
+     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1018/HO00003800/58318",
      "interpreti": "Antonio Albanese, Marina Confalone e Leo Gullotta",
      "anno": 2026,
      "paese": "Italia",
@@ -4959,7 +4442,13 @@
     },
     {
      "titolo": "Werwulf",
-     "orari": [],
+     "orari": [
+      "11:00",
+      "16:20",
+      "19:10",
+      "22:00",
+      "23:00"
+     ],
      "giorni": {
       "2027-01-01": [
        "11:00",
@@ -4988,11 +4477,11 @@
      "genere": "Horror",
      "regia": "Robert Eggers",
      "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1018/HO00003674/58317",
-     "scheda": "https://it.wikipedia.org/wiki/Werwulf",
-     "interpreti": "Aaron Taylor-Johnson, Lily-Rose Depp e Willem Dafoe",
-     "paese": "Regno Unito, Stati Uniti",
+     "interpreti": "Aaron Taylor-Johnson, Willem Dafoe, Lily-Rose Depp e Bodhi Rae Breathnach",
+     "paese": "Regno Unito",
+     "durata": 120,
      "anno": 2026,
-     "durata": 120
+     "scheda": "https://it.wikipedia.org/wiki/Werwulf"
     },
     {
      "titolo": "Wildwood - I segreti del bosco proibito",
@@ -5452,7 +4941,9 @@
    "film": [
     {
      "titolo": "Angry Birds 3 - Terremoto in famiglia",
-     "orari": [],
+     "orari": [
+      "15:00"
+     ],
      "giorni": {
       "2027-01-01": [
        "15:00"
@@ -5476,7 +4967,9 @@
     },
     {
      "titolo": "Avengers: Doomsday",
-     "orari": [],
+     "orari": [
+      "18:00"
+     ],
      "giorni": {
       "2027-01-01": [
        "18:00"
@@ -5500,7 +4993,9 @@
     },
     {
      "titolo": "Bentornati al Sud",
-     "orari": [],
+     "orari": [
+      "17:15"
+     ],
      "giorni": {
       "2027-01-01": [
        "17:15"
@@ -5524,7 +5019,9 @@
     },
     {
      "titolo": "Dune - Parte tre",
-     "orari": [],
+     "orari": [
+      "21:00"
+     ],
      "giorni": {
       "2027-01-01": [
        "21:00"
@@ -5548,7 +5045,9 @@
     },
     {
      "titolo": "Jumanji: Open World",
-     "orari": [],
+     "orari": [
+      "21:30"
+     ],
      "giorni": {
       "2027-01-01": [
        "21:30"
@@ -5572,7 +5071,10 @@
     },
     {
      "titolo": "Salute!",
-     "orari": [],
+     "orari": [
+      "15:45",
+      "19:30"
+     ],
      "giorni": {
       "2027-01-01": [
        "15:45",
@@ -5636,7 +5138,9 @@
     },
     {
      "titolo": "Salute!",
-     "orari": [],
+     "orari": [
+      "21:00"
+     ],
      "giorni": {
       "2027-01-01": [
        "21:00"
@@ -5704,16 +5208,18 @@
      },
      "versione": "",
      "genere": "Animazione",
-     "regia": "Seong-ho Jang",
+     "regia": "Seongho Jang",
      "biglietti": "https://www.liveticket.it/auditoriumvinovo",
-     "anno": 2025,
+     "interpreti": "Pierce Brosnan, Oscar Isaac, Kenneth Branagh e Uma Thurman",
      "paese": "Corea del sud",
      "durata": 103,
-     "interpreti": "Pierce Brosnan, Oscar Isaac, Kenneth Branagh e Uma Thurman"
+     "anno": 2025
     },
     {
      "titolo": "Salute!",
-     "orari": [],
+     "orari": [
+      "21:00"
+     ],
      "giorni": {
       "2027-01-01": [
        "21:00"
@@ -5751,7 +5257,9 @@
    "film": [
     {
      "titolo": "Il re dei re - La più grande storia mai raccontata",
-     "orari": [],
+     "orari": [
+      "15:30"
+     ],
      "giorni": {
       "2027-01-01": [
        "15:30"
@@ -5762,16 +5270,19 @@
      },
      "versione": "",
      "genere": "Animazione",
-     "regia": "Seong-ho Jang",
+     "regia": "Seongho Jang",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/TO/5858",
-     "anno": 2025,
+     "interpreti": "Pierce Brosnan, Oscar Isaac, Kenneth Branagh e Uma Thurman",
      "paese": "Corea del sud",
      "durata": 103,
-     "interpreti": "Pierce Brosnan, Oscar Isaac, Kenneth Branagh e Uma Thurman"
+     "anno": 2025
     },
     {
      "titolo": "Se domani non torno",
-     "orari": [],
+     "orari": [
+      "18:00",
+      "21:00"
+     ],
      "giorni": {
       "2027-01-01": [
        "18:00",
@@ -5786,11 +5297,11 @@
      "genere": "Drammatico",
      "regia": "Paola Randi",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/TO/5858",
-     "scheda": "https://it.wikipedia.org/wiki/Se_domani_non_torno",
+     "interpreti": "Tommaso Allione, Tecla Bossi, Sabrina Martina e Filippo Timi",
      "paese": "Italia",
      "durata": 107,
      "anno": 2026,
-     "interpreti": "Tommaso Allione, Tecla Bossi, Sabrina Martina e Filippo Timi"
+     "scheda": "https://it.wikipedia.org/wiki/Se_domani_non_torno"
     },
     {
      "titolo": "Wild Horse Nine",
@@ -5943,10 +5454,7 @@
      "titolo": "Avengers: Doomsday",
      "orari": [
       "14:30",
-      "17:00",
-      "19:15",
-      "19:30",
-      "21:30"
+      "19:30"
      ],
      "versione": "",
      "genere": "Azione, Fantascienza",
@@ -5955,12 +5463,9 @@
      "durata": 150,
      "anno": 2026,
      "giorni": {
-      "2026-12-31": [
+      "2027-01-01": [
        "14:30",
-       "17:00",
-       "19:15",
-       "19:30",
-       "21:30"
+       "19:30"
       ]
      },
      "paese": "USA",
@@ -5970,13 +5475,9 @@
      "titolo": "Bentornati al Sud",
      "orari": [
       "14:30",
-      "15:10",
       "16:20",
-      "17:15",
       "18:20",
-      "19:30",
       "19:40",
-      "21:40",
       "22:00"
      ],
      "versione": "",
@@ -5986,15 +5487,11 @@
      "durata": 103,
      "anno": 2026,
      "giorni": {
-      "2026-12-31": [
+      "2027-01-01": [
        "14:30",
-       "15:10",
        "16:20",
-       "17:15",
        "18:20",
-       "19:30",
        "19:40",
-       "21:40",
        "22:00"
       ]
      },
@@ -6004,10 +5501,7 @@
     {
      "titolo": "Dune: Parte Tre",
      "orari": [
-      "14:30",
-      "16:45",
-      "16:55",
-      "21:40"
+      "16:45"
      ],
      "versione": "",
      "genere": "Azione, Drammatico, Fantascienza",
@@ -6016,11 +5510,8 @@
      "durata": 150,
      "anno": 2026,
      "giorni": {
-      "2026-12-31": [
-       "14:30",
-       "16:45",
-       "16:55",
-       "21:40"
+      "2027-01-01": [
+       "16:45"
       ]
      },
      "paese": "USA",
@@ -6029,12 +5520,9 @@
     {
      "titolo": "Jumanji: Open world",
      "orari": [
-      "14:45",
       "14:50",
       "17:15",
       "19:40",
-      "19:45",
-      "22:05",
       "22:15"
      ],
      "versione": "",
@@ -6044,13 +5532,10 @@
      "durata": 126,
      "anno": 2026,
      "giorni": {
-      "2026-12-31": [
-       "14:45",
+      "2027-01-01": [
        "14:50",
        "17:15",
        "19:40",
-       "19:45",
-       "22:05",
        "22:15"
       ]
      },
@@ -6060,8 +5545,6 @@
     {
      "titolo": "Nella gioia e nel dolore",
      "orari": [
-      "14:30",
-      "19:10",
       "22:10"
      ],
      "versione": "",
@@ -6071,9 +5554,7 @@
      "durata": 136,
      "anno": 2026,
      "giorni": {
-      "2026-12-31": [
-       "14:30",
-       "19:10",
+      "2027-01-01": [
        "22:10"
       ]
      },
@@ -6084,11 +5565,8 @@
      "orari": [
       "14:30",
       "16:30",
-      "17:15",
       "18:25",
-      "19:50",
       "20:20",
-      "22:00",
       "22:40"
      ],
      "versione": "",
@@ -6098,14 +5576,11 @@
      "durata": 97,
      "anno": 2026,
      "giorni": {
-      "2026-12-31": [
+      "2027-01-01": [
        "14:30",
        "16:30",
-       "17:15",
        "18:25",
-       "19:50",
        "20:20",
-       "22:00",
        "22:40"
       ]
      },
@@ -6131,21 +5606,6 @@
    "fonte": "https://movieplayer.it/cinema/monterosa_1452/",
    "cinemap": "https://www.cinemap.it/torino/cinema/monterosa-torino",
    "film": [
-    {
-     "titolo": "Capodanno 26 - Amore Ho Mal di Testa",
-     "orari": [
-      "21:30"
-     ],
-     "giorni": {
-      "2026-12-31": [
-       "21:30"
-      ]
-     },
-     "versione": "",
-     "genere": "",
-     "regia": "",
-     "biglietti": "https://www.anyticket.it/anyticketprod/Default.aspx?partner=MONT"
-    },
     {
      "titolo": "È andata così",
      "orari": [],
@@ -6180,12 +5640,12 @@
      },
      "versione": "",
      "genere": "Animazione",
-     "regia": "Seong-ho Jang",
+     "regia": "Seongho Jang",
      "biglietti": "https://www.anyticket.it/anyticketprod/Default.aspx?partner=MONT",
-     "anno": 2025,
+     "interpreti": "Pierce Brosnan, Oscar Isaac, Kenneth Branagh e Uma Thurman",
      "paese": "Corea del sud",
      "durata": 103,
-     "interpreti": "Pierce Brosnan, Oscar Isaac, Kenneth Branagh e Uma Thurman"
+     "anno": 2025
     },
     {
      "titolo": "Se domani non torno",
@@ -6202,11 +5662,11 @@
      "genere": "Drammatico",
      "regia": "Paola Randi",
      "biglietti": "https://www.anyticket.it/anyticketprod/Default.aspx?partner=MONT",
-     "scheda": "https://it.wikipedia.org/wiki/Se_domani_non_torno",
+     "interpreti": "Tommaso Allione, Tecla Bossi, Sabrina Martina e Filippo Timi",
      "paese": "Italia",
      "durata": 107,
      "anno": 2026,
-     "interpreti": "Tommaso Allione, Tecla Bossi, Sabrina Martina e Filippo Timi"
+     "scheda": "https://it.wikipedia.org/wiki/Se_domani_non_torno"
     }
    ],
    "auto": true,
@@ -6233,9 +5693,6 @@
       "17:00"
      ],
      "giorni": {
-      "2026-12-31": [
-       "17:00"
-      ],
       "2027-01-01": [
        "17:00"
       ],
@@ -6264,11 +5721,6 @@
       "21:45"
      ],
      "giorni": {
-      "2026-12-31": [
-       "15:15",
-       "18:30",
-       "21:45"
-      ],
       "2027-01-01": [
        "15:15",
        "18:30",
@@ -6303,11 +5755,6 @@
       "22:10"
      ],
      "giorni": {
-      "2026-12-31": [
-       "16:30",
-       "19:30",
-       "22:10"
-      ],
       "2027-01-01": [
        "16:30",
        "19:30",
@@ -6341,11 +5788,6 @@
       "22:15"
      ],
      "giorni": {
-      "2026-12-31": [
-       "14:30",
-       "19:50",
-       "22:15"
-      ],
       "2027-01-01": [
        "14:30",
        "19:50",
@@ -6396,39 +5838,24 @@
     {
      "titolo": "Angry Birds 3 - Terremoto in famiglia",
      "orari": [
-      "11:30",
-      "13:00",
-      "14:10",
-      "16:50",
-      "18:00",
-      "19:40"
+      "14:00",
+      "16:40",
+      "19:30"
      ],
      "giorni": {
-      "2026-12-31": [
-       "11:30",
-       "13:00",
-       "14:10",
-       "16:50",
-       "18:00",
-       "19:40"
-      ],
       "2027-01-01": [
        "14:00",
        "16:40",
-       "18:00",
        "19:30"
       ],
       "2027-01-02": [
        "10:10",
-       "11:00",
        "14:00",
        "16:40",
-       "18:00",
        "19:30"
       ],
       "2027-01-03": [
        "10:10",
-       "11:00",
        "14:00",
        "16:40",
        "18:00",
@@ -6448,36 +5875,18 @@
     {
      "titolo": "Avengers: Doomsday",
      "orari": [
-      "10:20",
-      "10:40",
       "14:20",
-      "15:00",
-      "17:50",
-      "18:30",
-      "20:00",
-      "21:30",
-      "22:20"
+      "16:50",
+      "20:10",
+      "21:20",
+      "23:00"
      ],
      "giorni": {
-      "2026-12-31": [
-       "10:20",
-       "10:40",
-       "14:20",
-       "15:00",
-       "17:50",
-       "18:30",
-       "20:00",
-       "21:30",
-       "22:20"
-      ],
       "2027-01-01": [
        "14:20",
        "16:50",
-       "17:50",
-       "20:00",
        "20:10",
        "21:20",
-       "21:30",
        "23:00"
       ],
       "2027-01-02": [
@@ -6486,9 +5895,7 @@
        "13:00",
        "14:20",
        "16:50",
-       "17:50",
        "18:30",
-       "20:00",
        "20:10",
        "21:30",
        "23:00"
@@ -6505,7 +5912,7 @@
        "23:00"
       ]
      },
-     "versione": "Versione originale (solo ore 11:30, 15:00, 18:30)",
+     "versione": "Versione originale (solo ore 11:30, 18:30)",
      "genere": "Azione, Fantascienza",
      "regia": "Anthony Russo e Joe Russo",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/TO/5123",
@@ -6518,37 +5925,20 @@
     {
      "titolo": "Bentornati al Sud",
      "orari": [
-      "10:30",
-      "11:40",
-      "13:20",
+      "13:50",
       "14:30",
-      "16:10",
-      "17:30",
+      "16:30",
+      "18:00",
       "19:00",
-      "20:30",
       "21:45",
-      "22:40",
-      "23:15"
+      "22:20",
+      "23:30"
      ],
      "giorni": {
-      "2026-12-31": [
-       "10:30",
-       "11:40",
-       "13:20",
-       "14:30",
-       "16:10",
-       "17:30",
-       "19:00",
-       "20:30",
-       "21:45",
-       "22:40",
-       "23:15"
-      ],
       "2027-01-01": [
        "13:50",
        "14:30",
        "16:30",
-       "17:10",
        "18:00",
        "19:00",
        "21:45",
@@ -6561,7 +5951,6 @@
        "13:20",
        "14:30",
        "16:30",
-       "17:10",
        "18:00",
        "19:00",
        "21:45",
@@ -6593,7 +5982,9 @@
     },
     {
      "titolo": "Cambiare l'acqua ai fiori",
-     "orari": [],
+     "orari": [
+      "18:30"
+     ],
      "giorni": {
       "2027-01-01": [
        "18:30"
@@ -6603,43 +5994,31 @@
      "genere": "Drammatico",
      "regia": "Jean-Pierre Jeunet",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/TO/5123",
-     "interpreti": "Leïla Bekhti, Matthias Schoenaerts, Melvil Poupaud e Anouk Grinberg",
      "paese": "Francia",
+     "anno": 2026,
      "durata": 132,
-     "anno": 2026
+     "interpreti": "Leïla Bekhti, Matthias Schoenaerts, Melvil Poupaud e Anouk Grinberg"
     },
     {
      "titolo": "Dune - Parte tre",
      "orari": [
-      "11:10",
-      "14:40",
-      "17:40",
-      "22:15"
+      "14:30",
+      "17:40"
      ],
      "giorni": {
-      "2026-12-31": [
-       "11:10",
-       "14:40",
-       "17:40",
-       "22:15"
-      ],
       "2027-01-01": [
        "14:30",
-       "14:40",
-       "17:40",
-       "22:00"
+       "17:40"
       ],
       "2027-01-02": [
        "10:40",
        "14:40",
-       "17:40",
-       "22:00"
+       "17:40"
       ],
       "2027-01-03": [
        "10:40",
        "14:40",
-       "17:40",
-       "22:00"
+       "17:40"
       ]
      },
      "versione": "Versione originale (solo ore 10:40, 14:40)",
@@ -6654,10 +6033,7 @@
     },
     {
      "titolo": "Hexe - Il regno delle streghe",
-     "orari": [
-      "10:10",
-      "13:00"
-     ],
+     "orari": [],
      "giorni": {
       "2027-01-02": [
        "10:20",
@@ -6666,41 +6042,29 @@
       "2027-01-03": [
        "10:20",
        "13:50"
-      ],
-      "2026-12-31": [
-       "10:10",
-       "13:00"
       ]
      },
      "versione": "",
-     "genere": "Animazione",
+     "genere": "Animazione, Avventura, Commedia, Ragazzi, Fantastico",
      "regia": "Jason Hand e Josie Trinidad",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/TO/5123",
      "interpreti": "Hailee Steinfeld e Rashida Jones",
      "anno": 2026,
+     "scheda": "https://it.wikipedia.org/wiki/Hexe_-_Il_regno_delle_streghe",
      "paese": "USA",
-     "durata": 103,
-     "scheda": "https://it.wikipedia.org/wiki/Hexe_-_Il_regno_delle_streghe"
+     "durata": 103
     },
     {
      "titolo": "Jumanji: Open World",
      "orari": [
-      "10:50",
-      "14:00",
-      "16:00",
-      "17:00",
+      "13:40",
+      "14:10",
+      "16:10",
+      "17:50",
       "19:10",
       "22:10"
      ],
      "giorni": {
-      "2026-12-31": [
-       "10:50",
-       "14:00",
-       "16:00",
-       "17:00",
-       "19:10",
-       "22:10"
-      ],
       "2027-01-01": [
        "13:40",
        "14:10",
@@ -6738,21 +6102,11 @@
     {
      "titolo": "Nella gioia e nel dolore",
      "orari": [
-      "09:50",
-      "14:15",
-      "19:30",
-      "20:40"
+      "15:00"
      ],
      "giorni": {
-      "2026-12-31": [
-       "09:50",
-       "14:15",
-       "19:30",
-       "20:40"
-      ],
       "2027-01-01": [
-       "15:00",
-       "20:30"
+       "15:00"
       ],
       "2027-01-02": [
        "15:00",
@@ -6775,26 +6129,14 @@
     {
      "titolo": "Rocky sono io",
      "orari": [
-      "10:00",
-      "13:10",
       "16:20",
       "19:20",
-      "21:10",
       "22:30"
      ],
      "giorni": {
-      "2026-12-31": [
-       "10:00",
-       "13:10",
-       "16:20",
-       "19:20",
-       "21:10",
-       "22:30"
-      ],
       "2027-01-01": [
        "16:20",
        "19:20",
-       "21:10",
        "22:30"
       ],
       "2027-01-02": [
@@ -6802,7 +6144,6 @@
        "13:10",
        "16:20",
        "19:20",
-       "21:10",
        "22:30"
       ],
       "2027-01-03": [
@@ -6810,7 +6151,6 @@
        "13:10",
        "16:20",
        "19:20",
-       "21:10",
        "22:30"
       ]
      },
@@ -6827,16 +6167,13 @@
     {
      "titolo": "Salute!",
      "orari": [
-      "09:40",
-      "16:30"
+      "17:00",
+      "20:30"
      ],
      "giorni": {
-      "2026-12-31": [
-       "09:40",
-       "16:30"
-      ],
       "2027-01-01": [
-       "17:00"
+       "17:00",
+       "20:30"
       ],
       "2027-01-02": [
        "11:20",
@@ -6859,7 +6196,10 @@
     },
     {
      "titolo": "The Debut - La grande occasione",
-     "orari": [],
+     "orari": [
+      "14:15",
+      "19:50"
+     ],
      "giorni": {
       "2027-01-01": [
        "14:15",
@@ -6886,7 +6226,14 @@
     },
     {
      "titolo": "Werwulf",
-     "orari": [],
+     "orari": [
+      "13:30",
+      "16:50",
+      "19:40",
+      "21:10",
+      "22:40",
+      "23:20"
+     ],
      "giorni": {
       "2027-01-01": [
        "13:30",
@@ -6894,7 +6241,7 @@
        "19:40",
        "21:10",
        "22:40",
-       "23:40"
+       "23:20"
       ],
       "2027-01-02": [
        "11:00",
@@ -6917,11 +6264,11 @@
      "genere": "Horror",
      "regia": "Robert Eggers",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/TO/5123",
-     "scheda": "https://it.wikipedia.org/wiki/Werwulf",
-     "interpreti": "Aaron Taylor-Johnson, Lily-Rose Depp e Willem Dafoe",
-     "paese": "Regno Unito, Stati Uniti",
+     "interpreti": "Aaron Taylor-Johnson, Willem Dafoe, Lily-Rose Depp e Bodhi Rae Breathnach",
+     "paese": "Regno Unito",
+     "durata": 120,
      "anno": 2026,
-     "durata": 120
+     "scheda": "https://it.wikipedia.org/wiki/Werwulf"
     }
    ],
    "auto": true,
@@ -6979,22 +6326,11 @@
     {
      "titolo": "Angry Birds 3 - Terremoto in famiglia",
      "orari": [
-      "10:10",
-      "11:00",
-      "13:10",
-      "14:10",
-      "16:50",
-      "19:30"
+      "14:00",
+      "16:45",
+      "19:40"
      ],
      "giorni": {
-      "2026-12-31": [
-       "10:10",
-       "11:00",
-       "13:10",
-       "14:10",
-       "16:50",
-       "19:30"
-      ],
       "2027-01-01": [
        "14:00",
        "16:45",
@@ -7026,32 +6362,19 @@
     {
      "titolo": "Avengers: Doomsday",
      "orari": [
-      "11:00",
-      "13:30",
-      "16:10",
-      "17:10",
-      "19:40",
-      "20:15",
+      "14:10",
+      "16:00",
+      "17:40",
+      "19:30",
       "21:10",
-      "22:00",
-      "23:10"
+      "22:00"
      ],
      "giorni": {
-      "2026-12-31": [
-       "11:00",
-       "13:30",
-       "16:10",
-       "17:10",
-       "19:40",
-       "20:15",
-       "21:10",
-       "22:00",
-       "23:10"
-      ],
       "2027-01-01": [
        "14:10",
        "16:00",
        "17:40",
+       "19:30",
        "21:10",
        "22:00"
       ],
@@ -7085,28 +6408,15 @@
     {
      "titolo": "Bentornati al Sud",
      "orari": [
-      "10:30",
-      "13:45",
       "14:20",
       "16:30",
-      "19:00",
+      "17:30",
       "20:00",
       "21:30",
       "22:20",
-      "22:40"
+      "23:00"
      ],
      "giorni": {
-      "2026-12-31": [
-       "10:30",
-       "13:45",
-       "14:20",
-       "16:30",
-       "19:00",
-       "20:00",
-       "21:30",
-       "22:20",
-       "22:40"
-      ],
       "2027-01-01": [
        "14:20",
        "16:30",
@@ -7151,7 +6461,9 @@
     },
     {
      "titolo": "Cambiare l'acqua ai fiori",
-     "orari": [],
+     "orari": [
+      "18:30"
+     ],
      "giorni": {
       "2027-01-01": [
        "18:30"
@@ -7161,33 +6473,24 @@
      "genere": "Drammatico",
      "regia": "Jean-Pierre Jeunet",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/TO/5110",
-     "interpreti": "Leïla Bekhti, Matthias Schoenaerts, Melvil Poupaud e Anouk Grinberg",
      "paese": "Francia",
+     "anno": 2026,
      "durata": 132,
-     "anno": 2026
+     "interpreti": "Leïla Bekhti, Matthias Schoenaerts, Melvil Poupaud e Anouk Grinberg"
     },
     {
      "titolo": "Dune - Parte tre",
      "orari": [
-      "11:00",
-      "14:40",
-      "18:10",
-      "21:40"
+      "14:30",
+      "20:10"
      ],
      "giorni": {
-      "2026-12-31": [
-       "11:00",
-       "14:40",
-       "18:10",
-       "21:40"
-      ],
       "2027-01-01": [
        "14:30",
        "20:10"
       ],
       "2027-01-02": [
-       "17:50",
-       "21:45"
+       "17:50"
       ],
       "2027-01-03": [
        "17:50",
@@ -7207,8 +6510,7 @@
     {
      "titolo": "Hexe - Il regno delle streghe",
      "orari": [
-      "11:05",
-      "13:20"
+      "14:20"
      ],
      "giorni": {
       "2027-01-01": [
@@ -7221,45 +6523,27 @@
       "2027-01-03": [
        "10:15",
        "13:30"
-      ],
-      "2026-12-31": [
-       "11:05",
-       "13:20"
       ]
      },
      "versione": "",
-     "genere": "Animazione",
+     "genere": "Animazione, Avventura, Commedia, Ragazzi, Fantastico",
      "regia": "Jason Hand e Josie Trinidad",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/TO/5110",
      "interpreti": "Hailee Steinfeld e Rashida Jones",
      "anno": 2026,
+     "scheda": "https://it.wikipedia.org/wiki/Hexe_-_Il_regno_delle_streghe",
      "paese": "USA",
-     "durata": 103,
-     "scheda": "https://it.wikipedia.org/wiki/Hexe_-_Il_regno_delle_streghe"
+     "durata": 103
     },
     {
      "titolo": "Jumanji: Open World",
      "orari": [
-      "10:50",
-      "13:00",
-      "14:00",
-      "16:00",
+      "15:30",
       "17:00",
       "19:10",
-      "22:11",
-      "22:55"
+      "22:10"
      ],
      "giorni": {
-      "2026-12-31": [
-       "10:50",
-       "13:00",
-       "14:00",
-       "16:00",
-       "17:00",
-       "19:10",
-       "22:11",
-       "22:55"
-      ],
       "2027-01-01": [
        "15:30",
        "17:00",
@@ -7296,16 +6580,9 @@
     {
      "titolo": "Nella gioia e nel dolore",
      "orari": [
-      "10:00",
-      "10:15",
-      "17:40"
+      "18:00"
      ],
      "giorni": {
-      "2026-12-31": [
-       "10:00",
-       "10:15",
-       "17:40"
-      ],
       "2027-01-01": [
        "18:00"
       ],
@@ -7332,18 +6609,11 @@
     {
      "titolo": "Rocky sono io",
      "orari": [
-      "14:30",
-      "16:20",
+      "16:10",
       "19:20",
       "22:30"
      ],
      "giorni": {
-      "2026-12-31": [
-       "14:30",
-       "16:20",
-       "19:20",
-       "22:30"
-      ],
       "2027-01-01": [
        "16:10",
        "19:20",
@@ -7377,20 +6647,15 @@
     {
      "titolo": "Salute!",
      "orari": [
-      "10:20",
-      "17:30",
-      "19:15",
-      "22:00"
+      "16:00",
+      "19:20",
+      "21:40"
      ],
      "giorni": {
-      "2026-12-31": [
-       "10:20",
-       "17:30",
-       "19:15",
-       "22:00"
-      ],
       "2027-01-01": [
-       "19:20"
+       "16:00",
+       "19:20",
+       "21:40"
       ],
       "2027-01-02": [
        "11:40",
@@ -7415,7 +6680,11 @@
     },
     {
      "titolo": "Werwulf",
-     "orari": [],
+     "orari": [
+      "16:20",
+      "22:45",
+      "23:40"
+     ],
      "giorni": {
       "2027-01-01": [
        "16:20",
@@ -7424,6 +6693,8 @@
       ],
       "2027-01-02": [
        "17:20",
+       "20:30",
+       "21:45",
        "22:45",
        "23:40"
       ],
@@ -7437,11 +6708,11 @@
      "genere": "Horror",
      "regia": "Robert Eggers",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/TO/5110",
-     "scheda": "https://it.wikipedia.org/wiki/Werwulf",
-     "interpreti": "Aaron Taylor-Johnson, Lily-Rose Depp e Willem Dafoe",
-     "paese": "Regno Unito, Stati Uniti",
+     "interpreti": "Aaron Taylor-Johnson, Willem Dafoe, Lily-Rose Depp e Bodhi Rae Breathnach",
+     "paese": "Regno Unito",
+     "durata": 120,
      "anno": 2026,
-     "durata": 120
+     "scheda": "https://it.wikipedia.org/wiki/Werwulf"
     }
    ],
    "auto": true,
@@ -7481,7 +6752,9 @@
    "film": [
     {
      "titolo": "Angry Birds 3 - Terremoto in famiglia",
-     "orari": [],
+     "orari": [
+      "15:00"
+     ],
      "giorni": {
       "2027-01-01": [
        "15:00"
@@ -7505,7 +6778,9 @@
     },
     {
      "titolo": "Avengers: Doomsday",
-     "orari": [],
+     "orari": [
+      "17:00"
+     ],
      "giorni": {
       "2027-01-01": [
        "17:00"
@@ -7530,14 +6805,12 @@
     {
      "titolo": "Bentornati al Sud",
      "orari": [
-      "18:00",
-      "21:00"
+      "15:00",
+      "17:30",
+      "20:00",
+      "22:30"
      ],
      "giorni": {
-      "2026-12-31": [
-       "18:00",
-       "21:00"
-      ],
       "2027-01-01": [
        "15:00",
        "17:30",
@@ -7546,7 +6819,6 @@
       ],
       "2027-01-02": [
        "15:00",
-       "15:02",
        "17:30",
        "20:00",
        "22:30"
@@ -7569,36 +6841,12 @@
      "scheda": "https://it.wikipedia.org/wiki/Bentornati_al_Sud"
     },
     {
-     "titolo": "Hexe - Il regno delle streghe",
-     "orari": [
-      "15:00"
-     ],
-     "giorni": {
-      "2026-12-31": [
-       "15:00"
-      ]
-     },
-     "versione": "",
-     "genere": "Animazione",
-     "regia": "Jason Hand e Fawn Veerasunthorn",
-     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/TO/5058",
-     "interpreti": "Mariasole Pollio, Claudia Pandolfi, Isabella Ferrari e Hailee Steinfeld",
-     "paese": "USA",
-     "durata": 103,
-     "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Hexe_-_Il_regno_delle_streghe"
-    },
-    {
      "titolo": "Jumanji: Open World",
      "orari": [
-      "18:00",
-      "21:00"
+      "17:30",
+      "21:40"
      ],
      "giorni": {
-      "2026-12-31": [
-       "18:00",
-       "21:00"
-      ],
       "2027-01-01": [
        "17:30",
        "21:40"
@@ -7625,14 +6873,9 @@
     {
      "titolo": "Nella gioia e nel dolore",
      "orari": [
-      "15:00",
-      "18:00"
+      "20:00"
      ],
      "giorni": {
-      "2026-12-31": [
-       "15:00",
-       "18:00"
-      ],
       "2027-01-01": [
        "20:00"
       ],
@@ -7655,14 +6898,10 @@
     {
      "titolo": "Salute!",
      "orari": [
-      "15:30",
-      "21:00"
+      "15:00",
+      "20:00"
      ],
      "giorni": {
-      "2026-12-31": [
-       "15:30",
-       "21:00"
-      ],
       "2027-01-01": [
        "15:00",
        "20:00"
@@ -7688,7 +6927,9 @@
     },
     {
      "titolo": "Werwulf",
-     "orari": [],
+     "orari": [
+      "22:30"
+     ],
      "giorni": {
       "2027-01-01": [
        "22:30"
@@ -7704,11 +6945,11 @@
      "genere": "Horror",
      "regia": "Robert Eggers",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/TO/5058",
-     "scheda": "https://it.wikipedia.org/wiki/Werwulf",
-     "interpreti": "Aaron Taylor-Johnson, Lily-Rose Depp e Willem Dafoe",
-     "paese": "Regno Unito, Stati Uniti",
+     "interpreti": "Aaron Taylor-Johnson, Willem Dafoe, Lily-Rose Depp e Bodhi Rae Breathnach",
+     "paese": "Regno Unito",
+     "durata": 120,
      "anno": 2026,
-     "durata": 120
+     "scheda": "https://it.wikipedia.org/wiki/Werwulf"
     }
    ],
    "auto": true,
@@ -7755,7 +6996,9 @@
     },
     {
      "titolo": "I Swear",
-     "orari": [],
+     "orari": [
+      "18:00"
+     ],
      "giorni": {
       "2027-01-01": [
        "18:00"
@@ -7791,7 +7034,9 @@
     },
     {
      "titolo": "Il gatto col cappello",
-     "orari": [],
+     "orari": [
+      "15:30"
+     ],
      "giorni": {
       "2027-01-01": [
        "15:30"
@@ -7813,12 +7058,9 @@
     {
      "titolo": "Salute!",
      "orari": [
-      "18:00"
+      "21:00"
      ],
      "giorni": {
-      "2026-12-31": [
-       "18:00"
-      ],
       "2027-01-01": [
        "21:00"
       ],
@@ -7875,7 +7117,7 @@
      "durata": 103,
      "anno": 2026,
      "giorni": {
-      "2026-12-31": [
+      "2027-01-01": [
        "18:45",
        "20:45"
       ]
@@ -7889,18 +7131,18 @@
       "15:10"
      ],
      "versione": "",
-     "genere": "Animazione",
+     "genere": "Animazione, Avventura, Commedia, Ragazzi, Fantastico",
      "regia": "Jason Hand e Josie Trinidad",
      "interpreti": "Hailee Steinfeld e Rashida Jones",
      "durata": 103,
      "anno": 2026,
      "giorni": {
-      "2026-12-31": [
+      "2027-01-01": [
        "15:10"
       ]
      },
-     "paese": "USA",
-     "scheda": "https://it.wikipedia.org/wiki/Hexe_-_Il_regno_delle_streghe"
+     "scheda": "https://it.wikipedia.org/wiki/Hexe_-_Il_regno_delle_streghe",
+     "paese": "USA"
     },
     {
      "titolo": "Salute!",
@@ -7914,7 +7156,7 @@
      "durata": 97,
      "anno": 2026,
      "giorni": {
-      "2026-12-31": [
+      "2027-01-01": [
        "17:00"
       ]
      },

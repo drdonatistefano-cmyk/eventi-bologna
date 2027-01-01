@@ -1,6 +1,6 @@
 {
- "aggiornato": "2026-12-31",
- "giorno_orari": "2026-12-31",
+ "aggiornato": "2027-01-01",
+ "giorno_orari": "2027-01-01",
  "sale": [
   {
    "id": "c001",
@@ -402,16 +402,16 @@
      "genere": "Commedia",
      "regia": "Luca Miniero",
      "interpreti": "Claudio Bisio, Valentina Lodovini e Alessandro Siani",
-     "durata": 103,
+     "durata": 90,
      "anno": 2026,
      "giorni": {
-      "2026-12-31": [
+      "2027-01-01": [
        "18:00",
        "21:00"
       ]
      },
-     "paese": "Italia",
-     "scheda": "https://it.wikipedia.org/wiki/Bentornati_al_Sud"
+     "scheda": "https://it.wikipedia.org/wiki/Bentornati_al_Sud",
+     "paese": "Italia"
     }
    ],
    "auto": true,
@@ -433,34 +433,14 @@
    "mymovies": "https://www.mymovies.it/cinema/reggiocalabria/locri/6509/",
    "film": [
     {
-     "titolo": "Avengers: Doomsday",
-     "orari": [
-      "16:30"
-     ],
-     "giorni": {
-      "2026-12-31": [
-       "16:30"
-      ]
-     },
-     "versione": "",
-     "genere": "Azione, Fantascienza",
-     "regia": "Anthony Russo e Joe Russo",
-     "biglietti": "https://ticket.cinebot.it/vittoria3/evento/12148_avengers-doomsday",
-     "interpreti": "Robert Downey Jr., Pedro Pascal, Chris Hemsworth e Vanessa Kirby",
-     "paese": "USA",
-     "durata": 150,
-     "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday"
-    },
-    {
      "titolo": "Bentornati al Sud",
      "orari": [
-      "16:00"
+      "16:00",
+      "18:00",
+      "20:00",
+      "22:00"
      ],
      "giorni": {
-      "2026-12-31": [
-       "16:00"
-      ],
       "2027-01-01": [
        "16:00",
        "18:00",
@@ -483,16 +463,19 @@
      "versione": "",
      "genere": "Commedia",
      "regia": "Luca Miniero",
-     "biglietti": "https://ticket.cinebot.it/vittoria3/evento/12125_bentornati-al-sud",
-     "interpreti": "Claudio Bisio, Alessandro Siani, Angela Finocchiaro e Nunzia Schiano",
+     "biglietti": "https://ticket.cinebot.it/vittoria3/titolo/1292_bentornati-al-sud",
+     "scheda": "https://it.wikipedia.org/wiki/Bentornati_al_Sud",
+     "interpreti": "Alessandro Siani, Claudio Bisio e Angela Finocchiaro",
      "paese": "Italia",
-     "durata": 103,
-     "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Bentornati_al_Sud"
+     "durata": 90,
+     "anno": 2026
     },
     {
      "titolo": "Jumanji: Open World",
-     "orari": [],
+     "orari": [
+      "16:00",
+      "22:30"
+     ],
      "giorni": {
       "2027-01-01": [
        "16:00",
@@ -508,18 +491,21 @@
       ]
      },
      "versione": "",
-     "genere": "Azione, Avventura, Commedia",
+     "genere": "Avventura, Commedia",
      "regia": "Jake Kasdan",
      "biglietti": "https://ticket.cinebot.it/vittoria3/titolo/1293_jumanji-open-world",
-     "interpreti": "Jack Black, Dwayne Johnson, Kevin Hart e Karen Gillan",
-     "paese": "USA",
-     "durata": 126,
-     "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Jumanji%3A_Open_World"
+     "scheda": "https://it.wikipedia.org/wiki/Jumanji%3A_Open_World",
+     "interpreti": "Jack Black e Kevin Hart",
+     "paese": "Stati Uniti",
+     "durata": 121,
+     "anno": 2026
     },
     {
      "titolo": "Nella gioia e nel dolore",
-     "orari": [],
+     "orari": [
+      "18:00",
+      "20:15"
+     ],
      "giorni": {
       "2027-01-01": [
        "18:00",
@@ -535,13 +521,13 @@
       ]
      },
      "versione": "",
-     "genere": "Drammatico",
+     "genere": "Drammatico, Commedia",
      "regia": "Ferzan Ozpetek",
      "biglietti": "https://ticket.cinebot.it/vittoria3/titolo/1294_nella-gioia-e-nel-do",
-     "interpreti": "Vanessa Scalera, Sabrina Ferilli, Luca Argentero e Miguel Ángel Silvestre",
      "paese": "Italia",
+     "anno": 2026,
      "durata": 136,
-     "anno": 2026
+     "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero"
     }
    ],
    "auto": true,
@@ -639,34 +625,25 @@
     {
      "titolo": "Avengers: Doomsday",
      "orari": [
-      "15:30",
       "15:45",
-      "18:40",
       "18:45",
-      "19:00",
-      "21:45",
-      "22:00"
+      "21:45"
      ],
+     "versione": "",
+     "genere": "Azione, Avventura, Fantascienza",
+     "regia": "Anthony Russo e Joe Russo",
+     "interpreti": "Robert Downey Jr., Pedro Pascal e Chris Hemsworth",
+     "durata": 150,
+     "anno": 2026,
      "giorni": {
-      "2026-12-31": [
-       "15:30",
+      "2027-01-01": [
        "15:45",
-       "18:40",
        "18:45",
-       "19:00",
-       "21:45",
-       "22:00"
+       "21:45"
       ]
      },
-     "versione": "",
-     "genere": "Azione, Fantascienza",
-     "regia": "Anthony Russo e Joe Russo",
-     "biglietti": "https://www.cinemamultisalalumiere.it/now-playing/",
-     "interpreti": "Robert Downey Jr., Pedro Pascal e Chris Hemsworth",
-     "anno": 2026,
-     "paese": "USA",
-     "durata": 150,
-     "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday"
+     "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday",
+     "paese": "Stati Uniti"
     },
     {
      "titolo": "Bentornati al Sud",
@@ -676,134 +653,117 @@
       "20:00",
       "22:00"
      ],
+     "versione": "",
+     "genere": "Commedia",
+     "regia": "Luca Miniero",
+     "interpreti": "Claudio Bisio, Valentina Lodovini e Alessandro Siani",
+     "durata": 90,
+     "anno": 2026,
      "giorni": {
-      "2026-12-31": [
+      "2027-01-01": [
        "16:00",
        "18:00",
        "20:00",
        "22:00"
       ]
      },
-     "versione": "",
-     "genere": "Commedia",
-     "regia": "Luca Miniero",
-     "biglietti": "https://www.cinemamultisalalumiere.it/now-playing/",
-     "interpreti": "Claudio Bisio, Valentina Lodovini e Alessandro Siani",
-     "anno": 2026,
-     "paese": "Italia",
-     "durata": 103,
-     "scheda": "https://it.wikipedia.org/wiki/Bentornati_al_Sud"
+     "scheda": "https://it.wikipedia.org/wiki/Bentornati_al_Sud",
+     "paese": "Italia"
     },
     {
-     "titolo": "Dune - Parte tre",
+     "titolo": "Dune: Parte Tre",
      "orari": [
-      "16:00",
       "16:15",
       "19:00",
-      "21:45",
-      "22:00"
+      "21:45"
      ],
-     "giorni": {
-      "2026-12-31": [
-       "16:00",
-       "16:15",
-       "19:00",
-       "21:45",
-       "22:00"
-      ]
-     },
      "versione": "",
-     "genere": "Azione, Drammatico, Fantascienza",
+     "genere": "Azione, Avventura, Drammatico, Fantascienza, Thriller",
      "regia": "Denis Villeneuve",
-     "biglietti": "https://www.cinemamultisalalumiere.it/now-playing/",
      "interpreti": "Jason Momoa, Timothée Chalamet e Anya Taylor-Joy",
      "durata": 150,
      "anno": 2026,
-     "paese": "USA",
-     "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre"
+     "giorni": {
+      "2027-01-01": [
+       "16:15",
+       "19:00",
+       "21:45"
+      ]
+     },
+     "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre",
+     "paese": "USA"
     },
     {
-     "titolo": "Jumanji: Open World",
+     "titolo": "Jumanji: Open world",
      "orari": [
       "15:45",
       "18:00",
       "20:15",
       "22:30"
      ],
+     "versione": "",
+     "genere": "Azione, Avventura, Commedia, Fantastico",
+     "regia": "Jake Kasdan",
+     "interpreti": "Dwayne Johnson, Karen Gillan e Jack Black",
+     "durata": 126,
+     "anno": 2026,
      "giorni": {
-      "2026-12-31": [
+      "2027-01-01": [
        "15:45",
        "18:00",
        "20:15",
        "22:30"
       ]
      },
-     "versione": "",
-     "genere": "Azione, Avventura, Commedia",
-     "regia": "Jake Kasdan",
-     "biglietti": "https://www.cinemamultisalalumiere.it/now-playing/",
-     "interpreti": "Dwayne Johnson, Karen Gillan e Jack Black",
-     "durata": 126,
-     "anno": 2026,
-     "paese": "USA",
-     "scheda": "https://it.wikipedia.org/wiki/Jumanji%3A_Open_World"
+     "scheda": "https://it.wikipedia.org/wiki/Jumanji%3A_Open_World",
+     "paese": "Stati Uniti"
     },
     {
      "titolo": "Nella gioia e nel dolore",
      "orari": [
       "16:30",
-      "17:15",
       "19:00",
-      "19:30",
-      "21:30",
-      "21:45"
+      "21:30"
      ],
+     "versione": "",
+     "genere": "Drammatico, Commedia",
+     "regia": "Ferzan Ozpetek",
+     "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero",
+     "durata": 136,
+     "anno": 2026,
      "giorni": {
-      "2026-12-31": [
+      "2027-01-01": [
        "16:30",
-       "17:15",
        "19:00",
-       "19:30",
-       "21:30",
-       "21:45"
+       "21:30"
       ]
      },
-     "versione": "",
-     "genere": "Drammatico",
-     "regia": "Ferzan Ozpetek",
-     "biglietti": "https://www.cinemamultisalalumiere.it/now-playing/",
-     "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero",
-     "anno": 2026,
-     "paese": "Italia",
-     "durata": 136
+     "paese": "Italia"
     },
     {
      "titolo": "Salute!",
      "orari": [
-      "00:00",
       "16:00",
       "18:00",
       "20:00",
       "22:00"
      ],
+     "versione": "",
+     "genere": "Commedia",
+     "regia": "Riccardo Milani",
+     "interpreti": "Antonio Albanese, Marina Confalone e Leo Gullotta",
+     "durata": 97,
+     "anno": 2026,
      "giorni": {
-      "2026-12-31": [
-       "00:00",
+      "2027-01-01": [
        "16:00",
        "18:00",
        "20:00",
        "22:00"
       ]
      },
-     "versione": "",
-     "genere": "Commedia",
-     "regia": "Riccardo Milani",
-     "biglietti": "https://www.cinemamultisalalumiere.it/now-playing/",
-     "interpreti": "Antonio Albanese, Marina Confalone e Leo Gullotta",
-     "anno": 2026,
-     "paese": "Italia",
-     "durata": 97,
-     "scheda": "https://it.wikipedia.org/wiki/Salute%21_%28film%29"
+     "scheda": "https://it.wikipedia.org/wiki/Salute%21_%28film%29",
+     "paese": "Italia"
     }
    ],
    "auto": true,
@@ -823,38 +783,7 @@
    "sito": "https://www.cinemamultisalalumiere.it/now-playing/",
    "fonte": "https://movieplayer.it/cinema/nuova-pergola_1135/",
    "cinemap": "https://www.cinemap.it/reggio-calabria/cinema/nuova-pergola-reggio-calabria",
-   "film": [
-    {
-     "titolo": "Avengers: Doomsday",
-     "orari": [
-      "15:45",
-      "16:00",
-      "18:55",
-      "19:00",
-      "22:00",
-      "22:05"
-     ],
-     "giorni": {
-      "2026-12-31": [
-       "15:45",
-       "16:00",
-       "18:55",
-       "19:00",
-       "22:00",
-       "22:05"
-      ]
-     },
-     "versione": "",
-     "genere": "Azione, Fantascienza",
-     "regia": "Anthony Russo e Joe Russo",
-     "biglietti": "https://www.cinemamultisalalumiere.it/now-playing/",
-     "interpreti": "Robert Downey Jr., Pedro Pascal, Chris Hemsworth e Vanessa Kirby",
-     "paese": "USA",
-     "durata": 150,
-     "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday"
-    }
-   ],
+   "film": [],
    "auto": true,
    "fonti_altre": [
     "https://www.cinemap.it/reggio-calabria/cinema/nuova-pergola-reggio-calabria"
@@ -910,12 +839,11 @@
     {
      "titolo": "Bentornati al Sud",
      "orari": [
-      "16:00"
+      "18:00",
+      "20:00",
+      "22:00"
      ],
      "giorni": {
-      "2026-12-31": [
-       "16:00"
-      ],
       "2027-01-01": [
        "18:00",
        "20:00",
@@ -939,12 +867,14 @@
      "interpreti": "Claudio Bisio, Alessandro Siani, Angela Finocchiaro e Nunzia Schiano",
      "durata": 103,
      "anno": 2026,
-     "paese": "Italia",
-     "scheda": "https://it.wikipedia.org/wiki/Bentornati_al_Sud"
+     "scheda": "https://it.wikipedia.org/wiki/Bentornati_al_Sud",
+     "paese": "Italia"
     },
     {
      "titolo": "Jumanji: Open World",
-     "orari": [],
+     "orari": [
+      "16:00"
+     ],
      "giorni": {
       "2027-01-01": [
        "16:00"
@@ -963,8 +893,8 @@
      "interpreti": "Jack Black, Dwayne Johnson, Kevin Hart e Karen Gillan",
      "durata": 126,
      "anno": 2026,
-     "paese": "USA",
-     "scheda": "https://it.wikipedia.org/wiki/Jumanji%3A_Open_World"
+     "scheda": "https://it.wikipedia.org/wiki/Jumanji%3A_Open_World",
+     "paese": "Stati Uniti"
     }
    ],
    "auto": true

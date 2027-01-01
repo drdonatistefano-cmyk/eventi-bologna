@@ -1,6 +1,6 @@
 {
- "aggiornato": "2026-12-31",
- "giorno_orari": "2026-12-31",
+ "aggiornato": "2027-01-01",
+ "giorno_orari": "2027-01-01",
  "sale": [
   {
    "id": "c001",
@@ -14,7 +14,9 @@
    "film": [
     {
      "titolo": "Angry Birds 3 - Terremoto in famiglia",
-     "orari": [],
+     "orari": [
+      "16:30"
+     ],
      "giorni": {
       "2027-01-01": [
        "16:30"
@@ -39,12 +41,9 @@
     {
      "titolo": "Avengers: Doomsday",
      "orari": [
-      "18:30"
+      "21:00"
      ],
      "giorni": {
-      "2026-12-31": [
-       "18:30"
-      ],
       "2027-01-01": [
        "21:00"
       ],
@@ -56,14 +55,14 @@
       ]
      },
      "versione": "",
-     "genere": "Azione, Fantascienza",
+     "genere": "Azione, Avventura, Fantascienza",
      "regia": "Anthony Russo e Joe Russo",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/LE/6282",
      "interpreti": "Robert Downey Jr., Pedro Pascal e Chris Hemsworth",
      "anno": 2026,
-     "paese": "USA",
-     "durata": 150,
-     "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday"
+     "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday",
+     "paese": "Stati Uniti",
+     "durata": 150
     },
     {
      "titolo": "Jumanji: Open World",
@@ -71,9 +70,6 @@
       "16:30"
      ],
      "giorni": {
-      "2026-12-31": [
-       "16:30"
-      ],
       "2027-01-01": [
        "16:30"
       ],
@@ -85,26 +81,22 @@
       ]
      },
      "versione": "",
-     "genere": "Azione, Avventura, Commedia",
+     "genere": "Azione, Avventura, Commedia, Fantastico",
      "regia": "Jake Kasdan",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/LE/6282",
      "interpreti": "Dwayne Johnson, Karen Gillan e Jack Black",
      "durata": 126,
      "anno": 2026,
-     "paese": "USA",
-     "scheda": "https://it.wikipedia.org/wiki/Jumanji%3A_Open_World"
+     "scheda": "https://it.wikipedia.org/wiki/Jumanji%3A_Open_World",
+     "paese": "Stati Uniti"
     },
     {
      "titolo": "Nella gioia e nel dolore",
      "orari": [
       "16:30",
-      "19:00"
+      "18:30"
      ],
      "giorni": {
-      "2026-12-31": [
-       "16:30",
-       "19:00"
-      ],
       "2027-01-01": [
        "16:30",
        "18:30"
@@ -118,7 +110,7 @@
       ]
      },
      "versione": "",
-     "genere": "Drammatico",
+     "genere": "Drammatico, Commedia",
      "regia": "Ferzan Ozpetek",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/LE/6282",
      "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero",
@@ -129,14 +121,10 @@
     {
      "titolo": "Rocky sono io",
      "orari": [
-      "16:45",
-      "19:00"
+      "19:00",
+      "21:15"
      ],
      "giorni": {
-      "2026-12-31": [
-       "16:45",
-       "19:00"
-      ],
       "2027-01-01": [
        "19:00",
        "21:15"
@@ -150,18 +138,21 @@
       ]
      },
      "versione": "",
-     "genere": "Biografico, Drammatico",
+     "genere": "Drammatico, Biografico",
      "regia": "Peter Farrelly",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/LE/6282",
-     "interpreti": "Anthony Ippolito, AnnaSophia Robb, Toby Kebbell e P.J. Byrne",
-     "paese": "USA",
+     "scheda": "https://it.wikipedia.org/wiki/Rocky_sono_io",
+     "interpreti": "Anthony Ippolito, Stephan James e AnnaSophia Robb",
+     "paese": "Stati Uniti",
      "durata": 128,
-     "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Rocky_sono_io"
+     "anno": 2026
     },
     {
      "titolo": "Werwulf",
-     "orari": [],
+     "orari": [
+      "18:45",
+      "21:00"
+     ],
      "giorni": {
       "2027-01-01": [
        "18:45",
@@ -204,38 +195,13 @@
    "mymovies": "https://www.mymovies.it/cinema/lecce/taviano/20722/",
    "film": [
     {
-     "titolo": "Avengers: Doomsday",
-     "orari": [
-      "17:00",
-      "21:10"
-     ],
-     "giorni": {
-      "2026-12-31": [
-       "17:00",
-       "21:10"
-      ]
-     },
-     "versione": "",
-     "genere": "Azione, Fantascienza",
-     "regia": "Anthony Russo e Joe Russo",
-     "biglietti": "https://www.multiplexteatrofasano.it/film/avengers-doomsday/",
-     "interpreti": "Robert Downey Jr., Pedro Pascal e Chris Hemsworth",
-     "anno": 2026,
-     "paese": "USA",
-     "durata": 150,
-     "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday"
-    },
-    {
      "titolo": "Bentornati al Sud",
      "orari": [
-      "16:30",
-      "19:45"
+      "17:15",
+      "19:00",
+      "20:45"
      ],
      "giorni": {
-      "2026-12-31": [
-       "16:30",
-       "19:45"
-      ],
       "2027-01-01": [
        "17:15",
        "19:00",
@@ -258,21 +224,16 @@
      "biglietti": "https://www.multiplexteatrofasano.it/film/bentornati-al-sud/",
      "interpreti": "Claudio Bisio, Valentina Lodovini e Alessandro Siani",
      "anno": 2026,
+     "scheda": "https://it.wikipedia.org/wiki/Bentornati_al_Sud",
      "paese": "Italia",
-     "durata": 103,
-     "scheda": "https://it.wikipedia.org/wiki/Bentornati_al_Sud"
+     "durata": 103
     },
     {
      "titolo": "Jumanji: Open World",
      "orari": [
-      "16:40",
-      "18:50"
+      "17:00"
      ],
      "giorni": {
-      "2026-12-31": [
-       "16:40",
-       "18:50"
-      ],
       "2027-01-01": [
        "17:00"
       ],
@@ -284,39 +245,21 @@
       ]
      },
      "versione": "",
-     "genere": "Azione, Avventura, Commedia",
+     "genere": "Azione, Avventura, Commedia, Fantastico",
      "regia": "Jake Kasdan",
      "biglietti": "https://www.multiplexteatrofasano.it/film/jumanji-open-world/",
      "interpreti": "Dwayne Johnson, Karen Gillan e Jack Black",
      "durata": 126,
      "anno": 2026,
-     "paese": "USA",
-     "scheda": "https://it.wikipedia.org/wiki/Jumanji%3A_Open_World"
-    },
-    {
-     "titolo": "Nella gioia e nel dolore",
-     "orari": [
-      "19:30",
-      "21:45"
-     ],
-     "giorni": {
-      "2026-12-31": [
-       "19:30",
-       "21:45"
-      ]
-     },
-     "versione": "",
-     "genere": "Drammatico",
-     "regia": "Ferzan Ozpetek",
-     "biglietti": "https://www.multiplexteatrofasano.it/film/nella-gioia-e-nel-dolore/",
-     "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero",
-     "anno": 2026,
-     "paese": "Italia",
-     "durata": 136
+     "scheda": "https://it.wikipedia.org/wiki/Jumanji%3A_Open_World",
+     "paese": "Stati Uniti"
     },
     {
      "titolo": "Rocky sono io",
-     "orari": [],
+     "orari": [
+      "19:10",
+      "21:20"
+     ],
      "giorni": {
       "2027-01-01": [
        "19:10",
@@ -332,26 +275,23 @@
       ]
      },
      "versione": "",
-     "genere": "Biografico, Drammatico",
+     "genere": "Drammatico, Biografico",
      "regia": "Peter Farrelly",
      "biglietti": "https://www.multiplexteatrofasano.it/film/rocky-sono-io/",
-     "interpreti": "Anthony Ippolito, AnnaSophia Robb, Toby Kebbell e P.J. Byrne",
-     "paese": "USA",
+     "scheda": "https://it.wikipedia.org/wiki/Rocky_sono_io",
+     "interpreti": "Anthony Ippolito, Stephan James e AnnaSophia Robb",
+     "paese": "Stati Uniti",
      "durata": 128,
-     "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Rocky_sono_io"
+     "anno": 2026
     },
     {
      "titolo": "Salute!",
      "orari": [
-      "18:15",
-      "21:30"
+      "17:40",
+      "19:20",
+      "21:00"
      ],
      "giorni": {
-      "2026-12-31": [
-       "18:15",
-       "21:30"
-      ],
       "2027-01-01": [
        "17:40",
        "19:20",
@@ -400,27 +340,53 @@
    "mymovies": "https://www.mymovies.it/cinema/lecce/tricase/5773/",
    "film": [
     {
+     "titolo": "Bentornati al Sud",
+     "orari": [
+      "19:30",
+      "21:45"
+     ],
+     "giorni": {
+      "2027-01-01": [
+       "19:30",
+       "21:45"
+      ],
+      "2027-01-02": [
+       "19:30",
+       "21:45"
+      ],
+      "2027-01-03": [
+       "19:30",
+       "21:45"
+      ]
+     },
+     "versione": "",
+     "genere": "Commedia",
+     "regia": "Luca Miniero",
+     "biglietti": "https://www.cinematricase.it/spettacoli/in-programmazione",
+     "interpreti": "Claudio Bisio, Valentina Lodovini e Alessandro Siani",
+     "durata": 103,
+     "anno": 2026,
+     "scheda": "https://it.wikipedia.org/wiki/Bentornati_al_Sud",
+     "paese": "Italia"
+    },
+    {
      "titolo": "Salute!",
      "orari": [
       "16:00",
       "17:45"
      ],
      "giorni": {
-      "2026-12-31": [
+      "2027-01-01": [
        "16:00",
        "17:45"
       ],
-      "2027-01-01": [
-       "17:00",
-       "19:00"
-      ],
       "2027-01-02": [
-       "17:00",
-       "19:00"
+       "16:00",
+       "17:45"
       ],
       "2027-01-03": [
-       "17:00",
-       "19:00"
+       "16:00",
+       "17:45"
       ]
      },
      "versione": "",
@@ -432,161 +398,6 @@
      "anno": 2026,
      "paese": "Italia",
      "scheda": "https://it.wikipedia.org/wiki/Salute%21_%28film%29"
-    },
-    {
-     "titolo": "Angry Birds 3 - Terremoto in famiglia",
-     "orari": [],
-     "giorni": {
-      "2027-01-01": [
-       "16:45"
-      ],
-      "2027-01-02": [
-       "16:45"
-      ],
-      "2027-01-03": [
-       "16:45"
-      ]
-     },
-     "versione": "",
-     "genere": "Commedia",
-     "regia": "John Rice",
-     "biglietti": "https://www.multisalamaglie.it/",
-     "scheda": "https://it.wikipedia.org/wiki/Angry_Birds_3_-_Terremoto_in_famiglia",
-     "paese": "Stati Uniti",
-     "anno": 2026,
-     "durata": 98,
-     "interpreti": "Marcello Macchia, Alessandro Cattelan, Francesco Pannofino e Jason Sudeikis"
-    },
-    {
-     "titolo": "Avengers: Doomsday",
-     "orari": [],
-     "giorni": {
-      "2027-01-01": [
-       "21:00"
-      ],
-      "2027-01-02": [
-       "21:00"
-      ],
-      "2027-01-03": [
-       "21:00"
-      ]
-     },
-     "versione": "",
-     "genere": "Azione, Fantascienza",
-     "regia": "Anthony Russo e Joe Russo",
-     "biglietti": "https://www.multisalamaglie.it/",
-     "interpreti": "Robert Downey Jr., Pedro Pascal e Chris Hemsworth",
-     "anno": 2026,
-     "paese": "USA",
-     "durata": 150,
-     "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday"
-    },
-    {
-     "titolo": "Bentornati al Sud",
-     "orari": [],
-     "giorni": {
-      "2027-01-01": [
-       "16:00",
-       "18:00",
-       "20:00",
-       "22:00"
-      ],
-      "2027-01-02": [
-       "16:00",
-       "18:00",
-       "20:00",
-       "22:00"
-      ],
-      "2027-01-03": [
-       "16:00",
-       "18:00",
-       "20:00",
-       "22:00"
-      ]
-     },
-     "versione": "",
-     "genere": "Commedia",
-     "regia": "Luca Miniero",
-     "biglietti": "https://www.multisalamaglie.it/",
-     "interpreti": "Claudio Bisio, Valentina Lodovini e Alessandro Siani",
-     "anno": 2026,
-     "paese": "Italia",
-     "durata": 103,
-     "scheda": "https://it.wikipedia.org/wiki/Bentornati_al_Sud"
-    },
-    {
-     "titolo": "Jumanji: Open World",
-     "orari": [],
-     "giorni": {
-      "2027-01-01": [
-       "21:30"
-      ],
-      "2027-01-02": [
-       "21:30"
-      ],
-      "2027-01-03": [
-       "21:30"
-      ]
-     },
-     "versione": "",
-     "genere": "Azione, Avventura, Commedia",
-     "regia": "Jake Kasdan",
-     "biglietti": "https://www.multisalamaglie.it/",
-     "interpreti": "Dwayne Johnson, Karen Gillan e Jack Black",
-     "durata": 126,
-     "anno": 2026,
-     "paese": "USA",
-     "scheda": "https://it.wikipedia.org/wiki/Jumanji%3A_Open_World"
-    },
-    {
-     "titolo": "Nella gioia e nel dolore",
-     "orari": [],
-     "giorni": {
-      "2027-01-01": [
-       "16:30"
-      ],
-      "2027-01-02": [
-       "16:30"
-      ],
-      "2027-01-03": [
-       "16:30"
-      ]
-     },
-     "versione": "",
-     "genere": "Drammatico",
-     "regia": "Ferzan Ozpetek",
-     "biglietti": "https://www.multisalamaglie.it/",
-     "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero",
-     "anno": 2026,
-     "paese": "Italia",
-     "durata": 136
-    },
-    {
-     "titolo": "Rocky sono io",
-     "orari": [],
-     "giorni": {
-      "2027-01-01": [
-       "19:00",
-       "21:30"
-      ],
-      "2027-01-02": [
-       "19:00",
-       "21:30"
-      ],
-      "2027-01-03": [
-       "19:00",
-       "21:30"
-      ]
-     },
-     "versione": "",
-     "genere": "Biografico, Drammatico",
-     "regia": "Peter Farrelly",
-     "biglietti": "https://www.multisalamaglie.it/",
-     "interpreti": "Anthony Ippolito, AnnaSophia Robb, Toby Kebbell e P.J. Byrne",
-     "paese": "USA",
-     "durata": 128,
-     "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Rocky_sono_io"
     }
    ],
    "auto": true,
@@ -604,12 +415,70 @@
    "mymovies": "https://www.mymovies.it/cinema/lecce/tricase/5772/",
    "film": [
     {
+     "titolo": "Angry Birds 3 - Terremoto in famiglia",
+     "orari": [
+      "17:00"
+     ],
+     "giorni": {
+      "2027-01-01": [
+       "17:00"
+      ],
+      "2027-01-02": [
+       "17:00"
+      ],
+      "2027-01-03": [
+       "17:00"
+      ]
+     },
+     "versione": "",
+     "genere": "Commedia",
+     "regia": "John Rice",
+     "biglietti": "https://www.cinematricase.it/spettacoli/in-programmazione",
+     "scheda": "https://it.wikipedia.org/wiki/Angry_Birds_3_-_Terremoto_in_famiglia",
+     "paese": "Stati Uniti",
+     "anno": 2026,
+     "durata": 98,
+     "interpreti": "Marcello Macchia, Alessandro Cattelan, Francesco Pannofino e Jason Sudeikis"
+    },
+    {
+     "titolo": "Avengers: Doomsday",
+     "orari": [
+      "18:45"
+     ],
+     "giorni": {
+      "2027-01-01": [
+       "18:45"
+      ],
+      "2027-01-02": [
+       "18:45"
+      ],
+      "2027-01-03": [
+       "18:45"
+      ]
+     },
+     "versione": "",
+     "genere": "Azione, Avventura, Fantascienza",
+     "regia": "Anthony Russo e Joe Russo",
+     "biglietti": "https://www.cinematricase.it/spettacoli/in-programmazione",
+     "interpreti": "Robert Downey Jr., Pedro Pascal e Chris Hemsworth",
+     "anno": 2026,
+     "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday",
+     "paese": "Stati Uniti",
+     "durata": 150
+    },
+    {
      "titolo": "Bentornati al Sud P",
      "orari": [
       "16:30"
      ],
      "giorni": {
-      "2026-12-31": [
+      "2027-01-01": [
+       "16:30"
+      ],
+      "2027-01-02": [
+       "16:30"
+      ],
+      "2027-01-03": [
        "16:30"
       ]
      },
@@ -621,41 +490,51 @@
     {
      "titolo": "Jumanji: Open World",
      "orari": [
-      "16:45",
       "21:30"
      ],
      "giorni": {
-      "2026-12-31": [
-       "16:45",
+      "2027-01-01": [
+       "21:30"
+      ],
+      "2027-01-02": [
+       "21:30"
+      ],
+      "2027-01-03": [
        "21:30"
       ]
      },
      "versione": "",
-     "genere": "Azione, Avventura, Commedia",
+     "genere": "Azione, Avventura, Commedia, Fantastico",
      "regia": "Jake Kasdan",
      "biglietti": "https://www.cinematricase.it/spettacoli/in-programmazione",
      "interpreti": "Dwayne Johnson, Karen Gillan e Jack Black",
      "durata": 126,
      "anno": 2026,
-     "paese": "USA",
-     "scheda": "https://it.wikipedia.org/wiki/Jumanji%3A_Open_World"
+     "scheda": "https://it.wikipedia.org/wiki/Jumanji%3A_Open_World",
+     "paese": "Stati Uniti"
     },
     {
      "titolo": "Nella gioia e nel dolore",
      "orari": [
-      "16:30",
       "19:00",
       "21:30"
      ],
      "giorni": {
-      "2026-12-31": [
-       "16:30",
+      "2027-01-01": [
+       "19:00",
+       "21:30"
+      ],
+      "2027-01-02": [
+       "19:00",
+       "21:30"
+      ],
+      "2027-01-03": [
        "19:00",
        "21:30"
       ]
      },
      "versione": "",
-     "genere": "Drammatico",
+     "genere": "Drammatico, Commedia",
      "regia": "Ferzan Ozpetek",
      "biglietti": "https://www.cinematricase.it/spettacoli/in-programmazione",
      "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero",
@@ -664,26 +543,38 @@
      "durata": 136
     },
     {
-     "titolo": "Avengers: Doomsday",
+     "titolo": "Rocky sono io",
      "orari": [
-      "18:30",
-      "21:15"
+      "16:45",
+      "19:00",
+      "21:30"
      ],
      "giorni": {
-      "2026-12-31": [
-       "18:30",
-       "21:15"
+      "2027-01-01": [
+       "16:45",
+       "19:00",
+       "21:30"
+      ],
+      "2027-01-02": [
+       "16:45",
+       "19:00",
+       "21:30"
+      ],
+      "2027-01-03": [
+       "16:45",
+       "19:00",
+       "21:30"
       ]
      },
      "versione": "",
-     "genere": "Azione, Fantascienza",
-     "regia": "Anthony Russo e Joe Russo",
+     "genere": "Drammatico, Biografico",
+     "regia": "Peter Farrelly",
      "biglietti": "https://www.cinematricase.it/spettacoli/in-programmazione",
-     "interpreti": "Robert Downey Jr., Pedro Pascal e Chris Hemsworth",
-     "anno": 2026,
-     "paese": "USA",
-     "durata": 150,
-     "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday"
+     "scheda": "https://it.wikipedia.org/wiki/Rocky_sono_io",
+     "interpreti": "Anthony Ippolito, Stephan James e AnnaSophia Robb",
+     "paese": "Stati Uniti",
+     "durata": 128,
+     "anno": 2026
     }
    ],
    "auto": true,
@@ -706,9 +597,7 @@
     {
      "titolo": "Salute!",
      "orari": [
-      "17:00",
-      "19:00",
-      "21:00"
+      "17:00"
      ],
      "versione": "",
      "genere": "Commedia",
@@ -717,10 +606,8 @@
      "durata": 97,
      "anno": 2026,
      "giorni": {
-      "2026-12-31": [
-       "17:00",
-       "19:00",
-       "21:00"
+      "2027-01-01": [
+       "17:00"
       ]
      },
      "paese": "Italia",
@@ -747,7 +634,9 @@
    "film": [
     {
      "titolo": "Angry Birds 3 - Terremoto in famiglia",
-     "orari": [],
+     "orari": [
+      "16:30"
+     ],
      "giorni": {
       "2027-01-01": [
        "16:30"
@@ -769,41 +658,19 @@
       "18:15"
      ],
      "giorni": {
-      "2026-12-31": [
+      "2027-01-01": [
        "18:15"
       ]
      },
      "versione": "",
-     "genere": "Azione, Fantascienza",
-     "regia": "Anthony Russo e Joe Russo",
+     "genere": "Fantascienza, Azione, Avventura",
+     "regia": "Joe Russo e Anthony Russo",
      "biglietti": "https://multisalamassimo.18tickets.it/film/175820",
-     "interpreti": "Robert Downey Jr., Pedro Pascal, Chris Hemsworth e Vanessa Kirby",
-     "paese": "USA",
+     "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday",
+     "interpreti": "Chris Hemsworth",
+     "paese": "Stati Uniti",
      "durata": 150,
-     "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday"
-    },
-    {
-     "titolo": "Bentornati al Sud",
-     "orari": [
-      "17:00",
-      "19:00"
-     ],
-     "giorni": {
-      "2026-12-31": [
-       "17:00",
-       "19:00"
-      ]
-     },
-     "versione": "",
-     "genere": "Commedia",
-     "regia": "Luca Miniero",
-     "biglietti": "https://multisalamassimo.18tickets.it/film/180671",
-     "interpreti": "Claudio Bisio, Alessandro Siani, Angela Finocchiaro e Nunzia Schiano",
-     "paese": "Italia",
-     "durata": 103,
-     "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Bentornati_al_Sud"
+     "anno": 2026
     },
     {
      "titolo": "Jumanji: Open World",
@@ -811,102 +678,39 @@
       "16:45"
      ],
      "giorni": {
-      "2026-12-31": [
+      "2027-01-01": [
        "16:45"
       ]
      },
      "versione": "",
-     "genere": "Azione, Avventura, Commedia",
+     "genere": "Avventura, Commedia",
      "regia": "Jake Kasdan",
      "biglietti": "https://multisalamassimo.18tickets.it/film/180737",
-     "interpreti": "Jack Black, Dwayne Johnson, Kevin Hart e Karen Gillan",
-     "paese": "USA",
-     "durata": 126,
-     "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Jumanji%3A_Open_World"
-    },
-    {
-     "titolo": "Nella gioia e nel dolore",
-     "orari": [
-      "16:30",
-      "19:00"
-     ],
-     "giorni": {
-      "2026-12-31": [
-       "16:30",
-       "19:00"
-      ]
-     },
-     "versione": "",
-     "genere": "Drammatico",
-     "regia": "Ferzan Ozpetek",
-     "biglietti": "https://multisalamassimo.18tickets.it/film/174533",
-     "interpreti": "Vanessa Scalera, Sabrina Ferilli, Luca Argentero e Miguel Ángel Silvestre",
-     "paese": "Italia",
-     "durata": 136,
+     "scheda": "https://it.wikipedia.org/wiki/Jumanji%3A_Open_World",
+     "interpreti": "Jack Black e Kevin Hart",
+     "paese": "Stati Uniti",
+     "durata": 121,
      "anno": 2026
-    },
-    {
-     "titolo": "Rocky sono io",
-     "orari": [
-      "16:30",
-      "18:45"
-     ],
-     "giorni": {
-      "2026-12-31": [
-       "16:30",
-       "18:45"
-      ]
-     },
-     "versione": "",
-     "genere": "Biografico, Drammatico",
-     "regia": "Peter Farrelly",
-     "biglietti": "https://multisalamassimo.18tickets.it/film/182948",
-     "interpreti": "Anthony Ippolito, AnnaSophia Robb, Toby Kebbell e P.J. Byrne",
-     "paese": "USA",
-     "durata": 128,
-     "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Rocky_sono_io"
-    },
-    {
-     "titolo": "Salute!",
-     "orari": [
-      "19:00"
-     ],
-     "giorni": {
-      "2026-12-31": [
-       "19:00"
-      ]
-     },
-     "versione": "",
-     "genere": "Commedia",
-     "regia": "Riccardo Milani",
-     "biglietti": "https://multisalamassimo.18tickets.it/film/180704",
-     "interpreti": "Antonio Albanese, Virginia Raffaele, Francesco Paolantoni e Biagio Izzo",
-     "paese": "Italia",
-     "durata": 97,
-     "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Salute%21_%28film%29"
     },
     {
      "titolo": "Succederà questa notte",
      "orari": [
-      "16:30"
+      "21:00"
      ],
      "giorni": {
-      "2026-12-31": [
-       "16:30"
+      "2027-01-01": [
+       "21:00"
       ]
      },
      "versione": "",
-     "genere": "Drammatico",
+     "genere": "Drammatico, Romantico",
      "regia": "Nanni Moretti",
      "biglietti": "https://multisalamassimo.18tickets.it/film/171266",
-     "interpreti": "Louis Garrel, Jasmine Trinca, Hippolyte Girardot e Angela Finocchiaro",
-     "paese": "Italia",
+     "scheda": "https://it.wikipedia.org/wiki/Succeder%C3%A0_questa_notte",
+     "interpreti": "Louis Garrel, Jasmine Trinca e Angela Finocchiaro",
+     "paese": "Italia, Francia",
      "durata": 103,
-     "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Succeder%C3%A0_questa_notte"
+     "anno": 2026
     }
    ],
    "auto": true,
@@ -929,7 +733,9 @@
    "film": [
     {
      "titolo": "Avengers: Doomsday",
-     "orari": [],
+     "orari": [
+      "21:00"
+     ],
      "giorni": {
       "2027-01-01": [
        "21:00"
@@ -948,12 +754,15 @@
      "interpreti": "Robert Downey Jr., Pedro Pascal, Chris Hemsworth e Vanessa Kirby",
      "durata": 150,
      "anno": 2026,
-     "paese": "USA",
-     "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday"
+     "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday",
+     "paese": "Stati Uniti"
     },
     {
      "titolo": "Bentornati al Sud",
-     "orari": [],
+     "orari": [
+      "16:00",
+      "18:30"
+     ],
      "giorni": {
       "2027-01-01": [
        "16:00",
@@ -975,8 +784,8 @@
      "interpreti": "Claudio Bisio, Alessandro Siani, Angela Finocchiaro e Nunzia Schiano",
      "durata": 103,
      "anno": 2026,
-     "paese": "Italia",
-     "scheda": "https://it.wikipedia.org/wiki/Bentornati_al_Sud"
+     "scheda": "https://it.wikipedia.org/wiki/Bentornati_al_Sud",
+     "paese": "Italia"
     }
    ],
    "auto": true
@@ -992,38 +801,53 @@
    "cinemap": "https://www.cinemap.it/galatina/cinema/tartaro-galatina",
    "film": [
     {
-     "titolo": "Amalaterra",
+     "titolo": "Bentornati al Sud",
      "orari": [
-      "15:00",
-      "20:30",
-      "21:30",
-      "22:15"
+      "19:30",
+      "21:30"
      ],
      "giorni": {
-      "2026-12-31": [
-       "15:00",
-       "20:30",
-       "21:30",
-       "22:15"
+      "2027-01-01": [
+       "19:30",
+       "21:30"
+      ],
+      "2027-01-02": [
+       "19:30",
+       "21:30"
+      ],
+      "2027-01-03": [
+       "19:30",
+       "21:30"
       ]
      },
      "versione": "",
-     "genere": "",
-     "regia": "",
-     "biglietti": "https://www.2tickets.it/biglietto/Acquisto/Checkout/15904/2503?settore=C"
+     "genere": "Commedia",
+     "regia": "Luca Miniero",
+     "biglietti": "https://www.2tickets.it/biglietto/Acquisto/Checkout/23075/2503?settore=C",
+     "interpreti": "Claudio Bisio, Valentina Lodovini e Alessandro Siani",
+     "anno": 2026,
+     "scheda": "https://it.wikipedia.org/wiki/Bentornati_al_Sud",
+     "paese": "Italia",
+     "durata": 103
     },
     {
      "titolo": "Nella gioia e nel dolore",
      "orari": [
-      "18:15"
+      "17:15"
      ],
      "giorni": {
-      "2026-12-31": [
-       "18:15"
+      "2027-01-01": [
+       "17:15"
+      ],
+      "2027-01-02": [
+       "17:15"
+      ],
+      "2027-01-03": [
+       "17:15"
       ]
      },
      "versione": "",
-     "genere": "Drammatico",
+     "genere": "Drammatico, Commedia",
      "regia": "Ferzan Ozpetek",
      "biglietti": "https://www.2tickets.it/biglietto/Acquisto/Checkout/22534/2503?settore=C",
      "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero",
@@ -1034,11 +858,17 @@
     {
      "titolo": "Salute!",
      "orari": [
-      "16:30"
+      "15:30"
      ],
      "giorni": {
-      "2026-12-31": [
-       "16:30"
+      "2027-01-01": [
+       "15:30"
+      ],
+      "2027-01-02": [
+       "15:30"
+      ],
+      "2027-01-03": [
+       "15:30"
       ]
      },
      "versione": "",
@@ -1087,7 +917,9 @@
    "film": [
     {
      "titolo": "Angry Birds 3 - Terremoto in famiglia",
-     "orari": [],
+     "orari": [
+      "16:45"
+     ],
      "giorni": {
       "2027-01-01": [
        "16:45"
@@ -1111,7 +943,9 @@
     },
     {
      "titolo": "Avengers: Doomsday",
-     "orari": [],
+     "orari": [
+      "21:00"
+     ],
      "giorni": {
       "2027-01-01": [
        "21:00"
@@ -1124,18 +958,23 @@
       ]
      },
      "versione": "",
-     "genere": "Azione, Fantascienza",
+     "genere": "Azione, Avventura, Fantascienza",
      "regia": "Anthony Russo e Joe Russo",
      "biglietti": "https://www.multisalamaglie.it/",
      "interpreti": "Robert Downey Jr., Pedro Pascal e Chris Hemsworth",
      "anno": 2026,
-     "paese": "USA",
-     "durata": 150,
-     "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday"
+     "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday",
+     "paese": "Stati Uniti",
+     "durata": 150
     },
     {
      "titolo": "Bentornati al Sud",
-     "orari": [],
+     "orari": [
+      "16:00",
+      "18:00",
+      "20:00",
+      "22:00"
+     ],
      "giorni": {
       "2027-01-01": [
        "16:00",
@@ -1162,13 +1001,15 @@
      "biglietti": "https://www.multisalamaglie.it/",
      "interpreti": "Claudio Bisio, Valentina Lodovini e Alessandro Siani",
      "anno": 2026,
+     "scheda": "https://it.wikipedia.org/wiki/Bentornati_al_Sud",
      "paese": "Italia",
-     "durata": 103,
-     "scheda": "https://it.wikipedia.org/wiki/Bentornati_al_Sud"
+     "durata": 103
     },
     {
      "titolo": "Jumanji: Open World",
-     "orari": [],
+     "orari": [
+      "21:30"
+     ],
      "giorni": {
       "2027-01-01": [
        "21:30"
@@ -1181,18 +1022,20 @@
       ]
      },
      "versione": "",
-     "genere": "Azione, Avventura, Commedia",
+     "genere": "Azione, Avventura, Commedia, Fantastico",
      "regia": "Jake Kasdan",
      "biglietti": "https://www.multisalamaglie.it/",
      "interpreti": "Dwayne Johnson, Karen Gillan e Jack Black",
      "durata": 126,
      "anno": 2026,
-     "paese": "USA",
-     "scheda": "https://it.wikipedia.org/wiki/Jumanji%3A_Open_World"
+     "scheda": "https://it.wikipedia.org/wiki/Jumanji%3A_Open_World",
+     "paese": "Stati Uniti"
     },
     {
      "titolo": "Nella gioia e nel dolore",
-     "orari": [],
+     "orari": [
+      "16:30"
+     ],
      "giorni": {
       "2027-01-01": [
        "16:30"
@@ -1205,7 +1048,7 @@
       ]
      },
      "versione": "",
-     "genere": "Drammatico",
+     "genere": "Drammatico, Commedia",
      "regia": "Ferzan Ozpetek",
      "biglietti": "https://www.multisalamaglie.it/",
      "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero",
@@ -1215,7 +1058,10 @@
     },
     {
      "titolo": "Rocky sono io",
-     "orari": [],
+     "orari": [
+      "19:00",
+      "21:30"
+     ],
      "giorni": {
       "2027-01-01": [
        "19:00",
@@ -1231,18 +1077,21 @@
       ]
      },
      "versione": "",
-     "genere": "Biografico, Drammatico",
+     "genere": "Drammatico, Biografico",
      "regia": "Peter Farrelly",
      "biglietti": "https://www.multisalamaglie.it/",
-     "interpreti": "Anthony Ippolito, AnnaSophia Robb, Toby Kebbell e P.J. Byrne",
-     "paese": "USA",
+     "scheda": "https://it.wikipedia.org/wiki/Rocky_sono_io",
+     "interpreti": "Anthony Ippolito, Stephan James e AnnaSophia Robb",
+     "paese": "Stati Uniti",
      "durata": 128,
-     "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Rocky_sono_io"
+     "anno": 2026
     },
     {
      "titolo": "Salute!",
-     "orari": [],
+     "orari": [
+      "17:00",
+      "19:00"
+     ],
      "giorni": {
       "2027-01-01": [
        "17:00",
@@ -1285,7 +1134,9 @@
    "film": [
     {
      "titolo": "Angry Birds 3 - Terremoto in famiglia",
-     "orari": [],
+     "orari": [
+      "16:30"
+     ],
      "giorni": {
       "2027-01-01": [
        "16:30"
@@ -1316,12 +1167,9 @@
     {
      "titolo": "Avengers: Doomsday",
      "orari": [
-      "16:00"
+      "21:00"
      ],
      "giorni": {
-      "2026-12-31": [
-       "16:00"
-      ],
       "2027-01-01": [
        "21:00"
       ],
@@ -1339,24 +1187,23 @@
       ]
      },
      "versione": "",
-     "genere": "Azione, Fantascienza",
+     "genere": "Azione, Avventura, Fantascienza",
      "regia": "Anthony Russo e Joe Russo",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/LE/5624",
      "interpreti": "Robert Downey Jr., Pedro Pascal e Chris Hemsworth",
      "anno": 2026,
-     "paese": "USA",
-     "durata": 150,
-     "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday"
+     "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday",
+     "paese": "Stati Uniti",
+     "durata": 150
     },
     {
      "titolo": "Bentornati al Sud",
      "orari": [
-      "16:35"
+      "16:35",
+      "18:50",
+      "21:10"
      ],
      "giorni": {
-      "2026-12-31": [
-       "16:35"
-      ],
       "2027-01-01": [
        "16:35",
        "18:50",
@@ -1389,19 +1236,16 @@
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/LE/5624",
      "interpreti": "Claudio Bisio, Valentina Lodovini e Alessandro Siani",
      "anno": 2026,
+     "scheda": "https://it.wikipedia.org/wiki/Bentornati_al_Sud",
      "paese": "Italia",
-     "durata": 103,
-     "scheda": "https://it.wikipedia.org/wiki/Bentornati_al_Sud"
+     "durata": 103
     },
     {
      "titolo": "Jumanji: Open World",
      "orari": [
-      "16:05"
+      "16:25"
      ],
      "giorni": {
-      "2026-12-31": [
-       "16:05"
-      ],
       "2027-01-01": [
        "16:25"
       ],
@@ -1419,24 +1263,22 @@
       ]
      },
      "versione": "",
-     "genere": "Azione, Avventura, Commedia",
+     "genere": "Azione, Avventura, Commedia, Fantastico",
      "regia": "Jake Kasdan",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/LE/5624",
      "interpreti": "Dwayne Johnson, Karen Gillan e Jack Black",
      "durata": 126,
      "anno": 2026,
-     "paese": "USA",
-     "scheda": "https://it.wikipedia.org/wiki/Jumanji%3A_Open_World"
+     "scheda": "https://it.wikipedia.org/wiki/Jumanji%3A_Open_World",
+     "paese": "Stati Uniti"
     },
     {
      "titolo": "Nella gioia e nel dolore",
      "orari": [
-      "16:00"
+      "16:00",
+      "18:45"
      ],
      "giorni": {
-      "2026-12-31": [
-       "16:00"
-      ],
       "2027-01-01": [
        "16:00",
        "18:45"
@@ -1459,7 +1301,7 @@
       ]
      },
      "versione": "",
-     "genere": "Drammatico",
+     "genere": "Drammatico, Commedia",
      "regia": "Ferzan Ozpetek",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/LE/5624",
      "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero",
@@ -1469,7 +1311,10 @@
     },
     {
      "titolo": "Rocky sono io",
-     "orari": [],
+     "orari": [
+      "18:35",
+      "21:15"
+     ],
      "giorni": {
       "2027-01-01": [
        "18:35",
@@ -1493,24 +1338,23 @@
       ]
      },
      "versione": "",
-     "genere": "Biografico, Drammatico",
+     "genere": "Drammatico, Biografico",
      "regia": "Peter Farrelly",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/LE/5624",
-     "interpreti": "Anthony Ippolito, AnnaSophia Robb, Toby Kebbell e P.J. Byrne",
-     "paese": "USA",
+     "scheda": "https://it.wikipedia.org/wiki/Rocky_sono_io",
+     "interpreti": "Anthony Ippolito, Stephan James e AnnaSophia Robb",
+     "paese": "Stati Uniti",
      "durata": 128,
-     "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Rocky_sono_io"
+     "anno": 2026
     },
     {
      "titolo": "Salute!",
      "orari": [
-      "16:00"
+      "16:50",
+      "18:55",
+      "21:30"
      ],
      "giorni": {
-      "2026-12-31": [
-       "16:00"
-      ],
       "2027-01-01": [
        "16:50",
        "18:55",
@@ -1549,7 +1393,10 @@
     },
     {
      "titolo": "Werwulf",
-     "orari": [],
+     "orari": [
+      "19:00",
+      "21:25"
+     ],
      "giorni": {
       "2027-01-01": [
        "19:00",
@@ -1604,14 +1451,9 @@
     {
      "titolo": "Angry Birds 3 - Terremoto in famiglia",
      "orari": [
-      "11:10",
-      "16:30"
+      "17:30"
      ],
      "giorni": {
-      "2026-12-31": [
-       "11:10",
-       "16:30"
-      ],
       "2027-01-01": [
        "17:30"
       ],
@@ -1627,7 +1469,7 @@
      "versione": "",
      "genere": "Commedia",
      "regia": "John Rice",
-     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1001/HO00003675/58495",
+     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1001/HO00003675/58501",
      "scheda": "https://it.wikipedia.org/wiki/Angry_Birds_3_-_Terremoto_in_famiglia",
      "paese": "Stati Uniti",
      "anno": 2026,
@@ -1637,20 +1479,11 @@
     {
      "titolo": "Avengers: Doomsday",
      "orari": [
-      "11:20",
-      "13:45",
-      "14:45",
-      "17:15",
-      "18:15"
+      "14:35",
+      "18:00",
+      "21:30"
      ],
      "giorni": {
-      "2026-12-31": [
-       "11:20",
-       "13:45",
-       "14:45",
-       "17:15",
-       "18:15"
-      ],
       "2027-01-01": [
        "14:35",
        "18:00",
@@ -1672,36 +1505,29 @@
       ]
      },
      "versione": "",
-     "genere": "Azione, Fantascienza",
+     "genere": "Azione, Avventura, Fantascienza",
      "regia": "Anthony Russo e Joe Russo",
-     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1001/HO00003467/58829",
+     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1001/HO00003467/58781",
      "interpreti": "Robert Downey Jr., Pedro Pascal e Chris Hemsworth",
      "anno": 2026,
-     "paese": "USA",
-     "durata": 150,
-     "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday"
+     "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday",
+     "paese": "Stati Uniti",
+     "durata": 150
     },
     {
      "titolo": "Bentornati al Sud",
      "orari": [
-      "11:55",
-      "12:40",
-      "14:05",
-      "15:25",
-      "16:40",
-      "18:10",
-      "19:15"
+      "14:50",
+      "16:00",
+      "17:15",
+      "18:40",
+      "20:05",
+      "21:20",
+      "22:35",
+      "22:55",
+      "23:55"
      ],
      "giorni": {
-      "2026-12-31": [
-       "11:55",
-       "12:40",
-       "14:05",
-       "15:25",
-       "16:40",
-       "18:10",
-       "19:15"
-      ],
       "2027-01-01": [
        "14:50",
        "16:00",
@@ -1741,16 +1567,18 @@
      "versione": "",
      "genere": "Commedia",
      "regia": "Luca Miniero",
-     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1001/HO00003799/58742",
+     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1001/HO00003799/58882",
      "interpreti": "Claudio Bisio, Valentina Lodovini e Alessandro Siani",
      "anno": 2026,
+     "scheda": "https://it.wikipedia.org/wiki/Bentornati_al_Sud",
      "paese": "Italia",
-     "durata": 103,
-     "scheda": "https://it.wikipedia.org/wiki/Bentornati_al_Sud"
+     "durata": 103
     },
     {
      "titolo": "Cambiare l'acqua ai fiori",
-     "orari": [],
+     "orari": [
+      "18:30"
+     ],
      "giorni": {
       "2027-01-01": [
        "18:30"
@@ -1768,14 +1596,9 @@
     {
      "titolo": "Dune - Parte tre",
      "orari": [
-      "12:00",
-      "18:00"
+      "22:10"
      ],
      "giorni": {
-      "2026-12-31": [
-       "12:00",
-       "18:00"
-      ],
       "2027-01-01": [
        "22:10"
       ],
@@ -1791,7 +1614,7 @@
      "versione": "",
      "genere": "Azione, Avventura, Drammatico, Fantascienza, Thriller",
      "regia": "Denis Villeneuve",
-     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1001/HO00003598/58731",
+     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1001/HO00003598/58741",
      "interpreti": "Jason Momoa, Timothée Chalamet e Anya Taylor-Joy",
      "durata": 150,
      "anno": 2026,
@@ -1801,18 +1624,12 @@
     {
      "titolo": "Jumanji: Open World",
      "orari": [
-      "11:15",
-      "12:55",
-      "15:50",
-      "18:50"
+      "14:20",
+      "17:40",
+      "20:40",
+      "21:40"
      ],
      "giorni": {
-      "2026-12-31": [
-       "11:15",
-       "12:55",
-       "15:50",
-       "18:50"
-      ],
       "2027-01-01": [
        "14:20",
        "17:40",
@@ -1835,26 +1652,21 @@
       ]
      },
      "versione": "",
-     "genere": "Azione, Avventura, Commedia",
+     "genere": "Azione, Avventura, Commedia, Fantastico",
      "regia": "Jake Kasdan",
-     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1001/HO00003605/58719",
+     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1001/HO00003605/58868",
      "interpreti": "Dwayne Johnson, Karen Gillan e Jack Black",
      "durata": 126,
      "anno": 2026,
-     "paese": "USA",
-     "scheda": "https://it.wikipedia.org/wiki/Jumanji%3A_Open_World"
+     "scheda": "https://it.wikipedia.org/wiki/Jumanji%3A_Open_World",
+     "paese": "Stati Uniti"
     },
     {
      "titolo": "Nella gioia e nel dolore",
      "orari": [
-      "12:50",
-      "16:00"
+      "19:00"
      ],
      "giorni": {
-      "2026-12-31": [
-       "12:50",
-       "16:00"
-      ],
       "2027-01-01": [
        "19:00"
       ],
@@ -1866,9 +1678,9 @@
       ]
      },
      "versione": "",
-     "genere": "Drammatico",
+     "genere": "Drammatico, Commedia",
      "regia": "Ferzan Ozpetek",
-     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1001/HO00003592/58760",
+     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1001/HO00003592/58740",
      "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero",
      "anno": 2026,
      "paese": "Italia",
@@ -1877,18 +1689,13 @@
     {
      "titolo": "Rocky sono io",
      "orari": [
-      "13:25",
-      "14:35",
-      "17:40",
-      "19:00"
+      "14:50",
+      "16:00",
+      "17:55",
+      "21:00",
+      "23:55"
      ],
      "giorni": {
-      "2026-12-31": [
-       "13:25",
-       "14:35",
-       "17:40",
-       "19:00"
-      ],
       "2027-01-01": [
        "14:50",
        "16:00",
@@ -1913,26 +1720,22 @@
       ]
      },
      "versione": "",
-     "genere": "Biografico, Drammatico",
+     "genere": "Drammatico, Biografico",
      "regia": "Peter Farrelly",
-     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1001/HO00003960/58851",
-     "interpreti": "Anthony Ippolito, AnnaSophia Robb, Toby Kebbell e P.J. Byrne",
-     "paese": "USA",
+     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1001/HO00003960/58813",
+     "scheda": "https://it.wikipedia.org/wiki/Rocky_sono_io",
+     "interpreti": "Anthony Ippolito, Stephan James e AnnaSophia Robb",
+     "paese": "Stati Uniti",
      "durata": 128,
-     "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Rocky_sono_io"
+     "anno": 2026
     },
     {
      "titolo": "Salute!",
      "orari": [
-      "15:30",
-      "19:10"
+      "15:50",
+      "20:00"
      ],
      "giorni": {
-      "2026-12-31": [
-       "15:30",
-       "19:10"
-      ],
       "2027-01-01": [
        "15:50",
        "20:00"
@@ -1953,7 +1756,7 @@
      "versione": "",
      "genere": "Commedia",
      "regia": "Riccardo Milani",
-     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1001/HO00003800/58817",
+     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1001/HO00003800/58842",
      "interpreti": "Antonio Albanese, Marina Confalone e Leo Gullotta",
      "anno": 2026,
      "paese": "Italia",
@@ -1962,7 +1765,13 @@
     },
     {
      "titolo": "Werwulf",
-     "orari": [],
+     "orari": [
+      "14:45",
+      "16:10",
+      "19:10",
+      "22:00",
+      "23:35"
+     ],
      "giorni": {
       "2027-01-01": [
        "14:45",

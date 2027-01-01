@@ -1,6 +1,6 @@
 {
- "aggiornato": "2026-12-31",
- "giorno_orari": "2026-12-31",
+ "aggiornato": "2027-01-01",
+ "giorno_orari": "2027-01-01",
  "sale": [
   {
    "id": "c001",
@@ -14,7 +14,10 @@
    "film": [
     {
      "titolo": "Angry Birds 3 - Terremoto in famiglia",
-     "orari": [],
+     "orari": [
+      "16:00",
+      "18:00"
+     ],
      "giorni": {
       "2027-01-01": [
        "16:00",
@@ -41,7 +44,10 @@
     },
     {
      "titolo": "Avengers: Doomsday",
-     "orari": [],
+     "orari": [
+      "17:30",
+      "20:45"
+     ],
      "giorni": {
       "2027-01-01": [
        "17:30",
@@ -68,7 +74,12 @@
     },
     {
      "titolo": "Bentornati al Sud",
-     "orari": [],
+     "orari": [
+      "16:00",
+      "18:00",
+      "20:40",
+      "22:50"
+     ],
      "giorni": {
       "2027-01-01": [
        "16:00",
@@ -101,7 +112,11 @@
     },
     {
      "titolo": "Jumanji: Open World",
-     "orari": [],
+     "orari": [
+      "15:50",
+      "18:20",
+      "21:00"
+     ],
      "giorni": {
       "2027-01-01": [
        "15:50",
@@ -131,7 +146,11 @@
     },
     {
      "titolo": "Nella gioia e nel dolore",
-     "orari": [],
+     "orari": [
+      "15:50",
+      "18:15",
+      "20:50"
+     ],
      "giorni": {
       "2027-01-01": [
        "15:50",
@@ -150,17 +169,21 @@
       ]
      },
      "versione": "",
-     "genere": "Drammatico",
+     "genere": "Drammatico, Commedia",
      "regia": "Ferzan Ozpetek",
      "biglietti": "https://maestosocb.18tickets.it/film/110855",
      "paese": "Italia",
      "anno": 2026,
      "durata": 136,
-     "interpreti": "Vanessa Scalera, Sabrina Ferilli, Luca Argentero e Miguel Ángel Silvestre"
+     "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero"
     },
     {
      "titolo": "Rocky sono io",
-     "orari": [],
+     "orari": [
+      "15:45",
+      "18:00",
+      "21:00"
+     ],
      "giorni": {
       "2027-01-01": [
        "15:45",
@@ -190,7 +213,12 @@
     },
     {
      "titolo": "Salute!",
-     "orari": [],
+     "orari": [
+      "16:15",
+      "18:15",
+      "20:50",
+      "22:50"
+     ],
      "giorni": {
       "2027-01-01": [
        "16:15",
@@ -223,7 +251,10 @@
     },
     {
      "titolo": "Werwulf",
-     "orari": [],
+     "orari": [
+      "20:30",
+      "22:40"
+     ],
      "giorni": {
       "2027-01-01": [
        "20:30",
@@ -239,7 +270,7 @@
       ]
      },
      "versione": "",
-     "genere": "",
+     "genere": "Horror",
      "regia": "Robert Eggers",
      "biglietti": "https://maestosocb.18tickets.it/film/113627",
      "scheda": "https://it.wikipedia.org/wiki/Werwulf",
@@ -269,22 +300,21 @@
    "mymovies": "https://www.mymovies.it/cinema/campobasso/termoli/5532/",
    "film": [
     {
-     "titolo": "Jumanji: Open World",
+     "titolo": "Jumanji: Open world",
      "orari": [
       "16:00"
      ],
-     "giorni": {
-      "2026-12-31": [
-       "16:00"
-      ]
-     },
      "versione": "",
      "genere": "Azione, Avventura, Commedia, Fantastico",
      "regia": "Jake Kasdan",
-     "biglietti": "https://www.santimoteotermoli.it/wp/cinema-oddo/",
      "interpreti": "Dwayne Johnson, Karen Gillan e Jack Black",
      "durata": 126,
      "anno": 2026,
+     "giorni": {
+      "2027-01-01": [
+       "16:00"
+      ]
+     },
      "scheda": "https://it.wikipedia.org/wiki/Jumanji%3A_Open_World",
      "paese": "Stati Uniti"
     },
@@ -293,20 +323,19 @@
      "orari": [
       "19:00"
      ],
-     "giorni": {
-      "2026-12-31": [
-       "19:00"
-      ]
-     },
      "versione": "",
      "genere": "Commedia",
      "regia": "Riccardo Milani",
-     "biglietti": "https://www.santimoteotermoli.it/wp/cinema-oddo/",
      "interpreti": "Antonio Albanese, Marina Confalone e Leo Gullotta",
+     "durata": 97,
      "anno": 2026,
+     "giorni": {
+      "2027-01-01": [
+       "19:00"
+      ]
+     },
      "scheda": "https://it.wikipedia.org/wiki/Salute%21_%28film%29",
-     "paese": "Italia",
-     "durata": 97
+     "paese": "Italia"
     }
    ],
    "auto": true,

@@ -1,6 +1,6 @@
 {
- "aggiornato": "2026-12-31",
- "giorno_orari": "2026-12-31",
+ "aggiornato": "2027-01-01",
+ "giorno_orari": "2027-01-01",
  "sale": [
   {
    "id": "c002",
@@ -14,7 +14,9 @@
    "film": [
     {
      "titolo": "Bentornati al Sud",
-     "orari": [],
+     "orari": [
+      "19:30"
+     ],
      "giorni": {
       "2027-01-01": [
        "19:30"
@@ -38,7 +40,10 @@
     },
     {
      "titolo": "The Debut - La grande occasione",
-     "orari": [],
+     "orari": [
+      "17:30",
+      "21:30"
+     ],
      "giorni": {
       "2027-01-01": [
        "17:30",
@@ -85,7 +90,10 @@
    "film": [
     {
      "titolo": "Nella gioia e nel dolore",
-     "orari": [],
+     "orari": [
+      "17:00",
+      "21:15"
+     ],
      "giorni": {
       "2027-01-01": [
        "17:00",
@@ -101,17 +109,19 @@
       ]
      },
      "versione": "",
-     "genere": "Drammatico",
+     "genere": "Drammatico, Commedia",
      "regia": "Ferzan Ozpetek",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/MT/5357",
-     "interpreti": "Vanessa Scalera, Sabrina Ferilli, Luca Argentero e Miguel Ángel Silvestre",
      "paese": "Italia",
+     "anno": 2026,
      "durata": 136,
-     "anno": 2026
+     "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero"
     },
     {
      "titolo": "Salute!",
-     "orari": [],
+     "orari": [
+      "19:30"
+     ],
      "giorni": {
       "2027-01-01": [
        "19:30"
@@ -127,11 +137,11 @@
      "genere": "Commedia",
      "regia": "Riccardo Milani",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/MT/5357",
-     "interpreti": "Antonio Albanese, Virginia Raffaele, Francesco Paolantoni e Biagio Izzo",
+     "scheda": "https://it.wikipedia.org/wiki/Salute%21_%28film%29",
+     "interpreti": "Antonio Albanese, Marina Confalone e Leo Gullotta",
      "paese": "Italia",
      "durata": 97,
-     "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Salute%21_%28film%29"
+     "anno": 2026
     }
    ],
    "auto": true,
@@ -152,46 +162,7 @@
    "sito": "",
    "fonte": "https://movieplayer.it/cinema/uci-cinemas-red-carpet_2931/",
    "mymovies": "https://www.mymovies.it/cinema/matera/22326/",
-   "film": [
-    {
-     "titolo": "Werwulf",
-     "orari": [
-      "22:00"
-     ],
-     "versione": "",
-     "genere": "Horror",
-     "regia": "Robert Eggers",
-     "interpreti": "Aaron Taylor-Johnson, Willem Dafoe, Lily-Rose Depp e Bodhi Rae Breathnach",
-     "durata": 120,
-     "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Werwulf",
-     "giorni": {
-      "2026-12-31": [
-       "22:00"
-      ]
-     },
-     "paese": "Regno Unito"
-    },
-    {
-     "titolo": "Salute!",
-     "orari": [
-      "21:40"
-     ],
-     "versione": "",
-     "genere": "Commedia",
-     "regia": "Riccardo Milani",
-     "interpreti": "Antonio Albanese, Virginia Raffaele, Francesco Paolantoni e Biagio Izzo",
-     "durata": 97,
-     "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Salute%21_%28film%29",
-     "giorni": {
-      "2026-12-31": [
-       "21:40"
-      ]
-     },
-     "paese": "Italia"
-    }
-   ],
+   "film": [],
    "auto": true,
    "cinemap": "https://www.cinemap.it/matera/cinema/uci-red-carpet-matera",
    "fonti_altre": [
@@ -212,43 +183,59 @@
    "mymovies": "https://www.mymovies.it/cinema/matera/montescaglioso/5392/",
    "film": [
     {
-     "titolo": "Avengers: Doomsday",
+     "titolo": "Salute!",
      "orari": [
-      "21:00"
+      "21:30"
      ],
      "versione": "",
-     "genere": "Azione, Avventura, Fantascienza",
-     "regia": "Anthony Russo e Joe Russo",
-     "interpreti": "Robert Downey Jr., Pedro Pascal e Chris Hemsworth",
-     "durata": 150,
+     "genere": "Commedia",
+     "regia": "Riccardo Milani",
+     "interpreti": "Antonio Albanese, Virginia Raffaele, Francesco Paolantoni e Biagio Izzo",
+     "durata": 97,
      "anno": 2026,
+     "scheda": "https://it.wikipedia.org/wiki/Salute%21_%28film%29",
      "giorni": {
-      "2026-12-31": [
-       "21:00"
+      "2027-01-01": [
+       "21:30"
       ]
      },
-     "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday",
-     "paese": "Stati Uniti"
+     "paese": "Italia"
     },
     {
      "titolo": "Bentornati al Sud",
      "orari": [
-      "17:00",
-      "19:00"
+      "17:00"
      ],
      "versione": "",
      "genere": "Commedia",
      "regia": "Luca Miniero",
-     "interpreti": "Claudio Bisio, Valentina Lodovini e Alessandro Siani",
-     "durata": 90,
+     "interpreti": "Claudio Bisio, Alessandro Siani, Angela Finocchiaro e Nunzia Schiano",
+     "durata": 103,
+     "anno": 2026,
+     "scheda": "https://it.wikipedia.org/wiki/Bentornati_al_Sud",
+     "giorni": {
+      "2027-01-01": [
+       "17:00"
+      ]
+     },
+     "paese": "Italia"
+    },
+    {
+     "titolo": "Nella gioia e nel dolore",
+     "orari": [
+      "19:00"
+     ],
+     "versione": "",
+     "genere": "Drammatico",
+     "regia": "Ferzan Ozpetek",
+     "interpreti": "Vanessa Scalera, Sabrina Ferilli, Luca Argentero e Miguel Ángel Silvestre",
+     "durata": 136,
      "anno": 2026,
      "giorni": {
-      "2026-12-31": [
-       "17:00",
+      "2027-01-01": [
        "19:00"
       ]
      },
-     "scheda": "https://it.wikipedia.org/wiki/Bentornati_al_Sud",
      "paese": "Italia"
     }
    ],
@@ -306,7 +293,9 @@
    "film": [
     {
      "titolo": "Ben Tornati al Sud",
-     "orari": [],
+     "orari": [
+      "19:30"
+     ],
      "giorni": {
       "2027-01-01": [
        "19:30"
@@ -330,7 +319,9 @@
     },
     {
      "titolo": "Jumanji",
-     "orari": [],
+     "orari": [
+      "17:00"
+     ],
      "giorni": {
       "2027-01-01": [
        "17:00"
@@ -354,7 +345,9 @@
     },
     {
      "titolo": "Salute!",
-     "orari": [],
+     "orari": [
+      "21:30"
+     ],
      "giorni": {
       "2027-01-01": [
        "21:30"
@@ -370,11 +363,11 @@
      "genere": "Commedia",
      "regia": "Riccardo Milani",
      "biglietti": "https://cinemahollywoodpoli2.wixsite.com/cinemapolicoro/page2",
-     "interpreti": "Antonio Albanese, Virginia Raffaele, Francesco Paolantoni e Biagio Izzo",
+     "scheda": "https://it.wikipedia.org/wiki/Salute%21_%28film%29",
+     "interpreti": "Antonio Albanese, Marina Confalone e Leo Gullotta",
      "paese": "Italia",
      "durata": 97,
-     "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Salute%21_%28film%29"
+     "anno": 2026
     }
    ],
    "auto": true,
@@ -395,7 +388,9 @@
    "film": [
     {
      "titolo": "Bentornati al Sud",
-     "orari": [],
+     "orari": [
+      "19:00"
+     ],
      "giorni": {
       "2027-01-01": [
        "19:00"
@@ -419,7 +414,9 @@
     },
     {
      "titolo": "Nella gioia e nel dolore",
-     "orari": [],
+     "orari": [
+      "21:00"
+     ],
      "giorni": {
       "2027-01-01": [
        "21:00"
@@ -444,7 +441,9 @@
     },
     {
      "titolo": "Salute!",
-     "orari": [],
+     "orari": [
+      "17:00"
+     ],
      "giorni": {
       "2027-01-01": [
        "17:00"
@@ -457,8 +456,8 @@
      "interpreti": "Antonio Albanese, Marina Confalone e Leo Gullotta",
      "durata": 97,
      "anno": 2026,
-     "paese": "Italia",
-     "scheda": "https://it.wikipedia.org/wiki/Salute%21_%28film%29"
+     "scheda": "https://it.wikipedia.org/wiki/Salute%21_%28film%29",
+     "paese": "Italia"
     }
    ],
    "auto": true,

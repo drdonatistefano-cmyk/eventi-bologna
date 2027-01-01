@@ -1,6 +1,6 @@
 {
- "aggiornato": "2026-12-31",
- "giorno_orari": "2026-12-31",
+ "aggiornato": "2027-01-01",
+ "giorno_orari": "2027-01-01",
  "sale": [
   {
    "id": "c001",
@@ -14,7 +14,9 @@
    "film": [
     {
      "titolo": "Angry Birds 3 - Terremoto in famiglia",
-     "orari": [],
+     "orari": [
+      "15:30"
+     ],
      "giorni": {
       "2027-01-01": [
        "15:30"
@@ -27,24 +29,23 @@
       ]
      },
      "versione": "",
-     "genere": "Animazione",
+     "genere": "Commedia",
      "regia": "John Rice",
      "biglietti": "https://charliechaplincinemas.blogspot.com/",
-     "interpreti": "Marcello Macchia, Alessandro Cattelan, Francesco Pannofino e Jason Sudeikis",
-     "paese": "USA",
-     "durata": 98,
+     "scheda": "https://it.wikipedia.org/wiki/Angry_Birds_3_-_Terremoto_in_famiglia",
+     "paese": "Stati Uniti",
      "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Angry_Birds_3_-_Terremoto_in_famiglia"
+     "durata": 98,
+     "interpreti": "Marcello Macchia, Alessandro Cattelan, Francesco Pannofino e Jason Sudeikis"
     },
     {
      "titolo": "Bentornati al Sud",
      "orari": [
-      "18:30"
+      "16:00",
+      "18:00",
+      "20:00"
      ],
      "giorni": {
-      "2026-12-31": [
-       "18:30"
-      ],
       "2027-01-01": [
        "16:00",
        "18:00",
@@ -67,19 +68,16 @@
      "biglietti": "https://charliechaplincinemas.blogspot.com/",
      "interpreti": "Claudio Bisio, Valentina Lodovini e Alessandro Siani",
      "anno": 2026,
+     "scheda": "https://it.wikipedia.org/wiki/Bentornati_al_Sud",
      "paese": "Italia",
-     "durata": 103,
-     "scheda": "https://it.wikipedia.org/wiki/Bentornati_al_Sud"
+     "durata": 90
     },
     {
      "titolo": "Jumanji: Open World",
      "orari": [
-      "17:45"
+      "17:30"
      ],
      "giorni": {
-      "2026-12-31": [
-       "17:45"
-      ],
       "2027-01-01": [
        "17:30"
       ],
@@ -91,18 +89,20 @@
       ]
      },
      "versione": "",
-     "genere": "Azione, Avventura, Commedia",
+     "genere": "Azione, Avventura, Commedia, Fantastico",
      "regia": "Jake Kasdan",
      "biglietti": "https://charliechaplincinemas.blogspot.com/",
      "interpreti": "Dwayne Johnson, Karen Gillan e Jack Black",
      "durata": 126,
      "anno": 2026,
-     "paese": "USA",
-     "scheda": "https://it.wikipedia.org/wiki/Jumanji%3A_Open_World"
+     "scheda": "https://it.wikipedia.org/wiki/Jumanji%3A_Open_World",
+     "paese": "Stati Uniti"
     },
     {
      "titolo": "Nella gioia e nel dolore",
-     "orari": [],
+     "orari": [
+      "15:45"
+     ],
      "giorni": {
       "2027-01-01": [
        "15:45"
@@ -118,20 +118,18 @@
      "genere": "Drammatico",
      "regia": "Ferzan Ozpetek",
      "biglietti": "https://charliechaplincinemas.blogspot.com/",
-     "interpreti": "Vanessa Scalera, Sabrina Ferilli, Luca Argentero e Miguel Ángel Silvestre",
      "paese": "Italia",
+     "anno": 2026,
      "durata": 136,
-     "anno": 2026
+     "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero"
     },
     {
      "titolo": "Rocky sono io",
      "orari": [
-      "20:00"
+      "18:15",
+      "20:40"
      ],
      "giorni": {
-      "2026-12-31": [
-       "20:00"
-      ],
       "2027-01-01": [
        "18:15",
        "20:40"
@@ -146,24 +144,21 @@
       ]
      },
      "versione": "",
-     "genere": "Biografico, Drammatico",
+     "genere": "Drammatico, Biografico",
      "regia": "Peter Farrelly",
      "biglietti": "https://charliechaplincinemas.blogspot.com/",
-     "interpreti": "Anthony Ippolito, AnnaSophia Robb, Toby Kebbell e P.J. Byrne",
-     "paese": "USA",
+     "scheda": "https://it.wikipedia.org/wiki/Rocky_sono_io",
+     "interpreti": "Anthony Ippolito, Stephan James e AnnaSophia Robb",
+     "paese": "Stati Uniti",
      "durata": 128,
-     "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Rocky_sono_io"
+     "anno": 2026
     },
     {
      "titolo": "Salute!",
      "orari": [
-      "20:15"
+      "19:45"
      ],
      "giorni": {
-      "2026-12-31": [
-       "20:15"
-      ],
       "2027-01-01": [
        "19:45"
       ],
@@ -180,9 +175,9 @@
      "biglietti": "https://charliechaplincinemas.blogspot.com/",
      "interpreti": "Antonio Albanese, Marina Confalone e Leo Gullotta",
      "anno": 2026,
+     "scheda": "https://it.wikipedia.org/wiki/Salute%21_%28film%29",
      "paese": "Italia",
-     "durata": 97,
-     "scheda": "https://it.wikipedia.org/wiki/Salute%21_%28film%29"
+     "durata": 97
     }
    ],
    "auto": true,
@@ -207,12 +202,10 @@
     {
      "titolo": "Bentornati al Sud",
      "orari": [
-      "19:15"
+      "20:00",
+      "22:00"
      ],
      "giorni": {
-      "2026-12-31": [
-       "19:15"
-      ],
       "2027-01-01": [
        "20:00",
        "22:00"
@@ -227,9 +220,9 @@
      "biglietti": "https://ticket.cinebot.it/lux/titolo/1445_bentornati-al-sud",
      "interpreti": "Claudio Bisio, Valentina Lodovini e Alessandro Siani",
      "anno": 2026,
+     "scheda": "https://it.wikipedia.org/wiki/Bentornati_al_Sud",
      "paese": "Italia",
-     "durata": 103,
-     "scheda": "https://it.wikipedia.org/wiki/Bentornati_al_Sud"
+     "durata": 90
     },
     {
      "titolo": "Dune - Parte tre",
@@ -240,37 +233,32 @@
       ]
      },
      "versione": "",
-     "genere": "Azione, Drammatico, Fantascienza",
+     "genere": "Fantascienza",
      "regia": "Denis Villeneuve",
      "biglietti": "https://ticket.cinebot.it/lux/titolo/1443_dune-parte-tre",
-     "interpreti": "Timothée Chalamet, Zendaya, Jason Momoa e Florence Pugh",
-     "paese": "USA",
+     "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre",
+     "interpreti": "Timothée Chalamet e Zendaya",
+     "paese": "Stati Uniti, Canada",
      "durata": 150,
-     "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre"
+     "anno": 2026
     },
     {
      "titolo": "Hexe - Il regno delle streghe",
-     "orari": [
-      "15:00"
-     ],
+     "orari": [],
      "giorni": {
-      "2026-12-31": [
-       "15:00"
-      ],
       "2027-01-03": [
        "15:00"
       ]
      },
      "versione": "",
-     "genere": "Animazione",
+     "genere": "Animazione, Avventura, Commedia, Ragazzi, Fantastico",
      "regia": "Jason Hand e Josie Trinidad",
-     "biglietti": "https://ticket.cinebot.it/lux/titolo/1436_hexe-il-regno-delle",
+     "biglietti": "https://ticket.cinebot.it/lux/evento/11758_hexe-il-regno-delle",
      "interpreti": "Hailee Steinfeld e Rashida Jones",
      "anno": 2026,
+     "scheda": "https://it.wikipedia.org/wiki/Hexe_-_Il_regno_delle_streghe",
      "paese": "USA",
-     "durata": 103,
-     "scheda": "https://it.wikipedia.org/wiki/Hexe_-_Il_regno_delle_streghe"
+     "durata": 103
     },
     {
      "titolo": "Succederà questa notte",
@@ -314,15 +302,9 @@
      "titolo": "Angry Birds 3 - Terremoto in famiglia",
      "orari": [
       "15:00",
-      "17:10",
-      "20:00"
+      "17:10"
      ],
      "giorni": {
-      "2026-12-31": [
-       "15:00",
-       "17:10",
-       "20:00"
-      ],
       "2027-01-01": [
        "15:00",
        "17:10"
@@ -339,30 +321,24 @@
       ]
      },
      "versione": "",
-     "genere": "Animazione",
+     "genere": "Commedia",
      "regia": "John Rice",
      "biglietti": "https://metropolis.18tickets.it/film/118640",
-     "interpreti": "Marcello Macchia, Alessandro Cattelan, Francesco Pannofino e Jason Sudeikis",
-     "paese": "USA",
-     "durata": 98,
+     "scheda": "https://it.wikipedia.org/wiki/Angry_Birds_3_-_Terremoto_in_famiglia",
+     "paese": "Stati Uniti",
      "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Angry_Birds_3_-_Terremoto_in_famiglia"
+     "durata": 98,
+     "interpreti": "Marcello Macchia, Alessandro Cattelan, Francesco Pannofino e Jason Sudeikis"
     },
     {
      "titolo": "Avengers: Doomsday",
      "orari": [
-      "14:45",
+      "14:35",
       "17:30",
       "20:30",
-      "22:10"
+      "22:20"
      ],
      "giorni": {
-      "2026-12-31": [
-       "14:45",
-       "17:30",
-       "20:30",
-       "22:10"
-      ],
       "2027-01-01": [
        "14:35",
        "17:30",
@@ -383,14 +359,14 @@
       ]
      },
      "versione": "",
-     "genere": "Azione, Fantascienza",
+     "genere": "Azione, Avventura, Fantascienza",
      "regia": "Anthony Russo e Joe Russo",
      "biglietti": "https://metropolis.18tickets.it/film/84319",
      "interpreti": "Robert Downey Jr., Pedro Pascal e Chris Hemsworth",
      "anno": 2026,
-     "paese": "USA",
-     "durata": 150,
-     "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday"
+     "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday",
+     "paese": "Stati Uniti",
+     "durata": 150
     },
     {
      "titolo": "Bentornati al Sud",
@@ -401,12 +377,6 @@
       "21:45"
      ],
      "giorni": {
-      "2026-12-31": [
-       "14:45",
-       "17:00",
-       "19:30",
-       "21:45"
-      ],
       "2027-01-01": [
        "14:45",
        "17:00",
@@ -432,13 +402,16 @@
      "biglietti": "https://metropolis.18tickets.it/film/120157",
      "interpreti": "Claudio Bisio, Valentina Lodovini e Alessandro Siani",
      "anno": 2026,
+     "scheda": "https://it.wikipedia.org/wiki/Bentornati_al_Sud",
      "paese": "Italia",
-     "durata": 103,
-     "scheda": "https://it.wikipedia.org/wiki/Bentornati_al_Sud"
+     "durata": 90
     },
     {
      "titolo": "Cambiare l'acqua ai fiori",
-     "orari": [],
+     "orari": [
+      "17:05",
+      "19:45"
+     ],
      "giorni": {
       "2027-01-01": [
        "17:05",
@@ -461,10 +434,6 @@
       "22:15"
      ],
      "giorni": {
-      "2026-12-31": [
-       "19:15",
-       "22:15"
-      ],
       "2027-01-01": [
        "19:15",
        "22:15"
@@ -479,14 +448,14 @@
       ]
      },
      "versione": "Versione originale",
-     "genere": "Azione, Drammatico, Fantascienza",
+     "genere": "Azione, Avventura, Drammatico, Fantascienza, Thriller",
      "regia": "Denis Villeneuve",
      "biglietti": "https://metropolis.18tickets.it/film/90557",
      "interpreti": "Jason Momoa, Timothée Chalamet e Anya Taylor-Joy",
      "durata": 150,
      "anno": 2026,
-     "paese": "USA",
-     "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre"
+     "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre",
+     "paese": "USA"
     },
     {
      "titolo": "Jumanji: Open World",
@@ -497,12 +466,6 @@
       "21:50"
      ],
      "giorni": {
-      "2026-12-31": [
-       "14:30",
-       "17:00",
-       "19:20",
-       "21:50"
-      ],
       "2027-01-01": [
        "14:30",
        "17:00",
@@ -523,28 +486,23 @@
       ]
      },
      "versione": "",
-     "genere": "Azione, Avventura, Commedia",
+     "genere": "Azione, Avventura, Commedia, Fantastico",
      "regia": "Jake Kasdan",
      "biglietti": "https://metropolis.18tickets.it/film/106099",
      "interpreti": "Dwayne Johnson, Karen Gillan e Jack Black",
      "durata": 126,
      "anno": 2026,
-     "paese": "USA",
-     "scheda": "https://it.wikipedia.org/wiki/Jumanji%3A_Open_World"
+     "scheda": "https://it.wikipedia.org/wiki/Jumanji%3A_Open_World",
+     "paese": "Stati Uniti"
     },
     {
      "titolo": "Nella gioia e nel dolore",
      "orari": [
       "14:45",
-      "17:05",
-      "19:45"
+      "17:00",
+      "19:40"
      ],
      "giorni": {
-      "2026-12-31": [
-       "14:45",
-       "17:05",
-       "19:45"
-      ],
       "2027-01-01": [
        "14:45",
        "17:00",
@@ -562,7 +520,7 @@
       ]
      },
      "versione": "",
-     "genere": "Drammatico",
+     "genere": "Drammatico, Commedia",
      "regia": "Ferzan Ozpetek",
      "biglietti": "https://metropolis.18tickets.it/film/100426",
      "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero",
@@ -576,9 +534,6 @@
       "22:25"
      ],
      "giorni": {
-      "2026-12-31": [
-       "22:25"
-      ],
       "2027-01-01": [
        "22:25"
       ],
@@ -592,30 +547,22 @@
       ]
      },
      "versione": "",
-     "genere": "Biografico, Drammatico",
+     "genere": "Drammatico, Biografico",
      "regia": "Peter Farrelly",
      "biglietti": "https://metropolis.18tickets.it/film/122005",
-     "interpreti": "Anthony Ippolito, AnnaSophia Robb, Toby Kebbell e P.J. Byrne",
-     "paese": "USA",
+     "scheda": "https://it.wikipedia.org/wiki/Rocky_sono_io",
+     "interpreti": "Anthony Ippolito, Stephan James e AnnaSophia Robb",
+     "paese": "Stati Uniti",
      "durata": 128,
-     "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Rocky_sono_io"
+     "anno": 2026
     },
     {
      "titolo": "Salute!",
      "orari": [
-      "15:30",
-      "17:40",
-      "19:45",
-      "21:50"
+      "15:00",
+      "19:45"
      ],
      "giorni": {
-      "2026-12-31": [
-       "15:30",
-       "17:40",
-       "19:45",
-       "21:50"
-      ],
       "2027-01-01": [
        "15:00",
        "19:45"
@@ -637,13 +584,16 @@
      "biglietti": "https://metropolis.18tickets.it/film/118606",
      "interpreti": "Antonio Albanese, Marina Confalone e Leo Gullotta",
      "anno": 2026,
+     "scheda": "https://it.wikipedia.org/wiki/Salute%21_%28film%29",
      "paese": "Italia",
-     "durata": 97,
-     "scheda": "https://it.wikipedia.org/wiki/Salute%21_%28film%29"
+     "durata": 97
     },
     {
      "titolo": "The Debut - La grande occasione",
-     "orari": [],
+     "orari": [
+      "14:45",
+      "17:35"
+     ],
      "giorni": {
       "2027-01-01": [
        "14:45",
@@ -667,28 +617,10 @@
      "anno": 2026
     },
     {
-     "titolo": "Un talento per il crimine",
-     "orari": [
-      "17:45"
-     ],
-     "giorni": {
-      "2026-12-31": [
-       "17:45"
-      ]
-     },
-     "versione": "",
-     "genere": "Thriller, Drammatico",
-     "regia": "Anton Corbijn",
-     "biglietti": "https://metropolis.18tickets.it/film/121642",
-     "scheda": "https://it.wikipedia.org/wiki/Un_talento_per_il_crimine",
-     "interpreti": "Helen Mirren, Alden Ehrenreich e Olivia Cooke",
-     "paese": "Regno Unito, Italia",
-     "durata": 106,
-     "anno": 2026
-    },
-    {
      "titolo": "Werwulf",
-     "orari": [],
+     "orari": [
+      "21:50"
+     ],
      "giorni": {
       "2027-01-01": [
        "21:50"
@@ -703,7 +635,7 @@
       ]
      },
      "versione": "",
-     "genere": "",
+     "genere": "Horror",
      "regia": "Robert Eggers",
      "biglietti": "https://metropolis.18tickets.it/film/103757",
      "scheda": "https://it.wikipedia.org/wiki/Werwulf",
@@ -711,26 +643,6 @@
      "paese": "Regno Unito, Stati Uniti",
      "anno": 2026,
      "durata": 120
-    },
-    {
-     "titolo": "Hexe - Il regno delle streghe",
-     "orari": [
-      "14:45"
-     ],
-     "giorni": {
-      "2026-12-31": [
-       "14:45"
-      ]
-     },
-     "versione": "",
-     "genere": "Animazione",
-     "regia": "Jason Hand e Josie Trinidad",
-     "biglietti": "https://metropolis.18tickets.it/film/84352",
-     "interpreti": "Hailee Steinfeld e Rashida Jones",
-     "anno": 2026,
-     "paese": "USA",
-     "durata": 103,
-     "scheda": "https://it.wikipedia.org/wiki/Hexe_-_Il_regno_delle_streghe"
     }
    ],
    "auto": true,
@@ -756,7 +668,10 @@
    "film": [
     {
      "titolo": "The Debut - La grande occasione",
-     "orari": [],
+     "orari": [
+      "18:00",
+      "20:30"
+     ],
      "giorni": {
       "2027-01-01": [
        "18:00",
@@ -764,7 +679,6 @@
       ],
       "2027-01-02": [
        "18:00",
-       "20:30",
        "21:00"
       ],
       "2027-01-03": [
@@ -813,14 +727,14 @@
       ]
      },
      "versione": "",
-     "genere": "Animazione",
-     "regia": "Jason Hand e Fawn Veerasunthorn",
+     "genere": "Fantasy, Commedia, Azione",
+     "regia": "Fawn Veerasunthorn e Jason Hand",
      "biglietti": "https://www.cineverdi.it/",
-     "interpreti": "Mariasole Pollio, Claudia Pandolfi, Isabella Ferrari e Hailee Steinfeld",
-     "paese": "USA",
+     "scheda": "https://it.wikipedia.org/wiki/Hexe_-_Il_regno_delle_streghe",
+     "paese": "Stati Uniti",
      "durata": 103,
      "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Hexe_-_Il_regno_delle_streghe"
+     "interpreti": "Hailee Steinfeld e Rashida Jones"
     }
    ],
    "auto": true,
@@ -844,7 +758,9 @@
    "film": [
     {
      "titolo": "Angry Birds 3 - Terremoto in famiglia",
-     "orari": [],
+     "orari": [
+      "15:30"
+     ],
      "giorni": {
       "2027-01-01": [
        "15:30"
@@ -863,20 +779,16 @@
      "interpreti": "Marcello Macchia, Alessandro Cattelan, Francesco Pannofino e Jason Sudeikis",
      "durata": 98,
      "anno": 2026,
-     "paese": "USA",
-     "scheda": "https://it.wikipedia.org/wiki/Angry_Birds_3_-_Terremoto_in_famiglia"
+     "scheda": "https://it.wikipedia.org/wiki/Angry_Birds_3_-_Terremoto_in_famiglia",
+     "paese": "USA"
     },
     {
      "titolo": "Salute!",
      "orari": [
-      "18:30",
-      "20:30"
+      "17:30",
+      "19:30"
      ],
      "giorni": {
-      "2026-12-31": [
-       "18:30",
-       "20:30"
-      ],
       "2027-01-01": [
        "17:30",
        "19:30"
@@ -896,12 +808,14 @@
      "interpreti": "Antonio Albanese, Marina Confalone e Leo Gullotta",
      "durata": 97,
      "anno": 2026,
-     "paese": "Italia",
-     "scheda": "https://it.wikipedia.org/wiki/Salute%21_%28film%29"
+     "scheda": "https://it.wikipedia.org/wiki/Salute%21_%28film%29",
+     "paese": "Italia"
     },
     {
      "titolo": "Werwulf",
-     "orari": [],
+     "orari": [
+      "21:30"
+     ],
      "giorni": {
       "2027-01-01": [
        "21:30"
@@ -914,7 +828,7 @@
       ]
      },
      "versione": "",
-     "genere": "",
+     "genere": "Horror",
      "regia": "Robert Eggers",
      "biglietti": "https://ticket.cinebot.it/cineciak/titolo/626_werwulf",
      "interpreti": "Aaron Taylor-Johnson, Lily-Rose Depp e Willem Dafoe",
@@ -940,12 +854,10 @@
     {
      "titolo": "Jumanji: Open World",
      "orari": [
-      "18:00"
+      "14:45",
+      "17:00"
      ],
      "giorni": {
-      "2026-12-31": [
-       "18:00"
-      ],
       "2027-01-01": [
        "14:45",
        "17:00"
@@ -959,24 +871,22 @@
       ]
      },
      "versione": "",
-     "genere": "Azione, Avventura, Commedia",
+     "genere": "Avventura, Commedia",
      "regia": "Jake Kasdan",
      "biglietti": "https://ticket.cinebot.it/eliseo/titolo/786_jumanji-open-world",
-     "interpreti": "Jack Black, Dwayne Johnson, Kevin Hart e Karen Gillan",
-     "paese": "USA",
-     "durata": 126,
-     "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Jumanji%3A_Open_World"
+     "scheda": "https://it.wikipedia.org/wiki/Jumanji%3A_Open_World",
+     "interpreti": "Jack Black e Kevin Hart",
+     "paese": "Stati Uniti",
+     "durata": 121,
+     "anno": 2026
     },
     {
      "titolo": "Nella gioia e nel dolore",
      "orari": [
-      "20:30"
+      "19:15",
+      "21:40"
      ],
      "giorni": {
-      "2026-12-31": [
-       "20:30"
-      ],
       "2027-01-01": [
        "19:15",
        "21:40"
@@ -994,10 +904,10 @@
      "genere": "Drammatico",
      "regia": "Ferzan Ozpetek",
      "biglietti": "https://ticket.cinebot.it/eliseo/titolo/787_nella-gioia-e-nel-do",
-     "interpreti": "Vanessa Scalera, Sabrina Ferilli, Luca Argentero e Miguel Ángel Silvestre",
      "paese": "Italia",
+     "anno": 2026,
      "durata": 136,
-     "anno": 2026
+     "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero"
     }
    ],
    "auto": true,
@@ -1072,7 +982,9 @@
    "film": [
     {
      "titolo": "I Swear",
-     "orari": [],
+     "orari": [
+      "20:30"
+     ],
      "giorni": {
       "2027-01-01": [
        "20:30"
@@ -1128,15 +1040,10 @@
      "titolo": "Angry Birds 3 - Terremoto in famiglia",
      "orari": [
       "15:00",
-      "16:00",
-      "18:10"
+      "16:30",
+      "18:30"
      ],
      "giorni": {
-      "2026-12-31": [
-       "15:00",
-       "16:00",
-       "18:10"
-      ],
       "2027-01-01": [
        "15:00",
        "16:30",
@@ -1154,26 +1061,23 @@
       ]
      },
      "versione": "",
-     "genere": "Animazione",
+     "genere": "Commedia",
      "regia": "John Rice",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/VI/5371",
-     "interpreti": "Marcello Macchia, Alessandro Cattelan, Francesco Pannofino e Jason Sudeikis",
-     "paese": "USA",
-     "durata": 98,
+     "scheda": "https://it.wikipedia.org/wiki/Angry_Birds_3_-_Terremoto_in_famiglia",
+     "paese": "Stati Uniti",
      "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Angry_Birds_3_-_Terremoto_in_famiglia"
+     "durata": 98,
+     "interpreti": "Marcello Macchia, Alessandro Cattelan, Francesco Pannofino e Jason Sudeikis"
     },
     {
      "titolo": "Avengers: Doomsday",
      "orari": [
       "15:15",
-      "18:45"
+      "18:45",
+      "22:10"
      ],
      "giorni": {
-      "2026-12-31": [
-       "15:15",
-       "18:45"
-      ],
       "2027-01-01": [
        "15:15",
        "18:45",
@@ -1191,28 +1095,24 @@
       ]
      },
      "versione": "",
-     "genere": "Azione, Fantascienza",
+     "genere": "Azione, Avventura, Fantascienza",
      "regia": "Anthony Russo e Joe Russo",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/VI/5371",
      "interpreti": "Robert Downey Jr., Pedro Pascal e Chris Hemsworth",
      "anno": 2026,
-     "paese": "USA",
-     "durata": 150,
-     "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday"
+     "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday",
+     "paese": "Stati Uniti",
+     "durata": 150
     },
     {
      "titolo": "Bentornati al Sud",
      "orari": [
-      "15:45",
-      "18:00",
-      "20:15"
+      "15:35",
+      "18:55",
+      "20:30",
+      "22:40"
      ],
      "giorni": {
-      "2026-12-31": [
-       "15:45",
-       "18:00",
-       "20:15"
-      ],
       "2027-01-01": [
        "15:35",
        "18:55",
@@ -1238,21 +1138,17 @@
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/VI/5371",
      "interpreti": "Claudio Bisio, Valentina Lodovini e Alessandro Siani",
      "anno": 2026,
+     "scheda": "https://it.wikipedia.org/wiki/Bentornati_al_Sud",
      "paese": "Italia",
-     "durata": 103,
-     "scheda": "https://it.wikipedia.org/wiki/Bentornati_al_Sud"
+     "durata": 90
     },
     {
      "titolo": "Dune - Parte tre",
      "orari": [
-      "16:45",
-      "19:45"
+      "16:00",
+      "21:20"
      ],
      "giorni": {
-      "2026-12-31": [
-       "16:45",
-       "19:45"
-      ],
       "2027-01-01": [
        "16:00",
        "21:20"
@@ -1267,28 +1163,24 @@
       ]
      },
      "versione": "",
-     "genere": "Azione, Drammatico, Fantascienza",
+     "genere": "Azione, Avventura, Drammatico, Fantascienza, Thriller",
      "regia": "Denis Villeneuve",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/VI/5371",
      "interpreti": "Jason Momoa, Timothée Chalamet e Anya Taylor-Joy",
      "durata": 150,
      "anno": 2026,
-     "paese": "USA",
-     "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre"
+     "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre",
+     "paese": "USA"
     },
     {
      "titolo": "Jumanji: Open World",
      "orari": [
       "15:00",
       "17:30",
-      "20:00"
+      "20:00",
+      "22:30"
      ],
      "giorni": {
-      "2026-12-31": [
-       "15:00",
-       "17:30",
-       "20:00"
-      ],
       "2027-01-01": [
        "15:00",
        "17:30",
@@ -1308,26 +1200,21 @@
       ]
      },
      "versione": "",
-     "genere": "Azione, Avventura, Commedia",
+     "genere": "Azione, Avventura, Commedia, Fantastico",
      "regia": "Jake Kasdan",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/VI/5371",
      "interpreti": "Dwayne Johnson, Karen Gillan e Jack Black",
      "durata": 126,
      "anno": 2026,
-     "paese": "USA",
-     "scheda": "https://it.wikipedia.org/wiki/Jumanji%3A_Open_World"
+     "scheda": "https://it.wikipedia.org/wiki/Jumanji%3A_Open_World",
+     "paese": "Stati Uniti"
     },
     {
      "titolo": "Nella gioia e nel dolore",
      "orari": [
-      "17:15",
       "20:00"
      ],
      "giorni": {
-      "2026-12-31": [
-       "17:15",
-       "20:00"
-      ],
       "2027-01-01": [
        "20:00"
       ],
@@ -1339,7 +1226,7 @@
       ]
      },
      "versione": "",
-     "genere": "Drammatico",
+     "genere": "Drammatico, Commedia",
      "regia": "Ferzan Ozpetek",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/VI/5371",
      "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero",
@@ -1352,14 +1239,10 @@
      "orari": [
       "15:00",
       "17:30",
-      "20:00"
+      "20:00",
+      "22:35"
      ],
      "giorni": {
-      "2026-12-31": [
-       "15:00",
-       "17:30",
-       "20:00"
-      ],
       "2027-01-01": [
        "15:00",
        "17:30",
@@ -1379,24 +1262,23 @@
       ]
      },
      "versione": "",
-     "genere": "Biografico, Drammatico",
+     "genere": "Drammatico, Biografico",
      "regia": "Peter Farrelly",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/VI/5371",
-     "interpreti": "Anthony Ippolito, AnnaSophia Robb, Toby Kebbell e P.J. Byrne",
-     "paese": "USA",
+     "scheda": "https://it.wikipedia.org/wiki/Rocky_sono_io",
+     "interpreti": "Anthony Ippolito, Stephan James e AnnaSophia Robb",
+     "paese": "Stati Uniti",
      "durata": 128,
-     "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Rocky_sono_io"
+     "anno": 2026
     },
     {
      "titolo": "Salute!",
      "orari": [
-      "20:20"
+      "17:45",
+      "20:30",
+      "22:35"
      ],
      "giorni": {
-      "2026-12-31": [
-       "20:20"
-      ],
       "2027-01-01": [
        "17:45",
        "20:30",
@@ -1418,13 +1300,16 @@
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/VI/5371",
      "interpreti": "Antonio Albanese, Marina Confalone e Leo Gullotta",
      "anno": 2026,
+     "scheda": "https://it.wikipedia.org/wiki/Salute%21_%28film%29",
      "paese": "Italia",
-     "durata": 97,
-     "scheda": "https://it.wikipedia.org/wiki/Salute%21_%28film%29"
+     "durata": 97
     },
     {
      "titolo": "Werwulf",
-     "orari": [],
+     "orari": [
+      "18:00",
+      "22:40"
+     ],
      "giorni": {
       "2027-01-01": [
        "18:00",
@@ -1440,7 +1325,7 @@
       ]
      },
      "versione": "",
-     "genere": "",
+     "genere": "Horror",
      "regia": "Robert Eggers",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/VI/5371",
      "scheda": "https://it.wikipedia.org/wiki/Werwulf",
@@ -1488,8 +1373,8 @@
      "interpreti": "Marcello Macchia, Alessandro Cattelan, Francesco Pannofino e Jason Sudeikis",
      "durata": 98,
      "anno": 2026,
-     "paese": "USA",
-     "scheda": "https://it.wikipedia.org/wiki/Angry_Birds_3_-_Terremoto_in_famiglia"
+     "scheda": "https://it.wikipedia.org/wiki/Angry_Birds_3_-_Terremoto_in_famiglia",
+     "paese": "USA"
     }
    ],
    "auto": true,
@@ -1507,21 +1392,23 @@
    "film": [
     {
      "titolo": "Hexe - Il regno delle streghe",
-     "orari": [],
+     "orari": [
+      "19:00"
+     ],
      "giorni": {
       "2027-01-01": [
        "19:00"
       ]
      },
      "versione": "",
-     "genere": "Animazione",
-     "regia": "Jason Hand e Fawn Veerasunthorn",
+     "genere": "Fantasy, Commedia, Azione",
+     "regia": "Fawn Veerasunthorn e Jason Hand",
      "biglietti": "https://ticket.cinebot.it/montegrappa/titolo/1024_hexe-il-regno-delle",
-     "interpreti": "Mariasole Pollio, Claudia Pandolfi, Isabella Ferrari e Hailee Steinfeld",
-     "paese": "USA",
+     "scheda": "https://it.wikipedia.org/wiki/Hexe_-_Il_regno_delle_streghe",
+     "paese": "Stati Uniti",
      "durata": 103,
      "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Hexe_-_Il_regno_delle_streghe"
+     "interpreti": "Hailee Steinfeld e Rashida Jones"
     },
     {
      "titolo": "Il re dei re - La più grande storia mai raccontata",
@@ -1561,7 +1448,9 @@
     },
     {
      "titolo": "Succederà questa notte",
-     "orari": [],
+     "orari": [
+      "21:00"
+     ],
      "giorni": {
       "2027-01-01": [
        "21:00"
@@ -1634,7 +1523,9 @@
    "film": [
     {
      "titolo": "Nella gioia e nel dolore",
-     "orari": [],
+     "orari": [
+      "18:00"
+     ],
      "giorni": {
       "2027-01-01": [
        "18:00"
@@ -1651,14 +1542,16 @@
      "genere": "Drammatico",
      "regia": "Ferzan Ozpetek",
      "biglietti": "https://ticket.cinebot.it/pasubio/titolo/1522_nella-gioia-e-nel-do",
-     "interpreti": "Vanessa Scalera, Sabrina Ferilli, Luca Argentero e Miguel Ángel Silvestre",
      "paese": "Italia",
+     "anno": 2026,
      "durata": 136,
-     "anno": 2026
+     "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero"
     },
     {
      "titolo": "Un talento per il crimine",
-     "orari": [],
+     "orari": [
+      "20:30"
+     ],
      "giorni": {
       "2027-01-01": [
        "20:30"
@@ -1718,12 +1611,15 @@
      "interpreti": "Claudio Bisio, Alessandro Siani, Angela Finocchiaro e Nunzia Schiano",
      "durata": 103,
      "anno": 2026,
-     "paese": "Italia",
-     "scheda": "https://it.wikipedia.org/wiki/Bentornati_al_Sud"
+     "scheda": "https://it.wikipedia.org/wiki/Bentornati_al_Sud",
+     "paese": "Italia"
     },
     {
      "titolo": "Nella gioia e nel dolore",
-     "orari": [],
+     "orari": [
+      "18:00",
+      "21:00"
+     ],
      "giorni": {
       "2027-01-01": [
        "18:00",
@@ -1747,7 +1643,9 @@
     },
     {
      "titolo": "Salute!",
-     "orari": [],
+     "orari": [
+      "16:00"
+     ],
      "giorni": {
       "2027-01-01": [
        "16:00"
@@ -1760,8 +1658,8 @@
      "interpreti": "Antonio Albanese, Marina Confalone e Leo Gullotta",
      "durata": 97,
      "anno": 2026,
-     "paese": "Italia",
-     "scheda": "https://it.wikipedia.org/wiki/Salute%21_%28film%29"
+     "scheda": "https://it.wikipedia.org/wiki/Salute%21_%28film%29",
+     "paese": "Italia"
     }
    ],
    "auto": true,
@@ -1780,16 +1678,12 @@
     {
      "titolo": "Angry Birds 3 - Terremoto in famiglia",
      "orari": [
-      "11:10",
-      "14:30",
-      "16:30"
+      "11:05",
+      "13:30",
+      "15:00",
+      "17:30"
      ],
      "giorni": {
-      "2026-12-31": [
-       "11:10",
-       "14:30",
-       "16:30"
-      ],
       "2027-01-01": [
        "11:05",
        "13:30",
@@ -1809,32 +1703,24 @@
       ]
      },
      "versione": "",
-     "genere": "Animazione",
+     "genere": "Commedia",
      "regia": "John Rice",
-     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1022/HO00003675/65486",
-     "interpreti": "Marcello Macchia, Alessandro Cattelan, Francesco Pannofino e Jason Sudeikis",
-     "paese": "USA",
-     "durata": 98,
+     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1022/HO00003675/65558",
+     "scheda": "https://it.wikipedia.org/wiki/Angry_Birds_3_-_Terremoto_in_famiglia",
+     "paese": "Stati Uniti",
      "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Angry_Birds_3_-_Terremoto_in_famiglia"
+     "durata": 98,
+     "interpreti": "Marcello Macchia, Alessandro Cattelan, Francesco Pannofino e Jason Sudeikis"
     },
     {
      "titolo": "Avengers: Doomsday",
      "orari": [
-      "11:40",
+      "11:30",
       "14:45",
       "18:00",
-      "20:40",
       "21:30"
      ],
      "giorni": {
-      "2026-12-31": [
-       "11:40",
-       "14:45",
-       "18:00",
-       "20:40",
-       "21:30"
-      ],
       "2027-01-01": [
        "11:30",
        "14:45",
@@ -1855,44 +1741,29 @@
       ]
      },
      "versione": "",
-     "genere": "Azione, Fantascienza",
-     "regia": "Anthony Russo e Joe Russo",
-     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1022/HO00003467/65511",
-     "interpreti": "Robert Downey Jr., Pedro Pascal, Chris Hemsworth e Vanessa Kirby",
-     "paese": "USA",
+     "genere": "Fantascienza, Azione, Avventura",
+     "regia": "Joe Russo e Anthony Russo",
+     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1022/HO00003467/65524",
+     "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday",
+     "interpreti": "Chris Hemsworth",
+     "paese": "Stati Uniti",
      "durata": 150,
-     "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday"
+     "anno": 2026
     },
     {
      "titolo": "Bentornati al Sud",
      "orari": [
-      "11:00",
+      "11:15",
       "12:20",
-      "13:40",
+      "13:45",
       "15:00",
-      "16:15",
-      "17:00",
-      "18:00",
+      "16:20",
+      "17:40",
       "19:00",
-      "20:20",
-      "21:50",
-      "22:00"
+      "20:15",
+      "21:50"
      ],
      "giorni": {
-      "2026-12-31": [
-       "11:00",
-       "12:20",
-       "13:40",
-       "15:00",
-       "16:15",
-       "17:00",
-       "18:00",
-       "19:00",
-       "20:20",
-       "21:50",
-       "22:00"
-      ],
       "2027-01-01": [
        "11:15",
        "12:20",
@@ -1932,16 +1803,19 @@
      "versione": "",
      "genere": "Commedia",
      "regia": "Luca Miniero",
-     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1022/HO00003799/65467",
-     "interpreti": "Claudio Bisio, Alessandro Siani, Angela Finocchiaro e Nunzia Schiano",
+     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1022/HO00003799/65535",
+     "scheda": "https://it.wikipedia.org/wiki/Bentornati_al_Sud",
+     "interpreti": "Alessandro Siani, Claudio Bisio e Angela Finocchiaro",
      "paese": "Italia",
-     "durata": 103,
-     "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Bentornati_al_Sud"
+     "durata": 90,
+     "anno": 2026
     },
     {
      "titolo": "Cambiare l'acqua ai fiori",
-     "orari": [],
+     "orari": [
+      "11:40",
+      "18:50"
+     ],
      "giorni": {
       "2027-01-01": [
        "11:40",
@@ -1960,14 +1834,9 @@
     {
      "titolo": "Dune - Parte tre",
      "orari": [
-      "11:20",
       "22:10"
      ],
      "giorni": {
-      "2026-12-31": [
-       "11:20",
-       "22:10"
-      ],
       "2027-01-01": [
        "22:10"
       ],
@@ -1980,20 +1849,19 @@
       ]
      },
      "versione": "",
-     "genere": "Azione, Drammatico, Fantascienza",
+     "genere": "Fantascienza",
      "regia": "Denis Villeneuve",
-     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1022/HO00003598/65413",
-     "interpreti": "Timothée Chalamet, Zendaya, Jason Momoa e Florence Pugh",
-     "paese": "USA",
+     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1022/HO00003598/65423",
+     "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre",
+     "interpreti": "Timothée Chalamet e Zendaya",
+     "paese": "Stati Uniti, Canada",
      "durata": 150,
-     "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre"
+     "anno": 2026
     },
     {
      "titolo": "Hexe - Il regno delle streghe",
      "orari": [
-      "11:15",
-      "13:00"
+      "11:00"
      ],
      "giorni": {
       "2027-01-01": [
@@ -2004,39 +1872,28 @@
       ],
       "2027-01-03": [
        "11:05"
-      ],
-      "2026-12-31": [
-       "11:15",
-       "13:00"
       ]
      },
      "versione": "",
-     "genere": "Animazione",
-     "regia": "Jason Hand e Fawn Veerasunthorn",
+     "genere": "Fantasy, Commedia, Azione",
+     "regia": "Fawn Veerasunthorn e Jason Hand",
      "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1022/HO00003604/65550",
-     "interpreti": "Mariasole Pollio, Claudia Pandolfi, Isabella Ferrari e Hailee Steinfeld",
-     "paese": "USA",
+     "scheda": "https://it.wikipedia.org/wiki/Hexe_-_Il_regno_delle_streghe",
+     "paese": "Stati Uniti",
      "durata": 103,
      "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Hexe_-_Il_regno_delle_streghe"
+     "interpreti": "Hailee Steinfeld e Rashida Jones"
     },
     {
      "titolo": "Jumanji: Open World",
      "orari": [
       "11:45",
       "15:00",
-      "16:50",
+      "16:30",
       "18:10",
-      "21:35"
+      "21:40"
      ],
      "giorni": {
-      "2026-12-31": [
-       "11:45",
-       "15:00",
-       "16:50",
-       "18:10",
-       "21:35"
-      ],
       "2027-01-01": [
        "11:45",
        "15:00",
@@ -2061,26 +1918,21 @@
       ]
      },
      "versione": "",
-     "genere": "Azione, Avventura, Commedia",
+     "genere": "Avventura, Commedia",
      "regia": "Jake Kasdan",
-     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1022/HO00003605/65519",
-     "interpreti": "Jack Black, Dwayne Johnson, Kevin Hart e Karen Gillan",
-     "paese": "USA",
-     "durata": 126,
-     "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Jumanji%3A_Open_World"
+     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1022/HO00003605/65516",
+     "scheda": "https://it.wikipedia.org/wiki/Jumanji%3A_Open_World",
+     "interpreti": "Jack Black e Kevin Hart",
+     "paese": "Stati Uniti",
+     "durata": 121,
+     "anno": 2026
     },
     {
      "titolo": "Nella gioia e nel dolore",
      "orari": [
-      "14:50",
       "18:40"
      ],
      "giorni": {
-      "2026-12-31": [
-       "14:50",
-       "18:40"
-      ],
       "2027-01-01": [
        "18:40"
       ],
@@ -2094,31 +1946,22 @@
      "versione": "",
      "genere": "Drammatico",
      "regia": "Ferzan Ozpetek",
-     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1022/HO00003592/65562",
-     "interpreti": "Vanessa Scalera, Sabrina Ferilli, Luca Argentero e Miguel Ángel Silvestre",
+     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1022/HO00003592/65448",
      "paese": "Italia",
+     "anno": 2026,
      "durata": 136,
-     "anno": 2026
+     "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero"
     },
     {
      "titolo": "Rocky sono io",
      "orari": [
-      "11:30",
-      "13:45",
-      "15:40",
-      "19:00",
+      "11:50",
+      "14:50",
+      "17:50",
       "21:00",
-      "22:20"
+      "22:50"
      ],
      "giorni": {
-      "2026-12-31": [
-       "11:30",
-       "13:45",
-       "15:40",
-       "19:00",
-       "21:00",
-       "22:20"
-      ],
       "2027-01-01": [
        "11:50",
        "14:50",
@@ -2142,28 +1985,23 @@
       ]
      },
      "versione": "Versione originale (solo ore 11:20, 11:50)",
-     "genere": "Biografico, Drammatico",
+     "genere": "Drammatico, Biografico",
      "regia": "Peter Farrelly",
-     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1022/HO00003960/65553",
-     "interpreti": "Anthony Ippolito, AnnaSophia Robb, Toby Kebbell e P.J. Byrne",
-     "paese": "USA",
+     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1022/HO00003960/65506",
+     "scheda": "https://it.wikipedia.org/wiki/Rocky_sono_io",
+     "interpreti": "Anthony Ippolito, Stephan James e AnnaSophia Robb",
+     "paese": "Stati Uniti",
      "durata": 128,
-     "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Rocky_sono_io"
+     "anno": 2026
     },
     {
      "titolo": "Salute!",
      "orari": [
       "14:00",
-      "19:40",
-      "22:50"
+      "20:50",
+      "23:15"
      ],
      "giorni": {
-      "2026-12-31": [
-       "14:00",
-       "19:40",
-       "22:50"
-      ],
       "2027-01-01": [
        "14:00",
        "20:50",
@@ -2181,24 +2019,20 @@
      "versione": "",
      "genere": "Commedia",
      "regia": "Riccardo Milani",
-     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1022/HO00003800/65412",
-     "interpreti": "Antonio Albanese, Virginia Raffaele, Francesco Paolantoni e Biagio Izzo",
+     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1022/HO00003800/65494",
+     "scheda": "https://it.wikipedia.org/wiki/Salute%21_%28film%29",
+     "interpreti": "Antonio Albanese, Marina Confalone e Leo Gullotta",
      "paese": "Italia",
      "durata": 97,
-     "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Salute%21_%28film%29"
+     "anno": 2026
     },
     {
      "titolo": "The Debut - La grande occasione",
      "orari": [
-      "17:40",
-      "19:50"
+      "13:30",
+      "16:05"
      ],
      "giorni": {
-      "2026-12-31": [
-       "17:40",
-       "19:50"
-      ],
       "2027-01-01": [
        "13:30",
        "16:05"
@@ -2214,7 +2048,7 @@
      "versione": "",
      "genere": "Musicale, Commedia, Drammatico",
      "regia": "Jesse Eisenberg",
-     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1022/HO00003962/65468",
+     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1022/HO00003962/65559",
      "scheda": "https://it.wikipedia.org/wiki/The_Debut_-_La_grande_occasione",
      "interpreti": "Julianne Moore, Paul Giamatti e Halle Bailey",
      "paese": "Stati Uniti",
@@ -2223,7 +2057,14 @@
     },
     {
      "titolo": "Werwulf",
-     "orari": [],
+     "orari": [
+      "11:10",
+      "16:00",
+      "19:20",
+      "20:00",
+      "22:00",
+      "22:45"
+     ],
      "giorni": {
       "2027-01-01": [
        "11:10",
@@ -2251,7 +2092,7 @@
       ]
      },
      "versione": "Versione originale (solo ore 11:00, 11:10, 12:10, 16:00, 18:10)",
-     "genere": "",
+     "genere": "Horror",
      "regia": "Robert Eggers",
      "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1022/HO00003674/65493",
      "scheda": "https://it.wikipedia.org/wiki/Werwulf",
@@ -2269,14 +2110,14 @@
       ]
      },
      "versione": "",
-     "genere": "Animazione, Avventura, Drammatico",
+     "genere": "Avventura, Fantasy",
      "regia": "Travis Knight",
      "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1022/HO00003740/64527",
-     "interpreti": "Peyton Elizabeth Lee, Jacob Tremblay, Carey Mulligan e Mahershala Ali",
-     "paese": "USA",
-     "durata": 139,
+     "scheda": "https://it.wikipedia.org/wiki/Wildwood_-_I_segreti_del_bosco_proibito",
+     "paese": "Stati Uniti",
+     "durata": 132,
      "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Wildwood_-_I_segreti_del_bosco_proibito"
+     "interpreti": "Peyton Elizabeth Lee, Jacob Tremblay, Carey Mulligan e Mahershala Ali"
     }
    ],
    "auto": true,
@@ -2301,12 +2142,9 @@
     {
      "titolo": "Dune - Parte tre",
      "orari": [
-      "16:00"
+      "20:30"
      ],
      "giorni": {
-      "2026-12-31": [
-       "16:00"
-      ],
       "2027-01-01": [
        "20:30"
       ],
@@ -2318,24 +2156,21 @@
       ]
      },
      "versione": "Versione originale",
-     "genere": "Azione, Drammatico, Fantascienza",
+     "genere": "Azione, Avventura, Drammatico, Fantascienza, Thriller",
      "regia": "Denis Villeneuve",
      "biglietti": "https://odeonvicenza.18tickets.it/film/181463",
      "interpreti": "Jason Momoa, Timothée Chalamet e Anya Taylor-Joy",
      "durata": 150,
      "anno": 2026,
-     "paese": "USA",
-     "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre"
+     "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre",
+     "paese": "USA"
     },
     {
      "titolo": "Nella gioia e nel dolore",
      "orari": [
-      "17:15"
+      "20:45"
      ],
      "giorni": {
-      "2026-12-31": [
-       "17:15"
-      ],
       "2027-01-01": [
        "20:45"
       ],
@@ -2347,7 +2182,7 @@
       ]
      },
      "versione": "",
-     "genere": "Drammatico",
+     "genere": "Drammatico, Commedia",
      "regia": "Ferzan Ozpetek",
      "biglietti": "https://odeonvicenza.18tickets.it/film/177272",
      "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero",
@@ -2357,7 +2192,9 @@
     },
     {
      "titolo": "Salute!",
-     "orari": [],
+     "orari": [
+      "16:15"
+     ],
      "giorni": {
       "2027-01-01": [
        "16:15"
@@ -2374,15 +2211,17 @@
      "genere": "Commedia",
      "regia": "Riccardo Milani",
      "biglietti": "https://odeonvicenza.18tickets.it/film/183113",
-     "interpreti": "Antonio Albanese, Virginia Raffaele, Francesco Paolantoni e Biagio Izzo",
+     "scheda": "https://it.wikipedia.org/wiki/Salute%21_%28film%29",
+     "interpreti": "Antonio Albanese, Marina Confalone e Leo Gullotta",
      "paese": "Italia",
      "durata": 97,
-     "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Salute%21_%28film%29"
+     "anno": 2026
     },
     {
      "titolo": "Succederà questa notte",
-     "orari": [],
+     "orari": [
+      "18:15"
+     ],
      "giorni": {
       "2027-01-01": [
        "18:15"
@@ -2406,7 +2245,10 @@
     },
     {
      "titolo": "The Debut - La grande occasione",
-     "orari": [],
+     "orari": [
+      "16:30",
+      "18:30"
+     ],
      "giorni": {
       "2027-01-01": [
        "16:30",
@@ -2430,26 +2272,6 @@
      "paese": "Stati Uniti",
      "durata": 105,
      "anno": 2026
-    },
-    {
-     "titolo": "Wildwood - I segreti del bosco proibito",
-     "orari": [
-      "15:00"
-     ],
-     "giorni": {
-      "2026-12-31": [
-       "15:00"
-      ]
-     },
-     "versione": "Versione originale",
-     "genere": "Animazione, Avventura, Drammatico",
-     "regia": "Travis Knight",
-     "biglietti": "https://odeonvicenza.18tickets.it/film/181562",
-     "interpreti": "Peyton Elizabeth Lee, Jacob Tremblay e Carey Mulligan",
-     "anno": 2026,
-     "paese": "USA",
-     "durata": 139,
-     "scheda": "https://it.wikipedia.org/wiki/Wildwood_-_I_segreti_del_bosco_proibito"
     }
    ],
    "auto": true,
@@ -2470,7 +2292,9 @@
    "film": [
     {
      "titolo": "Cambiare l'acqua ai fiori",
-     "orari": [],
+     "orari": [
+      "18:15"
+     ],
      "giorni": {
       "2027-01-01": [
        "18:15"
@@ -2523,7 +2347,10 @@
     },
     {
      "titolo": "La venere elettrica",
-     "orari": [],
+     "orari": [
+      "15:30",
+      "21:00"
+     ],
      "giorni": {
       "2027-01-01": [
        "15:30",
@@ -2588,7 +2415,9 @@
    "film": [
     {
      "titolo": "Angry Birds 3 - Terremoto in famiglia",
-     "orari": [],
+     "orari": [
+      "15:00"
+     ],
      "giorni": {
       "2027-01-01": [
        "15:00"
@@ -2607,22 +2436,17 @@
      "interpreti": "Marcello Macchia, Alessandro Cattelan, Francesco Pannofino e Jason Sudeikis",
      "durata": 98,
      "anno": 2026,
-     "paese": "USA",
-     "scheda": "https://it.wikipedia.org/wiki/Angry_Birds_3_-_Terremoto_in_famiglia"
+     "scheda": "https://it.wikipedia.org/wiki/Angry_Birds_3_-_Terremoto_in_famiglia",
+     "paese": "USA"
     },
     {
      "titolo": "Avengers: Doomsday",
      "orari": [
-      "14:00",
-      "17:10",
-      "20:00"
+      "15:00",
+      "18:15",
+      "21:30"
      ],
      "giorni": {
-      "2026-12-31": [
-       "14:00",
-       "17:10",
-       "20:00"
-      ],
       "2027-01-01": [
        "15:00",
        "18:15",
@@ -2646,26 +2470,18 @@
      "interpreti": "Chris Hemsworth",
      "durata": 150,
      "anno": 2026,
-     "paese": "USA",
-     "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday"
+     "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday",
+     "paese": "Stati Uniti"
     },
     {
      "titolo": "Bentornati al Sud",
      "orari": [
-      "14:00",
-      "16:45",
+      "15:00",
+      "17:15",
       "19:30",
-      "21:00",
       "21:30"
      ],
      "giorni": {
-      "2026-12-31": [
-       "14:00",
-       "16:45",
-       "19:30",
-       "21:00",
-       "21:30"
-      ],
       "2027-01-01": [
        "15:00",
        "17:15",
@@ -2692,22 +2508,17 @@
      "interpreti": "Claudio Bisio, Valentina Lodovini e Alessandro Siani",
      "durata": 90,
      "anno": 2026,
-     "paese": "Italia",
-     "scheda": "https://it.wikipedia.org/wiki/Bentornati_al_Sud"
+     "scheda": "https://it.wikipedia.org/wiki/Bentornati_al_Sud",
+     "paese": "Italia"
     },
     {
      "titolo": "Dune - Parte tre",
      "orari": [
-      "14:00",
-      "16:45",
-      "18:15"
+      "15:00",
+      "18:15",
+      "21:30"
      ],
      "giorni": {
-      "2026-12-31": [
-       "14:00",
-       "16:45",
-       "18:15"
-      ],
       "2027-01-01": [
        "15:00",
        "18:15",
@@ -2731,18 +2542,16 @@
      "interpreti": "Timothée Chalamet e Zendaya",
      "durata": 150,
      "anno": 2026,
-     "paese": "USA",
-     "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre"
+     "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre",
+     "paese": "USA"
     },
     {
      "titolo": "Jumanji: Open World",
      "orari": [
-      "16:00"
+      "15:00",
+      "17:15"
      ],
      "giorni": {
-      "2026-12-31": [
-       "16:00"
-      ],
       "2027-01-01": [
        "15:00",
        "17:15"
@@ -2763,33 +2572,15 @@
      "interpreti": "Jack Black e Kevin Hart",
      "durata": 121,
      "anno": 2026,
-     "paese": "USA",
-     "scheda": "https://it.wikipedia.org/wiki/Jumanji%3A_Open_World"
-    },
-    {
-     "titolo": "Nella gioia e nel dolore",
-     "orari": [
-      "18:45",
-      "21:15"
-     ],
-     "giorni": {
-      "2026-12-31": [
-       "18:45",
-       "21:15"
-      ]
-     },
-     "versione": "",
-     "genere": "Drammatico",
-     "regia": "Ferzan Ozpetek",
-     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/VI/6262",
-     "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero",
-     "durata": 90,
-     "anno": 2026,
-     "paese": "Italia"
+     "scheda": "https://it.wikipedia.org/wiki/Jumanji%3A_Open_World",
+     "paese": "Stati Uniti"
     },
     {
      "titolo": "Rocky sono io",
-     "orari": [],
+     "orari": [
+      "17:00",
+      "21:30"
+     ],
      "giorni": {
       "2027-01-01": [
        "17:00",
@@ -2811,26 +2602,16 @@
      "interpreti": "Anthony Ippolito, Stephan James e AnnaSophia Robb",
      "durata": 128,
      "anno": 2026,
-     "paese": "USA",
-     "scheda": "https://it.wikipedia.org/wiki/Rocky_sono_io"
+     "scheda": "https://it.wikipedia.org/wiki/Rocky_sono_io",
+     "paese": "Stati Uniti"
     },
     {
      "titolo": "Salute!",
      "orari": [
-      "14:00",
-      "14:45",
-      "16:00",
-      "18:00",
-      "20:15"
+      "19:30",
+      "21:30"
      ],
      "giorni": {
-      "2026-12-31": [
-       "14:00",
-       "14:45",
-       "16:00",
-       "18:00",
-       "20:15"
-      ],
       "2027-01-01": [
        "19:30",
        "21:30"
@@ -2851,12 +2632,14 @@
      "interpreti": "Antonio Albanese, Marina Confalone e Leo Gullotta",
      "durata": 97,
      "anno": 2026,
-     "paese": "Italia",
-     "scheda": "https://it.wikipedia.org/wiki/Salute%21_%28film%29"
+     "scheda": "https://it.wikipedia.org/wiki/Salute%21_%28film%29",
+     "paese": "Italia"
     },
     {
      "titolo": "Werwulf",
-     "orari": [],
+     "orari": [
+      "19:15"
+     ],
      "giorni": {
       "2027-01-01": [
        "19:15"
@@ -2869,7 +2652,7 @@
       ]
      },
      "versione": "",
-     "genere": "",
+     "genere": "Horror",
      "regia": "Robert Eggers",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/VI/6262",
      "interpreti": "Aaron Taylor-Johnson, Lily-Rose Depp e Willem Dafoe",
@@ -2891,46 +2674,7 @@
    "sito": "",
    "fonte": "https://movieplayer.it/cinema/patronato-leone-xiii_1617/",
    "mymovies": "https://www.mymovies.it/cinema/vicenza/5424/",
-   "film": [
-    {
-     "titolo": "Bentornati al Sud",
-     "orari": [
-      "20:30"
-     ],
-     "versione": "",
-     "genere": "Commedia",
-     "regia": "Luca Miniero",
-     "interpreti": "Claudio Bisio, Valentina Lodovini e Alessandro Siani",
-     "durata": 103,
-     "anno": 2026,
-     "giorni": {
-      "2026-12-31": [
-       "20:30"
-      ]
-     },
-     "paese": "Italia",
-     "scheda": "https://it.wikipedia.org/wiki/Bentornati_al_Sud"
-    },
-    {
-     "titolo": "Dune: Parte Tre",
-     "orari": [
-      "17:30"
-     ],
-     "versione": "",
-     "genere": "Azione, Drammatico, Fantascienza",
-     "regia": "Denis Villeneuve",
-     "interpreti": "Jason Momoa, Timothée Chalamet e Anya Taylor-Joy",
-     "durata": 150,
-     "anno": 2026,
-     "giorni": {
-      "2026-12-31": [
-       "17:30"
-      ]
-     },
-     "paese": "USA",
-     "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre"
-    }
-   ],
+   "film": [],
    "auto": true,
    "fonti_altre": [
     "https://www.mymovies.it/cinema/vicenza/5424/"
@@ -2952,16 +2696,10 @@
     {
      "titolo": "Angry Birds 3 - Terremoto in famiglia",
      "orari": [
-      "11:30",
       "14:10",
       "16:50"
      ],
      "giorni": {
-      "2026-12-31": [
-       "11:30",
-       "14:10",
-       "16:50"
-      ],
       "2027-01-01": [
        "14:10",
        "16:50"
@@ -2977,34 +2715,24 @@
       ]
      },
      "versione": "",
-     "genere": "Animazione",
+     "genere": "Commedia",
      "regia": "John Rice",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/VI/5533",
-     "interpreti": "Marcello Macchia, Alessandro Cattelan, Francesco Pannofino e Jason Sudeikis",
-     "paese": "USA",
-     "durata": 98,
+     "scheda": "https://it.wikipedia.org/wiki/Angry_Birds_3_-_Terremoto_in_famiglia",
+     "paese": "Stati Uniti",
      "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Angry_Birds_3_-_Terremoto_in_famiglia"
+     "durata": 98,
+     "interpreti": "Marcello Macchia, Alessandro Cattelan, Francesco Pannofino e Jason Sudeikis"
     },
     {
      "titolo": "Avengers: Doomsday",
      "orari": [
-      "10:00",
-      "11:00",
       "13:00",
       "13:30",
       "17:20",
       "21:20"
      ],
      "giorni": {
-      "2026-12-31": [
-       "10:00",
-       "11:00",
-       "13:00",
-       "13:30",
-       "17:20",
-       "21:20"
-      ],
       "2027-01-01": [
        "13:00",
        "13:30",
@@ -3029,14 +2757,14 @@
       ]
      },
      "versione": "Versione originale (solo ore 11:00, 13:00)",
-     "genere": "Azione, Fantascienza",
+     "genere": "Azione, Avventura, Fantascienza",
      "regia": "Anthony Russo e Joe Russo",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/VI/5533",
      "interpreti": "Robert Downey Jr., Pedro Pascal e Chris Hemsworth",
      "anno": 2026,
-     "paese": "USA",
-     "durata": 150,
-     "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday"
+     "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday",
+     "paese": "Stati Uniti",
+     "durata": 150
     },
     {
      "titolo": "Bentornati al Sud",
@@ -3046,11 +2774,6 @@
       "22:40"
      ],
      "giorni": {
-      "2026-12-31": [
-       "17:10",
-       "20:00",
-       "22:40"
-      ],
       "2027-01-01": [
        "17:10",
        "20:00",
@@ -3073,13 +2796,15 @@
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/VI/5533",
      "interpreti": "Claudio Bisio, Valentina Lodovini e Alessandro Siani",
      "anno": 2026,
+     "scheda": "https://it.wikipedia.org/wiki/Bentornati_al_Sud",
      "paese": "Italia",
-     "durata": 103,
-     "scheda": "https://it.wikipedia.org/wiki/Bentornati_al_Sud"
+     "durata": 90
     },
     {
      "titolo": "Cambiare l'acqua ai fiori",
-     "orari": [],
+     "orari": [
+      "19:00"
+     ],
      "giorni": {
       "2027-01-01": [
        "19:00"
@@ -3097,12 +2822,9 @@
     {
      "titolo": "Dune - Parte tre",
      "orari": [
-      "18:30"
+      "19:20"
      ],
      "giorni": {
-      "2026-12-31": [
-       "18:30"
-      ],
       "2027-01-01": [
        "19:20"
       ],
@@ -3115,14 +2837,14 @@
       ]
      },
      "versione": "",
-     "genere": "Azione, Drammatico, Fantascienza",
+     "genere": "Azione, Avventura, Drammatico, Fantascienza, Thriller",
      "regia": "Denis Villeneuve",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/VI/5533",
      "interpreti": "Jason Momoa, Timothée Chalamet e Anya Taylor-Joy",
      "durata": 150,
      "anno": 2026,
-     "paese": "USA",
-     "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre"
+     "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre",
+     "paese": "USA"
     },
     {
      "titolo": "Hexe - Il regno delle streghe",
@@ -3138,120 +2860,86 @@
       ],
       "2027-01-03": [
        "14:20"
-      ],
-      "2026-12-31": [
-       "14:20"
       ]
      },
      "versione": "",
-     "genere": "Animazione",
+     "genere": "Animazione, Avventura, Commedia, Ragazzi, Fantastico",
      "regia": "Jason Hand e Josie Trinidad",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/VI/5533",
      "interpreti": "Hailee Steinfeld e Rashida Jones",
      "anno": 2026,
+     "scheda": "https://it.wikipedia.org/wiki/Hexe_-_Il_regno_delle_streghe",
      "paese": "USA",
-     "durata": 103,
-     "scheda": "https://it.wikipedia.org/wiki/Hexe_-_Il_regno_delle_streghe"
+     "durata": 103
     },
     {
      "titolo": "Jumanji: Open World",
      "orari": [
-      "11:20",
       "16:30",
       "19:30",
-      "22:00",
-      "22:30"
+      "22:20"
      ],
      "giorni": {
-      "2026-12-31": [
-       "11:20",
-       "16:30",
-       "19:30",
-       "22:00",
-       "22:30"
-      ],
       "2027-01-01": [
        "16:30",
        "19:30",
        "22:20"
       ],
       "2027-01-02": [
-       "11:20",
        "16:30",
        "19:30",
        "22:20"
       ],
       "2027-01-03": [
-       "11:20",
        "16:30",
        "19:30",
        "22:20"
       ]
      },
      "versione": "",
-     "genere": "Azione, Avventura, Commedia",
+     "genere": "Azione, Avventura, Commedia, Fantastico",
      "regia": "Jake Kasdan",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/VI/5533",
      "interpreti": "Dwayne Johnson, Karen Gillan e Jack Black",
      "durata": 126,
      "anno": 2026,
-     "paese": "USA",
-     "scheda": "https://it.wikipedia.org/wiki/Jumanji%3A_Open_World"
+     "scheda": "https://it.wikipedia.org/wiki/Jumanji%3A_Open_World",
+     "paese": "Stati Uniti"
     },
     {
      "titolo": "Rocky sono io",
      "orari": [
-      "15:20",
-      "19:20",
-      "22:30"
+      "16:00"
      ],
      "giorni": {
-      "2026-12-31": [
-       "15:20",
-       "19:20",
-       "22:30"
-      ],
       "2027-01-01": [
-       "16:00",
-       "19:20",
-       "22:30"
+       "16:00"
       ],
       "2027-01-02": [
-       "19:20",
        "22:30"
       ],
       "2027-01-03": [
-       "19:20",
-       "22:00",
-       "22:30"
+       "22:00"
       ]
      },
      "versione": "",
-     "genere": "Biografico, Drammatico",
+     "genere": "Drammatico, Biografico",
      "regia": "Peter Farrelly",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/VI/5533",
-     "interpreti": "Anthony Ippolito, AnnaSophia Robb, Toby Kebbell e P.J. Byrne",
-     "paese": "USA",
+     "scheda": "https://it.wikipedia.org/wiki/Rocky_sono_io",
+     "interpreti": "Anthony Ippolito, Stephan James e AnnaSophia Robb",
+     "paese": "Stati Uniti",
      "durata": 128,
-     "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Rocky_sono_io"
+     "anno": 2026
     },
     {
      "titolo": "Salute!",
-     "orari": [
-      "10:10"
-     ],
+     "orari": [],
      "giorni": {
       "2027-01-02": [
        "10:10"
       ],
       "2027-01-03": [
-       "10:10"
-      ],
-      "2026-12-31": [
-       "10:10"
-      ],
-      "2027-01-01": [
        "10:10"
       ]
      },
@@ -3261,13 +2949,16 @@
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/VI/5533",
      "interpreti": "Antonio Albanese, Marina Confalone e Leo Gullotta",
      "anno": 2026,
+     "scheda": "https://it.wikipedia.org/wiki/Salute%21_%28film%29",
      "paese": "Italia",
-     "durata": 97,
-     "scheda": "https://it.wikipedia.org/wiki/Salute%21_%28film%29"
+     "durata": 97
     },
     {
      "titolo": "Werwulf",
-     "orari": [],
+     "orari": [
+      "22:00",
+      "22:30"
+     ],
      "giorni": {
       "2027-01-01": [
        "22:00",
@@ -3283,12 +2974,11 @@
        "11:20",
        "15:40",
        "19:20",
-       "22:00",
        "22:30"
       ]
      },
      "versione": "Versione originale (solo ore 11:20)",
-     "genere": "",
+     "genere": "Horror",
      "regia": "Robert Eggers",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/VI/5533",
      "scheda": "https://it.wikipedia.org/wiki/Werwulf",
@@ -3314,86 +3004,26 @@
    "cinemap": "https://www.cinemap.it/asiago/cinema/lux-asiago",
    "film": [
     {
-     "titolo": "Jumanji: Open world",
-     "orari": [
-      "14:00",
-      "16:15",
-      "17:00"
-     ],
-     "versione": "",
-     "genere": "Azione, Avventura, Commedia",
-     "regia": "Jake Kasdan",
-     "interpreti": "Dwayne Johnson, Karen Gillan e Jack Black",
-     "durata": 126,
-     "anno": 2026,
-     "giorni": {
-      "2026-12-31": [
-       "14:00",
-       "16:15",
-       "17:00"
-      ]
-     },
-     "paese": "USA",
-     "scheda": "https://it.wikipedia.org/wiki/Jumanji%3A_Open_World"
-    },
-    {
-     "titolo": "Salute!",
+     "titolo": "Nella gioia e nel dolore",
      "orari": [
       "18:30"
      ],
-     "versione": "",
-     "genere": "Commedia",
-     "regia": "Riccardo Milani",
-     "interpreti": "Antonio Albanese, Marina Confalone e Leo Gullotta",
-     "durata": 97,
-     "anno": 2026,
      "giorni": {
-      "2026-12-31": [
+      "2027-01-01": [
        "18:30"
+      ],
+      "2027-01-03": [
+       "17:30"
       ]
      },
-     "paese": "Italia",
-     "scheda": "https://it.wikipedia.org/wiki/Salute%21_%28film%29"
-    },
-    {
-     "titolo": "Avengers: Doomsday",
-     "orari": [
-      "21:10"
-     ],
      "versione": "",
-     "genere": "Azione, Fantascienza",
-     "regia": "Anthony Russo e Joe Russo",
-     "interpreti": "Robert Downey Jr., Pedro Pascal e Chris Hemsworth",
-     "durata": 150,
-     "anno": 2026,
-     "giorni": {
-      "2026-12-31": [
-       "21:10"
-      ]
-     },
-     "paese": "USA",
-     "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday"
-    },
-    {
-     "titolo": "Bentornati al Sud",
-     "orari": [
-      "15:00",
-      "19:10"
-     ],
-     "versione": "",
-     "genere": "Commedia",
-     "regia": "Luca Miniero",
-     "interpreti": "Claudio Bisio, Valentina Lodovini e Alessandro Siani",
-     "durata": 103,
-     "anno": 2026,
-     "giorni": {
-      "2026-12-31": [
-       "15:00",
-       "19:10"
-      ]
-     },
+     "genere": "Drammatico",
+     "regia": "Ferzan Ozpetek",
+     "biglietti": "https://ticket.cinebot.it/lux/titolo/1442_nella-gioia-e-nel-do",
      "paese": "Italia",
-     "scheda": "https://it.wikipedia.org/wiki/Bentornati_al_Sud"
+     "anno": 2026,
+     "durata": 136,
+     "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero"
     }
    ],
    "auto": true,
@@ -3434,8 +3064,8 @@
      "interpreti": "Mariasole Pollio, Claudia Pandolfi, Isabella Ferrari e Hailee Steinfeld",
      "durata": 103,
      "anno": 2026,
-     "paese": "USA",
-     "scheda": "https://it.wikipedia.org/wiki/Hexe_-_Il_regno_delle_streghe"
+     "scheda": "https://it.wikipedia.org/wiki/Hexe_-_Il_regno_delle_streghe",
+     "paese": "USA"
     }
    ],
    "auto": true
@@ -3471,12 +3101,9 @@
     {
      "titolo": "Bentornati al Sud",
      "orari": [
-      "16:00"
+      "20:45"
      ],
      "giorni": {
-      "2026-12-31": [
-       "16:00"
-      ],
       "2027-01-01": [
        "20:45"
       ],
@@ -3490,13 +3117,15 @@
      "biglietti": "https://www.2tickets.it/biglietto/Acquisto/Checkout/23075/2207?settore=C",
      "interpreti": "Claudio Bisio, Valentina Lodovini e Alessandro Siani",
      "anno": 2026,
+     "scheda": "https://it.wikipedia.org/wiki/Bentornati_al_Sud",
      "paese": "Italia",
-     "durata": 103,
-     "scheda": "https://it.wikipedia.org/wiki/Bentornati_al_Sud"
+     "durata": 90
     },
     {
      "titolo": "Jumanji: Open World",
-     "orari": [],
+     "orari": [
+      "17:00"
+     ],
      "giorni": {
       "2027-01-01": [
        "17:00"
@@ -3506,14 +3135,14 @@
       ]
      },
      "versione": "",
-     "genere": "Azione, Avventura, Commedia",
+     "genere": "Avventura, Commedia",
      "regia": "Jake Kasdan",
      "biglietti": "https://www.2tickets.it/biglietto/Acquisto/Checkout/23140/2207?settore=C",
-     "interpreti": "Jack Black, Dwayne Johnson, Kevin Hart e Karen Gillan",
-     "paese": "USA",
-     "durata": 126,
-     "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Jumanji%3A_Open_World"
+     "scheda": "https://it.wikipedia.org/wiki/Jumanji%3A_Open_World",
+     "interpreti": "Jack Black e Kevin Hart",
+     "paese": "Stati Uniti",
+     "durata": 121,
+     "anno": 2026
     }
    ],
    "auto": true,
@@ -3601,7 +3230,9 @@
    "film": [
     {
      "titolo": "Bentornati al Sud",
-     "orari": [],
+     "orari": [
+      "20:00"
+     ],
      "giorni": {
       "2027-01-01": [
        "20:00"
@@ -3617,8 +3248,8 @@
      "interpreti": "Claudio Bisio, Valentina Lodovini e Alessandro Siani",
      "durata": 90,
      "anno": 2026,
-     "paese": "Italia",
-     "scheda": "https://it.wikipedia.org/wiki/Bentornati_al_Sud"
+     "scheda": "https://it.wikipedia.org/wiki/Bentornati_al_Sud",
+     "paese": "Italia"
     }
    ],
    "auto": true
@@ -3696,14 +3327,14 @@
       ]
      },
      "versione": "",
-     "genere": "Azione, Fantascienza",
-     "regia": "Anthony Russo e Joe Russo",
+     "genere": "Fantascienza, Azione, Avventura",
+     "regia": "Joe Russo e Anthony Russo",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/VI/5852",
-     "interpreti": "Robert Downey Jr., Pedro Pascal, Chris Hemsworth e Vanessa Kirby",
-     "paese": "USA",
+     "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday",
+     "interpreti": "Chris Hemsworth",
+     "paese": "Stati Uniti",
      "durata": 150,
-     "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday"
+     "anno": 2026
     },
     {
      "titolo": "Dune - Parte tre",
@@ -3717,14 +3348,14 @@
       ]
      },
      "versione": "",
-     "genere": "Azione, Drammatico, Fantascienza",
+     "genere": "Fantascienza",
      "regia": "Denis Villeneuve",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/VI/5852",
-     "interpreti": "Timothée Chalamet, Zendaya, Jason Momoa e Florence Pugh",
-     "paese": "USA",
+     "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre",
+     "interpreti": "Timothée Chalamet e Zendaya",
+     "paese": "Stati Uniti, Canada",
      "durata": 150,
-     "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre"
+     "anno": 2026
     }
    ],
    "auto": true,
@@ -3763,12 +3394,14 @@
      "interpreti": "Claudio Bisio, Alessandro Siani, Angela Finocchiaro e Nunzia Schiano",
      "durata": 103,
      "anno": 2026,
-     "paese": "Italia",
-     "scheda": "https://it.wikipedia.org/wiki/Bentornati_al_Sud"
+     "scheda": "https://it.wikipedia.org/wiki/Bentornati_al_Sud",
+     "paese": "Italia"
     },
     {
      "titolo": "Jumanji: Open World",
-     "orari": [],
+     "orari": [
+      "17:00"
+     ],
      "giorni": {
       "2027-01-01": [
        "17:00"
@@ -3784,12 +3417,14 @@
      "interpreti": "Jack Black, Dwayne Johnson, Kevin Hart e Karen Gillan",
      "durata": 126,
      "anno": 2026,
-     "paese": "USA",
-     "scheda": "https://it.wikipedia.org/wiki/Jumanji%3A_Open_World"
+     "scheda": "https://it.wikipedia.org/wiki/Jumanji%3A_Open_World",
+     "paese": "Stati Uniti"
     },
     {
      "titolo": "Salute!",
-     "orari": [],
+     "orari": [
+      "20:45"
+     ],
      "giorni": {
       "2027-01-01": [
        "20:45"
@@ -3805,8 +3440,8 @@
      "interpreti": "Antonio Albanese, Marina Confalone e Leo Gullotta",
      "durata": 97,
      "anno": 2026,
-     "paese": "Italia",
-     "scheda": "https://it.wikipedia.org/wiki/Salute%21_%28film%29"
+     "scheda": "https://it.wikipedia.org/wiki/Salute%21_%28film%29",
+     "paese": "Italia"
     }
    ],
    "auto": true

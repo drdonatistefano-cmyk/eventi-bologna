@@ -1,6 +1,6 @@
 {
- "aggiornato": "2026-12-31",
- "giorno_orari": "2026-12-31",
+ "aggiornato": "2027-01-01",
+ "giorno_orari": "2027-01-01",
  "sale": [
   {
    "id": "c001",
@@ -33,17 +33,22 @@
    "film": [
     {
      "titolo": "Angry Birds 3 - Terremoto in famiglia",
-     "orari": [],
+     "orari": [
+      "17:00",
+      "19:35"
+     ],
      "giorni": {
       "2027-01-01": [
        "17:00",
        "19:35"
       ],
       "2027-01-02": [
+       "11:00",
        "17:00",
        "19:35"
       ],
       "2027-01-03": [
+       "11:00",
        "17:00",
        "19:35"
       ]
@@ -61,12 +66,10 @@
     {
      "titolo": "Avengers: Doomsday",
      "orari": [
-      "16:00"
+      "17:50",
+      "21:20"
      ],
      "giorni": {
-      "2026-12-31": [
-       "16:00"
-      ],
       "2027-01-01": [
        "17:50",
        "21:20"
@@ -95,12 +98,16 @@
     {
      "titolo": "Bentornati al Sud",
      "orari": [
-      "16:00"
+      "16:10",
+      "16:15",
+      "17:45",
+      "18:40",
+      "18:55",
+      "20:50",
+      "21:05",
+      "21:40"
      ],
      "giorni": {
-      "2026-12-31": [
-       "16:00"
-      ],
       "2027-01-01": [
        "16:10",
        "16:15",
@@ -147,12 +154,10 @@
     {
      "titolo": "Dune - Parte tre",
      "orari": [
-      "16:00"
+      "17:30",
+      "21:00"
      ],
      "giorni": {
-      "2026-12-31": [
-       "16:00"
-      ],
       "2027-01-01": [
        "17:30",
        "21:00"
@@ -180,13 +185,8 @@
     },
     {
      "titolo": "Frozen - Il regno di ghiaccio",
-     "orari": [
-      "16:00"
-     ],
+     "orari": [],
      "giorni": {
-      "2026-12-31": [
-       "16:00"
-      ],
       "2027-01-02": [
        "11:00"
       ],
@@ -197,7 +197,7 @@
      "versione": "",
      "genere": "Drammatico, Musicale, Commedia",
      "regia": "Chris Buck e Jennifer Lee",
-     "biglietti": "https://movieplexmercogliano.multiplexmercogliano.it/film/180836",
+     "biglietti": "https://movieplexmercogliano.multiplexmercogliano.it/film/179096",
      "scheda": "https://it.wikipedia.org/wiki/Frozen_-_Il_regno_di_ghiaccio",
      "paese": "Stati Uniti",
      "durata": 101,
@@ -206,13 +206,8 @@
     },
     {
      "titolo": "Inside Out",
-     "orari": [
-      "16:00"
-     ],
+     "orari": [],
      "giorni": {
-      "2026-12-31": [
-       "16:00"
-      ],
       "2027-01-02": [
        "11:00"
       ],
@@ -223,7 +218,7 @@
      "versione": "",
      "genere": "Commedia, Fantasy, Avventura",
      "regia": "Pete Docter e Ronnie del Carmen",
-     "biglietti": "https://movieplexmercogliano.multiplexmercogliano.it/film/180869",
+     "biglietti": "https://movieplexmercogliano.multiplexmercogliano.it/film/179098",
      "scheda": "https://it.wikipedia.org/wiki/Inside_Out_%28film_2015%29",
      "paese": "Stati Uniti",
      "durata": 94,
@@ -233,12 +228,10 @@
     {
      "titolo": "Jumanji: Open World",
      "orari": [
-      "16:00"
+      "17:30",
+      "20:30"
      ],
      "giorni": {
-      "2026-12-31": [
-       "16:00"
-      ],
       "2027-01-01": [
        "17:30",
        "20:30"
@@ -268,12 +261,10 @@
     {
      "titolo": "Nella gioia e nel dolore",
      "orari": [
-      "16:00"
+      "18:00",
+      "21:00"
      ],
      "giorni": {
-      "2026-12-31": [
-       "16:00"
-      ],
       "2027-01-01": [
        "18:00",
        "21:00"
@@ -282,32 +273,39 @@
        "11:00",
        "18:00",
        "21:00"
+      ],
+      "2027-01-03": [
+       "11:00",
+       "17:30",
+       "20:30"
       ]
      },
      "versione": "",
-     "genere": "Drammatico",
+     "genere": "Drammatico, Commedia",
      "regia": "Ferzan Ozpetek",
      "biglietti": "https://movieplexmercogliano.multiplexmercogliano.it/film/180837",
      "paese": "Italia",
      "anno": 2026,
      "durata": 136,
-     "interpreti": "Vanessa Scalera, Sabrina Ferilli, Luca Argentero e Miguel Ángel Silvestre"
+     "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero"
     },
     {
      "titolo": "Rocky sono io",
      "orari": [
-      "16:00"
+      "17:30",
+      "21:00"
      ],
      "giorni": {
-      "2026-12-31": [
-       "16:00"
-      ],
       "2027-01-01": [
        "17:30",
        "21:00"
       ],
       "2027-01-02": [
        "11:00",
+       "17:30",
+       "21:00"
+      ],
+      "2027-01-03": [
        "17:30",
        "21:00"
       ]
@@ -325,12 +323,11 @@
     {
      "titolo": "Salute!",
      "orari": [
-      "16:00"
+      "17:00",
+      "19:40",
+      "22:00"
      ],
      "giorni": {
-      "2026-12-31": [
-       "16:00"
-      ],
       "2027-01-01": [
        "17:00",
        "19:40",
@@ -343,6 +340,7 @@
        "22:00"
       ],
       "2027-01-03": [
+       "11:00",
        "16:30",
        "19:10",
        "21:30"
@@ -360,7 +358,9 @@
     },
     {
      "titolo": "Werwulf",
-     "orari": [],
+     "orari": [
+      "22:10"
+     ],
      "giorni": {
       "2027-01-01": [
        "22:10"
@@ -373,7 +373,7 @@
       ]
      },
      "versione": "",
-     "genere": "",
+     "genere": "Horror",
      "regia": "Robert Eggers",
      "biglietti": "https://movieplexmercogliano.multiplexmercogliano.it/film/182754",
      "scheda": "https://it.wikipedia.org/wiki/Werwulf",
@@ -406,7 +406,9 @@
    "film": [
     {
      "titolo": "Angry Birds 3 - Terremoto in famiglia",
-     "orari": [],
+     "orari": [
+      "16:30"
+     ],
      "giorni": {
       "2027-01-01": [
        "16:30"
@@ -430,7 +432,9 @@
     },
     {
      "titolo": "Avengers: Doomsday",
-     "orari": [],
+     "orari": [
+      "21:00"
+     ],
      "giorni": {
       "2027-01-01": [
        "21:00"
@@ -478,12 +482,6 @@
        "18:00",
        "20:05",
        "22:10"
-      ],
-      "2026-12-31": [
-       "16:00",
-       "18:00",
-       "20:05",
-       "22:10"
       ]
      },
      "versione": "",
@@ -498,7 +496,9 @@
     },
     {
      "titolo": "Jumanji: Open World",
-     "orari": [],
+     "orari": [
+      "16:30"
+     ],
      "giorni": {
       "2027-01-01": [
        "16:30"
@@ -522,7 +522,10 @@
     },
     {
      "titolo": "Nella gioia e nel dolore",
-     "orari": [],
+     "orari": [
+      "16:30",
+      "18:45"
+     ],
      "giorni": {
       "2027-01-01": [
        "16:30",
@@ -538,17 +541,20 @@
       ]
      },
      "versione": "",
-     "genere": "Drammatico",
+     "genere": "Drammatico, Commedia",
      "regia": "Ferzan Ozpetek",
      "biglietti": "https://www.cinemacarmen.it/nella-gioia-e-nel-dolore/",
      "paese": "Italia",
      "anno": 2026,
      "durata": 136,
-     "interpreti": "Vanessa Scalera, Sabrina Ferilli, Luca Argentero e Miguel Ángel Silvestre"
+     "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero"
     },
     {
      "titolo": "Rocky sono io",
-     "orari": [],
+     "orari": [
+      "18:45",
+      "21:15"
+     ],
      "giorni": {
       "2027-01-01": [
        "18:45",
@@ -575,7 +581,11 @@
     },
     {
      "titolo": "Salute!",
-     "orari": [],
+     "orari": [
+      "17:00",
+      "19:00",
+      "21:10"
+     ],
      "giorni": {
       "2027-01-01": [
        "17:00",
@@ -605,7 +615,10 @@
     },
     {
      "titolo": "Werwulf",
-     "orari": [],
+     "orari": [
+      "19:15",
+      "21:30"
+     ],
      "giorni": {
       "2027-01-01": [
        "19:15",
@@ -621,7 +634,7 @@
       ]
      },
      "versione": "",
-     "genere": "",
+     "genere": "Horror",
      "regia": "Robert Eggers",
      "biglietti": "https://www.cinemacarmen.it/werwulf/",
      "scheda": "https://it.wikipedia.org/wiki/Werwulf",
@@ -652,7 +665,9 @@
    "film": [
     {
      "titolo": "Angry Birds 3 - Terremoto in famiglia",
-     "orari": [],
+     "orari": [
+      "16:30"
+     ],
      "giorni": {
       "2027-01-01": [
        "16:30"
@@ -676,7 +691,12 @@
     },
     {
      "titolo": "Bentornati al Sud",
-     "orari": [],
+     "orari": [
+      "16:00",
+      "18:00",
+      "20:00",
+      "22:15"
+     ],
      "giorni": {
       "2027-01-01": [
        "16:00",
@@ -709,7 +729,10 @@
     },
     {
      "titolo": "Jumanji",
-     "orari": [],
+     "orari": [
+      "18:30",
+      "21:00"
+     ],
      "giorni": {
       "2027-01-01": [
        "18:30",
@@ -736,7 +759,11 @@
     },
     {
      "titolo": "Salute!",
-     "orari": [],
+     "orari": [
+      "17:30",
+      "19:30",
+      "21:30"
+     ],
      "giorni": {
       "2027-01-01": [
        "17:30",

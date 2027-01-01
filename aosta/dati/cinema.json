@@ -1,6 +1,6 @@
 {
- "aggiornato": "2026-12-31",
- "giorno_orari": "2026-12-31",
+ "aggiornato": "2027-01-01",
+ "giorno_orari": "2027-01-01",
  "sale": [
   {
    "id": "c001",
@@ -13,24 +13,6 @@
    "mymovies": "https://www.mymovies.it/cinema/aosta/6364/",
    "film": [
     {
-     "titolo": "Nella gioia e nel dolore",
-     "orari": [
-      "20:00"
-     ],
-     "versione": "",
-     "genere": "Drammatico",
-     "regia": "Ferzan Ozpetek",
-     "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero",
-     "durata": 136,
-     "anno": 2026,
-     "giorni": {
-      "2026-12-31": [
-       "20:00"
-      ]
-     },
-     "paese": "Italia"
-    },
-    {
      "titolo": "Salute!",
      "orari": [
       "18:00"
@@ -38,16 +20,34 @@
      "versione": "",
      "genere": "Commedia",
      "regia": "Riccardo Milani",
-     "interpreti": "Antonio Albanese, Marina Confalone e Leo Gullotta",
+     "interpreti": "Antonio Albanese, Virginia Raffaele, Francesco Paolantoni e Biagio Izzo",
      "durata": 97,
      "anno": 2026,
+     "scheda": "https://it.wikipedia.org/wiki/Salute%21_%28film%29",
      "giorni": {
-      "2026-12-31": [
+      "2027-01-01": [
        "18:00"
       ]
      },
-     "paese": "Italia",
-     "scheda": "https://it.wikipedia.org/wiki/Salute%21_%28film%29"
+     "paese": "Italia"
+    },
+    {
+     "titolo": "Nella gioia e nel dolore",
+     "orari": [
+      "20:00"
+     ],
+     "versione": "",
+     "genere": "Drammatico",
+     "regia": "Ferzan Ozpetek",
+     "interpreti": "Vanessa Scalera, Sabrina Ferilli, Luca Argentero e Miguel Ángel Silvestre",
+     "durata": 136,
+     "anno": 2026,
+     "giorni": {
+      "2027-01-01": [
+       "20:00"
+      ]
+     },
+     "paese": "Italia"
     }
    ],
    "auto": true,
@@ -71,7 +71,10 @@
    "film": [
     {
      "titolo": "Angry Birds 3 - Terremoto in famiglia",
-     "orari": [],
+     "orari": [
+      "14:50",
+      "17:20"
+     ],
      "giorni": {
       "2027-01-01": [
        "14:50",
@@ -99,16 +102,11 @@
     {
      "titolo": "Avengers: Doomsday",
      "orari": [
-      "14:00",
-      "17:20",
-      "20:40"
+      "15:20",
+      "19:00",
+      "22:15"
      ],
      "giorni": {
-      "2026-12-31": [
-       "14:00",
-       "17:20",
-       "20:40"
-      ],
       "2027-01-01": [
        "15:20",
        "19:00",
@@ -132,7 +130,7 @@
      "interpreti": "Robert Downey Jr., Pedro Pascal e Chris Hemsworth",
      "anno": 2026,
      "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday",
-     "paese": "USA",
+     "paese": "Stati Uniti",
      "durata": 150
     },
     {
@@ -144,12 +142,6 @@
       "22:40"
      ],
      "giorni": {
-      "2026-12-31": [
-       "15:00",
-       "17:30",
-       "20:10",
-       "22:40"
-      ],
       "2027-01-01": [
        "15:00",
        "17:30",
@@ -182,16 +174,9 @@
     {
      "titolo": "Dune - Parte tre",
      "orari": [
-      "14:20",
-      "17:40",
-      "21:00"
+      "22:00"
      ],
      "giorni": {
-      "2026-12-31": [
-       "14:20",
-       "17:40",
-       "21:00"
-      ],
       "2027-01-01": [
        "22:00"
       ],
@@ -215,18 +200,11 @@
     {
      "titolo": "Jumanji: Open World",
      "orari": [
-      "14:20",
-      "17:10",
-      "20:00",
-      "22:40"
+      "14:40",
+      "17:20",
+      "20:00"
      ],
      "giorni": {
-      "2026-12-31": [
-       "14:20",
-       "17:10",
-       "20:00",
-       "22:40"
-      ],
       "2027-01-01": [
        "14:40",
        "17:20",
@@ -256,14 +234,9 @@
     {
      "titolo": "Nella gioia e nel dolore",
      "orari": [
-      "16:40",
-      "22:00"
+      "14:20"
      ],
      "giorni": {
-      "2026-12-31": [
-       "16:40",
-       "22:00"
-      ],
       "2027-01-01": [
        "14:20"
       ],
@@ -275,7 +248,7 @@
       ]
      },
      "versione": "",
-     "genere": "Drammatico, Commedia",
+     "genere": "Drammatico",
      "regia": "Ferzan Ozpetek",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/AO/5309",
      "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero",
@@ -285,7 +258,9 @@
     },
     {
      "titolo": "Rocky sono io",
-     "orari": [],
+     "orari": [
+      "22:40"
+     ],
      "giorni": {
       "2027-01-01": [
        "22:40"
@@ -310,14 +285,10 @@
     {
      "titolo": "Salute!",
      "orari": [
-      "14:20",
+      "17:20",
       "19:40"
      ],
      "giorni": {
-      "2026-12-31": [
-       "14:20",
-       "19:40"
-      ],
       "2027-01-01": [
        "17:20",
        "19:40"
@@ -337,13 +308,16 @@
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/AO/5309",
      "interpreti": "Antonio Albanese, Marina Confalone e Leo Gullotta",
      "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Salute%21_%28film%29",
      "paese": "Italia",
-     "durata": 97
+     "durata": 97,
+     "scheda": "https://it.wikipedia.org/wiki/Salute%21_%28film%29"
     },
     {
      "titolo": "Werwulf",
-     "orari": [],
+     "orari": [
+      "20:00",
+      "22:40"
+     ],
      "giorni": {
       "2027-01-01": [
        "20:00",
@@ -359,7 +333,7 @@
       ]
      },
      "versione": "",
-     "genere": "",
+     "genere": "Horror",
      "regia": "Robert Eggers",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/AO/5309",
      "scheda": "https://it.wikipedia.org/wiki/Werwulf",
@@ -390,7 +364,9 @@
    "film": [
     {
      "titolo": "Angry Birds 3 - Terremoto in famiglia",
-     "orari": [],
+     "orari": [
+      "15:30"
+     ],
      "giorni": {
       "2027-01-01": [
        "15:30"
@@ -407,11 +383,13 @@
      "durata": 98,
      "anno": 2026,
      "scheda": "https://it.wikipedia.org/wiki/Angry_Birds_3_-_Terremoto_in_famiglia",
-     "paese": "Stati Uniti"
+     "paese": "USA"
     },
     {
      "titolo": "Bentornati al Sud",
-     "orari": [],
+     "orari": [
+      "20:00"
+     ],
      "giorni": {
       "2027-01-01": [
        "20:00"
@@ -435,7 +413,9 @@
     },
     {
      "titolo": "Jumanji: Open World",
-     "orari": [],
+     "orari": [
+      "17:30"
+     ],
      "giorni": {
       "2027-01-01": [
        "17:30"
@@ -476,7 +456,9 @@
     },
     {
      "titolo": "Salute!",
-     "orari": [],
+     "orari": [
+      "22:30"
+     ],
      "giorni": {
       "2027-01-01": [
        "22:30"
@@ -495,8 +477,8 @@
      "interpreti": "Antonio Albanese, Marina Confalone e Leo Gullotta",
      "durata": 97,
      "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Salute%21_%28film%29",
-     "paese": "Italia"
+     "paese": "Italia",
+     "scheda": "https://it.wikipedia.org/wiki/Salute%21_%28film%29"
     }
    ],
    "auto": true,
@@ -514,7 +496,9 @@
    "film": [
     {
      "titolo": "Angry Birds 3 - Terremoto in famiglia",
-     "orari": [],
+     "orari": [
+      "16:00"
+     ],
      "giorni": {
       "2027-01-01": [
        "16:00"
@@ -538,13 +522,8 @@
     },
     {
      "titolo": "Avengers: Doomsday",
-     "orari": [
-      "15:45"
-     ],
+     "orari": [],
      "giorni": {
-      "2026-12-31": [
-       "15:45"
-      ],
       "2027-01-02": [
        "18:00"
       ],
@@ -559,18 +538,13 @@
      "interpreti": "Robert Downey Jr., Pedro Pascal e Chris Hemsworth",
      "anno": 2026,
      "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday",
-     "paese": "USA",
+     "paese": "Stati Uniti",
      "durata": 150
     },
     {
      "titolo": "Bentornati al Sud",
-     "orari": [
-      "20:45"
-     ],
+     "orari": [],
      "giorni": {
-      "2026-12-31": [
-       "20:45"
-      ],
       "2027-01-02": [
        "20:45"
       ],
@@ -594,9 +568,6 @@
       "18:30"
      ],
      "giorni": {
-      "2026-12-31": [
-       "18:30"
-      ],
       "2027-01-01": [
        "18:30"
       ],
@@ -618,33 +589,11 @@
      "paese": "USA"
     },
     {
-     "titolo": "Nella gioia e nel dolore",
-     "orari": [
-      "16:00"
-     ],
-     "giorni": {
-      "2026-12-31": [
-       "16:00"
-      ]
-     },
-     "versione": "",
-     "genere": "Drammatico, Commedia",
-     "regia": "Ferzan Ozpetek",
-     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/AO/5849",
-     "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero",
-     "anno": 2026,
-     "paese": "Italia",
-     "durata": 136
-    },
-    {
      "titolo": "Rocky sono io",
      "orari": [
-      "18:45"
+      "20:45"
      ],
      "giorni": {
-      "2026-12-31": [
-       "18:45"
-      ],
       "2027-01-01": [
        "20:45"
       ],
@@ -667,13 +616,8 @@
     },
     {
      "titolo": "Salute!",
-     "orari": [
-      "21:00"
-     ],
+     "orari": [],
      "giorni": {
-      "2026-12-31": [
-       "21:00"
-      ],
       "2027-01-02": [
        "16:00"
       ],
@@ -687,9 +631,9 @@
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/AO/5849",
      "interpreti": "Antonio Albanese, Marina Confalone e Leo Gullotta",
      "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Salute%21_%28film%29",
      "paese": "Italia",
-     "durata": 97
+     "durata": 97,
+     "scheda": "https://it.wikipedia.org/wiki/Salute%21_%28film%29"
     }
    ],
    "auto": true,

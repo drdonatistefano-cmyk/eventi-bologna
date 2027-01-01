@@ -1,6 +1,6 @@
 {
- "aggiornato": "2026-12-31",
- "giorno_orari": "2026-12-31",
+ "aggiornato": "2027-01-01",
+ "giorno_orari": "2027-01-01",
  "sale": [
   {
    "id": "c001",
@@ -14,7 +14,10 @@
    "film": [
     {
      "titolo": "Bentornati al Sud",
-     "orari": [],
+     "orari": [
+      "15:30",
+      "20:00"
+     ],
      "giorni": {
       "2027-01-01": [
        "15:30",
@@ -39,7 +42,10 @@
     },
     {
      "titolo": "Dune - Parte tre",
-     "orari": [],
+     "orari": [
+      "17:30",
+      "21:30"
+     ],
      "giorni": {
       "2027-01-01": [
        "17:30",
@@ -66,12 +72,10 @@
     {
      "titolo": "Jumanji: Open World",
      "orari": [
-      "16:00"
+      "17:30",
+      "21:30"
      ],
      "giorni": {
-      "2026-12-31": [
-       "16:00"
-      ],
       "2027-01-01": [
        "17:30",
        "21:30"
@@ -96,7 +100,9 @@
     },
     {
      "titolo": "Nella gioia e nel dolore",
-     "orari": [],
+     "orari": [
+      "15:20"
+     ],
      "giorni": {
       "2027-01-01": [
        "15:20"
@@ -109,23 +115,21 @@
       ]
      },
      "versione": "",
-     "genere": "Drammatico",
+     "genere": "Drammatico, Commedia",
      "regia": "Ferzan Ozpetek",
      "biglietti": "https://cinemamodernobolsena.wixsite.com/sitoweb/accessibility-statement",
      "paese": "Italia",
      "anno": 2026,
      "durata": 136,
-     "interpreti": "Vanessa Scalera, Sabrina Ferilli, Luca Argentero e Miguel Ángel Silvestre"
+     "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero"
     },
     {
      "titolo": "Salute!",
      "orari": [
-      "16:00"
+      "17:30",
+      "21:30"
      ],
      "giorni": {
-      "2026-12-31": [
-       "16:00"
-      ],
       "2027-01-01": [
        "17:30",
        "21:30"
@@ -167,50 +171,7 @@
    "sito": "",
    "fonte": "https://movieplayer.it/cinema/tevere_1623/",
    "mymovies": "https://www.mymovies.it/cinema/viterbo/castiglioneinteverina/6102/",
-   "film": [
-    {
-     "titolo": "Bentornati al Sud",
-     "orari": [
-      "16:10",
-      "21:40"
-     ],
-     "versione": "",
-     "genere": "Commedia",
-     "regia": "Luca Miniero",
-     "interpreti": "Claudio Bisio, Valentina Lodovini e Alessandro Siani",
-     "durata": 90,
-     "anno": 2026,
-     "giorni": {
-      "2026-12-31": [
-       "16:10",
-       "21:40"
-      ]
-     },
-     "scheda": "https://it.wikipedia.org/wiki/Bentornati_al_Sud",
-     "paese": "Italia"
-    },
-    {
-     "titolo": "Salute!",
-     "orari": [
-      "16:00",
-      "21:30"
-     ],
-     "versione": "",
-     "genere": "Commedia",
-     "regia": "Riccardo Milani",
-     "interpreti": "Antonio Albanese, Marina Confalone e Leo Gullotta",
-     "durata": 97,
-     "anno": 2026,
-     "giorni": {
-      "2026-12-31": [
-       "16:00",
-       "21:30"
-      ]
-     },
-     "scheda": "https://it.wikipedia.org/wiki/Salute%21_%28film%29",
-     "paese": "Italia"
-    }
-   ],
+   "film": [],
    "auto": true,
    "fonti_altre": [
     "https://www.mymovies.it/cinema/viterbo/castiglioneinteverina/6102/"
@@ -231,7 +192,10 @@
    "film": [
     {
      "titolo": "Angry Birds 3 - Terremoto in famiglia",
-     "orari": [],
+     "orari": [
+      "16:30",
+      "18:30"
+     ],
      "giorni": {
       "2027-01-01": [
        "16:30",
@@ -258,7 +222,9 @@
     },
     {
      "titolo": "Avengers: Doomsday",
-     "orari": [],
+     "orari": [
+      "21:00"
+     ],
      "giorni": {
       "2027-01-01": [
        "21:00"
@@ -282,7 +248,10 @@
     },
     {
      "titolo": "Bentornati al Sud",
-     "orari": [],
+     "orari": [
+      "18:00",
+      "21:30"
+     ],
      "giorni": {
       "2027-01-01": [
        "18:00",
@@ -309,7 +278,10 @@
     },
     {
      "titolo": "Salute!",
-     "orari": [],
+     "orari": [
+      "16:00",
+      "19:50"
+     ],
      "giorni": {
       "2027-01-01": [
        "16:00",
@@ -356,7 +328,9 @@
    "film": [
     {
      "titolo": "Angry Birds 3 - Terremoto in famiglia",
-     "orari": [],
+     "orari": [
+      "16:00"
+     ],
      "giorni": {
       "2027-01-01": [
        "16:00"
@@ -380,7 +354,9 @@
     },
     {
      "titolo": "Avengers: Doomsday",
-     "orari": [],
+     "orari": [
+      "19:30"
+     ],
      "giorni": {
       "2027-01-01": [
        "19:30"
@@ -404,7 +380,12 @@
     },
     {
      "titolo": "Bentornati al Sud",
-     "orari": [],
+     "orari": [
+      "16:15",
+      "18:00",
+      "19:45",
+      "21:30"
+     ],
      "giorni": {
       "2027-01-01": [
        "16:15",
@@ -437,7 +418,10 @@
     },
     {
      "titolo": "Jumanji: Open World",
-     "orari": [],
+     "orari": [
+      "17:45",
+      "21:30"
+     ],
      "giorni": {
       "2027-01-01": [
        "17:45",
@@ -466,7 +450,10 @@
     },
     {
      "titolo": "Nella gioia e nel dolore",
-     "orari": [],
+     "orari": [
+      "16:10",
+      "18:30"
+     ],
      "giorni": {
       "2027-01-01": [
        "16:10",
@@ -480,17 +467,19 @@
       ]
      },
      "versione": "",
-     "genere": "Drammatico",
+     "genere": "Drammatico, Commedia",
      "regia": "Ferzan Ozpetek",
      "biglietti": "https://tarquinia.cinemaetrusco.18tickets.it/film/157781",
      "paese": "Italia",
      "anno": 2026,
      "durata": 136,
-     "interpreti": "Vanessa Scalera, Sabrina Ferilli, Luca Argentero e Miguel Ángel Silvestre"
+     "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero"
     },
     {
      "titolo": "Rocky sono io",
-     "orari": [],
+     "orari": [
+      "21:30"
+     ],
      "giorni": {
       "2027-01-01": [
        "21:30"
@@ -514,7 +503,10 @@
     },
     {
      "titolo": "Salute!",
-     "orari": [],
+     "orari": [
+      "16:00",
+      "17:45"
+     ],
      "giorni": {
       "2027-01-01": [
        "16:00",
@@ -541,7 +533,9 @@
     },
     {
      "titolo": "Werwulf",
-     "orari": [],
+     "orari": [
+      "22:00"
+     ],
      "giorni": {
       "2027-01-01": [
        "22:00"
@@ -554,7 +548,7 @@
       ]
      },
      "versione": "",
-     "genere": "",
+     "genere": "Horror",
      "regia": "Robert Eggers",
      "biglietti": "https://tarquinia.cinemaetrusco.18tickets.it/film/161677",
      "scheda": "https://it.wikipedia.org/wiki/Werwulf",
@@ -617,7 +611,12 @@
    "film": [
     {
      "titolo": "Angry Birds 3 - Terremoto in famiglia",
-     "orari": [],
+     "orari": [
+      "15:30",
+      "17:30",
+      "19:30",
+      "21:30"
+     ],
      "giorni": {
       "2027-01-01": [
        "15:30",
@@ -670,11 +669,6 @@
        "15:30",
        "18:30",
        "21:30"
-      ],
-      "2026-12-31": [
-       "15:30",
-       "18:30",
-       "21:30"
       ]
      },
      "versione": "",
@@ -713,12 +707,6 @@
        "17:30",
        "19:30",
        "21:30"
-      ],
-      "2026-12-31": [
-       "15:30",
-       "17:30",
-       "19:30",
-       "21:30"
       ]
      },
      "versione": "",
@@ -753,11 +741,6 @@
        "15:30",
        "18:30",
        "21:30"
-      ],
-      "2026-12-31": [
-       "15:30",
-       "18:30",
-       "21:30"
       ]
      },
      "versione": "",
@@ -773,8 +756,7 @@
     {
      "titolo": "Hexe - Il regno delle streghe",
      "orari": [
-      "15:30",
-      "17:30"
+      "16:30"
      ],
      "giorni": {
       "2027-01-01": [
@@ -785,10 +767,6 @@
       ],
       "2027-01-03": [
        "16:30"
-      ],
-      "2026-12-31": [
-       "15:30",
-       "17:30"
       ]
      },
      "versione": "",
@@ -799,7 +777,7 @@
      "paese": "Stati Uniti",
      "durata": 103,
      "anno": 2026,
-     "interpreti": "Hailee Steinfeld e Rashida Jones"
+     "interpreti": "Mariasole Pollio, Claudia Pandolfi, Isabella Ferrari e Hailee Steinfeld"
     },
     {
      "titolo": "Jumanji: Open World",
@@ -823,11 +801,6 @@
        "16:30",
        "19:00",
        "21:30"
-      ],
-      "2026-12-31": [
-       "16:30",
-       "19:00",
-       "21:30"
       ]
      },
      "versione": "",
@@ -843,7 +816,6 @@
     {
      "titolo": "Nella gioia e nel dolore",
      "orari": [
-      "16:30",
       "19:00",
       "21:30"
      ],
@@ -859,25 +831,24 @@
       "2027-01-03": [
        "19:00",
        "21:30"
-      ],
-      "2026-12-31": [
-       "16:30",
-       "19:00",
-       "21:30"
       ]
      },
      "versione": "",
-     "genere": "Drammatico",
+     "genere": "Drammatico, Commedia",
      "regia": "Ferzan Ozpetek",
      "biglietti": "https://tuscia.ferretti.18tickets.it/film/234183",
      "paese": "Italia",
      "anno": 2026,
      "durata": 136,
-     "interpreti": "Vanessa Scalera, Sabrina Ferilli, Luca Argentero e Miguel Ángel Silvestre"
+     "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero"
     },
     {
      "titolo": "Rocky sono io",
-     "orari": [],
+     "orari": [
+      "16:30",
+      "19:00",
+      "21:30"
+     ],
      "giorni": {
       "2027-01-01": [
        "16:30",
@@ -931,12 +902,6 @@
        "17:30",
        "19:30",
        "21:30"
-      ],
-      "2026-12-31": [
-       "15:30",
-       "17:30",
-       "19:30",
-       "21:30"
       ]
      },
      "versione": "",
@@ -951,7 +916,10 @@
     },
     {
      "titolo": "Werwulf",
-     "orari": [],
+     "orari": [
+      "19:00",
+      "21:30"
+     ],
      "giorni": {
       "2027-01-01": [
        "19:00",
@@ -959,7 +927,7 @@
       ]
      },
      "versione": "",
-     "genere": "",
+     "genere": "Horror",
      "regia": "Robert Eggers",
      "biglietti": "https://tuscia.ferretti.18tickets.it/film/240812",
      "scheda": "https://it.wikipedia.org/wiki/Werwulf",
@@ -967,65 +935,6 @@
      "paese": "Regno Unito, Stati Uniti",
      "anno": 2026,
      "durata": 120
-    },
-    {
-     "titolo": "Scrooge e gli spiriti del Natale",
-     "orari": [
-      "16:30"
-     ],
-     "versione": "",
-     "genere": "Fantastico",
-     "regia": "Ti West",
-     "interpreti": "Johnny Depp, Sam Claflin e Daisy Ridley",
-     "durata": 116,
-     "anno": 2026,
-     "giorni": {
-      "2026-12-31": [
-       "16:30"
-      ]
-     },
-     "scheda": "https://it.wikipedia.org/wiki/Scrooge_e_gli_spiriti_del_Natale",
-     "paese": "Regno Unito, Stati Uniti"
-    },
-    {
-     "titolo": "Succederà questa notte",
-     "orari": [
-      "19:15",
-      "21:30"
-     ],
-     "versione": "",
-     "genere": "Commedia, Drammatico, Romantico",
-     "regia": "Nanni Moretti",
-     "interpreti": "Louis Garrel, Jasmine Trinca e Angela Finocchiaro",
-     "durata": 103,
-     "anno": 2026,
-     "giorni": {
-      "2026-12-31": [
-       "19:15",
-       "21:30"
-      ]
-     },
-     "scheda": "https://it.wikipedia.org/wiki/Succeder%C3%A0_questa_notte",
-     "paese": "Italia"
-    },
-    {
-     "titolo": "Switzerland",
-     "orari": [
-      "19:15",
-      "21:30"
-     ],
-     "versione": "",
-     "genere": "",
-     "regia": "Anton Corbijn",
-     "interpreti": "Helen Mirren, Olivia Cooke e Alden Ehrenreich",
-     "durata": null,
-     "anno": 2026,
-     "giorni": {
-      "2026-12-31": [
-       "19:15",
-       "21:30"
-      ]
-     }
     }
    ],
    "auto": true,
@@ -1068,47 +977,7 @@
    "tipo": "Sala di comunità",
    "sito": "",
    "fonte": "https://movieplayer.it/cinema/excelsior_1624/",
-   "film": [
-    {
-     "titolo": "Bentornati al Sud",
-     "orari": [
-      "17:00",
-      "21:30"
-     ],
-     "versione": "",
-     "genere": "Commedia",
-     "regia": "Luca Miniero",
-     "interpreti": "Claudio Bisio, Valentina Lodovini e Alessandro Siani",
-     "durata": 90,
-     "anno": 2026,
-     "giorni": {
-      "2026-12-31": [
-       "17:00",
-       "21:30"
-      ]
-     },
-     "scheda": "https://it.wikipedia.org/wiki/Bentornati_al_Sud",
-     "paese": "Italia"
-    },
-    {
-     "titolo": "Nella gioia e nel dolore",
-     "orari": [
-      "19:00"
-     ],
-     "versione": "",
-     "genere": "Drammatico, Commedia",
-     "regia": "Ferzan Ozpetek",
-     "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero",
-     "durata": 136,
-     "anno": 2026,
-     "giorni": {
-      "2026-12-31": [
-       "19:00"
-      ]
-     },
-     "paese": "Italia"
-    }
-   ],
+   "film": [],
    "auto": true
   }
  ],

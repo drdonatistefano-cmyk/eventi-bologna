@@ -1,6 +1,6 @@
 {
- "aggiornato": "2026-12-31",
- "giorno_orari": "2026-12-31",
+ "aggiornato": "2027-01-01",
+ "giorno_orari": "2027-01-01",
  "sale": [
   {
    "id": "c001",
@@ -14,7 +14,9 @@
    "film": [
     {
      "titolo": "Angry Birds 3 - Terremoto in famiglia",
-     "orari": [],
+     "orari": [
+      "15:00"
+     ],
      "giorni": {
       "2027-01-01": [
        "15:00"
@@ -38,7 +40,11 @@
     },
     {
      "titolo": "Salute!",
-     "orari": [],
+     "orari": [
+      "17:00",
+      "18:50",
+      "20:40"
+     ],
      "giorni": {
       "2027-01-01": [
        "17:00",
@@ -87,7 +93,9 @@
    "film": [
     {
      "titolo": "I Swear",
-     "orari": [],
+     "orari": [
+      "18:40"
+     ],
      "giorni": {
       "2027-01-01": [
        "18:40"
@@ -128,7 +136,10 @@
     },
     {
      "titolo": "La venere elettrica",
-     "orari": [],
+     "orari": [
+      "16:20",
+      "21:00"
+     ],
      "giorni": {
       "2027-01-01": [
        "16:20",
@@ -173,7 +184,9 @@
    "film": [
     {
      "titolo": "Cambiare l'acqua ai fiori",
-     "orari": [],
+     "orari": [
+      "20:30"
+     ],
      "giorni": {
       "2027-01-01": [
        "20:30"
@@ -221,7 +234,10 @@
     },
     {
      "titolo": "Nella gioia e nel dolore",
-     "orari": [],
+     "orari": [
+      "16:00",
+      "17:45"
+     ],
      "giorni": {
       "2027-01-01": [
        "16:00",
@@ -237,17 +253,21 @@
       ]
      },
      "versione": "",
-     "genere": "Drammatico",
+     "genere": "Drammatico, Commedia",
      "regia": "Ferzan Ozpetek",
      "biglietti": "https://www.circuitocinemavenezia.it/ese/giorgione/titolo/11968_nella-gioia-e-nel-do",
-     "interpreti": "Vanessa Scalera, Sabrina Ferilli, Luca Argentero e Miguel Ángel Silvestre",
      "paese": "Italia",
+     "anno": 2026,
      "durata": 136,
-     "anno": 2026
+     "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero"
     },
     {
      "titolo": "The Debut - La grande occasione",
-     "orari": [],
+     "orari": [
+      "15:30",
+      "18:45",
+      "21:00"
+     ],
      "giorni": {
       "2027-01-01": [
        "15:30",
@@ -301,9 +321,6 @@
       "14:50"
      ],
      "giorni": {
-      "2026-12-31": [
-       "14:50"
-      ],
       "2027-01-01": [
        "14:50"
       ],
@@ -328,17 +345,9 @@
      "titolo": "Avengers: Doomsday",
      "orari": [
       "14:30",
-      "17:15",
-      "20:00",
       "21:30"
      ],
      "giorni": {
-      "2026-12-31": [
-       "14:30",
-       "17:15",
-       "20:00",
-       "21:30"
-      ],
       "2027-01-01": [
        "14:30",
        "21:30"
@@ -365,18 +374,13 @@
     {
      "titolo": "Bentornati al Sud",
      "orari": [
+      "10:30",
       "14:50",
       "17:15",
-      "19:40",
-      "21:55"
+      "19:30",
+      "21:45"
      ],
      "giorni": {
-      "2026-12-31": [
-       "14:50",
-       "17:15",
-       "19:40",
-       "21:55"
-      ],
       "2027-01-01": [
        "10:30",
        "14:50",
@@ -409,7 +413,10 @@
     },
     {
      "titolo": "Cambiare l'acqua ai fiori",
-     "orari": [],
+     "orari": [
+      "10:30",
+      "16:50"
+     ],
      "giorni": {
       "2027-01-01": [
        "10:30",
@@ -428,16 +435,11 @@
     {
      "titolo": "Dune - Parte tre",
      "orari": [
-      "14:30",
-      "16:50",
-      "21:25"
+      "16:55",
+      "19:10",
+      "21:30"
      ],
      "giorni": {
-      "2026-12-31": [
-       "14:30",
-       "16:50",
-       "21:25"
-      ],
       "2027-01-01": [
        "16:55",
        "19:10",
@@ -454,7 +456,7 @@
        "21:30"
       ]
      },
-     "versione": "Versione originale (solo ore 21:25, 21:30)",
+     "versione": "Versione originale (solo ore 21:30)",
      "genere": "Azione, Avventura, Drammatico, Fantascienza, Thriller",
      "regia": "Denis Villeneuve",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/VE/5385",
@@ -467,18 +469,12 @@
     {
      "titolo": "Jumanji: Open World",
      "orari": [
+      "10:30",
       "14:50",
-      "17:00",
-      "19:20",
-      "21:45"
+      "17:15",
+      "21:50"
      ],
      "giorni": {
-      "2026-12-31": [
-       "14:50",
-       "17:00",
-       "19:20",
-       "21:45"
-      ],
       "2027-01-01": [
        "10:30",
        "14:50",
@@ -510,14 +506,11 @@
     {
      "titolo": "Nella gioia e nel dolore",
      "orari": [
-      "16:40",
+      "10:30",
+      "16:45",
       "19:20"
      ],
      "giorni": {
-      "2026-12-31": [
-       "16:40",
-       "19:20"
-      ],
       "2027-01-01": [
        "10:30",
        "16:45",
@@ -534,7 +527,7 @@
       ]
      },
      "versione": "",
-     "genere": "Drammatico",
+     "genere": "Drammatico, Commedia",
      "regia": "Ferzan Ozpetek",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/VE/5385",
      "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero",
@@ -545,14 +538,12 @@
     {
      "titolo": "Rocky sono io",
      "orari": [
-      "19:10",
-      "21:50"
+      "10:30",
+      "14:45",
+      "19:25",
+      "21:45"
      ],
      "giorni": {
-      "2026-12-31": [
-       "19:10",
-       "21:50"
-      ],
       "2027-01-01": [
        "10:30",
        "14:45",
@@ -585,16 +576,12 @@
     {
      "titolo": "Salute!",
      "orari": [
+      "10:30",
       "14:50",
       "17:15",
-      "19:35"
+      "19:40"
      ],
      "giorni": {
-      "2026-12-31": [
-       "14:50",
-       "17:15",
-       "19:35"
-      ],
       "2027-01-01": [
        "10:30",
        "14:50",
@@ -625,7 +612,10 @@
     },
     {
      "titolo": "Werwulf",
-     "orari": [],
+     "orari": [
+      "19:30",
+      "21:45"
+     ],
      "giorni": {
       "2027-01-01": [
        "19:30",
@@ -674,12 +664,9 @@
     {
      "titolo": "Hexe - Il regno delle streghe",
      "orari": [
-      "15:15"
+      "14:50"
      ],
      "giorni": {
-      "2026-12-31": [
-       "15:15"
-      ],
       "2027-01-01": [
        "14:50"
       ],
@@ -691,28 +678,24 @@
       ]
      },
      "versione": "",
-     "genere": "Animazione",
+     "genere": "Animazione, Avventura, Commedia, Ragazzi, Fantastico",
      "regia": "Jason Hand e Josie Trinidad",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/VE/5401",
      "interpreti": "Hailee Steinfeld e Rashida Jones",
      "anno": 2026,
+     "scheda": "https://it.wikipedia.org/wiki/Hexe_-_Il_regno_delle_streghe",
      "paese": "USA",
-     "durata": 103,
-     "scheda": "https://it.wikipedia.org/wiki/Hexe_-_Il_regno_delle_streghe"
+     "durata": 103
     },
     {
      "titolo": "Nella gioia e nel dolore",
      "orari": [
       "14:50",
-      "17:20",
-      "20:00"
+      "17:25",
+      "20:00",
+      "21:25"
      ],
      "giorni": {
-      "2026-12-31": [
-       "14:50",
-       "17:20",
-       "20:00"
-      ],
       "2027-01-01": [
        "14:50",
        "17:25",
@@ -733,7 +716,7 @@
       ]
      },
      "versione": "",
-     "genere": "Drammatico",
+     "genere": "Drammatico, Commedia",
      "regia": "Ferzan Ozpetek",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/VE/5401",
      "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero",
@@ -747,9 +730,6 @@
       "19:30"
      ],
      "giorni": {
-      "2026-12-31": [
-       "19:30"
-      ],
       "2027-01-01": [
        "19:30"
       ],
@@ -761,18 +741,20 @@
       ]
      },
      "versione": "",
-     "genere": "Drammatico",
+     "genere": "Commedia, Drammatico, Romantico",
      "regia": "Nanni Moretti",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/VE/5401",
      "interpreti": "Louis Garrel, Jasmine Trinca e Angela Finocchiaro",
      "durata": 103,
      "anno": 2026,
-     "paese": "Italia",
-     "scheda": "https://it.wikipedia.org/wiki/Succeder%C3%A0_questa_notte"
+     "scheda": "https://it.wikipedia.org/wiki/Succeder%C3%A0_questa_notte",
+     "paese": "Italia"
     },
     {
      "titolo": "The Debut - La grande occasione",
-     "orari": [],
+     "orari": [
+      "17:20"
+     ],
      "giorni": {
       "2027-01-01": [
        "17:20"
@@ -793,46 +775,6 @@
      "paese": "Stati Uniti",
      "durata": 105,
      "anno": 2026
-    },
-    {
-     "titolo": "Un talento per il crimine",
-     "orari": [
-      "17:20"
-     ],
-     "giorni": {
-      "2026-12-31": [
-       "17:20"
-      ]
-     },
-     "versione": "",
-     "genere": "Drammatico",
-     "regia": "Anton Corbijn",
-     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/VE/5401",
-     "interpreti": "Helen Mirren, Olivia Cooke, Alden Ehrenreich e Juliet Stevenson",
-     "paese": "Australia",
-     "durata": 106,
-     "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Un_talento_per_il_crimine"
-    },
-    {
-     "titolo": "Wild Horse Nine",
-     "orari": [
-      "21:30"
-     ],
-     "giorni": {
-      "2026-12-31": [
-       "21:30"
-      ]
-     },
-     "versione": "",
-     "genere": "Commedia, Drammatico",
-     "regia": "Martin McDonagh",
-     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/VE/5401",
-     "interpreti": "Sam Rockwell, Parker Posey e Steve Buscemi",
-     "anno": 2026,
-     "paese": "Regno Unito",
-     "durata": 118,
-     "scheda": "https://it.wikipedia.org/wiki/Wild_Horse_Nine"
     }
    ],
    "auto": true,
@@ -855,7 +797,9 @@
    "film": [
     {
      "titolo": "Angry Birds 3 - Terremoto in famiglia",
-     "orari": [],
+     "orari": [
+      "15:20"
+     ],
      "giorni": {
       "2027-01-01": [
        "15:20"
@@ -879,7 +823,9 @@
     },
     {
      "titolo": "Avengers: Doomsday",
-     "orari": [],
+     "orari": [
+      "17:50"
+     ],
      "giorni": {
       "2027-01-01": [
        "17:50"
@@ -903,7 +849,9 @@
     },
     {
      "titolo": "Bentornati al Sud",
-     "orari": [],
+     "orari": [
+      "17:20"
+     ],
      "giorni": {
       "2027-01-01": [
        "17:20"
@@ -927,7 +875,10 @@
     },
     {
      "titolo": "Dune - Parte tre",
-     "orari": [],
+     "orari": [
+      "15:00",
+      "19:30"
+     ],
      "giorni": {
       "2027-01-01": [
        "15:00",
@@ -954,7 +905,9 @@
     },
     {
      "titolo": "Jumanji: Open World",
-     "orari": [],
+     "orari": [
+      "18:15"
+     ],
      "giorni": {
       "2027-01-01": [
        "18:15"
@@ -985,17 +938,20 @@
       ]
      },
      "versione": "",
-     "genere": "Drammatico",
+     "genere": "Drammatico, Commedia",
      "regia": "Ferzan Ozpetek",
      "biglietti": "https://www.circuitocinemavenezia.it/evento/88789_nella-gioia-e-nel-do",
-     "interpreti": "Vanessa Scalera, Sabrina Ferilli, Luca Argentero e Miguel Ángel Silvestre",
      "paese": "Italia",
+     "anno": 2026,
      "durata": 136,
-     "anno": 2026
+     "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero"
     },
     {
      "titolo": "Rocky sono io",
-     "orari": [],
+     "orari": [
+      "15:40",
+      "20:45"
+     ],
      "giorni": {
       "2027-01-01": [
        "15:40",
@@ -1041,7 +997,9 @@
     },
     {
      "titolo": "Werwulf",
-     "orari": [],
+     "orari": [
+      "21:00"
+     ],
      "giorni": {
       "2027-01-01": [
        "21:00"
@@ -1085,7 +1043,10 @@
    "film": [
     {
      "titolo": "Avengers: Doomsday",
-     "orari": [],
+     "orari": [
+      "17:00",
+      "21:00"
+     ],
      "giorni": {
       "2027-01-01": [
        "17:00",
@@ -1202,7 +1163,7 @@
     {
      "titolo": "Nella gioia e nel dolore",
      "orari": [
-      "14:30"
+      "21:00"
      ],
      "giorni": {
       "2027-01-01": [
@@ -1213,13 +1174,10 @@
       ],
       "2027-01-03": [
        "20:30"
-      ],
-      "2026-12-31": [
-       "14:30"
       ]
      },
      "versione": "",
-     "genere": "Drammatico",
+     "genere": "Drammatico, Commedia",
      "regia": "Ferzan Ozpetek",
      "biglietti": "https://ticket.cinebot.it/italia/titolo/551_nella-gioia-e-nel-do",
      "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero",
@@ -1230,12 +1188,9 @@
     {
      "titolo": "Salute!",
      "orari": [
-      "17:15"
+      "18:30"
      ],
      "giorni": {
-      "2026-12-31": [
-       "17:15"
-      ],
       "2027-01-01": [
        "18:30"
       ],
@@ -1276,18 +1231,12 @@
     {
      "titolo": "Angry Birds 3 - Terremoto in famiglia",
      "orari": [
-      "11:30",
+      "12:40",
       "14:10",
       "16:50",
-      "19:10"
+      "19:30"
      ],
      "giorni": {
-      "2026-12-31": [
-       "11:30",
-       "14:10",
-       "16:50",
-       "19:10"
-      ],
       "2027-01-01": [
        "12:40",
        "14:10",
@@ -1320,28 +1269,11 @@
     {
      "titolo": "Avengers: Doomsday",
      "orari": [
-      "11:20",
       "15:00",
-      "16:10",
-      "17:30",
       "18:30",
-      "19:50",
-      "21:00",
-      "22:00",
-      "23:20"
+      "22:00"
      ],
      "giorni": {
-      "2026-12-31": [
-       "11:20",
-       "15:00",
-       "16:10",
-       "17:30",
-       "18:30",
-       "19:50",
-       "21:00",
-       "22:00",
-       "23:20"
-      ],
       "2027-01-01": [
        "15:00",
        "18:30",
@@ -1378,28 +1310,15 @@
     {
      "titolo": "Bentornati al Sud",
      "orari": [
-      "13:00",
-      "14:20",
-      "15:40",
-      "17:10",
-      "18:20",
-      "20:00",
-      "21:10",
-      "22:40",
-      "23:55"
+      "13:45",
+      "16:30",
+      "19:10",
+      "19:30",
+      "22:00",
+      "22:20",
+      "23:30"
      ],
      "giorni": {
-      "2026-12-31": [
-       "13:00",
-       "14:20",
-       "15:40",
-       "17:10",
-       "18:20",
-       "20:00",
-       "21:10",
-       "22:40",
-       "23:55"
-      ],
       "2027-01-01": [
        "13:45",
        "16:30",
@@ -1438,7 +1357,10 @@
     },
     {
      "titolo": "Cambiare l'acqua ai fiori",
-     "orari": [],
+     "orari": [
+      "17:20",
+      "20:40"
+     ],
      "giorni": {
       "2027-01-01": [
        "17:20",
@@ -1462,11 +1384,6 @@
       "21:50"
      ],
      "giorni": {
-      "2026-12-31": [
-       "15:30",
-       "20:10",
-       "21:50"
-      ],
       "2027-01-01": [
        "15:30",
        "20:10",
@@ -1498,7 +1415,9 @@
     },
     {
      "titolo": "Hexe - Il regno delle streghe",
-     "orari": [],
+     "orari": [
+      "14:00"
+     ],
      "giorni": {
       "2027-01-01": [
        "14:00"
@@ -1513,40 +1432,26 @@
       ]
      },
      "versione": "",
-     "genere": "Animazione",
-     "regia": "Jason Hand e Fawn Veerasunthorn",
+     "genere": "Fantasy, Commedia, Azione",
+     "regia": "Fawn Veerasunthorn e Jason Hand",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/VE/5100",
-     "interpreti": "Mariasole Pollio, Claudia Pandolfi, Isabella Ferrari e Hailee Steinfeld",
-     "paese": "USA",
+     "scheda": "https://it.wikipedia.org/wiki/Hexe_-_Il_regno_delle_streghe",
+     "paese": "Stati Uniti",
      "durata": 103,
      "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Hexe_-_Il_regno_delle_streghe"
+     "interpreti": "Mariasole Pollio, Claudia Pandolfi, Isabella Ferrari e Hailee Steinfeld"
     },
     {
      "titolo": "Jumanji: Open World",
      "orari": [
-      "10:40",
-      "13:30",
-      "14:00",
-      "15:20",
-      "16:30",
-      "18:10",
-      "19:30",
-      "22:30",
-      "23:50"
+      "13:45",
+      "15:40",
+      "17:10",
+      "18:40",
+      "21:40",
+      "23:40"
      ],
      "giorni": {
-      "2026-12-31": [
-       "10:40",
-       "13:30",
-       "14:00",
-       "15:20",
-       "16:30",
-       "18:10",
-       "19:30",
-       "22:30",
-       "23:50"
-      ],
       "2027-01-01": [
        "13:45",
        "15:40",
@@ -1587,7 +1492,7 @@
     {
      "titolo": "King",
      "orari": [
-      "12:00"
+      "13:00"
      ],
      "giorni": {
       "2027-01-01": [
@@ -1598,9 +1503,6 @@
       ],
       "2027-01-03": [
        "13:00"
-      ],
-      "2026-12-31": [
-       "12:00"
       ]
      },
      "versione": "Versione originale",
@@ -1615,16 +1517,10 @@
     {
      "titolo": "Nella gioia e nel dolore",
      "orari": [
-      "14:30",
-      "17:40",
-      "20:50"
+      "14:50",
+      "18:00"
      ],
      "giorni": {
-      "2026-12-31": [
-       "14:30",
-       "17:40",
-       "20:50"
-      ],
       "2027-01-01": [
        "14:50",
        "18:00"
@@ -1639,7 +1535,7 @@
       ]
      },
      "versione": "",
-     "genere": "Drammatico",
+     "genere": "Drammatico, Commedia",
      "regia": "Ferzan Ozpetek",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/VE/5100",
      "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero",
@@ -1650,24 +1546,13 @@
     {
      "titolo": "Rocky sono io",
      "orari": [
-      "11:00",
       "13:50",
       "17:00",
       "19:20",
-      "21:20",
-      "22:30",
-      "23:40"
+      "20:30",
+      "22:30"
      ],
      "giorni": {
-      "2026-12-31": [
-       "11:00",
-       "13:50",
-       "17:00",
-       "19:20",
-       "21:20",
-       "22:30",
-       "23:40"
-      ],
       "2027-01-01": [
        "13:50",
        "17:00",
@@ -1707,16 +1592,9 @@
      "orari": [
       "13:40",
       "16:20",
-      "19:00",
-      "21:40"
+      "19:00"
      ],
      "giorni": {
-      "2026-12-31": [
-       "13:40",
-       "16:20",
-       "19:00",
-       "21:40"
-      ],
       "2027-01-01": [
        "13:40",
        "16:20",
@@ -1747,7 +1625,10 @@
     },
     {
      "titolo": "The Debut - La grande occasione",
-     "orari": [],
+     "orari": [
+      "14:20",
+      "21:10"
+     ],
      "giorni": {
       "2027-01-01": [
        "14:20",
@@ -1774,7 +1655,14 @@
     },
     {
      "titolo": "Werwulf",
-     "orari": [],
+     "orari": [
+      "12:30",
+      "16:40",
+      "19:40",
+      "21:30",
+      "22:40",
+      "23:20"
+     ],
      "giorni": {
       "2027-01-01": [
        "12:30",
@@ -1839,9 +1727,6 @@
       "14:30"
      ],
      "giorni": {
-      "2026-12-31": [
-       "14:30"
-      ],
       "2027-01-01": [
        "14:30"
       ],
@@ -1867,14 +1752,9 @@
      "orari": [
       "15:30",
       "17:45",
-      "20:45"
+      "21:00"
      ],
      "giorni": {
-      "2026-12-31": [
-       "15:30",
-       "17:45",
-       "20:45"
-      ],
       "2027-01-01": [
        "15:30",
        "17:45",
@@ -1907,9 +1787,6 @@
       "16:30"
      ],
      "giorni": {
-      "2026-12-31": [
-       "16:30"
-      ],
       "2027-01-01": [
        "16:30"
       ],
@@ -1938,11 +1815,6 @@
       "20:00"
      ],
      "giorni": {
-      "2026-12-31": [
-       "14:45",
-       "17:30",
-       "20:00"
-      ],
       "2027-01-01": [
        "14:45",
        "17:30",
@@ -1960,7 +1832,7 @@
       ]
      },
      "versione": "",
-     "genere": "Drammatico",
+     "genere": "Drammatico, Commedia",
      "regia": "Ferzan Ozpetek",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/VE/7473",
      "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero",
@@ -1971,14 +1843,10 @@
     {
      "titolo": "Salute!",
      "orari": [
-      "18:50",
+      "19:00",
       "20:30"
      ],
      "giorni": {
-      "2026-12-31": [
-       "18:50",
-       "20:30"
-      ],
       "2027-01-01": [
        "19:00",
        "20:30"
@@ -2025,7 +1893,9 @@
    "film": [
     {
      "titolo": "Jumanji: Open World",
-     "orari": [],
+     "orari": [
+      "15:00"
+     ],
      "giorni": {
       "2027-01-01": [
        "15:00"
@@ -2046,7 +1916,9 @@
     },
     {
      "titolo": "Salute!",
-     "orari": [],
+     "orari": [
+      "20:30"
+     ],
      "giorni": {
       "2027-01-01": [
        "20:30"
@@ -2067,7 +1939,9 @@
     },
     {
      "titolo": "Succederà questa notte",
-     "orari": [],
+     "orari": [
+      "17:30"
+     ],
      "giorni": {
       "2027-01-01": [
        "17:30"
@@ -2086,8 +1960,8 @@
      "interpreti": "Louis Garrel, Jasmine Trinca, Hippolyte Girardot e Angela Finocchiaro",
      "durata": 103,
      "anno": 2026,
-     "paese": "Italia",
-     "scheda": "https://it.wikipedia.org/wiki/Succeder%C3%A0_questa_notte"
+     "scheda": "https://it.wikipedia.org/wiki/Succeder%C3%A0_questa_notte",
+     "paese": "Italia"
     }
    ],
    "auto": true
@@ -2105,12 +1979,9 @@
     {
      "titolo": "Angry Birds 3 - Terremoto in famiglia",
      "orari": [
-      "16:15"
+      "14:45"
      ],
      "giorni": {
-      "2026-12-31": [
-       "16:15"
-      ],
       "2027-01-01": [
        "14:45"
       ],
@@ -2134,14 +2005,10 @@
     {
      "titolo": "Bentornati al Sud",
      "orari": [
-      "18:10",
-      "22:15"
+      "19:00",
+      "21:00"
      ],
      "giorni": {
-      "2026-12-31": [
-       "18:10",
-       "22:15"
-      ],
       "2027-01-01": [
        "19:00",
        "21:00"
@@ -2168,7 +2035,7 @@
     {
      "titolo": "Jumanji: Open World",
      "orari": [
-      "14:00"
+      "16:40"
      ],
      "giorni": {
       "2027-01-01": [
@@ -2179,9 +2046,6 @@
       ],
       "2027-01-03": [
        "16:40"
-      ],
-      "2026-12-31": [
-       "14:00"
       ]
      },
      "versione": "",
@@ -2221,83 +2085,7 @@
    "tipo": "Multisala",
    "sito": "",
    "fonte": "https://movieplayer.it/cinema/multisala-verdi_1546/",
-   "film": [
-    {
-     "titolo": "Avengers: Doomsday",
-     "orari": [
-      "19:00"
-     ],
-     "versione": "",
-     "genere": "Azione, Fantascienza",
-     "regia": "Anthony Russo e Joe Russo",
-     "interpreti": "Robert Downey Jr., Pedro Pascal e Chris Hemsworth",
-     "durata": 150,
-     "anno": 2026,
-     "giorni": {
-      "2026-12-31": [
-       "19:00"
-      ]
-     },
-     "paese": "USA",
-     "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday"
-    },
-    {
-     "titolo": "Bentornati al Sud",
-     "orari": [
-      "21:30"
-     ],
-     "versione": "",
-     "genere": "Commedia",
-     "regia": "Luca Miniero",
-     "interpreti": "Claudio Bisio, Valentina Lodovini e Alessandro Siani",
-     "durata": 103,
-     "anno": 2026,
-     "giorni": {
-      "2026-12-31": [
-       "21:30"
-      ]
-     },
-     "paese": "Italia",
-     "scheda": "https://it.wikipedia.org/wiki/Bentornati_al_Sud"
-    },
-    {
-     "titolo": "Nella gioia e nel dolore",
-     "orari": [
-      "19:00"
-     ],
-     "versione": "",
-     "genere": "Drammatico",
-     "regia": "Ferzan Ozpetek",
-     "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero",
-     "durata": 136,
-     "anno": 2026,
-     "giorni": {
-      "2026-12-31": [
-       "19:00"
-      ]
-     },
-     "paese": "Italia"
-    },
-    {
-     "titolo": "Salute!",
-     "orari": [
-      "21:30"
-     ],
-     "versione": "",
-     "genere": "Commedia",
-     "regia": "Riccardo Milani",
-     "interpreti": "Antonio Albanese, Marina Confalone e Leo Gullotta",
-     "durata": 97,
-     "anno": 2026,
-     "giorni": {
-      "2026-12-31": [
-       "21:30"
-      ]
-     },
-     "paese": "Italia",
-     "scheda": "https://it.wikipedia.org/wiki/Salute%21_%28film%29"
-    }
-   ],
+   "film": [],
    "auto": true,
    "mymovies": "https://www.mymovies.it/cinema/venezia/cavarzere/5405/"
   },
