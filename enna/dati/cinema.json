@@ -13,25 +13,6 @@
    "mymovies": "https://www.mymovies.it/cinema/enna/leonforte/20703/",
    "film": [
     {
-     "titolo": "Salute!",
-     "orari": [
-      "18:30"
-     ],
-     "versione": "",
-     "genere": "Commedia",
-     "regia": "Riccardo Milani",
-     "interpreti": "Antonio Albanese, Virginia Raffaele, Francesco Paolantoni e Biagio Izzo",
-     "durata": 97,
-     "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Salute%21_%28film%29",
-     "giorni": {
-      "2027-01-01": [
-       "18:30"
-      ]
-     },
-     "paese": "Italia"
-    },
-    {
      "titolo": "Bentornati al Sud",
      "orari": [
       "21:00"
@@ -39,15 +20,34 @@
      "versione": "",
      "genere": "Commedia",
      "regia": "Luca Miniero",
-     "interpreti": "Claudio Bisio, Alessandro Siani, Angela Finocchiaro e Nunzia Schiano",
-     "durata": 103,
+     "interpreti": "Claudio Bisio, Valentina Lodovini e Alessandro Siani",
+     "durata": 90,
      "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Bentornati_al_Sud",
      "giorni": {
       "2027-01-01": [
        "21:00"
       ]
      },
+     "scheda": "https://it.wikipedia.org/wiki/Bentornati_al_Sud",
+     "paese": "Italia"
+    },
+    {
+     "titolo": "Salute!",
+     "orari": [
+      "18:30"
+     ],
+     "versione": "",
+     "genere": "Commedia",
+     "regia": "Riccardo Milani",
+     "interpreti": "Antonio Albanese, Marina Confalone e Leo Gullotta",
+     "durata": 97,
+     "anno": 2026,
+     "giorni": {
+      "2027-01-01": [
+       "18:30"
+      ]
+     },
+     "scheda": "https://it.wikipedia.org/wiki/Salute%21_%28film%29",
      "paese": "Italia"
     }
    ],
@@ -153,25 +153,6 @@
    "cinemap": "https://www.cinemap.it/piazza-armerina/cinema/garibaldi-piazza-armerina",
    "film": [
     {
-     "titolo": "Avengers: Doomsday",
-     "orari": [
-      "21:30"
-     ],
-     "versione": "",
-     "genere": "Azione, Avventura, Fantascienza",
-     "regia": "Anthony Russo e Joe Russo",
-     "interpreti": "Robert Downey Jr., Pedro Pascal e Chris Hemsworth",
-     "durata": 150,
-     "anno": 2026,
-     "giorni": {
-      "2027-01-01": [
-       "21:30"
-      ]
-     },
-     "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday",
-     "paese": "Stati Uniti"
-    },
-    {
      "titolo": "Bentornati al Sud",
      "orari": [
       "17:00",
@@ -191,6 +172,46 @@
      },
      "scheda": "https://it.wikipedia.org/wiki/Bentornati_al_Sud",
      "paese": "Italia"
+    },
+    {
+     "titolo": "Salute!",
+     "orari": [
+      "19:00",
+      "21:30"
+     ],
+     "versione": "",
+     "genere": "Commedia",
+     "regia": "Riccardo Milani",
+     "interpreti": "Antonio Albanese, Marina Confalone e Leo Gullotta",
+     "durata": 97,
+     "anno": 2026,
+     "giorni": {
+      "2027-01-01": [
+       "19:00",
+       "21:30"
+      ]
+     },
+     "scheda": "https://it.wikipedia.org/wiki/Salute%21_%28film%29",
+     "paese": "Italia"
+    },
+    {
+     "titolo": "Avengers: Doomsday",
+     "orari": [
+      "21:30"
+     ],
+     "versione": "",
+     "genere": "Azione, Avventura, Fantascienza",
+     "regia": "Anthony Russo e Joe Russo",
+     "interpreti": "Robert Downey Jr., Pedro Pascal e Chris Hemsworth",
+     "durata": 150,
+     "anno": 2026,
+     "giorni": {
+      "2027-01-01": [
+       "21:30"
+      ]
+     },
+     "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday",
+     "paese": "Stati Uniti"
     }
    ],
    "auto": true,

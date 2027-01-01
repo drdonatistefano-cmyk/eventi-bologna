@@ -32,10 +32,10 @@
      "genere": "Azione, Fantascienza",
      "regia": "Anthony Russo e Joe Russo",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/AG/5823",
-     "interpreti": "Robert Downey Jr., Pedro Pascal, Chris Hemsworth e Vanessa Kirby",
+     "interpreti": "Robert Downey Jr., Pedro Pascal e Chris Hemsworth",
+     "anno": 2026,
      "paese": "USA",
      "durata": 150,
-     "anno": 2026,
      "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday"
     },
     {
@@ -58,10 +58,10 @@
      "genere": "Azione, Avventura, Commedia",
      "regia": "Jake Kasdan",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/AG/5823",
-     "interpreti": "Jack Black, Dwayne Johnson, Kevin Hart e Karen Gillan",
-     "paese": "USA",
+     "interpreti": "Dwayne Johnson, Karen Gillan e Jack Black",
      "durata": 126,
      "anno": 2026,
+     "paese": "USA",
      "scheda": "https://it.wikipedia.org/wiki/Jumanji%3A_Open_World"
     },
     {
@@ -335,7 +335,7 @@
      "regia": "Denis Villeneuve",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/AG/5640",
      "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre",
-     "interpreti": "Timothée Chalamet e Zendaya",
+     "interpreti": "Timothée Chalamet",
      "paese": "Stati Uniti, Canada",
      "durata": 150,
      "anno": 2026
@@ -545,14 +545,13 @@
    "film": [
     {
      "titolo": "Bentornati al Sud",
-     "orari": [
-      "18:30",
-      "20:30",
-      "22:30"
-     ],
+     "orari": [],
      "giorni": {
-      "2026-12-30": [
-       "18:30",
+      "2027-01-02": [
+       "20:30",
+       "22:30"
+      ],
+      "2027-01-03": [
        "20:30",
        "22:30"
       ]
@@ -566,6 +565,27 @@
      "anno": 2026,
      "paese": "Italia",
      "scheda": "https://it.wikipedia.org/wiki/Bentornati_al_Sud"
+    },
+    {
+     "titolo": "Jumanji: Open World",
+     "orari": [],
+     "giorni": {
+      "2027-01-02": [
+       "18:00"
+      ],
+      "2027-01-03": [
+       "18:00"
+      ]
+     },
+     "versione": "",
+     "genere": "Azione, Avventura, Commedia",
+     "regia": "Jake Kasdan",
+     "biglietti": "https://cinemaribera.it/",
+     "interpreti": "Jack Black, Dwayne Johnson, Kevin Hart e Karen Gillan",
+     "paese": "USA",
+     "durata": 126,
+     "anno": 2026,
+     "scheda": "https://it.wikipedia.org/wiki/Jumanji%3A_Open_World"
     }
    ],
    "auto": true,
@@ -623,7 +643,7 @@
      "durata": 98,
      "anno": 2026,
      "scheda": "https://it.wikipedia.org/wiki/Angry_Birds_3_-_Terremoto_in_famiglia",
-     "paese": "Stati Uniti"
+     "paese": "USA"
     }
    ],
    "auto": true
