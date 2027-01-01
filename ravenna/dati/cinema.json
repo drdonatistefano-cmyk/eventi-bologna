@@ -1,6 +1,6 @@
 {
- "aggiornato": "2026-12-31",
- "giorno_orari": "2026-12-31",
+ "aggiornato": "2027-01-01",
+ "giorno_orari": "2027-01-01",
  "sale": [
   {
    "id": "c004",
@@ -35,20 +35,12 @@
     {
      "titolo": "Angry Birds 3 - Terremoto in famiglia",
      "orari": [
-      "15:25",
-      "16:20",
-      "17:50",
-      "18:40",
+      "15:05",
+      "16:00",
+      "18:20",
       "20:10"
      ],
      "giorni": {
-      "2026-12-31": [
-       "15:25",
-       "16:20",
-       "17:50",
-       "18:40",
-       "20:10"
-      ],
       "2027-01-01": [
        "15:05",
        "16:00",
@@ -82,23 +74,12 @@
      "titolo": "Avengers: Doomsday",
      "orari": [
       "15:10",
-      "17:25",
-      "18:20",
-      "20:35",
-      "21:30"
+      "18:20"
      ],
      "giorni": {
-      "2026-12-31": [
-       "15:10",
-       "17:25",
-       "18:20",
-       "20:35",
-       "21:30"
-      ],
       "2027-01-01": [
        "15:10",
-       "18:20",
-       "21:30"
+       "18:20"
       ],
       "2027-01-02": [
        "15:10",
@@ -127,19 +108,12 @@
       "15:25",
       "16:10",
       "17:50",
-      "18:50",
       "20:25",
-      "21:15"
+      "21:15",
+      "22:40",
+      "23:15"
      ],
      "giorni": {
-      "2026-12-31": [
-       "15:25",
-       "16:10",
-       "17:50",
-       "18:50",
-       "20:25",
-       "21:15"
-      ],
       "2027-01-01": [
        "15:25",
        "16:10",
@@ -181,16 +155,9 @@
      "orari": [
       "15:20",
       "18:30",
-      "21:00",
       "21:40"
      ],
      "giorni": {
-      "2026-12-31": [
-       "15:20",
-       "18:30",
-       "21:00",
-       "21:40"
-      ],
       "2027-01-01": [
        "15:20",
        "18:30",
@@ -221,21 +188,12 @@
      "titolo": "Jumanji: Open World",
      "orari": [
       "15:05",
-      "16:05",
       "17:45",
       "18:35",
       "20:25",
-      "21:20"
+      "23:05"
      ],
      "giorni": {
-      "2026-12-31": [
-       "15:05",
-       "16:05",
-       "17:45",
-       "18:35",
-       "20:25",
-       "21:20"
-      ],
       "2027-01-01": [
        "15:05",
        "17:45",
@@ -275,11 +233,6 @@
       "21:00"
      ],
      "giorni": {
-      "2026-12-31": [
-       "15:05",
-       "18:00",
-       "21:00"
-      ],
       "2027-01-01": [
        "15:05",
        "18:00",
@@ -310,14 +263,10 @@
      "orari": [
       "15:05",
       "17:55",
-      "20:50"
+      "20:50",
+      "23:10"
      ],
      "giorni": {
-      "2026-12-31": [
-       "15:05",
-       "17:55",
-       "20:50"
-      ],
       "2027-01-01": [
        "15:05",
        "17:55",
@@ -351,18 +300,16 @@
      "orari": [
       "15:20",
       "17:40",
-      "20:45"
+      "20:45",
+      "21:30",
+      "22:35"
      ],
      "giorni": {
-      "2026-12-31": [
-       "15:20",
-       "17:40",
-       "20:45"
-      ],
       "2027-01-01": [
        "15:20",
        "17:40",
        "20:45",
+       "21:30",
        "22:35"
       ],
       "2027-01-02": [
@@ -389,7 +336,11 @@
     },
     {
      "titolo": "The Debut - La grande occasione",
-     "orari": [],
+     "orari": [
+      "15:10",
+      "17:35",
+      "20:10"
+     ],
      "giorni": {
       "2027-01-01": [
        "15:10",
@@ -419,7 +370,14 @@
     },
     {
      "titolo": "Werwulf",
-     "orari": [],
+     "orari": [
+      "16:00",
+      "17:30",
+      "18:40",
+      "20:25",
+      "21:20",
+      "23:10"
+     ],
      "giorni": {
       "2027-01-01": [
        "16:00",
@@ -449,11 +407,11 @@
      "genere": "Horror",
      "regia": "Robert Eggers",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/RA/5172",
-     "scheda": "https://it.wikipedia.org/wiki/Werwulf",
-     "interpreti": "Aaron Taylor-Johnson, Lily-Rose Depp e Willem Dafoe",
-     "paese": "Regno Unito, Stati Uniti",
+     "interpreti": "Aaron Taylor-Johnson, Willem Dafoe, Lily-Rose Depp e Bodhi Rae Breathnach",
+     "paese": "Regno Unito",
+     "durata": 120,
      "anno": 2026,
-     "durata": 120
+     "scheda": "https://it.wikipedia.org/wiki/Werwulf"
     }
    ],
    "cinemap": "https://www.cinemap.it/ravenna/cinema/cinemacity-ravenna",
@@ -471,6 +429,7 @@
     {
      "titolo": "The Debut - La grande occasione",
      "orari": [
+      "16:00",
       "21:00"
      ],
      "versione": "",
@@ -481,11 +440,31 @@
      "anno": 2026,
      "scheda": "https://it.wikipedia.org/wiki/The_Debut_-_La_grande_occasione",
      "giorni": {
-      "2026-12-31": [
+      "2027-01-01": [
+       "16:00",
        "21:00"
       ]
      },
      "paese": "USA"
+    },
+    {
+     "titolo": "I Swear - È più forte di me",
+     "orari": [
+      "18:30"
+     ],
+     "versione": "",
+     "genere": "Drammatico",
+     "regia": "Kirk Jones",
+     "interpreti": "Robert Aramayo, Maxine Peake, Shirley Henderson e Peter Mullan",
+     "durata": 120,
+     "anno": 2025,
+     "scheda": "https://it.wikipedia.org/wiki/I_Swear_-_%C3%88_pi%C3%B9_forte_di_me",
+     "giorni": {
+      "2027-01-01": [
+       "18:30"
+      ]
+     },
+     "paese": "Gran Bretagna"
     }
    ],
    "mymovies": "https://www.mymovies.it/cinema/ravenna/5613/"
@@ -502,7 +481,7 @@
     {
      "titolo": "La venere elettrica",
      "orari": [
-      "18:00"
+      "18:15"
      ],
      "giorni": {
       "2027-01-01": [
@@ -513,9 +492,6 @@
       ],
       "2027-01-03": [
        "18:15"
-      ],
-      "2026-12-31": [
-       "18:00"
       ]
      },
      "versione": "",
@@ -530,12 +506,10 @@
     {
      "titolo": "Salute!",
      "orari": [
-      "20:30"
+      "16:00",
+      "21:00"
      ],
      "giorni": {
-      "2026-12-31": [
-       "20:30"
-      ],
       "2027-01-01": [
        "16:00",
        "21:00"
@@ -573,7 +547,9 @@
    "film": [
     {
      "titolo": "Il gatto col cappello",
-     "orari": [],
+     "orari": [
+      "16:00"
+     ],
      "giorni": {
       "2027-01-01": [
        "16:00"
@@ -595,9 +571,6 @@
       "21:00"
      ],
      "giorni": {
-      "2026-12-31": [
-       "21:00"
-      ],
       "2027-01-01": [
        "21:00"
       ],
@@ -656,7 +629,7 @@
     {
      "titolo": "La venere elettrica",
      "orari": [
-      "18:00"
+      "17:30"
      ],
      "giorni": {
       "2027-01-01": [
@@ -667,9 +640,6 @@
       ],
       "2027-01-03": [
        "17:30"
-      ],
-      "2026-12-31": [
-       "18:00"
       ]
      },
      "versione": "",
@@ -684,12 +654,10 @@
     {
      "titolo": "Salute!",
      "orari": [
+      "15:30",
       "20:30"
      ],
      "giorni": {
-      "2026-12-31": [
-       "20:30"
-      ],
       "2027-01-01": [
        "15:30",
        "20:30"
@@ -733,11 +701,6 @@
       "19:15"
      ],
      "giorni": {
-      "2026-12-31": [
-       "15:15",
-       "17:15",
-       "19:15"
-      ],
       "2027-01-01": [
        "15:15",
        "17:15",
@@ -769,14 +732,9 @@
      "orari": [
       "15:00",
       "18:00",
-      "20:30"
+      "21:00"
      ],
      "giorni": {
-      "2026-12-31": [
-       "15:00",
-       "18:00",
-       "20:30"
-      ],
       "2027-01-01": [
        "15:00",
        "18:00",
@@ -808,18 +766,10 @@
      "orari": [
       "15:30",
       "18:00",
-      "18:10",
-      "20:45",
-      "21:10"
+      "20:20",
+      "22:40"
      ],
      "giorni": {
-      "2026-12-31": [
-       "15:30",
-       "18:00",
-       "18:10",
-       "20:45",
-       "21:10"
-      ],
       "2027-01-01": [
        "15:30",
        "18:00",
@@ -856,10 +806,6 @@
       "20:40"
      ],
      "giorni": {
-      "2026-12-31": [
-       "15:20",
-       "20:40"
-      ],
       "2027-01-01": [
        "15:20",
        "20:40"
@@ -888,14 +834,10 @@
      "orari": [
       "15:15",
       "17:45",
-      "21:00"
+      "20:15",
+      "22:45"
      ],
      "giorni": {
-      "2026-12-31": [
-       "15:15",
-       "17:45",
-       "21:00"
-      ],
       "2027-01-01": [
        "15:15",
        "17:45",
@@ -928,16 +870,11 @@
     {
      "titolo": "Nella gioia e nel dolore",
      "orari": [
-      "15:30",
+      "15:20",
       "18:20",
       "21:10"
      ],
      "giorni": {
-      "2026-12-31": [
-       "15:30",
-       "18:20",
-       "21:10"
-      ],
       "2027-01-01": [
        "15:20",
        "18:20",
@@ -966,16 +903,11 @@
     {
      "titolo": "Rocky sono io",
      "orari": [
-      "15:30",
-      "18:10",
-      "21:15"
+      "18:00",
+      "21:15",
+      "22:35"
      ],
      "giorni": {
-      "2026-12-31": [
-       "15:30",
-       "18:10",
-       "21:15"
-      ],
       "2027-01-01": [
        "18:00",
        "21:15",
@@ -1007,14 +939,9 @@
      "orari": [
       "16:00",
       "18:20",
-      "21:00"
+      "20:30"
      ],
      "giorni": {
-      "2026-12-31": [
-       "16:00",
-       "18:20",
-       "21:00"
-      ],
       "2027-01-01": [
        "16:00",
        "18:20",
@@ -1043,7 +970,12 @@
     },
     {
      "titolo": "Werwulf",
-     "orari": [],
+     "orari": [
+      "15:15",
+      "17:45",
+      "20:15",
+      "22:45"
+     ],
      "giorni": {
       "2027-01-01": [
        "15:15",
@@ -1068,11 +1000,11 @@
      "genere": "Horror",
      "regia": "Robert Eggers",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/RA/5104",
-     "scheda": "https://it.wikipedia.org/wiki/Werwulf",
-     "interpreti": "Aaron Taylor-Johnson, Lily-Rose Depp e Willem Dafoe",
-     "paese": "Regno Unito, Stati Uniti",
+     "interpreti": "Aaron Taylor-Johnson, Willem Dafoe, Lily-Rose Depp e Bodhi Rae Breathnach",
+     "paese": "Regno Unito",
+     "durata": 120,
      "anno": 2026,
-     "durata": 120
+     "scheda": "https://it.wikipedia.org/wiki/Werwulf"
     }
    ],
    "cinemap": "https://www.cinemap.it/faenza/cinema/cinedream-faenza",
@@ -1090,7 +1022,8 @@
     {
      "titolo": "The Debut - La grande occasione",
      "orari": [
-      "21:00"
+      "16:30",
+      "18:30"
      ],
      "versione": "",
      "genere": "Drammatico",
@@ -1100,28 +1033,12 @@
      "anno": 2026,
      "scheda": "https://it.wikipedia.org/wiki/The_Debut_-_La_grande_occasione",
      "giorni": {
-      "2026-12-31": [
-       "21:00"
+      "2027-01-01": [
+       "16:30",
+       "18:30"
       ]
      },
      "paese": "USA"
-    },
-    {
-     "titolo": "Switzerland",
-     "orari": [
-      "21:00"
-     ],
-     "versione": "",
-     "genere": "",
-     "regia": "Anton Corbijn",
-     "interpreti": "Helen Mirren, Olivia Cooke e Alden Ehrenreich",
-     "durata": null,
-     "anno": 2026,
-     "giorni": {
-      "2026-12-31": [
-       "21:00"
-      ]
-     }
     }
    ],
    "mymovies": "https://www.mymovies.it/cinema/ravenna/faenza/5612/"
@@ -1139,12 +1056,11 @@
     {
      "titolo": "Bentornati al Sud",
      "orari": [
+      "15:00",
+      "17:30",
       "21:00"
      ],
      "giorni": {
-      "2026-12-31": [
-       "21:00"
-      ],
       "2027-01-01": [
        "15:00",
        "17:30",
@@ -1162,7 +1078,7 @@
      "versione": "",
      "genere": "Commedia",
      "regia": "Luca Miniero",
-     "biglietti": "https://www.liveticket.it/evento.aspx?Id=723173",
+     "biglietti": "https://www.liveticket.it/evento.aspx?Id=725693",
      "interpreti": "Claudio Bisio, Alessandro Siani, Angela Finocchiaro e Nunzia Schiano",
      "durata": 103,
      "anno": 2026,
@@ -1184,7 +1100,9 @@
    "film": [
     {
      "titolo": "Hexe - Il regno delle streghe",
-     "orari": [],
+     "orari": [
+      "16:30"
+     ],
      "giorni": {
       "2027-01-01": [
        "16:30"
@@ -1203,12 +1121,9 @@
     {
      "titolo": "Succederà questa notte",
      "orari": [
-      "21:00"
+      "20:30"
      ],
      "giorni": {
-      "2026-12-31": [
-       "21:00"
-      ],
       "2027-01-01": [
        "20:30"
       ],
@@ -1257,12 +1172,11 @@
     {
      "titolo": "Rocky sono io",
      "orari": [
-      "20:00"
+      "16:00",
+      "18:30",
+      "21:00"
      ],
      "giorni": {
-      "2026-12-31": [
-       "20:00"
-      ],
       "2027-01-01": [
        "16:00",
        "18:30",
