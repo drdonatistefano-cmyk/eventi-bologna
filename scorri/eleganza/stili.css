@@ -156,3 +156,27 @@ html[data-stile=c] .voce .durM b,html[data-stile=c] .voce .durM span{font-size:1
 body:has(#schermo:not([hidden])) #provaStili{display:none}
 html:is([data-stile=a],[data-stile=b]) .fx2 .x2box{background:#fff;border:1px solid var(--line)}
 html:is([data-stile=a],[data-stile=b]) .fx2 .x2box>div:first-of-type:has(button.on){background-color:var(--terra-soft)}
+
+/* ===== 2/1/2027 12:03 (Stefano: «forse la A ma con qualche grado di colorazione in più»): tre gradi di colore sulla A ===== */
+html[data-tono]{--box:17%;--bolla:18%;--testa:#fff}
+html[data-tono="2"]{--box:25%;--bolla:25%;--testa:#eaf2f9;--terra:#23649a;--terra-soft:#dbe9f5;--terra-ink:#174a75;--line:#d8e2eb}
+html[data-tono="3"]{--bolla:88%;--testa:#d9e8f5;--bg:#f5f9fd;--terra:#1b619d;--terra-soft:#cfe2f3;--terra-ink:#124570;--line:#cfdce8}
+html[data-tono] header{background:var(--testa)!important}
+html[data-tono] .sezioni button .ic{background:color-mix(in srgb,var(--cc) var(--bolla),#fff)}html[data-tono] .sezioni button.on .ic{background:var(--cc)}
+html[data-tono]:not(.fitto) .cop2{background:color-mix(in srgb,var(--c) var(--box),#fff)!important}
+html[data-tono] .cop2 .cn{color:color-mix(in srgb,var(--c) 90%,#000)}html[data-tono] .cop2{color:color-mix(in srgb,var(--c) 70%,#000)}
+html[data-tono] .giorno{color:var(--terra-ink)}
+html[data-tono] .filtri.fa .gw{background:color-mix(in srgb,var(--c) var(--bolla),#fff)!important}html[data-tono] .filtri.fa .gw small{left:calc(100% + 1px)!important}
+html[data-tono] .filtri.tempo .chip.on{background:var(--terra)!important;color:#fff!important}
+html[data-tono] .va.link{background:var(--terra)}html[data-tono] .va.link svg{fill:#fff}html[data-tono] .va.link svg path[stroke]{stroke:#fff}
+html[data-tono].fitto .va.link,html[data-tono].medio .va.link{background:none}html[data-tono]:is(.fitto,.medio) .va.link svg{fill:var(--terra)}html[data-tono]:is(.fitto,.medio) .va.link svg path[stroke]{stroke:var(--terra)}
+html[data-tono="1"] .va svg{fill:var(--terra)}html[data-tono] .va:not(.link):not(.wa):not(.salvato) svg{fill:var(--terra)}html[data-tono] .va.scheda{color:var(--terra)}
+html[data-tono="2"] #filtri .chip.filtrib,html[data-tono="2"] #filtri .chip.forma,html[data-tono="3"] #filtri .chip.filtrib,html[data-tono="3"] #filtri .chip.forma{background:#fff!important;border-color:color-mix(in srgb,var(--terra) 40%,#fff)!important}
+html[data-tono="2"] nav.basso{background:#f4f8fc}html[data-tono="3"] nav.basso{background:#e9f2fa}
+html[data-tono="3"] .sezioni button .ic{color:#fff}html[data-tono="3"] .sezioni button.on .ic{box-shadow:0 0 0 2px var(--testa),0 0 0 4px var(--cc)}
+html[data-tono="3"] .filtri.fa .gw{color:#fff!important}
+html[data-tono="3"]:not(.fitto) .cop2{background:var(--c)!important;color:#fff}html[data-tono="3"]:not(.fitto) .cop2 :is(.cn,.cb,.cb.oggi){color:#fff}html[data-tono="3"] .cop2 .ch svg{fill:#fff}
+html[data-tono="3"]:not(.fitto) #vista .voce{background:none}
+html[data-tono] .vcom b{color:var(--ink)}
+#provaStili button{padding:0 8px!important}
+html[data-stile][data-tono="3"] .filtri.fa .chip.on .gw{color:#fff!important}
