@@ -22052,7 +22052,12 @@
 "Casa Del Quartiere Nizza Millefonti Il Barrito, Torino": "2027-01-02",
 "Palazzi dell'Arte di Rimini (Palazzo del Podestà) Rimini, Rimini": "2027-01-02",
 "Palazzi dell'Arte di Rimini   Rimini, Rimini": "2027-01-02",
-"Pieve di Santa Margherita del Gruagno, Moruzzo": "2027-01-02"
+"Pieve di Santa Margherita del Gruagno, Moruzzo": "2027-01-02",
+"Chiesa parrocchiale Santa Maria Nascente, Gandellino": "2027-01-02",
+"Chiesa Vecchia, Calusco d'Adda": "2027-01-02",
+"Circolo Quinto Alto, Sesto Fiorentino": "2027-01-02",
+"Teatro Politeama Pratese, Firenze": "2027-01-02",
+"P|Teatro Politeama Pratese, Firenze": "2027-01-02"
 },
 "Vicolo Alemagna, Bologna": [
 {
@@ -187573,5 +187578,176 @@
 "O|AD Dal Pozzo Galleria d'Arte|Padova": [],
 "O|Corallo|Monselice": [],
 "O|Cinema Arena Romana|Padova": [],
-"O|Cinema Multisala Pio X - MPX|Padova": []
+"O|Cinema Multisala Pio X - MPX|Padova": [],
+"O|Aura Lake Como|Como": [],
+"O|Bocciodromo Comunale Dello Stadio|Bergamo": [],
+"O|Sala Polifunzionale Ufo|Ponte San Pietro": [],
+"O|Oronero Garden|Nembro": [],
+"Chiesa parrocchiale Santa Maria Nascente, Gandellino": [],
+"P|Chiesa parrocchiale Santa Maria Nascente, Gandellino": [
+{
+"lat": 45.999313,
+"lon": 9.9457633,
+"tipo": "place_of_worship",
+"nome": "Chiesa Parrocchiale di Santa Maria Nascente",
+"classe": "amenity",
+"comune": "Gandellino",
+"fonte": "photon"
+}
+],
+"Gandellino, provincia di Bergamo": [
+{
+"lat": 46.0073009,
+"lon": 9.9385538,
+"tipo": "administrative",
+"nome": "Gandellino",
+"classe": "boundary",
+"comune": "Gandellino"
+}
+],
+"Cinema Prealpi Schilpario, Schilpario": [
+{
+"lat": 46.0092886,
+"lon": 10.1530959,
+"tipo": "cinema",
+"nome": "Cinema Prealpi",
+"classe": "amenity",
+"comune": "Schilpario"
+}
+],
+"Schilpario, provincia di Bergamo": [
+{
+"lat": 46.0217986,
+"lon": 10.1884815,
+"tipo": "administrative",
+"nome": "Schilpario",
+"classe": "boundary",
+"comune": "Schilpario"
+}
+],
+"Chiesa Vecchia, Calusco d'Adda": [],
+"P|Chiesa Vecchia, Calusco d'Adda": [
+{
+"lat": 45.6899518,
+"lon": 9.4595352,
+"tipo": "residential",
+"nome": "Via Carlo Alberto dalla Chiesa",
+"classe": "highway",
+"comune": "Calusco d'Adda",
+"fonte": "photon"
+},
+{
+"lat": 45.6933892,
+"lon": 9.4666653,
+"tipo": "place_of_worship",
+"nome": "Chiesa di San Giuliano",
+"classe": "amenity",
+"comune": "Calusco d'Adda",
+"fonte": "photon"
+},
+{
+"lat": 45.6886744,
+"lon": 9.4723512,
+"tipo": "place_of_worship",
+"nome": "Chiesa di San Fedele Martire",
+"classe": "amenity",
+"comune": "Calusco d'Adda",
+"fonte": "photon"
+}
+],
+"W|Chiesa Vecchia|Calusco d'Adda": [
+[
+52.0125,
+4.355278
+],
+[
+45.47214,
+11.55294
+],
+[
+45.23152,
+11.79516
+],
+[
+44.72867,
+8.33087
+],
+[
+45.65975,
+12.41921
+]
+],
+"Calusco d'Adda, provincia di Bergamo": [
+{
+"lat": 45.691379,
+"lon": 9.472649,
+"tipo": "administrative",
+"nome": "Calusco d'Adda",
+"classe": "boundary",
+"comune": "Calusco d'Adda"
+}
+],
+"O|Chiesa Vecchia|Calusco d'Adda": [],
+"O|Circolo Auser|Scarlino": [
+{
+"nome": "Auser Centro Sociale Puntone",
+"lat": 42.8896315,
+"lon": 10.7922992
+}
+],
+"O|Sede Blue Moon Tango|Grosseto": [],
+"Circolo Quinto Alto, Sesto Fiorentino": [],
+"P|Circolo Quinto Alto, Sesto Fiorentino": [
+{
+"lat": 43.8294884,
+"lon": 11.220308,
+"tipo": "hamlet",
+"nome": "Quinto Alto",
+"classe": "place",
+"comune": "Sesto Fiorentino",
+"fonte": "photon"
+},
+{
+"lat": 43.8300448,
+"lon": 11.2205054,
+"tipo": "place_of_worship",
+"nome": "Santa Maria a Quinto",
+"classe": "amenity",
+"comune": "Sesto Fiorentino",
+"fonte": "photon"
+},
+{
+"lat": 43.8303641,
+"lon": 11.2198703,
+"tipo": "community_centre",
+"nome": "Casa del Popolo Quinto Alto",
+"classe": "amenity",
+"comune": "Sesto Fiorentino",
+"fonte": "photon"
+}
+],
+"W|Circolo Quinto Alto|Sesto Fiorentino": [],
+"O|Circolo Quinto Alto|Sesto Fiorentino": [
+{
+"nome": "Quinto Alto",
+"lat": 43.8294884,
+"lon": 11.220308
+},
+{
+"nome": "Casa del Popolo Quinto Alto",
+"lat": 43.830371,
+"lon": 11.2198734
+}
+],
+"Teatro Politeama Pratese, Firenze": [],
+"P|Teatro Politeama Pratese, Firenze": [],
+"W|Teatro Politeama Pratese|Firenze": [],
+"O|Teatro Politeama Pratese|Firenze": [],
+"O|Riviera di Ponente Porto Cesareo|Porto Cesareo": [
+{
+"nome": "Darsena Riviera di Ponente",
+"lat": 40.258592,
+"lon": 17.8907108
+}
+]
 }
