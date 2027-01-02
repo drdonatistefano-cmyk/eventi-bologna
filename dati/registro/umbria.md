@@ -10,39 +10,39 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 | comune | fonte | stato | spettacoli | letta il | nota |
 |---|---|---|---|---|---|
-| Bettona | [Teatro Excelsior](https://www.teatroexcelsiorbettona.it/ita/2/stagione/) | 🟢 dà spettacoli | 4 | 2027-01-01 |  |
-| Foligno | [Teatro San Carlo di Foligno – stagione](https://www.teatrosancarlofoligno.it/stagioni/2026-27/stagione-teatrale-2026-27/) | 🟢 dà spettacoli | 5 | 2027-01-01 |  |
-| Monte Castello di Vibio | [Teatro della Concordia](https://www.teatropiccolo.it/concordia/spettacoli/) | 🟢 dà spettacoli | 2 | 2027-01-01 |  |
-| Perugia | [Fuseum](http://www.fuseum.eu/?ical=1) | 🟢 dà spettacoli | 1 | 2027-01-01 |  |
-| Perugia | [Villa Taticchi](https://www.villataticchi.it/eventi/) | 🟢 dà spettacoli | 2 | 2027-01-01 |  |
+| Bettona | [Teatro Excelsior](https://www.teatroexcelsiorbettona.it/ita/2/stagione/) | 🟢 dà spettacoli | 4 | 2027-01-02 |  |
+| Foligno | [Teatro San Carlo di Foligno – stagione](https://www.teatrosancarlofoligno.it/stagioni/2026-27/stagione-teatrale-2026-27/) | 🟢 dà spettacoli | 5 | 2027-01-02 |  |
+| Monte Castello di Vibio | [Teatro della Concordia](https://www.teatropiccolo.it/concordia/spettacoli/) | 🟢 dà spettacoli | 2 | 2027-01-02 |  |
+| Perugia | [Fuseum](http://www.fuseum.eu/?ical=1) | 🟢 dà spettacoli | 1 | 2027-01-02 |  |
+| Perugia | [Villa Taticchi](https://www.villataticchi.it/eventi/) | 🟢 dà spettacoli | 2 | 2027-01-02 |  |
 | Perugia | [Teatro Morlacchi](https://www.teatrostabile.umbria.it/) | ⚪ in pausa |  | 2026-12-24 |  |
 
 ### Circuiti regionali
 
 | comune | fonte | stato | spettacoli | letta il | nota |
 |---|---|---|---|---|---|
-| — | [Teatro Stabile dell’Umbria – calendario](https://www.teatrostabile.umbria.it/calendario/) | 🟢 dà spettacoli | 98 | 2027-01-01 |  |
+| — | [Teatro Stabile dell’Umbria – calendario](https://www.teatrostabile.umbria.it/calendario/) | 🟢 dà spettacoli | 98 | 2027-01-02 |  |
 
 ### Agende, giornali e biglietterie
 
 | comune | fonte | stato | spettacoli | letta il | nota |
 |---|---|---|---|---|---|
-| — | [FAItango – milonghe](https://www.faitango.it/agenda-eventi) | 🟢 dà spettacoli | 1 | 2027-01-01 |  |
-| — | [Il Tacco di Bacco – cabaret](https://iltaccodibacco.it/perugia/cabaret/) | 🟢 dà spettacoli | 3 | 2027-01-01 |  |
-| — | [Il Tacco di Bacco – concerti](https://iltaccodibacco.it/perugia/concerti/) | 🟢 dà spettacoli | 14 | 2027-01-01 |  |
-| — | [Il Tacco di Bacco – musical](https://iltaccodibacco.it/perugia/musical/) | 🟢 dà spettacoli | 3 | 2027-01-01 |  |
-| — | [Il Tacco di Bacco – spettacoli](https://iltaccodibacco.it/perugia/spettacoli/) | 🟢 dà spettacoli | 14 | 2027-01-01 |  |
-| — | [Riviera Disco – serate nei club](https://www.rivieradisco.it/) | 🟢 dà spettacoli | 2 | 2027-01-01 |  |
-| — | [Ticket Italia – biglietti](https://shop.ticketitalia.com/) | 🟢 dà spettacoli | 46 | 2027-01-01 |  |
-| — | [TicketNation – biglietteria](https://www.ticketnation.it) | 🟢 dà spettacoli | 1 | 2027-01-01 |  |
-| Spoleto | [Comune di Spoleto – agenda](https://www.comune.spoleto.pg.it/it/eventi) | 🟢 dà spettacoli | 3 | 2027-01-01 |  |
-| — | [Ciaotickets – biglietteria](https://www.ciaotickets.com) | 🟡 letta, 0 spettacoli |  | 2027-01-01 |  |
-| — | [Il Tacco di Bacco – danza](https://iltaccodibacco.it/perugia/danza/) | 🟡 letta, 0 spettacoli |  | 2027-01-01 |  |
-| — | [Mailticket – biglietteria](https://www.mailticket.it/) | 🟡 letta, 0 spettacoli |  | 2027-01-01 |  |
-| — | [Oooh.events – biglietteria](https://oooh.events/) | 🟡 letta, 0 spettacoli |  | 2027-01-01 |  |
-| — | [Xceed – serate e club](https://xceed.me/it/perugia/events) | 🟡 letta, 0 spettacoli |  | 2027-01-01 |  |
-| — | [i-Ticket – biglietteria](https://www.i-ticket.it) | 🟡 letta, 0 spettacoli |  | 2027-01-01 |  |
-| Marsciano | [Comune di Marsciano – agenda](https://www.comune.marsciano.pg.it/it/events) | 🟡 letta, 0 spettacoli |  | 2027-01-01 |  |
+| — | [FAItango – milonghe](https://www.faitango.it/agenda-eventi) | 🟢 dà spettacoli | 1 | 2027-01-02 |  |
+| — | [Il Tacco di Bacco – cabaret](https://iltaccodibacco.it/perugia/cabaret/) | 🟢 dà spettacoli | 3 | 2027-01-02 |  |
+| — | [Il Tacco di Bacco – concerti](https://iltaccodibacco.it/perugia/concerti/) | 🟢 dà spettacoli | 14 | 2027-01-02 |  |
+| — | [Il Tacco di Bacco – musical](https://iltaccodibacco.it/perugia/musical/) | 🟢 dà spettacoli | 3 | 2027-01-02 |  |
+| — | [Il Tacco di Bacco – spettacoli](https://iltaccodibacco.it/perugia/spettacoli/) | 🟢 dà spettacoli | 14 | 2027-01-02 |  |
+| — | [Riviera Disco – serate nei club](https://www.rivieradisco.it/) | 🟢 dà spettacoli | 2 | 2027-01-02 |  |
+| — | [Ticket Italia – biglietti](https://shop.ticketitalia.com/) | 🟢 dà spettacoli | 46 | 2027-01-02 |  |
+| — | [TicketNation – biglietteria](https://www.ticketnation.it) | 🟢 dà spettacoli | 1 | 2027-01-02 |  |
+| Spoleto | [Comune di Spoleto – agenda](https://www.comune.spoleto.pg.it/it/eventi) | 🟢 dà spettacoli | 2 | 2027-01-02 |  |
+| — | [Ciaotickets – biglietteria](https://www.ciaotickets.com) | 🟡 letta, 0 spettacoli |  | 2027-01-02 |  |
+| — | [Il Tacco di Bacco – danza](https://iltaccodibacco.it/perugia/danza/) | 🟡 letta, 0 spettacoli |  | 2027-01-02 |  |
+| — | [Mailticket – biglietteria](https://www.mailticket.it/) | 🟡 letta, 0 spettacoli |  | 2027-01-02 |  |
+| — | [Oooh.events – biglietteria](https://oooh.events/) | 🟡 letta, 0 spettacoli |  | 2027-01-02 |  |
+| — | [Xceed – serate e club](https://xceed.me/it/perugia/events) | 🟡 letta, 0 spettacoli |  | 2027-01-02 |  |
+| — | [i-Ticket – biglietteria](https://www.i-ticket.it) | 🟡 letta, 0 spettacoli |  | 2027-01-02 |  |
+| Marsciano | [Comune di Marsciano – agenda](https://www.comune.marsciano.pg.it/it/events) | 🟡 letta, 0 spettacoli |  | 2027-01-02 |  |
 | — | [Giornale – perugiatoday.it](https://www.perugiatoday.it/eventi/) | ⚪ in pausa |  | 2026-12-25 |  |
 | — | [Il Tacco di Bacco – classica-lirica-sinfonica](https://iltaccodibacco.it/perugia/classica-lirica-sinfonica/) | ⚪ in pausa |  | 2026-12-12 |  |
 | — | [Il Tacco di Bacco – jazz](https://iltaccodibacco.it/perugia/jazz/) | ⚪ in pausa |  | 2026-12-12 |  |
@@ -96,24 +96,23 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 | comune | fonte | stato | spettacoli | letta il | nota |
 |---|---|---|---|---|---|
-| — | [Teatro Stabile dell’Umbria – calendario](https://www.teatrostabile.umbria.it/calendario/) | 🟢 dà spettacoli | 12 | 2027-01-01 |  |
+| — | [Teatro Stabile dell’Umbria – calendario](https://www.teatrostabile.umbria.it/calendario/) | 🟢 dà spettacoli | 12 | 2027-01-02 |  |
 
 ### Agende, giornali e biglietterie
 
 | comune | fonte | stato | spettacoli | letta il | nota |
 |---|---|---|---|---|---|
-| — | [Ciaotickets – biglietteria](https://www.ciaotickets.com) | 🟢 dà spettacoli | 1 | 2027-01-01 |  |
-| — | [Il Tacco di Bacco – spettacoli](https://iltaccodibacco.it/terni/spettacoli/) | 🟢 dà spettacoli | 3 | 2027-01-01 |  |
-| — | [Mentelocale – agenda della provincia](https://www.mentelocale.it/terni/) | 🟢 dà spettacoli | 30 | 2027-01-01 |  |
-| — | [Riviera Disco – serate nei club](https://www.rivieradisco.it/) | 🟢 dà spettacoli | 2 | 2027-01-01 |  |
-| — | [Ticket Italia – biglietti](https://shop.ticketitalia.com/) | 🟢 dà spettacoli | 24 | 2027-01-01 |  |
-| — | [FAItango – milonghe](https://www.faitango.it/agenda-eventi) | 🟡 letta, 0 spettacoli |  | 2027-01-01 |  |
-| — | [Mailticket – biglietteria](https://www.mailticket.it/) | 🟡 letta, 0 spettacoli |  | 2027-01-01 |  |
-| — | [Oooh.events – biglietteria](https://oooh.events/) | 🟡 letta, 0 spettacoli |  | 2027-01-01 |  |
-| — | [TicketNation – biglietteria](https://www.ticketnation.it) | 🟡 letta, 0 spettacoli |  | 2027-01-01 |  |
-| — | [Xceed – serate e club](https://xceed.me/it/terni/events) | 🟡 letta, 0 spettacoli |  | 2027-01-01 |  |
-| — | [i-Ticket – biglietteria](https://www.i-ticket.it) | 🟡 letta, 0 spettacoli |  | 2027-01-01 |  |
-| Orvieto | [Comune di Orvieto – agenda](https://www.comune.orvieto.tr.it/it/eventi) | 🟡 letta, 0 spettacoli |  | 2027-01-01 |  |
+| — | [Ciaotickets – biglietteria](https://www.ciaotickets.com) | 🟢 dà spettacoli | 1 | 2027-01-02 |  |
+| — | [Il Tacco di Bacco – spettacoli](https://iltaccodibacco.it/terni/spettacoli/) | 🟢 dà spettacoli | 3 | 2027-01-02 |  |
+| — | [Mentelocale – agenda della provincia](https://www.mentelocale.it/terni/) | 🟢 dà spettacoli | 30 | 2027-01-02 |  |
+| — | [Riviera Disco – serate nei club](https://www.rivieradisco.it/) | 🟢 dà spettacoli | 2 | 2027-01-02 |  |
+| — | [Ticket Italia – biglietti](https://shop.ticketitalia.com/) | 🟢 dà spettacoli | 24 | 2027-01-02 |  |
+| — | [FAItango – milonghe](https://www.faitango.it/agenda-eventi) | 🟡 letta, 0 spettacoli |  | 2027-01-02 |  |
+| — | [Mailticket – biglietteria](https://www.mailticket.it/) | 🟡 letta, 0 spettacoli |  | 2027-01-02 |  |
+| — | [Oooh.events – biglietteria](https://oooh.events/) | 🟡 letta, 0 spettacoli |  | 2027-01-02 |  |
+| — | [TicketNation – biglietteria](https://www.ticketnation.it) | 🟡 letta, 0 spettacoli |  | 2027-01-02 |  |
+| — | [i-Ticket – biglietteria](https://www.i-ticket.it) | 🟡 letta, 0 spettacoli |  | 2027-01-02 |  |
+| Orvieto | [Comune di Orvieto – agenda](https://www.comune.orvieto.tr.it/it/eventi) | 🟡 letta, 0 spettacoli |  | 2027-01-02 |  |
 | — | [Giornale – ternitoday.it](https://www.ternitoday.it/eventi/) | ⚪ in pausa |  | 2026-12-17 |  |
 | — | [Il Tacco di Bacco – cabaret](https://iltaccodibacco.it/terni/cabaret/) | ⚪ in pausa |  | 2026-12-15 |  |
 | — | [Il Tacco di Bacco – classica-lirica-sinfonica](https://iltaccodibacco.it/terni/classica-lirica-sinfonica/) | ⚪ in pausa |  | 2026-12-15 |  |
@@ -122,6 +121,7 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 | — | [Il Tacco di Bacco – jazz](https://iltaccodibacco.it/terni/jazz/) | ⚪ in pausa |  | 2026-12-15 |  |
 | — | [Il Tacco di Bacco – musical](https://iltaccodibacco.it/terni/musical/) | ⚪ in pausa |  | 2026-12-15 |  |
 | — | [Il Tacco di Bacco – nightlife](https://iltaccodibacco.it/terni/nightlife/) | ⚪ in pausa |  | 2026-12-15 |  |
+| — | [Xceed – serate e club](https://xceed.me/it/terni/events) | ⚪ in pausa |  | 2027-01-02 |  |
 
 ### Pagine sorvegliate (la sentinella dice se cambiano)
 

@@ -4,31 +4,31 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 ## Agrigento
 
-11 fonti danno spettacoli su 27.
+9 fonti danno spettacoli su 27.
 
 ### Teatri e luoghi
 
 | comune | fonte | stato | spettacoli | letta il | nota |
 |---|---|---|---|---|---|
-| Canicattì | [Teatro Sociale di Canicattì – stagione](https://canicatti.stagioneteatrale.com/spettacoli-singoli-2026-2027/) | 🟢 dà spettacoli | 4 | 2027-01-01 |  |
+| Canicattì | [Teatro Sociale di Canicattì – stagione](https://canicatti.stagioneteatrale.com/spettacoli-singoli-2026-2027/) | 🟢 dà spettacoli | 4 | 2027-01-02 |  |
 
 ### Agende, giornali e biglietterie
 
 | comune | fonte | stato | spettacoli | letta il | nota |
 |---|---|---|---|---|---|
-| — | [Ciaotickets – biglietteria](https://www.ciaotickets.com) | 🟢 dà spettacoli | 1 | 2027-01-01 |  |
-| — | [Il Tacco di Bacco – concerti](https://iltaccodibacco.it/agrigento/concerti/) | 🟢 dà spettacoli | 2 | 2027-01-01 |  |
-| — | [Mentelocale – agenda della provincia](https://www.mentelocale.it/agrigento/) | 🟢 dà spettacoli | 1 | 2027-01-01 |  |
-| Campobello di Licata | [Comune di Campobello di Licata – agenda](https://www.comune.campobellodilicata.ag.it/it/eventi) | 🟢 dà spettacoli | 1 | 2027-01-01 |  |
-| Canicattì | [Comune di Canicattì – agenda](https://www.comune.canicatti.ag.it/it/eventi) | 🟢 dà spettacoli | 1 | 2027-01-01 |  |
-| San Biagio Platani | [Comune di San Biagio Platani – agenda](https://www.comune.sanbiagioplatani.ag.it/eventi/) | 🟢 dà spettacoli | 1 | 2027-01-01 |  |
-| — | [FAItango – milonghe](https://www.faitango.it/agenda-eventi) | 🟡 letta, 0 spettacoli |  | 2027-01-01 |  |
-| — | [Mailticket – biglietteria](https://www.mailticket.it/) | 🟡 letta, 0 spettacoli |  | 2027-01-01 |  |
-| — | [Oooh.events – biglietteria](https://oooh.events/) | 🟡 letta, 0 spettacoli |  | 2027-01-01 |  |
-| — | [Riviera Disco – serate nei club](https://www.rivieradisco.it/) | 🟡 letta, 0 spettacoli |  | 2027-01-01 |  |
-| — | [TicketNation – biglietteria](https://www.ticketnation.it) | 🟡 letta, 0 spettacoli |  | 2027-01-01 |  |
-| — | [i-Ticket – biglietteria](https://www.i-ticket.it) | 🟡 letta, 0 spettacoli |  | 2027-01-01 |  |
-| Ravanusa | [Comune di Ravanusa – agenda](https://www.comune.ravanusa.ag.it/vivere-il-comune/eventi/) | 🟡 letta, 0 spettacoli |  | 2027-01-01 |  |
+| — | [Ciaotickets – biglietteria](https://www.ciaotickets.com) | 🟢 dà spettacoli | 1 | 2027-01-02 |  |
+| — | [Il Tacco di Bacco – concerti](https://iltaccodibacco.it/agrigento/concerti/) | 🟢 dà spettacoli | 2 | 2027-01-02 |  |
+| — | [Mentelocale – agenda della provincia](https://www.mentelocale.it/agrigento/) | 🟢 dà spettacoli | 1 | 2027-01-02 |  |
+| Campobello di Licata | [Comune di Campobello di Licata – agenda](https://www.comune.campobellodilicata.ag.it/it/eventi) | 🟢 dà spettacoli | 1 | 2027-01-02 |  |
+| — | [FAItango – milonghe](https://www.faitango.it/agenda-eventi) | 🟡 letta, 0 spettacoli |  | 2027-01-02 |  |
+| — | [Mailticket – biglietteria](https://www.mailticket.it/) | 🟡 letta, 0 spettacoli |  | 2027-01-02 |  |
+| — | [Oooh.events – biglietteria](https://oooh.events/) | 🟡 letta, 0 spettacoli |  | 2027-01-02 |  |
+| — | [Riviera Disco – serate nei club](https://www.rivieradisco.it/) | 🟡 letta, 0 spettacoli |  | 2027-01-02 |  |
+| — | [TicketNation – biglietteria](https://www.ticketnation.it) | 🟡 letta, 0 spettacoli |  | 2027-01-02 |  |
+| — | [i-Ticket – biglietteria](https://www.i-ticket.it) | 🟡 letta, 0 spettacoli |  | 2027-01-02 |  |
+| Canicattì | [Comune di Canicattì – agenda](https://www.comune.canicatti.ag.it/it/eventi) | 🟡 letta, 0 spettacoli |  | 2027-01-02 |  |
+| Ravanusa | [Comune di Ravanusa – agenda](https://www.comune.ravanusa.ag.it/vivere-il-comune/eventi/) | 🟡 letta, 0 spettacoli |  | 2027-01-02 |  |
+| San Biagio Platani | [Comune di San Biagio Platani – agenda](https://www.comune.sanbiagioplatani.ag.it/eventi/) | 🟡 letta, 0 spettacoli |  | 2027-01-02 |  |
 | — | [Giornale – agrigentonotizie.it](https://www.agrigentonotizie.it/eventi/) | ⚪ in pausa |  | 2026-12-25 |  |
 | — | [Il Tacco di Bacco – cabaret](https://iltaccodibacco.it/agrigento/cabaret/) | ⚪ in pausa |  | 2026-12-15 |  |
 | — | [Il Tacco di Bacco – classica-lirica-sinfonica](https://iltaccodibacco.it/agrigento/classica-lirica-sinfonica/) | ⚪ in pausa |  | 2026-12-15 |  |
@@ -66,24 +66,24 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 | comune | fonte | stato | spettacoli | letta il | nota |
 |---|---|---|---|---|---|
-| Caltanissetta | [Stagione teatrale nazionale di Caltanissetta](https://comune.caltanissetta.it/it/eventi/stagione-teatrale-2026-27) | 🟢 dà spettacoli | 6 | 2027-01-01 |  |
-| Caltanissetta | [Teatro Regina Margherita – stagione](https://www.comune.caltanissetta.it/it/news/100648/teatro-regina-margherita-presentata-la-stagione-teatrale-nazionale-2026-27) | 🟢 dà spettacoli | 5 | 2027-01-01 |  |
-| Gela | [Teatro Antidoto di Gela – stagione](https://gela.stagioneteatrale.com/) | 🟢 dà spettacoli | 4 | 2027-01-01 |  |
+| Caltanissetta | [Stagione teatrale nazionale di Caltanissetta](https://comune.caltanissetta.it/it/eventi/stagione-teatrale-2026-27) | 🟢 dà spettacoli | 6 | 2027-01-02 |  |
+| Caltanissetta | [Teatro Regina Margherita – stagione](https://www.comune.caltanissetta.it/it/news/100648/teatro-regina-margherita-presentata-la-stagione-teatrale-nazionale-2026-27) | 🟢 dà spettacoli | 5 | 2027-01-02 |  |
+| Gela | [Teatro Antidoto di Gela – stagione](https://gela.stagioneteatrale.com/) | 🟢 dà spettacoli | 4 | 2027-01-02 |  |
 
 ### Agende, giornali e biglietterie
 
 | comune | fonte | stato | spettacoli | letta il | nota |
 |---|---|---|---|---|---|
-| — | [Il Tacco di Bacco – cabaret](https://iltaccodibacco.it/caltanissetta/cabaret/) | 🟢 dà spettacoli | 1 | 2027-01-01 |  |
-| — | [Il Tacco di Bacco – concerti](https://iltaccodibacco.it/caltanissetta/concerti/) | 🟢 dà spettacoli | 1 | 2027-01-01 |  |
-| — | [Ciaotickets – biglietteria](https://www.ciaotickets.com) | 🟡 letta, 0 spettacoli |  | 2027-01-01 |  |
-| — | [FAItango – milonghe](https://www.faitango.it/agenda-eventi) | 🟡 letta, 0 spettacoli |  | 2027-01-01 |  |
-| — | [Mailticket – biglietteria](https://www.mailticket.it/) | 🟡 letta, 0 spettacoli |  | 2027-01-01 |  |
-| — | [Oooh.events – biglietteria](https://oooh.events/) | 🟡 letta, 0 spettacoli |  | 2027-01-01 |  |
-| — | [Riviera Disco – serate nei club](https://www.rivieradisco.it/) | 🟡 letta, 0 spettacoli |  | 2027-01-01 |  |
-| — | [TicketNation – biglietteria](https://www.ticketnation.it) | 🟡 letta, 0 spettacoli |  | 2027-01-01 |  |
-| — | [i-Ticket – biglietteria](https://www.i-ticket.it) | 🟡 letta, 0 spettacoli |  | 2027-01-01 |  |
-| San Cataldo | [Comune di San Cataldo – agenda](https://comune.san-cataldo.cl.it/it-it/vivere-il-comune/eventi/) | 🟡 letta, 0 spettacoli |  | 2027-01-01 |  |
+| — | [Il Tacco di Bacco – cabaret](https://iltaccodibacco.it/caltanissetta/cabaret/) | 🟢 dà spettacoli | 1 | 2027-01-02 |  |
+| — | [Il Tacco di Bacco – concerti](https://iltaccodibacco.it/caltanissetta/concerti/) | 🟢 dà spettacoli | 1 | 2027-01-02 |  |
+| — | [Ciaotickets – biglietteria](https://www.ciaotickets.com) | 🟡 letta, 0 spettacoli |  | 2027-01-02 |  |
+| — | [FAItango – milonghe](https://www.faitango.it/agenda-eventi) | 🟡 letta, 0 spettacoli |  | 2027-01-02 |  |
+| — | [Mailticket – biglietteria](https://www.mailticket.it/) | 🟡 letta, 0 spettacoli |  | 2027-01-02 |  |
+| — | [Oooh.events – biglietteria](https://oooh.events/) | 🟡 letta, 0 spettacoli |  | 2027-01-02 |  |
+| — | [Riviera Disco – serate nei club](https://www.rivieradisco.it/) | 🟡 letta, 0 spettacoli |  | 2027-01-02 |  |
+| — | [TicketNation – biglietteria](https://www.ticketnation.it) | 🟡 letta, 0 spettacoli |  | 2027-01-02 |  |
+| — | [i-Ticket – biglietteria](https://www.i-ticket.it) | 🟡 letta, 0 spettacoli |  | 2027-01-02 |  |
+| San Cataldo | [Comune di San Cataldo – agenda](https://comune.san-cataldo.cl.it/it-it/vivere-il-comune/eventi/) | 🟡 letta, 0 spettacoli |  | 2027-01-02 |  |
 | — | [Il Tacco di Bacco – classica-lirica-sinfonica](https://iltaccodibacco.it/caltanissetta/classica-lirica-sinfonica/) | ⚪ in pausa |  | 2026-12-15 |  |
 | — | [Il Tacco di Bacco – danza](https://iltaccodibacco.it/caltanissetta/danza/) | ⚪ in pausa |  | 2026-12-15 |  |
 | — | [Il Tacco di Bacco – jazz](https://iltaccodibacco.it/caltanissetta/jazz/) | ⚪ in pausa |  | 2026-12-15 |  |
@@ -111,21 +111,21 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 ## Catania
 
-21 fonti danno spettacoli su 37.
+22 fonti danno spettacoli su 37.
 
 ### Teatri e luoghi
 
 | comune | fonte | stato | spettacoli | letta il | nota |
 |---|---|---|---|---|---|
-| Aci Bonaccorsi | [Teatro Stabile di Acireale – Aci Bonaccorsi](https://www.teatrostabilediacireale.it/notizia/2026-08-11---TUTTE_LE_DATE_DELLA_STAGIONE_26-27) | 🟢 dà spettacoli | 8 | 2027-01-01 |  |
-| Acireale | [Teatro Stabile di Acireale – Acireale](https://www.teatrostabilediacireale.it/notizia/2026-08-11---TUTTE_LE_DATE_DELLA_STAGIONE_26-27) | 🟢 dà spettacoli | 7 | 2027-01-01 |  |
-| Catania | [Catania Jazz – stagione](https://www.cataniajazz.com/concerti-jazz-a-catania/categoria/programma/stagione-43/) | 🟢 dà spettacoli | 6 | 2027-01-01 |  |
-| Catania | [Teatro ABC di Catania – stagione](https://teatroabc.eu/ticket/) | 🟢 dà spettacoli | 19 | 2027-01-01 |  |
-| Catania | [Teatro Massimo Bellini – opere e balletti](https://www.teatromassimobellini.it/opere-e-balletto/) | 🟢 dà spettacoli | 6 | 2027-01-01 |  |
-| Catania | [Teatro Sangiorgi](https://www.teatromassimobellini.it/calendario/) | 🟢 dà spettacoli | 3 | 2027-01-01 |  |
-| Catania | [Teatro Stabile di Catania – cartellone](https://www.teatrostabilecatania.it/spettacoli/) | 🟢 dà spettacoli | 13 | 2027-01-01 |  |
-| Catania | [Zō Centro Culture Contemporanee](https://www.zoculture.it) | 🟢 dà spettacoli | 11 | 2027-01-01 |  |
-| Catania | [Associazione Musikante – Liberty in Jazz](https://musikante.eu/eventi-2026-associazione-musikante/) | 🟡 letta, 0 spettacoli |  | 2027-01-01 |  |
+| Aci Bonaccorsi | [Teatro Stabile di Acireale – Aci Bonaccorsi](https://www.teatrostabilediacireale.it/notizia/2026-08-11---TUTTE_LE_DATE_DELLA_STAGIONE_26-27) | 🟢 dà spettacoli | 8 | 2027-01-02 |  |
+| Acireale | [Teatro Stabile di Acireale – Acireale](https://www.teatrostabilediacireale.it/notizia/2026-08-11---TUTTE_LE_DATE_DELLA_STAGIONE_26-27) | 🟢 dà spettacoli | 7 | 2027-01-02 |  |
+| Catania | [Associazione Musikante – Liberty in Jazz](https://musikante.eu/eventi-2026-associazione-musikante/) | 🟢 dà spettacoli | 5 | 2027-01-02 |  |
+| Catania | [Catania Jazz – stagione](https://www.cataniajazz.com/concerti-jazz-a-catania/categoria/programma/stagione-43/) | 🟢 dà spettacoli | 6 | 2027-01-02 |  |
+| Catania | [Teatro ABC di Catania – stagione](https://teatroabc.eu/ticket/) | 🟢 dà spettacoli | 19 | 2027-01-02 |  |
+| Catania | [Teatro Massimo Bellini – opere e balletti](https://www.teatromassimobellini.it/opere-e-balletto/) | 🟢 dà spettacoli | 5 | 2027-01-02 |  |
+| Catania | [Teatro Sangiorgi](https://www.teatromassimobellini.it/calendario/) | 🟢 dà spettacoli | 2 | 2027-01-02 |  |
+| Catania | [Teatro Stabile di Catania – cartellone](https://www.teatrostabilecatania.it/spettacoli/) | 🟢 dà spettacoli | 13 | 2027-01-02 |  |
+| Catania | [Zō Centro Culture Contemporanee](https://www.zoculture.it) | 🟢 dà spettacoli | 11 | 2027-01-02 |  |
 | Catania | [Mercati Generali](https://www.mercatigenerali.org/past-events/) | ⚪ in pausa |  | 2026-12-17 |  |
 | Catania | [Piccolo Teatro della Città](http://piccoloteatrogiannisalvo.it/spettacoli/) | ⚪ in pausa |  | 2026-12-17 |  |
 
@@ -133,25 +133,25 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 | comune | fonte | stato | spettacoli | letta il | nota |
 |---|---|---|---|---|---|
-| — | [Ciaotickets – biglietteria](https://www.ciaotickets.com) | 🟢 dà spettacoli | 10 | 2027-01-01 |  |
-| — | [Giornale – cataniatoday.it](https://www.cataniatoday.it/eventi/) | 🟢 dà spettacoli | 3 | 2027-01-01 |  |
-| — | [Il Tacco di Bacco – cabaret](https://iltaccodibacco.it/catania/cabaret/) | 🟢 dà spettacoli | 2 | 2027-01-01 |  |
-| — | [Il Tacco di Bacco – concerti](https://iltaccodibacco.it/catania/concerti/) | 🟢 dà spettacoli | 13 | 2027-01-01 |  |
-| — | [Il Tacco di Bacco – spettacoli](https://iltaccodibacco.it/catania/spettacoli/) | 🟢 dà spettacoli | 7 | 2027-01-01 |  |
-| — | [Xceed – serate e club](https://xceed.me/it/catania/events) | 🟢 dà spettacoli | 8 | 2027-01-01 |  |
-| Aci Castello | [Comune di Aci Castello – agenda](https://www.comune.acicastello.ct.it/vivere-il-comune/eventi/) | 🟢 dà spettacoli | 1 | 2027-01-01 |  |
-| Gravina di Catania | [Comune di Gravina di Catania – agenda](https://www.comune.gravina-di-catania.ct.it/it/events) | 🟢 dà spettacoli | 1 | 2027-01-01 |  |
-| Pedara | [Comune di Pedara – agenda](https://www.comune.pedara.ct.it/it/eventi) | 🟢 dà spettacoli | 1 | 2027-01-01 |  |
-| Scordia | [Comune di Scordia – agenda](https://www.comune.scordia.ct.it/eventi/) | 🟢 dà spettacoli | 1 | 2027-01-01 |  |
-| — | [FAItango – milonghe](https://www.faitango.it/agenda-eventi) | 🟡 letta, 0 spettacoli |  | 2027-01-01 |  |
-| — | [Il Tacco di Bacco – classica-lirica-sinfonica](https://iltaccodibacco.it/catania/classica-lirica-sinfonica/) | 🟡 letta, 0 spettacoli |  | 2027-01-01 |  |
-| — | [Mailticket – biglietteria](https://www.mailticket.it/) | 🟡 letta, 0 spettacoli |  | 2027-01-01 |  |
-| — | [Oooh.events – biglietteria](https://oooh.events/) | 🟡 letta, 0 spettacoli |  | 2027-01-01 |  |
-| — | [Riviera Disco – serate nei club](https://www.rivieradisco.it/) | 🟡 letta, 0 spettacoli |  | 2027-01-01 |  |
-| — | [TicketNation – biglietteria](https://www.ticketnation.it) | 🟡 letta, 0 spettacoli |  | 2027-01-01 |  |
-| — | [i-Ticket – biglietteria](https://www.i-ticket.it) | 🟡 letta, 0 spettacoli |  | 2027-01-01 |  |
-| Biancavilla | [Comune di Biancavilla – agenda](https://www.comune.biancavilla.ct.it/it/eventi) | 🟡 letta, 0 spettacoli |  | 2027-01-01 |  |
-| San Gregorio di Catania | [Comune di San Gregorio di Catania – agenda](https://www.comune.sangregoriodicatania.ct.it/it/eventi) | 🟡 letta, 0 spettacoli |  | 2027-01-01 |  |
+| — | [Ciaotickets – biglietteria](https://www.ciaotickets.com) | 🟢 dà spettacoli | 10 | 2027-01-02 |  |
+| — | [Giornale – cataniatoday.it](https://www.cataniatoday.it/eventi/) | 🟢 dà spettacoli | 3 | 2027-01-02 |  |
+| — | [Il Tacco di Bacco – cabaret](https://iltaccodibacco.it/catania/cabaret/) | 🟢 dà spettacoli | 2 | 2027-01-02 |  |
+| — | [Il Tacco di Bacco – concerti](https://iltaccodibacco.it/catania/concerti/) | 🟢 dà spettacoli | 13 | 2027-01-02 |  |
+| — | [Il Tacco di Bacco – spettacoli](https://iltaccodibacco.it/catania/spettacoli/) | 🟢 dà spettacoli | 7 | 2027-01-02 |  |
+| — | [Xceed – serate e club](https://xceed.me/it/catania/events) | 🟢 dà spettacoli | 6 | 2027-01-02 |  |
+| Aci Castello | [Comune di Aci Castello – agenda](https://www.comune.acicastello.ct.it/vivere-il-comune/eventi/) | 🟢 dà spettacoli | 1 | 2027-01-02 |  |
+| Gravina di Catania | [Comune di Gravina di Catania – agenda](https://www.comune.gravina-di-catania.ct.it/it/events) | 🟢 dà spettacoli | 1 | 2027-01-02 |  |
+| Pedara | [Comune di Pedara – agenda](https://www.comune.pedara.ct.it/it/eventi) | 🟢 dà spettacoli | 1 | 2027-01-02 |  |
+| Scordia | [Comune di Scordia – agenda](https://www.comune.scordia.ct.it/eventi/) | 🟢 dà spettacoli | 1 | 2027-01-02 |  |
+| — | [FAItango – milonghe](https://www.faitango.it/agenda-eventi) | 🟡 letta, 0 spettacoli |  | 2027-01-02 |  |
+| — | [Il Tacco di Bacco – classica-lirica-sinfonica](https://iltaccodibacco.it/catania/classica-lirica-sinfonica/) | 🟡 letta, 0 spettacoli |  | 2027-01-02 |  |
+| — | [Mailticket – biglietteria](https://www.mailticket.it/) | 🟡 letta, 0 spettacoli |  | 2027-01-02 |  |
+| — | [Oooh.events – biglietteria](https://oooh.events/) | 🟡 letta, 0 spettacoli |  | 2027-01-02 |  |
+| — | [Riviera Disco – serate nei club](https://www.rivieradisco.it/) | 🟡 letta, 0 spettacoli |  | 2027-01-02 |  |
+| — | [TicketNation – biglietteria](https://www.ticketnation.it) | 🟡 letta, 0 spettacoli |  | 2027-01-02 |  |
+| — | [i-Ticket – biglietteria](https://www.i-ticket.it) | 🟡 letta, 0 spettacoli |  | 2027-01-02 |  |
+| Biancavilla | [Comune di Biancavilla – agenda](https://www.comune.biancavilla.ct.it/it/eventi) | 🟡 letta, 0 spettacoli |  | 2027-01-02 |  |
+| San Gregorio di Catania | [Comune di San Gregorio di Catania – agenda](https://www.comune.sangregoriodicatania.ct.it/it/eventi) | 🟡 letta, 0 spettacoli |  | 2027-01-02 |  |
 | — | [Il Tacco di Bacco – danza](https://iltaccodibacco.it/catania/danza/) | ⚪ in pausa |  | 2026-12-15 |  |
 | — | [Il Tacco di Bacco – jazz](https://iltaccodibacco.it/catania/jazz/) | ⚪ in pausa |  | 2026-12-15 |  |
 | — | [Il Tacco di Bacco – musical](https://iltaccodibacco.it/catania/musical/) | ⚪ in pausa |  | 2026-12-15 |  |
@@ -187,19 +187,19 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 | comune | fonte | stato | spettacoli | letta il | nota |
 |---|---|---|---|---|---|
-| Enna | [Teatro Neglia – La stagione più vicina alle stelle](https://ennavivi.it/ennatale-2026-e-la-stagione-piu-vicina-alle-stelle) | 🟡 letta, 0 spettacoli |  | 2027-01-01 |  |
+| Enna | [Teatro Neglia – La stagione più vicina alle stelle](https://ennavivi.it/ennatale-2026-e-la-stagione-piu-vicina-alle-stelle) | 🟡 letta, 0 spettacoli |  | 2027-01-02 |  |
 
 ### Agende, giornali e biglietterie
 
 | comune | fonte | stato | spettacoli | letta il | nota |
 |---|---|---|---|---|---|
-| — | [Ciaotickets – biglietteria](https://www.ciaotickets.com) | 🟡 letta, 0 spettacoli |  | 2027-01-01 |  |
-| — | [FAItango – milonghe](https://www.faitango.it/agenda-eventi) | 🟡 letta, 0 spettacoli |  | 2027-01-01 |  |
-| — | [Mailticket – biglietteria](https://www.mailticket.it/) | 🟡 letta, 0 spettacoli |  | 2027-01-01 |  |
-| — | [Oooh.events – biglietteria](https://oooh.events/) | 🟡 letta, 0 spettacoli |  | 2027-01-01 |  |
-| — | [Riviera Disco – serate nei club](https://www.rivieradisco.it/) | 🟡 letta, 0 spettacoli |  | 2027-01-01 |  |
-| — | [TicketNation – biglietteria](https://www.ticketnation.it) | 🟡 letta, 0 spettacoli |  | 2027-01-01 |  |
-| — | [i-Ticket – biglietteria](https://www.i-ticket.it) | 🟡 letta, 0 spettacoli |  | 2027-01-01 |  |
+| — | [Ciaotickets – biglietteria](https://www.ciaotickets.com) | 🟡 letta, 0 spettacoli |  | 2027-01-02 |  |
+| — | [FAItango – milonghe](https://www.faitango.it/agenda-eventi) | 🟡 letta, 0 spettacoli |  | 2027-01-02 |  |
+| — | [Mailticket – biglietteria](https://www.mailticket.it/) | 🟡 letta, 0 spettacoli |  | 2027-01-02 |  |
+| — | [Oooh.events – biglietteria](https://oooh.events/) | 🟡 letta, 0 spettacoli |  | 2027-01-02 |  |
+| — | [Riviera Disco – serate nei club](https://www.rivieradisco.it/) | 🟡 letta, 0 spettacoli |  | 2027-01-02 |  |
+| — | [TicketNation – biglietteria](https://www.ticketnation.it) | 🟡 letta, 0 spettacoli |  | 2027-01-02 |  |
+| — | [i-Ticket – biglietteria](https://www.i-ticket.it) | 🟡 letta, 0 spettacoli |  | 2027-01-02 |  |
 | — | [Il Tacco di Bacco – cabaret](https://iltaccodibacco.it/enna/cabaret/) | ⚪ in pausa |  | 2026-12-15 |  |
 | — | [Il Tacco di Bacco – classica-lirica-sinfonica](https://iltaccodibacco.it/enna/classica-lirica-sinfonica/) | ⚪ in pausa |  | 2026-12-15 |  |
 | — | [Il Tacco di Bacco – concerti](https://iltaccodibacco.it/enna/concerti/) | ⚪ in pausa |  | 2026-12-15 |  |
@@ -234,28 +234,28 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 | comune | fonte | stato | spettacoli | letta il | nota |
 |---|---|---|---|---|---|
-| Capo d'Orlando | [Teatro di Capo d'Orlando – stagione](https://capodorlando.stagioneteatrale.com/) | 🟢 dà spettacoli | 5 | 2027-01-01 |  |
-| Messina | [Teatro Vittorio Emanuele di Messina – Sala Grande](https://www.teatrovittorioemanuele.it/stagione-vittorio-emanuele-2026-2027-sala-grande/) | 🟢 dà spettacoli | 23 | 2027-01-01 |  |
+| Capo d'Orlando | [Teatro di Capo d'Orlando – stagione](https://capodorlando.stagioneteatrale.com/) | 🟢 dà spettacoli | 5 | 2027-01-02 |  |
+| Messina | [Teatro Vittorio Emanuele di Messina – Sala Grande](https://www.teatrovittorioemanuele.it/stagione-vittorio-emanuele-2026-2027-sala-grande/) | 🟢 dà spettacoli | 22 | 2027-01-02 |  |
 | Messina | [Teatro Vittorio Emanuele II](https://www.teatrovittorioemanuele.it/stagione-vittorio-emanuele-2026-2027-sala-grande/) | ⛔ ferma | 16 | 2026-12-26 | 26/12/2026: stessa pagina letta due volte; resta «Teatro Vittorio Emanuele di Messina – Sala Grande» |
 
 ### Agende, giornali e biglietterie
 
 | comune | fonte | stato | spettacoli | letta il | nota |
 |---|---|---|---|---|---|
-| — | [Ciaotickets – biglietteria](https://www.ciaotickets.com) | 🟢 dà spettacoli | 2 | 2027-01-01 |  |
-| — | [Giornale – messinatoday.it](https://www.messinatoday.it/eventi/) | 🟢 dà spettacoli | 2 | 2027-01-01 |  |
-| — | [Il Tacco di Bacco – cabaret](https://iltaccodibacco.it/messina/cabaret/) | 🟢 dà spettacoli | 1 | 2027-01-01 |  |
-| — | [Il Tacco di Bacco – concerti](https://iltaccodibacco.it/messina/concerti/) | 🟢 dà spettacoli | 4 | 2027-01-01 |  |
-| — | [Il Tacco di Bacco – spettacoli](https://iltaccodibacco.it/messina/spettacoli/) | 🟢 dà spettacoli | 2 | 2027-01-01 |  |
-| — | [Mentelocale – agenda della provincia](https://www.mentelocale.it/messina/) | 🟢 dà spettacoli | 36 | 2027-01-01 |  |
-| Castell'Umberto | [Comune di Castell'Umberto – agenda](https://comune.castellumberto.me.it/vivere-il-comune/eventi/) | 🟢 dà spettacoli | 2 | 2027-01-01 |  |
-| Galati Mamertino | [Comune di Galati Mamertino – agenda](https://www.comune.galatimamertino.me.it/it/eventi) | 🟢 dà spettacoli | 1 | 2027-01-01 |  |
-| — | [FAItango – milonghe](https://www.faitango.it/agenda-eventi) | 🟡 letta, 0 spettacoli |  | 2027-01-01 |  |
-| — | [Mailticket – biglietteria](https://www.mailticket.it/) | 🟡 letta, 0 spettacoli |  | 2027-01-01 |  |
-| — | [Oooh.events – biglietteria](https://oooh.events/) | 🟡 letta, 0 spettacoli |  | 2027-01-01 |  |
-| — | [Riviera Disco – serate nei club](https://www.rivieradisco.it/) | 🟡 letta, 0 spettacoli |  | 2027-01-01 |  |
-| — | [TicketNation – biglietteria](https://www.ticketnation.it) | 🟡 letta, 0 spettacoli |  | 2027-01-01 |  |
-| — | [i-Ticket – biglietteria](https://www.i-ticket.it) | 🟡 letta, 0 spettacoli |  | 2027-01-01 |  |
+| — | [Ciaotickets – biglietteria](https://www.ciaotickets.com) | 🟢 dà spettacoli | 2 | 2027-01-02 |  |
+| — | [Giornale – messinatoday.it](https://www.messinatoday.it/eventi/) | 🟢 dà spettacoli | 2 | 2027-01-02 |  |
+| — | [Il Tacco di Bacco – cabaret](https://iltaccodibacco.it/messina/cabaret/) | 🟢 dà spettacoli | 1 | 2027-01-02 |  |
+| — | [Il Tacco di Bacco – concerti](https://iltaccodibacco.it/messina/concerti/) | 🟢 dà spettacoli | 4 | 2027-01-02 |  |
+| — | [Il Tacco di Bacco – spettacoli](https://iltaccodibacco.it/messina/spettacoli/) | 🟢 dà spettacoli | 2 | 2027-01-02 |  |
+| — | [Mentelocale – agenda della provincia](https://www.mentelocale.it/messina/) | 🟢 dà spettacoli | 35 | 2027-01-02 |  |
+| Castell'Umberto | [Comune di Castell'Umberto – agenda](https://comune.castellumberto.me.it/vivere-il-comune/eventi/) | 🟢 dà spettacoli | 2 | 2027-01-02 |  |
+| Galati Mamertino | [Comune di Galati Mamertino – agenda](https://www.comune.galatimamertino.me.it/it/eventi) | 🟢 dà spettacoli | 1 | 2027-01-02 |  |
+| — | [FAItango – milonghe](https://www.faitango.it/agenda-eventi) | 🟡 letta, 0 spettacoli |  | 2027-01-02 |  |
+| — | [Mailticket – biglietteria](https://www.mailticket.it/) | 🟡 letta, 0 spettacoli |  | 2027-01-02 |  |
+| — | [Oooh.events – biglietteria](https://oooh.events/) | 🟡 letta, 0 spettacoli |  | 2027-01-02 |  |
+| — | [Riviera Disco – serate nei club](https://www.rivieradisco.it/) | 🟡 letta, 0 spettacoli |  | 2027-01-02 |  |
+| — | [TicketNation – biglietteria](https://www.ticketnation.it) | 🟡 letta, 0 spettacoli |  | 2027-01-02 |  |
+| — | [i-Ticket – biglietteria](https://www.i-ticket.it) | 🟡 letta, 0 spettacoli |  | 2027-01-02 |  |
 | — | [Il Tacco di Bacco – classica-lirica-sinfonica](https://iltaccodibacco.it/messina/classica-lirica-sinfonica/) | ⚪ in pausa |  | 2026-12-15 |  |
 | — | [Il Tacco di Bacco – danza](https://iltaccodibacco.it/messina/danza/) | ⚪ in pausa |  | 2026-12-15 |  |
 | — | [Il Tacco di Bacco – jazz](https://iltaccodibacco.it/messina/jazz/) | ⚪ in pausa |  | 2026-12-15 |  |
@@ -292,12 +292,12 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 | comune | fonte | stato | spettacoli | letta il | nota |
 |---|---|---|---|---|---|
-| Palermo | [Amici della Musica di Palermo – stagioni](https://www.amicidellamusicapalermo.net/stagione-serale-2026-2027/) | 🟢 dà spettacoli | 9 | 2027-01-01 |  |
-| Palermo | [Pupi di Mimmo Cuticchio – calendario](https://www.figlidartecuticchio.com/calendario) | 🟢 dà spettacoli | 5 | 2027-01-01 |  |
-| Palermo | [Teatro Al Massimo](https://www.teatroalmassimo.it/stagione/fuori-abbonamento/) | 🟢 dà spettacoli | 17 | 2027-01-01 |  |
-| Palermo | [Teatro Al Massimo – stagione](https://www.teatroalmassimo.it/stagione/2026-2027/) | 🟢 dà spettacoli | 7 | 2027-01-01 |  |
-| Palermo | [Teatro Politeama Garibaldi](https://orchestrasinfonicasiciliana.it/it/attivita/stagione) | 🟢 dà spettacoli | 22 | 2027-01-01 |  |
-| Palermo | [Teatro dei Pupi Figli d'Arte Cuticchio](https://www.figlidartecuticchio.com) | 🟢 dà spettacoli | 5 | 2027-01-01 |  |
+| Palermo | [Amici della Musica di Palermo – stagioni](https://www.amicidellamusicapalermo.net/stagione-serale-2026-2027/) | 🟢 dà spettacoli | 9 | 2027-01-02 |  |
+| Palermo | [Pupi di Mimmo Cuticchio – calendario](https://www.figlidartecuticchio.com/calendario) | 🟢 dà spettacoli | 5 | 2027-01-02 |  |
+| Palermo | [Teatro Al Massimo](https://www.teatroalmassimo.it/stagione/fuori-abbonamento/) | 🟢 dà spettacoli | 17 | 2027-01-02 |  |
+| Palermo | [Teatro Al Massimo – stagione](https://www.teatroalmassimo.it/stagione/2026-2027/) | 🟢 dà spettacoli | 7 | 2027-01-02 |  |
+| Palermo | [Teatro Politeama Garibaldi](https://orchestrasinfonicasiciliana.it/it/attivita/stagione) | 🟢 dà spettacoli | 21 | 2027-01-02 |  |
+| Palermo | [Teatro dei Pupi Figli d'Arte Cuticchio](https://www.figlidartecuticchio.com) | 🟢 dà spettacoli | 5 | 2027-01-02 |  |
 | Cefalù | [Teatro dei pupi di Angelo Sicilia](https://fondazionemandralisca.it/rassegna-stampa/) | ⚪ in pausa |  | 2026-12-17 |  |
 | Palermo | [Circ'Opificio](https://www.circopificio.it/rassegna-stampa/) | ⚪ in pausa |  | 2026-12-17 |  |
 | Palermo | [Teatro AppArte](https://www.teatroapparte.com) | ⚪ in pausa |  | 2026-12-17 |  |
@@ -306,25 +306,25 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 | comune | fonte | stato | spettacoli | letta il | nota |
 |---|---|---|---|---|---|
-| — | [Agenda – museoartecontemporanea.it](https://www.museoartecontemporanea.it/?ical=1) | 🟢 dà spettacoli | 1 | 2027-01-01 |  |
-| — | [Ciaotickets – biglietteria](https://www.ciaotickets.com) | 🟢 dà spettacoli | 8 | 2027-01-01 |  |
-| — | [Giornale – palermotoday.it](https://www.palermotoday.it/eventi/) | 🟢 dà spettacoli | 17 | 2027-01-01 |  |
-| — | [Il Tacco di Bacco – cabaret](https://iltaccodibacco.it/palermo/cabaret/) | 🟢 dà spettacoli | 4 | 2027-01-01 |  |
-| — | [Il Tacco di Bacco – concerti](https://iltaccodibacco.it/palermo/concerti/) | 🟢 dà spettacoli | 16 | 2027-01-01 |  |
-| — | [Il Tacco di Bacco – musical](https://iltaccodibacco.it/palermo/musical/) | 🟢 dà spettacoli | 2 | 2027-01-01 |  |
-| — | [Il Tacco di Bacco – spettacoli](https://iltaccodibacco.it/palermo/spettacoli/) | 🟢 dà spettacoli | 9 | 2027-01-01 |  |
-| — | [Riviera Disco – serate nei club](https://www.rivieradisco.it/) | 🟢 dà spettacoli | 3 | 2027-01-01 |  |
-| Bagheria | [Comune di Bagheria – agenda](https://www.comune.bagheria.pa.it/it/eventi) | 🟢 dà spettacoli | 2 | 2027-01-01 |  |
-| Bompietro | [Comune di Bompietro – agenda](https://www.comune.bompietro.pa.it/it/events) | 🟢 dà spettacoli | 1 | 2027-01-01 |  |
-| Campofelice di Roccella | [Comune di Campofelice di Roccella – agenda](https://comune.campofelicediroccella.pa.it/vivere-il-comune/eventi/) | 🟢 dà spettacoli | 1 | 2027-01-01 |  |
-| Palermo | [Comune di Palermo – agenda](https://www.comune.palermo.it/vivere-il-comune/eventi/) | 🟢 dà spettacoli | 9 | 2027-01-01 |  |
-| Villabate | [Comune di Villabate – agenda](https://comune.villabate.pa.it/vivere-il-comune/eventi/) | 🟢 dà spettacoli | 1 | 2027-01-01 |  |
-| — | [FAItango – milonghe](https://www.faitango.it/agenda-eventi) | 🟡 letta, 0 spettacoli |  | 2027-01-01 |  |
-| — | [Mailticket – biglietteria](https://www.mailticket.it/) | 🟡 letta, 0 spettacoli |  | 2027-01-01 |  |
-| — | [Oooh.events – biglietteria](https://oooh.events/) | 🟡 letta, 0 spettacoli |  | 2027-01-01 |  |
-| — | [TicketNation – biglietteria](https://www.ticketnation.it) | 🟡 letta, 0 spettacoli |  | 2027-01-01 |  |
-| — | [Xceed – serate e club](https://xceed.me/it/palermo/events) | 🟡 letta, 0 spettacoli |  | 2027-01-01 |  |
-| — | [i-Ticket – biglietteria](https://www.i-ticket.it) | 🟡 letta, 0 spettacoli |  | 2027-01-01 |  |
+| — | [Agenda – museoartecontemporanea.it](https://www.museoartecontemporanea.it/?ical=1) | 🟢 dà spettacoli | 1 | 2027-01-02 |  |
+| — | [Ciaotickets – biglietteria](https://www.ciaotickets.com) | 🟢 dà spettacoli | 8 | 2027-01-02 |  |
+| — | [Giornale – palermotoday.it](https://www.palermotoday.it/eventi/) | 🟢 dà spettacoli | 16 | 2027-01-02 |  |
+| — | [Il Tacco di Bacco – cabaret](https://iltaccodibacco.it/palermo/cabaret/) | 🟢 dà spettacoli | 4 | 2027-01-02 |  |
+| — | [Il Tacco di Bacco – concerti](https://iltaccodibacco.it/palermo/concerti/) | 🟢 dà spettacoli | 16 | 2027-01-02 |  |
+| — | [Il Tacco di Bacco – musical](https://iltaccodibacco.it/palermo/musical/) | 🟢 dà spettacoli | 2 | 2027-01-02 |  |
+| — | [Il Tacco di Bacco – spettacoli](https://iltaccodibacco.it/palermo/spettacoli/) | 🟢 dà spettacoli | 9 | 2027-01-02 |  |
+| — | [Riviera Disco – serate nei club](https://www.rivieradisco.it/) | 🟢 dà spettacoli | 3 | 2027-01-02 |  |
+| Bagheria | [Comune di Bagheria – agenda](https://www.comune.bagheria.pa.it/it/eventi) | 🟢 dà spettacoli | 2 | 2027-01-02 |  |
+| Bompietro | [Comune di Bompietro – agenda](https://www.comune.bompietro.pa.it/it/events) | 🟢 dà spettacoli | 1 | 2027-01-02 |  |
+| Campofelice di Roccella | [Comune di Campofelice di Roccella – agenda](https://comune.campofelicediroccella.pa.it/vivere-il-comune/eventi/) | 🟢 dà spettacoli | 1 | 2027-01-02 |  |
+| Palermo | [Comune di Palermo – agenda](https://www.comune.palermo.it/vivere-il-comune/eventi/) | 🟢 dà spettacoli | 9 | 2027-01-02 |  |
+| Villabate | [Comune di Villabate – agenda](https://comune.villabate.pa.it/vivere-il-comune/eventi/) | 🟢 dà spettacoli | 1 | 2027-01-02 |  |
+| — | [FAItango – milonghe](https://www.faitango.it/agenda-eventi) | 🟡 letta, 0 spettacoli |  | 2027-01-02 |  |
+| — | [Mailticket – biglietteria](https://www.mailticket.it/) | 🟡 letta, 0 spettacoli |  | 2027-01-02 |  |
+| — | [Oooh.events – biglietteria](https://oooh.events/) | 🟡 letta, 0 spettacoli |  | 2027-01-02 |  |
+| — | [TicketNation – biglietteria](https://www.ticketnation.it) | 🟡 letta, 0 spettacoli |  | 2027-01-02 |  |
+| — | [Xceed – serate e club](https://xceed.me/it/palermo/events) | 🟡 letta, 0 spettacoli |  | 2027-01-02 |  |
+| — | [i-Ticket – biglietteria](https://www.i-ticket.it) | 🟡 letta, 0 spettacoli |  | 2027-01-02 |  |
 | — | [Il Tacco di Bacco – classica-lirica-sinfonica](https://iltaccodibacco.it/palermo/classica-lirica-sinfonica/) | ⚪ in pausa |  | 2026-12-17 |  |
 | — | [Il Tacco di Bacco – danza](https://iltaccodibacco.it/palermo/danza/) | ⚪ in pausa |  | 2026-12-11 |  |
 | — | [Il Tacco di Bacco – jazz](https://iltaccodibacco.it/palermo/jazz/) | ⚪ in pausa |  | 2026-12-24 |  |
@@ -368,27 +368,27 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 | comune | fonte | stato | spettacoli | letta il | nota |
 |---|---|---|---|---|---|
-| Comiso | [Spazio Naselli di Comiso – stagione](https://spazionaselli.it/stagione-teatrale-2026-27/) | 🟢 dà spettacoli | 7 | 2027-01-01 |  |
-| Modica | [Teatro Garibaldi di Modica – stagione](https://www.fondazioneteatrogaribaldi.it/) | 🟢 dà spettacoli | 14 | 2027-01-01 |  |
-| Ragusa | [Teatro Duemila – stagione](https://ragusa.stagioneteatrale.com/) | 🟢 dà spettacoli | 6 | 2027-01-01 |  |
-| Ragusa | [Teatro Perracchio – stagione](https://perracchio.stagioneteatrale.com/) | 🟢 dà spettacoli | 4 | 2027-01-01 |  |
+| Comiso | [Spazio Naselli di Comiso – stagione](https://spazionaselli.it/stagione-teatrale-2026-27/) | 🟢 dà spettacoli | 7 | 2027-01-02 |  |
+| Modica | [Teatro Garibaldi di Modica – stagione](https://www.fondazioneteatrogaribaldi.it/) | 🟢 dà spettacoli | 14 | 2027-01-02 |  |
+| Ragusa | [Teatro Duemila – stagione](https://ragusa.stagioneteatrale.com/) | 🟢 dà spettacoli | 6 | 2027-01-02 |  |
+| Ragusa | [Teatro Perracchio – stagione](https://perracchio.stagioneteatrale.com/) | 🟢 dà spettacoli | 4 | 2027-01-02 |  |
 
 ### Agende, giornali e biglietterie
 
 | comune | fonte | stato | spettacoli | letta il | nota |
 |---|---|---|---|---|---|
-| — | [Ciaotickets – biglietteria](https://www.ciaotickets.com) | 🟢 dà spettacoli | 14 | 2027-01-01 |  |
-| — | [Il Tacco di Bacco – spettacoli](https://iltaccodibacco.it/ragusa/spettacoli/) | 🟢 dà spettacoli | 2 | 2027-01-01 |  |
-| — | [Mentelocale – agenda della provincia](https://www.mentelocale.it/ragusa/) | 🟢 dà spettacoli | 1 | 2027-01-01 |  |
-| — | [Riviera Disco – serate nei club](https://www.rivieradisco.it/) | 🟢 dà spettacoli | 2 | 2027-01-01 |  |
-| Ragusa | [Comune di Ragusa – agenda](https://www.comune.ragusa.it/it/eventi) | 🟢 dà spettacoli | 4 | 2027-01-01 |  |
-| — | [FAItango – milonghe](https://www.faitango.it/agenda-eventi) | 🟡 letta, 0 spettacoli |  | 2027-01-01 |  |
-| — | [Mailticket – biglietteria](https://www.mailticket.it/) | 🟡 letta, 0 spettacoli |  | 2027-01-01 |  |
-| — | [Oooh.events – biglietteria](https://oooh.events/) | 🟡 letta, 0 spettacoli |  | 2027-01-01 |  |
-| — | [TicketNation – biglietteria](https://www.ticketnation.it) | 🟡 letta, 0 spettacoli |  | 2027-01-01 |  |
-| — | [i-Ticket – biglietteria](https://www.i-ticket.it) | 🟡 letta, 0 spettacoli |  | 2027-01-01 |  |
-| Comiso | [Comune di Comiso – agenda](https://www.comune.comiso.rg.it/vivere-il-comune/eventi/) | 🟡 letta, 0 spettacoli |  | 2027-01-01 |  |
-| Santa Croce Camerina | [Comune di Santa Croce Camerina – agenda](https://comune.santa-croce-camerina.rg.it/vivere-il-comune/eventi/) | 🟡 letta, 0 spettacoli |  | 2027-01-01 |  |
+| — | [Ciaotickets – biglietteria](https://www.ciaotickets.com) | 🟢 dà spettacoli | 14 | 2027-01-02 |  |
+| — | [Il Tacco di Bacco – spettacoli](https://iltaccodibacco.it/ragusa/spettacoli/) | 🟢 dà spettacoli | 2 | 2027-01-02 |  |
+| — | [Mentelocale – agenda della provincia](https://www.mentelocale.it/ragusa/) | 🟢 dà spettacoli | 1 | 2027-01-02 |  |
+| — | [Riviera Disco – serate nei club](https://www.rivieradisco.it/) | 🟢 dà spettacoli | 2 | 2027-01-02 |  |
+| Ragusa | [Comune di Ragusa – agenda](https://www.comune.ragusa.it/it/eventi) | 🟢 dà spettacoli | 4 | 2027-01-02 |  |
+| — | [FAItango – milonghe](https://www.faitango.it/agenda-eventi) | 🟡 letta, 0 spettacoli |  | 2027-01-02 |  |
+| — | [Mailticket – biglietteria](https://www.mailticket.it/) | 🟡 letta, 0 spettacoli |  | 2027-01-02 |  |
+| — | [Oooh.events – biglietteria](https://oooh.events/) | 🟡 letta, 0 spettacoli |  | 2027-01-02 |  |
+| — | [TicketNation – biglietteria](https://www.ticketnation.it) | 🟡 letta, 0 spettacoli |  | 2027-01-02 |  |
+| — | [i-Ticket – biglietteria](https://www.i-ticket.it) | 🟡 letta, 0 spettacoli |  | 2027-01-02 |  |
+| Comiso | [Comune di Comiso – agenda](https://www.comune.comiso.rg.it/vivere-il-comune/eventi/) | 🟡 letta, 0 spettacoli |  | 2027-01-02 |  |
+| Santa Croce Camerina | [Comune di Santa Croce Camerina – agenda](https://comune.santa-croce-camerina.rg.it/vivere-il-comune/eventi/) | 🟡 letta, 0 spettacoli |  | 2027-01-02 |  |
 | — | [Il Tacco di Bacco – cabaret](https://iltaccodibacco.it/ragusa/cabaret/) | ⚪ in pausa |  | 2026-12-15 |  |
 | — | [Il Tacco di Bacco – classica-lirica-sinfonica](https://iltaccodibacco.it/ragusa/classica-lirica-sinfonica/) | ⚪ in pausa |  | 2026-12-15 |  |
 | — | [Il Tacco di Bacco – concerti](https://iltaccodibacco.it/ragusa/concerti/) | ⚪ in pausa |  | 2026-12-15 |  |
@@ -424,7 +424,7 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 | comune | fonte | stato | spettacoli | letta il | nota |
 |---|---|---|---|---|---|
-| Siracusa | [Teatro Massimo di Siracusa – stagione](https://www.teatromassimosiracusa.it/stagione-teatrale-2026-27/) | 🟢 dà spettacoli | 6 | 2027-01-01 |  |
+| Siracusa | [Teatro Massimo di Siracusa – stagione](https://www.teatromassimosiracusa.it/stagione-teatrale-2026-27/) | 🟢 dà spettacoli | 6 | 2027-01-02 |  |
 | Noto | [Tenuta San Marco](https://www.tenutasanmarco.com/it/location-eventi-noto-sicilia) | ⚪ in pausa |  | 2026-12-17 |  |
 | Siracusa | [Teatro Massimo Città di Siracusa – stagione](https://www.teatromassimosiracusa.it/stagione-teatrale-2026-27/) | ⛔ ferma | 6 | 2026-12-26 | 26/12/2026: stessa pagina letta due volte; resta «Teatro Massimo di Siracusa – stagione» |
 
@@ -432,18 +432,18 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 | comune | fonte | stato | spettacoli | letta il | nota |
 |---|---|---|---|---|---|
-| — | [Ciaotickets – biglietteria](https://www.ciaotickets.com) | 🟢 dà spettacoli | 1 | 2027-01-01 |  |
-| — | [Il Tacco di Bacco – concerti](https://iltaccodibacco.it/siracusa/concerti/) | 🟢 dà spettacoli | 3 | 2027-01-01 |  |
-| — | [Il Tacco di Bacco – spettacoli](https://iltaccodibacco.it/siracusa/spettacoli/) | 🟢 dà spettacoli | 1 | 2027-01-01 |  |
-| — | [Mentelocale – agenda della provincia](https://www.mentelocale.it/siracusa/) | 🟢 dà spettacoli | 14 | 2027-01-01 |  |
-| Buccheri | [Comune di Buccheri – agenda](https://comune.buccheri.sr.it/vivere-il-comune/eventi/) | 🟢 dà spettacoli | 1 | 2027-01-01 |  |
-| — | [FAItango – milonghe](https://www.faitango.it/agenda-eventi) | 🟡 letta, 0 spettacoli |  | 2027-01-01 |  |
-| — | [Mailticket – biglietteria](https://www.mailticket.it/) | 🟡 letta, 0 spettacoli |  | 2027-01-01 |  |
-| — | [Oooh.events – biglietteria](https://oooh.events/) | 🟡 letta, 0 spettacoli |  | 2027-01-01 |  |
-| — | [Riviera Disco – serate nei club](https://www.rivieradisco.it/) | 🟡 letta, 0 spettacoli |  | 2027-01-01 |  |
-| — | [TicketNation – biglietteria](https://www.ticketnation.it) | 🟡 letta, 0 spettacoli |  | 2027-01-01 |  |
-| — | [i-Ticket – biglietteria](https://www.i-ticket.it) | 🟡 letta, 0 spettacoli |  | 2027-01-01 |  |
-| Augusta | [Comune di Augusta – agenda](https://www.comune.augusta.sr.it/events/) | 🟡 letta, 0 spettacoli |  | 2027-01-01 |  |
+| — | [Ciaotickets – biglietteria](https://www.ciaotickets.com) | 🟢 dà spettacoli | 1 | 2027-01-02 |  |
+| — | [Il Tacco di Bacco – concerti](https://iltaccodibacco.it/siracusa/concerti/) | 🟢 dà spettacoli | 3 | 2027-01-02 |  |
+| — | [Il Tacco di Bacco – spettacoli](https://iltaccodibacco.it/siracusa/spettacoli/) | 🟢 dà spettacoli | 1 | 2027-01-02 |  |
+| — | [Mentelocale – agenda della provincia](https://www.mentelocale.it/siracusa/) | 🟢 dà spettacoli | 14 | 2027-01-02 |  |
+| Buccheri | [Comune di Buccheri – agenda](https://comune.buccheri.sr.it/vivere-il-comune/eventi/) | 🟢 dà spettacoli | 1 | 2027-01-02 |  |
+| — | [FAItango – milonghe](https://www.faitango.it/agenda-eventi) | 🟡 letta, 0 spettacoli |  | 2027-01-02 |  |
+| — | [Mailticket – biglietteria](https://www.mailticket.it/) | 🟡 letta, 0 spettacoli |  | 2027-01-02 |  |
+| — | [Oooh.events – biglietteria](https://oooh.events/) | 🟡 letta, 0 spettacoli |  | 2027-01-02 |  |
+| — | [Riviera Disco – serate nei club](https://www.rivieradisco.it/) | 🟡 letta, 0 spettacoli |  | 2027-01-02 |  |
+| — | [TicketNation – biglietteria](https://www.ticketnation.it) | 🟡 letta, 0 spettacoli |  | 2027-01-02 |  |
+| — | [i-Ticket – biglietteria](https://www.i-ticket.it) | 🟡 letta, 0 spettacoli |  | 2027-01-02 |  |
+| Augusta | [Comune di Augusta – agenda](https://www.comune.augusta.sr.it/events/) | 🟡 letta, 0 spettacoli |  | 2027-01-02 |  |
 | — | [Il Tacco di Bacco – cabaret](https://iltaccodibacco.it/siracusa/cabaret/) | ⚪ in pausa |  | 2026-12-15 |  |
 | — | [Il Tacco di Bacco – classica-lirica-sinfonica](https://iltaccodibacco.it/siracusa/classica-lirica-sinfonica/) | ⚪ in pausa |  | 2026-12-15 |  |
 | — | [Il Tacco di Bacco – danza](https://iltaccodibacco.it/siracusa/danza/) | ⚪ in pausa |  | 2026-12-15 |  |
@@ -478,7 +478,7 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 | comune | fonte | stato | spettacoli | letta il | nota |
 |---|---|---|---|---|---|
-| Trapani | [Cineteatro Ariston di Trapani – rassegna teatrale](https://www.cineteatroariston.trapani.it/rassegna-teatrale-2026-2027/) | 🟢 dà spettacoli | 5 | 2027-01-01 |  |
+| Trapani | [Cineteatro Ariston di Trapani – rassegna teatrale](https://www.cineteatroariston.trapani.it/rassegna-teatrale-2026-2027/) | 🟢 dà spettacoli | 5 | 2027-01-02 |  |
 | Mazara del Vallo | [Dance Works](https://www.danceworks.it/category/spettacoli/) | ⚪ in pausa |  | 2026-12-17 |  |
 | Trapani | [CineTeatro Ariston – rassegna teatrale](https://www.cineteatroariston.trapani.it/rassegna-teatrale-2026-2027/) | ⛔ ferma | 5 | 2026-12-26 | 26/12/2026: stessa pagina letta due volte; resta «Cineteatro Ariston di Trapani – rassegna teatrale» |
 
@@ -486,20 +486,20 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 | comune | fonte | stato | spettacoli | letta il | nota |
 |---|---|---|---|---|---|
-| — | [Ciaotickets – biglietteria](https://www.ciaotickets.com) | 🟢 dà spettacoli | 1 | 2027-01-01 |  |
-| — | [Il Tacco di Bacco – concerti](https://iltaccodibacco.it/trapani/concerti/) | 🟢 dà spettacoli | 1 | 2027-01-01 |  |
-| — | [Il Tacco di Bacco – musical](https://iltaccodibacco.it/trapani/musical/) | 🟢 dà spettacoli | 1 | 2027-01-01 |  |
-| — | [Il Tacco di Bacco – spettacoli](https://iltaccodibacco.it/trapani/spettacoli/) | 🟢 dà spettacoli | 2 | 2027-01-01 |  |
-| — | [Mentelocale – agenda della provincia](https://www.mentelocale.it/trapani/) | 🟢 dà spettacoli | 9 | 2027-01-01 |  |
-| Marsala | [Comune di Marsala – agenda](https://www.comune.marsala.tp.it/it/events) | 🟢 dà spettacoli | 1 | 2027-01-01 |  |
-| Salemi | [Comune di Salemi – agenda](https://www.comune.salemi.trapani.it/it/eventi) | 🟢 dà spettacoli | 2 | 2027-01-01 |  |
-| — | [FAItango – milonghe](https://www.faitango.it/agenda-eventi) | 🟡 letta, 0 spettacoli |  | 2027-01-01 |  |
-| — | [Mailticket – biglietteria](https://www.mailticket.it/) | 🟡 letta, 0 spettacoli |  | 2027-01-01 |  |
-| — | [Oooh.events – biglietteria](https://oooh.events/) | 🟡 letta, 0 spettacoli |  | 2027-01-01 |  |
-| — | [Riviera Disco – serate nei club](https://www.rivieradisco.it/) | 🟡 letta, 0 spettacoli |  | 2027-01-01 |  |
-| — | [TicketNation – biglietteria](https://www.ticketnation.it) | 🟡 letta, 0 spettacoli |  | 2027-01-01 |  |
-| — | [i-Ticket – biglietteria](https://www.i-ticket.it) | 🟡 letta, 0 spettacoli |  | 2027-01-01 |  |
-| Mazara del Vallo | [Comune di Mazara del Vallo – agenda](https://www.comune.mazaradelvallo.tp.it/it/eventi) | 🟡 letta, 0 spettacoli |  | 2027-01-01 |  |
+| — | [Ciaotickets – biglietteria](https://www.ciaotickets.com) | 🟢 dà spettacoli | 1 | 2027-01-02 |  |
+| — | [Il Tacco di Bacco – concerti](https://iltaccodibacco.it/trapani/concerti/) | 🟢 dà spettacoli | 1 | 2027-01-02 |  |
+| — | [Il Tacco di Bacco – musical](https://iltaccodibacco.it/trapani/musical/) | 🟢 dà spettacoli | 1 | 2027-01-02 |  |
+| — | [Il Tacco di Bacco – spettacoli](https://iltaccodibacco.it/trapani/spettacoli/) | 🟢 dà spettacoli | 2 | 2027-01-02 |  |
+| — | [Mentelocale – agenda della provincia](https://www.mentelocale.it/trapani/) | 🟢 dà spettacoli | 9 | 2027-01-02 |  |
+| Marsala | [Comune di Marsala – agenda](https://www.comune.marsala.tp.it/it/events) | 🟢 dà spettacoli | 1 | 2027-01-02 |  |
+| Salemi | [Comune di Salemi – agenda](https://www.comune.salemi.trapani.it/it/eventi) | 🟢 dà spettacoli | 2 | 2027-01-02 |  |
+| — | [FAItango – milonghe](https://www.faitango.it/agenda-eventi) | 🟡 letta, 0 spettacoli |  | 2027-01-02 |  |
+| — | [Mailticket – biglietteria](https://www.mailticket.it/) | 🟡 letta, 0 spettacoli |  | 2027-01-02 |  |
+| — | [Oooh.events – biglietteria](https://oooh.events/) | 🟡 letta, 0 spettacoli |  | 2027-01-02 |  |
+| — | [Riviera Disco – serate nei club](https://www.rivieradisco.it/) | 🟡 letta, 0 spettacoli |  | 2027-01-02 |  |
+| — | [TicketNation – biglietteria](https://www.ticketnation.it) | 🟡 letta, 0 spettacoli |  | 2027-01-02 |  |
+| — | [i-Ticket – biglietteria](https://www.i-ticket.it) | 🟡 letta, 0 spettacoli |  | 2027-01-02 |  |
+| Mazara del Vallo | [Comune di Mazara del Vallo – agenda](https://www.comune.mazaradelvallo.tp.it/it/eventi) | 🟡 letta, 0 spettacoli |  | 2027-01-02 |  |
 | — | [Il Tacco di Bacco – cabaret](https://iltaccodibacco.it/trapani/cabaret/) | ⚪ in pausa |  | 2026-12-24 |  |
 | — | [Il Tacco di Bacco – classica-lirica-sinfonica](https://iltaccodibacco.it/trapani/classica-lirica-sinfonica/) | ⚪ in pausa |  | 2026-12-15 |  |
 | — | [Il Tacco di Bacco – danza](https://iltaccodibacco.it/trapani/danza/) | ⚪ in pausa |  | 2026-12-15 |  |

@@ -4,32 +4,32 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 ## Bologna
 
-43 fonti danno spettacoli su 68.
+37 fonti danno spettacoli su 68.
 
 ### Teatri e luoghi
 
 | comune | fonte | stato | spettacoli | letta il | nota |
 |---|---|---|---|---|---|
-| — | [Arena del Sole](https://bologna.emiliaromagnateatro.com) | 🟢 dà spettacoli | 17 | 2027-01-01 |  |
-| — | [Auditorium Manzoni](https://www.tcbo.it) | 🟢 dà spettacoli | 16 | 2027-01-01 |  |
-| — | [Auditorium Manzoni](https://www.musicainsiemebologna.it) | 🟢 dà spettacoli | 16 | 2027-01-01 |  |
-| — | [Bravo Caffè](https://www.bravocaffe.it) | 🟢 dà spettacoli | 33 | 2027-01-01 |  |
-| — | [Estragon Club](https://www.estragon.it) | 🟢 dà spettacoli | 25 | 2027-01-01 |  |
-| — | [Teatro Telaio – calendario](https://www.teatrotelaio.it/calendario/) | 🟢 dà spettacoli | 1 | 2027-01-01 |  |
-| Bologna | [Circolo il Fossolo](https://www.fossolo.it/eventi-e-spettacoli/archivio-eventi/) | 🟢 dà spettacoli | 5 | 2027-01-01 |  |
-| Bologna | [Fondazione MAST](https://www.mast.org/archivio-eventi/) | 🟢 dà spettacoli | 2 | 2027-01-01 |  |
-| Bologna | [Freakout Club – biglietti](https://www.freakoutbologna.com/tickets) | 🟢 dà spettacoli | 24 | 2027-01-01 |  |
-| Calderara di Reno | [Teatro Spazio Reno – cartellone](https://www.culturara.it/la-nuova-stagione-del-teatro-spazio-reno) | 🟢 dà spettacoli | 8 | 2027-01-01 |  |
-| Casalecchio di Reno | [Teatro Comunale Laura Betti](https://www.teatrocasalecchio.it) | 🟢 dà spettacoli | 18 | 2027-01-01 |  |
-| Castenaso | [Circolo Red](https://www.redbologna.it/programma/archivio-eventi/) | 🟢 dà spettacoli | 2 | 2027-01-01 |  |
-| Castenaso | [Link](https://www.link.bo.it) | 🟢 dà spettacoli | 3 | 2027-01-01 |  |
-| Granarolo dell'Emilia | [TAG Teatro Granarolo – stagione](https://www.teatroagranarolo.it/) | 🟢 dà spettacoli | 24 | 2027-01-01 |  |
-| Imola | [Cinema Teatro Don Fiorentini – rassegna dialettale](https://www.donfiorentini.com/2026/11/07/xxvii-rassegna-teatro-dialettale-don-romano-fiorentini/) | 🟢 dà spettacoli | 10 | 2027-01-01 |  |
-| Imola | [Parco delle Acque Minerali](https://acquemineraliimola.it/eventi/) | 🟢 dà spettacoli | 4 | 2027-01-01 |  |
-| Imola | [Teatro Ebe Stignani](https://www.teatrostignani.it) | 🟢 dà spettacoli | 9 | 2027-01-01 |  |
-| Imola | [Teatro Stignani di Imola – stagione](https://www.teatrostignani.it/spettacoli&_=1&IdCatEventi=3) | 🟢 dà spettacoli | 6 | 2027-01-01 |  |
-| Minerbio | [Palazzo Minerva di Minerbio – stagione](https://www.palazzominerva.it/it-it/stagioni-eventi/avvisi/2026/stagione-2026-2027/stagione-2026-2027-401046-1-1b1f75ffe2f5e937bba6c7c11b327b12) | 🟢 dà spettacoli | 6 | 2027-01-01 |  |
-| Sant'Agata Bolognese | [Teatro Bibiena di Sant’Agata – programmazione](https://teatrobibiena.it/programmazione/) | 🟢 dà spettacoli | 5 | 2027-01-01 |  |
+| — | [Arena del Sole](https://bologna.emiliaromagnateatro.com) | 🟢 dà spettacoli | 16 | 2027-01-02 |  |
+| — | [Estragon Club](https://www.estragon.it) | 🟢 dà spettacoli | 25 | 2027-01-02 |  |
+| — | [Teatro Telaio – calendario](https://www.teatrotelaio.it/calendario/) | 🟢 dà spettacoli | 1 | 2027-01-02 |  |
+| Bologna | [Circolo il Fossolo](https://www.fossolo.it/eventi-e-spettacoli/archivio-eventi/) | 🟢 dà spettacoli | 5 | 2027-01-02 |  |
+| Bologna | [Fondazione MAST](https://www.mast.org/archivio-eventi/) | 🟢 dà spettacoli | 2 | 2027-01-02 |  |
+| Bologna | [Freakout Club – biglietti](https://www.freakoutbologna.com/tickets) | 🟢 dà spettacoli | 24 | 2027-01-02 |  |
+| Calderara di Reno | [Teatro Spazio Reno – cartellone](https://www.culturara.it/la-nuova-stagione-del-teatro-spazio-reno) | 🟢 dà spettacoli | 8 | 2027-01-02 |  |
+| Casalecchio di Reno | [Teatro Comunale Laura Betti](https://www.teatrocasalecchio.it) | 🟢 dà spettacoli | 18 | 2027-01-02 |  |
+| Castenaso | [Circolo Red](https://www.redbologna.it/programma/archivio-eventi/) | 🟢 dà spettacoli | 2 | 2027-01-02 |  |
+| Castenaso | [Link](https://www.link.bo.it) | 🟢 dà spettacoli | 3 | 2027-01-02 |  |
+| Granarolo dell'Emilia | [TAG Teatro Granarolo – stagione](https://www.teatroagranarolo.it/) | 🟢 dà spettacoli | 24 | 2027-01-02 |  |
+| Imola | [Teatro Ebe Stignani](https://www.teatrostignani.it) | 🟢 dà spettacoli | 9 | 2027-01-02 |  |
+| Imola | [Teatro Stignani di Imola – stagione](https://www.teatrostignani.it/spettacoli&_=1&IdCatEventi=3) | 🟢 dà spettacoli | 6 | 2027-01-02 |  |
+| Minerbio | [Palazzo Minerva di Minerbio – stagione](https://www.palazzominerva.it/it-it/stagioni-eventi/avvisi/2026/stagione-2026-2027/stagione-2026-2027-401046-1-1b1f75ffe2f5e937bba6c7c11b327b12) | 🟢 dà spettacoli | 6 | 2027-01-02 |  |
+| Sant'Agata Bolognese | [Teatro Bibiena di Sant’Agata – programmazione](https://teatrobibiena.it/programmazione/) | 🟢 dà spettacoli | 5 | 2027-01-02 |  |
+| — | [Auditorium Manzoni](https://www.tcbo.it) | 🟡 letta, 0 spettacoli |  | 2027-01-02 |  |
+| — | [Auditorium Manzoni](https://www.musicainsiemebologna.it) | 🟡 letta, 0 spettacoli |  | 2027-01-02 |  |
+| — | [Bravo Caffè](https://www.bravocaffe.it) | 🟡 letta, 0 spettacoli |  | 2027-01-02 |  |
+| Imola | [Cinema Teatro Don Fiorentini – rassegna dialettale](https://www.donfiorentini.com/2026/11/07/xxvii-rassegna-teatro-dialettale-don-romano-fiorentini/) | 🟡 letta, 0 spettacoli |  | 2027-01-02 |  |
+| Imola | [Parco delle Acque Minerali](https://acquemineraliimola.it/eventi/) | 🟡 letta, 0 spettacoli |  | 2027-01-02 |  |
 | — | [Accademia Filarmonica](https://www.accademiafilarmonica.it) | ⚪ in pausa |  | 2026-12-17 |  |
 | Bologna | [Camere D'Aria](https://cameredaria.net/calendario/?ical=1) | ⚪ in pausa |  | 2026-12-17 |  |
 | Bologna | [Dispositivo Arti Sperimentali](https://www.dasbologna.org/eventi/) | ⚪ in pausa |  | 2026-12-27 |  |
@@ -43,48 +43,48 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 | comune | fonte | stato | spettacoli | letta il | nota |
 |---|---|---|---|---|---|
-| — | [ATER – circuito dell’Emilia-Romagna](https://www.ater.emr.it/it) | 🟢 dà spettacoli | 9 | 2027-01-01 |  |
+| — | [ATER – circuito dell’Emilia-Romagna](https://www.ater.emr.it/it) | 🟢 dà spettacoli | 9 | 2027-01-02 |  |
 
 ### Agende, giornali e biglietterie
 
 | comune | fonte | stato | spettacoli | letta il | nota |
 |---|---|---|---|---|---|
-| — | [Ciaotickets – biglietteria](https://www.ciaotickets.com) | 🟢 dà spettacoli | 1 | 2027-01-01 |  |
-| — | [FAItango – milonghe](https://www.faitango.it/agenda-eventi) | 🟢 dà spettacoli | 18 | 2027-01-01 |  |
-| — | [Giornale – bolognatoday.it](https://www.bolognatoday.it/eventi/) | 🟢 dà spettacoli | 16 | 2027-01-01 |  |
-| — | [Il Tacco di Bacco – cabaret](https://iltaccodibacco.it/bologna/cabaret/) | 🟢 dà spettacoli | 9 | 2027-01-01 |  |
-| — | [Il Tacco di Bacco – concerti](https://iltaccodibacco.it/bologna/concerti/) | 🟢 dà spettacoli | 58 | 2027-01-01 |  |
-| — | [Il Tacco di Bacco – musical](https://iltaccodibacco.it/bologna/musical/) | 🟢 dà spettacoli | 2 | 2027-01-01 |  |
-| — | [Il Tacco di Bacco – nightlife](https://iltaccodibacco.it/bologna/nightlife/) | 🟢 dà spettacoli | 2 | 2027-01-01 |  |
-| — | [Il Tacco di Bacco – spettacoli](https://iltaccodibacco.it/bologna/spettacoli/) | 🟢 dà spettacoli | 35 | 2027-01-01 |  |
-| — | [Mailticket – biglietteria](https://www.mailticket.it/) | 🟢 dà spettacoli | 9 | 2027-01-01 |  |
-| — | [Riviera Disco – serate nei club](https://www.rivieradisco.it/) | 🟢 dà spettacoli | 11 | 2027-01-01 |  |
-| — | [TicketNation – biglietteria](https://www.ticketnation.it) | 🟢 dà spettacoli | 2 | 2027-01-01 |  |
-| — | [Xceed – serate e club](https://xceed.me/it/bologna/events) | 🟢 dà spettacoli | 6 | 2027-01-01 |  |
-| Argelato | [Comune di Argelato – agenda](https://www.comune.argelato.bo.it) | 🟢 dà spettacoli | 10 | 2027-01-01 |  |
-| Bologna | [Agenda – basilicadisanpetronio.org](http://www.basilicadisanpetronio.org/eventi/) | 🟢 dà spettacoli | 3 | 2027-01-01 |  |
-| Borgo Tossignano | [Comune di Borgo Tossignano – agenda](https://www.comune.borgotossignano.bo.it) | 🟢 dà spettacoli | 6 | 2027-01-01 |  |
-| Budrio | [Comune di Budrio – agenda](https://www.comune.budrio.bo.it) | 🟢 dà spettacoli | 1 | 2027-01-01 |  |
-| Castel Guelfo di Bologna | [Comune di Castel Guelfo di Bologna – agenda](https://www.comune.castelguelfo.bo.it) | 🟢 dà spettacoli | 1 | 2027-01-01 |  |
-| Castel Maggiore | [Comune di Castel Maggiore – agenda](https://www.comune.castel-maggiore.bo.it) | 🟢 dà spettacoli | 11 | 2027-01-01 |  |
-| Castello d'Argile | [Comune di Castello d'Argile – agenda](https://www.comune.castello-d-argile.bo.it) | 🟢 dà spettacoli | 1 | 2027-01-01 |  |
-| Galliera | [Comune di Galliera – agenda](https://www.comune.galliera.bo.it) | 🟢 dà spettacoli | 1 | 2027-01-01 |  |
-| Imola | [Comune di Imola – agenda](https://www.comune.imola.bo.it) | 🟢 dà spettacoli | 3 | 2027-01-01 |  |
-| Pieve di Cento | [Comune di Pieve di Cento – agenda](https://www.comune.pievedicento.bo.it) | 🟢 dà spettacoli | 2 | 2027-01-01 |  |
-| — | [Oooh.events – biglietteria](https://oooh.events/) | 🟡 letta, 0 spettacoli |  | 2027-01-01 |  |
-| — | [ViviBO – locali](https://www.vivibo.it/event-location/studio-54/) | 🟡 letta, 0 spettacoli |  | 2027-01-01 |  |
-| — | [Zero – agenda](https://zero.eu/it/bologna/eventi/) | 🟡 letta, 0 spettacoli |  | 2027-01-01 |  |
-| — | [i-Ticket – biglietteria](https://www.i-ticket.it) | 🟡 letta, 0 spettacoli |  | 2027-01-01 |  |
-| Baricella | [Comune di Baricella – agenda](https://www.comune.baricella.bo.it/it-it/vivere-il-comune/eventi/) | 🟡 letta, 0 spettacoli |  | 2027-01-01 |  |
-| Bentivoglio | [Comune di Bentivoglio – agenda](https://www.comune.bentivoglio.bo.it) | 🟡 letta, 0 spettacoli |  | 2027-01-01 |  |
-| Castel del Rio | [Comune di Castel del Rio – agenda](https://www.comune.casteldelrio.bo.it) | 🟡 letta, 0 spettacoli |  | 2027-01-01 |  |
-| Castenaso | [Comune di Castenaso – agenda](https://www.comune.castenaso.bo.it/it-it/vivere-il-comune/eventi/) | 🟡 letta, 0 spettacoli |  | 2027-01-01 |  |
-| Granarolo dell'Emilia | [Comune di Granarolo dell'Emilia – agenda](https://www.comune.granarolo-dellemilia.bo.it/it-it/vivere-il-comune/eventi) | 🟡 letta, 0 spettacoli |  | 2027-01-01 |  |
-| Malalbergo | [Comune di Malalbergo – agenda](https://www.comune.malalbergo.bo.it/it-it/vivere-il-comune/eventi/) | 🟡 letta, 0 spettacoli |  | 2027-01-01 |  |
-| Minerbio | [Comune di Minerbio – agenda](https://www.comune.minerbio.bo.it/it-it/vivere-il-comune/eventi/) | 🟡 letta, 0 spettacoli |  | 2027-01-01 |  |
-| Molinella | [Comune di Molinella – agenda](https://www.comune.molinella.bo.it/it/eventi) | 🟡 letta, 0 spettacoli |  | 2027-01-01 |  |
-| Monghidoro | [Comune di Monghidoro – agenda](https://www.comune.monghidoro.bo.it/it-it/vivere-il-comune/eventi/) | 🟡 letta, 0 spettacoli |  | 2027-01-01 |  |
-| Pianoro | [Comune di Pianoro – agenda](https://www.comune.pianoro.bo.it/it-it/vivere-il-comune/eventi/) | 🟡 letta, 0 spettacoli |  | 2027-01-01 |  |
+| — | [Ciaotickets – biglietteria](https://www.ciaotickets.com) | 🟢 dà spettacoli | 1 | 2027-01-02 |  |
+| — | [FAItango – milonghe](https://www.faitango.it/agenda-eventi) | 🟢 dà spettacoli | 16 | 2027-01-02 |  |
+| — | [Giornale – bolognatoday.it](https://www.bolognatoday.it/eventi/) | 🟢 dà spettacoli | 16 | 2027-01-02 |  |
+| — | [Il Tacco di Bacco – cabaret](https://iltaccodibacco.it/bologna/cabaret/) | 🟢 dà spettacoli | 9 | 2027-01-02 |  |
+| — | [Il Tacco di Bacco – concerti](https://iltaccodibacco.it/bologna/concerti/) | 🟢 dà spettacoli | 58 | 2027-01-02 |  |
+| — | [Il Tacco di Bacco – musical](https://iltaccodibacco.it/bologna/musical/) | 🟢 dà spettacoli | 2 | 2027-01-02 |  |
+| — | [Il Tacco di Bacco – nightlife](https://iltaccodibacco.it/bologna/nightlife/) | 🟢 dà spettacoli | 2 | 2027-01-02 |  |
+| — | [Il Tacco di Bacco – spettacoli](https://iltaccodibacco.it/bologna/spettacoli/) | 🟢 dà spettacoli | 35 | 2027-01-02 |  |
+| — | [Mailticket – biglietteria](https://www.mailticket.it/) | 🟢 dà spettacoli | 9 | 2027-01-02 |  |
+| — | [Riviera Disco – serate nei club](https://www.rivieradisco.it/) | 🟢 dà spettacoli | 11 | 2027-01-02 |  |
+| — | [TicketNation – biglietteria](https://www.ticketnation.it) | 🟢 dà spettacoli | 2 | 2027-01-02 |  |
+| — | [Xceed – serate e club](https://xceed.me/it/bologna/events) | 🟢 dà spettacoli | 6 | 2027-01-02 |  |
+| — | [Zero – agenda](https://zero.eu/it/bologna/eventi/) | 🟢 dà spettacoli | 1 | 2027-01-02 |  |
+| Argelato | [Comune di Argelato – agenda](https://www.comune.argelato.bo.it) | 🟢 dà spettacoli | 10 | 2027-01-02 |  |
+| Bologna | [Agenda – basilicadisanpetronio.org](http://www.basilicadisanpetronio.org/eventi/) | 🟢 dà spettacoli | 3 | 2027-01-02 |  |
+| Borgo Tossignano | [Comune di Borgo Tossignano – agenda](https://www.comune.borgotossignano.bo.it) | 🟢 dà spettacoli | 6 | 2027-01-02 |  |
+| Castel Guelfo di Bologna | [Comune di Castel Guelfo di Bologna – agenda](https://www.comune.castelguelfo.bo.it) | 🟢 dà spettacoli | 1 | 2027-01-02 |  |
+| Castel Maggiore | [Comune di Castel Maggiore – agenda](https://www.comune.castel-maggiore.bo.it) | 🟢 dà spettacoli | 11 | 2027-01-02 |  |
+| Galliera | [Comune di Galliera – agenda](https://www.comune.galliera.bo.it) | 🟢 dà spettacoli | 1 | 2027-01-02 |  |
+| Imola | [Comune di Imola – agenda](https://www.comune.imola.bo.it) | 🟢 dà spettacoli | 3 | 2027-01-02 |  |
+| Pieve di Cento | [Comune di Pieve di Cento – agenda](https://www.comune.pievedicento.bo.it) | 🟢 dà spettacoli | 1 | 2027-01-02 |  |
+| — | [Oooh.events – biglietteria](https://oooh.events/) | 🟡 letta, 0 spettacoli |  | 2027-01-02 |  |
+| — | [ViviBO – locali](https://www.vivibo.it/event-location/studio-54/) | 🟡 letta, 0 spettacoli |  | 2027-01-02 |  |
+| — | [i-Ticket – biglietteria](https://www.i-ticket.it) | 🟡 letta, 0 spettacoli |  | 2027-01-02 |  |
+| Baricella | [Comune di Baricella – agenda](https://www.comune.baricella.bo.it/it-it/vivere-il-comune/eventi/) | 🟡 letta, 0 spettacoli |  | 2027-01-02 |  |
+| Bentivoglio | [Comune di Bentivoglio – agenda](https://www.comune.bentivoglio.bo.it) | 🟡 letta, 0 spettacoli |  | 2027-01-02 |  |
+| Budrio | [Comune di Budrio – agenda](https://www.comune.budrio.bo.it) | 🟡 letta, 0 spettacoli |  | 2027-01-02 |  |
+| Castel del Rio | [Comune di Castel del Rio – agenda](https://www.comune.casteldelrio.bo.it) | 🟡 letta, 0 spettacoli |  | 2027-01-02 |  |
+| Castello d'Argile | [Comune di Castello d'Argile – agenda](https://www.comune.castello-d-argile.bo.it) | 🟡 letta, 0 spettacoli |  | 2027-01-02 |  |
+| Castenaso | [Comune di Castenaso – agenda](https://www.comune.castenaso.bo.it/it-it/vivere-il-comune/eventi/) | 🟡 letta, 0 spettacoli |  | 2027-01-02 |  |
+| Granarolo dell'Emilia | [Comune di Granarolo dell'Emilia – agenda](https://www.comune.granarolo-dellemilia.bo.it/it-it/vivere-il-comune/eventi) | 🟡 letta, 0 spettacoli |  | 2027-01-02 |  |
+| Malalbergo | [Comune di Malalbergo – agenda](https://www.comune.malalbergo.bo.it/it-it/vivere-il-comune/eventi/) | 🟡 letta, 0 spettacoli |  | 2027-01-02 |  |
+| Minerbio | [Comune di Minerbio – agenda](https://www.comune.minerbio.bo.it/it-it/vivere-il-comune/eventi/) | 🟡 letta, 0 spettacoli |  | 2027-01-02 |  |
+| Molinella | [Comune di Molinella – agenda](https://www.comune.molinella.bo.it/it/eventi) | 🟡 letta, 0 spettacoli |  | 2027-01-02 |  |
+| Monghidoro | [Comune di Monghidoro – agenda](https://www.comune.monghidoro.bo.it/it-it/vivere-il-comune/eventi/) | 🟡 letta, 0 spettacoli |  | 2027-01-02 |  |
+| Pianoro | [Comune di Pianoro – agenda](https://www.comune.pianoro.bo.it/it-it/vivere-il-comune/eventi/) | 🟡 letta, 0 spettacoli |  | 2027-01-02 |  |
 | — | [Il Tacco di Bacco – classica-lirica-sinfonica](https://iltaccodibacco.it/bologna/classica-lirica-sinfonica/) | ⚪ in pausa |  | 2026-12-10 |  |
 | — | [Il Tacco di Bacco – danza](https://iltaccodibacco.it/bologna/danza/) | ⚪ in pausa |  | 2026-12-11 |  |
 | — | [Il Tacco di Bacco – jazz](https://iltaccodibacco.it/bologna/jazz/) | ⚪ in pausa |  | 2026-12-11 |  |
@@ -169,9 +169,9 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 | comune | fonte | stato | spettacoli | letta il | nota |
 |---|---|---|---|---|---|
-| Cento | [Auditorium Pandurera](https://www.fondazioneteatroborgatti.it/spettacoli-teatrali/) | 🟢 dà spettacoli | 11 | 2027-01-01 |  |
-| Copparo | [Teatro De Micheli](https://www.iteatrideldelta.it/eventi) | 🟢 dà spettacoli | 10 | 2027-01-01 |  |
-| Ferrara | [Teatro Comunale di Ferrara – calendario](https://www.teatrocomunaleferrara.it/) | 🟢 dà spettacoli | 25 | 2027-01-01 |  |
+| Cento | [Auditorium Pandurera](https://www.fondazioneteatroborgatti.it/spettacoli-teatrali/) | 🟢 dà spettacoli | 11 | 2027-01-02 |  |
+| Copparo | [Teatro De Micheli](https://www.iteatrideldelta.it/eventi) | 🟢 dà spettacoli | 10 | 2027-01-02 |  |
+| Ferrara | [Teatro Comunale di Ferrara – calendario](https://www.teatrocomunaleferrara.it/) | 🟢 dà spettacoli | 24 | 2027-01-02 |  |
 | Argenta | [Teatro dei Fluttuanti](https://www.teatrodeifluttuanti.com/events/?ical=1) | ⚪ in pausa |  | 2026-12-17 |  |
 | Ferrara | [Jazz Club Ferrara](https://www.jazzclubferrara.com) | ⚪ in pausa |  | 2026-12-24 |  |
 | Ferrara | [Laboratorio Aperto di Ferrara (ex Teatro Verdi)](https://laboratorioapertoferrara.it/events/?ical=1) | ⚪ in pausa |  | 2026-12-17 |  |
@@ -183,25 +183,25 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 | comune | fonte | stato | spettacoli | letta il | nota |
 |---|---|---|---|---|---|
-| — | [ATER – circuito dell’Emilia-Romagna](https://www.ater.emr.it/it) | 🟡 letta, 0 spettacoli |  | 2027-01-01 |  |
+| — | [ATER – circuito dell’Emilia-Romagna](https://www.ater.emr.it/it) | 🟡 letta, 0 spettacoli |  | 2027-01-02 |  |
 
 ### Agende, giornali e biglietterie
 
 | comune | fonte | stato | spettacoli | letta il | nota |
 |---|---|---|---|---|---|
-| — | [Ciaotickets – biglietteria](https://www.ciaotickets.com) | 🟢 dà spettacoli | 1 | 2027-01-01 |  |
-| — | [FAItango – milonghe](https://www.faitango.it/agenda-eventi) | 🟢 dà spettacoli | 2 | 2027-01-01 |  |
-| — | [Giornale – ferraratoday.it](https://www.ferraratoday.it/eventi/) | 🟢 dà spettacoli | 3 | 2027-01-01 |  |
-| — | [Il Tacco di Bacco – cabaret](https://iltaccodibacco.it/ferrara/cabaret/) | 🟢 dà spettacoli | 3 | 2027-01-01 |  |
-| — | [Il Tacco di Bacco – concerti](https://iltaccodibacco.it/ferrara/concerti/) | 🟢 dà spettacoli | 4 | 2027-01-01 |  |
-| — | [Il Tacco di Bacco – musical](https://iltaccodibacco.it/ferrara/musical/) | 🟢 dà spettacoli | 1 | 2027-01-01 |  |
-| — | [Il Tacco di Bacco – spettacoli](https://iltaccodibacco.it/ferrara/spettacoli/) | 🟢 dà spettacoli | 14 | 2027-01-01 |  |
-| — | [Riviera Disco – serate nei club](https://www.rivieradisco.it/) | 🟢 dà spettacoli | 2 | 2027-01-01 |  |
-| Cento | [Comune di Cento – agenda](https://comune.cento.fe.it/it/eventi) | 🟢 dà spettacoli | 6 | 2027-01-01 |  |
-| — | [Mailticket – biglietteria](https://www.mailticket.it/) | 🟡 letta, 0 spettacoli |  | 2027-01-01 |  |
-| — | [Oooh.events – biglietteria](https://oooh.events/) | 🟡 letta, 0 spettacoli |  | 2027-01-01 |  |
-| — | [TicketNation – biglietteria](https://www.ticketnation.it) | 🟡 letta, 0 spettacoli |  | 2027-01-01 |  |
-| — | [i-Ticket – biglietteria](https://www.i-ticket.it) | 🟡 letta, 0 spettacoli |  | 2027-01-01 |  |
+| — | [Ciaotickets – biglietteria](https://www.ciaotickets.com) | 🟢 dà spettacoli | 1 | 2027-01-02 |  |
+| — | [FAItango – milonghe](https://www.faitango.it/agenda-eventi) | 🟢 dà spettacoli | 2 | 2027-01-02 |  |
+| — | [Giornale – ferraratoday.it](https://www.ferraratoday.it/eventi/) | 🟢 dà spettacoli | 3 | 2027-01-02 |  |
+| — | [Il Tacco di Bacco – cabaret](https://iltaccodibacco.it/ferrara/cabaret/) | 🟢 dà spettacoli | 3 | 2027-01-02 |  |
+| — | [Il Tacco di Bacco – concerti](https://iltaccodibacco.it/ferrara/concerti/) | 🟢 dà spettacoli | 4 | 2027-01-02 |  |
+| — | [Il Tacco di Bacco – musical](https://iltaccodibacco.it/ferrara/musical/) | 🟢 dà spettacoli | 1 | 2027-01-02 |  |
+| — | [Il Tacco di Bacco – spettacoli](https://iltaccodibacco.it/ferrara/spettacoli/) | 🟢 dà spettacoli | 14 | 2027-01-02 |  |
+| — | [Riviera Disco – serate nei club](https://www.rivieradisco.it/) | 🟢 dà spettacoli | 2 | 2027-01-02 |  |
+| Cento | [Comune di Cento – agenda](https://comune.cento.fe.it/it/eventi) | 🟢 dà spettacoli | 6 | 2027-01-02 |  |
+| — | [Mailticket – biglietteria](https://www.mailticket.it/) | 🟡 letta, 0 spettacoli |  | 2027-01-02 |  |
+| — | [Oooh.events – biglietteria](https://oooh.events/) | 🟡 letta, 0 spettacoli |  | 2027-01-02 |  |
+| — | [TicketNation – biglietteria](https://www.ticketnation.it) | 🟡 letta, 0 spettacoli |  | 2027-01-02 |  |
+| — | [i-Ticket – biglietteria](https://www.i-ticket.it) | 🟡 letta, 0 spettacoli |  | 2027-01-02 |  |
 | — | [Il Tacco di Bacco – classica-lirica-sinfonica](https://iltaccodibacco.it/ferrara/classica-lirica-sinfonica/) | ⚪ in pausa |  | 2026-12-17 |  |
 | — | [Il Tacco di Bacco – danza](https://iltaccodibacco.it/ferrara/danza/) | ⚪ in pausa |  | 2026-12-11 |  |
 | — | [Il Tacco di Bacco – jazz](https://iltaccodibacco.it/ferrara/jazz/) | ⚪ in pausa |  | 2026-12-11 |  |
@@ -247,40 +247,40 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 | comune | fonte | stato | spettacoli | letta il | nota |
 |---|---|---|---|---|---|
-| — | [Artusi Jazz Inverno](https://www.daidejazz.it/artusi-jazz-inverno-um-unlimited-music-2027/) | 🟢 dà spettacoli | 10 | 2027-01-01 |  |
-| Cesena | [Magazzino Parallelo](https://magazzinoparallelo.it) | 🟢 dà spettacoli | 6 | 2027-01-01 |  |
-| Cesena | [Teatro Alessandro Bonci](https://cesena.emiliaromagnateatro.com/la-stagione-2026-2027/) | 🟢 dà spettacoli | 23 | 2027-01-01 |  |
-| Cesenatico | [Teatro Comunale di Cesenatico – prossimi eventi](https://teatrocomunalecesenatico.it) | 🟢 dà spettacoli | 3 | 2027-01-01 |  |
-| Forlì | [Auditorium Conad Città di Forlì](https://auditoriumconadforli.it/) | 🟢 dà spettacoli | 8 | 2027-01-01 |  |
+| — | [Artusi Jazz Inverno](https://www.daidejazz.it/artusi-jazz-inverno-um-unlimited-music-2027/) | 🟢 dà spettacoli | 9 | 2027-01-02 |  |
+| Cesena | [Magazzino Parallelo](https://magazzinoparallelo.it) | 🟢 dà spettacoli | 6 | 2027-01-02 |  |
+| Cesena | [Teatro Alessandro Bonci](https://cesena.emiliaromagnateatro.com/la-stagione-2026-2027/) | 🟢 dà spettacoli | 23 | 2027-01-02 |  |
+| Cesenatico | [Teatro Comunale di Cesenatico – prossimi eventi](https://teatrocomunalecesenatico.it) | 🟢 dà spettacoli | 3 | 2027-01-02 |  |
+| Forlì | [Auditorium Conad Città di Forlì](https://auditoriumconadforli.it/) | 🟢 dà spettacoli | 8 | 2027-01-02 |  |
 
 ### Circuiti regionali
 
 | comune | fonte | stato | spettacoli | letta il | nota |
 |---|---|---|---|---|---|
-| — | [ATER – circuito dell’Emilia-Romagna](https://www.ater.emr.it/it) | 🟢 dà spettacoli | 13 | 2027-01-01 |  |
+| — | [ATER – circuito dell’Emilia-Romagna](https://www.ater.emr.it/it) | 🟢 dà spettacoli | 13 | 2027-01-02 |  |
 
 ### Agende, giornali e biglietterie
 
 | comune | fonte | stato | spettacoli | letta il | nota |
 |---|---|---|---|---|---|
-| — | [Giornale – cesenatoday.it](https://www.cesenatoday.it/eventi/) | 🟢 dà spettacoli | 4 | 2027-01-01 |  |
-| — | [Giornale – forlitoday.it](https://www.forlitoday.it/eventi/) | 🟢 dà spettacoli | 13 | 2027-01-01 |  |
-| — | [Il Tacco di Bacco – concerti](https://iltaccodibacco.it/cesena/concerti/) | 🟢 dà spettacoli | 2 | 2027-01-01 |  |
-| — | [Il Tacco di Bacco – musical](https://iltaccodibacco.it/cesena/musical/) | 🟢 dà spettacoli | 1 | 2027-01-01 |  |
-| — | [Il Tacco di Bacco – spettacoli](https://iltaccodibacco.it/cesena/spettacoli/) | 🟢 dà spettacoli | 10 | 2027-01-01 |  |
-| — | [Riviera Disco – serate nei club](https://www.rivieradisco.it/) | 🟢 dà spettacoli | 9 | 2027-01-01 |  |
-| Bagno di Romagna | [Agenda – bagnodiromagnaturismo.it](https://www.bagnodiromagnaturismo.it/eventi/) | 🟢 dà spettacoli | 1 | 2027-01-01 |  |
-| Forlì | [Comune di Forlì – agenda](https://www.comune.forli.fc.it/it/eventi) | 🟢 dà spettacoli | 5 | 2027-01-01 |  |
-| Gambettola | [Comune di Gambettola – agenda](https://www.comune.gambettola.fc.it/it/eventi) | 🟢 dà spettacoli | 2 | 2027-01-01 |  |
-| Gatteo | [Comune di Gatteo – agenda](https://www.comunegatteo.it/it/eventi) | 🟢 dà spettacoli | 1 | 2027-01-01 |  |
-| San Mauro Pascoli | [Comune di San Mauro Pascoli – agenda](https://www.comune.sanmauropascoli.fc.it/it/eventi) | 🟢 dà spettacoli | 1 | 2027-01-01 |  |
-| Savignano sul Rubicone | [Comune di Savignano sul Rubicone – agenda](https://www.comune.savignano-sul-rubicone.fc.it/it/eventi) | 🟢 dà spettacoli | 1 | 2027-01-01 |  |
-| — | [Ciaotickets – biglietteria](https://www.ciaotickets.com) | 🟡 letta, 0 spettacoli |  | 2027-01-01 |  |
-| — | [FAItango – milonghe](https://www.faitango.it/agenda-eventi) | 🟡 letta, 0 spettacoli |  | 2027-01-01 |  |
-| — | [Mailticket – biglietteria](https://www.mailticket.it/) | 🟡 letta, 0 spettacoli |  | 2027-01-01 |  |
-| — | [Oooh.events – biglietteria](https://oooh.events/) | 🟡 letta, 0 spettacoli |  | 2027-01-01 |  |
-| — | [TicketNation – biglietteria](https://www.ticketnation.it) | 🟡 letta, 0 spettacoli |  | 2027-01-01 |  |
-| — | [i-Ticket – biglietteria](https://www.i-ticket.it) | 🟡 letta, 0 spettacoli |  | 2027-01-01 |  |
+| — | [Giornale – cesenatoday.it](https://www.cesenatoday.it/eventi/) | 🟢 dà spettacoli | 4 | 2027-01-02 |  |
+| — | [Giornale – forlitoday.it](https://www.forlitoday.it/eventi/) | 🟢 dà spettacoli | 11 | 2027-01-02 |  |
+| — | [Il Tacco di Bacco – concerti](https://iltaccodibacco.it/cesena/concerti/) | 🟢 dà spettacoli | 2 | 2027-01-02 |  |
+| — | [Il Tacco di Bacco – musical](https://iltaccodibacco.it/cesena/musical/) | 🟢 dà spettacoli | 1 | 2027-01-02 |  |
+| — | [Il Tacco di Bacco – spettacoli](https://iltaccodibacco.it/cesena/spettacoli/) | 🟢 dà spettacoli | 10 | 2027-01-02 |  |
+| — | [Riviera Disco – serate nei club](https://www.rivieradisco.it/) | 🟢 dà spettacoli | 9 | 2027-01-02 |  |
+| Bagno di Romagna | [Agenda – bagnodiromagnaturismo.it](https://www.bagnodiromagnaturismo.it/eventi/) | 🟢 dà spettacoli | 1 | 2027-01-02 |  |
+| Forlì | [Comune di Forlì – agenda](https://www.comune.forli.fc.it/it/eventi) | 🟢 dà spettacoli | 5 | 2027-01-02 |  |
+| Gambettola | [Comune di Gambettola – agenda](https://www.comune.gambettola.fc.it/it/eventi) | 🟢 dà spettacoli | 2 | 2027-01-02 |  |
+| Gatteo | [Comune di Gatteo – agenda](https://www.comunegatteo.it/it/eventi) | 🟢 dà spettacoli | 1 | 2027-01-02 |  |
+| San Mauro Pascoli | [Comune di San Mauro Pascoli – agenda](https://www.comune.sanmauropascoli.fc.it/it/eventi) | 🟢 dà spettacoli | 1 | 2027-01-02 |  |
+| Savignano sul Rubicone | [Comune di Savignano sul Rubicone – agenda](https://www.comune.savignano-sul-rubicone.fc.it/it/eventi) | 🟢 dà spettacoli | 1 | 2027-01-02 |  |
+| — | [Ciaotickets – biglietteria](https://www.ciaotickets.com) | 🟡 letta, 0 spettacoli |  | 2027-01-02 |  |
+| — | [FAItango – milonghe](https://www.faitango.it/agenda-eventi) | 🟡 letta, 0 spettacoli |  | 2027-01-02 |  |
+| — | [Mailticket – biglietteria](https://www.mailticket.it/) | 🟡 letta, 0 spettacoli |  | 2027-01-02 |  |
+| — | [Oooh.events – biglietteria](https://oooh.events/) | 🟡 letta, 0 spettacoli |  | 2027-01-02 |  |
+| — | [TicketNation – biglietteria](https://www.ticketnation.it) | 🟡 letta, 0 spettacoli |  | 2027-01-02 |  |
+| — | [i-Ticket – biglietteria](https://www.i-ticket.it) | 🟡 letta, 0 spettacoli |  | 2027-01-02 |  |
 | — | [Il Tacco di Bacco – cabaret](https://iltaccodibacco.it/cesena/cabaret/) | ⚪ in pausa |  | 2026-12-11 |  |
 | — | [Il Tacco di Bacco – classica-lirica-sinfonica](https://iltaccodibacco.it/cesena/classica-lirica-sinfonica/) | ⚪ in pausa |  | 2026-12-10 |  |
 | — | [Il Tacco di Bacco – danza](https://iltaccodibacco.it/cesena/danza/) | ⚪ in pausa |  | 2026-12-11 |  |
@@ -320,58 +320,58 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 ## Modena
 
-30 fonti danno spettacoli su 38.
+28 fonti danno spettacoli su 38.
 
 ### Teatri e luoghi
 
 | comune | fonte | stato | spettacoli | letta il | nota |
 |---|---|---|---|---|---|
 | Carpi | [Teatro Comunale di Carpi](https://teatrocarpi.it/) | 🟢 dà spettacoli | 36 | 2026-12-21 |  |
-| Castelfranco Emilia | [ERT Castelfranco – stagione](https://castelfranco.emiliaromagnateatro.com/la-stagione-2026-2027/) | 🟢 dà spettacoli | 5 | 2027-01-01 |  |
-| Modena | [Drama Teatro – La corsa di fuochi](https://dramateatro.it/la-corsa-di-fuochi-2027/) | 🟢 dà spettacoli | 10 | 2027-01-01 |  |
-| Modena | [ERT Modena – stagione](https://modena.emiliaromagnateatro.com/la-stagione-2026-2027/) | 🟢 dà spettacoli | 20 | 2027-01-01 |  |
-| Modena | [Vibra Club](https://www.vibra.tv/) | 🟢 dà spettacoli | 8 | 2027-01-01 |  |
-| Sassuolo | [Teatro Carani](https://www.teatrocarani.it/) | 🟢 dà spettacoli | 30 | 2027-01-01 |  |
-| Savignano sul Panaro | [Teatro Ermanno Fabbri](https://vignola.emiliaromagnateatro.com/la-stagione-2026-2027/) | 🟢 dà spettacoli | 5 | 2027-01-01 |  |
+| Castelfranco Emilia | [ERT Castelfranco – stagione](https://castelfranco.emiliaromagnateatro.com/la-stagione-2026-2027/) | 🟢 dà spettacoli | 5 | 2027-01-02 |  |
+| Modena | [Drama Teatro – La corsa di fuochi](https://dramateatro.it/la-corsa-di-fuochi-2027/) | 🟢 dà spettacoli | 10 | 2027-01-02 |  |
+| Modena | [ERT Modena – stagione](https://modena.emiliaromagnateatro.com/la-stagione-2026-2027/) | 🟢 dà spettacoli | 20 | 2027-01-02 |  |
+| Modena | [Vibra Club](https://www.vibra.tv/) | 🟢 dà spettacoli | 8 | 2027-01-02 |  |
+| Savignano sul Panaro | [Teatro Ermanno Fabbri](https://vignola.emiliaromagnateatro.com/la-stagione-2026-2027/) | 🟢 dà spettacoli | 5 | 2027-01-02 |  |
+| Sassuolo | [Teatro Carani](https://www.teatrocarani.it/) | 🟡 letta, 0 spettacoli |  | 2027-01-02 |  |
 | Modena | [Museo della Società dell'Ottavo Reparto 1919](https://www.sandrone.net/evento) | ⚪ in pausa |  | 2026-12-17 |  |
 
 ### Circuiti regionali
 
 | comune | fonte | stato | spettacoli | letta il | nota |
 |---|---|---|---|---|---|
-| — | [ATER – circuito dell’Emilia-Romagna](https://www.ater.emr.it/it) | 🟢 dà spettacoli | 62 | 2027-01-01 |  |
+| — | [ATER – circuito dell’Emilia-Romagna](https://www.ater.emr.it/it) | 🟢 dà spettacoli | 62 | 2027-01-02 |  |
 
 ### Agende, giornali e biglietterie
 
 | comune | fonte | stato | spettacoli | letta il | nota |
 |---|---|---|---|---|---|
-| — | [FAItango – milonghe](https://www.faitango.it/agenda-eventi) | 🟢 dà spettacoli | 13 | 2027-01-01 |  |
-| — | [Giornale – modenatoday.it](https://www.modenatoday.it/eventi/) | 🟢 dà spettacoli | 4 | 2027-01-01 |  |
-| — | [Il Tacco di Bacco – cabaret](https://iltaccodibacco.it/modena/cabaret/) | 🟢 dà spettacoli | 4 | 2027-01-01 |  |
-| — | [Il Tacco di Bacco – classica-lirica-sinfonica](https://iltaccodibacco.it/modena/classica-lirica-sinfonica/) | 🟢 dà spettacoli | 8 | 2027-01-01 |  |
-| — | [Il Tacco di Bacco – concerti](https://iltaccodibacco.it/modena/concerti/) | 🟢 dà spettacoli | 14 | 2027-01-01 |  |
-| — | [Il Tacco di Bacco – danza](https://iltaccodibacco.it/modena/danza/) | 🟢 dà spettacoli | 7 | 2027-01-01 |  |
-| — | [Il Tacco di Bacco – musical](https://iltaccodibacco.it/modena/musical/) | 🟢 dà spettacoli | 2 | 2027-01-01 |  |
-| — | [Il Tacco di Bacco – spettacoli](https://iltaccodibacco.it/modena/spettacoli/) | 🟢 dà spettacoli | 14 | 2027-01-01 |  |
-| — | [Oooh.events – biglietteria](https://oooh.events/) | 🟢 dà spettacoli | 1 | 2027-01-01 |  |
-| — | [Riviera Disco – serate nei club](https://www.rivieradisco.it/) | 🟢 dà spettacoli | 8 | 2027-01-01 |  |
-| Concordia sulla Secchia | [Comune di Concordia sulla Secchia – agenda](https://www.comune.concordia.mo.it) | 🟢 dà spettacoli | 4 | 2027-01-01 |  |
-| Finale Emilia | [Comune di Finale Emilia – agenda](https://www.comune.finale.mo.it) | 🟢 dà spettacoli | 6 | 2027-01-01 |  |
-| Fiorano Modenese | [Comune di Fiorano Modenese – agenda](https://www.comune.fiorano-modenese.mo.it) | 🟢 dà spettacoli | 27 | 2027-01-01 |  |
-| Formigine | [Comune di Formigine – agenda](https://www.comune.formigine.mo.it) | 🟢 dà spettacoli | 25 | 2027-01-01 |  |
-| Maranello | [Comune di Maranello – agenda](https://www.comune.maranello.mo.it) | 🟢 dà spettacoli | 4 | 2027-01-01 |  |
-| Mirandola | [Comune di Mirandola – agenda](https://www.comune.mirandola.mo.it) | 🟢 dà spettacoli | 2 | 2027-01-01 |  |
-| Modena | [Agenda – museocivicomodena.it](https://www.museocivicomodena.it/events/) | 🟢 dà spettacoli | 3 | 2027-01-01 |  |
-| Prignano sulla Secchia | [Comune di Prignano sulla Secchia – agenda](https://www.comune.prignano.mo.it) | 🟢 dà spettacoli | 1 | 2027-01-01 |  |
-| San Cesario sul Panaro | [Comune di San Cesario sul Panaro – agenda](https://www.comune.sancesariosulpanaro.mo.it) | 🟢 dà spettacoli | 1 | 2027-01-01 |  |
-| San Felice sul Panaro | [Comune di San Felice sul Panaro – agenda](https://www.comune.sanfelice.mo.it) | 🟢 dà spettacoli | 1 | 2027-01-01 |  |
-| San Possidonio | [Comune di San Possidonio – agenda](https://www.comune.sanpossidonio.mo.it) | 🟢 dà spettacoli | 3 | 2027-01-01 |  |
-| Sassuolo | [Comune di Sassuolo – agenda](https://www.comune.sassuolo.mo.it) | 🟢 dà spettacoli | 3 | 2027-01-01 |  |
-| — | [Ciaotickets – biglietteria](https://www.ciaotickets.com) | 🟡 letta, 0 spettacoli |  | 2027-01-01 |  |
-| — | [Mailticket – biglietteria](https://www.mailticket.it/) | 🟡 letta, 0 spettacoli |  | 2027-01-01 |  |
-| — | [TicketNation – biglietteria](https://www.ticketnation.it) | 🟡 letta, 0 spettacoli |  | 2027-01-01 |  |
-| — | [i-Ticket – biglietteria](https://www.i-ticket.it) | 🟡 letta, 0 spettacoli |  | 2027-01-01 |  |
-| Montefiorino | [Comune di Montefiorino – agenda](https://www.comune.montefiorino.mo.it) | 🟡 letta, 0 spettacoli |  | 2027-01-01 |  |
+| — | [FAItango – milonghe](https://www.faitango.it/agenda-eventi) | 🟢 dà spettacoli | 16 | 2027-01-02 |  |
+| — | [Giornale – modenatoday.it](https://www.modenatoday.it/eventi/) | 🟢 dà spettacoli | 3 | 2027-01-02 |  |
+| — | [Il Tacco di Bacco – cabaret](https://iltaccodibacco.it/modena/cabaret/) | 🟢 dà spettacoli | 4 | 2027-01-02 |  |
+| — | [Il Tacco di Bacco – classica-lirica-sinfonica](https://iltaccodibacco.it/modena/classica-lirica-sinfonica/) | 🟢 dà spettacoli | 7 | 2027-01-02 |  |
+| — | [Il Tacco di Bacco – concerti](https://iltaccodibacco.it/modena/concerti/) | 🟢 dà spettacoli | 13 | 2027-01-02 |  |
+| — | [Il Tacco di Bacco – danza](https://iltaccodibacco.it/modena/danza/) | 🟢 dà spettacoli | 7 | 2027-01-02 |  |
+| — | [Il Tacco di Bacco – musical](https://iltaccodibacco.it/modena/musical/) | 🟢 dà spettacoli | 2 | 2027-01-02 |  |
+| — | [Il Tacco di Bacco – spettacoli](https://iltaccodibacco.it/modena/spettacoli/) | 🟢 dà spettacoli | 14 | 2027-01-02 |  |
+| — | [Oooh.events – biglietteria](https://oooh.events/) | 🟢 dà spettacoli | 1 | 2027-01-02 |  |
+| — | [Riviera Disco – serate nei club](https://www.rivieradisco.it/) | 🟢 dà spettacoli | 8 | 2027-01-02 |  |
+| Concordia sulla Secchia | [Comune di Concordia sulla Secchia – agenda](https://www.comune.concordia.mo.it) | 🟢 dà spettacoli | 4 | 2027-01-02 |  |
+| Finale Emilia | [Comune di Finale Emilia – agenda](https://www.comune.finale.mo.it) | 🟢 dà spettacoli | 6 | 2027-01-02 |  |
+| Fiorano Modenese | [Comune di Fiorano Modenese – agenda](https://www.comune.fiorano-modenese.mo.it) | 🟢 dà spettacoli | 27 | 2027-01-02 |  |
+| Formigine | [Comune di Formigine – agenda](https://www.comune.formigine.mo.it) | 🟢 dà spettacoli | 25 | 2027-01-02 |  |
+| Maranello | [Comune di Maranello – agenda](https://www.comune.maranello.mo.it) | 🟢 dà spettacoli | 4 | 2027-01-02 |  |
+| Mirandola | [Comune di Mirandola – agenda](https://www.comune.mirandola.mo.it) | 🟢 dà spettacoli | 2 | 2027-01-02 |  |
+| Prignano sulla Secchia | [Comune di Prignano sulla Secchia – agenda](https://www.comune.prignano.mo.it) | 🟢 dà spettacoli | 1 | 2027-01-02 |  |
+| San Cesario sul Panaro | [Comune di San Cesario sul Panaro – agenda](https://www.comune.sancesariosulpanaro.mo.it) | 🟢 dà spettacoli | 1 | 2027-01-02 |  |
+| San Felice sul Panaro | [Comune di San Felice sul Panaro – agenda](https://www.comune.sanfelice.mo.it) | 🟢 dà spettacoli | 1 | 2027-01-02 |  |
+| San Possidonio | [Comune di San Possidonio – agenda](https://www.comune.sanpossidonio.mo.it) | 🟢 dà spettacoli | 3 | 2027-01-02 |  |
+| Sassuolo | [Comune di Sassuolo – agenda](https://www.comune.sassuolo.mo.it) | 🟢 dà spettacoli | 3 | 2027-01-02 |  |
+| — | [Ciaotickets – biglietteria](https://www.ciaotickets.com) | 🟡 letta, 0 spettacoli |  | 2027-01-02 |  |
+| — | [Mailticket – biglietteria](https://www.mailticket.it/) | 🟡 letta, 0 spettacoli |  | 2027-01-02 |  |
+| — | [TicketNation – biglietteria](https://www.ticketnation.it) | 🟡 letta, 0 spettacoli |  | 2027-01-02 |  |
+| — | [i-Ticket – biglietteria](https://www.i-ticket.it) | 🟡 letta, 0 spettacoli |  | 2027-01-02 |  |
+| Modena | [Agenda – museocivicomodena.it](https://www.museocivicomodena.it/events/) | 🟡 letta, 0 spettacoli |  | 2027-01-02 |  |
+| Montefiorino | [Comune di Montefiorino – agenda](https://www.comune.montefiorino.mo.it) | 🟡 letta, 0 spettacoli |  | 2027-01-02 |  |
 | — | [Il Tacco di Bacco – jazz](https://iltaccodibacco.it/modena/jazz/) | ⚪ in pausa |  | 2026-12-11 |  |
 | — | [Il Tacco di Bacco – nightlife](https://iltaccodibacco.it/modena/nightlife/) | ⚪ in pausa |  | 2026-12-10 |  |
 
@@ -418,37 +418,37 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 | comune | fonte | stato | spettacoli | letta il | nota |
 |---|---|---|---|---|---|
-| Parma | [Auditorium Paganini](https://www.fondazionetoscanini.it/) | 🟢 dà spettacoli | 3 | 2027-01-01 |  |
-| Parma | [Campus Industry](https://campusindustry.it/) | 🟢 dà spettacoli | 3 | 2027-01-01 |  |
-| Parma | [Società dei Concerti di Parma – in programmazione](https://www.societaconcertiparma.com/in-programmazione) | 🟢 dà spettacoli | 8 | 2027-01-01 |  |
-| Parma | [Teatro Due – stagione](https://www.teatrodue.org/teatro-due-2026-2027/) | 🟢 dà spettacoli | 19 | 2027-01-01 |  |
-| Parma | [Teatro Regio](https://www.teatroregioparma.it/) | 🟢 dà spettacoli | 12 | 2027-01-01 |  |
-| Parma | [Teatro del Cerchio](https://www.teatrodelcerchio.it/) | 🟢 dà spettacoli | 1 | 2027-01-01 |  |
-| Parma | [Teatro del Cerchio – ragazzi](https://www.teatrodelcerchio.it/stagione-ragazzi-bozza/) | 🟢 dà spettacoli | 9 | 2027-01-01 |  |
-| — | [Nuovo Teatro Verdi di Montecatini – spettacoli](https://www.teatroverdimontecatini.it/) | 🟡 letta, 0 spettacoli |  | 2027-01-01 |  |
+| Parma | [Auditorium Paganini](https://www.fondazionetoscanini.it/) | 🟢 dà spettacoli | 3 | 2027-01-02 |  |
+| Parma | [Campus Industry](https://campusindustry.it/) | 🟢 dà spettacoli | 3 | 2027-01-02 |  |
+| Parma | [Società dei Concerti di Parma – in programmazione](https://www.societaconcertiparma.com/in-programmazione) | 🟢 dà spettacoli | 7 | 2027-01-02 |  |
+| Parma | [Teatro Due – stagione](https://www.teatrodue.org/teatro-due-2026-2027/) | 🟢 dà spettacoli | 19 | 2027-01-02 |  |
+| Parma | [Teatro Regio](https://www.teatroregioparma.it/) | 🟢 dà spettacoli | 11 | 2027-01-02 |  |
+| Parma | [Teatro del Cerchio](https://www.teatrodelcerchio.it/) | 🟢 dà spettacoli | 1 | 2027-01-02 |  |
+| Parma | [Teatro del Cerchio – ragazzi](https://www.teatrodelcerchio.it/stagione-ragazzi-bozza/) | 🟢 dà spettacoli | 9 | 2027-01-02 |  |
+| — | [Nuovo Teatro Verdi di Montecatini – spettacoli](https://www.teatroverdimontecatini.it/) | 🟡 letta, 0 spettacoli |  | 2027-01-02 |  |
 | Parma | [Corale G. Verdi](https://www.coraleverdiparma.it/it/) | ⚪ in pausa |  | 2026-12-17 |  |
 
 ### Circuiti regionali
 
 | comune | fonte | stato | spettacoli | letta il | nota |
 |---|---|---|---|---|---|
-| — | [ATER – circuito dell’Emilia-Romagna](https://www.ater.emr.it/it) | 🟢 dà spettacoli | 26 | 2027-01-01 |  |
+| — | [ATER – circuito dell’Emilia-Romagna](https://www.ater.emr.it/it) | 🟢 dà spettacoli | 26 | 2027-01-02 |  |
 
 ### Agende, giornali e biglietterie
 
 | comune | fonte | stato | spettacoli | letta il | nota |
 |---|---|---|---|---|---|
-| — | [Ciaotickets – biglietteria](https://www.ciaotickets.com) | 🟢 dà spettacoli | 2 | 2027-01-01 |  |
-| — | [FAItango – milonghe](https://www.faitango.it/agenda-eventi) | 🟢 dà spettacoli | 6 | 2027-01-01 |  |
-| — | [Giornale – parmatoday.it](https://www.parmatoday.it/eventi/) | 🟢 dà spettacoli | 7 | 2027-01-01 |  |
-| — | [Il Tacco di Bacco – concerti](https://iltaccodibacco.it/parma/concerti/) | 🟢 dà spettacoli | 9 | 2027-01-01 |  |
-| — | [Il Tacco di Bacco – spettacoli](https://iltaccodibacco.it/parma/spettacoli/) | 🟢 dà spettacoli | 6 | 2027-01-01 |  |
-| — | [Riviera Disco – serate nei club](https://www.rivieradisco.it/) | 🟢 dà spettacoli | 2 | 2027-01-01 |  |
-| — | [TicketNation – biglietteria](https://www.ticketnation.it) | 🟢 dà spettacoli | 1 | 2027-01-01 |  |
-| Parma | [Comune di Parma – agenda](https://www.comune.parma.it) | 🟢 dà spettacoli | 13 | 2027-01-01 |  |
-| — | [Mailticket – biglietteria](https://www.mailticket.it/) | 🟡 letta, 0 spettacoli |  | 2027-01-01 |  |
-| — | [Oooh.events – biglietteria](https://oooh.events/) | 🟡 letta, 0 spettacoli |  | 2027-01-01 |  |
-| — | [i-Ticket – biglietteria](https://www.i-ticket.it) | 🟡 letta, 0 spettacoli |  | 2027-01-01 |  |
+| — | [Ciaotickets – biglietteria](https://www.ciaotickets.com) | 🟢 dà spettacoli | 2 | 2027-01-02 |  |
+| — | [FAItango – milonghe](https://www.faitango.it/agenda-eventi) | 🟢 dà spettacoli | 6 | 2027-01-02 |  |
+| — | [Giornale – parmatoday.it](https://www.parmatoday.it/eventi/) | 🟢 dà spettacoli | 7 | 2027-01-02 |  |
+| — | [Il Tacco di Bacco – concerti](https://iltaccodibacco.it/parma/concerti/) | 🟢 dà spettacoli | 9 | 2027-01-02 |  |
+| — | [Il Tacco di Bacco – spettacoli](https://iltaccodibacco.it/parma/spettacoli/) | 🟢 dà spettacoli | 6 | 2027-01-02 |  |
+| — | [Riviera Disco – serate nei club](https://www.rivieradisco.it/) | 🟢 dà spettacoli | 2 | 2027-01-02 |  |
+| — | [TicketNation – biglietteria](https://www.ticketnation.it) | 🟢 dà spettacoli | 1 | 2027-01-02 |  |
+| Parma | [Comune di Parma – agenda](https://www.comune.parma.it) | 🟢 dà spettacoli | 13 | 2027-01-02 |  |
+| — | [Mailticket – biglietteria](https://www.mailticket.it/) | 🟡 letta, 0 spettacoli |  | 2027-01-02 |  |
+| — | [Oooh.events – biglietteria](https://oooh.events/) | 🟡 letta, 0 spettacoli |  | 2027-01-02 |  |
+| — | [i-Ticket – biglietteria](https://www.i-ticket.it) | 🟡 letta, 0 spettacoli |  | 2027-01-02 |  |
 | — | [Il Tacco di Bacco – cabaret](https://iltaccodibacco.it/parma/cabaret/) | ⚪ in pausa |  | 2026-12-11 |  |
 | — | [Il Tacco di Bacco – classica-lirica-sinfonica](https://iltaccodibacco.it/parma/classica-lirica-sinfonica/) | ⚪ in pausa |  | 2026-12-11 |  |
 | — | [Il Tacco di Bacco – danza](https://iltaccodibacco.it/parma/danza/) | ⚪ in pausa |  | 2026-12-11 |  |
@@ -517,43 +517,43 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 ## Piacenza
 
-11 fonti danno spettacoli su 26.
+12 fonti danno spettacoli su 26.
 
 ### Teatri e luoghi
 
 | comune | fonte | stato | spettacoli | letta il | nota |
 |---|---|---|---|---|---|
-| Piacenza | [Rassegna dialettale Corrado Sforza Fogliani](https://www.piacenza24.eu/rassegna-dialettale-corrado-sforza-fogliani-dal-27-dicembre-all8-maggio-2027/) | 🟢 dà spettacoli | 11 | 2027-01-01 |  |
-| Piacenza | [Teatro Municipale](https://teatripiacenza.it) | 🟢 dà spettacoli | 12 | 2027-01-01 |  |
+| Piacenza | [Rassegna dialettale Corrado Sforza Fogliani](https://www.piacenza24.eu/rassegna-dialettale-corrado-sforza-fogliani-dal-27-dicembre-all8-maggio-2027/) | 🟢 dà spettacoli | 11 | 2027-01-02 |  |
+| Piacenza | [Teatro Municipale](https://teatripiacenza.it) | 🟢 dà spettacoli | 12 | 2027-01-02 |  |
 | Castel San Giovanni | [teatro Giuseppe Verdi](https://visitpiacenza.it/events/) | ⛔ ferma | 4 | 2026-12-24 | 25/12/2026: portale turistico di Piacenza: luoghi diversi |
 
 ### Circuiti regionali
 
 | comune | fonte | stato | spettacoli | letta il | nota |
 |---|---|---|---|---|---|
-| — | [ATER – circuito dell’Emilia-Romagna](https://www.ater.emr.it/it) | 🟡 letta, 0 spettacoli |  | 2027-01-01 |  |
+| — | [ATER – circuito dell’Emilia-Romagna](https://www.ater.emr.it/it) | 🟡 letta, 0 spettacoli |  | 2027-01-02 |  |
 
 ### Agende, giornali e biglietterie
 
 | comune | fonte | stato | spettacoli | letta il | nota |
 |---|---|---|---|---|---|
-| — | [Ciaotickets – biglietteria](https://www.ciaotickets.com) | 🟢 dà spettacoli | 2 | 2027-01-01 |  |
-| — | [Giornale – ilpiacenza.it](https://www.ilpiacenza.it/eventi/) | 🟢 dà spettacoli | 2 | 2027-01-01 |  |
-| — | [Il Tacco di Bacco – cabaret](https://iltaccodibacco.it/piacenza/cabaret/) | 🟢 dà spettacoli | 3 | 2027-01-01 |  |
-| — | [Il Tacco di Bacco – concerti](https://iltaccodibacco.it/piacenza/concerti/) | 🟢 dà spettacoli | 6 | 2027-01-01 |  |
-| — | [Il Tacco di Bacco – spettacoli](https://iltaccodibacco.it/piacenza/spettacoli/) | 🟢 dà spettacoli | 11 | 2027-01-01 |  |
-| Fiorenzuola d'Arda | [Comune di Fiorenzuola d'Arda – agenda](https://www.comune.fiorenzuola.pc.it/it/eventi) | 🟢 dà spettacoli | 4 | 2027-01-01 |  |
-| Gossolengo | [Comune di Gossolengo – agenda](https://www.comune.gossolengo.pc.it/it/events) | 🟢 dà spettacoli | 1 | 2027-01-01 |  |
-| Piacenza | [vivipiacenza – musica](https://vivipiacenza.it/agenda/musica) | 🟢 dà spettacoli | 18 | 2027-01-01 |  |
-| Piacenza | [vivipiacenza – teatro](https://vivipiacenza.it/agenda/teatro) | 🟢 dà spettacoli | 34 | 2027-01-01 |  |
-| — | [FAItango – milonghe](https://www.faitango.it/agenda-eventi) | 🟡 letta, 0 spettacoli |  | 2027-01-01 |  |
-| — | [Mailticket – biglietteria](https://www.mailticket.it/) | 🟡 letta, 0 spettacoli |  | 2027-01-01 |  |
-| — | [Oooh.events – biglietteria](https://oooh.events/) | 🟡 letta, 0 spettacoli |  | 2027-01-01 |  |
-| — | [Riviera Disco – serate nei club](https://www.rivieradisco.it/) | 🟡 letta, 0 spettacoli |  | 2027-01-01 |  |
-| — | [TicketNation – biglietteria](https://www.ticketnation.it) | 🟡 letta, 0 spettacoli |  | 2027-01-01 |  |
-| — | [i-Ticket – biglietteria](https://www.i-ticket.it) | 🟡 letta, 0 spettacoli |  | 2027-01-01 |  |
-| Piacenza | [Comune di Piacenza – agenda](https://www.comune.piacenza.it/it/eventi) | 🟡 letta, 0 spettacoli |  | 2027-01-01 |  |
-| Rottofreno | [Comune di Rottofreno – agenda](https://www.comune.rottofreno.pc.it/it/eventi) | 🟡 letta, 0 spettacoli |  | 2027-01-01 |  |
+| — | [Ciaotickets – biglietteria](https://www.ciaotickets.com) | 🟢 dà spettacoli | 2 | 2027-01-02 |  |
+| — | [Giornale – ilpiacenza.it](https://www.ilpiacenza.it/eventi/) | 🟢 dà spettacoli | 2 | 2027-01-02 |  |
+| — | [Il Tacco di Bacco – cabaret](https://iltaccodibacco.it/piacenza/cabaret/) | 🟢 dà spettacoli | 3 | 2027-01-02 |  |
+| — | [Il Tacco di Bacco – concerti](https://iltaccodibacco.it/piacenza/concerti/) | 🟢 dà spettacoli | 6 | 2027-01-02 |  |
+| — | [Il Tacco di Bacco – spettacoli](https://iltaccodibacco.it/piacenza/spettacoli/) | 🟢 dà spettacoli | 11 | 2027-01-02 |  |
+| Fiorenzuola d'Arda | [Comune di Fiorenzuola d'Arda – agenda](https://www.comune.fiorenzuola.pc.it/it/eventi) | 🟢 dà spettacoli | 4 | 2027-01-02 |  |
+| Gossolengo | [Comune di Gossolengo – agenda](https://www.comune.gossolengo.pc.it/it/events) | 🟢 dà spettacoli | 1 | 2027-01-02 |  |
+| Piacenza | [Comune di Piacenza – agenda](https://www.comune.piacenza.it/it/eventi) | 🟢 dà spettacoli | 11 | 2027-01-02 |  |
+| Piacenza | [vivipiacenza – musica](https://vivipiacenza.it/agenda/musica) | 🟢 dà spettacoli | 18 | 2027-01-02 |  |
+| Piacenza | [vivipiacenza – teatro](https://vivipiacenza.it/agenda/teatro) | 🟢 dà spettacoli | 35 | 2027-01-02 |  |
+| — | [FAItango – milonghe](https://www.faitango.it/agenda-eventi) | 🟡 letta, 0 spettacoli |  | 2027-01-02 |  |
+| — | [Mailticket – biglietteria](https://www.mailticket.it/) | 🟡 letta, 0 spettacoli |  | 2027-01-02 |  |
+| — | [Oooh.events – biglietteria](https://oooh.events/) | 🟡 letta, 0 spettacoli |  | 2027-01-02 |  |
+| — | [Riviera Disco – serate nei club](https://www.rivieradisco.it/) | 🟡 letta, 0 spettacoli |  | 2027-01-02 |  |
+| — | [TicketNation – biglietteria](https://www.ticketnation.it) | 🟡 letta, 0 spettacoli |  | 2027-01-02 |  |
+| — | [i-Ticket – biglietteria](https://www.i-ticket.it) | 🟡 letta, 0 spettacoli |  | 2027-01-02 |  |
+| Rottofreno | [Comune di Rottofreno – agenda](https://www.comune.rottofreno.pc.it/it/eventi) | 🟡 letta, 0 spettacoli |  | 2027-01-02 |  |
 | — | [Il Tacco di Bacco – classica-lirica-sinfonica](https://iltaccodibacco.it/piacenza/classica-lirica-sinfonica/) | ⚪ in pausa |  | 2026-12-10 |  |
 | — | [Il Tacco di Bacco – danza](https://iltaccodibacco.it/piacenza/danza/) | ⚪ in pausa |  | 2026-12-11 |  |
 | — | [Il Tacco di Bacco – jazz](https://iltaccodibacco.it/piacenza/jazz/) | ⚪ in pausa |  | 2026-12-11 |  |
@@ -587,42 +587,42 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 ## Ravenna
 
-16 fonti danno spettacoli su 26.
+13 fonti danno spettacoli su 26.
 
 ### Teatri e luoghi
 
 | comune | fonte | stato | spettacoli | letta il | nota |
 |---|---|---|---|---|---|
-| Faenza | [Teatro Masini](https://www.accademiaperduta.it) | 🟢 dà spettacoli | 11 | 2027-01-01 |  |
-| Lugo | [Teatro Rossini](https://www.teatrorossini.it/spettacoli/) | 🟢 dà spettacoli | 3 | 2027-01-01 |  |
-| Ravenna | [Mama's Club](https://www.mamasclub.it) | 🟢 dà spettacoli | 4 | 2027-01-01 |  |
-| Ravenna | [Teatro Luigi Rasi](https://ravennateatro.com/stagioni/la-stagione-dei-teatri/) | 🟢 dà spettacoli | 10 | 2027-01-01 |  |
-| Ravenna | [Teatro Socjale](https://www.teatrosocjale.it) | 🟢 dà spettacoli | 13 | 2027-01-01 |  |
-| — | [Teatro Telaio – calendario](https://www.teatrotelaio.it/calendario/) | 🟡 letta, 0 spettacoli |  | 2027-01-01 |  |
+| Ravenna | [Mama's Club](https://www.mamasclub.it) | 🟢 dà spettacoli | 4 | 2027-01-02 |  |
+| Ravenna | [Teatro Socjale](https://www.teatrosocjale.it) | 🟢 dà spettacoli | 13 | 2027-01-02 |  |
+| — | [Teatro Telaio – calendario](https://www.teatrotelaio.it/calendario/) | 🟡 letta, 0 spettacoli |  | 2027-01-02 |  |
+| Faenza | [Teatro Masini](https://www.accademiaperduta.it) | 🟡 letta, 0 spettacoli |  | 2027-01-02 |  |
+| Lugo | [Teatro Rossini](https://www.teatrorossini.it/spettacoli/) | 🟡 letta, 0 spettacoli |  | 2027-01-02 |  |
+| Ravenna | [Teatro Luigi Rasi](https://ravennateatro.com/stagioni/la-stagione-dei-teatri/) | 🟡 letta, 0 spettacoli |  | 2027-01-02 |  |
 | Faenza | [Sala Fellini Faenza](https://compagniadellefeste.it/category/spettacoli/) | ⚪ in pausa |  | 2026-12-17 |  |
 
 ### Circuiti regionali
 
 | comune | fonte | stato | spettacoli | letta il | nota |
 |---|---|---|---|---|---|
-| — | [ATER – circuito dell’Emilia-Romagna](https://www.ater.emr.it/it) | 🟢 dà spettacoli | 13 | 2027-01-01 |  |
+| — | [ATER – circuito dell’Emilia-Romagna](https://www.ater.emr.it/it) | 🟢 dà spettacoli | 13 | 2027-01-02 |  |
 
 ### Agende, giornali e biglietterie
 
 | comune | fonte | stato | spettacoli | letta il | nota |
 |---|---|---|---|---|---|
-| — | [Agenda – micfaenza.org](https://www.micfaenza.org) | 🟢 dà spettacoli | 11 | 2027-01-01 |  |
-| — | [Ciaotickets – biglietteria](https://www.ciaotickets.com) | 🟢 dà spettacoli | 3 | 2027-01-01 |  |
-| — | [FAItango – milonghe](https://www.faitango.it/agenda-eventi) | 🟢 dà spettacoli | 4 | 2027-01-01 |  |
-| — | [Giornale – ravennatoday.it](https://www.ravennatoday.it/eventi/) | 🟢 dà spettacoli | 8 | 2027-01-01 |  |
-| — | [Il Tacco di Bacco – musical](https://iltaccodibacco.it/ravenna/musical/) | 🟢 dà spettacoli | 1 | 2027-01-01 |  |
-| — | [Il Tacco di Bacco – spettacoli](https://iltaccodibacco.it/ravenna/spettacoli/) | 🟢 dà spettacoli | 10 | 2027-01-01 |  |
-| — | [Mailticket – biglietteria](https://www.mailticket.it/) | 🟢 dà spettacoli | 1 | 2027-01-01 |  |
-| — | [Riviera Disco – serate nei club](https://www.rivieradisco.it/) | 🟢 dà spettacoli | 11 | 2027-01-01 |  |
-| — | [TicketNation – biglietteria](https://www.ticketnation.it) | 🟢 dà spettacoli | 8 | 2027-01-01 |  |
-| Russi | [Comune di Russi – agenda](https://www.comune.russi.ra.it) | 🟢 dà spettacoli | 5 | 2027-01-01 |  |
-| — | [Oooh.events – biglietteria](https://oooh.events/) | 🟡 letta, 0 spettacoli |  | 2027-01-01 |  |
-| — | [i-Ticket – biglietteria](https://www.i-ticket.it) | 🟡 letta, 0 spettacoli |  | 2027-01-01 |  |
+| — | [Agenda – micfaenza.org](https://www.micfaenza.org) | 🟢 dà spettacoli | 11 | 2027-01-02 |  |
+| — | [Ciaotickets – biglietteria](https://www.ciaotickets.com) | 🟢 dà spettacoli | 3 | 2027-01-02 |  |
+| — | [FAItango – milonghe](https://www.faitango.it/agenda-eventi) | 🟢 dà spettacoli | 4 | 2027-01-02 |  |
+| — | [Giornale – ravennatoday.it](https://www.ravennatoday.it/eventi/) | 🟢 dà spettacoli | 8 | 2027-01-02 |  |
+| — | [Il Tacco di Bacco – musical](https://iltaccodibacco.it/ravenna/musical/) | 🟢 dà spettacoli | 1 | 2027-01-02 |  |
+| — | [Il Tacco di Bacco – spettacoli](https://iltaccodibacco.it/ravenna/spettacoli/) | 🟢 dà spettacoli | 10 | 2027-01-02 |  |
+| — | [Mailticket – biglietteria](https://www.mailticket.it/) | 🟢 dà spettacoli | 1 | 2027-01-02 |  |
+| — | [Riviera Disco – serate nei club](https://www.rivieradisco.it/) | 🟢 dà spettacoli | 11 | 2027-01-02 |  |
+| — | [TicketNation – biglietteria](https://www.ticketnation.it) | 🟢 dà spettacoli | 8 | 2027-01-02 |  |
+| Russi | [Comune di Russi – agenda](https://www.comune.russi.ra.it) | 🟢 dà spettacoli | 5 | 2027-01-02 |  |
+| — | [Oooh.events – biglietteria](https://oooh.events/) | 🟡 letta, 0 spettacoli |  | 2027-01-02 |  |
+| — | [i-Ticket – biglietteria](https://www.i-ticket.it) | 🟡 letta, 0 spettacoli |  | 2027-01-02 |  |
 | — | [Il Tacco di Bacco – cabaret](https://iltaccodibacco.it/ravenna/cabaret/) | ⚪ in pausa |  | 2026-12-11 |  |
 | — | [Il Tacco di Bacco – classica-lirica-sinfonica](https://iltaccodibacco.it/ravenna/classica-lirica-sinfonica/) | ⚪ in pausa |  | 2026-12-24 |  |
 | — | [Il Tacco di Bacco – concerti](https://iltaccodibacco.it/ravenna/concerti/) | ⚪ in pausa |  | 2026-12-17 |  |
@@ -671,20 +671,20 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 ## Reggio Emilia
 
-14 fonti danno spettacoli su 37.
+19 fonti danno spettacoli su 37.
 
 ### Teatri e luoghi
 
 | comune | fonte | stato | spettacoli | letta il | nota |
 |---|---|---|---|---|---|
-| Novellara | [Teatro Novellara](https://teatronovellara.it) | 🟢 dà spettacoli | 13 | 2027-01-01 |  |
-| Reggio nell'Emilia | [I Teatri di Reggio Emilia – stagione](https://www.iteatri.re.it/rassegna/stagione-2026-2027/?month=all) | 🟢 dà spettacoli | 35 | 2027-01-01 |  |
-| Rio Saliceto | [Teatro Comunale di Rio Saliceto – stagione](https://teatrocomunaleriosaliceto.it/) | 🟢 dà spettacoli | 8 | 2027-01-01 |  |
-| Castelnovo ne' Monti | [Teatro Bismantova](https://www.teatrobismantova.it/) | 🟡 letta, 0 spettacoli |  | 2027-01-01 |  |
-| Castelnovo ne' Monti | [Teatro Bismantova – stagione](https://www.teatrobismantova.it/spettacoli/stagione-teatrale-2027/) | 🟡 letta, 0 spettacoli |  | 2027-01-01 |  |
-| Correggio | [Teatro Asioli](https://www.teatroasioli.it/?ical=1) | 🟡 letta, 0 spettacoli |  | 2027-01-01 |  |
-| Reggio nell'Emilia | [Teatro Piccolo Orologio](https://www.mamimo.it) | 🟡 letta, 0 spettacoli |  | 2027-01-01 |  |
-| Rubiera | [Teatro Herberia di Rubiera – prosa](https://corteospitale.org/site/category/stagione-di-prosa/stagione-di-prosa-2026-27/) | 🟡 letta, 0 spettacoli |  | 2027-01-01 |  |
+| Castelnovo ne' Monti | [Teatro Bismantova](https://www.teatrobismantova.it/) | 🟢 dà spettacoli | 1 | 2027-01-02 |  |
+| Castelnovo ne' Monti | [Teatro Bismantova – stagione](https://www.teatrobismantova.it/spettacoli/stagione-teatrale-2027/) | 🟢 dà spettacoli | 12 | 2027-01-02 |  |
+| Correggio | [Teatro Asioli](https://www.teatroasioli.it/?ical=1) | 🟢 dà spettacoli | 19 | 2027-01-02 |  |
+| Novellara | [Teatro Novellara](https://teatronovellara.it) | 🟢 dà spettacoli | 13 | 2027-01-02 |  |
+| Reggio nell'Emilia | [I Teatri di Reggio Emilia – stagione](https://www.iteatri.re.it/rassegna/stagione-2026-2027/?month=all) | 🟢 dà spettacoli | 35 | 2027-01-02 |  |
+| Reggio nell'Emilia | [Teatro Piccolo Orologio](https://www.mamimo.it) | 🟢 dà spettacoli | 2 | 2027-01-02 |  |
+| Rio Saliceto | [Teatro Comunale di Rio Saliceto – stagione](https://teatrocomunaleriosaliceto.it/) | 🟢 dà spettacoli | 8 | 2027-01-02 |  |
+| Rubiera | [Teatro Herberia di Rubiera – prosa](https://corteospitale.org/site/category/stagione-di-prosa/stagione-di-prosa-2026-27/) | 🟢 dà spettacoli | 7 | 2027-01-02 |  |
 | Correggio | [teatrino del Convitto Nazionale Rinaldo Corso](https://www.convittocorreggio.edu.it/evento/) | ⚪ in pausa |  | 2026-12-17 |  |
 | Gualtieri | [Teatro Sociale](https://www.teatrosocialegualtieri.it/biglietteria/) | ⚪ in pausa |  | 2026-12-25 |  |
 | Canossa | [Arena Bosco dell'Impero](https://spettacolo.emiliaromagnacultura.it/it/) | ⛔ ferma | 3 | 2026-12-24 | 25/12/2026: portale della Regione: eventi in tutta l'Emilia-Romagna |
@@ -695,29 +695,29 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 | comune | fonte | stato | spettacoli | letta il | nota |
 |---|---|---|---|---|---|
-| — | [ATER – circuito dell’Emilia-Romagna](https://www.ater.emr.it/it) | 🟢 dà spettacoli | 42 | 2027-01-01 |  |
+| — | [ATER – circuito dell’Emilia-Romagna](https://www.ater.emr.it/it) | 🟢 dà spettacoli | 42 | 2027-01-02 |  |
 
 ### Agende, giornali e biglietterie
 
 | comune | fonte | stato | spettacoli | letta il | nota |
 |---|---|---|---|---|---|
-| — | [FAItango – milonghe](https://www.faitango.it/agenda-eventi) | 🟢 dà spettacoli | 8 | 2027-01-01 |  |
-| — | [Il Tacco di Bacco – musical](https://iltaccodibacco.it/reggio-emilia/musical/) | 🟢 dà spettacoli | 1 | 2027-01-01 |  |
-| — | [Il Tacco di Bacco – spettacoli](https://iltaccodibacco.it/reggio-emilia/spettacoli/) | 🟢 dà spettacoli | 3 | 2027-01-01 |  |
-| — | [Riviera Disco – serate nei club](https://www.rivieradisco.it/) | 🟢 dà spettacoli | 1 | 2027-01-01 |  |
-| Castellarano | [Comune di Castellarano – agenda](https://www.comune.castellarano.re.it/it/eventi) | 🟢 dà spettacoli | 3 | 2027-01-01 |  |
-| Montecchio Emilia | [Comune di Montecchio Emilia – agenda](https://www.comune.montecchio-emilia.re.it) | 🟢 dà spettacoli | 1 | 2027-01-01 |  |
-| Reggio Emilia | [Comune di Reggio Emilia – agenda](https://www.comune.reggioemilia.it) | 🟢 dà spettacoli | 59 | 2027-01-01 |  |
-| San Polo d'Enza | [Comune di San Polo d'Enza – agenda](https://www.comune.sanpolodenza.re.it) | 🟢 dà spettacoli | 6 | 2027-01-01 |  |
-| Sant'Ilario d'Enza | [Comune di Sant'Ilario d'Enza – agenda](https://www.comune.santilariodenza.re.it) | 🟢 dà spettacoli | 1 | 2027-01-01 |  |
-| Viano | [Comune di Viano – agenda](https://www.comune.viano.re.it/it/eventi) | 🟢 dà spettacoli | 1 | 2027-01-01 |  |
-| — | [Ciaotickets – biglietteria](https://www.ciaotickets.com) | 🟡 letta, 0 spettacoli |  | 2027-01-01 |  |
-| — | [Mailticket – biglietteria](https://www.mailticket.it/) | 🟡 letta, 0 spettacoli |  | 2027-01-01 |  |
-| — | [Oooh.events – biglietteria](https://oooh.events/) | 🟡 letta, 0 spettacoli |  | 2027-01-01 |  |
-| — | [TicketNation – biglietteria](https://www.ticketnation.it) | 🟡 letta, 0 spettacoli |  | 2027-01-01 |  |
-| — | [i-Ticket – biglietteria](https://www.i-ticket.it) | 🟡 letta, 0 spettacoli |  | 2027-01-01 |  |
-| Campagnola Emilia | [Comune di Campagnola Emilia – agenda](https://www.comune.campagnola-emilia.re.it/vivere-il-comune/eventi/) | 🟡 letta, 0 spettacoli |  | 2027-01-01 |  |
-| Novellara | [Comune di Novellara – agenda](https://www.comune.novellara.re.it) | 🟡 letta, 0 spettacoli |  | 2027-01-01 |  |
+| — | [FAItango – milonghe](https://www.faitango.it/agenda-eventi) | 🟢 dà spettacoli | 8 | 2027-01-02 |  |
+| — | [Il Tacco di Bacco – musical](https://iltaccodibacco.it/reggio-emilia/musical/) | 🟢 dà spettacoli | 1 | 2027-01-02 |  |
+| — | [Il Tacco di Bacco – spettacoli](https://iltaccodibacco.it/reggio-emilia/spettacoli/) | 🟢 dà spettacoli | 3 | 2027-01-02 |  |
+| — | [Riviera Disco – serate nei club](https://www.rivieradisco.it/) | 🟢 dà spettacoli | 1 | 2027-01-02 |  |
+| Castellarano | [Comune di Castellarano – agenda](https://www.comune.castellarano.re.it/it/eventi) | 🟢 dà spettacoli | 3 | 2027-01-02 |  |
+| Montecchio Emilia | [Comune di Montecchio Emilia – agenda](https://www.comune.montecchio-emilia.re.it) | 🟢 dà spettacoli | 1 | 2027-01-02 |  |
+| Reggio Emilia | [Comune di Reggio Emilia – agenda](https://www.comune.reggioemilia.it) | 🟢 dà spettacoli | 58 | 2027-01-02 |  |
+| San Polo d'Enza | [Comune di San Polo d'Enza – agenda](https://www.comune.sanpolodenza.re.it) | 🟢 dà spettacoli | 6 | 2027-01-02 |  |
+| Sant'Ilario d'Enza | [Comune di Sant'Ilario d'Enza – agenda](https://www.comune.santilariodenza.re.it) | 🟢 dà spettacoli | 1 | 2027-01-02 |  |
+| Viano | [Comune di Viano – agenda](https://www.comune.viano.re.it/it/eventi) | 🟢 dà spettacoli | 1 | 2027-01-02 |  |
+| — | [Ciaotickets – biglietteria](https://www.ciaotickets.com) | 🟡 letta, 0 spettacoli |  | 2027-01-02 |  |
+| — | [Mailticket – biglietteria](https://www.mailticket.it/) | 🟡 letta, 0 spettacoli |  | 2027-01-02 |  |
+| — | [Oooh.events – biglietteria](https://oooh.events/) | 🟡 letta, 0 spettacoli |  | 2027-01-02 |  |
+| — | [TicketNation – biglietteria](https://www.ticketnation.it) | 🟡 letta, 0 spettacoli |  | 2027-01-02 |  |
+| — | [i-Ticket – biglietteria](https://www.i-ticket.it) | 🟡 letta, 0 spettacoli |  | 2027-01-02 |  |
+| Campagnola Emilia | [Comune di Campagnola Emilia – agenda](https://www.comune.campagnola-emilia.re.it/vivere-il-comune/eventi/) | 🟡 letta, 0 spettacoli |  | 2027-01-02 |  |
+| Novellara | [Comune di Novellara – agenda](https://www.comune.novellara.re.it) | 🟡 letta, 0 spettacoli |  | 2027-01-02 |  |
 | — | [Il Tacco di Bacco – cabaret](https://iltaccodibacco.it/reggio-emilia/cabaret/) | ⚪ in pausa |  | 2026-12-11 |  |
 | — | [Il Tacco di Bacco – classica-lirica-sinfonica](https://iltaccodibacco.it/reggio-emilia/classica-lirica-sinfonica/) | ⚪ in pausa |  | 2026-12-10 |  |
 | — | [Il Tacco di Bacco – concerti](https://iltaccodibacco.it/reggio-emilia/concerti/) | ⚪ in pausa |  | 2026-12-10 |  |
@@ -763,9 +763,9 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 | comune | fonte | stato | spettacoli | letta il | nota |
 |---|---|---|---|---|---|
-| Cattolica | [Teatro della Regina](https://teatrodellaregina.it) | 🟢 dà spettacoli | 17 | 2027-01-01 |  |
-| Mondaino | [Teatro dimora dell‘Arboreto](https://www.arboreto.org/programma/) | 🟢 dà spettacoli | 26 | 2027-01-01 |  |
-| Riccione | [Spazio Tondelli](https://www.riccioneteatro.it/calendario) | 🟢 dà spettacoli | 13 | 2027-01-01 |  |
+| Cattolica | [Teatro della Regina](https://teatrodellaregina.it) | 🟢 dà spettacoli | 17 | 2027-01-02 |  |
+| Mondaino | [Teatro dimora dell‘Arboreto](https://www.arboreto.org/programma/) | 🟢 dà spettacoli | 26 | 2027-01-02 |  |
+| Riccione | [Spazio Tondelli](https://www.riccioneteatro.it/calendario) | 🟢 dà spettacoli | 13 | 2027-01-02 |  |
 | Pennabilli | [Teatro Vittoria](http://www.teatrivalmarecchia.it/stagione.asp?tea=3&sta=4) | ⚪ in pausa |  | 2026-12-17 |  |
 | San Giovanni in Marignano | [Casa Motus](https://www.casamotus.com/eventi) | ⚪ in pausa |  | 2026-12-17 |  |
 | Montefiore Conca | [teatro comunale Malatesta](https://www.romagna.net/eventi/) | ⛔ ferma | 3 | 2026-12-24 | 25/12/2026: portale romagna.net, non il teatro |
@@ -774,29 +774,29 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 | comune | fonte | stato | spettacoli | letta il | nota |
 |---|---|---|---|---|---|
-| — | [ATER – circuito dell’Emilia-Romagna](https://www.ater.emr.it/it) | 🟢 dà spettacoli | 36 | 2027-01-01 |  |
+| — | [ATER – circuito dell’Emilia-Romagna](https://www.ater.emr.it/it) | 🟢 dà spettacoli | 36 | 2027-01-02 |  |
 
 ### Agende, giornali e biglietterie
 
 | comune | fonte | stato | spettacoli | letta il | nota |
 |---|---|---|---|---|---|
-| — | [FAItango – milonghe](https://www.faitango.it/agenda-eventi) | 🟢 dà spettacoli | 7 | 2027-01-01 |  |
-| — | [Giornale – riminitoday.it](https://www.riminitoday.it/eventi/) | 🟢 dà spettacoli | 5 | 2027-01-01 |  |
-| — | [Il Tacco di Bacco – cabaret](https://iltaccodibacco.it/rimini/cabaret/) | 🟢 dà spettacoli | 3 | 2027-01-01 |  |
-| — | [Il Tacco di Bacco – concerti](https://iltaccodibacco.it/rimini/concerti/) | 🟢 dà spettacoli | 2 | 2027-01-01 |  |
-| — | [Il Tacco di Bacco – spettacoli](https://iltaccodibacco.it/rimini/spettacoli/) | 🟢 dà spettacoli | 3 | 2027-01-01 |  |
-| — | [Riviera Disco – serate nei club](https://www.rivieradisco.it/) | 🟢 dà spettacoli | 16 | 2027-01-01 |  |
-| — | [TicketNation – biglietteria](https://www.ticketnation.it) | 🟢 dà spettacoli | 6 | 2027-01-01 |  |
-| Bellaria-Igea Marina | [Comune di Bellaria-Igea Marina – agenda](https://www.comune.bellaria-igea-marina.rn.it/it/eventi) | 🟢 dà spettacoli | 6 | 2027-01-01 |  |
-| Poggio Torriana | [Comune di Poggio Torriana – agenda](https://comune.poggiotorriana.rn.it/vivere-il-comune/eventi/) | 🟢 dà spettacoli | 1 | 2027-01-01 |  |
-| Riccione | [Comune di Riccione – agenda](https://www.comune.riccione.rn.it/it/eventi) | 🟢 dà spettacoli | 4 | 2027-01-01 |  |
-| Santarcangelo di Romagna | [Comune di Santarcangelo di Romagna – agenda](https://www.comune.santarcangelo.rn.it/it/eventi) | 🟢 dà spettacoli | 2 | 2027-01-01 |  |
-| — | [Ciaotickets – biglietteria](https://www.ciaotickets.com) | 🟡 letta, 0 spettacoli |  | 2027-01-01 |  |
-| — | [Mailticket – biglietteria](https://www.mailticket.it/) | 🟡 letta, 0 spettacoli |  | 2027-01-01 |  |
-| — | [Oooh.events – biglietteria](https://oooh.events/) | 🟡 letta, 0 spettacoli |  | 2027-01-01 |  |
-| — | [i-Ticket – biglietteria](https://www.i-ticket.it) | 🟡 letta, 0 spettacoli |  | 2027-01-01 |  |
-| Misano Adriatico | [Comune di Misano Adriatico – agenda](https://comune.misano-adriatico.rn.it/it-it/vivere-il-comune/eventi/) | 🟡 letta, 0 spettacoli |  | 2027-01-01 |  |
-| Rimini | [Comune di Rimini – agenda](https://www.comune.rimini.it/vivere-il-comune/eventi) | 🟡 letta, 0 spettacoli |  | 2027-01-01 |  |
+| — | [FAItango – milonghe](https://www.faitango.it/agenda-eventi) | 🟢 dà spettacoli | 6 | 2027-01-02 |  |
+| — | [Giornale – riminitoday.it](https://www.riminitoday.it/eventi/) | 🟢 dà spettacoli | 4 | 2027-01-02 |  |
+| — | [Il Tacco di Bacco – cabaret](https://iltaccodibacco.it/rimini/cabaret/) | 🟢 dà spettacoli | 3 | 2027-01-02 |  |
+| — | [Il Tacco di Bacco – concerti](https://iltaccodibacco.it/rimini/concerti/) | 🟢 dà spettacoli | 2 | 2027-01-02 |  |
+| — | [Il Tacco di Bacco – spettacoli](https://iltaccodibacco.it/rimini/spettacoli/) | 🟢 dà spettacoli | 3 | 2027-01-02 |  |
+| — | [Riviera Disco – serate nei club](https://www.rivieradisco.it/) | 🟢 dà spettacoli | 13 | 2027-01-02 |  |
+| — | [TicketNation – biglietteria](https://www.ticketnation.it) | 🟢 dà spettacoli | 5 | 2027-01-02 |  |
+| Bellaria-Igea Marina | [Comune di Bellaria-Igea Marina – agenda](https://www.comune.bellaria-igea-marina.rn.it/it/eventi) | 🟢 dà spettacoli | 5 | 2027-01-02 |  |
+| Poggio Torriana | [Comune di Poggio Torriana – agenda](https://comune.poggiotorriana.rn.it/vivere-il-comune/eventi/) | 🟢 dà spettacoli | 1 | 2027-01-02 |  |
+| Riccione | [Comune di Riccione – agenda](https://www.comune.riccione.rn.it/it/eventi) | 🟢 dà spettacoli | 3 | 2027-01-02 |  |
+| Santarcangelo di Romagna | [Comune di Santarcangelo di Romagna – agenda](https://www.comune.santarcangelo.rn.it/it/eventi) | 🟢 dà spettacoli | 2 | 2027-01-02 |  |
+| — | [Ciaotickets – biglietteria](https://www.ciaotickets.com) | 🟡 letta, 0 spettacoli |  | 2027-01-02 |  |
+| — | [Mailticket – biglietteria](https://www.mailticket.it/) | 🟡 letta, 0 spettacoli |  | 2027-01-02 |  |
+| — | [Oooh.events – biglietteria](https://oooh.events/) | 🟡 letta, 0 spettacoli |  | 2027-01-02 |  |
+| — | [i-Ticket – biglietteria](https://www.i-ticket.it) | 🟡 letta, 0 spettacoli |  | 2027-01-02 |  |
+| Misano Adriatico | [Comune di Misano Adriatico – agenda](https://comune.misano-adriatico.rn.it/it-it/vivere-il-comune/eventi/) | 🟡 letta, 0 spettacoli |  | 2027-01-02 |  |
+| Rimini | [Comune di Rimini – agenda](https://www.comune.rimini.it/vivere-il-comune/eventi) | 🟡 letta, 0 spettacoli |  | 2027-01-02 |  |
 | — | [Il Tacco di Bacco – classica-lirica-sinfonica](https://iltaccodibacco.it/rimini/classica-lirica-sinfonica/) | ⚪ in pausa |  | 2026-12-10 |  |
 | — | [Il Tacco di Bacco – danza](https://iltaccodibacco.it/rimini/danza/) | ⚪ in pausa |  | 2026-12-11 |  |
 | — | [Il Tacco di Bacco – jazz](https://iltaccodibacco.it/rimini/jazz/) | ⚪ in pausa |  | 2026-12-11 |  |

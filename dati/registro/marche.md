@@ -10,13 +10,13 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 | comune | fonte | stato | spettacoli | letta il | nota |
 |---|---|---|---|---|---|
-| — | [Filarmonica Marchigiana – stagione](https://www.filarmonicamarchigiana.com/stagione) | 🟢 dà spettacoli | 9 | 2027-01-01 |  |
-| — | [Teatro Telaio – calendario](https://www.teatrotelaio.it/calendario/) | 🟢 dà spettacoli | 1 | 2027-01-01 |  |
-| Ancona | [Amici della Musica di Ancona – stagione](https://www.amicimusica.an.it/events/stagione-concertistica-2026-2027) | 🟢 dà spettacoli | 5 | 2027-01-01 |  |
-| Ancona | [MarcheTeatro – prosa e danza di Ancona](https://www.marcheteatro.it/stagione-2026-27-di-ancona-prosa-danza/) | 🟢 dà spettacoli | 14 | 2027-01-01 |  |
-| Fabriano | [Teatro San Giovanni Bosco di Fabriano – stagione](https://www.teatrosangiovannibosco.it/) | 🟢 dà spettacoli | 13 | 2027-01-01 |  |
-| Senigallia | [Mamamia – concerti](https://www.mamamia.it/eventi) | 🟢 dà spettacoli | 1 | 2027-01-01 |  |
-| Senigallia | [Teatro Nuovo Melograno – stagione](https://www.nuovomelograno.it/stagione-teatrale-2026-2027.html) | 🟢 dà spettacoli | 7 | 2027-01-01 |  |
+| — | [Filarmonica Marchigiana – stagione](https://www.filarmonicamarchigiana.com/stagione) | 🟢 dà spettacoli | 9 | 2027-01-02 |  |
+| — | [Teatro Telaio – calendario](https://www.teatrotelaio.it/calendario/) | 🟢 dà spettacoli | 1 | 2027-01-02 |  |
+| Ancona | [Amici della Musica di Ancona – stagione](https://www.amicimusica.an.it/events/stagione-concertistica-2026-2027) | 🟢 dà spettacoli | 5 | 2027-01-02 |  |
+| Ancona | [MarcheTeatro – prosa e danza di Ancona](https://www.marcheteatro.it/stagione-2026-27-di-ancona-prosa-danza/) | 🟢 dà spettacoli | 14 | 2027-01-02 |  |
+| Fabriano | [Teatro San Giovanni Bosco di Fabriano – stagione](https://www.teatrosangiovannibosco.it/) | 🟢 dà spettacoli | 13 | 2027-01-02 |  |
+| Senigallia | [Mamamia – concerti](https://www.mamamia.it/eventi) | 🟢 dà spettacoli | 1 | 2027-01-02 |  |
+| Senigallia | [Teatro Nuovo Melograno – stagione](https://www.nuovomelograno.it/stagione-teatrale-2026-2027.html) | 🟢 dà spettacoli | 7 | 2027-01-02 |  |
 | Maiolati Spontini | [Teatro Gaspare Spontini](https://www.museospontini.it/eventi/mostre-ed-eventi-passati/) | ⚪ in pausa |  | 2026-12-17 |  |
 | Montemarciano | [Teatro Vittorio Alfieri](http://www.montemarcianoturismo.it/category/news/eventi/) | ⚪ in pausa |  | 2026-12-17 |  |
 | Sassoferrato | [Teatro del Sentino](https://www.sassoferratoturismo.it/events/?ical=1) | ⚪ in pausa |  | 2026-12-17 |  |
@@ -27,25 +27,25 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 | comune | fonte | stato | spettacoli | letta il | nota |
 |---|---|---|---|---|---|
-| — | [Ciaotickets – biglietteria](https://www.ciaotickets.com) | 🟢 dà spettacoli | 10 | 2027-01-01 |  |
-| — | [FAItango – milonghe](https://www.faitango.it/agenda-eventi) | 🟢 dà spettacoli | 6 | 2027-01-01 |  |
-| — | [Giornale – anconatoday.it](https://www.anconatoday.it/eventi/) | 🟢 dà spettacoli | 2 | 2027-01-01 |  |
-| — | [Il Tacco di Bacco – cabaret](https://iltaccodibacco.it/ancona/cabaret/) | 🟢 dà spettacoli | 2 | 2027-01-01 |  |
-| — | [Il Tacco di Bacco – concerti](https://iltaccodibacco.it/ancona/concerti/) | 🟢 dà spettacoli | 8 | 2027-01-01 |  |
-| — | [Il Tacco di Bacco – danza](https://iltaccodibacco.it/ancona/danza/) | 🟢 dà spettacoli | 1 | 2027-01-01 |  |
-| — | [Il Tacco di Bacco – musical](https://iltaccodibacco.it/ancona/musical/) | 🟢 dà spettacoli | 1 | 2027-01-01 |  |
-| — | [Il Tacco di Bacco – spettacoli](https://iltaccodibacco.it/ancona/spettacoli/) | 🟢 dà spettacoli | 11 | 2027-01-01 |  |
-| — | [Riviera Disco – serate nei club](https://www.rivieradisco.it/) | 🟢 dà spettacoli | 7 | 2027-01-01 |  |
-| — | [TicketNation – biglietteria](https://www.ticketnation.it) | 🟢 dà spettacoli | 1 | 2027-01-01 |  |
-| Ancona | [Agenda – teatrodellemuse.org](http://www.teatrodellemuse.org/?ical=1) | 🟢 dà spettacoli | 27 | 2027-01-01 |  |
-| Ancona | [Marche Teatro](https://www.marcheteatro.it) | 🟢 dà spettacoli | 27 | 2027-01-01 |  |
-| Fabriano | [Comune di Fabriano – agenda](https://comune.fabriano.an.it/eventi/) | 🟢 dà spettacoli | 8 | 2027-01-01 |  |
-| Morro d'Alba | [Comune di Morro d'Alba – agenda](https://www.comune.morrodalba.an.it/it/eventi) | 🟢 dà spettacoli | 4 | 2027-01-01 |  |
-| Senigallia | [Comune di Senigallia – agenda](https://www.comune.senigallia.an.it/vivere-il-comune/eventi/) | 🟢 dà spettacoli | 3 | 2027-01-01 |  |
-| — | [Mailticket – biglietteria](https://www.mailticket.it/) | 🟡 letta, 0 spettacoli |  | 2027-01-01 |  |
-| — | [Oooh.events – biglietteria](https://oooh.events/) | 🟡 letta, 0 spettacoli |  | 2027-01-01 |  |
-| — | [i-Ticket – biglietteria](https://www.i-ticket.it) | 🟡 letta, 0 spettacoli |  | 2027-01-01 |  |
-| Filottrano | [Comune di Filottrano – agenda](https://www.comune.filottrano.an.it/it/eventi) | 🟡 letta, 0 spettacoli |  | 2027-01-01 |  |
+| — | [Ciaotickets – biglietteria](https://www.ciaotickets.com) | 🟢 dà spettacoli | 10 | 2027-01-02 |  |
+| — | [FAItango – milonghe](https://www.faitango.it/agenda-eventi) | 🟢 dà spettacoli | 5 | 2027-01-02 |  |
+| — | [Giornale – anconatoday.it](https://www.anconatoday.it/eventi/) | 🟢 dà spettacoli | 2 | 2027-01-02 |  |
+| — | [Il Tacco di Bacco – cabaret](https://iltaccodibacco.it/ancona/cabaret/) | 🟢 dà spettacoli | 2 | 2027-01-02 |  |
+| — | [Il Tacco di Bacco – concerti](https://iltaccodibacco.it/ancona/concerti/) | 🟢 dà spettacoli | 8 | 2027-01-02 |  |
+| — | [Il Tacco di Bacco – danza](https://iltaccodibacco.it/ancona/danza/) | 🟢 dà spettacoli | 1 | 2027-01-02 |  |
+| — | [Il Tacco di Bacco – musical](https://iltaccodibacco.it/ancona/musical/) | 🟢 dà spettacoli | 1 | 2027-01-02 |  |
+| — | [Il Tacco di Bacco – spettacoli](https://iltaccodibacco.it/ancona/spettacoli/) | 🟢 dà spettacoli | 11 | 2027-01-02 |  |
+| — | [Riviera Disco – serate nei club](https://www.rivieradisco.it/) | 🟢 dà spettacoli | 7 | 2027-01-02 |  |
+| — | [TicketNation – biglietteria](https://www.ticketnation.it) | 🟢 dà spettacoli | 1 | 2027-01-02 |  |
+| Ancona | [Agenda – teatrodellemuse.org](http://www.teatrodellemuse.org/?ical=1) | 🟢 dà spettacoli | 27 | 2027-01-02 |  |
+| Ancona | [Marche Teatro](https://www.marcheteatro.it) | 🟢 dà spettacoli | 27 | 2027-01-02 |  |
+| Fabriano | [Comune di Fabriano – agenda](https://comune.fabriano.an.it/eventi/) | 🟢 dà spettacoli | 4 | 2027-01-02 |  |
+| Morro d'Alba | [Comune di Morro d'Alba – agenda](https://www.comune.morrodalba.an.it/it/eventi) | 🟢 dà spettacoli | 4 | 2027-01-02 |  |
+| Senigallia | [Comune di Senigallia – agenda](https://www.comune.senigallia.an.it/vivere-il-comune/eventi/) | 🟢 dà spettacoli | 3 | 2027-01-02 |  |
+| — | [Mailticket – biglietteria](https://www.mailticket.it/) | 🟡 letta, 0 spettacoli |  | 2027-01-02 |  |
+| — | [Oooh.events – biglietteria](https://oooh.events/) | 🟡 letta, 0 spettacoli |  | 2027-01-02 |  |
+| — | [i-Ticket – biglietteria](https://www.i-ticket.it) | 🟡 letta, 0 spettacoli |  | 2027-01-02 |  |
+| Filottrano | [Comune di Filottrano – agenda](https://www.comune.filottrano.an.it/it/eventi) | 🟡 letta, 0 spettacoli |  | 2027-01-02 |  |
 | — | [Il Tacco di Bacco – classica-lirica-sinfonica](https://iltaccodibacco.it/ancona/classica-lirica-sinfonica/) | ⚪ in pausa |  | 2026-12-17 |  |
 | — | [Il Tacco di Bacco – jazz](https://iltaccodibacco.it/ancona/jazz/) | ⚪ in pausa |  | 2026-12-15 |  |
 | — | [Il Tacco di Bacco – nightlife](https://iltaccodibacco.it/ancona/nightlife/) | ⚪ in pausa |  | 2026-12-15 |  |
@@ -93,26 +93,26 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 | comune | fonte | stato | spettacoli | letta il | nota |
 |---|---|---|---|---|---|
-| — | [Filarmonica Marchigiana – stagione](https://www.filarmonicamarchigiana.com/stagione) | 🟢 dà spettacoli | 1 | 2027-01-01 |  |
-| — | [Teatro Telaio – calendario](https://www.teatrotelaio.it/calendario/) | 🟡 letta, 0 spettacoli |  | 2027-01-01 |  |
+| — | [Filarmonica Marchigiana – stagione](https://www.filarmonicamarchigiana.com/stagione) | 🟢 dà spettacoli | 1 | 2027-01-02 |  |
+| — | [Teatro Telaio – calendario](https://www.teatrotelaio.it/calendario/) | 🟡 letta, 0 spettacoli |  | 2027-01-02 |  |
 
 ### Agende, giornali e biglietterie
 
 | comune | fonte | stato | spettacoli | letta il | nota |
 |---|---|---|---|---|---|
-| — | [Ciaotickets – biglietteria](https://www.ciaotickets.com) | 🟢 dà spettacoli | 12 | 2027-01-01 |  |
-| — | [Il Tacco di Bacco – concerti](https://iltaccodibacco.it/ascoli-piceno/concerti/) | 🟢 dà spettacoli | 1 | 2027-01-01 |  |
-| — | [Il Tacco di Bacco – spettacoli](https://iltaccodibacco.it/ascoli-piceno/spettacoli/) | 🟢 dà spettacoli | 4 | 2027-01-01 |  |
-| — | [Mentelocale – agenda della provincia](https://www.mentelocale.it/ascoli-piceno/) | 🟢 dà spettacoli | 55 | 2027-01-01 |  |
-| Grottammare | [Comune di Grottammare – agenda](https://www.comune.grottammare.ap.it/vivere-il-comune/eventi/) | 🟢 dà spettacoli | 9 | 2027-01-01 |  |
-| San Benedetto del Tronto | [Comune di San Benedetto del Tronto – agenda](https://www.comune.sanbenedettodeltronto.ap.it/it/events) | 🟢 dà spettacoli | 1 | 2027-01-01 |  |
-| — | [FAItango – milonghe](https://www.faitango.it/agenda-eventi) | 🟡 letta, 0 spettacoli |  | 2027-01-01 |  |
-| — | [Mailticket – biglietteria](https://www.mailticket.it/) | 🟡 letta, 0 spettacoli |  | 2027-01-01 |  |
-| — | [Oooh.events – biglietteria](https://oooh.events/) | 🟡 letta, 0 spettacoli |  | 2027-01-01 |  |
-| — | [Riviera Disco – serate nei club](https://www.rivieradisco.it/) | 🟡 letta, 0 spettacoli |  | 2027-01-01 |  |
-| — | [TicketNation – biglietteria](https://www.ticketnation.it) | 🟡 letta, 0 spettacoli |  | 2027-01-01 |  |
-| — | [i-Ticket – biglietteria](https://www.i-ticket.it) | 🟡 letta, 0 spettacoli |  | 2027-01-01 |  |
-| Offida | [Comune di Offida – agenda](https://www.comune.offida.ap.it/it/eventi) | 🟡 letta, 0 spettacoli |  | 2027-01-01 |  |
+| — | [Ciaotickets – biglietteria](https://www.ciaotickets.com) | 🟢 dà spettacoli | 12 | 2027-01-02 |  |
+| — | [Il Tacco di Bacco – concerti](https://iltaccodibacco.it/ascoli-piceno/concerti/) | 🟢 dà spettacoli | 1 | 2027-01-02 |  |
+| — | [Il Tacco di Bacco – spettacoli](https://iltaccodibacco.it/ascoli-piceno/spettacoli/) | 🟢 dà spettacoli | 4 | 2027-01-02 |  |
+| — | [Mentelocale – agenda della provincia](https://www.mentelocale.it/ascoli-piceno/) | 🟢 dà spettacoli | 54 | 2027-01-02 |  |
+| Grottammare | [Comune di Grottammare – agenda](https://www.comune.grottammare.ap.it/vivere-il-comune/eventi/) | 🟢 dà spettacoli | 8 | 2027-01-02 |  |
+| San Benedetto del Tronto | [Comune di San Benedetto del Tronto – agenda](https://www.comune.sanbenedettodeltronto.ap.it/it/events) | 🟢 dà spettacoli | 1 | 2027-01-02 |  |
+| — | [FAItango – milonghe](https://www.faitango.it/agenda-eventi) | 🟡 letta, 0 spettacoli |  | 2027-01-02 |  |
+| — | [Mailticket – biglietteria](https://www.mailticket.it/) | 🟡 letta, 0 spettacoli |  | 2027-01-02 |  |
+| — | [Oooh.events – biglietteria](https://oooh.events/) | 🟡 letta, 0 spettacoli |  | 2027-01-02 |  |
+| — | [Riviera Disco – serate nei club](https://www.rivieradisco.it/) | 🟡 letta, 0 spettacoli |  | 2027-01-02 |  |
+| — | [TicketNation – biglietteria](https://www.ticketnation.it) | 🟡 letta, 0 spettacoli |  | 2027-01-02 |  |
+| — | [i-Ticket – biglietteria](https://www.i-ticket.it) | 🟡 letta, 0 spettacoli |  | 2027-01-02 |  |
+| Offida | [Comune di Offida – agenda](https://www.comune.offida.ap.it/it/eventi) | 🟡 letta, 0 spettacoli |  | 2027-01-02 |  |
 | — | [Il Tacco di Bacco – cabaret](https://iltaccodibacco.it/ascoli-piceno/cabaret/) | ⚪ in pausa |  | 2026-12-15 |  |
 | — | [Il Tacco di Bacco – classica-lirica-sinfonica](https://iltaccodibacco.it/ascoli-piceno/classica-lirica-sinfonica/) | ⚪ in pausa |  | 2026-12-15 |  |
 | — | [Il Tacco di Bacco – danza](https://iltaccodibacco.it/ascoli-piceno/danza/) | ⚪ in pausa |  | 2026-12-15 |  |
@@ -132,14 +132,14 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 ## Fermo
 
-5 fonti danno spettacoli su 21.
+4 fonti danno spettacoli su 21.
 
 ### Teatri e luoghi
 
 | comune | fonte | stato | spettacoli | letta il | nota |
 |---|---|---|---|---|---|
-| — | [Filarmonica Marchigiana – stagione](https://www.filarmonicamarchigiana.com/stagione) | 🟢 dà spettacoli | 1 | 2027-01-01 |  |
-| Porto Sant'Elpidio | [Teatro delle Api](https://teatrodelleapi.it/eventi/) | 🟢 dà spettacoli | 12 | 2027-01-01 |  |
+| Porto Sant'Elpidio | [Teatro delle Api](https://teatrodelleapi.it/eventi/) | 🟢 dà spettacoli | 12 | 2027-01-02 |  |
+| — | [Filarmonica Marchigiana – stagione](https://www.filarmonicamarchigiana.com/stagione) | 🟡 letta, 0 spettacoli |  | 2027-01-02 |  |
 | Montegranaro | [Villa Bianca](https://ristorantevillabianca.it/) | ⚪ in pausa |  | 2026-12-16 |  |
 | Porto Sant'Elpidio | [Mormora Bay](https://www.mormorabay.it/events/?ical=1) | ⚪ in pausa |  | 2026-12-16 |  |
 
@@ -147,15 +147,15 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 | comune | fonte | stato | spettacoli | letta il | nota |
 |---|---|---|---|---|---|
-| — | [Ciaotickets – biglietteria](https://www.ciaotickets.com) | 🟢 dà spettacoli | 42 | 2027-01-01 |  |
-| — | [Il Tacco di Bacco – concerti](https://iltaccodibacco.it/fermo/concerti/) | 🟢 dà spettacoli | 1 | 2027-01-01 |  |
-| — | [Mentelocale – agenda della provincia](https://www.mentelocale.it/fermo/) | 🟢 dà spettacoli | 48 | 2027-01-01 |  |
-| — | [FAItango – milonghe](https://www.faitango.it/agenda-eventi) | 🟡 letta, 0 spettacoli |  | 2027-01-01 |  |
-| — | [Mailticket – biglietteria](https://www.mailticket.it/) | 🟡 letta, 0 spettacoli |  | 2027-01-01 |  |
-| — | [Oooh.events – biglietteria](https://oooh.events/) | 🟡 letta, 0 spettacoli |  | 2027-01-01 |  |
-| — | [Riviera Disco – serate nei club](https://www.rivieradisco.it/) | 🟡 letta, 0 spettacoli |  | 2027-01-01 |  |
-| — | [TicketNation – biglietteria](https://www.ticketnation.it) | 🟡 letta, 0 spettacoli |  | 2027-01-01 |  |
-| — | [i-Ticket – biglietteria](https://www.i-ticket.it) | 🟡 letta, 0 spettacoli |  | 2027-01-01 |  |
+| — | [Ciaotickets – biglietteria](https://www.ciaotickets.com) | 🟢 dà spettacoli | 42 | 2027-01-02 |  |
+| — | [Il Tacco di Bacco – concerti](https://iltaccodibacco.it/fermo/concerti/) | 🟢 dà spettacoli | 1 | 2027-01-02 |  |
+| — | [Mentelocale – agenda della provincia](https://www.mentelocale.it/fermo/) | 🟢 dà spettacoli | 47 | 2027-01-02 |  |
+| — | [FAItango – milonghe](https://www.faitango.it/agenda-eventi) | 🟡 letta, 0 spettacoli |  | 2027-01-02 |  |
+| — | [Mailticket – biglietteria](https://www.mailticket.it/) | 🟡 letta, 0 spettacoli |  | 2027-01-02 |  |
+| — | [Oooh.events – biglietteria](https://oooh.events/) | 🟡 letta, 0 spettacoli |  | 2027-01-02 |  |
+| — | [Riviera Disco – serate nei club](https://www.rivieradisco.it/) | 🟡 letta, 0 spettacoli |  | 2027-01-02 |  |
+| — | [TicketNation – biglietteria](https://www.ticketnation.it) | 🟡 letta, 0 spettacoli |  | 2027-01-02 |  |
+| — | [i-Ticket – biglietteria](https://www.i-ticket.it) | 🟡 letta, 0 spettacoli |  | 2027-01-02 |  |
 | — | [Il Tacco di Bacco – cabaret](https://iltaccodibacco.it/fermo/cabaret/) | ⚪ in pausa |  | 2026-12-15 |  |
 | — | [Il Tacco di Bacco – classica-lirica-sinfonica](https://iltaccodibacco.it/fermo/classica-lirica-sinfonica/) | ⚪ in pausa |  | 2026-12-15 |  |
 | — | [Il Tacco di Bacco – danza](https://iltaccodibacco.it/fermo/danza/) | ⚪ in pausa |  | 2026-12-15 |  |
@@ -186,48 +186,48 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 ## Macerata
 
-26 fonti danno spettacoli su 37.
+25 fonti danno spettacoli su 37.
 
 ### Teatri e luoghi
 
 | comune | fonte | stato | spettacoli | letta il | nota |
 |---|---|---|---|---|---|
-| — | [Filarmonica Marchigiana – stagione](https://www.filarmonicamarchigiana.com/stagione) | 🟢 dà spettacoli | 4 | 2027-01-01 |  |
-| Civitanova Marche | [Teatri di Civitanova – prosa](https://tdic.it/2026/10/02/stagione-di-prosa-2026-2027/) | 🟢 dà spettacoli | 6 | 2027-01-01 |  |
-| Macerata | [Ecomuseo delle Case di Terra Villa Ficana](https://www.ecomuseoficana.it/?ical=1) | 🟢 dà spettacoli | 1 | 2027-01-01 |  |
-| Montelupone | [Teatro Nicola Degli Angeli di Montelupone – stagione](https://www.comune.montelupone.mc.it/novita/al-via-la-nuova-stagione-teatrale-2026-2027-di-montelupone-cinque-appuntamenti-dal-15-gennaio-al-3-aprile/) | 🟢 dà spettacoli | 5 | 2027-01-01 |  |
-| Tolentino | [Teatro Vaccaj](https://www.teatrovaccaj.it/la-stagione2026-27) | 🟢 dà spettacoli | 6 | 2027-01-01 |  |
-| Treia | [Teatro Comunale di Treia – stagione](https://www.treiamusei.it/eventi/) | 🟢 dà spettacoli | 7 | 2027-01-01 |  |
+| — | [Filarmonica Marchigiana – stagione](https://www.filarmonicamarchigiana.com/stagione) | 🟢 dà spettacoli | 4 | 2027-01-02 |  |
+| Macerata | [Ecomuseo delle Case di Terra Villa Ficana](https://www.ecomuseoficana.it/?ical=1) | 🟢 dà spettacoli | 1 | 2027-01-02 |  |
+| Montelupone | [Teatro Nicola Degli Angeli di Montelupone – stagione](https://www.comune.montelupone.mc.it/novita/al-via-la-nuova-stagione-teatrale-2026-2027-di-montelupone-cinque-appuntamenti-dal-15-gennaio-al-3-aprile/) | 🟢 dà spettacoli | 5 | 2027-01-02 |  |
+| Tolentino | [Teatro Vaccaj](https://www.teatrovaccaj.it/la-stagione2026-27) | 🟢 dà spettacoli | 6 | 2027-01-02 |  |
+| Treia | [Teatro Comunale di Treia – stagione](https://www.treiamusei.it/eventi/) | 🟢 dà spettacoli | 7 | 2027-01-02 |  |
+| Civitanova Marche | [Teatri di Civitanova – prosa](https://tdic.it/2026/10/02/stagione-di-prosa-2026-2027/) | 🟡 letta, 0 spettacoli |  | 2027-01-02 |  |
 
 ### Agende, giornali e biglietterie
 
 | comune | fonte | stato | spettacoli | letta il | nota |
 |---|---|---|---|---|---|
-| — | [Ciaotickets – biglietteria](https://www.ciaotickets.com) | 🟢 dà spettacoli | 21 | 2027-01-01 |  |
-| — | [Il Tacco di Bacco – cabaret](https://iltaccodibacco.it/macerata/cabaret/) | 🟢 dà spettacoli | 1 | 2027-01-01 |  |
-| — | [Il Tacco di Bacco – concerti](https://iltaccodibacco.it/macerata/concerti/) | 🟢 dà spettacoli | 3 | 2027-01-01 |  |
-| — | [Il Tacco di Bacco – musical](https://iltaccodibacco.it/macerata/musical/) | 🟢 dà spettacoli | 1 | 2027-01-01 |  |
-| — | [Il Tacco di Bacco – spettacoli](https://iltaccodibacco.it/macerata/spettacoli/) | 🟢 dà spettacoli | 2 | 2027-01-01 |  |
-| — | [Mentelocale – agenda della provincia](https://www.mentelocale.it/macerata/) | 🟢 dà spettacoli | 76 | 2027-01-01 |  |
-| — | [Riviera Disco – serate nei club](https://www.rivieradisco.it/) | 🟢 dà spettacoli | 1 | 2027-01-01 |  |
-| Camerino | [Comune di Camerino – agenda](https://www.comune.camerino.mc.it/vivere-il-comune/eventi/) | 🟢 dà spettacoli | 4 | 2027-01-01 |  |
-| Corridonia | [Comune di Corridonia – agenda](https://www.comune.corridonia.mc.it/vivere-il-comune/eventi/) | 🟢 dà spettacoli | 1 | 2027-01-01 |  |
-| Macerata | [Comune di Macerata – agenda](https://www.comune.macerata.it/vivere-il-comune/eventi/) | 🟢 dà spettacoli | 6 | 2027-01-01 |  |
-| Montecassiano | [Comune di Montecassiano – agenda](https://www.comune.montecassiano.mc.it/vivere-il-comune/eventi/) | 🟢 dà spettacoli | 1 | 2027-01-01 |  |
-| Montecosaro | [Comune di Montecosaro – agenda](https://www.comune.montecosaro.mc.it/vivere-il-comune/eventi/) | 🟢 dà spettacoli | 2 | 2027-01-01 |  |
-| Morrovalle | [Comune di Morrovalle – agenda](https://www.comune.morrovalle.mc.it/vivere-il-comune/eventi/) | 🟢 dà spettacoli | 1 | 2027-01-01 |  |
-| Petriolo | [Comune di Petriolo – agenda](https://www.comune.petriolo.mc.it/vivere-il-comune/eventi/) | 🟢 dà spettacoli | 1 | 2027-01-01 |  |
-| Pieve Torina | [Comune di Pieve Torina – agenda](https://www.comune.pievetorina.mc.it/vivere-il-comune/eventi/) | 🟢 dà spettacoli | 6 | 2027-01-01 |  |
-| Porto Recanati | [Comune di Porto Recanati – agenda](https://www.comune.porto-recanati.mc.it/vivere-il-comune/eventi/) | 🟢 dà spettacoli | 4 | 2027-01-01 |  |
-| Treia | [Comune di Treia – agenda](https://www.comune.treia.mc.it/vivere-il-comune/eventi/) | 🟢 dà spettacoli | 1 | 2027-01-01 |  |
-| Ussita | [Comune di Ussita – agenda](https://www.comune.ussita.mc.it/vivere-il-comune/eventi/) | 🟢 dà spettacoli | 1 | 2027-01-01 |  |
-| Valfornace | [Comune di Valfornace – agenda](https://www.comune.valfornace.mc.it/vivere-il-comune/eventi/) | 🟢 dà spettacoli | 2 | 2027-01-01 |  |
-| — | [FAItango – milonghe](https://www.faitango.it/agenda-eventi) | 🟡 letta, 0 spettacoli |  | 2027-01-01 |  |
-| — | [Mailticket – biglietteria](https://www.mailticket.it/) | 🟡 letta, 0 spettacoli |  | 2027-01-01 |  |
-| — | [Oooh.events – biglietteria](https://oooh.events/) | 🟡 letta, 0 spettacoli |  | 2027-01-01 |  |
-| — | [TicketNation – biglietteria](https://www.ticketnation.it) | 🟡 letta, 0 spettacoli |  | 2027-01-01 |  |
-| — | [i-Ticket – biglietteria](https://www.i-ticket.it) | 🟡 letta, 0 spettacoli |  | 2027-01-01 |  |
-| Serrapetrona | [Comune di Serrapetrona – agenda](https://www.comune.serrapetrona.mc.it/vivere-il-comune/eventi/) | 🟡 letta, 0 spettacoli |  | 2027-01-01 |  |
+| — | [Ciaotickets – biglietteria](https://www.ciaotickets.com) | 🟢 dà spettacoli | 21 | 2027-01-02 |  |
+| — | [Il Tacco di Bacco – cabaret](https://iltaccodibacco.it/macerata/cabaret/) | 🟢 dà spettacoli | 1 | 2027-01-02 |  |
+| — | [Il Tacco di Bacco – concerti](https://iltaccodibacco.it/macerata/concerti/) | 🟢 dà spettacoli | 3 | 2027-01-02 |  |
+| — | [Il Tacco di Bacco – musical](https://iltaccodibacco.it/macerata/musical/) | 🟢 dà spettacoli | 1 | 2027-01-02 |  |
+| — | [Il Tacco di Bacco – spettacoli](https://iltaccodibacco.it/macerata/spettacoli/) | 🟢 dà spettacoli | 2 | 2027-01-02 |  |
+| — | [Mentelocale – agenda della provincia](https://www.mentelocale.it/macerata/) | 🟢 dà spettacoli | 76 | 2027-01-02 |  |
+| — | [Riviera Disco – serate nei club](https://www.rivieradisco.it/) | 🟢 dà spettacoli | 1 | 2027-01-02 |  |
+| Camerino | [Comune di Camerino – agenda](https://www.comune.camerino.mc.it/vivere-il-comune/eventi/) | 🟢 dà spettacoli | 4 | 2027-01-02 |  |
+| Corridonia | [Comune di Corridonia – agenda](https://www.comune.corridonia.mc.it/vivere-il-comune/eventi/) | 🟢 dà spettacoli | 1 | 2027-01-02 |  |
+| Macerata | [Comune di Macerata – agenda](https://www.comune.macerata.it/vivere-il-comune/eventi/) | 🟢 dà spettacoli | 6 | 2027-01-02 |  |
+| Montecassiano | [Comune di Montecassiano – agenda](https://www.comune.montecassiano.mc.it/vivere-il-comune/eventi/) | 🟢 dà spettacoli | 1 | 2027-01-02 |  |
+| Montecosaro | [Comune di Montecosaro – agenda](https://www.comune.montecosaro.mc.it/vivere-il-comune/eventi/) | 🟢 dà spettacoli | 2 | 2027-01-02 |  |
+| Morrovalle | [Comune di Morrovalle – agenda](https://www.comune.morrovalle.mc.it/vivere-il-comune/eventi/) | 🟢 dà spettacoli | 1 | 2027-01-02 |  |
+| Petriolo | [Comune di Petriolo – agenda](https://www.comune.petriolo.mc.it/vivere-il-comune/eventi/) | 🟢 dà spettacoli | 1 | 2027-01-02 |  |
+| Pieve Torina | [Comune di Pieve Torina – agenda](https://www.comune.pievetorina.mc.it/vivere-il-comune/eventi/) | 🟢 dà spettacoli | 6 | 2027-01-02 |  |
+| Porto Recanati | [Comune di Porto Recanati – agenda](https://www.comune.porto-recanati.mc.it/vivere-il-comune/eventi/) | 🟢 dà spettacoli | 4 | 2027-01-02 |  |
+| Treia | [Comune di Treia – agenda](https://www.comune.treia.mc.it/vivere-il-comune/eventi/) | 🟢 dà spettacoli | 1 | 2027-01-02 |  |
+| Ussita | [Comune di Ussita – agenda](https://www.comune.ussita.mc.it/vivere-il-comune/eventi/) | 🟢 dà spettacoli | 1 | 2027-01-02 |  |
+| Valfornace | [Comune di Valfornace – agenda](https://www.comune.valfornace.mc.it/vivere-il-comune/eventi/) | 🟢 dà spettacoli | 2 | 2027-01-02 |  |
+| — | [FAItango – milonghe](https://www.faitango.it/agenda-eventi) | 🟡 letta, 0 spettacoli |  | 2027-01-02 |  |
+| — | [Mailticket – biglietteria](https://www.mailticket.it/) | 🟡 letta, 0 spettacoli |  | 2027-01-02 |  |
+| — | [Oooh.events – biglietteria](https://oooh.events/) | 🟡 letta, 0 spettacoli |  | 2027-01-02 |  |
+| — | [TicketNation – biglietteria](https://www.ticketnation.it) | 🟡 letta, 0 spettacoli |  | 2027-01-02 |  |
+| — | [i-Ticket – biglietteria](https://www.i-ticket.it) | 🟡 letta, 0 spettacoli |  | 2027-01-02 |  |
+| Serrapetrona | [Comune di Serrapetrona – agenda](https://www.comune.serrapetrona.mc.it/vivere-il-comune/eventi/) | 🟡 letta, 0 spettacoli |  | 2027-01-02 |  |
 | — | [Il Tacco di Bacco – classica-lirica-sinfonica](https://iltaccodibacco.it/macerata/classica-lirica-sinfonica/) | ⚪ in pausa |  | 2026-12-15 |  |
 | — | [Il Tacco di Bacco – danza](https://iltaccodibacco.it/macerata/danza/) | ⚪ in pausa |  | 2026-12-15 |  |
 | — | [Il Tacco di Bacco – jazz](https://iltaccodibacco.it/macerata/jazz/) | ⚪ in pausa |  | 2026-12-15 |  |
@@ -278,11 +278,11 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 | comune | fonte | stato | spettacoli | letta il | nota |
 |---|---|---|---|---|---|
-| — | [Filarmonica Marchigiana – stagione](https://www.filarmonicamarchigiana.com/stagione) | 🟢 dà spettacoli | 2 | 2027-01-01 |  |
-| Fano | [Teatro della Fortuna](https://www.teatrodellafortuna.it/calendario/) | 🟢 dà spettacoli | 15 | 2027-01-01 |  |
-| Macerata Feltria | [Teatro Battelli di Macerata Feltria – stagione](https://www.teatrobattelli.it) | 🟢 dà spettacoli | 3 | 2027-01-01 |  |
-| Pesaro | [Auditorium Scavolini – prossimi eventi](https://www.auditoriumscavolini.it/prossimi-eventi/) | 🟢 dà spettacoli | 8 | 2027-01-01 |  |
-| Urbino | [Teatro Sanzio](https://www.teatrosanzio.it/events/) | 🟢 dà spettacoli | 11 | 2027-01-01 |  |
+| — | [Filarmonica Marchigiana – stagione](https://www.filarmonicamarchigiana.com/stagione) | 🟢 dà spettacoli | 2 | 2027-01-02 |  |
+| Fano | [Teatro della Fortuna](https://www.teatrodellafortuna.it/calendario/) | 🟢 dà spettacoli | 14 | 2027-01-02 |  |
+| Macerata Feltria | [Teatro Battelli di Macerata Feltria – stagione](https://www.teatrobattelli.it) | 🟢 dà spettacoli | 3 | 2027-01-02 |  |
+| Pesaro | [Auditorium Scavolini – prossimi eventi](https://www.auditoriumscavolini.it/prossimi-eventi/) | 🟢 dà spettacoli | 8 | 2027-01-02 |  |
+| Urbino | [Teatro Sanzio](https://www.teatrosanzio.it/events/) | 🟢 dà spettacoli | 11 | 2027-01-02 |  |
 | Gabicce Mare | [Baia Imperiale](https://baiaimperiale.net/) | ⚪ in pausa |  | 2026-12-17 |  |
 | Pesaro | [Museo Nazionale Rossini](https://www.comune.pesaro.pu.it/cultura/) | ⛔ ferma | 2 | 2026-12-24 | 25/12/2026: sito del Comune di Pesaro, non del museo |
 
@@ -290,14 +290,14 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 | comune | fonte | stato | spettacoli | letta il | nota |
 |---|---|---|---|---|---|
-| — | [FAItango – milonghe](https://www.faitango.it/agenda-eventi) | 🟢 dà spettacoli | 1 | 2027-01-01 |  |
-| — | [Mentelocale – agenda della provincia](https://www.mentelocale.it/pesaro-urbino/) | 🟢 dà spettacoli | 77 | 2027-01-01 |  |
-| — | [Riviera Disco – serate nei club](https://www.rivieradisco.it/) | 🟢 dà spettacoli | 1 | 2027-01-01 |  |
-| — | [Ciaotickets – biglietteria](https://www.ciaotickets.com) | 🟡 letta, 0 spettacoli |  | 2027-01-01 |  |
-| — | [Mailticket – biglietteria](https://www.mailticket.it/) | 🟡 letta, 0 spettacoli |  | 2027-01-01 |  |
-| — | [Oooh.events – biglietteria](https://oooh.events/) | 🟡 letta, 0 spettacoli |  | 2027-01-01 |  |
-| — | [TicketNation – biglietteria](https://www.ticketnation.it) | 🟡 letta, 0 spettacoli |  | 2027-01-01 |  |
-| — | [i-Ticket – biglietteria](https://www.i-ticket.it) | 🟡 letta, 0 spettacoli |  | 2027-01-01 |  |
+| — | [FAItango – milonghe](https://www.faitango.it/agenda-eventi) | 🟢 dà spettacoli | 1 | 2027-01-02 |  |
+| — | [Mentelocale – agenda della provincia](https://www.mentelocale.it/pesaro-urbino/) | 🟢 dà spettacoli | 77 | 2027-01-02 |  |
+| — | [Riviera Disco – serate nei club](https://www.rivieradisco.it/) | 🟢 dà spettacoli | 1 | 2027-01-02 |  |
+| — | [Ciaotickets – biglietteria](https://www.ciaotickets.com) | 🟡 letta, 0 spettacoli |  | 2027-01-02 |  |
+| — | [Mailticket – biglietteria](https://www.mailticket.it/) | 🟡 letta, 0 spettacoli |  | 2027-01-02 |  |
+| — | [Oooh.events – biglietteria](https://oooh.events/) | 🟡 letta, 0 spettacoli |  | 2027-01-02 |  |
+| — | [TicketNation – biglietteria](https://www.ticketnation.it) | 🟡 letta, 0 spettacoli |  | 2027-01-02 |  |
+| — | [i-Ticket – biglietteria](https://www.i-ticket.it) | 🟡 letta, 0 spettacoli |  | 2027-01-02 |  |
 | — | [Il Tacco di Bacco – cabaret](https://iltaccodibacco.it/pesaro-e-urbino/cabaret/) | ⚪ in pausa |  | 2026-12-15 |  |
 | — | [Il Tacco di Bacco – classica-lirica-sinfonica](https://iltaccodibacco.it/pesaro-e-urbino/classica-lirica-sinfonica/) | ⚪ in pausa |  | 2026-12-15 |  |
 | — | [Il Tacco di Bacco – concerti](https://iltaccodibacco.it/pesaro-e-urbino/concerti/) | ⚪ in pausa |  | 2026-12-15 |  |

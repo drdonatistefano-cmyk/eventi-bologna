@@ -10,36 +10,36 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 | comune | fonte | stato | spettacoli | letta il | nota |
 |---|---|---|---|---|---|
-| Belluno | [Teatro Dino Buzzati](https://www.fondazioneteatridolomiti.it) | 🟢 dà spettacoli | 29 | 2027-01-01 |  |
-| — | [Circolo Cultura e Stampa Bellunese – eventi](https://circoloculturaestampabellunese.it/events/) | 🟡 letta, 0 spettacoli |  | 2027-01-01 |  |
+| Belluno | [Teatro Dino Buzzati](https://www.fondazioneteatridolomiti.it) | 🟢 dà spettacoli | 29 | 2027-01-02 |  |
+| — | [Circolo Cultura e Stampa Bellunese – eventi](https://circoloculturaestampabellunese.it/events/) | 🟡 letta, 0 spettacoli |  | 2027-01-02 |  |
 | Setteville | [Centro culturale Bice Lazzari](https://centroculturalequero.it/evento/concerto-di-natale/) | ⚪ in pausa |  | 2026-12-17 |  |
 
 ### Circuiti regionali
 
 | comune | fonte | stato | spettacoli | letta il | nota |
 |---|---|---|---|---|---|
-| — | [Arteven – circuito del Veneto](https://www.myarteven.it/) | 🟡 letta, 0 spettacoli |  | 2027-01-01 |  |
+| — | [Arteven – circuito del Veneto](https://www.myarteven.it/) | 🟡 letta, 0 spettacoli |  | 2027-01-02 |  |
 
 ### Agende, giornali e biglietterie
 
 | comune | fonte | stato | spettacoli | letta il | nota |
 |---|---|---|---|---|---|
-| — | [Il Tacco di Bacco – concerti](https://iltaccodibacco.it/belluno/concerti/) | 🟢 dà spettacoli | 1 | 2027-01-01 |  |
-| — | [Il Tacco di Bacco – spettacoli](https://iltaccodibacco.it/belluno/spettacoli/) | 🟢 dà spettacoli | 6 | 2027-01-01 |  |
-| — | [Mentelocale – agenda della provincia](https://www.mentelocale.it/belluno/) | 🟢 dà spettacoli | 38 | 2027-01-01 |  |
-| — | [Riviera Disco – serate nei club](https://www.rivieradisco.it/) | 🟢 dà spettacoli | 4 | 2027-01-01 |  |
-| Borgo Valbelluna | [Comune di Borgo Valbelluna – agenda](https://www.comune.borgovalbelluna.bl.it/it/eventi) | 🟢 dà spettacoli | 1 | 2027-01-01 |  |
-| Feltre | [Comune di Feltre – agenda](https://comune.feltre.bl.it/vivere-il-comune/eventi/) | 🟢 dà spettacoli | 12 | 2027-01-01 |  |
-| Lorenzago di Cadore | [Comune di Lorenzago di Cadore – agenda](https://www.comune.lorenzagodicadore.bl.it/it/eventi) | 🟢 dà spettacoli | 1 | 2027-01-01 |  |
-| San Gregorio nelle Alpi | [Comune di San Gregorio nelle Alpi – agenda](https://comune.sangregorionellealpi.bl.it/vivere-il-comune/eventi/) | 🟢 dà spettacoli | 4 | 2027-01-01 |  |
-| — | [Ciaotickets – biglietteria](https://www.ciaotickets.com) | 🟡 letta, 0 spettacoli |  | 2027-01-01 |  |
-| — | [FAItango – milonghe](https://www.faitango.it/agenda-eventi) | 🟡 letta, 0 spettacoli |  | 2027-01-01 |  |
-| — | [Mailticket – biglietteria](https://www.mailticket.it/) | 🟡 letta, 0 spettacoli |  | 2027-01-01 |  |
-| — | [Oooh.events – biglietteria](https://oooh.events/) | 🟡 letta, 0 spettacoli |  | 2027-01-01 |  |
-| — | [TicketNation – biglietteria](https://www.ticketnation.it) | 🟡 letta, 0 spettacoli |  | 2027-01-01 |  |
-| — | [i-Ticket – biglietteria](https://www.i-ticket.it) | 🟡 letta, 0 spettacoli |  | 2027-01-01 |  |
-| Alleghe | [Comune di Alleghe – agenda](https://www.comune.alleghe.bl.it/it/eventi) | 🟡 letta, 0 spettacoli |  | 2027-01-01 |  |
-| Sovramonte | [Comune di Sovramonte – agenda](https://comune.sovramonte.bl.it/vivere-il-comune/eventi/) | 🟡 letta, 0 spettacoli |  | 2027-01-01 |  |
+| — | [Il Tacco di Bacco – concerti](https://iltaccodibacco.it/belluno/concerti/) | 🟢 dà spettacoli | 1 | 2027-01-02 |  |
+| — | [Il Tacco di Bacco – spettacoli](https://iltaccodibacco.it/belluno/spettacoli/) | 🟢 dà spettacoli | 6 | 2027-01-02 |  |
+| — | [Mentelocale – agenda della provincia](https://www.mentelocale.it/belluno/) | 🟢 dà spettacoli | 37 | 2027-01-02 |  |
+| — | [Riviera Disco – serate nei club](https://www.rivieradisco.it/) | 🟢 dà spettacoli | 3 | 2027-01-02 |  |
+| Borgo Valbelluna | [Comune di Borgo Valbelluna – agenda](https://www.comune.borgovalbelluna.bl.it/it/eventi) | 🟢 dà spettacoli | 1 | 2027-01-02 |  |
+| Feltre | [Comune di Feltre – agenda](https://comune.feltre.bl.it/vivere-il-comune/eventi/) | 🟢 dà spettacoli | 11 | 2027-01-02 |  |
+| Lorenzago di Cadore | [Comune di Lorenzago di Cadore – agenda](https://www.comune.lorenzagodicadore.bl.it/it/eventi) | 🟢 dà spettacoli | 1 | 2027-01-02 |  |
+| San Gregorio nelle Alpi | [Comune di San Gregorio nelle Alpi – agenda](https://comune.sangregorionellealpi.bl.it/vivere-il-comune/eventi/) | 🟢 dà spettacoli | 4 | 2027-01-02 |  |
+| — | [Ciaotickets – biglietteria](https://www.ciaotickets.com) | 🟡 letta, 0 spettacoli |  | 2027-01-02 |  |
+| — | [FAItango – milonghe](https://www.faitango.it/agenda-eventi) | 🟡 letta, 0 spettacoli |  | 2027-01-02 |  |
+| — | [Mailticket – biglietteria](https://www.mailticket.it/) | 🟡 letta, 0 spettacoli |  | 2027-01-02 |  |
+| — | [Oooh.events – biglietteria](https://oooh.events/) | 🟡 letta, 0 spettacoli |  | 2027-01-02 |  |
+| — | [TicketNation – biglietteria](https://www.ticketnation.it) | 🟡 letta, 0 spettacoli |  | 2027-01-02 |  |
+| — | [i-Ticket – biglietteria](https://www.i-ticket.it) | 🟡 letta, 0 spettacoli |  | 2027-01-02 |  |
+| Alleghe | [Comune di Alleghe – agenda](https://www.comune.alleghe.bl.it/it/eventi) | 🟡 letta, 0 spettacoli |  | 2027-01-02 |  |
+| Sovramonte | [Comune di Sovramonte – agenda](https://comune.sovramonte.bl.it/vivere-il-comune/eventi/) | 🟡 letta, 0 spettacoli |  | 2027-01-02 |  |
 | — | [Il Tacco di Bacco – cabaret](https://iltaccodibacco.it/belluno/cabaret/) | ⚪ in pausa |  | 2026-12-15 |  |
 | — | [Il Tacco di Bacco – classica-lirica-sinfonica](https://iltaccodibacco.it/belluno/classica-lirica-sinfonica/) | ⚪ in pausa |  | 2026-12-15 |  |
 | — | [Il Tacco di Bacco – danza](https://iltaccodibacco.it/belluno/danza/) | ⚪ in pausa |  | 2026-12-15 |  |
@@ -79,14 +79,14 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 | comune | fonte | stato | spettacoli | letta il | nota |
 |---|---|---|---|---|---|
-| Albignasego | [Tecnogas Auditorium di Albignasego – eventi](https://www.auditoriumalbignasego.it/eventi/) | 🟢 dà spettacoli | 8 | 2027-01-01 |  |
-| Padova | [Big Club](https://www.big-club.com/calendario) | 🟢 dà spettacoli | 5 | 2027-01-01 |  |
-| Padova | [Gran Teatro GEOX di Padova](https://zedlive.com/eventi/) | 🟢 dà spettacoli | 20 | 2027-01-01 |  |
-| Padova | [Hall](https://rivieradisco.it/tickets/hall-disco/) | 🟢 dà spettacoli | 8 | 2027-01-01 |  |
-| Padova | [Orchestra di Padova e del Veneto – calendario](https://www.opvorchestra.it/calendario/2027/01) | 🟢 dà spettacoli | 14 | 2027-01-01 |  |
-| Padova | [Teatro Stabile del Veneto – Padova](https://www.teatrostabileveneto.it/programma-stagione-26-27-teatro-stabile-del-veneto) | 🟢 dà spettacoli | 10 | 2027-01-01 |  |
-| Padova | [Teatro Verdi](https://zedlive.com/eventi/) | 🟢 dà spettacoli | 1 | 2027-01-01 |  |
-| — | [Teatro Da Ponte – in tour](https://teatrolorenzodaponte.it/in-tour-2/) | 🟡 letta, 0 spettacoli |  | 2027-01-01 |  |
+| Albignasego | [Tecnogas Auditorium di Albignasego – eventi](https://www.auditoriumalbignasego.it/eventi/) | 🟢 dà spettacoli | 8 | 2027-01-02 |  |
+| Padova | [Big Club](https://www.big-club.com/calendario) | 🟢 dà spettacoli | 5 | 2027-01-02 |  |
+| Padova | [Gran Teatro GEOX di Padova](https://zedlive.com/eventi/) | 🟢 dà spettacoli | 20 | 2027-01-02 |  |
+| Padova | [Hall](https://rivieradisco.it/tickets/hall-disco/) | 🟢 dà spettacoli | 8 | 2027-01-02 |  |
+| Padova | [Orchestra di Padova e del Veneto – calendario](https://www.opvorchestra.it/calendario/2027/01) | 🟢 dà spettacoli | 13 | 2027-01-02 |  |
+| Padova | [Teatro Stabile del Veneto – Padova](https://www.teatrostabileveneto.it/programma-stagione-26-27-teatro-stabile-del-veneto) | 🟢 dà spettacoli | 10 | 2027-01-02 |  |
+| Padova | [Teatro Verdi](https://zedlive.com/eventi/) | 🟢 dà spettacoli | 1 | 2027-01-02 |  |
+| — | [Teatro Da Ponte – in tour](https://teatrolorenzodaponte.it/in-tour-2/) | 🟡 letta, 0 spettacoli |  | 2027-01-02 |  |
 | Abano Terme | [CRC – Anima & Musica](https://www.animaemusica.com/events/?ical=1) | ⚪ in pausa |  | 2026-12-17 |  |
 | Padova | [Centro Culturale Altinate/San Gaetano](https://www.taleateatro.eu/spettacoli/) | ⚪ in pausa |  | 2026-12-17 |  |
 | Padova | [Hall Padova](https://www.hallpadova.it/eventi/) | ⚪ in pausa |  | 2026-12-17 |  |
@@ -96,26 +96,26 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 | comune | fonte | stato | spettacoli | letta il | nota |
 |---|---|---|---|---|---|
-| — | [Arteven – circuito del Veneto](https://www.myarteven.it/) | 🟢 dà spettacoli | 54 | 2027-01-01 |  |
+| — | [Arteven – circuito del Veneto](https://www.myarteven.it/) | 🟢 dà spettacoli | 53 | 2027-01-02 |  |
 
 ### Agende, giornali e biglietterie
 
 | comune | fonte | stato | spettacoli | letta il | nota |
 |---|---|---|---|---|---|
-| — | [FAItango – milonghe](https://www.faitango.it/agenda-eventi) | 🟢 dà spettacoli | 11 | 2027-01-01 |  |
-| — | [Giornale – padovaoggi.it](https://www.padovaoggi.it/eventi/) | 🟢 dà spettacoli | 11 | 2027-01-01 |  |
-| — | [Il Tacco di Bacco – cabaret](https://iltaccodibacco.it/padova/cabaret/) | 🟢 dà spettacoli | 6 | 2027-01-01 |  |
-| — | [Il Tacco di Bacco – concerti](https://iltaccodibacco.it/padova/concerti/) | 🟢 dà spettacoli | 17 | 2027-01-01 |  |
-| — | [Il Tacco di Bacco – musical](https://iltaccodibacco.it/padova/musical/) | 🟢 dà spettacoli | 1 | 2027-01-01 |  |
-| — | [Il Tacco di Bacco – spettacoli](https://iltaccodibacco.it/padova/spettacoli/) | 🟢 dà spettacoli | 15 | 2027-01-01 |  |
-| — | [Riviera Disco – serate nei club](https://www.rivieradisco.it/) | 🟢 dà spettacoli | 10 | 2027-01-01 |  |
-| — | [Songkick – concerti](https://www.songkick.com/metro-areas/57241-italy-padua) | 🟢 dà spettacoli | 47 | 2027-01-01 |  |
-| — | [TicketNation – biglietteria](https://www.ticketnation.it) | 🟢 dà spettacoli | 1 | 2027-01-01 |  |
-| Piazzola sul Brenta | [Comune di Piazzola sul Brenta – agenda](https://www.comune.piazzolasulbrenta.pd.it/vivere-il-comune/eventi/) | 🟢 dà spettacoli | 1 | 2027-01-01 |  |
-| — | [Ciaotickets – biglietteria](https://www.ciaotickets.com) | 🟡 letta, 0 spettacoli |  | 2027-01-01 |  |
-| — | [Mailticket – biglietteria](https://www.mailticket.it/) | 🟡 letta, 0 spettacoli |  | 2027-01-01 |  |
-| — | [Oooh.events – biglietteria](https://oooh.events/) | 🟡 letta, 0 spettacoli |  | 2027-01-01 |  |
-| — | [i-Ticket – biglietteria](https://www.i-ticket.it) | 🟡 letta, 0 spettacoli |  | 2027-01-01 |  |
+| — | [FAItango – milonghe](https://www.faitango.it/agenda-eventi) | 🟢 dà spettacoli | 11 | 2027-01-02 |  |
+| — | [Giornale – padovaoggi.it](https://www.padovaoggi.it/eventi/) | 🟢 dà spettacoli | 10 | 2027-01-02 |  |
+| — | [Il Tacco di Bacco – cabaret](https://iltaccodibacco.it/padova/cabaret/) | 🟢 dà spettacoli | 6 | 2027-01-02 |  |
+| — | [Il Tacco di Bacco – concerti](https://iltaccodibacco.it/padova/concerti/) | 🟢 dà spettacoli | 17 | 2027-01-02 |  |
+| — | [Il Tacco di Bacco – musical](https://iltaccodibacco.it/padova/musical/) | 🟢 dà spettacoli | 1 | 2027-01-02 |  |
+| — | [Il Tacco di Bacco – spettacoli](https://iltaccodibacco.it/padova/spettacoli/) | 🟢 dà spettacoli | 15 | 2027-01-02 |  |
+| — | [Riviera Disco – serate nei club](https://www.rivieradisco.it/) | 🟢 dà spettacoli | 10 | 2027-01-02 |  |
+| — | [Songkick – concerti](https://www.songkick.com/metro-areas/57241-italy-padua) | 🟢 dà spettacoli | 47 | 2027-01-02 |  |
+| — | [TicketNation – biglietteria](https://www.ticketnation.it) | 🟢 dà spettacoli | 1 | 2027-01-02 |  |
+| Piazzola sul Brenta | [Comune di Piazzola sul Brenta – agenda](https://www.comune.piazzolasulbrenta.pd.it/vivere-il-comune/eventi/) | 🟢 dà spettacoli | 1 | 2027-01-02 |  |
+| — | [Ciaotickets – biglietteria](https://www.ciaotickets.com) | 🟡 letta, 0 spettacoli |  | 2027-01-02 |  |
+| — | [Mailticket – biglietteria](https://www.mailticket.it/) | 🟡 letta, 0 spettacoli |  | 2027-01-02 |  |
+| — | [Oooh.events – biglietteria](https://oooh.events/) | 🟡 letta, 0 spettacoli |  | 2027-01-02 |  |
+| — | [i-Ticket – biglietteria](https://www.i-ticket.it) | 🟡 letta, 0 spettacoli |  | 2027-01-02 |  |
 | — | [Il Tacco di Bacco – classica-lirica-sinfonica](https://iltaccodibacco.it/padova/classica-lirica-sinfonica/) | ⚪ in pausa |  | 2026-12-11 |  |
 | — | [Il Tacco di Bacco – danza](https://iltaccodibacco.it/padova/danza/) | ⚪ in pausa |  | 2026-12-11 |  |
 | — | [Il Tacco di Bacco – jazz](https://iltaccodibacco.it/padova/jazz/) | ⚪ in pausa |  | 2026-12-11 |  |
@@ -156,22 +156,22 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 | comune | fonte | stato | spettacoli | letta il | nota |
 |---|---|---|---|---|---|
-| — | [Arteven – circuito del Veneto](https://www.myarteven.it/) | 🟢 dà spettacoli | 25 | 2027-01-01 |  |
+| — | [Arteven – circuito del Veneto](https://www.myarteven.it/) | 🟢 dà spettacoli | 24 | 2027-01-02 |  |
 
 ### Agende, giornali e biglietterie
 
 | comune | fonte | stato | spettacoli | letta il | nota |
 |---|---|---|---|---|---|
-| — | [FAItango – milonghe](https://www.faitango.it/agenda-eventi) | 🟢 dà spettacoli | 2 | 2027-01-01 |  |
-| — | [Il Tacco di Bacco – concerti](https://iltaccodibacco.it/rovigo/concerti/) | 🟢 dà spettacoli | 1 | 2027-01-01 |  |
-| — | [Mentelocale – agenda della provincia](https://www.mentelocale.it/rovigo/) | 🟢 dà spettacoli | 46 | 2027-01-01 |  |
-| Porto Viro | [Comune di Porto Viro – agenda](https://comune.portoviro.ro.it/vivere-il-comune/eventi/) | 🟢 dà spettacoli | 2 | 2027-01-01 |  |
-| — | [Ciaotickets – biglietteria](https://www.ciaotickets.com) | 🟡 letta, 0 spettacoli |  | 2027-01-01 |  |
-| — | [Mailticket – biglietteria](https://www.mailticket.it/) | 🟡 letta, 0 spettacoli |  | 2027-01-01 |  |
-| — | [Oooh.events – biglietteria](https://oooh.events/) | 🟡 letta, 0 spettacoli |  | 2027-01-01 |  |
-| — | [Riviera Disco – serate nei club](https://www.rivieradisco.it/) | 🟡 letta, 0 spettacoli |  | 2027-01-01 |  |
-| — | [TicketNation – biglietteria](https://www.ticketnation.it) | 🟡 letta, 0 spettacoli |  | 2027-01-01 |  |
-| — | [i-Ticket – biglietteria](https://www.i-ticket.it) | 🟡 letta, 0 spettacoli |  | 2027-01-01 |  |
+| — | [FAItango – milonghe](https://www.faitango.it/agenda-eventi) | 🟢 dà spettacoli | 2 | 2027-01-02 |  |
+| — | [Il Tacco di Bacco – concerti](https://iltaccodibacco.it/rovigo/concerti/) | 🟢 dà spettacoli | 1 | 2027-01-02 |  |
+| — | [Mentelocale – agenda della provincia](https://www.mentelocale.it/rovigo/) | 🟢 dà spettacoli | 44 | 2027-01-02 |  |
+| Porto Viro | [Comune di Porto Viro – agenda](https://comune.portoviro.ro.it/vivere-il-comune/eventi/) | 🟢 dà spettacoli | 1 | 2027-01-02 |  |
+| — | [Ciaotickets – biglietteria](https://www.ciaotickets.com) | 🟡 letta, 0 spettacoli |  | 2027-01-02 |  |
+| — | [Mailticket – biglietteria](https://www.mailticket.it/) | 🟡 letta, 0 spettacoli |  | 2027-01-02 |  |
+| — | [Oooh.events – biglietteria](https://oooh.events/) | 🟡 letta, 0 spettacoli |  | 2027-01-02 |  |
+| — | [Riviera Disco – serate nei club](https://www.rivieradisco.it/) | 🟡 letta, 0 spettacoli |  | 2027-01-02 |  |
+| — | [TicketNation – biglietteria](https://www.ticketnation.it) | 🟡 letta, 0 spettacoli |  | 2027-01-02 |  |
+| — | [i-Ticket – biglietteria](https://www.i-ticket.it) | 🟡 letta, 0 spettacoli |  | 2027-01-02 |  |
 | — | [Il Tacco di Bacco – cabaret](https://iltaccodibacco.it/rovigo/cabaret/) | ⚪ in pausa |  | 2026-12-15 |  |
 | — | [Il Tacco di Bacco – classica-lirica-sinfonica](https://iltaccodibacco.it/rovigo/classica-lirica-sinfonica/) | ⚪ in pausa |  | 2026-12-15 |  |
 | — | [Il Tacco di Bacco – danza](https://iltaccodibacco.it/rovigo/danza/) | ⚪ in pausa |  | 2026-12-15 |  |
@@ -208,40 +208,40 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 | comune | fonte | stato | spettacoli | letta il | nota |
 |---|---|---|---|---|---|
-| — | [Teatro Da Ponte – in tour](https://teatrolorenzodaponte.it/in-tour-2/) | 🟢 dà spettacoli | 9 | 2027-01-01 |  |
-| Conegliano | [Teatro Accademia](https://teatroaccademia.it) | 🟢 dà spettacoli | 26 | 2027-01-01 |  |
-| Montebelluna | [Biblioteca Comunale](https://www.bibliotecamontebelluna.it/) | 🟢 dà spettacoli | 8 | 2027-01-01 |  |
-| Montebelluna | [Memoriale Veneto Grande Guerra](http://www.memorialegrandeguerra.it/?ical=1) | 🟢 dà spettacoli | 6 | 2027-01-01 |  |
-| Montebelluna | [Museo di Storia Naturale e Archeologia](http://www.museomontebelluna.it/?ical=1) | 🟢 dà spettacoli | 3 | 2027-01-01 |  |
-| Roncade | [New Age Club](https://www.newageclub.it/events/) | 🟢 dà spettacoli | 26 | 2027-01-01 |  |
-| Treviso | [Teatro Stabile del Veneto – Treviso](https://www.teatrostabileveneto.it/programma-stagione-26-27-teatro-stabile-del-veneto) | 🟢 dà spettacoli | 9 | 2027-01-01 |  |
-| Villorba | [Gigglemugs - Teatro Del Pane](https://www.teatrodelpane.it/spettacoli/spettacoli.aspx) | 🟢 dà spettacoli | 1 | 2027-01-01 |  |
+| — | [Teatro Da Ponte – in tour](https://teatrolorenzodaponte.it/in-tour-2/) | 🟢 dà spettacoli | 9 | 2027-01-02 |  |
+| Conegliano | [Teatro Accademia](https://teatroaccademia.it) | 🟢 dà spettacoli | 25 | 2027-01-02 |  |
+| Montebelluna | [Biblioteca Comunale](https://www.bibliotecamontebelluna.it/) | 🟢 dà spettacoli | 8 | 2027-01-02 |  |
+| Montebelluna | [Memoriale Veneto Grande Guerra](http://www.memorialegrandeguerra.it/?ical=1) | 🟢 dà spettacoli | 6 | 2027-01-02 |  |
+| Montebelluna | [Museo di Storia Naturale e Archeologia](http://www.museomontebelluna.it/?ical=1) | 🟢 dà spettacoli | 3 | 2027-01-02 |  |
+| Roncade | [New Age Club](https://www.newageclub.it/events/) | 🟢 dà spettacoli | 26 | 2027-01-02 |  |
+| Treviso | [Teatro Stabile del Veneto – Treviso](https://www.teatrostabileveneto.it/programma-stagione-26-27-teatro-stabile-del-veneto) | 🟢 dà spettacoli | 9 | 2027-01-02 |  |
+| Villorba | [Gigglemugs - Teatro Del Pane](https://www.teatrodelpane.it/spettacoli/spettacoli.aspx) | 🟢 dà spettacoli | 1 | 2027-01-02 |  |
 | Salgareda | [Casa di Cultura Goffredo Parise](https://www.goffredoparise.it/index.php?area=66&amp;menu=30) | ⚪ in pausa |  | 2026-12-17 |  |
 
 ### Circuiti regionali
 
 | comune | fonte | stato | spettacoli | letta il | nota |
 |---|---|---|---|---|---|
-| — | [Arteven – circuito del Veneto](https://www.myarteven.it/) | 🟢 dà spettacoli | 13 | 2027-01-01 |  |
+| — | [Arteven – circuito del Veneto](https://www.myarteven.it/) | 🟢 dà spettacoli | 13 | 2027-01-02 |  |
 
 ### Agende, giornali e biglietterie
 
 | comune | fonte | stato | spettacoli | letta il | nota |
 |---|---|---|---|---|---|
-| — | [FAItango – milonghe](https://www.faitango.it/agenda-eventi) | 🟢 dà spettacoli | 4 | 2027-01-01 |  |
-| — | [Giornale – trevisotoday.it](https://www.trevisotoday.it/eventi/) | 🟢 dà spettacoli | 13 | 2027-01-01 |  |
-| — | [Il Tacco di Bacco – cabaret](https://iltaccodibacco.it/treviso/cabaret/) | 🟢 dà spettacoli | 1 | 2027-01-01 |  |
-| — | [Il Tacco di Bacco – concerti](https://iltaccodibacco.it/treviso/concerti/) | 🟢 dà spettacoli | 14 | 2027-01-01 |  |
-| — | [Il Tacco di Bacco – musical](https://iltaccodibacco.it/treviso/musical/) | 🟢 dà spettacoli | 4 | 2027-01-01 |  |
-| — | [Il Tacco di Bacco – spettacoli](https://iltaccodibacco.it/treviso/spettacoli/) | 🟢 dà spettacoli | 12 | 2027-01-01 |  |
-| — | [Riviera Disco – serate nei club](https://www.rivieradisco.it/) | 🟢 dà spettacoli | 11 | 2027-01-01 |  |
-| Possagno | [Agenda – museocanova.it](http://www.museocanova.it/?ical=1) | 🟢 dà spettacoli | 2 | 2027-01-01 |  |
-| Roncade | [Comune di Roncade – agenda](https://www.comune.roncade.tv.it/it/eventi) | 🟢 dà spettacoli | 2 | 2027-01-01 |  |
-| — | [Ciaotickets – biglietteria](https://www.ciaotickets.com) | 🟡 letta, 0 spettacoli |  | 2027-01-01 |  |
-| — | [Mailticket – biglietteria](https://www.mailticket.it/) | 🟡 letta, 0 spettacoli |  | 2027-01-01 |  |
-| — | [Oooh.events – biglietteria](https://oooh.events/) | 🟡 letta, 0 spettacoli |  | 2027-01-01 |  |
-| — | [TicketNation – biglietteria](https://www.ticketnation.it) | 🟡 letta, 0 spettacoli |  | 2027-01-01 |  |
-| — | [i-Ticket – biglietteria](https://www.i-ticket.it) | 🟡 letta, 0 spettacoli |  | 2027-01-01 |  |
+| — | [FAItango – milonghe](https://www.faitango.it/agenda-eventi) | 🟢 dà spettacoli | 3 | 2027-01-02 |  |
+| — | [Giornale – trevisotoday.it](https://www.trevisotoday.it/eventi/) | 🟢 dà spettacoli | 12 | 2027-01-02 |  |
+| — | [Il Tacco di Bacco – cabaret](https://iltaccodibacco.it/treviso/cabaret/) | 🟢 dà spettacoli | 1 | 2027-01-02 |  |
+| — | [Il Tacco di Bacco – concerti](https://iltaccodibacco.it/treviso/concerti/) | 🟢 dà spettacoli | 14 | 2027-01-02 |  |
+| — | [Il Tacco di Bacco – musical](https://iltaccodibacco.it/treviso/musical/) | 🟢 dà spettacoli | 4 | 2027-01-02 |  |
+| — | [Il Tacco di Bacco – spettacoli](https://iltaccodibacco.it/treviso/spettacoli/) | 🟢 dà spettacoli | 12 | 2027-01-02 |  |
+| — | [Riviera Disco – serate nei club](https://www.rivieradisco.it/) | 🟢 dà spettacoli | 11 | 2027-01-02 |  |
+| Possagno | [Agenda – museocanova.it](http://www.museocanova.it/?ical=1) | 🟢 dà spettacoli | 2 | 2027-01-02 |  |
+| Roncade | [Comune di Roncade – agenda](https://www.comune.roncade.tv.it/it/eventi) | 🟢 dà spettacoli | 2 | 2027-01-02 |  |
+| — | [Ciaotickets – biglietteria](https://www.ciaotickets.com) | 🟡 letta, 0 spettacoli |  | 2027-01-02 |  |
+| — | [Mailticket – biglietteria](https://www.mailticket.it/) | 🟡 letta, 0 spettacoli |  | 2027-01-02 |  |
+| — | [Oooh.events – biglietteria](https://oooh.events/) | 🟡 letta, 0 spettacoli |  | 2027-01-02 |  |
+| — | [TicketNation – biglietteria](https://www.ticketnation.it) | 🟡 letta, 0 spettacoli |  | 2027-01-02 |  |
+| — | [i-Ticket – biglietteria](https://www.i-ticket.it) | 🟡 letta, 0 spettacoli |  | 2027-01-02 |  |
 | — | [Il Tacco di Bacco – classica-lirica-sinfonica](https://iltaccodibacco.it/treviso/classica-lirica-sinfonica/) | ⚪ in pausa |  | 2026-12-14 |  |
 | — | [Il Tacco di Bacco – danza](https://iltaccodibacco.it/treviso/danza/) | ⚪ in pausa |  | 2026-12-14 |  |
 | — | [Il Tacco di Bacco – jazz](https://iltaccodibacco.it/treviso/jazz/) | ⚪ in pausa |  | 2026-12-14 |  |
@@ -269,19 +269,19 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 ## Venezia
 
-13 fonti danno spettacoli su 38.
+12 fonti danno spettacoli su 38.
 
 ### Teatri e luoghi
 
 | comune | fonte | stato | spettacoli | letta il | nota |
 |---|---|---|---|---|---|
-| Jesolo | [Capannina Beach](https://capanninabeach.it/index.php/eventi/) | 🟢 dà spettacoli | 15 | 2027-01-01 |  |
-| Venezia | [Teatro La Fenice – calendario](https://www.teatrolafenice.it/calendario/) | 🟢 dà spettacoli | 42 | 2027-01-01 |  |
-| Venezia | [Teatro Stabile del Veneto – Venezia](https://www.teatrostabileveneto.it/programma-stagione-26-27-teatro-stabile-del-veneto) | 🟢 dà spettacoli | 9 | 2027-01-01 |  |
-| — | [Teatro Da Ponte – in tour](https://teatrolorenzodaponte.it/in-tour-2/) | 🟡 letta, 0 spettacoli |  | 2027-01-01 |  |
-| Jesolo | [Villa Giulia](https://villagiuliajesolo.com/experience-category/appuntamenti/) | 🟡 letta, 0 spettacoli |  | 2027-01-01 |  |
-| Portogruaro | [Teatro Luigi Russolo](https://www.teatrorussolo.it) | 🟡 letta, 0 spettacoli |  | 2027-01-01 |  |
-| Venezia | [Argo16](https://argo16.it/eventi/) | 🟡 letta, 0 spettacoli |  | 2027-01-01 |  |
+| Venezia | [Teatro La Fenice – calendario](https://www.teatrolafenice.it/calendario/) | 🟢 dà spettacoli | 41 | 2027-01-02 |  |
+| Venezia | [Teatro Stabile del Veneto – Venezia](https://www.teatrostabileveneto.it/programma-stagione-26-27-teatro-stabile-del-veneto) | 🟢 dà spettacoli | 9 | 2027-01-02 |  |
+| — | [Teatro Da Ponte – in tour](https://teatrolorenzodaponte.it/in-tour-2/) | 🟡 letta, 0 spettacoli |  | 2027-01-02 |  |
+| Jesolo | [Capannina Beach](https://capanninabeach.it/index.php/eventi/) | 🟡 letta, 0 spettacoli |  | 2027-01-02 |  |
+| Jesolo | [Villa Giulia](https://villagiuliajesolo.com/experience-category/appuntamenti/) | 🟡 letta, 0 spettacoli |  | 2027-01-02 |  |
+| Portogruaro | [Teatro Luigi Russolo](https://www.teatrorussolo.it) | 🟡 letta, 0 spettacoli |  | 2027-01-02 |  |
+| Venezia | [Argo16](https://argo16.it/eventi/) | 🟡 letta, 0 spettacoli |  | 2027-01-02 |  |
 | Jesolo | [King's Club](https://www.kingsclubjesolo.it/eventi/) | ⚪ in pausa |  | 2026-12-17 |  |
 | Venezia | [C.T.R. (centro teatrale di ricerca)](https://www.ctrteatro.it/news/) | ⚪ in pausa |  | 2026-12-17 |  |
 | Venezia | [Fortuny Showroom and Factory](https://fortuny.visitmuve.it/evento/) | ⚪ in pausa |  | 2026-12-17 |  |
@@ -295,27 +295,27 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 | comune | fonte | stato | spettacoli | letta il | nota |
 |---|---|---|---|---|---|
-| — | [Arteven – circuito del Veneto](https://www.myarteven.it/) | 🟢 dà spettacoli | 112 | 2027-01-01 |  |
+| — | [Arteven – circuito del Veneto](https://www.myarteven.it/) | 🟢 dà spettacoli | 111 | 2027-01-02 |  |
 
 ### Agende, giornali e biglietterie
 
 | comune | fonte | stato | spettacoli | letta il | nota |
 |---|---|---|---|---|---|
-| — | [FAItango – milonghe](https://www.faitango.it/agenda-eventi) | 🟢 dà spettacoli | 7 | 2027-01-01 |  |
-| — | [Giornale – veneziatoday.it](https://www.veneziatoday.it/eventi/) | 🟢 dà spettacoli | 11 | 2027-01-01 |  |
-| — | [Il Tacco di Bacco – classica-lirica-sinfonica](https://iltaccodibacco.it/venezia/classica-lirica-sinfonica/) | 🟢 dà spettacoli | 2 | 2027-01-01 |  |
-| — | [Il Tacco di Bacco – concerti](https://iltaccodibacco.it/venezia/concerti/) | 🟢 dà spettacoli | 10 | 2027-01-01 |  |
-| — | [Riviera Disco – serate nei club](https://www.rivieradisco.it/) | 🟢 dà spettacoli | 7 | 2027-01-01 |  |
-| — | [Songkick – concerti](https://www.songkick.com/metro-areas/30387-italy-venice) | 🟢 dà spettacoli | 22 | 2027-01-01 |  |
-| — | [Xceed – serate e club](https://xceed.me/it/venezia/events) | 🟢 dà spettacoli | 2 | 2027-01-01 |  |
-| Portogruaro | [Comune di Portogruaro – agenda](https://www.comune.portogruaro.ve.it/it/eventi) | 🟢 dà spettacoli | 3 | 2027-01-01 |  |
-| Spinea | [Comune di Spinea – agenda](https://www.comune.spinea.ve.it/it/eventi) | 🟢 dà spettacoli | 1 | 2027-01-01 |  |
-| — | [Ciaotickets – biglietteria](https://www.ciaotickets.com) | 🟡 letta, 0 spettacoli |  | 2027-01-01 |  |
-| — | [Mailticket – biglietteria](https://www.mailticket.it/) | 🟡 letta, 0 spettacoli |  | 2027-01-01 |  |
-| — | [Oooh.events – biglietteria](https://oooh.events/) | 🟡 letta, 0 spettacoli |  | 2027-01-01 |  |
-| — | [TicketNation – biglietteria](https://www.ticketnation.it) | 🟡 letta, 0 spettacoli |  | 2027-01-01 |  |
-| — | [i-Ticket – biglietteria](https://www.i-ticket.it) | 🟡 letta, 0 spettacoli |  | 2027-01-01 |  |
-| Mirano | [Comune di Mirano – agenda](https://www.comune.mirano.ve.it/it/eventi) | 🟡 letta, 0 spettacoli |  | 2027-01-01 |  |
+| — | [FAItango – milonghe](https://www.faitango.it/agenda-eventi) | 🟢 dà spettacoli | 5 | 2027-01-02 |  |
+| — | [Giornale – veneziatoday.it](https://www.veneziatoday.it/eventi/) | 🟢 dà spettacoli | 9 | 2027-01-02 |  |
+| — | [Il Tacco di Bacco – classica-lirica-sinfonica](https://iltaccodibacco.it/venezia/classica-lirica-sinfonica/) | 🟢 dà spettacoli | 2 | 2027-01-02 |  |
+| — | [Il Tacco di Bacco – concerti](https://iltaccodibacco.it/venezia/concerti/) | 🟢 dà spettacoli | 10 | 2027-01-02 |  |
+| — | [Riviera Disco – serate nei club](https://www.rivieradisco.it/) | 🟢 dà spettacoli | 7 | 2027-01-02 |  |
+| — | [Songkick – concerti](https://www.songkick.com/metro-areas/30387-italy-venice) | 🟢 dà spettacoli | 22 | 2027-01-02 |  |
+| — | [Xceed – serate e club](https://xceed.me/it/venezia/events) | 🟢 dà spettacoli | 2 | 2027-01-02 |  |
+| Portogruaro | [Comune di Portogruaro – agenda](https://www.comune.portogruaro.ve.it/it/eventi) | 🟢 dà spettacoli | 2 | 2027-01-02 |  |
+| Spinea | [Comune di Spinea – agenda](https://www.comune.spinea.ve.it/it/eventi) | 🟢 dà spettacoli | 1 | 2027-01-02 |  |
+| — | [Ciaotickets – biglietteria](https://www.ciaotickets.com) | 🟡 letta, 0 spettacoli |  | 2027-01-02 |  |
+| — | [Mailticket – biglietteria](https://www.mailticket.it/) | 🟡 letta, 0 spettacoli |  | 2027-01-02 |  |
+| — | [Oooh.events – biglietteria](https://oooh.events/) | 🟡 letta, 0 spettacoli |  | 2027-01-02 |  |
+| — | [TicketNation – biglietteria](https://www.ticketnation.it) | 🟡 letta, 0 spettacoli |  | 2027-01-02 |  |
+| — | [i-Ticket – biglietteria](https://www.i-ticket.it) | 🟡 letta, 0 spettacoli |  | 2027-01-02 |  |
+| Mirano | [Comune di Mirano – agenda](https://www.comune.mirano.ve.it/it/eventi) | 🟡 letta, 0 spettacoli |  | 2027-01-02 |  |
 | — | [Il Tacco di Bacco – cabaret](https://iltaccodibacco.it/venezia/cabaret/) | ⚪ in pausa |  | 2026-12-10 |  |
 | — | [Il Tacco di Bacco – danza](https://iltaccodibacco.it/venezia/danza/) | ⚪ in pausa |  | 2026-12-10 |  |
 | — | [Il Tacco di Bacco – jazz](https://iltaccodibacco.it/venezia/jazz/) | ⚪ in pausa |  | 2026-12-10 |  |
@@ -376,63 +376,63 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 ## Verona
 
-29 fonti danno spettacoli su 45.
+30 fonti danno spettacoli su 45.
 
 ### Teatri e luoghi
 
 | comune | fonte | stato | spettacoli | letta il | nota |
 |---|---|---|---|---|---|
-| — | [Nuovo Teatro Verdi di Montecatini – spettacoli](https://www.teatroverdimontecatini.it/) | 🟢 dà spettacoli | 1 | 2027-01-01 |  |
-| — | [Teatro Telaio – calendario](https://www.teatrotelaio.it/calendario/) | 🟢 dà spettacoli | 1 | 2027-01-01 |  |
-| Isola della Scala | [Teatro Capitan Bovo di Isola della Scala – stagione](https://capitanbovo.it/teatro) | 🟢 dà spettacoli | 6 | 2027-01-01 |  |
-| Verona | [Dorian Gray](https://www.discotecadoriangray.it) | 🟢 dà spettacoli | 7 | 2027-01-01 |  |
-| Verona | [Fondazione Arena – Teatro Filarmonico 2027](https://www.arena.it/teatro-filarmonico-verona/biglietti/abbonamenti-e-carnet/) | 🟢 dà spettacoli | 6 | 2027-01-01 |  |
-| Verona | [Fondazione Arena – concerti al Filarmonico 2027](https://www.arena.it/teatro-filarmonico-verona/biglietti/abbonamenti-e-carnet/) | 🟢 dà spettacoli | 8 | 2027-01-01 |  |
-| Verona | [Modus](https://modusverona.it/spettacolo/) | 🟢 dà spettacoli | 11 | 2027-01-01 |  |
-| Verona | [Teatro Camploy](https://www.spettacoloverona.it/) | 🟢 dà spettacoli | 4 | 2027-01-01 |  |
-| Verona | [Teatro Filarmonico](https://www.accademiafilarmonica.org/eventi) | 🟢 dà spettacoli | 14 | 2027-01-01 |  |
-| Verona | [Teatro Ristori](https://www.teatroristori.org/calendario/) | 🟢 dà spettacoli | 10 | 2027-01-01 |  |
-| Verona | [Teatro Ristori di Verona – prossimamente](https://www.teatroristori.org/) | 🟢 dà spettacoli | 3 | 2027-01-01 |  |
+| — | [Nuovo Teatro Verdi di Montecatini – spettacoli](https://www.teatroverdimontecatini.it/) | 🟢 dà spettacoli | 1 | 2027-01-02 |  |
+| — | [Teatro Telaio – calendario](https://www.teatrotelaio.it/calendario/) | 🟢 dà spettacoli | 1 | 2027-01-02 |  |
+| Isola della Scala | [Teatro Capitan Bovo di Isola della Scala – stagione](https://capitanbovo.it/teatro) | 🟢 dà spettacoli | 6 | 2027-01-02 |  |
+| Verona | [Dorian Gray](https://www.discotecadoriangray.it) | 🟢 dà spettacoli | 6 | 2027-01-02 |  |
+| Verona | [Fondazione Arena – Teatro Filarmonico 2027](https://www.arena.it/teatro-filarmonico-verona/biglietti/abbonamenti-e-carnet/) | 🟢 dà spettacoli | 6 | 2027-01-02 |  |
+| Verona | [Fondazione Arena – concerti al Filarmonico 2027](https://www.arena.it/teatro-filarmonico-verona/biglietti/abbonamenti-e-carnet/) | 🟢 dà spettacoli | 8 | 2027-01-02 |  |
+| Verona | [Modus](https://modusverona.it/spettacolo/) | 🟢 dà spettacoli | 10 | 2027-01-02 |  |
+| Verona | [Teatro Camploy](https://www.spettacoloverona.it/) | 🟢 dà spettacoli | 4 | 2027-01-02 |  |
+| Verona | [Teatro Filarmonico](https://www.accademiafilarmonica.org/eventi) | 🟢 dà spettacoli | 14 | 2027-01-02 |  |
+| Verona | [Teatro Ristori](https://www.teatroristori.org/calendario/) | 🟢 dà spettacoli | 11 | 2027-01-02 |  |
+| Verona | [Teatro Ristori di Verona – prossimamente](https://www.teatroristori.org/) | 🟢 dà spettacoli | 4 | 2027-01-02 |  |
 | Grezzana | [CEA - centro educazione artistica](https://prolocogrezzana.it/2026/09/07/spettacolo-pirotecnico-annullato-sagra-grezzana-2026-stasera-si-balla-con-larry-band/) | ⚪ in pausa |  | 2026-12-17 |  |
 | Grezzana | [ValART - Valpantena arts centre](https://www.valart.it/eventi-valart) | ⚪ in pausa |  | 2026-12-17 |  |
 | Verona | [Arena di Verona](https://www.arena.it/it/arena-di-verona-opera-festival) | ⚪ in pausa |  | 2026-12-11 |  |
 | Verona | [Teatro Nuovo](https://www.teatronuovoverona.it/) | ⚪ in pausa |  | 2026-12-11 |  |
 | Verona | [Teatro Santa Teresa](https://www.teatrosantateresa.org/teatro-aperto-2026.html) | ⚪ in pausa |  | 2026-12-17 |  |
-| Verona | [Teatro Filarmonico](https://www.arena.it/it/teatro-filarmonico) | ⛔ ferma | 14 | 2027-01-01 | 27/12/2026: non dava più niente; il teatro lo legge «Fondazione Arena – Teatro Filarmonico 2027» |
+| Verona | [Teatro Filarmonico](https://www.arena.it/it/teatro-filarmonico) | ⛔ ferma | 14 | 2027-01-02 | 27/12/2026: non dava più niente; il teatro lo legge «Fondazione Arena – Teatro Filarmonico 2027» |
 
 ### Circuiti regionali
 
 | comune | fonte | stato | spettacoli | letta il | nota |
 |---|---|---|---|---|---|
-| — | [Arteven – circuito del Veneto](https://www.myarteven.it/) | 🟢 dà spettacoli | 21 | 2027-01-01 |  |
+| — | [Arteven – circuito del Veneto](https://www.myarteven.it/) | 🟢 dà spettacoli | 21 | 2027-01-02 |  |
 
 ### Agende, giornali e biglietterie
 
 | comune | fonte | stato | spettacoli | letta il | nota |
 |---|---|---|---|---|---|
-| — | [Ciaotickets – biglietteria](https://www.ciaotickets.com) | 🟢 dà spettacoli | 3 | 2027-01-01 |  |
-| — | [FAItango – milonghe](https://www.faitango.it/agenda-eventi) | 🟢 dà spettacoli | 7 | 2027-01-01 |  |
-| — | [Giornale – veronasera.it](https://www.veronasera.it/eventi/) | 🟢 dà spettacoli | 30 | 2027-01-01 |  |
-| — | [Il Tacco di Bacco – cabaret](https://iltaccodibacco.it/verona/cabaret/) | 🟢 dà spettacoli | 3 | 2027-01-01 |  |
-| — | [Il Tacco di Bacco – classica-lirica-sinfonica](https://iltaccodibacco.it/verona/classica-lirica-sinfonica/) | 🟢 dà spettacoli | 5 | 2027-01-01 |  |
-| — | [Il Tacco di Bacco – concerti](https://iltaccodibacco.it/verona/concerti/) | 🟢 dà spettacoli | 8 | 2027-01-01 |  |
-| — | [Il Tacco di Bacco – musical](https://iltaccodibacco.it/verona/musical/) | 🟢 dà spettacoli | 2 | 2027-01-01 |  |
-| — | [Il Tacco di Bacco – spettacoli](https://iltaccodibacco.it/verona/spettacoli/) | 🟢 dà spettacoli | 16 | 2027-01-01 |  |
-| — | [Mailticket – biglietteria](https://www.mailticket.it/) | 🟢 dà spettacoli | 12 | 2027-01-01 |  |
-| — | [Songkick – concerti](https://www.songkick.com/metro-areas/30388-italy-verona) | 🟢 dà spettacoli | 33 | 2027-01-01 |  |
-| — | [veronaevents – concerti](https://www.veronaevents.it/eventi/concerti) | 🟢 dà spettacoli | 48 | 2027-01-01 |  |
-| — | [veronaevents – opera](https://www.veronaevents.it/eventi/opera) | 🟢 dà spettacoli | 58 | 2027-01-01 |  |
-| — | [veronaevents – teatro](https://www.veronaevents.it/eventi/teatro) | 🟢 dà spettacoli | 26 | 2027-01-01 |  |
-| Bardolino | [Comune di Bardolino – agenda](https://www.comune.bardolino.vr.it/it/eventi) | 🟢 dà spettacoli | 2 | 2027-01-01 |  |
-| Garda | [Comune di Garda – agenda](https://www.comune.garda.vr.it/it/eventi) | 🟢 dà spettacoli | 1 | 2027-01-01 |  |
-| Peschiera del Garda | [Comune di Peschiera del Garda – agenda](https://www.comune.peschieradelgarda.vr.it/it/eventi) | 🟢 dà spettacoli | 2 | 2027-01-01 |  |
-| Villafranca di Verona | [Comune di Villafranca di Verona – agenda](https://www.comune.villafranca.vr.it/it/eventi) | 🟢 dà spettacoli | 7 | 2027-01-01 |  |
-| — | [Oooh.events – biglietteria](https://oooh.events/) | 🟡 letta, 0 spettacoli |  | 2027-01-01 |  |
-| — | [Riviera Disco – serate nei club](https://www.rivieradisco.it/) | 🟡 letta, 0 spettacoli |  | 2027-01-01 |  |
-| — | [TicketNation – biglietteria](https://www.ticketnation.it) | 🟡 letta, 0 spettacoli |  | 2027-01-01 |  |
-| — | [i-Ticket – biglietteria](https://www.i-ticket.it) | 🟡 letta, 0 spettacoli |  | 2027-01-01 |  |
-| Bussolengo | [Comune di Bussolengo – agenda](https://www.comune.bussolengo.vr.it/it/eventi) | 🟡 letta, 0 spettacoli |  | 2027-01-01 |  |
-| Grezzana | [Comune di Grezzana – agenda](https://www.comune.grezzana.vr.it/it/events) | 🟡 letta, 0 spettacoli |  | 2027-01-01 |  |
+| — | [Ciaotickets – biglietteria](https://www.ciaotickets.com) | 🟢 dà spettacoli | 3 | 2027-01-02 |  |
+| — | [FAItango – milonghe](https://www.faitango.it/agenda-eventi) | 🟢 dà spettacoli | 7 | 2027-01-02 |  |
+| — | [Giornale – veronasera.it](https://www.veronasera.it/eventi/) | 🟢 dà spettacoli | 28 | 2027-01-02 |  |
+| — | [Il Tacco di Bacco – cabaret](https://iltaccodibacco.it/verona/cabaret/) | 🟢 dà spettacoli | 3 | 2027-01-02 |  |
+| — | [Il Tacco di Bacco – classica-lirica-sinfonica](https://iltaccodibacco.it/verona/classica-lirica-sinfonica/) | 🟢 dà spettacoli | 5 | 2027-01-02 |  |
+| — | [Il Tacco di Bacco – concerti](https://iltaccodibacco.it/verona/concerti/) | 🟢 dà spettacoli | 8 | 2027-01-02 |  |
+| — | [Il Tacco di Bacco – musical](https://iltaccodibacco.it/verona/musical/) | 🟢 dà spettacoli | 1 | 2027-01-02 |  |
+| — | [Il Tacco di Bacco – spettacoli](https://iltaccodibacco.it/verona/spettacoli/) | 🟢 dà spettacoli | 16 | 2027-01-02 |  |
+| — | [Mailticket – biglietteria](https://www.mailticket.it/) | 🟢 dà spettacoli | 12 | 2027-01-02 |  |
+| — | [Oooh.events – biglietteria](https://oooh.events/) | 🟢 dà spettacoli | 1 | 2027-01-02 |  |
+| — | [Songkick – concerti](https://www.songkick.com/metro-areas/30388-italy-verona) | 🟢 dà spettacoli | 33 | 2027-01-02 |  |
+| — | [veronaevents – concerti](https://www.veronaevents.it/eventi/concerti) | 🟢 dà spettacoli | 47 | 2027-01-02 |  |
+| — | [veronaevents – opera](https://www.veronaevents.it/eventi/opera) | 🟢 dà spettacoli | 58 | 2027-01-02 |  |
+| — | [veronaevents – teatro](https://www.veronaevents.it/eventi/teatro) | 🟢 dà spettacoli | 26 | 2027-01-02 |  |
+| Bardolino | [Comune di Bardolino – agenda](https://www.comune.bardolino.vr.it/it/eventi) | 🟢 dà spettacoli | 2 | 2027-01-02 |  |
+| Garda | [Comune di Garda – agenda](https://www.comune.garda.vr.it/it/eventi) | 🟢 dà spettacoli | 1 | 2027-01-02 |  |
+| Peschiera del Garda | [Comune di Peschiera del Garda – agenda](https://www.comune.peschieradelgarda.vr.it/it/eventi) | 🟢 dà spettacoli | 2 | 2027-01-02 |  |
+| Villafranca di Verona | [Comune di Villafranca di Verona – agenda](https://www.comune.villafranca.vr.it/it/eventi) | 🟢 dà spettacoli | 7 | 2027-01-02 |  |
+| — | [Riviera Disco – serate nei club](https://www.rivieradisco.it/) | 🟡 letta, 0 spettacoli |  | 2027-01-02 |  |
+| — | [TicketNation – biglietteria](https://www.ticketnation.it) | 🟡 letta, 0 spettacoli |  | 2027-01-02 |  |
+| — | [i-Ticket – biglietteria](https://www.i-ticket.it) | 🟡 letta, 0 spettacoli |  | 2027-01-02 |  |
+| Bussolengo | [Comune di Bussolengo – agenda](https://www.comune.bussolengo.vr.it/it/eventi) | 🟡 letta, 0 spettacoli |  | 2027-01-02 |  |
+| Grezzana | [Comune di Grezzana – agenda](https://www.comune.grezzana.vr.it/it/events) | 🟡 letta, 0 spettacoli |  | 2027-01-02 |  |
 | — | [Il Tacco di Bacco – danza](https://iltaccodibacco.it/verona/danza/) | ⚪ in pausa |  | 2026-12-11 |  |
 | — | [Il Tacco di Bacco – jazz](https://iltaccodibacco.it/verona/jazz/) | ⚪ in pausa |  | 2026-12-11 |  |
 | — | [Il Tacco di Bacco – nightlife](https://iltaccodibacco.it/verona/nightlife/) | ⚪ in pausa |  | 2026-12-11 |  |
@@ -460,44 +460,44 @@ Scritto da `python3 scripts/fonti.py --md`; indice in [FONTI.md](../FONTI.md).
 
 ## Vicenza
 
-21 fonti danno spettacoli su 33.
+20 fonti danno spettacoli su 33.
 
 ### Teatri e luoghi
 
 | comune | fonte | stato | spettacoli | letta il | nota |
 |---|---|---|---|---|---|
-| Lonigo | [Teatro Comunale di Lonigo – stagione](https://www.teatrodilonigo.it/stagioni/stagione-2026-2027/) | 🟢 dà spettacoli | 8 | 2027-01-01 |  |
-| Schio | [Teatro Astra](https://teatrocivicoschio.net/) | 🟢 dà spettacoli | 38 | 2027-01-01 |  |
-| Vicenza | [Teatro Astra](https://www.piccionaia.org/centro-teatrale-piccionaia/calendario/) | 🟢 dà spettacoli | 38 | 2027-01-01 |  |
-| Vicenza | [Teatro comunale Città di Vicenza](https://www.tcvi.it/it/eventi/stagione/) | 🟢 dà spettacoli | 9 | 2027-01-01 |  |
-| — | [Teatro Da Ponte – in tour](https://teatrolorenzodaponte.it/in-tour-2/) | 🟡 letta, 0 spettacoli |  | 2027-01-01 |  |
+| Lonigo | [Teatro Comunale di Lonigo – stagione](https://www.teatrodilonigo.it/stagioni/stagione-2026-2027/) | 🟢 dà spettacoli | 8 | 2027-01-02 |  |
+| Vicenza | [Teatro comunale Città di Vicenza](https://www.tcvi.it/it/eventi/stagione/) | 🟢 dà spettacoli | 8 | 2027-01-02 |  |
+| — | [Teatro Da Ponte – in tour](https://teatrolorenzodaponte.it/in-tour-2/) | 🟡 letta, 0 spettacoli |  | 2027-01-02 |  |
+| Schio | [Teatro Astra](https://teatrocivicoschio.net/) | 🟡 letta, 0 spettacoli |  | 2027-01-02 |  |
+| Vicenza | [Teatro Astra](https://www.piccionaia.org/centro-teatrale-piccionaia/calendario/) | 🟡 letta, 0 spettacoli |  | 2027-01-02 |  |
 | Lonigo | [Teatro Comunale di Lonigo](https://www.teatrodilonigo.it/stagioni/stagione-2026-2027/) | ⛔ ferma |  | 2026-12-22 | 26/12/2026: stessa pagina letta due volte; resta «Teatro Comunale di Lonigo – stagione» |
 
 ### Circuiti regionali
 
 | comune | fonte | stato | spettacoli | letta il | nota |
 |---|---|---|---|---|---|
-| — | [Arteven – circuito del Veneto](https://www.myarteven.it/) | 🟢 dà spettacoli | 84 | 2027-01-01 |  |
+| — | [Arteven – circuito del Veneto](https://www.myarteven.it/) | 🟢 dà spettacoli | 84 | 2027-01-02 |  |
 
 ### Agende, giornali e biglietterie
 
 | comune | fonte | stato | spettacoli | letta il | nota |
 |---|---|---|---|---|---|
-| — | [Ciaotickets – biglietteria](https://www.ciaotickets.com) | 🟢 dà spettacoli | 3 | 2027-01-01 |  |
-| — | [FAItango – milonghe](https://www.faitango.it/agenda-eventi) | 🟢 dà spettacoli | 7 | 2027-01-01 |  |
-| — | [Giornale – vicenzatoday.it](https://www.vicenzatoday.it/eventi/) | 🟢 dà spettacoli | 16 | 2027-01-01 |  |
-| — | [Il Tacco di Bacco – cabaret](https://iltaccodibacco.it/vicenza/cabaret/) | 🟢 dà spettacoli | 5 | 2027-01-01 |  |
-| — | [Il Tacco di Bacco – concerti](https://iltaccodibacco.it/vicenza/concerti/) | 🟢 dà spettacoli | 11 | 2027-01-01 |  |
-| — | [Il Tacco di Bacco – musical](https://iltaccodibacco.it/vicenza/musical/) | 🟢 dà spettacoli | 3 | 2027-01-01 |  |
-| — | [Il Tacco di Bacco – spettacoli](https://iltaccodibacco.it/vicenza/spettacoli/) | 🟢 dà spettacoli | 17 | 2027-01-01 |  |
-| — | [Mailticket – biglietteria](https://www.mailticket.it/) | 🟢 dà spettacoli | 2 | 2027-01-01 |  |
-| — | [Riviera Disco – serate nei club](https://www.rivieradisco.it/) | 🟢 dà spettacoli | 4 | 2027-01-01 |  |
-| Montecchio Maggiore | [Comune di Montecchio Maggiore – agenda](https://www.comune.montecchio-maggiore.vi.it/it/eventi) | 🟢 dà spettacoli | 1 | 2027-01-01 |  |
-| Mussolente | [Comune di Mussolente – agenda](https://www.comune.mussolente.vi.it/it/eventi) | 🟢 dà spettacoli | 1 | 2027-01-01 |  |
-| — | [Oooh.events – biglietteria](https://oooh.events/) | 🟡 letta, 0 spettacoli |  | 2027-01-01 |  |
-| — | [TicketNation – biglietteria](https://www.ticketnation.it) | 🟡 letta, 0 spettacoli |  | 2027-01-01 |  |
-| — | [i-Ticket – biglietteria](https://www.i-ticket.it) | 🟡 letta, 0 spettacoli |  | 2027-01-01 |  |
-| Schio | [Agenda – fermodellistialtovicentino.it](https://fermodellistialtovicentino.it/?ical=1) | 🟡 letta, 0 spettacoli |  | 2027-01-01 |  |
+| — | [Ciaotickets – biglietteria](https://www.ciaotickets.com) | 🟢 dà spettacoli | 3 | 2027-01-02 |  |
+| — | [FAItango – milonghe](https://www.faitango.it/agenda-eventi) | 🟢 dà spettacoli | 7 | 2027-01-02 |  |
+| — | [Giornale – vicenzatoday.it](https://www.vicenzatoday.it/eventi/) | 🟢 dà spettacoli | 16 | 2027-01-02 |  |
+| — | [Il Tacco di Bacco – cabaret](https://iltaccodibacco.it/vicenza/cabaret/) | 🟢 dà spettacoli | 5 | 2027-01-02 |  |
+| — | [Il Tacco di Bacco – concerti](https://iltaccodibacco.it/vicenza/concerti/) | 🟢 dà spettacoli | 11 | 2027-01-02 |  |
+| — | [Il Tacco di Bacco – musical](https://iltaccodibacco.it/vicenza/musical/) | 🟢 dà spettacoli | 3 | 2027-01-02 |  |
+| — | [Il Tacco di Bacco – spettacoli](https://iltaccodibacco.it/vicenza/spettacoli/) | 🟢 dà spettacoli | 17 | 2027-01-02 |  |
+| — | [Mailticket – biglietteria](https://www.mailticket.it/) | 🟢 dà spettacoli | 2 | 2027-01-02 |  |
+| — | [Riviera Disco – serate nei club](https://www.rivieradisco.it/) | 🟢 dà spettacoli | 4 | 2027-01-02 |  |
+| Montecchio Maggiore | [Comune di Montecchio Maggiore – agenda](https://www.comune.montecchio-maggiore.vi.it/it/eventi) | 🟢 dà spettacoli | 1 | 2027-01-02 |  |
+| Mussolente | [Comune di Mussolente – agenda](https://www.comune.mussolente.vi.it/it/eventi) | 🟢 dà spettacoli | 1 | 2027-01-02 |  |
+| Schio | [Agenda – fermodellistialtovicentino.it](https://fermodellistialtovicentino.it/?ical=1) | 🟢 dà spettacoli | 21 | 2027-01-02 |  |
+| — | [Oooh.events – biglietteria](https://oooh.events/) | 🟡 letta, 0 spettacoli |  | 2027-01-02 |  |
+| — | [TicketNation – biglietteria](https://www.ticketnation.it) | 🟡 letta, 0 spettacoli |  | 2027-01-02 |  |
+| — | [i-Ticket – biglietteria](https://www.i-ticket.it) | 🟡 letta, 0 spettacoli |  | 2027-01-02 |  |
 | — | [Il Tacco di Bacco – classica-lirica-sinfonica](https://iltaccodibacco.it/vicenza/classica-lirica-sinfonica/) | ⚪ in pausa |  | 2026-12-15 |  |
 | — | [Il Tacco di Bacco – danza](https://iltaccodibacco.it/vicenza/danza/) | ⚪ in pausa |  | 2026-12-15 |  |
 | — | [Il Tacco di Bacco – jazz](https://iltaccodibacco.it/vicenza/jazz/) | ⚪ in pausa |  | 2026-12-15 |  |
