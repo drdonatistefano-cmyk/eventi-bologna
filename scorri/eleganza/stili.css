@@ -1,0 +1,148 @@
+/* 2/1/2027 (Stefano 11:13: «un restyling all'insegna della maggiore eleganza, come Places… senza variare nulla in termini di fruibilità e navigabilità,
+   ma semplicemente un'estetica più elegante»). TRE PROVE: html[data-stile=a|b|c]. Solo aspetto: stessi tasti, stesso ordine, stessi contenuti. */
+@font-face{font-family:Titoli;src:url(../../font/space-grotesk-700.woff2) format("woff2");font-weight:700;font-display:swap}
+@font-face{font-family:Testo;src:url(../../font/inter-400.woff2) format("woff2");font-weight:400 500;font-display:swap}
+@font-face{font-family:Testo;src:url(../../font/inter-600.woff2) format("woff2");font-weight:600 900;font-display:swap}
+@font-face{font-family:Bodoni;src:url(../../font/bodoni-moda.woff2) format("woff2");font-weight:400 900;font-display:swap}
+@font-face{font-family:News;src:url(../../font/newsreader.woff2) format("woff2");font-weight:200 800;font-display:swap}
+
+/* ---------- in comune: via ombre, bolle e bottoncini pieni ---------- */
+html[data-stile]{--sans:Testo,system-ui,-apple-system,"Segoe UI",sans-serif;--ros:#c2334d}
+html[data-stile] body{-webkit-font-smoothing:antialiased}
+html[data-stile] .titoloH{font-family:var(--sans);font-weight:400;color:var(--mute);letter-spacing:0}
+html[data-stile] .tondo span{font-weight:400}
+html[data-stile] .pm1 button.pill{box-shadow:none;font-weight:600}
+html[data-stile] .pm1 small{font-weight:400}
+/* sezioni: il numero è una scritta piccola accanto all'icona, non più una bolla sopra */
+html[data-stile] .sezioni svg,html[data-stile] nav.basso svg{stroke-width:1.5}
+html[data-stile] .sezioni button{font-weight:600;letter-spacing:0}
+html[data-stile] .sezioni button small,html[data-stile] .sezioni button.on small{background:none;border:0;box-shadow:none;color:var(--mute);font-weight:400;top:-5px;right:auto;left:calc(50% + 15px);min-width:0;padding:0;letter-spacing:0}
+html[data-stile] .sezioni button.on small{color:var(--terra)}
+html[data-stile] header{background:var(--bg)!important}
+/* quando */
+html[data-stile] .filtri.tempo{background:none!important;box-shadow:none!important;border:0}
+html[data-stile] .filtri.tempo .chip{font-weight:400!important;color:var(--mute)!important;box-shadow:none!important}
+html[data-stile] .filtri.tempo .chip.on{font-weight:600!important}
+/* generi */
+html[data-stile] .filtri.fa .gw{background:none!important;box-shadow:none!important}
+html[data-stile] .filtri.fa .chip{font-weight:400!important;color:var(--mute)!important}
+html[data-stile] .filtri.fa .chip.on:not(.filtrib):not(.forma){font-weight:600!important;color:var(--terra-ink)!important}
+html[data-stile] .filtri.fa .chip.on .gw{color:var(--terra)!important}
+html[data-stile] .filtri.fa .gw small{background:none!important;border:0!important;box-shadow:none!important;color:var(--mute)!important;font-weight:400!important;top:-3px!important;right:auto!important;left:calc(100% - 3px)!important;padding:0!important;min-width:0!important}
+html[data-stile] .filtri.fa .gi{stroke-width:1.6}
+html[data-stile] #filtri .chip.filtrib,html[data-stile] #filtri .chip.forma{background:transparent!important;color:var(--ink)!important;border:1px solid var(--bordo)!important;box-shadow:none!important;font-weight:600!important}
+html[data-stile] #filtri .chip.filtrib.on,html[data-stile] #filtri .chip.filtrib:has(b){background:var(--terra-soft)!important;border-color:var(--terra)!important;color:var(--terra-ink)!important}
+html[data-stile] .filtrib svg{stroke:currentColor}
+/* ordina: una scritta, non una pastiglia piena */
+html[data-stile] .v-tiktok .trig{background:none;box-shadow:none;color:var(--terra-ink);font-weight:600;padding-left:0}
+html[data-stile] .v-tiktok .trig i{background:none;width:20px;height:20px}
+html[data-stile] .v-tiktok .trig i svg{width:16px;height:16px}
+/* scheda */
+html[data-stile] .testa b{font-weight:600}
+html[data-stile] .cop2{box-shadow:none!important}
+html[data-stile] .cop2::after,html[data-stile] .cop2 .cfil{display:none}
+html[data-stile] .cop2 .cg,html[data-stile] .cop2 .cm{letter-spacing:.02em;text-transform:none;font-weight:600;font-size:13px}
+html[data-stile] .cop2 .cb,html[data-stile] .cop2 .cb.oggi{background:none;box-shadow:none;padding:0;color:var(--ros);letter-spacing:0;text-transform:none;font-size:12.5px;font-weight:600}
+html[data-stile] .cop2 .cn{font-family:var(--serif);letter-spacing:-.03em}
+html[data-stile] .cop2 .ch{background:none;border:0;color:inherit;padding:0;font-size:14px;font-weight:600}
+html[data-stile] .vcom{border:0;padding:0 0 0 9px;color:var(--ink);align-items:flex-start;text-align:left}
+html[data-stile] .vcom b{font-weight:600;font-size:13px}
+html[data-stile] .vcom small{font-weight:400;letter-spacing:.02em;font-size:11.5px;color:var(--mute);opacity:1}
+html[data-stile] .vq{font-weight:600;color:var(--terra)}
+html[data-stile] .pin{display:none}
+html[data-stile] .voce .vl:not(.vsale)::before{content:"";display:inline-block;width:13px;height:13px;margin-right:5px;vertical-align:-2px;background:var(--mute);
+ -webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='2'%3E%3Cpath d='M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.800 12 21 12 21z'/%3E%3Ccircle cx='12' cy='9.500' r='2.500'/%3E%3C/svg%3E") center/contain no-repeat;
+ mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='2'%3E%3Cpath d='M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.800 12 21 12 21z'/%3E%3Ccircle cx='12' cy='9.500' r='2.500'/%3E%3C/svg%3E") center/contain no-repeat}
+html[data-stile] .voce .vl b,html[data-stile] .voce .vl .entra{font-size:13.5px}
+html[data-stile] .voce .vl b{font-weight:600}html[data-stile] .voce .vl .entra{font-weight:400}
+html[data-stile] .voce .vd{color:var(--mute)}
+/* i tasti della scheda: stesse icone, stesso posto, senza i dischi pieni */
+html[data-stile] .va,html[data-stile] .va.wa{background:none;border-color:transparent;box-shadow:none}
+html[data-stile] .va:hover{background:var(--terra-soft)}
+html[data-stile] .va svg{fill:var(--mute)}html[data-stile] .va.wa svg{fill:#1c9a4b}html[data-stile] .va.salvato svg{fill:var(--ros)}
+html[data-stile] .va.scheda{color:var(--mute);font-weight:600}
+html[data-stile] .va.link{background:none;border:1px solid var(--terra);box-shadow:none}
+html[data-stile] .va.link svg{fill:var(--terra)}html[data-stile] .va.link svg path[stroke]{stroke:var(--terra)}
+html[data-stile] .va.link:hover{background:var(--terra)}html[data-stile] .va.link:hover svg{fill:#fff}html[data-stile] .va.link:hover svg path[stroke]{stroke:#fff}
+html[data-stile] .vazioni{gap:2px}html[data-stile] .vazioni .va:first-child{margin-left:-10px}
+/* barra in basso e Chiedi ad Ach */
+html[data-stile] nav.basso :is(button,a.con){font-weight:400}html[data-stile] nav.basso button.on{font-weight:600}
+html[data-stile] .avvia{border:1px solid var(--bordo);box-shadow:0 4px 18px rgba(20,32,43,.12);font-weight:600}
+/* evento aperto */
+html[data-stile] .scheda-chiara .s2descr,html[data-stile] #schermo .s2descr{font-family:var(--sans);color:var(--ink);line-height:1.55}
+html[data-stile] #schermo .t2 h2{font-family:var(--serif)}
+html[data-stile] #schermo .s2cta{box-shadow:none;font-weight:600}
+html[data-stile] #schermo .s2t b,html[data-stile] #schermo .s2altri b,html[data-stile] #schermo .s2altri h3,html[data-stile] #schermo .s2fatti dd{font-weight:600}
+html[data-stile] .timbro{font-family:var(--serif)}
+html[data-stile] .pmF .pmB{box-shadow:none}
+/* vista Elenco: la riga del disegno piatta */
+html[data-stile].fitto #vista .voce h4{font-weight:600}
+
+/* ================= A · Come Places: bianco, Space Grotesk, tinte leggere ================= */
+html[data-stile=a]{--bg:#fff;--paper:#fff;--ink:#15202b;--mute:#566370;--faint:#7c8894;--line:#e2e7ec;--bordo:#c5ced7;--terra:#2d5f8a;--terra-soft:#eaf1f7;--terra-ink:#1f4767;--serif:Titoli,"Avenir Next",sans-serif}
+html[data-stile=a] .marchio,html[data-stile=a] .timbro{letter-spacing:-.02em}
+html[data-stile=a] .sezioni button .ic{width:46px;height:38px;border-radius:19px;background:color-mix(in srgb,var(--cc) 10%,#fff);color:var(--cc)}
+html[data-stile=a] .sezioni button.on .ic{background:var(--cc);color:#fff}
+html[data-stile=a] .sezioni button.on{color:var(--ink)}html[data-stile=a] .sezioni svg{width:23px;height:23px}
+html[data-stile=a] .sezioni button small,html[data-stile=a] .sezioni button.on small{left:calc(50% + 22px);top:-4px;color:var(--mute)}
+html[data-stile=a] .sezioni button:nth-child(1){--cc:#2d5f8a}html[data-stile=a] .sezioni button:nth-child(2){--cc:#a0603a}html[data-stile=a] .sezioni button:nth-child(3){--cc:#a8466e}
+html[data-stile=a] .sezioni button:nth-child(4){--cc:#2a7f7a}html[data-stile=a] .sezioni button:nth-child(5){--cc:#4f5fb0}html[data-stile=a] .sezioni button:nth-child(6){--cc:#7a6a2c}
+html[data-stile=a] .filtri.tempo .chip.on{background:var(--terra-soft)!important;border-color:transparent!important;color:var(--terra-ink)!important}
+html[data-stile=a] #vista .voce{border:0;box-shadow:none;border-radius:0;border-top:1px solid var(--line);padding-left:0;padding-right:0}
+html[data-stile=a]:not(.fitto) .cop2{border-radius:16px!important;background:color-mix(in srgb,var(--c) 9%,#fff)!important}
+html[data-stile=a] .voce h4{letter-spacing:-.015em;font-weight:700}
+html[data-stile=a] .giorno{font-size:23px;letter-spacing:-.02em;color:var(--ink)}
+html[data-stile=a] .cop2 .cn{letter-spacing:-.05em}
+html[data-stile=a] nav.basso{background:#fff}
+html[data-stile=a] #schermo .t2 h2{letter-spacing:-.025em}
+@media (min-width:1100px){html[data-stile=a].scheda-chiara #schermo,html[data-stile=a] .scheda-chiara #schermo,html[data-stile=a].scheda-chiara #schermo #flusso,html[data-stile=a] .scheda-chiara #schermo #flusso{background:#edf1f4}}
+
+/* ================= B · Programma di sala: Bodoni, filetti sottili, molta aria ================= */
+html[data-stile=b]{--bg:#fff;--paper:#fff;--ink:#1a1d22;--mute:#5d626b;--faint:#82878f;--line:#dcdee2;--bordo:#b9bdc4;--terra:#27496b;--terra-soft:#f0f3f6;--terra-ink:#1d3852;--serif:Bodoni,Didot,"Bodoni 72","Times New Roman",serif}
+html[data-stile=b]{font-optical-sizing:none}html[data-stile=b] :is(.marchio,.timbro,.voce h4,#provaStili){font-variation-settings:"opsz" 11}html[data-stile=b] :is(.giorno,.t2 h2,.cn){font-variation-settings:"opsz" 24}
+html[data-stile=b] .marchio{font-weight:600;font-size:22px;letter-spacing:-.01em}
+html[data-stile=b] .sezioni button .ic,html[data-stile=b] .sezioni button.on .ic{background:none}
+html[data-stile=b] .sezioni button{border-radius:0;font-weight:400}
+html[data-stile=b] .sezioni button.on{color:var(--ink);font-weight:600}
+html[data-stile=b] .sezioni button.on span:last-child{box-shadow:0 5px 0 -3.5px var(--bg),0 6px 0 -3.500px var(--ink)}
+html[data-stile=b] .sezioni button.on .ic{color:var(--terra)}
+html[data-stile=b] .filtri.tempo{border-radius:0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+html[data-stile=b] .filtri.tempo .chip.on{background:none!important;border-color:transparent!important;color:var(--ink)!important;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:6px;border-radius:0}
+html[data-stile=b] #filtri .chip.filtrib,html[data-stile=b] #filtri .chip.forma{border-radius:3px!important}
+html[data-stile=b] #vista .voce{border:0;border-radius:0;box-shadow:none;border-top:1px solid var(--line);padding-left:0;padding-right:0;background:none}
+html[data-stile=b]:not(.fitto) .cop2{background:none!important;border-radius:0!important;align-items:flex-start;padding:0 10px 2px 0;border-right:1px solid var(--line)}
+html[data-stile=b]:not(.fitto) .cop2 .ct{left:0;top:0;right:10px}
+html[data-stile=b] .cop2 .cn{font-size:68px;font-weight:500;letter-spacing:-.05em;line-height:.9;font-variant-numeric:lining-nums}
+html[data-stile=b] .cop2 .cg,html[data-stile=b] .cop2 .cm,html[data-stile=b] .cop2 .ch{font-weight:400;color:var(--ink)}
+html[data-stile=b] .vcom{padding-left:0}
+html[data-stile=b] .voce h4{font-weight:600;font-size:22px;line-height:1.16;letter-spacing:-.005em}
+html[data-stile=b] .vq{color:var(--mute);font-weight:400}
+html[data-stile=b] .giorno{font-size:30px;font-weight:500;color:var(--ink);letter-spacing:-.015em}
+html[data-stile=b] .va.link{border-radius:3px;border-color:var(--ink);width:46px}
+html[data-stile=b] .va.link svg{fill:var(--ink)}html[data-stile=b] .va.link svg path[stroke]{stroke:var(--ink)}
+html[data-stile=b] .va.link:hover{background:var(--ink)}
+html[data-stile=b] nav.basso{background:#fff}html[data-stile=b] nav.basso button.on,html[data-stile=b] nav.basso button.on svg{background:none}html[data-stile=b] nav.basso button.on{color:var(--ink)}
+html[data-stile=b] #schermo .t2 h2{font-weight:500;letter-spacing:-.02em}
+html[data-stile=b] #schermo .s2cta{border-radius:3px}
+@media (min-width:1100px){html[data-stile=b].scheda-chiara #schermo,html[data-stile=b] .scheda-chiara #schermo,html[data-stile=b].scheda-chiara #schermo #flusso,html[data-stile=b] .scheda-chiara #schermo #flusso{background:#eceef1}}
+
+/* ================= C · Crema e blu: il colore di oggi, più calmo ================= */
+html[data-stile=c]{--bg:#f8f3ea;--paper:#fffdf9;--ink:#26221d;--mute:#675e54;--faint:#857a6d;--line:#e9dfd0;--bordo:#d3c6b2;--terra:#34597a;--terra-soft:#e9eef1;--terra-ink:#2a4862;--serif:News,"Iowan Old Style",Palatino,Georgia,serif}
+html[data-stile=c] .marchio{font-weight:600;font-size:22px;letter-spacing:-.015em}
+html[data-stile=c] .sezioni button .ic{border:1px solid transparent}
+html[data-stile=c] .sezioni button.on .ic{background:var(--terra-soft);border-color:color-mix(in srgb,var(--terra) 45%,#fff)}
+html[data-stile=c] .sezioni button small,html[data-stile=c] .sezioni button.on small{left:calc(50% + 26px);top:-3px}
+html[data-stile=c] .filtri.tempo .chip.on{background:var(--paper)!important;border:1px solid color-mix(in srgb,var(--terra) 45%,#fff)!important;color:var(--terra-ink)!important}
+html[data-stile=c] #vista .voce{border:1px solid var(--line);box-shadow:none;border-radius:16px}
+html[data-stile=c].fitto #vista .voce{border:0;border-bottom:1px solid var(--line);border-radius:0}
+html[data-stile=c]:not(.fitto) .cop2{border-radius:10px!important;background:color-mix(in srgb,var(--c) 8%,#fffdf9)!important}
+html[data-stile=c] .cop2 .cn{font-weight:500;font-size:56px}
+html[data-stile=c] .voce h4{font-weight:600;font-size:21px;line-height:1.16;letter-spacing:-.01em}
+html[data-stile=c] .giorno{font-size:26px;font-weight:500;letter-spacing:-.015em}
+html[data-stile=c] #schermo .t2 h2{font-weight:600;letter-spacing:-.02em}
+html[data-stile=c] nav.basso button.on svg{border:1px solid color-mix(in srgb,var(--terra) 35%,#fff)}
+
+/* la linguetta per confrontare (solo nell'anteprima) */
+#provaStili{position:fixed;left:12px;bottom:calc(var(--basso) + 14px + env(safe-area-inset-bottom));z-index:25;display:flex;gap:2px;padding:3px;border-radius:999px;background:#fff;border:1px solid #c5ced7;box-shadow:0 4px 16px rgba(20,32,43,.16);font:600 13px/1 system-ui,sans-serif}
+#provaStili button{min-height:34px;padding:0 11px;border-radius:999px;color:#15202b;white-space:nowrap}#provaStili button.on{background:#15202b;color:#fff}
+body:has(#schermo:not([hidden])) #provaStili{display:none}

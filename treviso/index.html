@@ -1034,6 +1034,14 @@ html.medio #vista .voce .vazioni svg{width:22px;height:22px;fill:none;stroke:var
 #schermo .nu.f3 h2{font-size:25px}#schermo .nu.f6 h2{font-size:20px}
 }
 </style>
+<link rel="stylesheet" href="/scorri/eleganza/stili.css">
+<script>
+(function(){var H=document.documentElement,q=(location.search.match(/[?&]stile=(a|b|c|oggi)/)||[])[1],s=q;try{s=q||sessionStorage.getItem("ach-stile")}catch(e){}
+function metti(k){if(k==="oggi")H.removeAttribute("data-stile");else H.setAttribute("data-stile",k);try{sessionStorage.setItem("ach-stile",k)}catch(e){}
+document.querySelectorAll("#provaStili button").forEach(function(b){b.classList.toggle("on",b.dataset.k===k)});dispatchEvent(new Event("resize"))}
+s=s||"a";metti(s);addEventListener("DOMContentLoaded",function(){var d=document.createElement("div");d.id="provaStili";
+d.innerHTML='<button data-k="oggi">Oggi</button><button data-k="a">A</button><button data-k="b">B</button><button data-k="c">C</button>';
+d.onclick=function(e){var b=e.target.closest("button");if(b)metti(b.dataset.k)};document.body.appendChild(d);metti(s)})})();</script>
 </head>
 <body>
 <header>
@@ -1875,7 +1883,7 @@ return '<article class="voce" data-i="'+i+'">'+
 '<div class="corpo"><div class="vq">'+quando+'</div><h4>'+esc(x.titolo)+'</h4><div class="rigaV"><span class="vdt">'+dataHtml(x,d)+'</span><p class="vinfo">'+rigaInfo(x,d,cb)+'</p></div>'+
 (m?'<div class="vm">'+m+"</div>":"")+(x.sez==="m"?barraMostra(x):"")+
 (x.sale?'<div class="vl vsale">📍 In <b>'+x.sale.length+' cinema</b>: '+esc(x.sale.slice(0,3).map(function(s){return s.luogo.replace(/^(Cinema|Pop Up Cinema)\s+/,"")}).join(", "))+(x.sale.length===4?" e un altro":x.sale.length>4?" e altri "+(x.sale.length-3):"")+' <span class="entra">tutte le sale ›</span></div>':
-'<div class="vl">📍 <b>'+esc(x.luogo)+"</b>"+(x.citta&&!cbx?" · "+esc(x.citta):"")+' <span class="entra">programma ›</span></div>')+
+'<div class="vl"><span class="pin">📍</span> <b>'+esc(x.luogo)+"</b>"+(x.citta&&!cbx?" · "+esc(x.citta):"")+' <span class="entra">programma ›</span></div>')+
 (x.descr?'<p class="vd">'+esc(x.descr)+"</p>":"")+vocePill(x)+
 '<div class="vazioni'+(x.link?" conl":"")+'"><button class="va salva'+(eSalvato(x)?" salvato":"")+'" aria-label="Salva">'+IC.cuore+'</button><a class="va wa" href="'+esc(waEv(x))+'" target="_blank" rel="noopener" aria-label="Condividi su WhatsApp">'+WAI+'</a>'+
 '<button class="va suMappa" aria-label="Mappa">'+IC.mappa+"</button>"+(x.scheda?'<a class="va scheda" href="'+esc(x.scheda)+'" target="_blank" rel="noopener" aria-label="Scheda dell\'evento">i</a>':"")+(x.link?'<a class="va link" href="'+esc(x.link)+'" target="_blank" rel="noopener" aria-label="'+(x.haBigl===false?"Informazioni":"Biglietti")+'" title="'+(x.haBigl===false?"Informazioni":"Biglietti")+'">'+IC.biglietti+"</a>":"")+"</div>"+
