@@ -29,7 +29,7 @@ def leggi(p):
     return json.loads(t[t.index("=") + 1:].rstrip().rstrip(";"))
 
 
-ARTISTI_COME_COMUNI = {"norma", "stella", "ultimo", "bono", "bianco", "delia", "medea", "caravaggio"}   # Ultimo il cantante; Bono il duo krautrock (Bono/Burattini), non il comune sardo; «Bianco» la commedia in tournée (12/12/2026), non il comune calabrese; 13/12/2026: Delia la cantautrice, «Medea» e «Caravaggio» spettacoli in tournée (comuni delle province nuove)
+ARTISTI_COME_COMUNI = {"norma", "stella", "ultimo", "bono", "bianco", "delia", "medea", "caravaggio", "tricarico"}   # Tricarico il cantautore (Druso di Ranica, 24/1/2027), non il comune di Matera; Ultimo il cantante; Bono il duo krautrock (Bono/Burattini), non il comune sardo; «Bianco» la commedia in tournée (12/12/2026), non il comune calabrese; 13/12/2026: Delia la cantautrice, «Medea» e «Caravaggio» spettacoli in tournée (comuni delle province nuove)
 
 
 def _nomi_citta():

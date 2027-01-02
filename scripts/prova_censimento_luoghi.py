@@ -155,3 +155,16 @@ _q = open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "censimento_l
 for _x in ("exhibition_centre", "sports_hall", "palazzetto", "disused:amenity", "ex[ -](chiesa"):
     assert _x in _q, f"censimento: manca «{_x}» nella ricerca"
 print("prova_censimento_luoghi: palazzetti, fiere ed ex chiese comprese")
+
+# 2/1/2027 (Cobra): «--tutte» parte dalle province censite da più tempo e si ferma prima del taglio del flusso, salvando ciò che ha fatto
+_v, _s, _o = [], [], [0]
+_vecchi = (C.censisci, C.scrivi, C.time.time, C.censita_il)
+try:
+    C.censita_il = lambda s: "" if s == "mb" else "2026-12-06"
+    C.censisci = lambda s, *a: (_v.append(s), _o.__setitem__(0, _o[0] + 3600), {"sigla": s, "fonti": {}, "luoghi": [], "errori": []})[2]
+    C.scrivi, C.time.time = (lambda r: _s.append(len(r))), (lambda: _o[0])
+    C.main(["--tutte"])
+finally:
+    C.censisci, C.scrivi, C.time.time, C.censita_il = _vecchi
+assert _v[0] == "mb" and _s == [4], f"censimento a tempo: {_v[:3]} {_s}"
+print("prova_censimento_luoghi: il giro di tutte le province si ferma in tempo e salva")

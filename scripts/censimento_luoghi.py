@@ -682,6 +682,17 @@ def applica_cinema(sigla, rad=RADICE):
     return nuove
 
 
+ORE_TUTTE = 3.5   # il flusso si ferma a 5,5 ore e dopo il censimento ci sono ancora sale e calendari
+
+
+def censita_il(sigla):
+    """data dell'ultimo censimento della provincia ("" = mai: passa per prima)"""
+    try:
+        return str(json.load(open(os.path.join(USCITA, f"{sigla}.json"), encoding="utf-8")).get("data") or "")
+    except (OSError, ValueError):   # muto: mai censita
+        return ""
+
+
 def main(a):
     if "--controlla-comuni" in a:   # 6/12/2026: comuni ISTAT contro censimento e perimetro (stampa, non salva)
         i = a.index("--controlla-comuni")
@@ -702,7 +713,9 @@ def main(a):
         return
     sigle = []
     if "--tutte" in a:
-        sigle = list(CC.TUTTE)
+        # 2/1/2027 (Cobra): il giro del mese su 108 province è stato tagliato dopo 5 ore e mezza senza salvare niente. Si parte
+        # dalle province censite da più tempo e dopo ORE_TUTTE ore ci si ferma e si salva: le altre al giro dopo
+        sigle = sorted(CC.TUTTE, key=censita_il)
     for i, x in enumerate(a):
         if x == "--citta":
             sigle += [s for s in a[i + 1].replace(",", " ").split() if s]
@@ -716,7 +729,12 @@ def main(a):
             n = applica_cinema(s)
             print(f"{s}: sale del cinema aggiunte {len(n)}" + (": " + ", ".join(n) if n else ""))
         return
-    rap = [censisci(s) for s in dict.fromkeys(sigle)]
+    rap, inizio = [], time.time()
+    for s in dict.fromkeys(sigle):
+        if "--tutte" in a and time.time() - inizio > ORE_TUTTE * 3600:
+            print(f"tempo finito: {len(rap)} province censite, le altre {len(set(sigle)) - len(rap)} al prossimo giro", flush=True)
+            break
+        rap.append(censisci(s))
     if nuova:
         rap.append(censisci(*nuova))
     for s, n in nuove:
