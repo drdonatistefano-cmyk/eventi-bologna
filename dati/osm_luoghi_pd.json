@@ -1,5 +1,18 @@
 [
 {
+"nome": "Chiesa Cristiana Evangelica",
+"altri_nomi": [],
+"via": "",
+"civico": "",
+"cap": "",
+"comune": "",
+"tipo": "place_of_worship",
+"lat": 45.4216768,
+"lon": 11.8886915,
+"osm": "node/246791446",
+"sito": ""
+},
+{
 "nome": "Multiastra",
 "altri_nomi": [],
 "via": "Via Tiziano Aspetti",
@@ -2517,19 +2530,6 @@
 "sito": ""
 },
 {
-"nome": "Chiesa di san matteo apostolo",
-"altri_nomi": [],
-"via": "",
-"civico": "",
-"cap": "",
-"comune": "",
-"tipo": "place_of_worship",
-"lat": 45.2309827,
-"lon": 11.8156616,
-"osm": "node/13483280601",
-"sito": ""
-},
-{
 "nome": "Chiesa di san lorenzo",
 "altri_nomi": [],
 "via": "",
@@ -2853,6 +2853,19 @@
 "lon": 11.6558806,
 "osm": "node/14387102927",
 "sito": "http://www.gableteste.it"
+},
+{
+"nome": "Uniti in Cristo",
+"altri_nomi": [],
+"via": "Via Borgo Padova",
+"civico": "38",
+"cap": "",
+"comune": "",
+"tipo": "place_of_worship",
+"lat": 45.3028263,
+"lon": 12.0270098,
+"osm": "node/14540303024",
+"sito": ""
 },
 {
 "nome": "Basilica di sant'Antonio Di Padova",
@@ -3269,8 +3282,8 @@
 "cap": "",
 "comune": "",
 "tipo": "place_of_worship",
-"lat": 45.2688069,
-"lon": 11.719328,
+"lat": 45.2688252,
+"lon": 11.719343,
 "osm": "way/84169444",
 "sito": ""
 },
@@ -5807,8 +5820,8 @@
 "cap": "",
 "comune": "",
 "tipo": "place_of_worship",
-"lat": 45.3696874,
-"lon": 11.8292953,
+"lat": 45.3696882,
+"lon": 11.8292986,
 "osm": "way/233492581",
 "sito": ""
 },
@@ -6592,6 +6605,19 @@
 "lat": 45.2942484,
 "lon": 11.8358644,
 "osm": "way/351728272",
+"sito": ""
+},
+{
+"nome": "Chiesa di san matteo apostolo",
+"altri_nomi": [],
+"via": "",
+"civico": "",
+"cap": "",
+"comune": "",
+"tipo": "place_of_worship",
+"lat": 45.2309645,
+"lon": 11.8156327,
+"osm": "way/351735243",
 "sito": ""
 },
 {
@@ -8666,8 +8692,8 @@
 "cap": "",
 "comune": "",
 "tipo": "place_of_worship",
-"lat": 45.325631,
-"lon": 11.8052288,
+"lat": 45.3256224,
+"lon": 11.8052511,
 "osm": "way/375086951",
 "sito": ""
 },
@@ -11144,8 +11170,8 @@
 "cap": "",
 "comune": "",
 "tipo": "sports_centre",
-"lat": 45.371028,
-"lon": 11.839925,
+"lat": 45.370927,
+"lon": 11.8399264,
 "osm": "way/532564730",
 "sito": "https://www.padovanet.it/informazione/palazzetto-di-ca-rasi"
 },
@@ -12339,7 +12365,7 @@
 "sito": ""
 },
 {
-"nome": "Museo della Cultura Contadina - Casone di Via Ramei",
+"nome": "Casone Ramei",
 "altri_nomi": [],
 "via": "",
 "civico": "",
@@ -12349,7 +12375,7 @@
 "lat": 45.3043115,
 "lon": 12.0477532,
 "osm": "way/189727870",
-"sito": "http://musei.provincia.padova.it/portale/Scheda_Museo.aspx?cod_museo=15"
+"sito": ""
 },
 {
 "nome": "Casone Azzurro",
@@ -14423,7 +14449,7 @@
 "sito": "https://www.ristorantedagiovannipd.it/"
 },
 {
-"nome": "Trattoria Orazio",
+"nome": "Orazio 1957",
 "altri_nomi": [],
 "via": "Via Isacco Newton",
 "civico": "7",
@@ -14433,7 +14459,7 @@
 "lat": 45.3980749,
 "lon": 11.8315703,
 "osm": "node/4543710666",
-"sito": "https://www.trattoriaorazio.it/"
+"sito": "https://orazio1957.com/"
 },
 {
 "nome": "Vanilla",
@@ -16306,7 +16332,7 @@
 "via": "via Cernaia",
 "civico": "56",
 "cap": "",
-"comune": "",
+"comune": "Padova",
 "tipo": "restaurant",
 "lat": 45.4004743,
 "lon": 11.8634627,
@@ -17156,6 +17182,47 @@
 "lat": 45.405749,
 "lon": 11.8707619,
 "osm": "node/14465039601",
+"sito": ""
+},
+{
+"nome": "Sō Restaurant",
+"altri_nomi": [
+"So Restaurant Padova"
+],
+"via": "Via Volturno",
+"civico": "1",
+"cap": "35138",
+"comune": "Padova",
+"tipo": "restaurant",
+"lat": 45.4114736,
+"lon": 11.8634434,
+"osm": "node/14496776295",
+"sito": "https://sorestaurant.it/"
+},
+{
+"nome": "Evo Sushi",
+"altri_nomi": [],
+"via": "Via Pilade Bronzetti",
+"civico": "34",
+"cap": "",
+"comune": "Padova",
+"tipo": "restaurant",
+"lat": 45.4148407,
+"lon": 11.8640826,
+"osm": "node/14502264695",
+"sito": "https://evosushi.it"
+},
+{
+"nome": "Bar dai Chimici",
+"altri_nomi": [],
+"via": "Via Francesco Marzolo",
+"civico": "",
+"cap": "",
+"comune": "",
+"tipo": "cafe",
+"lat": 45.4096657,
+"lon": 11.8841054,
+"osm": "node/14525722671",
 "sito": ""
 },
 {

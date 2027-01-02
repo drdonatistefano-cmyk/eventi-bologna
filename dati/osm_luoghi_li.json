@@ -288,21 +288,6 @@
 "sito": ""
 },
 {
-"nome": "Kalypso club",
-"altri_nomi": [
-"Da qualche parte"
-],
-"via": "",
-"civico": "",
-"cap": "",
-"comune": "",
-"tipo": "nightclub",
-"lat": 43.5365692,
-"lon": 10.3009328,
-"osm": "node/1933825784",
-"sito": ""
-},
-{
 "nome": "Cinema Metropolitan",
 "altri_nomi": [],
 "via": "Piazza Licurgo Cappeletti",
@@ -487,17 +472,17 @@
 "sito": ""
 },
 {
-"nome": "Biblioteca Civica Falesiana",
+"nome": "Officina Culturale Falesiana",
 "altri_nomi": [],
-"via": "Via Emanuele Appiani",
-"civico": "32",
+"via": "Piazza Alessandro Manzoni",
+"civico": "6",
 "cap": "57025",
 "comune": "Piombino",
 "tipo": "library",
-"lat": 42.9283952,
-"lon": 10.5244475,
+"lat": 42.9229995,
+"lon": 10.5240778,
 "osm": "node/4218906482",
-"sito": "https://www.comune.piombino.li.it/pagina18170_biblioteche.html"
+"sito": "https://www.comune.piombino.li.it/area_letturaLuogo/816/pagsistema.html"
 },
 {
 "nome": "NV Cevihas boat habor",
@@ -1682,19 +1667,6 @@
 "lat": 43.0307333,
 "lon": 10.603832,
 "osm": "node/12335718391",
-"sito": ""
-},
-{
-"nome": "Il Grattacielo",
-"altri_nomi": [],
-"via": "",
-"civico": "",
-"cap": "",
-"comune": "",
-"tipo": "theatre",
-"lat": 43.5495027,
-"lon": 10.3150453,
-"osm": "node/12383160101",
 "sito": ""
 },
 {
@@ -4145,8 +4117,8 @@
 "cap": "",
 "comune": "",
 "tipo": "library",
-"lat": 43.5900798,
-"lon": 10.4761746,
+"lat": 43.5900882,
+"lon": 10.4761808,
 "osm": "way/704362339",
 "sito": "https://www.comune.collesalvetti.li.it/site/home/argomenti/biblioteca.html"
 },
@@ -7096,10 +7068,8 @@
 "sito": ""
 },
 {
-"nome": "Piccolo Birrificio Clandestino",
-"altri_nomi": [
-"The real ale co."
-],
+"nome": "Civico 69",
+"altri_nomi": [],
 "via": "Via Solferino",
 "civico": "69",
 "cap": "57122",
@@ -7108,7 +7078,7 @@
 "lat": 43.5579282,
 "lon": 10.3136133,
 "osm": "node/1505685513",
-"sito": "https://pubdelpbc.da.delivery/"
+"sito": ""
 },
 {
 "nome": "Rosticceria al Mare",
@@ -7122,19 +7092,6 @@
 "lon": 10.3048232,
 "osm": "node/1507932719",
 "sito": ""
-},
-{
-"nome": "Il Tegolo",
-"altri_nomi": [],
-"via": "Piazza Giuseppe Garibaldi",
-"civico": "10",
-"cap": "57122",
-"comune": "Livorno",
-"tipo": "restaurant",
-"lat": 43.5536406,
-"lon": 10.3150584,
-"osm": "node/1514384771",
-"sito": "http://www.iltegolo.com/"
 },
 {
 "nome": "Osteria Inpesce",
@@ -7463,7 +7420,7 @@
 {
 "nome": "La Vecchia Senese",
 "altri_nomi": [],
-"via": "Via del Tempio",
+"via": "Largo del Duomo",
 "civico": "14",
 "cap": "57123",
 "comune": "Livorno",
@@ -7471,7 +7428,7 @@
 "lat": 43.5495311,
 "lon": 10.3095274,
 "osm": "node/1974856810",
-"sito": "http://www.lavecchiasenese.com"
+"sito": ""
 },
 {
 "nome": "Trattoria Camporeggi",
@@ -7542,19 +7499,6 @@
 "lat": 43.4927587,
 "lon": 10.3485963,
 "osm": "node/2177856577",
-"sito": ""
-},
-{
-"nome": "Pasticceria caffetteria 3.0",
-"altri_nomi": [],
-"via": "Via Cairoli",
-"civico": "",
-"cap": "",
-"comune": "",
-"tipo": "cafe",
-"lat": 43.5493765,
-"lon": 10.3101439,
-"osm": "node/2313660631",
 "sito": ""
 },
 {
@@ -7727,6 +7671,19 @@
 "sito": ""
 },
 {
+"nome": "Carolina Cafè",
+"altri_nomi": [],
+"via": "Via Cairoli",
+"civico": "49",
+"cap": "",
+"comune": "Livorno",
+"tipo": "cafe",
+"lat": 43.5488304,
+"lon": 10.3104727,
+"osm": "node/2980869486",
+"sito": ""
+},
+{
 "nome": "Il Paradosso",
 "altri_nomi": [],
 "via": "Via Vittorio Veneto",
@@ -7740,8 +7697,23 @@
 "sito": "https://ilparadosso.pages.dev"
 },
 {
-"nome": "Scugnizzo napoletano",
+"nome": "La Barrocciaia",
 "altri_nomi": [],
+"via": "Piazza Felice Cavallotti",
+"civico": "",
+"cap": "",
+"comune": "",
+"tipo": "restaurant",
+"lat": 43.5503308,
+"lon": 10.3113018,
+"osm": "node/2980869492",
+"sito": ""
+},
+{
+"nome": "Bismillah",
+"altri_nomi": [
+"Scugnizzo napoletano"
+],
 "via": "Piazza Guerrazzi",
 "civico": "15",
 "cap": "",
@@ -7750,7 +7722,7 @@
 "lat": 43.5514978,
 "lon": 10.3128101,
 "osm": "node/2980869494",
-"sito": "https://www.pizzeriascugnizzonapoletano.it/"
+"sito": ""
 },
 {
 "nome": "Osteria red",
@@ -8313,9 +8285,9 @@
 "sito": ""
 },
 {
-"nome": "La corte del bardo",
+"nome": "Dé freak",
 "altri_nomi": [
-"Ri.Modè 2.0 Livorno"
+"La corte del bardo"
 ],
 "via": "Scali Finocchietti",
 "civico": "",
@@ -8325,7 +8297,7 @@
 "lat": 43.5530265,
 "lon": 10.3089296,
 "osm": "node/5415345275",
-"sito": ""
+"sito": "https://www.defreaklivorno.it/"
 },
 {
 "nome": "Pizzeria \"Senza Nome\"",
@@ -8473,12 +8445,12 @@
 "sito": ""
 },
 {
-"nome": "Le Botteghe",
+"nome": "Le Botteghe 2.0",
 "altri_nomi": [],
 "via": "Piazza dei Domenicani",
 "civico": "20",
 "cap": "57123",
-"comune": "Livorno",
+"comune": "",
 "tipo": "restaurant",
 "lat": 43.5546234,
 "lon": 10.3090408,
@@ -8687,6 +8659,19 @@
 "lon": 10.3273371,
 "osm": "node/8240389964",
 "sito": "https://kayi.it/livorno/"
+},
+{
+"nome": "Il barroccino",
+"altri_nomi": [],
+"via": "Piazza Felice Cavallotti",
+"civico": "13a",
+"cap": "57123",
+"comune": "Livorno",
+"tipo": "bar",
+"lat": 43.5503806,
+"lon": 10.3112701,
+"osm": "node/8408229066",
+"sito": ""
 },
 {
 "nome": "Pizzeria 5 impasti",
@@ -8976,6 +8961,19 @@
 "lat": 43.5393178,
 "lon": 10.3020804,
 "osm": "node/12285759104",
+"sito": ""
+},
+{
+"nome": "Bar Franco",
+"altri_nomi": [],
+"via": "Via San Giovanni",
+"civico": "20",
+"cap": "",
+"comune": "Livorno",
+"tipo": "cafe",
+"lat": 43.5517914,
+"lon": 10.3059407,
+"osm": "node/12312391801",
 "sito": ""
 },
 {
@@ -9337,6 +9335,19 @@
 "lon": 10.3115127,
 "osm": "node/14265146701",
 "sito": ""
+},
+{
+"nome": "Il Tegolo",
+"altri_nomi": [],
+"via": "Piazza dei Domenicani",
+"civico": "20",
+"cap": "57123",
+"comune": "",
+"tipo": "restaurant",
+"lat": 43.5546152,
+"lon": 10.3090227,
+"osm": "node/14490480503",
+"sito": "http://www.iltegolo.com/"
 },
 {
 "nome": "Baracchina Bianca",

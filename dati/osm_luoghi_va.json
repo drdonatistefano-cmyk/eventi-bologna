@@ -1170,8 +1170,8 @@
 "cap": "21055",
 "comune": "Gorla Minore",
 "tipo": "community_centre",
-"lat": 45.6376222,
-"lon": 8.9009282,
+"lat": 45.6376299,
+"lon": 8.9009553,
 "osm": "node/4262751884",
 "sito": ""
 },
@@ -3770,6 +3770,32 @@
 "sito": "https://www.facebook.com/sacromontecamponovo/"
 },
 {
+"nome": "Biblioteca Ambrosiana",
+"altri_nomi": [],
+"via": "",
+"civico": "",
+"cap": "",
+"comune": "",
+"tipo": "library",
+"lat": 45.8589859,
+"lon": 8.7937357,
+"osm": "node/14484143522",
+"sito": "https://www.museocity.it/luoghi/casa-museo-pogliaghi-veneranda-biblioteca-ambrosiana"
+},
+{
+"nome": "Oratorio di Rasa di Varese",
+"altri_nomi": [],
+"via": "",
+"civico": "",
+"cap": "",
+"comune": "",
+"tipo": "community_centre",
+"lat": 45.8666161,
+"lon": 8.8048773,
+"osm": "node/14495650664",
+"sito": ""
+},
+{
 "nome": "Chiesa di Santo Stefano",
 "altri_nomi": [],
 "via": "",
@@ -3976,22 +4002,6 @@
 "lon": 8.806946,
 "osm": "way/58775682",
 "sito": ""
-},
-{
-"nome": "Teatro di Varese",
-"altri_nomi": [
-"Teatro Intred",
-"Teatro Mario Apollonio"
-],
-"via": "Piazza della Repubblica",
-"civico": "",
-"cap": "21100",
-"comune": "Varese",
-"tipo": "theatre",
-"lat": 45.8153461,
-"lon": 8.8271346,
-"osm": "way/58775894",
-"sito": "https://www.teatrodivarese.com"
 },
 {
 "nome": "Multisala Impero Varese",
@@ -6452,8 +6462,8 @@
 "cap": "",
 "comune": "",
 "tipo": "place_of_worship",
-"lat": 45.6281393,
-"lon": 8.8920126,
+"lat": 45.6281584,
+"lon": 8.8920293,
 "osm": "way/219881971",
 "sito": ""
 },
@@ -7781,8 +7791,8 @@
 "cap": "",
 "comune": "",
 "tipo": "place_of_worship",
-"lat": 45.6294443,
-"lon": 8.9018203,
+"lat": 45.6294502,
+"lon": 8.901835,
 "osm": "way/253854833",
 "sito": ""
 },
@@ -10203,8 +10213,8 @@
 "cap": "",
 "comune": "",
 "tipo": "place_of_worship",
-"lat": 45.6368732,
-"lon": 8.8973192,
+"lat": 45.6368703,
+"lon": 8.8973627,
 "osm": "way/368159951",
 "sito": ""
 },
@@ -10216,8 +10226,8 @@
 "cap": "",
 "comune": "",
 "tipo": "place_of_worship",
-"lat": 45.6381076,
-"lon": 8.8989116,
+"lat": 45.6381089,
+"lon": 8.8989164,
 "osm": "way/368159952",
 "sito": ""
 },
@@ -12559,7 +12569,9 @@
 },
 {
 "nome": "Chiesa di San Gemolo",
-"altri_nomi": [],
+"altri_nomi": [
+"Chiesa di San Gemolo Martire"
+],
 "via": "",
 "civico": "",
 "cap": "",
@@ -13001,19 +13013,6 @@
 "lat": 45.6436312,
 "lon": 8.9729813,
 "osm": "way/574776138",
-"sito": ""
-},
-{
-"nome": "Oratorio",
-"altri_nomi": [],
-"via": "",
-"civico": "",
-"cap": "",
-"comune": "",
-"tipo": "place_of_worship",
-"lat": 45.8657714,
-"lon": 8.8056532,
-"osm": "way/582693342",
 "sito": ""
 },
 {
@@ -15927,17 +15926,20 @@
 "sito": ""
 },
 {
-"nome": "Biblioteca Ambrosiana",
-"altri_nomi": [],
-"via": "",
+"nome": "Teatro di Varese",
+"altri_nomi": [
+"Teatro Intred",
+"Teatro Mario Apollonio"
+],
+"via": "Piazza della Repubblica",
 "civico": "",
-"cap": "",
-"comune": "",
-"tipo": "library",
-"lat": 45.8592163,
-"lon": 8.7936413,
-"osm": "way/1590259849",
-"sito": ""
+"cap": "21100",
+"comune": "Varese",
+"tipo": "theatre",
+"lat": 45.8153529,
+"lon": 8.827152,
+"osm": "way/1596855584",
+"sito": "https://www.teatrodivarese.com"
 },
 {
 "nome": "Villa Andrea Ponti",
@@ -16482,8 +16484,8 @@
 "cap": "21041",
 "comune": "Albizzate",
 "tipo": "sports_centre",
-"lat": 45.7299866,
-"lon": 8.8116461,
+"lat": 45.7299509,
+"lon": 8.8117216,
 "osm": "node/14363721534",
 "sito": ""
 },
@@ -16514,6 +16516,19 @@
 "lon": 8.8289047,
 "osm": "node/14442297834",
 "sito": "https://smilespine.it"
+},
+{
+"nome": "Tiro a Segno Nazionale",
+"altri_nomi": [],
+"via": "Via Tiro a Segno",
+"civico": "26",
+"cap": "21013",
+"comune": "",
+"tipo": "sports_centre",
+"lat": 45.6496312,
+"lon": 8.8030982,
+"osm": "node/14506838701",
+"sito": "https://tsngallarate.it/"
 },
 {
 "nome": "Piscina Bustese Nuoto",

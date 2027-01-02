@@ -327,10 +327,10 @@
 {
 "nome": "Biblioteca comunale Villa Burba",
 "altri_nomi": [],
-"via": "Corso Europa",
-"civico": "291",
-"cap": "20017",
-"comune": "Rho",
+"via": "",
+"civico": "",
+"cap": "",
+"comune": "",
 "tipo": "library",
 "lat": 45.5335044,
 "lon": 9.0280671,
@@ -1720,8 +1720,8 @@
 "cap": "",
 "comune": "",
 "tipo": "community_centre",
-"lat": 45.453901,
-"lon": 9.3861593,
+"lat": 45.4539439,
+"lon": 9.386141,
 "osm": "node/2085786338",
 "sito": ""
 },
@@ -4200,8 +4200,8 @@
 "cap": "",
 "comune": "",
 "tipo": "arts_centre",
-"lat": 45.484196,
-"lon": 9.2435207,
+"lat": 45.4842278,
+"lon": 9.244702,
 "osm": "node/6140103125",
 "sito": ""
 },
@@ -8681,19 +8681,6 @@
 "sito": ""
 },
 {
-"nome": "Centro Sociale Parrocchiale",
-"altri_nomi": [],
-"via": "Via Don Carlo Gnocchi",
-"civico": "",
-"cap": "",
-"comune": "",
-"tipo": "community_centre",
-"lat": 45.6009511,
-"lon": 9.5258014,
-"osm": "node/14105287316",
-"sito": ""
-},
-{
 "nome": "Corpo musicale S.Marco",
 "altri_nomi": [],
 "via": "",
@@ -8850,6 +8837,32 @@
 "sito": ""
 },
 {
+"nome": "Villa Burba - biblioteca ragazzi",
+"altri_nomi": [],
+"via": "",
+"civico": "",
+"cap": "",
+"comune": "",
+"tipo": "library",
+"lat": 45.5336841,
+"lon": 9.0285425,
+"osm": "node/14528709413",
+"sito": "https://webopac.csbno.net/library/rho-burba/"
+},
+{
+"nome": "Auditorium di Settala",
+"altri_nomi": [],
+"via": "Via Giuseppe Verdi",
+"civico": "8c",
+"cap": "20049",
+"comune": "Settala",
+"tipo": "theatre",
+"lat": 45.4546044,
+"lon": 9.3877878,
+"osm": "node/14532664779",
+"sito": ""
+},
+{
 "nome": "Chiesa di San Pietro in Sala",
 "altri_nomi": [],
 "via": "",
@@ -8857,8 +8870,8 @@
 "cap": "",
 "comune": "",
 "tipo": "place_of_worship",
-"lat": 45.4684792,
-"lon": 9.1567286,
+"lat": 45.4684824,
+"lon": 9.156736,
 "osm": "way/4497311",
 "sito": ""
 },
@@ -10009,8 +10022,8 @@
 "cap": "",
 "comune": "",
 "tipo": "place_of_worship",
-"lat": 45.4729804,
-"lon": 9.1551067,
+"lat": 45.4729778,
+"lon": 9.1551104,
 "osm": "way/44956764",
 "sito": ""
 },
@@ -13152,19 +13165,6 @@
 "sito": ""
 },
 {
-"nome": "Cappella dei Santi Carlo e Federico Borromeo",
-"altri_nomi": [],
-"via": "",
-"civico": "",
-"cap": "",
-"comune": "",
-"tipo": "place_of_worship",
-"lat": 45.484593,
-"lon": 9.2423682,
-"osm": "way/191072310",
-"sito": ""
-},
-{
 "nome": "Chiesa dei Santi Ippolito e Cassiano",
 "altri_nomi": [],
 "via": "",
@@ -13377,19 +13377,6 @@
 "sito": ""
 },
 {
-"nome": "Auditorium di Settala",
-"altri_nomi": [],
-"via": "Via Giuseppe Verdi",
-"civico": "8c",
-"cap": "20049",
-"comune": "Settala",
-"tipo": "theatre",
-"lat": 45.454609,
-"lon": 9.3877884,
-"osm": "way/198452051",
-"sito": ""
-},
-{
 "nome": "Teatro Luciano Piana",
 "altri_nomi": [
 "Teatro Piana"
@@ -13520,21 +13507,6 @@
 "lon": 9.431005,
 "osm": "way/202185481",
 "sito": ""
-},
-{
-"nome": "Multiplex Arcadia",
-"altri_nomi": [
-"Arcadia"
-],
-"via": "Via Martiri della Libertà",
-"civico": "5",
-"cap": "20066",
-"comune": "Melzo",
-"tipo": "cinema",
-"lat": 45.4988315,
-"lon": 9.419014,
-"osm": "way/202332819",
-"sito": "https://www.arcadiacinema.com/melzo/prog.php"
 },
 {
 "nome": "Chiesa parrocchiale dei Santi Martino e Riccardo Pampuri",
@@ -17432,6 +17404,19 @@
 "lat": 45.5666899,
 "lon": 8.8706927,
 "osm": "way/353614392",
+"sito": ""
+},
+{
+"nome": "Chiesa di San Mauro",
+"altri_nomi": [],
+"via": "",
+"civico": "",
+"cap": "",
+"comune": "",
+"tipo": "place_of_worship",
+"lat": 45.329793,
+"lon": 9.2406995,
+"osm": "way/353685563",
 "sito": ""
 },
 {
@@ -22327,7 +22312,7 @@
 {
 "nome": "Oratorio San Luigi",
 "altri_nomi": [
-"Oratorio di Concesa"
+"Oratorio di Concesa;Centro Sociale Parrocchiale"
 ],
 "via": "",
 "civico": "",
@@ -24174,6 +24159,21 @@
 "sito": ""
 },
 {
+"nome": "Multiplex Arcadia",
+"altri_nomi": [
+"Arcadia"
+],
+"via": "Via Martiri della Libertà",
+"civico": "5",
+"cap": "20066",
+"comune": "Melzo",
+"tipo": "cinema",
+"lat": 45.4988315,
+"lon": 9.419014,
+"osm": "way/1598492688",
+"sito": "https://www.arcadiacinema.com/melzo/prog.php"
+},
+{
 "nome": "Basilica dei Santi Nereo e Achilleo",
 "altri_nomi": [],
 "via": "",
@@ -25850,8 +25850,8 @@
 "cap": "",
 "comune": "",
 "tipo": "sports_centre",
-"lat": 45.3876219,
-"lon": 9.1730387,
+"lat": 45.3876212,
+"lon": 9.1730435,
 "osm": "way/24662124",
 "sito": ""
 },
@@ -29769,6 +29769,19 @@
 "sito": "https://www.gestioneimpianti.org/centro-sportivo-tuberose.html"
 },
 {
+"nome": "Piscina Fatebenenesorelle",
+"altri_nomi": [],
+"via": "",
+"civico": "",
+"cap": "",
+"comune": "",
+"tipo": "sports_centre",
+"lat": 45.4777402,
+"lon": 9.1905858,
+"osm": "way/1484373259",
+"sito": ""
+},
+{
 "nome": "Piscina De Marchi",
 "altri_nomi": [],
 "via": "Via Emilio De Marchi",
@@ -31186,19 +31199,6 @@
 "sito": ""
 },
 {
-"nome": "Prometeo",
-"altri_nomi": [],
-"via": "",
-"civico": "",
-"cap": "",
-"comune": "",
-"tipo": "gallery",
-"lat": 45.4839939,
-"lon": 9.2432168,
-"osm": "node/9061156217",
-"sito": ""
-},
-{
 "nome": "Building Gallery",
 "altri_nomi": [],
 "via": "Via Monte di Pietà",
@@ -32096,6 +32096,21 @@
 "sito": "https://www.milanocastello.it/i-musei"
 },
 {
+"nome": "Prometeo Gallery",
+"altri_nomi": [
+"Prometeo Gallery Ida Pisani"
+],
+"via": "",
+"civico": "",
+"cap": "",
+"comune": "",
+"tipo": "gallery",
+"lat": 45.4836362,
+"lon": 9.2438813,
+"osm": "node/14505733222",
+"sito": "https://www.prometeogallery.com/it"
+},
+{
 "nome": "Casa degli artisti",
 "altri_nomi": [],
 "via": "",
@@ -32492,15 +32507,15 @@
 {
 "nome": "Ai Muciaccia",
 "altri_nomi": [],
-"via": "Via Giacomo Boni",
-"civico": "16",
-"cap": "",
+"via": "Via Costanza",
+"civico": "2",
+"cap": "20146",
 "comune": "Milano",
 "tipo": "restaurant",
 "lat": 45.4600738,
-"lon": 9.1564997,
+"lon": 9.1565513,
 "osm": "node/272869297",
-"sito": ""
+"sito": "https://alrifugiopugliese.eatbu.com/"
 },
 {
 "nome": "Qor",
@@ -32973,6 +32988,19 @@
 "lon": 9.187111,
 "osm": "node/340096546",
 "sito": "https://www.fridaisola.it/"
+},
+{
+"nome": "Smile",
+"altri_nomi": [],
+"via": "Via Digione",
+"civico": "9",
+"cap": "20144",
+"comune": "Milano",
+"tipo": "cafe",
+"lat": 45.4602605,
+"lon": 9.1550947,
+"osm": "node/345361912",
+"sito": ""
 },
 {
 "nome": "Washington 76",
@@ -34498,7 +34526,7 @@
 "lat": 45.4613624,
 "lon": 9.0903421,
 "osm": "node/983814574",
-"sito": "https://www.facebook.com/dadabaggio/"
+"sito": ""
 },
 {
 "nome": "Bar Siena",
@@ -36071,19 +36099,6 @@
 "lon": 9.1761146,
 "osm": "node/1901845038",
 "sito": "https://it-it.facebook.com/actorstudiocafe/"
-},
-{
-"nome": "La Cappelletta",
-"altri_nomi": [],
-"via": "Via Carlo Bertolazzi",
-"civico": "26",
-"cap": "20134",
-"comune": "",
-"tipo": "restaurant",
-"lat": 45.4844969,
-"lon": 9.242305,
-"osm": "node/1918683463",
-"sito": "https://www.trattorialacappelletta.it/"
 },
 {
 "nome": "Gran Bar Tunisia",
@@ -51319,7 +51334,7 @@
 "lat": 45.4782018,
 "lon": 9.2055957,
 "osm": "node/4842549021",
-"sito": "http://www.platinapasta.it"
+"sito": ""
 },
 {
 "nome": "Cafè Sawa",
@@ -57172,7 +57187,7 @@
 "sito": "https://www.ristorantesanteustorgio.it/"
 },
 {
-"nome": "Green",
+"nome": "2Z Caffè",
 "altri_nomi": [],
 "via": "Via Bernardino Lanino",
 "civico": "2",
@@ -57273,19 +57288,6 @@
 "lat": 45.4928161,
 "lon": 9.2165775,
 "osm": "node/6461385214",
-"sito": ""
-},
-{
-"nome": "Hall of Fame",
-"altri_nomi": [],
-"via": "Piazza Piemonte",
-"civico": "8",
-"cap": "20145",
-"comune": "Milano",
-"tipo": "restaurant",
-"lat": 45.4670279,
-"lon": 9.1547443,
-"osm": "node/6467591352",
 "sito": ""
 },
 {
@@ -58269,6 +58271,19 @@
 "sito": ""
 },
 {
+"nome": "Red Black",
+"altri_nomi": [],
+"via": "Via Giacomo Boni",
+"civico": "35",
+"cap": "20144",
+"comune": "Milano",
+"tipo": "cafe",
+"lat": 45.4595869,
+"lon": 9.1569744,
+"osm": "node/6898610516",
+"sito": ""
+},
+{
 "nome": "The Boss Cafè",
 "altri_nomi": [],
 "via": "Piazzale Giovanni de Agostini",
@@ -58962,6 +58977,32 @@
 "lon": 9.154712,
 "osm": "node/7139729486",
 "sito": "https://www.vanillabakery.it/"
+},
+{
+"nome": "Viola Wine & Cocktail",
+"altri_nomi": [],
+"via": "Via Michelangelo Buonarroti",
+"civico": "15",
+"cap": "20145",
+"comune": "Milano",
+"tipo": "bar",
+"lat": 45.4686914,
+"lon": 9.1549975,
+"osm": "node/7139729494",
+"sito": ""
+},
+{
+"nome": "Smooth",
+"altri_nomi": [],
+"via": "Via Michelangelo Buonarroti",
+"civico": "15",
+"cap": "20145",
+"comune": "Milano",
+"tipo": "cafe",
+"lat": 45.4685282,
+"lon": 9.155007,
+"osm": "node/7139729495",
+"sito": ""
 },
 {
 "nome": "Al Basilico",
@@ -62768,6 +62809,19 @@
 "sito": "https://www.soysushi.it/"
 },
 {
+"nome": "Mu Fish WabinSani",
+"altri_nomi": [],
+"via": "Viale Liguria",
+"civico": "40",
+"cap": "20143",
+"comune": "Milano",
+"tipo": "restaurant",
+"lat": 45.4435502,
+"lon": 9.1732062,
+"osm": "node/9288673322",
+"sito": ""
+},
+{
 "nome": "Carlotta Café",
 "altri_nomi": [],
 "via": "Alzaia Naviglio Pavese",
@@ -64500,12 +64554,12 @@
 "nome": "Il Caffè Ambrosiano",
 "altri_nomi": [],
 "via": "Via Michelangelo Buonarroti",
-"civico": "8",
+"civico": "8n01",
 "cap": "20145",
 "comune": "Milano",
 "tipo": "cafe",
-"lat": 45.4675084,
-"lon": 9.1554994,
+"lat": 45.4675416,
+"lon": 9.1555115,
 "osm": "node/9590060043",
 "sito": ""
 },
@@ -64543,8 +64597,8 @@
 "cap": "20149",
 "comune": "Milano",
 "tipo": "restaurant",
-"lat": 45.4672696,
-"lon": 9.1549634,
+"lat": 45.4672991,
+"lon": 9.1549593,
 "osm": "node/9590060059",
 "sito": ""
 },
@@ -64821,7 +64875,7 @@
 "lat": 45.4690723,
 "lon": 9.1556094,
 "osm": "node/9659511844",
-"sito": ""
+"sito": "https://www.fairouzmilano.com/"
 },
 {
 "nome": "Palp",
@@ -66189,7 +66243,7 @@
 "cap": "",
 "comune": "",
 "tipo": "cafe",
-"lat": 45.4679292,
+"lat": 45.4678855,
 "lon": 9.1549832,
 "osm": "node/10127651197",
 "sito": ""
@@ -70668,7 +70722,9 @@
 },
 {
 "nome": "Villa Occupata",
-"altri_nomi": [],
+"altri_nomi": [
+"Villa Vegan"
+],
 "via": "Via Alessandro Litta Modignani",
 "civico": "66",
 "cap": "20161",
@@ -72622,8 +72678,8 @@
 "cap": "20144",
 "comune": "Milano",
 "tipo": "cafe",
-"lat": 45.4585358,
-"lon": 9.160918,
+"lat": 45.4585661,
+"lon": 9.1609125,
 "osm": "node/13088850537",
 "sito": ""
 },
@@ -78008,6 +78064,84 @@
 "lon": 9.1601143,
 "osm": "node/14499348367",
 "sito": "https://osteriadelbalabiott.com/"
+},
+{
+"nome": "6 ml",
+"altri_nomi": [],
+"via": "Via Augusto Anfossi",
+"civico": "5",
+"cap": "20135",
+"comune": "",
+"tipo": "bar",
+"lat": 45.4606266,
+"lon": 9.2088911,
+"osm": "node/14501366401",
+"sito": ""
+},
+{
+"nome": "Talé",
+"altri_nomi": [],
+"via": "Via Pastrengo",
+"civico": "15",
+"cap": "20159",
+"comune": "",
+"tipo": "restaurant",
+"lat": 45.4866141,
+"lon": 9.1860968,
+"osm": "node/14501909901",
+"sito": ""
+},
+{
+"nome": "sila kebab",
+"altri_nomi": [],
+"via": "Via Francesco Albani",
+"civico": "61",
+"cap": "",
+"comune": "",
+"tipo": "restaurant",
+"lat": 45.4819729,
+"lon": 9.1445924,
+"osm": "node/14502266501",
+"sito": ""
+},
+{
+"nome": "Tempio Steak",
+"altri_nomi": [],
+"via": "Via Stromboli",
+"civico": "22",
+"cap": "20144",
+"comune": "Milano",
+"tipo": "restaurant",
+"lat": 45.4584713,
+"lon": 9.1569771,
+"osm": "node/14515635525",
+"sito": "https://www.tempiosteak.com/"
+},
+{
+"nome": "Ya Xiang Lou",
+"altri_nomi": [],
+"via": "Via Egadi",
+"civico": "10",
+"cap": "20144",
+"comune": "Milano",
+"tipo": "restaurant",
+"lat": 45.4599072,
+"lon": 9.157936,
+"osm": "node/14515667202",
+"sito": ""
+},
+{
+"nome": "El Hauarike",
+"altri_nomi": [],
+"via": "Via Valle Isorno",
+"civico": "2",
+"cap": "20152",
+"comune": "Milano",
+"tipo": "restaurant",
+"lat": 45.4592519,
+"lon": 9.0884411,
+"osm": "node/14521258691",
+"sito": ""
 },
 {
 "nome": "Antica Trattoria Monluè",

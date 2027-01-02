@@ -5803,19 +5803,6 @@
 "sito": ""
 },
 {
-"nome": "Biblioteca della Fondazione Ernesto Ragionieri",
-"altri_nomi": [],
-"via": "",
-"civico": "",
-"cap": "",
-"comune": "Sesto Fiorentino",
-"tipo": "library",
-"lat": 43.834145,
-"lon": 11.2000715,
-"osm": "node/7326555649",
-"sito": "https://www.comune.sesto-fiorentino.fi.it/it/biblioteca"
-},
-{
 "nome": "Biblioteca dell'Istituto sulla propagazione delle specie legnose (IPSL) del CNR",
 "altri_nomi": [],
 "via": "",
@@ -6182,7 +6169,7 @@
 "sito": ""
 },
 {
-"nome": "Biblioteca Comunale Di Impruneta",
+"nome": "Biblioteca Comunale di Impruneta",
 "altri_nomi": [],
 "via": "Piazza Buondelmonti",
 "civico": "19",
@@ -7234,19 +7221,6 @@
 "sito": ""
 },
 {
-"nome": "Convento delle Oblate",
-"altri_nomi": [],
-"via": "Viale Gaetano Pieraccini",
-"civico": "1",
-"cap": "",
-"comune": "Firenze",
-"tipo": "place_of_worship",
-"lat": 43.8125619,
-"lon": 11.2502628,
-"osm": "node/13384157256",
-"sito": ""
-},
-{
 "nome": "Desteenazione",
 "altri_nomi": [],
 "via": "",
@@ -7429,6 +7403,19 @@
 "lon": 11.246259,
 "osm": "node/14365452057",
 "sito": "https://campucc10.com/"
+},
+{
+"nome": "Tabernacolo di Crespello",
+"altri_nomi": [],
+"via": "",
+"civico": "",
+"cap": "",
+"comune": "",
+"tipo": "place_of_worship",
+"lat": 43.6360831,
+"lon": 11.2294254,
+"osm": "node/14533859478",
+"sito": ""
 },
 {
 "nome": "Fortezza da Basso",
@@ -7891,7 +7878,9 @@
 },
 {
 "nome": "Biblioteca Biomedica",
-"altri_nomi": [],
+"altri_nomi": [
+"Padiglione 5 - Ospedale di Careggi"
+],
 "via": "",
 "civico": "",
 "cap": "",
@@ -10195,8 +10184,8 @@
 "cap": "",
 "comune": "",
 "tipo": "place_of_worship",
-"lat": 43.5485763,
-"lon": 11.3060012,
+"lat": 43.5485733,
+"lon": 11.3060268,
 "osm": "way/191554340",
 "sito": ""
 },
@@ -10273,8 +10262,8 @@
 "cap": "",
 "comune": "",
 "tipo": "place_of_worship",
-"lat": 44.0417599,
-"lon": 11.6863361,
+"lat": 44.041717,
+"lon": 11.6863494,
 "osm": "way/197362976",
 "sito": ""
 },
@@ -13621,6 +13610,21 @@
 "lon": 11.2784397,
 "osm": "way/325947925",
 "sito": "https://www.settesantifirenze.it/"
+},
+{
+"nome": "Vecchia Propositura",
+"altri_nomi": [
+"Chiesa vecchia di San Barnaba"
+],
+"via": "",
+"civico": "",
+"cap": "",
+"comune": "",
+"tipo": "events_venue",
+"lat": 43.9961976,
+"lon": 11.3551876,
+"osm": "way/326339010",
+"sito": ""
 },
 {
 "nome": "Oratorio della Madonna del Vivaio",
@@ -20049,6 +20053,19 @@
 "sito": ""
 },
 {
+"nome": "Tabernacolo degli Strozzi",
+"altri_nomi": [],
+"via": "",
+"civico": "",
+"cap": "",
+"comune": "",
+"tipo": "place_of_worship",
+"lat": 43.6456611,
+"lon": 11.2077586,
+"osm": "way/1598994492",
+"sito": ""
+},
+{
 "nome": "Teatro Verdi",
 "altri_nomi": [],
 "via": "",
@@ -22064,6 +22081,19 @@
 "lat": 43.7844161,
 "lon": 11.2254023,
 "osm": "way/1566625404",
+"sito": ""
+},
+{
+"nome": "G.A.R.C. Gruppo Aeromodellisti Radio Comando Firenze",
+"altri_nomi": [],
+"via": "",
+"civico": "",
+"cap": "",
+"comune": "",
+"tipo": "sports_centre",
+"lat": 43.8224592,
+"lon": 11.1820329,
+"osm": "way/1575030189",
 "sito": ""
 },
 {
@@ -26291,6 +26321,21 @@
 "sito": "https://www.osteria-giogo.it/"
 },
 {
+"nome": "Casa del Popolo SMS Arci di Peretola",
+"altri_nomi": [
+"Società di Mutuo Soccorso Peretola"
+],
+"via": "Via Pratese",
+"civico": "48",
+"cap": "50145",
+"comune": "",
+"tipo": "bar",
+"lat": 43.7990229,
+"lon": 11.1949987,
+"osm": "node/2298621191",
+"sito": "http://arcifirenze.it"
+},
+{
 "nome": "Rosso Fuoco Eralis",
 "altri_nomi": [],
 "via": "Via Primo Settembre",
@@ -28169,13 +28214,13 @@
 "sito": "https://www.trattorialoriuolo.it"
 },
 {
-"nome": "Enoteca Bevovino",
+"nome": "The Joshua Tree Pub",
 "altri_nomi": [],
 "via": "Via di San Niccolò",
 "civico": "59 R",
 "cap": "",
 "comune": "Firenze",
-"tipo": "bar",
+"tipo": "pub",
 "lat": 43.7642017,
 "lon": 11.2612776,
 "osm": "node/2361895300",
@@ -33497,7 +33542,9 @@
 },
 {
 "nome": "Unione ricreativa dei lavoratori di San Niccolò",
-"altri_nomi": [],
+"altri_nomi": [
+"Circolo Enio Sardella \"Fuoco\""
+],
 "via": "Via di San Niccolò",
 "civico": "33 R",
 "cap": "50125",
