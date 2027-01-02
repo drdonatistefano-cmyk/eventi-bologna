@@ -122,8 +122,22 @@ def _nome_vecchio(a, b):
     return chiave(a.get("citta")) == chiave(b.get("citta")) and (v.get(a["nome"].lower()) == b["nome"] or v.get(b["nome"].lower()) == a["nome"])
 
 
+def comune_sbagliato(a, b):
+    """2/1/2027: MoviePlayer mette la Multisala Roma di Andria anche nella pagina di Barletta. Comuni diversi, ma stessa via,
+    una parola del nome in comune e le stesse proiezioni (almeno 6, 7 su 10 nei giorni di tutte e due) = la stessa sala."""
+    if chiave(a.get("citta")) == chiave(b.get("citta")): return False
+    va, vb = via_civico(a.get("indirizzo")), via_civico(b.get("indirizzo"))
+    if not (va and vb and va[0] == vb[0] and (va[1] == vb[1] or not va[1] or not vb[1])): return False
+    if not distintive(a["nome"]) & distintive(b["nome"]): return False
+    pa, pb = _proiezioni(a), _proiezioni(b)
+    giorni = {x[1] for x in pa} & {x[1] for x in pb}
+    pa, pb = {x for x in pa if x[1] in giorni}, {x for x in pb if x[1] in giorni}
+    m = min(len(pa), len(pb))
+    return m >= 6 and len(pa & pb) >= .7 * m
+
+
 def stessa(a, b):
-    return stessa_sala(a, b) or _nome_vecchio(a, b) or stessa_programmazione(a, b)
+    return stessa_sala(a, b) or _nome_vecchio(a, b) or stessa_programmazione(a, b) or comune_sbagliato(a, b)
 
 
 def _punti(s, cineteca=()):

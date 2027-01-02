@@ -489,7 +489,7 @@ def cinemap_mancanti(d, log, oggi, scarica=None, massimo=80):
 def scopri(d, log):
     """Cerca sale nuove nelle pagine dei comuni della provincia su movieplayer."""
     h = scarica(f"https://movieplayer.it/cinema/{MP_CITTA}/")
-    note = {s.get("fonte") for s in d["sale"]}
+    note = {u for s in d["sale"] for u in [s.get("fonte")] + (s.get("fonti_altre") or [])}   # 2/1/2027: anche le pagine delle schede unite, se no il doppione torna il lunedì
     nuove = 0
     # le sale del capoluogo stanno sulla pagina della provincia (Bologna le ha già, censite a mano)
     pagine = [] if CITTA == "bo" else [(UFFICIALI[0], h)]
