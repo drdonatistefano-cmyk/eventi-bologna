@@ -1,0 +1,8 @@
+/* 2/1/2027 (Stefano, restyling «A1»): le pagine fisse di Events con lo stesso vestito della guida */
+@font-face{font-family:Titoli;font-weight:700;font-display:swap;src:url(../font/space-grotesk-700.woff2) format("woff2")}
+@font-face{font-family:Testo;font-weight:400 500;font-display:swap;src:url(../font/inter-400.woff2) format("woff2")}
+@font-face{font-family:Testo;font-weight:600 900;font-display:swap;src:url(../font/inter-600.woff2) format("woff2")}
+html[lang]{--bg:#fff;--ink:#15202b;--mute:#566370;--line:#e2e7ec;--acc:#1f4767;--a:#1f4767}
+html[lang] body{font-family:Testo,system-ui,-apple-system,"Segoe UI",sans-serif;-webkit-font-smoothing:antialiased}
+html[lang] :is(h1,h2:not(.ct),h3,.marchio){font-family:Titoli,"Avenir Next",sans-serif;letter-spacing:-.02em}
+html[lang] .lede{color:var(--mute)}html[lang] :is(.cifre div,.bollino){background:#eaf1f7}html[lang] :is(.pc,.cc){border-color:var(--line);box-shadow:none}html[lang] .pc .mono{font-family:Titoli,sans-serif}html[lang] h2.ct{text-transform:none;letter-spacing:0}

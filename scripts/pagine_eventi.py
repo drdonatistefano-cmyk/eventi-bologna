@@ -120,7 +120,17 @@ CSS = (   # 3/12/2026: aspetto della guida nuova (colori, sigillo, schede); Stef
        ".mini{flex:none;width:52px;height:52px;border-radius:12px;background:var(--c);color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;font-size:11px;font-weight:800;text-transform:uppercase}"
        ".mini b{font:700 20px/1 var(--serif)}.tt b{display:block;font-size:15.5px}.tt small{color:var(--mute)}"
        "footer{border-top:1px solid var(--line);margin-top:34px;padding:16px 0 30px;font-size:13.5px;color:var(--mute)}footer a{color:var(--mute)}"
-       "@media(min-width:700px){.w{padding:0 24px}.cop{padding:30px 28px 26px}.data{padding:18px 22px}.lt,.lbtn{padding-left:22px;padding-right:22px}.mappa{height:240px}}")
+       "@media(min-width:700px){.w{padding:0 24px}.cop{padding:30px 28px 26px}.data{padding:18px 22px}.lt,.lbtn{padding-left:22px;padding-right:22px}.mappa{height:240px}}"
+       # 2/1/2027 (Stefano, restyling «A1»): lo stesso vestito della guida: bianco, Space Grotesk e Inter, niente ombre. Solo questo foglio, le pagine non cambiano
+       "@font-face{font-family:Titoli;font-weight:700;font-display:swap;src:url(/font/space-grotesk-700.woff2) format('woff2')}"
+       "@font-face{font-family:Testo;font-weight:400 500;font-display:swap;src:url(/font/inter-400.woff2) format('woff2')}"
+       "@font-face{font-family:Testo;font-weight:600 900;font-display:swap;src:url(/font/inter-600.woff2) format('woff2')}"
+       ":root{--bg:#fff;--paper:#fff;--ink:#15202b;--mute:#566370;--line:#e2e7ec;--acc:#2d5f8a;--acc-ink:#1f4767;--serif:Titoli,'Avenir Next',sans-serif}"
+       "body{font-family:Testo,system-ui,-apple-system,'Segoe UI',sans-serif;-webkit-font-smoothing:antialiased}.btn{font:600 16px Testo,system-ui,sans-serif}"
+       "header.top{background:#fff;backdrop-filter:none}.marchio,.cop h1,h2{letter-spacing:-.02em}.tondo{font-weight:400}"
+       ".cop{background:var(--c);box-shadow:none}.gen{text-transform:none;letter-spacing:0;font-weight:600}.cal span,.mini{text-transform:none;letter-spacing:0;font-weight:600}"
+       ".dd .q,.ore span,.lbtn a,.vicini a{font-weight:600}.ore span{background:#eaf1f7;border-color:transparent}.mappa{background:#dfeaf2}.lbtn a{background:#eaf1f7}"
+       ".descr{font-family:Testo,system-ui,sans-serif}.btn.sec{border-color:#c5ced7}")
 
 
 COLORI = {"Teatro": "#3f7a4c", "Rock": "#4f5fb0", "Jazz": "#2a7f7a", "Pop e altra musica": "#7d4f9a", "Classica": "#8a7356",

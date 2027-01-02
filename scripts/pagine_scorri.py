@@ -87,7 +87,7 @@ def pagina(modello, c, cartella, accesa, elenco):
             raise SystemExit(f"pagine_scorri: nel modello manca {a.strip()}")
         s = s.replace(a, "", 1)
     t = testa(c)
-    s = s.replace('<meta name="theme-color" content="#f6efe4">', '<meta name="theme-color" content="#f6efe4">\n' + t
+    s = s.replace('<meta name="theme-color" content="#ffffff">', '<meta name="theme-color" content="#ffffff">\n' + t
                   + ("" if accesa else '\n<meta name="robots" content="noindex">'), 1)
     h1 = "Concerti, teatro, mostre e cinema a Bologna</h1>"
     if s.count(h1) != 1: raise SystemExit("pagine_scorri: nel modello manca il titolo H1")
@@ -104,7 +104,7 @@ def pagina(modello, c, cartella, accesa, elenco):
     # 8/12/2026 (Stefano: «velocizza il sito»): versioni.js della città si chiede appena arriva l'intestazione, con lo
     # stesso indirizzo che userà il codice (al minuto): i dati partono senza aspettare che tutto il codice sia eseguito.
     vurl = ("/" + cartella if cartella else "/italia") + "/versioni.js?t="   # 10/12/2026: la pagina principale apre Tutta Italia
-    s = s.replace('<meta name="theme-color" content="#f6efe4">', '<meta name="theme-color" content="#f6efe4">\n<script>(function(){var l=document.createElement("link");'
+    s = s.replace('<meta name="theme-color" content="#ffffff">', '<meta name="theme-color" content="#ffffff">\n<script>(function(){var l=document.createElement("link");'
                   f'l.rel="preload";l.as="script";l.href="{vurl}"+Math.floor(Date.now()/6e4);document.head.appendChild(l)}})()</script>', 1)
     s = snella(s)
     dest = os.path.join(RADICE, cartella, "index.html")
