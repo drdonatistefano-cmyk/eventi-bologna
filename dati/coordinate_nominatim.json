@@ -17189,7 +17189,7 @@
 "Teatro Juvarra, Torino": "2026-12-23",
 "Gate Club, Torino": "2026-12-23",
 "Blackmoon, Torino": "2026-12-09",
-"Tuxedo, Torino": "2026-12-09",
+"Tuxedo, Torino": "2027-01-02",
 "Serata Sisal Torino, Torino": "2026-12-09",
 "Auditorium MCE, Torino": "2026-12-09",
 "Piccolo Teatro Comico, Torino": "2026-12-23",
@@ -22047,7 +22047,12 @@
 "Arcadia, Santa Croce Camerina": "2027-01-01",
 "Cineteatro San Filippo Neri, San Benedetto del Tronto": "2027-01-01",
 "Sala Parrocchiale Anton Gregorcic, Gorizia": "2027-01-01",
-"P|Sala Parrocchiale Anton Gregorcic, Gorizia": "2027-01-01"
+"P|Sala Parrocchiale Anton Gregorcic, Gorizia": "2027-01-01",
+"Ristorante Officina Della Birra, Bresso": "2027-01-02",
+"Casa Del Quartiere Nizza Millefonti Il Barrito, Torino": "2027-01-02",
+"Palazzi dell'Arte di Rimini (Palazzo del Podestà) Rimini, Rimini": "2027-01-02",
+"Palazzi dell'Arte di Rimini   Rimini, Rimini": "2027-01-02",
+"Pieve di Santa Margherita del Gruagno, Moruzzo": "2027-01-02"
 },
 "Vicolo Alemagna, Bologna": [
 {
@@ -187165,5 +187170,351 @@
 "lon": 16.8151117
 }
 ],
-"O|Centro Insieme Reggio Emilia Via Della Canalina 19|Reggio nell'Emilia": []
+"O|Centro Insieme Reggio Emilia Via Della Canalina 19|Reggio nell'Emilia": [],
+"Ristorante Officina Della Birra, Bresso": [],
+"P|Ristorante Officina Della Birra, Bresso": [
+{
+"lat": 45.536514,
+"lon": 9.1980977,
+"tipo": "pub",
+"nome": "Officina della Birra",
+"classe": "amenity",
+"comune": "Bresso",
+"fonte": "photon"
+}
+],
+"Bresso, provincia di Milano": [
+{
+"lat": 45.5372394,
+"lon": 9.1889678,
+"tipo": "administrative",
+"nome": "Bresso",
+"classe": "boundary",
+"comune": "Bresso"
+}
+],
+"Casa Del Quartiere Nizza Millefonti Il Barrito, Torino": [],
+"P|Casa Del Quartiere Nizza Millefonti Il Barrito, Torino": [
+{
+"lat": 45.0393572,
+"lon": 7.6725496,
+"tipo": "community_centre",
+"nome": "Casa del Quartiere Barrito",
+"classe": "amenity",
+"comune": "Torino",
+"fonte": "photon"
+}
+],
+"W|Casa Del Quartiere Nizza Millefonti Il Barrito|Torino": [],
+"O|Casa Del Quartiere Nizza Millefonti Il Barrito|Torino": [],
+"O|Tuxedo|Torino": [],
+"Basilica di Sant’Antonino, Sorrento": [
+{
+"lat": 40.6270507,
+"lon": 14.3753945,
+"tipo": "restaurant",
+"nome": "La Basilica",
+"classe": "amenity",
+"comune": "Sorrento"
+}
+],
+"W|Basilica di Sant’Antonino|Sorrento": [
+[
+45.049627,
+9.694845
+],
+[
+40.62715,
+14.37522
+]
+],
+"Bourbon Street Napoli, Napoli": [
+{
+"lat": 40.8501986,
+"lon": 14.2507815,
+"tipo": "bar",
+"nome": "Bourbon Street",
+"classe": "amenity",
+"comune": "Napoli"
+}
+],
+"O|Antica Stamperia Rubattino|Roma": [],
+"Palazzi dell'Arte di Rimini (Palazzo del Podestà) Rimini, Rimini": [],
+"P|Palazzi dell'Arte di Rimini (Palazzo del Podestà) Rimini, Rimini": [
+{
+"lat": 43.8590612,
+"lon": 12.687976,
+"tipo": "restaurant",
+"nome": "Il Ristoro di Palazzo Viviani",
+"classe": "amenity",
+"comune": "Montegridolfo",
+"fonte": "photon"
+},
+{
+"lat": 44.0628433,
+"lon": 12.4475803,
+"tipo": "yes",
+"nome": "Palazzo Della Poesia",
+"classe": "building",
+"comune": "Santarcangelo di Romagna",
+"fonte": "photon"
+},
+{
+"lat": 43.9009181,
+"lon": 12.5692743,
+"tipo": "residential",
+"nome": "Via Palazzo",
+"classe": "highway",
+"comune": "Gemmano",
+"fonte": "photon"
+}
+],
+"Palazzi dell'Arte di Rimini   Rimini, Rimini": [],
+"P|Palazzi dell'Arte di Rimini   Rimini, Rimini": [
+{
+"lat": 44.0593478,
+"lon": 12.5768416,
+"tipo": "drinking_water",
+"nome": "Casa dell'Acqua di Rimini",
+"classe": "amenity",
+"comune": "Rimini",
+"fonte": "photon"
+},
+{
+"lat": 44.0624889,
+"lon": 12.5670344,
+"tipo": "museum",
+"nome": "Museo della città di Rimini Luigi Tonini",
+"classe": "tourism",
+"comune": "Rimini",
+"fonte": "photon"
+},
+{
+"lat": 44.0355281,
+"lon": 12.5887012,
+"tipo": "recycling",
+"nome": "Stazione ecologica di Rimini - Via Macanno",
+"classe": "amenity",
+"comune": "Rimini",
+"fonte": "photon"
+}
+],
+"W|Palazzi dell'Arte di Rimini (Palazzo del Podestà) Rimini|Rimini": [],
+"O|Palazzi dell'Arte di Rimini (Palazzo del Podestà) Rimini|Rimini": [],
+"O|La Capannina|Pistoia": [],
+"O|Circolo Rinascita. Sala Da Ballo|Agliana": [],
+"O|Forum Banca Alta Toscana|Quarrata": [],
+"Centro storico, Pistoia": [
+{
+"lat": 43.7648441,
+"lon": 11.2493472,
+"tipo": "government",
+"nome": "Soprintendenza Archeologia, Belle Arti e Paesaggio per la città metropolitana di Firenze e le province di Pistoia e Prato",
+"classe": "office",
+"comune": "Firenze"
+},
+{
+"lat": 43.9332694,
+"lon": 10.9157909,
+"tipo": "limited_traffic_zone",
+"nome": "ZTL Centro Storico",
+"classe": "boundary",
+"comune": "Pistoia"
+}
+],
+"W|Centro storico|Pistoia": [
+[
+42.760587,
+11.114023
+],
+[
+41.899,
+12.4766
+]
+],
+"O|Centro storico|Pistoia": [
+{
+"nome": "Museo Storico Documentale dell'Agricoltura e del Vivaismo",
+"lat": 43.9221237,
+"lon": 10.9489786
+},
+{
+"nome": "Archivio storico e biblioteca della CGIL di Pistoia",
+"lat": 43.9307449,
+"lon": 10.9088167
+},
+{
+"nome": "Biblioteca Istituto storico della Resistenza e della società contemporanea",
+"lat": 43.9363062,
+"lon": 10.9099714
+},
+{
+"nome": "ZTL Centro Storico",
+"lat": 43.9332744,
+"lon": 10.9155557
+}
+],
+"O|Sede Auser Filo D'argento|Viareggio": [],
+"O|Paladance|Reggio nell'Emilia": [],
+"O|Circolo Ricreativo Novellarese|Reggio nell'Emilia": [],
+"O|Milonga Malena|Reggio nell'Emilia": [],
+"O|Circolo Tempo Libero Bagnolo|Bagnolo in Piano": [],
+"O|Casa Del Tango Barrio De Tango|Reggio nell'Emilia": [],
+"O|Zaya Club|Palermo": [],
+"O|Chiesa Parrocchiale di Fontanaluccia|Modena": [],
+"O|diverse location Fiorano Modenese|Fiorano Modenese": [],
+"O|Centro Socioculturale 'la Tuberosa'|Siena": [],
+"O|Tango Loft|Pagnacco": [
+{
+"nome": "Tango Loft",
+"lat": 46.1003369,
+"lon": 13.1832209
+}
+],
+"Pieve di Santa Margherita del Gruagno, Moruzzo": [],
+"P|Pieve di Santa Margherita del Gruagno, Moruzzo": [
+{
+"lat": 46.1116092,
+"lon": 13.152268,
+"tipo": "village",
+"nome": "Santa Margherita del Gruagno",
+"classe": "place",
+"comune": "Moruzzo",
+"fonte": "photon"
+},
+{
+"lat": 46.1126337,
+"lon": 13.1569002,
+"tipo": "fort",
+"nome": "Ex forte Santa Margherita del Gruagno",
+"classe": "historic",
+"comune": "Moruzzo",
+"fonte": "photon"
+},
+{
+"lat": 46.1128604,
+"lon": 13.156855,
+"tipo": "festival_grounds",
+"nome": "Forte di Santa Margherita",
+"classe": "amenity",
+"comune": "Moruzzo",
+"fonte": "photon"
+}
+],
+"W|Pieve di Santa Margherita del Gruagno|Moruzzo": [
+[
+46.112083,
+13.152139
+]
+],
+"Moruzzo, provincia di Udine": [
+{
+"lat": 46.1202406,
+"lon": 13.123152,
+"tipo": "administrative",
+"nome": "Moruzzo",
+"classe": "boundary",
+"comune": "Moruzzo"
+}
+],
+"O|Nuovo Teatro Comunale|Cortemilia": [],
+"O|Collisioni Rock Circus|Alba": [],
+"O|Sala Polivalente del Convento Francescano di Cortemilia|Cortemilia": [],
+"O|Foyer|Saluzzo": [],
+"O|Palà Club|Boves": [
+{
+"nome": "Au palais des enfants",
+"lat": 49.8442085,
+"lon": 2.3914165
+},
+{
+"nome": "Palazzetto dello sport Carlo Giraudo",
+"lat": 44.3189385,
+"lon": 7.5579948
+}
+],
+"O|Centro Socio Culturale Pino Monaldi|Pesaro": [
+{
+"nome": "Centro Socioculturale Novecento \"Pino Monaldi\"",
+"lat": 43.8903349,
+"lon": 12.9064532
+}
+],
+"O|live: IESSE + Loskasound + Panjea|Cesena": [],
+"O|Vedi programma completo|Verona": [],
+"O|Tecnogas Auditorium|Albignasego": [],
+"O|Big Club|Padova": [
+{
+"nome": "Tono Abbigliamento",
+"lat": 45.4010627,
+"lon": 11.9433517
+},
+{
+"nome": "Biglietteria Tram e Bus",
+"lat": 45.4172932,
+"lon": 11.879836
+},
+{
+"nome": "Biglietteria Automatica",
+"lat": 45.417316,
+"lon": 11.8804355
+},
+{
+"nome": "Biglietteria Automatica",
+"lat": 45.4174979,
+"lon": 11.879978
+},
+{
+"nome": "Bigoi",
+"lat": 45.4030236,
+"lon": 11.8754769
+},
+{
+"nome": "Biglietteria Trenitalia",
+"lat": 45.4174359,
+"lon": 11.8805504
+},
+{
+"nome": "Biglietteria Palazzo della Ragione",
+"lat": 45.4071185,
+"lon": 11.8755887
+},
+{
+"nome": "Biglietteria Palazzo del Bo",
+"lat": 45.4068859,
+"lon": 11.8772352
+},
+{
+"nome": "Big Bang Pizza",
+"lat": 45.4075539,
+"lon": 11.8863467
+},
+{
+"nome": "Bepe Bigoi Padova",
+"lat": 45.4002459,
+"lon": 11.8756085
+}
+],
+"O|Biblioteca Centro Culturale \"Andrea Mantegna\" Piazzola sul Brenta|Piazzola sul Brenta": [],
+"O|Cinema Teatro Don Bosco|Padova": [
+{
+"nome": "Istituto Don Bosco Padova",
+"lat": 45.39848,
+"lon": 11.8965903
+},
+{
+"nome": "Teatro Piccolo Don Bosco",
+"lat": 45.382723,
+"lon": 11.8520666
+},
+{
+"nome": "Scuola primaria Don Bosco",
+"lat": 45.3809047,
+"lon": 11.8513426
+}
+],
+"O|Parcheggio Nord Stadio Euganeo|Padova": [],
+"O|Arena Spettacoli|Padova": [],
+"O|Associazione Sportiva Dilettantistica Puerto Escondido|Padova": [],
+"O|Damisela|Boara Pisani": []
 }
