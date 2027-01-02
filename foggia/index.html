@@ -4,7 +4,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="theme-color" content="#f6efe4">
+<meta name="theme-color" content="#ffffff">
 <script>(function(){var l=document.createElement("link");l.rel="preload";l.as="script";l.href="/foggia/versioni.js?t="+Math.floor(Date.now()/6e4);document.head.appendChild(l)})()</script>
 <title>Ach's Events Guide – concerti, club, teatro, mostre e cinema a Foggia</title>
 <meta name="description" content="Ach&#39;s Events Guide: concerti, club, teatro, mostre e cinema a Foggia e provincia, con date, orari, luoghi e link ai biglietti.">
@@ -24,6 +24,7 @@
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="Events">
+<link rel="preload" href="/font/space-grotesk-700.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="/font/inter-400.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="/font/inter-600.woff2" as="font" type="font/woff2" crossorigin>
 <script>try{var f=localStorage.getItem("ach-forma");if(f==="fitto"||f==="medio")document.documentElement.classList.add(f)}catch(e){}</script>
 <style>
 :root{
@@ -1034,6 +1035,139 @@ html.medio #vista .voce .vazioni svg{width:22px;height:22px;fill:none;stroke:var
 #schermo .nu.f3 h2{font-size:25px}#schermo .nu.f6 h2{font-size:20px}
 }
 </style>
+<style>
+@font-face{font-family:Titoli;src:url("/font/space-grotesk-700.woff2") format("woff2");font-weight:700;font-display:swap}
+@font-face{font-family:Testo;src:url("/font/inter-400.woff2") format("woff2");font-weight:400 500;font-display:swap}
+@font-face{font-family:Testo;src:url("/font/inter-600.woff2") format("woff2");font-weight:600 900;font-display:swap}
+html[lang]{--sans:Testo,system-ui,-apple-system,"Segoe UI",sans-serif;--ros:#c2334d}
+html[lang] body{-webkit-font-smoothing:antialiased}
+html[lang] .titoloH{font-family:var(--sans);font-weight:400;color:var(--mute);letter-spacing:0}
+html[lang] .tondo span{font-weight:400}
+html[lang] .pm1 button.pill{box-shadow:none;font-weight:600}
+html[lang] .pm1 small{font-weight:400}
+html[lang] .sezioni svg,html[lang] nav.basso svg{stroke-width:1.5}
+html[lang] .sezioni button{font-weight:600;letter-spacing:0}
+html[lang] .sezioni button small,html[lang] .sezioni button.on small{background:none;border:0;box-shadow:none;color:var(--mute);font-weight:400;top:-5px;right:auto;left:calc(50% + 15px);min-width:0;padding:0;letter-spacing:0}
+html[lang] .sezioni button.on small{color:var(--terra)}
+html[lang] header{background:var(--bg)!important}
+html[lang] .filtri.tempo{background:none!important;box-shadow:none!important;border:0}
+html[lang] .filtri.tempo .chip{font-weight:400!important;color:var(--mute)!important;box-shadow:none!important}
+html[lang] .filtri.tempo .chip.on{font-weight:600!important}
+html[lang] .filtri.fa .gw{background:none!important;box-shadow:none!important}
+html[lang] .filtri.fa .chip{font-weight:400!important;color:var(--mute)!important}
+html[lang] .filtri.fa .chip.on:not(.filtrib):not(.forma){font-weight:600!important;color:var(--terra-ink)!important}
+html[lang] .filtri.fa .chip.on .gw{color:var(--terra)!important}
+html[lang] .filtri.fa .gw small{background:none!important;border:0!important;box-shadow:none!important;color:var(--mute)!important;font-weight:400!important;top:-3px!important;right:auto!important;left:calc(100% - 3px)!important;padding:0!important;min-width:0!important}
+html[lang] .filtri.fa .gi{stroke-width:1.6}
+html[lang] #filtri .chip.filtrib,html[lang] #filtri .chip.forma{background:transparent!important;color:var(--ink)!important;border:1px solid var(--bordo)!important;box-shadow:none!important;font-weight:600!important}
+html[lang] #filtri .chip.filtrib.on,html[lang] #filtri .chip.filtrib:has(b){background:var(--terra-soft)!important;border-color:var(--terra)!important;color:var(--terra-ink)!important}
+html[lang] .filtrib svg{stroke:currentColor}
+html[lang] .v-tiktok .trig{background:none;box-shadow:none;color:var(--terra-ink);font-weight:600;padding-left:0}
+html[lang] .v-tiktok .trig i{background:none;width:20px;height:20px}
+html[lang] .v-tiktok .trig i svg{width:16px;height:16px}
+html[lang] .testa b{font-weight:600}
+html[lang] .cop2{box-shadow:none!important}
+html[lang] .cop2::after,html[lang] .cop2 .cfil{display:none}
+html[lang] .cop2 .cg,html[lang] .cop2 .cm{letter-spacing:.02em;text-transform:none;font-weight:600;font-size:13px}
+html[lang] .cop2 .cb,html[lang] .cop2 .cb.oggi{background:none;box-shadow:none;padding:0;color:var(--ros);letter-spacing:0;text-transform:none;font-size:12.5px;font-weight:600}
+html[lang] .cop2 .cn{font-family:var(--serif);letter-spacing:-.03em}
+html[lang] .cop2 .ch{background:none;border:0;color:inherit;padding:0;font-size:14px;font-weight:600}
+html[lang] .vcom{border:0;padding:0 0 0 9px;color:var(--ink);align-items:flex-start;text-align:left}
+html[lang] .vcom b{font-weight:600;font-size:13px}
+html[lang] .vcom small{font-weight:400;letter-spacing:.02em;font-size:11.5px;color:var(--mute);opacity:1}
+html[lang] .vq{font-weight:600;color:var(--terra)}
+html[lang] .pin{display:none}
+html[lang] .voce .vl::before{content:"";display:inline-block;width:13px;height:13px;margin-right:5px;vertical-align:-2px;background:var(--mute);
+-webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='2'%3E%3Cpath d='M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.800 12 21 12 21z'/%3E%3Ccircle cx='12' cy='9.500' r='2.500'/%3E%3C/svg%3E") center/contain no-repeat;
+mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='2'%3E%3Cpath d='M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.800 12 21 12 21z'/%3E%3Ccircle cx='12' cy='9.500' r='2.500'/%3E%3C/svg%3E") center/contain no-repeat}
+html[lang] .voce .vl b,html[lang] .voce .vl .entra{font-size:13.5px}
+html[lang] .voce .vl b{font-weight:600}
+html[lang] .voce .vl .entra{font-weight:400}
+html[lang] .voce .vd{color:var(--mute)}
+html[lang] .va,html[lang] .va.wa{background:none;border-color:transparent;box-shadow:none}
+html[lang] .va:hover{background:var(--terra-soft)}
+html[lang] .va svg{fill:var(--mute)}
+html[lang] .va.wa svg{fill:#1c9a4b}
+html[lang] .va.salvato svg{fill:var(--ros)}
+html[lang] .va.scheda{color:var(--mute);font-weight:600}
+html[lang] .va.link{background:none;border:1px solid var(--terra);box-shadow:none}
+html[lang] .va.link svg{fill:var(--terra)}
+html[lang] .va.link svg path[stroke]{stroke:var(--terra)}
+html[lang] .va.link:hover{background:var(--terra)}
+html[lang] .va.link:hover svg{fill:#fff}
+html[lang] .va.link:hover svg path[stroke]{stroke:#fff}
+html[lang] .vazioni{gap:2px}
+html[lang] .vazioni .va:first-child{margin-left:-10px}
+html[lang] nav.basso :is(button,a.con){font-weight:400}
+html[lang] nav.basso button.on{font-weight:600}
+html[lang] .avvia{border:1px solid var(--bordo);box-shadow:0 4px 18px rgba(20,32,43,.12);font-weight:600}
+html[lang] .scheda-chiara .s2descr,html[lang] #schermo .s2descr{font-family:var(--sans);color:var(--ink);line-height:1.55}
+html[lang] #schermo .t2 h2{font-family:var(--serif)}
+html[lang] #schermo .s2cta{box-shadow:none;font-weight:600}
+html[lang] #schermo .s2t b,
+html[lang] #schermo .s2altri b,
+html[lang] #schermo .s2altri h3,
+html[lang] #schermo .s2fatti dd{font-weight:600}
+html[lang] .timbro{font-family:var(--serif)}
+html[lang] .pmF .pmB{box-shadow:none}
+html[lang].fitto #vista .voce h4{font-weight:600}
+html[lang]{--bg:#fff;--paper:#fff;--ink:#15202b;--mute:#566370;--faint:#7c8894;--line:#e2e7ec;--bordo:#c5ced7;--terra:#2d5f8a;--terra-soft:#eaf1f7;--terra-ink:#1f4767;--serif:Titoli,"Avenir Next",sans-serif}
+html[lang] .marchio,html[lang] .timbro{letter-spacing:-.02em}
+html[lang] .sezioni button .ic{width:46px;height:38px;border-radius:19px;background:color-mix(in srgb,var(--cc) 10%,#fff);color:var(--cc)}
+html[lang] .sezioni button.on .ic{background:var(--cc);color:#fff}
+html[lang] .sezioni button.on{color:var(--ink)}
+html[lang] .sezioni svg{width:23px;height:23px}
+html[lang] .sezioni button small,html[lang] .sezioni button.on small{left:calc(50% + 22px);top:-4px;color:var(--mute)}
+html[lang] .sezioni button:nth-child(1){--cc:#2d5f8a}
+html[lang] .sezioni button:nth-child(2){--cc:#a0603a}
+html[lang] .sezioni button:nth-child(3){--cc:#a8466e}
+html[lang] .sezioni button:nth-child(4){--cc:#2a7f7a}
+html[lang] .sezioni button:nth-child(5){--cc:#4f5fb0}
+html[lang] .sezioni button:nth-child(6){--cc:#7a6a2c}
+html[lang] .filtri.tempo .chip.on{background:var(--terra-soft)!important;border-color:transparent!important;color:var(--terra-ink)!important}
+html[lang] #vista .voce{border:0;box-shadow:none;border-radius:0;border-top:1px solid var(--line);padding-left:0}
+html[lang]:not(.fitto):not(.medio) #vista .voce{padding-right:0}
+html[lang]:not(.fitto) .cop2{border-radius:16px!important;background:color-mix(in srgb,var(--c) 9%,#fff)!important}
+html[lang] .voce h4{letter-spacing:-.015em;font-weight:700}
+html[lang] .giorno{font-size:23px;letter-spacing:-.02em;color:var(--ink)}
+html[lang] .cop2 .cn{letter-spacing:-.05em}
+html[lang] nav.basso{background:#fff}
+html[lang] #schermo .t2 h2{letter-spacing:-.025em}
+@media (min-width:1100px){html[lang].scheda-chiara #schermo,
+html[lang] .scheda-chiara #schermo,
+html[lang].scheda-chiara #schermo #flusso,
+html[lang] .scheda-chiara #schermo #flusso{background:#edf1f4}}
+html[lang].fitto #vista .voce{border-top:0;border-bottom:1px solid var(--line)}
+html[lang] .filtrif.fx2>div{background:var(--bg)!important}
+html[lang] .pmF label,html[lang] .pmF .vista,html[lang] .pmF .pmX{background:var(--terra-soft)}
+html[lang] .voce .durM,html[lang] .voce .durM *{white-space:nowrap}
+html[lang] .voce .durM{letter-spacing:-.02em}
+html[lang] .voce .durT{gap:4px;font-size:11.5px;justify-content:space-between}html[lang] .voce .durT b{font-weight:600}html[lang] .voce .stM{padding-left:6px;padding-right:6px;font-size:11px}
+@media (min-width:700px) and (max-width:1099px){html[lang] .voce .durT{gap:2px;font-size:10.5px;letter-spacing:-.03em}html[lang] .voce .stM{padding-left:4px;padding-right:4px;font-size:10px}}
+html[lang] .fx2 .x2box{background:#fff;border:1px solid var(--line)}
+html[lang] .fx2 .x2box>div:first-of-type:has(button.on){background-color:var(--terra-soft)}
+html[lang]{--box:17%;--bolla:18%;--testa:#fff}
+html[lang] header{background:var(--testa)!important}
+html[lang] .sezioni button .ic{background:color-mix(in srgb,var(--cc) var(--bolla),#fff)}
+html[lang] .sezioni button.on .ic{background:var(--cc)}
+html[lang]:not(.fitto) .cop2{background:color-mix(in srgb,var(--c) var(--box),#fff)!important}
+html[lang] .cop2 .cn{color:color-mix(in srgb,var(--c) 90%,#000)}
+html[lang] .cop2{color:color-mix(in srgb,var(--c) 70%,#000)}
+html[lang] .giorno{color:var(--terra-ink)}
+html[lang] .filtri.fa .gw{background:color-mix(in srgb,var(--c) var(--bolla),#fff)!important}
+html[lang] .filtri.fa .gw small{left:calc(100% + 1px)!important}
+html[lang] .filtri.tempo .chip.on{background:var(--terra)!important;color:#fff!important}
+html[lang] .va.link{background:var(--terra)}
+html[lang] .va.link svg{fill:#fff}
+html[lang] .va.link svg path[stroke]{stroke:#fff}
+html[lang].fitto .va.link,html[lang].medio .va.link{background:none}
+html[lang]:is(.fitto,.medio) .va.link svg{fill:var(--terra)}
+html[lang]:is(.fitto,.medio) .va.link svg path[stroke]{stroke:var(--terra)}
+html[lang] .va svg{fill:var(--terra)}
+html[lang] .va:not(.link):not(.wa):not(.salvato) svg{fill:var(--terra)}
+html[lang] .va.scheda{color:var(--terra)}
+html[lang] .vcom b{color:var(--ink)}
+</style>
 </head>
 <body>
 <header>
@@ -1874,8 +2008,8 @@ return '<article class="voce" data-i="'+i+'">'+
 '<div class="sx" style="--c:'+c+'">'+copertina(x,c,gb,o,d)+(cb?'<div class="vcom"><b>'+esc(cb.t)+'</b>'+(cb.sg?"<small>"+cb.sg+"</small>":"")+'</div>':"")+"</div>"+
 '<div class="corpo"><div class="vq">'+quando+'</div><h4>'+esc(x.titolo)+'</h4><div class="rigaV"><span class="vdt">'+dataHtml(x,d)+'</span><p class="vinfo">'+rigaInfo(x,d,cb)+'</p></div>'+
 (m?'<div class="vm">'+m+"</div>":"")+(x.sez==="m"?barraMostra(x):"")+
-(x.sale?'<div class="vl vsale">📍 In <b>'+x.sale.length+' cinema</b>: '+esc(x.sale.slice(0,3).map(function(s){return s.luogo.replace(/^(Cinema|Pop Up Cinema)\s+/,"")}).join(", "))+(x.sale.length===4?" e un altro":x.sale.length>4?" e altri "+(x.sale.length-3):"")+' <span class="entra">tutte le sale ›</span></div>':
-'<div class="vl">📍 <b>'+esc(x.luogo)+"</b>"+(x.citta&&!cbx?" · "+esc(x.citta):"")+' <span class="entra">programma ›</span></div>')+
+(x.sale?'<div class="vl vsale"><span class="pin">📍</span> In <b>'+x.sale.length+' cinema</b>: '+esc(x.sale.slice(0,3).map(function(s){return s.luogo.replace(/^(Cinema|Pop Up Cinema)\s+/,"")}).join(", "))+(x.sale.length===4?" e un altro":x.sale.length>4?" e altri "+(x.sale.length-3):"")+' <span class="entra">tutte le sale ›</span></div>':
+'<div class="vl"><span class="pin">📍</span> <b>'+esc(x.luogo)+"</b>"+(x.citta&&!cbx?" · "+esc(x.citta):"")+' <span class="entra">programma ›</span></div>')+
 (x.descr?'<p class="vd">'+esc(x.descr)+"</p>":"")+vocePill(x)+
 '<div class="vazioni'+(x.link?" conl":"")+'"><button class="va salva'+(eSalvato(x)?" salvato":"")+'" aria-label="Salva">'+IC.cuore+'</button><a class="va wa" href="'+esc(waEv(x))+'" target="_blank" rel="noopener" aria-label="Condividi su WhatsApp">'+WAI+'</a>'+
 '<button class="va suMappa" aria-label="Mappa">'+IC.mappa+"</button>"+(x.scheda?'<a class="va scheda" href="'+esc(x.scheda)+'" target="_blank" rel="noopener" aria-label="Scheda dell\'evento">i</a>':"")+(x.link?'<a class="va link" href="'+esc(x.link)+'" target="_blank" rel="noopener" aria-label="'+(x.haBigl===false?"Informazioni":"Biglietti")+'" title="'+(x.haBigl===false?"Informazioni":"Biglietti")+'">'+IC.biglietti+"</a>":"")+"</div>"+
