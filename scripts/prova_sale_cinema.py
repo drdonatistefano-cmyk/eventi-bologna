@@ -73,6 +73,13 @@ x = [{"nome": "Cinema Multisala Cinergia", "citta": "Rovigo", "fonte": "https://
 SC.unisci_doppioni(x); atteso("Cinergia di Rovigo oggi è Notorious", [y["nome"] for y in x], ["Notorious Cinemas - Rovigo"])
 x = [{"nome": "Cinema Monviso", "citta": "Cuneo", "film": []}, {"nome": "Cinema Monviso", "citta": "Torino", "film": []}]
 SC.indirizzi_a_mano(x); atteso("indirizzo a mano solo nel suo comune", [y.get("indirizzo") for y in x], ["Via XX Settembre, 14, Cuneo", None])
+# 2/1/2027: la Multisala Roma di Andria era anche a Barletta (MoviePlayer): stessa via, stesso nome, stesse proiezioni
+ff = [{"titolo": "A", "orari": [], "giorni": {"2027-01-02": ["16:00", "18:00", "20:00"]}}, {"titolo": "B", "orari": [], "giorni": {"2027-01-02": ["17:00", "19:00", "21:00"]}}]
+cp = lambda: json.loads(json.dumps(ff))
+x = [{"nome": "Multisala Roma", "citta": "Andria", "indirizzo": "via Flavio Giugno, 6 - Andria", "mymovies": "m", "film": cp()}, {"nome": "Cinema Multisala Roma", "citta": "Barletta", "indirizzo": "Via Flavio Giugno, Barletta", "film": cp()}]
+SC.unisci_doppioni(x); atteso("stessa sala in due comuni", [y["citta"] for y in x], ["Andria"])
+x = [{"nome": "Cinema Italia", "citta": "Andria", "indirizzo": "Via Roma 6", "film": cp()}, {"nome": "Cinema Italia", "citta": "Barletta", "indirizzo": "Via Mazzini 6", "film": cp()}]
+SC.unisci_doppioni(x); atteso("vie diverse in due comuni: restano due", len(x), 2)
 for k in ("SC.unisci_doppioni", "SC.stessa_sala", "SC.completa_citta", "SC.indirizzi_a_mano", "SC.indirizzi_dal_censimento"):
     if k not in c: err.append(f"cinema_auto.py non usa {k}")
 # le sale senza la pagina CineMap la cercano nel loro comune a ogni giro (21/12: UCI Meridiana aveva solo oggi, niente Dune domani)
