@@ -1,6 +1,6 @@
 {
- "aggiornato": "2027-01-01",
- "giorno_orari": "2027-01-01",
+ "aggiornato": "2027-01-02",
+ "giorno_orari": "2027-01-02",
  "sale": [
   {
    "id": "c002",
@@ -19,10 +19,6 @@
       "17:00"
      ],
      "giorni": {
-      "2027-01-01": [
-       "14:40",
-       "17:00"
-      ],
       "2027-01-02": [
        "14:40",
        "17:00"
@@ -50,11 +46,6 @@
       "21:30"
      ],
      "giorni": {
-      "2027-01-01": [
-       "14:40",
-       "18:00",
-       "21:30"
-      ],
       "2027-01-02": [
        "14:40",
        "18:00",
@@ -67,32 +58,24 @@
       ]
      },
      "versione": "",
-     "genere": "Azione, Fantascienza",
+     "genere": "Azione, Avventura, Fantascienza",
      "regia": "Anthony Russo e Joe Russo",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/NO/5168",
      "interpreti": "Robert Downey Jr., Pedro Pascal e Chris Hemsworth",
      "anno": 2026,
-     "paese": "USA",
-     "durata": 150,
-     "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday"
+     "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday",
+     "paese": "Stati Uniti",
+     "durata": 150
     },
     {
      "titolo": "Bentornati al Sud",
      "orari": [
       "14:35",
       "17:10",
-      "17:20",
       "19:45",
       "22:15"
      ],
      "giorni": {
-      "2027-01-01": [
-       "14:35",
-       "17:10",
-       "17:20",
-       "19:45",
-       "22:15"
-      ],
       "2027-01-02": [
        "14:35",
        "17:10",
@@ -112,9 +95,9 @@
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/NO/5168",
      "interpreti": "Claudio Bisio, Valentina Lodovini e Alessandro Siani",
      "anno": 2026,
+     "scheda": "https://it.wikipedia.org/wiki/Bentornati_al_Sud",
      "paese": "Italia",
-     "durata": 103,
-     "scheda": "https://it.wikipedia.org/wiki/Bentornati_al_Sud"
+     "durata": 90
     },
     {
      "titolo": "Dune - Parte tre",
@@ -123,10 +106,6 @@
       "21:50"
      ],
      "giorni": {
-      "2027-01-01": [
-       "14:15",
-       "21:50"
-      ],
       "2027-01-02": [
        "14:15",
        "21:50"
@@ -155,12 +134,6 @@
       "22:10"
      ],
      "giorni": {
-      "2027-01-01": [
-       "14:20",
-       "16:30",
-       "19:30",
-       "22:10"
-      ],
       "2027-01-02": [
        "14:20",
        "16:30",
@@ -192,11 +165,6 @@
       "22:10"
      ],
      "giorni": {
-      "2027-01-01": [
-       "16:30",
-       "19:15",
-       "22:10"
-      ],
       "2027-01-02": [
        "16:30",
        "19:15",
@@ -209,7 +177,7 @@
       ]
      },
      "versione": "",
-     "genere": "Drammatico",
+     "genere": "Drammatico, Commedia",
      "regia": "Ferzan Ozpetek",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/NO/5168",
      "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero",
@@ -225,11 +193,6 @@
       "22:15"
      ],
      "giorni": {
-      "2027-01-01": [
-       "16:30",
-       "19:25",
-       "22:15"
-      ],
       "2027-01-02": [
        "16:30",
        "19:25",
@@ -242,14 +205,14 @@
       ]
      },
      "versione": "",
-     "genere": "Biografico, Drammatico",
+     "genere": "Drammatico, Biografico",
      "regia": "Peter Farrelly",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/NO/5168",
-     "interpreti": "Anthony Ippolito, AnnaSophia Robb, Toby Kebbell e P.J. Byrne",
-     "paese": "USA",
+     "scheda": "https://it.wikipedia.org/wiki/Rocky_sono_io",
+     "interpreti": "Anthony Ippolito, Stephan James e AnnaSophia Robb",
+     "paese": "Stati Uniti",
      "durata": 128,
-     "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Rocky_sono_io"
+     "anno": 2026
     },
     {
      "titolo": "Salute!",
@@ -258,10 +221,6 @@
       "19:35"
      ],
      "giorni": {
-      "2027-01-01": [
-       "17:20",
-       "19:35"
-      ],
       "2027-01-02": [
        "17:20",
        "19:35"
@@ -277,9 +236,9 @@
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/NO/5168",
      "interpreti": "Antonio Albanese, Marina Confalone e Leo Gullotta",
      "anno": 2026,
+     "scheda": "https://it.wikipedia.org/wiki/Salute%21_%28film%29",
      "paese": "Italia",
-     "durata": 97,
-     "scheda": "https://it.wikipedia.org/wiki/Salute%21_%28film%29"
+     "durata": 97
     },
     {
      "titolo": "Werwulf",
@@ -288,10 +247,6 @@
       "22:10"
      ],
      "giorni": {
-      "2027-01-01": [
-       "19:30",
-       "22:10"
-      ],
       "2027-01-02": [
        "19:30",
        "22:10"
@@ -367,77 +322,56 @@
      "orari": [
       "21:00"
      ],
+     "versione": "",
+     "genere": "Azione, Avventura, Fantascienza",
+     "regia": "Anthony Russo e Joe Russo",
+     "interpreti": "Robert Downey Jr., Pedro Pascal e Chris Hemsworth",
+     "durata": 150,
+     "anno": 2026,
      "giorni": {
-      "2027-01-01": [
-       "21:00"
-      ],
       "2027-01-02": [
-       "15:15"
-      ],
-      "2027-01-03": [
        "21:00"
       ]
      },
-     "versione": "",
-     "genere": "Azione, Fantascienza",
-     "regia": "Anthony Russo e Joe Russo",
-     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/NO/5217",
-     "interpreti": "Robert Downey Jr., Pedro Pascal e Chris Hemsworth",
-     "anno": 2026,
-     "paese": "USA",
-     "durata": 150,
-     "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday"
+     "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday",
+     "paese": "Stati Uniti"
     },
     {
      "titolo": "Bentornati al Sud",
      "orari": [
       "18:30"
      ],
-     "giorni": {
-      "2027-01-01": [
-       "18:30"
-      ],
-      "2027-01-02": [
-       "21:15"
-      ],
-      "2027-01-03": [
-       "18:30"
-      ]
-     },
      "versione": "",
      "genere": "Commedia",
      "regia": "Luca Miniero",
-     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/NO/5217",
      "interpreti": "Claudio Bisio, Valentina Lodovini e Alessandro Siani",
+     "durata": 90,
      "anno": 2026,
-     "paese": "Italia",
-     "durata": 103,
-     "scheda": "https://it.wikipedia.org/wiki/Bentornati_al_Sud"
+     "giorni": {
+      "2027-01-02": [
+       "18:30"
+      ]
+     },
+     "scheda": "https://it.wikipedia.org/wiki/Bentornati_al_Sud",
+     "paese": "Italia"
     },
     {
      "titolo": "Nella gioia e nel dolore",
      "orari": [
       "15:30"
      ],
+     "versione": "",
+     "genere": "Drammatico, Commedia",
+     "regia": "Ferzan Ozpetek",
+     "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero",
+     "durata": 136,
+     "anno": 2026,
      "giorni": {
-      "2027-01-01": [
-       "15:30"
-      ],
       "2027-01-02": [
-       "18:15"
-      ],
-      "2027-01-03": [
        "15:30"
       ]
      },
-     "versione": "",
-     "genere": "Drammatico",
-     "regia": "Ferzan Ozpetek",
-     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/NO/5217",
-     "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero",
-     "anno": 2026,
-     "paese": "Italia",
-     "durata": 136
+     "paese": "Italia"
     }
    ],
    "auto": true,
@@ -525,55 +459,20 @@
       "16:00",
       "21:15"
      ],
-     "giorni": {
-      "2027-01-01": [
-       "16:00",
-       "21:15"
-      ],
-      "2027-01-02": [
-       "16:00",
-       "18:30"
-      ],
-      "2027-01-03": [
-       "15:30"
-      ]
-     },
      "versione": "",
      "genere": "Commedia",
      "regia": "Luca Miniero",
-     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/NO/5215",
      "interpreti": "Claudio Bisio, Valentina Lodovini e Alessandro Siani",
+     "durata": 90,
      "anno": 2026,
-     "paese": "Italia",
-     "durata": 103,
-     "scheda": "https://it.wikipedia.org/wiki/Bentornati_al_Sud"
-    },
-    {
-     "titolo": "Rocky sono io",
-     "orari": [
-      "18:30"
-     ],
      "giorni": {
-      "2027-01-01": [
-       "18:30"
-      ],
       "2027-01-02": [
+       "16:00",
        "21:15"
-      ],
-      "2027-01-03": [
-       "18:00",
-       "21:00"
       ]
      },
-     "versione": "",
-     "genere": "Biografico, Drammatico",
-     "regia": "Peter Farrelly",
-     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/NO/5215",
-     "interpreti": "Anthony Ippolito, AnnaSophia Robb, Toby Kebbell e P.J. Byrne",
-     "paese": "USA",
-     "durata": 128,
-     "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Rocky_sono_io"
+     "scheda": "https://it.wikipedia.org/wiki/Bentornati_al_Sud",
+     "paese": "Italia"
     }
    ],
    "auto": true,
@@ -599,23 +498,21 @@
     {
      "titolo": "Avengers: Doomsday",
      "orari": [
-      "17:30",
       "22:15"
      ],
      "versione": "",
-     "genere": "Azione, Fantascienza",
+     "genere": "Azione, Avventura, Fantascienza",
      "regia": "Anthony Russo e Joe Russo",
      "interpreti": "Robert Downey Jr., Pedro Pascal e Chris Hemsworth",
      "durata": 150,
      "anno": 2026,
      "giorni": {
-      "2027-01-01": [
-       "17:30",
+      "2027-01-02": [
        "22:15"
       ]
      },
-     "paese": "USA",
-     "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday"
+     "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday",
+     "paese": "Stati Uniti"
     },
     {
      "titolo": "Bentornati al Sud",
@@ -628,24 +525,22 @@
      "genere": "Commedia",
      "regia": "Luca Miniero",
      "interpreti": "Claudio Bisio, Valentina Lodovini e Alessandro Siani",
-     "durata": 103,
+     "durata": 90,
      "anno": 2026,
      "giorni": {
-      "2027-01-01": [
+      "2027-01-02": [
        "16:15",
        "18:15",
        "20:15"
       ]
      },
-     "paese": "Italia",
-     "scheda": "https://it.wikipedia.org/wiki/Bentornati_al_Sud"
+     "scheda": "https://it.wikipedia.org/wiki/Bentornati_al_Sud",
+     "paese": "Italia"
     },
     {
      "titolo": "Jumanji: Open world",
      "orari": [
-      "15:45",
       "17:30",
-      "18:00",
       "22:15"
      ],
      "versione": "",
@@ -655,10 +550,8 @@
      "durata": 126,
      "anno": 2026,
      "giorni": {
-      "2027-01-01": [
-       "15:45",
+      "2027-01-02": [
        "17:30",
-       "18:00",
        "22:15"
       ]
      },
@@ -668,19 +561,17 @@
     {
      "titolo": "Nella gioia e nel dolore",
      "orari": [
-      "19:45",
-      "20:15"
+      "19:45"
      ],
      "versione": "",
-     "genere": "Drammatico",
+     "genere": "Drammatico, Commedia",
      "regia": "Ferzan Ozpetek",
      "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero",
      "durata": 136,
      "anno": 2026,
      "giorni": {
-      "2027-01-01": [
-       "19:45",
-       "20:15"
+      "2027-01-02": [
+       "19:45"
       ]
      },
      "paese": "Italia"
@@ -688,7 +579,6 @@
     {
      "titolo": "Salute!",
      "orari": [
-      "15:45",
       "18:00",
       "20:15"
      ],
@@ -699,14 +589,13 @@
      "durata": 97,
      "anno": 2026,
      "giorni": {
-      "2027-01-01": [
-       "15:45",
+      "2027-01-02": [
        "18:00",
        "20:15"
       ]
      },
-     "paese": "Italia",
-     "scheda": "https://it.wikipedia.org/wiki/Salute%21_%28film%29"
+     "scheda": "https://it.wikipedia.org/wiki/Salute%21_%28film%29",
+     "paese": "Italia"
     }
    ],
    "auto": true,
@@ -737,10 +626,6 @@
       "17:10"
      ],
      "giorni": {
-      "2027-01-01": [
-       "14:45",
-       "17:10"
-      ],
       "2027-01-02": [
        "14:45",
        "17:10"
@@ -768,11 +653,6 @@
       "21:30"
      ],
      "giorni": {
-      "2027-01-01": [
-       "14:40",
-       "18:00",
-       "21:30"
-      ],
       "2027-01-02": [
        "14:40",
        "18:00",
@@ -785,14 +665,14 @@
       ]
      },
      "versione": "",
-     "genere": "Azione, Fantascienza",
-     "regia": "Anthony Russo e Joe Russo",
+     "genere": "Fantascienza, Azione, Avventura",
+     "regia": "Joe Russo e Anthony Russo",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/NO/5325",
-     "interpreti": "Robert Downey Jr., Pedro Pascal, Chris Hemsworth e Vanessa Kirby",
-     "paese": "USA",
+     "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday",
+     "interpreti": "Chris Hemsworth",
+     "paese": "Stati Uniti",
      "durata": 150,
-     "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday"
+     "anno": 2026
     },
     {
      "titolo": "Bentornati al Sud",
@@ -803,12 +683,6 @@
       "22:15"
      ],
      "giorni": {
-      "2027-01-01": [
-       "14:35",
-       "17:10",
-       "19:45",
-       "22:15"
-      ],
       "2027-01-02": [
        "14:35",
        "17:10",
@@ -826,11 +700,11 @@
      "genere": "Commedia",
      "regia": "Luca Miniero",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/NO/5325",
-     "interpreti": "Claudio Bisio, Alessandro Siani, Angela Finocchiaro e Nunzia Schiano",
+     "scheda": "https://it.wikipedia.org/wiki/Bentornati_al_Sud",
+     "interpreti": "Alessandro Siani, Claudio Bisio e Angela Finocchiaro",
      "paese": "Italia",
-     "durata": 103,
-     "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Bentornati_al_Sud"
+     "durata": 90,
+     "anno": 2026
     },
     {
      "titolo": "Dune - Parte tre",
@@ -839,10 +713,6 @@
       "21:45"
      ],
      "giorni": {
-      "2027-01-01": [
-       "15:15",
-       "21:45"
-      ],
       "2027-01-02": [
        "15:15",
        "21:45"
@@ -871,12 +741,6 @@
       "22:15"
      ],
      "giorni": {
-      "2027-01-01": [
-       "14:20",
-       "17:00",
-       "19:35",
-       "22:15"
-      ],
       "2027-01-02": [
        "14:20",
        "17:00",
@@ -907,10 +771,6 @@
       "18:30"
      ],
      "giorni": {
-      "2027-01-01": [
-       "16:35",
-       "18:30"
-      ],
       "2027-01-02": [
        "16:35",
        "18:30"
@@ -924,10 +784,10 @@
      "genere": "Drammatico",
      "regia": "Ferzan Ozpetek",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/NO/5325",
-     "interpreti": "Vanessa Scalera, Sabrina Ferilli, Luca Argentero e Miguel Ángel Silvestre",
      "paese": "Italia",
+     "anno": 2026,
      "durata": 136,
-     "anno": 2026
+     "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero"
     },
     {
      "titolo": "Rocky sono io",
@@ -937,11 +797,6 @@
       "22:15"
      ],
      "giorni": {
-      "2027-01-01": [
-       "16:30",
-       "19:25",
-       "22:15"
-      ],
       "2027-01-02": [
        "16:30",
        "19:25",
@@ -954,14 +809,14 @@
       ]
      },
      "versione": "",
-     "genere": "Biografico, Drammatico",
+     "genere": "Drammatico, Biografico",
      "regia": "Peter Farrelly",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/NO/5325",
-     "interpreti": "Anthony Ippolito, AnnaSophia Robb, Toby Kebbell e P.J. Byrne",
-     "paese": "USA",
+     "scheda": "https://it.wikipedia.org/wiki/Rocky_sono_io",
+     "interpreti": "Anthony Ippolito, Stephan James e AnnaSophia Robb",
+     "paese": "Stati Uniti",
      "durata": 128,
-     "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Rocky_sono_io"
+     "anno": 2026
     },
     {
      "titolo": "Salute!",
@@ -970,10 +825,6 @@
       "22:20"
      ],
      "giorni": {
-      "2027-01-01": [
-       "19:50",
-       "22:20"
-      ],
       "2027-01-02": [
        "19:50",
        "22:20"
@@ -987,11 +838,11 @@
      "genere": "Commedia",
      "regia": "Riccardo Milani",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/NO/5325",
-     "interpreti": "Antonio Albanese, Virginia Raffaele, Francesco Paolantoni e Biagio Izzo",
+     "scheda": "https://it.wikipedia.org/wiki/Salute%21_%28film%29",
+     "interpreti": "Antonio Albanese, Marina Confalone e Leo Gullotta",
      "paese": "Italia",
      "durata": 97,
-     "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Salute%21_%28film%29"
+     "anno": 2026
     },
     {
      "titolo": "Werwulf",
@@ -1001,11 +852,6 @@
       "22:10"
      ],
      "giorni": {
-      "2027-01-01": [
-       "14:25",
-       "19:30",
-       "22:10"
-      ],
       "2027-01-02": [
        "14:25",
        "19:30",

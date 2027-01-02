@@ -1,6 +1,6 @@
 {
- "aggiornato": "2027-01-01",
- "giorno_orari": "2027-01-01",
+ "aggiornato": "2027-01-02",
+ "giorno_orari": "2027-01-02",
  "sale": [
   {
    "id": "c001",
@@ -18,9 +18,6 @@
       "17:30"
      ],
      "giorni": {
-      "2027-01-01": [
-       "17:30"
-      ],
       "2027-01-02": [
        "17:30"
       ],
@@ -45,10 +42,6 @@
       "22:30"
      ],
      "giorni": {
-      "2027-01-01": [
-       "20:30",
-       "22:30"
-      ],
       "2027-01-02": [
        "20:30",
        "22:30"
@@ -88,16 +81,12 @@
     {
      "titolo": "Angry Birds 3 - Terremoto in famiglia",
      "orari": [
+      "11:30",
       "14:10",
       "16:50",
       "19:10"
      ],
      "giorni": {
-      "2027-01-01": [
-       "14:10",
-       "16:50",
-       "19:10"
-      ],
       "2027-01-02": [
        "11:30",
        "14:10",
@@ -124,16 +113,13 @@
     {
      "titolo": "Avengers: Doomsday",
      "orari": [
-      "14:00",
+      "10:10",
+      "11:40",
+      "13:40",
       "17:30",
       "21:10"
      ],
      "giorni": {
-      "2027-01-01": [
-       "14:00",
-       "17:30",
-       "21:10"
-      ],
       "2027-01-02": [
        "10:10",
        "11:40",
@@ -162,6 +148,10 @@
     {
      "titolo": "Bentornati al Sud",
      "orari": [
+      "00:10",
+      "10:30",
+      "11:50",
+      "13:10",
       "14:30",
       "15:20",
       "16:00",
@@ -171,33 +161,12 @@
       "20:00",
       "20:30",
       "21:00",
-      "21:20",
       "21:40",
-      "22:00",
       "22:40",
       "23:10",
-      "23:40",
-      "23:50"
+      "23:40"
      ],
      "giorni": {
-      "2027-01-01": [
-       "14:30",
-       "15:20",
-       "16:00",
-       "17:10",
-       "18:10",
-       "19:00",
-       "20:00",
-       "20:30",
-       "21:00",
-       "21:20",
-       "21:40",
-       "22:00",
-       "22:40",
-       "23:10",
-       "23:40",
-       "23:50"
-      ],
       "2027-01-02": [
        "00:10",
        "10:30",
@@ -248,27 +217,9 @@
      "durata": 90
     },
     {
-     "titolo": "Cambiare l'acqua ai fiori",
-     "orari": [
-      "20:40"
-     ],
-     "giorni": {
-      "2027-01-01": [
-       "20:40"
-      ]
-     },
-     "versione": "",
-     "genere": "Drammatico",
-     "regia": "Jean-Pierre Jeunet",
-     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/CE/5286",
-     "paese": "Francia",
-     "anno": 2026,
-     "durata": 132,
-     "interpreti": "Leïla Bekhti, Matthias Schoenaerts, Melvil Poupaud e Anouk Grinberg"
-    },
-    {
      "titolo": "Dune - Parte tre",
      "orari": [
+      "11:10",
       "14:50"
      ],
      "giorni": {
@@ -278,9 +229,6 @@
       ],
       "2027-01-03": [
        "11:10",
-       "14:50"
-      ],
-      "2027-01-01": [
        "14:50"
       ]
      },
@@ -297,12 +245,10 @@
     {
      "titolo": "Hexe - Il regno delle streghe",
      "orari": [
-      "16:30"
+      "10:40",
+      "13:40"
      ],
      "giorni": {
-      "2027-01-01": [
-       "16:30"
-      ],
       "2027-01-02": [
        "10:40",
        "13:40"
@@ -319,24 +265,20 @@
      "interpreti": "Hailee Steinfeld e Rashida Jones",
      "anno": 2026,
      "scheda": "https://it.wikipedia.org/wiki/Hexe_-_Il_regno_delle_streghe",
-     "paese": "USA",
+     "paese": "Stati Uniti",
      "durata": 103
     },
     {
      "titolo": "Jumanji: Open World",
      "orari": [
+      "11:20",
+      "13:00",
       "14:20",
       "17:20",
       "19:30",
       "22:15"
      ],
      "giorni": {
-      "2027-01-01": [
-       "14:20",
-       "17:20",
-       "19:30",
-       "22:15"
-      ],
       "2027-01-02": [
        "11:20",
        "13:00",
@@ -362,7 +304,7 @@
      "durata": 126,
      "anno": 2026,
      "scheda": "https://it.wikipedia.org/wiki/Jumanji%3A_Open_World",
-     "paese": "Stati Uniti"
+     "paese": "USA"
     },
     {
      "titolo": "Nella gioia e nel dolore",
@@ -370,9 +312,6 @@
       "18:20"
      ],
      "giorni": {
-      "2027-01-01": [
-       "18:20"
-      ],
       "2027-01-02": [
        "18:20"
       ],
@@ -396,15 +335,10 @@
       "14:40",
       "16:20",
       "19:20",
-      "22:30"
+      "22:30",
+      "23:50"
      ],
      "giorni": {
-      "2027-01-01": [
-       "14:40",
-       "16:20",
-       "19:20",
-       "22:30"
-      ],
       "2027-01-02": [
        "14:40",
        "16:20",
@@ -433,14 +367,11 @@
     {
      "titolo": "Salute!",
      "orari": [
+      "11:00",
       "14:10",
-      "17:50"
+      "18:00"
      ],
      "giorni": {
-      "2027-01-01": [
-       "14:10",
-       "17:50"
-      ],
       "2027-01-02": [
        "11:00",
        "14:10",
@@ -467,16 +398,9 @@
      "orari": [
       "16:40",
       "19:40",
-      "22:40",
-      "23:30"
+      "22:40"
      ],
      "giorni": {
-      "2027-01-01": [
-       "16:40",
-       "19:40",
-       "22:40",
-       "23:30"
-      ],
       "2027-01-02": [
        "16:40",
        "19:40",
@@ -524,107 +448,39 @@
       "17:30",
       "21:30"
      ],
-     "giorni": {
-      "2027-01-01": [
-       "17:30",
-       "21:30"
-      ],
-      "2027-01-02": [
-       "17:30",
-       "21:30"
-      ],
-      "2027-01-03": [
-       "17:30",
-       "21:30"
-      ]
-     },
      "versione": "",
      "genere": "Commedia",
      "regia": "Luca Miniero",
-     "biglietti": "https://cinemamondragone.it/",
      "interpreti": "Claudio Bisio, Valentina Lodovini e Alessandro Siani",
+     "durata": 90,
      "anno": 2026,
+     "giorni": {
+      "2027-01-02": [
+       "17:30",
+       "21:30"
+      ]
+     },
      "scheda": "https://it.wikipedia.org/wiki/Bentornati_al_Sud",
-     "paese": "Italia",
-     "durata": 90
-    },
-    {
-     "titolo": "Jumanji: Open World",
-     "orari": [
-      "17:00"
-     ],
-     "giorni": {
-      "2027-01-01": [
-       "17:00"
-      ],
-      "2027-01-02": [
-       "17:00"
-      ],
-      "2027-01-03": [
-       "17:00"
-      ]
-     },
-     "versione": "",
-     "genere": "Avventura, Commedia",
-     "regia": "Jake Kasdan",
-     "biglietti": "https://cinemamondragone.it/",
-     "scheda": "https://it.wikipedia.org/wiki/Jumanji%3A_Open_World",
-     "interpreti": "Jack Black e Kevin Hart",
-     "paese": "Stati Uniti",
-     "durata": 121,
-     "anno": 2026
-    },
-    {
-     "titolo": "Rocky sono io",
-     "orari": [
-      "21:00"
-     ],
-     "giorni": {
-      "2027-01-01": [
-       "21:00"
-      ],
-      "2027-01-02": [
-       "21:00"
-      ],
-      "2027-01-03": [
-       "21:00"
-      ]
-     },
-     "versione": "",
-     "genere": "Drammatico, Biografico",
-     "regia": "Peter Farrelly",
-     "biglietti": "https://cinemamondragone.it/",
-     "scheda": "https://it.wikipedia.org/wiki/Rocky_sono_io",
-     "interpreti": "Anthony Ippolito, Stephan James e AnnaSophia Robb",
-     "paese": "Stati Uniti",
-     "durata": 128,
-     "anno": 2026
+     "paese": "Italia"
     },
     {
      "titolo": "Salute!",
      "orari": [
       "19:30"
      ],
-     "giorni": {
-      "2027-01-01": [
-       "19:30"
-      ],
-      "2027-01-02": [
-       "19:30"
-      ],
-      "2027-01-03": [
-       "19:30"
-      ]
-     },
      "versione": "",
      "genere": "Commedia",
      "regia": "Riccardo Milani",
-     "biglietti": "https://cinemamondragone.it/",
      "interpreti": "Antonio Albanese, Marina Confalone e Leo Gullotta",
+     "durata": 97,
      "anno": 2026,
+     "giorni": {
+      "2027-01-02": [
+       "19:30"
+      ]
+     },
      "scheda": "https://it.wikipedia.org/wiki/Salute%21_%28film%29",
-     "paese": "Italia",
-     "durata": 97
+     "paese": "Italia"
     }
    ],
    "auto": true,
@@ -651,23 +507,19 @@
      "orari": [
       "21:30"
      ],
+     "versione": "",
+     "genere": "Azione, Avventura, Fantascienza",
+     "regia": "Anthony Russo e Joe Russo",
+     "interpreti": "Robert Downey Jr., Pedro Pascal e Chris Hemsworth",
+     "durata": 150,
+     "anno": 2026,
      "giorni": {
-      "2027-01-01": [
-       "21:30"
-      ],
       "2027-01-02": [
        "21:30"
       ]
      },
-     "versione": "",
-     "genere": "Azione, Avventura, Fantascienza",
-     "regia": "Anthony Russo e Joe Russo",
-     "biglietti": "https://www.liveticket.it/evento.aspx?Id=726352",
-     "interpreti": "Robert Downey Jr., Pedro Pascal e Chris Hemsworth",
-     "anno": 2026,
      "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday",
-     "paese": "USA",
-     "durata": 150
+     "paese": "USA"
     },
     {
      "titolo": "Bentornati al Sud",
@@ -676,32 +528,21 @@
       "19:15",
       "21:30"
      ],
+     "versione": "",
+     "genere": "Commedia",
+     "regia": "Luca Miniero",
+     "interpreti": "Claudio Bisio, Valentina Lodovini e Alessandro Siani",
+     "durata": 90,
+     "anno": 2026,
      "giorni": {
-      "2027-01-01": [
-       "17:00",
-       "19:15",
-       "21:30"
-      ],
       "2027-01-02": [
-       "17:00",
-       "19:15",
-       "21:30"
-      ],
-      "2027-01-03": [
        "17:00",
        "19:15",
        "21:30"
       ]
      },
-     "versione": "",
-     "genere": "Commedia",
-     "regia": "Luca Miniero",
-     "biglietti": "https://www.liveticket.it/evento.aspx?Id=725752",
-     "interpreti": "Claudio Bisio, Valentina Lodovini e Alessandro Siani",
-     "anno": 2026,
      "scheda": "https://it.wikipedia.org/wiki/Bentornati_al_Sud",
-     "paese": "Italia",
-     "durata": 90
+     "paese": "Italia"
     },
     {
      "titolo": "Salute!",
@@ -709,30 +550,20 @@
       "17:00",
       "19:15"
      ],
-     "giorni": {
-      "2027-01-01": [
-       "17:00",
-       "19:15"
-      ],
-      "2027-01-02": [
-       "17:00",
-       "19:15"
-      ],
-      "2027-01-03": [
-       "17:00",
-       "19:15",
-       "21:30"
-      ]
-     },
      "versione": "",
      "genere": "Commedia",
      "regia": "Riccardo Milani",
-     "biglietti": "https://www.liveticket.it/evento.aspx?Id=726349",
      "interpreti": "Antonio Albanese, Marina Confalone e Leo Gullotta",
+     "durata": 97,
      "anno": 2026,
+     "giorni": {
+      "2027-01-02": [
+       "17:00",
+       "19:15"
+      ]
+     },
      "scheda": "https://it.wikipedia.org/wiki/Salute%21_%28film%29",
-     "paese": "Italia",
-     "durata": 97
+     "paese": "Italia"
     }
    ],
    "auto": true,
@@ -757,12 +588,10 @@
     {
      "titolo": "Bentornati al Sud",
      "orari": [
-      "19:30"
+      "16:00",
+      "22:00"
      ],
      "giorni": {
-      "2027-01-01": [
-       "19:30"
-      ],
       "2027-01-02": [
        "16:00",
        "22:00"
@@ -775,7 +604,7 @@
      "versione": "",
      "genere": "Commedia",
      "regia": "Luca Miniero",
-     "biglietti": "https://teatroricciardi.it/event/bentornati-al-sud/",
+     "biglietti": "https://teatroricciardi.it/event/bentornati-al-sud-2/",
      "scheda": "https://it.wikipedia.org/wiki/Bentornati_al_Sud",
      "interpreti": "Alessandro Siani, Claudio Bisio e Angela Finocchiaro",
      "paese": "Italia",
@@ -785,12 +614,9 @@
     {
      "titolo": "Nella gioia e nel dolore",
      "orari": [
-      "21:30"
+      "17:50"
      ],
      "giorni": {
-      "2027-01-01": [
-       "21:30"
-      ],
       "2027-01-02": [
        "17:50"
       ],
@@ -801,7 +627,7 @@
      "versione": "",
      "genere": "Drammatico",
      "regia": "Ferzan Ozpetek",
-     "biglietti": "https://teatroricciardi.it/event/nella-gioia-e-nel-dolore-12/",
+     "biglietti": "https://teatroricciardi.it/event/nella-gioia-e-nel-dolore-13/",
      "paese": "Italia",
      "anno": 2026,
      "durata": 136,
@@ -810,12 +636,9 @@
     {
      "titolo": "Salute!",
      "orari": [
-      "17:45"
+      "20:15"
      ],
      "giorni": {
-      "2027-01-01": [
-       "17:45"
-      ],
       "2027-01-02": [
        "20:15"
       ],
@@ -826,7 +649,7 @@
      "versione": "",
      "genere": "Commedia",
      "regia": "Riccardo Milani",
-     "biglietti": "https://teatroricciardi.it/event/salute-10/",
+     "biglietti": "https://teatroricciardi.it/event/salute-11/",
      "scheda": "https://it.wikipedia.org/wiki/Salute%21_%28film%29",
      "interpreti": "Antonio Albanese, Marina Confalone e Leo Gullotta",
      "paese": "Italia",
@@ -930,7 +753,7 @@
      "durata": 150,
      "anno": 2026,
      "giorni": {
-      "2027-01-01": [
+      "2027-01-02": [
        "18:40",
        "21:30"
       ]
@@ -953,7 +776,7 @@
      "durata": 90,
      "anno": 2026,
      "giorni": {
-      "2027-01-01": [
+      "2027-01-02": [
        "16:40",
        "18:40",
        "20:40",
@@ -977,7 +800,7 @@
      "durata": 97,
      "anno": 2026,
      "giorni": {
-      "2027-01-01": [
+      "2027-01-02": [
        "17:00",
        "19:00",
        "21:00"

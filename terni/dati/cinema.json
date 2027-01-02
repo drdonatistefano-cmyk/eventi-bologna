@@ -1,6 +1,6 @@
 {
- "aggiornato": "2027-01-01",
- "giorno_orari": "2027-01-01",
+ "aggiornato": "2027-01-02",
+ "giorno_orari": "2027-01-02",
  "sale": [
   {
    "id": "c001",
@@ -14,7 +14,10 @@
    "film": [
     {
      "titolo": "Bentornati al Sud",
-     "orari": [],
+     "orari": [
+      "17:45",
+      "21:15"
+     ],
      "giorni": {
       "2027-01-02": [
        "17:45",
@@ -42,10 +45,6 @@
       "19:30"
      ],
      "giorni": {
-      "2027-01-01": [
-       "16:00",
-       "19:30"
-      ],
       "2027-01-02": [
        "16:00",
        "19:30"
@@ -87,11 +86,6 @@
       "20:00"
      ],
      "giorni": {
-      "2027-01-01": [
-       "16:00",
-       "18:00",
-       "20:00"
-      ],
       "2027-01-02": [
        "16:00",
        "18:00",
@@ -120,10 +114,6 @@
       "18:00"
      ],
      "giorni": {
-      "2027-01-01": [
-       "15:45",
-       "18:00"
-      ],
       "2027-01-02": [
        "15:45",
        "18:00"
@@ -149,9 +139,6 @@
       "20:00"
      ],
      "giorni": {
-      "2027-01-01": [
-       "20:00"
-      ],
       "2027-01-02": [
        "20:00"
       ],
@@ -197,11 +184,6 @@
       "21:00"
      ],
      "giorni": {
-      "2027-01-01": [
-       "16:30",
-       "18:45",
-       "21:00"
-      ],
       "2027-01-02": [
        "16:30",
        "18:45",
@@ -231,11 +213,6 @@
       "21:00"
      ],
      "giorni": {
-      "2027-01-01": [
-       "16:30",
-       "18:45",
-       "21:00"
-      ],
       "2027-01-02": [
        "16:30",
        "18:45",
@@ -263,9 +240,6 @@
       "20:45"
      ],
      "giorni": {
-      "2027-01-01": [
-       "20:45"
-      ],
       "2027-01-02": [
        "20:45"
       ],
@@ -284,34 +258,11 @@
      "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre"
     },
     {
-     "titolo": "I Swear",
-     "orari": [
-      "21:00"
-     ],
-     "giorni": {
-      "2027-01-01": [
-       "21:00"
-      ]
-     },
-     "versione": "",
-     "genere": "Drammatico",
-     "regia": "Kirk Jones",
-     "biglietti": "https://www.2tickets.it/biglietto/Acquisto/Checkout/23000/54?settore=C",
-     "interpreti": "Robert Aramayo, Peter Mullan e Maxine Peake",
-     "durata": 120,
-     "anno": 2026,
-     "paese": "Gran Bretagna",
-     "scheda": "https://it.wikipedia.org/wiki/I_Swear_%28film%29"
-    },
-    {
      "titolo": "Jumanji: Open World",
      "orari": [
       "18:45"
      ],
      "giorni": {
-      "2027-01-01": [
-       "18:45"
-      ],
       "2027-01-02": [
        "18:45"
       ],
@@ -337,11 +288,6 @@
       "21:00"
      ],
      "giorni": {
-      "2027-01-01": [
-       "16:30",
-       "18:45",
-       "21:00"
-      ],
       "2027-01-02": [
        "16:30",
        "18:45",
@@ -369,10 +315,6 @@
       "18:45"
      ],
      "giorni": {
-      "2027-01-01": [
-       "16:30",
-       "18:45"
-      ],
       "2027-01-02": [
        "16:30",
        "18:45"
@@ -400,11 +342,6 @@
       "21:00"
      ],
      "giorni": {
-      "2027-01-01": [
-       "16:30",
-       "18:45",
-       "21:00"
-      ],
       "2027-01-02": [
        "16:30",
        "18:45",
@@ -432,9 +369,6 @@
       "16:30"
      ],
      "giorni": {
-      "2027-01-01": [
-       "16:30"
-      ],
       "2027-01-02": [
        "16:30"
       ],
@@ -460,11 +394,6 @@
       "21:00"
      ],
      "giorni": {
-      "2027-01-01": [
-       "16:30",
-       "18:45",
-       "21:00"
-      ],
       "2027-01-02": [
        "16:30",
        "18:45",
@@ -506,14 +435,12 @@
     {
      "titolo": "Angry Birds 3 - Terremoto in famiglia",
      "orari": [
-      "15:00",
-      "17:30"
+      "11:00",
+      "13:10",
+      "16:00",
+      "17:20"
      ],
      "giorni": {
-      "2027-01-01": [
-       "15:00",
-       "17:30"
-      ],
       "2027-01-02": [
        "11:00",
        "13:10",
@@ -530,7 +457,7 @@
      "versione": "",
      "genere": "Animazione",
      "regia": "John Rice",
-     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1006/HO00003675/57733",
+     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1006/HO00003675/57714",
      "interpreti": "Marcello Macchia, Alessandro Cattelan, Francesco Pannofino e Jason Sudeikis",
      "paese": "USA",
      "durata": 98,
@@ -540,18 +467,15 @@
     {
      "titolo": "Avengers: Doomsday",
      "orari": [
+      "11:05",
+      "12:30",
       "14:35",
       "18:00",
+      "18:30",
       "21:30",
-      "22:30"
+      "22:20"
      ],
      "giorni": {
-      "2027-01-01": [
-       "14:35",
-       "18:00",
-       "21:30",
-       "22:30"
-      ],
       "2027-01-02": [
        "11:05",
        "12:30",
@@ -570,20 +494,22 @@
       ]
      },
      "versione": "",
-     "genere": "Azione, Fantascienza",
+     "genere": "Azione, Avventura, Fantascienza",
      "regia": "Anthony Russo e Joe Russo",
-     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1006/HO00003467/57700",
+     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1006/HO00003467/57698",
      "interpreti": "Robert Downey Jr., Pedro Pascal e Chris Hemsworth",
      "anno": 2026,
+     "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday",
      "paese": "USA",
-     "durata": 150,
-     "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday"
+     "durata": 150
     },
     {
      "titolo": "Bentornati al Sud",
      "orari": [
-      "14:00",
-      "15:30",
+      "11:10",
+      "13:50",
+      "14:35",
+      "15:40",
       "16:30",
       "17:40",
       "18:20",
@@ -592,16 +518,6 @@
       "22:50"
      ],
      "giorni": {
-      "2027-01-01": [
-       "14:00",
-       "15:30",
-       "16:30",
-       "17:40",
-       "18:20",
-       "20:15",
-       "21:40",
-       "22:50"
-      ],
       "2027-01-02": [
        "11:10",
        "13:50",
@@ -630,7 +546,7 @@
      "versione": "",
      "genere": "Commedia",
      "regia": "Luca Miniero",
-     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1006/HO00003799/57768",
+     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1006/HO00003799/57766",
      "interpreti": "Claudio Bisio, Valentina Lodovini e Alessandro Siani",
      "anno": 2026,
      "paese": "Italia",
@@ -638,33 +554,12 @@
      "scheda": "https://it.wikipedia.org/wiki/Bentornati_al_Sud"
     },
     {
-     "titolo": "Cambiare l'acqua ai fiori",
-     "orari": [
-      "18:50"
-     ],
-     "giorni": {
-      "2027-01-01": [
-       "18:50"
-      ]
-     },
-     "versione": "",
-     "genere": "Drammatico",
-     "regia": "Jean-Pierre Jeunet",
-     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1006/HO00003963/57592",
-     "interpreti": "Leïla Bekhti, Matthias Schoenaerts, Melvil Poupaud e Anouk Grinberg",
-     "paese": "Francia",
-     "durata": 132,
-     "anno": 2026
-    },
-    {
      "titolo": "Dune - Parte tre",
      "orari": [
+      "12:10",
       "22:00"
      ],
      "giorni": {
-      "2027-01-01": [
-       "22:00"
-      ],
       "2027-01-02": [
        "12:10",
        "22:00"
@@ -677,7 +572,7 @@
      "versione": "",
      "genere": "Azione, Drammatico, Fantascienza",
      "regia": "Denis Villeneuve",
-     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1006/HO00003598/57612",
+     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1006/HO00003598/57634",
      "interpreti": "Jason Momoa, Timothée Chalamet e Anya Taylor-Joy",
      "durata": 150,
      "anno": 2026,
@@ -687,18 +582,13 @@
     {
      "titolo": "Jumanji: Open World",
      "orari": [
-      "14:40",
+      "11:45",
+      "14:45",
       "15:45",
       "18:40",
       "21:55"
      ],
      "giorni": {
-      "2027-01-01": [
-       "14:40",
-       "15:45",
-       "18:40",
-       "21:55"
-      ],
       "2027-01-02": [
        "11:45",
        "14:45",
@@ -717,7 +607,7 @@
      "versione": "",
      "genere": "Azione, Avventura, Commedia",
      "regia": "Jake Kasdan",
-     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1006/HO00003605/57686",
+     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1006/HO00003605/57681",
      "interpreti": "Dwayne Johnson, Karen Gillan e Jack Black",
      "durata": 126,
      "anno": 2026,
@@ -730,9 +620,6 @@
       "18:50"
      ],
      "giorni": {
-      "2027-01-01": [
-       "18:50"
-      ],
       "2027-01-02": [
        "18:50"
       ],
@@ -743,7 +630,7 @@
      "versione": "",
      "genere": "Drammatico",
      "regia": "Ferzan Ozpetek",
-     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1006/HO00003592/57611",
+     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1006/HO00003592/57609",
      "interpreti": "Vanessa Scalera, Sabrina Ferilli e Luca Argentero",
      "anno": 2026,
      "paese": "Italia",
@@ -752,16 +639,12 @@
     {
      "titolo": "Rocky sono io",
      "orari": [
+      "12:40",
       "15:50",
       "18:50",
       "21:00"
      ],
      "giorni": {
-      "2027-01-01": [
-       "15:50",
-       "18:50",
-       "21:00"
-      ],
       "2027-01-02": [
        "12:40",
        "15:50",
@@ -778,7 +661,7 @@
      "versione": "Versione originale (solo ore 12:40)",
      "genere": "Biografico, Drammatico",
      "regia": "Peter Farrelly",
-     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1006/HO00003960/57753",
+     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1006/HO00003960/57749",
      "interpreti": "Anthony Ippolito, AnnaSophia Robb, Toby Kebbell e P.J. Byrne",
      "paese": "USA",
      "durata": 128,
@@ -788,14 +671,10 @@
     {
      "titolo": "Salute!",
      "orari": [
-      "16:20",
-      "20:00"
+      "13:30",
+      "19:50"
      ],
      "giorni": {
-      "2027-01-01": [
-       "16:20",
-       "20:00"
-      ],
       "2027-01-02": [
        "13:30",
        "19:50"
@@ -809,7 +688,7 @@
      "versione": "",
      "genere": "Commedia",
      "regia": "Riccardo Milani",
-     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1006/HO00003800/57717",
+     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1006/HO00003800/57715",
      "interpreti": "Antonio Albanese, Marina Confalone e Leo Gullotta",
      "anno": 2026,
      "paese": "Italia",
@@ -822,9 +701,6 @@
       "21:50"
      ],
      "giorni": {
-      "2027-01-01": [
-       "21:50"
-      ],
       "2027-01-02": [
        "21:50"
       ],
@@ -835,7 +711,7 @@
      "versione": "",
      "genere": "Drammatico",
      "regia": "Jesse Eisenberg",
-     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1006/HO00003962/57755",
+     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1006/HO00003962/57752",
      "interpreti": "Julianne Moore, Paul Giamatti, Halle Bailey e Bernadette Peters",
      "paese": "USA",
      "durata": 105,
@@ -845,16 +721,12 @@
     {
      "titolo": "Werwulf",
      "orari": [
+      "11:40",
       "16:00",
       "19:10",
       "22:00"
      ],
      "giorni": {
-      "2027-01-01": [
-       "16:00",
-       "19:10",
-       "22:00"
-      ],
       "2027-01-02": [
        "11:40",
        "16:00",
@@ -871,12 +743,12 @@
      "versione": "Versione originale (solo ore 11:50)",
      "genere": "Horror",
      "regia": "Robert Eggers",
-     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1006/HO00003674/57661",
-     "interpreti": "Aaron Taylor-Johnson, Willem Dafoe, Lily-Rose Depp e Bodhi Rae Breathnach",
-     "paese": "Regno Unito",
-     "durata": 120,
+     "biglietti": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1006/HO00003674/57730",
+     "scheda": "https://it.wikipedia.org/wiki/Werwulf",
+     "interpreti": "Aaron Taylor-Johnson, Lily-Rose Depp e Willem Dafoe",
+     "paese": "Regno Unito, Stati Uniti",
      "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Werwulf"
+     "durata": 120
     },
     {
      "titolo": "Wildwood - I segreti del bosco proibito",

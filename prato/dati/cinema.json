@@ -1,6 +1,6 @@
 {
- "aggiornato": "2027-01-01",
- "giorno_orari": "2027-01-01",
+ "aggiornato": "2027-01-02",
+ "giorno_orari": "2027-01-02",
  "sale": [
   {
    "id": "c001",
@@ -79,7 +79,7 @@
      "durata": 136,
      "anno": 2026,
      "giorni": {
-      "2027-01-01": [
+      "2027-01-02": [
        "18:00",
        "21:30"
       ]
@@ -118,7 +118,7 @@
      "durata": 103,
      "anno": 2026,
      "giorni": {
-      "2027-01-01": [
+      "2027-01-02": [
        "16:00",
        "18:15"
       ]
@@ -140,7 +140,7 @@
      "durata": 136,
      "anno": 2026,
      "giorni": {
-      "2027-01-01": [
+      "2027-01-02": [
        "16:00",
        "18:00",
        "20:45"
@@ -152,8 +152,7 @@
      "titolo": "Salute!",
      "orari": [
       "16:30",
-      "18:30",
-      "21:00"
+      "18:30"
      ],
      "versione": "",
      "genere": "Commedia",
@@ -162,10 +161,9 @@
      "durata": 97,
      "anno": 2026,
      "giorni": {
-      "2027-01-01": [
+      "2027-01-02": [
        "16:30",
-       "18:30",
-       "21:00"
+       "18:30"
       ]
      },
      "paese": "Italia",
@@ -203,15 +201,6 @@
       "20:30"
      ],
      "giorni": {
-      "2027-01-01": [
-       "14:30",
-       "15:30",
-       "16:30",
-       "17:30",
-       "18:30",
-       "19:30",
-       "20:30"
-      ],
       "2027-01-02": [
        "14:30",
        "15:30",
@@ -232,14 +221,14 @@
       ]
      },
      "versione": "",
-     "genere": "Animazione",
+     "genere": "Commedia",
      "regia": "John Rice",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/PO/5078",
-     "interpreti": "Marcello Macchia, Alessandro Cattelan, Francesco Pannofino e Jason Sudeikis",
-     "paese": "USA",
-     "durata": 98,
+     "scheda": "https://it.wikipedia.org/wiki/Angry_Birds_3_-_Terremoto_in_famiglia",
+     "paese": "Stati Uniti",
      "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Angry_Birds_3_-_Terremoto_in_famiglia"
+     "durata": 98,
+     "interpreti": "Marcello Macchia, Alessandro Cattelan, Francesco Pannofino e Jason Sudeikis"
     },
     {
      "titolo": "Avengers: Doomsday",
@@ -247,17 +236,11 @@
       "14:20",
       "16:30",
       "17:30",
+      "19:30",
       "20:40",
       "22:30"
      ],
      "giorni": {
-      "2027-01-01": [
-       "14:20",
-       "16:30",
-       "17:30",
-       "20:40",
-       "22:30"
-      ],
       "2027-01-02": [
        "14:20",
        "16:30",
@@ -276,14 +259,14 @@
       ]
      },
      "versione": "",
-     "genere": "Azione, Fantascienza",
+     "genere": "Azione, Avventura, Fantascienza",
      "regia": "Anthony Russo e Joe Russo",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/PO/5078",
      "interpreti": "Robert Downey Jr., Pedro Pascal e Chris Hemsworth",
      "anno": 2026,
+     "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday",
      "paese": "USA",
-     "durata": 150,
-     "scheda": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday"
+     "durata": 150
     },
     {
      "titolo": "Bentornati al Sud",
@@ -299,17 +282,6 @@
       "22:40"
      ],
      "giorni": {
-      "2027-01-01": [
-       "14:20",
-       "15:20",
-       "16:20",
-       "17:20",
-       "18:30",
-       "19:30",
-       "20:30",
-       "21:40",
-       "22:40"
-      ],
       "2027-01-02": [
        "14:20",
        "15:20",
@@ -344,39 +316,14 @@
      "scheda": "https://it.wikipedia.org/wiki/Bentornati_al_Sud"
     },
     {
-     "titolo": "Cambiare l'acqua ai fiori",
-     "orari": [
-      "18:40",
-      "19:30"
-     ],
-     "giorni": {
-      "2027-01-01": [
-       "18:40",
-       "19:30"
-      ]
-     },
-     "versione": "",
-     "genere": "Drammatico",
-     "regia": "Jean-Pierre Jeunet",
-     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/PO/5078",
-     "interpreti": "Leïla Bekhti, Matthias Schoenaerts, Melvil Poupaud e Anouk Grinberg",
-     "paese": "Francia",
-     "durata": 132,
-     "anno": 2026
-    },
-    {
      "titolo": "Dune - Parte tre",
      "orari": [
       "15:40",
+      "18:40",
       "21:30",
       "22:30"
      ],
      "giorni": {
-      "2027-01-01": [
-       "15:40",
-       "21:30",
-       "22:30"
-      ],
       "2027-01-02": [
        "15:40",
        "18:40",
@@ -391,14 +338,14 @@
       ]
      },
      "versione": "",
-     "genere": "Azione, Drammatico, Fantascienza",
+     "genere": "Azione, Avventura, Drammatico, Fantascienza, Thriller",
      "regia": "Denis Villeneuve",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/PO/5078",
      "interpreti": "Jason Momoa, Timothée Chalamet e Anya Taylor-Joy",
      "durata": 150,
      "anno": 2026,
-     "paese": "USA",
-     "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre"
+     "scheda": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre",
+     "paese": "USA"
     },
     {
      "titolo": "Hexe - Il regno delle streghe",
@@ -411,20 +358,17 @@
       ],
       "2027-01-03": [
        "14:20"
-      ],
-      "2027-01-01": [
-       "14:20"
       ]
      },
      "versione": "",
-     "genere": "Animazione",
+     "genere": "Animazione, Avventura, Commedia, Ragazzi, Fantastico",
      "regia": "Jason Hand e Josie Trinidad",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/PO/5078",
      "interpreti": "Hailee Steinfeld e Rashida Jones",
      "anno": 2026,
-     "paese": "USA",
-     "durata": 103,
-     "scheda": "https://it.wikipedia.org/wiki/Hexe_-_Il_regno_delle_streghe"
+     "scheda": "https://it.wikipedia.org/wiki/Hexe_-_Il_regno_delle_streghe",
+     "paese": "Stati Uniti",
+     "durata": 103
     },
     {
      "titolo": "Jumanji: Open World",
@@ -438,15 +382,6 @@
       "22:00"
      ],
      "giorni": {
-      "2027-01-01": [
-       "14:30",
-       "16:00",
-       "17:00",
-       "18:30",
-       "19:30",
-       "21:00",
-       "22:00"
-      ],
       "2027-01-02": [
        "14:30",
        "16:00",
@@ -467,14 +402,14 @@
       ]
      },
      "versione": "",
-     "genere": "Azione, Avventura, Commedia",
+     "genere": "Azione, Avventura, Commedia, Fantastico",
      "regia": "Jake Kasdan",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/PO/5078",
      "interpreti": "Dwayne Johnson, Karen Gillan e Jack Black",
      "durata": 126,
      "anno": 2026,
-     "paese": "USA",
-     "scheda": "https://it.wikipedia.org/wiki/Jumanji%3A_Open_World"
+     "scheda": "https://it.wikipedia.org/wiki/Jumanji%3A_Open_World",
+     "paese": "USA"
     },
     {
      "titolo": "Nella gioia e nel dolore",
@@ -484,11 +419,6 @@
       "21:15"
      ],
      "giorni": {
-      "2027-01-01": [
-       "16:00",
-       "18:40",
-       "21:15"
-      ],
       "2027-01-02": [
        "16:00",
        "18:40",
@@ -519,13 +449,6 @@
       "22:30"
      ],
      "giorni": {
-      "2027-01-01": [
-       "15:00",
-       "17:30",
-       "20:00",
-       "21:30",
-       "22:30"
-      ],
       "2027-01-02": [
        "15:00",
        "17:30",
@@ -561,13 +484,6 @@
       "22:30"
      ],
      "giorni": {
-      "2027-01-01": [
-       "14:20",
-       "16:20",
-       "18:20",
-       "20:20",
-       "22:30"
-      ],
       "2027-01-02": [
        "14:20",
        "16:20",
@@ -604,20 +520,17 @@
       ],
       "2027-01-03": [
        "14:20"
-      ],
-      "2027-01-01": [
-       "14:20"
       ]
      },
      "versione": "",
-     "genere": "Drammatico, Fantasy",
+     "genere": "Fantastico",
      "regia": "Ti West",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/PO/5078",
      "interpreti": "Johnny Depp, Sam Claflin e Daisy Ridley",
      "anno": 2026,
-     "paese": "USA",
-     "durata": 116,
-     "scheda": "https://it.wikipedia.org/wiki/Scrooge_e_gli_spiriti_del_Natale"
+     "scheda": "https://it.wikipedia.org/wiki/Scrooge_e_gli_spiriti_del_Natale",
+     "paese": "Regno Unito, Stati Uniti",
+     "durata": 116
     },
     {
      "titolo": "Werwulf",
@@ -631,15 +544,6 @@
       "22:45"
      ],
      "giorni": {
-      "2027-01-01": [
-       "15:15",
-       "16:40",
-       "17:45",
-       "19:00",
-       "20:15",
-       "21:45",
-       "22:45"
-      ],
       "2027-01-02": [
        "15:15",
        "16:40",
@@ -663,35 +567,11 @@
      "genere": "Horror",
      "regia": "Robert Eggers",
      "biglietti": "https://www.webtic.it/app/shopping/loadLocal/PO/5078",
-     "interpreti": "Aaron Taylor-Johnson, Willem Dafoe, Lily-Rose Depp e Bodhi Rae Breathnach",
-     "paese": "Regno Unito",
-     "durata": 120,
+     "scheda": "https://it.wikipedia.org/wiki/Werwulf",
+     "interpreti": "Aaron Taylor-Johnson, Lily-Rose Depp e Willem Dafoe",
+     "paese": "Regno Unito, Stati Uniti",
      "anno": 2026,
-     "scheda": "https://it.wikipedia.org/wiki/Werwulf"
-    },
-    {
-     "titolo": "La Ricerca degli Elementi 2",
-     "orari": [
-      "14:20"
-     ],
-     "giorni": {
-      "2027-01-01": [
-       "14:20"
-      ],
-      "2027-01-02": [
-       "14:20"
-      ],
-      "2027-01-03": [
-       "14:20"
-      ]
-     },
-     "versione": "",
-     "genere": "Animazione",
-     "regia": "Gabrio Marinelli",
-     "biglietti": "https://www.webtic.it/app/shopping/loadLocal/PO/5078",
-     "paese": "Italia",
-     "anno": 2026,
-     "durata": 8
+     "durata": 120
     }
    ],
    "auto": true,
@@ -745,14 +625,10 @@
     {
      "titolo": "Les Braves",
      "orari": [
-      "18:30",
+      "16:10",
       "21:15"
      ],
      "giorni": {
-      "2027-01-01": [
-       "18:30",
-       "21:15"
-      ],
       "2027-01-02": [
        "16:10",
        "21:15"
@@ -769,12 +645,9 @@
     {
      "titolo": "Rocky",
      "orari": [
-      "16:10"
+      "18:30"
      ],
      "giorni": {
-      "2027-01-01": [
-       "16:10"
-      ],
       "2027-01-02": [
        "18:30"
       ],
@@ -782,7 +655,7 @@
        "21:00"
       ]
      },
-     "versione": "Versione originale (solo ore 18:30, 21:00)",
+     "versione": "Versione originale",
      "genere": "Drammatico, Azione",
      "regia": "John G. Avildsen",
      "interpreti": "Talia Shire, Carl Weathers e Burt Young",
@@ -820,12 +693,9 @@
     {
      "titolo": "La venere elettrica",
      "orari": [
-      "18:45"
+      "16:30"
      ],
      "giorni": {
-      "2027-01-01": [
-       "18:45"
-      ],
       "2027-01-02": [
        "16:30"
       ],
@@ -845,14 +715,10 @@
     {
      "titolo": "The Debut - La grande occasione",
      "orari": [
-      "16:30",
+      "18:45",
       "21:15"
      ],
      "giorni": {
-      "2027-01-01": [
-       "16:30",
-       "21:15"
-      ],
       "2027-01-02": [
        "18:45",
        "21:15"
